@@ -1,0 +1,74 @@
+// Client for the Cloudflare Worker. The Worker's address is baked in at build
+// time (VITE_API_BASE) and can be overridden for testing with ?api=https://…
+import type { AccuseResponse, JudgeResponse, SessionRequest, SessionResponse, Turn } from './shared';
+
+const params = new URLSearchParams(location.search);
+
+export const MOCK = params.has('mock');
+
+function resolveBase(): string {
+  const override = params.get('api');
+  if (override) localStorage.setItem('noir.api', override);
+  const base = override || localStorage.getItem('noir.api') || import.meta.env.VITE_API_BASE || '';
+  return base.replace(/\/+$/, '');
+}
+
+export const API_BASE = resolveBase();
+
+export const accessCode = {
+  get: () => localStorage.getItem('noir.code') ?? '',
+  set: (code: string) => localStorage.setItem('noir.code', code),
+};
+
+export class ApiError extends Error {
+  constructor(
+    public status: number,
+    message: string,
+  ) {
+    super(message);
+  }
+}
+
+async function call<T>(path: string, body?: unknown): Promise<T> {
+  let res: Response;
+  try {
+    res = await fetch(`${API_BASE}${path}`, {
+      method: body === undefined ? 'GET' : 'POST',
+      headers: body === undefined ? {} : { 'Content-Type': 'application/json', 'X-Noir-Key': accessCode.get() },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+  } catch {
+    throw new ApiError(0, 'Could not reach the game server. Check your connection and try again.');
+  }
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new ApiError(res.status, (data as { error?: string }).error ?? `Server error ${res.status}.`);
+  return data as T;
+}
+
+export const api = {
+  health: () => call<{ ok: boolean; keyConfigured: boolean; locked: boolean }>('/api/health'),
+  unlock: () => call<{ ok: boolean }>('/api/unlock', {}),
+  session: (req: SessionRequest) => call<SessionResponse>('/api/session', req),
+  judge: (caseId: string, suspectId: string, exchange: Turn[]): Promise<JudgeResponse> => {
+    if (MOCK) {
+      const said = exchange.filter((t) => t.role === 'assistant').map((t) => t.text).join(' ');
+      const revealed = /i lied|the truth is/i.test(said);
+      return Promise.resolve(
+        revealed ? { revealed, pressure: 3, secret: 'A placeholder secret (mock mode).' } : { revealed, pressure: 1 },
+      );
+    }
+    return call<JudgeResponse>('/api/judge', { caseId, suspectId, exchange });
+  },
+  accuse: (caseId: string, suspectId: string): Promise<AccuseResponse> => {
+    if (MOCK) {
+      const blank = (id: string) => ({ id, name: id, secret: 'Placeholder secret.', reveal: 'Placeholder explanation (mock mode).' });
+      return Promise.resolve({
+        correct: suspectId === 's_003',
+        killer: blank('s_003'),
+        accused: blank(suspectId),
+        suspects: ['s_001', 's_002', 's_003', 's_004', 's_005'].map(blank),
+      });
+    }
+    return call<AccuseResponse>('/api/accuse', { caseId, suspectId });
+  },
+};

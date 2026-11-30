@@ -1,0 +1,23 @@
+import type { Scenario } from '../types';
+import { CASE_001 } from './case_001';
+import { CASE_002 } from './case_002';
+import { CASE_003 } from './case_003';
+import { CASE_004 } from './case_004';
+import { CASE_005 } from './case_005';
+import { CASE_006 } from './case_006';
+import { CASE_007 } from './case_007';
+import { CASE_008 } from './case_008';
+import { CASE_009 } from './case_009';
+import { CASE_010 } from './case_010';
+import { CASE_011 } from './case_011';
+import { CASE_012 } from './case_012';
+import { CASE_013 } from './case_013';
+
+export const CASES: Scenario[] = [
+  CASE_001, CASE_002, CASE_003, CASE_004, CASE_005, CASE_006, CASE_007,
+  CASE_008, CASE_009, CASE_010, CASE_011, CASE_012, CASE_013,
+];
+
+export function getCase(id: string): Scenario | undefined {
+  return CASES.find((c) => c.id === id);
+}

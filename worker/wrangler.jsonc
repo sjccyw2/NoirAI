@@ -1,0 +1,20 @@
+{
+  // Cloudflare Worker that holds the OpenAI key and the case truth.
+  // Deploy with `npx wrangler deploy`; set secrets with `npx wrangler secret put OPENAI_API_KEY`.
+  "name": "noir-ai",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "vars": {
+    // Comma-separated list of origins allowed to call this Worker (your GitHub Pages origin).
+    "ALLOWED_ORIGINS": "https://sjccyw2.github.io,http://localhost:5173",
+    "LIVE_MODEL": "gpt-live-1.1",
+    "DIRECTOR_MODEL": "gpt-6-luna",
+    "JUDGE_MODEL": "gpt-6-luna",
+    // "backend": the actor does not hold the secret; the director backend decides what is admitted.
+    // "inline": the actor holds everything (fallback if delegation proves unreliable).
+    "DIRECTOR_MODE": "backend",
+    "IDLE_TIMEOUT_S": "30",
+    // "1" lets the browser see every session event (including echoed prompts). Debug only.
+    "DEBUG_EVENTS": "0"
+  }
+}

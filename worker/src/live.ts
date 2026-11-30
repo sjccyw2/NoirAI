@@ -1,0 +1,142 @@
+// Builds the GPT-Live session configuration for a character.
+// Field names here were checked against the live API's request validation.
+
+import { getCase } from './cases';
+import { languageFor, voiceFor } from './casting';
+import {
+  NO_BACKEND_INSTRUCTIONS,
+  briefingOpening,
+  confessionActorInstructions,
+  partnerActorInstructions,
+  partnerDirectorInstructions,
+  suspectActorInstructions,
+  suspectDirectorInstructions,
+  trimHistory,
+  type DirectorMode,
+} from './prompts';
+import type { Env, SessionRequest, Turn } from './types';
+
+export class RequestError extends Error {
+  constructor(
+    public status: number,
+    message: string,
+  ) {
+    super(message);
+  }
+}
+
+// Events the browser is allowed to receive. session.started, session.updated and
+// session.closed echo the full session config, including the director's prompt
+// with the solution, so they are kept off the data channel.
+const BROWSER_EVENTS = [
+  'session.input_transcript.delta',
+  'session.output_transcript.delta',
+  'session.delegation.created',
+  'session.resumed',
+  'session.paused',
+  'session.usage.updated',
+  'session.instructions.appended',
+  'session.thinking.appended',
+  'session.commentary.appended',
+  'session.input_audio.muted',
+  'session.input_audio.unmuted',
+  'error',
+];
+
+type InputItem = {
+  type: 'message';
+  role: 'developer' | 'user' | 'assistant';
+  content: { type: 'input_text' | 'output_text'; text: string }[];
+};
+
+function historyItems(history: Turn[]): InputItem[] {
+  return history.map((t) =>
+    t.role === 'user'
+      ? { type: 'message', role: 'user', content: [{ type: 'input_text', text: t.text }] }
+      : { type: 'message', role: 'assistant', content: [{ type: 'output_text', text: t.text }] },
+  );
+}
+
+const developer = (text: string): InputItem => ({
+  type: 'message',
+  role: 'developer',
+  content: [{ type: 'input_text', text }],
+});
+
+export function buildLiveSession(req: SessionRequest, env: Env): Record<string, unknown> {
+  const scenario = getCase(req.caseId);
+  if (!scenario) throw new RequestError(404, 'Unknown case.');
+
+  const directorMode: DirectorMode = env.DIRECTOR_MODE === 'inline' ? 'inline' : 'backend';
+  const directorModel = env.DIRECTOR_MODEL || 'gpt-6-luna';
+  // Chinese text is roughly one token per character; English about four characters per token.
+  const charBudget = languageFor(scenario.id) === 'en' ? 14000 : 3500;
+  const history = trimHistory(req.history, charBudget);
+
+  let instructions: string;
+  let backend: string;
+  let input: InputItem[] = [];
+  let wakeOnSpeech = true;
+
+  if (req.mode === 'partner' || req.mode === 'briefing') {
+    if (req.characterId !== 'partner') throw new RequestError(400, 'Partner modes require characterId "partner".');
+    instructions = partnerActorInstructions(scenario);
+    backend = partnerDirectorInstructions(scenario, req.progress);
+    if (req.mode === 'briefing') {
+      input = [developer(briefingOpening(scenario))];
+      wakeOnSpeech = false; // the partner speaks first
+    } else {
+      input = historyItems(history);
+    }
+  } else {
+    const suspect = scenario.suspects.find((s) => s.id === req.characterId);
+    if (!suspect) throw new RequestError(404, 'Unknown character.');
+
+    if (req.mode === 'confession') {
+      if (!suspect.isKiller) throw new RequestError(400, 'Nothing to confess.');
+      instructions = confessionActorInstructions(scenario, suspect);
+      backend = NO_BACKEND_INSTRUCTIONS;
+      input = [developer('The detective has just named you as the killer. Begin your confession now.')];
+      wakeOnSpeech = false;
+    } else {
+      const revealed = req.revealed === true;
+      instructions = suspectActorInstructions(scenario, suspect, { mode: directorMode, revealed });
+      backend = suspectDirectorInstructions(scenario, suspect, { mode: directorMode, revealed });
+      input = historyItems(history);
+      if (history.length) {
+        input.push(developer('The detective has come back to question you again. Wait for them to speak.'));
+      }
+    }
+  }
+
+  const session: Record<string, unknown> = {
+    model: env.LIVE_MODEL || 'gpt-live-1.1',
+    instructions,
+    audio: { output: { voice: voiceFor(scenario.id, req.characterId) } },
+    delegation: {
+      type: 'responses',
+      // Give the director a moment before the voice model fills the silence itself.
+      acknowledgement_delay_ms: 600,
+      responses: {
+        model: directorModel,
+        instructions: backend,
+        reasoning: { effort: 'low' },
+        text: { verbosity: 'low' },
+        max_output_tokens: 600,
+      },
+    },
+  };
+  if (input.length) session.input = input;
+
+  // Standby is billed at a lower rate than active time. Suspects wait for the
+  // detective to speak first; every session drops back to standby when idle.
+  if (wakeOnSpeech) session.wake_policy = { type: 'speech' };
+  const idle = Number(env.IDLE_TIMEOUT_S ?? '30');
+  if (Number.isInteger(idle) && idle >= 5 && idle <= 60) session.idle_timeout_s = idle;
+
+  if (env.DEBUG_EVENTS !== '1') {
+    session.client = { data_channel: { allowed_server_events: BROWSER_EVENTS.map((type) => ({ type })) } };
+  }
+
+  return session;
+}

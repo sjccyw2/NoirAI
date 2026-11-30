@@ -1,0 +1,75 @@
+// Build step: produces everything the browser is allowed to see.
+//   src/generated/cases.json  public case data (no killer, secrets, alibis or timelines)
+//   public/cases/<id>/*.webp  portraits and crime-scene art, resized for the web
+// The full case files stay in ../worker and are only ever bundled into the Worker.
+import { existsSync, mkdirSync, statSync, writeFileSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import sharp from 'sharp';
+import { CASES } from '../../worker/src/cases';
+import { languageFor } from '../../worker/src/casting';
+import type { PublicCase } from '../../worker/src/types';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const repo = resolve(here, '../..');
+const outData = resolve(here, '../src/generated');
+const outImages = resolve(here, '../public/cases');
+
+/** Case art was hosted at https://<pages>/Mystery-Game/CaseN/File.ext; the same files live in the repo root. */
+function sourceFile(url: string): string {
+  const tail = decodeURIComponent(url.split('/Mystery-Game/')[1] ?? '');
+  const file = join(repo, tail);
+  if (!tail || !existsSync(file)) throw new Error(`No local image for ${url}`);
+  return file;
+}
+
+async function convert(src: string, dest: string, width: number): Promise<void> {
+  if (existsSync(dest) && statSync(dest).mtimeMs >= statSync(src).mtimeMs) return;
+  mkdirSync(dirname(dest), { recursive: true });
+  await sharp(src).resize({ width, withoutEnlargement: true }).webp({ quality: 80 }).toFile(dest);
+}
+
+const publicCases: PublicCase[] = [];
+for (const c of CASES) {
+  const scene = `cases/${c.id}/scene.webp`;
+  await convert(sourceFile(c.crimeSceneUrl ?? ''), join(outImages, c.id, 'scene.webp'), 1600);
+  const suspects = [];
+  for (const s of c.suspects) {
+    await convert(sourceFile(s.portraitUrl), join(outImages, c.id, `${s.id}.webp`), 1600);
+    suspects.push({ id: s.id, name: s.name, role: s.role, description: s.description, portrait: `cases/${c.id}/${s.id}.webp` });
+  }
+  publicCases.push({
+    id: c.id,
+    title: c.title,
+    era: c.era,
+    difficulty: c.difficulty,
+    summary: c.summary,
+    tags: c.tags,
+    introText: c.introText,
+    language: languageFor(c.id),
+    crimeScene: {
+      victimName: c.crimeScene.victimName,
+      causeOfDeath: c.crimeScene.causeOfDeath,
+      location: c.crimeScene.location,
+      timeOfDeath: c.crimeScene.timeOfDeath,
+      clues: c.crimeScene.clues,
+      image: scene,
+    },
+    suspects,
+  });
+}
+
+mkdirSync(outData, { recursive: true });
+const json = JSON.stringify(publicCases, null, 1);
+// Guard: nothing from the solution may leak into the public bundle.
+for (const c of CASES) {
+  for (const s of c.suspects) {
+    for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive]) {
+      if (hidden.length > 12 && json.includes(JSON.stringify(hidden).slice(1, -1))) {
+        throw new Error(`Solution text leaked into public data: ${c.id}/${s.id}`);
+      }
+    }
+  }
+}
+writeFileSync(join(outData, 'cases.json'), json);
+console.log(`Wrote ${publicCases.length} public cases and their images.`);

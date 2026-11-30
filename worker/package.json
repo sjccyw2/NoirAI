@@ -1,0 +1,22 @@
+{
+  "name": "noir-worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "dev:node": "tsx scripts/dev-node.ts",
+    "check:schema": "tsx scripts/check-schema.ts",
+    "voices:design": "tsx scripts/design-voices.ts"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4.0.0",
+    "@types/node": "^22",
+    "wrangler": "^4.0.0"
+  }
+}
