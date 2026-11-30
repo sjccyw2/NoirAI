@@ -1,0 +1,197 @@
+// Noir AI backend: a stateless Cloudflare Worker.
+//
+// It holds the two things that must never reach the browser: the OpenAI key and
+// the solution to each case. The game on GitHub Pages calls it to
+//   POST /api/session  open a GPT-Live voice session with a character
+//   POST /api/judge    ask whether a suspect just gave up their secret
+//   POST /api/accuse   name the killer and get the verdict
+//   GET  /api/health   check the deployment
+
+import { getCase } from './cases';
+import { RequestError, buildLiveSession } from './live';
+import { JUDGE_SCHEMA, judgeInstructions } from './prompts';
+import type {
+  AccuseRequest,
+  AccuseResponse,
+  Env,
+  JudgeRequest,
+  JudgeResponse,
+  SessionRequest,
+  SessionResponse,
+} from './types';
+
+const MAX_BODY_BYTES = 200_000;
+
+function corsHeaders(request: Request, env: Env): Record<string, string> {
+  const origin = request.headers.get('Origin') ?? '';
+  const allowed = (env.ALLOWED_ORIGINS ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+  const ok = allowed.includes('*') || allowed.includes(origin);
+  return {
+    'Access-Control-Allow-Origin': ok ? origin || '*' : allowed[0] ?? 'null',
+    'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
+    'Access-Control-Allow-Headers': 'Content-Type, X-Noir-Key',
+    'Access-Control-Max-Age': '86400',
+    Vary: 'Origin',
+  };
+}
+
+function json(data: unknown, status: number, headers: Record<string, string>): Response {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', ...headers },
+  });
+}
+
+/** Constant-time comparison so the access code cannot be guessed by timing. */
+function sameSecret(a: string, b: string): boolean {
+  const ea = new TextEncoder().encode(a);
+  const eb = new TextEncoder().encode(b);
+  let diff = ea.length ^ eb.length;
+  for (let i = 0; i < Math.max(ea.length, eb.length); i++) diff |= (ea[i] ?? 0) ^ (eb[i] ?? 0);
+  return diff === 0;
+}
+
+async function readJson<T>(request: Request): Promise<T> {
+  const text = await request.text();
+  if (text.length > MAX_BODY_BYTES) throw new RequestError(413, 'Request too large.');
+  try {
+    return JSON.parse(text) as T;
+  } catch {
+    throw new RequestError(400, 'Body must be JSON.');
+  }
+}
+
+async function openai(env: Env, path: string, body: unknown): Promise<{ status: number; data: any }> {
+  const base = env.OPENAI_BASE_URL || 'https://api.openai.com';
+  const res = await fetch(`${base}${path}`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${env.OPENAI_API_KEY}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  let data: any = null;
+  try {
+    data = await res.json();
+  } catch {
+    data = null;
+  }
+  return { status: res.status, data };
+}
+
+/** Upstream error messages can name fields but never contain prompt text; safe to pass on. */
+function upstreamError(status: number, data: any): RequestError {
+  const message = data?.error?.message ?? `OpenAI returned ${status}.`;
+  const param = data?.error?.param ? ` (${data.error.param})` : '';
+  return new RequestError(502, `${message}${param}`);
+}
+
+async function handleSession(request: Request, env: Env): Promise<SessionResponse> {
+  const body = await readJson<SessionRequest>(request);
+  if (typeof body.sdp !== 'string' || !body.sdp.startsWith('v=')) throw new RequestError(400, 'Missing SDP offer.');
+  if (typeof body.caseId !== 'string' || typeof body.characterId !== 'string') {
+    throw new RequestError(400, 'Missing caseId or characterId.');
+  }
+  if (!['interrogation', 'partner', 'briefing', 'confession'].includes(body.mode)) {
+    throw new RequestError(400, 'Unknown mode.');
+  }
+  const session = buildLiveSession(body, env);
+  const { status, data } = await openai(env, '/v1/live/sessions', {
+    session,
+    transport: { type: 'webrtc', sdp: body.sdp },
+  });
+  if (status >= 300 || !data?.transport?.sdp) throw upstreamError(status, data);
+  return { sessionId: data.session?.id ?? '', sdp: data.transport.sdp };
+}
+
+function outputText(data: any): string {
+  if (typeof data?.output_text === 'string') return data.output_text;
+  for (const item of data?.output ?? []) {
+    if (item?.type !== 'message') continue;
+    for (const part of item.content ?? []) {
+      if (part?.type === 'output_text' && typeof part.text === 'string') return part.text;
+    }
+  }
+  return '';
+}
+
+async function handleJudge(request: Request, env: Env): Promise<JudgeResponse> {
+  const body = await readJson<JudgeRequest>(request);
+  const scenario = getCase(body.caseId);
+  const suspect = scenario?.suspects.find((s) => s.id === body.suspectId);
+  if (!scenario || !suspect) throw new RequestError(404, 'Unknown case or suspect.');
+  const exchange = (Array.isArray(body.exchange) ? body.exchange : [])
+    .filter((t) => t && (t.role === 'user' || t.role === 'assistant') && typeof t.text === 'string')
+    .slice(-12);
+  if (!exchange.some((t) => t.role === 'assistant')) return { revealed: false, pressure: 0 };
+
+  const transcript = exchange
+    .map((t) => `${t.role === 'user' ? 'DETECTIVE' : 'SUSPECT'}: ${t.text.slice(0, 1500)}`)
+    .join('\n');
+
+  const { status, data } = await openai(env, '/v1/responses', {
+    model: env.JUDGE_MODEL || 'gpt-6-luna',
+    instructions: judgeInstructions(scenario, suspect),
+    input: transcript,
+    reasoning: { effort: 'low' },
+    max_output_tokens: 400,
+    text: { format: { type: 'json_schema', name: 'verdict', strict: true, schema: JUDGE_SCHEMA } },
+  });
+  if (status >= 300) throw upstreamError(status, data);
+
+  let parsed: { secret_revealed?: boolean; pressure?: number } = {};
+  try {
+    parsed = JSON.parse(outputText(data));
+  } catch {
+    parsed = {};
+  }
+  const revealed = parsed.secret_revealed === true;
+  const pressure = ([0, 1, 2, 3].includes(parsed.pressure ?? -1) ? parsed.pressure : 0) as 0 | 1 | 2 | 3;
+  return revealed ? { revealed, pressure, secret: suspect.secret } : { revealed, pressure };
+}
+
+async function handleAccuse(request: Request): Promise<AccuseResponse> {
+  const body = await readJson<AccuseRequest>(request);
+  const scenario = getCase(body.caseId);
+  const accused = scenario?.suspects.find((s) => s.id === body.suspectId);
+  const killer = scenario?.suspects.find((s) => s.isKiller);
+  if (!scenario || !accused || !killer) throw new RequestError(404, 'Unknown case or suspect.');
+  return {
+    correct: accused.id === killer.id,
+    killer: { id: killer.id, name: killer.name, reveal: killer.postGameReveal },
+    accused: { id: accused.id, name: accused.name, reveal: accused.postGameReveal },
+    suspects: scenario.suspects.map((s) => ({ id: s.id, name: s.name, secret: s.secret, reveal: s.postGameReveal })),
+  };
+}
+
+export default {
+  async fetch(request: Request, env: Env): Promise<Response> {
+    const cors = corsHeaders(request, env);
+    if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
+
+    const { pathname } = new URL(request.url);
+    try {
+      if (pathname === '/api/health' && request.method === 'GET') {
+        return json({ ok: true, keyConfigured: Boolean(env.OPENAI_API_KEY), locked: Boolean(env.ACCESS_CODE) }, 200, cors);
+      }
+
+      if (!pathname.startsWith('/api/')) throw new RequestError(404, 'Not found.');
+      if (request.method !== 'POST') throw new RequestError(405, 'Use POST.');
+      if (env.ACCESS_CODE && !sameSecret(request.headers.get('X-Noir-Key') ?? '', env.ACCESS_CODE)) {
+        throw new RequestError(401, 'Wrong access code.');
+      }
+      if (!env.OPENAI_API_KEY && pathname !== '/api/accuse') {
+        throw new RequestError(503, 'The server has no OpenAI key configured.');
+      }
+
+      if (pathname === '/api/session') return json(await handleSession(request, env), 200, cors);
+      if (pathname === '/api/judge') return json(await handleJudge(request, env), 200, cors);
+      if (pathname === '/api/accuse') return json(await handleAccuse(request), 200, cors);
+      // Lets the game check an access code without spending anything.
+      if (pathname === '/api/unlock') return json({ ok: true }, 200, cors);
+      throw new RequestError(404, 'Not found.');
+    } catch (err) {
+      if (err instanceof RequestError) return json({ error: err.message }, err.status, cors);
+      console.error(err);
+      return json({ error: 'Unexpected server error.' }, 500, cors);
+    }
+  },
+};

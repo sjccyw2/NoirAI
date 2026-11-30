@@ -1,0 +1,127 @@
+import { describe, expect, it } from 'vitest';
+import { CASES } from '../src/cases';
+import { CASTING, voiceFor } from '../src/casting';
+import worker from '../src/index';
+import { buildLiveSession } from '../src/live';
+import { suspectActorInstructions, suspectDirectorInstructions, trimHistory } from '../src/prompts';
+import type { Env } from '../src/types';
+
+const env: Env = { OPENAI_API_KEY: 'test', ALLOWED_ORIGINS: 'https://game.example', ACCESS_CODE: 'letmein' };
+const post = (path: string, body: unknown, headers: Record<string, string> = {}) =>
+  worker.fetch(new Request(`http://w${path}`, { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(body) }), env);
+
+describe('case data', () => {
+  it('has thirteen cases, each with five suspects, one killer and full casting', () => {
+    expect(CASES).toHaveLength(13);
+    for (const c of CASES) {
+      expect(c.suspects).toHaveLength(5);
+      expect(c.suspects.filter((s) => s.isKiller).map((s) => s.id)).toEqual([c.killerId]);
+      for (const s of c.suspects) expect(CASTING[c.id].cast[s.id], `${c.id}/${s.id}`).toBeTruthy();
+    }
+  });
+
+  it('gives every suspect in a case a different built-in voice', () => {
+    for (const c of CASES) {
+      const voices = c.suspects.map((s) => JSON.stringify(voiceFor(c.id, s.id)));
+      expect(new Set(voices).size, c.id).toBe(5);
+    }
+  });
+});
+
+describe('prompts', () => {
+  it('keeps the secret out of the actor until it has been earned', () => {
+    for (const c of CASES) {
+      for (const s of c.suspects) {
+        const hidden = suspectActorInstructions(c, s, { mode: 'backend', revealed: false });
+        expect(hidden, `${c.id}/${s.id}`).not.toContain(s.truthPayload);
+        expect(hidden).not.toContain(s.secret);
+        expect(hidden).not.toContain(s.postGameReveal);
+        expect(hidden).toContain(s.timeline);
+        const open = suspectActorInstructions(c, s, { mode: 'backend', revealed: true });
+        expect(open).toContain(s.truthPayload);
+        expect(open).not.toContain(s.postGameReveal);
+      }
+    }
+  });
+
+  it('gives the director the truth and tells it the killer never confesses', () => {
+    const c = CASES[0];
+    const killer = c.suspects.find((s) => s.isKiller)!;
+    const prompt = suspectDirectorInstructions(c, killer, { mode: 'backend', revealed: false });
+    expect(prompt).toContain(killer.truthPayload);
+    expect(prompt).toContain('IS the killer');
+    expect(prompt).toContain('never confess');
+  });
+
+  it('fits within the 16,384-token instruction limit with room to spare', () => {
+    for (const c of CASES) {
+      for (const s of c.suspects) {
+        // Worst case one token per character (Chinese cases).
+        expect(suspectActorInstructions(c, s, { mode: 'inline', revealed: false }).length).toBeLessThan(12000);
+      }
+    }
+  });
+
+  it('trims history to the most recent turns within the budget', () => {
+    const history = Array.from({ length: 300 }, (_, i) => ({ role: i % 2 ? ('assistant' as const) : ('user' as const), text: `line ${i} ${'x'.repeat(100)}` }));
+    const trimmed = trimHistory(history, 2000);
+    expect(trimmed.length).toBeGreaterThan(5);
+    expect(trimmed.at(-1)!.text).toContain('line 299');
+    expect(trimmed.reduce((n, t) => n + t.text.length, 0)).toBeLessThanOrEqual(2000);
+  });
+});
+
+describe('session config', () => {
+  const base = { caseId: 'case_001', sdp: 'v=0' };
+
+  it('hides events that echo the prompts from the browser', () => {
+    const session = buildLiveSession({ ...base, characterId: 's_001', mode: 'interrogation' }, env) as any;
+    const allowed = session.client.data_channel.allowed_server_events.map((e: { type: string }) => e.type);
+    expect(allowed).toContain('session.output_transcript.delta');
+    expect(allowed).not.toContain('session.started');
+    expect(allowed).not.toContain('session.closed');
+    expect(allowed).not.toContain('response.event');
+  });
+
+  it('makes suspects wait for the detective and lets the partner open the briefing', () => {
+    const suspect = buildLiveSession({ ...base, characterId: 's_001', mode: 'interrogation' }, env) as any;
+    expect(suspect.wake_policy).toEqual({ type: 'speech' });
+    const briefing = buildLiveSession({ ...base, characterId: 'partner', mode: 'briefing' }, env) as any;
+    expect(briefing.wake_policy).toBeUndefined();
+    expect(briefing.input[0].role).toBe('developer');
+  });
+
+  it('only lets the killer confess', () => {
+    expect(() => buildLiveSession({ ...base, characterId: 's_001', mode: 'confession' }, env)).toThrow();
+    expect(() => buildLiveSession({ ...base, characterId: 's_003', mode: 'confession' }, env)).not.toThrow();
+  });
+});
+
+describe('http', () => {
+  it('rejects a missing or wrong access code', async () => {
+    expect((await post('/api/accuse', { caseId: 'case_001', suspectId: 's_001' })).status).toBe(401);
+    expect((await post('/api/accuse', { caseId: 'case_001', suspectId: 's_001' }, { 'X-Noir-Key': 'nope' })).status).toBe(401);
+  });
+
+  it('returns the verdict for an accusation', async () => {
+    const res = await post('/api/accuse', { caseId: 'case_001', suspectId: 's_001' }, { 'X-Noir-Key': 'letmein' });
+    const body = (await res.json()) as any;
+    expect(res.status).toBe(200);
+    expect(body.correct).toBe(false);
+    expect(body.killer.id).toBe('s_003');
+    expect(body.suspects).toHaveLength(5);
+  });
+
+  it('only allows configured origins', async () => {
+    const res = await worker.fetch(new Request('http://w/api/health', { headers: { Origin: 'https://evil.example' } }), env);
+    expect(res.headers.get('Access-Control-Allow-Origin')).toBe('https://game.example');
+    const ok = await worker.fetch(new Request('http://w/api/health', { headers: { Origin: 'https://game.example' } }), env);
+    expect(ok.headers.get('Access-Control-Allow-Origin')).toBe('https://game.example');
+    expect(((await ok.json()) as any).locked).toBe(true);
+  });
+
+  it('refuses malformed session requests before calling OpenAI', async () => {
+    const res = await post('/api/session', { caseId: 'case_001', characterId: 's_001', mode: 'interrogation', sdp: 'nope' }, { 'X-Noir-Key': 'letmein' });
+    expect(res.status).toBe(400);
+  });
+});

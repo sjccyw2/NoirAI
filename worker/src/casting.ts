@@ -1,0 +1,247 @@
+// Voice casting for every character.
+//
+// Each character has:
+//  - a `design` prompt: a plain-language description used to create a custom
+//    GPT-Live voice (scripts/design-voices.ts). Descriptions never name a real
+//    person or a fictional character, per OpenAI's voice-design rules.
+//  - a built-in fallback voice, picked automatically from the case's accent
+//    pool so the game works before any custom voices exist.
+//
+// Designed voice ids live in voices.json ({ "case_001": { "s_001": "voice_…" } }).
+
+import voicesJson from './voices.json';
+
+export type Presentation = 'f' | 'm';
+
+export interface Cast {
+  presentation: Presentation;
+  design: string;
+  /** Overrides the case-level accent instruction for this character. */
+  accent?: string;
+}
+
+export interface CaseCasting {
+  /** Language the characters speak. "en" unless stated. */
+  language: 'en' | 'yue' | 'zh';
+  /** Sentence added to the actor's instructions, e.g. "Speak British English." */
+  accent: string;
+  /** Built-in voices to draw from, in preference order, per presentation. */
+  pool: { f: string[]; m: string[] };
+  /** Built-in voice for the player's partner. */
+  partner: string;
+  cast: Record<string, Cast>;
+}
+
+const BRITISH = { f: ['halo', 'willow', 'pearl', 'gleam'], m: ['vesper', 'stone', 'ripple', 'meridian', 'beacon'] };
+const AMERICAN = { f: ['gleam', 'delta', 'halo', 'pearl'], m: ['meridian', 'cinder', 'vesper', 'ripple', 'beacon'] };
+const SOUTHERN = { f: ['delta', 'gleam', 'pearl'], m: ['cinder', 'meridian', 'stone', 'ripple', 'beacon'] };
+const FRENCH = { f: ['brise', 'halo', 'gleam'], m: ['sillage', 'vesper', 'meridian', 'stone'] };
+const JAPANESE = { f: ['harema', 'gleam'], m: ['shida', 'meridian', 'vesper', 'ripple', 'stone'] };
+
+export const CASTING: Record<string, CaseCasting> = {
+  case_001: {
+    language: 'en',
+    accent: 'Speak British English in the manner of Victorian London, 1885.',
+    pool: BRITISH,
+    partner: 'stone',
+    cast: {
+      s_001: { presentation: 'f', design: 'An adult woman in her forties with an upper-class English accent. Low, cool, controlled pitch with a crisp, cutting edge. Unhurried, clipped delivery, quiet but commanding.' },
+      s_002: { presentation: 'm', design: 'An adult man in his thirties with a middle-class English accent. Light, slightly high, thin voice that wavers. Quick, breathless, hesitant delivery with nervous energy.' },
+      s_003: { presentation: 'm', design: 'An adult man in his fifties with a refined English accent. Dry, low, precise voice with a faint rasp. Slow, measured, clinical delivery with very little warmth.' },
+      s_004: { presentation: 'f', design: 'A young adult woman in her early twenties with a soft Irish accent. Gentle, breathy, quiet voice. Timid, careful delivery that trails off.', accent: 'Speak Irish English, as a young maid from Ireland working in Victorian London.' },
+      s_005: { presentation: 'm', design: 'An adult man in his fifties with a booming, well-to-do English accent. Deep, gravelly, loud voice. Brisk, blustering, forceful delivery.' },
+    },
+  },
+  case_002: {
+    language: 'en',
+    accent: 'Speak American English with the clipped slang of a neon-lit cyberpunk city in 2099.',
+    pool: AMERICAN,
+    partner: 'beacon',
+    cast: {
+      s_001: { presentation: 'f', design: 'A young adult woman in her twenties with an urban American accent. Bright, sharp, slightly nasal voice. Fast, sarcastic, streetwise delivery.' },
+      s_002: { presentation: 'm', design: 'An adult androgynous voice with a neutral accent. Smooth, even, very clean tone with almost no pitch variation. Polite, precise, evenly paced delivery, like a courteous machine.', accent: 'Speak in a calm, courteous, slightly synthetic manner with perfectly even pacing. You are an android.' },
+      s_003: { presentation: 'm', design: 'An adult man in his fifties with a crisp American corporate accent. Firm, cold, mid-low voice. Fast, impatient, clipped delivery.' },
+      s_004: { presentation: 'f', design: 'An adult woman in her thirties with an American accent. Tense, thin, slightly hoarse voice. Rapid, muttering, anxious delivery.' },
+      s_005: { presentation: 'm', design: 'An adult man in his forties with a rough American accent. Deep, tired, gravelly voice. Slow, flat, cynical delivery.' },
+    },
+  },
+  case_003: {
+    language: 'en',
+    accent: 'Speak American English with a 1920s New York accent and Prohibition-era slang.',
+    pool: AMERICAN,
+    partner: 'stone',
+    cast: {
+      s_001: { presentation: 'm', design: 'An adult man in his fifties with a thick old New York accent. Heavy, wheezy, booming voice. Loud, jovial but menacing delivery.' },
+      s_002: { presentation: 'f', design: 'An adult woman in her late twenties with a smoky New York accent. Low, velvety, tearful voice. Slow, dramatic, breathy delivery.' },
+      s_003: { presentation: 'm', design: 'An adult man in his thirties with a blunt working-class New York accent. Very deep, thick, slow voice. Plodding, simple, heavy delivery.' },
+      s_004: { presentation: 'm', design: 'An adult man in his thirties with a soft New York accent. Thin, quiet, reedy voice. Tight, restrained delivery with resentment under it.' },
+      s_005: { presentation: 'm', design: 'An adult man in his fifties with an Irish-American New York accent. Rough, whiskey-worn, mid-low voice. Slow, sneering, bullying delivery.' },
+    },
+  },
+  case_004: {
+    language: 'en',
+    accent: 'Speak American English in the terse register of a space-station crew in 2150.',
+    pool: AMERICAN,
+    partner: 'halo',
+    cast: {
+      s_001: { presentation: 'f', design: 'An adult woman in her thirties with a light Chinese accent in fluent English. Clear, tight, mid-pitched voice. Efficient, clipped, formal delivery.', accent: 'Speak fluent English with a light Chinese accent, in the terse register of a space-station officer.' },
+      s_002: { presentation: 'm', design: 'An adult man in his fifties with a broad Australian accent. Gruff, gravelly, tired voice. Laconic, grumbling delivery.', accent: 'Speak Australian English, like a weary station engineer.' },
+      s_003: { presentation: 'f', design: 'An adult woman in her forties with a soft neutral accent. Airy, distant, slightly monotone voice. Slow, dreamy, detached delivery.' },
+      s_004: { presentation: 'm', design: 'An adult androgynous voice with a neutral accent. Flat, metallic-clean tone with no emotion. Even, literal, mechanical delivery.', accent: 'Speak in a flat, literal, emotionless manner with even pacing. You are a maintenance robot.' },
+      s_005: { presentation: 'm', design: 'An adult man in his forties with a hard American accent. Tense, rough, forceful voice. Fast, defensive, aggressive delivery.' },
+    },
+  },
+  case_005: {
+    language: 'en',
+    accent: 'Speak English with an Italian accent, as a member of a Tuscan wine family.',
+    pool: AMERICAN,
+    partner: 'vesper',
+    cast: {
+      s_001: { presentation: 'f', design: 'A young adult woman in her twenties with a light Italian accent in English. Bright, glossy, slightly whiny voice. Quick, breezy, self-absorbed delivery.' },
+      s_002: { presentation: 'm', design: 'An adult man in his thirties with an Italian accent in English. Rough, warm, emotional voice. Fast, volatile delivery that cracks under pressure.' },
+      s_003: { presentation: 'f', design: 'An adult woman in her fifties with an elegant Italian accent in English. Low, smooth, composed voice. Slow, deliberate, cool delivery.' },
+      s_004: { presentation: 'm', design: 'An adult man in his forties with a strong rural Italian accent in English. Deep, earthy, intense voice. Proud, passionate delivery.' },
+      s_005: { presentation: 'm', design: 'An elderly man in his seventies with a heavy Italian accent in English. Dry, gravelly, quiet voice. Slow, bitter, deliberate delivery.' },
+    },
+  },
+  case_006: {
+    language: 'en',
+    accent: 'Speak English with a French accent, as someone working at the Paris Opera in 1890.',
+    pool: FRENCH,
+    partner: 'vesper',
+    cast: {
+      s_001: { presentation: 'f', design: 'A young adult woman in her early twenties with a soft French accent in English. Sweet, light, clear voice. Gentle, modest, careful delivery.' },
+      s_002: { presentation: 'm', design: 'An adult man in his forties with an aristocratic French accent in English. Rich, slightly pompous tenor voice. Florid, wounded, theatrical delivery.' },
+      s_003: { presentation: 'f', design: 'An adult woman in her fifties with a stern French accent in English. Low, dry, hard voice. Curt, tired, snapping delivery.' },
+      s_004: { presentation: 'm', design: 'An adult man in his forties with a working Parisian French accent in English. Loud, hoarse, strained voice. Rapid, harried delivery.' },
+      s_005: { presentation: 'm', design: 'An adult man in his fifties with a fussy French accent in English. Nasal, oily, mid-high voice. Anxious, officious delivery.' },
+    },
+  },
+  case_007: {
+    language: 'en',
+    accent: 'Speak contemporary American English, as someone working at a San Francisco tech startup.',
+    pool: AMERICAN,
+    partner: 'halo',
+    cast: {
+      s_001: { presentation: 'm', design: 'An adult man in his thirties with an Indian accent in fluent English. Soft, tired, mid-pitched voice. Quick, mumbling, exhausted delivery.', accent: 'Speak fluent English with an Indian accent, like a burnt-out software engineer.' },
+      s_002: { presentation: 'f', design: 'An adult woman in her late thirties with a polished American accent. Cool, low, steady voice. Precise, controlled, icy delivery.' },
+      s_003: { presentation: 'f', design: 'An adult woman in her thirties with an American accent. Dry, sharp, slightly husky voice. Fast, probing, sceptical delivery.' },
+      s_004: { presentation: 'm', design: 'An adult man in his late twenties with a relaxed Californian accent. Smooth, warm, lazy voice. Slow, charming, careless delivery.' },
+      s_005: { presentation: 'm', design: 'An adult man in his forties with a flat American accent. Quiet, bored, low voice. Slow, indifferent delivery.' },
+    },
+  },
+  case_008: {
+    language: 'en',
+    accent: 'Speak American English with an Old West frontier drawl of the 1870s.',
+    pool: SOUTHERN,
+    partner: 'stone',
+    cast: {
+      s_001: { presentation: 'm', design: 'An adult man in his thirties with a smooth Southern riverboat drawl. Silky, mid-pitched, confident voice. Easy, charming, slippery delivery.' },
+      s_002: { presentation: 'f', design: 'An adult woman in her thirties with a Western American drawl. Husky, warm, knowing voice. Flirtatious but sharp delivery.' },
+      s_003: { presentation: 'm', design: 'An adult man in his late twenties with a Western American drawl. Thin, nervous, slightly high voice. Hurried, blustering delivery.' },
+      s_004: { presentation: 'm', design: 'An elderly man in his seventies with a rough rural Western drawl. Cracked, loud, weathered voice. Cantankerous, shouting delivery.' },
+      s_005: { presentation: 'm', design: 'An adult man in his forties with a low Western drawl. Very deep, quiet, gravelly voice. Slow, sparse, menacing delivery.' },
+    },
+  },
+  case_009: {
+    language: 'en',
+    accent: 'Speak American English, as crew of an isolated Arctic research station in 2040.',
+    pool: AMERICAN,
+    partner: 'vesper',
+    cast: {
+      s_001: { presentation: 'f', design: 'An adult woman in her thirties with a laid-back American accent. Cool, dry, slightly husky voice. Laconic, wisecracking delivery.' },
+      s_002: { presentation: 'f', design: 'An adult woman in her forties with a Chinese accent in fluent English. Intense, tight, quick voice. Urgent, fervent delivery.', accent: 'Speak fluent English with a Chinese accent, as an obsessive research biologist.' },
+      s_003: { presentation: 'm', design: 'An adult man in his fifties with a firm American military accent. Deep, hard, commanding voice. Short, rigid, clipped delivery.' },
+      s_004: { presentation: 'm', design: 'An adult man in his fifties with a heavy Russian accent in English. Big, warm, rumbling voice. Jovial, talkative delivery.', accent: 'Speak English with a heavy Russian accent, as a jovial station cook.' },
+      s_005: { presentation: 'f', design: 'An adult androgynous voice with a neutral accent. Bright, friendly, very clean tone with even pitch. Helpful, simple, evenly paced delivery, like a kindly machine.', accent: 'Speak in a friendly, helpful, slightly synthetic manner with even pacing. You are a medical droid.' },
+    },
+  },
+  case_010: {
+    language: 'en',
+    accent: 'Speak formal English with a Japanese accent, as someone of feudal Kyoto in the year 1600.',
+    pool: JAPANESE,
+    partner: 'vesper',
+    cast: {
+      s_001: { presentation: 'm', design: 'An adult man in his forties with a Japanese accent in English. Deep, rough, quiet voice. Sparse, stoic, deliberate delivery.' },
+      s_002: { presentation: 'f', design: 'An adult woman in her late twenties with a Japanese accent in English. Soft, melodic, poised voice. Graceful, measured, teasing delivery.' },
+      s_003: { presentation: 'm', design: 'An elderly man in his seventies with a Japanese accent in English. Thin, gentle, slightly quavering voice. Slow, serene, humble delivery.' },
+      s_004: { presentation: 'm', design: 'A young adult man in his early twenties with a Japanese accent in English. Unsteady, slightly slurred, mid-high voice. Rash, emotional delivery.' },
+      s_005: { presentation: 'm', design: 'An adult man in his forties with a Japanese accent in English. Smooth, low, sly voice. Slow, insinuating delivery.' },
+    },
+  },
+  case_011: {
+    language: 'yue',
+    accent: '只講廣東話（香港粵語），用1988年香港江湖人物的語氣。Speak only Hong Kong Cantonese.',
+    pool: AMERICAN,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'An adult man in his fifties. Deep, hoarse, tired but proud voice. Slow, gruff, commanding delivery.' },
+      s_002: { presentation: 'm', design: 'An adult man in his thirties. Hard, low, controlled voice. Even, cold delivery with an edge.' },
+      s_003: { presentation: 'm', design: 'An adult man in his thirties. Mid-pitched, alert, slightly rough voice. Calm, watchful delivery.' },
+      s_004: { presentation: 'f', design: 'An adult woman in her twenties. Soft, trembling, breathy voice. Fragile, emotional delivery.' },
+      s_005: { presentation: 'm', design: 'A young adult man in his early twenties. Thin, high, nervous voice. Stammering, hurried delivery.' },
+    },
+  },
+  case_012: {
+    language: 'zh',
+    accent: '只说普通话，带北京口音。Speak only Mandarin Chinese with a Beijing manner.',
+    pool: AMERICAN,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'An adult man in his thirties. Restless, sharp, mid-high voice. Impatient, irritable delivery.' },
+      s_002: { presentation: 'm', design: 'An adult man in his late twenties. Soft, low, gentle voice. Quiet, modest, deliberate delivery.' },
+      s_003: { presentation: 'm', design: 'An adult man in his fifties. Smooth, hearty, oily voice. Loud, glib, salesman-like delivery.' },
+      s_004: { presentation: 'f', design: 'An elderly woman in her sixties. Thin, worn, quiet voice. Timid, evasive delivery.' },
+      s_005: { presentation: 'm', design: 'An elderly man in his sixties. Dry, precise, bookish voice. Slow, pedantic delivery that sharpens when agitated.' },
+    },
+  },
+  case_013: {
+    language: 'en',
+    accent: 'Speak contemporary American English, in the corporate idiom of a San Francisco software company.',
+    pool: AMERICAN,
+    partner: 'vesper',
+    cast: {
+      s_001: { presentation: 'm', design: 'An adult man in his forties with an American accent. Loud, bright, over-confident voice. Fast, salesy, booming delivery.' },
+      s_002: { presentation: 'f', design: 'An adult woman in her forties with an American accent. Smooth, smug, sing-song voice. Slow, patronising, carefully pleasant delivery.' },
+      s_003: { presentation: 'm', design: 'An adult man in his forties with an American accent. Warm, soft, reassuring voice. Calm, measured, keynote-style delivery.' },
+      s_004: { presentation: 'f', design: 'An adult woman in her forties with an American accent. Cold, crisp, low voice. Brisk, exact, clipped delivery.' },
+      s_005: { presentation: 'f', design: 'An adult woman in her fifties with an American accent. Quiet, even, gentle voice. Calm, precise, unassuming delivery.' },
+    },
+  },
+};
+
+const designed = voicesJson as Record<string, Record<string, string>>;
+
+export type VoiceRef = string | { id: string };
+
+/** Built-in fallback: walk the case pool so same-presentation characters get different voices. */
+function builtInVoice(caseId: string, suspectId: string): string {
+  const casting = CASTING[caseId];
+  const used = { f: 0, m: 0 };
+  for (const [id, cast] of Object.entries(casting.cast)) {
+    const pool = casting.pool[cast.presentation];
+    const voice = pool[used[cast.presentation] % pool.length];
+    used[cast.presentation] += 1;
+    if (id === suspectId) return voice;
+  }
+  return 'marin';
+}
+
+export function voiceFor(caseId: string, characterId: string): VoiceRef {
+  const casting = CASTING[caseId];
+  if (!casting) return 'marin';
+  if (characterId === 'partner') return casting.partner;
+  const custom = designed[caseId]?.[characterId];
+  if (custom) return { id: custom };
+  return builtInVoice(caseId, characterId);
+}
+
+export function accentFor(caseId: string, characterId: string): string {
+  const casting = CASTING[caseId];
+  if (!casting) return '';
+  return casting.cast[characterId]?.accent ?? casting.accent;
+}
+
+export function languageFor(caseId: string): 'en' | 'yue' | 'zh' {
+  return CASTING[caseId]?.language ?? 'en';
+}
