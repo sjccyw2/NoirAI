@@ -80,6 +80,8 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: 'Start this case over' }).click();
     await page.getByRole('button', { name: 'Go to the case board' }).click();
     await shot('9-board-mobile');
+    const cards = await page.locator('.mugshot').evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ w: r.width, right: r.right })));
+    assert.ok(cards.every((r) => r.w >= 120 && r.right <= 391), `suspect cards fit a phone screen: ${JSON.stringify(cards)}`);
     await page.getByRole('button', { name: /Mary O'Connell/ }).click();
     await page.getByText('Waiting for you to speak').waitFor();
     await shot('10-room-mobile');

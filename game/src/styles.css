@@ -458,12 +458,6 @@ h2 {
   }
 }
 
-@media (max-width: 60rem) {
-  .lineup {
-    grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
-  }
-}
-
 .scene {
   display: grid;
   gap: 1rem;
@@ -486,6 +480,13 @@ h2 {
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1rem;
   margin-bottom: 2rem;
+}
+
+/* Must follow the base rule above: five across only when there is room for it. */
+@media (max-width: 80rem) {
+  .lineup {
+    grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  }
 }
 
 .mugshot {
