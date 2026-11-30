@@ -1,0 +1,58 @@
+{
+  "schema": "NOIR_PUPPET_V1",
+  "name": "ArthurPendelton",
+  "rigVersion": "NOIR_RIG_V1",
+  "imageSize": [
+    2048,
+    2048
+  ],
+  "contentRect": [
+    0.0,
+    0.22705078125,
+    1.0,
+    0.54541015625
+  ],
+  "texture": "textures/portrait.png",
+  "mesh": "meshes/face.json",
+  "rig": "rig.json",
+  "landmarks": "landmarks.json",
+  "source": "source_normalized.png",
+  "debug": {
+    "landmarks": "debug/debug_landmarks.png",
+    "mesh": "debug/debug_mesh.png"
+  },
+  "provenance": {
+    "sourceFile": "ArthurPendelton.jpeg",
+    "sourceSha256": "1a328fc2e071b095acacdce2cb94153ff6492e66915952b78fbb0946c14d74fd",
+    "modelSha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+    "detector": "MediaPipe Face Landmarker"
+  },
+  "quality": {
+    "facesDetected": 1,
+    "selectedFace": 0,
+    "faceSizeSourcePixels": [
+      271.914306640625,
+      327.8008117675781
+    ],
+    "dominanceThreshold": 1.8
+  },
+  "stats": {
+    "landmarks": 478,
+    "vertices": 1520,
+    "triangles": 2910
+  },
+  "limitations": [
+    "Single photographic layer: mouth opening stretches existing pixels, without a cavity or teeth.",
+    "Blink compresses iris pixels; closed eyelid skin cannot be reconstructed.",
+    "Gaze, glasses, hair and background can deform together. Motion is deliberately limited."
+  ],
+  "sha256": {
+    "source_normalized.png": "f94ddeffc3bfc2437b46f9919494899e8138ce939804cbb9ffe98b89b974de88",
+    "textures/portrait.png": "f94ddeffc3bfc2437b46f9919494899e8138ce939804cbb9ffe98b89b974de88",
+    "meshes/face.json": "9c916f16a82b04e6a9d1bbac306b1db1d4f0476943e1b96a7b0e73f2641c3743",
+    "rig.json": "a5e1ea94930c13e01d83768bfbe942623c6935c342df81cd892f389bbe7a4c43",
+    "landmarks.json": "6a6de9e571a28d4ca0121564f96ed4593e274c0995ae3a2c1240d99e866a0c7a",
+    "debug/debug_landmarks.png": "8158d948e5738d5283231466fad35facf94353c2081ba2a4cbc54925a3496114",
+    "debug/debug_mesh.png": "aa7e648d3a212d8f60e427dd6b2e7cba9b2032d7e4493cfa48dafafc25f050b2"
+  }
+}

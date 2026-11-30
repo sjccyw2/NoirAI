@@ -1,0 +1,11 @@
+{
+  "mode": "built-in GPT Image",
+  "reference": "neutral-player.png",
+  "common": "Use case: identity-preserve. Edit target: the attached sepia Arthur portrait. Create one matching full portrait for a photographic talking-puppet mouth pose. Change ONLY lips, oral cavity and immediately adjacent lower jaw/cheek skin. Keep exact same head angle, head location, direct camera eye contact, glasses, nose, hair, clothing, wall, sepia grain, skin pores, lighting and image composition. No framing or scale changes, no text, no grids. Everything outside the lower face must remain unchanged. Natural anatomically believable mouth, no exaggerated shiny perfect teeth.",
+  "poses": {
+    "aa": "He is speaking an emphatic AH vowel. Jaw naturally lowered, lips vertically open with a clear dark oral cavity and a small glimpse of upper teeth. Mouth inner height about 40 percent of its width. Not shouting, not smiling.",
+    "ee": "He is pronouncing EE as in 'see'. Lips horizontally spread, upper and lower teeth subtly visible with a medium narrow gap. Mouth wider than rest, neutral serious expression, absolutely not a smile.",
+    "oo": "He is pronouncing OO as in 'you'. Lips rounded and protruded into a natural small oval with a dark cavity, narrower than the neutral mouth. Genuine lip pursing.",
+    "fv": "He is pronouncing V or F. Upper front teeth gently rest on the lower lip, lower lip tucked inward, a tiny dark gap. Serious expression."
+  }
+}

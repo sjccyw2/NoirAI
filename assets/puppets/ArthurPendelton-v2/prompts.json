@@ -1,0 +1,39 @@
+{
+  "mode": "built-in GPT Image",
+  "neutral": "Use case: identity-preserve. Edit target: the supplied Arthur Pendelton sepia photograph. Asset: neutral master portrait for a photographic 2D puppet. Change ONLY his gaze so both eyes look directly into the camera at the player, with natural parallel sightlines, centered pupils, no cross-eyed appearance. Preserve his exact identity, anxious reserved expression, closed mouth, head pose, tousled hair, round wire spectacles, tweed jacket, photographic grain, aged sepia palette, lighting, beige wall, image framing and dimensions. No beautification or restyling. Keep every other feature as close to the source as possible. One landscape portrait, no text or labels.",
+  "plates": [
+    [
+      "clean-face",
+      "Use case: precise-object-edit. Edit target: supplied sepia Arthur portrait, canonical master. Remove ONLY his round spectacles completely, including both lens rims, bridge and temples, and reconstruct the small hidden skin areas naturally. Keep the exact eyes, forward camera gaze, closed mouth, expression, identity, head/hair silhouette, pose, suit, wall, lighting, grain, sepia tones, and full landscape framing. This is an aligned clean face plate for layering the original glasses back on. No other changes, no crop, no labels."
+    ],
+    [
+      "closed-eyes",
+      "Use case: identity-preserve. Edit target: supplied sepia Arthur portrait. For a photographic puppet blink plate: gently close BOTH eyelids completely in a natural relaxed blink, with genuine continuous skin texture and thin closed lid seams, NO visible iris or white. Remove his spectacles entirely and reconstruct their hidden skin. Preserve exact identity, eyebrows, nose, closed mouth, head position and scale, silhouette, hair, shoulders, jacket, background, sepia grain and lighting. Do not change framing or pose. No smile. One complete landscape photograph, no text."
+    ],
+    [
+      "open-mouth",
+      "Use case: identity-preserve. Edit target: supplied canonical sepia Arthur portrait. For a puppet mouth opening plate, open his mouth naturally a modest amount as if quietly saying ah: lips separated vertically by about one third of mouth width, shadowy mouth interior, a restrained glimpse of upper teeth, no exaggerated expression and no grin. Remove spectacles, otherwise preserve his direct camera gaze, exact identity, facial proportions, head position, nose, brows, hair, suit, wall, grain and sepia light. Preserve full image framing. Change only the mouth and remove glasses. Photographic not cartoon; no labels."
+    ],
+    [
+      "background",
+      "Use case: precise-object-edit. Edit target: supplied sepia Arthur portrait. Remove the entire person, including all hair, face, ears, clothing and shoulders. Reconstruct only the empty aged beige wall behind him, matching the existing wall texture, subtle grain, vignette and lighting. Preserve exact full landscape framing and wall coloration. Empty seamless background plate, no people, no shadows shaped like a person, no objects, no text."
+    ]
+  ],
+  "extra": [
+    [
+      "subject-alpha",
+      "neutral-player.png",
+      "Use case: background-extraction. Edit target: Arthur's supplied photograph. Extract the entire photographed man, including every hair wisp, ears, spectacles, face, tweed jacket and shoulders, onto an ACTUAL transparent background (alpha channel). Remove only the beige wall. Keep exact pose, proportions, image framing, position and scale, colors and original photography. Keep the full original landscape canvas, no crop or reposition, no shadows or checkerboard rendered into the pixels. This is a precisely aligned cutout for a puppet."
+    ],
+    [
+      "sclera",
+      "clean-face.png",
+      "Use case: precise-object-edit. Edit target: supplied glasses-free Arthur photograph. Technical hidden-pixel plate for a puppet, not a finished portrait: remove ONLY the dark iris and pupil from each eye and fill those circular areas with natural off-white sclera, continuous with each eye's existing whites, maintaining natural shadows under the lids. Eyes remain open at exactly the same aperture. Preserve exact eyelids, lashes, skin, brows, nose, closed mouth, hair, pose, suit, sepia grain, background and landscape framing. No dark iris remnants. No other changes, no labels."
+    ],
+    [
+      "skin-backing",
+      "clean-face.png",
+      "Use case: precise-object-edit. Edit target: supplied glasses-free Arthur photograph. Create a hidden-pixel backing plate: remove ONLY his scalp hair and eyebrows, reconstruct a natural bald scalp and forehead/eyebrow skin beneath, matching his complexion and lighting. Keep exact face identity, eye gaze, eyelids, nose, closed mouth, ears, silhouette of skin beneath hair, neck, jacket, pose, background, sepia photographic grain and full landscape framing. No glasses. No other changes. This plate will be covered by original hair and brow layers."
+    ]
+  ]
+}

@@ -1,0 +1,584 @@
+{
+    "schema":  "NOIR_SPEECH_V1",
+    "text":  "Please, believe me. I was in the library when the lights went out. Who opened the study door? I never saw his face.",
+    "audio":  "sample.wav",
+    "voice":  "Microsoft David Desktop",
+    "timingSource":  "Windows System.Speech VisemeReached AudioPosition; same synthesis pass as WAV",
+    "cues":  [
+                 {
+                     "time":  0,
+                     "duration":  0.11,
+                     "id":  0
+                 },
+                 {
+                     "time":  0.11,
+                     "duration":  0.105,
+                     "id":  21
+                 },
+                 {
+                     "time":  0.215,
+                     "duration":  0.08,
+                     "id":  14
+                 },
+                 {
+                     "time":  0.295,
+                     "duration":  0.205,
+                     "id":  6
+                 },
+                 {
+                     "time":  0.5,
+                     "duration":  0.15,
+                     "id":  15
+                 },
+                 {
+                     "time":  0.65,
+                     "duration":  0.445,
+                     "id":  0
+                 },
+                 {
+                     "time":  1.095,
+                     "duration":  0.055,
+                     "id":  21
+                 },
+                 {
+                     "time":  1.15,
+                     "duration":  0.06,
+                     "id":  1
+                 },
+                 {
+                     "time":  1.21,
+                     "duration":  0.084999999999999992,
+                     "id":  14
+                 },
+                 {
+                     "time":  1.295,
+                     "duration":  0.125,
+                     "id":  6
+                 },
+                 {
+                     "time":  1.42,
+                     "duration":  0.06,
+                     "id":  18
+                 },
+                 {
+                     "time":  1.48,
+                     "duration":  0.069999999999999993,
+                     "id":  21
+                 },
+                 {
+                     "time":  1.5499999999999998,
+                     "duration":  0.22,
+                     "id":  6
+                 },
+                 {
+                     "time":  1.77,
+                     "duration":  0.835,
+                     "id":  0
+                 },
+                 {
+                     "time":  2.605,
+                     "duration":  0.11,
+                     "id":  0
+                 },
+                 {
+                     "time":  2.715,
+                     "duration":  0.06699999999999999,
+                     "id":  6
+                 },
+                 {
+                     "time":  2.715,
+                     "duration":  0.06699999999999999,
+                     "id":  2
+                 },
+                 {
+                     "time":  2.85,
+                     "duration":  0.084999999999999992,
+                     "id":  7
+                 },
+                 {
+                     "time":  2.935,
+                     "duration":  0.065,
+                     "id":  1
+                 },
+                 {
+                     "time":  3,
+                     "duration":  0.08,
+                     "id":  15
+                 },
+                 {
+                     "time":  3.08,
+                     "duration":  0.075,
+                     "id":  6
+                 },
+                 {
+                     "time":  3.155,
+                     "duration":  0.049999999999999996,
+                     "id":  19
+                 },
+                 {
+                     "time":  3.205,
+                     "duration":  0.03,
+                     "id":  17
+                 },
+                 {
+                     "time":  3.235,
+                     "duration":  0.065,
+                     "id":  1
+                 },
+                 {
+                     "time":  3.3,
+                     "duration":  0.069999999999999993,
+                     "id":  14
+                 },
+                 {
+                     "time":  3.3699999999999997,
+                     "duration":  0.072,
+                     "id":  6
+                 },
+                 {
+                     "time":  3.3699999999999997,
+                     "duration":  0.072,
+                     "id":  2
+                 },
+                 {
+                     "time":  3.5149999999999997,
+                     "duration":  0.06,
+                     "id":  21
+                 },
+                 {
+                     "time":  3.5749999999999997,
+                     "duration":  0.11,
+                     "id":  13
+                 },
+                 {
+                     "time":  3.685,
+                     "duration":  0.03,
+                     "id":  4
+                 },
+                 {
+                     "time":  3.715,
+                     "duration":  0.11,
+                     "id":  13
+                 },
+                 {
+                     "time":  3.8249999999999997,
+                     "duration":  0.08,
+                     "id":  6
+                 },
+                 {
+                     "time":  3.905,
+                     "duration":  0.084999999999999992,
+                     "id":  7
+                 },
+                 {
+                     "time":  3.9899999999999998,
+                     "duration":  0.065,
+                     "id":  4
+                 },
+                 {
+                     "time":  4.055,
+                     "duration":  0.055,
+                     "id":  19
+                 },
+                 {
+                     "time":  4.1099999999999994,
+                     "duration":  0.04,
+                     "id":  17
+                 },
+                 {
+                     "time":  4.1499999999999995,
+                     "duration":  0.06,
+                     "id":  1
+                 },
+                 {
+                     "time":  4.21,
+                     "duration":  0.084999999999999992,
+                     "id":  14
+                 },
+                 {
+                     "time":  4.295,
+                     "duration":  0.055,
+                     "id":  6
+                 },
+                 {
+                     "time":  4.295,
+                     "duration":  0.055,
+                     "id":  2
+                 },
+                 {
+                     "time":  4.4049999999999994,
+                     "duration":  0.055,
+                     "id":  19
+                 },
+                 {
+                     "time":  4.46,
+                     "duration":  0.075,
+                     "id":  15
+                 },
+                 {
+                     "time":  4.535,
+                     "duration":  0.084999999999999992,
+                     "id":  7
+                 },
+                 {
+                     "time":  4.62,
+                     "duration":  0.069999999999999993,
+                     "id":  4
+                 },
+                 {
+                     "time":  4.6899999999999995,
+                     "duration":  0.04,
+                     "id":  19
+                 },
+                 {
+                     "time":  4.7299999999999995,
+                     "duration":  0.06,
+                     "id":  19
+                 },
+                 {
+                     "time":  4.79,
+                     "duration":  0.105,
+                     "id":  4
+                 },
+                 {
+                     "time":  4.79,
+                     "duration":  0.105,
+                     "id":  2
+                 },
+                 {
+                     "time":  5,
+                     "duration":  0.16499999999999998,
+                     "id":  19
+                 },
+                 {
+                     "time":  5.165,
+                     "duration":  0.835,
+                     "id":  0
+                 },
+                 {
+                     "time":  6,
+                     "duration":  0.11,
+                     "id":  0
+                 },
+                 {
+                     "time":  6.1099999999999994,
+                     "duration":  0.09,
+                     "id":  12
+                 },
+                 {
+                     "time":  6.1999999999999993,
+                     "duration":  0.084999999999999992,
+                     "id":  7
+                 },
+                 {
+                     "time":  6.285,
+                     "duration":  0.15,
+                     "id":  8
+                 },
+                 {
+                     "time":  6.435,
+                     "duration":  0.069999999999999993,
+                     "id":  21
+                 },
+                 {
+                     "time":  6.505,
+                     "duration":  0.055,
+                     "id":  1
+                 },
+                 {
+                     "time":  6.56,
+                     "duration":  0.055,
+                     "id":  19
+                 },
+                 {
+                     "time":  6.6149999999999993,
+                     "duration":  0.034999999999999996,
+                     "id":  19
+                 },
+                 {
+                     "time":  6.6499999999999995,
+                     "duration":  0.03,
+                     "id":  17
+                 },
+                 {
+                     "time":  6.68,
+                     "duration":  0.04,
+                     "id":  1
+                 },
+                 {
+                     "time":  6.72,
+                     "duration":  0.13499999999999998,
+                     "id":  15
+                 },
+                 {
+                     "time":  6.8549999999999995,
+                     "duration":  0.049999999999999996,
+                     "id":  19
+                 },
+                 {
+                     "time":  6.9049999999999994,
+                     "duration":  0.09,
+                     "id":  1
+                 },
+                 {
+                     "time":  6.995,
+                     "duration":  0.049999999999999996,
+                     "id":  19
+                 },
+                 {
+                     "time":  7.045,
+                     "duration":  0.09,
+                     "id":  6
+                 },
+                 {
+                     "time":  7.135,
+                     "duration":  0.069999999999999993,
+                     "id":  19
+                 },
+                 {
+                     "time":  7.205,
+                     "duration":  0.13499999999999998,
+                     "id":  3
+                 },
+                 {
+                     "time":  7.34,
+                     "duration":  0.175,
+                     "id":  13
+                 },
+                 {
+                     "time":  7.515,
+                     "duration":  0.835,
+                     "id":  0
+                 },
+                 {
+                     "time":  8.35,
+                     "duration":  0.11,
+                     "id":  0
+                 },
+                 {
+                     "time":  8.4599999999999991,
+                     "duration":  0.072,
+                     "id":  6
+                 },
+                 {
+                     "time":  8.4599999999999991,
+                     "duration":  0.072,
+                     "id":  2
+                 },
+                 {
+                     "time":  8.605,
+                     "duration":  0.09,
+                     "id":  19
+                 },
+                 {
+                     "time":  8.695,
+                     "duration":  0.084999999999999992,
+                     "id":  4
+                 },
+                 {
+                     "time":  8.78,
+                     "duration":  0.055,
+                     "id":  18
+                 },
+                 {
+                     "time":  8.8349999999999991,
+                     "duration":  0.049999999999999996,
+                     "id":  1
+                 },
+                 {
+                     "time":  8.885,
+                     "duration":  0.049999999999999996,
+                     "id":  13
+                 },
+                 {
+                     "time":  8.9349999999999987,
+                     "duration":  0.13499999999999998,
+                     "id":  15
+                 },
+                 {
+                     "time":  9.07,
+                     "duration":  0.16,
+                     "id":  3
+                 },
+                 {
+                     "time":  9.23,
+                     "duration":  0.04,
+                     "id":  12
+                 },
+                 {
+                     "time":  9.27,
+                     "duration":  0.049999999999999996,
+                     "id":  6
+                 },
+                 {
+                     "time":  9.32,
+                     "duration":  0.08,
+                     "id":  15
+                 },
+                 {
+                     "time":  9.4,
+                     "duration":  0.105,
+                     "id":  18
+                 },
+                 {
+                     "time":  9.504999999999999,
+                     "duration":  0.102,
+                     "id":  6
+                 },
+                 {
+                     "time":  9.504999999999999,
+                     "duration":  0.102,
+                     "id":  4
+                 },
+                 {
+                     "time":  9.7099999999999991,
+                     "duration":  0.215,
+                     "id":  15
+                 },
+                 {
+                     "time":  9.9249999999999989,
+                     "duration":  0.835,
+                     "id":  0
+                 }
+             ],
+    "words":  [
+                  {
+                      "time":  0.11,
+                      "text":  "Please",
+                      "start":  0,
+                      "length":  6
+                  },
+                  {
+                      "time":  1.095,
+                      "text":  "believe",
+                      "start":  8,
+                      "length":  7
+                  },
+                  {
+                      "time":  1.48,
+                      "text":  "me",
+                      "start":  16,
+                      "length":  2
+                  },
+                  {
+                      "time":  2.715,
+                      "text":  "I",
+                      "start":  20,
+                      "length":  1
+                  },
+                  {
+                      "time":  2.85,
+                      "text":  "was",
+                      "start":  22,
+                      "length":  3
+                  },
+                  {
+                      "time":  3.08,
+                      "text":  "in",
+                      "start":  26,
+                      "length":  2
+                  },
+                  {
+                      "time":  3.205,
+                      "text":  "the",
+                      "start":  29,
+                      "length":  3
+                  },
+                  {
+                      "time":  3.3,
+                      "text":  "library",
+                      "start":  33,
+                      "length":  7
+                  },
+                  {
+                      "time":  3.905,
+                      "text":  "when",
+                      "start":  41,
+                      "length":  4
+                  },
+                  {
+                      "time":  4.1099999999999994,
+                      "text":  "the",
+                      "start":  46,
+                      "length":  3
+                  },
+                  {
+                      "time":  4.21,
+                      "text":  "lights",
+                      "start":  50,
+                      "length":  6
+                  },
+                  {
+                      "time":  4.535,
+                      "text":  "went",
+                      "start":  57,
+                      "length":  4
+                  },
+                  {
+                      "time":  4.79,
+                      "text":  "out",
+                      "start":  62,
+                      "length":  3
+                  },
+                  {
+                      "time":  6.1099999999999994,
+                      "text":  "Who",
+                      "start":  67,
+                      "length":  3
+                  },
+                  {
+                      "time":  6.285,
+                      "text":  "opened",
+                      "start":  71,
+                      "length":  6
+                  },
+                  {
+                      "time":  6.6499999999999995,
+                      "text":  "the",
+                      "start":  78,
+                      "length":  3
+                  },
+                  {
+                      "time":  6.72,
+                      "text":  "study",
+                      "start":  82,
+                      "length":  5
+                  },
+                  {
+                      "time":  7.135,
+                      "text":  "door",
+                      "start":  88,
+                      "length":  4
+                  },
+                  {
+                      "time":  8.4599999999999991,
+                      "text":  "I",
+                      "start":  94,
+                      "length":  1
+                  },
+                  {
+                      "time":  8.605,
+                      "text":  "never",
+                      "start":  96,
+                      "length":  5
+                  },
+                  {
+                      "time":  8.9349999999999987,
+                      "text":  "saw",
+                      "start":  102,
+                      "length":  3
+                  },
+                  {
+                      "time":  9.23,
+                      "text":  "his",
+                      "start":  106,
+                      "length":  3
+                  },
+                  {
+                      "time":  9.4,
+                      "text":  "face",
+                      "start":  110,
+                      "length":  4
+                  }
+              ]
+}

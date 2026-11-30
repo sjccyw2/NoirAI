@@ -1,0 +1,25 @@
+{
+  "schema": "NOIR_LAYER_RECIPE_V1",
+  "name": "ArthurPendeltonV2",
+  "displayName": "Arthur Pendelton · Layered",
+  "neutralGaze": "at-player",
+  "plates": {
+    "neutral": "neutral-player.png",
+    "clean": "clean-face.png",
+    "closed": "closed-eyes.png",
+    "mouth": "open-mouth.png",
+    "background": "background.png",
+    "subject": "subject-alpha.png",
+    "sclera": "sclera.png",
+    "skin": "skin-backing.png"
+  },
+  "provenance": "prompts.json",
+  "corrections": {},
+  "mouthPoses": {
+    "aa": "mouth-aa.png",
+    "ee": "mouth-ee.png",
+    "oo": "mouth-oo.png",
+    "fv": "mouth-fv.png"
+  },
+  "speech": "speech/sample.json"
+}

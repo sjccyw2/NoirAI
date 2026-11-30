@@ -1,0 +1,183 @@
+{
+  "schema": "NOIR_PUPPET_V2",
+  "name": "ArthurPendeltonV2",
+  "rigVersion": "NOIR_RIG_V1",
+  "imageSize": [
+    2048,
+    2048
+  ],
+  "contentRect": [
+    0.0,
+    0.22705078125,
+    1.0,
+    0.54541015625
+  ],
+  "texture": "textures/portrait.png",
+  "mesh": "meshes/face.json",
+  "rig": "rig.json",
+  "landmarks": "landmarks.json",
+  "source": "source_normalized.png",
+  "debug": {
+    "landmarks": "debug/debug_landmarks.png",
+    "mesh": "debug/debug_mesh.png",
+    "layers": "debug/debug_layers.png"
+  },
+  "provenance": {
+    "sourceFile": "neutral-player.png",
+    "sourceSha256": "d9c84d13d1bf216840751efb70d966c8ff5a1491a1c1fbe0803fc148c5736188",
+    "modelSha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+    "detector": "MediaPipe Face Landmarker",
+    "reconstruction": {
+      "neutral": {
+        "file": "neutral-player.png",
+        "sha256": "d9c84d13d1bf216840751efb70d966c8ff5a1491a1c1fbe0803fc148c5736188"
+      },
+      "clean": {
+        "file": "clean-face.png",
+        "sha256": "11c7f802197776bf224e279b5016b499eb0feda5246dc9b96b9be70160e53ae2"
+      },
+      "closed": {
+        "file": "closed-eyes.png",
+        "sha256": "721cb1c31e3e1c93a2f03901cfe537573c150b9025b4450f8f8121ba396f21e3"
+      },
+      "mouth": {
+        "file": "open-mouth.png",
+        "sha256": "f2ddb70f57a1aa2935ad59c5b8afd6c5362cc4a7b1f33fc85ab7d2dba9c3d960"
+      },
+      "background": {
+        "file": "background.png",
+        "sha256": "ba170fc17b9d4ac90f5613db9613fbceea5ce6da69ed469a070c00116858b179"
+      },
+      "subject": {
+        "file": "subject-alpha.png",
+        "sha256": "807c2b50574027f832c155e31bce6d7aee52f83606d63a08c0e48ae6603f6da9"
+      },
+      "sclera": {
+        "file": "sclera.png",
+        "sha256": "481f5c46f476ceb47a45c25977e411c988ca3b90ab3e38aa5ef0be0697a8b352"
+      },
+      "skin": {
+        "file": "skin-backing.png",
+        "sha256": "53b4b91638ec00c3c1324dcb75fa3e30deb6604c083cdfed9f65ddbeed482fa2"
+      }
+    },
+    "generation": "GPT Image via built-in imagegen; offline runtime",
+    "mouthPoses": {
+      "aa": {
+        "file": "mouth-aa.png",
+        "sha256": "7ef08105155bb966f1eb147df0e59adeafc2267045f45154dd72fbf352b90fa4"
+      },
+      "ee": {
+        "file": "mouth-ee.png",
+        "sha256": "d5525fc557a349157e5883b08626ebde722ae250331d2d22e1191f234ca75d1f"
+      },
+      "oo": {
+        "file": "mouth-oo.png",
+        "sha256": "f83bb9ef272477a5765f5d36bc97ab6b7791889a80bee7ec1807c55211594570"
+      },
+      "fv": {
+        "file": "mouth-fv.png",
+        "sha256": "6bd3d77a4e3460204385628b0af77475bc0970ef4a1b396529e5bbdf11c9081e"
+      }
+    }
+  },
+  "quality": {
+    "facesDetected": 1,
+    "selectedFace": 0,
+    "faceSizeSourcePixels": [
+      333.90557420253754,
+      386.70044791698456
+    ],
+    "dominanceThreshold": 1.8
+  },
+  "stats": {
+    "landmarks": 478,
+    "vertices": 1521,
+    "triangles": 2912,
+    "layers": 30
+  },
+  "limitations": [
+    "Generated reconstruction can differ subtly from the reference.",
+    "Small 2D motions only; no true head rotation.",
+    "Hair/eyewear matting and intermediate expression transitions remain reviewable."
+  ],
+  "sha256": {
+    "debug/debug_landmarks.png": "92c5e21cf8a5ec257af7074e511e7a8ab1f8785abd26749e71eda123ecf632e5",
+    "debug/debug_layers.png": "50551efd16e71c3298c2f5fb5bb83391b7596f28f53a1510347cdfb2077804e1",
+    "debug/debug_mesh.png": "67d28354952678bd64ce377cde9ec2d523234758238102e97e8913a6c631f680",
+    "generation-prompts.json": "d8d9a3569c6e610bb561c9df12fedc86ad033197d62b039ff81c40057990c0e0",
+    "landmarks.json": "67a34e1f2d95050c4c733b492195d2547d03177b0f4be4d6c94671f49865b11e",
+    "layers/background.png": "0907ddf6921a1f483f60e3c022c9e12a32b474c111afb4f09381434477f2acf7",
+    "layers/brow-L.png": "55acb3b1b2f86dc44a73d145c9270f1d61963825ce6d7af83763a97b06622e06",
+    "layers/brow-R.png": "a8075e13e9cd754a1264fb88c2665521f7f84d073006602d4f9dfab080820ced",
+    "layers/face.png": "c3b38a7a092430be50dba1fb7bae0eb388c47d9dc11d60af1457feac0fe332bc",
+    "layers/glasses.png": "b50218b0fcabf32a6d5678ffb0e8541495b21e56329ef27c28bf56e9cc980d68",
+    "layers/hair-back.png": "c61be5b5bf7f7e029660067bca55952c3deae1c32f3daac6659d969294adf8ac",
+    "layers/hair-front.png": "8dce5e9cf5371ed7e1b1bd4d233459f0b8fdaed6f4c74a517120197885ec80d0",
+    "layers/iris-L.png": "76cad69f4f22d16701c8d7df09b6dbee1ddeacda0a32d0839165186d87a3e86d",
+    "layers/iris-R.png": "f66aa11e60cfaf16b1f207e23d2a47e9070c9abb2799ee6693af4a7869381e0e",
+    "layers/lid-L-lower-closed.png": "3dc06ee087d3d72f3fc8db8f70183307ba048a3615290535a8c655ed7b3c5e21",
+    "layers/lid-L-lower-open.png": "54463a1bea7c6065409d2fdfc2f270db79f69e95c462f25f185fad4eec6c5311",
+    "layers/lid-L-upper-closed.png": "3dc06ee087d3d72f3fc8db8f70183307ba048a3615290535a8c655ed7b3c5e21",
+    "layers/lid-L-upper-open.png": "54463a1bea7c6065409d2fdfc2f270db79f69e95c462f25f185fad4eec6c5311",
+    "layers/lid-R-lower-closed.png": "2bcd6de297056ea6293c6ad11c468dfc990aab7e9f55668bf0003e2d21a9054d",
+    "layers/lid-R-lower-open.png": "f07a15c608e121d5562e39a0841f195695f198c83a2979f99f1077696571ec22",
+    "layers/lid-R-upper-closed.png": "2bcd6de297056ea6293c6ad11c468dfc990aab7e9f55668bf0003e2d21a9054d",
+    "layers/lid-R-upper-open.png": "f07a15c608e121d5562e39a0841f195695f198c83a2979f99f1077696571ec22",
+    "layers/lip-lower-neutral.png": "efd641e0befd6af8e8b697468e452110f029474342dd6667bed96cdd527a49ee",
+    "layers/lip-lower-open.png": "46712a834ac3ccf6b681b06acbe0c40ed579df39501a518128f58d37be611c13",
+    "layers/lip-upper-neutral.png": "efd641e0befd6af8e8b697468e452110f029474342dd6667bed96cdd527a49ee",
+    "layers/lip-upper-open.png": "46712a834ac3ccf6b681b06acbe0c40ed579df39501a518128f58d37be611c13",
+    "layers/mouth-cavity-mesh.png": "aeb0a8d809c8657b7248bd678bb2d86ca8492530c523f220b38b1e5ebaf7a3c8",
+    "layers/mouth-interior.png": "46712a834ac3ccf6b681b06acbe0c40ed579df39501a518128f58d37be611c13",
+    "layers/mouth-lip-mesh.png": "41d0d39701d40cf4252f502a1e829e196e95549150f9bedc218bf0a172bd042b",
+    "layers/mouth-skin-mesh.png": "41d0d39701d40cf4252f502a1e829e196e95549150f9bedc218bf0a172bd042b",
+    "layers/mouth-teeth-lower.png": "463ac18efb9ab888ffbe61e268e95851a18d6c7936561a2d0e45a52ba3b4e383",
+    "layers/mouth-teeth-upper.png": "449de742f5bf0922114fc5671fa57b73f60dd253591277363bc9c478b99e9640",
+    "layers/sclera-L.png": "b457a4f061be11e1c96be5d8834a9210849b880af83eeda1d0c7bbfbe5bcd76d",
+    "layers/sclera-R.png": "79fd114e64d87c33b3b28697a0302455931ee11b431d48ad8d5f1ecc26816179",
+    "layers/torso.png": "e3828ab4e7824fb13b8e90773f03c6ad39abc2cf55b89bec8ed8a087c43cf022",
+    "layers.json": "2e3a238a084e6524a8f467e1aaf79325834c661873d12ed93857ee12fafea450",
+    "masks/background.png": "8eb9754e51335a35aa340fe1f2a87f178bedd3949ac86f427eea483c15efa8b7",
+    "masks/brow-L.png": "b9e8ccf1911a7c8d469d438fba8d9fac59d88ba7ff6d67b7dc3281e362c04eb9",
+    "masks/brow-R.png": "7f2ffad1cdf4aca9b27b0843cf3f90bc65c48af6a946bbe499e4e15c454d3a90",
+    "masks/face.png": "f6c0a169454b1518de7477408e7bbb17f99f1a74ce2cc2bdd9f7a89f579ff41d",
+    "masks/glasses.png": "66e4ddae536b3092c4db4df7d3069c77c8995230f24ab1ea652acaaffadbdff6",
+    "masks/hair-back.png": "00ed918afd447cbbe1e4d95bc62d65337db1684d88dc8f644e1c20814b4a6826",
+    "masks/hair-front.png": "a728cebeb1900f5993906a8b15a3d07a3bc516c3d43fada64a8bc39c5926180e",
+    "masks/iris-L.png": "a3ad6b755cee681d5b2d1e141c3e9642090bb4fbd960a0c40b642d084fe94bd1",
+    "masks/iris-R.png": "0af3efbc71ca5e691b5c07aecc8ffb7aad77a42b18f3e8c66309726c25bad20b",
+    "masks/lid-L-lower-closed.png": "d982e80bfa912741bafd54a6e1ad8958f16a4f80b947035f00ec4be0ac999b54",
+    "masks/lid-L-lower-open.png": "d982e80bfa912741bafd54a6e1ad8958f16a4f80b947035f00ec4be0ac999b54",
+    "masks/lid-L-upper-closed.png": "d982e80bfa912741bafd54a6e1ad8958f16a4f80b947035f00ec4be0ac999b54",
+    "masks/lid-L-upper-open.png": "d982e80bfa912741bafd54a6e1ad8958f16a4f80b947035f00ec4be0ac999b54",
+    "masks/lid-R-lower-closed.png": "9e12e95686a5746ad830e2cb6318f3231f97b6609f54cac5fde0b135753ab0ca",
+    "masks/lid-R-lower-open.png": "9e12e95686a5746ad830e2cb6318f3231f97b6609f54cac5fde0b135753ab0ca",
+    "masks/lid-R-upper-closed.png": "9e12e95686a5746ad830e2cb6318f3231f97b6609f54cac5fde0b135753ab0ca",
+    "masks/lid-R-upper-open.png": "9e12e95686a5746ad830e2cb6318f3231f97b6609f54cac5fde0b135753ab0ca",
+    "masks/lip-lower-neutral.png": "36a79680f9a0e2ba6401728df204cd43b5a1446c0040777f3ee14cdb527d61a7",
+    "masks/lip-lower-open.png": "36a79680f9a0e2ba6401728df204cd43b5a1446c0040777f3ee14cdb527d61a7",
+    "masks/lip-upper-neutral.png": "36a79680f9a0e2ba6401728df204cd43b5a1446c0040777f3ee14cdb527d61a7",
+    "masks/lip-upper-open.png": "36a79680f9a0e2ba6401728df204cd43b5a1446c0040777f3ee14cdb527d61a7",
+    "masks/mouth-cavity-mesh.png": "42208adb3f7e2eb696b78a0fa8a9705ac8d42e22b56061a29f093b6066e0e5dd",
+    "masks/mouth-interior.png": "36a79680f9a0e2ba6401728df204cd43b5a1446c0040777f3ee14cdb527d61a7",
+    "masks/mouth-lip-mesh.png": "506edaf8ad4d1b2827e29051fff5e3eacafbdef28b7d737061884a5e6bed7904",
+    "masks/mouth-skin-mesh.png": "506edaf8ad4d1b2827e29051fff5e3eacafbdef28b7d737061884a5e6bed7904",
+    "masks/mouth-teeth-lower.png": "c1c59b34bcf185b5bae3ee3886977241cf124f78b395bf2490c8ad4f381d8f88",
+    "masks/mouth-teeth-upper.png": "c6c6865a572cb58594cf239483e162f1d79619a3696bfa56a59e1e2d037788de",
+    "masks/sclera-L.png": "d982e80bfa912741bafd54a6e1ad8958f16a4f80b947035f00ec4be0ac999b54",
+    "masks/sclera-R.png": "9e12e95686a5746ad830e2cb6318f3231f97b6609f54cac5fde0b135753ab0ca",
+    "masks/torso.png": "9586ac7d0fd69ea88a0623fa67f70021e68d0cf0d43f6bafd8961b2550ba8012",
+    "meshes/face.json": "09e1106252d4867df8c31ebbcc962d66cfff068b544b469932045b7850c02a1e",
+    "rig.json": "11a8a19fb12b282dd195970d7f5a8a9c7a1e96174fce9419200a2b47cbd968f9",
+    "source_normalized.png": "fa0102823c0b2387f7514c5dca6f1203e36a03fca1aa68467a28861de6abfa97",
+    "speech/sample.json": "a927d9b721b389fb3e2d14cde3fed902736ece035dd94cc9d7b357e1104b7485",
+    "speech/sample.wav": "18fbaf2910652464c3df6d7538b138cceb9df208976262dccecb8da5a3aaf633",
+    "speech-prompts.json": "130e0c8f93cb4c2924cc88b969b336f8366a215105d4df62735f57ff2145d104",
+    "textures/portrait.png": "fa0102823c0b2387f7514c5dca6f1203e36a03fca1aa68467a28861de6abfa97"
+  },
+  "displayName": "Arthur Pendelton \u00b7 Layered",
+  "layers": "layers.json",
+  "neutralGaze": "at-player",
+  "speech": "speech/sample.json"
+}

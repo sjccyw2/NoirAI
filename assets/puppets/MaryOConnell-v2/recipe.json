@@ -1,0 +1,24 @@
+{
+  "schema": "NOIR_LAYER_RECIPE_V1",
+  "name": "MaryOConnellV2",
+  "displayName": "Mary O’Connell · Layered",
+  "neutralGaze": "at-player",
+  "hasGlasses": false,
+  "closedLowerLid": "neutral",
+  "plates": {
+    "neutral": "neutral-player.png",
+    "clean": "neutral-player.png",
+    "closed": "closed-eyes.png",
+    "mouth": "open-mouth.png",
+    "background": "background.png",
+    "subject": "subject-alpha.png",
+    "sclera": "sclera.png",
+    "skin": "skin-backing.png"
+  },
+  "provenance": "prompts.json",
+  "corrections": {},
+  "mouthPoses": {
+    "aa": "open-mouth.png"
+  },
+  "speech": "speech/sample.json"
+}

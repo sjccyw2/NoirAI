@@ -1,0 +1,33 @@
+# Dependencies / environments
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Build + test output
+dist/
+test-results/
+playwright-report/
+.pytest_cache/
+.pytest-tmp/
+
+# Large downloadable model (fetch with tools/portrait_puppet/download_model.py)
+tools/portrait_puppet/.cache/
+tools/portrait_puppet/models/*.task
+
+# Redundant archive of noir-ai_-murder-mystery-final/
+noir-ai_-murder-mystery-final.zip
+
+# Secrets / local config
+.env
+.env.*
+*.local
+
+# Office lock files and OS junk
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

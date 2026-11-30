@@ -1,0 +1,156 @@
+
+import { Scenario } from '../../types';
+
+export const CASE_011: Scenario = {
+  id: 'case_011',
+  title: '霓虹暗影',
+  era: 'Hong Kong, 1988 (尖沙咀)',
+  difficulty: 'Hard',
+  introText: `香港，1988年。尖沙咀的霓虹燈將雨夜染成一片血紅。你是重案組的高級督察，今晚被緊急召喚到「金龍海鮮酒家」。這是一個龍蛇混雜的地方，空氣中瀰漫著香煙、XO白蘭地和火藥的味道。
+
+黑幫「義安社」的龍頭大哥「喪彪」被發現死在VIP包廂裡。今晚本來是社團的「講數」（談判）晚宴，目的是解決與敵對幫派的地盤糾紛。然而，在晚上9點整，酒樓突然停電，陷入一片漆黑。五分鐘後，電力恢復，喪彪被發現喉嚨插著半個破碎的酒瓶，倒在血泊中。
+
+現場只有五個人：他的頭馬、敵對幫派的老大、一個欠債的夜總會女歌手、一個臥底警員（你的線人），以及一個剛入職的侍應。每個人都有殺他的理由，但只有一個人利用了黑暗。你需要在一片混難中，找出誰是那隻在黑暗中咬人的狼。`,
+  commonKnowledge: "黑幫老大喪彪在金龍海鮮酒家的VIP包廂內身亡。事發時酒樓突然停電約五分鐘，電力恢復後才發現屍體。現場只有包廂內的少數人及其侍應。",
+  summary: "香港，1988年。尖沙咀的霓虹雨夜，黑幫龍頭在停電的VIP房中慘死。在忠誠與背叛的邊緣，揪出那隻在黑暗中咬人的狼。",
+  tags: ["#酒樓", "#古惑仔", "#幫派鬥爭"],
+  crimeScene: {
+    victimName: '喪彪',
+    causeOfDeath: '失血過多 (被破碎的酒瓶割破頸動脈)',
+    location: '金龍海鮮酒家, VIP 888房',
+    timeOfDeath: '9:02 PM (停電期間)',
+    clues: [
+      '一個破碎的XO白蘭地酒瓶，瓶頸上有血跡，但指紋被擦拭過。',
+      '電箱被發現有人為破壞的痕跡（保險絲被拔掉）。',
+      '喪彪的手槍還在腰間，保險未開，說明他沒來得及反應。',
+      '一張沾血的地下錢莊欠條，上面寫著女歌手的名字。',
+      '服務生的圍裙口袋裡有一把全新的螺絲批。',
+      '包廂座位示意：喪彪坐在主位，他右手邊是頭馬阿強，左手邊是Rose，對面是羅森，靠近房門的位置是陳Sir。',
+      '法醫指出傷口由右向左、由上而下割開頸動脈，兇手應該站在或坐在喪彪的右側，右手持瓶揮砍。',
+      '法醫報告：死者血液中驗出少量安眠藥成分，劑量不足以致命，真正死因仍為頸動脈被割破。',
+      '一個公事包半開著，裡面露出一份「尖東合作分成」協議草稿。',
+      '桌上有一隻幾乎未動過的紅酒杯，只留下一圈鮮艷唇印。',
+      '員工更衣室的破舊鐵櫃裡，有一封被踩皺的大耳窿追債信，上面有一串恐嚇電話號碼。'
+    ],
+    backgroundStory: '喪彪最近獨吞了一批毒品生意，引起了幫派內部和外部的極大不滿。今晚的晚宴名義上是和談，實際上是一場鴻門宴。'
+  },
+  crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case11/Crimescene.jpeg',
+  killerId: 's_002',
+  globalTimeline: [
+    { time: "8:30 PM", description: "晚宴開始。喪彪當眾羞辱羅森 (Rival Boss) 和 Rose (Singer)，還講黃色笑話，暗示自己睡過Rose，引得場面一陣尷尬。", witnesses: ["all"] },
+    { time: "8:45 PM", description: "阿強 (頭馬) 離開包廂去廁所，但在走廊遇到服務生明仔。", witnesses: ["s_002", "s_005"] },
+    { time: "8:55 PM", description: "陳Sir (臥底探員) 偷偷發信號，但被喪彪發現神色不對。", witnesses: ["s_003"] },
+    { time: "9:00 PM", description: "明仔 (侍應) 走到走廊盡頭，電箱突然短路，全場停電。", witnesses: ["s_005"] },
+    { time: "9:02 PM", description: "黑暗中傳來酒瓶破碎聲和一聲悶哼，之後一片死寂。", witnesses: [] },
+    { time: "9:05 PM", description: "電力恢復。喪彪已死。", witnesses: ["all"] }
+  ],
+  suspects: [
+    {
+      id: 's_001',
+      name: '羅森',
+      role: '敵對幫派老大',
+      description: '穿著略顯舊的白色西裝，抽著雪茄，眼神兇狠卻帶著一絲疲態。',
+      personality: '傲慢，講義氣，嘴硬; 但其實走投無路，不屑用陰招。',
+      timeline: '聲稱停電時他一直坐在原位抽雪茄，雪茄的火光可以作證。',
+      motive: '喪彪搶了他尖東的地盤。',
+      secret: '他其實是來談判投降的，因為他的資金鏈斷了。',
+      truthPayload: '丟那星！我係來求和嘅！我無錢啦，點會殺佢？殺咗佢，義安社班癲狗會放過我？停電嗰陣我一直叼住支雪茄，火光可以作證，我郁都無郁過！',
+      isKiller: false,
+      portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case11/LawSon.jpeg',
+      postGameReveal: '羅森是無辜的。他當時正處於破產邊緣，根本不敢惹怒義安社。',
+      secretKeywords: ['錢', '破產', '投降', '求和', '資金', 'money', 'bankrupt', 'surrender', 'peace', 'funds'],
+      relationships: [{targetId: 's_002', type: '敵對', description: '看不起阿強，覺得他只是喪彪的一條狗。'}]
+    },
+    {
+      id: 's_002',
+      name: '阿強',
+      role: '頭馬',
+      description: '滿身紋身，穿著黑色背心，肌肉發達。',
+      personality: '表面忠誠，內心陰險，野心勃勃.',
+      timeline: '聲稱停電時他立刻跳起來保護老大，但因為太黑找不到方向。',
+      motive: '喪彪一直壓著他不讓他上位，還睡了他的女人。',
+      secret: '他收買了服務生明仔去切斷電源。',
+      truthPayload: '係！係我叫明仔去整熄個燈嘅！大佬成日當我係狗，仲搶我個女人！我成晚都坐喺大佬側邊，只係想趁黑打鑊佢，等佢知驚，之後肯俾位我上。咁點呀？',
+      isKiller: true,
+      portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case11/AhKeung.jpeg',
+      postGameReveal: '阿強是兇手。他早已受夠了喪彪的壓迫。他指使明仔斷電，並利用自己坐在喪彪旁邊的便利，在黑暗中用酒瓶刺殺了老大，以此奪權。',
+      secretKeywords: ['電箱', '買通', '上位', '女人', '明仔', 'fuse box', 'bribe', 'promote', 'woman', 'Ming'],
+      relationships: [
+        { targetId: 's_001', type: '敵對', description: '表面尊重羅森，心底裡當佢係隻死老虎，覺得遲早會被義安吞併。' },
+        { targetId: 's_005', type: '共犯', description: '利用明仔的賭債控制他，經常私下在後巷被他拉著小聲吩咐。' },
+        { targetId: 's_004', type: '情人', description: '對Rose有真感情，見到喪彪碰她就會黑面。' }
+      ]
+    },
+    {
+      id: 's_003',
+      name: '陳Sir',
+      role: '臥底探員',
+      description: '穿著花襯衫，看起來像個古惑仔，但眼神銳利，口袋裡露出像藥瓶的東西。',
+      personality: '冷靜，機警; 但在黑白之間掙扎。',
+      timeline: '聲稱停電時他一直靠在門邊，按住腰間的槍，防止有人駁火或衝入。',
+      motive: '喪彪發現了他的臥底身份，準備今晚處決他。',
+      secret: '他在喪彪的酒裡下了迷藥，想活捉他，而不是殺他。',
+      truthPayload: '我係差人！我點會殺人？我早喺佢杯酒落咗安眠藥，劑量唔夠致命，只係想佢暈咗就拉人。停電嗰陣我一直頂住包廂門，驚羅森班人衝入嚟。嗰幾分鐘入面，冇人出過入過房門。我只係聽到喪彪嗯咁一聲，以為係藥力開始發作。',
+      isKiller: false,
+      portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case11/InspectorChan.jpeg',
+      postGameReveal: '陳Sir是無辜的。他試圖用迷藥迷暈喪彪以進行逮捕，但阿強先下手為強了。',
+      secretKeywords: ['差人', '警察', '迷藥', '臥底', '安眠藥', 'police', 'cop', 'drug', 'undercover', 'sedative', 'sleeping pill'],
+      relationships: [{targetId: 's_002', type: '懷疑', description: '早就覺得阿強有反骨。'}]
+    },
+    {
+      id: 's_004',
+      name: 'Rose',
+      role: '夜總會歌手',
+      description: '濃妝豔抹，穿著略為寬鬆的紅色旗袍，神情驚恐，不時用手護著小腹。',
+      personality: '脆弱，情緒化，被生活所迫; 最近身體狀況欠佳，拒絕喝酒。',
+      timeline: '聲稱停電時她嚇得躲到了桌子底下尖叫。',
+      motive: '喪彪逼她賣身還債，還虐打她。',
+      secret: '她懷了阿強的孩子，兩人有私情。',
+      truthPayload: '嗚嗚... 我好驚... 我係躲係枱底尖叫，乜都睇唔清。我同阿強... 我哋有路。佢話過今晚之後我就唔洗再驚喪彪。依家喪彪死咗，我都唔敢再問阿強發生咩事。',
+      isKiller: false,
+      portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case11/Rose.jpeg',
+      postGameReveal: 'Rose是無辜的。她雖然恨喪彪，但沒有膽量殺人。她是阿強殺人的動機之一。',
+      secretKeywords: ['懷孕', '阿強', '孩子', '私情', '偷情', 'pregnant', 'Ah Keung', 'baby', 'child', 'affair'],
+      relationships: [{targetId: 's_002', type: '情人', description: '阿強是她唯一的依靠，常常在收工後偷偷送她回宿舍。'}]
+    },
+    {
+      id: 's_005',
+      name: '明仔',
+      role: '侍應',
+      description: '年輕，瘦弱，穿著沾滿油漬的制服，眼神閃縮。',
+      personality: '膽小，貪財，說話結巴; 一提到錢就明顯變得更加緊張。',
+      timeline: '聲稱當時在廚房拿菜，不知道為什麼停電。',
+      motive: '無明顯動機，但你看起來他很慌張。',
+      secret: '他欠了大耳窿（高利貸）錢，阿強給了他一筆錢讓他去拉電閘。',
+      truthPayload: '唔關我事架！係強哥... 強哥俾錢我，叫我九點正去後巷拉個電閘咋。佢話只想整蠱下大佬。我拉完電閘之後成條巷黑晒，我驚到縮喺度，直到有燈先敢返入去。我真係無殺人。我袋入面嗰把螺絲批真係用嚟開電箱㗎。',
+      isKiller: false,
+      portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case11/Ming.jpeg',
+      postGameReveal: '明仔是無辜的。他只是負責切斷電源的棋子，並沒有動手殺人。',
+      secretKeywords: ['電閘', '錢', '大耳窿', '阿強', '螺絲批', 'fuse', 'money', 'loan shark', 'Ah Keung', 'screwdriver'],
+      relationships: [{targetId: 's_002', type: '債主', description: '不敢違抗阿強的命令，偶爾被同事看到在後巷被他拉著小聲吩咐。'}]
+    }
+  ]
+};
+
+/*
+GROUND TRUTH - CASE 011: Neon Shadows
+
+TIMELINE:
+8:45 PM - Ah Keung (s_002) meets Ming (s_005) in the corridor.
+         - SECRET: Keung pays Ming to cut the power at 9:00 PM. Ming uses his screwdriver.
+9:00 PM - Ming pulls the fuse in the back. Lights go out.
+9:00-9:05 PM - THE BLACKOUT.
+         - Law Son (s_001) sits still smoking; the cigar ember stays in the same spot.
+         - Inspector Chan (s_003) stands with his back against the VIP door, hand on his gun. He has already slipped a non-lethal sedative into Biu's wine and is waiting for it to take effect. No one enters or leaves the room during this time.
+         - Rose (s_004) hides under the table, screaming and unable to see anything.
+         - Ah Keung (s_002), sitting on Tiger Biu's right, grabs the XO bottle, smashes it on the table edge, and cuts Biu's neck from right to left.
+9:05 PM - Lights back on. Biu is dead.
+
+LOGIC CHECK:
+- Ming admits to cutting power on Keung's order (screwdriver clue).
+- Rose confirms affair with Keung, giving him motive.
+- Law Son has an alibi (cigar visible).
+- Chan wanted to arrest him (drugged wine, guard door), not kill him.
+- Forensics show a small amount of sedative in Biu's blood (non-lethal dose).
+- The wound direction and blood pattern indicate the attacker was on Biu's right side, matching Ah Keung's seat.
+*/
