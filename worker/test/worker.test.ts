@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { CASES } from '../src/cases';
 import { CASTING, voiceFor } from '../src/casting';
@@ -123,5 +124,23 @@ describe('http', () => {
   it('refuses malformed session requests before calling OpenAI', async () => {
     const res = await post('/api/session', { caseId: 'case_001', characterId: 's_001', mode: 'interrogation', sdp: 'nope' }, { 'X-Noir-Key': 'letmein' });
     expect(res.status).toBe(400);
+  });
+});
+
+describe('deployment config', () => {
+  // Two Wrangler configs exist so a deploy works from the repository root or
+  // from worker/. They must not drift apart.
+  const load = (path: string) => {
+    const text = readFileSync(new URL(path, import.meta.url), 'utf8');
+    const withoutComments = text.split('\n').filter((line) => !line.trim().startsWith('//')).join('\n');
+    return JSON.parse(withoutComments) as Record<string, unknown>;
+  };
+
+  it('keeps the root and worker Wrangler configs identical apart from the entry path', () => {
+    const inner = load('../wrangler.jsonc');
+    const outer = load('../../wrangler.jsonc');
+    expect(inner.main).toBe('src/index.ts');
+    expect(outer.main).toBe('worker/src/index.ts');
+    expect({ ...outer, main: null }).toEqual({ ...inner, main: null });
   });
 });
