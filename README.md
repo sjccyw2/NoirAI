@@ -74,19 +74,19 @@ cd game && npm run build:pages
 
 The game needs to know the Worker's address. Either open it once with `?api=` (it is remembered on that device):
 
-`https://sjccyw2.github.io/NoirAI/play/?api=https://noir-ai.<your-subdomain>.workers.dev`
+`https://sjccyw2.github.io/NoirAI/play/?api=https://noirai.<your-subdomain>.workers.dev`
 
 or bake the address in when building, so plain links work for everyone:
 
 ```bash
-cd game && VITE_API_BASE=https://noir-ai.<your-subdomain>.workers.dev npm run build:pages
+cd game && VITE_API_BASE=https://noirai.<your-subdomain>.workers.dev npm run build:pages
 ```
 
 `https://sjccyw2.github.io/NoirAI/play/?mock` runs the interface with no server at all.
 
 ### The Worker (Cloudflare)
 
-**From the Cloudflare dashboard, no tools to install:** Workers & Pages → create a Worker by importing this GitHub repository. Leave the build settings at their defaults (deploy command `npx wrangler deploy`); it works with the root directory left as `/` or set to `worker`. After the first deploy, open the Worker's Settings → Variables & Secrets and add two secrets, then deploy again:
+**From the Cloudflare dashboard, no tools to install:** Workers & Pages → create a Worker by importing this GitHub repository. Leave the build settings at their defaults (build command `npm run build`, deploy command `npx wrangler deploy`); it works with the root directory left as `/` or set to `worker`. The Worker's name in Cloudflare should be `noirai`, matching `name` in the two `wrangler.jsonc` files. After the first deploy, open the Worker's Settings → Variables & Secrets and add two secrets, then deploy again:
 
 - `OPENAI_API_KEY`: your OpenAI key. Its project needs access to `gpt-live-1.1` and `gpt-6-luna`.
 - `ACCESS_CODE`: a password of your choosing. The game asks for it once.
