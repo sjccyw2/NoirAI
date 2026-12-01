@@ -72,15 +72,7 @@ After changing anything in `game/` or the public case data, rebuild that folder 
 cd game && npm run build:pages
 ```
 
-The game needs to know the Worker's address. Either open it once with `?api=` (it is remembered on that device):
-
-`https://sjccyw2.github.io/NoirAI/play/?api=https://noirai.<your-subdomain>.workers.dev`
-
-or bake the address in when building, so plain links work for everyone:
-
-```bash
-cd game && VITE_API_BASE=https://noirai.<your-subdomain>.workers.dev npm run build:pages
-```
+The game calls the Worker at `https://noirai.oakaystudio.workers.dev`, set as `DEPLOYED_API_BASE` in `game/src/api.ts`. Change it there if the Worker moves. To point one device at a different Worker for testing, open the game once with `?api=https://…`; to build against a local Worker, set `VITE_API_BASE`.
 
 `https://sjccyw2.github.io/NoirAI/play/?mock` runs the interface with no server at all.
 
