@@ -3,7 +3,7 @@
   // where Cloudflare's "import a repository" flow runs it by default. Without
   // this file Wrangler guesses at the project and picks up the puppet viewer.
   // Keep it identical to worker/wrangler.jsonc apart from "main" (a test checks).
-  "name": "noir-ai",
+  "name": "noirai",
   "main": "worker/src/index.ts",
   "compatibility_date": "2026-11-01",
   "vars": {
