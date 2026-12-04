@@ -42,10 +42,22 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: /The Midnight Whistle/ }).click();
     await page.getByRole('heading', { name: 'The Midnight Whistle' }).waitFor();
     await page.getByText(/a steel coffin/).waitFor();
-    await page.getByText('Reading the report aloud').waitFor();
+    // Nothing is read aloud until the player asks for it.
+    await page.getByText('Have the report read to you').waitFor();
+    await page.waitForTimeout(800);
+    assert.equal(await page.getByText('Reading the report aloud').count(), 0, 'the briefing does not start reading by itself');
     await shot('2-brief');
+    await page.getByRole('button', { name: 'Read the report aloud' }).click();
+    await page.getByText('Reading the report aloud').waitFor();
     await page.getByRole('button', { name: 'Stop the narration' }).click();
     await page.getByText('Have the report read to you').waitFor();
+
+    // The crime scene photograph can be picked up for a closer look.
+    await page.getByRole('button', { name: /Look closer/ }).click();
+    await page.getByRole('dialog', { name: /The scene/ }).waitFor();
+    await shot('2a-zoom');
+    await page.keyboard.press('Escape');
+    await page.getByRole('dialog').waitFor({ state: 'detached' });
     await page.getByRole('button', { name: 'Open the case file' }).first().click();
 
     await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
@@ -56,6 +68,13 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: 'Case briefing' }).click();
     await page.getByRole('dialog', { name: 'Case briefing' }).getByText(/a steel coffin/).waitFor();
     await page.getByRole('dialog', { name: 'Case briefing' }).getByText('Have the report read to you').waitFor();
+    // Enlarging the photograph from the briefing sheet covers the whole screen, and Escape closes only the photograph.
+    await page.getByRole('dialog', { name: 'Case briefing' }).getByRole('button', { name: /Look closer/ }).click();
+    const box = await page.locator('.lightbox').boundingBox();
+    assert.ok(box.width >= 1439 && box.height >= 899, `the enlarged photograph fills the screen: ${JSON.stringify(box)}`);
+    await page.keyboard.press('Escape');
+    await page.locator('.lightbox').waitFor({ state: 'detached' });
+    await page.getByRole('dialog', { name: 'Case briefing' }).waitFor();
     await page.keyboard.press('Escape');
     await page.getByRole('dialog').waitFor({ state: 'detached' });
 
@@ -152,9 +171,28 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     const cards = await page.locator('.mugshot').evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ w: r.width, right: r.right })));
     assert.ok(cards.every((r) => r.w >= 120 && r.right <= 391), `suspect cards fit a phone screen: ${JSON.stringify(cards)}`);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1), false, 'case file does not scroll sideways on a phone');
+    // On a phone the case actions are a dock of round keys at the bottom, each with its name underneath.
+    const dock = await page.locator('.dock-fixed .key').evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ w: Math.round(r.width), h: Math.round(r.height), top: Math.round(r.top), bottom: Math.round(r.bottom) })));
+    assert.equal(dock.length, 3, 'three keys in the case file dock');
+    assert.ok(dock.every((r) => r.w === r.h && r.top === dock[0].top && r.bottom <= 780), `dock keys are round, level and on screen: ${JSON.stringify(dock)}`);
+    await page.getByRole('button', { name: 'Case briefing' }).click();
+    await page.getByRole('dialog', { name: 'Case briefing' }).waitFor();
+    await shot('9a-briefing-mobile');
+    await page.getByRole('dialog', { name: 'Case briefing' }).getByRole('button', { name: /Look closer/ }).click();
+    await shot('9b-zoom-mobile');
+    await page.keyboard.press('Escape');
+    await page.keyboard.press('Escape');
+    await page.getByRole('dialog').waitFor({ state: 'detached' });
+    await page.getByRole('button', { name: 'Name the killer' }).click();
+    await shot('9c-warrant-mobile');
+    await page.keyboard.press('Escape');
+    await page.getByRole('dialog').waitFor({ state: 'detached' });
     await page.getByRole('button', { name: /Mary O'Connell/ }).click();
     await page.getByText('Waiting for you to speak').waitFor();
     await shot('10-room-mobile');
+    const keys = await page.locator('.room .dock .key').evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ w: Math.round(r.width), h: Math.round(r.height), top: Math.round(r.top), bottom: Math.round(r.bottom) })));
+    assert.equal(keys.length, 5, 'five keys in the room');
+    assert.ok(keys.every((r) => r.w === r.h && r.top === keys[0].top && r.bottom <= 780), `room keys are round, on one line and on screen: ${JSON.stringify(keys)}`);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1), false, 'no sideways scrolling in the room on a phone');
     await page.goto(`http://localhost:${PORT}/?mock#/`);
     await page.getByRole('button', { name: /Case files/ }).waitFor();

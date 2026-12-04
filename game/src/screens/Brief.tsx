@@ -2,7 +2,7 @@ import { caseById } from '../cases';
 import { useStore } from '../store';
 import { Icon, Report } from '../ui';
 
-/** The briefing: the whole report at once, read aloud by the narrator, then straight into the case. */
+/** The briefing: the whole report at once, with a narrator on request, then straight into the case. */
 export function Brief({ caseId }: { caseId: string }) {
   const c = caseById(caseId)!;
   const go = useStore((s) => s.go);
@@ -20,7 +20,7 @@ export function Brief({ caseId }: { caseId: string }) {
         <button className="btn btn-quiet" onClick={() => back({ name: 'files' })}><Icon name="back" />Case files</button>
         <button className="btn btn-lamp" onClick={open}>Open the case file</button>
       </nav>
-      <Report c={c} autoPlay />
+      <Report c={c} />
       <div className="brief-foot">
         <button className="btn btn-lamp btn-large" onClick={open}>Open the case file</button>
       </div>
