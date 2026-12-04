@@ -60,8 +60,34 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.waitForTimeout(1200);
     await shot('1b-files');
 
-    // The briefing shows the whole report at once and leads straight into the case file.
+    // Case 1 opens cold: a motion comic, then the scene, then the case file.
     await page.getByRole('button', { name: /The Midnight Whistle/ }).click();
+    await page.locator('.comic').waitFor();
+    assert.ok(page.url().endsWith('#/case/case_001/open'), 'the cold open has its own address');
+    await page.getByText(/Picture 1 of 6/).waitFor();
+    await shot('2-open');
+    await page.getByRole('button', { name: 'Skip' }).click();
+    // The scene: a panorama with one marker per exhibit. Finding one puts it in the file.
+    await page.getByRole('button', { name: 'Something to examine', exact: true }).first().waitFor();
+    assert.ok(page.url().endsWith('#/case/case_001/scene'), 'the scene has its own address');
+    await page.getByText('0 of 7').waitFor();
+    await page.waitForTimeout(900); // let Conan finish his greeting
+    await shot('2b-scene');
+    await say('What is in that brandy glass?');
+    await page.getByRole('dialog', { name: /Exhibit 1/ }).waitFor();
+    await page.getByText('1 of 7').waitFor();
+    await shot('2c-exhibit');
+    await page.keyboard.press('Escape');
+    await page.getByRole('dialog').waitFor({ state: 'detached' });
+    await page.getByRole('button', { name: 'Open the case file' }).click();
+    await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
+    // The file says which exhibits the detective found, and the scene can be walked again from it.
+    await page.getByText(/You found 1 of these 7 at the scene yourself/).waitFor();
+    assert.equal(await page.locator('.tag-card.is-found').count(), 1, 'the found exhibit is marked');
+    await page.getByRole('button', { name: 'Walk the scene', exact: true }).waitFor();
+
+    // The written briefing is still there for those who want it: the whole report at once.
+    await page.goto(`http://localhost:${PORT}/?mock#/case/case_001/brief`);
     await page.getByRole('heading', { name: 'The Midnight Whistle' }).waitFor();
     await page.getByText(/a steel coffin/).waitFor();
     // Nothing is read aloud until the player asks for it.
@@ -179,9 +205,24 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await say('I want to accuse Vane.');
     await page.getByText(/Accusing Dr. Silas Vane/).waitFor();
     await say('Yes, I am sure.');
-    await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+    // The accusation is made in person: the detective puts the case to the accused, then rests it.
+    await page.getByText('The accusation. Everyone is listening.').waitFor({ timeout: 8000 });
+    assert.ok(page.url().endsWith('#/case/case_001/accuse/s_003'), 'the accusation has its own address');
+    await page.locator('.nameplate-role', { hasText: 'The accused' }).waitFor();
+    await page.getByText('Waiting for you to speak').waitFor();
+    await say('You were alone with him between five past and a quarter past eleven.');
+    await page.getByText(/You cannot prove a word of that/).waitFor();
+    await shot('7b-accusation');
+    // "That's all" leaves without closing the case; "that's my case" rests it.
+    await say("Conan, that's my case.");
+    // The verdict: the stamp, the comic of what happened, then the sheet with the proof the detective made.
+    await page.locator('.verdict-beat').waitFor({ timeout: 8000 });
     const cues = await page.evaluate(() => globalThis.__sounds);
     assert.ok(cues.includes('stamp') && (cues.includes('solved') || cues.includes('failed')), `the verdict has its stamp and its chord: ${cues.slice(-8).join(' ')}`);
+    await page.locator('.comic').waitFor();
+    await page.getByRole('button', { name: 'Skip' }).click();
+    await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+    assert.deepEqual(await page.locator('.verdict-case .verdict-points li .stamp').allTextContents(), ['Made', 'Made'], 'the steps of the proof the detective made are marked');
     await shot('8-verdict');
     await page.getByRole('button', { name: 'Hear the confession' }).click();
     await page.getByText(/I did it/).waitFor();
@@ -205,7 +246,9 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     // Narrow screen: everything must still fit.
     await page.setViewportSize({ width: 390, height: 780 });
     await page.getByRole('button', { name: 'Start this case over' }).click();
+    await page.getByRole('button', { name: 'Skip' }).click();
     await page.getByRole('button', { name: 'Open the case file' }).first().click();
+    await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
     await shot('9-board-mobile');
     const cards = await page.locator('.mugshot').evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ w: r.width, right: r.right })));
     assert.ok(cards.every((r) => r.w >= 120 && r.right <= 391), `suspect cards fit a phone screen: ${JSON.stringify(cards)}`);

@@ -2237,3 +2237,8 @@ main {
 .tag-card.is-found .typed-label {
   color: var(--stamp);
 }
+
+.intent-back {
+  margin-left: 0.4rem;
+  color: inherit;
+}

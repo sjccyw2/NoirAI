@@ -378,7 +378,12 @@ export function Room({ caseId, characterId, mode }: Props) {
         )}
         {caption.user && <p className="subtitle subtitle-you">{caption.user}</p>}
         {caption.assistant && <p className="subtitle">{caption.assistant}</p>}
-        {accusation && !ended && <p className="intent intent-accusation" role="status">The accusation. Everyone is listening.</p>}
+        {accusation && !ended && (
+          <p className="intent intent-accusation" role="status">
+            The accusation. Everyone is listening.{' '}
+            <button className="link link-light intent-back" onClick={leave}>Not yet</button>
+          </p>
+        )}
         {idle && log.length === 0 && mode === 'interrogation' && (
           <p className="subtitle subtitle-hint">{typing ? 'Type your first question below.' : 'Speak when you are ready. They can hear you.'}</p>
         )}
@@ -391,7 +396,7 @@ export function Room({ caseId, characterId, mode }: Props) {
           <p className="subtitle subtitle-hint">
             {made === 0
               ? `Tell ${name.split(' ').at(-1)} how it was done: when, how, and why it could only be them. ${typing ? 'Type it below.' : 'They can hear you.'}`
-              : `When you have made your case, press Rest my case${typing ? '' : `, or say "${PARTNER_FIRST}, that's my case"`}.`}
+              : `When you have made your case, press Rest case${typing ? '' : `, or say "${PARTNER_FIRST}, that's my case"`}.`}
           </p>
         )}
         {idle && mode === 'interrogation' && log.length > 0 && !typing && (
@@ -434,8 +439,12 @@ export function Room({ caseId, characterId, mode }: Props) {
           )}
           <Key icon="list" label="Transcript" on={drawer === 'transcript'} onClick={() => setDrawer(drawer === 'transcript' ? null : 'transcript')} />
           <Key icon={typing ? 'mic' : 'keys'} label={typing ? 'Speak' : 'Type'} title={typing ? 'Speak instead' : 'Type instead'} onClick={() => switchInput(typing ? 'voice' : 'text')} />
-          {accusation && <Key icon="accuse" label="Rest my case" title="Rest my case: close the case on what you have said" tone="oxblood" disabled={resting} onClick={() => void rest()} />}
-          <Key icon="leave" label={accusation ? 'Not yet' : 'Leave'} title={leaveLabel} tone={accusation ? undefined : 'oxblood'} onClick={leave} />
+          {/* Five keys are all a phone has room for: while accusing, the way back is the "Not yet" link above. */}
+          {accusation ? (
+            <Key icon="accuse" label="Rest case" title="Rest my case: close the case on what you have said" tone="oxblood" disabled={resting} onClick={() => void rest()} />
+          ) : (
+            <Key icon="leave" label="Leave" title={leaveLabel} tone="oxblood" onClick={leave} />
+          )}
         </div>
       </footer>
 
