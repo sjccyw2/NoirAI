@@ -291,13 +291,13 @@ Delegate to the backend before giving any view on where the investigation should
 }
 
 /** The player's conversations, as notes the partner can reason from. */
-function caseNotes(scenario: Scenario, progress: Progress | undefined): string {
+function caseNotes(scenario: Scenario, progress: Progress | undefined, keep = 16): string {
   const found = new Set(progress?.secretsFound ?? []);
   return scenario.suspects
     .map((s) => {
       const turns = (progress?.conversations?.[s.id] ?? [])
         .filter((t) => t && (t.role === 'user' || t.role === 'assistant') && typeof t.text === 'string' && t.text.trim())
-        .slice(-16);
+        .slice(-keep);
       if (!turns.length) return `### ${s.name}, ${s.role}\nNot questioned yet.`;
       const lines = turns.map((t) => `${t.role === 'user' ? 'Detective' : s.name}: ${t.text.trim().slice(0, 500)}`).join('\n');
       const note = found.has(s.id) ? `\n(${s.name} has since admitted they were hiding something; the admission is above.)` : '';
@@ -506,6 +506,85 @@ export function commandSchema(scenario: Scenario) {
     additionalProperties: false,
   } as const;
 }
+
+// ---------------------------------------------------------------------------
+// Statements: who says they were where, drawn only from what was said
+// ---------------------------------------------------------------------------
+
+/**
+ * The clerk who writes up the statements board in the detective's notes. Like
+ * the partner, it is given the public case file and the player's own
+ * conversations and nothing else, so it cannot mark a lie it has not caught.
+ */
+export function statementsInstructions(scenario: Scenario, conversations: Record<string, Turn[]> | undefined): string {
+  const c = scenario.crimeScene;
+  return `You keep a detective's notes in a murder-mystery game. From the transcripts of the detective's interviews, write up what each suspect has CLAIMED about where they were, what they were doing, and whom they saw around the time of the death. You know only what is written below. You do not know who did it, and you must not guess.
+
+# The case
+Victim: ${c.victimName}. Found at: ${c.location}. Time of death: ${c.timeOfDeath}. Cause: ${c.causeOfDeath}.
+Exhibits:
+${c.clues.map((clue, i) => `${i + 1}. ${clue}`).join('\n')}
+
+# Suspects
+${scenario.suspects.map((s) => `${s.id}: ${s.name}, ${s.role}`).join('\n')}
+
+# Interview transcripts
+${caseNotes(scenario, { conversations: conversations ?? {}, pins: [], secretsFound: [] }, 40)}
+
+# What to write
+statements: one entry for each distinct claim a SUSPECT made, in their own lines, about their own movements or about where another person was. Nothing the detective said counts, and a suspect repeating the detective's words back as a question does not count.
+- suspectId: who said it.
+- when: the time as they gave it, short ("11:00 to 11:30 PM", "just before midnight"). If they gave no time, say what they did give ("all evening", "after dinner").
+- minute: minutes after midnight when the claimed period starts (11:00 PM is 1380). An approximate clock time counts ("a little after eleven" is 1385), and if they gave only the end of a period ("until midnight"), use that. Null only if they gave no clock time at all.
+- claim: one plain sentence of at most 16 words in the third person, starting with "Says" or "Admits", containing only what they said. If they have changed their story, write the earlier and the later claim as separate entries, the later starting with "Now says" or "Admits".
+- quote: the single line of theirs that carries the claim, copied exactly, at most 160 characters; an empty string if no one line does.
+At most 4 entries per suspect and 18 in all; keep the ones that bear on the time of death. A suspect who has not been questioned has no entries. If nobody has made any such claim, return empty lists.
+
+conflicts: pairs of entries that cannot both be true as stated (two people each placing the other somewhere different, one person's two versions, someone claiming to be alone in a place another says they were in), and entries that cannot be squared with a numbered exhibit.
+- a and b: the positions (starting at 0) of the two entries in your statements list. For a clash with an exhibit, b is null and exhibit is its number.
+- note: one neutral sentence of at most 22 words saying what does not fit. Do not say who is lying, do not suggest a motive, and never say or hint who the killer is.
+Flag only real contradictions, not gaps or things nobody has confirmed. At most 6. An empty list is a correct answer.
+
+Write claim and note in the language the transcripts are in.`;
+}
+
+export const STATEMENTS_SCHEMA = (scenario: Scenario) =>
+  ({
+    type: 'object',
+    properties: {
+      statements: {
+        type: 'array',
+        items: {
+          type: 'object',
+          properties: {
+            suspectId: { type: 'string', enum: scenario.suspects.map((s) => s.id) },
+            when: { type: 'string' },
+            minute: { anyOf: [{ type: 'integer' }, { type: 'null' }] },
+            claim: { type: 'string' },
+            quote: { type: 'string' },
+          },
+          required: ['suspectId', 'when', 'minute', 'claim', 'quote'],
+          additionalProperties: false,
+        },
+      },
+      conflicts: {
+        type: 'array',
+        items: {
+          type: 'object',
+          properties: {
+            a: { type: 'integer' },
+            b: { anyOf: [{ type: 'integer' }, { type: 'null' }] },
+            exhibit: { anyOf: [{ type: 'integer' }, { type: 'null' }] },
+            note: { type: 'string' },
+          },
+          required: ['a', 'b', 'exhibit', 'note'],
+          additionalProperties: false,
+        },
+      },
+    },
+    required: ['statements', 'conflicts'],
+    additionalProperties: false,
+  }) as const;
 
 // ---------------------------------------------------------------------------
 // History: restore an earlier conversation when a session is reopened

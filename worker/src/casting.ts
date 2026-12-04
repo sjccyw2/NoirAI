@@ -175,11 +175,11 @@ export const CASTING: Record<string, CaseCasting> = {
     pool: AMERICAN,
     partner: 'meridian',
     cast: {
-      s_001: { presentation: 'm', design: 'An adult man in his fifties. Deep, hoarse, tired but proud voice. Slow, gruff, commanding delivery.' },
-      s_002: { presentation: 'm', design: 'An adult man in his thirties. Hard, low, controlled voice. Even, cold delivery with an edge.' },
-      s_003: { presentation: 'm', design: 'An adult man in his thirties. Mid-pitched, alert, slightly rough voice. Calm, watchful delivery.' },
-      s_004: { presentation: 'f', design: 'An adult woman in her twenties. Soft, trembling, breathy voice. Fragile, emotional delivery.' },
-      s_005: { presentation: 'm', design: 'A young adult man in his early twenties. Thin, high, nervous voice. Stammering, hurried delivery.' },
+      s_001: { presentation: 'm', design: 'An adult man in his fifties, a native Hong Kong Cantonese speaker. Deep, hoarse, tired but proud voice. Slow, gruff, commanding delivery.' },
+      s_002: { presentation: 'm', design: 'An adult man in his thirties, a native Hong Kong Cantonese speaker. Hard, low, controlled voice. Even, cold delivery with an edge.' },
+      s_003: { presentation: 'm', design: 'An adult man in his thirties, a native Hong Kong Cantonese speaker. Mid-pitched, alert, slightly rough voice. Calm, watchful delivery.' },
+      s_004: { presentation: 'f', design: 'An adult woman in her twenties, a native Hong Kong Cantonese speaker. Soft, trembling, breathy voice. Fragile, emotional delivery.' },
+      s_005: { presentation: 'm', design: 'A young adult man in his early twenties, a native Hong Kong Cantonese speaker. Thin, high, nervous voice. Stammering, hurried delivery.' },
     },
   },
   case_012: {
@@ -188,11 +188,11 @@ export const CASTING: Record<string, CaseCasting> = {
     pool: AMERICAN,
     partner: 'meridian',
     cast: {
-      s_001: { presentation: 'm', design: 'An adult man in his thirties. Restless, sharp, mid-high voice. Impatient, irritable delivery.' },
-      s_002: { presentation: 'm', design: 'An adult man in his late twenties. Soft, low, gentle voice. Quiet, modest, deliberate delivery.' },
-      s_003: { presentation: 'm', design: 'An adult man in his fifties. Smooth, hearty, oily voice. Loud, glib, salesman-like delivery.' },
-      s_004: { presentation: 'f', design: 'An elderly woman in her sixties. Thin, worn, quiet voice. Timid, evasive delivery.' },
-      s_005: { presentation: 'm', design: 'An elderly man in his sixties. Dry, precise, bookish voice. Slow, pedantic delivery that sharpens when agitated.' },
+      s_001: { presentation: 'm', design: 'An adult man in his thirties, a native Mandarin speaker from Beijing. Restless, sharp, mid-high voice. Impatient, irritable delivery.' },
+      s_002: { presentation: 'm', design: 'An adult man in his late twenties, a native Mandarin speaker from Beijing. Soft, low, gentle voice. Quiet, modest, deliberate delivery.' },
+      s_003: { presentation: 'm', design: 'An adult man in his fifties, a native Mandarin speaker from Beijing. Smooth, hearty, oily voice. Loud, glib, salesman-like delivery.' },
+      s_004: { presentation: 'f', design: 'An elderly woman in her sixties, a native Mandarin speaker from Beijing. Thin, worn, quiet voice. Timid, evasive delivery.' },
+      s_005: { presentation: 'm', design: 'An elderly man in his sixties, a native Mandarin speaker from Beijing. Dry, precise, bookish voice. Slow, pedantic delivery that sharpens when agitated.' },
     },
   },
   case_013: {

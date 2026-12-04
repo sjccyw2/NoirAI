@@ -160,50 +160,98 @@ main {
 }
 
 /* ---------- Buttons ----------
-   Every control is an object from the desk, and every one of them moves when
-   pressed: it stands proud of the surface on a hard shadow and sinks onto it.
+   Every control is a typewriter key: a glass cap in a nickel ring that stands
+   proud of the surface on a hard shadow and sinks onto it when pressed. Named
+   actions are the long keys (SHIFT, TAB, BACK SPACE); the round ones carry a
+   symbol and have their name underneath. The cap's colour says what it is:
 
-   brass plate     the main action on a screen (an engraved office plate)
-   oxblood enamel  the one thing that cannot be undone: an accusation
-   bakelite        everything else on the dark desk and in the room
-   typewriter key  the round controls, each with its name underneath
+   black    an ordinary key
+   ivory    the main action on a screen
+   oxblood  the thing that cannot be undone: an accusation, leaving the room
+   amber    a key that is switched on
+
+   On paper there are no keys, only boxes drawn in ink.
 */
 
 .btn {
-  --travel: 3px; /* how far the control stands off the surface */
-  --edge: #050607; /* the colour of its side wall */
+  --travel: 3px; /* how far the key stands off the surface */
+  --cap: radial-gradient(120% 140% at 50% 0%, #4a5258 0%, #1e2327 52%, #0d1012 100%);
+  --legend: var(--paper);
   position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border: 1px solid transparent;
-  border-radius: 4px;
-  padding: 0.72rem 1.2rem 0.68rem;
+  min-height: 2.75rem;
+  border: 3px solid;
+  border-color: #f0f2f3 #babfc3 #7b8187 #c9cdd0; /* nickel, catching the light from above */
+  border-radius: 999px;
+  padding: 0.5rem 1.25rem 0.42rem;
   margin-bottom: var(--travel);
+  color: var(--legend);
+  background: var(--cap);
   font-family: var(--display);
-  font-weight: 750;
-  font-stretch: 84%;
-  font-size: 1rem;
+  font-weight: 700;
+  font-stretch: 92%;
+  font-size: 0.8125rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
   line-height: 1.1;
   text-decoration: none;
+  white-space: nowrap;
+  box-shadow:
+    inset 0 2px 3px rgb(255 255 255 / 0.14),
+    inset 0 -4px 6px rgb(0 0 0 / 0.45),
+    0 var(--travel) 0 #07090a,
+    0 calc(var(--travel) + 5px) 12px rgb(0 0 0 / 0.55);
   transition: transform 90ms ease-out, box-shadow 90ms ease-out, filter 140ms;
 }
 
 .btn:disabled {
-  filter: saturate(0.35) brightness(0.8);
+  filter: saturate(0.3) brightness(0.65);
   cursor: not-allowed;
 }
 
 .btn:hover:not(:disabled) {
-  filter: brightness(1.08);
+  filter: brightness(1.12);
 }
 
 .btn:active:not(:disabled) {
   transform: translateY(var(--travel));
+  box-shadow:
+    inset 0 3px 6px rgb(0 0 0 / 0.6),
+    0 0 0 #07090a,
+    0 2px 5px rgb(0 0 0 / 0.55);
 }
 
-/* A square button that carries only a symbol. */
+/* Ivory: the main action. */
+.btn-lamp {
+  --cap: radial-gradient(120% 140% at 50% 0%, #fffdf6 0%, #efe6d0 55%, #cfc3a4 100%);
+  --legend: #1b1c1a;
+}
+
+/* Oxblood: an accusation. */
+.btn-stamp {
+  --cap: radial-gradient(120% 140% at 50% 0%, #c24133 0%, #7e1c12 58%, #520f09 100%);
+  --legend: #fbeedc;
+}
+
+.btn-large {
+  --travel: 4px;
+  min-height: 3.4rem;
+  padding: 0.7rem 2rem 0.6rem;
+  font-size: 1rem;
+}
+
+.btn-small {
+  --travel: 2px;
+  min-height: 2.1rem;
+  border-width: 2px;
+  padding: 0.3rem 0.85rem 0.24rem;
+  font-size: 0.6875rem;
+}
+
+/* A round key that carries only a symbol. */
 .btn-icon {
   width: 2.75rem;
   height: 2.75rem;
@@ -212,129 +260,45 @@ main {
 }
 
 .btn-icon .icon {
-  width: 1.2rem;
-  height: 1.2rem;
+  width: 1.15rem;
+  height: 1.15rem;
 }
 
-/* Brass plate: brushed metal, a bevelled edge, lettering engraved into it. */
-.btn-lamp {
-  --edge: #4b340b;
-  color: #2a1c05;
-  text-shadow: 0 1px 0 rgb(255 238 186 / 0.65);
-  border-color: #7a5a1c;
-  background:
-    repeating-linear-gradient(90deg, rgb(255 255 255 / 0.07) 0 1px, transparent 1px 3px),
-    linear-gradient(180deg, #f7df9f 0%, #e3bf68 32%, #bf9038 68%, #dab45e 100%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 251 230 / 0.8),
-    inset 0 -1px 0 rgb(84 56 8 / 0.55),
-    inset 0 0 0 1px rgb(255 234 176 / 0.2),
-    0 var(--travel) 0 var(--edge),
-    0 calc(var(--travel) + 6px) 14px rgb(0 0 0 / 0.5);
-}
-
-.btn-lamp:active:not(:disabled) {
-  box-shadow:
-    inset 0 2px 3px rgb(84 56 8 / 0.45),
-    inset 0 0 0 1px rgb(255 234 176 / 0.15),
-    0 0 0 var(--edge),
-    0 2px 5px rgb(0 0 0 / 0.5);
-}
-
-.btn-large {
-  padding: 1.05rem 2.2rem 0.95rem;
-  font-size: 1.25rem;
-  --travel: 4px;
-}
-
-.btn-small {
-  padding: 0.42rem 0.75rem 0.38rem;
-  font-size: 0.875rem;
-  --travel: 2px;
-}
-
-/* Oxblood enamel in a brass rim, glossy across the top. */
-.btn-stamp {
-  --edge: #2c0805;
-  color: #fbeedc;
-  text-shadow: 0 -1px 0 rgb(38 4 2 / 0.75);
-  border-color: #c9a455;
-  background:
-    radial-gradient(130% 100% at 50% -10%, rgb(255 255 255 / 0.26), transparent 52%),
-    linear-gradient(180deg, #9c2e23 0%, #771a10 58%, #5b120b 100%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.22),
-    inset 0 -2px 4px rgb(28 0 0 / 0.55),
-    0 0 0 1px #4f370d,
-    0 var(--travel) 0 1px var(--edge),
-    0 calc(var(--travel) + 6px) 14px rgb(0 0 0 / 0.5);
-}
-
-.btn-stamp:active:not(:disabled) {
-  box-shadow:
-    inset 0 3px 5px rgb(28 0 0 / 0.6),
-    0 0 0 1px #4f370d,
-    0 0 0 1px var(--edge),
-    0 2px 5px rgb(0 0 0 / 0.5);
-}
-
-/* Bakelite: the dark, slightly glossy plastic of an old telephone. */
-.btn-quiet,
-.btn-glass,
+/* The partner's key has his face set into the end of it. */
 .btn-partner {
-  color: var(--paper);
-  border-color: #050607;
-  background:
-    radial-gradient(120% 90% at 50% -20%, rgb(255 255 255 / 0.12), transparent 55%),
-    linear-gradient(180deg, #2e353a 0%, #181c1f 58%, #101315 100%);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.16),
-    inset 0 -1px 0 rgb(0 0 0 / 0.6),
-    0 var(--travel) 0 var(--edge),
-    0 calc(var(--travel) + 5px) 12px rgb(0 0 0 / 0.45);
-}
-
-.btn-quiet:active:not(:disabled),
-.btn-glass:active:not(:disabled),
-.btn-partner:active:not(:disabled) {
-  box-shadow:
-    inset 0 2px 4px rgb(0 0 0 / 0.6),
-    0 0 0 var(--edge),
-    0 2px 4px rgb(0 0 0 / 0.45);
-}
-
-.btn-partner {
-  padding: 0.3rem 1.05rem 0.3rem 0.35rem;
+  padding-left: 0.2rem;
 }
 
 .btn-partner img {
-  width: 2.3rem;
-  height: 2.3rem;
+  width: 2.05rem;
+  height: 2.05rem;
   border-radius: 50%;
   object-fit: cover;
   object-position: 50% 22%;
-  border: 2px solid;
-  border-color: #eef0f1 #b9bec2 #7d8389 #c9cdd0;
 }
 
-/* On paper: an inked box, pressed into the sheet. */
+/* On paper: a box drawn in ink, filled in when chosen. */
 .btn-ink {
   --travel: 2px;
-  --edge: var(--type);
-  color: var(--type);
+  --cap: rgb(255 255 255 / 0.25);
+  --legend: var(--type);
   border: 1.5px solid var(--type);
-  background: rgb(255 255 255 / 0.25);
-  box-shadow: 0 var(--travel) 0 var(--edge);
+  border-radius: 2px;
+  font-family: var(--typed-face);
+  font-weight: 400;
+  font-size: 0.9375rem;
+  letter-spacing: 0.04em;
+  box-shadow: 0 var(--travel) 0 var(--type);
 }
 
 .btn-ink:hover:not(:disabled) {
-  background: var(--type);
-  color: var(--paper);
+  --cap: var(--type);
+  --legend: var(--paper);
   filter: none;
 }
 
 .btn-ink:active:not(:disabled) {
-  box-shadow: 0 0 0 var(--edge);
+  box-shadow: 0 0 0 var(--type);
 }
 
 /* Typewriter keys: a black glass cap in a nickel ring, lit from above. */
@@ -691,6 +655,13 @@ main {
   margin: 0 auto clamp(1.5rem, 3vw, 2.25rem);
 }
 
+/* Sound and full screen, side by side at the top right. */
+.corner {
+  display: inline-flex;
+  gap: 0.5rem;
+  flex: none;
+}
+
 .topbar > :first-child {
   margin-right: auto;
 }
@@ -895,23 +866,29 @@ main {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  border: 1px solid #050607;
-  border-radius: 4px;
-  padding: 0.45rem 0.8rem 0.35rem;
+  min-height: 2.4rem;
+  border: 2px solid;
+  border-color: #f0f2f3 #babfc3 #7b8187 #c9cdd0;
+  border-radius: 999px;
+  padding: 0.3rem 0.95rem 0.22rem;
+  margin-bottom: 3px;
   color: var(--paper);
-  font-family: var(--typed-face);
-  background: linear-gradient(180deg, #2e353a 0%, #181c1f 58%, #101315 100%);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 3px 0 #050607, 0 6px 10px rgb(0 0 0 / 0.4);
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  background: radial-gradient(120% 140% at 50% 0%, #4a5258 0%, #1e2327 52%, #0d1012 100%);
+  box-shadow: inset 0 2px 3px rgb(255 255 255 / 0.14), 0 3px 0 #07090a, 0 7px 10px rgb(0 0 0 / 0.45);
   transition: transform 90ms ease-out, box-shadow 90ms ease-out;
 }
 
-/* The chosen switch is pressed in and lit. */
+/* The chosen key is held down and lit. */
 .cover-setting button.is-on {
   color: #1b1304;
-  border-color: #7a5a1c;
-  background: linear-gradient(180deg, #e9c877 0%, #c99a40 100%);
+  background: radial-gradient(120% 140% at 50% 0%, #ffe7ae 0%, #f2b84f 56%, #c2861b 100%);
   transform: translateY(3px);
-  box-shadow: inset 0 2px 3px rgb(84 56 8 / 0.45), 0 0 0 #050607;
+  box-shadow: inset 0 3px 5px rgb(84 56 8 / 0.45), 0 0 0 #07090a;
 }
 
 .howto {
@@ -1131,19 +1108,21 @@ main {
 .narration-toggle {
   display: grid;
   place-items: center;
-  width: 2.7rem;
-  height: 2.7rem;
-  border: 1px solid #7a5a1c;
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 3px solid;
+  border-color: #f0f2f3 #babfc3 #7b8187 #c9cdd0;
   border-radius: 50%;
-  color: #2a1c05;
-  background: radial-gradient(circle at 50% 28%, #fbe7ad 0%, #e0b85f 55%, #b98a32 100%);
-  box-shadow: inset 0 1px 0 rgb(255 251 230 / 0.8), 0 3px 0 #4b340b, 0 6px 10px rgb(0 0 0 / 0.45);
+  color: #1b1c1a;
+  background: radial-gradient(circle at 50% 26%, #fffdf6 0%, #efe6d0 55%, #cfc3a4 100%);
+  box-shadow: inset 0 -3px 5px rgb(0 0 0 / 0.2), 0 3px 0 #07090a, 0 7px 10px rgb(0 0 0 / 0.45);
   transition: transform 90ms ease-out, box-shadow 90ms ease-out;
 }
 
 .narration-toggle:active {
   transform: translateY(3px);
-  box-shadow: inset 0 2px 3px rgb(84 56 8 / 0.45), 0 0 0 #4b340b, 0 2px 4px rgb(0 0 0 / 0.45);
+  box-shadow: inset 0 3px 5px rgb(0 0 0 / 0.35), 0 0 0 #07090a, 0 2px 4px rgb(0 0 0 / 0.45);
 }
 
 .narration-bar {
@@ -1395,6 +1374,82 @@ main {
   line-height: var(--rule);
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+/* The statements board: one line per claim, in the order of the clock. */
+.pad-heading {
+  margin-top: var(--rule);
+  font-family: var(--hand);
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: var(--rule);
+}
+
+.pad-heading-red {
+  color: var(--stamp);
+}
+
+.pad-statements,
+.pad-conflicts {
+  list-style: none;
+  padding: 0;
+}
+
+.pad-statements summary {
+  display: block; /* no disclosure triangle: the line itself is pressed to see the words behind it */
+  cursor: pointer;
+}
+
+.pad-statements summary::-webkit-details-marker {
+  display: none;
+}
+
+.pad-when {
+  margin-right: 0.45rem;
+  font-family: var(--typed-face);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.pad-who {
+  font-weight: 700;
+}
+
+.pad-who::after {
+  content: ': ';
+}
+
+.pad-quote {
+  padding-left: 0.9rem;
+  border-left: 2px solid rgb(29 42 74 / 0.35);
+  opacity: 0.8;
+}
+
+/* A number ringed in red pencil ties a claim to the note about what it clashes with. */
+.pad-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  margin: 0 0.15rem 0 0.3rem;
+  border: 2px solid var(--stamp);
+  border-radius: 48% 52% 50% 50% / 52% 48% 54% 46%;
+  color: var(--stamp);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1;
+  vertical-align: 0.1em;
+  transform: rotate(-6deg);
+}
+
+.pad-conflicts {
+  color: var(--stamp);
+}
+
+.pad-conflicts .pad-mark {
+  margin-left: 0;
 }
 
 .pad-note {
@@ -2003,8 +2058,25 @@ main {
     justify-content: flex-start;
     padding-bottom: 0;
   }
-  .room-head .fullscreen {
+  .room-head {
+    flex-wrap: nowrap;
+  }
+  .room-head .corner {
     margin-left: auto;
+  }
+  /* The status chip gives way to the two keys beside it: smaller type, no clock, and it may shorten. */
+  .recorder {
+    min-width: 0;
+    padding-inline: 0.65rem;
+    font-size: 0.8125rem;
+  }
+  .recorder > span:nth-child(2) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .recorder-clock {
+    display: none;
   }
   .room-foot {
     justify-items: stretch;

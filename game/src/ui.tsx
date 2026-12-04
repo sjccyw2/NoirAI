@@ -4,6 +4,7 @@ import { createPortal } from 'react-dom';
 import { asset, caseNumber } from './cases';
 import { LiveSession } from './live/session';
 import type { PublicCase } from './shared';
+import { useStore } from './store';
 
 const PATHS: Record<string, string> = {
   back: 'M15 5l-7 7 7 7',
@@ -23,6 +24,8 @@ const PATHS: Record<string, string> = {
   accuse: 'M9.5 4h5v4.5l2.5 4.5H7l2.5-4.5zM6 16.5h12M5 20h14',
   expand: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5',
   shrink: 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5',
+  sound: 'M4 9.5h3l4.5-4v13L7 14.5H4zM15 9a4 4 0 0 1 0 6M17.5 6.5a7.5 7.5 0 0 1 0 11',
+  soundOff: 'M4 9.5h3l4.5-4v13L7 14.5H4zM15.5 9.5l5 5M20.5 9.5l-5 5',
 };
 
 export function Icon({ name, filled }: { name: keyof typeof PATHS; filled?: boolean }) {
@@ -72,8 +75,13 @@ const fsDoc = () => document as FsDoc;
 /** True where the browser lets a page fill the screen. An iPhone does not: there the game is added to the Home Screen instead. */
 export const canFullScreen = () => Boolean(document.fullscreenEnabled ?? fsDoc().webkitFullscreenEnabled);
 
-/** Fills the screen with the game, and puts it back. Shown at the top right of every screen; absent where the browser cannot do it. */
-export function FullScreen() {
+/**
+ * The two fixtures at the top right of every screen: sound on or off, and full
+ * screen. The full screen key is absent where the browser cannot do it.
+ */
+export function Corner() {
+  const sound = useStore((s) => s.sound);
+  const setSound = useStore((s) => s.setSound);
   const current = () => Boolean(document.fullscreenElement ?? fsDoc().webkitFullscreenElement);
   const [on, setOn] = useState(current);
   useEffect(() => {
@@ -85,7 +93,6 @@ export function FullScreen() {
       document.removeEventListener('webkitfullscreenchange', sync);
     };
   }, []);
-  if (!canFullScreen()) return null;
 
   const toggle = () => {
     const root = document.documentElement as FsEl;
@@ -93,10 +100,18 @@ export function FullScreen() {
     else void (root.requestFullscreen ? root.requestFullscreen({ navigationUI: 'hide' }).catch(() => undefined) : root.webkitRequestFullscreen?.());
   };
   const label = on ? 'Leave full screen' : 'Full screen';
+  const soundLabel = sound ? 'Turn sound off' : 'Turn sound on';
   return (
-    <button className="btn btn-quiet btn-icon fullscreen" aria-label={label} title={label} aria-pressed={on} onClick={toggle}>
-      <Icon name={on ? 'shrink' : 'expand'} />
-    </button>
+    <span className="corner">
+      <button className="btn btn-quiet btn-icon" aria-label={soundLabel} title={soundLabel} onClick={() => setSound(!sound)}>
+        <Icon name={sound ? 'sound' : 'soundOff'} />
+      </button>
+      {canFullScreen() && (
+        <button className="btn btn-quiet btn-icon" aria-label={label} title={label} aria-pressed={on} onClick={toggle}>
+          <Icon name={on ? 'shrink' : 'expand'} />
+        </button>
+      )}
+    </span>
   );
 }
 

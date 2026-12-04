@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { CASES, PARTNER_FIRST, asset, caseNumber } from '../cases';
 import { useStore } from '../store';
-import { canFullScreen, FullScreen, Icon } from '../ui';
+import { canFullScreen, Corner, Icon } from '../ui';
 
 /** The cover: a title screen with a menu, as a game has. The case files are a place you go to. */
 export function Home() {
@@ -36,7 +36,7 @@ export function Home() {
       <div className="cover-rain" aria-hidden="true" />
       <div className="cover-shade" />
 
-      <div className="cover-corner"><FullScreen /></div>
+      <div className="cover-corner"><Corner /></div>
 
       <div className="cover-body">
         <h1 className="wordmark">Noir AI</h1>

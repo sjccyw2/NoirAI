@@ -1,6 +1,6 @@
 import { asset, caseById, caseNumber } from '../cases';
 import { useStore } from '../store';
-import { FullScreen, Icon } from '../ui';
+import { Corner, Icon } from '../ui';
 
 export function Verdict({ caseId }: { caseId: string }) {
   const c = caseById(caseId)!;
@@ -27,7 +27,7 @@ export function Verdict({ caseId }: { caseId: string }) {
       <nav className="topbar">
         <button className="btn btn-quiet" onClick={() => back({ name: 'files' })}><Icon name="back" />Case files</button>
         <button className="btn btn-quiet" onClick={() => { resetCase(caseId); go({ name: 'brief', caseId }); }}>Start this case over</button>
-        <FullScreen />
+        <Corner />
       </nav>
 
       <div className="folder">

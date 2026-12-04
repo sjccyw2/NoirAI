@@ -1,6 +1,6 @@
 import { CASES, asset, caseNumber } from '../cases';
 import { useStore } from '../store';
-import { FullScreen, Icon } from '../ui';
+import { Corner, Icon } from '../ui';
 
 const LANGUAGE: Record<string, string> = { yue: 'Spoken in Cantonese', zh: 'Spoken in Mandarin' };
 
@@ -15,7 +15,7 @@ export function Files() {
     <main className="desk files">
       <nav className="topbar">
         <button className="btn btn-quiet" onClick={() => back({ name: 'home' })}><Icon name="back" />Title</button>
-        <FullScreen />
+        <Corner />
       </nav>
       <div className="files-head">
         <h1 className="section-title">Case files</h1>

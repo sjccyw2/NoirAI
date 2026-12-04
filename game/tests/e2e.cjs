@@ -131,7 +131,20 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
     await page.getByText('Arthur Pendelton admitted:').waitFor();
     assert.equal(await page.locator('.pad-note').count(), 3, 'one secret and two pinned lines in the notes');
+    // The notes also carry the statements board: what each questioned suspect claimed, and what clashes.
+    await page.locator('.pad-statements li').nth(1).waitFor();
+    assert.equal(await page.locator('.pad-statements li').count(), 2, 'one claim for each of the two suspects questioned');
+    assert.equal(await page.locator('.pad-statements .pad-mark').count(), 2, 'both clashing claims are marked');
+    await page.getByText('These two accounts cannot both be true').waitFor();
+    await page.locator('.pad-statements summary').first().click();
+    await page.locator('.pad-quote').first().waitFor();
+    await page.locator('.pad').scrollIntoViewIfNeeded();
     await shot('6b-board-progress');
+    // Sound: room tone for the place, keys, paper, the door, the tape machine, and a cue when a suspect cracks.
+    const sounds = await page.evaluate(() => globalThis.__sounds);
+    for (const cue of ['bed:rain', 'bed:tape', 'key', 'paper', 'door', 'tapeOn', 'pin', 'reveal']) assert.ok(sounds.includes(cue), `played ${cue}: ${sounds.join(' ')}`);
+    await page.getByRole('button', { name: 'Turn sound off' }).click();
+    await page.getByRole('button', { name: 'Turn sound on' }).click();
 
     // Quiet mode with the partner: he thinks it through in writing; then back to voice.
     await page.getByRole('button', { name: /Ask Conan/ }).click();
@@ -153,6 +166,8 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByText(/Accusing Dr. Silas Vane/).waitFor();
     await say('Yes, I am sure.');
     await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+    const cues = await page.evaluate(() => globalThis.__sounds);
+    assert.ok(cues.includes('stamp') && (cues.includes('solved') || cues.includes('failed')), `the verdict has its stamp and its chord: ${cues.slice(-8).join(' ')}`);
     await shot('8-verdict');
     await page.getByRole('button', { name: 'Hear the confession' }).click();
     await page.getByText(/I did it/).waitFor();

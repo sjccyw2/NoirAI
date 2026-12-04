@@ -30,6 +30,10 @@ Only the character you are talking to has a live session. The browser connects t
 
 **Full screen.** A button at the top right of every screen fills the screen with the game. An iPhone's browser does not allow a page to do that, so there the button is absent and "How to play" explains the alternative: add the game to the Home Screen (it ships a web app manifest and icons) and it opens without the browser's bars.
 
+**Sound.** Every screen has a room tone (rain on the window at the desk; wind, machinery or a summer night for cases set elsewhere; tape hiss in the interrogation room, kept very low under a live microphone) and there are effects for keys, paper, the door, the tape machine, a suspect cracking, and the verdict. None of it is recorded: `game/src/sound.ts` makes all of it in the browser from shaped noise and a few oscillators, so there are no audio files to license or download. A key at the top right turns it off. `await __soundLevels()` in the browser console renders every sound silently and reports its loudness, for balancing the mix.
+
+**The statements board.** The notes on the case file open with "Who says they were where": each claim a suspect has made about their movements, in clock order, with the claims that cannot both be true ringed in red and explained underneath. It is written up by a text model (`POST /api/statements`) that is given the public case file and the player's own interviews and nothing else, so it can only mark a contradiction the player has actually drawn out. It is rewritten when the player returns to the case file after questioning someone.
+
 ## Repository layout
 
 | Path | What it is |
@@ -147,7 +151,7 @@ Every character has a written voice description in `worker/src/casting.ts`. Unti
 cd worker && OPENAI_API_KEY=sk-... npx tsx scripts/design-voices.ts case_001
 ```
 
-The ids are saved to `worker/src/voices.json`; redeploy the Worker to use them. Add `partner` to the command to create Conan Christie's voice. Creating voices is free, but OpenAI allows 100 per organisation and the game has 65 characters, so the script takes cases by name.
+The ids are saved to `worker/src/voices.json`; redeploy the Worker to use them. All 65 suspects and the partner have designed voices. Add `partner` to the command to create Conan Christie's voice. Creating voices is free, but OpenAI allows 100 per organisation and the game has 65 characters, so the script takes cases by name.
 
 ## Tests
 
@@ -160,6 +164,7 @@ The ids are saved to `worker/src/voices.json`; redeploy the Worker to use them. 
 
 | `cd worker && npx tsx scripts/eval-director.ts --text` | The same secret-gate check through quiet mode, where one model applies the rules and writes the line. | Yes (a few cents) |
 | `cd worker && npx tsx scripts/eval-commands.ts` | The command interpreter: 26 things a player might say to Conan, including misheard names and the accusation back-and-forth, each mapped to the right action. | Yes (under a cent) |
+| `cd worker && npx tsx scripts/eval-statements.ts` | The statements board on a set of interviews with known clashes: only questioned suspects appear, the clashes are found, and nothing is written that nobody said. | Yes (under a cent) |
 | `cd worker && npx tsx scripts/eval-partner.ts` | The partner's thinking for all 13 cases in three situations (nothing gathered, every first account heard, a theory put to him): each reply must follow from the evidence in hand, with no invented facts and no verdict. | Yes (a few cents) |
 
 `eval-director.ts` tests the director and the referee. It cannot test the voice model's decision to consult the director; that needs a real conversation.
