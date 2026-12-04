@@ -35,6 +35,20 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     assert.equal(await page.evaluate(() => Boolean(document.fullscreenElement)), true, 'the page is full screen');
     await page.getByRole('button', { name: 'Leave full screen' }).click();
     await page.getByRole('button', { name: 'Full screen', exact: true }).waitFor();
+    // A key goes down under the finger with a clack, stays down while held, and springs back when let go.
+    const soundKey = page.locator('.corner .btn').first(); // the sound key; its name changes when pressed
+    await page.waitForFunction(() => !document.querySelector('.is-up, .is-down')); // let the last key settle
+    await soundKey.hover();
+    await page.mouse.down();
+    assert.equal(await soundKey.evaluate((el) => el.classList.contains('is-down') && getComputedStyle(el).transform !== 'none'), true, 'a held key is down');
+    assert.equal(await page.evaluate(() => globalThis.__sounds.at(-1)), 'key', 'the press makes the sound of a key');
+    await page.mouse.up();
+    await page.locator('.corner .btn.is-up').first().waitFor();
+    assert.equal(await soundKey.evaluate((el) => el.classList.contains('is-up') && !el.classList.contains('is-down')), true, 'the key that was let go is the one springing back');
+    assert.equal(await page.evaluate(() => globalThis.__sounds.at(-1)), 'keyUp', `the release has its own lighter click: ${await page.evaluate(() => globalThis.__sounds.slice(-6).join(' '))}`);
+    await page.locator('.btn.is-up').first().waitFor({ state: 'detached' });
+    await page.getByRole('button', { name: 'Turn sound on' }).click();
+    await page.getByRole('button', { name: 'Turn sound off' }).waitFor();
     await page.getByRole('button', { name: 'How to play' }).click();
     await page.getByRole('heading', { name: 'How to play' }).waitFor();
     await shot('1a-howto');
@@ -142,7 +156,7 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await shot('6b-board-progress');
     // Sound: room tone for the place, keys, paper, the door, the tape machine, and a cue when a suspect cracks.
     const sounds = await page.evaluate(() => globalThis.__sounds);
-    for (const cue of ['bed:rain', 'bed:tape', 'key', 'paper', 'door', 'tapeOn', 'pin', 'reveal']) assert.ok(sounds.includes(cue), `played ${cue}: ${sounds.join(' ')}`);
+    for (const cue of ['bed:rain', 'bed:tape', 'key', 'keyHeavy', 'keyUp', 'tap', 'bell', 'paper', 'door', 'tapeOn', 'pin', 'reveal']) assert.ok(sounds.includes(cue), `played ${cue}: ${sounds.join(' ')}`);
     await page.getByRole('button', { name: 'Turn sound off' }).click();
     await page.getByRole('button', { name: 'Turn sound on' }).click();
 

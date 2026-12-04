@@ -7,6 +7,7 @@ import { Home } from './screens/Home';
 import { Room } from './screens/Room';
 import { Verdict } from './screens/Verdict';
 import { caseById } from './cases';
+import { installKeys } from './keys';
 import { ambience, bedFor, installSound, play, setSoundEnabled } from './sound';
 import { useStore, viewOf } from './store';
 
@@ -34,10 +35,7 @@ export function App() {
   const input = useStore((s) => s.input);
   useEffect(() => {
     installSound();
-    const down = (e: PointerEvent) => (e.target as Element).closest?.('button, a, [role="button"]') && play('key');
-    const up = (e: PointerEvent) => (e.target as Element).closest?.('button, a, [role="button"]') && play('keyUp');
-    window.addEventListener('pointerdown', down, true);
-    window.addEventListener('pointerup', up, true);
+    const removeKeys = installKeys();
     // Watch the case files for the two events worth a cue.
     const stop = useStore.subscribe((now, before) => {
       for (const [id, c] of Object.entries(now.cases)) {
@@ -51,8 +49,7 @@ export function App() {
       }
     });
     return () => {
-      window.removeEventListener('pointerdown', down, true);
-      window.removeEventListener('pointerup', up, true);
+      removeKeys();
       stop();
     };
   }, []);

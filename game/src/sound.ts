@@ -9,7 +9,7 @@
 // engine starts on the first press and plays whatever bed was asked for by then.
 
 export type Bed = 'rain' | 'wind' | 'hum' | 'night' | 'tape';
-export type Effect = 'key' | 'keyUp' | 'paper' | 'door' | 'tapeOn' | 'tapeOff' | 'pin' | 'reveal' | 'stamp' | 'solved' | 'failed';
+export type Effect = 'key' | 'keyHeavy' | 'keyUp' | 'type' | 'space' | 'bell' | 'tap' | 'paper' | 'door' | 'tapeOn' | 'tapeOff' | 'pin' | 'reveal' | 'stamp' | 'solved' | 'failed';
 
 /** What a case sounds like from the desk. Anything not listed gets rain on the window. */
 const CASE_BEDS: Record<string, Bed> = {
@@ -287,14 +287,53 @@ const struck = (at: number, pitch: number, gain: number, decay: number) => {
 
 const hz = (semitonesFromA2: number) => 110 * 2 ** (semitonesFromA2 / 12);
 
+/** No two keystrokes on a real machine sound quite alike. */
+const vary = () => 0.92 + Math.random() * 0.16;
+
+/**
+ * One typewriter keystroke, built from its four parts: the tick of the lever
+ * leaving its rest, the crack of the slug on the platen, the short ring of the
+ * typebar, and the thud the whole machine gives. `weight` scales how hard.
+ */
+function strike(at: number, weight: number) {
+  const v = vary();
+  burst(at, { type: 'highpass', from: 5200, gain: 0.12 * weight, decay: 0.008 });
+  burst(at + 0.006, { type: 'bandpass', from: 2300 * v, q: 1.1, gain: 0.42 * weight, decay: 0.032 });
+  tone(at + 0.006, { wave: 'triangle', from: 1250 * v, gain: 0.05 * weight, decay: 0.05 });
+  tone(at + 0.006, { from: 165 * v, to: 85, gain: 0.26 * weight, decay: 0.06 });
+}
+
 const EFFECTS: Record<Effect, (at: number) => void> = {
-  // A typewriter key going down: the slug hitting the platen, and the body of the machine under it.
-  key: (at) => {
-    burst(at, { type: 'bandpass', from: 2400, q: 1.2, gain: 0.4, decay: 0.035 });
-    tone(at, { from: 150, to: 90, gain: 0.22, decay: 0.05 });
+  // A typewriter key going down, the type slug striking the platen, and the frame of the machine under it.
+  key: (at) => strike(at, 1),
+  // The same with more weight behind it, for the key that moves the game on.
+  keyHeavy: (at) => strike(at, 1.35),
+  // ...and the key coming back up against its stop.
+  keyUp: (at) => {
+    const v = vary();
+    burst(at, { type: 'bandpass', from: 3600 * v, q: 1.6, gain: 0.2, decay: 0.018 });
+    tone(at, { from: 420 * v, to: 300, gain: 0.05, decay: 0.03 });
   },
-  // ...and coming back up.
-  keyUp: (at) => burst(at, { type: 'bandpass', from: 3400, q: 1.5, gain: 0.22, decay: 0.02 }),
+  // A character typed into a text box: a lighter strike, so a sentence does not hammer.
+  type: (at) => strike(at, 0.6),
+  // The space bar: no slug, only the bar and the carriage moving on.
+  space: (at) => {
+    tone(at, { from: 130, to: 80, gain: 0.2, decay: 0.06 });
+    burst(at, { type: 'lowpass', from: 900, gain: 0.16, decay: 0.05 });
+  },
+  // The bell at the end of the line, and the carriage thrown back.
+  bell: (at) => {
+    strike(at, 0.6);
+    tone(at + 0.03, { from: 2090, gain: 0.13, decay: 0.9 });
+    tone(at + 0.03, { from: 4215, gain: 0.05, decay: 0.5 });
+    tone(at + 0.03, { from: 5630, gain: 0.02, decay: 0.3 });
+    burst(at + 0.12, { type: 'bandpass', from: 1400, to: 700, q: 2.5, gain: 0.12, attack: 0.03, decay: 0.2 });
+  },
+  // A finger on paper, card or a photograph: no mechanism, only a soft pat.
+  tap: (at) => {
+    burst(at, { type: 'lowpass', from: 700, gain: 0.14, decay: 0.04 });
+    tone(at, { from: 180, to: 120, gain: 0.06, decay: 0.04 });
+  },
   // A sheet of paper sliding across the desk.
   paper: (at) => {
     burst(at, { type: 'bandpass', from: 900, to: 2600, q: 0.7, gain: 0.45, attack: 0.05, decay: 0.2 });
