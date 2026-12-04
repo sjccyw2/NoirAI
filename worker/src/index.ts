@@ -7,19 +7,28 @@
 //   POST /api/talk     quiet mode: one typed exchange with a character
 //   POST /api/command  work out what the detective asked the partner to do
 //   POST /api/statements  write up who says they were where, from the player's own interviews
+//   POST /api/scene    ask the partner about something at the crime scene
 //   POST /api/accuse   name the killer and get the verdict
 //   GET  /api/health   check the deployment
 
+import { artPath } from './art';
 import { getCase } from './cases';
-import { RequestError, buildLiveSession } from './live';
+import { RequestError, accusationTurns, buildLiveSession } from './live';
 import {
+  ACCUSATION_BEGINS,
   JUDGE_SCHEMA,
   STATEMENTS_SCHEMA,
+  accusationTextInstructions,
+  argumentInstructions,
+  argumentSchema,
   commandInstructions,
   commandSchema,
   confessionTextInstructions,
   judgeInstructions,
   partnerTextInstructions,
+  sceneExhibits,
+  sceneSchema,
+  sceneTextInstructions,
   statementsInstructions,
   suspectTextInstructions,
   trimHistory,
@@ -34,12 +43,16 @@ import type {
   Env,
   JudgeRequest,
   JudgeResponse,
+  Scenario,
+  SceneRequest,
+  SceneResponse,
   SessionRequest,
   SessionResponse,
   Statement,
   StatementsRequest,
   StatementsResponse,
   Conflict,
+  Suspect,
   Turn,
 } from './types';
 
@@ -113,7 +126,7 @@ async function handleSession(request: Request, env: Env): Promise<SessionRespons
   if (typeof body.caseId !== 'string' || typeof body.characterId !== 'string') {
     throw new RequestError(400, 'Missing caseId or characterId.');
   }
-  if (!['interrogation', 'partner', 'confession', 'narration'].includes(body.mode)) {
+  if (!['interrogation', 'partner', 'scene', 'accusation', 'confession', 'narration'].includes(body.mode)) {
     throw new RequestError(400, 'Unknown mode.');
   }
   const session = buildLiveSession(body, env);
@@ -182,6 +195,7 @@ async function handleTalk(request: Request, env: Env): Promise<TalkResponse> {
   let instructions: string;
   let speaker: string;
   let opening = '';
+  let accused: Suspect | null = null;
   if (body.mode === 'partner') {
     instructions = partnerTextInstructions(scenario, body.progress);
     speaker = 'Conan';
@@ -196,6 +210,10 @@ async function handleTalk(request: Request, env: Env): Promise<TalkResponse> {
       opening = 'The detective has just named you as the killer. Begin your confession now.';
     } else if (body.mode === 'interrogation') {
       instructions = suspectTextInstructions(scenario, suspect, body.revealed === true);
+    } else if (body.mode === 'accusation') {
+      // The accused never speaks first: the detective puts the case, and they answer it.
+      instructions = accusationTextInstructions(scenario, suspect, body.revealed === true);
+      accused = suspect;
     } else {
       throw new RequestError(400, 'Unknown mode.');
     }
@@ -203,10 +221,17 @@ async function handleTalk(request: Request, env: Env): Promise<TalkResponse> {
   if (!message && !opening) throw new RequestError(400, 'Nothing was said.');
   if (!message && history.length) throw new RequestError(400, 'Nothing was said.');
 
-  const transcript = history.map((t) => `${t.role === 'user' ? 'DETECTIVE' : speaker.toUpperCase()}: ${t.text}`).join('\n');
-  const input = message
-    ? `${transcript ? `Conversation so far:\n${transcript}\n\n` : ''}DETECTIVE: ${message}\n\nWrite what ${speaker} says next.`
-    : opening;
+  const lines = (turns: Turn[]) => turns.map((t) => `${t.role === 'user' ? 'DETECTIVE' : speaker.toUpperCase()}: ${t.text}`).join('\n');
+  let transcript = history.length ? `Conversation so far:\n${lines(history)}\n\n` : '';
+  // An accusation follows the questioning in the same transcript. If the game says
+  // where it began, mark the line: only what the detective says after it counts.
+  const since = accused ? accusationTurns(body, history.length) : null;
+  if (accused && since !== null) {
+    const earlier = history.slice(0, history.length - since);
+    const now = history.slice(history.length - since);
+    transcript = `${earlier.length ? `Earlier questioning:\n${lines(earlier)}\n\n` : ''}${ACCUSATION_BEGINS(accused)}\n${now.length ? `${lines(now)}\n` : ''}`;
+  }
+  const input = message ? `${transcript}DETECTIVE: ${message}\n\nWrite what ${speaker} says next.` : opening;
 
   const { status, data } = await openai(env, '/v1/responses', {
     model: env.TEXT_MODEL || 'gpt-6.2-sol',
@@ -227,6 +252,8 @@ async function handleTalk(request: Request, env: Env): Promise<TalkResponse> {
   return { reply };
 }
 
+const COMMANDS: CommandResponse['action'][] = ['none', 'question', 'partner', 'file', 'briefing', 'pin', 'accuse', 'confirm', 'cancel', 'rest'];
+
 /** Works out whether the detective just asked the partner to do something. */
 async function handleCommand(request: Request, env: Env): Promise<CommandResponse> {
   const body = await readJson<CommandRequest>(request);
@@ -236,14 +263,16 @@ async function handleCommand(request: Request, env: Env): Promise<CommandRespons
   if (!utterance) return { action: 'none', suspectId: null };
   const where = body.where === 'suspect' ? 'suspect' : 'partner';
   const pending = body.pending && (body.pending.accuse === null || scenario.suspects.some((s) => s.id === body.pending!.accuse)) ? body.pending : undefined;
+  // "Rest my case" exists only while the detective is putting the case to the accused.
+  const resting = where === 'suspect' && body.accusing === true;
 
   const { status, data } = await openai(env, '/v1/responses', {
     model: env.JUDGE_MODEL || 'gpt-6-luna',
-    instructions: commandInstructions(scenario, where, pending),
+    instructions: commandInstructions(scenario, where, pending, resting),
     input: `The detective said: "${utterance}"`,
     reasoning: { effort: 'low' },
     max_output_tokens: 300,
-    text: { format: { type: 'json_schema', name: 'command', strict: true, schema: commandSchema(scenario) } },
+    text: { format: { type: 'json_schema', name: 'command', strict: true, schema: commandSchema(scenario, resting) } },
   });
   if (status >= 300) throw upstreamError(status, data);
 
@@ -253,9 +282,10 @@ async function handleCommand(request: Request, env: Env): Promise<CommandRespons
   } catch {
     parsed = {};
   }
-  let action = parsed.action ?? 'none';
+  let action = COMMANDS.includes(parsed.action as CommandResponse['action']) ? parsed.action! : 'none';
   let suspectId = scenario.suspects.some((s) => s.id === parsed.suspectId) ? parsed.suspectId! : null;
   // Guard rails the model's answer must fit, whatever it said.
+  if (action === 'rest' && !resting) action = 'none';
   if ((action === 'confirm' || action === 'cancel') && !pending) action = 'none';
   if (action === 'confirm' && !pending?.accuse) action = 'none';
   if (action === 'partner' && where === 'partner') action = 'none';
@@ -328,18 +358,97 @@ async function handleStatements(request: Request, env: Env): Promise<StatementsR
   return { statements, conflicts };
 }
 
-async function handleAccuse(request: Request): Promise<AccuseResponse> {
+/**
+ * At the scene: the detective asks the partner about something in their own
+ * words. The model is given the scene's public inventory and nothing else; it
+ * answers as Conan and says which exhibit, if any, the question was about.
+ */
+async function handleScene(request: Request, env: Env): Promise<SceneResponse> {
+  const body = await readJson<SceneRequest>(request);
+  const scenario = getCase(body.caseId);
+  const exhibits = scenario ? sceneExhibits(scenario).map((h) => h.clue) : [];
+  if (!scenario?.scene || !exhibits.length) throw new RequestError(404, 'Unknown case, or a case with no scene to walk.');
+  const question = typeof body.question === 'string' ? body.question.trim().slice(0, 600) : '';
+  if (!question) throw new RequestError(400, 'Nothing was asked.');
+  const found = exhibits.filter((clue) => Array.isArray(body.found) && body.found.includes(clue));
+  const history = trimHistory(body.history, 3000).slice(-12);
+
+  const transcript = history.map((t) => `${t.role === 'user' ? 'BOSS' : 'CONAN'}: ${t.text.slice(0, 400)}`).join('\n');
+  const { status, data } = await openai(env, '/v1/responses', {
+    model: env.TEXT_MODEL || 'gpt-6.2-sol',
+    instructions: sceneTextInstructions(scenario, found),
+    input: `${transcript ? `At the scene so far:\n${transcript}\n\n` : ''}BOSS: ${question}`,
+    reasoning: { effort: 'low' },
+    max_output_tokens: 500,
+    text: { verbosity: 'low', format: { type: 'json_schema', name: 'scene', strict: true, schema: sceneSchema(scenario) } },
+  });
+  if (status >= 300) throw upstreamError(status, data);
+
+  let parsed: { reply?: unknown; clue?: unknown } = {};
+  try {
+    parsed = JSON.parse(outputText(data));
+  } catch {
+    parsed = {};
+  }
+  const reply = typeof parsed.reply === 'string' ? parsed.reply.trim().replace(/^"([\s\S]*)"$/, '$1').slice(0, 600) : '';
+  if (!reply) throw new RequestError(502, 'Conan had nothing to say. Try again.');
+  // Whatever the model answered, the game is only ever told about an exhibit that is really at this scene.
+  const clue = typeof parsed.clue === 'number' && exhibits.includes(parsed.clue) ? parsed.clue : null;
+  return { reply, clue };
+}
+
+/**
+ * Which steps of the proof the detective made when putting the case to the
+ * accused. The verdict must never depend on the model: with no key, nothing
+ * said, or any failure upstream, every step is simply not made.
+ */
+async function deductionsMade(env: Env, scenario: Scenario, accused: Suspect, argument: unknown): Promise<boolean[]> {
+  const steps = scenario.finale?.deductions ?? [];
+  const none = steps.map(() => false);
+  const lines = (Array.isArray(argument) ? argument : [])
+    .filter((line): line is string => typeof line === 'string' && Boolean(line.trim()))
+    .slice(-40)
+    .map((line) => line.trim().slice(0, 600));
+  if (!steps.length || !lines.length || !env.OPENAI_API_KEY) return none;
+  try {
+    const { status, data } = await openai(env, '/v1/responses', {
+      model: env.JUDGE_MODEL || 'gpt-6-luna',
+      instructions: argumentInstructions(scenario, accused),
+      input: lines.map((line, i) => `${i + 1}. ${line}`).join('\n'),
+      reasoning: { effort: 'low' },
+      max_output_tokens: 400,
+      text: { format: { type: 'json_schema', name: 'argument', strict: true, schema: argumentSchema(scenario) } },
+    });
+    if (status >= 300) return none;
+    const parsed = JSON.parse(outputText(data)) as Record<string, unknown>;
+    return steps.map((_, i) => parsed?.[`p${i + 1}`] === true);
+  } catch {
+    return none;
+  }
+}
+
+async function handleAccuse(request: Request, env: Env): Promise<AccuseResponse> {
   const body = await readJson<AccuseRequest>(request);
   const scenario = getCase(body.caseId);
   const accused = scenario?.suspects.find((s) => s.id === body.suspectId);
   const killer = scenario?.suspects.find((s) => s.isKiller);
   if (!scenario || !accused || !killer) throw new RequestError(404, 'Unknown case or suspect.');
-  return {
+  const verdict: AccuseResponse = {
     correct: accused.id === killer.id,
     killer: { id: killer.id, name: killer.name, reveal: killer.postGameReveal },
     accused: { id: accused.id, name: accused.name, reveal: accused.postGameReveal },
     suspects: scenario.suspects.map((s) => ({ id: s.id, name: s.name, secret: s.secret, reveal: s.postGameReveal })),
   };
+  const finale = scenario.finale;
+  if (finale) {
+    const made = await deductionsMade(env, scenario, accused, body.argument);
+    verdict.finale = {
+      deductions: finale.deductions.map((d, i) => ({ label: d.label, made: made[i] === true })),
+      panels: finale.panels.map((p) => ({ image: artPath(scenario.id, p.image), caption: p.caption, say: p.say })),
+      ...(finale.audio ? { audio: finale.audio } : {}),
+    };
+  }
+  return verdict;
 }
 
 export default {
@@ -367,7 +476,8 @@ export default {
       if (pathname === '/api/talk') return json(await handleTalk(request, env), 200, cors);
       if (pathname === '/api/command') return json(await handleCommand(request, env), 200, cors);
       if (pathname === '/api/statements') return json(await handleStatements(request, env), 200, cors);
-      if (pathname === '/api/accuse') return json(await handleAccuse(request), 200, cors);
+      if (pathname === '/api/scene') return json(await handleScene(request, env), 200, cors);
+      if (pathname === '/api/accuse') return json(await handleAccuse(request, env), 200, cors);
       // Lets the game check an access code without spending anything.
       if (pathname === '/api/unlock') return json({ ok: true }, 200, cors);
       throw new RequestError(404, 'Not found.');

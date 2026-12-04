@@ -1,14 +1,527 @@
-import { caseById } from '../cases';
-import { useStore } from '../store';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { MOCK, api } from '../api';
+import { PARTNER, PARTNER_FIRST, asset, caseById, partnerPortrait } from '../cases';
+import { LiveSession, type LiveStatus } from '../live/session';
+import { type Pano, canTilt, createPano } from '../pano';
+import type { Hotspot, SceneWalk, Turn } from '../shared';
+import { play } from '../sound';
+import { type LogLine, pathOf, useStore } from '../store';
+import { Corner, Icon, Key } from '../ui';
+import '../scene.css';
 
-/** Placeholder until the scene walk is built. */
+declare global {
+  interface Window {
+    /** Mock mode: the panorama on screen, and the way to make another, for the automated walk to check. */
+    __pano?: Pano;
+    __createPano?: typeof createPano;
+  }
+}
+
+const NONE: number[] = [];
+/** What Conan says when the last exhibit has been found. */
+const DONE = "That's everything, boss. Let's open the case file.";
+/** What he says when asked where to look. */
+const OVER_HERE = 'Try over here, boss.';
+/** How long without a find before the "Where?" key lights up. */
+const NUDGE_MS = 20_000;
+
+let counter = 0;
+const uid = () => `${Date.now().toString(36)}s${(counter++).toString(36)}`;
+
+/** "Brandy glass" becomes "the brandy glass"; "The surgeon's report" keeps its own article. */
+const named = (label: string) => (/^(the|a|an)\s/i.test(label) ? label[0].toLowerCase() + label.slice(1) : `the ${label[0].toLowerCase()}${label.slice(1)}`);
+
+/** Degrees between two directions. */
+function apart(a: { yaw: number; pitch: number }, b: { yaw: number; pitch: number }): number {
+  const r = Math.PI / 180;
+  const cos = Math.sin(a.pitch * r) * Math.sin(b.pitch * r) + Math.cos(a.pitch * r) * Math.cos(b.pitch * r) * Math.cos((a.yaw - b.yaw) * r);
+  return Math.acos(Math.min(1, Math.max(-1, cos))) / r;
+}
+
+/** The crime scene, walked with the partner. A case without one goes straight to its file. */
 export function Scene({ caseId }: { caseId: string }) {
-  const c = caseById(caseId)!;
+  const scene = caseById(caseId)?.scene;
+  useEffect(() => {
+    if (scene) return;
+    const board = { name: 'board', caseId } as const;
+    history.replaceState(history.state, '', pathOf(board));
+    useStore.getState().sync(board);
+  }, [scene, caseId]);
+  return scene ? <Walk key={caseId} caseId={caseId} scene={scene} /> : null;
+}
+
+function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
   const go = useStore((s) => s.go);
+  const patchCase = useStore((s) => s.patchCase);
+  const input = useStore((s) => s.input);
+  const setInput = useStore((s) => s.setInput);
+  const found = useStore((s) => s.cases[caseId]?.found) ?? NONE;
+
+  const spots = scene.hotspots;
+  const count = spots.filter((h) => found.includes(h.clue)).length;
+  const done = count === spots.length;
+
+  /** The exhibit whose card is open. */
+  const [open, setOpen] = useState<number | null>(null);
+  const [caption, setCaption] = useState(scene.greeting);
+  /** What the detective is saying, or has just asked. */
+  const [heard, setHeard] = useState('');
+  const [thinking, setThinking] = useState(false);
+  const [muted, setMuted] = useState(false);
+  /** The voice line did not open: carry on in writing. */
+  const [fallback, setFallback] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+  const [draft, setDraft] = useState('');
+  const [ready, setReady] = useState(false);
+  const [touched, setTouched] = useState(false);
+  const [nudge, setNudge] = useState(false);
+  const [nudges, setNudges] = useState(0);
+  /** The hotspot Conan has just pointed out. */
+  const [called, setCalled] = useState<number | null>(null);
+  const [tilting, setTilting] = useState(false);
+  const [note, setNote] = useState('');
+  const tiltable = useMemo(canTilt, []);
+  const typing = input === 'text' || fallback;
+
+  const stage = useRef<HTMLElement>(null);
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const pano = useRef<Pano | null>(null);
+  const marks = useRef(new Map<number, HTMLButtonElement>());
+  const card = useRef<HTMLElement>(null);
+  const session = useRef<LiveSession | null>(null);
+  /** True while Conan can be made to speak. */
+  const speaking = useRef(false);
+  /** A question has been put aloud and his answer is still to come. */
+  const awaiting = useRef(false);
+  /** He still has to say that everything has been found. */
+  const owed = useRef(false);
+  const press = useRef<{ x: number; y: number } | null>(null);
+  const opener = useRef<HTMLElement | null>(null);
+
+  // ---- The panorama ----
+
+  /** Puts each marker where its place in the picture is on screen right now. */
+  const place = useCallback(() => {
+    const p = pano.current;
+    if (!p) return;
+    for (const h of spots) {
+      const el = marks.current.get(h.clue);
+      if (!el) continue;
+      const at = p.project(h.yaw, h.pitch);
+      el.classList.toggle('is-off', !at.visible);
+      // A marker out of view waits, unseen, in the middle of the screen, so that reaching it with the Tab key never scrolls the page.
+      el.style.transform = at.visible ? `translate3d(${at.x.toFixed(1)}px, ${at.y.toFixed(1)}px, 0) translate(-50%, -50%)` : 'translate3d(50vw, 40vh, 0) translate(-50%, -50%)';
+    }
+  }, [spots]);
+
+  useEffect(() => {
+    if (!canvas.current) return;
+    const p = createPano(canvas.current, {
+      src: asset(scene.panorama),
+      hspan: scene.hspan,
+      vspan: scene.vspan,
+      yaw: scene.start.yaw,
+      pitch: scene.start.pitch,
+      webgl: MOCK && new URLSearchParams(location.search).has('flat') ? false : undefined,
+    });
+    pano.current = p;
+    const stop = p.onChange(place);
+    place();
+    let current = true;
+    // The markers appear with the picture, or without it if it cannot be had.
+    void p.ready.catch(() => undefined).then(() => {
+      if (!current) return;
+      setReady(true);
+      // The close-up photographs are fetched now, so a card opens with its picture already there.
+      for (const h of spots) new Image().src = asset(h.photo);
+    });
+    if (MOCK) {
+      window.__pano = p;
+      window.__createPano = createPano;
+    }
+    return () => {
+      current = false;
+      stop();
+      p.destroy();
+      pano.current = null;
+      if (window.__pano === p) delete window.__pano;
+    };
+  }, [scene, spots, place]);
+
+  useLayoutEffect(place, [place, found, open]);
+
+  // ---- Finding things ----
+
+  const reveal = useCallback(
+    (clue: number, by: 'tap' | 'ask') => {
+      const spot = spots.find((h) => h.clue === clue);
+      if (!spot) return;
+      const before = useStore.getState().caseState(caseId).found ?? [];
+      const fresh = !before.includes(clue);
+      const after = fresh ? [...before, clue] : before;
+      const complete = fresh && spots.every((h) => after.includes(h.clue));
+      if (fresh) {
+        patchCase(caseId, (c) => ({ ...c, found: [...new Set([...(c.found ?? []), clue])].sort((a, b) => a - b) }));
+        play('pin');
+        if (complete) play('reveal', 0.6);
+      } else play('paper');
+      setOpen(clue);
+      setCalled(null);
+      setTouched(true);
+      if (by === 'tap') {
+        // Aloud, Conan says what it is. In writing, the card is how he says it.
+        if (speaking.current) session.current?.direct(`The detective is looking at ${named(spot.label)}. Say exactly: <say>${spot.line}${complete ? ` ${DONE}` : ''}</say>`);
+        else if (complete) setCaption(DONE);
+      } else if (complete) {
+        // He is already answering the question; the last word waits until he has finished.
+        if (speaking.current) owed.current = true;
+        else setCaption(DONE);
+      }
+    },
+    [caseId, patchCase, spots],
+  );
+
+  const shown = open === null ? undefined : spots.find((h) => h.clue === open);
+
+  // When a card opens, the camera turns so that the thing itself sits in the part of the picture the card leaves clear.
+  useLayoutEffect(() => {
+    const el = card.current;
+    const frame = stage.current;
+    if (!shown || !el || !frame) return;
+    const w = frame.clientWidth;
+    const h = frame.clientHeight;
+    const across = el.offsetWidth > w * 0.8; // a sheet across the bottom of a phone, or a card at the side
+    const anchor = across ? { x: 0.5, y: Math.max(0.18, (64 + el.offsetTop) / 2 / h) } : { x: Math.max(0.2, el.offsetLeft / 2 / w), y: 0.5 };
+    pano.current?.lookAt(shown.yaw, shown.pitch, undefined, anchor);
+    el.focus({ preventScroll: true });
+  }, [shown]);
+
+  const close = useCallback(() => {
+    setOpen(null);
+    opener.current?.focus({ preventScroll: true });
+    opener.current = null;
+  }, []);
+
+  useEffect(() => {
+    if (open === null) return;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [open, close]);
+
+  // Nobody should be stuck: after a while without a find, the "Where?" key lights up. It never moves the camera by itself.
+  useEffect(() => {
+    setNudge(false);
+    if (done) return;
+    const t = setTimeout(() => setNudge(true), NUDGE_MS);
+    return () => clearTimeout(t);
+  }, [count, done, nudges]);
+
+  useEffect(() => {
+    if (called === null) return;
+    const t = setTimeout(() => setCalled(null), 4000);
+    return () => clearTimeout(t);
+  }, [called]);
+
+  useEffect(() => {
+    if (!note) return;
+    const t = setTimeout(() => setNote(''), 6000);
+    return () => clearTimeout(t);
+  }, [note]);
+
+  // ---- Conan ----
+
+  const record = useCallback(
+    (role: LogLine['role'], text: string) => patchCase(caseId, (c) => ({ ...c, sceneLog: [...(c.sceneLog ?? []), { id: uid(), role, text }].slice(-80) })),
+    [caseId, patchCase],
+  );
+
+  /** Asks the Worker what a question was about. The history is what was said before it. */
+  const consult = useCallback(
+    (question: string) => {
+      const state = useStore.getState().caseState(caseId);
+      const history = (state.sceneLog ?? []).slice(-12).map((l): Turn => ({ role: l.role === 'assistant' ? 'assistant' : 'user', text: l.text }));
+      return api.scene({ caseId, question, found: state.found ?? [], history });
+    },
+    [caseId],
+  );
+
+  /** Has Conan say a line of the game's: aloud if he can, otherwise as his caption. */
+  const tell = useCallback((line: string) => {
+    if (speaking.current) session.current?.direct(`Say exactly: <say>${line}</say>`);
+    else setCaption(line);
+  }, []);
+
+  // The voice line: Conan is with the detective for the whole walk, and greets them himself when it opens.
+  useEffect(() => {
+    if (typing) return;
+    let current = true;
+    const conversation = new LiveSession(
+      { caseId, characterId: PARTNER, mode: 'scene' },
+      {
+        onStatus: (status: LiveStatus) => {
+          if (!current) return;
+          if (status === 'live' || status === 'standby') speaking.current = true;
+          if (status === 'closed' || status === 'error') {
+            // No microphone, no server, or the line dropped: the walk carries on in writing.
+            speaking.current = false;
+            setFallback(true);
+            setThinking(false);
+            setHeard('');
+            if (status === 'error') setNote(`No voice line here. You can type to ${PARTNER_FIRST} instead.`);
+          }
+        },
+        onCaption: (speaker, text) => {
+          if (!current) return;
+          if (speaker === 'user') setHeard(text);
+          else if (text) setCaption(text);
+        },
+        onTurn: (speaker, text) => {
+          if (speaker === 'user') {
+            const asked = consult(text); // before the question joins the record, so it is not its own history
+            record('user', text);
+            if (!current) return;
+            setHeard('');
+            awaiting.current = true;
+            // Conan answers aloud by himself; the Worker is only asked which exhibit, if any, the question was about.
+            asked.then((res) => current && res.clue !== null && reveal(res.clue, 'ask')).catch(() => undefined);
+          } else {
+            if (awaiting.current) record('assistant', text);
+            awaiting.current = false;
+            if (!current) return;
+            if (owed.current) {
+              owed.current = false;
+              conversation.direct(`Say exactly: <say>${DONE}</say>`);
+            } else if (text.endsWith(DONE)) setCaption(DONE);
+          }
+        },
+        onThinking: (on) => current && setThinking(on),
+        onLevel: (level) => current && stage.current?.style.setProperty('--voice', level.toFixed(3)),
+      },
+    );
+    session.current = conversation;
+    setMuted(false);
+    void conversation.start();
+    const leave = () => void conversation.close();
+    window.addEventListener('pagehide', leave);
+    return () => {
+      current = false;
+      speaking.current = false;
+      awaiting.current = false;
+      owed.current = false;
+      session.current = null;
+      stage.current?.style.setProperty('--voice', '0');
+      window.removeEventListener('pagehide', leave);
+      void conversation.close();
+    };
+  }, [typing, attempt, caseId, consult, record, reveal]);
+
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    const said = draft.trim();
+    if (!said || (typing && thinking)) return;
+    setDraft('');
+    if (!typing) return session.current?.say(said); // mock voice: the box stands in for the microphone
+    setOpen(null);
+    setHeard(said);
+    setThinking(true);
+    const asked = consult(said);
+    record('user', said);
+    try {
+      const res = await asked;
+      record('assistant', res.reply);
+      setCaption(res.reply);
+      if (res.clue !== null) reveal(res.clue, 'ask');
+    } catch {
+      setCaption('I lost that, boss. Ask me again.');
+    } finally {
+      setThinking(false);
+      setHeard('');
+    }
+  }
+
+  // ---- Keys ----
+
+  const toFile = () => go({ name: 'board', caseId });
+
+  function where() {
+    const p = pano.current;
+    if (!p) return;
+    setNudges((n) => n + 1);
+    const rest = spots.filter((h) => !found.includes(h.clue));
+    if (rest.length === 0) return tell(DONE);
+    const view = p.view();
+    const nearest = rest.reduce((a, b) => (apart(view, a) <= apart(view, b) ? a : b));
+    setOpen(null);
+    setCalled(nearest.clue);
+    setTouched(true);
+    p.lookAt(nearest.yaw, nearest.pitch);
+    tell(OVER_HERE);
+  }
+
+  async function toggleTilt() {
+    const on = (await pano.current?.tilt(!tilting)) ?? false;
+    setTilting(on);
+    if (!tilting && !on) setNote('This device cannot tilt to look. Drag instead.');
+  }
+
+  function switchInput() {
+    if (typing) {
+      setFallback(false);
+      setInput('voice');
+      setAttempt((a) => a + 1);
+    } else setInput('text');
+  }
+
+  // A tap on the picture (not a drag across it) puts the card down.
+  const onPress = (e: React.PointerEvent) => {
+    press.current = { x: e.clientX, y: e.clientY };
+    setTouched(true);
+  };
+  const onRelease = (e: React.PointerEvent) => {
+    const from = press.current;
+    press.current = null;
+    if (from && open !== null && Math.hypot(e.clientX - from.x, e.clientY - from.y) < 8) close();
+  };
+
+  // On a phone the keyboard covers the bottom of the screen; the words and the box ride up above it.
+  useEffect(() => {
+    const vv = window.visualViewport;
+    if (!vv) return;
+    const lift = () => stage.current?.style.setProperty('--keyboard', `${Math.max(0, window.innerHeight - vv.height - vv.offsetTop).toFixed(0)}px`);
+    lift();
+    vv.addEventListener('resize', lift);
+    vv.addEventListener('scroll', lift);
+    return () => {
+      vv.removeEventListener('resize', lift);
+      vv.removeEventListener('scroll', lift);
+    };
+  }, []);
+
+  const number = (h: Hotspot) => h.clue + 1;
+  // While a card is open, Conan's caption is not shown if it is only him saying what the card says.
+  const plain = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const echo = Boolean(shown) && (plain(shown!.line).startsWith(plain(caption)) || plain(caption).startsWith(plain(shown!.line)));
+
   return (
-    <main className="desk">
-      <p className="typed">{c.scene?.greeting}</p>
-      <button className="btn btn-lamp" onClick={() => go({ name: 'board', caseId })}>Open the case file</button>
+    <main className={`walk${ready ? ' is-ready' : ''}${shown ? ' is-carded' : ''}`} ref={stage}>
+      <canvas
+        ref={canvas}
+        className="walk-pano"
+        tabIndex={0}
+        role="application"
+        aria-label="The scene. Drag to look around, or use the arrow keys."
+        onPointerDown={onPress}
+        onPointerUp={onRelease}
+        onKeyDown={() => setTouched(true)}
+      />
+      <div className="walk-shade" aria-hidden="true" />
+
+      <div className="walk-marks">
+        {spots.map((h) => {
+          const got = found.includes(h.clue);
+          return (
+            <button
+              key={h.clue}
+              ref={(el) => void (el ? marks.current.set(h.clue, el) : marks.current.delete(h.clue))}
+              className={`mark is-off${got ? ' is-found' : ''}${open === h.clue ? ' is-open' : ''}${called === h.clue ? ' is-called' : ''}`}
+              data-clue={h.clue}
+              style={{ '--wait': `${(h.clue % 5) * -0.55}s` } as React.CSSProperties}
+              aria-label={got ? `Exhibit ${number(h)}: ${h.label}` : 'Something to examine'}
+              onClick={(e) => {
+                opener.current = e.currentTarget;
+                reveal(h.clue, 'tap');
+              }}
+              // Reached with the Tab key while out of view, the camera turns to it.
+              onFocus={(e) => e.currentTarget.classList.contains('is-off') && e.currentTarget.matches(':focus-visible') && pano.current?.lookAt(h.yaw, h.pitch)}
+            >
+              {got ? <span className="mark-tag">Exhibit {number(h)}</span> : <span className="mark-glint" aria-hidden="true" />}
+            </button>
+          );
+        })}
+      </div>
+
+      <header className="walk-top">
+        <button className="btn btn-quiet" onClick={toFile}><Icon name="back" />Case file</button>
+        <p className="walk-count" role="status">
+          <b>{count} of {spots.length}</b> exhibits found
+        </p>
+        <Corner />
+      </header>
+
+      {ready && !touched && <p className="walk-hint typed" aria-hidden="true">Drag to look around</p>}
+
+      <footer className="walk-foot">
+        <div className="walk-partner">
+          <img className="walk-face" src={asset(partnerPortrait(caseId))} alt="" />
+          <div className="walk-words" aria-live="polite">
+            <p className="walk-name">
+              {PARTNER_FIRST}
+              {thinking && <span className="walk-thinking" aria-label="thinking"> . . .</span>}
+            </p>
+            {heard && <p className="subtitle subtitle-you">{heard}</p>}
+            {!echo && <p className="subtitle walk-line">{caption}</p>}
+          </div>
+        </div>
+
+        {done && <button className="btn btn-lamp btn-large walk-on" onClick={toFile}>Open the case file</button>}
+
+        {(typing || MOCK) && (
+          <form className="say walk-say" onSubmit={submit}>
+            <input
+              value={draft}
+              onChange={(e) => setDraft(e.target.value)}
+              placeholder={typing ? `Ask ${PARTNER_FIRST} about anything here` : 'Mock mode: type what you would say'}
+              aria-label={typing ? `Ask ${PARTNER_FIRST}` : 'Say (mock mode)'}
+              enterKeyHint="send"
+            />
+            {typing && <button className="btn btn-lamp" type="submit" disabled={thinking || !draft.trim()}>Ask</button>}
+          </form>
+        )}
+
+        <div className="dock walk-dock">
+          {!typing && (
+            <Key icon={muted ? 'micOff' : 'mic'} label={muted ? 'Unmute' : 'Mute'} title={muted ? 'Turn microphone on' : 'Mute microphone'} on={muted} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }} />
+          )}
+          <span className={nudge && !done ? 'walk-nudge' : undefined}>
+            <Key label="Where?" title="Where should I look?" onClick={where}>
+              <svg className="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12zM12 9.2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6z" />
+              </svg>
+            </Key>
+          </span>
+          {tiltable && (
+            <Key label="Tilt" title={tilting ? 'Stop tilting to look' : 'Tilt to look'} on={tilting} onClick={() => void toggleTilt()}>
+              <svg className="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M9.5 5.5h5a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1v-11a1 1 0 0 1 1-1zM4.5 9.5 2.5 12l2 2.5M19.5 9.5l2 2.5-2 2.5" />
+              </svg>
+            </Key>
+          )}
+          <Key icon={typing ? 'mic' : 'keys'} label={typing ? 'Speak' : 'Type'} title={typing ? 'Speak instead' : 'Type instead'} onClick={switchInput} />
+          {!done && <Key icon="folder" label="Case file" title="Open the case file" onClick={toFile} />}
+        </div>
+      </footer>
+
+      {note && <p className="toast walk-note" role="status">{note}</p>}
+
+      {shown && (
+        <aside className="sheet walk-card" key={shown.clue} ref={card} tabIndex={-1} role="dialog" aria-label={`Exhibit ${number(shown)}: ${shown.label}`}>
+          <figure className="print walk-photo">
+            <img className="prop prop-tape" src={asset('art/tape.webp')} alt="" />
+            <img src={asset(shown.photo)} alt="" />
+          </figure>
+          <div className="walk-card-head">
+            <p className="typed-label">Exhibit {number(shown)}</p>
+            <h2 className="walk-card-title">{shown.label}</h2>
+            <p className="stamp stamp-small stamp-ok">In the file</p>
+          </div>
+          <p className="typed walk-card-line">
+            <img src={asset(partnerPortrait(caseId))} alt={`${PARTNER_FIRST}:`} />
+            {shown.line}
+          </p>
+          <button className="btn btn-ink walk-card-close" onClick={close}>Close</button>
+        </aside>
+      )}
     </main>
   );
 }
