@@ -193,6 +193,7 @@
     radial-gradient(circle at 0.66rem 50%, rgb(40 28 10 / 0.82) 0 0.17rem, rgb(120 90 40 / 0.42) 0.17rem 0.27rem, transparent 0.29rem),
     #ead9ae;
   clip-path: polygon(0.45rem 0, 100% 0, 100% 100%, 0.45rem 100%, 0 calc(100% - 0.45rem), 0 0.45rem);
+  transform-origin: 0.66rem 50%; /* it swings from its hole, which is where the thing is */
   transform: rotate(-3deg);
   transition: transform 160ms ease-out, background-color 160ms;
 }
@@ -335,12 +336,12 @@
   margin-inline: -0.5rem;
 }
 
-.walk-nudge {
+.walk-where {
   display: contents;
 }
 
 /* Stuck for a while: the key that knows where to look glows like the lamp. */
-.walk-nudge .key {
+.walk-where.is-nudging .key {
   outline: 2px solid var(--lamp);
   outline-offset: 3px;
   animation: walk-nudge 1.8s ease-in-out infinite;
@@ -468,6 +469,16 @@
   .walk .walk-count b {
     display: block;
   }
+  /* The way back is a round key with only its arrow; the dock at the bottom has the case file by name. */
+  .walk .walk-back {
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    flex: none;
+  }
+  .walk-back span {
+    display: none;
+  }
   .walk-foot {
     justify-items: stretch;
   }
@@ -513,9 +524,8 @@
   }
 
   /* The words keep clear of the card. */
-  .walk.is-carded .walk-partner,
-  .walk.is-carded .walk-say {
-    max-width: calc(100% - min(22rem, 38vw) - 2rem);
+  .walk.is-carded .walk-foot {
+    padding-right: calc(min(22rem, 38vw) + 2 * var(--edge));
   }
 }
 
@@ -565,6 +575,12 @@
     gap: 0.35rem;
   }
   .walk.is-carded .walk-dock {
-    visibility: hidden;
+    display: none;
+  }
+  .walk.is-carded .walk-top {
+    padding-right: calc(min(22rem, 38vw) + 1.5rem);
+  }
+  .walk.is-carded .walk-top .corner {
+    display: none;
   }
 }

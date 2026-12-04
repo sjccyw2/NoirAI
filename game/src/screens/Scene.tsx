@@ -31,6 +31,18 @@ const uid = () => `${Date.now().toString(36)}s${(counter++).toString(36)}`;
 /** "Brandy glass" becomes "the brandy glass"; "The surgeon's report" keeps its own article. */
 const named = (label: string) => (/^(the|a|an)\s/i.test(label) ? label[0].toLowerCase() + label.slice(1) : `the ${label[0].toLowerCase()}${label.slice(1)}`);
 
+/**
+ * Spoken captions are film subtitles: when Conan says several things in a row, only the last few
+ * sentences stay on screen, never a wall of text over the room.
+ */
+function latest(text: string, room = 190): string {
+  if (text.length <= room) return text;
+  const sentences = text.match(/[^.!?]+[.!?]+["')\]]*\s*|[^.!?]+$/g) ?? [text];
+  let kept = sentences.pop() ?? '';
+  while (sentences.length && kept.length + sentences[sentences.length - 1].length <= room) kept = sentences.pop() + kept;
+  return kept.trim();
+}
+
 /** Degrees between two directions. */
 function apart(a: { yaw: number; pitch: number }, b: { yaw: number; pitch: number }): number {
   const r = Math.PI / 180;
@@ -95,6 +107,8 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
   const awaiting = useRef(false);
   /** He still has to say that everything has been found. */
   const owed = useRef(false);
+  /** The last exhibit he was asked to speak about, and when: tapping the same tag again and again does not make him repeat himself. */
+  const lastSaid = useRef({ clue: -1, at: 0 });
   const press = useRef<{ x: number; y: number } | null>(null);
   const opener = useRef<HTMLElement | null>(null);
 
@@ -110,7 +124,9 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
       const at = p.project(h.yaw, h.pitch);
       el.classList.toggle('is-off', !at.visible);
       // A marker out of view waits, unseen, in the middle of the screen, so that reaching it with the Tab key never scrolls the page.
-      el.style.transform = at.visible ? `translate3d(${at.x.toFixed(1)}px, ${at.y.toFixed(1)}px, 0) translate(-50%, -50%)` : 'translate3d(50vw, 40vh, 0) translate(-50%, -50%)';
+      // A glint sits on the thing itself. A tag hangs beside it by its punched hole, so the thing can still be seen.
+      const hang = el.classList.contains('is-found') ? 'translate(-0.66rem, -50%)' : 'translate(-50%, -50%)';
+      el.style.transform = at.visible ? `translate3d(${at.x.toFixed(1)}px, ${at.y.toFixed(1)}px, 0) ${hang}` : 'translate3d(50vw, 40vh, 0) translate(-50%, -50%)';
     }
   }, [spots]);
 
@@ -170,8 +186,11 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
       setTouched(true);
       if (by === 'tap') {
         // Aloud, Conan says what it is. In writing, the card is how he says it.
-        if (speaking.current) session.current?.direct(`The detective is looking at ${named(spot.label)}. Say exactly: <say>${spot.line}${complete ? ` ${DONE}` : ''}</say>`);
-        else if (complete) setCaption(DONE);
+        if (speaking.current) {
+          const again = lastSaid.current.clue === clue && Date.now() - lastSaid.current.at < 12_000;
+          lastSaid.current = { clue, at: Date.now() };
+          if (!again) session.current?.direct(`The detective is looking at ${named(spot.label)}. Say exactly: <say>${spot.line}${complete ? ` ${DONE}` : ''}</say>`);
+        } else if (complete) setCaption(DONE);
       } else if (complete) {
         // He is already answering the question; the last word waits until he has finished.
         if (speaking.current) owed.current = true;
@@ -274,7 +293,7 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
         onCaption: (speaker, text) => {
           if (!current) return;
           if (speaker === 'user') setHeard(text);
-          else if (text) setCaption(text);
+          else if (text) setCaption(latest(text));
         },
         onTurn: (speaker, text) => {
           if (speaker === 'user') {
@@ -384,6 +403,31 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
     if (from && open !== null && Math.hypot(e.clientX - from.x, e.clientY - from.y) < 8) close();
   };
 
+  // A drag that happens to begin on a marker still looks around: once the finger has moved, the gesture is
+  // handed to the panorama, which takes the pointer over, and the marker is not pressed.
+  const grip = useRef<{ id: number; x: number; y: number } | null>(null);
+  const handed = useRef(false);
+  const onMarkDown = (e: React.PointerEvent) => {
+    const mark = (e.target as Element).closest('.mark');
+    if (!mark || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    handed.current = false;
+    grip.current = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    try {
+      mark.setPointerCapture(e.pointerId); // so the marker keeps hearing about a mouse that slides off it
+    } catch {
+      /* the pointer has already gone */
+    }
+  };
+  const onMarkMove = (e: React.PointerEvent) => {
+    const from = grip.current;
+    if (!from || from.id !== e.pointerId || !canvas.current || Math.hypot(e.clientX - from.x, e.clientY - from.y) < 8) return;
+    grip.current = null;
+    handed.current = true;
+    setTouched(true);
+    canvas.current.dispatchEvent(new PointerEvent('pointerdown', { pointerId: e.pointerId, pointerType: e.pointerType, isPrimary: e.isPrimary, button: 0, buttons: 1, clientX: e.clientX, clientY: e.clientY }));
+  };
+  const onMarkUp = () => void (grip.current = null);
+
   // On a phone the keyboard covers the bottom of the screen; the words and the box ride up above it.
   useEffect(() => {
     const vv = window.visualViewport;
@@ -401,7 +445,13 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
   const number = (h: Hotspot) => h.clue + 1;
   // While a card is open, Conan's caption is not shown if it is only him saying what the card says.
   const plain = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
-  const echo = Boolean(shown) && (plain(shown!.line).startsWith(plain(caption)) || plain(caption).startsWith(plain(shown!.line)));
+  const echo = (() => {
+    if (!shown) return false;
+    const line = plain(shown.line);
+    // He may have said "Try over here" in the same breath, just before.
+    const said = plain(caption).replace(new RegExp(`^${plain(OVER_HERE)} ?`), '');
+    return line.startsWith(said) || said.includes(line.slice(0, 32));
+  })();
 
   return (
     <main className={`walk${ready ? ' is-ready' : ''}${shown ? ' is-carded' : ''}`} ref={stage}>
@@ -417,7 +467,14 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
       />
       <div className="walk-shade" aria-hidden="true" />
 
-      <div className="walk-marks">
+      <div
+        className="walk-marks"
+        onPointerDown={onMarkDown}
+        onPointerMove={onMarkMove}
+        onPointerUp={onMarkUp}
+        onPointerCancel={onMarkUp}
+        onWheel={(e) => pano.current?.zoomBy(Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0012)))}
+      >
         {spots.map((h) => {
           const got = found.includes(h.clue);
           return (
@@ -429,6 +486,7 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
               style={{ '--wait': `${(h.clue % 5) * -0.55}s` } as React.CSSProperties}
               aria-label={got ? `Exhibit ${number(h)}: ${h.label}` : 'Something to examine'}
               onClick={(e) => {
+                if (handed.current) return void (handed.current = false); // that was a drag, not a press
                 opener.current = e.currentTarget;
                 reveal(h.clue, 'tap');
               }}
@@ -442,7 +500,7 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
       </div>
 
       <header className="walk-top">
-        <button className="btn btn-quiet" onClick={toFile}><Icon name="back" />Case file</button>
+        <button className="btn btn-quiet walk-back" aria-label="Back to the case file" onClick={toFile}><Icon name="back" /><span>Case file</span></button>
         <p className="walk-count" role="status">
           <b>{count} of {spots.length}</b> exhibits found
         </p>
@@ -483,7 +541,7 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
           {!typing && (
             <Key icon={muted ? 'micOff' : 'mic'} label={muted ? 'Unmute' : 'Mute'} title={muted ? 'Turn microphone on' : 'Mute microphone'} on={muted} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }} />
           )}
-          <span className={nudge && !done ? 'walk-nudge' : undefined}>
+          <span className={`walk-where${nudge && !done ? ' is-nudging' : ''}`}>
             <Key label="Where?" title="Where should I look?" onClick={where}>
               <svg className="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12zM12 9.2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6z" />

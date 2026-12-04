@@ -1,0 +1,608 @@
+/*
+  The motion comic: a film shown on the desk's own screen. One picture at a
+  time fills the phone; a typed line sits low on it, like the place and date
+  that open a scene, with the narrator's words underneath as subtitles.
+  On a wide window the picture stands in the middle at full height and a
+  blurred copy of it fills the sides.
+
+  Also here, at the end: the verdict beat and the "your case" sheet, which
+  belong to the closing comic.
+*/
+
+.comic {
+  /* The column the picture stands in: the whole screen on a phone, a 2:3 upright in the middle of a wide window. */
+  --col: min(100vw, max(21rem, calc(100vh * 2 / 3)));
+  --col: min(100vw, max(21rem, calc(100dvh * 2 / 3)));
+  --top: calc(max(0.7rem, env(safe-area-inset-top)) + 4.4rem);
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  justify-items: center;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background: #050607;
+  color: var(--paper);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* ---------- The picture ---------- */
+
+.comic-stage,
+.comic-shot,
+.comic-shade {
+  position: absolute;
+  inset: 0;
+}
+
+/* Each picture dissolves in over the one before it. */
+.comic-shot {
+  overflow: hidden;
+  animation: comic-in 900ms ease-in-out both;
+}
+
+@keyframes comic-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.comic-fill {
+  display: none;
+  position: absolute;
+  inset: -7%;
+  background: center / cover no-repeat;
+  filter: blur(40px) brightness(0.42) saturate(0.85);
+}
+
+.comic-frame {
+  position: absolute;
+  inset: 0;
+  width: min(100%, calc(100vh * 2 / 3));
+  width: min(100%, calc(100dvh * 2 / 3));
+  margin-inline: auto;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+}
+
+/* The art is always shown at its full height. On a phone, which is narrower than the art, its sides run off the screen. */
+.comic-art {
+  flex: none;
+  width: auto;
+  max-width: none;
+  height: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 320ms ease-out;
+  will-change: transform;
+}
+
+.comic-art.is-loaded {
+  opacity: 1;
+}
+
+@media (min-aspect-ratio: 2 / 3) {
+  .comic-fill {
+    display: block;
+  }
+  /* The picture's edges melt into the blur, so it reads as one image and not a phone in a window. */
+  .comic-frame {
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 5%, #000 95%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 5%, #000 95%, transparent 100%);
+  }
+}
+
+/*
+  The camera. Every panel gets one slow move, a different one from its
+  neighbours: a push in, a pull out, a drift. Each is small enough that the
+  middle of the picture, where the subject is, never leaves the frame, and none
+  shows the picture's edge even where the frame fits it exactly.
+*/
+.comic-art,
+.comic-desk {
+  transform-origin: var(--origin, 50% 50%);
+  animation: comic-move var(--dur, 12s) cubic-bezier(0.25, 0.45, 0.45, 1) both;
+}
+
+@keyframes comic-move {
+  from {
+    transform: var(--from, none);
+  }
+  to {
+    transform: var(--to, none);
+  }
+}
+
+.comic.is-paused .comic-art,
+.comic.is-paused .comic-desk {
+  animation-play-state: paused;
+}
+
+/* Push in. */
+.comic-move-0 {
+  --origin: 50% 42%;
+  --from: scale(1.01);
+  --to: scale(1.09);
+}
+
+/* Pull out. */
+.comic-move-1 {
+  --origin: 50% 36%;
+  --from: scale(1.1);
+  --to: scale(1.01);
+}
+
+/* Drift to the right, closing in a little. */
+.comic-move-2 {
+  --from: scale(1.06) translate3d(1.8%, 0, 0);
+  --to: scale(1.08) translate3d(-1.8%, 0, 0);
+}
+
+/* Rise. */
+.comic-move-3 {
+  --from: scale(1.07) translate3d(0, -1.6%, 0);
+  --to: scale(1.07) translate3d(0, 1.6%, 0);
+}
+
+/* Drift to the left, easing back. */
+.comic-move-4 {
+  --origin: 50% 45%;
+  --from: scale(1.09) translate3d(-1.8%, 0.6%, 0);
+  --to: scale(1.05) translate3d(1.4%, 0, 0);
+}
+
+/* Dark at the foot for the words and at the head for the controls; the middle is left alone. */
+.comic-shade {
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(to top, rgb(5 6 7 / 0.96) 0, rgb(5 6 7 / 0.86) calc(var(--words, 11rem) * 0.55), rgb(5 6 7 / 0.5) calc(var(--words, 11rem) + 1.5rem), transparent calc(var(--words, 11rem) + 8rem)),
+    linear-gradient(to bottom, rgb(5 6 7 / 0.7) 0, rgb(5 6 7 / 0.28) 4.5rem, transparent 8.5rem);
+}
+
+/* ---------- The suspects, dealt onto the desk ---------- */
+
+.comic-desk {
+  position: absolute;
+  inset: -3%;
+  background:
+    radial-gradient(ellipse 85% 60% at 50% 40%, rgb(5 6 7 / 0.12) 0, rgb(5 6 7 / 0.8) 100%),
+    url('/art/desk.webp') center / cover no-repeat,
+    #14100c;
+}
+
+.comic-lineup {
+  position: absolute;
+  top: var(--top);
+  bottom: calc(var(--words, 12rem) + 0.25rem);
+  left: 0;
+  right: 0;
+  width: min(100% - 1.25rem, 78rem);
+  margin-inline: auto;
+  container-type: size;
+  display: grid;
+  place-items: center;
+}
+
+/* Upright screen: two rows, the longer one on top. */
+.comic-rows {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(0.7rem, 2.6cqh, 1.6rem);
+}
+
+.comic-row {
+  display: flex;
+  justify-content: center;
+  gap: clamp(0.45rem, 2.2cqw, 1.5rem);
+}
+
+/* A print is as wide as fits both across and down. */
+.comic-place {
+  --w: min(30.5cqw, 41cqh - 3.8rem, 13rem);
+  position: relative;
+  flex: none;
+  width: var(--w);
+  container-type: inline-size;
+  transform: rotate(var(--tilt, 0deg));
+}
+
+/* Wide screen: everyone in one row. */
+@container (min-aspect-ratio: 13 / 10) {
+  .comic-rows {
+    flex-direction: row;
+    align-items: stretch;
+    gap: clamp(0.45rem, 2.2cqw, 1.5rem);
+  }
+  .comic-row {
+    display: contents;
+  }
+  .comic-place {
+    --w: min(17.6cqw, 78cqh - 4.2rem, 14.5rem);
+  }
+}
+
+/* Where a print will land, marked faintly until it does. */
+.comic-place::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1.5px dashed rgb(241 233 214 / 0.14);
+  border-radius: 2px;
+}
+
+.comic-suspect {
+  height: 100%;
+  opacity: 0;
+  padding: 4cqw 4cqw 3cqw;
+}
+
+.comic-place.is-shown > .comic-suspect {
+  opacity: 1;
+  animation: comic-deal 460ms cubic-bezier(0.2, 1.25, 0.4, 1) both;
+  animation-delay: calc(var(--d, 0) * 90ms + 120ms);
+}
+
+/* A photograph put down on the desk: it arrives from above, a little turned, and lands. */
+@keyframes comic-deal {
+  from {
+    opacity: 0;
+    transform: translateY(-1.1rem) rotate(-7deg) scale(1.22);
+  }
+}
+
+.comic-suspect > img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
+.comic-suspect .placard {
+  padding: 5cqw 1.5cqw 1cqw;
+  gap: 0.1em;
+  text-align: left;
+}
+
+.comic-suspect .placard-name {
+  font-size: clamp(0.78rem, 10.4cqw, 1.1rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.comic-suspect .placard-role {
+  font-family: var(--typed-face);
+  font-size: clamp(0.68rem, 8.4cqw, 0.82rem);
+  line-height: 1.2;
+}
+
+/* ---------- Turning the pictures ---------- */
+
+.comic-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 2;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.comic-zone-back {
+  left: 0;
+  width: 33.34%;
+}
+
+.comic-zone-next {
+  left: 33.34%;
+  right: 0;
+}
+
+/* ---------- Head: progress and controls ---------- */
+
+.comic-top {
+  grid-row: 1;
+  z-index: 3;
+  display: grid;
+  gap: 0.6rem;
+  width: var(--col);
+  padding: max(0.7rem, env(safe-area-inset-top)) max(0.75rem, env(safe-area-inset-right)) 0 max(0.75rem, env(safe-area-inset-left));
+  pointer-events: none;
+}
+
+/* One pip a picture, filling as it plays. */
+.comic-pips {
+  display: flex;
+  gap: 4px;
+}
+
+.comic-pips li {
+  flex: 1;
+  height: 3px;
+  border-radius: 2px;
+  overflow: hidden;
+  background: rgb(241 233 214 / 0.26);
+}
+
+.comic-pips span {
+  display: block;
+  height: 100%;
+  background: var(--paper);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+}
+
+.comic-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Light controls that sit on the film without covering it. The one real key on this screen is the way on, at the end. */
+.comic-chip {
+  display: inline-grid;
+  grid-auto-flow: column;
+  place-items: center;
+  gap: 0.3rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1.5px solid rgb(241 233 214 / 0.24);
+  border-radius: 999px;
+  background: rgb(11 15 17 / 0.5);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: var(--paper);
+  pointer-events: auto;
+  transition: background 140ms, border-color 140ms, transform 90ms;
+}
+
+.comic-chip:hover {
+  background: rgb(11 15 17 / 0.72);
+  border-color: rgb(241 233 214 / 0.5);
+}
+
+.comic-chip:active {
+  transform: scale(0.94);
+}
+
+.comic-skip {
+  width: auto;
+  margin-left: auto;
+  padding: 0.18rem 0.8rem 0 1.05rem;
+  font-family: var(--typed-face);
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+}
+
+/* ---------- Foot: the words ---------- */
+
+.comic-words {
+  grid-row: 3;
+  z-index: 3;
+  display: grid;
+  gap: 0.6rem;
+  width: var(--col);
+  padding: 0 max(1.2rem, env(safe-area-inset-right)) calc(max(1rem, env(safe-area-inset-bottom)) + 0.6rem) max(1.2rem, env(safe-area-inset-left));
+  pointer-events: none;
+}
+
+/* The lettered line: typed onto the picture like the place and hour that open a scene. */
+.comic-caption {
+  font-family: var(--typed-face);
+  font-size: clamp(1.5rem, 6.4vw, 2.2rem);
+  line-height: 1.16;
+  letter-spacing: 0.005em;
+  color: var(--paper);
+  text-shadow: 0 1px 2px #000, 0 0 22px rgb(0 0 0 / 0.9);
+  text-wrap: balance;
+}
+
+.comic-untyped {
+  visibility: hidden;
+}
+
+/* The typewriter's place on the line. It takes up no room, so the words do not shift as it passes. */
+.comic-cursor {
+  position: relative;
+}
+
+.comic-cursor::after {
+  content: '';
+  position: absolute;
+  left: 0.06em;
+  bottom: 0.12em;
+  width: 0.5em;
+  height: 0.09em;
+  background: var(--lamp);
+}
+
+/* The narrator's line. Each word lights as he says it. */
+.comic-say {
+  max-width: 34rem;
+  font-size: clamp(0.98rem, 4.1vw, 1.12rem);
+  font-weight: 480;
+  line-height: 1.42;
+  color: rgb(223 228 223 / 0.6);
+  text-shadow: 0 1px 2px #000, 0 0 12px rgb(0 0 0 / 0.8);
+  text-wrap: pretty;
+}
+
+.comic-say span {
+  transition: color 220ms linear;
+}
+
+.comic-say .is-said {
+  color: #fbf1c9;
+}
+
+.comic-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The way on. Its room is kept from the start of the last picture, so nothing moves when it appears. */
+.comic-done {
+  margin-top: 0.5rem;
+  visibility: hidden;
+}
+
+.comic-done.is-ready {
+  visibility: visible;
+  animation: comic-rise 420ms ease-out both;
+}
+
+@keyframes comic-rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.6rem);
+  }
+}
+
+.comic-done .btn {
+  width: 100%;
+  pointer-events: auto;
+}
+
+@media (min-width: 40rem) {
+  .comic-done .btn {
+    width: auto;
+    min-width: 16rem;
+  }
+}
+
+/* A short, wide screen (a phone on its side): the words take less of the height. */
+@media (max-height: 30rem) {
+  .comic-caption {
+    font-size: 1.25rem;
+  }
+  .comic-say {
+    font-size: 0.9rem;
+    line-height: 1.3;
+  }
+  .comic-words {
+    gap: 0.3rem;
+    width: min(100vw, 44rem);
+  }
+  .comic-say {
+    max-width: none;
+  }
+}
+
+/* No camera moves and no typing for those who have asked for less motion; the pictures still change with a quick fade. */
+@media (prefers-reduced-motion: reduce) {
+  .comic .comic-shot {
+    animation: comic-in 160ms linear both !important;
+  }
+}
+
+/* ---------- The verdict beat ----------
+   Before the closing comic: the stamp comes down on a slip of paper, and the
+   one line under it. Two seconds, or a tap. */
+
+.verdict-beat {
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.verdict-slip {
+  display: grid;
+  justify-items: center;
+  gap: 0.6rem;
+  width: min(100%, 36rem);
+  padding: clamp(1.6rem, 6vw, 2.75rem) clamp(1.1rem, 5vw, 2.5rem) clamp(1.8rem, 6vw, 3rem);
+  text-align: center;
+  color: var(--type);
+  transform: rotate(-1deg);
+  box-shadow: var(--lift-high);
+}
+
+.verdict-slip .verdict-stamp {
+  margin: 0.9rem 0 1.1rem;
+  font-size: clamp(2.6rem, 11.5vw, 6.5rem);
+  white-space: nowrap;
+}
+
+.verdict-slip .verdict-line {
+  text-wrap: balance;
+}
+
+/* ---------- The verdict sheet: how much of the proof was made ---------- */
+
+.verdict-case {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.verdict-case .section-title {
+  margin-bottom: 0;
+}
+
+.verdict-grade {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.verdict-grade .stamp {
+  flex: none;
+  font-size: 1.3rem;
+}
+
+.verdict-points {
+  display: grid;
+}
+
+.verdict-points li {
+  display: grid;
+  grid-template-columns: 4.6rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+  padding: 0.7rem 0 0.55rem;
+  border-top: 1px solid rgb(28 32 35 / 0.28);
+}
+
+.verdict-points .stamp {
+  justify-self: start;
+  margin-top: 0.05rem;
+}
+
+.verdict-points li.is-missed .typed:last-child {
+  color: var(--type-soft);
+}
+
+/* A wrong accusation: the points are only listed, by number. */
+.verdict-points-plain li {
+  grid-template-columns: 1.6rem minmax(0, 1fr);
+  gap: 0.4rem;
+}
+
+.verdict-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.verdict-actions .btn {
+  white-space: normal;
+  text-align: left;
+}

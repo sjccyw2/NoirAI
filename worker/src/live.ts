@@ -151,6 +151,10 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
       const revealed = req.revealed === true;
       instructions = accusationActorInstructions(scenario, suspect, { mode: directorMode, revealed });
       backend = accusationDirectorInstructions(scenario, suspect, { mode: directorMode, revealed });
+      // Deciding whether the case has been made means keeping count of the points across the whole
+      // accusation. The small director model was measured to break too late or too early at "all
+      // but one"; the stronger one held (scripts/eval-accusation.ts). One short conversation a game.
+      directorModel = (env as { ACCUSATION_MODEL?: string }).ACCUSATION_MODEL || env.PARTNER_MODEL || 'gpt-6.2-sol';
       // The earlier questioning is restored, then a line marks where the accusation
       // begins: only what the detective says after it counts towards the case.
       const since = accusationTurns(req, history.length) ?? 0;

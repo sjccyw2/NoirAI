@@ -422,7 +422,7 @@ export function createPano(canvas: HTMLCanvasElement, options: PanoOptions): Pan
     } else if (glide) {
       yaw += glide.yaw * dt;
       pitch += glide.pitch * dt;
-      const keep = Math.exp(-dt / 280);
+      const keep = Math.exp(-dt / 240);
       glide.yaw *= keep;
       glide.pitch *= keep;
       if (Math.hypot(glide.yaw, glide.pitch) < 0.004) glide = null;
@@ -543,7 +543,7 @@ export function createPano(canvas: HTMLCanvasElement, options: PanoOptions): Pan
     if (pointers.size === 0) {
       // Let go while moving, the view carries on a little and comes to rest.
       if (!still && e.type === 'pointerup' && e.timeStamp - lastMove < 90 && Math.hypot(speed.yaw, speed.pitch) > 0.03) {
-        glide = { yaw: clamp(speed.yaw, -1.2, 1.2), pitch: clamp(speed.pitch, -1.2, 1.2) };
+        glide = { yaw: clamp(speed.yaw, -0.45, 0.45), pitch: clamp(speed.pitch, -0.45, 0.45) };
         invalidate();
       }
     } else speed = { yaw: 0, pitch: 0 }; // one finger of a pinch lifted: the other carries on from where it is

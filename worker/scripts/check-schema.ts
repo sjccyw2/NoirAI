@@ -7,7 +7,7 @@
 import { readFileSync } from 'node:fs';
 import { CASES } from '../src/cases';
 import { buildLiveSession } from '../src/live';
-import type { Env, SessionMode } from '../src/types';
+import type { Env, NarrationScript, SessionMode } from '../src/types';
 
 const env: Env = {
   OPENAI_API_KEY: process.env.OPENAI_API_KEY ?? 'proxy-injected',
@@ -20,17 +20,33 @@ const history = [
   { role: 'assistant' as const, text: 'In the dining car, as I told the constable.' },
 ];
 
+// What varies between the configs of one character: the narrator's script, and
+// for an accusation, whether some of the restored conversation already belongs
+// to it (which puts the line that marks its beginning in the middle).
+type Target = [characterId: string, mode: SessionMode, extra?: { script?: NarrationScript; accusationTurns?: number; history?: typeof history }];
+
 let failures = 0;
 let checked = 0;
+const byMode: Record<string, number> = {};
 for (const scenario of CASES) {
-  const targets: [string, SessionMode][] = [
+  const targets: Target[] = [
     ['partner', 'partner'],
     ['narrator', 'narration'],
-    ...scenario.suspects.map((s): [string, SessionMode] => [s.id, 'interrogation']),
+    ...scenario.suspects.map((s): Target => [s.id, 'interrogation']),
     [scenario.killerId, 'confession'],
+    // The opening and the ending, in the cases that have them.
+    ...(scenario.opening?.length ? [['narrator', 'narration', { script: 'opening' }] as Target] : []),
+    ...(scenario.finale?.panels.length ? [['narrator', 'narration', { script: 'closing' }] as Target] : []),
+    ...(scenario.scene ? [['partner', 'scene', { history: [] }] as Target, ['partner', 'scene'] as Target] : []),
+    // Any suspect can be accused: with nothing restored, after the questioning, and part-way through.
+    ...scenario.suspects.flatMap((s): Target[] => [
+      [s.id, 'accusation', { history: [] }],
+      [s.id, 'accusation'],
+      [s.id, 'accusation', { accusationTurns: 2, history: [...history, ...history] }],
+    ]),
   ];
-  for (const [characterId, mode] of targets) {
-    const session = buildLiveSession({ caseId: scenario.id, characterId, mode, sdp, history, revealed: false }, env);
+  for (const [characterId, mode, extra] of targets) {
+    const session = buildLiveSession({ caseId: scenario.id, characterId, mode, sdp, history, revealed: false, ...extra }, env);
     const res = await fetch('https://api.openai.com/v1/live/sessions', {
       method: 'POST',
       headers: { Authorization: `Bearer ${env.OPENAI_API_KEY}`, 'Content-Type': 'application/json' },
@@ -40,11 +56,15 @@ for (const scenario of CASES) {
     const code = data?.error?.code;
     const ok = code === 'invalid_model';
     checked++;
+    const kind = `${mode}${extra?.script ? `:${extra.script}` : ''}`;
+    byMode[kind] = (byMode[kind] ?? 0) + (ok ? 1 : 0);
+    byMode[`${kind} total`] = (byMode[`${kind} total`] ?? 0) + 1;
     if (!ok) {
       failures++;
-      console.log(`FAIL ${scenario.id} ${characterId} ${mode}: ${res.status} ${data?.error?.message} ${data?.error?.param ?? ''}`);
+      console.log(`FAIL ${scenario.id} ${characterId} ${kind}${extra?.accusationTurns ? ' (resumed)' : ''}: ${res.status} ${data?.error?.code ?? ''} ${data?.error?.message} ${data?.error?.param ?? ''}`);
     }
   }
 }
+for (const kind of Object.keys(byMode).filter((k) => !k.endsWith(' total'))) console.log(`  ${kind.padEnd(20)} ${byMode[kind]}/${byMode[`${kind} total`]}`);
 console.log(`${checked - failures}/${checked} session configs accepted by the API schema.`);
 process.exit(failures ? 1 : 0);

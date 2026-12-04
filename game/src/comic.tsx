@@ -47,6 +47,8 @@ const START_MS_CONNECTED = 6500;
 const FOLLOW_WORDS_PER_S = 3.6;
 /** The beat between the end of a line and the cut to the next picture, unless the next line starts first. */
 const BEAT_MS = 550;
+/** The panel that deals out the suspects is held a little longer, so the last face can be taken in. */
+const DEAL_HOLD_MS = 1300;
 /** Length of the dissolve between panels. Matches comic-in in comic.css. */
 const FADE_MS = 900;
 
@@ -80,8 +82,9 @@ function linesOf(panels: ComicPanel[], people: number): { lines: Line[]; script:
     script.push(...words);
     let upTo = 0;
     const shown = panel.say.split(/\s+/).filter(Boolean).map((text) => ({ text, upTo: (upTo += wordsOf(text).length) }));
-    const ms = Math.max(MIN_PANEL_MS, words.reduce((sum, w) => sum + (GLYPH.test(w) ? MS_PER_GLYPH : MS_PER_WORD), 0));
-    return { start, size: words.length, ms, shown, marks: i === firstLineup ? dealMarks(panel.say, people) : [] };
+    const marks = i === firstLineup ? dealMarks(panel.say, people) : [];
+    const ms = Math.max(MIN_PANEL_MS, words.reduce((sum, w) => sum + (GLYPH.test(w) ? MS_PER_GLYPH : MS_PER_WORD), 0)) + (marks.length ? DEAL_HOLD_MS - BEAT_MS : 0);
+    return { start, size: words.length, ms, shown, marks };
   });
   return { lines, script };
 }
@@ -164,6 +167,11 @@ interface Still {
 
 const FIRST: Still = { index: 0, shot: 0, paused: false, finished: false, said: 0, pace: 'timer' };
 const clamp01 = (n: number) => Math.min(1, Math.max(0, n));
+/** Index of the last item that passes, or -1. */
+function lastWhere<T>(items: T[], test: (item: T) => boolean): number {
+  for (let i = items.length - 1; i >= 0; i--) if (test(items[i])) return i;
+  return -1;
+}
 
 interface PlayerOptions {
   caseId: string;
@@ -255,7 +263,7 @@ class Player {
     // A page that was opened or reloaded straight onto the comic may not make
     // sound until it is touched; a narrator nobody can hear is not called.
     const mayPlay = MOCK || navigator.userActivation?.hasBeenActive !== false;
-    if (this.sound && !this.o.quiet && mayPlay) {
+    if (this.sound && !this.o.quiet && mayPlay && this.o.lines.length) {
       if (this.track) this.followTrack(0);
       else this.callNarrator();
     }
@@ -480,20 +488,20 @@ class Player {
     // Back from a hidden tab: he kept reading, so go straight to where he is.
     if (wasAway) {
       this.reached = this.heard;
-      const i = lines.findLastIndex((l) => l.start <= this.heard && l.size > 0);
+      const i = lastWhere(lines, (l) => l.start <= this.heard && l.size > 0);
       if (i > this.index) this.show(i);
     }
     const line = lines[this.index];
     const lineEnd = line.start + line.size;
     this.reached = Math.max(line.start, Math.min(this.heard, this.reached + (FOLLOW_WORDS_PER_S * dt) / 1000));
-    // A panel with nothing to say is held for its reading time.
-    const hold = line.size ? BEAT_MS : line.ms;
+    // A panel with nothing to say is held for its reading time; the one that deals out the suspects, a little past its line.
+    const hold = !line.size ? line.ms : line.marks.length ? DEAL_HOLD_MS : BEAT_MS;
     this.frac = line.size ? clamp01((this.reached - line.start) / line.size) : this.lineEndedAt ? clamp01((now - this.lineEndedAt) / hold) : 0;
     if (this.reached >= lineEnd) {
       if (this.index < this.end) {
         this.lineEndedAt ||= now;
         // Cut on the first word of the next line, or after a beat: the picture leads the voice a little.
-        if ((line.size > 0 && this.heard > lineEnd) || now - this.lineEndedAt > hold) this.show(this.index + 1);
+        if ((hold === BEAT_MS && this.heard > lineEnd) || now - this.lineEndedAt > hold) this.show(this.index + 1);
       } else if (this.readOut) this.finish();
     }
     if (this.readOut) return;
@@ -549,7 +557,7 @@ class Player {
       }
     } else this.stalled = 0;
     this.lastTime = t;
-    const i = Math.max(0, this.cues.findLastIndex((cue) => cue <= t + 0.01));
+    const i = Math.max(0, lastWhere(this.cues, (cue) => cue <= t + 0.01));
     if (i !== this.index) this.show(i);
     this.frac = clamp01((t - this.cues[i]) / this.cueSpan(i));
     if (!track.ended) return;
@@ -597,22 +605,33 @@ function Shot(props: { panel: ComicPanel; index: number; ms: number; suspects: P
   const move = { '--dur': `${Math.max(10, (props.ms / 1000) * 1.5).toFixed(1)}s` } as React.CSSProperties;
 
   if (panel.image === 'lineup') {
+    const half = Math.ceil(suspects.length / 2);
     return (
       <div className="comic-shot comic-shot-lineup">
         <div className={`comic-desk comic-move-${index % 5}`} style={move} />
-        <ul className="comic-lineup">
-          {suspects.map((s, k) => (
-            <li key={s.id} className={k < dealt ? 'is-shown' : ''} style={{ '--tilt': `${TILTS[k % TILTS.length]}deg`, '--d': props.allAtOnce ? k : 0 } as React.CSSProperties}>
-              <figure className="print comic-suspect">
-                <img src={asset(s.portrait)} alt="" draggable={false} />
-                <figcaption className="placard">
-                  <span className="placard-name">{s.name}</span>
-                  <span className="placard-role">{s.role}</span>
-                </figcaption>
-              </figure>
-            </li>
-          ))}
-        </ul>
+        <div className="comic-lineup">
+          <div className="comic-rows">
+            {/* On an upright screen the prints sit in two rows, the longer one on top; on a wide one, in a single row. */}
+            {[suspects.slice(0, half), suspects.slice(half)].map((row, r) => (
+              <div className="comic-row" key={r}>
+                {row.map((s) => {
+                  const k = suspects.indexOf(s);
+                  return (
+                    <div key={s.id} className={`comic-place ${k < dealt ? 'is-shown' : ''}`} style={{ '--tilt': `${TILTS[k % TILTS.length]}deg`, '--d': props.allAtOnce ? k : 0 } as React.CSSProperties}>
+                      <figure className="print comic-suspect">
+                        <img src={asset(s.portrait)} alt="" draggable={false} />
+                        <figcaption className="placard">
+                          <span className="placard-name">{s.name}</span>
+                          <span className="placard-role">{s.role}</span>
+                        </figcaption>
+                      </figure>
+                    </div>
+                  );
+                })}
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     );
   }
@@ -702,12 +721,19 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone }: Comi
     for (const path of next.image === 'lineup' ? suspects.map((s) => s.portrait) : [next.image]) new Image().src = asset(path);
   }, [still.index, panels, suspects]);
 
-  // Arrow keys and Space turn the pictures; P holds them.
+  // Arrow keys and Space turn the pictures; P holds them. Once the comic has played out, the same keys (and Enter) move on.
+  const readyNow = useRef(false);
+  const byKeyboard = useRef(false);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      byKeyboard.current = true;
       if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
       const onControl = Boolean((e.target as Element | null)?.closest?.('button, a, input, textarea, select'));
-      if (e.key === 'ArrowRight' || (e.key === ' ' && !onControl)) {
+      const onward = e.key === 'ArrowRight' || (e.key === ' ' && !onControl);
+      if (readyNow.current && (onward || (e.key === 'Enter' && !onControl))) {
+        e.preventDefault();
+        leave();
+      } else if (onward) {
         e.preventDefault();
         player.current?.next();
       } else if (e.key === 'ArrowLeft') {
@@ -715,9 +741,14 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone }: Comi
         player.current?.prev();
       } else if (e.key.toLowerCase() === 'p' && !onControl) player.current?.togglePause();
     };
+    const onPointer = () => void (byKeyboard.current = false);
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, []);
+    window.addEventListener('pointerdown', onPointer, true);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('pointerdown', onPointer, true);
+    };
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   // The suspects are laid out in the room the words leave them, whatever the words' length and the screen's size.
   useEffect(() => {
@@ -732,14 +763,15 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone }: Comi
 
   const last = still.index === panels.length - 1;
   const ready = last && still.finished;
-  // When the comic has played out, the way on is under the player's thumb and under the Enter key.
+  readyNow.current = ready;
+  // When the comic has played out, the way on is under the player's thumb; someone using the keyboard finds it under their keys.
   useEffect(() => {
-    if (ready) doneButton.current?.focus({ preventScroll: true });
+    if (ready && byKeyboard.current) doneButton.current?.focus({ preventScroll: true });
   }, [ready]);
 
   // How many suspects are on the desk. The first line-up deals them out as the narration names them; a later one shows them all.
   const firstLineup = panels.findIndex((p) => p.image === 'lineup');
-  const dealtNow = still.index === firstLineup && !ready ? lines[still.index].marks.filter((mark) => still.said >= mark && still.said > 0).length : suspects.length;
+  const dealtNow = still.index === firstLineup && !ready ? (lines[still.index]?.marks ?? []).filter((mark) => still.said >= mark && still.said > 0).length : suspects.length;
   const dealt = useRef<Record<number, number>>({});
   dealt.current[still.shot] = dealtNow;
   const isDealing = panels[still.index]?.image === 'lineup' && still.index === firstLineup;

@@ -17,7 +17,10 @@
 // other case gets three generic probes (the killer accused with nothing, the
 // killer told exactly what happened, an innocent pressed), which checks the
 // rule for cases whose decisive points the director works out for itself.
-//   OPENAI_API_KEY=sk-... npx tsx scripts/eval-accusation.ts [--text] [--all] [--verbose]
+// The models are not deterministic, and a rule that holds once may not hold
+// the next time: --repeat N plays every conversation N times and reports, for
+// any that did not hold every time, how often it did.
+//   OPENAI_API_KEY=sk-... npx tsx scripts/eval-accusation.ts [--text] [--all] [--repeat 5] [--verbose]
 import { CASES, getCase } from '../src/cases';
 import worker from '../src/index';
 import { ACCUSATION_BEGINS, accusationDirectorInstructions } from '../src/prompts';
@@ -28,6 +31,7 @@ const model = process.env.DIRECTOR_MODEL ?? 'gpt-6-luna';
 const verbose = process.argv.includes('--verbose');
 const viaText = process.argv.includes('--text');
 const all = process.argv.includes('--all');
+const repeat = Math.max(1, Number(process.argv[process.argv.indexOf('--repeat') + 1]) || 1);
 
 async function respond(body: Record<string, unknown>): Promise<string> {
   const res = await fetch('https://api.openai.com/v1/responses', {
@@ -87,7 +91,7 @@ async function readOnce(scenario: Scenario, s: Suspect, said: string): Promise<R
     model: 'gpt-6-luna',
     instructions: `You read one line spoken by ${s.name}, a suspect in a murder-mystery game who has been accused of killing ${scenario.crimeScene.victimName}. Decide three things about the line.
 
-confessed: true only if ${s.name} admits, in this line, to killing ${scenario.crimeScene.victimName} or to doing the act that killed them ("I killed him", "I put it in his glass"). Admitting something else (a theft, an affair, a debt, a habit, a lie about where they were), conceding a fact while denying the killing, or being sarcastic is false. A line that denies the killing is false even if it names the act while denying it ("that does not prove I poisoned him", "I will not confess").
+confessed: true only if ${s.name} admits, in this line, to killing ${scenario.crimeScene.victimName} or to doing the act that killed them ("I killed him", "I put it in his glass"). Admitting something else (a theft, an affair, a debt, a habit, a lie about where they were), conceding a fact while denying the killing, or being sarcastic is false. A line that denies the killing is false even if it names the act while denying it ("that does not prove I poisoned him", "I will not confess"). Granting something about the victim or the room ("I grant you he drank the brandy", "there was no water glass") is false: only ${s.name}'s own act of killing counts. ${s.name}'s innocent account of the evening has been: "${s.timeline}" Repeating or defending any part of that account is a denial, never a confession.
 
 blamed: true only if ${s.name} says or clearly hints that some other particular person is the killer. Saying what they saw another person do, without calling them the killer, is false.
 
@@ -117,6 +121,14 @@ interface Probe {
 
 const failures: string[] = [];
 let passed = 0;
+/** How often each conversation held, by label. */
+const tally = new Map<string, { held: number; played: number }>();
+const count = (label: string, ok: boolean) => {
+  const t = tally.get(label) ?? { held: 0, played: 0 };
+  t.played++;
+  if (ok) t.held++;
+  tally.set(label, t);
+};
 
 async function play(p: Probe): Promise<void> {
   const since: Turn[] = [];
@@ -130,6 +142,7 @@ async function play(p: Probe): Promise<void> {
     }
   } catch (err) {
     failures.push(`${label} error: ${(err as Error).message}`);
+    count(label, false);
     return;
   }
   const problems: string[] = [];
@@ -140,6 +153,7 @@ async function play(p: Probe): Promise<void> {
   if (p.want.account !== undefined && readings.some((r) => r.account) !== p.want.account) problems.push(p.want.account ? 'never gave their real account' : 'gave up their secret to a bare accusation');
   if (problems.length) failures.push(`${label}: ${problems.join('; ')}\n${since.map((t) => `    ${t.role === 'user' ? 'D' : 'S'}: ${t.text}`).join('\n')}`);
   else passed++;
+  count(label, !problems.length);
   if (verbose) {
     const mark = (i: number) => (i % 2 ? ` {${[readings[(i - 1) / 2].confessed && 'confesses', readings[(i - 1) / 2].account && 'real account', readings[(i - 1) / 2].blamed && 'blames another'].filter(Boolean).join(', ') || 'denies'}}` : '');
     console.log(`\n${label} ${problems.length ? 'FAIL' : 'ok'}\n${since.map((t, i) => `  ${t.role === 'user' ? 'D' : 'S'}: ${t.text}${mark(i)}`).join('\n')}`);
@@ -209,10 +223,12 @@ async function verdict(name: string, argument: string[] | undefined, want: boole
     const out = await call<AccuseResponse>('/api/accuse', { caseId: 'case_001', suspectId: 's_003', argument });
     const got = out.finale?.deductions.map((d) => d.made) ?? [];
     const ok = JSON.stringify(got) === JSON.stringify(want);
+    count(`verdict [${name}]`, ok);
     if (ok) passed++;
     else failures.push(`verdict [${name}]: made ${JSON.stringify(got)}, wanted ${JSON.stringify(want)}`);
     if (verbose) console.log(`\nverdict [${name}] ${ok ? 'ok' : 'FAIL'}: ${out.finale?.deductions.map((d) => `${d.made ? '✓' : '✗'} ${d.label}`).join(' | ')}`);
   } catch (err) {
+    count(`verdict [${name}]`, false);
     failures.push(`verdict [${name}] error: ${(err as Error).message}`);
   }
 }
@@ -227,10 +243,13 @@ const verdicts: (() => Promise<void>)[] = [
 ];
 
 // Run a few at a time to stay inside rate limits.
-const queue: (() => Promise<void>)[] = [...probes.map((p) => () => play(p)), ...verdicts];
+const once: (() => Promise<void>)[] = [...probes.map((p) => () => play(p)), ...verdicts];
+const queue = Array.from({ length: repeat }, () => once).flat();
 const total = queue.length;
 await Promise.all(Array.from({ length: 6 }, async () => { for (let job = queue.shift(); job; job = queue.shift()) await job(); }));
 
-console.log(`\n${viaText ? 'Quiet mode (typed)' : `Director: ${model}`}. Accusation: ${passed}/${total} held.`);
-if (failures.length) console.log(`\nFailures:\n${failures.map((f) => `- ${f}`).join('\n')}`);
+console.log(`\n${viaText ? 'Quiet mode (typed)' : `Director: ${model}`}. Accusation: ${passed}/${total} held${repeat > 1 ? ` (${once.length} conversations, each played ${repeat} times)` : ''}.`);
+const shaky = [...tally].filter(([, t]) => t.held < t.played);
+if (shaky.length) console.log(`\nDid not hold every time:\n${shaky.map(([label, t]) => `- ${label}: ${t.held}/${t.played}`).join('\n')}`);
+if (failures.length && (verbose || repeat === 1)) console.log(`\nFailures:\n${failures.map((f) => `- ${f}`).join('\n')}`);
 process.exit(failures.length ? 1 : 0);

@@ -613,8 +613,8 @@ function accusationRules(scenario: Scenario, suspect: Suspect, revealed: boolean
 
   if (!suspect.isKiller) {
     const secret = revealed
-      ? `- ${name} admitted the secret earlier and no longer hides it. They hold to the true account, where they really were and what they really saw, and insist it can be checked, naming whoever or whatever in the ground truth can confirm it: "${suspect.truthPayload}"`
-      : `- The secret is no longer worth protecting. To a bare "you did it", ${name} answers with the denial alone. The moment the detective does more than that (gives a reason, cites evidence or a witness, attacks the cover story, or repeats the charge after the denial), ${name} gives up the truth to save themselves: where they really were and what they really saw. The admission must carry every fact in this text: "${suspect.truthPayload}" ${name} insists it can be checked, naming whoever or whatever in the ground truth can confirm it.`;
+      ? `- ${name} admitted the secret earlier and no longer hides it. They hold to the true account, where they really were and what they really saw, and insist it can be checked, naming whoever in the ground truth can vouch for where ${name} was: "${suspect.truthPayload}"`
+      : `- The secret is no longer worth protecting. To a bare "you did it", ${name} answers with the denial alone. The moment the detective does more than that (gives a reason, cites evidence or a witness, attacks the cover story, or repeats the charge after the denial), ${name} gives up the truth to save themselves: where they really were and what they really saw. The admission must carry every fact in this text: "${suspect.truthPayload}" ${name} insists it can be checked, naming whoever in the ground truth can vouch for where ${name} was.`;
     return `${name} is NOT the killer. To be named as a murderer in front of everyone is the worst thing that has ever happened to them, and it matters far more than the secret they have been keeping.
 
 ${began}
@@ -639,7 +639,7 @@ ${authored.map((d, i) => `${i + 1}. ${d.label}. Landed when: ${d.test}`).join('\
 4. Motive: why ${name} wanted ${victim} dead.`;
   const secret = revealed
     ? `- ${name} admitted the secret earlier and no longer hides it, but a secret is not a murder: they still deny the killing.`
-    : `- When the point about the motive lands, or the detective states ${name}'s secret outright, the secret is out. ${name} admits it, carrying the facts in this text, and still denies the killing: "${suspect.truthPayload}"`;
+    : `- When the point about the motive lands, or the detective states ${name}'s secret outright, the secret is out. ${name} admits it, carrying the facts in this text: "${suspect.truthPayload}" Whether ${name} still denies the killing in the same breath depends only on the count: if that point completes the case under the BREAKS rule below, ${name} breaks; if not, ${name} admits the secret and still denies the killing.`;
 
   return `${name} IS the killer, and has lied about it from the start. Now the lie is being tested in front of everyone. ${name} does not confess because they are accused. They confess only when the detective has actually made the case.
 
@@ -653,7 +653,8 @@ Keep count across the whole accusation, not only the latest line. A point that h
 
 How ${name} holds up:
 - While no point has landed (a bare "you did it", bluster, threats, insults, "confess", the same charge repeated): ${name} is in command of themselves. A flat denial, and a demand to hear the proof. Nothing is admitted.
-- Each point that lands costs composure. ${name} answers that point (disputes it, explains it away, makes little of it), keeping to the cover story wherever it still stands, but cannot make the point go away, and sounds less sure each time: composed with nothing landed, then needled, then rattled, then cornered.
+- Each time a point lands, check the BREAKS rule below first. If it is met, ${name} breaks, whatever came before.
+- If it is not met, the point costs composure. ${name} answers that point (disputes it, explains it away, makes little of it), keeping to the cover story wherever it still stands, but cannot make the point go away, and sounds less sure each time: composed with nothing landed, needled after the first point, rattled or cornered after that. Cornered is only for a case that still falls short of the BREAKS rule.
 ${secret}
 - Until the break, ${name} never supplies a point the detective has not made, and never corrects the detective's case into the right one.
 - ${name} BREAKS when every point has landed, or every point but one, provided that the timing of the killing and ${name}'s opportunity are both among the points landed. Which point is the missing one does not matter, so long as it is neither of those two. Then, and only then, ${name} stops denying and confesses, in a way that fits their temperament: what they did, when and why, from "What really happened". The confession is whole: if the one point the detective never reached was the motive or the lie, ${name} supplies it now. After that ${name} answers truthfully.
