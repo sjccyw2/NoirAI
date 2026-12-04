@@ -32,6 +32,162 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case1/Crimescene.png',
   killerId: 's_003',
+  // The cold open. It shows the discovery, never the murder, and nothing in it
+  // points towards or away from any suspect.
+  opening: [
+    {
+      image: 'open/01-station.png',
+      caption: "London, 1885. King's Cross.",
+      say: "London, eighteen eighty-five. King's Cross, an hour before midnight. The Silver Arrow sits at the platform, breathing steam into the fog.",
+    },
+    {
+      image: 'open/02-blackwood.png',
+      caption: 'Lord Alistair Blackwood, railway tycoon.',
+      say: 'In his private carriage, Lord Alistair Blackwood is celebrating. His new line will make him richer. It will also flatten a thousand homes.',
+    },
+    {
+      image: 'open/03-door.png',
+      caption: 'One door. One guard.',
+      say: 'The carriage has one door, and a guard on it. Nobody goes in without knocking.',
+    },
+    {
+      image: 'lineup',
+      caption: 'Five visitors in his last hour.',
+      say: 'In his last hour, five people come to that door. His wife. His partner. His doctor. The maid. And his rival.',
+    },
+    {
+      image: 'open/05-found.png',
+      caption: '11:45 PM. Found dead.',
+      say: 'At a quarter to midnight, the guard opens the door. Blackwood is slumped across his desk, and the air smells of bitter almonds.',
+    },
+    {
+      image: 'lineup',
+      caption: 'One of them did it.',
+      say: 'Cyanide. Five visitors. One of them did it. And this train is going nowhere, detective, until you say who.',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: 0, pitch: -5 },
+    greeting: "Here we are, boss. Nobody's touched a thing. Look around, and tap anything that catches your eye, or just ask me.",
+    hotspots: [
+      {
+        clue: 0,
+        yaw: -20,
+        pitch: -18,
+        label: 'Brandy glass',
+        line: "Brandy, half gone. And smell that, boss: bitter almonds. That's our poison. It's the only glass in here, too. Nothing else to drink from.",
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: 0,
+        pitch: -15,
+        label: "The surgeon's report",
+        line: "The station surgeon's had a look at him. Cyanide by mouth works in minutes and kills in ten to twenty. He puts the fatal swallow between five past and a quarter past eleven.",
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: 60,
+        pitch: -40,
+        label: 'Muddy footprints',
+        line: "Muddy prints, boss. Small ones, a woman's shoe, going from the door towards the window.",
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: -5,
+        pitch: -45,
+        label: 'Gold cufflink',
+        line: "Under the desk: one gold cufflink. And it isn't his lordship's. Both of his are still on his shirt.",
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: 100,
+        pitch: -50,
+        label: 'Crumpled paper',
+        line: 'A crumpled paper by the door. An IOU from the Golden Hart Gaming Club. Somebody here owes somebody money.',
+        photo: 'scene/clue-5.png',
+      },
+      {
+        clue: 5,
+        yaw: 120,
+        pitch: -5,
+        label: 'The corridor guard',
+        line: "The guard on the corridor noticed one thing. Doctor Vane's medical bag had a smell to it. Sweet and smoky, he says.",
+        photo: 'scene/clue-6.png',
+      },
+      {
+        clue: 6,
+        yaw: 150,
+        pitch: 0,
+        label: 'Coat in the cloak compartment',
+        line: "A coat, hanging in the cloak compartment. In the pocket, a fat envelope of banknotes, not even sealed, and a draft proposal to delay Blackwood's new line.",
+        photo: 'scene/clue-7.png',
+      },
+    ],
+    extras: [
+      { name: 'The body', detail: 'Lord Blackwood, slumped across his desk, his face twisted. No wound on him. The surgeon has him down as poisoned.' },
+      { name: 'The papers on the desk', detail: "Plans for Blackwood's new rail line, the one that goes straight through people's homes. Brandy has run across them." },
+      { name: 'The door', detail: 'The only way in or out, onto the corridor. The guard was on it all evening and let visitors in one at a time.' },
+      { name: 'The window', detail: 'Shut. Fog and snow outside. Nothing about it that helps yet.' },
+      { name: 'The lamps, curtains, chairs and carpet', detail: 'Expensive, and nothing out of place.' },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    deductions: [
+      {
+        label: 'The poison was swallowed between 11:05 and 11:15',
+        test: 'The detective says when the poison was taken: the surgeon puts it between about 11:05 and 11:15 PM, or equivalently that cyanide kills within ten to twenty minutes of a death at 11:30.',
+      },
+      {
+        label: 'Dr. Vane was alone with Blackwood in those minutes',
+        test: 'The detective says that Dr. Vane was the one in the carriage with Blackwood during that window (his check-up, from 11:00 to about 11:15), or that nobody else was with Blackwood then.',
+      },
+      {
+        label: 'The sedative in water was a lie: the brandy was the only drink',
+        test: 'The detective points out that the story of a sedative in water cannot be true, because there was no water glass, only the brandy; or that the brandy was untouched when Pendelton left at 11:00 and half drunk when the maid came in at 11:20.',
+      },
+      {
+        label: 'Blackwood knew about the opium and held it over him',
+        test: "The detective gives the motive: Blackwood knew of Vane's opium habit, or was threatening to expose him or have his medical licence taken away.",
+      },
+    ],
+    panels: [
+      {
+        image: 'finale/x4m9t-1.png',
+        caption: "11:00 PM. The doctor's visit.",
+        say: "Eleven o'clock. Pendelton leaves, and the brandy is still untouched. Doctor Vane comes in for his lordship's check-up. For the next quarter of an hour, they are alone.",
+      },
+      {
+        image: 'finale/x4m9t-2.png',
+        caption: 'A sedative, he called it.',
+        say: 'Blackwood knows about the opium, and means to ruin him for it. So the doctor prepares a sedative. It goes into the brandy. It is cyanide.',
+      },
+      {
+        image: 'finale/x4m9t-3.png',
+        caption: '11:15 PM. Out past the guard.',
+        say: 'At a quarter past, he walks out past the guard, calm as a Sunday.',
+      },
+      {
+        image: 'finale/x4m9t-4.png',
+        caption: '11:20 PM. Still breathing.',
+        say: 'At twenty past, the maid finds his lordship slumped and breathing hard. One glass on the desk, half empty. No water. No sedative.',
+      },
+      {
+        image: 'finale/x4m9t-5.png',
+        caption: '11:30 PM.',
+        say: 'By half past eleven, Lord Blackwood is dead. And the only man who was alone with him at the right time is Doctor Silas Vane.',
+      },
+    ],
+  },
   globalTimeline: [
     { time: "10:00 PM", description: "Guests board the Silver Arrow. Drinks served in the Dining Car.", witnesses: ["all"] },
     { time: "10:30 PM", description: "Lady Eleanor argues with Blackwood in his carriage about money. She leaves shortly after the quarrel.", witnesses: ["s_001", "s_004"] },

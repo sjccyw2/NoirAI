@@ -2200,3 +2200,40 @@ main {
     transform: none;
   }
 }
+
+/* ---- Cases with a scene walk and a spoken accusation ---- */
+
+/* The scene photograph on the case file opens the scene itself. */
+.scene-walk {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.scene-walk img {
+  display: block;
+  width: 100%;
+}
+
+.scene-walk-cta {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 4px 10px;
+  color: #f3ead6;
+  background: rgba(20, 15, 10, 0.78);
+  border-radius: 2px;
+}
+
+.exhibits-note {
+  margin: 0 0 10px;
+}
+
+/* An exhibit the detective found themselves gets a red pencil tick. */
+.tag-card.is-found .typed-label {
+  color: var(--stamp);
+}

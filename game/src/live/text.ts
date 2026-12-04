@@ -8,7 +8,7 @@ import type { Conversation, LiveHandlers } from './session';
 interface TextRequest {
   caseId: string;
   characterId: string;
-  mode: Exclude<SessionMode, 'narration'>;
+  mode: Exclude<SessionMode, 'narration' | 'scene'>;
   revealed?: boolean;
   progress?: Progress;
   /** Something already said to the partner on the way in. */

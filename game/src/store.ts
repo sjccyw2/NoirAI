@@ -19,6 +19,14 @@ export interface Pin {
 
 export interface CaseState {
   briefed: boolean;
+  /** Exhibits the detective found at the scene themselves (indices into the case's clues). */
+  found?: number[];
+  /** Questions put to the partner at the scene, and his answers. */
+  sceneLog?: LogLine[];
+  /** Set when an accusation is under way: who, and where in that suspect's log the accusation began. */
+  accusation?: { suspectId: string; from: number };
+  /** The closing comic has been watched. */
+  closingSeen?: boolean;
   log: Record<string, LogLine[]>;
   /** suspect id -> one-line statement of the secret they gave up */
   revealed: Record<string, string>;
@@ -29,18 +37,29 @@ export interface CaseState {
   result?: AccuseResponse;
 }
 
+/** The ways of sitting across from a character. */
+export type RoomMode = Exclude<SessionMode, 'narration' | 'scene'>;
+
 export type View =
   | { name: 'home' }
   | { name: 'files' }
+  /** The cold open: a short motion comic before the case (cases that have one). */
+  | { name: 'open'; caseId: string }
+  /** The crime scene, walked with the partner (cases that have one). */
+  | { name: 'scene'; caseId: string }
   | { name: 'brief'; caseId: string }
   | { name: 'board'; caseId: string }
-  | { name: 'room'; caseId: string; characterId: string; mode: Exclude<SessionMode, 'narration'> }
+  | { name: 'room'; caseId: string; characterId: string; mode: RoomMode }
   | { name: 'verdict'; caseId: string };
 
 // Each screen has its own address (after the #), so the browser's Back and
 // Forward buttons, reloads and shared links all work on a static host.
 export function pathOf(view: View): string {
   switch (view.name) {
+    case 'open':
+      return `#/case/${view.caseId}/open`;
+    case 'scene':
+      return `#/case/${view.caseId}/scene`;
     case 'brief':
       return `#/case/${view.caseId}/brief`;
     case 'board':
@@ -48,6 +67,7 @@ export function pathOf(view: View): string {
     case 'room':
       if (view.mode === 'partner') return `#/case/${view.caseId}/partner`;
       if (view.mode === 'confession') return `#/case/${view.caseId}/confession/${view.characterId}`;
+      if (view.mode === 'accusation') return `#/case/${view.caseId}/accuse/${view.characterId}`;
       return `#/case/${view.caseId}/room/${view.characterId}`;
     case 'verdict':
       return `#/case/${view.caseId}/verdict`;
@@ -64,10 +84,13 @@ export function viewOf(hash: string, isCase: (id: string) => boolean): View {
   if (kind !== 'case' || !caseId || !isCase(caseId)) return { name: 'home' };
   if (!page) return { name: 'board', caseId };
   if (page === 'brief') return { name: 'brief', caseId };
+  if (page === 'open') return { name: 'open', caseId };
+  if (page === 'scene') return { name: 'scene', caseId };
   if (page === 'verdict') return { name: 'verdict', caseId };
   if (page === 'partner') return { name: 'room', caseId, characterId: 'partner', mode: 'partner' };
   if (page === 'room' && characterId) return { name: 'room', caseId, characterId, mode: 'interrogation' };
   if (page === 'confession' && characterId) return { name: 'room', caseId, characterId, mode: 'confession' };
+  if (page === 'accuse' && characterId) return { name: 'room', caseId, characterId, mode: 'accusation' };
   return { name: 'board', caseId };
 }
 

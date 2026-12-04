@@ -2,7 +2,7 @@
 // deployed one below; VITE_API_BASE replaces it at build time (local
 // development), and ?api=https://… replaces it for one device (testing).
 import { CASES } from './cases';
-import type { AccuseResponse, CommandRequest, CommandResponse, JudgeResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
+import type { AccuseResponse, CommandRequest, CommandResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
 
 /** The deployed Worker. Not a secret: it only answers with the access code. */
 const DEPLOYED_API_BASE = 'https://noirai.oakaystudio.workers.dev';
@@ -77,7 +77,8 @@ export const api = {
     const suspects = CASES.find((c) => c.id === req.caseId)?.suspects ?? [];
     const named = suspects.find((s) => s.name.toLowerCase().split(/[\s.']+/).some((part) => part.length > 2 && text.includes(part)));
     let action: CommandResponse['action'] = 'none';
-    if (req.pending?.accuse && /\b(yes|sure|certain)\b/.test(text)) action = 'confirm';
+    if (req.accusing && /my case|rest/.test(text)) action = 'rest';
+    else if (req.pending?.accuse && /\b(yes|sure|certain)\b/.test(text)) action = 'confirm';
     else if (req.pending && /\b(no|not yet|never mind)\b/.test(text)) action = 'cancel';
     else if (/name the killer|accuse/.test(text) || (req.pending && named)) action = 'accuse';
     else if (/(bring|fetch|get) /.test(text) && named) action = 'question';
@@ -108,16 +109,40 @@ export const api = {
     }
     return call<JudgeResponse>('/api/judge', { caseId, suspectId, exchange });
   },
-  accuse: (caseId: string, suspectId: string): Promise<AccuseResponse> => {
+  /** At the scene: the detective asks the partner about something in their own words. */
+  scene: (req: SceneRequest): Promise<SceneResponse> => {
+    if (!MOCK) return call<SceneResponse>('/api/scene', req);
+    // Mock mode: a question that names a hotspot finds it; anything else is nothing.
+    const spots = CASES.find((c) => c.id === req.caseId)?.scene?.hotspots ?? [];
+    const text = req.question.toLowerCase();
+    const hit = spots.find((h) => h.label.toLowerCase().split(/\s+/).some((word) => word.length > 3 && text.includes(word)));
+    return new Promise((resolve) => setTimeout(() => resolve(hit ? { reply: hit.line, clue: hit.clue } : { reply: 'Nothing there that helps us, boss.', clue: null }), 250));
+  },
+  /** File the accusation. `argument` is what the detective said when putting the case to the accused. */
+  accuse: (caseId: string, suspectId: string, argument?: string[]): Promise<AccuseResponse> => {
     if (MOCK) {
       const blank = (id: string) => ({ id, name: id, secret: 'Placeholder secret.', reveal: 'Placeholder explanation (mock mode).' });
+      const c = CASES.find((x) => x.id === caseId);
+      const said = (argument ?? []).join(' ').toLowerCase();
       return Promise.resolve({
         correct: suspectId === 's_003',
         killer: blank('s_003'),
         accused: blank(suspectId),
         suspects: ['s_001', 's_002', 's_003', 's_004', 's_005'].map(blank),
+        // Mock mode: two made-up steps of proof, and the opening's panels standing in for the ending's.
+        ...(c?.finale
+          ? {
+              finale: {
+                deductions: [
+                  { label: 'When the poison was taken (mock mode)', made: /11|eleven|time|window/.test(said) },
+                  { label: 'Who was alone with the victim (mock mode)', made: /alone|only/.test(said) },
+                ],
+                panels: (c.opening?.panels ?? []).filter((p) => p.image !== 'lineup').slice(0, 3),
+              },
+            }
+          : {}),
       });
     }
-    return call<AccuseResponse>('/api/accuse', { caseId, suspectId });
+    return call<AccuseResponse>('/api/accuse', { caseId, suspectId, argument });
   },
 };

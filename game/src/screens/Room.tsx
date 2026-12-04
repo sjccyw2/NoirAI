@@ -3,15 +3,15 @@ import { ApiError, MOCK, api } from '../api';
 import { PARTNER, PARTNER_FIRST, PARTNER_NAME, PARTNER_ROLE, asset, caseById, partnerPortrait } from '../cases';
 import { type Conversation, LiveSession, type LiveStatus } from '../live/session';
 import { TextSession } from '../live/text';
-import type { CommandResponse, Progress, SessionMode, Turn } from '../shared';
-import { useStore } from '../store';
+import type { CommandResponse, Progress, Turn } from '../shared';
+import { type RoomMode, useStore } from '../store';
 import { play } from '../sound';
 import { Corner, Icon, Key } from '../ui';
 
 interface Props {
   caseId: string;
   characterId: string;
-  mode: Exclude<SessionMode, 'narration'>;
+  mode: RoomMode;
 }
 
 const STATUS: Record<LiveStatus, string> = {
@@ -32,8 +32,9 @@ export function Room({ caseId, characterId, mode }: Props) {
   const c = caseById(caseId)!;
   const suspect = c.suspects.find((s) => s.id === characterId);
   const isPartner = characterId === PARTNER;
+  const accusation = mode === 'accusation';
   const name = isPartner ? PARTNER_NAME : suspect!.name;
-  const role = isPartner ? PARTNER_ROLE : suspect!.role;
+  const role = isPartner ? PARTNER_ROLE : accusation ? 'The accused' : suspect!.role;
   const backdrop = asset(isPartner ? partnerPortrait(caseId) : suspect!.portrait);
 
   const go = useStore((s) => s.go);
@@ -57,6 +58,7 @@ export function Room({ caseId, characterId, mode }: Props) {
   const [attempt, setAttempt] = useState(0);
   const [elapsed, setElapsed] = useState(0);
   const [draft, setDraft] = useState('');
+  const [resting, setResting] = useState(false);
   // Anything said to the partner on the way in from a suspect's room.
   const [handoff] = useState(() => (isPartner ? useStore.getState().handoff : null));
   const [accusing, setAccusing] = useState<Accusing>(handoff && handoff.accuse !== undefined ? { accuse: handoff.accuse } : undefined);
@@ -64,6 +66,7 @@ export function Room({ caseId, characterId, mode }: Props) {
   const session = useRef<Conversation | null>(null);
   const stage = useRef<HTMLDivElement>(null);
   const judging = useRef(false);
+  const restingRef = useRef(false);
   const accusingRef = useRef<Accusing>(accusing);
   const later = useRef<ReturnType<typeof setTimeout>>(undefined);
   accusingRef.current = accusing;
@@ -90,6 +93,38 @@ export function Room({ caseId, characterId, mode }: Props) {
       judging.current = false;
     }
   }, [caseId, characterId, mode, name, patchCase]);
+
+  // ---- The accusation: the detective puts the case to the accused, then rests it ----
+
+  // Where in this suspect's transcript the accusation began. Arriving by a link or a reload starts it here.
+  useEffect(() => {
+    if (!accusation) return;
+    const current = useStore.getState().caseState(caseId);
+    if (current.accusation?.suspectId === characterId) return;
+    patchCase(caseId, (s) => ({ ...s, accusation: { suspectId: characterId, from: s.log[characterId]?.length ?? 0 } }));
+  }, [accusation, caseId, characterId, patchCase]);
+
+  /** Close the case on what the detective has said to the accused. */
+  const rest = useCallback(async () => {
+    if (!accusation || restingRef.current) return;
+    restingRef.current = true;
+    setResting(true);
+    const current = useStore.getState().caseState(caseId);
+    const argument = (current.log[characterId] ?? [])
+      .slice(current.accusation?.suspectId === characterId ? current.accusation.from : 0)
+      // The detective's own words and what they showed; asides to the partner are not part of the case.
+      .filter((l) => l.role === 'evidence' || (l.role === 'user' && !WAKE.test(l.text)))
+      .map((l) => (l.role === 'evidence' ? `(shows evidence) ${l.text}` : l.text));
+    try {
+      const verdict = await api.accuse(caseId, characterId, argument);
+      patchCase(caseId, (s) => ({ ...s, result: verdict, accusation: undefined, closingSeen: false }));
+      go({ name: 'verdict', caseId });
+    } catch (err) {
+      setToast(err instanceof ApiError ? err.message : 'The accusation could not be filed. Try again.');
+      restingRef.current = false;
+      setResting(false);
+    }
+  }, [accusation, caseId, characterId, go, patchCase]);
 
   // ---- Commands: things the detective asks the partner to do, spoken or typed ----
 
@@ -134,9 +169,20 @@ export function Room({ caseId, characterId, mode }: Props) {
         case 'cancel':
           setAccusing(undefined);
           return true;
+        case 'rest':
+          if (!accusation) return false;
+          void rest();
+          return true;
         case 'confirm': {
           const accused = accusingRef.current?.accuse;
           if (!accused) return false;
+          if (c.finale) {
+            // Cases with an ending: the detective puts it to the accused in person.
+            const from = useStore.getState().caseState(caseId).log[accused]?.length ?? 0;
+            patchCase(caseId, (s) => ({ ...s, accusation: s.accusation?.suspectId === accused ? s.accusation : { suspectId: accused, from } }));
+            soon(() => go({ name: 'room', caseId, characterId: accused, mode: 'accusation' }));
+            return true;
+          }
           try {
             const verdict = await api.accuse(caseId, accused);
             patchCase(caseId, (s) => ({ ...s, result: verdict }));
@@ -150,7 +196,7 @@ export function Room({ caseId, characterId, mode }: Props) {
           return false;
       }
     },
-    [caseId, characterId, go, isPartner, name, patchCase, pin],
+    [accusation, c.finale, caseId, characterId, go, isPartner, name, patchCase, pin, rest],
   );
 
   /** Works out whether something the detective said was a command, and carries it out. */
@@ -160,13 +206,13 @@ export function Room({ caseId, characterId, mode }: Props) {
       // With a suspect, only lines addressed to the partner by name are commands.
       if (!isPartner && !WAKE.test(said)) return false;
       try {
-        const result = await api.command({ caseId, where: isPartner ? 'partner' : 'suspect', utterance: said, pending: accusingRef.current });
+        const result = await api.command({ caseId, where: isPartner ? 'partner' : 'suspect', utterance: said, pending: accusingRef.current, accusing: accusation || undefined });
         return await act(result, said);
       } catch {
         return false; // commands are a convenience; the conversation carries on without them
       }
     },
-    [act, caseId, isPartner, mode],
+    [accusation, act, caseId, isPartner, mode],
   );
 
   useEffect(() => {
@@ -290,13 +336,15 @@ export function Room({ caseId, characterId, mode }: Props) {
 
   const leaveTo = mode === 'confession' ? ({ name: 'verdict', caseId } as const) : ({ name: 'board', caseId } as const);
   const leave = () => back(leaveTo);
-  const leaveLabel = mode === 'confession' ? 'Back to the verdict' : 'Back to the case file';
+  const leaveLabel = mode === 'confession' ? 'Back to the verdict' : accusation ? 'Not yet: back to the case file' : 'Back to the case file';
   const clock = `${String(Math.floor(elapsed / 60)).padStart(2, '0')}:${String(elapsed % 60).padStart(2, '0')}`;
   const ended = status === 'closed' || status === 'error';
   const otherPins = state.pins.filter((p) => p.sourceId !== characterId);
   const accused = accusing?.accuse ? c.suspects.find((s) => s.id === accusing.accuse)?.name : undefined;
   const statusLabel = thinking && !ended ? 'Thinking' : typing && !ended ? 'Quiet mode' : muted && !ended ? 'Your microphone is off' : STATUS[status];
   const idle = !caption.user && !caption.assistant && !ended && !thinking && status !== 'connecting';
+  // How much of the case the detective has put so far, in this accusation.
+  const made = accusation ? log.slice(state.accusation?.suspectId === characterId ? state.accusation.from : 0).filter((l) => l.role !== 'assistant').length : 0;
 
   return (
     <main className="room" ref={stage}>
@@ -325,12 +373,20 @@ export function Room({ caseId, characterId, mode }: Props) {
         )}
         {caption.user && <p className="subtitle subtitle-you">{caption.user}</p>}
         {caption.assistant && <p className="subtitle">{caption.assistant}</p>}
+        {accusation && !ended && <p className="intent intent-accusation" role="status">The accusation. Everyone is listening.</p>}
         {idle && log.length === 0 && mode === 'interrogation' && (
           <p className="subtitle subtitle-hint">{typing ? 'Type your first question below.' : 'Speak when you are ready. They can hear you.'}</p>
         )}
         {idle && isPartner && !accusing && (
           <p className="subtitle subtitle-hint">
             {typing ? 'Ask' : 'Ask aloud'} what you are missing, or {typing ? 'type' : 'say'} "{PARTNER_FIRST}, bring me {c.suspects[0].name.split(' ').at(-1)}", "back to the case file" or "I'm ready to name the killer".
+          </p>
+        )}
+        {idle && accusation && (
+          <p className="subtitle subtitle-hint">
+            {made === 0
+              ? `Tell ${name.split(' ').at(-1)} how it was done: when, how, and why it could only be them. ${typing ? 'Type it below.' : 'They can hear you.'}`
+              : `When you have made your case, press Rest my case${typing ? '' : `, or say "${PARTNER_FIRST}, that's my case"`}.`}
           </p>
         )}
         {idle && mode === 'interrogation' && log.length > 0 && !typing && (
@@ -357,7 +413,7 @@ export function Room({ caseId, characterId, mode }: Props) {
               onChange={(e) => setDraft(e.target.value)}
               disabled={ended}
               autoFocus={typing}
-              placeholder={typing ? (isPartner ? `Ask ${PARTNER_FIRST}, or tell him what to do` : mode === 'confession' ? 'Ask anything else' : 'Type your question') : 'Mock mode: type what you would say'}
+              placeholder={typing ? (isPartner ? `Ask ${PARTNER_FIRST}, or tell him what to do` : mode === 'confession' ? 'Ask anything else' : accusation ? 'Make your case' : 'Type your question') : 'Mock mode: type what you would say'}
               aria-label={typing ? 'Your question' : 'Say (mock mode)'}
             />
             {typing && <button className="btn btn-lamp" type="submit" disabled={ended || thinking || !draft.trim()}>Ask</button>}
@@ -368,12 +424,13 @@ export function Room({ caseId, characterId, mode }: Props) {
           {!typing && (
             <Key icon={muted ? 'micOff' : 'mic'} label={muted ? 'Unmute' : 'Mute'} title={muted ? 'Turn microphone on' : 'Mute microphone'} on={muted} disabled={ended} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }} />
           )}
-          {mode === 'interrogation' && (
+          {(mode === 'interrogation' || accusation) && (
             <Key icon="folder" label="Evidence" title="Show evidence" on={drawer === 'evidence'} disabled={ended} onClick={() => setDrawer(drawer === 'evidence' ? null : 'evidence')} />
           )}
           <Key icon="list" label="Transcript" on={drawer === 'transcript'} onClick={() => setDrawer(drawer === 'transcript' ? null : 'transcript')} />
           <Key icon={typing ? 'mic' : 'keys'} label={typing ? 'Speak' : 'Type'} title={typing ? 'Speak instead' : 'Type instead'} onClick={() => switchInput(typing ? 'voice' : 'text')} />
-          <Key icon="leave" label="Leave" title={leaveLabel} tone="oxblood" onClick={leave} />
+          {accusation && <Key icon="accuse" label="Rest my case" title="Rest my case: close the case on what you have said" tone="oxblood" disabled={resting} onClick={() => void rest()} />}
+          <Key icon="leave" label={accusation ? 'Not yet' : 'Leave'} title={leaveLabel} tone={accusation ? undefined : 'oxblood'} onClick={leave} />
         </div>
       </footer>
 

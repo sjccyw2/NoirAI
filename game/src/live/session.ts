@@ -151,6 +151,14 @@ export class LiveSession implements Conversation {
     });
   }
 
+  /**
+   * Give the character a stage direction mid-conversation. To have a line
+   * spoken word for word, wrap it: `Say exactly: <say>…</say>`.
+   */
+  direct(content: string): void {
+    this.transport?.send({ type: 'session.instructions.append', delegation_id: null, content });
+  }
+
   setMuted(muted: boolean): void {
     this.transport?.setMuted(muted);
   }
