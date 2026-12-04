@@ -88,7 +88,7 @@ export const CASTING: Record<string, CaseCasting> = {
       s_002: { presentation: 'm', design: 'An adult man in his fifties with a broad Australian accent. Gruff, gravelly, tired voice. Laconic, grumbling delivery.', accent: 'Speak Australian English, like a weary station engineer.' },
       s_003: { presentation: 'f', design: 'An adult woman in her forties with a soft neutral accent. Airy, distant, slightly monotone voice. Slow, dreamy, detached delivery.' },
       s_004: { presentation: 'm', design: 'An adult androgynous voice with a neutral accent. Flat, metallic-clean tone with no emotion. Even, literal, mechanical delivery.', accent: 'Speak in a flat, literal, emotionless manner with even pacing. You are a maintenance robot.' },
-      s_005: { presentation: 'm', design: 'An adult man in his forties with a hard American accent. Tense, rough, forceful voice. Fast, defensive, aggressive delivery.' },
+      s_005: { presentation: 'm', design: 'An adult man in his forties with a plain American accent. Tense, rough, strong voice. Fast, defensive, impatient delivery.' },
     },
   },
   case_005: {
@@ -101,7 +101,7 @@ export const CASTING: Record<string, CaseCasting> = {
       s_002: { presentation: 'm', design: 'An adult man in his thirties with an Italian accent in English. Rough, warm, emotional voice. Fast, volatile delivery that cracks under pressure.' },
       s_003: { presentation: 'f', design: 'An adult woman in her fifties with an elegant Italian accent in English. Low, smooth, composed voice. Slow, deliberate, cool delivery.' },
       s_004: { presentation: 'm', design: 'An adult man in his forties with a strong rural Italian accent in English. Deep, earthy, intense voice. Proud, passionate delivery.' },
-      s_005: { presentation: 'm', design: 'An elderly man in his seventies with a heavy Italian accent in English. Dry, gravelly, quiet voice. Slow, bitter, deliberate delivery.' },
+      s_005: { presentation: 'm', design: 'A man in his seventies with an Italian accent in fluent English. Dry, gravelly, quiet voice. Slow, weary, deliberate delivery.' },
     },
   },
   case_006: {
@@ -175,11 +175,11 @@ export const CASTING: Record<string, CaseCasting> = {
     pool: AMERICAN,
     partner: 'meridian',
     cast: {
-      s_001: { presentation: 'm', design: 'An adult man in his fifties. Deep, hoarse, tired but proud voice. Slow, gruff, commanding delivery.' },
-      s_002: { presentation: 'm', design: 'An adult man in his thirties. Hard, low, controlled voice. Even, cold delivery with an edge.' },
-      s_003: { presentation: 'm', design: 'An adult man in his thirties. Mid-pitched, alert, slightly rough voice. Calm, watchful delivery.' },
-      s_004: { presentation: 'f', design: 'An adult woman in her twenties. Soft, trembling, breathy voice. Fragile, emotional delivery.' },
-      s_005: { presentation: 'm', design: 'A young adult man in his early twenties. Thin, high, nervous voice. Stammering, hurried delivery.' },
+      s_001: { presentation: 'm', design: 'An adult man in his fifties, a native Hong Kong Cantonese speaker. Deep, hoarse, tired but proud voice. Slow, gruff, commanding delivery.' },
+      s_002: { presentation: 'm', design: 'An adult man in his thirties, a native Hong Kong Cantonese speaker. Hard, low, controlled voice. Even, cold delivery with an edge.' },
+      s_003: { presentation: 'm', design: 'An adult man in his thirties, a native Hong Kong Cantonese speaker. Mid-pitched, alert, slightly rough voice. Calm, watchful delivery.' },
+      s_004: { presentation: 'f', design: 'An adult woman in her twenties, a native Hong Kong Cantonese speaker. Soft, trembling, breathy voice. Fragile, emotional delivery.' },
+      s_005: { presentation: 'm', design: 'A young adult man in his early twenties, a native Hong Kong Cantonese speaker. Thin, high, nervous voice. Stammering, hurried delivery.' },
     },
   },
   case_012: {
@@ -188,11 +188,11 @@ export const CASTING: Record<string, CaseCasting> = {
     pool: AMERICAN,
     partner: 'meridian',
     cast: {
-      s_001: { presentation: 'm', design: 'An adult man in his thirties. Restless, sharp, mid-high voice. Impatient, irritable delivery.' },
-      s_002: { presentation: 'm', design: 'An adult man in his late twenties. Soft, low, gentle voice. Quiet, modest, deliberate delivery.' },
-      s_003: { presentation: 'm', design: 'An adult man in his fifties. Smooth, hearty, oily voice. Loud, glib, salesman-like delivery.' },
-      s_004: { presentation: 'f', design: 'An elderly woman in her sixties. Thin, worn, quiet voice. Timid, evasive delivery.' },
-      s_005: { presentation: 'm', design: 'An elderly man in his sixties. Dry, precise, bookish voice. Slow, pedantic delivery that sharpens when agitated.' },
+      s_001: { presentation: 'm', design: 'An adult man in his thirties, a native Mandarin speaker from Beijing. Restless, sharp, mid-high voice. Impatient, irritable delivery.' },
+      s_002: { presentation: 'm', design: 'An adult man in his late twenties, a native Mandarin speaker from Beijing. Soft, low, gentle voice. Quiet, modest, deliberate delivery.' },
+      s_003: { presentation: 'm', design: 'An adult man in his fifties, a native Mandarin speaker from Beijing. Smooth, hearty, oily voice. Loud, glib, salesman-like delivery.' },
+      s_004: { presentation: 'f', design: 'An elderly woman in her sixties, a native Mandarin speaker from Beijing. Thin, worn, quiet voice. Timid, evasive delivery.' },
+      s_005: { presentation: 'm', design: 'An elderly man in his sixties, a native Mandarin speaker from Beijing. Dry, precise, bookish voice. Slow, pedantic delivery that sharpens when agitated.' },
     },
   },
   case_013: {
@@ -202,7 +202,7 @@ export const CASTING: Record<string, CaseCasting> = {
     partner: 'vesper',
     cast: {
       s_001: { presentation: 'm', design: 'An adult man in his forties with an American accent. Loud, bright, over-confident voice. Fast, salesy, booming delivery.' },
-      s_002: { presentation: 'f', design: 'An adult woman in her forties with an American accent. Smooth, smug, sing-song voice. Slow, patronising, carefully pleasant delivery.' },
+      s_002: { presentation: 'f', design: 'An adult woman in her forties with an American accent. Smooth, bright, lilting voice. Slow, overly sweet, carefully pleasant delivery.' },
       s_003: { presentation: 'm', design: 'An adult man in his forties with an American accent. Warm, soft, reassuring voice. Calm, measured, keynote-style delivery.' },
       s_004: { presentation: 'f', design: 'An adult woman in her forties with an American accent. Cold, crisp, low voice. Brisk, exact, clipped delivery.' },
       s_005: { presentation: 'f', design: 'An adult woman in her fifties with an American accent. Quiet, even, gentle voice. Calm, precise, unassuming delivery.' },

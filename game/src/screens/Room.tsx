@@ -5,7 +5,8 @@ import { type Conversation, LiveSession, type LiveStatus } from '../live/session
 import { TextSession } from '../live/text';
 import type { CommandResponse, Progress, SessionMode, Turn } from '../shared';
 import { useStore } from '../store';
-import { Icon, Key } from '../ui';
+import { play } from '../sound';
+import { Corner, Icon, Key } from '../ui';
 
 interface Props {
   caseId: string;
@@ -198,6 +199,9 @@ export function Room({ caseId, characterId, mode }: Props) {
     const handlers = {
       onStatus: (s: LiveStatus, d?: string) => {
         if (!live) return;
+        // The tape machine starts when the line opens and stops when it closes.
+        if (s === 'live') play('tapeOn');
+        if (s === 'closed' || s === 'error') play('tapeOff');
         setStatus(s);
         setDetail(d ?? '');
       },
@@ -305,6 +309,7 @@ export function Room({ caseId, characterId, mode }: Props) {
           <span>{statusLabel}</span>
           {!typing && <span className="recorder-clock" aria-label="Time in this conversation">{clock}</span>}
         </p>
+        <Corner />
       </header>
 
       <div className="nameplate">

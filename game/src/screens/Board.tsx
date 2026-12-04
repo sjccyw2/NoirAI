@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { ApiError, api } from '../api';
 import { PARTNER, PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait } from '../cases';
+import type { Turn } from '../shared';
 import { useStore } from '../store';
-import { Icon, Key, Report, Zoomable } from '../ui';
+import { Corner, Icon, Key, Report, Zoomable } from '../ui';
 
 const PRESSURE = ['Questioned', 'Uneasy', 'Rattled', 'Broken'];
 
@@ -46,7 +47,37 @@ export function Board({ caseId }: { caseId: string }) {
     }
   }
 
-  const notes = c.suspects.filter((s) => state.revealed[s.id]).length + state.pins.length;
+  // The statements board is written up from the interviews whenever they have moved on since it was last done.
+  const basis = c.suspects.map((s) => (state.log[s.id] ?? []).filter((l) => l.role === 'assistant').length).join('.');
+  const questioned = /[1-9]/.test(basis);
+  const [writing, setWriting] = useState(false);
+  const [writeError, setWriteError] = useState(false);
+  const [attempt, setAttempt] = useState(0);
+  useEffect(() => {
+    if (!questioned || state.board?.basis === basis) return;
+    let current = true;
+    setWriting(true);
+    setWriteError(false);
+    const conversations = Object.fromEntries(
+      c.suspects
+        .filter((s) => (state.log[s.id]?.length ?? 0) > 0)
+        .map((s) => [s.id, state.log[s.id].slice(-40).map((l): Turn => ({ role: l.role === 'assistant' ? 'assistant' : 'user', text: l.role === 'evidence' ? `(shows evidence) ${l.text}` : l.text }))]),
+    );
+    api
+      .statements(caseId, conversations)
+      .then((res) => current && patchCase(caseId, (s) => ({ ...s, board: { basis, ...res } })))
+      .catch(() => current && setWriteError(true))
+      .finally(() => current && setWriting(false));
+    return () => {
+      current = false;
+    };
+  }, [basis, attempt]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const statements = [...(state.board?.statements ?? [])].sort((a, b) => (a.minute ?? 1e9) - (b.minute ?? 1e9));
+  const conflicts = state.board?.conflicts ?? [];
+  const marks = (id: string) => conflicts.flatMap((cf, i) => (cf.a === id || cf.b === id ? [i + 1] : []));
+  const nameOf = (id: string) => c.suspects.find((s) => s.id === id)?.name ?? '';
+  const kept = c.suspects.filter((s) => state.revealed[s.id]).length + state.pins.length;
 
   return (
     <main className="desk board">
@@ -60,6 +91,7 @@ export function Board({ caseId }: { caseId: string }) {
           </button>
           <button className="btn btn-stamp" onClick={() => setAccusing(true)}>Name the killer</button>
         </div>
+        <Corner />
       </nav>
 
       <div className="folder">
@@ -131,23 +163,71 @@ export function Board({ caseId }: { caseId: string }) {
             </div>
 
             <aside className="pad" aria-labelledby="h-notes">
-              <h2 id="h-notes" className="pad-title">Notes{notes ? ` (${notes})` : ''}</h2>
-              {notes === 0 && (
-                <p className="pad-line pad-empty">Nothing yet. While questioning someone, open the transcript and pin any line worth keeping. Pinned lines can be shown to other suspects.</p>
-              )}
-              {c.suspects.filter((s) => state.revealed[s.id]).map((s) => (
-                <div className="pad-note pad-secret" key={s.id}>
-                  <p className="pad-source">{s.name} admitted:</p>
-                  <p className="pad-line">{state.revealed[s.id]}</p>
-                </div>
-              ))}
-              {state.pins.map((p) => (
-                <div className="pad-note" key={p.id}>
-                  <p className="pad-source">{p.source}:</p>
-                  <p className="pad-line">"{p.text}"</p>
-                  <button className="link" onClick={() => unpin(caseId, p.id)}>Cross out</button>
-                </div>
-              ))}
+              <h2 id="h-notes" className="pad-title">Notes</h2>
+
+              <section aria-labelledby="h-statements">
+                <h3 id="h-statements" className="pad-heading">Who says they were where</h3>
+                {statements.length === 0 && !writing && (
+                  <p className="pad-line pad-empty">
+                    {questioned ? 'Nobody has said where they were yet.' : 'Nothing yet. Once you have questioned someone, what they claim is written up here, and anything that does not add up is marked.'}
+                  </p>
+                )}
+                <ol className="pad-statements">
+                  {statements.map((st) => (
+                    <li key={st.id} className={marks(st.id).length ? 'is-marked' : ''}>
+                      <details>
+                        <summary>
+                          <span className="pad-when">{st.when}</span>
+                          <span className="pad-who">{nameOf(st.suspectId)}</span>
+                          <span className="pad-claim">
+                            {st.claim}
+                            {marks(st.id).map((n) => <span className="pad-mark" key={n} aria-label={`See conflict ${n}`}>{n}</span>)}
+                          </span>
+                        </summary>
+                        {st.quote && <p className="pad-quote">"{st.quote}"</p>}
+                      </details>
+                    </li>
+                  ))}
+                </ol>
+                {writing && <p className="pad-line pad-empty" role="status">Writing up the statements…</p>}
+                {writeError && !writing && (
+                  <p className="pad-line pad-empty">The statements could not be written up. <button className="link" onClick={() => setAttempt(attempt + 1)}>Try again</button></p>
+                )}
+                {conflicts.length > 0 && (
+                  <>
+                    <h3 className="pad-heading pad-heading-red">Does not add up</h3>
+                    <ol className="pad-conflicts">
+                      {conflicts.map((cf, i) => (
+                        <li key={i}>
+                          <span className="pad-mark" aria-hidden="true">{i + 1}</span>
+                          {cf.note}
+                          {cf.exhibit ? ` (Exhibit ${cf.exhibit})` : ''}
+                        </li>
+                      ))}
+                    </ol>
+                  </>
+                )}
+              </section>
+
+              <section aria-labelledby="h-kept">
+                <h3 id="h-kept" className="pad-heading">Kept{kept ? ` (${kept})` : ''}</h3>
+                {kept === 0 && (
+                  <p className="pad-line pad-empty">While questioning someone, open the transcript and pin any line worth keeping. Pinned lines can be shown to other suspects.</p>
+                )}
+                {c.suspects.filter((s) => state.revealed[s.id]).map((s) => (
+                  <div className="pad-note pad-secret" key={s.id}>
+                    <p className="pad-source">{s.name} admitted:</p>
+                    <p className="pad-line">{state.revealed[s.id]}</p>
+                  </div>
+                ))}
+                {state.pins.map((p) => (
+                  <div className="pad-note" key={p.id}>
+                    <p className="pad-source">{p.source}:</p>
+                    <p className="pad-line">"{p.text}"</p>
+                    <button className="link" onClick={() => unpin(caseId, p.id)}>Cross out</button>
+                  </div>
+                ))}
+              </section>
             </aside>
           </div>
         </div>

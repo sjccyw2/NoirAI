@@ -4,6 +4,7 @@ import { createPortal } from 'react-dom';
 import { asset, caseNumber } from './cases';
 import { LiveSession } from './live/session';
 import type { PublicCase } from './shared';
+import { useStore } from './store';
 
 const PATHS: Record<string, string> = {
   back: 'M15 5l-7 7 7 7',
@@ -21,6 +22,10 @@ const PATHS: Record<string, string> = {
   zoom: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4.1-4.1M11 8v6M8 11h6',
   leave: 'M10 4H5v16h5M14 8l4 4-4 4M18 12H9',
   accuse: 'M9.5 4h5v4.5l2.5 4.5H7l2.5-4.5zM6 16.5h12M5 20h14',
+  expand: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5',
+  shrink: 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5',
+  sound: 'M4 9.5h3l4.5-4v13L7 14.5H4zM15 9a4 4 0 0 1 0 6M17.5 6.5a7.5 7.5 0 0 1 0 11',
+  soundOff: 'M4 9.5h3l4.5-4v13L7 14.5H4zM15.5 9.5l5 5M20.5 9.5l-5 5',
 };
 
 export function Icon({ name, filled }: { name: keyof typeof PATHS; filled?: boolean }) {
@@ -58,6 +63,54 @@ export function Key(props: {
         {props.children ?? (props.icon && <Icon name={props.icon} />)}
       </button>
       <span className="key-label" aria-hidden="true">{props.label}</span>
+    </span>
+  );
+}
+
+// Safari on older systems still uses its own names for the full screen calls.
+type FsDoc = Document & { webkitFullscreenEnabled?: boolean; webkitFullscreenElement?: Element | null; webkitExitFullscreen?: () => void };
+type FsEl = HTMLElement & { webkitRequestFullscreen?: () => void };
+const fsDoc = () => document as FsDoc;
+
+/** True where the browser lets a page fill the screen. An iPhone does not: there the game is added to the Home Screen instead. */
+export const canFullScreen = () => Boolean(document.fullscreenEnabled ?? fsDoc().webkitFullscreenEnabled);
+
+/**
+ * The two fixtures at the top right of every screen: sound on or off, and full
+ * screen. The full screen key is absent where the browser cannot do it.
+ */
+export function Corner() {
+  const sound = useStore((s) => s.sound);
+  const setSound = useStore((s) => s.setSound);
+  const current = () => Boolean(document.fullscreenElement ?? fsDoc().webkitFullscreenElement);
+  const [on, setOn] = useState(current);
+  useEffect(() => {
+    const sync = () => setOn(current());
+    document.addEventListener('fullscreenchange', sync);
+    document.addEventListener('webkitfullscreenchange', sync);
+    return () => {
+      document.removeEventListener('fullscreenchange', sync);
+      document.removeEventListener('webkitfullscreenchange', sync);
+    };
+  }, []);
+
+  const toggle = () => {
+    const root = document.documentElement as FsEl;
+    if (on) void (document.exitFullscreen ? document.exitFullscreen().catch(() => undefined) : fsDoc().webkitExitFullscreen?.());
+    else void (root.requestFullscreen ? root.requestFullscreen({ navigationUI: 'hide' }).catch(() => undefined) : root.webkitRequestFullscreen?.());
+  };
+  const label = on ? 'Leave full screen' : 'Full screen';
+  const soundLabel = sound ? 'Turn sound off' : 'Turn sound on';
+  return (
+    <span className="corner">
+      <button className="btn btn-quiet btn-icon" aria-label={soundLabel} title={soundLabel} onClick={() => setSound(!sound)}>
+        <Icon name={sound ? 'sound' : 'soundOff'} />
+      </button>
+      {canFullScreen() && (
+        <button className="btn btn-quiet btn-icon" aria-label={label} title={label} aria-pressed={on} onClick={toggle}>
+          <Icon name={on ? 'shrink' : 'expand'} />
+        </button>
+      )}
     </span>
   );
 }

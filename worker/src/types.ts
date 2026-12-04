@@ -167,6 +167,42 @@ export interface CommandResponse {
   suspectId: string | null;
 }
 
+/** Something a suspect told the detective about where they were or what they saw. */
+export interface Statement {
+  id: string;
+  suspectId: string;
+  /** When, as the suspect put it: "11:00 to 11:30 PM", "all evening". */
+  when: string;
+  /** Minutes after midnight on the day in question that the claim starts, for ordering; null if they gave no time. */
+  minute: number | null;
+  /** The claim in one short sentence, in the third person. */
+  claim: string;
+  /** The suspect's own words, or empty if no single line carries it. */
+  quote: string;
+}
+
+/** Two accounts that cannot both be true, or an account that does not fit an exhibit. */
+export interface Conflict {
+  a: string;
+  /** The other statement, or null when the clash is with an exhibit. */
+  b: string | null;
+  /** 1-based exhibit number, or null. */
+  exhibit: number | null;
+  /** What does not fit, without saying who is lying. */
+  note: string;
+}
+
+export interface StatementsRequest {
+  caseId: string;
+  /** What has been said so far, per suspect. Only this and the public case file are read. */
+  conversations: Record<string, Turn[]>;
+}
+
+export interface StatementsResponse {
+  statements: Statement[];
+  conflicts: Conflict[];
+}
+
 export interface JudgeRequest {
   caseId: string;
   suspectId: string;

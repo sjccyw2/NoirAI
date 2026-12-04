@@ -27,6 +27,28 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.goto(`http://localhost:${PORT}/?mock`);
     await page.getByRole('button', { name: /Case files/ }).waitFor();
     await shot('1-cover');
+    // The game can fill the screen from a button at the top right, on every screen.
+    const corner = await page.getByRole('button', { name: 'Full screen', exact: true }).boundingBox();
+    assert.ok(corner.x > 1440 - 120 && corner.y < 80, `the full screen button sits at the top right: ${JSON.stringify(corner)}`);
+    await page.getByRole('button', { name: 'Full screen', exact: true }).click();
+    await page.getByRole('button', { name: 'Leave full screen' }).waitFor();
+    assert.equal(await page.evaluate(() => Boolean(document.fullscreenElement)), true, 'the page is full screen');
+    await page.getByRole('button', { name: 'Leave full screen' }).click();
+    await page.getByRole('button', { name: 'Full screen', exact: true }).waitFor();
+    // A key goes down under the finger with a clack, stays down while held, and springs back when let go.
+    const soundKey = page.locator('.corner .btn').first(); // the sound key; its name changes when pressed
+    await page.waitForFunction(() => !document.querySelector('.is-up, .is-down')); // let the last key settle
+    await soundKey.hover();
+    await page.mouse.down();
+    assert.equal(await soundKey.evaluate((el) => el.classList.contains('is-down') && getComputedStyle(el).transform !== 'none'), true, 'a held key is down');
+    assert.equal(await page.evaluate(() => globalThis.__sounds.at(-1)), 'key', 'the press makes the sound of a key');
+    await page.mouse.up();
+    await page.locator('.corner .btn.is-up').first().waitFor();
+    assert.equal(await soundKey.evaluate((el) => el.classList.contains('is-up') && !el.classList.contains('is-down')), true, 'the key that was let go is the one springing back');
+    assert.equal(await page.evaluate(() => globalThis.__sounds.at(-1)), 'keyUp', `the release has its own lighter click: ${await page.evaluate(() => globalThis.__sounds.slice(-6).join(' '))}`);
+    await page.locator('.btn.is-up').first().waitFor({ state: 'detached' });
+    await page.getByRole('button', { name: 'Turn sound on' }).click();
+    await page.getByRole('button', { name: 'Turn sound off' }).waitFor();
     await page.getByRole('button', { name: 'How to play' }).click();
     await page.getByRole('heading', { name: 'How to play' }).waitFor();
     await shot('1a-howto');
@@ -63,6 +85,8 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
     assert.equal(await page.locator('.mugshot').count(), 5, 'five suspects in the file');
     assert.ok(page.url().endsWith('#/case/case_001'), 'the case file has its own address');
+    const fsBoard = await page.getByRole('button', { name: 'Full screen', exact: true }).boundingBox();
+    assert.ok(fsBoard.x + fsBoard.width > 1440 - 60 && fsBoard.y < 90, `full screen button at the top right of the case file: ${JSON.stringify(fsBoard)}`);
     await shot('3-board');
 
     await page.getByRole('button', { name: 'Case briefing' }).click();
@@ -121,7 +145,20 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
     await page.getByText('Arthur Pendelton admitted:').waitFor();
     assert.equal(await page.locator('.pad-note').count(), 3, 'one secret and two pinned lines in the notes');
+    // The notes also carry the statements board: what each questioned suspect claimed, and what clashes.
+    await page.locator('.pad-statements li').nth(1).waitFor();
+    assert.equal(await page.locator('.pad-statements li').count(), 2, 'one claim for each of the two suspects questioned');
+    assert.equal(await page.locator('.pad-statements .pad-mark').count(), 2, 'both clashing claims are marked');
+    await page.getByText('These two accounts cannot both be true').waitFor();
+    await page.locator('.pad-statements summary').first().click();
+    await page.locator('.pad-quote').first().waitFor();
+    await page.locator('.pad').scrollIntoViewIfNeeded();
     await shot('6b-board-progress');
+    // Sound: room tone for the place, keys, paper, the door, the tape machine, and a cue when a suspect cracks.
+    const sounds = await page.evaluate(() => globalThis.__sounds);
+    for (const cue of ['bed:rain', 'bed:tape', 'key', 'keyHeavy', 'keyUp', 'tap', 'bell', 'paper', 'door', 'tapeOn', 'pin', 'reveal']) assert.ok(sounds.includes(cue), `played ${cue}: ${sounds.join(' ')}`);
+    await page.getByRole('button', { name: 'Turn sound off' }).click();
+    await page.getByRole('button', { name: 'Turn sound on' }).click();
 
     // Quiet mode with the partner: he thinks it through in writing; then back to voice.
     await page.getByRole('button', { name: /Ask Conan/ }).click();
@@ -143,6 +180,8 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByText(/Accusing Dr. Silas Vane/).waitFor();
     await say('Yes, I am sure.');
     await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+    const cues = await page.evaluate(() => globalThis.__sounds);
+    assert.ok(cues.includes('stamp') && (cues.includes('solved') || cues.includes('failed')), `the verdict has its stamp and its chord: ${cues.slice(-8).join(' ')}`);
     await shot('8-verdict');
     await page.getByRole('button', { name: 'Hear the confession' }).click();
     await page.getByText(/I did it/).waitFor();
@@ -190,6 +229,8 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: /Mary O'Connell/ }).click();
     await page.getByText('Waiting for you to speak').waitFor();
     await shot('10-room-mobile');
+    const fsRoom = await page.getByRole('button', { name: 'Full screen', exact: true }).boundingBox();
+    assert.ok(fsRoom.x + fsRoom.width > 390 - 40 && fsRoom.y < 60, `full screen button at the top right of the room on a phone: ${JSON.stringify(fsRoom)}`);
     const keys = await page.locator('.room .dock .key').evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ w: Math.round(r.width), h: Math.round(r.height), top: Math.round(r.top), bottom: Math.round(r.bottom) })));
     assert.equal(keys.length, 5, 'five keys in the room');
     assert.ok(keys.every((r) => r.w === r.h && r.top === keys[0].top && r.bottom <= 780), `room keys are round, on one line and on screen: ${JSON.stringify(keys)}`);

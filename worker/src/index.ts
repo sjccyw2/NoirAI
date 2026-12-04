@@ -6,6 +6,7 @@
 //   POST /api/judge    ask whether a suspect just gave up their secret
 //   POST /api/talk     quiet mode: one typed exchange with a character
 //   POST /api/command  work out what the detective asked the partner to do
+//   POST /api/statements  write up who says they were where, from the player's own interviews
 //   POST /api/accuse   name the killer and get the verdict
 //   GET  /api/health   check the deployment
 
@@ -13,11 +14,13 @@ import { getCase } from './cases';
 import { RequestError, buildLiveSession } from './live';
 import {
   JUDGE_SCHEMA,
+  STATEMENTS_SCHEMA,
   commandInstructions,
   commandSchema,
   confessionTextInstructions,
   judgeInstructions,
   partnerTextInstructions,
+  statementsInstructions,
   suspectTextInstructions,
   trimHistory,
 } from './prompts';
@@ -33,6 +36,11 @@ import type {
   JudgeResponse,
   SessionRequest,
   SessionResponse,
+  Statement,
+  StatementsRequest,
+  StatementsResponse,
+  Conflict,
+  Turn,
 } from './types';
 
 const MAX_BODY_BYTES = 200_000;
@@ -256,6 +264,70 @@ async function handleCommand(request: Request, env: Env): Promise<CommandRespons
   return { action, suspectId };
 }
 
+const squash = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+/**
+ * Writes up the statements board: what each suspect has claimed, and which
+ * claims clash. The model sees the public case file and the conversations the
+ * player sends, never the solution, so the board can only show what was said.
+ */
+async function handleStatements(request: Request, env: Env): Promise<StatementsResponse> {
+  const body = await readJson<StatementsRequest>(request);
+  const scenario = getCase(body.caseId);
+  if (!scenario) throw new RequestError(404, 'Unknown case.');
+  const conversations: Record<string, Turn[]> = {};
+  for (const s of scenario.suspects) {
+    const turns = Array.isArray(body.conversations?.[s.id]) ? body.conversations[s.id] : [];
+    const kept = turns.filter((t) => t && (t.role === 'user' || t.role === 'assistant') && typeof t.text === 'string' && t.text.trim());
+    if (kept.some((t) => t.role === 'assistant')) conversations[s.id] = kept;
+  }
+  if (!Object.keys(conversations).length) return { statements: [], conflicts: [] };
+
+  const { status, data } = await openai(env, '/v1/responses', {
+    model: env.JUDGE_MODEL || 'gpt-6-luna',
+    instructions: statementsInstructions(scenario, conversations),
+    input: 'Write up the statements and any conflicts.',
+    reasoning: { effort: 'low' },
+    max_output_tokens: 4000,
+    text: { format: { type: 'json_schema', name: 'statements', strict: true, schema: STATEMENTS_SCHEMA(scenario) } },
+  });
+  if (status >= 300) throw upstreamError(status, data);
+
+  let parsed: { statements?: Omit<Statement, 'id'>[]; conflicts?: { a: number; b: number | null; exhibit: number | null; note: string }[] } = {};
+  try {
+    parsed = JSON.parse(outputText(data));
+  } catch {
+    parsed = {};
+  }
+  // Keep only entries for suspects who have actually spoken, and only quotes that really are their words.
+  const spoken = Object.fromEntries(Object.entries(conversations).map(([id, turns]) => [id, squash(turns.filter((t) => t.role === 'assistant').map((t) => t.text).join(' '))]));
+  const ids = new Map<number, string>();
+  const statements: Statement[] = [];
+  (parsed.statements ?? []).slice(0, 18).forEach((st, i) => {
+    if (!st || !(st.suspectId in spoken) || typeof st.claim !== 'string' || !st.claim.trim()) return;
+    const quote = typeof st.quote === 'string' && st.quote.trim() && spoken[st.suspectId].includes(squash(st.quote)) ? st.quote.trim().slice(0, 200) : '';
+    const id = `st${statements.length + 1}`;
+    ids.set(i, id);
+    statements.push({
+      id,
+      suspectId: st.suspectId,
+      when: String(st.when ?? '').trim().slice(0, 60),
+      minute: Number.isInteger(st.minute) && st.minute! >= 0 && st.minute! < 2880 ? st.minute : null,
+      claim: st.claim.trim().slice(0, 200),
+      quote,
+    });
+  });
+  const conflicts: Conflict[] = [];
+  for (const cf of (parsed.conflicts ?? []).slice(0, 6)) {
+    const a = ids.get(cf?.a);
+    const b = cf?.b === null ? null : ids.get(cf?.b);
+    const exhibit = Number.isInteger(cf?.exhibit) && cf.exhibit! >= 1 && cf.exhibit! <= scenario.crimeScene.clues.length ? cf.exhibit : null;
+    if (!a || b === undefined || a === b || (b === null && exhibit === null) || typeof cf.note !== 'string' || !cf.note.trim()) continue;
+    conflicts.push({ a, b, exhibit: b === null ? exhibit : null, note: cf.note.trim().slice(0, 240) });
+  }
+  return { statements, conflicts };
+}
+
 async function handleAccuse(request: Request): Promise<AccuseResponse> {
   const body = await readJson<AccuseRequest>(request);
   const scenario = getCase(body.caseId);
@@ -294,6 +366,7 @@ export default {
       if (pathname === '/api/judge') return json(await handleJudge(request, env), 200, cors);
       if (pathname === '/api/talk') return json(await handleTalk(request, env), 200, cors);
       if (pathname === '/api/command') return json(await handleCommand(request, env), 200, cors);
+      if (pathname === '/api/statements') return json(await handleStatements(request, env), 200, cors);
       if (pathname === '/api/accuse') return json(await handleAccuse(request), 200, cors);
       // Lets the game check an access code without spending anything.
       if (pathname === '/api/unlock') return json({ ok: true }, 200, cors);

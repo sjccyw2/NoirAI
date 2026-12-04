@@ -2,7 +2,7 @@
 // storage; the server keeps nothing.
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { AccuseResponse, SessionMode } from './shared';
+import type { AccuseResponse, Conflict, SessionMode, Statement } from './shared';
 
 export interface LogLine {
   id: string;
@@ -24,6 +24,8 @@ export interface CaseState {
   revealed: Record<string, string>;
   pressure: Record<string, number>;
   pins: Pin[];
+  /** The statements board in the notes: what each suspect has claimed and what clashes. */
+  board?: { /** which lines it was written up from */ basis: string; statements: Statement[]; conflicts: Conflict[] };
   result?: AccuseResponse;
 }
 
@@ -87,6 +89,9 @@ interface Store {
   /** How the player talks to characters: aloud, or by typing (quiet mode). */
   input: 'voice' | 'text';
   setInput: (input: 'voice' | 'text') => void;
+  /** Room tone and effects. */
+  sound: boolean;
+  setSound: (sound: boolean) => void;
   handoff: Handoff | null;
   setHandoff: (handoff: Handoff | null) => void;
   /** Go to a screen, adding it to the browser history. */
@@ -110,6 +115,8 @@ export const useStore = create<Store>()(
       cases: {},
       input: 'voice',
       setInput: (input) => set({ input }),
+      sound: true,
+      setSound: (sound) => set({ sound }),
       handoff: null,
       setHandoff: (handoff) => set({ handoff }),
       go: (view) => {
@@ -142,6 +149,6 @@ export const useStore = create<Store>()(
       unpin: (caseId, pinId) => get().patchCase(caseId, (c) => ({ ...c, pins: c.pins.filter((p) => p.id !== pinId) })),
       resetCase: (caseId) => set((s) => ({ cases: { ...s.cases, [caseId]: emptyCase() } })),
     }),
-    { name: 'noir-ai-v2', partialize: (s) => ({ cases: s.cases, input: s.input }) },
+    { name: 'noir-ai-v2', partialize: (s) => ({ cases: s.cases, input: s.input, sound: s.sound }) },
   ),
 );

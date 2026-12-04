@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { CASES } from '../src/cases';
 import { CASTING, voiceFor } from '../src/casting';
 import worker from '../src/index';
@@ -8,6 +8,7 @@ import {
   commandInstructions,
   commandSchema,
   partnerTextInstructions,
+  statementsInstructions,
   suspectActorInstructions,
   suspectDirectorInstructions,
   suspectTextInstructions,
@@ -121,6 +122,54 @@ describe('quiet mode and commands', () => {
   it('treats an empty remark as no command without calling the model', async () => {
     const res = await post('/api/command', { caseId: 'case_001', where: 'partner', utterance: '   ' }, { 'X-Noir-Key': 'letmein' });
     expect(await res.json()).toEqual({ action: 'none', suspectId: null });
+  });
+});
+
+describe('statements board', () => {
+  afterEach(() => vi.unstubAllGlobals());
+  const headers = { 'X-Noir-Key': 'letmein' };
+  const talk = { s_002: [{ role: 'user', text: 'Where were you?' }, { role: 'assistant', text: 'In the cargo hold until midnight, alone.' }] };
+
+  it('is written from the interviews and the public file only, never the solution', () => {
+    for (const c of CASES) {
+      const text = statementsInstructions(c, { [c.suspects[0].id]: [{ role: 'assistant', text: 'I was at home.' }] });
+      expect(text).toContain('I was at home.');
+      for (const s of c.suspects) for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive, s.timeline]) expect(text, `${c.id}/${s.id}`).not.toContain(hidden);
+    }
+  });
+
+  it('returns nothing, without calling the model, until a suspect has spoken', async () => {
+    const fetchSpy = vi.fn();
+    vi.stubGlobal('fetch', fetchSpy);
+    const res = await post('/api/statements', { caseId: 'case_001', conversations: { s_002: [{ role: 'user', text: 'Hello?' }] } }, headers);
+    expect(await res.json()).toEqual({ statements: [], conflicts: [] });
+    expect(fetchSpy).not.toHaveBeenCalled();
+  });
+
+  it('drops entries for people who have not spoken, quotes nobody said, and conflicts that point nowhere', async () => {
+    const answer = {
+      statements: [
+        { suspectId: 's_002', when: 'until midnight', minute: 1440, claim: 'Says he was alone in the cargo hold until midnight.', quote: 'In the cargo hold until midnight, alone.' },
+        { suspectId: 's_004', when: '11 PM', minute: 1380, claim: 'Says she was in the sleeper cabin.', quote: 'I was in the cabin.' }, // never questioned
+        { suspectId: 's_002', when: 'later', minute: null, claim: 'Says he saw nobody.', quote: 'I made this line up.' }, // not his words
+      ],
+      conflicts: [
+        { a: 0, b: 1, exhibit: null, note: 'Points at an entry that was dropped.' },
+        { a: 0, b: 2, exhibit: null, note: 'His two accounts differ.' },
+        { a: 0, b: null, exhibit: 99, note: 'No such exhibit.' },
+        { a: 2, b: null, exhibit: 1, note: 'Does not fit the glass.' },
+      ],
+    };
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ output_text: JSON.stringify(answer) }), { status: 200 })));
+    const out = (await (await post('/api/statements', { caseId: 'case_001', conversations: talk }, headers)).json()) as { statements: { id: string; suspectId: string; quote: string }[]; conflicts: unknown[] };
+    expect(out.statements.map((st) => [st.id, st.suspectId, st.quote])).toEqual([
+      ['st1', 's_002', 'In the cargo hold until midnight, alone.'],
+      ['st2', 's_002', ''],
+    ]);
+    expect(out.conflicts).toEqual([
+      { a: 'st1', b: 'st2', exhibit: null, note: 'His two accounts differ.' },
+      { a: 'st2', b: null, exhibit: 1, note: 'Does not fit the glass.' },
+    ]);
   });
 });
 

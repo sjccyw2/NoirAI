@@ -2,7 +2,7 @@
 // deployed one below; VITE_API_BASE replaces it at build time (local
 // development), and ?api=https://… replaces it for one device (testing).
 import { CASES } from './cases';
-import type { AccuseResponse, CommandRequest, CommandResponse, JudgeResponse, SessionRequest, SessionResponse, TalkRequest, TalkResponse, Turn } from './shared';
+import type { AccuseResponse, CommandRequest, CommandResponse, JudgeResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
 
 /** The deployed Worker. Not a secret: it only answers with the access code. */
 const DEPLOYED_API_BASE = 'https://noirai.oakaystudio.workers.dev';
@@ -86,6 +86,17 @@ export const api = {
     else if (/note that|write that down/.test(text)) action = 'pin';
     else if (req.where === 'suspect') action = 'partner';
     return Promise.resolve({ action, suspectId: action === 'question' || action === 'accuse' ? (named?.id ?? null) : null });
+  },
+  /** Who says they were where, and what clashes, written up from the player's own interviews. */
+  statements: (caseId: string, conversations: Record<string, Turn[]>): Promise<StatementsResponse> => {
+    if (!MOCK) return call<StatementsResponse>('/api/statements', { caseId, conversations });
+    // Mock mode: each questioned suspect's first answer becomes a claim, and the first two clash.
+    const statements = Object.entries(conversations)
+      .map(([suspectId, turns]) => ({ suspectId, line: turns.find((t) => t.role === 'assistant')?.text ?? '' }))
+      .filter((x) => x.line)
+      .map((x, i) => ({ id: `st${i + 1}`, suspectId: x.suspectId, when: `11:${String(i * 10).padStart(2, '0')} PM`, minute: 1380 + i * 10, claim: `Says: ${x.line.slice(0, 60)}`, quote: x.line.slice(0, 160) }));
+    const conflicts = statements.length > 1 ? [{ a: 'st1', b: 'st2', exhibit: null, note: 'These two accounts cannot both be true (mock mode).' }] : [];
+    return new Promise((resolve) => setTimeout(() => resolve({ statements, conflicts }), 200));
   },
   judge: (caseId: string, suspectId: string, exchange: Turn[]): Promise<JudgeResponse> => {
     if (MOCK) {

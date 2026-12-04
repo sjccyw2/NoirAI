@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { CASES, PARTNER_FIRST, asset, caseNumber } from '../cases';
 import { useStore } from '../store';
-import { Icon } from '../ui';
+import { canFullScreen, Corner, Icon } from '../ui';
 
 /** The cover: a title screen with a menu, as a game has. The case files are a place you go to. */
 export function Home() {
@@ -35,6 +35,8 @@ export function Home() {
       <div className="cover-art" style={{ backgroundImage: `url("${asset('art/hero.webp')}")` }} />
       <div className="cover-rain" aria-hidden="true" />
       <div className="cover-shade" />
+
+      <div className="cover-corner"><Corner /></div>
 
       <div className="cover-body">
         <h1 className="wordmark">Noir AI</h1>
@@ -75,6 +77,10 @@ export function Home() {
               <li><strong>Think it through with {PARTNER_FIRST}.</strong> Your partner knows only what you know, but he is good at spotting what does not add up. You can also tell him what to do: "{PARTNER_FIRST}, bring me the doctor."</li>
               <li><strong>Name the killer.</strong> You get one accusation per case.</li>
             </ol>
+            {/* A phone browser that cannot fill the screen can still run the game without its bars, from the Home Screen. */}
+            {!canFullScreen() && !matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches && (
+              <p className="howto-tip typed">To play full screen on an iPhone, tap Share, then "Add to Home Screen", and open the game from there.</p>
+            )}
             <button className="btn btn-ink" onClick={() => setHelp(false)}>Close</button>
           </div>
         </div>

@@ -7,6 +7,8 @@ import { Home } from './screens/Home';
 import { Room } from './screens/Room';
 import { Verdict } from './screens/Verdict';
 import { caseById } from './cases';
+import { installKeys } from './keys';
+import { ambience, bedFor, installSound, play, setSoundEnabled } from './sound';
 import { useStore, viewOf } from './store';
 
 type Gate = 'checking' | 'open' | 'locked' | 'unconfigured' | 'unreachable';
@@ -25,6 +27,43 @@ export function App() {
     window.addEventListener('popstate', sync);
     return () => window.removeEventListener('popstate', sync);
   }, []);
+
+  // Sound follows the game without the screens having to ask for it: the room
+  // tone changes with the place, keys clack, paper slides, and the moments
+  // that matter (a secret given up, a verdict) get their own cue.
+  const sound = useStore((s) => s.sound);
+  const input = useStore((s) => s.input);
+  useEffect(() => {
+    installSound();
+    const removeKeys = installKeys();
+    // Watch the case files for the two events worth a cue.
+    const stop = useStore.subscribe((now, before) => {
+      for (const [id, c] of Object.entries(now.cases)) {
+        const was = before.cases[id];
+        if (Object.keys(c.revealed).length > Object.keys(was?.revealed ?? {}).length) play('reveal', 0.3);
+        if (c.pins.length > (was?.pins.length ?? 0)) play('pin');
+        if (c.result && !was?.result) {
+          play('stamp', 0.5);
+          play(c.result.correct ? 'solved' : 'failed', 1.1);
+        }
+      }
+    });
+    return () => {
+      removeKeys();
+      stop();
+    };
+  }, []);
+  useEffect(() => setSoundEnabled(sound), [sound]);
+  useEffect(() => {
+    if (view.name === 'home' || view.name === 'files') ambience('rain', 0.5);
+    // Under a live microphone the tape hiss stays very low, so it is never mistaken for someone speaking.
+    else if (view.name === 'room') ambience('tape', input === 'voice' ? 0.12 : 0.4);
+    else ambience(bedFor(view.caseId), 0.45);
+  }, [view, input]);
+  useEffect(() => {
+    if (view.name === 'room') play('door', 0.05);
+    else if (view.name !== 'home') play('paper', 0.05);
+  }, [view]);
 
   useEffect(() => {
     if (MOCK) return;
