@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { ApiError, api } from '../api';
 import { PARTNER, PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait } from '../cases';
 import { useStore } from '../store';
-import { Icon, Report } from '../ui';
+import { Icon, Key, Report, Zoomable } from '../ui';
 
 const PRESSURE = ['Questioned', 'Uneasy', 'Rattled', 'Broken'];
 
@@ -77,7 +77,9 @@ export function Board({ caseId }: { caseId: string }) {
             <section className="scene" aria-label="The scene">
               <figure className="print scene-photo">
                 <img className="prop prop-clip" src={asset('art/paperclip.webp')} alt="" />
-                <img src={asset(c.crimeScene.image)} alt={`The scene: ${c.crimeScene.location}`} />
+                <Zoomable src={asset(c.crimeScene.image)} alt={`The scene: ${c.crimeScene.location}`}>
+                  <img src={asset(c.crimeScene.image)} alt="" />
+                </Zoomable>
                 <figcaption className="typed">Scene as found</figcaption>
               </figure>
               <div className="sheet scene-form">
@@ -149,6 +151,15 @@ export function Board({ caseId }: { caseId: string }) {
             </aside>
           </div>
         </div>
+      </div>
+
+      {/* On a phone the three actions live in a dock at the bottom, within reach of a thumb. */}
+      <div className="dock dock-fixed" role="group" aria-label="Case actions">
+        <Key icon="file" label="Briefing" title="Case briefing" onClick={() => setReading(true)} />
+        <Key label={PARTNER_FIRST} title={`Ask ${PARTNER_FIRST}`} onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
+          <img src={asset(partnerPortrait(caseId))} alt="" />
+        </Key>
+        <Key icon="accuse" label="Accuse" title="Name the killer" tone="oxblood" onClick={() => setAccusing(true)} />
       </div>
 
       {reading && (

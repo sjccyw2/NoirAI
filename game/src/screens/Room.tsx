@@ -5,7 +5,7 @@ import { type Conversation, LiveSession, type LiveStatus } from '../live/session
 import { TextSession } from '../live/text';
 import type { CommandResponse, Progress, SessionMode, Turn } from '../shared';
 import { useStore } from '../store';
-import { Icon } from '../ui';
+import { Icon, Key } from '../ui';
 
 interface Props {
   caseId: string;
@@ -300,7 +300,6 @@ export function Room({ caseId, characterId, mode }: Props) {
       <div className="room-shade" />
 
       <header className="room-head">
-        <button className="btn btn-glass" onClick={leave}><Icon name="back" />{leaveLabel}</button>
         <p className={`recorder recorder-${thinking && !ended ? 'thinking' : typing && !ended ? 'standby' : status}`} role="status">
           <span className="recorder-dot" aria-hidden="true" />
           <span>{statusLabel}</span>
@@ -359,18 +358,18 @@ export function Room({ caseId, characterId, mode }: Props) {
             {typing && <button className="btn btn-lamp" type="submit" disabled={ended || thinking || !draft.trim()}>Ask</button>}
           </form>
         )}
-        {!typing && (
-          <button className={`btn btn-glass ${muted ? 'is-on' : ''}`} aria-pressed={muted} disabled={ended} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }}>
-            <Icon name={muted ? 'micOff' : 'mic'} />{muted ? 'Turn microphone on' : 'Mute microphone'}
-          </button>
-        )}
-        {mode === 'interrogation' && (
-          <button className="btn btn-glass" disabled={ended} onClick={() => setDrawer(drawer === 'evidence' ? null : 'evidence')}><Icon name="folder" />Show evidence</button>
-        )}
-        <button className="btn btn-glass" onClick={() => setDrawer(drawer === 'transcript' ? null : 'transcript')}><Icon name="list" />Transcript</button>
-        <button className="btn btn-glass" onClick={() => switchInput(typing ? 'voice' : 'text')}>
-          <Icon name={typing ? 'mic' : 'keys'} />{typing ? 'Speak instead' : 'Type instead'}
-        </button>
+        {/* The controls: round keys with their names underneath, like a phone call. */}
+        <div className="dock">
+          {!typing && (
+            <Key icon={muted ? 'micOff' : 'mic'} label={muted ? 'Unmute' : 'Mute'} title={muted ? 'Turn microphone on' : 'Mute microphone'} on={muted} disabled={ended} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }} />
+          )}
+          {mode === 'interrogation' && (
+            <Key icon="folder" label="Evidence" title="Show evidence" on={drawer === 'evidence'} disabled={ended} onClick={() => setDrawer(drawer === 'evidence' ? null : 'evidence')} />
+          )}
+          <Key icon="list" label="Transcript" on={drawer === 'transcript'} onClick={() => setDrawer(drawer === 'transcript' ? null : 'transcript')} />
+          <Key icon={typing ? 'mic' : 'keys'} label={typing ? 'Speak' : 'Type'} title={typing ? 'Speak instead' : 'Type instead'} onClick={() => switchInput(typing ? 'voice' : 'text')} />
+          <Key icon="leave" label="Leave" title={leaveLabel} tone="oxblood" onClick={leave} />
+        </div>
       </footer>
 
       {toast && <p className="toast" role="status">{toast}</p>}

@@ -1,8 +1,8 @@
 // Small shared pieces: icons, the briefing narration player and the typed report.
 import { useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { asset, caseNumber } from './cases';
 import { LiveSession } from './live/session';
-import { useStore } from './store';
 import type { PublicCase } from './shared';
 
 const PATHS: Record<string, string> = {
@@ -18,6 +18,9 @@ const PATHS: Record<string, string> = {
   pin: 'M12 17v4M8 4h8l-1 6 3 3v2H6v-2l3-3z',
   keys: 'M3 7h18v10H3zM7 11h.01M11 11h.01M15 11h.01M8 14h8',
   help: 'M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z',
+  zoom: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4.1-4.1M11 8v6M8 11h6',
+  leave: 'M10 4H5v16h5M14 8l4 4-4 4M18 12H9',
+  accuse: 'M9.5 4h5v4.5l2.5 4.5H7l2.5-4.5zM6 16.5h12M5 20h14',
 };
 
 export function Icon({ name, filled }: { name: keyof typeof PATHS; filled?: boolean }) {
@@ -28,30 +31,92 @@ export function Icon({ name, filled }: { name: keyof typeof PATHS; filled?: bool
   );
 }
 
+/**
+ * A round control with its name underneath, like the buttons on a phone call.
+ * Styled as a typewriter key: it sits proud of the surface and sinks when pressed.
+ */
+export function Key(props: {
+  label: string;
+  /** Full name for screen readers when the visible label is short. */
+  title?: string;
+  icon?: keyof typeof PATHS;
+  tone?: 'oxblood';
+  on?: boolean;
+  disabled?: boolean;
+  onClick: () => void;
+  children?: React.ReactNode;
+}) {
+  return (
+    <span className="key-wrap">
+      <button
+        className={`key ${props.tone ? `key-${props.tone}` : ''} ${props.on ? 'is-on' : ''}`}
+        aria-label={props.title ?? props.label}
+        aria-pressed={props.on}
+        disabled={props.disabled}
+        onClick={props.onClick}
+      >
+        {props.children ?? (props.icon && <Icon name={props.icon} />)}
+      </button>
+      <span className="key-label" aria-hidden="true">{props.label}</span>
+    </span>
+  );
+}
+
+/** A photograph that can be picked up for a closer look. */
+export function Zoomable({ src, alt, children }: { src: string; alt: string; children: React.ReactNode }) {
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    if (!open) return;
+    // Escape puts the photograph down, and only the photograph: a sheet open underneath stays open.
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      e.stopPropagation();
+      setOpen(false);
+    };
+    window.addEventListener('keydown', onKey, true);
+    return () => window.removeEventListener('keydown', onKey, true);
+  }, [open]);
+  return (
+    <>
+      <button className="zoomable" onClick={() => setOpen(true)} aria-label={`Look closer: ${alt}`}>
+        {children}
+        <span className="zoom-hint" aria-hidden="true"><Icon name="zoom" /></span>
+      </button>
+      {open &&
+        // Rendered at the top of the page: the print it came from is tilted, which would otherwise trap it inside the frame.
+        createPortal(
+          <div className="lightbox" role="dialog" aria-modal="true" aria-label={alt} onClick={() => setOpen(false)}>
+            {/* On an upright phone the print is shown tall and wider than the screen, to be dragged across; it starts on its middle. */}
+            <div className="lightbox-pan" ref={(el) => void (el && (el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2))}>
+              <img src={src} alt={alt} onLoad={(e) => { const el = e.currentTarget.parentElement!; el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2; }} />
+            </div>
+            <p className="lightbox-hint typed" aria-hidden="true">Drag to look around</p>
+            <button className="btn btn-quiet lightbox-close" autoFocus onClick={() => setOpen(false)}><Icon name="close" />Close</button>
+          </div>,
+          document.body,
+        )}
+    </>
+  );
+}
+
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
 /**
- * Reads the briefing aloud. If the case has a recording it is played as a file.
- * Otherwise the live voice model reads it: a session that is given no
- * microphone, told to read word for word, and closed when it reaches the end,
- * so it behaves as a reader and never as a conversation.
+ * Reads the briefing aloud when the player asks for it; it never starts by
+ * itself. If the case has a recording it is played as a file. Otherwise the
+ * live voice model reads it: a session that is given no microphone, told to
+ * read word for word, and closed when it reaches the end, so it behaves as a
+ * reader and never as a conversation.
  */
-export function Narration({ c, autoPlay }: { c: PublicCase; autoPlay?: boolean }) {
-  const quiet = useStore((s) => s.input) === 'text';
-  const play = autoPlay && !quiet;
-  return c.narration ? <Recording src={c.narration} autoPlay={play} /> : <LiveReader c={c} autoPlay={play} />;
+export function Narration({ c }: { c: PublicCase }) {
+  return c.narration ? <Recording src={c.narration} /> : <LiveReader c={c} />;
 }
 
-function Recording({ src, autoPlay }: { src: string; autoPlay?: boolean }) {
+function Recording({ src }: { src: string }) {
   const audio = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
   const [time, setTime] = useState(0);
   const [length, setLength] = useState(0);
-
-  useEffect(() => {
-    // Browsers may refuse to start sound without a tap; the play button then does it.
-    if (autoPlay) void audio.current?.play().catch(() => undefined);
-  }, [autoPlay]);
 
   const toggle = () => (audio.current?.paused ? void audio.current.play().catch(() => undefined) : audio.current?.pause());
 
@@ -87,7 +152,7 @@ function Recording({ src, autoPlay }: { src: string; autoPlay?: boolean }) {
 
 type ReaderState = 'idle' | 'connecting' | 'reading' | 'done' | 'error';
 
-function LiveReader({ c, autoPlay }: { c: PublicCase; autoPlay?: boolean }) {
+function LiveReader({ c }: { c: PublicCase }) {
   const [state, setState] = useState<ReaderState>('idle');
   const [detail, setDetail] = useState('');
   const [progress, setProgress] = useState(0);
@@ -151,11 +216,8 @@ function LiveReader({ c, autoPlay }: { c: PublicCase; autoPlay?: boolean }) {
     }, 500);
   };
 
-  useEffect(() => {
-    if (autoPlay) start();
-    return () => stop();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
+  // Leaving the page hangs up on the narrator.
+  useEffect(() => () => stop(), []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const busy = state === 'connecting' || state === 'reading';
   const label =
@@ -176,7 +238,7 @@ function LiveReader({ c, autoPlay }: { c: PublicCase; autoPlay?: boolean }) {
 }
 
 /** The typed incident report: the whole briefing, shown at once. */
-export function Report({ c, autoPlay }: { c: PublicCase; autoPlay?: boolean }) {
+export function Report({ c }: { c: PublicCase }) {
   return (
     <article className="sheet report">
       <img className="prop prop-coffee" src={asset('art/coffee.webp')} alt="" />
@@ -187,7 +249,9 @@ export function Report({ c, autoPlay }: { c: PublicCase; autoPlay?: boolean }) {
       </header>
       <figure className="print report-photo">
         <img className="prop prop-tape" src={asset('art/tape.webp')} alt="" />
-        <img src={asset(c.crimeScene.image)} alt={`The scene: ${c.crimeScene.location}`} />
+        <Zoomable src={asset(c.crimeScene.image)} alt={`The scene: ${c.crimeScene.location}`}>
+          <img src={asset(c.crimeScene.image)} alt="" />
+        </Zoomable>
       </figure>
       <dl className="form">
         <div><dt>Victim</dt><dd>{c.crimeScene.victimName}</dd></div>
@@ -195,7 +259,7 @@ export function Report({ c, autoPlay }: { c: PublicCase; autoPlay?: boolean }) {
         <div><dt>Found at</dt><dd>{c.crimeScene.location}</dd></div>
         <div><dt>Cause</dt><dd>{c.crimeScene.causeOfDeath}</dd></div>
       </dl>
-      <Narration c={c} autoPlay={autoPlay} />
+      <Narration c={c} />
       <div className="report-body">
         {c.introText.split(/\n+/).map((p, i) => <p key={i}>{p}</p>)}
       </div>
