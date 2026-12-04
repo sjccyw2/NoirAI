@@ -6,6 +6,7 @@
 //   POST /api/judge    ask whether a suspect just gave up their secret
 //   POST /api/talk     quiet mode: one typed exchange with a character
 //   POST /api/command  work out what the detective asked the partner to do
+//   POST /api/gathering   the last scene: what the suspects say as the detective lays out the case
 //   POST /api/statements  write up who says they were where, from the player's own interviews
 //   POST /api/accuse   name the killer and get the verdict
 //   GET  /api/health   check the deployment
@@ -13,11 +14,13 @@
 import { getCase } from './cases';
 import { RequestError, buildLiveSession } from './live';
 import {
+  GATHERING_SCHEMA,
   JUDGE_SCHEMA,
   STATEMENTS_SCHEMA,
   commandInstructions,
   commandSchema,
   confessionTextInstructions,
+  gatheringInstructions,
   judgeInstructions,
   partnerTextInstructions,
   statementsInstructions,
@@ -32,6 +35,10 @@ import type {
   TalkRequest,
   TalkResponse,
   Env,
+  GatherLine,
+  GatherRequest,
+  GatherResponse,
+  GatherState,
   JudgeRequest,
   JudgeResponse,
   SessionRequest,
@@ -264,6 +271,95 @@ async function handleCommand(request: Request, env: Env): Promise<CommandRespons
   return { action, suspectId };
 }
 
+/**
+ * One beat of the gathering. The stage director (a text model that holds the
+ * solution) writes what is said in reply to the detective; the score it keeps
+ * is checked and combined here, so that things once established stay
+ * established and the outcome follows from the facts of the case rather than
+ * from the model's say-so.
+ */
+async function handleGathering(request: Request, env: Env): Promise<GatherResponse> {
+  const body = await readJson<GatherRequest>(request);
+  const scenario = getCase(body.caseId);
+  if (!scenario) throw new RequestError(404, 'Unknown case.');
+  const ids = scenario.suspects.map((s) => s.id);
+  const killer = scenario.killerId;
+  const event = body.event;
+  if (!event || !['open', 'say', 'accuse', 'close'].includes(event.type)) throw new RequestError(400, 'Unknown event.');
+
+  const before: GatherState = {
+    cleared: [...new Set((Array.isArray(body.state?.cleared) ? body.state.cleared : []).filter((id) => ids.includes(id) && id !== killer))],
+    accused: ids.includes(body.state?.accused ?? '') ? body.state.accused : null,
+    why: body.state?.why === true,
+    how: body.state?.how === true,
+  };
+  const found = (Array.isArray(body.found) ? body.found : []).filter((id) => ids.includes(id));
+  const transcript: GatherLine[] = (Array.isArray(body.transcript) ? body.transcript : [])
+    .filter((l) => l && typeof l.text === 'string' && l.text.trim() && (l.speaker === 'detective' || l.speaker === 'conan' || ids.includes(l.speaker)))
+    .slice(-60)
+    .map((l) => ({ speaker: l.speaker, text: l.text.trim().slice(0, 600) }));
+
+  let safeEvent = event;
+  if (event.type === 'say') {
+    const text = typeof event.text === 'string' ? event.text.trim().slice(0, 1500) : '';
+    if (!text) throw new RequestError(400, 'Nothing was said.');
+    safeEvent = { type: 'say', text, to: ids.includes(event.to ?? '') ? event.to : null };
+  } else if (event.type === 'accuse') {
+    if (!ids.includes(event.suspectId)) throw new RequestError(404, 'Unknown character.');
+    if (before.accused) throw new RequestError(400, 'Someone has already been accused.');
+  } else if (event.type === 'close') {
+    if (before.accused !== killer) throw new RequestError(400, 'There is nothing to close.');
+  }
+
+  const { status, data } = await openai(env, '/v1/responses', {
+    model: env.TEXT_MODEL || 'gpt-6.2-sol',
+    instructions: gatheringInstructions(scenario, found, before, transcript, safeEvent),
+    input: 'Write this beat.',
+    reasoning: { effort: 'low' },
+    max_output_tokens: 1500,
+    text: { verbosity: 'low', format: { type: 'json_schema', name: 'beat', strict: true, schema: GATHERING_SCHEMA(scenario) } },
+  });
+  if (status >= 300) throw upstreamError(status, data);
+  let beat: { addressed?: string | null; lines?: GatherLine[]; cleared?: string[]; why?: boolean; how?: boolean; naming?: string | null; breaks?: boolean } = {};
+  try {
+    beat = JSON.parse(outputText(data));
+  } catch {
+    beat = {};
+  }
+
+  const lines = (beat.lines ?? [])
+    .filter((l) => l && (l.speaker === 'conan' || ids.includes(l.speaker)) && typeof l.text === 'string' && l.text.trim())
+    .slice(0, 3)
+    // A stray stage direction or quotation mark is not part of what is said.
+    .map((l) => ({ speaker: l.speaker, text: l.text.replace(/\*[^*]*\*|\([^)]*\)/g, ' ').replace(/^["“]|["”]$/g, '').replace(/\s+/g, ' ').trim().slice(0, 400) }))
+    .filter((l) => l.text);
+
+  const scored = event.type === 'say';
+  const state: GatherState = {
+    // Only what the detective says can clear someone or establish the case; other events leave the score alone.
+    cleared: scored ? [...new Set([...before.cleared, ...(beat.cleared ?? []).filter((id) => ids.includes(id) && id !== killer)])] : before.cleared,
+    accused: event.type === 'accuse' ? event.suspectId : before.accused,
+    why: before.why || (scored && beat.why === true),
+    how: before.how || (scored && beat.how === true),
+  };
+  let outcome: GatherResponse['outcome'] = 'continue';
+  if (event.type === 'close') outcome = 'unproven';
+  else if (state.accused && state.accused !== killer) outcome = 'wrong';
+  else if (state.accused === killer && state.why && state.how) outcome = 'broken';
+
+  // Naming someone starts the accusation; it only counts once the detective confirms it.
+  const naming = scored && !before.accused && ids.includes(beat.naming ?? '') ? beat.naming! : null;
+  return {
+    // The accused answers once the accusation is confirmed, not before, so the moment is played once.
+    // Until then only Conan speaks, to ask whether the detective means it.
+    lines: naming ? lines.filter((l) => l.speaker === 'conan').slice(0, 1) : lines,
+    spotlight: naming ?? (event.type === 'accuse' ? event.suspectId : scored && ids.includes(beat.addressed ?? '') ? beat.addressed! : null),
+    naming,
+    state,
+    outcome,
+  };
+}
+
 const squash = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
 /**
@@ -366,6 +462,7 @@ export default {
       if (pathname === '/api/judge') return json(await handleJudge(request, env), 200, cors);
       if (pathname === '/api/talk') return json(await handleTalk(request, env), 200, cors);
       if (pathname === '/api/command') return json(await handleCommand(request, env), 200, cors);
+      if (pathname === '/api/gathering') return json(await handleGathering(request, env), 200, cors);
       if (pathname === '/api/statements') return json(await handleStatements(request, env), 200, cors);
       if (pathname === '/api/accuse') return json(await handleAccuse(request), 200, cors);
       // Lets the game check an access code without spending anything.

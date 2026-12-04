@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ApiError, api } from '../api';
+import { api } from '../api';
 import { PARTNER, PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait } from '../cases';
 import type { Turn } from '../shared';
 import { useStore } from '../store';
@@ -16,10 +16,7 @@ export function Board({ caseId }: { caseId: string }) {
   const patchCase = useStore((s) => s.patchCase);
   const unpin = useStore((s) => s.unpin);
   const [reading, setReading] = useState(false);
-  const [accusing, setAccusing] = useState(false);
-  const [choice, setChoice] = useState<string | null>(null);
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState('');
+  const [gathering, setGathering] = useState(false);
 
   // Arriving here by a link or reload counts as having opened the file.
   useEffect(() => {
@@ -27,25 +24,11 @@ export function Board({ caseId }: { caseId: string }) {
   }, [caseId, patchCase, state.briefed]);
 
   useEffect(() => {
-    if (!reading && !accusing) return;
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && (setReading(false), setAccusing(false));
+    if (!reading && !gathering) return;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && (setReading(false), setGathering(false));
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [reading, accusing]);
-
-  async function accuse() {
-    if (!choice) return;
-    setBusy(true);
-    setError('');
-    try {
-      const result = await api.accuse(caseId, choice);
-      patchCase(caseId, (s) => ({ ...s, result }));
-      go({ name: 'verdict', caseId });
-    } catch (err) {
-      setError(err instanceof ApiError ? err.message : 'The accusation could not be filed. Try again.');
-      setBusy(false);
-    }
-  }
+  }, [reading, gathering]);
 
   // The statements board is written up from the interviews whenever they have moved on since it was last done.
   const basis = c.suspects.map((s) => (state.log[s.id] ?? []).filter((l) => l.role === 'assistant').length).join('.');
@@ -89,7 +72,7 @@ export function Board({ caseId }: { caseId: string }) {
             <img src={asset(partnerPortrait(caseId))} alt="" />
             Ask {PARTNER_FIRST}
           </button>
-          <button className="btn btn-stamp" onClick={() => setAccusing(true)}>Name the killer</button>
+          <button className="btn btn-stamp" onClick={() => setGathering(true)}>Gather the suspects</button>
         </div>
         <Corner />
       </nav>
@@ -239,7 +222,7 @@ export function Board({ caseId }: { caseId: string }) {
         <Key label={PARTNER_FIRST} title={`Ask ${PARTNER_FIRST}`} onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
           <img src={asset(partnerPortrait(caseId))} alt="" />
         </Key>
-        <Key icon="accuse" label="Accuse" title="Name the killer" tone="oxblood" onClick={() => setAccusing(true)} />
+        <Key icon="accuse" label="Gather" title="Gather the suspects" tone="oxblood" onClick={() => setGathering(true)} />
       </div>
 
       {reading && (
@@ -251,28 +234,23 @@ export function Board({ caseId }: { caseId: string }) {
         </div>
       )}
 
-      {accusing && (
-        <div className="overlay" role="dialog" aria-modal="true" aria-labelledby="h-accuse" onClick={(e) => e.target === e.currentTarget && setAccusing(false)}>
+      {gathering && (
+        <div className="overlay" role="dialog" aria-modal="true" aria-labelledby="h-gather" onClick={(e) => e.target === e.currentTarget && setGathering(false)}>
           <div className="sheet warrant">
-            <p className="typed-label">Warrant of arrest</p>
-            <h2 id="h-accuse" className="report-title">Who killed {c.crimeScene.victimName}?</h2>
-            <p className="typed">You get one accusation. It closes the case, right or wrong.</p>
-            <ul className="accuse-list">
-              {c.suspects.map((s) => (
-                <li key={s.id}>
-                  <button className={`accuse-pick print ${choice === s.id ? 'is-picked' : ''}`} aria-pressed={choice === s.id} onClick={() => setChoice(s.id)}>
-                    <img src={asset(s.portrait)} alt="" />
-                    <span>{s.name}</span>
-                  </button>
-                </li>
-              ))}
-            </ul>
-            {error && <p role="alert" className="form-error">{error}</p>}
+            <p className="typed-label">Summons</p>
+            <h2 id="h-gather" className="report-title">Gather the suspects</h2>
+            <p className="typed">
+              All {c.suspects.length} are brought into one room and the door is shut. Then it is yours to lay out, to their faces:
+            </p>
+            <ol className="summons typed">
+              <li>what each of them was hiding,</li>
+              <li>how {c.crimeScene.victimName} was killed, and why,</li>
+              <li>and which of them did it.</li>
+            </ol>
+            <p className="typed">You can send them away and keep investigating at any time, until you accuse someone. An accusation closes the case, right or wrong.</p>
             <div className="warrant-actions">
-              <button className="btn btn-ink" onClick={() => { setAccusing(false); setChoice(null); }}>Keep investigating</button>
-              <button className="btn btn-stamp" disabled={!choice || busy} onClick={accuse}>
-                {choice ? `Accuse ${c.suspects.find((s) => s.id === choice)!.name}` : 'Choose a suspect'}
-              </button>
+              <button className="btn btn-ink" onClick={() => setGathering(false)}>Keep investigating</button>
+              <button className="btn btn-stamp" onClick={() => go({ name: 'gathering', caseId })}>Bring them in</button>
             </div>
           </div>
         </div>

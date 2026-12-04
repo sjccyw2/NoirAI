@@ -168,18 +168,54 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: 'Speak instead' }).click();
     await page.getByText('Listening').waitFor();
 
-    // Naming the killer entirely by voice, with a spoken confirmation.
-    await say("Conan, I'm ready to name the killer.");
-    await page.getByText(/Naming the killer: say who/).waitFor();
-    await say('The doctor. Vane.');
-    await page.getByText(/Accusing Dr. Silas Vane/).waitFor();
-    await shot('7-accusing');
-    await say('Not yet.');
-    await page.getByText(/Accusing Dr. Silas Vane/).waitFor({ state: 'detached' });
-    await say('I want to accuse Vane.');
-    await page.getByText(/Accusing Dr. Silas Vane/).waitFor();
-    await say('Yes, I am sure.');
+    // The gathering, called by voice: Conan brings every suspect into one room.
+    await say("Conan, let's bring the suspects in.");
+    // In the room the detective speaks once the others have finished: the microphone is closed while they talk.
+    const address = async (text) => {
+      await page.getByText('The floor is yours').waitFor();
+      await say(text);
+    };
+    await page.getByRole('list', { name: 'The suspects' }).waitFor();
+    await page.getByText('Everyone is here, boss').waitFor();
+    await page.getByText('Must you keep us here').waitFor();
+    await page.getByText(/Lay it out for them/).waitFor();
+    assert.equal(await page.locator('.parade li').count(), 5, 'all five suspects are in the room');
+    await shot('7-gathering');
+    // Stating what an innocent suspect was hiding gets it admitted in front of everyone.
+    await address('Mary, you lied to me. You were hiding something.');
+    await page.getByText(/It is true. But I never laid a hand on him/).waitFor();
+    await page.getByText('Secrets out: 1 of 4').waitFor();
+    assert.match(await page.locator('.parade li.is-cleared').innerText(), /Connell/, 'Mary is marked as having given up her secret');
+    // Tapping a face turns the lamp on them: the next thing said is said to them.
+    await page.locator('.parade li.is-speaking').waitFor({ state: 'detached' }); // while someone is speaking the lamp stays on them
+    await page.getByRole('button', { name: /Arthur Pendelton/ }).click();
+    assert.match(await page.locator('.parade li.is-lit').innerText(), /Pendelton/, 'the lamp is on Arthur');
+    await page.getByText(/You are facing/).waitFor();
+    // The method and the motive are ticked off as they are shown.
+    await address('Here is how it was done: poison in the brandy.');
+    await page.locator('.docket .is-made', { hasText: 'How it was done' }).waitFor();
+    await address('And why? Because he was about to be ruined.');
+    await page.locator('.docket .is-made', { hasText: 'Why' }).waitFor();
+    await shot('7a-gathering-case-made');
+    // Naming someone is asked back before it counts; "not yet" withdraws it.
+    await address('It was you, Vane. You killed him.');
+    await page.getByText(/You are accusing Dr. Silas Vane of murder/).waitFor();
+    await page.getByText('Is that your accusation, boss?').waitFor();
+    assert.match(await page.locator('.parade li.is-accused').innerText(), /Vane/, 'the lamp and the stamp are on the doctor');
+    await shot('7b-accusing');
+    await address('Not yet.');
+    await page.getByText(/You are accusing Dr. Silas Vane/).waitFor({ state: 'detached' });
+    await address('Doctor Vane, you killed him.');
+    await page.getByText(/You are accusing Dr. Silas Vane/).waitFor();
+    await address('Yes, I am sure.');
+    // Accused with the how and the why already shown, the killer breaks, and the case closes.
+    await page.getByText('Enough. Yes. It was me.').waitFor();
+    await shot('7c-confession');
     await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+    await page.getByText('Sound', { exact: true }).waitFor();
+    await page.getByText(/Brought the others' secrets into the open: 1 of 4/).waitFor();
+    const scene = await page.evaluate(() => globalThis.__sounds);
+    for (const cue of ['lamp', 'stir', 'point', 'accusation']) assert.ok(scene.includes(cue), `the gathering played ${cue}: ${scene.slice(-30).join(' ')}`);
     const cues = await page.evaluate(() => globalThis.__sounds);
     assert.ok(cues.includes('stamp') && (cues.includes('solved') || cues.includes('failed')), `the verdict has its stamp and its chord: ${cues.slice(-8).join(' ')}`);
     await shot('8-verdict');
@@ -222,15 +258,62 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.keyboard.press('Escape');
     await page.keyboard.press('Escape');
     await page.getByRole('dialog').waitFor({ state: 'detached' });
-    await page.getByRole('button', { name: 'Name the killer' }).click();
-    await shot('9c-warrant-mobile');
-    await page.keyboard.press('Escape');
-    await page.getByRole('dialog').waitFor({ state: 'detached' });
+    // The gathering on a phone, by touch: turn to someone, accuse them, and be wrong.
+    await page.getByRole('button', { name: 'Gather the suspects' }).click();
+    await page.getByRole('dialog', { name: 'Gather the suspects' }).waitFor();
+    await shot('9c-summons-mobile');
+    await page.getByRole('button', { name: 'Bring them in' }).click();
+    await page.getByText(/Lay it out for them/).waitFor();
     await page.getByRole('button', { name: /Mary O'Connell/ }).click();
+    await page.waitForTimeout(450); // the frames settle into their new widths
+    await shot('9d-gathering-mobile');
+    const heads = await page.locator('.parade-head').evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ w: Math.round(r.width), h: Math.round(r.height), left: Math.round(r.left), right: Math.round(r.right) })));
+    assert.ok(heads.length === 5 && heads.every((r) => r.w >= 36 && r.h >= 150 && r.left >= 0 && r.right <= 390), `five faces fit across a phone: ${JSON.stringify(heads)}`);
+    await page.waitForFunction(() => !document.querySelector('.is-up, .is-down'));
+    const gkeys = await page.locator('.gathering .dock .key').evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ w: Math.round(r.width), h: Math.round(r.height), top: Math.round(r.top), bottom: Math.round(r.bottom) })));
+    assert.ok(gkeys.length === 4 && gkeys.every((r) => r.w === r.h && r.top === gkeys[0].top && r.bottom <= 780), `gathering keys are round, on one line and on screen: ${JSON.stringify(gkeys)}`);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1), false, 'no sideways scrolling in the gathering on a phone');
+    await page.getByRole('button', { name: "Accuse Mary O'Connell" }).click();
+    await page.getByText(/You are accusing Mary O'Connell of murder/).waitFor();
+    await shot('9e-accusing-mobile');
+    await page.getByRole('button', { name: /Yes, I accuse/ }).click();
+    await page.getByText(/You are out of your mind/).waitFor();
+    await page.getByRole('heading', { name: 'Wrong suspect' }).waitFor();
+    await page.getByText('Collapsed', { exact: true }).waitFor();
+    await shot('9f-verdict-mobile');
+    // Typed: the right name with nothing behind it. The killer holds out, and after three answers the case rests unproven.
+    await page.getByRole('button', { name: 'Start this case over' }).click();
+    await page.getByRole('button', { name: 'Open the case file' }).first().click();
+    await page.getByRole('button', { name: 'Gather the suspects' }).click();
+    await page.getByRole('button', { name: 'Bring them in' }).click();
+    await page.getByRole('button', { name: 'Type instead' }).click();
+    const tell = async (text) => {
+      await page.getByLabel('What you say to the room').fill(text);
+      await page.keyboard.press('Enter');
+    };
+    await page.getByText(/Lay it out for them/).waitFor();
+    await tell('Vane, you killed him.');
+    await page.getByRole('button', { name: /Yes, I accuse Vane/ }).click();
+    await page.getByText('A fine story. Now explain how, and why.').waitFor();
+    await page.getByLabel('3 of 3 chances left').waitFor();
+    await tell('You are a bad man.');
+    await page.getByLabel('2 of 3 chances left').waitFor();
+    await shot('9g-defence-mobile');
+    await tell('You know you did it.');
+    await page.getByLabel('1 of 3 chances left').waitFor();
+    await tell('Admit it.');
+    await page.getByText('An accusation is not a case. Good evening.').waitFor();
+    await page.getByRole('heading', { name: 'Unproven' }).waitFor();
+    await page.getByText('Circumstantial', { exact: true }).waitFor();
+    await page.getByRole('button', { name: 'Start this case over' }).click();
+    await page.getByRole('button', { name: 'Open the case file' }).first().click();
+    await page.getByRole('button', { name: /Mary O'Connell/ }).click();
+    await page.getByRole('button', { name: 'Speak instead' }).click(); // the last scene was typed
     await page.getByText('Waiting for you to speak').waitFor();
     await shot('10-room-mobile');
     const fsRoom = await page.getByRole('button', { name: 'Full screen', exact: true }).boundingBox();
     assert.ok(fsRoom.x + fsRoom.width > 390 - 40 && fsRoom.y < 60, `full screen button at the top right of the room on a phone: ${JSON.stringify(fsRoom)}`);
+    await page.waitForFunction(() => !document.querySelector('.is-up, .is-down')); // the key just pressed has sprung back
     const keys = await page.locator('.room .dock .key').evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ w: Math.round(r.width), h: Math.round(r.height), top: Math.round(r.top), bottom: Math.round(r.bottom) })));
     assert.equal(keys.length, 5, 'five keys in the room');
     assert.ok(keys.every((r) => r.w === r.h && r.top === keys[0].top && r.bottom <= 780), `room keys are round, on one line and on screen: ${JSON.stringify(keys)}`);

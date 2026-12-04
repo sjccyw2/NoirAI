@@ -3,6 +3,7 @@ import { API_BASE, ApiError, MOCK, accessCode, api } from './api';
 import { Board } from './screens/Board';
 import { Brief } from './screens/Brief';
 import { Files } from './screens/Files';
+import { Gathering } from './screens/Gathering';
 import { Home } from './screens/Home';
 import { Room } from './screens/Room';
 import { Verdict } from './screens/Verdict';
@@ -57,11 +58,11 @@ export function App() {
   useEffect(() => {
     if (view.name === 'home' || view.name === 'files') ambience('rain', 0.5);
     // Under a live microphone the tape hiss stays very low, so it is never mistaken for someone speaking.
-    else if (view.name === 'room') ambience('tape', input === 'voice' ? 0.12 : 0.4);
+    else if (view.name === 'room' || view.name === 'gathering') ambience('tape', input === 'voice' ? 0.12 : 0.4);
     else ambience(bedFor(view.caseId), 0.45);
   }, [view, input]);
   useEffect(() => {
-    if (view.name === 'room') play('door', 0.05);
+    if (view.name === 'room' || view.name === 'gathering') play('door', 0.05);
     else if (view.name !== 'home') play('paper', 0.05);
   }, [view]);
 
@@ -126,6 +127,8 @@ export function App() {
       return <Board caseId={view.caseId} />;
     case 'room':
       return <Room key={`${view.caseId}:${view.characterId}:${view.mode}`} caseId={view.caseId} characterId={view.characterId} mode={view.mode} />;
+    case 'gathering':
+      return <Gathering key={view.caseId} caseId={view.caseId} />;
     case 'verdict':
       return <Verdict caseId={view.caseId} />;
     default:

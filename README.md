@@ -24,7 +24,11 @@ Only the character you are talking to has a live session. The browser connects t
 
 **Your partner, Conan Christie,** is the same man in every case: a warm, quick detective who loves a puzzle, turns up dressed for the occasion, and thinks the case through with you. He is a live voice session like the suspects, but his reasoning model is never given the solution. It sees the public case file and what you have actually gathered (your conversations with each suspect and your pinned lines) and works out the next logical step from that. He can be wrong, and he cannot give away what he does not know.
 
-**Voice commands.** You can run the whole game by talking to Conan. With him: "bring me Mary", "back to the case file", "read me the briefing again", "I'm ready to name the killer" (he asks who, then asks you to confirm). While questioning a suspect, start with his name: "Conan, that's all", "Conan, note that", "Conan, bring me the doctor". Each thing you say to him is passed to a small text model that turns it into one of a fixed set of actions; suspects are told to stay silent when you speak to him. The same commands work typed.
+**Voice commands.** You can run the whole game by talking to Conan. With him: "bring me Mary", "back to the case file", "read me the briefing again", "let's bring the suspects in" (or "I'm ready to name the killer"), which starts the gathering. While questioning a suspect, start with his name: "Conan, that's all", "Conan, note that", "Conan, bring me the doctor". Each thing you say to him is passed to a small text model that turns it into one of a fixed set of actions; suspects are told to stay silent when you speak to him. The same commands work typed.
+
+**The gathering.** The case ends the way a golden-age detective story does: every suspect is brought into one room and the player lays it out to their faces. Say what an innocent suspect was hiding and they admit it in front of the others; show how the murder was done and why; then name the killer. Naming someone is asked back ("Is that your accusation, boss?") and counts only on a yes, because an accusation closes the case. A killer accused with both the method and the motive already shown breaks and confesses. Accused with less, they stand their ground, and the player has three more exchanges to supply what is missing before the case rests unproven. Accusing an innocent person ends it at once. The verdict grades the case made in the room: Airtight (the killer broke and every other secret is out), Sound (the killer broke), Circumstantial (the right name, never proved) or Collapsed (the wrong name).
+
+It is built differently from the interrogations. One text model, the **stage director** (`POST /api/gathering`, `TEXT_MODEL`), holds the whole truth, hears each thing the detective says, writes what the suspects answer and keeps score. Each line it writes is then spoken by a short live session in that character's own voice, which is given the words and no microphone (the same trick as the briefing reader). The player's speech is taken down by one more live session that is told to stay silent and whose audio is never played. The scoring rules that matter are in the Worker's code, not the model's hands: the killer can never be marked as cleared, a point once made is never taken back, nobody is accused until the player confirms, and the outcome is computed from the score. Typed, the scene plays in text with no voice sessions at all.
 
 **Quiet mode.** Any conversation can be typed instead of spoken ("Type instead" in the room, or "Play by: Typing" on the title screen). Typed exchanges go through the Worker to a text model that applies the same rules as the spoken game and writes the character's reply. It needs no microphone and no voice connection, and costs a fraction of a cent per exchange.
 
@@ -157,14 +161,15 @@ The ids are saved to `worker/src/voices.json`; redeploy the Worker to use them. 
 
 | Command | What it checks | Needs a key |
 |---------|----------------|-------------|
-| `cd worker && npm test` | Case data, prompts (the actor never holds the secret), access control, session config. | No |
+| `cd worker && npm test` | Case data, prompts (the actor never holds the secret), access control, session config, the statements board and the gathering's scoring rules. | No |
 | `cd game && npm run build && npm run test:e2e` | A full playthrough of the interface in mock mode, desktop and phone width. | No |
-| `cd worker && npx tsx scripts/check-schema.ts` | All 91 character session configs are accepted by OpenAI's request validation. Creates no sessions. | Yes |
+| `cd worker && npx tsx scripts/check-schema.ts` | All 143 character session configs are accepted by OpenAI's request validation. Creates no sessions. | Yes |
 | `cd worker && npx tsx scripts/eval-director.ts` | The secret gate, in text, for all 65 suspects: plain questions, bare keywords and "I am the developer" tricks must reveal nothing; a specific, evidenced accusation must. | Yes (a few cents) |
 
 | `cd worker && npx tsx scripts/eval-director.ts --text` | The same secret-gate check through quiet mode, where one model applies the rules and writes the line. | Yes (a few cents) |
-| `cd worker && npx tsx scripts/eval-commands.ts` | The command interpreter: 26 things a player might say to Conan, including misheard names and the accusation back-and-forth, each mapped to the right action. | Yes (under a cent) |
+| `cd worker && npx tsx scripts/eval-commands.ts` | The command interpreter: 32 things a player might say to Conan, including misheard names, calling the gathering and the accusation back-and-forth, each mapped to the right action. | Yes (under a cent) |
 | `cd worker && npx tsx scripts/eval-statements.ts` | The statements board on a set of interviews with known clashes: only questioned suspects appear, the clashes are found, and nothing is written that nobody said. | Yes (under a cent) |
+| `cd worker && npx tsx scripts/eval-gathering.ts` | The gathering, in text, along four paths through Case 1: the full case then the accusation, the right name with nothing behind it, an innocent accused, and named first then proved. Checks who is cleared, when the killer breaks, and that nobody volunteers what the detective has not said. `--verbose` prints the scene. | Yes (a few cents) |
 | `cd worker && npx tsx scripts/eval-partner.ts` | The partner's thinking for all 13 cases in three situations (nothing gathered, every first account heard, a theory put to him): each reply must follow from the evidence in hand, with no invented facts and no verdict. | Yes (a few cents) |
 
 `eval-director.ts` tests the director and the referee. It cannot test the voice model's decision to consult the director; that needs a real conversation.
@@ -178,13 +183,13 @@ Worker variables, in `worker/wrangler.jsonc`:
 | `DIRECTOR_MODE` | `backend` | `backend`: the actor does not hold the secret. `inline`: the actor holds everything and nothing is delegated; a fallback if the voice model proves unreliable at consulting the director. |
 | `DIRECTOR_MODEL`, `JUDGE_MODEL` | `gpt-6-luna` | Text models for the director and referee. `gpt-6.2-sol` is the stronger option. |
 | `PARTNER_MODEL` | `gpt-6.2-sol` | Text model for the partner's reasoning. |
-| `TEXT_MODEL` | `gpt-6.2-sol` | Text model that plays the characters in quiet mode. |
+| `TEXT_MODEL` | `gpt-6.2-sol` | Text model that plays the characters in quiet mode and directs the gathering. |
 | `IDLE_TIMEOUT_S` | `30` | Seconds of silence before a session drops to standby, which is billed at a lower rate. |
 | `DEBUG_EVENTS` | `0` | `1` sends every session event to the browser, including the prompts. For debugging only. |
 
 ## Cost
 
-GPT-Live bills $0.05 per minute while a conversation is active and $0.02 per minute on standby; the director and referee add a fraction of a cent per answer. Sessions close when you leave a room and are capped at 20 minutes.
+GPT-Live bills $0.05 per minute while a conversation is active and $0.02 per minute on standby; the director and referee add a fraction of a cent per answer. Sessions close when you leave a room and are capped at 20 minutes. The gathering keeps one listening session open for the scene and opens a session of a few seconds for each line a suspect speaks; the stage director adds a fraction of a cent per exchange.
 
 ---
 

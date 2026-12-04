@@ -87,7 +87,15 @@ export interface PublicCase {
 }
 
 // ---- API contracts between the game and the Worker ----
-export type SessionMode = 'interrogation' | 'partner' | 'confession' | 'narration';
+export type SessionMode =
+  | 'interrogation'
+  | 'partner'
+  | 'confession'
+  | 'narration'
+  // The gathering: a character says one given line and nothing else...
+  | 'line'
+  // ...and a silent session whose only job is to turn the detective's speech into text.
+  | 'listen';
 
 export interface Turn {
   role: 'user' | 'assistant';
@@ -118,6 +126,8 @@ export interface SessionRequest {
   progress?: Progress;
   /** Partner only: what the detective said as they turned to him from a suspect, so he can pick it up. */
   handoff?: string;
+  /** Line mode only: the words to say. */
+  line?: string;
 }
 
 export interface SessionResponse {
@@ -150,6 +160,7 @@ export type CommandAction =
   | 'briefing' // read the briefing again
   | 'pin' // note down what was just said
   | 'accuse' // name the killer
+  | 'gather' // bring all the suspects in for the summation
   | 'confirm' // yes, file the accusation
   | 'cancel'; // no, not yet
 
@@ -165,6 +176,53 @@ export interface CommandRequest {
 export interface CommandResponse {
   action: CommandAction;
   suspectId: string | null;
+}
+
+// ---- The gathering: the summation in front of all the suspects ----
+
+/** A line in the scene. `speaker` is "detective", "conan" or a suspect id. */
+export interface GatherLine {
+  speaker: string;
+  text: string;
+}
+
+/** Where the scene stands. Kept by the game and sent back with each request; the Worker stores nothing. */
+export interface GatherState {
+  /** Innocent suspects whose secret has been aired and admitted in front of everyone. */
+  cleared: string[];
+  /** The suspect formally accused, once the detective has confirmed it. */
+  accused: string | null;
+  /** The detective has stated the real motive. */
+  why: boolean;
+  /** The detective has stated how and when it was really done. */
+  how: boolean;
+}
+
+export type GatherEvent =
+  | { type: 'open' } // everyone has just been brought in
+  | { type: 'say'; text: string; to: string | null } // the detective speaks; `to` is whoever they are facing
+  | { type: 'accuse'; suspectId: string } // the detective has formally accused someone, and confirmed it
+  | { type: 'close' }; // the killer is accused but the case has not been made, and the detective has run out of road
+
+export interface GatherRequest {
+  caseId: string;
+  transcript: GatherLine[];
+  /** Suspect ids whose secret the detective had already got out of them in private. */
+  found: string[];
+  state: GatherState;
+  event: GatherEvent;
+}
+
+export interface GatherResponse {
+  /** What is said in reply, in order: at most three lines. */
+  lines: GatherLine[];
+  /** Whom the detective is now addressing, for the spotlight. */
+  spotlight: string | null;
+  /** The detective has just named this suspect as the killer; the game asks them to confirm. */
+  naming: string | null;
+  state: GatherState;
+  /** continue: the scene goes on. broken: the killer confesses. unproven: right person, case not made. wrong: an innocent was accused. */
+  outcome: 'continue' | 'broken' | 'unproven' | 'wrong';
 }
 
 /** Something a suspect told the detective about where they were or what they saw. */

@@ -75,7 +75,7 @@ export function Home() {
               <li><strong>Question the suspects.</strong> Sit across from each one and ask your questions aloud, or type them. Everyone has a story, and most of the stories have a hole in them.</li>
               <li><strong>Press where it hurts.</strong> Put evidence in front of them, or quote what someone else said. A vague guess gets you nothing; a specific, backed-up claim makes people crack.</li>
               <li><strong>Think it through with {PARTNER_FIRST}.</strong> Your partner knows only what you know, but he is good at spotting what does not add up. You can also tell him what to do: "{PARTNER_FIRST}, bring me the doctor."</li>
-              <li><strong>Name the killer.</strong> You get one accusation per case.</li>
+              <li><strong>Gather the suspects.</strong> When you know, say "{PARTNER_FIRST}, let's bring the suspects in". Tell them what each was hiding, show how it was done and why, then name the killer to their face. You get one accusation per case.</li>
             </ol>
             {/* A phone browser that cannot fill the screen can still run the game without its bars, from the Home Screen. */}
             {!canFullScreen() && !matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches && (

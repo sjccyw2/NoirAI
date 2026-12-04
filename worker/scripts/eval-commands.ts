@@ -20,6 +20,10 @@ const CHECKS: Check[] = [
   ['partner', 'Read me the briefing again from the top.', 'briefing'],
   ['partner', "Conan, I'm ready to name the killer.", 'accuse', null],
   ['partner', 'It was the doctor. I want to accuse Dr. Vane.', 'accuse', 's_003'],
+  ['partner', "Conan, let's bring the suspects in.", 'gather'],
+  ['partner', 'Get them all in here. It is time.', 'gather'],
+  ['partner', 'Call everyone together in the dining car.', 'gather'],
+  ['partner', 'conan lets bring the suspect in', 'gather'], // as speech recognition might write it
   ['partner', 'What do you make of the cufflink?', 'none'],
   ['partner', 'Tell me again what was found at the crime scene.', 'none'],
   ['partner', 'I think the doctor is lying about the sedative.', 'none'],
@@ -32,6 +36,8 @@ const CHECKS: Check[] = [
   ['suspect', 'Conan, what do you think of that answer?', 'partner'],
   ['suspect', 'Conan, back to the file.', 'file'],
   ['suspect', "Conan, I'm ready to name the killer.", 'accuse', null],
+  ['suspect', "Conan, let's bring the suspects in.", 'gather'],
+  ['suspect', 'Konan, gather everybody. I know who did it.', 'gather'],
   // While an accusation is in progress
   ['partner', 'The doctor. Silas Vane.', 'accuse', 's_003', { accuse: null }],
   ['partner', 'Yes. I am sure.', 'confirm', null, { accuse: 's_003' }],

@@ -14,13 +14,15 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 export class MockTransport implements Transport {
   private open = true;
+  private ear = { say: (text: string) => void this.hear(text) };
 
   constructor(
     private request: Omit<SessionRequest, 'sdp'>,
     private emit: (event: unknown) => void,
     private handlers: LiveHandlers,
   ) {
-    window.__noirMock = { say: (text) => void this.hear(text) };
+    // Readers hear nobody, so they never take over the box that stands in for the microphone.
+    if (request.mode !== 'line' && request.mode !== 'narration') window.__noirMock = this.ear;
     void this.begin();
   }
 
@@ -36,7 +38,8 @@ export class MockTransport implements Transport {
 
   private async begin(): Promise<void> {
     await sleep(150);
-    this.handlers.onStatus(this.request.mode === 'interrogation' ? 'standby' : 'live');
+    this.handlers.onStatus(this.request.mode === 'interrogation' || this.request.mode === 'listen' ? 'standby' : 'live');
+    if (this.request.mode === 'line') await this.speak(this.request.line ?? '');
     if (this.request.mode === 'partner' && !this.request.history?.length) await this.speak('Boss. Coffee here is terrible. What do you need?');
     if (this.request.mode === 'narration') await this.speak('London, 1885. The city is a labyrinth of shadows and gaslight. This is the mock narrator reading the briefing.');
     if (this.request.mode === 'confession') await this.speak('Very well. You have me. I did it, and I would do it again.');
@@ -45,6 +48,7 @@ export class MockTransport implements Transport {
   private async hear(text: string): Promise<void> {
     this.emit({ type: 'session.resumed' });
     this.emit({ type: 'session.input_transcript.delta', delta: text });
+    if (this.request.mode === 'listen') return; // the listener only writes it down
     // Like the real suspects, the mock one says nothing when the detective turns to speak to Conan.
     if (this.request.mode === 'interrogation' && /\bconan\b/i.test(text)) return;
     await sleep(300);
@@ -64,6 +68,6 @@ export class MockTransport implements Transport {
 
   async close(): Promise<void> {
     this.open = false;
-    delete window.__noirMock;
+    if (window.__noirMock === this.ear) delete window.__noirMock;
   }
 }

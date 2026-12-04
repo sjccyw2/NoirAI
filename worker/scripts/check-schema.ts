@@ -28,9 +28,13 @@ for (const scenario of CASES) {
     ['narrator', 'narration'],
     ...scenario.suspects.map((s): [string, SessionMode] => [s.id, 'interrogation']),
     [scenario.killerId, 'confession'],
+    // The gathering: a suspect and the partner each saying one written line, and the silent listener.
+    [scenario.suspects[0].id, 'line'],
+    ['partner', 'line'],
+    ['partner', 'listen'],
   ];
   for (const [characterId, mode] of targets) {
-    const session = buildLiveSession({ caseId: scenario.id, characterId, mode, sdp, history, revealed: false }, env);
+    const session = buildLiveSession({ caseId: scenario.id, characterId, mode, sdp, history, revealed: false, line: mode === 'line' ? 'I was in the dining car, as I told the constable.' : undefined }, env);
     const res = await fetch('https://api.openai.com/v1/live/sessions', {
       method: 'POST',
       headers: { Authorization: `Bearer ${env.OPENAI_API_KEY}`, 'Content-Type': 'application/json' },

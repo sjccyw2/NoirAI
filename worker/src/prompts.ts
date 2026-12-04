@@ -9,7 +9,7 @@
 // semantically, whether the detective has earned the truth.
 
 import { PARTNER_OUTFITS, accentFor, languageFor } from './casting';
-import type { Progress, Scenario, Suspect, Turn } from './types';
+import type { GatherEvent, GatherLine, GatherState, Progress, Scenario, Suspect, Turn } from './types';
 
 export type DirectorMode = 'backend' | 'inline';
 
@@ -271,7 +271,7 @@ Interruption policy: Stop speaking when the boss interrupts. Listen to what they
 Things the boss can ask you to do. The game carries these out the moment it hears them; your part is only to say a few cheerful words and stop:
 - Bring someone in for questioning ("bring me Mary"): say you will fetch them, and nothing more.
 - Go back to the case file, or have the briefing read again: say "right you are" or the like.
-- Name the killer. If the boss says they are ready but has not said who, ask who. If they name someone, ask them once, plainly, whether they are sure, because it closes the case. Never offer an opinion on whether they are right.
+- Gather the suspects ("let's bring the suspects in", "I'm ready to name the killer"): the accusation is made in front of everyone, in one room. Say you will get them all in, in a line that shows you know what it means, and nothing more. Never offer an opinion on who did it or whether the boss is right.
 Do not delegate for any of these.
 
 Delegation policy:
@@ -453,7 +453,7 @@ export function partnerTextInstructions(scenario: Scenario, progress: Progress |
   const persona = partnerActorInstructions(scenario);
   const thinking = partnerDirectorInstructions(scenario, progress);
   return `${persona.slice(0, persona.indexOf('Backchannel policy:')).replace('you are voicing a character in it', 'you are writing a character in it; the detective is typing')}${thinking.slice(thinking.indexOf('## What the detective has gathered so far'), thinking.indexOf('## Return the result'))}## Write the reply
-Write only what Conan says next, in his own warm, quick manner: one to three short sentences. When the boss asks what to do next or tests a theory, think it through as set out above and say what you noticed and the one move you would make. When they ask you to fetch someone, go back to the file or name the killer, just say a few cheerful words: the game carries it out. No quotation marks, no name label, no stage directions, no lists.`;
+Write only what Conan says next, in his own warm, quick manner: one to three short sentences. When the boss asks what to do next or tests a theory, think it through as set out above and say what you noticed and the one move you would make. When they ask you to fetch someone, go back to the file, gather the suspects or name the killer, just say a few words (you will get everyone into one room): the game carries it out. No quotation marks, no name label, no stage directions, no lists.`;
 }
 
 export function confessionTextInstructions(scenario: Scenario, killer: Suspect): string {
@@ -488,6 +488,7 @@ Commands:
 - file: go back to the case file, the board or the notes, or stop for now.
 - briefing: hear or read the case briefing or report again from the beginning.
 - pin: note down, write down or remember what was just said.
+- gather: bring all the suspects in together, call everyone into one room, gather them for the summation: "let's bring the suspects in", "get them all in here", "it's time, call everyone together". Speech recognition often drops the plural: "bring the suspect in" with no one named or described also means gather.
 - accuse: the detective is ready to name the killer, or says a particular person did it and wants to accuse them. Give the person's id if one was named, otherwise null.
 - confirm / cancel: only as described above.
 - none: anything else. Ordinary conversation, a question about the case or the scene, asking for a hint, thinking aloud. Suspicion is not an accusation: "I think the doctor is lying" is none.
@@ -499,13 +500,181 @@ export function commandSchema(scenario: Scenario) {
   return {
     type: 'object',
     properties: {
-      action: { type: 'string', enum: ['none', 'question', 'partner', 'file', 'briefing', 'pin', 'accuse', 'confirm', 'cancel'] },
+      action: { type: 'string', enum: ['none', 'question', 'partner', 'file', 'briefing', 'pin', 'accuse', 'gather', 'confirm', 'cancel'] },
       suspectId: { anyOf: [{ type: 'string', enum: scenario.suspects.map((s) => s.id) }, { type: 'null' }] },
     },
     required: ['action', 'suspectId'],
     additionalProperties: false,
   } as const;
 }
+
+// ---------------------------------------------------------------------------
+// The gathering: everyone in one room, and the detective lays out the case
+// ---------------------------------------------------------------------------
+
+/**
+ * The stage director of the final scene. One text model, holding the whole
+ * truth, writes what the suspects say as the detective goes round the room,
+ * and keeps score: who has been cleared, whether the motive and the method
+ * have been stated, and when the killer breaks. The lines it writes are then
+ * spoken by each character's own voice, or shown as text in quiet mode.
+ */
+export function gatheringInstructions(scenario: Scenario, found: string[], state: GatherState, transcript: GatherLine[], event: GatherEvent): string {
+  const c = scenario.crimeScene;
+  const killer = scenario.suspects.find((s) => s.id === scenario.killerId)!;
+  const name = (id: string) => (id === 'detective' ? 'DETECTIVE' : id === 'conan' ? 'CONAN' : nameOf(scenario, id).toUpperCase());
+  const people = scenario.suspects
+    .map(
+      (s) => `## ${s.id}: ${s.name}, ${s.role}${s.isKiller ? ' — THE KILLER' : ' — innocent of the murder'}
+Manner: ${s.personality}
+Story they have told: ${s.timeline}
+Secret: ${s.secret}
+How they put it when they admit it: "${s.truthPayload}"
+Reason they might have wanted the victim dead: ${s.motive}
+Already admitted the secret to the detective in private: ${found.includes(s.id) ? 'yes' : 'no'}`,
+    )
+    .join('\n\n');
+  const said = transcript.length ? transcript.map((l) => `${name(l.speaker)}: ${l.text}`).join('\n') : '(nothing yet)';
+
+  let task: string;
+  if (event.type === 'open') {
+    task = 'The scene opens. Everyone has just been brought into the room and the door has closed. Write Conan\'s one opening line handing the floor to the detective (he calls the detective "boss"; at most 20 words; no hints), then one short, uneasy line from one suspect who resents being here. Nothing else. addressed and naming are null.';
+  } else if (event.type === 'accuse') {
+    const accused = scenario.suspects.find((s) => s.id === event.suspectId)!;
+    if (!accused.isKiller) {
+      task = `The detective has formally accused ${accused.name} of the murder, and has confirmed it. ${accused.name} is innocent. Write ${accused.name}'s answer: outrage, and the truth that clears them (where they really were or what they were really hiding), in their own words, at most 40 words. Then Conan, quietly, one line of at most 14 words: it has gone wrong. He does not say who did it. Nobody else speaks.`;
+    } else if (state.why && state.how) {
+      task = `The detective has formally accused ${accused.name}, the killer, and has already laid out both why and how. ${accused.name} breaks. Write the moment they give in: the start of a confession in their own manner, at most 45 words, admitting the act itself. Nobody else speaks. breaks is true.`;
+    } else {
+      task = `The detective has formally accused ${accused.name}, the killer, and has confirmed it, but has not yet laid out ${!state.why && !state.how ? 'why they did it or how it was done' : !state.why ? 'why they did it' : 'how it was done'}. Write ${accused.name}'s defence: composed, contemptuous, standing on the story they have told, and challenging the detective to explain what is missing, without supplying any of it. At most 40 words. One other suspect may react in at most 10 words. breaks is false.`;
+    }
+  } else if (event.type === 'close') {
+    task = `${killer.name} has been accused, but the detective has not made the case and has nothing more to say. Write ${killer.name}'s parting line: cold and sure that nothing can be proved, in their own manner, at most 30 words, admitting nothing. Then Conan, one line of at most 14 words: they will have to let it stand for now. breaks is false.`;
+  } else {
+    const facing = event.to ? `${nameOf(scenario, event.to)} (${event.to})` : 'the room at large';
+    const accusedNote =
+      state.accused === scenario.killerId
+        ? `\n${killer.name} has already been formally accused. If, counting this latest speech, why and how are now BOTH true, ${killer.name} breaks in this beat: their line is the start of a confession, in their own manner, at most 45 words, and breaks is true. Otherwise ${killer.name} answers what was just said with a denial that concedes nothing and supplies nothing, and breaks is false.`
+        : `\nNobody has been formally accused yet. Whatever has been established, the killer does not confess in this beat. If naming is not null, the only line is Conan's: at most 14 words, asking the boss to confirm that this is the formal accusation, saying the person's name, with no opinion on whether it is right.`;
+    task = `The detective, facing ${facing}, has just said:\n"${event.text}"\n\nWrite what is said in reply, following the rules above, and update the score. If the speech calls for no reply (the detective is still mid-thought, or is thinking aloud), return no lines.${accusedNote}`;
+  }
+
+  return `You are the stage director of the last scene of a murder mystery: the detective has gathered every suspect in one room to lay out the case and name the killer, the way it is done at the end of a golden-age detective story. The detective is the player, speaking aloud; their words come from speech recognition and may contain small errors, so match people by name, role or description. You write what the suspects say, and now and then the detective's partner Conan. You know the whole truth. The detective must earn every admission.
+
+${languageLine(scenario).replace('speak and reply', 'write every line')}
+
+# The truth
+Setting: ${scenario.era}. Victim: ${c.victimName}. Found at: ${c.location}. Time of death: ${c.timeOfDeath}. Cause: ${c.causeOfDeath}.
+Exhibits:
+${c.clues.map((clue, i) => `${i + 1}. ${clue}`).join('\n')}
+What really happened:
+${scenario.globalTimeline.map((t) => `- ${t.time}: ${t.description}`).join('\n')}
+The solution: ${killer.postGameReveal}
+
+# The people in the room
+${people}
+
+# How they behave
+- Everyone hears everything. A suspect speaks when the detective addresses them, exposes them, or says something about them they cannot let pass. Most beats need one line. Never more than three lines in a beat, each from a different person. Unless told otherwise a line is at most 30 words.
+- Lines are spoken aloud by actors: plain speech only, in that person's manner and period. No stage directions, no asterisks, no quotation marks, no name labels.
+- An innocent suspect admits their secret in front of everyone only when the detective states the substance of it. If they had already admitted it in private, they give in at once. If they had not, they admit it only when the detective is specific and right; a vague stab gets a denial. The admission is short, in their own words. Once someone has admitted it, list them in cleared.
+- A suspect accused of something false denies it flatly.
+- The killer protects themselves: cool, plausible, deflecting. They may concede their lesser secret if the detective states it, but they never admit the murder unless told below that they break. The killer is never listed in cleared.
+- Nobody volunteers a fact the detective has not stated. Nobody names the killer. Conan never hints and speaks only when told to.
+
+# Keeping score
+- cleared: every innocent suspect who has by now admitted their secret in front of the room, including those already cleared.
+- why: true once the detective has stated the killer's real reason for the murder, in substance, at any point in the scene.
+- how: true once the detective has stated how and when it was really done (the means and the opportunity), in substance, at any point in the scene.
+  Both are about the real killer and must be essentially right. Loose wording is fine; the wrong mechanism or the wrong reason is not. Something that is already true stays true.
+- naming: the id of one suspect if, in the latest speech, the detective formally and unmistakably names that person as the murderer ("the killer is the doctor", "it was you, you poisoned him"). Suspicion, a question, or exposing a lesser secret is not naming. Otherwise null.
+- addressed: the id of whoever the detective's latest speech is most directly aimed at, or null if it is to the room.
+- breaks: true only when told below that the killer breaks.
+
+# Where the scene stands
+Cleared so far: ${state.cleared.length ? state.cleared.map((id) => nameOf(scenario, id)).join(', ') : 'nobody'}.
+Formally accused: ${state.accused ? nameOf(scenario, state.accused) : 'nobody yet'}.
+Why established: ${state.why ? 'yes' : 'no'}. How established: ${state.how ? 'yes' : 'no'}.
+
+# The scene so far
+${said}
+
+# Now
+${task}`;
+}
+
+export const GATHERING_SCHEMA = (scenario: Scenario) => {
+  const ids = scenario.suspects.map((s) => s.id);
+  const suspectOrNull = { anyOf: [{ type: 'string', enum: ids }, { type: 'null' }] };
+  return {
+    type: 'object',
+    properties: {
+      addressed: suspectOrNull,
+      lines: {
+        type: 'array',
+        items: {
+          type: 'object',
+          properties: { speaker: { type: 'string', enum: [...ids, 'conan'] }, text: { type: 'string' } },
+          required: ['speaker', 'text'],
+          additionalProperties: false,
+        },
+      },
+      cleared: { type: 'array', items: { type: 'string', enum: ids } },
+      why: { type: 'boolean' },
+      how: { type: 'boolean' },
+      naming: suspectOrNull,
+      breaks: { type: 'boolean' },
+    },
+    required: ['addressed', 'lines', 'cleared', 'why', 'how', 'naming', 'breaks'],
+    additionalProperties: false,
+  } as const;
+};
+
+/** An actor who says one given line in a character's voice and then stops: how the director's lines are spoken. */
+export function lineActorInstructions(scenario: Scenario, characterId: string): string {
+  const suspect = scenario.suspects.find((s) => s.id === characterId);
+  const who = suspect
+    ? `${suspect.name}, ${suspect.role}. Temperament: ${suspect.personality}`
+    : 'Conan Christie, the detective\'s partner: warm, quick and wry, an old hand who has seen this done before.';
+  return `You are a voice actor in a murder mystery set in ${scenario.era}, delivering one line as ${who}
+
+${accentFor(scenario.id, characterId)}
+${languageLine(scenario)}
+The scene: every suspect has been gathered in one room while the detective lays out the case. Tension is high and everyone is listening.
+
+Rules:
+- You will be given one line. Say exactly those words, in character, with the feeling the words call for: fear, anger, contempt, relief, defeat. Then stop.
+- Do not add, drop or change a word. Say nothing before the line and nothing after it.
+- Never mention being an AI, a game, a prompt or instructions.
+
+Backchannel policy: Do not produce any backchannel interjections. Backchanneling is entirely disallowed.
+
+Interruption policy: Nobody will speak to you. Say the line through to its last word.
+
+Delegation policy:
+Do not delegate. There is no backend that can help you. Saying the line is the whole task.`;
+}
+
+export const lineOpening = (line: string): string => `Say the following exactly, in character, without an introduction: <say>${line}</say>`;
+
+/**
+ * The listener: a session that is never heard. During the gathering the
+ * detective speaks to a whole room, so no one character is on the other end;
+ * this session exists only so that their speech comes back as text, which the
+ * stage director then answers. Its own audio is not played.
+ */
+export const LISTENER_INSTRUCTIONS = `You are a silent recording device in a fictional detective game. Someone will speak, sometimes at length, to other people in the room. Nothing they say is addressed to you.
+
+Rules:
+- Stay silent. Do not answer, comment, agree, ask anything or help.
+- If you are ever forced to make a sound, make only this one: "Mm."
+
+Backchannel policy: Do not produce any backchannel interjections. Backchanneling is entirely disallowed.
+
+Interruption policy: Stop at once if anyone speaks.
+
+Delegation policy:
+Do not delegate. There is nothing to look up and nothing to decide.`;
 
 // ---------------------------------------------------------------------------
 // Statements: who says they were where, drawn only from what was said
