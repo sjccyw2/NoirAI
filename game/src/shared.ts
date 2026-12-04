@@ -1,5 +1,7 @@
 export type {
   AccuseResponse,
+  CommandRequest,
+  CommandResponse,
   JudgeResponse,
   Progress,
   PublicCase,
@@ -7,5 +9,7 @@ export type {
   SessionMode,
   SessionRequest,
   SessionResponse,
+  TalkRequest,
+  TalkResponse,
   Turn,
 } from '../../worker/src/types';

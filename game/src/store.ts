@@ -29,9 +29,10 @@ export interface CaseState {
 
 export type View =
   | { name: 'home' }
+  | { name: 'files' }
   | { name: 'brief'; caseId: string }
   | { name: 'board'; caseId: string }
-  | { name: 'room'; caseId: string; characterId: string; mode: SessionMode }
+  | { name: 'room'; caseId: string; characterId: string; mode: Exclude<SessionMode, 'narration'> }
   | { name: 'verdict'; caseId: string };
 
 // Each screen has its own address (after the #), so the browser's Back and
@@ -48,6 +49,8 @@ export function pathOf(view: View): string {
       return `#/case/${view.caseId}/room/${view.characterId}`;
     case 'verdict':
       return `#/case/${view.caseId}/verdict`;
+    case 'files':
+      return '#/files';
     default:
       return '#/';
   }
@@ -55,6 +58,7 @@ export function pathOf(view: View): string {
 
 export function viewOf(hash: string, isCase: (id: string) => boolean): View {
   const [, kind, caseId, page, characterId] = hash.replace(/^#/, '').split('/');
+  if (kind === 'files') return { name: 'files' };
   if (kind !== 'case' || !caseId || !isCase(caseId)) return { name: 'home' };
   if (!page) return { name: 'board', caseId };
   if (page === 'brief') return { name: 'brief', caseId };
@@ -70,9 +74,21 @@ const emptyCase = (): CaseState => ({ briefed: false, log: {}, revealed: {}, pre
 let counter = 0;
 const uid = () => `${Date.now().toString(36)}${(counter++).toString(36)}`;
 
+/** Something the detective said to their partner while leaving a suspect, carried into the partner's room. */
+export interface Handoff {
+  text: string;
+  /** Set when they asked to name the killer: the suspect named, or null if they have not said who yet. */
+  accuse?: string | null;
+}
+
 interface Store {
   view: View;
   cases: Record<string, CaseState>;
+  /** How the player talks to characters: aloud, or by typing (quiet mode). */
+  input: 'voice' | 'text';
+  setInput: (input: 'voice' | 'text') => void;
+  handoff: Handoff | null;
+  setHandoff: (handoff: Handoff | null) => void;
   /** Go to a screen, adding it to the browser history. */
   go: (view: View) => void;
   /** Leave the current screen: browser Back if we came from inside the game, otherwise go to `fallback`. */
@@ -92,6 +108,10 @@ export const useStore = create<Store>()(
     (set, get) => ({
       view: { name: 'home' },
       cases: {},
+      input: 'voice',
+      setInput: (input) => set({ input }),
+      handoff: null,
+      setHandoff: (handoff) => set({ handoff }),
       go: (view) => {
         const depth = ((history.state as { depth?: number } | null)?.depth ?? 0) + 1;
         history.pushState({ depth }, '', pathOf(view));
@@ -122,6 +142,6 @@ export const useStore = create<Store>()(
       unpin: (caseId, pinId) => get().patchCase(caseId, (c) => ({ ...c, pins: c.pins.filter((p) => p.id !== pinId) })),
       resetCase: (caseId) => set((s) => ({ cases: { ...s.cases, [caseId]: emptyCase() } })),
     }),
-    { name: 'noir-ai-v2', partialize: (s) => ({ cases: s.cases }) },
+    { name: 'noir-ai-v2', partialize: (s) => ({ cases: s.cases, input: s.input }) },
   ),
 );

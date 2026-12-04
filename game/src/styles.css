@@ -26,7 +26,7 @@
   --lift: 0 1px 0 rgb(0 0 0 / 0.25), 0 10px 24px rgb(0 0 0 / 0.45);
   --lift-high: 0 1px 0 rgb(0 0 0 / 0.25), 0 22px 44px rgb(0 0 0 / 0.6);
   /* Worn ink for rubber stamps. */
-  --worn: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1.6 1.45'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --worn: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.9 1.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 *,
@@ -479,56 +479,183 @@ main {
   color: #ff9d8f;
 }
 
-/* ---------- Home ---------- */
+/* ---------- Cover ---------- */
 
-.hero {
-  position: relative;
-  min-height: min(92vh, 60rem);
+.cover {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
   display: grid;
   align-content: end;
-  padding: clamp(1.5rem, 6vw, 5rem);
-  background: var(--ink) right center / cover no-repeat;
+  background: var(--ink);
 }
 
-.hero::before {
-  content: '';
+.cover-art {
+  position: absolute;
+  inset: -2%;
+  background: right center / cover no-repeat;
+  /* A slow drift, as if the camera were breathing. */
+  animation: drift 26s ease-in-out infinite alternate;
+  transition: transform 640ms cubic-bezier(0.6, 0, 0.9, 0.4), filter 640ms ease-in;
+}
+
+@keyframes drift {
+  from {
+    transform: scale(1) translateX(0);
+  }
+  to {
+    transform: scale(1.06) translateX(-1.2%);
+  }
+}
+
+/* Rain against the window: two layers of fine streaks falling at different speeds. */
+.cover-rain {
+  position: absolute;
+  inset: -20% 0 0 0;
+  opacity: 0.22;
+  background-image:
+    repeating-linear-gradient(98deg, transparent 0 11px, rgb(190 215 235 / 0.5) 11px 12px, transparent 12px 37px),
+    repeating-linear-gradient(98deg, transparent 0 23px, rgb(190 215 235 / 0.3) 23px 24px, transparent 24px 71px);
+  background-size: 180px 260px, 310px 420px;
+  mask-image: linear-gradient(90deg, transparent 22%, #000 38%, #000 66%, transparent 78%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 22%, #000 38%, #000 66%, transparent 78%);
+  animation: rain 0.9s linear infinite;
+}
+
+@keyframes rain {
+  to {
+    background-position: -36px 260px, -59px 420px;
+  }
+}
+
+.cover-shade {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgb(11 15 17 / 0.92) 0%, rgb(11 15 17 / 0.5) 45%, transparent 75%),
-    linear-gradient(to top, var(--ink) 2%, transparent 38%);
+    linear-gradient(90deg, rgb(11 15 17 / 0.94) 0%, rgb(11 15 17 / 0.55) 42%, transparent 72%),
+    linear-gradient(to top, rgb(11 15 17 / 0.9) 0%, transparent 40%);
+  transition: background-color 640ms ease-in;
 }
 
-.hero-text {
+.cover-body {
   position: relative;
   display: grid;
-  gap: 1.5rem;
+  gap: clamp(1rem, 2.2vh, 1.6rem);
   justify-items: start;
-  max-width: 40rem;
+  max-width: 44rem;
+  padding: clamp(1.5rem, 6vw, 5rem);
+  transition: opacity 320ms ease-in, transform 640ms ease-in;
 }
 
-.hero-line {
-  max-width: 31rem;
+.cover-line {
+  max-width: 30rem;
   font-size: clamp(1.05rem, 1.6vw, 1.25rem);
   color: #cfd6d3;
   text-shadow: 0 1px 10px rgb(0 0 0 / 0.8);
 }
 
-.files {
-  position: relative;
-  isolation: isolate;
-  padding: clamp(2rem, 5vw, 4rem) clamp(1rem, 4vw, 4rem) clamp(3rem, 6vw, 6rem);
+/* Leaving the cover: the camera pushes in on the desk and the room goes dark. */
+.cover.is-leaving .cover-art {
+  animation-play-state: paused;
+  transform: scale(1.5) translate(-9%, -6%);
+  filter: brightness(0.25) blur(3px);
 }
 
-.files::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background:
-    linear-gradient(to bottom, var(--ink), rgb(11 15 17 / 0.72) 14rem, rgb(11 15 17 / 0.8)),
-    url('/art/desk.webp') center top / cover;
+.cover.is-leaving .cover-body {
+  opacity: 0;
+  transform: translateX(-2rem);
 }
+
+.cover.is-leaving .cover-shade {
+  background-color: rgb(11 15 17 / 0.75);
+}
+
+.menu {
+  display: grid;
+  justify-items: start;
+  margin-top: 0.5rem;
+}
+
+.menu-item {
+  display: grid;
+  justify-items: start;
+  border: 0;
+  background: none;
+  padding: 0.35rem 0 0.35rem 0;
+  color: var(--paper);
+  text-align: left;
+  border-left: 4px solid transparent;
+  transition: padding-left 160ms ease-out, border-color 160ms, color 160ms;
+}
+
+.menu-label {
+  font-stretch: 66%;
+  font-weight: 850;
+  font-size: clamp(2rem, 4.6vw, 3.1rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.menu-note {
+  font-family: var(--typed-face);
+  font-size: 0.875rem;
+  color: var(--fog);
+}
+
+.menu-item:hover,
+.menu-item:focus-visible {
+  padding-left: 1rem;
+  border-left-color: var(--lamp);
+  color: var(--lamp);
+  outline: none;
+}
+
+.cover-setting {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  font-family: var(--typed-face);
+  font-size: 0.875rem;
+  color: var(--fog);
+}
+
+.cover-setting button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 1.5px solid rgb(241 233 214 / 0.28);
+  border-radius: 3px;
+  background: rgb(11 15 17 / 0.5);
+  padding: 0.4rem 0.75rem 0.3rem;
+  color: var(--paper);
+  font-family: var(--typed-face);
+}
+
+.cover-setting button.is-on {
+  background: var(--paper);
+  border-color: var(--paper);
+  color: var(--ink);
+}
+
+.howto {
+  width: min(100%, 44rem);
+  margin: auto;
+  display: grid;
+  gap: 1.1rem;
+  justify-items: start;
+}
+
+.howto-steps {
+  display: grid;
+  gap: 0.85rem;
+  padding-left: 1.5rem;
+  list-style: decimal;
+  font-size: 1rem;
+}
+
+/* ---------- Case files ---------- */
 
 .files-head {
   display: flex;
@@ -542,6 +669,20 @@ main {
 
 .files-head .section-title {
   color: var(--paper);
+  font-size: clamp(2.2rem, 6vw, 3.75rem);
+}
+
+/* The folders are dealt onto the desk one after another. */
+.dossiers > li {
+  animation: deal 520ms cubic-bezier(0.2, 0.9, 0.3, 1) both;
+  animation-delay: calc(var(--deal, 0) * 55ms + 120ms);
+}
+
+@keyframes deal {
+  from {
+    opacity: 0;
+    transform: translate(-3rem, -2.5rem) rotate(-7deg) scale(1.06);
+  }
 }
 
 .dossiers {
@@ -636,11 +777,15 @@ main {
   color: var(--stamp);
 }
 
+/* The status is stamped across the corner of the photograph, clear of the typed label. */
 .dossier .stamp {
   position: absolute;
-  right: 0.9rem;
-  bottom: 0.9rem;
-  background: rgb(217 189 132 / 0.6);
+  z-index: 3;
+  top: 1.9rem;
+  right: 1.6rem;
+  font-size: 1.15rem;
+  background: rgb(246 242 232 / 0.9);
+  transform: rotate(7deg);
 }
 
 /* ---------- Brief and report ---------- */
@@ -1234,18 +1379,42 @@ main {
   padding: 0.5rem clamp(1rem, 4vw, 3.5rem) clamp(1rem, 3vw, 2rem);
 }
 
-.mock-say {
-  flex: 1 1 14rem;
+.say {
+  flex: 1 1 16rem;
+  display: flex;
+  gap: 0.5rem;
 }
 
-.mock-say input {
-  width: 100%;
-  height: 100%;
-  min-height: 2.6rem;
-  background: rgb(11 15 17 / 0.7);
-  border: 1.5px dashed var(--fog);
-  padding: 0 0.75rem;
+.say input {
+  flex: 1;
+  min-width: 0;
+  min-height: 2.75rem;
+  background: rgb(11 15 17 / 0.72);
+  border: 1.5px solid rgb(241 233 214 / 0.35);
+  border-radius: 3px;
+  padding: 0 0.85rem;
   font-family: var(--typed-face);
+  backdrop-filter: blur(8px);
+}
+
+.say input::placeholder {
+  color: var(--fog);
+}
+
+.say input:focus-visible {
+  border-color: var(--lamp);
+  outline: none;
+}
+
+/* What the game understood you to be doing: shown while an accusation is in progress. */
+.intent {
+  justify-self: start;
+  max-width: 46rem;
+  padding: 0.5rem 0.85rem 0.4rem;
+  background: var(--stamp);
+  color: #fff3e6;
+  font-family: var(--typed-face);
+  font-size: 0.9375rem;
 }
 
 .room-ended {
@@ -1553,8 +1722,13 @@ main {
     width: 7rem;
     right: -0.5rem;
   }
-  .hero {
-    background-position: 68% center;
+  .cover-art {
+    background-position: 70% center;
+  }
+  .cover-rain {
+    mask-image: none;
+    -webkit-mask-image: none;
+    opacity: 0.12;
   }
 }
 

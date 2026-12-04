@@ -13,6 +13,7 @@ const env: Env = {
   DIRECTOR_MODEL: process.env.DIRECTOR_MODEL,
   JUDGE_MODEL: process.env.JUDGE_MODEL,
   PARTNER_MODEL: process.env.PARTNER_MODEL,
+  TEXT_MODEL: process.env.TEXT_MODEL,
   DIRECTOR_MODE: process.env.DIRECTOR_MODE,
   IDLE_TIMEOUT_S: process.env.IDLE_TIMEOUT_S,
   DEBUG_EVENTS: process.env.DEBUG_EVENTS,

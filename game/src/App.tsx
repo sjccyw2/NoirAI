@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { API_BASE, ApiError, MOCK, accessCode, api } from './api';
 import { Board } from './screens/Board';
 import { Brief } from './screens/Brief';
+import { Files } from './screens/Files';
 import { Home } from './screens/Home';
 import { Room } from './screens/Room';
 import { Verdict } from './screens/Verdict';
@@ -78,6 +79,8 @@ export function App() {
   }
 
   switch (view.name) {
+    case 'files':
+      return <Files />;
     case 'brief':
       return <Brief caseId={view.caseId} />;
     case 'board':

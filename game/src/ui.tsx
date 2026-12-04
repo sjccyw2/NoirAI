@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { asset, caseNumber } from './cases';
 import { LiveSession } from './live/session';
+import { useStore } from './store';
 import type { PublicCase } from './shared';
 
 const PATHS: Record<string, string> = {
@@ -15,6 +16,8 @@ const PATHS: Record<string, string> = {
   file: 'M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5',
   close: 'M6 6l12 12M18 6L6 18',
   pin: 'M12 17v4M8 4h8l-1 6 3 3v2H6v-2l3-3z',
+  keys: 'M3 7h18v10H3zM7 11h.01M11 11h.01M15 11h.01M8 14h8',
+  help: 'M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17h.01M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z',
 };
 
 export function Icon({ name, filled }: { name: keyof typeof PATHS; filled?: boolean }) {
@@ -34,7 +37,9 @@ const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60))
  * so it behaves as a reader and never as a conversation.
  */
 export function Narration({ c, autoPlay }: { c: PublicCase; autoPlay?: boolean }) {
-  return c.narration ? <Recording src={c.narration} autoPlay={autoPlay} /> : <LiveReader c={c} autoPlay={autoPlay} />;
+  const quiet = useStore((s) => s.input) === 'text';
+  const play = autoPlay && !quiet;
+  return c.narration ? <Recording src={c.narration} autoPlay={play} /> : <LiveReader c={c} autoPlay={play} />;
 }
 
 function Recording({ src, autoPlay }: { src: string; autoPlay?: boolean }) {

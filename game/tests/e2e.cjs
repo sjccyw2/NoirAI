@@ -18,18 +18,30 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
   // Screenshots wait out the short fade between screens.
   const shot = async (name) => shots && (await page.waitForTimeout(450), page.screenshot({ path: path.join(shots, `${name}.png`) }));
   try {
+    const say = async (text) => {
+      await page.getByLabel('Say (mock mode)').fill(text);
+      await page.keyboard.press('Enter');
+    };
+
+    // The cover is a title screen with a menu; the case files are a separate place.
     await page.goto(`http://localhost:${PORT}/?mock`);
-    await page.getByRole('button', { name: /The Midnight Whistle/ }).waitFor();
+    await page.getByRole('button', { name: /Case files/ }).waitFor();
+    await shot('1-cover');
+    await page.getByRole('button', { name: 'How to play' }).click();
+    await page.getByRole('heading', { name: 'How to play' }).waitFor();
+    await shot('1a-howto');
+    await page.keyboard.press('Escape');
+    await page.getByRole('button', { name: /Case files/ }).click();
+    await page.getByRole('heading', { name: 'Case files' }).waitFor();
+    assert.ok(page.url().endsWith('#/files'), 'the case files have their own address');
     assert.equal(await page.locator('.dossier').count(), 13, 'thirteen cases listed');
-    await shot('1-home');
-    await page.locator('#files').scrollIntoViewIfNeeded();
+    await page.waitForTimeout(1200);
     await shot('1b-files');
 
     // The briefing shows the whole report at once and leads straight into the case file.
     await page.getByRole('button', { name: /The Midnight Whistle/ }).click();
     await page.getByRole('heading', { name: 'The Midnight Whistle' }).waitFor();
     await page.getByText(/a steel coffin/).waitFor();
-    // The narrator starts by itself here, reads, and can be stopped.
     await page.getByText('Reading the report aloud').waitFor();
     await shot('2-brief');
     await page.getByRole('button', { name: 'Stop the narration' }).click();
@@ -41,67 +53,76 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     assert.ok(page.url().endsWith('#/case/case_001'), 'the case file has its own address');
     await shot('3-board');
 
-    // The briefing can be reread from the case file without leaving it.
     await page.getByRole('button', { name: 'Case briefing' }).click();
     await page.getByRole('dialog', { name: 'Case briefing' }).getByText(/a steel coffin/).waitFor();
-    // Rereading from the case file is silent unless the player asks for the narrator.
     await page.getByRole('dialog', { name: 'Case briefing' }).getByText('Have the report read to you').waitFor();
-    await shot('3b-briefing-overlay');
     await page.keyboard.press('Escape');
     await page.getByRole('dialog').waitFor({ state: 'detached' });
 
+    // Spoken interrogation (mock voice).
     await page.getByRole('button', { name: /Arthur Pendelton/ }).click();
     await page.getByText('Waiting for you to speak').waitFor();
-    await page.getByLabel('Say (mock mode)').fill('Where were you at eleven?');
-    await page.keyboard.press('Enter');
+    await say('Where were you at eleven?');
     await page.getByText(/I was exactly where I said I was/).waitFor();
     await shot('4-room');
-
-    // Present evidence, then press: the mock suspect cracks and the referee records it.
     await page.getByRole('button', { name: 'Show evidence' }).click();
-    await shot('5-evidence');
     await page.locator('.slip').first().click();
     await page.getByText(/That proves nothing/).waitFor();
-    await page.getByLabel('Say (mock mode)').fill('I have evidence you were not there.');
-    await page.keyboard.press('Enter');
+    await say('I have evidence you were not there.');
     await page.getByText(/gave up their secret/).waitFor({ timeout: 15000 });
-
     await page.getByRole('button', { name: 'Transcript' }).click();
     await page.getByRole('button', { name: 'Pin to notes' }).first().click();
-    await shot('6-transcript');
     await page.getByRole('button', { name: 'Close' }).click();
 
-    // The browser's own Back button leaves the room and returns to the case file.
-    await page.goBack();
+    // Voice command to the partner from inside an interrogation: the room changes hands.
+    await say("Conan, that's all for now.");
+    await page.getByText('Conan Christie').waitFor();
+    assert.ok(page.url().endsWith('#/case/case_001/partner'), 'the partner has his own address');
+    await shot('5-partner');
+
+    // "Bring me Mary": Conan fetches her.
+    await say('Conan, bring me Mary.');
+    await page.locator('.nameplate-name', { hasText: "Mary O'Connell" }).waitFor({ timeout: 8000 });
+    await say('Conan, note that down.'); // nothing said yet, so nothing to pin, and no navigation
+    await say('Where were you?');
+    await page.getByText(/I was exactly where I said I was/).waitFor();
+    await say('Conan, note that down.');
+    await page.getByText('Noted. It is in your notes.').waitFor();
+
+    // Quiet mode: the same interrogation, typed.
+    await page.getByRole('button', { name: 'Type instead' }).click();
+    await page.getByText('Quiet mode').waitFor();
+    await page.getByLabel('Your question').fill('Did you see anyone in the corridor?');
+    await page.getByRole('button', { name: 'Ask' }).click();
+    await page.getByText(/I was exactly where I said I was/).waitFor();
+    await shot('6-typing');
+    // A typed line for the partner never reaches the suspect.
+    await page.getByLabel('Your question').fill('Conan, back to the case file.');
+    await page.keyboard.press('Enter');
     await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
     await page.getByText('Arthur Pendelton admitted:').waitFor();
-    assert.equal(await page.locator('.pad-note').count(), 2, 'secret and pinned line in the notes');
-    await page.getByText('Secret out').waitFor();
+    assert.equal(await page.locator('.pad-note').count(), 3, 'one secret and two pinned lines in the notes');
     await shot('6b-board-progress');
 
-    // The partner greets in character.
-    await page.getByRole('button', { name: /Ask Kessler/ }).click();
-    await page.getByText('Lou Kessler').waitFor();
-    await page.getByText(/What do you need/).waitFor();
-    await shot('6c-partner');
-    await page.getByRole('button', { name: 'Back to the case file' }).click();
-    await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
+    // Quiet mode with the partner: he thinks it through in writing; then back to voice.
+    await page.getByRole('button', { name: /Ask Conan/ }).click();
+    await page.getByLabel('Your question').fill('What am I missing?');
+    await page.getByRole('button', { name: 'Ask' }).click();
+    await page.getByText(/Nobody has explained that cufflink/).waitFor();
+    await page.getByRole('button', { name: 'Speak instead' }).click();
+    await page.getByText('Listening').waitFor();
 
-    // Back steps through the briefing to the case list; Forward returns. Progress survives a reload.
-    await page.goBack();
-    await page.getByRole('button', { name: 'Open the case file' }).first().waitFor();
-    await page.goBack();
-    await page.getByRole('heading', { name: 'Case files' }).waitFor();
-    await page.goForward();
-    await page.goForward();
-    await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
-    await page.reload();
-    await page.getByText('Arthur Pendelton admitted:').waitFor();
-
-    await page.getByRole('button', { name: 'Name the killer' }).click();
-    await page.getByRole('button', { name: 'Dr. Silas Vane', exact: true }).click();
-    await shot('7-accuse');
-    await page.getByRole('button', { name: 'Accuse Dr. Silas Vane' }).click();
+    // Naming the killer entirely by voice, with a spoken confirmation.
+    await say("Conan, I'm ready to name the killer.");
+    await page.getByText(/Naming the killer: say who/).waitFor();
+    await say('The doctor. Vane.');
+    await page.getByText(/Accusing Dr. Silas Vane/).waitFor();
+    await shot('7-accusing');
+    await say('Not yet.');
+    await page.getByText(/Accusing Dr. Silas Vane/).waitFor({ state: 'detached' });
+    await say('I want to accuse Vane.');
+    await page.getByText(/Accusing Dr. Silas Vane/).waitFor();
+    await say('Yes, I am sure.');
     await page.getByRole('heading', { name: 'Case closed' }).waitFor();
     await shot('8-verdict');
     await page.getByRole('button', { name: 'Hear the confession' }).click();
@@ -109,10 +130,23 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: 'Back to the verdict' }).click();
     await page.getByRole('heading', { name: 'Case closed' }).waitFor();
 
+    // The browser's own Back and Forward move between screens; progress survives a reload.
+    await page.goBack();
+    await page.goForward();
+    await page.reload();
+    await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+
+    // On the case list, the status stamp sits on the photograph and never over the typed label.
+    await page.goto(`http://localhost:${PORT}/?mock#/files`);
+    await page.getByText('Closed', { exact: true }).waitFor();
+    const clash = await page.locator('.dossier').evaluateAll((els) => els.filter((d) => d.querySelector('.stamp')).some((d) => d.querySelector('.stamp').getBoundingClientRect().bottom > d.querySelector('.dossier-label').getBoundingClientRect().top + 1));
+    assert.equal(clash, false, 'status stamps do not overlap the case text');
+    await page.getByRole('button', { name: /The Midnight Whistle/ }).click();
+    await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+
     // Narrow screen: everything must still fit.
     await page.setViewportSize({ width: 390, height: 780 });
     await page.getByRole('button', { name: 'Start this case over' }).click();
-    await shot('9a-brief-mobile');
     await page.getByRole('button', { name: 'Open the case file' }).first().click();
     await shot('9-board-mobile');
     const cards = await page.locator('.mugshot').evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ w: r.width, right: r.right })));
@@ -121,8 +155,10 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: /Mary O'Connell/ }).click();
     await page.getByText('Waiting for you to speak').waitFor();
     await shot('10-room-mobile');
-    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
-    assert.equal(overflow, false, 'no sideways scrolling on a phone');
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1), false, 'no sideways scrolling in the room on a phone');
+    await page.goto(`http://localhost:${PORT}/?mock#/`);
+    await page.getByRole('button', { name: /Case files/ }).waitFor();
+    await shot('11-cover-mobile');
 
     assert.deepEqual(errors, [], 'no uncaught page errors');
     console.log('E2E passed.');

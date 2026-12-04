@@ -1,7 +1,8 @@
 // Client for the Cloudflare Worker. The Worker's address defaults to the
 // deployed one below; VITE_API_BASE replaces it at build time (local
 // development), and ?api=https://… replaces it for one device (testing).
-import type { AccuseResponse, JudgeResponse, SessionRequest, SessionResponse, Turn } from './shared';
+import { CASES } from './cases';
+import type { AccuseResponse, CommandRequest, CommandResponse, JudgeResponse, SessionRequest, SessionResponse, TalkRequest, TalkResponse, Turn } from './shared';
 
 /** The deployed Worker. Not a secret: it only answers with the access code. */
 const DEPLOYED_API_BASE = 'https://noirai.oakaystudio.workers.dev';
@@ -53,6 +54,39 @@ export const api = {
   health: () => call<{ ok: boolean; keyConfigured: boolean; locked: boolean }>('/api/health'),
   unlock: () => call<{ ok: boolean }>('/api/unlock', {}),
   session: (req: SessionRequest) => call<SessionResponse>('/api/session', req),
+  /** Quiet mode: one typed exchange. */
+  talk: (req: TalkRequest): Promise<TalkResponse> => {
+    if (!MOCK) return call<TalkResponse>('/api/talk', req);
+    const said = req.message;
+    const reply =
+      req.mode === 'confession'
+        ? 'Very well. You have me. I did it, and I would do it again.'
+        : req.mode === 'partner'
+          ? said
+            ? /bring|fetch|file|killer/i.test(said) ? 'Right away, boss.' : 'Nobody has explained that cufflink yet. I would put it to the business partner.'
+            : 'Boss! Coffee? What do you need?'
+          : /evidence|proof|saw you|front of you/i.test(said)
+            ? 'All right. I lied about where I was. The truth is I was somewhere I should not have been.'
+            : 'I have told the constable everything already. I was exactly where I said I was.';
+    return new Promise((resolve) => setTimeout(() => resolve({ reply }), 250));
+  },
+  /** What, if anything, the detective just asked the partner to do. */
+  command: (req: CommandRequest): Promise<CommandResponse> => {
+    if (!MOCK) return call<CommandResponse>('/api/command', req);
+    const text = req.utterance.toLowerCase();
+    const suspects = CASES.find((c) => c.id === req.caseId)?.suspects ?? [];
+    const named = suspects.find((s) => s.name.toLowerCase().split(/[\s.']+/).some((part) => part.length > 2 && text.includes(part)));
+    let action: CommandResponse['action'] = 'none';
+    if (req.pending?.accuse && /\b(yes|sure|certain)\b/.test(text)) action = 'confirm';
+    else if (req.pending && /\b(no|not yet|never mind)\b/.test(text)) action = 'cancel';
+    else if (/name the killer|accuse/.test(text) || (req.pending && named)) action = 'accuse';
+    else if (/(bring|fetch|get) /.test(text) && named) action = 'question';
+    else if (/back to the (case )?file/.test(text)) action = 'file';
+    else if (/briefing/.test(text)) action = 'briefing';
+    else if (/note that|write that down/.test(text)) action = 'pin';
+    else if (req.where === 'suspect') action = 'partner';
+    return Promise.resolve({ action, suspectId: action === 'question' || action === 'accuse' ? (named?.id ?? null) : null });
+  },
   judge: (caseId: string, suspectId: string, exchange: Turn[]): Promise<JudgeResponse> => {
     if (MOCK) {
       const said = exchange.filter((t) => t.role === 'assistant').map((t) => t.text).join(' ');

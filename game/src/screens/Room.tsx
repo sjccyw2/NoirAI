@@ -1,15 +1,16 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { MOCK, api } from '../api';
-import { PARTNER, PARTNER_NAME, PARTNER_PORTRAIT, PARTNER_ROLE, asset, caseById } from '../cases';
-import { LiveSession, type LiveStatus } from '../live/session';
-import type { Progress, SessionMode, Turn } from '../shared';
+import { ApiError, MOCK, api } from '../api';
+import { PARTNER, PARTNER_FIRST, PARTNER_NAME, PARTNER_ROLE, asset, caseById, partnerPortrait } from '../cases';
+import { type Conversation, LiveSession, type LiveStatus } from '../live/session';
+import { TextSession } from '../live/text';
+import type { CommandResponse, Progress, SessionMode, Turn } from '../shared';
 import { useStore } from '../store';
 import { Icon } from '../ui';
 
 interface Props {
   caseId: string;
   characterId: string;
-  mode: SessionMode;
+  mode: Exclude<SessionMode, 'narration'>;
 }
 
 const STATUS: Record<LiveStatus, string> = {
@@ -20,20 +21,30 @@ const STATUS: Record<LiveStatus, string> = {
   error: 'Not connected',
 };
 
+// Speech recognition does not always spell the partner's name the same way.
+const WAKE = /\b(conan|konan|conon|connan|conin)\b/i;
+
+/** An accusation in progress: null until the detective has said who. */
+type Accusing = { accuse: string | null } | undefined;
+
 export function Room({ caseId, characterId, mode }: Props) {
   const c = caseById(caseId)!;
   const suspect = c.suspects.find((s) => s.id === characterId);
   const isPartner = characterId === PARTNER;
   const name = isPartner ? PARTNER_NAME : suspect!.name;
   const role = isPartner ? PARTNER_ROLE : suspect!.role;
-  const backdrop = asset(isPartner ? PARTNER_PORTRAIT : suspect!.portrait);
+  const backdrop = asset(isPartner ? partnerPortrait(caseId) : suspect!.portrait);
 
+  const go = useStore((s) => s.go);
   const back = useStore((s) => s.back);
   const addLine = useStore((s) => s.addLine);
   const pin = useStore((s) => s.pin);
   const patchCase = useStore((s) => s.patchCase);
+  const input = useStore((s) => s.input);
+  const setInput = useStore((s) => s.setInput);
   const state = useStore((s) => s.cases[caseId]) ?? useStore.getState().caseState(caseId);
   const log = state.log[characterId] ?? [];
+  const typing = input === 'text';
 
   const [status, setStatus] = useState<LiveStatus>('connecting');
   const [detail, setDetail] = useState('');
@@ -44,10 +55,17 @@ export function Room({ caseId, characterId, mode }: Props) {
   const [toast, setToast] = useState('');
   const [attempt, setAttempt] = useState(0);
   const [elapsed, setElapsed] = useState(0);
+  const [draft, setDraft] = useState('');
+  // Anything said to the partner on the way in from a suspect's room.
+  const [handoff] = useState(() => (isPartner ? useStore.getState().handoff : null));
+  const [accusing, setAccusing] = useState<Accusing>(handoff && handoff.accuse !== undefined ? { accuse: handoff.accuse } : undefined);
 
-  const session = useRef<LiveSession | null>(null);
+  const session = useRef<Conversation | null>(null);
   const stage = useRef<HTMLDivElement>(null);
   const judging = useRef(false);
+  const accusingRef = useRef<Accusing>(accusing);
+  const later = useRef<ReturnType<typeof setTimeout>>(undefined);
+  accusingRef.current = accusing;
 
   const judge = useCallback(async () => {
     if (mode !== 'interrogation' || judging.current) return;
@@ -72,12 +90,92 @@ export function Room({ caseId, characterId, mode }: Props) {
     }
   }, [caseId, characterId, mode, name, patchCase]);
 
+  // ---- Commands: things the detective asks the partner to do, spoken or typed ----
+
+  const act = useCallback(
+    async (result: CommandResponse, said: string): Promise<boolean> => {
+      const { action, suspectId } = result;
+      // With the partner, give him a moment to answer before the scene changes.
+      const soon = (move: () => void) => {
+        clearTimeout(later.current);
+        later.current = setTimeout(move, isPartner ? 2200 : 0);
+      };
+      switch (action) {
+        case 'question':
+          if (!suspectId || suspectId === characterId) return false;
+          soon(() => go({ name: 'room', caseId, characterId: suspectId, mode: 'interrogation' }));
+          return true;
+        case 'partner':
+          useStore.getState().setHandoff({ text: said });
+          soon(() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' }));
+          return true;
+        case 'file':
+          soon(() => go({ name: 'board', caseId }));
+          return true;
+        case 'briefing':
+          soon(() => go({ name: 'brief', caseId }));
+          return true;
+        case 'pin': {
+          const last = [...(useStore.getState().caseState(caseId).log[characterId] ?? [])].reverse().find((l) => l.role === 'assistant');
+          if (last) {
+            pin(caseId, characterId, name, last.text);
+            setToast('Noted. It is in your notes.');
+          }
+          return true;
+        }
+        case 'accuse':
+          if (isPartner) setAccusing({ accuse: suspectId });
+          else {
+            useStore.getState().setHandoff({ text: said, accuse: suspectId });
+            soon(() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' }));
+          }
+          return true;
+        case 'cancel':
+          setAccusing(undefined);
+          return true;
+        case 'confirm': {
+          const accused = accusingRef.current?.accuse;
+          if (!accused) return false;
+          try {
+            const verdict = await api.accuse(caseId, accused);
+            patchCase(caseId, (s) => ({ ...s, result: verdict }));
+            go({ name: 'verdict', caseId });
+          } catch (err) {
+            setToast(err instanceof ApiError ? err.message : 'The accusation could not be filed. Try again.');
+          }
+          return true;
+        }
+        default:
+          return false;
+      }
+    },
+    [caseId, characterId, go, isPartner, name, patchCase, pin],
+  );
+
+  /** Works out whether something the detective said was a command, and carries it out. */
+  const command = useCallback(
+    async (said: string): Promise<boolean> => {
+      if (mode === 'confession') return false;
+      // With a suspect, only lines addressed to the partner by name are commands.
+      if (!isPartner && !WAKE.test(said)) return false;
+      try {
+        const result = await api.command({ caseId, where: isPartner ? 'partner' : 'suspect', utterance: said, pending: accusingRef.current });
+        return await act(result, said);
+      } catch {
+        return false; // commands are a convenience; the conversation carries on without them
+      }
+    },
+    [act, caseId, isPartner, mode],
+  );
+
   useEffect(() => {
     const current = useStore.getState().caseState(caseId);
-    const history: Turn[] = (current.log[characterId] ?? [])
-      .filter((l) => l.role !== 'evidence')
-      .map((l) => ({ role: l.role as Turn['role'], text: l.text }));
-    // Lou reasons from exactly what the detective has gathered: every conversation so far, and the pinned lines.
+    const turns = (): Turn[] =>
+      (useStore.getState().caseState(caseId).log[characterId] ?? [])
+        // Evidence is replayed separately, and asides to the partner are not part of a suspect's conversation.
+        .filter((l) => l.role !== 'evidence' && !(l.role === 'user' && !isPartner && WAKE.test(l.text)))
+        .map((l) => ({ role: l.role as Turn['role'], text: l.text }));
+    // The partner reasons from exactly what the detective has gathered: every conversation so far, and the pinned lines.
     const progress: Progress = {
       conversations: Object.fromEntries(
         c.suspects
@@ -90,49 +188,68 @@ export function Room({ caseId, characterId, mode }: Props) {
       pins: current.pins.map((p) => ({ source: p.source, text: p.text })),
       secretsFound: Object.keys(current.revealed),
     };
+    const carried = attempt === 0 && handoff ? handoff.text : undefined;
+    if (handoff) useStore.getState().setHandoff(null);
     let clearCaption: ReturnType<typeof setTimeout>;
+    // Once this conversation is replaced (switching to typing, or starting again),
+    // nothing it reports late, such as its own closing, may touch the screen.
+    let live = true;
 
-    const live = new LiveSession(
-      { caseId, characterId, mode, revealed: Boolean(current.revealed[characterId]), history: mode === 'confession' ? [] : history, progress: isPartner ? progress : undefined },
-      {
-        onStatus: (s, d) => {
-          setStatus(s);
-          setDetail(d ?? '');
-        },
-        onCaption: (speaker, text) => {
-          clearTimeout(clearCaption);
-          setCaption((prev) => ({ ...prev, [speaker]: text }));
-        },
-        onTurn: (speaker, text) => {
-          addLine(caseId, characterId, speaker, text);
-          if (speaker === 'user') setCaption((prev) => ({ ...prev, user: '' }));
-          else {
-            clearCaption = setTimeout(() => setCaption((prev) => ({ ...prev, assistant: '' })), 6000);
-            void judge();
-          }
-        },
-        onThinking: setThinking,
-        onLevel: (level) => stage.current?.style.setProperty('--voice', level.toFixed(3)),
+    const handlers = {
+      onStatus: (s: LiveStatus, d?: string) => {
+        if (!live) return;
+        setStatus(s);
+        setDetail(d ?? '');
       },
-    );
-    session.current = live;
-    void live.start();
-    const leave = () => void live.close();
+      onCaption: (speaker: 'user' | 'assistant', text: string) => {
+        if (!live) return;
+        clearTimeout(clearCaption);
+        setCaption((prev) => ({ ...prev, [speaker]: text }));
+      },
+      onTurn: (speaker: 'user' | 'assistant', text: string) => {
+        // A line finished as the conversation closed is still part of the record.
+        addLine(caseId, characterId, speaker, text);
+        if (!live) return;
+        if (speaker === 'user') {
+          setCaption((prev) => ({ ...prev, user: '' }));
+          // Spoken lines are checked for commands here; typed ones are checked before they are sent.
+          if (!typing) void command(text);
+        } else {
+          if (!typing) clearCaption = setTimeout(() => setCaption((prev) => ({ ...prev, assistant: '' })), 6000);
+          void judge();
+        }
+      },
+      onThinking: (on: boolean) => live && setThinking(on),
+      onLevel: (level: number) => live && stage.current?.style.setProperty('--voice', level.toFixed(3)),
+    };
+    const request = { caseId, characterId, mode, revealed: Boolean(current.revealed[characterId]), progress: isPartner ? progress : undefined, handoff: carried };
+    const conversation: Conversation = typing
+      ? new TextSession(request, turns, handlers)
+      : new LiveSession({ ...request, history: mode === 'confession' ? [] : turns() }, handlers);
+    session.current = conversation;
+    setCaption({ user: '', assistant: '' });
+    setThinking(false);
+    setStatus(typing ? 'live' : 'connecting');
+    setDetail('');
+    void conversation.start();
+    const leave = () => void conversation.close();
     window.addEventListener('pagehide', leave);
     return () => {
+      live = false;
       clearTimeout(clearCaption);
+      clearTimeout(later.current);
       window.removeEventListener('pagehide', leave);
-      void live.close();
+      void conversation.close();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [attempt]);
+  }, [attempt, typing]);
 
-  // A running clock, like a tape counter: conversations are billed by the minute.
+  // A running clock, like a tape counter: spoken conversations are billed by the minute.
   useEffect(() => {
-    if (status !== 'live' && status !== 'standby') return;
+    if (typing || (status !== 'live' && status !== 'standby')) return;
     const t = setInterval(() => setElapsed((e) => e + 1), 1000);
     return () => clearInterval(t);
-  }, [status]);
+  }, [status, typing]);
 
   useEffect(() => {
     if (!toast) return;
@@ -146,12 +263,36 @@ export function Room({ caseId, characterId, mode }: Props) {
     setDrawer(null);
   }
 
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    const said = draft.trim();
+    if (!said || (typing && thinking)) return;
+    setDraft('');
+    if (!typing) return session.current?.say(said); // mock voice: the box stands in for the microphone
+    if (isPartner) {
+      // The partner answers, and the game acts on anything that was a request.
+      session.current?.say(said);
+      void command(said);
+    } else if (!(await command(said))) {
+      // A line for the partner ("Conan, that's all") never reaches the suspect.
+      session.current?.say(said);
+    }
+  }
+
+  const switchInput = (next: 'voice' | 'text') => {
+    setElapsed(0);
+    setInput(next);
+  };
+
   const leaveTo = mode === 'confession' ? ({ name: 'verdict', caseId } as const) : ({ name: 'board', caseId } as const);
   const leave = () => back(leaveTo);
   const leaveLabel = mode === 'confession' ? 'Back to the verdict' : 'Back to the case file';
   const clock = `${String(Math.floor(elapsed / 60)).padStart(2, '0')}:${String(elapsed % 60).padStart(2, '0')}`;
   const ended = status === 'closed' || status === 'error';
   const otherPins = state.pins.filter((p) => p.sourceId !== characterId);
+  const accused = accusing?.accuse ? c.suspects.find((s) => s.id === accusing.accuse)?.name : undefined;
+  const statusLabel = thinking && !ended ? 'Thinking' : typing && !ended ? 'Quiet mode' : muted && !ended ? 'Your microphone is off' : STATUS[status];
+  const idle = !caption.user && !caption.assistant && !ended && !thinking && status !== 'connecting';
 
   return (
     <main className="room" ref={stage}>
@@ -160,10 +301,10 @@ export function Room({ caseId, characterId, mode }: Props) {
 
       <header className="room-head">
         <button className="btn btn-glass" onClick={leave}><Icon name="back" />{leaveLabel}</button>
-        <p className={`recorder recorder-${thinking && !ended ? 'thinking' : status}`} role="status">
+        <p className={`recorder recorder-${thinking && !ended ? 'thinking' : typing && !ended ? 'standby' : status}`} role="status">
           <span className="recorder-dot" aria-hidden="true" />
-          <span>{thinking && !ended ? 'Thinking' : muted && !ended ? 'Your microphone is off' : STATUS[status]}</span>
-          <span className="recorder-clock" aria-label="Time in this conversation">{clock}</span>
+          <span>{statusLabel}</span>
+          {!typing && <span className="recorder-clock" aria-label="Time in this conversation">{clock}</span>}
         </p>
       </header>
 
@@ -173,10 +314,23 @@ export function Room({ caseId, characterId, mode }: Props) {
       </div>
 
       <div className="subtitles" aria-live="polite">
+        {accusing && (
+          <p className="intent" role="status">
+            {accused ? `Accusing ${accused}. ${typing ? 'Type' : 'Say'} yes to close the case, or no to keep investigating.` : `Naming the killer: ${typing ? 'type' : 'say'} who.`}
+          </p>
+        )}
         {caption.user && <p className="subtitle subtitle-you">{caption.user}</p>}
         {caption.assistant && <p className="subtitle">{caption.assistant}</p>}
-        {!caption.user && !caption.assistant && !ended && log.length === 0 && status !== 'connecting' && mode === 'interrogation' && (
-          <p className="subtitle subtitle-hint">Speak when you are ready. They can hear you.</p>
+        {idle && log.length === 0 && mode === 'interrogation' && (
+          <p className="subtitle subtitle-hint">{typing ? 'Type your first question below.' : 'Speak when you are ready. They can hear you.'}</p>
+        )}
+        {idle && isPartner && !accusing && (
+          <p className="subtitle subtitle-hint">
+            {typing ? 'Ask' : 'Ask aloud'} what you are missing, or {typing ? 'type' : 'say'} "{PARTNER_FIRST}, bring me {c.suspects[0].name.split(' ').at(-1)}", "back to the case file" or "I'm ready to name the killer".
+          </p>
+        )}
+        {idle && mode === 'interrogation' && log.length > 0 && !typing && (
+          <p className="subtitle subtitle-hint">Say "{PARTNER_FIRST}, that's all" to finish, or "{PARTNER_FIRST}, note that" to keep the last answer.</p>
         )}
       </div>
 
@@ -185,24 +339,38 @@ export function Room({ caseId, characterId, mode }: Props) {
           <p>{detail || (status === 'error' ? 'The conversation could not be started.' : 'This conversation has ended.')}</p>
           <div className="room-ended-actions">
             <button className="btn btn-lamp" onClick={() => { setElapsed(0); setAttempt((a) => a + 1); }}>Start again</button>
+            {!typing && <button className="btn btn-glass" onClick={() => switchInput('text')}>Type instead</button>}
             <button className="btn btn-glass" onClick={leave}>{leaveLabel}</button>
           </div>
         </div>
       )}
 
       <footer className="room-foot">
-        <button className={`btn btn-glass ${muted ? 'is-on' : ''}`} aria-pressed={muted} disabled={ended} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }}>
-          <Icon name={muted ? 'micOff' : 'mic'} />{muted ? 'Turn microphone on' : 'Mute microphone'}
-        </button>
+        {(typing || MOCK) && (
+          <form className="say" onSubmit={submit}>
+            <input
+              value={draft}
+              onChange={(e) => setDraft(e.target.value)}
+              disabled={ended}
+              autoFocus={typing}
+              placeholder={typing ? (isPartner ? `Ask ${PARTNER_FIRST}, or tell him what to do` : mode === 'confession' ? 'Ask anything else' : 'Type your question') : 'Mock mode: type what you would say'}
+              aria-label={typing ? 'Your question' : 'Say (mock mode)'}
+            />
+            {typing && <button className="btn btn-lamp" type="submit" disabled={ended || thinking || !draft.trim()}>Ask</button>}
+          </form>
+        )}
+        {!typing && (
+          <button className={`btn btn-glass ${muted ? 'is-on' : ''}`} aria-pressed={muted} disabled={ended} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }}>
+            <Icon name={muted ? 'micOff' : 'mic'} />{muted ? 'Turn microphone on' : 'Mute microphone'}
+          </button>
+        )}
         {mode === 'interrogation' && (
           <button className="btn btn-glass" disabled={ended} onClick={() => setDrawer(drawer === 'evidence' ? null : 'evidence')}><Icon name="folder" />Show evidence</button>
         )}
         <button className="btn btn-glass" onClick={() => setDrawer(drawer === 'transcript' ? null : 'transcript')}><Icon name="list" />Transcript</button>
-        {MOCK && (
-          <form className="mock-say" onSubmit={(e) => { e.preventDefault(); const input = e.currentTarget.elements.namedItem('say') as HTMLInputElement; if (input.value.trim()) window.__noirMock?.say(input.value.trim()); input.value = ''; }}>
-            <input name="say" placeholder="Mock mode: type what you would say" aria-label="Say (mock mode)" />
-          </form>
-        )}
+        <button className="btn btn-glass" onClick={() => switchInput(typing ? 'voice' : 'text')}>
+          <Icon name={typing ? 'mic' : 'keys'} />{typing ? 'Speak instead' : 'Type instead'}
+        </button>
       </footer>
 
       {toast && <p className="toast" role="status">{toast}</p>}
