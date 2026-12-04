@@ -21,6 +21,8 @@ const PATHS: Record<string, string> = {
   zoom: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4.1-4.1M11 8v6M8 11h6',
   leave: 'M10 4H5v16h5M14 8l4 4-4 4M18 12H9',
   accuse: 'M9.5 4h5v4.5l2.5 4.5H7l2.5-4.5zM6 16.5h12M5 20h14',
+  expand: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5',
+  shrink: 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5',
 };
 
 export function Icon({ name, filled }: { name: keyof typeof PATHS; filled?: boolean }) {
@@ -59,6 +61,42 @@ export function Key(props: {
       </button>
       <span className="key-label" aria-hidden="true">{props.label}</span>
     </span>
+  );
+}
+
+// Safari on older systems still uses its own names for the full screen calls.
+type FsDoc = Document & { webkitFullscreenEnabled?: boolean; webkitFullscreenElement?: Element | null; webkitExitFullscreen?: () => void };
+type FsEl = HTMLElement & { webkitRequestFullscreen?: () => void };
+const fsDoc = () => document as FsDoc;
+
+/** True where the browser lets a page fill the screen. An iPhone does not: there the game is added to the Home Screen instead. */
+export const canFullScreen = () => Boolean(document.fullscreenEnabled ?? fsDoc().webkitFullscreenEnabled);
+
+/** Fills the screen with the game, and puts it back. Shown at the top right of every screen; absent where the browser cannot do it. */
+export function FullScreen() {
+  const current = () => Boolean(document.fullscreenElement ?? fsDoc().webkitFullscreenElement);
+  const [on, setOn] = useState(current);
+  useEffect(() => {
+    const sync = () => setOn(current());
+    document.addEventListener('fullscreenchange', sync);
+    document.addEventListener('webkitfullscreenchange', sync);
+    return () => {
+      document.removeEventListener('fullscreenchange', sync);
+      document.removeEventListener('webkitfullscreenchange', sync);
+    };
+  }, []);
+  if (!canFullScreen()) return null;
+
+  const toggle = () => {
+    const root = document.documentElement as FsEl;
+    if (on) void (document.exitFullscreen ? document.exitFullscreen().catch(() => undefined) : fsDoc().webkitExitFullscreen?.());
+    else void (root.requestFullscreen ? root.requestFullscreen({ navigationUI: 'hide' }).catch(() => undefined) : root.webkitRequestFullscreen?.());
+  };
+  const label = on ? 'Leave full screen' : 'Full screen';
+  return (
+    <button className="btn btn-quiet btn-icon fullscreen" aria-label={label} title={label} aria-pressed={on} onClick={toggle}>
+      <Icon name={on ? 'shrink' : 'expand'} />
+    </button>
   );
 }
 

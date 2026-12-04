@@ -1,6 +1,6 @@
 import { caseById } from '../cases';
 import { useStore } from '../store';
-import { Icon, Report } from '../ui';
+import { FullScreen, Icon, Report } from '../ui';
 
 /** The briefing: the whole report at once, with a narrator on request, then straight into the case. */
 export function Brief({ caseId }: { caseId: string }) {
@@ -19,6 +19,7 @@ export function Brief({ caseId }: { caseId: string }) {
       <nav className="topbar">
         <button className="btn btn-quiet" onClick={() => back({ name: 'files' })}><Icon name="back" />Case files</button>
         <button className="btn btn-lamp" onClick={open}>Open the case file</button>
+        <FullScreen />
       </nav>
       <Report c={c} />
       <div className="brief-foot">

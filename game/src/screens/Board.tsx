@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { ApiError, api } from '../api';
 import { PARTNER, PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait } from '../cases';
 import { useStore } from '../store';
-import { Icon, Key, Report, Zoomable } from '../ui';
+import { FullScreen, Icon, Key, Report, Zoomable } from '../ui';
 
 const PRESSURE = ['Questioned', 'Uneasy', 'Rattled', 'Broken'];
 
@@ -60,6 +60,7 @@ export function Board({ caseId }: { caseId: string }) {
           </button>
           <button className="btn btn-stamp" onClick={() => setAccusing(true)}>Name the killer</button>
         </div>
+        <FullScreen />
       </nav>
 
       <div className="folder">

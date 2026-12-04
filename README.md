@@ -28,6 +28,8 @@ Only the character you are talking to has a live session. The browser connects t
 
 **Quiet mode.** Any conversation can be typed instead of spoken ("Type instead" in the room, or "Play by: Typing" on the title screen). Typed exchanges go through the Worker to a text model that applies the same rules as the spoken game and writes the character's reply. It needs no microphone and no voice connection, and costs a fraction of a cent per exchange.
 
+**Full screen.** A button at the top right of every screen fills the screen with the game. An iPhone's browser does not allow a page to do that, so there the button is absent and "How to play" explains the alternative: add the game to the Home Screen (it ships a web app manifest and icons) and it opens without the browser's bars.
+
 ## Repository layout
 
 | Path | What it is |

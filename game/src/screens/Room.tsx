@@ -5,7 +5,7 @@ import { type Conversation, LiveSession, type LiveStatus } from '../live/session
 import { TextSession } from '../live/text';
 import type { CommandResponse, Progress, SessionMode, Turn } from '../shared';
 import { useStore } from '../store';
-import { Icon, Key } from '../ui';
+import { FullScreen, Icon, Key } from '../ui';
 
 interface Props {
   caseId: string;
@@ -305,6 +305,7 @@ export function Room({ caseId, characterId, mode }: Props) {
           <span>{statusLabel}</span>
           {!typing && <span className="recorder-clock" aria-label="Time in this conversation">{clock}</span>}
         </p>
+        <FullScreen />
       </header>
 
       <div className="nameplate">
