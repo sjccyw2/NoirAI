@@ -13,6 +13,8 @@ interface TextRequest {
   progress?: Progress;
   /** Something already said to the partner on the way in. */
   handoff?: string;
+  /** Accusation only: how many of the turns in the history were said since the accusation began. */
+  accusationTurns?: () => number;
 }
 
 export class TextSession implements Conversation {
@@ -49,7 +51,8 @@ export class TextSession implements Conversation {
     if (record && message) this.handlers.onTurn('user', message);
     this.handlers.onThinking(true);
     try {
-      const { reply } = await api.talk({ ...this.request, message, history });
+      const { accusationTurns, ...request } = this.request;
+      const { reply } = await api.talk({ ...request, message, history, accusationTurns: accusationTurns?.() });
       if (this.closed) return;
       this.handlers.onCaption('assistant', reply);
       this.handlers.onTurn('assistant', reply);

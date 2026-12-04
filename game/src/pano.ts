@@ -129,7 +129,11 @@ float inside(vec2 uv) {
 }`;
 
 const FRAGMENT_1 = `
+#ifdef GL_FRAGMENT_PRECISION_HIGH
 precision highp float;
+#else
+precision mediump float;
+#endif
 varying vec2 vPos;
 ${RAY}
 void main() {
@@ -213,10 +217,11 @@ export function createPano(canvas: HTMLCanvasElement, options: PanoOptions): Pan
 
   /** Builds everything WebGL needs. False if this browser cannot do it. */
   function setup(): boolean {
+    let context: GL | null = null;
     try {
       const attributes: WebGLContextAttributes = { alpha: false, antialias: false, depth: false, stencil: false };
       const second = canvas.getContext('webgl2', attributes) as WebGL2RenderingContext | null;
-      const context: GL | null = second ?? (canvas.getContext('webgl', attributes) as WebGLRenderingContext | null);
+      context = second ?? (canvas.getContext('webgl', attributes) as WebGLRenderingContext | null);
       if (!context) return false;
       gl2 = Boolean(second);
       const made = context.createProgram()!;
@@ -248,6 +253,13 @@ export function createPano(canvas: HTMLCanvasElement, options: PanoOptions): Pan
     } catch (err) {
       console.warn('[pano] WebGL could not be set up; showing the picture flat.', err);
       gl = null;
+      // A canvas that has a WebGL context paints over its own background, which is where the flat picture goes,
+      // unless the context is given up.
+      try {
+        context?.getExtension('WEBGL_lose_context')?.loseContext();
+      } catch {
+        /* nothing more can be done */
+      }
       return false;
     }
   }

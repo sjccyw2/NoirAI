@@ -48,7 +48,9 @@ const FOLLOW_WORDS_PER_S = 3.6;
 /** The beat between the end of a line and the cut to the next picture, unless the next line starts first. */
 const BEAT_MS = 550;
 /** The panel that deals out the suspects is held a little longer, so the last face can be taken in. */
-const DEAL_HOLD_MS = 1300;
+const DEAL_HOLD_MS = 1000;
+/** Once every word of the script has been heard, the way on is offered this soon after the last of them. */
+const LAST_WORD_MS = 700;
 /** Length of the dissolve between panels. Matches comic-in in comic.css. */
 const FADE_MS = 900;
 
@@ -245,6 +247,8 @@ class Player {
       const track = new Audio(asset(o.audio.src));
       track.preload = 'auto';
       track.addEventListener('error', () => {
+        // The recording cannot be had: carry on without it.
+        if (this.dead) return;
         this.trackOk = false;
         if (this.pace === 'audio') this.toTimer(this.stalled);
       });
@@ -502,7 +506,7 @@ class Player {
         this.lineEndedAt ||= now;
         // Cut on the first word of the next line, or after a beat: the picture leads the voice a little.
         if ((hold === BEAT_MS && this.heard > lineEnd) || now - this.lineEndedAt > hold) this.show(this.index + 1);
-      } else if (this.readOut) this.finish();
+      } else if (this.readOut || (this.heard >= words.length && now - this.lastHeard > LAST_WORD_MS)) this.finish();
     }
     if (this.readOut) return;
     // There is no signal that he has finished. He has when nearly all the script
@@ -598,7 +602,7 @@ function Typed({ text }: { text: string }) {
 const TILTS = [-3, 2, -1.5, 2.5, -2, 1.5];
 
 /** One picture: a panel's art with its camera move, or the suspects dealt onto the desk. */
-function Shot(props: { panel: ComicPanel; index: number; ms: number; suspects: PublicSuspect[]; dealt: number; allAtOnce: boolean; broken: boolean; onBroken: () => void }) {
+function Shot(props: { panel: ComicPanel; index: number; ms: number; suspects: PublicSuspect[]; dealt: number; allAtOnce: boolean; room: number; broken: boolean; onBroken: () => void }) {
   const { panel, index, suspects, dealt } = props;
   const [loaded, setLoaded] = useState(false);
   // Long enough that the camera is still moving when the panel is held past its time.
@@ -609,7 +613,7 @@ function Shot(props: { panel: ComicPanel; index: number; ms: number; suspects: P
     return (
       <div className="comic-shot comic-shot-lineup">
         <div className={`comic-desk comic-move-${index % 5}`} style={move} />
-        <div className="comic-lineup">
+        <div className="comic-lineup" style={{ '--words': `${props.room}px` } as React.CSSProperties}>
           <div className="comic-rows">
             {/* On an upright screen the prints sit in two rows, the longer one on top; on a wide one, in a single row. */}
             {[suspects.slice(0, half), suspects.slice(half)].map((row, r) => (
@@ -772,8 +776,11 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone }: Comi
   // How many suspects are on the desk. The first line-up deals them out as the narration names them; a later one shows them all.
   const firstLineup = panels.findIndex((p) => p.image === 'lineup');
   const dealtNow = still.index === firstLineup && !ready ? (lines[still.index]?.marks ?? []).filter((mark) => still.said >= mark && still.said > 0).length : suspects.length;
+  // A picture that is being dissolved away keeps the prints it had and the room it had, so it does not shift as it goes.
   const dealt = useRef<Record<number, number>>({});
   dealt.current[still.shot] = dealtNow;
+  const room = useRef<Record<number, number>>({});
+  room.current[still.shot] = wordsHeight;
   const isDealing = panels[still.index]?.image === 'lineup' && still.index === firstLineup;
   useEffect(() => {
     // Each print lands with the sound of a photograph put down on a desk.
@@ -804,6 +811,7 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone }: Comi
               suspects={suspects}
               dealt={dealt.current[layer.shot] ?? suspects.length}
               allAtOnce={layer.index !== firstLineup}
+              room={room.current[layer.shot] ?? wordsHeight}
               broken={Boolean(broken[p.image])}
               onBroken={() => setBroken((b) => ({ ...b, [p.image]: true }))}
             />
@@ -825,7 +833,7 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone }: Comi
           ))}
         </ol>
         <div className="comic-controls">
-          <button className="comic-chip" aria-label={still.paused ? 'Play' : 'Pause'} aria-pressed={still.paused} onClick={() => player.current?.togglePause()}>
+          <button className="comic-chip" aria-label={still.paused ? 'Play' : 'Pause'} onClick={() => player.current?.togglePause()}>
             <Icon name={still.paused ? 'play' : 'pause'} filled />
           </button>
           <button className="comic-chip" aria-label={sound ? 'Turn sound off' : 'Turn sound on'} onClick={() => setSound(!sound)}>

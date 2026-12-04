@@ -218,6 +218,8 @@ export interface SessionRequest {
   handoff?: string;
   /** Narration only: which script to read. Defaults to the briefing. */
   script?: NarrationScript;
+  /** Accusation only: how many turns at the end of `history` were said since the accusation began. */
+  accusationTurns?: number;
 }
 
 export interface SessionResponse {
@@ -235,6 +237,8 @@ export interface TalkRequest {
   history?: Turn[];
   revealed?: boolean;
   progress?: Progress;
+  /** Accusation only: how many turns at the end of `history` were said since the accusation began. */
+  accusationTurns?: number;
 }
 
 export interface TalkResponse {
@@ -365,6 +369,8 @@ export interface Env {
   DIRECTOR_MODEL?: string;
   PARTNER_MODEL?: string;
   TEXT_MODEL?: string;
+  /** The director while a suspect is being accused. Defaults to PARTNER_MODEL, then gpt-6.2-sol. */
+  ACCUSATION_MODEL?: string;
   JUDGE_MODEL?: string;
   DIRECTOR_MODE?: string;
   IDLE_TIMEOUT_S?: string;

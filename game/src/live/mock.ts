@@ -26,7 +26,15 @@ export class MockTransport implements Transport {
     void this.begin();
   }
 
-  private async speak(text: string): Promise<void> {
+  /** One line at a time: a second line waits for the first to finish, as a real voice would. */
+  private speaking: Promise<void> = Promise.resolve();
+
+  private speak(text: string): Promise<void> {
+    this.speaking = this.speaking.then(() => this.utter(text));
+    return this.speaking;
+  }
+
+  private async utter(text: string): Promise<void> {
     for (const word of text.split(' ')) {
       if (!this.open) return;
       this.emit({ type: 'session.output_transcript.delta', delta: `${word} ` });

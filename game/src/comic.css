@@ -206,12 +206,12 @@
   gap: clamp(0.45rem, 2.2cqw, 1.5rem);
 }
 
-/* A print is as wide as fits both across and down. */
+/* A print is as wide as fits both across and down. (The first width is for a browser too old to measure the room.) */
 .comic-place {
-  --w: min(30.5cqw, 41cqh - 3.8rem, 13rem);
   position: relative;
   flex: none;
-  width: var(--w);
+  width: min(29vw, 19vh, 13rem);
+  width: min(30.5cqw, 41cqh - 3.8rem, 13rem);
   container-type: inline-size;
   transform: rotate(var(--tilt, 0deg));
 }
@@ -227,7 +227,7 @@
     display: contents;
   }
   .comic-place {
-    --w: min(17.6cqw, 78cqh - 4.2rem, 14.5rem);
+    width: min(17.6cqw, 78cqh - 4.2rem, 14.5rem);
   }
 }
 
@@ -243,6 +243,7 @@
 .comic-suspect {
   height: 100%;
   opacity: 0;
+  padding: 0.3rem 0.3rem 0.2rem;
   padding: 4cqw 4cqw 3cqw;
 }
 
@@ -268,12 +269,14 @@
 }
 
 .comic-suspect .placard {
+  padding: 0.35rem 0.1rem 0.05rem;
   padding: 5cqw 1.5cqw 1cqw;
   gap: 0.1em;
   text-align: left;
 }
 
 .comic-suspect .placard-name {
+  font-size: 0.78rem;
   font-size: clamp(0.78rem, 10.4cqw, 1.1rem);
   line-height: 1.08;
   text-wrap: balance;
@@ -281,8 +284,16 @@
 
 .comic-suspect .placard-role {
   font-family: var(--typed-face);
+  font-size: 0.68rem;
   font-size: clamp(0.68rem, 8.4cqw, 0.82rem);
   line-height: 1.2;
+}
+
+/* A small print has room for the name only. */
+@container (max-width: 6rem) {
+  .comic-suspect .placard-role {
+    display: none;
+  }
 }
 
 /* ---------- Turning the pictures ---------- */
@@ -502,6 +513,9 @@
   .comic-say {
     max-width: none;
   }
+  .comic-place {
+    width: min(17.6cqw, 80cqh - 2.9rem, 14.5rem);
+  }
 }
 
 /* No camera moves and no typing for those who have asked for less motion; the pictures still change with a quick fade. */
@@ -525,7 +539,7 @@
   display: grid;
   justify-items: center;
   gap: 0.6rem;
-  width: min(100%, 36rem);
+  width: min(100%, 40rem);
   padding: clamp(1.6rem, 6vw, 2.75rem) clamp(1.1rem, 5vw, 2.5rem) clamp(1.8rem, 6vw, 3rem);
   text-align: center;
   color: var(--type);
@@ -535,7 +549,7 @@
 
 .verdict-slip .verdict-stamp {
   margin: 0.9rem 0 1.1rem;
-  font-size: clamp(2.6rem, 11.5vw, 6.5rem);
+  font-size: clamp(2.6rem, 11.5vw, 5rem);
   white-space: nowrap;
 }
 

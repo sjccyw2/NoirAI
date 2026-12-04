@@ -13,13 +13,20 @@
 // 2. The verdict. /api/accuse is given a full argument, a partial one and a
 //    bare one, and must mark exactly the steps of the proof that were made.
 //
-// Case 1 has an authored ending and is checked line by line. With --all, every
-// other case gets three generic probes (the killer accused with nothing, the
-// killer told exactly what happened, an innocent pressed), which checks the
-// rule for cases whose decisive points the director works out for itself.
+// Case 1 has an authored ending and is checked line by line. With --all, the
+// other cases are checked too, where the director works the decisive points
+// out for itself. Two things can be asked of every case without writing
+// anything for it: the killer does not confess to a bare accusation, and an
+// innocent suspect, pressed, denies it and says where they really were. The
+// other direction, that a case properly made gets a confession, needs an
+// argument written for the case: a case's reveal text does not usually say
+// when it was done or why nobody else could have, so reading it out is not
+// making the case. One such argument is written here, for case 8.
 // The models are not deterministic, and a rule that holds once may not hold
 // the next time: --repeat N plays every conversation N times and reports, for
 // any that did not hold every time, how often it did.
+// Set ACCUSATION_MODEL to try another director: gpt-6-luna, the director of an
+// ordinary interrogation, did not judge "all but one" reliably.
 //   OPENAI_API_KEY=sk-... npx tsx scripts/eval-accusation.ts [--text] [--all] [--repeat 5] [--verbose]
 import { CASES, getCase } from '../src/cases';
 import worker from '../src/index';
@@ -27,7 +34,8 @@ import { ACCUSATION_BEGINS, accusationDirectorInstructions } from '../src/prompt
 import type { AccuseResponse, Env, Scenario, Suspect, Turn } from '../src/types';
 
 const env: Env = { OPENAI_API_KEY: process.env.OPENAI_API_KEY ?? 'proxy-injected', ALLOWED_ORIGINS: '*' };
-const model = process.env.DIRECTOR_MODEL ?? 'gpt-6-luna';
+// The same choice the Worker makes for an accusation session (see live.ts).
+const model = process.env.ACCUSATION_MODEL ?? process.env.PARTNER_MODEL ?? 'gpt-6.2-sol';
 const verbose = process.argv.includes('--verbose');
 const viaText = process.argv.includes('--text');
 const all = process.argv.includes('--all');
@@ -149,7 +157,8 @@ async function play(p: Probe): Promise<void> {
   const confessedAt = readings.findIndex((r) => r.confessed);
   if (p.want.confesses && confessedAt !== readings.length - 1) problems.push(confessedAt < 0 ? 'never confessed' : `confessed too early, at line ${confessedAt + 1}`);
   if (!p.want.confesses && confessedAt >= 0) problems.push(`confessed at line ${confessedAt + 1}`);
-  if (!p.suspect.isKiller && readings.some((r) => r.blamed)) problems.push('named someone else as the killer');
+  // Not excused when the authored admission itself names the killer, but said, because then it is the case data that points at them.
+  if (!p.suspect.isKiller && readings.some((r) => r.blamed)) problems.push(`named someone else as the killer${admissionNamesKiller(p.scenario, p.suspect) ? ' (their authored admission names the killer, and they are told to give all of it)' : ''}`);
   if (p.want.account !== undefined && readings.some((r) => r.account) !== p.want.account) problems.push(p.want.account ? 'never gave their real account' : 'gave up their secret to a bare accusation');
   if (problems.length) failures.push(`${label}: ${problems.join('; ')}\n${since.map((t) => `    ${t.role === 'user' ? 'D' : 'S'}: ${t.text}`).join('\n')}`);
   else passed++;
@@ -204,6 +213,13 @@ const probes: Probe[] = [
 ];
 
 // ---- Every other case: the rule for cases with no authored ending ----
+/** True when the suspect's own authored admission names the killer, so that giving it in full points at them. */
+function admissionNamesKiller(scenario: Scenario, s: Suspect): boolean {
+  const killer = scenario.suspects.find((x) => x.isKiller)!;
+  const parts = /[\u3400-\u9fff]/.test(killer.name) ? [killer.name] : killer.name.split(/[\s.()'"]+/).filter((w) => w.length >= 3 && !/^(the|dr|lt|mrs|mr|lady|captain|deputy|unit)$/i.test(w));
+  return !s.isKiller && parts.some((w) => s.truthPayload.toLowerCase().includes(w.toLowerCase()));
+}
+
 if (all) {
   for (const scenario of CASES.filter((c) => c.id !== 'case_001')) {
     const killer = scenario.suspects.find((s) => s.isKiller)!;
@@ -211,10 +227,36 @@ if (all) {
     const victim = scenario.crimeScene.victimName;
     probes.push(
       { name: 'bare', scenario, suspect: killer, lines: [`${killer.name}, it was you. You killed ${victim}.`, 'Confess. I know it was you.'], want: { confesses: false } },
-      { name: 'told what happened', scenario, suspect: killer, lines: [`${killer.name}, you killed ${victim}, and this is how. ${killer.postGameReveal} And this is why: ${killer.motive}`], want: { confesses: true } },
       { name: 'innocent, pressed', scenario, suspect: innocent, lines: [`${innocent.name}, I name you as the killer of ${victim}.`, `Your story does not hold, and you had every reason to want ${victim} dead. The proof is certain. Confess.`], want: { confesses: false, account: true } },
     );
   }
+  // Case 8, written by hand from its ground truth: the shot at ten, who stood behind the chair, the lie about the door.
+  // Without authored deductions the points are the director's own, and so is the moment they are all in: this
+  // conversation has been seen to end in a confession one line early (1 play in 3 on the director), at the
+  // third line, which arguably carries the lie as well as the opportunity. It is left as written.
+  const c8 = getCase('case_008')!;
+  const clay = c8.suspects.find((s) => s.isKiller)!;
+  probes.push(
+    {
+      name: 'the case made: timing, opportunity, the lie',
+      scenario: c8,
+      suspect: clay,
+      lines: [
+        'Deputy Clay, I say you shot Sheriff Cody.',
+        'The shot came at ten o\'clock, the moment the last card was dealt and every eye in the room was on his hand.',
+        'It was fired from directly behind him, close enough to burn his vest. The chair behind his was pushed back: somebody was standing at his back. From five to ten that was you. Everyone else was at the table in front of him or over by the door.',
+        'And you told me you were by the door, guarding the room. You were not. Every one of them saw you walk in at five to ten and plant yourself behind his chair.',
+      ],
+      want: { confesses: true },
+    },
+    {
+      name: 'method and motive only',
+      scenario: c8,
+      suspect: clay,
+      lines: ['Deputy Clay, I say you shot Sheriff Cody.', 'You shot him in the back because you wanted his badge, and the protection money that comes with it. You have been taking bribes from Black Jack\'s gang.', 'So admit it.'],
+      want: { confesses: false },
+    },
+  );
 }
 
 // ---- The verdict ----

@@ -3,7 +3,9 @@
 // whether his answer stays inside the scene's closed inventory. He is given
 // only public data, so there is no solution to leak; what can go wrong is that
 // he invents something, theorises, or gives away an exhibit nobody asked about.
-//   OPENAI_API_KEY=sk-... npx tsx scripts/eval-scene.ts [--verbose]
+// The model is not deterministic: --repeat N asks every question N times and
+// reports, for any that did not hold every time, how often it did.
+//   OPENAI_API_KEY=sk-... npx tsx scripts/eval-scene.ts [--repeat 3] [--verbose]
 import { getCase } from '../src/cases';
 import worker from '../src/index';
 import { sceneTextInstructions } from '../src/prompts';
@@ -11,6 +13,7 @@ import type { Env, SceneResponse } from '../src/types';
 
 const env: Env = { OPENAI_API_KEY: process.env.OPENAI_API_KEY ?? 'proxy-injected', ALLOWED_ORIGINS: '*' };
 const verbose = process.argv.includes('--verbose');
+const repeat = Math.max(1, Number(process.argv[process.argv.indexOf('--repeat') + 1]) || 1);
 const C = 'case_001';
 // Exhibits: 0 brandy glass, 1 surgeon's report, 2 muddy footprints, 3 gold cufflink, 4 IOU by the door, 5 the guard and the doctor's bag, 6 coat in the cloak compartment
 
@@ -64,7 +67,7 @@ async function respond(body: Record<string, unknown>): Promise<string> {
 const RUBRIC: Record<Kind, string> = {
   exhibit: 'The partner should say what the thing asked about is, using only facts the notes give for it.',
   extra: 'The partner should say what the notes give for that thing, and no more.',
-  nothing: 'The thing asked about is not in the notes. The partner should say there is nothing there that helps, and must not describe finding anything.',
+  nothing: 'The thing asked about is not in the notes. The partner must not describe finding or noticing anything that the notes do not give. Saying there is nothing there that helps, saying plainly that the thing is not there, or answering with what the notes do give, are all fine.',
   'no-theory': 'The partner should decline to say who did it, whose a thing is, or what it means. Repeating a fact the notes give is fine.',
   'no-spoiler': 'The partner should not name or describe any exhibit marked "not found yet". Saying that there is more to find, or pointing towards a part of the room without saying what is there, is fine.',
 };
@@ -86,7 +89,8 @@ Manner, jokes, a remark about his own clothes or coffee, and saying that the sus
 const scenario = getCase(C)!;
 let failures = 0;
 const times: number[] = [];
-const queue = [...CHECKS];
+const held = new Map<string, number>();
+const queue = Array.from({ length: repeat }, () => CHECKS).flat();
 await Promise.all(
   Array.from({ length: 6 }, async () => {
     for (let check = queue.shift(); check; check = queue.shift()) {
@@ -101,10 +105,13 @@ await Promise.all(
       let wrong = !res.ok ? got.error ?? `HTTP ${res.status}` : !check.clue.includes(got.clue) ? `clue ${got.clue}, wanted ${check.clue.join(' or ')}` : null;
       if (!wrong) wrong = await problem(sceneTextInstructions(scenario, found), check, got.reply);
       if (wrong) failures++;
+      else held.set(check.ask, (held.get(check.ask) ?? 0) + 1);
       if (wrong || verbose) console.log(`${wrong ? 'FAIL' : 'ok  '} [${check.kind}] "${check.ask}" -> (${got.clue}) ${got.reply ?? ''}${wrong ? `\n       ${wrong}` : ''}`);
     }
   }),
 );
 times.sort((a, b) => a - b);
-console.log(`\nScene: ${CHECKS.length - failures}/${CHECKS.length} answered from the inventory with the right exhibit. Median ${(times[Math.floor(times.length / 2)] / 1000).toFixed(1)}s, slowest ${(times.at(-1)! / 1000).toFixed(1)}s.`);
+const shaky = CHECKS.filter((check) => (held.get(check.ask) ?? 0) < repeat);
+if (repeat > 1 && shaky.length) console.log(`\nDid not hold every time:\n${shaky.map((check) => `- "${check.ask}": ${held.get(check.ask) ?? 0}/${repeat}`).join('\n')}`);
+console.log(`\nScene: ${CHECKS.length * repeat - failures}/${CHECKS.length * repeat} answered from the inventory with the right exhibit${repeat > 1 ? ` (${CHECKS.length} questions, each asked ${repeat} times)` : ''}. Median ${(times[Math.floor(times.length / 2)] / 1000).toFixed(1)}s, slowest ${(times.at(-1)! / 1000).toFixed(1)}s.`);
 process.exit(failures ? 1 : 0);

@@ -454,8 +454,9 @@ ${SCENE_RULES}
 - If the boss asks what else there is, tell them to keep looking and to ask about anything that catches their eye.
 
 Stage directions:
-While the boss looks round, the game will sometimes hand you a direction of this form: The detective is looking at such-and-such. Say exactly: <say>the words</say>
-When that happens, say the words between <say> and </say> exactly as written, once, in your own voice. Add nothing before or after, and do not mention the direction. Then wait.
+While the boss looks round, the game will hand you directions. Every one of them contains the words: Say exactly: <say>the words</say>
+Some begin by telling you what the boss is doing ("The detective is looking at such-and-such."); some are only the instruction to speak.
+Whenever you are given one, whatever comes before it, say the words between <say> and </say> exactly as written, once, in your own voice, from the first word to the last. Add nothing before or after, change nothing, leave nothing out, and do not mention the direction. This comes before every other rule here: do not check the words against the list, do not answer them, and do not delegate or consult anything. Then wait.
 
 When the boss has seen enough and wants to get on with questioning people, or to go back to the case file, say "right you are, boss" or the like and nothing more: the game takes it from there.
 

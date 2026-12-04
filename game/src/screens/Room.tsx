@@ -217,11 +217,16 @@ export function Room({ caseId, characterId, mode }: Props) {
 
   useEffect(() => {
     const current = useStore.getState().caseState(caseId);
+    // Evidence is replayed separately, and asides to the partner are not part of a suspect's conversation.
+    const spoken = (l: { role: string; text: string }) => l.role !== 'evidence' && !(l.role === 'user' && !isPartner && WAKE.test(l.text));
     const turns = (): Turn[] =>
-      (useStore.getState().caseState(caseId).log[characterId] ?? [])
-        // Evidence is replayed separately, and asides to the partner are not part of a suspect's conversation.
-        .filter((l) => l.role !== 'evidence' && !(l.role === 'user' && !isPartner && WAKE.test(l.text)))
-        .map((l) => ({ role: l.role as Turn['role'], text: l.text }));
+      (useStore.getState().caseState(caseId).log[characterId] ?? []).filter(spoken).map((l) => ({ role: l.role as Turn['role'], text: l.text }));
+    // How many of those turns belong to the accusation, so the accused can tell it from the earlier questioning.
+    const accusationTurns = (): number => {
+      const now = useStore.getState().caseState(caseId);
+      const from = now.accusation?.suspectId === characterId ? now.accusation.from : (now.log[characterId]?.length ?? 0);
+      return (now.log[characterId] ?? []).slice(from).filter(spoken).length;
+    };
     // The partner reasons from exactly what the detective has gathered: every conversation so far, and the pinned lines.
     const progress: Progress = {
       conversations: Object.fromEntries(
@@ -274,8 +279,8 @@ export function Room({ caseId, characterId, mode }: Props) {
     };
     const request = { caseId, characterId, mode, revealed: Boolean(current.revealed[characterId]), progress: isPartner ? progress : undefined, handoff: carried };
     const conversation: Conversation = typing
-      ? new TextSession(request, turns, handlers)
-      : new LiveSession({ ...request, history: mode === 'confession' ? [] : turns() }, handlers);
+      ? new TextSession({ ...request, accusationTurns: mode === 'accusation' ? accusationTurns : undefined }, turns, handlers)
+      : new LiveSession({ ...request, history: mode === 'confession' ? [] : turns(), accusationTurns: mode === 'accusation' ? accusationTurns() : undefined }, handlers);
     session.current = conversation;
     setCaption({ user: '', assistant: '' });
     setThinking(false);

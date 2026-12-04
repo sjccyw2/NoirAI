@@ -75,7 +75,7 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
 
   /** The exhibit whose card is open. */
   const [open, setOpen] = useState<number | null>(null);
-  const [caption, setCaption] = useState(scene.greeting);
+  const [caption, setCaption] = useState(done ? DONE : scene.greeting);
   /** What the detective is saying, or has just asked. */
   const [heard, setHeard] = useState('');
   const [thinking, setThinking] = useState(false);
@@ -432,13 +432,21 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
   useEffect(() => {
     const vv = window.visualViewport;
     if (!vv) return;
-    const lift = () => stage.current?.style.setProperty('--keyboard', `${Math.max(0, window.innerHeight - vv.height - vv.offsetTop).toFixed(0)}px`);
+    const lift = () => {
+      // Only while something is being typed, and not when the page has merely been pinched larger.
+      const writing = document.activeElement instanceof HTMLInputElement && vv.scale < 1.01;
+      stage.current?.style.setProperty('--keyboard', `${writing ? Math.max(0, window.innerHeight - vv.height - vv.offsetTop).toFixed(0) : 0}px`);
+    };
     lift();
     vv.addEventListener('resize', lift);
     vv.addEventListener('scroll', lift);
+    window.addEventListener('focusin', lift);
+    window.addEventListener('focusout', lift);
     return () => {
       vv.removeEventListener('resize', lift);
       vv.removeEventListener('scroll', lift);
+      window.removeEventListener('focusin', lift);
+      window.removeEventListener('focusout', lift);
     };
   }, []);
 

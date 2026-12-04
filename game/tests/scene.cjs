@@ -22,8 +22,12 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
 
 (async () => {
   if (shots) fs.mkdirSync(shots, { recursive: true });
-  const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { cwd: path.join(__dirname, '..'), stdio: 'ignore' });
-  await new Promise((r) => setTimeout(r, 2500));
+  // Vite is started directly (not through npx) so that stopping it at the end really stops it.
+  const server = spawn(process.execPath, [path.join(__dirname, '..', 'node_modules', 'vite', 'bin', 'vite.js'), 'preview', '--port', String(PORT), '--strictPort'], { cwd: path.join(__dirname, '..'), stdio: 'ignore' });
+  for (let i = 0; i < 50; i++) {
+    if (await fetch(`http://localhost:${PORT}/`).then((r) => r.ok, () => false)) break;
+    await new Promise((r) => setTimeout(r, 200));
+  }
   const browser = await chromium.launch();
   const base = `http://localhost:${PORT}/`;
   const address = (extra = '') => `${base}?mock${extra}#/case/${CASE}/scene`;
@@ -102,8 +106,10 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
     throw new Error('no question finds anything new');
   };
 
+  const step = (name) => console.log(`- ${name}`);
   try {
     // ---------- The projection, proved on a picture made for the purpose ----------
+    step('The projection, proved on a picture made for the purpose');
     // Its red channel is the horizontal position in the picture and its green channel the vertical one, so
     // any pixel the viewer draws says which part of the picture it came from.
     {
@@ -164,6 +170,30 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
               out.checks.push({ what: 'blue', got: b, want: 128, by: 2 });
             }
           }
+          // A phone short of memory takes the graphics context away and gives it back: the picture is drawn again.
+          if (hspan === 360 && size[0] === 640) {
+            const loser = gl.getExtension('WEBGL_lose_context');
+            if (loser) {
+              const lost = new Promise((r) => canvas.addEventListener('webglcontextlost', r, { once: true }));
+              loser.loseContext();
+              await lost;
+              await new Promise((r) => setTimeout(r, 50)); // the browser will not restore until the loss has been fully reported
+              const back = new Promise((r, no) => {
+                canvas.addEventListener('webglcontextrestored', r, { once: true });
+                setTimeout(() => no(new Error('the graphics context was not given back')), 5000);
+              });
+              loser.restoreContext();
+              await back;
+              pano.lookAt(40, 10, 0);
+              pano.render();
+              const p = pano.project(40, 10);
+              const [r, g, b] = pixel(p.x, p.y);
+              out.checks.push({ what: 'red after the context was lost and restored', got: r, want: (40 / 360 + 0.5) * 255, by: 3 });
+              out.checks.push({ what: 'green after the context was lost and restored', got: g, want: (0.5 - 10 / 180) * 255, by: 3 });
+              out.checks.push({ what: 'blue after the context was lost and restored', got: b, want: 128, by: 2 });
+              out.restored = true;
+            }
+          }
           // A picture that does not go all the way round must never show its outside: push the view
           // as far as it will go in every direction, zoomed right out, and look at the corners.
           if (hspan < 360) {
@@ -183,6 +213,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
       });
       assert.ok(report.checks.length > 200, `the projection was checked at many places: ${report.checks.length}`);
       for (const c of report.checks) near(c.got, c.want, c.by, `what is drawn agrees with project(): ${c.what}`);
+      assert.ok(report.restored, 'losing and regaining the graphics context was checked');
       assert.ok(report.edges.length > 40, 'the edges were checked');
       for (const e of report.edges) near(e.blue, 128, 2, `the view stays inside the picture: ${e.what}`);
       assert.deepEqual(errors, [], 'no errors on the page');
@@ -190,6 +221,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
     }
 
     // ---------- The walk, on a phone held upright and on a desktop ----------
+    step('The walk, on a phone held upright and on a desktop');
     for (const device of [
       { name: 'phone', viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true },
       { name: 'desktop', viewport: { width: 1440, height: 900 } },
@@ -466,6 +498,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
     }
 
     // ---------- A sharp screen is drawn sharp, but no sharper than twice ----------
+    step('A sharp screen is drawn sharp, but no sharper than twice');
     {
       const { context, page } = await arrive({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, hasTouch: true, isMobile: true });
       assert.deepEqual(await page.locator('.walk-pano').evaluate((el) => [el.width, el.height]), [780, 1688], 'the canvas is drawn at twice its size on a 3x screen');
@@ -489,7 +522,76 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
       await context.close();
     }
 
+    // ---------- Tilt to look: turning the phone turns the view the same way ----------
+    step('Tilt to look');
+    // (Readings are made up here; a real phone's sensors and the iPhone permission prompt cannot be tested this way.)
+    {
+      const { context, page, errors } = await arrive({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
+      const key = page.getByRole('button', { name: 'Tilt to look', exact: true });
+      await key.waitFor();
+      // With permission for the motion sensors refused (an iPhone asks; so does this browser), or with no readings
+      // coming, the key says so quietly and stays off...
+      await key.tap();
+      await page.getByText('This device cannot tilt to look. Drag instead.').waitFor();
+      await key.waitFor();
+      // ...and with permission given, the tap turns tilting on.
+      await context.grantPermissions(['accelerometer', 'gyroscope', 'magnetometer']);
+      const before = await view(page);
+      // Held upright facing north; then turned 20 degrees to the left (alpha grows anticlockwise); then tipped back 15 degrees.
+      const reading = (alpha, beta, gamma) => page.evaluate((r) => window.dispatchEvent(new DeviceOrientationEvent('deviceorientation', r)), { alpha, beta, gamma });
+      const feed = setInterval(() => void reading(0, 90, 0).catch(() => undefined), 50); // the first reading, whenever the key is ready for it
+      await key.tap();
+      await page.getByRole('button', { name: 'Stop tilting to look' }).waitFor();
+      clearInterval(feed);
+      for (let i = 0; i < 12; i++) await reading(0, 90, 0);
+      await settle(page);
+      const held = await view(page);
+      near(held.yaw, before.yaw, 0.01, 'turning tilt on does not move the view');
+      for (let i = 0; i < 16; i++) await reading(20, 90, 0);
+      await settle(page);
+      const left = await view(page);
+      near(left.yaw, before.yaw - 20, 0.5, 'turning the phone left looks left');
+      near(left.pitch, before.pitch, 0.5, 'and not up or down');
+      for (let i = 0; i < 16; i++) await reading(20, 75, 0);
+      await settle(page);
+      const down = await view(page);
+      near(down.pitch, before.pitch - 15, 0.5, 'tipping the top of the phone back looks down');
+      near(down.yaw, left.yaw, 0.5, 'and not round');
+      // A drag still works while tilting, and the key turns it off again.
+      await page.getByRole('button', { name: 'Stop tilting to look' }).tap();
+      await key.waitFor();
+      for (let i = 0; i < 6; i++) await reading(90, 90, 0);
+      await settle(page);
+      near((await view(page)).yaw, down.yaw, 0.01, 'with tilt off, the phone no longer moves the view');
+      assert.deepEqual(errors, [], 'no errors on the page (tilt)');
+      await context.close();
+    }
+    // On a desktop there is nothing to tilt, and no key for it.
+    {
+      const { context, page } = await arrive({ viewport: { width: 1440, height: 900 } });
+      assert.equal(await page.getByRole('button', { name: 'Tilt to look' }).count(), 0, 'no tilt key without a touch screen');
+      await context.close();
+    }
+
+    // ---------- Stuck: after twenty seconds without a find the "Where?" key lights up, and nothing moves by itself ----------
+    step('Stuck');
+    {
+      const context = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true, isMobile: true });
+      const page = await context.newPage();
+      await page.clock.install();
+      await page.goto(address());
+      await page.locator('.walk.is-ready').waitFor();
+      const before = await page.evaluate(() => JSON.stringify(window.__pano.view()));
+      assert.equal(await page.locator('.walk-where.is-nudging').count(), 0, 'the key is not lit on arrival');
+      await page.clock.fastForward(21_000);
+      await page.locator('.walk-where.is-nudging').waitFor();
+      assert.equal(await page.evaluate(() => JSON.stringify(window.__pano.view())), before, 'the camera is left where the player put it');
+      assert.equal(await page.getByRole('dialog').count(), 0, 'and nothing opens by itself');
+      await context.close();
+    }
+
     // ---------- Reduced motion: the camera moves at once and nothing pulses ----------
+    step('Reduced motion');
     {
       const { context, page } = await arrive({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce', hasTouch: true, isMobile: true });
       assert.equal(await page.locator('.mark-glint').first().evaluate((el) => getComputedStyle(el, '::before').animationName), 'none', 'the glint does not pulse');
@@ -505,6 +607,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
     }
 
     // ---------- No WebGL: the picture is shown flat, and the walk still works ----------
+    step('No WebGL');
     {
       const context = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true, isMobile: true });
       await context.addInitScript(() => {
@@ -543,7 +646,40 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
       await context.close();
     }
 
+    // WebGL that starts but cannot compile its shader (an old or broken driver) falls back the same way, and the picture is seen.
+    {
+      const context = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
+      await context.addInitScript(() => {
+        for (const C of [window.WebGL2RenderingContext, window.WebGLRenderingContext]) if (C) C.prototype.getShaderParameter = () => false;
+      });
+      const page = await context.newPage();
+      await page.goto(address());
+      await page.locator('.walk.is-ready').waitFor();
+      assert.equal(await page.evaluate(() => window.__pano.mode), 'flat', 'a shader that will not compile means the flat picture');
+      await page.addStyleTag({ content: '.walk-marks, .walk-hint { visibility: hidden !important }' }); // only the picture itself counts
+      await page.waitForTimeout(1200); // the picture fades in
+      // Somewhere in the upper half of the screen is not black: the picture is really showing, not hidden behind a dead canvas.
+      const shot = await page.screenshot({ clip: { x: 0, y: 120, width: 390, height: 300 } });
+      const lit = await page.evaluate(async (data) => {
+        const img = new Image();
+        img.src = `data:image/png;base64,${data}`;
+        await img.decode();
+        const c = document.createElement('canvas');
+        c.width = img.width;
+        c.height = img.height;
+        const ctx = c.getContext('2d');
+        ctx.drawImage(img, 0, 0);
+        const px = ctx.getImageData(0, 0, c.width, c.height).data;
+        let most = 0;
+        for (let i = 0; i < px.length; i += 4) most = Math.max(most, px[i] + px[i + 1] + px[i + 2]);
+        return most;
+      }, shot.toString('base64'));
+      assert.ok(lit > 90, `the flat picture can be seen: brightest pixel ${lit}`);
+      await context.close();
+    }
+
     // ---------- No microphone and no voice line: the walk carries on in writing, without an error screen ----------
+    step('No microphone and no voice line');
     // Not mock mode: the game's server is answered by the test, and the browser has no microphone to give.
     {
       const context = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true, isMobile: true });
@@ -580,6 +716,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
     }
 
     // ---------- A case with no scene goes straight to its file ----------
+    step('A case with no scene goes straight to its file');
     {
       const other = require('../src/generated/cases.json').find((c) => !c.scene);
       if (other) {
