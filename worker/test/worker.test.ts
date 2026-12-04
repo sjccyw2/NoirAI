@@ -4,7 +4,7 @@ import { CASES } from '../src/cases';
 import { CASTING, voiceFor } from '../src/casting';
 import worker from '../src/index';
 import { buildLiveSession } from '../src/live';
-import { suspectActorInstructions, suspectDirectorInstructions, trimHistory } from '../src/prompts';
+import { hintTarget, suspectActorInstructions, suspectDirectorInstructions, trimHistory } from '../src/prompts';
 import type { Env } from '../src/types';
 
 const env: Env = { OPENAI_API_KEY: 'test', ALLOWED_ORIGINS: 'https://game.example', ACCESS_CODE: 'letmein' };
@@ -84,12 +84,41 @@ describe('session config', () => {
     expect(allowed).not.toContain('response.event');
   });
 
-  it('makes suspects wait for the detective and lets the partner open the briefing', () => {
+  it('makes suspects wait for the detective and lets the partner greet first', () => {
     const suspect = buildLiveSession({ ...base, characterId: 's_001', mode: 'interrogation' }, env) as any;
     expect(suspect.wake_policy).toEqual({ type: 'speech' });
-    const briefing = buildLiveSession({ ...base, characterId: 'partner', mode: 'briefing' }, env) as any;
-    expect(briefing.wake_policy).toBeUndefined();
-    expect(briefing.input[0].role).toBe('developer');
+    const partner = buildLiveSession({ ...base, characterId: 'partner', mode: 'partner' }, env) as any;
+    expect(partner.wake_policy).toBeUndefined();
+    expect(partner.input[0].role).toBe('developer');
+    expect(partner.instructions).toContain('Lou Kessler');
+    const returning = buildLiveSession({ ...base, characterId: 'partner', mode: 'partner', history: [{ role: 'user', text: 'Any ideas?' }] }, env) as any;
+    expect(returning.wake_policy).toEqual({ type: 'speech' });
+  });
+
+  it('never gives the partner the solution, only its hint engine', () => {
+    for (const c of CASES) {
+      const session = buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'partner' }, env) as any;
+      for (const s of c.suspects) {
+        expect(session.instructions, c.id).not.toContain(s.secret);
+        expect(session.instructions).not.toContain(s.truthPayload);
+      }
+      expect(session.delegation.responses.instructions).toContain('Never name the killer');
+    }
+  });
+
+  it('walks hints through suspects in an order unrelated to guilt', () => {
+    // With nothing done yet, the first hint names a suspect to question. It must not systematically be the killer.
+    const firstIsKiller = CASES.filter((c) => {
+      const killer = c.suspects.find((s) => s.isKiller)!;
+      return hintTarget(c, undefined).includes(`questioned ${killer.name}.`);
+    }).length;
+    expect(firstIsKiller).toBeLessThanOrEqual(5);
+
+    const c = CASES[0];
+    const everyone = c.suspects.map((s) => s.id);
+    // Once everyone has been questioned, hints turn to whoever is still holding back, then to the timeline.
+    expect(hintTarget(c, { questioned: everyone, secretsFound: [], pins: [] })).toContain('still holding something back');
+    expect(hintTarget(c, { questioned: everyone, secretsFound: everyone, pins: [] })).toContain('Do not single anyone out');
   });
 
   it('only lets the killer confess', () => {

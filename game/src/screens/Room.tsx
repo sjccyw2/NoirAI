@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { MOCK, api } from '../api';
-import { PARTNER, asset, caseById } from '../cases';
+import { PARTNER, PARTNER_NAME, PARTNER_PORTRAIT, PARTNER_ROLE, asset, caseById } from '../cases';
 import { LiveSession, type LiveStatus } from '../live/session';
 import type { Progress, SessionMode, Turn } from '../shared';
 import { useStore } from '../store';
+import { Icon } from '../ui';
 
 interface Props {
   caseId: string;
@@ -23,11 +24,11 @@ export function Room({ caseId, characterId, mode }: Props) {
   const c = caseById(caseId)!;
   const suspect = c.suspects.find((s) => s.id === characterId);
   const isPartner = characterId === PARTNER;
-  const name = isPartner ? 'Your partner' : suspect!.name;
-  const role = isPartner ? 'On the case with you' : suspect!.role;
-  const backdrop = asset(isPartner ? c.crimeScene.image : suspect!.portrait);
+  const name = isPartner ? PARTNER_NAME : suspect!.name;
+  const role = isPartner ? PARTNER_ROLE : suspect!.role;
+  const backdrop = asset(isPartner ? PARTNER_PORTRAIT : suspect!.portrait);
 
-  const go = useStore((s) => s.go);
+  const back = useStore((s) => s.back);
   const addLine = useStore((s) => s.addLine);
   const pin = useStore((s) => s.pin);
   const patchCase = useStore((s) => s.patchCase);
@@ -42,6 +43,7 @@ export function Room({ caseId, characterId, mode }: Props) {
   const [drawer, setDrawer] = useState<'evidence' | 'transcript' | null>(null);
   const [toast, setToast] = useState('');
   const [attempt, setAttempt] = useState(0);
+  const [elapsed, setElapsed] = useState(0);
 
   const session = useRef<LiveSession | null>(null);
   const stage = useRef<HTMLDivElement>(null);
@@ -62,7 +64,7 @@ export function Room({ caseId, characterId, mode }: Props) {
         pressure: { ...s.pressure, [characterId]: Math.max(s.pressure[characterId] ?? 0, verdict.pressure) },
         revealed: verdict.revealed && verdict.secret ? { ...s.revealed, [characterId]: verdict.secret } : s.revealed,
       }));
-      if (verdict.revealed) setToast(`${name} gave up their secret. It is in your notebook.`);
+      if (verdict.revealed) setToast(`${name} gave up their secret. It is in your notes.`);
     } catch {
       /* the referee is best-effort; the conversation carries on */
     } finally {
@@ -83,7 +85,7 @@ export function Room({ caseId, characterId, mode }: Props) {
     let clearCaption: ReturnType<typeof setTimeout>;
 
     const live = new LiveSession(
-      { caseId, characterId, mode, revealed: Boolean(current.revealed[characterId]), history: mode === 'briefing' || mode === 'confession' ? [] : history, progress: isPartner ? progress : undefined },
+      { caseId, characterId, mode, revealed: Boolean(current.revealed[characterId]), history: mode === 'confession' ? [] : history, progress: isPartner ? progress : undefined },
       {
         onStatus: (s, d) => {
           setStatus(s);
@@ -117,6 +119,13 @@ export function Room({ caseId, characterId, mode }: Props) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [attempt]);
 
+  // A running clock, like a tape counter: conversations are billed by the minute.
+  useEffect(() => {
+    if (status !== 'live' && status !== 'standby') return;
+    const t = setInterval(() => setElapsed((e) => e + 1), 1000);
+    return () => clearInterval(t);
+  }, [status]);
+
   useEffect(() => {
     if (!toast) return;
     const t = setTimeout(() => setToast(''), 7000);
@@ -130,25 +139,29 @@ export function Room({ caseId, characterId, mode }: Props) {
   }
 
   const leaveTo = mode === 'confession' ? ({ name: 'verdict', caseId } as const) : ({ name: 'board', caseId } as const);
+  const leave = () => back(leaveTo);
+  const leaveLabel = mode === 'confession' ? 'Back to the verdict' : 'Back to the case file';
+  const clock = `${String(Math.floor(elapsed / 60)).padStart(2, '0')}:${String(elapsed % 60).padStart(2, '0')}`;
   const ended = status === 'closed' || status === 'error';
   const otherPins = state.pins.filter((p) => p.sourceId !== characterId);
 
   return (
-    <main className={`room ${isPartner ? 'room-scene' : ''}`} ref={stage}>
+    <main className="room" ref={stage}>
       <img className="room-backdrop" src={backdrop} alt="" />
       <div className="room-shade" />
 
       <header className="room-head">
-        <button className="btn btn-ghost" onClick={() => go(leaveTo)}>{mode === 'confession' ? 'Back to the verdict' : 'Leave the room'}</button>
-        <p className={`status status-${thinking ? 'thinking' : status}`} role="status">
-          <span className="status-dot" aria-hidden="true" />
-          {thinking && !ended ? 'Thinking' : muted && !ended ? 'Your microphone is off' : STATUS[status]}
+        <button className="btn btn-glass" onClick={leave}><Icon name="back" />{leaveLabel}</button>
+        <p className={`recorder recorder-${thinking && !ended ? 'thinking' : status}`} role="status">
+          <span className="recorder-dot" aria-hidden="true" />
+          <span>{thinking && !ended ? 'Thinking' : muted && !ended ? 'Your microphone is off' : STATUS[status]}</span>
+          <span className="recorder-clock" aria-label="Time in this conversation">{clock}</span>
         </p>
       </header>
 
       <div className="nameplate">
-        <p className="nameplate-name">{name}</p>
         <p className="nameplate-role">{role}</p>
+        <p className="nameplate-name">{name}</p>
       </div>
 
       <div className="subtitles" aria-live="polite">
@@ -163,20 +176,20 @@ export function Room({ caseId, characterId, mode }: Props) {
         <div className="room-ended" role="alert">
           <p>{detail || (status === 'error' ? 'The conversation could not be started.' : 'This conversation has ended.')}</p>
           <div className="room-ended-actions">
-            <button className="btn btn-lamp" onClick={() => setAttempt((a) => a + 1)}>Start again</button>
-            <button className="btn btn-ghost" onClick={() => go(leaveTo)}>{mode === 'confession' ? 'Back to the verdict' : 'Leave the room'}</button>
+            <button className="btn btn-lamp" onClick={() => { setElapsed(0); setAttempt((a) => a + 1); }}>Start again</button>
+            <button className="btn btn-glass" onClick={leave}>{leaveLabel}</button>
           </div>
         </div>
       )}
 
       <footer className="room-foot">
-        <button className={`btn btn-ghost ${muted ? 'is-on' : ''}`} aria-pressed={muted} disabled={ended} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }}>
-          {muted ? 'Turn microphone on' : 'Mute microphone'}
+        <button className={`btn btn-glass ${muted ? 'is-on' : ''}`} aria-pressed={muted} disabled={ended} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }}>
+          <Icon name={muted ? 'micOff' : 'mic'} />{muted ? 'Turn microphone on' : 'Mute microphone'}
         </button>
         {mode === 'interrogation' && (
-          <button className="btn btn-ghost" disabled={ended} onClick={() => setDrawer(drawer === 'evidence' ? null : 'evidence')}>Show evidence</button>
+          <button className="btn btn-glass" disabled={ended} onClick={() => setDrawer(drawer === 'evidence' ? null : 'evidence')}><Icon name="folder" />Show evidence</button>
         )}
-        <button className="btn btn-ghost" onClick={() => setDrawer(drawer === 'transcript' ? null : 'transcript')}>Transcript</button>
+        <button className="btn btn-glass" onClick={() => setDrawer(drawer === 'transcript' ? null : 'transcript')}><Icon name="list" />Transcript</button>
         {MOCK && (
           <form className="mock-say" onSubmit={(e) => { e.preventDefault(); const input = e.currentTarget.elements.namedItem('say') as HTMLInputElement; if (input.value.trim()) window.__noirMock?.say(input.value.trim()); input.value = ''; }}>
             <input name="say" placeholder="Mock mode: type what you would say" aria-label="Say (mock mode)" />
@@ -190,7 +203,7 @@ export function Room({ caseId, characterId, mode }: Props) {
         <aside className="drawer" aria-label="Evidence to show">
           <div className="drawer-head">
             <h2>Put something in front of {name.split(' ')[0]}</h2>
-            <button className="link link-light" onClick={() => setDrawer(null)}>Close</button>
+            <button className="btn btn-glass btn-small" onClick={() => setDrawer(null)}><Icon name="close" />Close</button>
           </div>
           <h3>Found at the scene</h3>
           <ul className="drawer-list">
@@ -198,7 +211,7 @@ export function Room({ caseId, characterId, mode }: Props) {
               <li key={i}><button className="slip" onClick={() => present(clue, 'evidence from the scene')}>{clue}</button></li>
             ))}
           </ul>
-          <h3>From your notebook</h3>
+          <h3>From your notes</h3>
           {otherPins.length === 0 && <p className="empty empty-light">Lines you pin while questioning other people appear here.</p>}
           <ul className="drawer-list">
             {otherPins.map((p) => (
@@ -212,7 +225,7 @@ export function Room({ caseId, characterId, mode }: Props) {
         <aside className="drawer" aria-label="Transcript">
           <div className="drawer-head">
             <h2>What has been said</h2>
-            <button className="link link-light" onClick={() => setDrawer(null)}>Close</button>
+            <button className="btn btn-glass btn-small" onClick={() => setDrawer(null)}><Icon name="close" />Close</button>
           </div>
           {log.length === 0 && <p className="empty empty-light">Nothing yet. Everything said in this room is written down here.</p>}
           <ul className="transcript">
@@ -223,7 +236,7 @@ export function Room({ caseId, characterId, mode }: Props) {
                   <span className="line-who">{l.role === 'assistant' ? name : l.role === 'evidence' ? 'You showed' : 'You'}</span>
                   <span className="line-text">{l.text}</span>
                   {l.role === 'assistant' && (
-                    <button className="link link-light" disabled={pinned} onClick={() => pin(caseId, characterId, name, l.text)}>{pinned ? 'Pinned' : 'Pin to notebook'}</button>
+                    <button className="link link-light" disabled={pinned} onClick={() => pin(caseId, characterId, name, l.text)}>{pinned ? 'Pinned' : 'Pin to notes'}</button>
                   )}
                 </li>
               );

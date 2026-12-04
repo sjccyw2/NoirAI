@@ -1,6 +1,7 @@
 // Build step: produces everything the browser is allowed to see.
 //   src/generated/cases.json  public case data (no killer, secrets, alibis or timelines)
 //   public/cases/<id>/*.webp  portraits and crime-scene art, resized for the web
+// It also notes which cases have a recorded briefing in public/audio (see narrate.ts).
 // The full case files stay in ../worker and are only ever bundled into the Worker.
 import { existsSync, mkdirSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -47,6 +48,7 @@ for (const c of CASES) {
     tags: c.tags,
     introText: c.introText,
     language: languageFor(c.id),
+    narration: existsSync(resolve(here, `../public/audio/${c.id}.mp3`)) ? `audio/${c.id}.mp3` : null,
     crimeScene: {
       victimName: c.crimeScene.victimName,
       causeOfDeath: c.crimeScene.causeOfDeath,

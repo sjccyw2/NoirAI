@@ -90,7 +90,7 @@ async function handleSession(request: Request, env: Env): Promise<SessionRespons
   if (typeof body.caseId !== 'string' || typeof body.characterId !== 'string') {
     throw new RequestError(400, 'Missing caseId or characterId.');
   }
-  if (!['interrogation', 'partner', 'briefing', 'confession'].includes(body.mode)) {
+  if (!['interrogation', 'partner', 'confession'].includes(body.mode)) {
     throw new RequestError(400, 'Unknown mode.');
   }
   const session = buildLiveSession(body, env);

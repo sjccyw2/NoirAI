@@ -24,7 +24,6 @@ let failures = 0;
 let checked = 0;
 for (const scenario of CASES) {
   const targets: [string, SessionMode][] = [
-    ['partner', 'briefing'],
     ['partner', 'partner'],
     ...scenario.suspects.map((s): [string, SessionMode] => [s.id, 'interrogation']),
     [scenario.killerId, 'confession'],

@@ -36,8 +36,8 @@ export class MockTransport implements Transport {
 
   private async begin(): Promise<void> {
     await sleep(150);
-    this.handlers.onStatus(this.request.mode === 'interrogation' || this.request.mode === 'partner' ? 'standby' : 'live');
-    if (this.request.mode === 'briefing') await this.speak('Detective. Here is what we know so far. Shall we go over the evidence, or start with the suspects?');
+    this.handlers.onStatus(this.request.mode === 'interrogation' ? 'standby' : 'live');
+    if (this.request.mode === 'partner' && !this.request.history?.length) await this.speak('Boss. Coffee here is terrible. What do you need?');
     if (this.request.mode === 'confession') await this.speak('Very well. You have me. I did it, and I would do it again.');
   }
 

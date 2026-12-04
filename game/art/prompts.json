@@ -1,0 +1,38 @@
+{
+  "note": "Source prompts for the generated art in public/art. Regenerate with `npx tsx scripts/art.ts [name …]` (needs an OpenAI key with image access).",
+  "model": "gpt-image-2.6-sunburst",
+  "assets": {
+    "desk": {
+      "size": "1536x1024", "width": 1920, "transparent": false,
+      "prompt": "Top-down photograph of an empty detective's desk at night: dark walnut wood with fine grain and a few old scratches, a worn dark green leather desk blotter covering most of the frame, warm tungsten lamp light falling from the upper left and fading to deep shadow at the edges. No objects, no paper, no hands, no text. Film still, 1940s noir mood, muted colour, soft grain."
+    },
+    "hero": {
+      "size": "1536x1024", "width": 2200, "transparent": false,
+      "prompt": "Cinematic wide film still, 1940s private detective's office at night: a tall window with rain running down the glass and a faint neon glow from the street outside, venetian blinds casting hard striped shadows across the wall, a heavy wooden desk with a green banker's lamp, a rotary telephone, a stack of manila case folders and an empty leather chair. Deep blue-black shadows, one warm pool of lamp light, atmospheric haze. The left third of the frame is dark, nearly empty wall. No people, no text, no lettering, no signs. Shot on 35mm film, muted colour, visible grain."
+    },
+    "manila": {
+      "size": "1024x1024", "width": 1024, "transparent": false,
+      "prompt": "Flat, evenly lit top-down scan of a blank manila file folder surface filling the whole frame: warm buff tan card stock with subtle paper fibre, slight mottling and faint handling wear. No edges, no folds, no tab, no shadows, no objects, no text, no writing."
+    },
+    "paper": {
+      "size": "1024x1024", "width": 1024, "transparent": false,
+      "prompt": "Flat, evenly lit top-down scan of a blank sheet of slightly aged off-white typewriter paper filling the whole frame: subtle fibre texture, very faint uneven yellowing. No edges visible, no folds, no stains, no objects, no text, no writing."
+    },
+    "paperclip": {
+      "size": "1024x1024", "width": 220, "transparent": true,
+      "prompt": "A single silver steel paperclip, slightly worn, viewed from directly above, standing vertically, with a soft realistic shadow, isolated on a transparent background. Photorealistic product photograph. Nothing else in the image."
+    },
+    "coffee": {
+      "size": "1024x1024", "width": 520, "transparent": true,
+      "prompt": "A single dried coffee ring stain, as left on paper by the bottom of a mug: an incomplete thin brown ring with uneven darker edges and two or three tiny splashes, viewed from directly above, isolated on a transparent background. Photorealistic. No cup, no paper, nothing else in the image."
+    },
+    "tape": {
+      "size": "1024x1024", "width": 360, "transparent": true,
+      "prompt": "One short strip of old yellowed masking tape with ragged torn ends, slightly translucent and wrinkled, viewed from directly above, lying horizontally, isolated on a transparent background. Photorealistic. Nothing else in the image."
+    },
+    "kessler": {
+      "size": "1536x1024", "width": 1600, "transparent": false,
+      "prompt": "Photorealistic sepia-toned studio portrait photograph in the style of the 1940s: a homicide detective in his mid fifties, heavyset, tired kind eyes with deep bags under them, greying stubble, a loosened tie, a rumpled trench coat and a battered fedora pushed back on his head, a wry half-smile, holding a chipped enamel coffee mug. He looks straight into the camera. Plain mottled studio backdrop, soft directional light, shallow depth of field. Head and shoulders, centred in a landscape frame with space around him. No text, no lettering."
+    }
+  }
+}

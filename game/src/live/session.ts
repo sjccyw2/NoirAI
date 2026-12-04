@@ -188,7 +188,9 @@ class RtcTransport implements Transport {
     pc.addEventListener('track', (e) => transport.play(new MediaStream([e.track]), handlers));
     mic.getAudioTracks().forEach((track) => pc.addTrack(track, mic));
 
-    channel.addEventListener('open', () => handlers.onStatus(request.mode === 'interrogation' || request.mode === 'partner' ? 'standby' : 'live'));
+    // Suspects wait for the detective to speak; the partner (first visit) and a confessing killer speak first.
+    const waits = request.mode === 'interrogation' || (request.mode === 'partner' && Boolean(request.history?.length));
+    channel.addEventListener('open', () => handlers.onStatus(waits ? 'standby' : 'live'));
     channel.addEventListener('message', (e) => {
       try {
         onEvent(JSON.parse(String(e.data)));

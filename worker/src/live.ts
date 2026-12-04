@@ -5,7 +5,6 @@ import { getCase } from './cases';
 import { languageFor, voiceFor } from './casting';
 import {
   NO_BACKEND_INSTRUCTIONS,
-  briefingOpening,
   confessionActorInstructions,
   partnerActorInstructions,
   partnerDirectorInstructions,
@@ -78,15 +77,14 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
   let input: InputItem[] = [];
   let wakeOnSpeech = true;
 
-  if (req.mode === 'partner' || req.mode === 'briefing') {
-    if (req.characterId !== 'partner') throw new RequestError(400, 'Partner modes require characterId "partner".');
+  if (req.mode === 'partner') {
+    if (req.characterId !== 'partner') throw new RequestError(400, 'Partner mode requires characterId "partner".');
     instructions = partnerActorInstructions(scenario);
     backend = partnerDirectorInstructions(scenario, req.progress);
-    if (req.mode === 'briefing') {
-      input = [developer(briefingOpening(scenario))];
-      wakeOnSpeech = false; // the partner speaks first
-    } else {
-      input = historyItems(history);
+    input = historyItems(history);
+    if (!history.length) {
+      input = [developer('The boss has just walked over to your desk. Greet them in one short line, in character, then wait.')];
+      wakeOnSpeech = false; // Kessler speaks first
     }
   } else {
     const suspect = scenario.suspects.find((s) => s.id === req.characterId);

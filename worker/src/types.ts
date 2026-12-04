@@ -81,11 +81,13 @@ export interface PublicCase {
     clues: string[];
     image: string;
   };
+  /** Site-relative path to the recorded briefing narration, when one exists. */
+  narration: string | null;
   suspects: PublicSuspect[];
 }
 
 // ---- API contracts between the game and the Worker ----
-export type SessionMode = 'interrogation' | 'partner' | 'briefing' | 'confession';
+export type SessionMode = 'interrogation' | 'partner' | 'confession';
 
 export interface Turn {
   role: 'user' | 'assistant';

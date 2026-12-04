@@ -34,6 +34,37 @@ export type View =
   | { name: 'room'; caseId: string; characterId: string; mode: SessionMode }
   | { name: 'verdict'; caseId: string };
 
+// Each screen has its own address (after the #), so the browser's Back and
+// Forward buttons, reloads and shared links all work on a static host.
+export function pathOf(view: View): string {
+  switch (view.name) {
+    case 'brief':
+      return `#/case/${view.caseId}/brief`;
+    case 'board':
+      return `#/case/${view.caseId}`;
+    case 'room':
+      if (view.mode === 'partner') return `#/case/${view.caseId}/partner`;
+      if (view.mode === 'confession') return `#/case/${view.caseId}/confession/${view.characterId}`;
+      return `#/case/${view.caseId}/room/${view.characterId}`;
+    case 'verdict':
+      return `#/case/${view.caseId}/verdict`;
+    default:
+      return '#/';
+  }
+}
+
+export function viewOf(hash: string, isCase: (id: string) => boolean): View {
+  const [, kind, caseId, page, characterId] = hash.replace(/^#/, '').split('/');
+  if (kind !== 'case' || !caseId || !isCase(caseId)) return { name: 'home' };
+  if (!page) return { name: 'board', caseId };
+  if (page === 'brief') return { name: 'brief', caseId };
+  if (page === 'verdict') return { name: 'verdict', caseId };
+  if (page === 'partner') return { name: 'room', caseId, characterId: 'partner', mode: 'partner' };
+  if (page === 'room' && characterId) return { name: 'room', caseId, characterId, mode: 'interrogation' };
+  if (page === 'confession' && characterId) return { name: 'room', caseId, characterId, mode: 'confession' };
+  return { name: 'board', caseId };
+}
+
 const emptyCase = (): CaseState => ({ briefed: false, log: {}, revealed: {}, pressure: {}, pins: [] });
 
 let counter = 0;
@@ -42,7 +73,12 @@ const uid = () => `${Date.now().toString(36)}${(counter++).toString(36)}`;
 interface Store {
   view: View;
   cases: Record<string, CaseState>;
+  /** Go to a screen, adding it to the browser history. */
   go: (view: View) => void;
+  /** Leave the current screen: browser Back if we came from inside the game, otherwise go to `fallback`. */
+  back: (fallback: View) => void;
+  /** Called when the browser moves through history. */
+  sync: (view: View) => void;
   caseState: (caseId: string) => CaseState;
   patchCase: (caseId: string, patch: (c: CaseState) => CaseState) => void;
   addLine: (caseId: string, characterId: string, role: LogLine['role'], text: string) => void;
@@ -56,7 +92,19 @@ export const useStore = create<Store>()(
     (set, get) => ({
       view: { name: 'home' },
       cases: {},
-      go: (view) => set({ view }),
+      go: (view) => {
+        const depth = ((history.state as { depth?: number } | null)?.depth ?? 0) + 1;
+        history.pushState({ depth }, '', pathOf(view));
+        set({ view });
+      },
+      back: (fallback) => {
+        if (((history.state as { depth?: number } | null)?.depth ?? 0) > 0) history.back();
+        else {
+          history.replaceState({ depth: 0 }, '', pathOf(fallback));
+          set({ view: fallback });
+        }
+      },
+      sync: (view) => set({ view }),
       caseState: (caseId) => get().cases[caseId] ?? emptyCase(),
       patchCase: (caseId, patch) =>
         set((s) => ({ cases: { ...s.cases, [caseId]: patch(s.cases[caseId] ?? emptyCase()) } })),
