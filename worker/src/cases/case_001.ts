@@ -164,7 +164,7 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
       {
         image: 'finale/x4m9t-1.png',
         caption: "11:00 PM. The doctor's visit.",
-        say: "Eleven o'clock. Pendelton leaves, and the brandy is still untouched. Doctor Vane comes in for his lordship's check-up. For the next quarter of an hour, they are alone.",
+        say: "Eleven o'clock. Pendelton leaves, his lordship's brandy still waiting on the desk. Doctor Vane comes in for his lordship's check-up. For the next quarter of an hour, they are alone.",
       },
       {
         image: 'finale/x4m9t-2.png',
@@ -174,7 +174,7 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
       {
         image: 'finale/x4m9t-3.png',
         caption: '11:15 PM. Out past the guard.',
-        say: 'At a quarter past, he walks out past the guard, calm as a Sunday.',
+        say: 'At a quarter past, he walks out past the guard, with a nod for the maid, calm as a Sunday.',
       },
       {
         image: 'finale/x4m9t-4.png',
@@ -183,7 +183,7 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
       },
       {
         image: 'finale/x4m9t-5.png',
-        caption: '11:30 PM.',
+        caption: 'Only one man was alone with him.',
         say: 'By half past eleven, Lord Blackwood is dead. And the only man who was alone with him at the right time is Doctor Silas Vane.',
       },
     ],
