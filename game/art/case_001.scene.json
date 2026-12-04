@@ -1,0 +1,143 @@
+{
+  "note": "Source prompts and settings for the Case 1 scene walk: the 360° panorama (Case1/scene/panorama.png) and the seven close-up evidence photographs (clue-1.png … clue-7.png, one per exhibit, in the order of crimeScene.clues). Regenerate with `npx tsx scripts/scene-art.ts panorama | guard | retouch | clues [n …] | check` (needs an OpenAI key with image access). What was automatic and what was by hand: (1) Panorama: the prompt below was sent to the image edit endpoint with Case1/Crimescene.png as the reference, at 3840x1920 (the largest 2:1 size the model accepts), quality high. Ten full panoramas were generated over three rounds of prompt changes (two of them with gpt-image-2.6-flare, which gave a wide-angle picture rather than a true equirectangular one, and one without the reference image); the committed image is the third of the three made with this final prompt, picked by eye from reprojected phone-sized views. The model draws a proper equirectangular projection on its own; its left and right edges already matched apart from a brightness step and one dark column, which the script's seam step evens out arithmetically (no inpainting: a masked edit was tried and repainted the whole picture). The result is resized from 3840x1920 to 4096x2048. (2) Guard: the guard the model first drew in the doorway was repainted to be the same man as the comic's guard (Case1/open/03-door.png) by editing a crop of the doorway and pasting only the door opening back through a feathered mask. The crop box and mask polygon below were measured by hand on this panorama. (3) Retouch: one small clone-stamp repair, listed under `retouch`, found and measured by hand. (4) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each clue), so the objects and lighting match the room; clue 6 also takes the comic panel as a second reference. Each was accepted on its first generation except clue 6, which was redone once to match the comic's guard. Behind a proxy that holds the key, Node's fetch needs NODE_USE_ENV_PROXY=1. (5) Hotspot yaw/pitch in worker/src/cases/case_001.ts were measured by hand on the finished panorama with a degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the guard box, the retouch, the clue views and the hotspots all have to be measured again.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case1/scene",
+  "reference": "Case1/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: Lord Blackwood's private railway carriage, London 1885, at night, in exactly the same photoreal sepia-warm look as the reference photograph: dark mahogany panelling, deep red velvet curtains, red patterned carpet, brass gas wall lamps with frosted glass globes. The camera stands in the middle of the carriage at eye height. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the carriage ceiling, the bottom edge is the red carpet. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the window wall. A large window with red velvet curtains; outside there is nothing but dark fog and falling snow, no shapes, figures or lights. In front of it the big mahogany pedestal desk with a gently bowed front, covered with railway-line plans and maps. The same man as in the reference (fifties, dark hair, beard, dark suit) is slumped forward over the desk, his head and arms resting on the plans, dead; no blood, no wound. On the desk near his hand stands one single brandy glass, half empty, with amber brandy in it, and one small handwritten note on a single small sheet lies on the desk just beyond his fingertips. Both of his white shirt cuffs are fastened with dark cufflinks. On the carpet in the shadow under the desk, one tiny gold cufflink glints.\n- Right of centre, on the carpet: a clearly visible trail of small, narrow muddy footprints leading across the floor from the doorway towards the window: a woman's shoe, noticeably smaller than a man's, each print a slim pointed sole with a small separate heel mark, in grey-brown dried mud on the red carpet.\n- Right quarter of the image (90 degrees to the right): the end wall of the carriage with the door to the corridor standing wide open. In the corridor just outside the doorway stands a railway guard of about fifty, grey moustache, dark navy double-breasted uniform coat with brass buttons, peaked cap, standing still and looking in. On the carpet just inside the door lies one small crumpled ball of paper.\n- Further right (about 135 degrees, on the wall beside the door): a narrow open cloak alcove recessed into the panelling, with a brass hook and one single dark overcoat hanging in it.\n- Left quarter of the image (90 degrees to the left): the other end wall of the carriage with a red velvet sofa, an armchair and a gas wall lamp.\n- Far left and far right edges (directly behind the camera): plain mahogany panelled wall with one gas lamp.\n\nStrict rules: the brandy glass on the desk is the only drinking vessel anywhere in the room; no other glass, bottle, decanter, carafe, cup, teapot or tray anywhere. No people other than the dead man at the desk and the guard in the corridor. No mirrors, no portraits, no candlestick or candles. No weapon, no blood, no pocket watch, no clock, no medical bag, no luggage. No legible writing or lettering anywhere."
+  },
+  "guard": {
+    "reference": "Case1/open/03-door.png",
+    "box": [
+      2975,
+      580,
+      3482,
+      1340
+    ],
+    "size": "1024x1536",
+    "quality": "high",
+    "mask": [
+      [
+        304,
+        100
+      ],
+      [
+        666,
+        100
+      ],
+      [
+        666,
+        1484
+      ],
+      [
+        304,
+        1396
+      ]
+    ],
+    "feather": 7,
+    "prompt": "Edit the first image, a detail of a photoreal 1885 railway carriage interior with a guard standing in the corridor outside the open door. Replace only the guard with the man from the second image: the same heavy-set railway guard of about fifty with grey hair and a thick grey walrus moustache, plain dark peaked cap, dark navy double-breasted uniform coat with brass buttons. Keep him in exactly the same place, size, standing pose (arms at his sides, facing the camera) and dim warm sepia lighting as the guard in the first image, still partly hidden on the right by the edge of the open door. Keep everything else in the first image exactly as it is: door, door frame, panelling, carpet, footprints. No text."
+  },
+  "retouch": [
+    {
+      "what": "A keyhole the model drew on the wall panel left of the corridor door, which made the panel read as a second, locked door. Covered with plain wood copied from just below it.",
+      "box": [
+        2974,
+        1048,
+        3002,
+        1086
+      ],
+      "from": [
+        2974,
+        1100
+      ],
+      "feather": 5
+    }
+  ],
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken at the crime scene shown in the reference image, which is a detail of the same room: Lord Blackwood's private railway carriage, London 1885, at night, lit by warm gas lamps. Keep exactly the same objects, materials, sepia-warm palette and lighting as the reference: dark mahogany, deep red patterned carpet, red velvet. Framed square, close, as a detective would photograph the thing, with shallow depth of field. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing anywhere.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -34,
+          "pitch": -11,
+          "fov": 30
+        },
+        "prompt": "Subject: the single brandy glass standing on the mahogany desk, a stemmed balloon glass half empty with amber brandy, beside the edge of the railway-line plans; the red velvet curtain and the dark snowy window are out of focus behind it. It is the only glass: no bottle, decanter, carafe, cup or second glass anywhere in frame. No people."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -5,
+          "pitch": -15,
+          "fov": 40
+        },
+        "prompt": "Subject: a small handwritten surgeon's note, a single slip of cream paper with a few lines of hurried looping ink handwriting that cannot be read, lying on the railway-line plans on the mahogany desk just beside the dead man's still left hand. Only his hand, white shirt cuff with a dark cufflink and dark suit sleeve are in frame, not his face. No blood, no wound, no glass, no pen, no medical instruments."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 85,
+          "pitch": -48,
+          "fov": 55
+        },
+        "prompt": "Subject: faint muddy footprints on the deep red patterned carpet, seen from above at an angle: three or four small, narrow prints of a woman's shoe, each a slim pointed sole with a small separate heel mark, in thin grey-brown dried mud, leading away across the carpet. Nothing else on the floor, no shoes, no feet, no people."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -7,
+          "pitch": -61,
+          "fov": 30
+        },
+        "prompt": "Subject: one single gold cufflink lying on the deep red patterned carpet in the shadow under the mahogany desk, between the two desk pedestals, catching a glint of gaslight. A plain round gold face on a short post with a toggle back; no engraving, no initials, no stone. Nothing else on the floor, no people."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 106,
+          "pitch": -38,
+          "fov": 26
+        },
+        "prompt": "Subject: one small crumpled slip of cream paper lying on the deep red patterned carpet just inside the open mahogany carriage door, crushed into a loose wad, with a few strokes of ink handwriting visible in the creases that cannot be read. Nothing else on the floor, no feet, no people."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": 103,
+          "pitch": 13,
+          "fov": 32
+        },
+        "prompt": "Subject: head-and-shoulders portrait of the railway guard standing at the open carriage door in the corridor. He is the man in the second reference image (the guard standing in the corridor): keep his face exactly, heavy-set, about fifty, grey hair, thick grey walrus moustache, plain dark peaked cap, dark navy double-breasted uniform coat with brass buttons, white collar and dark tie. Place him as in the first reference image, framed by the open mahogany doorway of the carriage with the gaslit panelled corridor out of focus behind him. He stands still and looks towards the camera with a grave, attentive face. He carries nothing. No other people, no bag, no lettering on the cap or coat.",
+        "references": [
+          "Case1/open/03-door.png"
+        ]
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": 141,
+          "pitch": 6,
+          "fov": 40
+        },
+        "prompt": "Subject: the dark wool overcoat hanging from a brass hook in the panelled cloak alcove, seen close with one lapel fallen open to show the inside breast pocket: a thick unsealed envelope stuffed with banknotes pokes out of the pocket together with some folded papers. The printing on the banknotes and the writing on the papers are too small and blurred to read. No hands, no people, nothing else in the alcove."
+      }
+    ]
+  }
+}
