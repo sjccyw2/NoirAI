@@ -4,15 +4,30 @@
 // the solution to each case. The game on GitHub Pages calls it to
 //   POST /api/session  open a GPT-Live voice session with a character
 //   POST /api/judge    ask whether a suspect just gave up their secret
+//   POST /api/talk     quiet mode: one typed exchange with a character
+//   POST /api/command  work out what the detective asked the partner to do
 //   POST /api/accuse   name the killer and get the verdict
 //   GET  /api/health   check the deployment
 
 import { getCase } from './cases';
 import { RequestError, buildLiveSession } from './live';
-import { JUDGE_SCHEMA, judgeInstructions } from './prompts';
+import {
+  JUDGE_SCHEMA,
+  commandInstructions,
+  commandSchema,
+  confessionTextInstructions,
+  judgeInstructions,
+  partnerTextInstructions,
+  suspectTextInstructions,
+  trimHistory,
+} from './prompts';
 import type {
   AccuseRequest,
   AccuseResponse,
+  CommandRequest,
+  CommandResponse,
+  TalkRequest,
+  TalkResponse,
   Env,
   JudgeRequest,
   JudgeResponse,
@@ -148,6 +163,99 @@ async function handleJudge(request: Request, env: Env): Promise<JudgeResponse> {
   return revealed ? { revealed, pressure, secret: suspect.secret } : { revealed, pressure };
 }
 
+/** Quiet mode: one typed exchange with a character. */
+async function handleTalk(request: Request, env: Env): Promise<TalkResponse> {
+  const body = await readJson<TalkRequest>(request);
+  const scenario = getCase(body.caseId);
+  if (!scenario) throw new RequestError(404, 'Unknown case.');
+  const message = typeof body.message === 'string' ? body.message.trim().slice(0, 2000) : '';
+  const history = trimHistory(body.history, 12000);
+
+  let instructions: string;
+  let speaker: string;
+  let opening = '';
+  if (body.mode === 'partner') {
+    instructions = partnerTextInstructions(scenario, body.progress);
+    speaker = 'Conan';
+    opening = 'The boss has just walked over to your desk. Greet them in one short line.';
+  } else {
+    const suspect = scenario.suspects.find((s) => s.id === body.characterId);
+    if (!suspect) throw new RequestError(404, 'Unknown character.');
+    speaker = suspect.name;
+    if (body.mode === 'confession') {
+      if (!suspect.isKiller) throw new RequestError(400, 'Nothing to confess.');
+      instructions = confessionTextInstructions(scenario, suspect);
+      opening = 'The detective has just named you as the killer. Begin your confession now.';
+    } else if (body.mode === 'interrogation') {
+      instructions = suspectTextInstructions(scenario, suspect, body.revealed === true);
+    } else {
+      throw new RequestError(400, 'Unknown mode.');
+    }
+  }
+  if (!message && !opening) throw new RequestError(400, 'Nothing was said.');
+  if (!message && history.length) throw new RequestError(400, 'Nothing was said.');
+
+  const transcript = history.map((t) => `${t.role === 'user' ? 'DETECTIVE' : speaker.toUpperCase()}: ${t.text}`).join('\n');
+  const input = message
+    ? `${transcript ? `Conversation so far:\n${transcript}\n\n` : ''}DETECTIVE: ${message}\n\nWrite what ${speaker} says next.`
+    : opening;
+
+  const { status, data } = await openai(env, '/v1/responses', {
+    model: env.TEXT_MODEL || 'gpt-6.2-sol',
+    instructions,
+    input,
+    reasoning: { effort: 'low' },
+    text: { verbosity: 'low' },
+    max_output_tokens: 700,
+  });
+  if (status >= 300) throw upstreamError(status, data);
+  // A stray mood tag or name label is not part of what the character says.
+  const reply = outputText(data)
+    .trim()
+    .replace(/^\[[^\]]{1,24}\]\s*/, '')
+    .replace(new RegExp(`^${speaker.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*:\\s*`, 'i'), '')
+    .replace(/^"([\s\S]*)"$/, '$1');
+  if (!reply) throw new RequestError(502, 'The character had nothing to say. Try again.');
+  return { reply };
+}
+
+/** Works out whether the detective just asked the partner to do something. */
+async function handleCommand(request: Request, env: Env): Promise<CommandResponse> {
+  const body = await readJson<CommandRequest>(request);
+  const scenario = getCase(body.caseId);
+  if (!scenario) throw new RequestError(404, 'Unknown case.');
+  const utterance = typeof body.utterance === 'string' ? body.utterance.trim().slice(0, 600) : '';
+  if (!utterance) return { action: 'none', suspectId: null };
+  const where = body.where === 'suspect' ? 'suspect' : 'partner';
+  const pending = body.pending && (body.pending.accuse === null || scenario.suspects.some((s) => s.id === body.pending!.accuse)) ? body.pending : undefined;
+
+  const { status, data } = await openai(env, '/v1/responses', {
+    model: env.JUDGE_MODEL || 'gpt-6-luna',
+    instructions: commandInstructions(scenario, where, pending),
+    input: `The detective said: "${utterance}"`,
+    reasoning: { effort: 'low' },
+    max_output_tokens: 300,
+    text: { format: { type: 'json_schema', name: 'command', strict: true, schema: commandSchema(scenario) } },
+  });
+  if (status >= 300) throw upstreamError(status, data);
+
+  let parsed: Partial<CommandResponse> = {};
+  try {
+    parsed = JSON.parse(outputText(data));
+  } catch {
+    parsed = {};
+  }
+  let action = parsed.action ?? 'none';
+  let suspectId = scenario.suspects.some((s) => s.id === parsed.suspectId) ? parsed.suspectId! : null;
+  // Guard rails the model's answer must fit, whatever it said.
+  if ((action === 'confirm' || action === 'cancel') && !pending) action = 'none';
+  if (action === 'confirm' && !pending?.accuse) action = 'none';
+  if (action === 'partner' && where === 'partner') action = 'none';
+  if (action === 'question' && !suspectId) action = 'none';
+  if (action !== 'question' && action !== 'accuse') suspectId = null;
+  return { action, suspectId };
+}
+
 async function handleAccuse(request: Request): Promise<AccuseResponse> {
   const body = await readJson<AccuseRequest>(request);
   const scenario = getCase(body.caseId);
@@ -184,6 +292,8 @@ export default {
 
       if (pathname === '/api/session') return json(await handleSession(request, env), 200, cors);
       if (pathname === '/api/judge') return json(await handleJudge(request, env), 200, cors);
+      if (pathname === '/api/talk') return json(await handleTalk(request, env), 200, cors);
+      if (pathname === '/api/command') return json(await handleCommand(request, env), 200, cors);
       if (pathname === '/api/accuse') return json(await handleAccuse(request), 200, cors);
       // Lets the game check an access code without spending anything.
       if (pathname === '/api/unlock') return json({ ok: true }, 200, cors);

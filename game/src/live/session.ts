@@ -52,13 +52,23 @@ class Assembler {
   }
 }
 
+/** A conversation with a character, whether spoken (LiveSession) or typed (TextSession). */
+export interface Conversation {
+  start(): Promise<void>;
+  /** Typed input. Spoken conversations ignore it, except in mock mode. */
+  say(text: string): void;
+  present(text: string, source: string): void;
+  setMuted(muted: boolean): void;
+  close(reason?: string): Promise<void>;
+}
+
 export interface Transport {
   send(event: Record<string, unknown>): void;
   setMuted(muted: boolean): void;
   close(): Promise<void>;
 }
 
-export class LiveSession {
+export class LiveSession implements Conversation {
   private transport?: Transport;
   private assembler: Assembler;
   private closed = false;
@@ -143,6 +153,11 @@ export class LiveSession {
 
   setMuted(muted: boolean): void {
     this.transport?.setMuted(muted);
+  }
+
+  say(text: string): void {
+    // Speech is the input here; only the mock transport accepts typed lines.
+    if (MOCK) window.__noirMock?.say(text);
   }
 
   async close(reason?: string): Promise<void> {

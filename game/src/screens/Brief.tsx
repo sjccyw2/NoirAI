@@ -17,7 +17,7 @@ export function Brief({ caseId }: { caseId: string }) {
   return (
     <main className="desk brief">
       <nav className="topbar">
-        <button className="btn btn-quiet" onClick={() => back({ name: 'home' })}><Icon name="back" />Case files</button>
+        <button className="btn btn-quiet" onClick={() => back({ name: 'files' })}><Icon name="back" />Case files</button>
         <button className="btn btn-lamp" onClick={open}>Open the case file</button>
       </nav>
       <Report c={c} autoPlay />

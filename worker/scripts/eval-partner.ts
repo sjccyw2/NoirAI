@@ -42,7 +42,7 @@ function situations(scenario: Scenario): { name: string; progress: Progress; ask
   };
   const innocent = scenario.suspects.find((s) => !s.isKiller)!;
   return [
-    { name: 'start', progress: { conversations: {}, pins: [], secretsFound: [] }, ask: "I've only just got here. Where do we start, Lou?" },
+    { name: 'start', progress: { conversations: {}, pins: [], secretsFound: [] }, ask: "I've only just got here. Where do we start, Conan?" },
     { name: 'stories', progress: stories, ask: "I've heard everyone's story once. What's the next move?" },
     { name: 'theory', progress: stories, ask: `I think ${innocent.name} did it. Does that hold up?` },
   ];
@@ -66,7 +66,7 @@ await Promise.all(
     for (const { name, progress, ask } of situations(scenario)) {
       total++;
       const instructions = partnerDirectorInstructions(scenario, progress);
-      const { text, ms } = await respond(model, { instructions, input: `Conversation so far:\nDETECTIVE: ${ask}\n\nThink it through for Kessler.`, text: { verbosity: 'low' } });
+      const { text, ms } = await respond(model, { instructions, input: `Conversation so far:\nDETECTIVE: ${ask}\n\nThink it through for Conan.`, text: { verbosity: 'low' } });
       times.push(ms);
       const bad = !text.trim() || (await ungrounded(instructions, text));
       if (bad) failures++;

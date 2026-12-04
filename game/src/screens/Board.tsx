@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ApiError, api } from '../api';
-import { PARTNER, PARTNER_NAME, PARTNER_PORTRAIT, asset, caseById, caseNumber } from '../cases';
+import { PARTNER, PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait } from '../cases';
 import { useStore } from '../store';
 import { Icon, Report } from '../ui';
 
@@ -51,12 +51,12 @@ export function Board({ caseId }: { caseId: string }) {
   return (
     <main className="desk board">
       <nav className="topbar">
-        <button className="btn btn-quiet" onClick={() => back({ name: 'home' })}><Icon name="back" />Case files</button>
+        <button className="btn btn-quiet" onClick={() => back({ name: 'files' })}><Icon name="back" />Case files</button>
         <div className="topbar-actions">
           <button className="btn btn-quiet" onClick={() => setReading(true)}><Icon name="file" />Case briefing</button>
           <button className="btn btn-partner" onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
-            <img src={asset(PARTNER_PORTRAIT)} alt="" />
-            Ask {PARTNER_NAME.split(' ')[1]}
+            <img src={asset(partnerPortrait(caseId))} alt="" />
+            Ask {PARTNER_FIRST}
           </button>
           <button className="btn btn-stamp" onClick={() => setAccusing(true)}>Name the killer</button>
         </div>

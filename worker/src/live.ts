@@ -92,9 +92,14 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     // Reasoning over the whole case is harder than playing one suspect; it can use a stronger model.
     directorModel = env.PARTNER_MODEL || directorModel;
     input = historyItems(history);
-    if (!history.length) {
+    const handoff = typeof req.handoff === 'string' ? req.handoff.trim().slice(0, 400) : '';
+    if (handoff) {
+      // The detective turned to Conan mid-interrogation; he answers what was said.
+      input.push(developer(`The boss has just turned to you from questioning a suspect and said: "${handoff}". Answer that now, briefly, in character.`));
+      wakeOnSpeech = false;
+    } else if (!history.length) {
       input = [developer('The boss has just walked over to your desk. Greet them in one short line, in character, then wait.')];
-      wakeOnSpeech = false; // Kessler speaks first
+      wakeOnSpeech = false; // Conan speaks first
     }
   } else {
     const suspect = scenario.suspects.find((s) => s.id === req.characterId);

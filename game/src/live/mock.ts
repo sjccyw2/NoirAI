@@ -45,6 +45,8 @@ export class MockTransport implements Transport {
   private async hear(text: string): Promise<void> {
     this.emit({ type: 'session.resumed' });
     this.emit({ type: 'session.input_transcript.delta', delta: text });
+    // Like the real suspects, the mock one says nothing when the detective turns to speak to Conan.
+    if (this.request.mode === 'interrogation' && /\bconan\b/i.test(text)) return;
     await sleep(300);
     this.emit({ type: 'session.delegation.created', delegation: { id: 'mock' } });
     await sleep(400);

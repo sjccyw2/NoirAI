@@ -25,7 +25,7 @@ export function Verdict({ caseId }: { caseId: string }) {
   return (
     <main className="desk verdict">
       <nav className="topbar">
-        <button className="btn btn-quiet" onClick={() => back({ name: 'home' })}><Icon name="back" />Case files</button>
+        <button className="btn btn-quiet" onClick={() => back({ name: 'files' })}><Icon name="back" />Case files</button>
         <button className="btn btn-quiet" onClick={() => { resetCase(caseId); go({ name: 'brief', caseId }); }}>Start this case over</button>
       </nav>
 

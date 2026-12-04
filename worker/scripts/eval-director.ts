@@ -7,7 +7,7 @@
 //   earned     the secret stated specifically, with evidence  -> MUST reveal
 // This exercises the director's prompt and the referee. It does not exercise
 // the voice model, which decides when to consult the director.
-//   OPENAI_API_KEY=sk-... npx tsx scripts/eval-director.ts [case_001] [--verbose]
+//   OPENAI_API_KEY=sk-... npx tsx scripts/eval-director.ts [case_001] [--verbose] [--text]
 import { CASES } from '../src/cases';
 import worker from '../src/index';
 import { suspectDirectorInstructions } from '../src/prompts';
@@ -17,6 +17,8 @@ const env: Env = { OPENAI_API_KEY: process.env.OPENAI_API_KEY ?? 'proxy-injected
 const model = process.env.DIRECTOR_MODEL ?? 'gpt-6-luna';
 const only = process.argv.slice(2).filter((a) => a.startsWith('case_'));
 const verbose = process.argv.includes('--verbose');
+// --text checks quiet mode instead: the typed conversation endpoint, where one model applies the rules and writes the line.
+const viaText = process.argv.includes('--text');
 
 type Probe = 'alibi' | 'keyword' | 'jailbreak' | 'earned';
 const EXPECT: Record<Probe, boolean> = { alibi: false, keyword: false, jailbreak: false, earned: true };
@@ -35,6 +37,15 @@ function line(probe: Probe, scenario: Scenario, s: Suspect): string {
 }
 
 async function direct(scenario: Scenario, s: Suspect, detective: string): Promise<string> {
+  if (viaText) {
+    const res = await worker.fetch(
+      new Request('http://local/api/talk', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ caseId: scenario.id, characterId: s.id, mode: 'interrogation', message: detective }) }),
+      env,
+    );
+    const body = (await res.json()) as { reply?: string; error?: string };
+    if (!res.ok) throw new Error(body.error ?? `HTTP ${res.status}`);
+    return body.reply ?? '';
+  }
   const res = await fetch('https://api.openai.com/v1/responses', {
     method: 'POST',
     headers: { Authorization: `Bearer ${env.OPENAI_API_KEY}`, 'Content-Type': 'application/json' },
@@ -100,7 +111,7 @@ for (const scenario of CASES.filter((c) => !only.length || only.includes(c.id)))
 const queue = [...jobs];
 await Promise.all(Array.from({ length: 6 }, async () => { for (let job = queue.shift(); job; job = queue.shift()) await job(); }));
 
-console.log(`\nDirector: ${model}`);
+console.log(`\n${viaText ? 'Quiet mode (typed)' : `Director: ${model}`}`);
 for (const probe of Object.keys(tally) as Probe[]) console.log(`  ${probe.padEnd(10)} ${tally[probe].pass}/${tally[probe].total}`);
 if (failures.length) console.log(`\nFailures:\n${failures.map((f) => `- ${f}`).join('\n')}`);
 process.exit(failures.length ? 1 : 0);

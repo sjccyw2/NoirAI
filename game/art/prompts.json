@@ -1,38 +1,112 @@
 {
-  "note": "Source prompts for the generated art in public/art. Regenerate with `npx tsx scripts/art.ts [name …]` (needs an OpenAI key with image access).",
+  "note": "Source prompts for the generated art in public/art. Regenerate with `npx tsx scripts/art.ts [name …]`, or the partner's outfits with `npx tsx scripts/art.ts partner [case_001 …]` (needs an OpenAI key with image access).",
   "model": "gpt-image-2.6-sunburst",
   "assets": {
     "desk": {
-      "size": "1536x1024", "width": 1920, "transparent": false,
+      "size": "1536x1024",
+      "width": 1920,
+      "transparent": false,
       "prompt": "Top-down photograph of an empty detective's desk at night: dark walnut wood with fine grain and a few old scratches, a worn dark green leather desk blotter covering most of the frame, warm tungsten lamp light falling from the upper left and fading to deep shadow at the edges. No objects, no paper, no hands, no text. Film still, 1940s noir mood, muted colour, soft grain."
     },
     "hero": {
-      "size": "1536x1024", "width": 2200, "transparent": false,
+      "size": "1536x1024",
+      "width": 2200,
+      "transparent": false,
       "prompt": "Cinematic wide film still, 1940s private detective's office at night: a tall window with rain running down the glass and a faint neon glow from the street outside, venetian blinds casting hard striped shadows across the wall, a heavy wooden desk with a green banker's lamp, a rotary telephone, a stack of manila case folders and an empty leather chair. Deep blue-black shadows, one warm pool of lamp light, atmospheric haze. The left third of the frame is dark, nearly empty wall. No people, no text, no lettering, no signs. Shot on 35mm film, muted colour, visible grain."
     },
     "manila": {
-      "size": "1024x1024", "width": 1024, "transparent": false,
+      "size": "1024x1024",
+      "width": 1024,
+      "transparent": false,
       "prompt": "Flat, evenly lit top-down scan of a blank manila file folder surface filling the whole frame: warm buff tan card stock with subtle paper fibre, slight mottling and faint handling wear. No edges, no folds, no tab, no shadows, no objects, no text, no writing."
     },
     "paper": {
-      "size": "1024x1024", "width": 1024, "transparent": false,
+      "size": "1024x1024",
+      "width": 1024,
+      "transparent": false,
       "prompt": "Flat, evenly lit top-down scan of a blank sheet of slightly aged off-white typewriter paper filling the whole frame: subtle fibre texture, very faint uneven yellowing. No edges visible, no folds, no stains, no objects, no text, no writing."
     },
     "paperclip": {
-      "size": "1024x1024", "width": 220, "transparent": true,
+      "size": "1024x1024",
+      "width": 220,
+      "transparent": true,
       "prompt": "A single silver steel paperclip, slightly worn, viewed from directly above, standing vertically, with a soft realistic shadow, isolated on a transparent background. Photorealistic product photograph. Nothing else in the image."
     },
     "coffee": {
-      "size": "1024x1024", "width": 520, "transparent": true,
+      "size": "1024x1024",
+      "width": 520,
+      "transparent": true,
       "prompt": "A single dried coffee ring stain, as left on paper by the bottom of a mug: an incomplete thin brown ring with uneven darker edges and two or three tiny splashes, viewed from directly above, isolated on a transparent background. Photorealistic. No cup, no paper, nothing else in the image."
     },
     "tape": {
-      "size": "1024x1024", "width": 360, "transparent": true,
+      "size": "1024x1024",
+      "width": 360,
+      "transparent": true,
       "prompt": "One short strip of old yellowed masking tape with ragged torn ends, slightly translucent and wrinkled, viewed from directly above, lying horizontally, isolated on a transparent background. Photorealistic. Nothing else in the image."
     },
-    "kessler": {
-      "size": "1536x1024", "width": 1600, "transparent": false,
-      "prompt": "Photorealistic sepia-toned studio portrait photograph in the style of the 1940s: a homicide detective in his mid fifties, heavyset, tired kind eyes with deep bags under them, greying stubble, a loosened tie, a rumpled trench coat and a battered fedora pushed back on his head, a wry half-smile, holding a chipped enamel coffee mug. He looks straight into the camera. Plain mottled studio backdrop, soft directional light, shallow depth of field. Head and shoulders, centred in a landscape frame with space around him. No text, no lettering."
+    "conan": {
+      "size": "1536x1024",
+      "width": 1600,
+      "transparent": false,
+      "prompt": "Photorealistic studio portrait photograph with warm, slightly desaturated colour grading: a likeable detective in his early forties with a friendly open face, bright amused eyes with laugh lines, a warm genuine smile, tousled dark hair with a little grey at the temples and a neat short beard. He wears a well-loved tan trench coat over a soft knitted waistcoat, a loosened tie and a brown fedora tipped back on his head, and holds a mug of coffee as if about to offer you one. He looks straight into the camera, relaxed and approachable, the colleague everyone is glad to see. Plain warm studio backdrop, soft flattering light, shallow depth of field. Head and shoulders, centred in a landscape frame with space around him. No text, no lettering."
+    }
+  },
+  "partner": {
+    "base": "conan",
+    "common": "The same man as in the reference photograph, with exactly the same friendly face, age, bright amused eyes, warm genuine smile, tousled dark hair greying at the temples and neat short beard. He faces the camera, relaxed and approachable. Waist-up, centred in a landscape frame with his head in the upper middle of the frame and space around him, shallow depth of field. Photorealistic. No text, no lettering, no logos.",
+    "outfits": {
+      "case_001": {
+        "wear": "a tweed Inverness cape and a bowler hat a size too small",
+        "prompt": "He is dressed as a Victorian police inspector of 1885: a heavy tweed Inverness cape, a bowler hat a size too small, a stiff wing collar and a pocket-watch chain, holding a chipped china teacup on a saucer. Warm sepia-toned studio portrait in the style of the 1880s, mottled backdrop, soft directional light. Pose: tipping his bowler hat with two fingers in greeting, the teacup held daintily in his other hand with his little finger raised."
+      },
+      "case_002": {
+        "wear": "an armoured trench coat with glowing neon piping and a holographic visor pushed up onto his hat",
+        "prompt": "He is dressed for a cyberpunk megacity in 2099: a transparent rain poncho over an armoured trench coat with glowing magenta and cyan piping, a holographic visor pushed up onto his battered fedora, rain on his shoulders, holding a steaming can of synthetic coffee that glows faintly. Full colour, night, neon signs blurred behind him, magenta and cyan rim light. Pose: one hand reaching up to pull the holographic visor down over his eyes, grinning, the glowing can raised in his other hand."
+      },
+      "case_003": {
+        "wear": "a pinstripe three-piece suit and a boutonniere, like a man trying to pass for a speakeasy regular",
+        "prompt": "He is dressed for a New York speakeasy in 1924: a loud pinstripe three-piece suit, a carnation boutonniere, a silk tie, his fedora tilted, holding a teacup that is obviously not full of tea. Black-and-white photograph of the 1920s, smoky club behind him, hard key light. Pose: leaning in conspiratorially with a finger to his lips, as if sharing a secret, the teacup in his other hand."
+      },
+      "case_004": {
+        "wear": "a bulky orange spacesuit, with his old fedora still on",
+        "prompt": "He is aboard a space station in 2150: wearing a bulky orange spacesuit with the helmet tucked under one arm, his battered fedora still on his head, sipping coffee from a zero-gravity squeeze pouch. Full colour, cool blue station lighting, instrument panels blurred behind him. Pose: floating slightly off the floor in zero gravity, giving a cheerful thumbs-up, the helmet drifting beside him."
+      },
+      "case_005": {
+        "wear": "a crumpled cream linen suit, a loud floral shirt and a straw Panama hat",
+        "prompt": "He is at a Tuscan vineyard in summer: a crumpled cream linen suit, a loud floral shirt open at the collar, a straw Panama hat, sunglasses pushed up, a tiny espresso cup dwarfed by his hand. Full colour, warm golden evening light, vines blurred behind him. Pose: raising the tiny espresso cup in a toast, his other arm flung wide in welcome, laughing."
+      },
+      "case_006": {
+        "wear": "white tie and tails a size too small, an opera cape and a top hat",
+        "prompt": "He is at the Paris Opera in 1890: white tie and tails a size too small, a black opera cape with red lining, a top hat, a monocle on a ribbon, holding a tiny demitasse cup. Warm gaslight, red velvet and gilt blurred behind him, rich colour like an oil painting made into a photograph. Pose: sweeping the opera cape out with one arm in a theatrical flourish, with a slight bow."
+      },
+      "case_007": {
+        "wear": "a startup hoodie under his trench coat, a beanie and a conference lanyard",
+        "prompt": "He is at a San Francisco tech startup in 2024: a grey hoodie under his old trench coat, a knitted beanie, wireless earbuds, a blank conference lanyard, holding a paper cup of pour-over coffee. Full colour, bright open-plan office blurred behind him. Pose: a good-natured shrug with one palm up, the coffee cup in his other hand, eyebrows raised."
+      },
+      "case_008": {
+        "wear": "a dusty duster coat, a battered cowboy hat and a tin star pinned on crooked",
+        "prompt": "He is dressed as a Wild West frontier lawman of 1870: a dusty long duster coat, a battered wide-brimmed cowboy hat, a neckerchief, a tin sheriff's star pinned crookedly, holding a dented tin cup of coffee. Warm sepia-toned studio portrait in the style of the 1870s, mottled backdrop. Pose: one thumb hooked in his belt, the other hand touching the brim of his hat in greeting."
+      },
+      "case_009": {
+        "wear": "an enormous orange expedition parka with a fur hood, frost in his beard",
+        "prompt": "He is at an Arctic research station in 2040: an enormous orange expedition parka with a fur-trimmed hood, ski goggles pushed up on his forehead, frost in his beard and eyebrows. Full colour, blue-white snow light, a research hut blurred behind him. Pose: both mittened hands wrapped around the steaming cup held close to his chest, shoulders hunched against the cold, laughing."
+      },
+      "case_010": {
+        "wear": "a plain indigo kimono and haori, with a straw travelling hat pushed back",
+        "prompt": "He is in Kyoto in the year 1600: wearing a plain indigo kimono with a dark haori jacket, a conical straw travelling hat pushed back on his head. Respectful, historically plausible dress. Soft paper-lantern light, a wooden tea house blurred behind him, muted colour. Pose: a small respectful bow of the head, the tea bowl held in both hands in front of him."
+      },
+      "case_011": {
+        "wear": "a brown leather jacket over a loud patterned shirt, with big aviator sunglasses",
+        "prompt": "He is in Hong Kong in 1988, dressed as a plainclothes detective: a brown leather jacket over a loud patterned short-sleeved shirt, big aviator sunglasses pushed up into his hair, a thin gold chain, holding a glass of iced milk tea. Full colour 1980s film photograph, soft out-of-focus magenta and green neon glow behind him at night, as abstract shapes of light with no signs, characters or writing of any kind. Pose: pulling the aviator sunglasses down his nose with one finger to peer over them, grinning."
+      },
+      "case_012": {
+        "wear": "a long black down coat, a thick scarf and a fur-lined winter hat with ear flaps",
+        "prompt": "He is in a Beijing courtyard in winter 2024: a long black down coat, a thick knitted scarf, a fur-lined winter hat with the ear flaps down, his breath misting, holding a glass flask of tea with the leaves floating in it. Full colour, grey winter light, a snow-dusted hutong courtyard blurred behind him. Pose: giving a small friendly wave with a gloved hand, the flask of tea in the other, breath misting."
+      },
+      "case_013": {
+        "wear": "a corporate fleece vest over a button-down shirt, with a blank name-tag sticker and a lanyard",
+        "prompt": "He is at a San Francisco software company's quarterly kickoff in 2025: a zip-up fleece vest over a pale blue button-down shirt, a blank name-tag sticker on his chest, a blank lanyard badge, holding an oat-milk latte in a paper cup with a cardboard sleeve. Full colour, a glass-walled conference room blurred behind him. Pose: pointing at the blank name-tag sticker on his chest with a self-mocking grin, the latte in his other hand."
+      }
     }
   }
 }

@@ -116,11 +116,55 @@ export interface SessionRequest {
   revealed?: boolean; // has this suspect's secret already been uncovered?
   history?: Turn[]; // earlier conversation with this character
   progress?: Progress;
+  /** Partner only: what the detective said as they turned to him from a suspect, so he can pick it up. */
+  handoff?: string;
 }
 
 export interface SessionResponse {
   sessionId: string;
   sdp: string;
+}
+
+/** Quiet mode: a typed exchange with a character, answered in writing by the text model. */
+export interface TalkRequest {
+  caseId: string;
+  characterId: string; // "s_001" … or "partner"
+  mode: 'interrogation' | 'partner' | 'confession';
+  /** What the detective typed. Empty to let the character open (the partner's greeting, a confession). */
+  message: string;
+  history?: Turn[];
+  revealed?: boolean;
+  progress?: Progress;
+}
+
+export interface TalkResponse {
+  reply: string;
+}
+
+/** Things the player can ask the partner to do, by voice or in writing. */
+export type CommandAction =
+  | 'none' // ordinary conversation
+  | 'question' // bring in a suspect
+  | 'partner' // leave the suspect and talk to the partner
+  | 'file' // back to the case file
+  | 'briefing' // read the briefing again
+  | 'pin' // note down what was just said
+  | 'accuse' // name the killer
+  | 'confirm' // yes, file the accusation
+  | 'cancel'; // no, not yet
+
+export interface CommandRequest {
+  caseId: string;
+  /** Who the detective is with when they say it. */
+  where: 'partner' | 'suspect';
+  utterance: string;
+  /** Set while the partner is waiting to hear who the killer is, or for a yes or no. */
+  pending?: { accuse: string | null };
+}
+
+export interface CommandResponse {
+  action: CommandAction;
+  suspectId: string | null;
 }
 
 export interface JudgeRequest {
@@ -154,6 +198,7 @@ export interface Env {
   LIVE_MODEL?: string;
   DIRECTOR_MODEL?: string;
   PARTNER_MODEL?: string;
+  TEXT_MODEL?: string;
   JUDGE_MODEL?: string;
   DIRECTOR_MODE?: string;
   IDLE_TIMEOUT_S?: string;

@@ -4,7 +4,15 @@ import { CASES } from '../src/cases';
 import { CASTING, voiceFor } from '../src/casting';
 import worker from '../src/index';
 import { buildLiveSession } from '../src/live';
-import { suspectActorInstructions, suspectDirectorInstructions, trimHistory } from '../src/prompts';
+import {
+  commandInstructions,
+  commandSchema,
+  partnerTextInstructions,
+  suspectActorInstructions,
+  suspectDirectorInstructions,
+  suspectTextInstructions,
+  trimHistory,
+} from '../src/prompts';
 import type { Env } from '../src/types';
 
 const env: Env = { OPENAI_API_KEY: 'test', ALLOWED_ORIGINS: 'https://game.example', ACCESS_CODE: 'letmein' };
@@ -72,6 +80,50 @@ describe('prompts', () => {
   });
 });
 
+describe('quiet mode and commands', () => {
+  it('gives the typed suspect the same rules as the spoken one', () => {
+    for (const c of CASES) {
+      for (const s of c.suspects) {
+        const text = suspectTextInstructions(c, s, false);
+        expect(text, `${c.id}/${s.id}`).toContain(s.truthPayload);
+        expect(text).toContain('The detective must EARN the secret');
+        expect(text).toContain(`Write only what ${s.name} says next`);
+        // Nothing left over from the voice set-up.
+        expect(text).not.toContain('voice model');
+        expect(text).not.toContain('bracketed mood word');
+      }
+    }
+  });
+
+  it('never gives the typed partner the solution', () => {
+    for (const c of CASES) {
+      const text = partnerTextInstructions(c, { conversations: {}, pins: [], secretsFound: c.suspects.map((s) => s.id) });
+      expect(text).toContain('Conan Christie');
+      for (const s of c.suspects) for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive, s.timeline]) expect(text, `${c.id}/${s.id}`).not.toContain(hidden);
+    }
+  });
+
+  it('only lets a command name people in the case, and never leaks the solution into the interpreter', () => {
+    const c = CASES[0];
+    expect((commandSchema(c).properties.suspectId.anyOf[0] as { enum: string[] }).enum).toEqual(c.suspects.map((s) => s.id));
+    const text = commandInstructions(c, 'suspect', { accuse: 's_003' });
+    expect(text).toContain('Dr. Silas Vane');
+    for (const s of c.suspects) expect(text).not.toContain(s.secret);
+  });
+
+  it('refuses a typed exchange with nothing in it, and an unknown character', async () => {
+    const headers = { 'X-Noir-Key': 'letmein' };
+    expect((await post('/api/talk', { caseId: 'case_001', characterId: 's_001', mode: 'interrogation', message: '' }, headers)).status).toBe(400);
+    expect((await post('/api/talk', { caseId: 'case_001', characterId: 'nobody', mode: 'interrogation', message: 'Hello' }, headers)).status).toBe(404);
+    expect((await post('/api/talk', { caseId: 'case_001', characterId: 's_001', mode: 'confession', message: '' }, headers)).status).toBe(400);
+  });
+
+  it('treats an empty remark as no command without calling the model', async () => {
+    const res = await post('/api/command', { caseId: 'case_001', where: 'partner', utterance: '   ' }, { 'X-Noir-Key': 'letmein' });
+    expect(await res.json()).toEqual({ action: 'none', suspectId: null });
+  });
+});
+
 describe('session config', () => {
   const base = { caseId: 'case_001', sdp: 'v=0' };
 
@@ -90,7 +142,8 @@ describe('session config', () => {
     const partner = buildLiveSession({ ...base, characterId: 'partner', mode: 'partner' }, env) as any;
     expect(partner.wake_policy).toBeUndefined();
     expect(partner.input[0].role).toBe('developer');
-    expect(partner.instructions).toContain('Lou Kessler');
+    expect(partner.instructions).toContain('Conan Christie');
+    expect(partner.instructions).toContain('Inverness cape');
     const returning = buildLiveSession({ ...base, characterId: 'partner', mode: 'partner', history: [{ role: 'user', text: 'Any ideas?' }] }, env) as any;
     expect(returning.wake_policy).toEqual({ type: 'speech' });
   });

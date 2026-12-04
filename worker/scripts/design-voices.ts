@@ -36,7 +36,7 @@ async function create(name: string, prompt: string): Promise<string | null> {
 if (wantPartner) {
   if (voicesAny.partner) console.log(`partner already has ${voicesAny.partner}`);
   else {
-    const id = await create('Noir partner', PARTNER_CAST.design);
+    const id = await create('Noir partner Conan', PARTNER_CAST.design);
     if (id) {
       voicesAny.partner = id;
       writeFileSync(file, `${JSON.stringify(voices, null, 2)}\n`);

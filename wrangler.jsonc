@@ -14,6 +14,8 @@
     "JUDGE_MODEL": "gpt-6-luna",
     // The partner reasons over the whole case from the evidence in hand; a stronger model does it better.
     "PARTNER_MODEL": "gpt-6.2-sol",
+    // Quiet mode: the model that plays the characters in writing.
+    "TEXT_MODEL": "gpt-6.2-sol",
     // "backend": the actor does not hold the secret; the director backend decides what is admitted.
     // "inline": the actor holds everything (fallback if delegation proves unreliable).
     "DIRECTOR_MODE": "backend",

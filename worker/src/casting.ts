@@ -217,13 +217,29 @@ export type VoiceRef = string | { id: string };
 
 /** The player's partner is the same man in every case. */
 export const PARTNER_CAST = {
-  name: 'Lou Kessler',
+  name: 'Conan Christie',
   design:
-    'An adult man in his mid fifties with an old New York accent. Low, gravelly, slightly nasal baritone, worn by cigarettes and long nights. Slow, dry, deadpan delivery with a wry edge and no hurry at all.',
-  accent: 'Speak American English with an old New York accent.',
+    'An adult man in his early forties with a soft English accent. Warm, bright, friendly baritone with a smile in it. Easy, quick-witted, relaxed delivery, like good company on a long evening.',
+  accent: 'Speak English with a soft, warm English accent.',
 };
 
-/** Built-in fallback: walk the case pool so same-presentation characters get different voices. */
+/** What he has turned up wearing this time. He dresses for every case, with enthusiasm. */
+export const PARTNER_OUTFITS: Record<string, string> = {
+  case_001: 'a tweed Inverness cape and a bowler hat a size too small',
+  case_002: 'an armoured trench coat with glowing neon piping and a holographic visor pushed up onto his hat',
+  case_003: 'a loud pinstripe three-piece suit with a carnation in the buttonhole',
+  case_004: 'a bulky orange spacesuit, with his old fedora still on',
+  case_005: 'a crumpled cream linen suit, a loud floral shirt and a straw Panama hat',
+  case_006: 'white tie and tails a size too small, an opera cape and a top hat',
+  case_007: 'a startup hoodie under his trench coat, a beanie and a conference lanyard',
+  case_008: 'a dusty duster coat, a battered cowboy hat and a tin star pinned on crooked',
+  case_009: 'an enormous orange expedition parka with a fur hood',
+  case_010: 'a plain indigo kimono and haori, with a straw travelling hat pushed back',
+  case_011: 'a brown leather jacket over a loud patterned shirt, with big aviator sunglasses',
+  case_012: 'a long black down coat, a thick scarf and a fur-lined winter hat with ear flaps',
+  case_013: 'a corporate fleece vest over a button-down shirt, with a blank name-tag sticker and a lanyard',
+};
+
 function builtInVoice(caseId: string, suspectId: string): string {
   const casting = CASTING[caseId];
   const used = { f: 0, m: 0 };
