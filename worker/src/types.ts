@@ -81,29 +81,36 @@ export interface PublicCase {
     clues: string[];
     image: string;
   };
+  /** Site-relative path to the recorded briefing narration, when one exists. */
+  narration: string | null;
   suspects: PublicSuspect[];
 }
 
 // ---- API contracts between the game and the Worker ----
-export type SessionMode = 'interrogation' | 'partner' | 'briefing' | 'confession';
+export type SessionMode = 'interrogation' | 'partner' | 'confession' | 'narration';
 
 export interface Turn {
   role: 'user' | 'assistant';
   text: string;
 }
 
+/**
+ * Everything the player has gathered so far. This, with the public case file,
+ * is all the partner ever sees: he reasons from the evidence in hand and is
+ * never given the solution.
+ */
 export interface Progress {
-  /** Suspect ids the player has spoken to. */
-  questioned: string[];
-  /** Suspect ids whose secret the player has uncovered. */
-  secretsFound: string[];
-  /** Statements the player pinned to the notebook. */
+  /** What each suspect has said to the detective, most recent last. Keyed by suspect id. */
+  conversations: Record<string, Turn[]>;
+  /** Statements the player pinned to their notes. */
   pins: { source: string; text: string }[];
+  /** Suspect ids whose secret the player has got out of them (the admission itself is in the conversation). */
+  secretsFound: string[];
 }
 
 export interface SessionRequest {
   caseId: string;
-  characterId: string; // "s_001" … or "partner"
+  characterId: string; // "s_001" …, "partner", or "narrator" for the briefing read-aloud
   mode: SessionMode;
   sdp: string;
   revealed?: boolean; // has this suspect's secret already been uncovered?
@@ -146,6 +153,7 @@ export interface Env {
   ALLOWED_ORIGINS?: string;
   LIVE_MODEL?: string;
   DIRECTOR_MODEL?: string;
+  PARTNER_MODEL?: string;
   JUDGE_MODEL?: string;
   DIRECTOR_MODE?: string;
   IDLE_TIMEOUT_S?: string;

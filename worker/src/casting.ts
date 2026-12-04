@@ -210,9 +210,18 @@ export const CASTING: Record<string, CaseCasting> = {
   },
 };
 
-const designed = voicesJson as Record<string, Record<string, string>>;
+// { case_001: { s_001: "voice_…" }, …, partner: "voice_…" }
+const designed = voicesJson as unknown as Record<string, Record<string, string>>;
 
 export type VoiceRef = string | { id: string };
+
+/** The player's partner is the same man in every case. */
+export const PARTNER_CAST = {
+  name: 'Lou Kessler',
+  design:
+    'An adult man in his mid fifties with an old New York accent. Low, gravelly, slightly nasal baritone, worn by cigarettes and long nights. Slow, dry, deadpan delivery with a wry edge and no hurry at all.',
+  accent: 'Speak American English with an old New York accent.',
+};
 
 /** Built-in fallback: walk the case pool so same-presentation characters get different voices. */
 function builtInVoice(caseId: string, suspectId: string): string {
@@ -230,7 +239,11 @@ function builtInVoice(caseId: string, suspectId: string): string {
 export function voiceFor(caseId: string, characterId: string): VoiceRef {
   const casting = CASTING[caseId];
   if (!casting) return 'marin';
-  if (characterId === 'partner') return casting.partner;
+  if (characterId === 'partner') {
+    // Designed voices are English-only, so the Chinese-language cases keep a built-in voice.
+    const custom = (designed.partner as unknown as string | undefined) ?? undefined;
+    return custom && casting.language === 'en' ? { id: custom } : casting.partner;
+  }
   const custom = designed[caseId]?.[characterId];
   if (custom) return { id: custom };
   return builtInVoice(caseId, characterId);
@@ -239,6 +252,7 @@ export function voiceFor(caseId: string, characterId: string): VoiceRef {
 export function accentFor(caseId: string, characterId: string): string {
   const casting = CASTING[caseId];
   if (!casting) return '';
+  if (characterId === 'partner') return casting.language === 'en' ? PARTNER_CAST.accent : '';
   return casting.cast[characterId]?.accent ?? casting.accent;
 }
 

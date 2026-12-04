@@ -5,7 +5,8 @@ import { Brief } from './screens/Brief';
 import { Home } from './screens/Home';
 import { Room } from './screens/Room';
 import { Verdict } from './screens/Verdict';
-import { useStore } from './store';
+import { caseById } from './cases';
+import { useStore, viewOf } from './store';
 
 type Gate = 'checking' | 'open' | 'locked' | 'unconfigured' | 'unreachable';
 
@@ -14,6 +15,15 @@ export function App() {
   const [gate, setGate] = useState<Gate>(MOCK ? 'open' : 'checking');
   const [code, setCode] = useState('');
   const [wrong, setWrong] = useState(false);
+
+  // Keep the screen in step with the address bar: on load, and whenever the
+  // player uses the browser's Back or Forward buttons.
+  useEffect(() => {
+    const sync = () => useStore.getState().sync(viewOf(location.hash, (id) => Boolean(caseById(id))));
+    sync();
+    window.addEventListener('popstate', sync);
+    return () => window.removeEventListener('popstate', sync);
+  }, []);
 
   useEffect(() => {
     if (MOCK) return;

@@ -84,12 +84,46 @@ describe('session config', () => {
     expect(allowed).not.toContain('response.event');
   });
 
-  it('makes suspects wait for the detective and lets the partner open the briefing', () => {
+  it('makes suspects wait for the detective and lets the partner greet first', () => {
     const suspect = buildLiveSession({ ...base, characterId: 's_001', mode: 'interrogation' }, env) as any;
     expect(suspect.wake_policy).toEqual({ type: 'speech' });
-    const briefing = buildLiveSession({ ...base, characterId: 'partner', mode: 'briefing' }, env) as any;
-    expect(briefing.wake_policy).toBeUndefined();
-    expect(briefing.input[0].role).toBe('developer');
+    const partner = buildLiveSession({ ...base, characterId: 'partner', mode: 'partner' }, env) as any;
+    expect(partner.wake_policy).toBeUndefined();
+    expect(partner.input[0].role).toBe('developer');
+    expect(partner.instructions).toContain('Lou Kessler');
+    const returning = buildLiveSession({ ...base, characterId: 'partner', mode: 'partner', history: [{ role: 'user', text: 'Any ideas?' }] }, env) as any;
+    expect(returning.wake_policy).toEqual({ type: 'speech' });
+  });
+
+  it('gives the partner the evidence in hand and never the solution', () => {
+    for (const c of CASES) {
+      const everyone = c.suspects.map((s) => s.id);
+      // Even when the player has uncovered every secret, the server adds nothing from the answer key.
+      const progress = { conversations: { [everyone[0]]: [{ role: 'user' as const, text: 'Where were you?' }, { role: 'assistant' as const, text: 'UNIQUE-STATEMENT-123' }] }, pins: [{ source: 'x', text: 'PINNED-456' }], secretsFound: everyone };
+      const session = buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'partner', progress }, env) as any;
+      const all = JSON.stringify(session);
+      for (const s of c.suspects) {
+        for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive, s.timeline]) expect(all, `${c.id}/${s.id}`).not.toContain(JSON.stringify(hidden).slice(1, -1));
+      }
+      for (const e of c.globalTimeline) if (!c.introText.includes(e.description) && !c.commonKnowledge.includes(e.description)) expect(all).not.toContain(JSON.stringify(e.description).slice(1, -1));
+      const backend = session.delegation.responses.instructions as string;
+      expect(backend).toContain('UNIQUE-STATEMENT-123');
+      expect(backend).toContain('PINNED-456');
+      expect(backend).toContain('You do NOT know the solution');
+    }
+  });
+
+  it('sets the narrator up to read the briefing and nothing else', () => {
+    for (const c of CASES) {
+      const session = buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'narrator', mode: 'narration' }, env) as any;
+      expect(session.wake_policy, c.id).toBeUndefined(); // starts reading without waiting to be spoken to
+      expect(session.input).toHaveLength(1);
+      expect(session.input[0].content[0].text).toContain(`<say>${c.introText}</say>`);
+      expect(session.instructions).toContain('Do not delegate');
+      // The briefing is public text; nothing from the solution may ride along.
+      for (const s of c.suspects) expect(JSON.stringify(session)).not.toContain(s.truthPayload);
+    }
+    expect(() => buildLiveSession({ ...base, characterId: 's_001', mode: 'narration' }, env)).toThrow();
   });
 
   it('only lets the killer confess', () => {

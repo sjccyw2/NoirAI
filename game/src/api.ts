@@ -1,6 +1,10 @@
-// Client for the Cloudflare Worker. The Worker's address is baked in at build
-// time (VITE_API_BASE) and can be overridden for testing with ?api=https://…
+// Client for the Cloudflare Worker. The Worker's address defaults to the
+// deployed one below; VITE_API_BASE replaces it at build time (local
+// development), and ?api=https://… replaces it for one device (testing).
 import type { AccuseResponse, JudgeResponse, SessionRequest, SessionResponse, Turn } from './shared';
+
+/** The deployed Worker. Not a secret: it only answers with the access code. */
+const DEPLOYED_API_BASE = 'https://noirai.oakaystudio.workers.dev';
 
 const params = new URLSearchParams(location.search);
 
@@ -9,7 +13,7 @@ export const MOCK = params.has('mock');
 function resolveBase(): string {
   const override = params.get('api');
   if (override) localStorage.setItem('noir.api', override);
-  const base = override || localStorage.getItem('noir.api') || import.meta.env.VITE_API_BASE || '';
+  const base = override || localStorage.getItem('noir.api') || import.meta.env.VITE_API_BASE || DEPLOYED_API_BASE;
   return base.replace(/\/+$/, '');
 }
 

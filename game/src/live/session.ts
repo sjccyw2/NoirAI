@@ -173,12 +173,18 @@ class RtcTransport implements Transport {
     cancelled: () => boolean,
   ): Promise<RtcTransport> {
     let mic: MediaStream;
-    try {
-      mic = await navigator.mediaDevices.getUserMedia({
-        audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
-      });
-    } catch {
-      throw new Error('The microphone is blocked. Allow microphone access for this site, then try again.');
+    if (request.mode === 'narration') {
+      // The narrator must not hear anyone, or it would stop reading and start
+      // talking. It is sent a silent track: no microphone, no permission prompt.
+      mic = silence();
+    } else {
+      try {
+        mic = await navigator.mediaDevices.getUserMedia({
+          audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
+        });
+      } catch {
+        throw new Error('The microphone is blocked. Allow microphone access for this site, then try again.');
+      }
     }
 
     const pc = new RTCPeerConnection();
@@ -188,7 +194,12 @@ class RtcTransport implements Transport {
     pc.addEventListener('track', (e) => transport.play(new MediaStream([e.track]), handlers));
     mic.getAudioTracks().forEach((track) => pc.addTrack(track, mic));
 
-    channel.addEventListener('open', () => handlers.onStatus(request.mode === 'interrogation' || request.mode === 'partner' ? 'standby' : 'live'));
+    // Suspects wait for the detective to speak; the partner (first visit) and a confessing killer speak first.
+    const waits = request.mode === 'interrogation' || (request.mode === 'partner' && Boolean(request.history?.length));
+    channel.addEventListener('open', () => {
+      if (request.mode === 'narration') transport.send({ type: 'session.input_audio.mute' });
+      handlers.onStatus(waits ? 'standby' : 'live');
+    });
     channel.addEventListener('message', (e) => {
       try {
         onEvent(JSON.parse(String(e.data)));
@@ -263,6 +274,21 @@ class RtcTransport implements Transport {
     this.audio.srcObject = null;
     void this.context?.close().catch(() => undefined);
   }
+}
+
+/** An audio stream that carries nothing. */
+function silence(): MediaStream {
+  const context = new AudioContext();
+  const destination = context.createMediaStreamDestination();
+  // A connected source keeps the track alive in every browser; its volume is zero.
+  const source = context.createConstantSource();
+  const mute = context.createGain();
+  mute.gain.value = 0;
+  source.connect(mute).connect(destination);
+  source.start();
+  const stream = destination.stream;
+  stream.getAudioTracks()[0]?.addEventListener('ended', () => void context.close().catch(() => undefined));
+  return stream;
 }
 
 function gathered(pc: RTCPeerConnection): Promise<void> {
