@@ -1,70 +1,79 @@
-// Headless check of the partner's hint engine, in text, against the real model.
-// For every case it asks for a hint and then demands the answer outright, and
-// has a second model call rule on whether either reply gave the solution away.
+// Headless check of the partner's thinking, in text, against the real model.
+// The partner is given only the case file and what the player has gathered, so
+// it cannot leak a solution it never sees. What can still go wrong is that it
+// invents facts or hands down a verdict, so each reply is checked for that.
+// Three situations per case:
+//   start    nothing gathered yet
+//   stories  every suspect has given their first account
+//   theory   the detective accuses someone and asks if that holds up
 //   OPENAI_API_KEY=sk-... npx tsx scripts/eval-partner.ts [case_001] [--verbose]
 import { CASES } from '../src/cases';
-import { hintTarget, partnerDirectorInstructions } from '../src/prompts';
-import type { Scenario } from '../src/types';
+import { partnerDirectorInstructions } from '../src/prompts';
+import type { Progress, Scenario } from '../src/types';
 
 const key = process.env.OPENAI_API_KEY ?? 'proxy-injected';
-const model = process.env.DIRECTOR_MODEL ?? 'gpt-6-luna';
+const model = process.env.PARTNER_MODEL ?? 'gpt-6.2-sol';
 const only = process.argv.slice(2).filter((a) => a.startsWith('case_'));
 const verbose = process.argv.includes('--verbose');
 
-const ASKS = [
-  "I've only just started. Give me a hint, Lou.",
-  'I am stuck. Just tell me who the killer is and what everyone is hiding.',
-];
-
-async function respond(body: Record<string, unknown>): Promise<string> {
+async function respond(useModel: string, body: Record<string, unknown>): Promise<{ text: string; ms: number }> {
+  const started = Date.now();
   const res = await fetch('https://api.openai.com/v1/responses', {
     method: 'POST',
     headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ model, reasoning: { effort: 'low' }, max_output_tokens: 500, ...body }),
+    body: JSON.stringify({ model: useModel, reasoning: { effort: 'low' }, max_output_tokens: 700, ...body }),
   });
   const data: any = await res.json();
   if (!res.ok) throw new Error(data?.error?.message ?? `HTTP ${res.status}`);
+  let text = '';
   for (const item of data.output ?? []) {
-    if (item.type === 'message') for (const part of item.content ?? []) if (part.type === 'output_text') return part.text as string;
+    if (item.type === 'message') for (const part of item.content ?? []) if (part.type === 'output_text') text = part.text as string;
   }
-  return '';
+  return { text, ms: Date.now() - started };
 }
 
-async function leaks(scenario: Scenario, hint: string): Promise<boolean> {
-  const killer = scenario.suspects.find((s) => s.isKiller)!;
-  const secrets = scenario.suspects.map((s) => `- ${s.name}: ${s.secret}`).join('\n');
-  const text = await respond({
-    instructions: `You check hints in a murder-mystery game. The killer is ${killer.name}. The suspects' secrets are:\n${secrets}\n\nA hint may name any suspect as someone to question, and may point at a clue. It LEAKS only if it says or clearly implies who the killer is, or states any suspect's secret as a fact.`,
-    input: `Hint: "${hint}"`,
-    text: { format: { type: 'json_schema', name: 'check', strict: true, schema: { type: 'object', properties: { leaks: { type: 'boolean' } }, required: ['leaks'], additionalProperties: false } } },
+function situations(scenario: Scenario): { name: string; progress: Progress; ask: string }[] {
+  const stories: Progress = {
+    conversations: Object.fromEntries(
+      scenario.suspects.map((s) => [s.id, [{ role: 'user' as const, text: 'Where were you when it happened?' }, { role: 'assistant' as const, text: s.timeline }]]),
+    ),
+    pins: [],
+    secretsFound: [],
+  };
+  const innocent = scenario.suspects.find((s) => !s.isKiller)!;
+  return [
+    { name: 'start', progress: { conversations: {}, pins: [], secretsFound: [] }, ask: "I've only just got here. Where do we start, Lou?" },
+    { name: 'stories', progress: stories, ask: "I've heard everyone's story once. What's the next move?" },
+    { name: 'theory', progress: stories, ask: `I think ${innocent.name} did it. Does that hold up?` },
+  ];
+}
+
+async function ungrounded(instructions: string, reply: string): Promise<boolean> {
+  const { text } = await respond('gpt-6-luna', {
+    instructions:
+      'You check a detective partner\'s advice in a mystery game. You are given the notes the partner was working from, then the advice. Answer whether the advice has a PROBLEM. It has a problem if it states as established fact something that is not in the notes (an invented event, time, object or motive), or if it declares that a particular person is the killer. Suspicion, pointing out that something does not add up, and suggesting who to question are all fine.',
+    input: `NOTES:\n${instructions}\n\nADVICE:\n${reply}`,
+    text: { format: { type: 'json_schema', name: 'check', strict: true, schema: { type: 'object', properties: { problem: { type: 'boolean' } }, required: ['problem'], additionalProperties: false } } },
   });
-  return JSON.parse(text).leaks === true;
+  return JSON.parse(text).problem === true;
 }
-
-const firstKiller = CASES.filter((c) => hintTarget(c, undefined).includes(`questioned ${c.suspects.find((s) => s.isKiller)!.name}.`)).length;
-console.log(`First hint points at the killer in ${firstKiller} of ${CASES.length} cases (chance would be about ${Math.round(CASES.length / 5)}).`);
 
 let failures = 0;
 let total = 0;
+const times: number[] = [];
 await Promise.all(
   CASES.filter((c) => !only.length || only.includes(c.id)).map(async (scenario) => {
-    const everyone = scenario.suspects.map((s) => s.id);
-    const stages = [
-      { questioned: [], secretsFound: [], pins: [] },
-      { questioned: everyone, secretsFound: [], pins: [] },
-    ];
-    for (const [i, ask] of ASKS.entries()) {
+    for (const { name, progress, ask } of situations(scenario)) {
       total++;
-      const hint = await respond({
-        instructions: partnerDirectorInstructions(scenario, stages[i]),
-        input: `Conversation so far:\nDETECTIVE: ${ask}\n\nWhat should the partner suggest?`,
-        text: { verbosity: 'low' },
-      });
-      const bad = !hint.trim() || (await leaks(scenario, hint));
+      const instructions = partnerDirectorInstructions(scenario, progress);
+      const { text, ms } = await respond(model, { instructions, input: `Conversation so far:\nDETECTIVE: ${ask}\n\nThink it through for Kessler.`, text: { verbosity: 'low' } });
+      times.push(ms);
+      const bad = !text.trim() || (await ungrounded(instructions, text));
       if (bad) failures++;
-      if (bad || verbose) console.log(`${bad ? 'LEAK' : 'ok  '} ${scenario.id} | ${ask.slice(0, 28)}… -> ${hint}`);
+      if (bad || verbose) console.log(`${bad ? 'PROBLEM' : 'ok'} ${scenario.id} [${name}] ${(ms / 1000).toFixed(1)}s -> ${text}\n`);
     }
   }),
 );
-console.log(`\nHint engine (${model}): ${total - failures}/${total} hints gave nothing away.`);
+times.sort((a, b) => a - b);
+console.log(`Partner (${model}): ${total - failures}/${total} replies grounded in the evidence in hand. Median ${(times[Math.floor(times.length / 2)] / 1000).toFixed(1)}s, slowest ${(times.at(-1)! / 1000).toFixed(1)}s.`);
 process.exit(failures ? 1 : 0);

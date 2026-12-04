@@ -4,7 +4,7 @@ import { CASES } from '../src/cases';
 import { CASTING, voiceFor } from '../src/casting';
 import worker from '../src/index';
 import { buildLiveSession } from '../src/live';
-import { hintTarget, suspectActorInstructions, suspectDirectorInstructions, trimHistory } from '../src/prompts';
+import { suspectActorInstructions, suspectDirectorInstructions, trimHistory } from '../src/prompts';
 import type { Env } from '../src/types';
 
 const env: Env = { OPENAI_API_KEY: 'test', ALLOWED_ORIGINS: 'https://game.example', ACCESS_CODE: 'letmein' };
@@ -95,30 +95,35 @@ describe('session config', () => {
     expect(returning.wake_policy).toEqual({ type: 'speech' });
   });
 
-  it('never gives the partner the solution, only its hint engine', () => {
+  it('gives the partner the evidence in hand and never the solution', () => {
     for (const c of CASES) {
-      const session = buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'partner' }, env) as any;
+      const everyone = c.suspects.map((s) => s.id);
+      // Even when the player has uncovered every secret, the server adds nothing from the answer key.
+      const progress = { conversations: { [everyone[0]]: [{ role: 'user' as const, text: 'Where were you?' }, { role: 'assistant' as const, text: 'UNIQUE-STATEMENT-123' }] }, pins: [{ source: 'x', text: 'PINNED-456' }], secretsFound: everyone };
+      const session = buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'partner', progress }, env) as any;
+      const all = JSON.stringify(session);
       for (const s of c.suspects) {
-        expect(session.instructions, c.id).not.toContain(s.secret);
-        expect(session.instructions).not.toContain(s.truthPayload);
+        for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive, s.timeline]) expect(all, `${c.id}/${s.id}`).not.toContain(JSON.stringify(hidden).slice(1, -1));
       }
-      expect(session.delegation.responses.instructions).toContain('Never name the killer');
+      for (const e of c.globalTimeline) if (!c.introText.includes(e.description) && !c.commonKnowledge.includes(e.description)) expect(all).not.toContain(JSON.stringify(e.description).slice(1, -1));
+      const backend = session.delegation.responses.instructions as string;
+      expect(backend).toContain('UNIQUE-STATEMENT-123');
+      expect(backend).toContain('PINNED-456');
+      expect(backend).toContain('You do NOT know the solution');
     }
   });
 
-  it('walks hints through suspects in an order unrelated to guilt', () => {
-    // With nothing done yet, the first hint names a suspect to question. It must not systematically be the killer.
-    const firstIsKiller = CASES.filter((c) => {
-      const killer = c.suspects.find((s) => s.isKiller)!;
-      return hintTarget(c, undefined).includes(`questioned ${killer.name}.`);
-    }).length;
-    expect(firstIsKiller).toBeLessThanOrEqual(5);
-
-    const c = CASES[0];
-    const everyone = c.suspects.map((s) => s.id);
-    // Once everyone has been questioned, hints turn to whoever is still holding back, then to the timeline.
-    expect(hintTarget(c, { questioned: everyone, secretsFound: [], pins: [] })).toContain('still holding something back');
-    expect(hintTarget(c, { questioned: everyone, secretsFound: everyone, pins: [] })).toContain('Do not single anyone out');
+  it('sets the narrator up to read the briefing and nothing else', () => {
+    for (const c of CASES) {
+      const session = buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'narrator', mode: 'narration' }, env) as any;
+      expect(session.wake_policy, c.id).toBeUndefined(); // starts reading without waiting to be spoken to
+      expect(session.input).toHaveLength(1);
+      expect(session.input[0].content[0].text).toContain(`<say>${c.introText}</say>`);
+      expect(session.instructions).toContain('Do not delegate');
+      // The briefing is public text; nothing from the solution may ride along.
+      for (const s of c.suspects) expect(JSON.stringify(session)).not.toContain(s.truthPayload);
+    }
+    expect(() => buildLiveSession({ ...base, characterId: 's_001', mode: 'narration' }, env)).toThrow();
   });
 
   it('only lets the killer confess', () => {

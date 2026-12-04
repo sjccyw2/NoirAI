@@ -737,6 +737,33 @@ main {
   background: var(--paper);
 }
 
+.narration-live {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.narration-label {
+  font-family: var(--typed-face);
+  font-size: 0.875rem;
+  line-height: 1.2;
+}
+
+.narration-track {
+  display: block;
+  height: 4px;
+  border-radius: 2px;
+  background: rgb(241 233 214 / 0.25);
+  overflow: hidden;
+}
+
+.narration-track span {
+  display: block;
+  height: 100%;
+  background: var(--lamp);
+  transition: width 400ms linear;
+}
+
 .narration-time {
   font-family: var(--typed-face);
   font-size: 0.8125rem;

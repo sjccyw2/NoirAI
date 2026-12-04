@@ -77,10 +77,18 @@ export function Room({ caseId, characterId, mode }: Props) {
     const history: Turn[] = (current.log[characterId] ?? [])
       .filter((l) => l.role !== 'evidence')
       .map((l) => ({ role: l.role as Turn['role'], text: l.text }));
+    // Lou reasons from exactly what the detective has gathered: every conversation so far, and the pinned lines.
     const progress: Progress = {
-      questioned: c.suspects.filter((s) => (current.log[s.id]?.length ?? 0) > 0).map((s) => s.id),
-      secretsFound: Object.keys(current.revealed),
+      conversations: Object.fromEntries(
+        c.suspects
+          .filter((s) => (current.log[s.id]?.length ?? 0) > 0)
+          .map((s) => [
+            s.id,
+            current.log[s.id].slice(-16).map((l): Turn => ({ role: l.role === 'assistant' ? 'assistant' : 'user', text: l.role === 'evidence' ? `(shows evidence) ${l.text}` : l.text })),
+          ]),
+      ),
       pins: current.pins.map((p) => ({ source: p.source, text: p.text })),
+      secretsFound: Object.keys(current.revealed),
     };
     let clearCaption: ReturnType<typeof setTimeout>;
 

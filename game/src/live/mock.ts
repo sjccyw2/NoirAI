@@ -38,6 +38,7 @@ export class MockTransport implements Transport {
     await sleep(150);
     this.handlers.onStatus(this.request.mode === 'interrogation' ? 'standby' : 'live');
     if (this.request.mode === 'partner' && !this.request.history?.length) await this.speak('Boss. Coffee here is terrible. What do you need?');
+    if (this.request.mode === 'narration') await this.speak('London, 1885. The city is a labyrinth of shadows and gaslight. This is the mock narrator reading the briefing.');
     if (this.request.mode === 'confession') await this.speak('Very well. You have me. I did it, and I would do it again.');
   }
 

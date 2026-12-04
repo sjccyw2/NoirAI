@@ -29,7 +29,11 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: /The Midnight Whistle/ }).click();
     await page.getByRole('heading', { name: 'The Midnight Whistle' }).waitFor();
     await page.getByText(/a steel coffin/).waitFor();
+    // The narrator starts by itself here, reads, and can be stopped.
+    await page.getByText('Reading the report aloud').waitFor();
     await shot('2-brief');
+    await page.getByRole('button', { name: 'Stop the narration' }).click();
+    await page.getByText('Have the report read to you').waitFor();
     await page.getByRole('button', { name: 'Open the case file' }).first().click();
 
     await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
@@ -40,6 +44,8 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     // The briefing can be reread from the case file without leaving it.
     await page.getByRole('button', { name: 'Case briefing' }).click();
     await page.getByRole('dialog', { name: 'Case briefing' }).getByText(/a steel coffin/).waitFor();
+    // Rereading from the case file is silent unless the player asks for the narrator.
+    await page.getByRole('dialog', { name: 'Case briefing' }).getByText('Have the report read to you').waitFor();
     await shot('3b-briefing-overlay');
     await page.keyboard.press('Escape');
     await page.getByRole('dialog').waitFor({ state: 'detached' });

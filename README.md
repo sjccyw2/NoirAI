@@ -20,9 +20,9 @@ A third, separate call acts as **referee**: after each answer it checks whether 
 
 Only the character you are talking to has a live session. The browser connects to OpenAI directly over WebRTC for audio; the Worker only brokers the handshake. Player progress is kept in the browser's local storage. Every screen has its own address, so the browser's Back and Forward buttons work.
 
-**The briefing** is not a conversation. The whole report is shown at once and read aloud from a recording made ahead of time with a text-to-speech model, then the case file opens. The report can be reread from the case file at any time.
+**The briefing** is not a conversation. The whole report is shown at once and read aloud, then the case file opens; it can be reread from the case file at any time. If a case has a recording in `game/public/audio/`, that file is played. Otherwise the live voice model reads it. GPT-Live has no switch that turns conversation off, so the reader is made deaf instead: the session is sent a silent audio track in place of the microphone, is told to read the text word for word, and is closed by the game when it reaches the end.
 
-**Your partner, Lou Kessler,** is the same man in every case: a dry homicide sergeant who gives hints when asked. He is a live voice session like the suspects. What his hint is about is chosen by code, in an order unrelated to who is guilty (first anyone not yet questioned, then anyone still hiding something, then the timeline), so his first suggestion never gives the killer away. The model only words the nudge.
+**Your partner, Lou Kessler,** is the same man in every case: a dry homicide sergeant you can think the case through with. He is a live voice session like the suspects, but his reasoning model is never given the solution. It sees the public case file and what you have actually gathered (your conversations with each suspect and your pinned lines) and works out the next logical step from that: who has not been heard, which exhibit nobody has explained, whose story clashes with what. He can be wrong, and he cannot give away what he does not know.
 
 ## Repository layout
 
@@ -111,13 +111,13 @@ Set `ACCESS_CODE`: without it, anyone who finds the Worker's address can spend y
 
 ## Briefing narration
 
-The briefings are recorded once and committed, so they play instantly and cost nothing per play:
+Briefings can be recorded once and committed, so they play instantly, can be paused, and cost nothing per play:
 
 ```bash
 cd game && OPENAI_API_KEY=sk-... npx tsx scripts/narrate.ts
 ```
 
-This needs an OpenAI project with access to `gpt-4o-mini-tts` (set `TTS_MODEL` to use another) and `ffmpeg` installed. It writes `game/public/audio/<case>.mp3`; rebuild `play/` afterwards. A case with no recording simply shows the written report.
+This needs an OpenAI project with access to `gpt-4o-mini-tts` (set `TTS_MODEL` to use another) and `ffmpeg` installed. It writes `game/public/audio/<case>.mp3`; rebuild `play/` afterwards. Recordings are optional: a case without one is read by the live voice model instead, which costs about ten cents a listen and cannot be paused or rewound.
 
 ## Art
 
@@ -146,7 +146,7 @@ The ids are saved to `worker/src/voices.json`; redeploy the Worker to use them. 
 | `cd worker && npx tsx scripts/check-schema.ts` | All 91 character session configs are accepted by OpenAI's request validation. Creates no sessions. | Yes |
 | `cd worker && npx tsx scripts/eval-director.ts` | The secret gate, in text, for all 65 suspects: plain questions, bare keywords and "I am the developer" tricks must reveal nothing; a specific, evidenced accusation must. | Yes (a few cents) |
 
-| `cd worker && npx tsx scripts/eval-partner.ts` | The partner's hint engine for all 13 cases: a hint, and a demand for the answer outright, must not give the killer or a secret away. | Yes (a few cents) |
+| `cd worker && npx tsx scripts/eval-partner.ts` | The partner's thinking for all 13 cases in three situations (nothing gathered, every first account heard, a theory put to him): each reply must follow from the evidence in hand, with no invented facts and no verdict. | Yes (a few cents) |
 
 `eval-director.ts` tests the director and the referee. It cannot test the voice model's decision to consult the director; that needs a real conversation.
 
@@ -157,7 +157,8 @@ Worker variables, in `worker/wrangler.jsonc`:
 | Variable | Default | Meaning |
 |----------|---------|---------|
 | `DIRECTOR_MODE` | `backend` | `backend`: the actor does not hold the secret. `inline`: the actor holds everything and nothing is delegated; a fallback if the voice model proves unreliable at consulting the director. |
-| `DIRECTOR_MODEL`, `JUDGE_MODEL` | `gpt-6-luna` | Text models for the director and referee. `gpt-6.2-sol` is the stronger, slower option. |
+| `DIRECTOR_MODEL`, `JUDGE_MODEL` | `gpt-6-luna` | Text models for the director and referee. `gpt-6.2-sol` is the stronger option. |
+| `PARTNER_MODEL` | `gpt-6.2-sol` | Text model for the partner's reasoning. |
 | `IDLE_TIMEOUT_S` | `30` | Seconds of silence before a session drops to standby, which is billed at a lower rate. |
 | `DEBUG_EVENTS` | `0` | `1` sends every session event to the browser, including the prompts. For debugging only. |
 

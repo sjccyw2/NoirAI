@@ -6,6 +6,8 @@ import { languageFor, voiceFor } from './casting';
 import {
   NO_BACKEND_INSTRUCTIONS,
   confessionActorInstructions,
+  narratorInstructions,
+  narratorOpening,
   partnerActorInstructions,
   partnerDirectorInstructions,
   suspectActorInstructions,
@@ -67,7 +69,7 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
   if (!scenario) throw new RequestError(404, 'Unknown case.');
 
   const directorMode: DirectorMode = env.DIRECTOR_MODE === 'inline' ? 'inline' : 'backend';
-  const directorModel = env.DIRECTOR_MODEL || 'gpt-6-luna';
+  let directorModel = env.DIRECTOR_MODEL || 'gpt-6-luna';
   // Chinese text is roughly one token per character; English about four characters per token.
   const charBudget = languageFor(scenario.id) === 'en' ? 14000 : 3500;
   const history = trimHistory(req.history, charBudget);
@@ -77,10 +79,18 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
   let input: InputItem[] = [];
   let wakeOnSpeech = true;
 
-  if (req.mode === 'partner') {
+  if (req.mode === 'narration') {
+    if (req.characterId !== 'narrator') throw new RequestError(400, 'Narration requires characterId "narrator".');
+    instructions = narratorInstructions(scenario);
+    backend = NO_BACKEND_INSTRUCTIONS;
+    input = [developer(narratorOpening(scenario))];
+    wakeOnSpeech = false; // the narrator starts reading at once
+  } else if (req.mode === 'partner') {
     if (req.characterId !== 'partner') throw new RequestError(400, 'Partner mode requires characterId "partner".');
     instructions = partnerActorInstructions(scenario);
     backend = partnerDirectorInstructions(scenario, req.progress);
+    // Reasoning over the whole case is harder than playing one suspect; it can use a stronger model.
+    directorModel = env.PARTNER_MODEL || directorModel;
     input = historyItems(history);
     if (!history.length) {
       input = [developer('The boss has just walked over to your desk. Greet them in one short line, in character, then wait.')];
@@ -110,7 +120,8 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
   const session: Record<string, unknown> = {
     model: env.LIVE_MODEL || 'gpt-live-1.1',
     instructions,
-    audio: { output: { voice: voiceFor(scenario.id, req.characterId) } },
+    // The narrator reads in the partner's voice: one familiar voice for the file and for the hints.
+    audio: { output: { voice: voiceFor(scenario.id, req.characterId === 'narrator' ? 'partner' : req.characterId) } },
     delegation: {
       type: 'responses',
       // Give the director a moment before the voice model fills the silence itself.
