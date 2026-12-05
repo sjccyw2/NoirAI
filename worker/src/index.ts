@@ -1,4 +1,4 @@
-// Noir AI backend: a stateless Cloudflare Worker.
+// Five Liars backend: a stateless Cloudflare Worker.
 //
 // It holds the two things that must never reach the browser: the OpenAI key and
 // the solution to each case. The game on GitHub Pages calls it to

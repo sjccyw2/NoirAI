@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { CASES, PARTNER_FIRST, asset, caseNumber } from '../cases';
 import { useStore } from '../store';
-import { canFullScreen, Corner, Icon } from '../ui';
+import { canFullScreen, Corner, Icon, Wordmark } from '../ui';
 
 /** The cover: a title screen with a menu, as a game has. The case files are a place you go to. */
 export function Home() {
@@ -39,8 +39,8 @@ export function Home() {
       <div className="cover-corner"><Corner /></div>
 
       <div className="cover-body">
-        <h1 className="wordmark">Noir AI</h1>
-        <p className="cover-line">Thirteen deaths. Five suspects each. They will lie to you until you give them a reason not to.</p>
+        <Wordmark />
+        <p className="cover-line">Question the suspects. Find the truth.</p>
 
         <nav className="menu" aria-label="Main menu">
           {open && (

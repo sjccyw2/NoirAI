@@ -1,6 +1,8 @@
-# Noir AI
+# Five Liars
 
-A voice-first detective game. You sit across from five suspects and question them out loud; they answer in their own voices and lie until you give them a reason not to. Thirteen cases, each a hand-authored logic puzzle with one killer.
+*Question the suspects. Find the truth.*
+
+A voice-first detective game (formerly Noir AI; the repository keeps that name). You sit across from five suspects and question them out loud; they answer in their own voices and lie until you give them a reason not to. Thirteen cases, each a hand-authored logic puzzle with one killer.
 
 ## How it works
 
