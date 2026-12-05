@@ -1,5 +1,5 @@
 {
-  "note": "Source prompts and settings for the Case 11 scene walk: the 360° panorama (Case11/scene/panorama.png) and the close-up evidence photographs (clue-<clue index + 1>.png). Made with `CASE=case_011 npx tsx scripts/scene-art.ts panorama | clues [n …] | check`. The reference is the case's own scene picture, Case11/Crimescene.jpeg (a JPEG, not a PNG; the script converts it). The look is that picture's hand-inked Hong Kong crime comic, not a photograph. Eight of the eleven exhibits have a hotspot: 0 broken XO bottle, 1 fuse box (seen through the open door, in the corridor), 2 pistol at the dead man's belt, 3 blood-stained IOU, 4 waiter's apron with the screwdriver, 5 the seating (the round table itself), 8 briefcase, 9 wine glass. Exhibits 6 and 7 are the forensic examiner's findings and exhibit 10 is in the staff changing room: none of them is a thing in this room, so they have no hotspot. Rules the prompts enforce: no legible writing in any script (the reference has readable Chinese signs; the prompts replace them with a carved dragon and with blank neon shapes); the body as the reference has it but with no wound and no gore; one bottle, one stemmed glass, one pistol.",
+  "note": "Source prompts and settings for the Case 11 scene walk: the 360° panorama (Case11/scene/panorama.png) and the close-up evidence pictures (clue-<clue index + 1>.png). Made with `CASE=case_011 npx tsx scripts/scene-art.ts panorama | guard | clues [n …] | check`. The reference is the case's own scene picture, Case11/Crimescene.jpeg (a JPEG, not a PNG; the script converts it). The look is that picture's hand-inked Hong Kong crime comic, not a photograph. What was automatic and what was by hand: (1) Panorama: the committed image is the first and only take of the prompt below. (2) Two local repaints, each made with the script's `guard` step (crop a box, edit it, paste back through a feathered polygon). The script has room for one `guard` block, so both are kept under `localEdits` and each was copied into `guard` in turn before running `scene-art.ts guard`: first `bottle` (the model drew the bottle whole, as the reference has it; the exhibit is a broken bottle with blood on its neck; the first attempt left a ghost of the old outline, so it was redone from the untouched panorama with the wider mask recorded here), then `chair` (the model drew six chairs; five people sat at the table, so the spare one by the sideboard was painted out). `guard` below is the last one run. Boxes and masks were measured by hand on this panorama. (3) Close-ups: each is an edit of a detail reprojected from the finished panorama (its `view`). (4) Hotspot yaw and pitch in worker/src/cases/case_011.ts were read off the degree grid and checked with `scene-art.ts check`. Eight of the eleven exhibits have a hotspot: 0 broken XO bottle, 1 fuse box (seen through the open door, on the corridor wall), 2 pistol at the dead man's belt, 3 blood-stained IOU on the carpet, 4 waiter's apron with the screwdriver (on the serving trolley), 5 the seating (the round table itself), 8 briefcase, 9 wine glass. Exhibits 6 and 7 are the forensic examiner's findings and exhibit 10 is in the staff changing room: none of them is a thing in this room, so they have no hotspot. Rules the prompts enforce: no legible writing in any script (the reference has readable Chinese signs; the prompts replace them with a carved dragon and blank neon shapes); the body as the reference has it but with no wound and no gore; one bottle, one stemmed glass, one pistol; five chairs. Image generation is not repeatable: running `panorama` again gives a different room, after which the repaints, the clue views and the hotspots all have to be measured again.",
   "model": "gpt-image-2.6-sunburst",
   "folder": "Case11/scene",
   "reference": "Case11/Crimescene.jpeg",
@@ -24,10 +24,82 @@
     "size": "1024x1024",
     "quality": "high",
     "common": "Close-up evidence picture taken at the crime scene shown in the reference image, which is a detail of the same room: the VIP dining room of a Cantonese seafood restaurant in Hong Kong, 1988, at night. Keep exactly the same hand-inked crime-comic drawing style as the reference: bold black ink outlines, heavy black shadows with hatching, flat saturated colour, crimson red, dark wood, teal, magenta and cyan neon light. Keep the same objects, colours and lighting as the reference. Framed square, close, as a detective would photograph the thing. No text overlays, captions, labels, evidence markers, rulers or numbers. No readable writing anywhere, in any script: no Chinese characters, no letters, no numbers.",
-    "clues": []
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -60,
+          "pitch": -36,
+          "fov": 30
+        },
+        "prompt": "Subject: the broken brandy bottle lying on the crimson tablecloth: only the broken-off top half of a squat brown bottle, the neck and shoulders ending in a jagged splintered edge, lying on its side, with a dark red smear of blood on the neck, and brown glass shards scattered on the cloth round it. No label on it and no writing. Nothing else in frame but tablecloth, shards and the edge of a small white dish. No second bottle, no hands, no people."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -118,
+          "pitch": 9,
+          "fov": 28
+        },
+        "prompt": "Subject: the grey metal electrical fuse box on the bare wall of the dim service corridor, seen through the open doorway, lit by a cold fluorescent tube. Its dented cover hangs open. Inside are two rows of old porcelain fuse holders with wires; the fuses have been pulled out, so the holders in the upper row stand empty, showing bare brass contacts and dark slots. No labels, no numbers, no warning signs, no writing on the box. No hands, no tools, no people."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": -28,
+          "pitch": -8,
+          "fov": 28
+        },
+        "prompt": "Subject: the black pistol in a brown leather holster at the dead man's belt, on his hip, seen close: the pistol sits fully home in the holster with the retaining strap still fastened over it, untouched. Only his middle is in frame: the open black suit jacket, the white shirt, the black leather belt with its buckle, dark trousers. Not his face, not his hands on the weapon. No blood in frame, no wound, no second weapon."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -134,
+          "pitch": -62,
+          "fov": 30
+        },
+        "prompt": "Subject: one small crumpled slip of pale paper lying on the dark red carpet, seen from above at an angle, blotched with a dark red stain. A few lines of hurried ink handwriting show in the creases as loose scribbled strokes that cannot be read. Nothing else on the carpet, no feet, no people."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 160,
+          "pitch": -25,
+          "fov": 36
+        },
+        "prompt": "Subject: the waiter's white cotton apron draped over the handle of the steel serving trolley, seen close on its square front pocket: the bright yellow plastic handle and a little of the shiny steel shaft of a brand-new screwdriver stick up out of the pocket, clean and unscratched. A few white plates on the trolley shelf out of focus behind. The apron is plain: no name, no logo, no stains worth noticing. No hands, no people."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -15,
+          "pitch": -24,
+          "fov": 60
+        },
+        "prompt": "Subject: the whole round banquet table and the seats round it, drawn from a little higher up and further back than the reference so that the full circle of the crimson tablecloth and all five dark wooden chairs are in frame, like a seating plan seen in life. At the far side, the head seat: the high-backed chair with the dead man slumped back in it, small in the frame, black suit, head tipped back, no wound and no gore shown. One empty chair close on his right hand (to the left of him as we look) and one empty chair close on his left hand (to the right of him as we look). One empty chair at the near side of the table, opposite him, with its back to us. One empty chair at the left side of the table, nearest the open door, which can be seen at the left edge. Exactly five chairs, no more. On the table the lazy Susan with the bamboo steamers and the roast goose, plates, small white teacups. No people other than the dead man."
+      },
+      {
+        "file": "clue-9.png",
+        "view": {
+          "yaw": 94,
+          "pitch": -8,
+          "fov": 30
+        },
+        "prompt": "Subject: the brown leather briefcase standing half open on the dark lacquered sideboard under the rain-streaked window, with its brass catches undone. Inside it a sheaf of typed papers shows: the top sheet is a typed draft agreement, its heading and lines drawn as blurred grey bars that cannot be read. Neon light from the window glows on the lid. No hands, no pen, no money, no people."
+      },
+      {
+        "file": "clue-10.png",
+        "view": {
+          "yaw": 47,
+          "pitch": -29,
+          "fov": 28
+        },
+        "prompt": "Subject: the single stemmed wine glass standing on the crimson tablecloth, almost full of dark red wine, hardly touched, with one bright red lipstick print on its rim. A pair of chopsticks and the edge of a white plate beside it. It is the only stemmed glass: no second wine glass, no bottle, no decanter in frame. No hands, no people."
+      }
+    ]
   },
   "guard": {
-    "what": "The model drew six chairs. Five people sat at the table (exhibit 5), so the spare chair by the sideboard was painted out.",
     "reference": "Case11/Crimescene.jpeg",
     "box": [
       2630,
@@ -81,5 +153,135 @@
     ],
     "feather": 7,
     "prompt": "Edit the first image, a detail of a hand-inked comic-book picture of a restaurant room. Remove the dark wooden chair that stands in the middle of the picture, completely, with its shadow. Where it stood, continue what is behind it: the low dark lacquered sideboard with its gold-trimmed doors and brass ring handles, the dark wood wall below the window, the dark red carpet, and the hanging folds of the crimson tablecloth at the left. Nothing takes the chair's place: no chair, no stool, no object, no person. Keep everything else in the first image exactly as it is, line for line: the table and tablecloth, the wine glass, the sideboard, the briefcase and its papers, the window, the carpet, and the same ink outlines, colours and lighting. The second image shows the room this detail comes from, for its drawing style only: copy nothing else from it. No text."
+  },
+  "localEdits": {
+    "bottle": {
+      "what": "The model drew the brandy bottle whole, as the reference picture has it. The exhibit is a broken bottle with blood on its neck, so the bottle was repainted as the broken-off top half.",
+      "reference": "Case11/Crimescene.jpeg",
+      "box": [
+        1001,
+        1255,
+        1547,
+        1619
+      ],
+      "size": "1536x1024",
+      "quality": "high",
+      "mask": [
+        [
+          400,
+          340
+        ],
+        [
+          440,
+          300
+        ],
+        [
+          505,
+          262
+        ],
+        [
+          640,
+          258
+        ],
+        [
+          940,
+          298
+        ],
+        [
+          1065,
+          418
+        ],
+        [
+          1310,
+          465
+        ],
+        [
+          1372,
+          520
+        ],
+        [
+          1368,
+          612
+        ],
+        [
+          1255,
+          652
+        ],
+        [
+          1040,
+          638
+        ],
+        [
+          840,
+          694
+        ],
+        [
+          550,
+          630
+        ],
+        [
+          410,
+          515
+        ]
+      ],
+      "feather": 7,
+      "prompt": "Edit the first image, a detail of a hand-inked comic-book picture of a restaurant table with a crimson tablecloth. Replace the whole brown bottle lying on the table with a broken one. Only the top half of the bottle is left: the neck and the shoulders, ending in a jagged, splintered broken edge where the body of the bottle has been smashed off. It lies on its side in the same place, with the neck pointing the same way (to the right) and the mouth of the bottle exactly where it is now. There is a dark red smear of blood on the neck. No label at all and no writing of any kind. Where the lower half of the bottle and its label used to be there is now only the crimson tablecloth, with two or three more small brown glass shards on it. Keep everything else in the first image exactly as it is, line for line: the tablecloth, the plates, the cups, the chopsticks, the other shards, the lazy Susan, and the same ink outlines, colours and lighting. The second image shows the room this detail comes from, for its drawing style only: copy nothing else from it, and in particular not its bottle and not its lettering. No text."
+    },
+    "chair": {
+      "what": "The model drew six chairs. Five people sat at the table (exhibit 5), so the spare chair by the sideboard was painted out.",
+      "reference": "Case11/Crimescene.jpeg",
+      "box": [
+        2630,
+        1045,
+        3190,
+        1885
+      ],
+      "size": "1024x1536",
+      "quality": "high",
+      "mask": [
+        [
+          420,
+          295
+        ],
+        [
+          610,
+          295
+        ],
+        [
+          805,
+          405
+        ],
+        [
+          855,
+          520
+        ],
+        [
+          795,
+          800
+        ],
+        [
+          745,
+          1150
+        ],
+        [
+          725,
+          1528
+        ],
+        [
+          375,
+          1528
+        ],
+        [
+          325,
+          1150
+        ],
+        [
+          338,
+          870
+        ]
+      ],
+      "feather": 7,
+      "prompt": "Edit the first image, a detail of a hand-inked comic-book picture of a restaurant room. Remove the dark wooden chair that stands in the middle of the picture, completely, with its shadow. Where it stood, continue what is behind it: the low dark lacquered sideboard with its gold-trimmed doors and brass ring handles, the dark wood wall below the window, the dark red carpet, and the hanging folds of the crimson tablecloth at the left. Nothing takes the chair's place: no chair, no stool, no object, no person. Keep everything else in the first image exactly as it is, line for line: the table and tablecloth, the wine glass, the sideboard, the briefcase and its papers, the window, the carpet, and the same ink outlines, colours and lighting. The second image shows the room this detail comes from, for its drawing style only: copy nothing else from it. No text."
+    }
   }
 }
