@@ -1,5 +1,5 @@
 {
-  "note": "DRAFT",
+  "note": "Source prompts and settings for the Case 13 scene walk: the 360° panorama (Case13/scene/panorama.png) and nine close-up evidence photographs, one per hotspot (clue-1.png … clue-8.png and clue-10.png; the number is the exhibit's place in crimeScene.clues, and exhibit 9, the folder in Celeste's HR office, is not in this room and has no hotspot or picture). Regenerate with `CASE=case_013 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` (needs an OpenAI key with image access). What was automatic and what was by hand: (1) Panorama: the prompt below was sent to the image edit endpoint with Case13/Crimescene.jpeg as the reference, at 3840x1920, quality high. Two takes were made; the committed one is the first. (The second used a reworded camera paragraph asking for the camera to stand further back from the table; it came out the same shape, with more juice left in the bottle and the badge reader and printer close to the join, and was dropped.) The model stands the camera over the near end of the table, not a step behind it, so the things on the table are 40 to 62 degrees below the horizon; and it draws the room rather like a wide-angle view wrapped round, so in the phone views the long walls and the table's sides bow a little and the rear wall behind the camera is faceted. Verticals are straight and the join at 180 is clean. (2) Floor repair, by hand, with a script that is not in the repository: as drawn, the table's near edge had a concave bite with a small point directly under the camera, which showed whenever the player looked down at the exhibits. A straight-down view of the panorama (pitch -90, field of view 110 degrees, 1024x1024, yaw 0 at the top) was sent to the edit endpoint with the prompt under `floorRepair`, and the result was projected back into the panorama through the feathered polygon given there (in pixels of that straight-down view), so only the table's near edge and the carpet next to it changed; nothing on the table moved. One take. (3) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each clue); all nine were accepted on their first generation (they were made before the floor repair, which touched none of them). (4) Hotspot yaw/pitch in worker/src/cases/case_013.ts were measured by hand on the finished panorama with the degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the floor repair, the clue views and the hotspots all have to be done again. Fair-play rules the prompt enforces: exactly one espresso cup, one plastic water bottle and one small green juice bottle, and no other cup, bottle, glass or shaker anywhere; no food on the conference table but the one snack bar; nobody but the dead man; one door; no screen; no brand names or logos; and no legible writing: the whiteboard, which the case's own photograph shows with its words, carries only unreadable scrawl here, and Conan reads it out.",
   "model": "gpt-image-2.6-sunburst",
   "folder": "Case13/scene",
   "reference": "Case13/Crimescene.jpeg",
@@ -19,6 +19,92 @@
       "smooth": 41
     },
     "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: the 34th-floor executive conference room, the \"War Room\", of a San Francisco software company in 2025, on an overcast morning, in exactly the same photoreal look as the reference photograph: warm walnut wood wall panelling, a very long polished walnut conference table, tan leather swivel chairs on chrome frames, pale beige carpet, a white ceiling with recessed downlights, and soft grey daylight from floor-to-ceiling windows with downtown office towers outside. The camera stands at eye height in the middle of the room's width, at the near end of the long conference table, one step back from the head of the table, looking down the length of the table. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the white ceiling, the bottom edge is the beige carpet. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the long walnut table runs away from the camera to the far end wall, which is floor-to-ceiling windows with a grey sky and office towers. Tan leather chairs stand pushed in along both sides. The near end of the table is close to the camera and spreads wide across the lower middle of the image. On the near end of the table top, each thing standing well apart from the others with bare wood between them, from left to right:\n  (a) about 35 degrees left of centre: one printed sheet of paper showing a screenshot of a social-media post (a small grey avatar circle and a few lines of tiny blurred text), lying among four or five scattered newspaper and magazine clippings with tiny blurred headlines;\n  (b) about 12 degrees left of centre, further up the table: one clear plastic water bottle with its cap on, half full of water, with no label;\n  (c) about 8 degrees right of centre, near the camera: one small squat glass juice bottle, empty, its cap lying beside it, the inside of the glass coated with the dregs of a thick dark green juice, with no label;\n  (d) about 25 degrees right of centre: one small white espresso cup on a white saucer, empty, with a faint brown ring of crema inside it;\n  (e) about 40 degrees right of centre, at the right-hand edge of the table, in front of an empty place where the chair is missing: one open notebook with a pen across it, and right beside the notebook a white paper napkin with one partly eaten snack bar lying on it, a few bites gone, its plain wrapper peeled back.\n  Further up the table there are only a few closed laptops, pens and one black speakerphone.\n- Right of centre (about 55 to 70 degrees right), on the carpet between the table and the window wall: the same man as in the reference (about forty, short dark curly hair, navy suit, pale blue shirt, loosened purple tie) lies on his back on the carpet, still in his tan leather chair, which has tipped over backwards, his knees hooked over the seat, one arm flung out on the carpet, eyes closed, dead; no blood, no wound.\n- Right quarter of the image (90 degrees to the right): the long window wall: floor-to-ceiling glass with slim grey mullions and a low sill, grey overcast sky, office towers and the bay far off.\n- Right rear (about 135 degrees right): the walnut-panelled rear wall of the room with the room's single door in it, closed: a plain walnut door with a brushed-steel lever handle. On the wall right beside the door, at chest height, one small black access-card reader with a single small green light.\n- Far left and far right edges of the image (directly behind the camera): plain walnut panelled rear wall with nothing on it.\n- Left rear (about 140 degrees left): a low walnut cabinet standing against the rear wall with one grey office laser printer on top of it, a few blank sheets in its output tray.\n- Left (about 110 degrees left): against the long left wall, a narrow walnut snack table loaded with supplements and snacks: several opened tubs and torn-open sachets of drink powder in bright plain colours with scoops beside them, a little spilled powder, protein bars and snack bars in plain wrappers, and small bowls of nuts and seeds. On the carpet beside the snack table stands one small black wastebasket with a few torn, empty drink-powder sachets in it.\n- Left quarter of the image (about 45 to 85 degrees left): the long walnut-panelled left wall with one long white whiteboard set into it, as in the reference, and a marker tray under it. On the whiteboard there are three short lines of loose black marker handwriting, scrawled so loosely that not one word can be read, and the lowest line is underlined.\n\nStrict rules: exactly one espresso cup, exactly one plastic water bottle and exactly one small green juice bottle in the whole room, all three on the near end of the conference table; no other cup, mug, paper coffee cup, glass, can, bottle, flask, jug or shaker anywhere, not on the table and not on the snack table. No food on the conference table other than the one snack bar on its napkin: no crisp packets, no sweets, no fruit. No people other than the dead man on the carpet: nobody at the door, nobody at the windows, no reflections of people. No television, monitor or projector screen. Only one door. No weapon, no blood, no pills, no syringe, no medicine bottle. No company names, brand names, logos or trademarks on anything: every tub, sachet, wrapper, laptop and machine is plain, with no printing on it. No legible writing or lettering anywhere: the whiteboard handwriting, the printed sheet and the clippings are unreadable scrawl and blur."
+  },
+  "floorRepair": {
+    "what": "The concave bite in the near edge of the conference table, directly under the camera, filled in so the table ends in one straight edge.",
+    "view": {
+      "yaw": 0,
+      "pitch": -90,
+      "fov": 110,
+      "size": "1024x1024"
+    },
+    "quality": "high",
+    "mask": [
+      [
+        55,
+        420
+      ],
+      [
+        100,
+        425
+      ],
+      [
+        200,
+        520
+      ],
+      [
+        300,
+        548
+      ],
+      [
+        400,
+        510
+      ],
+      [
+        512,
+        470
+      ],
+      [
+        620,
+        500
+      ],
+      [
+        700,
+        540
+      ],
+      [
+        790,
+        500
+      ],
+      [
+        835,
+        435
+      ],
+      [
+        875,
+        435
+      ],
+      [
+        850,
+        520
+      ],
+      [
+        820,
+        600
+      ],
+      [
+        700,
+        640
+      ],
+      [
+        512,
+        650
+      ],
+      [
+        300,
+        660
+      ],
+      [
+        150,
+        620
+      ],
+      [
+        90,
+        540
+      ]
+    ],
+    "feather": 7,
+    "prompt": "Edit this photograph, which was taken looking straight down at the end of a polished walnut conference table standing on pale beige carpet. The near end of the table has a deep notch in the middle of its edge: a concave bite with a small point. Remove the notch: fill it with the same polished walnut table top, continuing the wood grain and the soft reflections, so that the end of the table is one smooth, very gently rounded edge running straight across from the lower left corner of the table to the lower right corner of the table, with the same thin bevelled edge and the same soft shadow on the carpet beneath it. Change nothing else: every object on the table (the newspaper clippings and the printed sheet, the two bottles and the cap, the cup and saucer, the notebook and pen, the napkin and snack bar), the wastebasket, the hand and sleeve at the right, the furniture and the carpet stay exactly where they are and exactly as they are. No new objects. No text."
   },
   "closeups": {
     "size": "1024x1024",
