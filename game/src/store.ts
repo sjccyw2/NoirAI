@@ -22,6 +22,12 @@ export interface Pin {
 
 export interface CaseState {
   briefed: boolean;
+  /** Exhibits the detective found at the scene themselves (indices into the case's clues). */
+  found?: number[];
+  /** Questions put to the partner at the scene, and his answers. */
+  sceneLog?: LogLine[];
+  /** The closing comic has been watched. */
+  closingSeen?: boolean;
   log: Record<string, LogLine[]>;
   /** suspect id -> one-line statement of the secret they gave up */
   revealed: Record<string, string>;
@@ -37,6 +43,10 @@ export interface CaseState {
 export type View =
   | { name: 'home' }
   | { name: 'files' }
+  /** The cold open: a short motion comic before the case (cases that have one). */
+  | { name: 'open'; caseId: string }
+  /** The crime scene, walked with the partner (cases that have one). */
+  | { name: 'scene'; caseId: string }
   | { name: 'brief'; caseId: string }
   | { name: 'board'; caseId: string }
   | { name: 'room'; caseId: string; characterId: string; mode: RoomMode }
@@ -47,6 +57,10 @@ export type View =
 // Forward buttons, reloads and shared links all work on a static host.
 export function pathOf(view: View): string {
   switch (view.name) {
+    case 'open':
+      return `#/case/${view.caseId}/open`;
+    case 'scene':
+      return `#/case/${view.caseId}/scene`;
     case 'brief':
       return `#/case/${view.caseId}/brief`;
     case 'board':
@@ -72,6 +86,8 @@ export function viewOf(hash: string, isCase: (id: string) => boolean): View {
   if (kind !== 'case' || !caseId || !isCase(caseId)) return { name: 'home' };
   if (!page) return { name: 'board', caseId };
   if (page === 'brief') return { name: 'brief', caseId };
+  if (page === 'open') return { name: 'open', caseId };
+  if (page === 'scene') return { name: 'scene', caseId };
   if (page === 'verdict') return { name: 'verdict', caseId };
   if (page === 'gathering') return { name: 'gathering', caseId };
   if (page === 'partner') return { name: 'room', caseId, characterId: 'partner', mode: 'partner' };

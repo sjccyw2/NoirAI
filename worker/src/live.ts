@@ -9,16 +9,20 @@ import {
   confessionActorInstructions,
   lineActorInstructions,
   lineOpening,
+  narrationText,
   narratorInstructions,
   narratorOpening,
   partnerActorInstructions,
   partnerDirectorInstructions,
+  sceneActorInstructions,
+  sceneExhibits,
+  sceneOpening,
   suspectActorInstructions,
   suspectDirectorInstructions,
   trimHistory,
   type DirectorMode,
 } from './prompts';
-import type { Env, SessionRequest, Turn } from './types';
+import type { Env, NarrationScript, SessionRequest, Turn } from './types';
 
 export class RequestError extends Error {
   constructor(
@@ -67,6 +71,8 @@ const developer = (text: string): InputItem => ({
   content: [{ type: 'input_text', text }],
 });
 
+const SCRIPTS: NarrationScript[] = ['briefing', 'opening', 'closing'];
+
 export function buildLiveSession(req: SessionRequest, env: Env): Record<string, unknown> {
   const scenario = getCase(req.caseId);
   if (!scenario) throw new RequestError(404, 'Unknown case.');
@@ -84,10 +90,26 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
 
   if (req.mode === 'narration') {
     if (req.characterId !== 'narrator') throw new RequestError(400, 'Narration requires characterId "narrator".');
+    const script = req.script ?? 'briefing';
+    if (!SCRIPTS.includes(script)) throw new RequestError(400, 'Unknown script.');
+    if (!narrationText(scenario, script)) throw new RequestError(400, 'This case has no such script.');
     instructions = narratorInstructions(scenario);
     backend = NO_BACKEND_INSTRUCTIONS;
-    input = [developer(narratorOpening(scenario))];
+    input = [developer(narratorOpening(scenario, script))];
     wakeOnSpeech = false; // the narrator starts reading at once
+  } else if (req.mode === 'scene') {
+    if (req.characterId !== 'partner') throw new RequestError(400, 'Scene mode requires characterId "partner".');
+    if (!scenario.scene || !sceneExhibits(scenario).length) throw new RequestError(404, 'This case has no scene to walk.');
+    // Conan holds the scene's whole inventory himself. It is short and public, so there is no director to consult.
+    instructions = sceneActorInstructions(scenario);
+    backend = NO_BACKEND_INSTRUCTIONS;
+    if (history.length) {
+      input = historyItems(history);
+      input.push(developer('The boss is still looking round the scene with you. Wait for them to speak.'));
+    } else {
+      input = [developer(sceneOpening(scenario))];
+      wakeOnSpeech = false; // Conan speaks first
+    }
   } else if (req.mode === 'line') {
     // The gathering: one line, written by the stage director, said in this character's voice.
     if (req.characterId !== 'partner' && !scenario.suspects.some((s) => s.id === req.characterId)) throw new RequestError(404, 'Unknown character.');

@@ -29,7 +29,7 @@ export function Files() {
             <li key={c.id} style={{ '--deal': i } as React.CSSProperties}>
               <button
                 className="dossier"
-                onClick={() => go(state?.result ? { name: 'verdict', caseId: c.id } : state?.briefed ? { name: 'board', caseId: c.id } : { name: 'brief', caseId: c.id })}
+                onClick={() => go(state?.result ? { name: 'verdict', caseId: c.id } : state?.briefed ? { name: 'board', caseId: c.id } : { name: c.opening ? 'open' : 'brief', caseId: c.id })}
               >
                 <span className="dossier-tab typed">Case {caseNumber(c.id)}</span>
                 <span className="dossier-body">

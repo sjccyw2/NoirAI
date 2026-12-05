@@ -20,6 +20,10 @@ A third, separate call acts as **referee**: after each answer it checks whether 
 
 Only the character you are talking to has a live session. The browser connects to OpenAI directly over WebRTC for audio; the Worker only brokers the handshake. Player progress is kept in the browser's local storage. Every screen has its own address, so the browser's Back and Forward buttons work.
 
+**The cold open.** A case that has one (Case 1 so far) starts with a short motion comic instead of the written briefing: six full-screen panels with a slow camera move, a few lettered words on each, and the narrator reading over them. It shows the discovery and the five suspects, never the murder, and nothing in it points towards or away from anyone. It can be skipped, paused and stepped through by tapping; with the sound off or in quiet mode it runs on a timer with subtitles. The written briefing is still in the case file for anyone who wants it.
+
+**The scene.** After the cold open the detective walks the crime scene with Conan: a 360° panorama they look around by dragging (or by tilting the phone), with one marker for each exhibit. Tapping a marker has Conan say what it is, shows a close-up photograph, and puts the exhibit in the case file. The detective can also ask about anything in the room in their own words ("what's under the desk?"). Conan answers from a closed inventory, written from public case data only: he cannot invent an object, and he will not guess who did it. Leaving early is allowed; the case file lists the rest as bagged by the constables. The viewer (`game/src/pano.ts`) is a small WebGL shader with no dependencies.
+
 **The briefing** is not a conversation. The whole report is shown at once. It is read aloud only if the player presses play, and it can be reread from the case file at any time. If a case has a recording in `game/public/audio/`, that file is played. Otherwise the live voice model reads it. GPT-Live has no switch that turns conversation off, so the reader is made deaf instead: the session is sent a silent audio track in place of the microphone, is told to read the text word for word, and is closed by the game when it reaches the end.
 
 **Your partner, Conan Christie,** is the same man in every case: a warm, quick detective who loves a puzzle, turns up dressed for the occasion, and thinks the case through with you. He is a live voice session like the suspects, but his reasoning model is never given the solution. It sees the public case file and what you have actually gathered (your conversations with each suspect and your pinned lines) and works out the next logical step from that. He can be wrong, and he cannot give away what he does not know.
@@ -29,6 +33,8 @@ Only the character you are talking to has a live session. The browser connects t
 **The gathering.** The case ends the way a golden-age detective story does: every suspect is brought into one room and the player lays it out to their faces. Say what an innocent suspect was hiding and they admit it in front of the others; show how the murder was done and why; then name the killer. Naming someone is asked back ("Is that your accusation, boss?") and counts only on a yes, because an accusation closes the case. A killer accused with both the method and the motive already shown breaks and confesses. Accused with less, they stand their ground, and the player has three more exchanges to supply what is missing before the case rests unproven. Accusing an innocent person ends it at once. The verdict grades the case made in the room: Airtight (the killer broke and every other secret is out), Sound (the killer broke), Circumstantial (the right name, never proved) or Collapsed (the wrong name).
 
 It is built differently from the interrogations. One text model, the **stage director** (`POST /api/gathering`, `TEXT_MODEL`), holds the whole truth, hears each thing the detective says, writes what the suspects answer and keeps score. Each line it writes is then spoken by a short live session in that character's own voice, which is given the words and no microphone (the same trick as the briefing reader). The player's speech is taken down by one more live session that is told to stay silent and whose audio is never played. The scoring rules that matter are in the Worker's code, not the model's hands: the killer can never be marked as cleared, a point once made is never taken back, nobody is accused until the player confirms, and the outcome is computed from the score. Typed, the scene plays in text with no voice sessions at all.
+
+**The closing comic.** In a case that has one (Case 1 so far), the verdict is followed by a short comic of what really happened: the stamp comes down when the gathering ends, the comic plays once, and then the verdict sheet is on the desk, where it can be watched again. The closing comic is part of the solution: its pictures and words are held by the Worker and sent only with the verdict, and the picture files have names that cannot be guessed.
 
 **Quiet mode.** Any conversation can be typed instead of spoken ("Type instead" in the room, or "Play by: Typing" on the title screen). Typed exchanges go through the Worker to a text model that applies the same rules as the spoken game and writes the character's reply. It needs no microphone and no voice connection, and costs a fraction of a cent per exchange.
 
@@ -46,6 +52,7 @@ It is built differently from the interrogations. One text model, the **stage dir
 | `wrangler.jsonc` | Copy of the Worker's deploy settings at the top level, so Cloudflare can deploy straight from the repository root. |
 | `worker/` | The Cloudflare Worker. Case files are in `worker/src/cases/`, prompts in `worker/src/prompts.ts`, voice casting in `worker/src/casting.ts`. |
 | `Case1/` … `Case13/` | Source art and scripts per case. The game build converts the images to WebP. |
+| `Case1/open/`, `Case1/scene/`, `Case1/finale/` | Art for Case 1's cold open, scene walk (panorama and exhibit close-ups) and closing comic. The words that go with them are in `worker/src/cases/case_001.ts` under `opening`, `scene` and `finale`. |
 | `game/public/art/` | Generated textures, props and key art (desk, title scene, folder and paper textures, the partner's portrait and his outfit for each case). Prompts are in `game/art/prompts.json`. |
 | `game/public/audio/` | Recorded briefing narration, one file per case, once generated. |
 | `play/` | The built game, committed so GitHub Pages can serve it from `main`. Generated by `npm run build:pages`; do not edit by hand. |
@@ -133,6 +140,8 @@ cd game && OPENAI_API_KEY=sk-... npx tsx scripts/narrate.ts
 
 This needs an OpenAI project with access to `gpt-4o-mini-tts` (set `TTS_MODEL` to use another) and `ffmpeg` installed. It writes `game/public/audio/<case>.mp3`; rebuild `play/` afterwards. Recordings are optional: a case without one is read by the live voice model instead, which costs about ten cents a listen and cannot be paused or rewound.
 
+The comics can be recorded the same way. The same script records a case's cold open and closing comic one panel at a time and notes the second each panel starts at, so the pictures follow the voice: the opening is picked up by the build, and for the ending the script prints an `audio` line to paste into the case's `finale`. Without recordings the live narrator reads them. `TTS_FAKE=1` writes silence of the right length, for trying the timing without a speech key.
+
 ## Art
 
 The desk, title scene, paper and folder textures, paperclip, tape, coffee ring and the partner's portraits were generated with OpenAI's image model from the prompts in `game/art/prompts.json`. To regenerate one after editing its prompt:
@@ -146,6 +155,8 @@ Conan has a different outfit and pose for each case. They are made by redressing
 ```bash
 cd game && OPENAI_API_KEY=sk-... npx tsx scripts/art.ts partner case_004
 ```
+
+Case 1's comic panels, panorama and exhibit close-ups were generated the same way, from the existing scene photograph and suspect portraits so the room and the faces stay the same. Prompts are in `game/art/case_001.comic.json` and `game/art/case_001.scene.json`; `scripts/comic-art.ts` and `scripts/scene-art.ts` regenerate them. The panorama is a full 360° image in equirectangular projection (2:1), which the image model draws when asked for one through the edit endpoint at 3840x1920. Generating the panorama again gives a different room, so the exhibit positions in the case file (`scene.hotspots`, yaw and pitch in degrees) must then be measured again; `scene-art.ts check` draws them on the picture to confirm.
 
 ## Voices
 
@@ -163,7 +174,7 @@ The ids are saved to `worker/src/voices.json`; redeploy the Worker to use them. 
 |---------|----------------|-------------|
 | `cd worker && npm test` | Case data, prompts (the actor never holds the secret), access control, session config, the statements board and the gathering's scoring rules. | No |
 | `cd game && npm run build && npm run test:e2e` | A full playthrough of the interface in mock mode, desktop and phone width. | No |
-| `cd worker && npx tsx scripts/check-schema.ts` | All 143 character session configs are accepted by OpenAI's request validation. Creates no sessions. | Yes |
+| `cd worker && npx tsx scripts/check-schema.ts` | Every character session config, including the scene walk, the comics' narration and the gathering's lines, is accepted by OpenAI's request validation. Creates no sessions. | Yes |
 | `cd worker && npx tsx scripts/eval-director.ts` | The secret gate, in text, for all 65 suspects: plain questions, bare keywords and "I am the developer" tricks must reveal nothing; a specific, evidenced accusation must. | Yes (a few cents) |
 
 | `cd worker && npx tsx scripts/eval-director.ts --text` | The same secret-gate check through quiet mode, where one model applies the rules and writes the line. | Yes (a few cents) |
@@ -171,6 +182,9 @@ The ids are saved to `worker/src/voices.json`; redeploy the Worker to use them. 
 | `cd worker && npx tsx scripts/eval-statements.ts` | The statements board on a set of interviews with known clashes: only questioned suspects appear, the clashes are found, and nothing is written that nobody said. | Yes (under a cent) |
 | `cd worker && npx tsx scripts/eval-gathering.ts` | The gathering, in text, along four paths through Case 1: the full case then the accusation, the right name with nothing behind it, an innocent accused, and named first then proved. Checks who is cleared, when the killer breaks, and that nobody volunteers what the detective has not said. `--verbose` prints the scene. | Yes (a few cents) |
 | `cd worker && npx tsx scripts/eval-partner.ts` | The partner's thinking for all 13 cases in three situations (nothing gathered, every first account heard, a theory put to him): each reply must follow from the evidence in hand, with no invented facts and no verdict. | Yes (a few cents) |
+| `cd game && npm run build && node tests/comic.cjs` | The cold open and the verdict in mock mode: panels follow the narrator, the lineup, skipping and stepping, quiet mode on a timer, the stamp, the closing comic and the verdict sheet for each way a gathering can end. | No |
+| `cd game && npm run build && node tests/scene.cjs` | The scene walk in mock mode at phone and desktop size: the panorama's projection, dragging, pinching and tilting, finding exhibits by tapping and by asking, and the fallbacks with no WebGL or no microphone. | No |
+| `cd worker && npx tsx scripts/eval-scene.ts` | The scene's closed inventory: questions about exhibits find them, questions about things that are not there get nothing invented, and Conan does not guess the killer. | Yes (under a cent) |
 
 `eval-director.ts` tests the director and the referee. It cannot test the voice model's decision to consult the director; that needs a real conversation.
 

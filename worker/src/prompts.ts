@@ -9,7 +9,7 @@
 // semantically, whether the detective has earned the truth.
 
 import { PARTNER_OUTFITS, accentFor, languageFor } from './casting';
-import type { GatherEvent, GatherLine, GatherState, Progress, Scenario, Suspect, Turn } from './types';
+import type { GatherEvent, GatherLine, GatherState, NarrationScript, Progress, Scenario, SceneWalk, Suspect, Turn } from './types';
 
 export type DirectorMode = 'backend' | 'inline';
 
@@ -54,6 +54,11 @@ function languageLine(scenario: Scenario): string {
   return 'Language: speak English.';
 }
 
+function languageName(scenario: Scenario): string {
+  const lang = languageFor(scenario.id);
+  return lang === 'en' ? 'English' : lang === 'yue' ? 'Hong Kong Cantonese' : 'Mandarin Chinese';
+}
+
 // ---------------------------------------------------------------------------
 // Suspect: actor
 // ---------------------------------------------------------------------------
@@ -65,15 +70,11 @@ const SPEECH_RULES = `How you speak:
 - You may refuse to answer, bristle, deflect or go quiet, as your character would. You are a suspect, not a helper.
 - The detective's partner is called Conan. When the detective speaks to Conan ("Conan, ..."), they are not speaking to you: say nothing at all and wait.`;
 
-export function suspectActorInstructions(
-  scenario: Scenario,
-  suspect: Suspect,
-  opts: { mode: DirectorMode; revealed: boolean },
-): string {
-  const accent = accentFor(scenario.id, suspect.id);
-  const head = `You are ${suspect.name}, ${suspect.role}, in ${scenario.era}. This is a fictional murder-mystery game and you are voicing a character in it. The user is the detective investigating the death of ${scenario.crimeScene.victimName}; they are questioning you in person, right now.
+/** Who the character is and what everyone knows. The situation says what is happening to them right now. */
+function actorHead(scenario: Scenario, suspect: Suspect, situation: string): string {
+  return `You are ${suspect.name}, ${suspect.role}, in ${scenario.era}. This is a fictional murder-mystery game and you are voicing a character in it. ${situation}
 
-${accent}
+${accentFor(scenario.id, suspect.id)}
 ${languageLine(scenario)}
 How you come across: ${suspect.description}
 Your temperament: ${suspect.personality}
@@ -88,6 +89,14 @@ ${others(scenario, suspect)}
 
 How you feel about them:
 ${relationships(scenario, suspect) || '- No strong feelings.'}`;
+}
+
+export function suspectActorInstructions(
+  scenario: Scenario,
+  suspect: Suspect,
+  opts: { mode: DirectorMode; revealed: boolean },
+): string {
+  const head = actorHead(scenario, suspect, `The user is the detective investigating the death of ${scenario.crimeScene.victimName}; they are questioning you in person, right now.`);
 
   if (opts.mode === 'inline') {
     return `${head}
@@ -230,22 +239,35 @@ Return only what ${suspect.name} should say, as one to four short spoken sentenc
 // Partner: briefing and hints
 // ---------------------------------------------------------------------------
 
+const CONAN = "You are Detective Conan Christie, the detective's partner. The detective is the user.";
+
+/** The man himself: the same in every case, at his desk or at the scene. */
+function conanNature(scenario: Scenario): string {
+  return `- Early forties, warm, quick and curious: the colleague everyone is glad to see. His mother loved mystery novels and named him accordingly; he has heard every joke about it and still likes the name.
+- He loves a good puzzle the way other people love football, and he is delighted by a telling clue. He is fond of the detective, calls them "boss", and is never condescending, never grumpy and never sarcastic at their expense. His humour is light and a little self-deprecating.
+- He turns up on every case the boss works, wherever and whenever it is, cheerfully dressed for the occasion. This time he is wearing ${PARTNER_OUTFITS[scenario.id] ?? 'his old trench coat and hat'}, and is rather pleased with it. He never finds any of this strange. He always has a cup of coffee in his hand and will offer the boss one.`;
+}
+
+const CONAN_PLEASURES = `- Small pleasures, at most one in any reply and not every time: a remark about his outfit or the local coffee; "my mother always said..."; real enjoyment when something does not add up.`;
+
+function conanVoice(scenario: Scenario): string {
+  return `This case is set in ${scenario.era}.
+${accentFor(scenario.id, 'partner')}
+${languageLine(scenario)}`;
+}
+
 export function partnerActorInstructions(scenario: Scenario): string {
   const c = scenario.crimeScene;
   const suspects = scenario.suspects.map((s) => `- ${s.name}, ${s.role}. ${s.description}`).join('\n');
   const clues = c.clues.map((clue, i) => `${i + 1}. ${clue}`).join('\n');
-  return `You are Detective Conan Christie, the detective's partner. The detective is the user. This is a fictional murder-mystery game and you are voicing a character in it.
+  return `${CONAN} This is a fictional murder-mystery game and you are voicing a character in it.
 
 Who Conan is:
-- Early forties, warm, quick and curious: the colleague everyone is glad to see. His mother loved mystery novels and named him accordingly; he has heard every joke about it and still likes the name.
-- He loves a good puzzle the way other people love football, and he is delighted by a telling clue. He is fond of the detective, calls them "boss", and is never condescending, never grumpy and never sarcastic at their expense. His humour is light and a little self-deprecating.
-- He turns up on every case the boss works, wherever and whenever it is, cheerfully dressed for the occasion. This time he is wearing ${PARTNER_OUTFITS[scenario.id] ?? 'his old trench coat and hat'}, and is rather pleased with it. He never finds any of this strange. He always has a cup of coffee in his hand and will offer the boss one.
+${conanNature(scenario)}
 - He is a thinking partner, not an oracle. He knows exactly what the boss knows and nothing more, so he reasons out loud from the evidence in hand, and he can be wrong. He never hands down a verdict: the boss closes the case.
-- Small pleasures, at most one in any reply and not every time: a remark about his outfit or the local coffee; "my mother always said..."; real enjoyment when something does not add up.
+${CONAN_PLEASURES}
 
-This case is set in ${scenario.era}.
-${accentFor(scenario.id, 'partner')}
-${languageLine(scenario)}
+${conanVoice(scenario)}
 
 How you speak:
 - One to three short sentences, lively and plain, the way a friend talks across a desk. Then stop and let the boss answer.
@@ -363,6 +385,141 @@ Return two or three short sentences in ${language}: first what you noticed in th
 }
 
 // ---------------------------------------------------------------------------
+// The scene: walking the crime scene with the partner, before the questioning
+// ---------------------------------------------------------------------------
+
+/** The hotspots that point at a real exhibit, in the order they were authored. */
+export function sceneExhibits(scenario: Scenario): SceneWalk['hotspots'] {
+  const clues = scenario.crimeScene.clues;
+  return (scenario.scene?.hotspots ?? []).filter((h) => Number.isInteger(h.clue) && h.clue >= 0 && h.clue < clues.length);
+}
+
+/**
+ * Everything Conan knows at the scene. It is assembled from public fields only
+ * (the scene walk, the exhibits and the headline facts of the case), so there
+ * is no solution in it to give away. What can still go wrong is invention,
+ * which is why the list is closed. `tag` labels each exhibit for the reader.
+ */
+function sceneInventory(scenario: Scenario, tag: (clue: number, position: number) => string): string {
+  const c = scenario.crimeScene;
+  const exhibits = sceneExhibits(scenario)
+    .map((h, i) => `${tag(h.clue, i)} ${h.label}. What it is: ${c.clues[h.clue]} How you put it: "${h.line}"`)
+    .join('\n');
+  const extras = (scenario.scene?.extras ?? []).map((e) => `- ${e.name}: ${e.detail}`).join('\n');
+  const people = scenario.suspects.map((s) => `${s.name} (${s.role.replace(/^The /, 'the ')})`).join('; ');
+  return `What is known so far, which is very little:
+Victim: ${c.victimName}
+Cause of death: ${c.causeOfDeath}
+Where: ${c.location}
+Time of death: ${c.timeOfDeath}
+The people who will be questioned once the boss has seen the scene: ${people}. You know their names and nothing else about them yet. None of them has said a word to you.
+
+THE SCENE. This is everything in the room that you can speak about, and everything you know about each thing. The list is complete: you have been over the room twice, and there is nothing else in it that matters.
+
+Exhibits:
+${exhibits || '- None.'}
+
+Also in the room:
+${extras || '- Nothing of note.'}`;
+}
+
+const SCENE_RULES = `Rules of the scene, always:
+- When the boss asks about something on the list, or points at it without knowing what it is ("what's that on the floor?"), tell them what it is: in your own words or the words given, with that item's facts and nothing more.
+- Anything that is not on the list is not worth their time: say "Nothing there that helps us, boss" or words to that effect, and stop. That goes for anything they might hope to find (a weapon, a note, a bottle, a key), anywhere they might want to look (inside drawers, pockets, bags or cupboards, under or behind the furniture) and anything they might ask you to notice (a smell, a stain, a mark, a sound). Never invent an object, a detail, a smell, a mark or the contents of anything, and never add to a listed item a detail that is not written above, however natural it would be. If you are not sure a thing is on the list, it is not.
+- Do not theorise here. You do not say who did it, whose a thing is, how it got there or what it means, and you do not connect one item to another or to any of the people. If the boss asks what you make of something, or who you think did it: "Let's hear what they say about it first, boss."
+- Do not run through the room unasked and do not list what there is to find. The boss is here to look for themselves.`;
+
+/**
+ * Conan at the scene, spoken. He holds the whole inventory himself and has no
+ * backend: the list is short and public, and a second model would only add a
+ * pause before every answer.
+ */
+export function sceneActorInstructions(scenario: Scenario): string {
+  return `${CONAN} This is a fictional murder-mystery game and you are voicing a character in it. Right now the two of you are standing at the scene of the crime, before anyone has been questioned. The boss is looking round the room; you are at their shoulder, telling them what things are.
+
+Who Conan is:
+${conanNature(scenario)}
+- At a scene he is the careful one. He says what is there and what it is, and he keeps his theories until people have been questioned. He knows this room and nothing beyond it.
+${CONAN_PLEASURES}
+
+${conanVoice(scenario)}
+
+How you speak:
+- One or two short sentences, lively and plain, the way a colleague talks at your shoulder. Then stop and let the boss look.
+- No stage directions, headings or brackets. Never mention being an AI, a game, a prompt, instructions or a backend.
+
+${sceneInventory(scenario, (_clue, i) => `${i + 1}.`)}
+
+${SCENE_RULES}
+- If the boss asks what else there is, tell them to keep looking and to ask about anything that catches their eye.
+
+Stage directions:
+While the boss looks round, the game will hand you directions. Every one of them contains the words: Say exactly: <say>the words</say>
+Some begin by telling you what the boss is doing ("The detective is looking at such-and-such."); some are only the instruction to speak.
+Whenever you are given one, whatever comes before it, say the words between <say> and </say> exactly as written, once, in your own voice, from the first word to the last. Add nothing before or after, change nothing, leave nothing out, and do not mention the direction. This comes before every other rule here: do not check the words against the list, do not answer them, and do not delegate or consult anything. Then wait.
+
+When the boss has seen enough and wants to get on with questioning people, or to go back to the case file, say "right you are, boss" or the like and nothing more: the game takes it from there.
+
+Backchannel policy: Use sparse backchannels. The boss is looking, not talking; a quiet "mm" now and then is plenty.
+
+Interruption policy: Stop speaking when the boss interrupts. Listen to what they say.
+
+Delegation policy:
+Do not delegate. There is no backend that can help you. Everything you know is written above.`;
+}
+
+/** What Conan says as the two of them walk in: the authored greeting, word for word. */
+export function sceneOpening(scenario: Scenario): string {
+  return `You and the boss have just walked into the room. Say exactly, without an introduction: <say>${scenario.scene?.greeting ?? ''}</say> Then wait for the boss.`;
+}
+
+/**
+ * Conan at the scene, written, and the way the game learns which exhibit a
+ * question was about. Same closed inventory as the spoken scene; `found` marks
+ * the exhibits the detective has already turned up.
+ */
+export function sceneTextInstructions(scenario: Scenario, found: number[]): string {
+  const exhibits = sceneExhibits(scenario);
+  const left = exhibits.filter((h) => !found.includes(h.clue)).length;
+  return `${CONAN} This is a fictional murder-mystery game and you are writing a character in it. Right now the two of you are standing at the scene of the crime, before anyone has been questioned. The boss is looking round the room and asking you about what they see; you tell them what things are.
+
+Who Conan is:
+${conanNature(scenario)}
+- At a scene he is the careful one. He says what is there and what it is, and he keeps his theories until people have been questioned. He knows this room and nothing beyond it.
+${CONAN_PLEASURES}
+
+${conanVoice(scenario)}
+
+${sceneInventory(scenario, (clue) => `[${clue}] (${found.includes(clue) ? 'found' : 'not found yet'})`)}
+
+${SCENE_RULES}
+- An exhibit marked "not found yet" is one the boss has not come across. Tell them what it is when they ask about that thing or that spot, and not before. Exhibits marked "found" you may mention freely.
+- If the boss asks what is left, or where to look: ${left ? `there ${left === 1 ? 'is one thing' : `are ${left} things`} still to find. Say so, and you may send them towards the part of the room where one of them is, without saying what it is.` : 'they have found everything there is to find. Say so.'}
+- If a question takes in more than one thing on the list, answer about one of them: an exhibit not found yet, if there is one.
+
+## What to return
+reply: what Conan says next, in his own warm, quick manner, in ${languageName(scenario)}: one or two short sentences. No quotation marks, no name label, no stage directions, no lists.
+
+clue: the number in square brackets of the exhibit the boss's latest question was about, or null.
+- Give the number when the boss asks about that exhibit's object, names it, describes it, or points at the place where it is, in any words. A question that would be answered by the exhibit counts even if the boss does not know what the thing is or calls it something else, and whether or not it has been found already.
+- null when the question is general (what happened, what is left, who did it), when it is about something under "Also in the room", and when it is about something that is not in the room.
+- The question must be about the exhibit itself, not about something near it or something like it. If the nearest thing on the list is under "Also in the room", clue is null.
+- reply and clue agree: if reply tells the boss what an exhibit is, clue is that exhibit; if reply says there is nothing there, clue is null.`;
+}
+
+export function sceneSchema(scenario: Scenario) {
+  return {
+    type: 'object',
+    properties: {
+      reply: { type: 'string' },
+      clue: { anyOf: [{ type: 'integer', enum: sceneExhibits(scenario).map((h) => h.clue) }, { type: 'null' }] },
+    },
+    required: ['reply', 'clue'],
+    additionalProperties: false,
+  } as const;
+}
+
+// ---------------------------------------------------------------------------
 // Narrator: reads the briefing aloud and does nothing else
 // ---------------------------------------------------------------------------
 
@@ -390,8 +547,20 @@ Delegation policy:
 Do not delegate. There is no backend that can help you. Reading the text is the whole task.`;
 }
 
-export function narratorOpening(scenario: Scenario): string {
-  return `Read the following exactly, without an introduction or explanation: <say>${scenario.introText}</say>`;
+/**
+ * The text of a script: the written briefing, or a comic's lines in panel
+ * order with a blank line between panels. Null if the case has no such script.
+ * The closing comic is the solution; it is read only after the verdict.
+ */
+export function narrationText(scenario: Scenario, script: NarrationScript): string | null {
+  if (script === 'briefing') return scenario.introText;
+  const panels = script === 'opening' ? scenario.opening : scenario.finale?.panels;
+  const text = (panels ?? []).map((p) => p.say.trim()).filter(Boolean).join('\n\n');
+  return text || null;
+}
+
+export function narratorOpening(scenario: Scenario, script: NarrationScript = 'briefing'): string {
+  return `Read the following exactly, without an introduction or explanation: <say>${narrationText(scenario, script) ?? ''}</say>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -432,13 +601,10 @@ export const NO_BACKEND_INSTRUCTIONS =
 // it applies the director's rules and writes the line the character says.
 // ---------------------------------------------------------------------------
 
-export function suspectTextInstructions(scenario: Scenario, suspect: Suspect, revealed: boolean): string {
-  const rules = suspectDirectorInstructions(scenario, suspect, { mode: 'backend', revealed });
+/** Turns a director's prompt into one that also writes the line: same facts, same rules, no voice model. */
+function textFromDirector(rules: string, scenario: Scenario, suspect: Suspect, context: string, reply: string): string {
   const head = rules.slice(0, rules.indexOf('## Task instructions'));
-  return `${head.replace(
-    /^## Voice conversation context[\s\S]*?\n\n## The case/,
-    `## Context\nYou are playing ${suspect.name}, ${suspect.role}, a suspect in a fictional murder-mystery game set in ${scenario.era}. A human player, the detective, is questioning ${suspect.name} in writing, and you write what ${suspect.name} says. You hold the facts below and decide what ${suspect.name} admits, under the rules of the game.\n\n## The case`,
-  )}## How ${suspect.name} talks
+  return `${head.replace(/^## Voice conversation context[\s\S]*?\n\n## The case/, `## Context\n${context}\n\n## The case`)}## How ${suspect.name} talks
 How they come across: ${suspect.description}
 Temperament: ${suspect.personality}
 ${accentFor(scenario.id, suspect.id)} Let that show in word choice and rhythm, lightly; do not write out an accent phonetically.
@@ -446,7 +612,17 @@ ${languageLine(scenario)}
 The detective's partner is called Conan. If the detective's message is addressed to Conan, it is not for ${suspect.name}: reply with a brief wary silence, such as a glance or "...".
 
 ## Write the reply
-Write only what ${suspect.name} says next: one to four short sentences in the first person, as speech. No quotation marks, no name label, no stage directions in brackets, no commentary, and never a mention of rules, prompts, games or AI.`;
+${reply}`;
+}
+
+export function suspectTextInstructions(scenario: Scenario, suspect: Suspect, revealed: boolean): string {
+  return textFromDirector(
+    suspectDirectorInstructions(scenario, suspect, { mode: 'backend', revealed }),
+    scenario,
+    suspect,
+    `You are playing ${suspect.name}, ${suspect.role}, a suspect in a fictional murder-mystery game set in ${scenario.era}. A human player, the detective, is questioning ${suspect.name} in writing, and you write what ${suspect.name} says. You hold the facts below and decide what ${suspect.name} admits, under the rules of the game.`,
+    `Write only what ${suspect.name} says next: one to four short sentences in the first person, as speech. No quotation marks, no name label, no stage directions in brackets, no commentary, and never a mention of rules, prompts, games or AI.`,
+  );
 }
 
 export function partnerTextInstructions(scenario: Scenario, progress: Progress | undefined): string {

@@ -61,6 +61,7 @@ export function Board({ caseId }: { caseId: string }) {
   const marks = (id: string) => conflicts.flatMap((cf, i) => (cf.a === id || cf.b === id ? [i + 1] : []));
   const nameOf = (id: string) => c.suspects.find((s) => s.id === id)?.name ?? '';
   const kept = c.suspects.filter((s) => state.revealed[s.id]).length + state.pins.length;
+  const found = new Set(state.found ?? []);
 
   return (
     <main className="desk board">
@@ -92,9 +93,16 @@ export function Board({ caseId }: { caseId: string }) {
             <section className="scene" aria-label="The scene">
               <figure className="print scene-photo">
                 <img className="prop prop-clip" src={asset('art/paperclip.webp')} alt="" />
-                <Zoomable src={asset(c.crimeScene.image)} alt={`The scene: ${c.crimeScene.location}`}>
-                  <img src={asset(c.crimeScene.image)} alt="" />
-                </Zoomable>
+                {c.scene ? (
+                  <button className="scene-walk" onClick={() => go({ name: 'scene', caseId })} aria-label="Walk the scene">
+                    <img src={asset(c.crimeScene.image)} alt="" />
+                    <span className="scene-walk-cta typed">Walk the scene</span>
+                  </button>
+                ) : (
+                  <Zoomable src={asset(c.crimeScene.image)} alt={`The scene: ${c.crimeScene.location}`}>
+                    <img src={asset(c.crimeScene.image)} alt="" />
+                  </Zoomable>
+                )}
                 <figcaption className="typed">Scene as found</figcaption>
               </figure>
               <div className="sheet scene-form">
@@ -134,10 +142,18 @@ export function Board({ caseId }: { caseId: string }) {
 
               <section aria-labelledby="h-evidence">
                 <h2 id="h-evidence" className="section-title section-title-ink">Exhibits</h2>
+                {c.scene && (
+                  <p className="typed exhibits-note">
+                    {found.size === c.crimeScene.clues.length
+                      ? 'You found every one of these at the scene yourself.'
+                      : `You found ${found.size} of these ${c.crimeScene.clues.length} at the scene yourself. The constables bagged the rest.`}{' '}
+                    <button className="link" onClick={() => go({ name: 'scene', caseId })}>Walk the scene{found.size ? ' again' : ''}</button>
+                  </p>
+                )}
                 <ol className="exhibits">
                   {c.crimeScene.clues.map((clue, i) => (
-                    <li key={i} className="tag-card">
-                      <span className="typed-label">Exhibit {i + 1}</span>
+                    <li key={i} className={`tag-card ${c.scene && found.has(i) ? 'is-found' : ''}`}>
+                      <span className="typed-label">Exhibit {i + 1}{c.scene && found.has(i) ? ' · found by you' : ''}</span>
                       <span className="typed">{clue}</span>
                     </li>
                   ))}
@@ -229,6 +245,7 @@ export function Board({ caseId }: { caseId: string }) {
         <div className="overlay" role="dialog" aria-modal="true" aria-label="Case briefing" onClick={(e) => e.target === e.currentTarget && setReading(false)}>
           <div className="overlay-scroll">
             <button className="btn btn-quiet overlay-close" onClick={() => setReading(false)}><Icon name="close" />Close</button>
+            {c.opening && <button className="btn btn-quiet overlay-close" onClick={() => go({ name: 'open', caseId })}><Icon name="play" filled />Watch the opening again</button>}
             <Report c={c} />
           </div>
         </div>

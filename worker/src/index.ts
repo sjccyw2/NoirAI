@@ -8,9 +8,11 @@
 //   POST /api/command  work out what the detective asked the partner to do
 //   POST /api/gathering   the last scene: what the suspects say as the detective lays out the case
 //   POST /api/statements  write up who says they were where, from the player's own interviews
+//   POST /api/scene    ask the partner about something at the crime scene
 //   POST /api/accuse   name the killer and get the verdict
 //   GET  /api/health   check the deployment
 
+import { artPath } from './art';
 import { getCase } from './cases';
 import { RequestError, buildLiveSession } from './live';
 import {
@@ -23,6 +25,9 @@ import {
   gatheringInstructions,
   judgeInstructions,
   partnerTextInstructions,
+  sceneExhibits,
+  sceneSchema,
+  sceneTextInstructions,
   statementsInstructions,
   suspectTextInstructions,
   trimHistory,
@@ -41,12 +46,16 @@ import type {
   GatherState,
   JudgeRequest,
   JudgeResponse,
+  Scenario,
+  SceneRequest,
+  SceneResponse,
   SessionRequest,
   SessionResponse,
   Statement,
   StatementsRequest,
   StatementsResponse,
   Conflict,
+  Suspect,
   Turn,
 } from './types';
 
@@ -120,7 +129,7 @@ async function handleSession(request: Request, env: Env): Promise<SessionRespons
   if (typeof body.caseId !== 'string' || typeof body.characterId !== 'string') {
     throw new RequestError(400, 'Missing caseId or characterId.');
   }
-  if (!['interrogation', 'partner', 'confession', 'narration'].includes(body.mode)) {
+  if (!['interrogation', 'partner', 'scene', 'confession', 'narration', 'line', 'listen'].includes(body.mode)) {
     throw new RequestError(400, 'Unknown mode.');
   }
   const session = buildLiveSession(body, env);
@@ -210,10 +219,9 @@ async function handleTalk(request: Request, env: Env): Promise<TalkResponse> {
   if (!message && !opening) throw new RequestError(400, 'Nothing was said.');
   if (!message && history.length) throw new RequestError(400, 'Nothing was said.');
 
-  const transcript = history.map((t) => `${t.role === 'user' ? 'DETECTIVE' : speaker.toUpperCase()}: ${t.text}`).join('\n');
-  const input = message
-    ? `${transcript ? `Conversation so far:\n${transcript}\n\n` : ''}DETECTIVE: ${message}\n\nWrite what ${speaker} says next.`
-    : opening;
+  const lines = (turns: Turn[]) => turns.map((t) => `${t.role === 'user' ? 'DETECTIVE' : speaker.toUpperCase()}: ${t.text}`).join('\n');
+  const transcript = history.length ? `Conversation so far:\n${lines(history)}\n\n` : '';
+  const input = message ? `${transcript}DETECTIVE: ${message}\n\nWrite what ${speaker} says next.` : opening;
 
   const { status, data } = await openai(env, '/v1/responses', {
     model: env.TEXT_MODEL || 'gpt-6.2-sol',
@@ -233,6 +241,8 @@ async function handleTalk(request: Request, env: Env): Promise<TalkResponse> {
   if (!reply) throw new RequestError(502, 'The character had nothing to say. Try again.');
   return { reply };
 }
+
+const COMMANDS: CommandResponse['action'][] = ['none', 'question', 'partner', 'file', 'briefing', 'pin', 'accuse', 'gather', 'confirm', 'cancel'];
 
 /** Works out whether the detective just asked the partner to do something. */
 async function handleCommand(request: Request, env: Env): Promise<CommandResponse> {
@@ -260,7 +270,7 @@ async function handleCommand(request: Request, env: Env): Promise<CommandRespons
   } catch {
     parsed = {};
   }
-  let action = parsed.action ?? 'none';
+  let action = COMMANDS.includes(parsed.action as CommandResponse['action']) ? parsed.action! : 'none';
   let suspectId = scenario.suspects.some((s) => s.id === parsed.suspectId) ? parsed.suspectId! : null;
   // Guard rails the model's answer must fit, whatever it said.
   if ((action === 'confirm' || action === 'cancel') && !pending) action = 'none';
@@ -424,18 +434,65 @@ async function handleStatements(request: Request, env: Env): Promise<StatementsR
   return { statements, conflicts };
 }
 
-async function handleAccuse(request: Request): Promise<AccuseResponse> {
+/**
+ * At the scene: the detective asks the partner about something in their own
+ * words. The model is given the scene's public inventory and nothing else; it
+ * answers as Conan and says which exhibit, if any, the question was about.
+ */
+async function handleScene(request: Request, env: Env): Promise<SceneResponse> {
+  const body = await readJson<SceneRequest>(request);
+  const scenario = getCase(body.caseId);
+  const exhibits = scenario ? sceneExhibits(scenario).map((h) => h.clue) : [];
+  if (!scenario?.scene || !exhibits.length) throw new RequestError(404, 'Unknown case, or a case with no scene to walk.');
+  const question = typeof body.question === 'string' ? body.question.trim().slice(0, 600) : '';
+  if (!question) throw new RequestError(400, 'Nothing was asked.');
+  const found = exhibits.filter((clue) => Array.isArray(body.found) && body.found.includes(clue));
+  const history = trimHistory(body.history, 3000).slice(-12);
+
+  const transcript = history.map((t) => `${t.role === 'user' ? 'BOSS' : 'CONAN'}: ${t.text.slice(0, 400)}`).join('\n');
+  const { status, data } = await openai(env, '/v1/responses', {
+    model: env.TEXT_MODEL || 'gpt-6.2-sol',
+    instructions: sceneTextInstructions(scenario, found),
+    input: `${transcript ? `At the scene so far:\n${transcript}\n\n` : ''}BOSS: ${question}`,
+    reasoning: { effort: 'low' },
+    max_output_tokens: 500,
+    text: { verbosity: 'low', format: { type: 'json_schema', name: 'scene', strict: true, schema: sceneSchema(scenario) } },
+  });
+  if (status >= 300) throw upstreamError(status, data);
+
+  let parsed: { reply?: unknown; clue?: unknown } = {};
+  try {
+    parsed = JSON.parse(outputText(data));
+  } catch {
+    parsed = {};
+  }
+  const reply = typeof parsed.reply === 'string' ? parsed.reply.trim().replace(/^"([\s\S]*)"$/, '$1').slice(0, 600) : '';
+  if (!reply) throw new RequestError(502, 'Conan had nothing to say. Try again.');
+  // Whatever the model answered, the game is only ever told about an exhibit that is really at this scene.
+  const clue = typeof parsed.clue === 'number' && exhibits.includes(parsed.clue) ? parsed.clue : null;
+  return { reply, clue };
+}
+
+async function handleAccuse(request: Request, env: Env): Promise<AccuseResponse> {
   const body = await readJson<AccuseRequest>(request);
   const scenario = getCase(body.caseId);
   const accused = scenario?.suspects.find((s) => s.id === body.suspectId);
   const killer = scenario?.suspects.find((s) => s.isKiller);
   if (!scenario || !accused || !killer) throw new RequestError(404, 'Unknown case or suspect.');
-  return {
+  const verdict: AccuseResponse = {
     correct: accused.id === killer.id,
     killer: { id: killer.id, name: killer.name, reveal: killer.postGameReveal },
     accused: { id: accused.id, name: accused.name, reveal: accused.postGameReveal },
     suspects: scenario.suspects.map((s) => ({ id: s.id, name: s.name, secret: s.secret, reveal: s.postGameReveal })),
   };
+  const finale = scenario.finale;
+  if (finale) {
+    verdict.finale = {
+      panels: finale.panels.map((p) => ({ image: artPath(scenario.id, p.image), caption: p.caption, say: p.say })),
+      ...(finale.audio ? { audio: finale.audio } : {}),
+    };
+  }
+  return verdict;
 }
 
 export default {
@@ -464,7 +521,8 @@ export default {
       if (pathname === '/api/command') return json(await handleCommand(request, env), 200, cors);
       if (pathname === '/api/gathering') return json(await handleGathering(request, env), 200, cors);
       if (pathname === '/api/statements') return json(await handleStatements(request, env), 200, cors);
-      if (pathname === '/api/accuse') return json(await handleAccuse(request), 200, cors);
+      if (pathname === '/api/scene') return json(await handleScene(request, env), 200, cors);
+      if (pathname === '/api/accuse') return json(await handleAccuse(request, env), 200, cors);
       // Lets the game check an access code without spending anything.
       if (pathname === '/api/unlock') return json({ ok: true }, 200, cors);
       throw new RequestError(404, 'Not found.');

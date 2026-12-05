@@ -1,5 +1,12 @@
 export type {
   AccuseResponse,
+  ComicPanel,
+  Hotspot,
+  NarrationScript,
+  PublicComic,
+  SceneRequest,
+  SceneResponse,
+  SceneWalk,
   CommandRequest,
   CommandResponse,
   Conflict,

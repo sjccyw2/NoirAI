@@ -2,10 +2,12 @@ import { useEffect, useState } from 'react';
 import { API_BASE, ApiError, MOCK, accessCode, api } from './api';
 import { Board } from './screens/Board';
 import { Brief } from './screens/Brief';
+import { ColdOpen } from './screens/ColdOpen';
 import { Files } from './screens/Files';
 import { Gathering } from './screens/Gathering';
 import { Home } from './screens/Home';
 import { Room } from './screens/Room';
+import { Scene } from './screens/Scene';
 import { Verdict } from './screens/Verdict';
 import { caseById } from './cases';
 import { installKeys } from './keys';
@@ -121,6 +123,10 @@ export function App() {
   switch (view.name) {
     case 'files':
       return <Files />;
+    case 'open':
+      return <ColdOpen caseId={view.caseId} />;
+    case 'scene':
+      return <Scene caseId={view.caseId} />;
     case 'brief':
       return <Brief caseId={view.caseId} />;
     case 'board':

@@ -1,14 +1,48 @@
+import { useEffect, useState } from 'react';
 import { asset, caseById, caseNumber } from '../cases';
+import { Comic } from '../comic';
 import { useStore } from '../store';
 import { Corner, Icon } from '../ui';
+
+/**
+ * A case with a closing comic is closed in three steps once the gathering is
+ * over: the stamp comes down, a short comic shows what really happened, and
+ * then the verdict sheet is on the desk. The first two are seen once; after
+ * that the sheet opens directly.
+ */
+type Step = 'beat' | 'comic' | 'sheet';
+
+/** How long the stamp is held before the comic starts, unless the player taps first. */
+const BEAT_MS = 2200;
 
 export function Verdict({ caseId }: { caseId: string }) {
   const c = caseById(caseId)!;
   const go = useStore((s) => s.go);
   const back = useStore((s) => s.back);
   const resetCase = useStore((s) => s.resetCase);
+  const patchCase = useStore((s) => s.patchCase);
   const state = useStore((s) => s.cases[caseId]);
   const result = state?.result;
+  const finale = result?.finale;
+  const hasComic = Boolean(finale?.panels.length);
+  const [step, setStep] = useState<Step>(() => (hasComic && !state?.closingSeen ? 'beat' : 'sheet'));
+
+  // The beat: long enough to read the stamp and the line, then on to the comic. A tap or a key moves it on sooner.
+  useEffect(() => {
+    if (step !== 'beat') return;
+    const on = () => setStep('comic');
+    const timer = setTimeout(on, BEAT_MS);
+    const onKey = (e: KeyboardEvent) => (e.key === 'Enter' || e.key === ' ' || e.key === 'Escape' || e.key === 'ArrowRight') && on();
+    window.addEventListener('keydown', onKey);
+    // Have the comic's first picture ready.
+    const first = finale?.panels[0];
+    if (first && first.image !== 'lineup') new Image().src = asset(first.image);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [step, finale]);
+
   if (!result) {
     return (
       <main className="desk verdict">
@@ -42,12 +76,49 @@ export function Verdict({ caseId }: { caseId: string }) {
         [sum.cleared.length >= others, `Brought the others' secrets into the open: ${sum.cleared.length} of ${others}`],
       ]
     : [];
+  const stamp = !result.correct ? 'Wrong suspect' : proven ? 'Case closed' : 'Unproven';
+  const line = result.correct
+    ? `You named ${result.killer.name}, and you were right${proven ? '.' : ', but you could not make it stick.'}`
+    : `You named ${result.accused.name}. The killer was ${result.killer.name}.`;
+
+  if (step === 'beat') {
+    // The stamp and its sound were set off when the accusation was filed; this only holds the moment.
+    return (
+      <main className="desk verdict verdict-beat" onClick={() => setStep('comic')}>
+        <div className="sheet verdict-slip">
+          <p className="typed">Case no. {caseNumber(caseId)}, {c.title}</p>
+          <h1 className={`verdict-stamp ${result.correct && proven ? 'is-ok' : ''}`}>{stamp}</h1>
+          <p className="verdict-line">{line}</p>
+        </div>
+      </main>
+    );
+  }
+
+  if (step === 'comic' && finale) {
+    return (
+      <Comic
+        caseId={caseId}
+        panels={finale.panels}
+        audio={finale.audio}
+        script="closing"
+        doneLabel="See the verdict"
+        onDone={() => {
+          patchCase(caseId, (s) => ({ ...s, closingSeen: true }));
+          setStep('sheet');
+        }}
+      />
+    );
+  }
+
+  const confession = result.correct && (
+    <button className="btn btn-stamp" onClick={() => go({ name: 'room', caseId, characterId: killer.id, mode: 'confession' })}>Hear the confession</button>
+  );
 
   return (
     <main className="desk verdict">
       <nav className="topbar">
         <button className="btn btn-quiet" onClick={() => back({ name: 'files' })}><Icon name="back" />Case files</button>
-        <button className="btn btn-quiet" onClick={() => { resetCase(caseId); go({ name: 'brief', caseId }); }}>Start this case over</button>
+        <button className="btn btn-quiet" onClick={() => { resetCase(caseId); go({ name: c.opening ? 'open' : 'brief', caseId }); }}>Start this case over</button>
         <Corner />
       </nav>
 
@@ -56,12 +127,8 @@ export function Verdict({ caseId }: { caseId: string }) {
         <div className="folder-body">
           <header className="verdict-head">
             <p className="typed">{c.title}</p>
-            <h1 className={`verdict-stamp ${result.correct && proven ? 'is-ok' : ''}`}>{!result.correct ? 'Wrong suspect' : proven ? 'Case closed' : 'Unproven'}</h1>
-            <p className="verdict-line">
-              {result.correct
-                ? `You named ${result.killer.name}, and you were right${proven ? '.' : ', but you could not make it stick.'}`
-                : `You named ${result.accused.name}. The killer was ${result.killer.name}.`}
-            </p>
+            <h1 className={`verdict-stamp ${result.correct && proven ? 'is-ok' : ''}`}>{stamp}</h1>
+            <p className="verdict-line">{line}</p>
           </header>
 
           {grade && (
@@ -87,8 +154,13 @@ export function Verdict({ caseId }: { caseId: string }) {
               <h2 className="section-title section-title-ink">What happened</h2>
               <p className="typed">{result.killer.reveal}</p>
               {!result.correct && (<><h2 className="section-title section-title-ink">Why {result.accused.name} is innocent</h2><p className="typed">{result.accused.reveal}</p></>)}
-              {result.correct && (
-                <button className="btn btn-stamp" onClick={() => go({ name: 'room', caseId, characterId: killer.id, mode: 'confession' })}>Hear the confession</button>
+              {hasComic ? (
+                <div className="verdict-actions">
+                  {confession}
+                  <button className="btn btn-ink" onClick={() => setStep('comic')}><Icon name="play" filled />Watch what happened again</button>
+                </div>
+              ) : (
+                confession
               )}
             </div>
           </section>

@@ -1,0 +1,374 @@
+// The motion comic and the verdict that follows it, in mock mode: no server, no microphone.
+//   npm run build && node tests/comic.cjs
+// SHOTS=<directory> saves screenshots. DIST=<directory> serves a build made somewhere other than dist/.
+const { chromium } = require('playwright');
+const { spawn } = require('node:child_process');
+const assert = require('node:assert');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const PORT = 4182;
+const BASE = `http://localhost:${PORT}/?mock`;
+const shots = process.env.SHOTS;
+const cases = require('../src/generated/cases.json');
+const c1 = cases.find((c) => c.id === 'case_001');
+const NAMES = c1.suspects.map((s) => s.name);
+const PANELS = c1.opening.panels;
+const LINEUP = PANELS.findIndex((p) => p.image === 'lineup') + 1; // panels are counted from one on screen
+const LAST = PANELS.length;
+
+// What the Worker sends back after an accusation in a case with a closing comic.
+const verdict = (accusedId) => {
+  const person = (id) => ({ id, name: c1.suspects.find((s) => s.id === id).name, secret: 'Placeholder secret.', reveal: 'Placeholder explanation.' });
+  return {
+    correct: accusedId === 's_003',
+    killer: person('s_003'),
+    accused: person(accusedId),
+    suspects: c1.suspects.map((s) => person(s.id)),
+    finale: { panels: PANELS.filter((p) => p.image !== 'lineup').slice(0, 3) },
+  };
+};
+// How the gathering went: whose secrets came out, whether the method and motive were shown, and how it ended.
+const room = (accused, cleared, how, why, outcome) => ({ cleared, accused, how, why, outcome });
+const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, pressure: {}, pins: [], result, ...(summation ? { summation } : {}) });
+
+(async () => {
+  if (shots) fs.mkdirSync(shots, { recursive: true });
+  const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort', ...(process.env.DIST ? ['--outDir', process.env.DIST] : [])], { cwd: path.join(__dirname, '..'), stdio: 'ignore' });
+  await new Promise((r) => setTimeout(r, 2500));
+  const browser = await chromium.launch();
+  const errors = [];
+  let page;
+  let size = '';
+
+  /** A fresh browser profile at a given size. `saved` is what is already in the game's storage: cases, input, sound. */
+  const open = async (viewport, saved, options = {}) => {
+    const context = await browser.newContext({ viewport, deviceScaleFactor: 1, ...options });
+    if (saved) {
+      // Seeded once, so that a reload keeps whatever the game has saved since.
+      await context.addInitScript((json) => {
+        if (sessionStorage.getItem('seeded')) return;
+        sessionStorage.setItem('seeded', '1');
+        localStorage.setItem('noir-ai-v2', json);
+      }, JSON.stringify({ state: { cases: {}, input: 'voice', sound: true, ...saved }, version: 0 }));
+    }
+    page = await context.newPage();
+    page.on('pageerror', (e) => errors.push(String(e)));
+    size = `${viewport.width}x${viewport.height}`;
+    return context;
+  };
+  // A screenshot waits out the fade between pictures. The wait is kept without SHOTS, so the run is the same either way.
+  const shot = async (name) => (await page.waitForTimeout(700), shots && page.screenshot({ path: path.join(shots, `${size}-${name}.png`) }));
+  const comic = () => page.locator('.comic');
+  const panel = async () => Number(await comic().getAttribute('data-panel'));
+  const pace = () => comic().getAttribute('data-pace');
+  const atPanel = (n, timeout = 15000) => page.waitForFunction((want) => document.querySelector('.comic')?.dataset.panel === String(want), n, { timeout });
+  const atPace = (want, timeout = 5000) => page.waitForFunction((p) => document.querySelector('.comic')?.dataset.pace === p, want, { timeout });
+  const tapNext = () => page.mouse.click(page.viewportSize().width * 0.8, page.viewportSize().height * 0.45);
+  const tapBack = () => page.mouse.click(page.viewportSize().width * 0.12, page.viewportSize().height * 0.45);
+  const dealt = () => page.locator('.comic-shot-lineup').last().locator('.comic-place.is-shown');
+  const pips = () => page.locator('.comic-pips span').evaluateAll((els) => els.map((el) => new DOMMatrix(getComputedStyle(el).transform).a));
+  const stored = () => page.evaluate(() => JSON.parse(localStorage.getItem('noir-ai-v2')).state);
+  const hash = () => new URL(page.url()).hash;
+
+  try {
+    // ---------- The cold open, with the (mock) narrator, on a phone and on a desktop ----------
+    for (const viewport of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
+      const phone = viewport.width < 600;
+      const context = await open(viewport);
+      // An unopened case with a cold open starts with it.
+      await page.goto(`${BASE}#/files`);
+      await page.getByRole('button', { name: /The Midnight Whistle/ }).click();
+      await comic().waitFor();
+      assert.equal(hash(), '#/case/case_001/open', 'the cold open has its own address');
+
+      // Panel one is up at once, filling the screen, with its lettered line and the narrator's words.
+      assert.equal(await panel(), 1, 'the comic starts on its first panel without waiting for anyone');
+      const box = await comic().boundingBox();
+      assert.deepEqual([box.x, box.y, box.width, box.height], [0, 0, viewport.width, viewport.height], 'the comic fills the screen');
+      await page.getByText(PANELS[0].caption, { exact: true }).waitFor(); // typed out, a key at a time
+      assert.equal((await page.locator('.comic-say').innerText()).replace(/\s+/g, ' ').trim(), PANELS[0].say, 'the narrator\'s line is there to read');
+      assert.equal(await page.locator('.comic-pips li').count(), LAST, 'one pip for each panel');
+
+      // The picture: full height. On a phone its sides run off the screen; on a wide window it stands in the middle over a blurred copy of itself.
+      const art = await page.locator('.comic-art').last().evaluate((el) => {
+        const frame = el.parentElement.getBoundingClientRect();
+        const style = getComputedStyle(el);
+        return { frameX: frame.x, frameW: frame.width, h: el.offsetHeight, w: el.offsetWidth, fit: style.objectFit, move: style.animationName, fill: getComputedStyle(document.querySelector('.comic-fill')).display };
+      });
+      assert.equal(art.h, viewport.height, 'the picture is shown at the full height of the screen');
+      assert.equal(art.fit, 'cover');
+      assert.equal(art.move, 'comic-move', 'the picture has a camera move');
+      if (phone) {
+        assert.ok(art.frameW === viewport.width && art.w > viewport.width && art.fill === 'none', `on a phone the picture is full-bleed: ${JSON.stringify(art)}`);
+      } else {
+        assert.ok(Math.abs(art.frameW - 600) <= 1 && Math.abs(art.frameX - 420) <= 1 && art.fill === 'block', `on a wide window the upright picture is centred over a blurred copy: ${JSON.stringify(art)}`);
+      }
+
+      // The narrator reads, and the pictures follow him.
+      await atPace('live');
+      assert.ok(await page.evaluate(() => Boolean(window.__noirMockReaders)), 'a narrator session is open');
+      await shot('1-panel');
+      await atPanel(2);
+      assert.equal(await pace(), 'live', 'the second panel came up by following the narrator');
+      await page.getByText(PANELS[1].caption, { exact: true }).waitFor();
+      const filled = await pips();
+      assert.ok(filled[0] === 1 && filled[1] > 0 && filled[1] < 1 && filled[2] === 0, `pips fill as the panels play: ${filled.map((n) => n.toFixed(2))}`);
+      const moves = await page.locator('.comic-art').last().evaluate((el) => el.className);
+      assert.ok(/comic-move-1/.test(moves), 'each panel has its own camera move');
+      await shot('2-panel');
+
+      // The line-up: five prints dealt onto the desk one at a time as they are named.
+      await atPanel(LINEUP, 30000);
+      assert.equal(await pace(), 'live');
+      assert.ok((await dealt().count()) < 5, 'the suspects are not all there at the start of the panel');
+      await page.waitForFunction(() => document.querySelectorAll('.comic-shot-lineup:last-child .comic-place.is-shown').length >= 2);
+      assert.ok((await dealt().count()) < 5, 'they arrive one at a time');
+      await page.waitForFunction(() => document.querySelectorAll('.comic-shot-lineup:last-child .comic-place.is-shown').length === 5);
+      assert.deepEqual(await dealt().locator('.placard-name').allTextContents(), NAMES, 'the line-up shows the five suspects by name, in order');
+      await shot('4-lineup');
+      const words = await page.locator('.comic-words').boundingBox();
+      const prints = await dealt().evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ x: Math.round(r.x), y: Math.round(r.y), w: Math.round(r.width), bottom: Math.round(r.bottom), right: Math.round(r.right) })));
+      assert.ok(prints.every((r) => r.w >= 100 && r.x >= 0 && r.right <= viewport.width && r.y > 60 && r.bottom <= words.y + 8), `every print is a proper size, on screen and clear of the words: ${JSON.stringify(prints)}`);
+      if (!phone) assert.ok(prints.every((r) => Math.abs(r.y - prints[0].y) < 24), 'on a wide window the five stand in one row');
+
+      // Moving by hand: the right of the picture goes on, the left third goes back. The live narrator is stopped, and the comic carries on by timer.
+      await tapNext();
+      await atPanel(LINEUP + 1, 2000);
+      await atPace('timer', 2000);
+      await page.waitForFunction(() => !window.__noirMockReaders);
+      await tapBack();
+      await atPanel(LINEUP, 2000);
+      // The keyboard does the same.
+      await page.keyboard.press('ArrowRight');
+      await atPanel(LINEUP + 1, 2000);
+      await page.keyboard.press('ArrowLeft');
+      await atPanel(LINEUP, 2000);
+      await page.keyboard.press('Space');
+      await atPanel(LINEUP + 1, 2000);
+      await tapBack(); // a touch again, so the keyboard is not what is in use when the comic ends
+
+      // Pause holds the panel; play lets it go.
+      await page.getByRole('button', { name: 'Pause' }).click();
+      const held = [await pips(), await page.waitForTimeout(900), await pips()];
+      assert.deepEqual(held[0], held[2], 'a paused comic does not move');
+      await page.getByRole('button', { name: 'Play' }).click();
+      await page.waitForTimeout(400);
+      assert.notDeepEqual(await pips(), held[0], 'and plays on when let go');
+
+      // The last panel does not go anywhere by itself: when it has played out, the way on appears.
+      for (let n = LINEUP + 1; n <= LAST; n++) {
+        await tapNext();
+        await atPanel(n, 2000);
+      }
+      const walk = page.getByRole('button', { name: 'Walk the scene' });
+      assert.equal(await walk.isVisible(), false, 'the way on is not offered while the last panel is playing');
+      assert.equal(await dealt().count(), 5, 'a later line-up shows all five at once');
+      await walk.waitFor({ timeout: 15000 });
+      assert.equal(await panel(), LAST, 'the last panel stays up');
+      await shot('6-last');
+      const button = await walk.boundingBox();
+      assert.ok(button.height >= 44 && button.y + button.height <= viewport.height, `the way on is a proper button, on screen: ${JSON.stringify(button)}`);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1), false, 'nothing scrolls sideways');
+      await walk.click();
+      await comic().waitFor({ state: 'detached' });
+      assert.equal(hash(), '#/case/case_001/scene', 'the comic leads to the scene');
+      assert.equal((await stored()).cases.case_001.briefed, true, 'the case is open from then on');
+
+      // Skip goes to the same place; and leaving by the browser's Back hangs up on the narrator.
+      await page.goBack();
+      await comic().waitFor();
+      await atPace('live');
+      await page.goBack();
+      await comic().waitFor({ state: 'detached' });
+      await page.waitForFunction(() => !window.__noirMockReaders);
+      assert.equal(hash(), '#/files');
+      await page.goForward();
+      await comic().waitFor();
+      await page.getByRole('button', { name: 'Skip' }).click();
+      await comic().waitFor({ state: 'detached' });
+      assert.equal(hash(), '#/case/case_001/scene', 'Skip leads to the scene');
+      await context.close();
+    }
+
+    // ---------- Quiet mode: no narrator, the comic runs on its timer ----------
+    {
+      const context = await open({ width: 390, height: 844 });
+      await page.goto(`${BASE}#/`);
+      await page.getByRole('button', { name: 'Typing' }).click();
+      assert.equal((await stored()).input, 'text');
+      await page.goto(`${BASE}#/case/case_001/open`);
+      await comic().waitFor();
+      const began = Date.now();
+      assert.equal(await pace(), 'timer', 'in quiet mode the comic runs on a timer from the start');
+      await page.waitForTimeout(1500);
+      assert.equal(await page.evaluate(() => Boolean(window.__noirMockReaders)), false, 'no narrator session is opened in quiet mode');
+      assert.equal(await panel(), 1);
+      assert.equal((await page.locator('.comic-say').innerText()).replace(/\s+/g, ' ').trim(), PANELS[0].say, 'the subtitle carries the story');
+      await atPanel(2, 14000);
+      const took = Date.now() - began;
+      assert.ok(took > 5000 && took < 13000, `the first panel stays up for its reading time: ${took} ms`);
+      assert.equal(await pace(), 'timer');
+      await shot('quiet-2-panel');
+      // Turning the sound off does the same for a comic that is being read aloud.
+      await context.close();
+      await open({ width: 390, height: 844 });
+      await page.goto(`${BASE}#/case/case_001/open`);
+      await atPace('live');
+      await page.getByRole('button', { name: 'Turn sound off' }).click();
+      await atPace('timer', 2000);
+      await page.waitForFunction(() => !window.__noirMockReaders);
+      await context.close();
+    }
+
+    // ---------- Less motion: no camera moves, no typing ----------
+    {
+      const context = await open({ width: 390, height: 844 }, { input: 'text' }, { reducedMotion: 'reduce' });
+      await page.goto(`${BASE}#/case/case_001/open`);
+      await comic().waitFor();
+      assert.equal(await page.locator('.comic-art').last().evaluate((el) => getComputedStyle(el).animationName), 'none', 'no camera move when less motion is asked for');
+      assert.equal(await page.locator('.comic-untyped').innerText(), '', 'and the caption is there whole');
+      await context.close();
+    }
+
+    // ---------- A panel whose picture is missing still plays ----------
+    {
+      const context = await open({ width: 390, height: 844 }, { input: 'text' });
+      await page.route(/open-01-.*\.webp/, (route) => route.abort());
+      await page.goto(`${BASE}#/case/case_001/open`);
+      await comic().waitFor();
+      await page.locator('.comic-frame .comic-desk').waitFor(); // the desk stands in for the picture
+      await page.getByText(PANELS[0].caption, { exact: true }).waitFor();
+      await tapNext();
+      await atPanel(2, 2000);
+      await context.close();
+    }
+
+    // ---------- The verdict: the stamp, the closing comic, then the case made in front of the room ----------
+    for (const viewport of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
+      const context = await open(viewport, { cases: { case_001: fileOf(verdict('s_003'), room('s_003', ['s_004'], true, true, 'broken')) } });
+      await page.goto(`${BASE}#/case/case_001/verdict`);
+      // The beat: the stamp and the one line, for about two seconds.
+      await page.locator('.verdict-beat').waitFor();
+      const began = Date.now();
+      await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+      await page.getByText('You named Dr. Silas Vane, and you were right.').waitFor();
+      assert.equal(await comic().count(), 0, 'the comic waits for the stamp');
+      await shot('7-verdict-beat');
+      // Then the closing comic, read by the narrator.
+      await comic().waitFor({ timeout: 4000 });
+      const beat = Date.now() - began;
+      assert.ok(beat > 1400 && beat < 3800, `the beat lasts about two seconds: ${beat} ms`);
+      assert.equal(await page.locator('.verdict-beat').count(), 0);
+      assert.equal(await page.locator('.comic-pips li').count(), 3, 'the closing comic has the panels the verdict came with');
+      await atPace('live');
+      await shot('8-closing-comic');
+      await atPanel(2);
+      await tapNext();
+      await atPanel(3, 2000);
+      await tapNext(); // past the end: the way on is offered at once
+      await page.getByRole('button', { name: 'See the verdict' }).click();
+      await comic().waitFor({ state: 'detached' });
+
+      // The sheet: everything the verdict had, and near the top, the case the detective made in the room.
+      await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+      await page.getByRole('heading', { name: 'Your case in front of the room' }).waitFor();
+      const section = page.locator('.summation');
+      assert.equal(await section.locator('.summation-points li').count(), 4);
+      assert.equal(await section.locator('.summation-points li.is-made').count(), 3, 'the name, the method and the motive are ticked; the other secrets are not all out');
+      await section.getByText('Sound', { exact: true }).waitFor(); // the killer broke, with secrets still kept
+      await section.getByText(/Brought the others' secrets into the open: 1 of 4/).waitFor();
+      const order = await page.evaluate(() => {
+        const top = (sel) => document.querySelector(sel).getBoundingClientRect().top;
+        return [top('.verdict-head'), top('.summation'), top('.verdict-killer'), top('.secrets')];
+      });
+      assert.ok(order[0] < order[1] && order[1] < order[2] && order[2] < order[3], `the case section sits near the top, above what happened: ${order.map(Math.round)}`);
+      await page.getByRole('heading', { name: 'What happened' }).waitFor();
+      await page.getByRole('button', { name: 'Hear the confession' }).waitFor();
+      await page.getByRole('heading', { name: /Secrets: you uncovered 0 of 5/ }).waitFor();
+      await page.getByRole('button', { name: 'Start this case over' }).waitFor();
+      await section.scrollIntoViewIfNeeded();
+      await shot('9-verdict-case'); // by now the stamp has come down
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1), false, 'the verdict does not scroll sideways');
+      assert.equal((await stored()).cases.case_001.closingSeen, true, 'the closing comic is marked as seen');
+
+      // Seen once: a reload opens the sheet directly.
+      await page.reload();
+      await page.getByRole('heading', { name: 'Your case in front of the room' }).waitFor();
+      await page.waitForTimeout(600);
+      assert.equal((await page.locator('.verdict-beat').count()) + (await comic().count()), 0, 'no beat and no comic the second time');
+
+      // It can be watched again from the sheet.
+      await page.getByRole('button', { name: 'Watch what happened again' }).click();
+      await comic().waitFor();
+      assert.equal(await panel(), 1);
+      await page.getByRole('button', { name: 'Skip' }).click();
+      await page.getByRole('heading', { name: 'Your case in front of the room' }).waitFor();
+      assert.equal(await comic().count(), 0);
+      await page.waitForFunction(() => !window.__noirMockReaders);
+      await context.close();
+    }
+
+    // ---------- The grades, a wrong accusation, and a case with no closing comic ----------
+    {
+      const others = c1.suspects.filter((x) => x.id !== 's_003').map((x) => x.id);
+      // Every secret out and a confession; the right name never proved.
+      for (const [summation, word, stamp] of [
+        [room('s_003', others, true, true, 'broken'), 'Airtight', 'Case closed'],
+        [room('s_003', [], true, false, 'unproven'), 'Circumstantial', 'Unproven'],
+      ]) {
+        const context = await open({ width: 390, height: 844 }, { cases: { case_001: { ...fileOf(verdict('s_003'), summation), closingSeen: true } } });
+        await page.goto(`${BASE}#/case/case_001/verdict`);
+        await page.getByRole('heading', { name: stamp }).waitFor();
+        await page.locator('.summation-grade').getByText(word, { exact: true }).waitFor();
+        if (word === 'Circumstantial') await page.locator('.summation').scrollIntoViewIfNeeded().then(() => shot('9b-verdict-unproven'));
+        await context.close();
+      }
+
+      // The right name that never stuck still gets its beat and its comic, under the stamp it earned.
+      let context = await open({ width: 390, height: 844 }, { cases: { case_001: fileOf(verdict('s_003'), room('s_003', [], false, false, 'unproven')) } });
+      await page.goto(`${BASE}#/case/case_001/verdict`);
+      await page.locator('.verdict-beat').getByRole('heading', { name: 'Unproven' }).waitFor();
+      await page.getByText('You named Dr. Silas Vane, and you were right, but you could not make it stick.').waitFor();
+      await context.close();
+
+      // The wrong suspect: a tap moves the beat on, and the sheet says the case collapsed.
+      context = await open({ width: 390, height: 844 }, { cases: { case_001: fileOf(verdict('s_001'), room('s_001', [], false, false, 'wrong')) } });
+      await page.goto(`${BASE}#/case/case_001/verdict`);
+      await page.getByRole('heading', { name: 'Wrong suspect' }).waitFor();
+      await page.getByText('You named Lady Eleanor Blackwood. The killer was Dr. Silas Vane.').waitFor();
+      await shot('7b-verdict-beat-wrong');
+      await page.locator('.verdict-beat').click();
+      await comic().waitFor({ timeout: 1000 });
+      await page.getByRole('button', { name: 'Skip' }).click();
+      await page.locator('.summation-grade').getByText('Collapsed', { exact: true }).waitFor();
+      await page.getByRole('heading', { name: 'Why Lady Eleanor Blackwood is innocent' }).waitFor();
+      assert.equal(await page.getByRole('button', { name: 'Hear the confession' }).count(), 0);
+      await page.getByRole('button', { name: 'Watch what happened again' }).waitFor();
+      await page.locator('.summation').scrollIntoViewIfNeeded();
+      await shot('9c-verdict-wrong');
+      await context.close();
+
+      // A case with no closing comic looks as it always did: the sheet at once, nothing to watch.
+      const plain = verdict('s_003');
+      delete plain.finale;
+      context = await open({ width: 390, height: 844 }, { cases: { case_001: fileOf(plain) } });
+      await page.goto(`${BASE}#/case/case_001/verdict`);
+      await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+      await page.getByRole('button', { name: 'Hear the confession' }).waitFor();
+      assert.equal((await page.locator('.verdict-beat').count()) + (await comic().count()), 0, 'no beat and no comic without a closing comic');
+      assert.equal(await page.getByRole('button', { name: 'Watch what happened again' }).count(), 0);
+      await context.close();
+    }
+
+    assert.deepEqual(errors, [], 'no uncaught page errors');
+    console.log('Comic tests passed.');
+  } catch (err) {
+    await shot('failure').catch(() => undefined);
+    console.error('Comic tests FAILED:', err.message, errors);
+    process.exitCode = 1;
+  } finally {
+    await browser.close();
+    server.kill();
+  }
+})();

@@ -60,8 +60,34 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.waitForTimeout(1200);
     await shot('1b-files');
 
-    // The briefing shows the whole report at once and leads straight into the case file.
+    // Case 1 opens cold: a motion comic, then the scene, then the case file.
     await page.getByRole('button', { name: /The Midnight Whistle/ }).click();
+    await page.locator('.comic').waitFor();
+    assert.ok(page.url().endsWith('#/case/case_001/open'), 'the cold open has its own address');
+    await page.getByText(/Picture 1 of 6/).waitFor();
+    await shot('2-open');
+    await page.getByRole('button', { name: 'Skip' }).click();
+    // The scene: a panorama with one marker per exhibit. Finding one puts it in the file.
+    await page.getByRole('button', { name: 'Something to examine', exact: true }).first().waitFor();
+    assert.ok(page.url().endsWith('#/case/case_001/scene'), 'the scene has its own address');
+    await page.getByText('0 of 7').waitFor();
+    await page.waitForTimeout(900); // let Conan finish his greeting
+    await shot('2b-scene');
+    await say('What is in that brandy glass?');
+    await page.getByRole('dialog', { name: /Exhibit 1/ }).waitFor();
+    await page.getByText('1 of 7').waitFor();
+    await shot('2c-exhibit');
+    await page.keyboard.press('Escape');
+    await page.getByRole('dialog').waitFor({ state: 'detached' });
+    await page.getByRole('button', { name: 'Open the case file' }).click();
+    await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
+    // The file says which exhibits the detective found, and the scene can be walked again from it.
+    await page.getByText(/You found 1 of these 7 at the scene yourself/).waitFor();
+    assert.equal(await page.locator('.tag-card.is-found').count(), 1, 'the found exhibit is marked');
+    await page.getByRole('button', { name: 'Walk the scene', exact: true }).waitFor();
+
+    // The written briefing is still there for those who want it: the whole report at once.
+    await page.goto(`http://localhost:${PORT}/?mock#/case/case_001/brief`);
     await page.getByRole('heading', { name: 'The Midnight Whistle' }).waitFor();
     await page.getByText(/a steel coffin/).waitFor();
     // Nothing is read aloud until the player asks for it.
@@ -211,13 +237,17 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     // Accused with the how and the why already shown, the killer breaks, and the case closes.
     await page.getByText('Enough. Yes. It was me.').waitFor();
     await shot('7c-confession');
-    await page.getByRole('heading', { name: 'Case closed' }).waitFor();
-    await page.getByText('Sound', { exact: true }).waitFor();
-    await page.getByText(/Brought the others' secrets into the open: 1 of 4/).waitFor();
+    // The verdict: the stamp, the comic of what really happened, then the sheet with the case made in the room.
+    await page.locator('.verdict-beat').waitFor({ timeout: 8000 });
     const scene = await page.evaluate(() => globalThis.__sounds);
     for (const cue of ['lamp', 'stir', 'point', 'accusation']) assert.ok(scene.includes(cue), `the gathering played ${cue}: ${scene.slice(-30).join(' ')}`);
     const cues = await page.evaluate(() => globalThis.__sounds);
     assert.ok(cues.includes('stamp') && (cues.includes('solved') || cues.includes('failed')), `the verdict has its stamp and its chord: ${cues.slice(-8).join(' ')}`);
+    await page.locator('.comic').waitFor();
+    await page.getByRole('button', { name: 'Skip' }).click();
+    await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+    await page.getByText('Sound', { exact: true }).waitFor();
+    await page.getByText(/Brought the others' secrets into the open: 1 of 4/).waitFor();
     await shot('8-verdict');
     await page.getByRole('button', { name: 'Hear the confession' }).click();
     await page.getByText(/I did it/).waitFor();
@@ -241,7 +271,9 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     // Narrow screen: everything must still fit.
     await page.setViewportSize({ width: 390, height: 780 });
     await page.getByRole('button', { name: 'Start this case over' }).click();
+    await page.getByRole('button', { name: 'Skip' }).click();
     await page.getByRole('button', { name: 'Open the case file' }).first().click();
+    await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
     await shot('9-board-mobile');
     const cards = await page.locator('.mugshot').evaluateAll((els) => els.map((el) => el.getBoundingClientRect()).map((r) => ({ w: r.width, right: r.right })));
     assert.ok(cards.every((r) => r.w >= 120 && r.right <= 391), `suspect cards fit a phone screen: ${JSON.stringify(cards)}`);
@@ -279,10 +311,14 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: /Yes, I accuse/ }).click();
     await page.getByText(/You are out of your mind/).waitFor();
     await page.getByRole('heading', { name: 'Wrong suspect' }).waitFor();
+    // Right or wrong, the comic of what really happened comes before the sheet.
+    await page.locator('.comic').waitFor();
+    await page.getByRole('button', { name: 'Skip' }).click();
     await page.getByText('Collapsed', { exact: true }).waitFor();
     await shot('9f-verdict-mobile');
     // Typed: the right name with nothing behind it. The killer holds out, and after three answers the case rests unproven.
     await page.getByRole('button', { name: 'Start this case over' }).click();
+    await page.getByRole('button', { name: 'Skip' }).click();
     await page.getByRole('button', { name: 'Open the case file' }).first().click();
     await page.getByRole('button', { name: 'Gather the suspects' }).click();
     await page.getByRole('button', { name: 'Bring them in' }).click();
@@ -304,8 +340,11 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await tell('Admit it.');
     await page.getByText('An accusation is not a case. Good evening.').waitFor();
     await page.getByRole('heading', { name: 'Unproven' }).waitFor();
+    await page.locator('.comic').waitFor();
+    await page.getByRole('button', { name: 'Skip' }).click();
     await page.getByText('Circumstantial', { exact: true }).waitFor();
     await page.getByRole('button', { name: 'Start this case over' }).click();
+    await page.getByRole('button', { name: 'Skip' }).click();
     await page.getByRole('button', { name: 'Open the case file' }).first().click();
     await page.getByRole('button', { name: /Mary O'Connell/ }).click();
     await page.getByRole('button', { name: 'Speak instead' }).click(); // the last scene was typed

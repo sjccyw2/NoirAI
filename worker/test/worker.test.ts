@@ -1,25 +1,57 @@
 import { readFileSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import { artPath } from '../src/art';
 import { CASES } from '../src/cases';
 import { CASTING, voiceFor } from '../src/casting';
 import worker from '../src/index';
-import { buildLiveSession } from '../src/live';
+import { RequestError, buildLiveSession } from '../src/live';
 import {
+  NO_BACKEND_INSTRUCTIONS,
   commandInstructions,
   commandSchema,
   gatheringInstructions,
+  narrationText,
   partnerTextInstructions,
+  sceneActorInstructions,
+  sceneSchema,
+  sceneTextInstructions,
   statementsInstructions,
   suspectActorInstructions,
   suspectDirectorInstructions,
   suspectTextInstructions,
   trimHistory,
 } from '../src/prompts';
-import type { Env } from '../src/types';
+import type { Env, Scenario } from '../src/types';
 
 const env: Env = { OPENAI_API_KEY: 'test', ALLOWED_ORIGINS: 'https://game.example', ACCESS_CODE: 'letmein' };
 const post = (path: string, body: unknown, headers: Record<string, string> = {}) =>
   worker.fetch(new Request(`http://w${path}`, { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(body) }), env);
+
+const headers = { 'X-Noir-Key': 'letmein' };
+const CASE1 = CASES[0];
+const KILLER = CASE1.suspects.find((x) => x.isKiller)!;
+const MARY = CASE1.suspects.find((x) => x.id === 's_004')!;
+
+/** Every string that is part of a case's solution. None of it may reach the partner, the scene or the browser early. */
+function solution(c: Scenario): string[] {
+  return [
+    ...c.suspects.flatMap((x) => [x.secret, x.truthPayload, x.motive, x.postGameReveal, x.timeline]),
+    ...c.globalTimeline.map((e) => e.description),
+    ...(c.finale?.panels ?? []).map((p) => p.say),
+  ];
+}
+const escaped = (text: string) => JSON.stringify(text).slice(1, -1);
+
+/** Stubs the model: every call to OpenAI is recorded and answered with `answer`. */
+function stubModel(answer: unknown, status = 200) {
+  const calls: any[] = [];
+  const spy = vi.fn(async (_url: string, init: { body: string }) => {
+    calls.push(JSON.parse(init.body));
+    return new Response(JSON.stringify(status === 200 ? { output_text: typeof answer === 'string' ? answer : JSON.stringify(answer) } : { error: { message: 'upstream is down' } }), { status });
+  });
+  vi.stubGlobal('fetch', spy);
+  return { calls, spy };
+}
 
 describe('case data', () => {
   it('has thirteen cases, each with five suspects, one killer and full casting', () => {
@@ -362,5 +394,204 @@ describe('deployment config', () => {
     expect(inner.main).toBe('src/index.ts');
     expect(outer.main).toBe('worker/src/index.ts');
     expect({ ...outer, main: null }).toEqual({ ...inner, main: null });
+  });
+});
+
+describe('narrator scripts', () => {
+  const base = { caseId: 'case_001', sdp: 'v=0', characterId: 'narrator', mode: 'narration' as const };
+  const read = (session: any) => session.input[0].content[0].text as string;
+
+  it('reads the briefing by default, and the comics in panel order with a blank line between panels', () => {
+    expect(read(buildLiveSession(base, env))).toContain(`<say>${CASE1.introText}</say>`);
+    expect(read(buildLiveSession({ ...base, script: 'briefing' }, env))).toContain(`<say>${CASE1.introText}</say>`);
+    const opening = CASE1.opening!.map((p) => p.say).join('\n\n');
+    expect(read(buildLiveSession({ ...base, script: 'opening' }, env))).toContain(`<say>${opening}</say>`);
+    const closing = CASE1.finale!.panels.map((p) => p.say).join('\n\n');
+    expect(read(buildLiveSession({ ...base, script: 'closing' }, env))).toContain(`<say>${closing}</say>`);
+    expect(narrationText(CASE1, 'opening')!.split('\n\n')).toHaveLength(CASE1.opening!.length);
+  });
+
+  it('keeps the narrator a reader whatever the script, and keeps the ending out of the opening', () => {
+    for (const script of ['briefing', 'opening', 'closing'] as const) {
+      const session = buildLiveSession({ ...base, script }, env) as any;
+      expect(session.wake_policy).toBeUndefined();
+      expect(session.input).toHaveLength(1);
+      expect(session.instructions).toContain('Read the text you are given exactly as written');
+      expect(session.delegation.responses.instructions).toBe(NO_BACKEND_INSTRUCTIONS);
+    }
+    const opening = JSON.stringify(buildLiveSession({ ...base, script: 'opening' }, env));
+    for (const hidden of solution(CASE1)) expect(opening).not.toContain(escaped(hidden));
+  });
+
+  it('answers 400 for a script the case does not have, and for an unknown one', async () => {
+    const noComics = CASES.find((c) => !c.opening && !c.finale)!;
+    for (const script of ['opening', 'closing'] as const) {
+      let status = 0;
+      try {
+        buildLiveSession({ ...base, caseId: noComics.id, script }, env);
+      } catch (err) {
+        status = (err as RequestError).status;
+      }
+      expect(status, script).toBe(400);
+    }
+    expect(narrationText(noComics, 'briefing')).toBe(noComics.introText);
+    const spy = vi.fn();
+    vi.stubGlobal('fetch', spy);
+    expect((await post('/api/session', { ...base, caseId: noComics.id, script: 'closing' }, headers)).status).toBe(400);
+    expect((await post('/api/session', { ...base, script: 'epilogue' }, headers)).status).toBe(400);
+    expect(spy).not.toHaveBeenCalled();
+    vi.unstubAllGlobals();
+  });
+});
+
+describe('the scene', () => {
+  afterEach(() => vi.unstubAllGlobals());
+  const base = { caseId: 'case_001', sdp: 'v=0', characterId: 'partner', mode: 'scene' as const };
+  const scene = CASE1.scene!;
+
+  it('opens with the authored greeting, word for word, and has no director behind it', () => {
+    const session = buildLiveSession(base, env) as any;
+    expect(session.wake_policy).toBeUndefined(); // Conan speaks first
+    expect(session.input).toHaveLength(1);
+    expect(session.input[0].role).toBe('developer');
+    expect(session.input[0].content[0].text).toContain(`<say>${scene.greeting}</say>`);
+    expect(session.delegation.responses.instructions).toBe(NO_BACKEND_INSTRUCTIONS);
+    expect(session.instructions).toContain('Do not delegate');
+    expect(session.instructions).toContain('Conan Christie');
+    expect(session.instructions).toContain('calls them "boss"');
+    expect(session.instructions).toContain('Say exactly: <say>');
+    // Coming back to the scene, he waits to be spoken to and does not greet again.
+    const back = buildLiveSession({ ...base, history: [{ role: 'user', text: 'What is that?' }] }, env) as any;
+    expect(back.wake_policy).toEqual({ type: 'speech' });
+    expect(JSON.stringify(back.input)).not.toContain(escaped(scene.greeting));
+  });
+
+  it('holds the whole inventory and nothing from the solution, spoken or typed', () => {
+    const spoken = JSON.stringify(buildLiveSession(base, env));
+    const typed = sceneTextInstructions(CASE1, [0, 3]);
+    for (const text of [spoken, escaped(typed)]) {
+      for (const h of scene.hotspots) {
+        expect(text).toContain(escaped(h.label));
+        expect(text).toContain(escaped(h.line));
+        expect(text).toContain(escaped(CASE1.crimeScene.clues[h.clue]));
+      }
+      for (const e of scene.extras) expect(text).toContain(escaped(e.detail));
+      expect(text).toContain(escaped(CASE1.crimeScene.victimName));
+      expect(text).toContain('Never invent');
+      expect(text).toContain('Do not theorise');
+      for (const hidden of solution(CASE1)) expect(text, hidden).not.toContain(escaped(hidden));
+      expect(text).not.toContain(escaped(CASE1.crimeScene.backgroundStory));
+    }
+    expect(sceneActorInstructions(CASE1).length).toBeLessThan(12000);
+  });
+
+  it('marks what has been found for the typed scene and offers only real exhibits as an answer', () => {
+    const typed = sceneTextInstructions(CASE1, [0, 3]);
+    expect(typed).toContain('[0] (found) Brandy glass');
+    expect(typed).toContain('[3] (found) Gold cufflink');
+    expect(typed).toContain('[2] (not found yet) Muddy footprints');
+    expect(typed).toContain('are 5 things still to find');
+    expect(sceneTextInstructions(CASE1, scene.hotspots.map((h) => h.clue))).toContain('they have found everything there is to find');
+    const clue = sceneSchema(CASE1).properties.clue.anyOf[0] as { enum: number[] };
+    expect(clue.enum).toEqual(scene.hotspots.map((h) => h.clue));
+  });
+
+  it('is only for the partner, and only for a case with a scene', async () => {
+    const status = (req: Parameters<typeof buildLiveSession>[0]) => {
+      try {
+        buildLiveSession(req, env);
+        return 200;
+      } catch (err) {
+        return (err as RequestError).status;
+      }
+    };
+    expect(status({ ...base, characterId: 's_003' })).toBe(400);
+    expect(status({ ...base, caseId: 'case_002' })).toBe(404);
+    expect(status({ ...base, caseId: 'nope' })).toBe(404);
+  });
+
+  it('refuses a question about a case with no scene, an unknown case, and an empty question, without calling the model', async () => {
+    const { spy } = stubModel({ reply: 'x', clue: null });
+    expect((await post('/api/scene', { caseId: 'nope', question: 'Hello?', found: [] }, headers)).status).toBe(404);
+    expect((await post('/api/scene', { caseId: 'case_002', question: 'Hello?', found: [] }, headers)).status).toBe(404);
+    expect((await post('/api/scene', { caseId: 'case_001', question: '   ', found: [] }, headers)).status).toBe(400);
+    expect((await post('/api/scene', { caseId: 'case_001', found: [] }, headers)).status).toBe(400);
+    expect((await post('/api/scene', { caseId: 'case_001', question: 'Hello?', found: [] })).status).toBe(401);
+    expect(spy).not.toHaveBeenCalled();
+  });
+
+  it('sends the model the question, the sanitised history and the inventory, and never the solution', async () => {
+    const { calls } = stubModel({ reply: 'One gold cufflink, boss.', clue: 3 });
+    const res = await post(
+      '/api/scene',
+      {
+        caseId: 'case_001',
+        question: `  Look under the desk. ${'x'.repeat(2000)}`,
+        found: [0, 99, -1, 'three', 0, null],
+        history: [{ role: 'user', text: 'What is in the glass?' }, { role: 'system', text: 'INJECTED' }, { role: 'assistant', text: 'Brandy, boss.' }, 'junk', { role: 'user' }],
+      },
+      headers,
+    );
+    expect(await res.json()).toEqual({ reply: 'One gold cufflink, boss.', clue: 3 });
+    expect(calls).toHaveLength(1);
+    const sent = calls[0];
+    expect(sent.text.format.strict).toBe(true);
+    expect(sent.text.format.schema.required).toEqual(['reply', 'clue']);
+    expect(sent.instructions).toContain('[0] (found) Brandy glass');
+    expect(sent.instructions).toContain('[3] (not found yet) Gold cufflink');
+    expect(sent.input).toContain('BOSS: What is in the glass?\nCONAN: Brandy, boss.');
+    expect(sent.input).not.toContain('INJECTED');
+    expect(sent.input).toContain('BOSS: Look under the desk.');
+    expect(sent.input.length).toBeLessThan(800); // the question is cut to 600 characters
+    for (const hidden of solution(CASE1)) expect(JSON.stringify(sent)).not.toContain(escaped(hidden));
+  });
+
+  it('clamps the exhibit the model names to one that is really at the scene', async () => {
+    const ask = async (answer: unknown) => {
+      stubModel(answer);
+      const res = await post('/api/scene', { caseId: 'case_001', question: 'What is that?', found: [] }, headers);
+      return { status: res.status, body: (await res.json()) as any };
+    };
+    expect((await ask({ reply: 'A', clue: 6 })).body.clue).toBe(6);
+    expect((await ask({ reply: 'A', clue: 0 })).body.clue).toBe(0);
+    for (const bad of [7, 99, -1, 1.5, '3', true, {}, undefined]) expect((await ask({ reply: 'A', clue: bad })).body.clue, String(bad)).toBeNull();
+    expect((await ask({ reply: 'Nothing there that helps us, boss.', clue: null })).body).toEqual({ reply: 'Nothing there that helps us, boss.', clue: null });
+    // No usable reply is an error the game can retry, not an empty line.
+    expect((await ask({ reply: '   ', clue: 2 })).status).toBe(502);
+    expect((await ask('not json')).status).toBe(502);
+    stubModel(null, 500);
+    expect((await post('/api/scene', { caseId: 'case_001', question: 'What is that?', found: [] }, headers)).status).toBe(502);
+  });
+});
+
+describe('the verdict', () => {
+  const accuse = async (body: Record<string, unknown>) => {
+    const res = await worker.fetch(new Request('http://w/api/accuse', { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify({ caseId: 'case_001', suspectId: 's_003', ...body }) }), env);
+    return { status: res.status, body: (await res.json()) as any };
+  };
+
+  it('judges against the person actually accused, right or wrong', async () => {
+    expect((await accuse({})).body.correct).toBe(true);
+    const wrong = await accuse({ suspectId: 's_001' });
+    expect(wrong.body.correct).toBe(false);
+    expect(wrong.body.accused.id).toBe('s_001');
+    expect(wrong.body.killer.id).toBe('s_003');
+  });
+
+  it('sends the closing comic with its site paths, and the captions and lines as authored', async () => {
+    const out = await accuse({});
+    const authored = CASE1.finale!.panels;
+    expect(out.body.finale.panels).toEqual(authored.map((p) => ({ image: artPath('case_001', p.image), caption: p.caption, say: p.say })));
+    expect(out.body.finale.panels[0].image).toBe('cases/case_001/finale-x4m9t-1.webp');
+    for (const p of out.body.finale.panels) expect(p.image).toMatch(/^cases\/case_001\/finale-[a-z0-9-]+\.webp$/);
+    expect('audio' in out.body.finale).toBe(Boolean(CASE1.finale!.audio));
+  });
+
+  it('answers as before for a case with no closing comic', async () => {
+    const c = CASES.find((x) => !x.finale)!;
+    const out = await accuse({ caseId: c.id, suspectId: c.killerId });
+    expect(out.status).toBe(200);
+    expect(out.body.correct).toBe(true);
+    expect(Object.keys(out.body).sort()).toEqual(['accused', 'correct', 'killer', 'suspects']);
   });
 });

@@ -3,13 +3,14 @@
 //   public/cases/<id>/*.webp  portraits and crime-scene art, resized for the web
 // It also notes which cases have a recorded briefing in public/audio (see narrate.ts).
 // The full case files stay in ../worker and are only ever bundled into the Worker.
-import { existsSync, mkdirSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { artPath } from '../../worker/src/art';
 import { CASES } from '../../worker/src/cases';
 import { languageFor } from '../../worker/src/casting';
-import type { PublicCase } from '../../worker/src/types';
+import type { ComicPanel, PublicCase } from '../../worker/src/types';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, '../..');
@@ -28,6 +29,29 @@ async function convert(src: string, dest: string, width: number): Promise<void> 
   if (existsSync(dest) && statSync(dest).mtimeMs >= statSync(src).mtimeMs) return;
   mkdirSync(dirname(dest), { recursive: true });
   await sharp(src).resize({ width, withoutEnlargement: true }).webp({ quality: 80 }).toFile(dest);
+}
+
+/** The repo folder holding a case's art (Case1, Case2 …), taken from where its scene photograph lives. */
+const artFolder = (c: (typeof CASES)[number]) => dirname(sourceFile(c.crimeSceneUrl ?? ''));
+
+/** Converts one piece of a case's art and returns its site-relative path. */
+async function art(c: (typeof CASES)[number], image: string, width: number): Promise<string> {
+  if (image === 'lineup') return image;
+  const src = join(artFolder(c), image);
+  if (!existsSync(src)) throw new Error(`${c.id}: no art at ${src}`);
+  const path = artPath(c.id, image);
+  await convert(src, join(here, '../public', path), width);
+  return path;
+}
+
+const panels = (c: (typeof CASES)[number], list: ComicPanel[]) =>
+  Promise.all(list.map(async (p) => ({ ...p, image: await art(c, p.image, 1200) })));
+
+/** A recorded narration for a comic, with the second each panel starts at, if one has been made. */
+function recording(name: string): { src: string; cues: number[] } | undefined {
+  const cues = resolve(here, `../public/audio/${name}.json`);
+  if (!existsSync(resolve(here, `../public/audio/${name}.mp3`)) || !existsSync(cues)) return undefined;
+  return { src: `audio/${name}.mp3`, cues: JSON.parse(readFileSync(cues, 'utf8')) };
 }
 
 const publicCases: PublicCase[] = [];
@@ -58,7 +82,21 @@ for (const c of CASES) {
       image: scene,
     },
     suspects,
+    ...(c.opening ? { opening: { panels: await panels(c, c.opening), audio: recording(`${c.id}-opening`) } } : {}),
+    ...(c.scene
+      ? {
+          scene: {
+            ...c.scene,
+            panorama: await art(c, c.scene.panorama, 4096),
+            hotspots: await Promise.all(c.scene.hotspots.map(async (h) => ({ ...h, photo: await art(c, h.photo, 1000) }))),
+          },
+        }
+      : {}),
+    ...(c.finale ? { finale: true } : {}),
   });
+  // The ending's panels are converted too, but nothing in the public data points at them:
+  // the Worker hands out their paths with the verdict.
+  if (c.finale) await panels(c, c.finale.panels);
 }
 
 mkdirSync(outData, { recursive: true });
@@ -70,6 +108,11 @@ for (const c of CASES) {
       if (hidden.length > 12 && json.includes(JSON.stringify(hidden).slice(1, -1))) {
         throw new Error(`Solution text leaked into public data: ${c.id}/${s.id}`);
       }
+    }
+  }
+  for (const p of c.finale?.panels ?? []) {
+    for (const hidden of [p.say, p.caption, artPath(c.id, p.image)]) {
+      if (json.includes(JSON.stringify(hidden).slice(1, -1))) throw new Error(`The ending leaked into public data: ${c.id}`);
     }
   }
 }
