@@ -1,0 +1,75 @@
+{
+  "note": "Source prompts and settings for the Case 8 scene walk: the 360° panorama (Case8/scene/panorama.png) and the five close-up evidence photographs (clue-1.png … clue-5.png, one per exhibit, in the order of crimeScene.clues). Regenerate with `CASE=case_008 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` (needs an OpenAI key with image access; behind a proxy that holds the key, NODE_USE_ENV_PROXY=1). The panorama prompt is sent to the image edit endpoint with Case8/Crimescene.png as the reference, at 3840x1920, quality high; the script evens out the left-right join and resizes to 4096x2048. There is no guard step and no retouch for this case. Each close-up is an edit of a detail reprojected from the finished panorama (its `view`), so the objects and the light match the room. Hotspot yaw/pitch in worker/src/cases/case_008.ts were measured by hand on the finished panorama with the degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the clue views and the hotspots have to be measured again. Fair-play rules the prompts enforce: the Sheriff sits facing the door with his back to the window and one empty chair pushed back behind him; the only face-up loose card is the ace of spades; one deck, one crumpled paper, one reticule; no weapon to be seen (the Derringer is hidden inside the reticule, as the exhibit says, and only its close-up shows it); no blood and no wound drawn, in the panorama or in the close-up of the Sheriff's back (the first panorama prompt asked for a scorched hole in his waistcoat and was refused by the image service's safety system, so the body is kept exactly as the case's scene photograph has it and Conan's line alone carries the powder burns); no lettering (the reference photograph's WANTED posters are left out).",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case8/scene",
+  "reference": "Case8/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: the private poker room above the Gem Saloon, Deadwood, Dakota Territory, 1870, at night, in exactly the same richly detailed, photoreal painted look as the reference picture: walls of dark timber planks, a wide plank floor, crimson velvet curtains with gold fringe, brass wall sconces with small glass oil lamps, a brass chandelier with frosted glass shades, a round poker table topped with green baize, warm amber lamplight and a thin haze of gunsmoke in the air. The camera stands in the middle of the room at eye height, one step back from the poker table. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the plank ceiling with its beams, the bottom edge is the plank floor. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image. The room is a plain rectangular box, not a round room: four flat walls that meet in four square corners, a flat ceiling with straight parallel beams, and a floor of straight parallel boards. In this projection the line where each flat wall meets the floor therefore sags lowest at the middle of that wall and rises towards the horizon at each corner, and the line where it meets the ceiling does the opposite, so that the four corners show as four clear vertical lines; the straight floorboards fan out towards two opposite points on the horizon. Looked at through a normal camera in any direction, every wall, board, beam and door edge must come out straight.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the window wall. One tall window with crimson velvet curtains tied back and one casement standing open, as in the reference; outside there is nothing but blue-black night sky, no shapes, figures or lights. Just in front of the window sill, directly behind the man's own chair, stands one more empty wooden spindle-back chair, pushed well back from the table and left a little askew, with a clear stretch of floor between it and his chair; its back is seen against the window, above and beside his shoulders. In front of it, at the far side of the round poker table, the same man as in the reference (about forty, thick dark brown hair, cream shirt, dark red paisley brocade waistcoat) sits in his own wooden chair with his back to the window, facing the camera, slumped forward over the green baize with his head down on his left forearm, dead, exactly as the reference shows him; no blood, no wound. His right hand lies flat on a fan of five face-up playing cards: the ten, jack, queen, king and ace of spades. The round table with its green baize and polished wooden rim fills the lower centre of the image, its near edge close to the camera. In the middle of the table: a heap of poker chips and coins and a brass oil lamp with a glass chimney, burning.\n- On the table, about 30 degrees left of centre, well below the horizon: one single playing card lying face up by itself on the bare green baize, the ace of spades, with one corner bent upwards and a grey smudge on that corner.\n- On the table, about 30 degrees right of centre, well below the horizon: the deck of cards, one single stack of face-down cards, slightly spread, by itself on the bare green baize.\n- About 60 degrees left: against the wall to the left of the window stands an empty wooden chair, and hanging from its top rail by a red cord strap is a small lady's reticule of deep red beaded fabric with swags of red beads and a brass clasp frame, the same bag as in the reference; its clasp is bent out of shape and does not quite shut, and the bag hangs heavy, as if something small and solid is inside it. Unlike the reference, nothing sticks out of the bag: whatever is in it is hidden.\n- Left quarter of the image (90 degrees to the left): the left wall of dark timber planks with two brass wall sconces and nothing else.\n- About 60 degrees right, on the floor: one small crumpled ball of cream paper lying by itself on the bare dark floorboards a little way from the table, well below the horizon.\n- Right quarter of the image (90 degrees to the right): the right wall of dark timber planks with a brass wall sconce, and against it a low wooden sideboard with two whiskey bottles and a tray of small glasses.\n- About 140 degrees to the right (behind the camera, to its right): the room's single door, in the wall opposite the window: a heavy plain plank door with iron hinges and a brass knob, firmly closed.\n- Far left and far right edges (directly behind the camera): plain timber plank wall with one brass wall sconce.\nTwo more empty wooden chairs stand at the left and right sides of the table, pushed back a little, as their players left them.\n\nStrict rules: no people other than the dead man at the table. The ace of spades is the only loose card lying face up; any other loose cards on the table lie face down. Exactly one deck, exactly one crumpled paper, exactly one reticule. No gun, knife or other weapon to be seen anywhere in the room. Only one door and only one window. No blood, no wound, nothing violent. No mirrors, no portraits, no posters, no notices, no signs, no clock. No hat on the table. No legible writing or lettering anywhere."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken at the crime scene shown in the reference image, which is a detail of the same room: the private poker room above the Gem Saloon, Deadwood, 1870, at night, lit by warm oil lamps. Keep exactly the same objects, materials, warm amber palette, richly detailed painted photoreal finish and lighting as the reference: dark timber, green baize, crimson velvet, brass. Framed square, close, as a detective would look at the thing, with shallow depth of field. No text overlays, captions, labels, evidence markers, rulers or numbers.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -60,
+          "pitch": -15,
+          "fov": 30
+        },
+        "prompt": "Subject: the small lady's reticule of deep red beaded fabric, with swags of red beads, hanging by its red cord strap from the top rail of the wooden chair. Its brass clasp frame is bent out of shape and gapes half open, and inside the bag, half hidden in the mouth of it, lies a tiny antique Derringer pocket pistol, as in the case's original scene picture: we see its walnut grip and a little dark steel. A still life of an object: no hands, no people, no lettering."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": 30,
+          "pitch": -35,
+          "fov": 30
+        },
+        "prompt": "Subject: the deck of playing cards lying face down on the green baize of the poker table: one slightly spread stack of worn 1870s cards showing only their plain patterned backs, with a few poker chips out of focus beside it. Every card in the picture is face down: no card faces, no pips, no numbers. No hands, no people, no lettering."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 0,
+          "pitch": -18,
+          "fov": 40
+        },
+        "prompt": "Subject: the Sheriff slumped forward over the poker table, seen from the same side as the reference: the back and shoulders of his dark red paisley brocade waistcoat and the back of his dark-haired head in the foreground, and behind him, in focus too, the empty wooden chair that stands pushed back between his chair and the window. Only his back, his shoulders and the back of his head are in frame, not his face. No blood, no wound, nothing violent, no weapon, no other person, no lettering."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -30,
+          "pitch": -35,
+          "fov": 28
+        },
+        "prompt": "Subject: one single playing card lying face up by itself on the green baize of the poker table: the ace of spades, an old worn 1870s card with one large black spade in the middle. One corner of the card is slightly bent upwards and that corner carries a grey smudge, like a thumb mark. No other face-up card in the picture, no hands, no people. Apart from the small index on the card itself there is no lettering."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 60,
+          "pitch": -45,
+          "fov": 28
+        },
+        "prompt": "Subject: one crumpled sheet of cream paper lying by itself on the dark floorboards, crushed and half opened out again: an official-looking handwritten document with lines of faded brown ink script that are too small and blurred to read. At the bottom, where a signature would be, there is only one single large, shaky, handwritten capital letter J. That letter J is the only mark in the picture that can be read. Nothing else on the floor, no feet, no people."
+      }
+    ]
+  }
+}

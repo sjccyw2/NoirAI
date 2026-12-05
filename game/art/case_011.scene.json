@@ -1,0 +1,101 @@
+{
+  "note": "Source prompts and settings for the Case 11 scene walk: the 360° panorama (Case11/scene/panorama.png) and the close-up evidence photographs (clue-<clue index + 1>.png). Made with `CASE=case_011 npx tsx scripts/scene-art.ts panorama | clues [n …] | check`. The reference is the case's own scene picture, Case11/Crimescene.jpeg (a JPEG, not a PNG; the script converts it). The look is that picture's hand-inked Hong Kong crime comic, not a photograph. Eight of the eleven exhibits have a hotspot: 0 broken XO bottle, 1 fuse box (seen through the open door, in the corridor), 2 pistol at the dead man's belt, 3 blood-stained IOU, 4 waiter's apron with the screwdriver, 5 the seating (the round table itself), 8 briefcase, 9 wine glass. Exhibits 6 and 7 are the forensic examiner's findings and exhibit 10 is in the staff changing room: none of them is a thing in this room, so they have no hotspot. Rules the prompts enforce: no legible writing in any script (the reference has readable Chinese signs; the prompts replace them with a carved dragon and with blank neon shapes); the body as the reference has it but with no wound and no gore; one bottle, one stemmed glass, one pistol.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case11/scene",
+  "reference": "Case11/Crimescene.jpeg",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: the private VIP dining room of a Cantonese seafood restaurant in Tsim Sha Tsui, Hong Kong, 1988, on a rainy night, in exactly the same hand-inked crime-comic look as the reference picture: bold black ink outlines, heavy black shadows with hatching, flat saturated colour; a crimson red tablecloth, dark wood panelling, teal walls, and magenta, violet and cyan neon light coming in through rain-streaked windows. The camera stands in the middle of the room at eye height, beside the round banquet table. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the ceiling of dark square tiles, the bottom edge is the dark red carpet. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the big round banquet table with its crimson tablecloth, one step in front of the camera and seen from above at an angle, laid with a wooden lazy Susan, bamboo steamers, a roast goose on a plate, dishes of food, small white handle-less teacups, a white teapot and chopsticks. Exactly five dark wooden chairs stand round the table: the dead man's at the far side, one close on each side of him, one at the near side of the table just below the camera with its back to us, and one at the left side of the table nearest the door. The four other chairs are empty. In the high-backed chair at the far side of the table, in front of the far wall, the same man as in the reference (fifties, slicked-back dark hair, black suit, white shirt) sits slumped back, head tipped back against the chair, eyes closed, dead. There is a dark red stain on his shirt collar and chest, but no visible wound, no glass in his neck, no gore. His chair is pushed back a little from the table and his jacket has fallen open, so that a black pistol is plainly seen, holstered at his belt on his hip, untouched. Behind him the far wall: dark wood wainscot below, teal wall above, and a long framed horizontal plaque carved with a golden dragon and with no characters on it at all.\n- On the table left of centre, in front of the empty chair on the dead man's right hand: one broken brandy bottle, the broken-off neck and shoulders of a squat brown cognac bottle lying on its side with a jagged edge, a dark red smear on its neck, and brown glass shards scattered on the tablecloth round it. Its label is blank.\n- On the table right of centre, at the place in front of the empty chair on the dead man's left hand: one single stemmed wine glass, nearly full of red wine, with a bright red lipstick print on its rim.\n- Left of the table, on the carpet (about 45 degrees to the left, well below the horizon): one small crumpled slip of pale paper, blotched with a dark red stain, lying alone on the carpet.\n- Left quarter of the image (about 100 to 120 degrees to the left): the side wall with the room's door standing wide open onto a dim service corridor. On the corridor wall facing the doorway, clearly seen through it at eye height, a grey metal electrical fuse box with its cover hanging open.\n- Right of centre (40 to 100 degrees to the right): the window wall. Big windows in dark Chinese lattice frames, rain running down the glass, and outside the blurred night street: glowing neon shapes in magenta, violet and cyan, wet road, a double-decker bus. Under the windows, at about 65 degrees to the right, a low dark lacquered sideboard, and standing on it one brown leather briefcase, half open, with a sheaf of typed papers showing inside.\n- Right rear (about 130 degrees to the right): a steel serving trolley standing against the wall, and draped over its handle a waiter's white apron with a front pocket; the bright yellow handle of a brand-new screwdriver sticks up out of the pocket.\n- Far left and far right edges (directly behind the camera): plain dark wood panelled wall with one red paper lantern wall lamp.\n\nStrict rules: the broken brandy bottle is the only bottle anywhere in the room; no second bottle, decanter or jug. The stemmed wine glass is the only stemmed glass; every other drinking vessel is a small white handle-less teacup. Only one pistol; no other weapon of any kind, no knife, no cleaver. No people other than the dead man in his chair; nobody in the corridor and no figures outside the window. No gore. No readable writing anywhere, in any script: no Chinese characters, no letters, no numbers, no logos. The neon signs outside are plain glowing tubes, rectangles and abstract strokes that cannot be read; the plaque carries only the carved dragon; the papers show only blurred grey lines."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Close-up evidence picture taken at the crime scene shown in the reference image, which is a detail of the same room: the VIP dining room of a Cantonese seafood restaurant in Hong Kong, 1988, at night. Keep exactly the same hand-inked crime-comic drawing style as the reference: bold black ink outlines, heavy black shadows with hatching, flat saturated colour, crimson red, dark wood, teal, magenta and cyan neon light. Keep the same objects, colours and lighting as the reference. Framed square, close, as a detective would photograph the thing. No text overlays, captions, labels, evidence markers, rulers or numbers. No readable writing anywhere, in any script: no Chinese characters, no letters, no numbers.",
+    "clues": []
+  },
+  "guard": {
+    "what": "The model drew the brandy bottle whole, as the reference picture has it. The exhibit is a broken bottle with blood on its neck, so the bottle was repainted as the broken-off top half.",
+    "reference": "Case11/Crimescene.jpeg",
+    "box": [
+      1001,
+      1255,
+      1547,
+      1619
+    ],
+    "size": "1536x1024",
+    "quality": "high",
+    "mask": [
+      [
+        400,
+        340
+      ],
+      [
+        440,
+        300
+      ],
+      [
+        505,
+        262
+      ],
+      [
+        640,
+        258
+      ],
+      [
+        940,
+        298
+      ],
+      [
+        1065,
+        418
+      ],
+      [
+        1310,
+        465
+      ],
+      [
+        1372,
+        520
+      ],
+      [
+        1368,
+        612
+      ],
+      [
+        1255,
+        652
+      ],
+      [
+        1040,
+        638
+      ],
+      [
+        840,
+        694
+      ],
+      [
+        550,
+        630
+      ],
+      [
+        410,
+        515
+      ]
+    ],
+    "feather": 7,
+    "prompt": "Edit the first image, a detail of a hand-inked comic-book picture of a restaurant table with a crimson tablecloth. Replace the whole brown bottle lying on the table with a broken one. Only the top half of the bottle is left: the neck and the shoulders, ending in a jagged, splintered broken edge where the body of the bottle has been smashed off. It lies on its side in the same place, with the neck pointing the same way (to the right) and the mouth of the bottle exactly where it is now. There is a dark red smear of blood on the neck. No label at all and no writing of any kind. Where the lower half of the bottle and its label used to be there is now only the crimson tablecloth, with two or three more small brown glass shards on it. Keep everything else in the first image exactly as it is, line for line: the tablecloth, the plates, the cups, the chopsticks, the other shards, the lazy Susan, and the same ink outlines, colours and lighting. The second image shows the room this detail comes from, for its drawing style only: copy nothing else from it, and in particular not its bottle and not its lettering. No text."
+  }
+}

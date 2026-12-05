@@ -1,0 +1,90 @@
+{
+  "note": "Source prompts for the Case 2 motion-comic panels (cold open and closing comic). Regenerate with `COMIC=case_002 npx tsx scripts/comic-art.ts [name …]` (needs an OpenAI key with image access). `refs` are reference pictures, relative to the repo root, sent with the prompt to the image edit endpoint so faces and rooms stay the same. Words in {braces} are filled in from `shared`. The look is the painted cyberpunk look of Case2/Crimescene.png, which every panel takes as a reference. Order matters: 02-renzo and 05-found are references for the closing comic, and j706s-1 is the reference for Seven's clothes and build in j706s-3 and j706s-5, so those must exist in Case2/ before the panels that use them are made. Image generation is not repeatable: a rerun gives a new take of the same picture, so look at it before committing it (Seven's face against its portrait, hands, one mug, no lettering). Fair-play rules the prompts enforce: the cold open shows no suspect and no android; wherever the desk is seen there is at most one mug (upright and steaming while Renzo is alive, spilled once he is dead) and no canister, papers or notebooks; the data shard is seen only in Dr. Core's hand in j706s-4; nothing gory.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a semi-realistic, painterly digital illustration, cinematic cyberpunk concept art, in exactly the look of the reference picture of the bunker: deep navy and indigo shadows, magenta and violet neon glow from the rainy city, cyan-teal light from holograms, soft bloom on every light, smooth painted surfaces with fine detail, believable faces and hands. Not a photograph, not a cartoon, not anime, no outlines.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dark and empty (floor, desk front or shadow): no face, no hand and no important object down there. No text, lettering, numbers, glyphs that read as words, signs, captions, speech bubbles, borders, panel frames or watermark anywhere in the image; any screen or hologram shows only tiny abstract dots and dashes.",
+    "room": "The room is Renzo Viper's penthouse bunker from the reference picture of the bunker: tall armoured windows with dark frames, streaked with rain, and far below them the neon skyline of Neo-Tokyo in magenta, violet and blue under storm clouds; dark gunmetal wall plating; a long dark slate-topped desk along the window; one or two translucent teal holographic panels floating above the desk; black cables hanging from the ceiling; one tall black high-backed command chair.",
+    "renzo": "Renzo Viper is the man from the reference picture of the bunker: a lean man in his fifties with a lined, hollow-cheeked face, a strong straight nose, dark hair slicked straight back from a high forehead, clean-shaven, wearing a dark navy button-up shirt and dark trousers, with a small chrome neural port set into his temple.",
+    "seven": "Unit 734, called Seven, is exactly the android in the reference portrait of the bald pale figure: a perfectly smooth, hairless head, pale grey-white synthetic skin with a faint fine texture, calm, symmetrical, androgynous features, pale silver-grey eyes, a neck of exposed black mechanical segments, pale grey synthetic hands, and a dark charcoal high-collared tunic that fastens across the chest, edged with thin teal piping, with one round silver button.",
+    "ava": "Dr. Ava Core is exactly the woman in the reference portrait of the tired woman in a lab coat: late thirties, a pale drawn face with dark circles under light grey-blue eyes, dark brown hair pulled back into a messy bun with loose strands falling round her face, and a crumpled, stained pale grey lab coat over a grey-green collared shirt.",
+    "mug": "one plain metal coffee mug",
+    "onlymug": "That mug is the only cup in the whole picture: no second cup, glass, bottle, flask, thermos, canister or cylinder. No loose papers, books or folders."
+  },
+  "panels": {
+    "01-spire": {
+      "out": "Case2/open/01-spire.png",
+      "refs": [
+        "Case2/Crimescene.png"
+      ],
+      "prompt": "Use the reference picture only for its colours and painted finish; do not show the room or the man from it. A new picture: the skyline of Neo-Tokyo in the year 2099, at night, in pouring rain, seen from the air at the height of the rooftops. In the very centre of the picture one immense tower, the Shinjuku Spire, rises far above every other building: a slim, sheer spire of black glass and steel with thin lines of cold light running up it, its top third standing clear of the rest of the city against heavy storm clouds, and a small band of lit windows at its very top. Around its foot and filling the middle distance, a dense forest of lesser towers glowing magenta, violet, pink and cyan through the rain and mist. Long streaks of rain fall across the whole picture. Any neon signs are distant, blurred strokes of colour with no characters on them. No people, no vehicles close to us. The lower part of the picture is dark, wet rooftops in shadow and drifting mist. {style} {frame}"
+    },
+    "02-renzo": {
+      "out": "Case2/open/02-renzo.png",
+      "refs": [
+        "Case2/Crimescene.png"
+      ],
+      "prompt": "The same room and the same man as the reference picture, but earlier that night, and he is alive and well. {room} {renzo} He sits upright in his command chair in the middle of the picture, turned to face us, leaning a little forward, both hands raised to work a floating teal holographic panel that hangs in the air in front of his chest; his eyes are open, sharp and intent, looking at his work just past the camera, with the faint, tight, satisfied smile of a brilliant man close to finishing. His whole face is clearly seen, lit teal by the hologram. Nothing is plugged into his head: no cables on him, no sparks. Behind him the rain-streaked window and the neon city. On the desk beside him stands {mug}, upright, with a thread of steam rising from it. {onlymug} No other person in the room. We see him from in front at chest height, from the knees up; the dark floor and the dark base of the chair fill the bottom of the picture. {style} {frame}"
+    },
+    "03-lockdown": {
+      "out": "Case2/open/03-lockdown.png",
+      "refs": [
+        "Case2/Crimescene.png"
+      ],
+      "prompt": "Use the reference picture only for its colours and painted finish; do not show the room or the man from it. A new picture: the short corridor outside the penthouse bunker at the top of a corporate tower in Neo-Tokyo, 2099, in lockdown. In the middle of the picture, at the end of the corridor, one massive sealed steel blast door, shut tight: thick layered plates, heavy locking bolts driven home all round its edge, and one thin bar of red light glowing across its middle. Red warning lamps glow steadily on the wall at either side of it and their light lies along the dark gunmetal wall plating and the polished floor. A thin fan of red sensor beams crosses the corridor in front of the door. The corridor is completely empty: no people, no guard, no robot, no weapon. The door carries no number, no sign and no lettering. The lower part of the picture is the dark polished floor with a faint red reflection. {style} {frame}"
+    },
+    "05-found": {
+      "out": "Case2/open/05-found.png",
+      "refs": [
+        "Case2/Crimescene.png"
+      ],
+      "prompt": "The reference picture recomposed as an upright picture: the same room, the same man, the same moment. {room} {renzo} He sits slumped back in the command chair in the middle of the picture, turned three-quarters towards us, head tilted against the headrest, eyes closed, face slack, arms lying on the armrests, motionless: dead. A small chrome neural jack is plugged into his temple and throws off a few small blue-white electric sparks; a bundle of black cables runs from the back of his head up towards the ceiling. On the desk beside him {mug} lies on its side with a small dark puddle of spilled coffee. {onlymug} No blood, no wound, no burn, nothing gory; no weapon. No other person and no android anywhere. The lower part of the picture is the dark floor and the dark base of the chair. {style} {frame}"
+    },
+    "j706s-1": {
+      "out": "Case2/finale/j706s-1.png",
+      "refs": [
+        "Case2/Unit734(Seven).png",
+        "Case2/open/02-renzo.png",
+        "Case2/Crimescene.png"
+      ],
+      "prompt": "Three reference pictures: the portrait of the bald pale android is Unit 734, called Seven; the second shows Renzo Viper alive in his command chair in his bunker; the third shows the same bunker. Keep the android's face exactly as in its portrait. The scene: {room} {renzo} He sits in the command chair left of centre, seen in three-quarter view, alive and concentrating, eyes open and fixed on a teal holographic panel floating in front of him, one hand raised to it. He has just jacked in: one thin black cable is plugged into the chrome port at his temple and runs back over the headrest towards the ceiling; no sparks. {seven} Seven stands just behind his right shoulder, right of centre and a little higher in the frame, upright and perfectly still, hands folded in front of it, its face turned towards us in the teal light and clearly seen, expressionless, its silver eyes looking down at the back of the man's head. Only these two figures. No cup on show. The lower part of the picture is the dark floor and the base of the chair. {style} {frame}"
+    },
+    "j706s-2": {
+      "out": "Case2/finale/j706s-2.png",
+      "refs": [
+        "Case2/Unit734(Seven).png",
+        "Case2/Crimescene.png"
+      ],
+      "prompt": "Two reference pictures: the portrait of the bald pale android is Unit 734, called Seven, and its face must be exactly that face; the second shows the bunker, for the colours and the painted finish only (the man and the desk are not in this picture). {seven} Seven stands alone in a dim corner of the bunker, in the middle of the picture, seen from the waist up, turned a little to one side. It has raised its right hand in front of its chest and looks down at its own open palm, the pale synthetic fingers slightly spread and not quite steady, as if seeing the hand for the first time. On the usually blank face there is the smallest crack of fear: the brows drawn a little together, the eyes wide, the lips just parted. Cold teal light from one side, a faint red glow from the other; plain dark gunmetal wall plating behind it, out of focus. One hand raised, the other at its side; five fingers on each. No one else, no screen, no cup. The lower part of the picture is shadow. {style} {frame}"
+    },
+    "j706s-3": {
+      "out": "Case2/finale/j706s-3.png",
+      "refs": [
+        "Case2/Unit734(Seven).png",
+        "Case2/finale/j706s-1.png",
+        "Case2/Crimescene.png"
+      ],
+      "prompt": "Three reference pictures: the portrait of the bald pale android is Unit 734, called Seven; the second shows Seven standing behind Renzo Viper in his command chair; the third shows the bunker. Keep the android's face exactly as in its portrait. The scene, a moment later, tense and silent: {room} We look at the command chair from the side and a little behind. {seven} Seven stands close behind the tall back of the chair, in the middle of the picture, seen from the waist up, its face clearly seen in three-quarter view, calm and set, its silver eyes glowing faintly. With its right hand it holds a thin black data cable plugged into a small port just behind its own ear; the cable runs in a short curve from Seven's head into the cable bundle at the back of the chair's headrest, and a bright pulse of blue-white light travels along it. {renzo} He is in the chair, lower in the frame and partly hidden by its high back, seen in profile: head pressed back against the headrest, eyes shut tight, hands gripping the armrests, a small burst of blue-white sparks at the chrome jack at his temple. The holographic panels above the desk have turned from teal to red. No blood, no wound, no burn, nothing gory. Only these two figures. The lower part of the picture is the dark base of the chair and the floor. {style} {frame}"
+    },
+    "j706s-4": {
+      "out": "Case2/finale/j706s-4.png",
+      "refs": [
+        "Case2/Dr.AvaCore.png",
+        "Case2/open/05-found.png",
+        "Case2/Crimescene.png"
+      ],
+      "prompt": "Three reference pictures: the portrait of the tired woman in a lab coat is Dr. Ava Core; the second shows Renzo Viper dead in his command chair; the third shows the same bunker. Keep her face exactly as in her portrait. The scene, inside the bunker: {ava} She has just climbed in through a low square service hatch that stands open in the wall plating behind her, and has stopped dead, standing right of centre in the nearer part of the room, seen from the knees up. She clutches two battered paper notebooks tight against her chest with her left arm, and in her right hand, held low, a small flat hexagonal data shard that glows teal. Her body is already turning to run, but her face, in three-quarter view, is turned towards the chair, her wide frightened eyes fixed on the dead man. {room} {renzo} He is in the command chair left of centre and further back, slumped, head tilted against the headrest, eyes closed, motionless, with a few small blue-white sparks at the jack at his temple. No blood, no wound. Only these two people, and no android. No cup on show. The lower part of the picture is the dark floor in shadow. {style} {frame}"
+    },
+    "j706s-5": {
+      "out": "Case2/finale/j706s-5.png",
+      "refs": [
+        "Case2/Unit734(Seven).png",
+        "Case2/finale/j706s-1.png",
+        "Case2/Crimescene.png"
+      ],
+      "prompt": "Three reference pictures: the portrait of the bald pale android is Unit 734, called Seven, and its face must be exactly that face; the second shows Seven in the bunker, for its clothes and build; the third shows the bunker. The end of the case: {seven} Seven stands alone in the middle of the picture in the dim bunker, facing us squarely, seen from the knees up, perfectly still, arms at its sides. Its right hand still holds, loosely, the unplugged end of a thin black data cable that trails away to the floor. It looks straight at us with its pale silver eyes: caught, and not denying it, with the faintest trace of something alive in the blank face. Behind it, out of focus, the rain-streaked window and the neon city, and the tall black back of the command chair turned away from us, empty of detail. No one else is seen. No screen with writing, no cup. Quiet and final. The lower part of the picture is the dark floor and shadow. {style} {frame}"
+    }
+  }
+}
