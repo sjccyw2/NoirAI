@@ -54,6 +54,8 @@ The player stands in the middle of the crime scene, looks around, and taps marke
 - Say what must not be there. If a clue says "the only glass", the prompt says no second glass, bottle or cup, and you check.
 - Keep the look of the case's own scene photograph. Keep the body as that photograph has it, with no gore.
 
+If one detail of an otherwise good panorama is wrong (a picture frame showing the wrong people, say), repaint only that detail instead of making a new panorama: the `guard` block in the scene JSON edits a crop and pastes it back through a feathered mask, and works for any detail, not only a guard. Case 2 uses it for a photograph.
+
 Then look at it before going further:
 
 ```
@@ -93,6 +95,7 @@ It shows what really happened, in order, as the killer's `postGameReveal` and th
 - **Framing.** Copy Case 1's `frame` piece: upright 2:3, the subject in the middle, faces away from the edges, the bottom fifth calm and dark because the caption sits there, and no lettering of any kind in the picture.
 - **People.** For a suspect, send their portrait and write "exactly the person in the reference portrait", then describe them. For the victim, use the scene photograph. For anyone who appears in more than one panel, make one panel first and use it as a reference for the others (`refs` may name another panel's file).
 - At most four references per panel.
+- `refs` are always read from the repository, so a draft made with `COMIC_OUT` cannot be used as a reference until it has been copied into the case's folder.
 
 Look at every picture at full size before keeping it. Reject it if a face does not match its portrait, a hand is wrong, there is lettering, there is an extra person, the bottom fifth is busy, or it shows something that contradicts the case (a second glass, a weapon that was never there). A second or third take usually fixes it; if it does not, change the prompt.
 
