@@ -1,0 +1,92 @@
+{
+  "note": "Source prompts for the Case 11 motion-comic panels (cold open and closing comic). Regenerate with `COMIC=case_011 npx tsx scripts/comic-art.ts [name …]` (needs an OpenAI key with image access). `refs` are reference pictures, relative to the repo root, sent with the prompt to the image edit endpoint so faces and rooms stay the same. Words in {braces} are filled in from `shared`. The look is the case's own: a hand-inked Hong Kong crime comic in neon colours, taken from Case11/Crimescene.jpeg and the portraits; it is not a photograph. A rerun gives a new take of the same picture, not the same pixels: look at it before committing it (faces, hands, lettering, who sits where). Rules the prompts enforce: no readable writing in any script (signs and neon are blank shapes; the reference picture itself has readable signs, which must not be copied); the cold open shows no suspect and no murder; no gore anywhere; wherever the head of the table is seen, Ah Keung's place is at Sang Biu's right hand (to the left of him as we look when he faces us) and Rose's at his left; one brandy bottle only.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a hand-inked Hong Kong crime comic of the 1980s, in exactly the drawing style of the reference scene picture: bold black brush-ink outlines, heavy black shadows with hatching and cross-hatching, flat saturated colour with a little paper grain. Palette: crimson red, deep teal, magenta, violet and cyan neon against black. A drawn comic illustration: not a photograph, not a 3D render, not anime.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dark and empty (floor, carpet, tablecloth or shadow): no face, no hand and no important object down there. No text, lettering, numbers, signs with writing, captions, speech bubbles, sound effects, borders, panel frames or watermark anywhere in the image. No readable writing in any script: no Chinese characters and no letters; any sign, plaque, label or neon is a blank glowing shape or an abstract pattern.",
+    "room": "The room is the private VIP dining room of the Cantonese seafood restaurant in the reference scene picture: dark wood wainscot under teal walls, a long framed plaque carved with a golden dragon and no characters, tall windows in dark Chinese lattice frames with rain running down the glass and blurred magenta and cyan neon glow outside, a dark red carpet, and one big round banquet table with a crimson tablecloth, a wooden lazy Susan, bamboo steamers, a roast goose, plates, small white handle-less teacups and chopsticks, with plain square-backed dark wooden chairs round it.",
+    "corridor": "The place is the dim service corridor behind the restaurant's private rooms: bare grey-green plastered walls streaked with damp, exposed pipes and conduit along the top, a bare concrete floor, lit by one cold fluorescent tube.",
+    "biu": "Sang Biu is the man from the reference scene picture: a hard, heavy-shouldered Chinese triad boss in his fifties with a lined square face, black hair slicked straight back, clean-shaven, wearing a black suit over a white open-necked shirt.",
+    "keung": "Ah Keung is exactly the man in the reference portrait of the muscular man in the black vest: a Chinese man in his thirties, powerfully built, with a square jaw, heavy dark brows, a hard scowl and short black hair swept back; he wears a black sleeveless vest, and dragon tattoos cover his shoulders, upper arms and chest.",
+    "rose": "Rose is exactly the woman in the reference portrait: a Chinese nightclub singer in her twenties with dark brown hair piled high in a big curled updo, heavy eye make-up, bright red lips and large frightened eyes; she wears a sleeveless red patterned cheongsam with a high collar.",
+    "ming": "Ming is exactly the young man in the reference portrait of the waiter: a thin, slight Chinese waiter of about twenty with short untidy black hair, big nervous eyes and a sweaty forehead; he wears a grubby, stained white shirt with a black bow tie and a white apron tied at the waist.",
+    "bottle": "one squat brown cognac bottle with a blank label",
+    "nogore": "No blood spray, no wound, no gore, nothing violent shown."
+  },
+  "panels": {
+    "01-street": {
+      "out": "Case11/open/01-street.png",
+      "refs": [
+        "Case11/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference picture only for its drawing style and colours; do not show its room or its man. A new picture: a street in Tsim Sha Tsui, Hong Kong, on a night of heavy rain in 1988, seen from the wet pavement across the road. In the middle of the picture stands the front of a big old Cantonese seafood restaurant, two storeys high: a red and gold entrance under a canopy with a carved golden dragon above the doors, red paper lanterns, and a row of tall lattice windows glowing warm on the upper floor. Above and around it the street is crowded with layers of big neon signs in red, magenta and cyan hanging out over the road, drawn as glowing tubes, frames and abstract strokes with nothing on them that can be read. The rain comes down in long ink strokes; the neon turns the wet road blood red. One double-decker bus passes at the side as a blur. A few small passers-by under black umbrellas, far off, seen from behind, no faces. The lower part of the picture is the wet black road with long red reflections. {style} {frame}"
+    },
+    "02-biu": {
+      "out": "Case11/open/02-biu.png",
+      "refs": [
+        "Case11/Crimescene.jpeg"
+      ],
+      "prompt": "The same room and the same man as the reference picture, but earlier that evening, and he is alive and well. {room} {biu} He sits alone in the picture at the head of the round table, in a high-backed dark wooden chair in front of the teal wall and the golden dragon plaque, in the middle of the picture, facing us, leaning back like a king, one arm over the arm of the chair and the other hand raising a small plain glass tumbler of brandy in a toast. He looks straight ahead, just past us, with a cold, closed-lipped, satisfied smirk: a ruthless boss who knows everybody at this table is afraid of him. His whole face is clearly seen. On the table in front of him: {bottle}, whole and upright, the only bottle in the picture, among the steamers, the roast goose and the teacups; steam rises from the food. No stemmed glass anywhere. No other person in the picture: the chairs either side of him are cut off by the edges of the frame. We see him across the table at chest height; the crimson tablecloth fills the bottom of the picture. {style} {frame}"
+    },
+    "04-blackout": {
+      "out": "Case11/open/04-blackout.png",
+      "refs": [
+        "Case11/Crimescene.jpeg"
+      ],
+      "prompt": "The same room as the reference picture at the moment of a power cut: every lamp is out and the picture is almost entirely black. The room is the private VIP dining room of a Cantonese seafood restaurant: teal walls over dark wood wainscot, a framed plaque carved with a golden dragon and no characters, a dark ceiling. A close view of one wall and its window, looking over the top of the banquet table: the only light is the magenta, violet and cyan neon glow from the street, coming through one tall rain-streaked window in a dark Chinese lattice frame in the upper middle of the picture; it throws the pattern of the lattice in thin bars of coloured light across the black wall and the dragon plaque. Low in the picture, just above the bottom fifth, only the far rim of the round table rises into view as a silhouette against the glow: the tops of two bamboo steamers, a teapot and a few small cups in rim light, and one curl of steam catching the neon. The frame is too close to show any seat: no chairs, no chair backs, no stools anywhere in the picture. Everything else is solid black ink. No people at all can be seen: no faces, no figures, no hands, no silhouettes of people. No dead man, no bottle, no weapon. The lower part of the picture is pure black shadow. {style} {frame}"
+    },
+    "05-found": {
+      "out": "Case11/open/05-found.png",
+      "refs": [
+        "Case11/Crimescene.jpeg"
+      ],
+      "prompt": "The moment the lights come back on, recomposed as an upright picture from the reference picture. {room} {biu} He is dead: he sits slumped back in his high-backed chair at the head of the round table, in the middle of the picture, in front of the teal wall and the golden dragon plaque, his head tipped back and to one side, eyes closed, mouth slack, arms hanging. There is a dark red stain on his shirt collar and chest, but no wound can be seen, there is no glass in his neck, and there is no gore. On the tablecloth in front of him, to the left as we look, lies the broken-off neck and shoulders of a squat brown bottle with a jagged edge, among scattered brown glass shards; it has no label. The ceiling lamps glare again, hard and bright after the dark; steam still rises from the bamboo steamers. No other person in the picture; the chairs beside him are empty. No pistol in anyone's hand, no knife. We see him across the table from a little below eye level; the crimson tablecloth fills the bottom of the picture. {style} {frame}"
+    },
+    "iem50-1": {
+      "out": "Case11/finale/iem50-1.png",
+      "refs": [
+        "Case11/AhKeung.jpeg",
+        "Case11/Rose.jpeg",
+        "Case11/open/02-biu.png"
+      ],
+      "prompt": "Three reference pictures: the portrait of the muscular tattooed man in the black vest is Ah Keung; the portrait of the woman in the red cheongsam is Rose; the third shows Sang Biu alive at the head of the banquet table in the VIP room. Keep all three faces exactly as in the references. The scene, at the banquet table earlier in the evening: {room} {biu} He sits at the head of the table in the middle of the picture, facing us, laughing coarsely with his mouth open at his own joke, his left arm thrown heavily round the shoulders of the woman beside him. {rose} She sits on his left hand, which is the right side of the picture as we look, pulled against him, shrinking, her eyes cast down and her hands in her lap. {keung} He sits on Sang Biu's right hand, which is the left side of the picture as we look, close beside him: his face is dark with swallowed anger, jaw clenched, eyes turned sidelong on his boss, one fist closed on the tablecloth. His face is about a quarter of the way across the picture from the left and hers about three quarters of the way across, both well inside the frame. On the table: {bottle}, whole and upright, the only bottle, and in front of Rose one stemmed glass of red wine, full and untouched, the only stemmed glass. Only these three people. {nogore} We see them across the table at chest height; the crimson tablecloth fills the bottom of the picture. {style} {frame}"
+    },
+    "iem50-2": {
+      "out": "Case11/finale/iem50-2.png",
+      "refs": [
+        "Case11/AhKeung.jpeg",
+        "Case11/Ming.jpeg",
+        "Case11/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the muscular tattooed man in the black vest is Ah Keung; the portrait of the thin sweating young waiter is Ming; the third is only for the drawing style and colours (do not show its room or its man). Keep both men's faces exactly as in their portraits. The scene: {corridor} {keung} He has stopped the waiter in the corridor and stands close over him, in the middle of the picture, seen from the hips up in three-quarter view so that his face is clear: head bent, speaking low and hard, one big tattooed hand pressing a thick folded wad of banknotes into the waiter's hand. {ming} He is a head shorter and half the width, backed against the wall, looking up at the big man with wide frightened eyes, his fingers closing on the money. Both faces are well inside the frame. The banknotes are plain folded paper with no readable print. Only these two people; nobody else in the corridor. No weapon. The lower part of the picture is the dim concrete floor and shadow. {style} {frame}"
+    },
+    "iem50-3": {
+      "out": "Case11/finale/iem50-3.png",
+      "refs": [
+        "Case11/Ming.jpeg",
+        "Case11/scene/clue-2.png",
+        "Case11/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the thin sweating young waiter is Ming; the second shows the grey metal fuse box on the corridor wall; the third is only for the drawing style and colours (do not show its room or its man). Keep his face exactly as in his portrait. The scene: {corridor} {ming} He stands alone at the open fuse box on the wall, in the middle of the picture, seen from the waist up in three-quarter view so that his face is clear: sweating, biting his lip, eyes wide. One hand has just pulled a porcelain fuse out of its holder and holds it away from the box; the other hand holds a brand-new screwdriver with a bright yellow handle, with which he has opened the dented cover, which hangs open. The fuse box is the one in the second reference: rusty grey metal, two rows of old fuse holders, wires. Above him the fluorescent tube is dying, half of it already dark, and the corridor is falling into black shadow from the edges inwards. No labels, numbers or warning signs on the box. Nobody else. The lower part of the picture is dark floor and shadow. {style} {frame}"
+    },
+    "iem50-4": {
+      "out": "Case11/finale/iem50-4.png",
+      "refs": [
+        "Case11/AhKeung.jpeg",
+        "Case11/open/04-blackout.png",
+        "Case11/open/02-biu.png"
+      ],
+      "prompt": "Three reference pictures: the portrait of the muscular tattooed man in the black vest is Ah Keung, and his face must be exactly that man's; the second shows the VIP room in the blackout, almost black, lit only by neon through the lattice window; the third shows Sang Biu at the head of the table. The scene, in the blackout, the moment before: the room is nearly all black ink, lit only by magenta and cyan neon glow through the rain-streaked lattice window behind. {keung} He has risen from his chair at his boss's right hand and stands at the edge of the round table in the middle of the picture, seen from the waist up in three-quarter view; the neon rim-lights one side of his face, his shoulders and the dragon tattoos, and his face is cold and set, with no anger left in it. His right hand, low at the table edge, grips {bottle} by its neck, lifted just clear of the tablecloth. {biu} He sits beside Ah Keung, to the right of him as we look and lower in the frame, in his high-backed chair, a near-silhouette edged in neon, his head turned away towards the dark window, heavy and unaware. Nothing has happened yet. {nogore} Only these two men can be seen. The lower part of the picture is black shadow and the dark edge of the tablecloth. {style} {frame}"
+    },
+    "iem50-5": {
+      "out": "Case11/finale/iem50-5.png",
+      "refs": [
+        "Case11/AhKeung.jpeg",
+        "Case11/open/05-found.png"
+      ],
+      "prompt": "Two reference pictures: the portrait of the muscular tattooed man in the black vest is Ah Keung, and his face must be exactly that man's; the second shows the VIP room with the lights back on and Sang Biu dead in his chair at the head of the round table. The end of the case: {room} {biu} He is slumped back dead in his high-backed chair at the head of the table, right of centre and further back, head tipped back, eyes closed, a dark red stain on his shirt but no wound seen. {keung} He stands in the middle of the picture, nearer to us, at the empty chair that is at the dead man's right hand, which is to the left of the dead man as we look; both his hands grip the top of that chair's back. He is seen from the hips up, turned three-quarters towards us, and he looks straight at us from under his brows: caught, cornered, still defiant. His whole face is clearly seen under the bright lamps. Across the crimson tablecloth towards him falls the long dark shadow of a standing man in a coat, the detective, who is not seen himself; the shadow's head lies on the tablecloth near the middle of the picture, well inside the frame. On the table between the two men lies the broken-off neck of a squat brown bottle among brown glass shards. Only these two men. {nogore} The lower part of the picture is the dark front of the tablecloth and shadow. {style} {frame}"
+    }
+  }
+}

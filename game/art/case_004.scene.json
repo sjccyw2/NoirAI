@@ -1,0 +1,84 @@
+{
+  "note": "Source prompts and settings for the Case 4 scene walk: the 360° panorama (Case4/scene/panorama.png) and the six close-up evidence pictures (clue-1.png … clue-6.png, one per exhibit, in the order of crimeScene.clues). Regenerate with `CASE=case_004 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` (needs an OpenAI key with image access). Every exhibit that is a log or a report has a carrier in the room: Mother's log is the floating holo panel with the scrap of paper taped under it (one hotspot for both, because they are one exhibit; the marker sits on the panel's lower corner just above the scrap); the manifest is the screen of the left console; the maintenance reports are the screen of the right console; the security audit is the small wall terminal beside the lockers. What was automatic and what was by hand: (1) Panorama: the prompt below was sent to the image edit endpoint with Case4/Crimescene.png as the reference, at 3840x1920, quality high; the committed image is the first and only take, with no repaint and no retouch. The model placed things further round than the prompt's angles ask: the holo panel is near yaw -52 with the scrap at -41, the manifest console near -90, the corridor door near -150, the emergency rack at 60 to 92 (tanks at 62, 81 and 89, the empty clamp at 71), the maintenance console near 114, the security terminal at 137 and the lockers at 150; the two small screens and amber lamps at yaw 40 are the airlock's own controls from the reference picture. The walls read as gently curved in the phone views; verticals are straight and the join at 180 is clean. (2) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each clue); all six were accepted on their first generation. (3) Hotspot yaw/pitch in worker/src/cases/case_004.ts were measured by hand on the finished panorama with the degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the clue views and the hotspots have to be measured again. Fair-play rules the prompt enforces: nobody in the room and no robot; the only human shape is the far silhouette outside, with no suit or helmet; exactly three oxygen tanks, all in the rack, and one empty clamp; no weapon, holster or weapons locker; no bottle, flask, cup or jar; no tools; no tablet; one scrap of paper and no other papers; one door besides the airlock hatch; no legible writing.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case4/scene",
+  "reference": "Case4/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: the bay of Airlock 3 on the lower deck of Deep Space Station 12, a lonely space station in the year 2150, in exactly the same look as the reference picture: a semi-realistic, painterly digital concept-art illustration with dark blue-grey steel wall plating, a dark steel floor of large plates with ventilation grilles, cold blue-white strip lights in the ceiling, cyan-teal light from screens, small amber indicator lamps, and the burning orange-red glow of a giant star outside. The camera stands in the middle of the bay at eye height. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the dark ceiling with its strip lights, the bottom edge is the dark steel floor. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the outer wall with the great round airlock hatch, exactly as in the reference: a thick circular steel frame with small amber lamps at its top and bottom, shut tight, with one large round window in it. Through the window: black space, a few stars, and the huge burning orange-red giant star filling most of the window. Against the star, small and far away, the dark silhouette of one man drifting in space, limbs loose, exactly as in the reference: he wears no spacesuit, no helmet and no backpack. Nothing gory.\n- On the floor in front of the hatch, a little right of centre and about 40 degrees below the horizon: long dark scuff marks and drag streaks scraped across the steel floor plates, leading towards the hatch, as in the reference.\n- About 35 degrees left of centre, above the horizon: one translucent cyan holographic panel floating just off the wall, as in the reference, showing rows of tiny unreadable log lines; several rows are broken up, glitching and turned red. Directly beneath it, on the wall at chest height: one small scrap of yellowed paper held to the wall plating by a strip of tape, with one short row of handwritten marks in dark ink, too small to read.\n- About 40 degrees right of centre, at eye height: an emergency rack bolted to the wall: a horizontal steel frame with four clamps side by side, made to hold four upright oxygen tanks. Three of the clamps each hold one tall, slim, pale grey oxygen cylinder with a valve on top. One clamp, the second from the left, hangs open and is plainly empty: a bare gap in the row with nothing in it.\n- Left quarter of the image (about 85 degrees left): against the left side wall, a waist-high console with a slanted top, as in the reference. Its one large screen glows cyan and shows a long list of small rows, like a cargo manifest, with one row picked out in amber.\n- Right quarter of the image (about 85 degrees right): against the right side wall, a matching waist-high console with a slanted top. Its one large screen glows green-teal and shows a diagram of pipes and tanks with a few small amber warning markers on it.\n- About 130 degrees right, on the wall at chest height: a small wall-mounted security terminal, a narrow metal box with a small red-lit screen and a keypad under it, between tall, plain, closed steel equipment lockers.\n- About 135 degrees left: the way into the bay, one heavy rectangular sliding steel door to the corridor, shut, with a thin strip of white light over it.\n- Far left and far right edges (directly behind the camera): plain dark wall plating with one vertical strip light.\n\nStrict rules: nobody is inside the room: no person, no robot, no android, no drone, no figure in any doorway. The only human shape anywhere is the one small far-off silhouette outside the round window. No spacesuit, no helmet and no suit rack anywhere. The three oxygen cylinders in the emergency rack are the only tanks or cylinders anywhere in the room. No weapon, no pistol, no holster, no weapons cabinet. No bottle, flask, cup, mug, jar, canister or glassware. No tools, no wrench, no toolbox. No tablet, no datapad, and no paper other than the one small scrap on the wall. Only one door besides the round airlock hatch. No blood. No legible writing or lettering anywhere: every screen, sign and label shows only tiny abstract glyphs."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Close-up evidence picture made at the crime scene shown in the reference image, which is a detail of the same room: the bay of Airlock 3 on Deep Space Station 12, in the year 2150. Keep exactly the same objects, materials, painted look, palette and lighting as the reference: a semi-realistic painterly digital illustration, dark blue-grey steel plating, cold blue-white strip light, cyan-teal light from screens, small amber lamps. Framed square, close, as a detective would photograph the thing, with shallow depth of field. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing anywhere: any screen shows only tiny abstract glyphs that cannot be read.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -50,
+          "pitch": 11,
+          "fov": 45
+        },
+        "prompt": "Subject: the translucent cyan holographic log panel floating just off the steel wall, and the small scrap of yellowed paper taped to the wall plating directly beneath it. The panel shows rows of tiny log lines that cannot be read; several rows are broken up, glitching and turned red, as if the record were damaged. The scrap of paper is torn at one edge and carries one short row of hurried handwritten marks in dark ink, a little smudged and too small to make out. Nothing else on the wall. No hands, no people."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": 8,
+          "pitch": -45,
+          "fov": 45
+        },
+        "prompt": "Subject: the scuff marks on the dark steel floor plates, seen from above at an angle: long dark rubbed streaks and scrapes dragged across the plates and over a ventilation grille, as if boots had skidded and something heavy had been hauled across the floor. Dry marks only: no blood, no liquid. Nothing else on the floor: no boots, no feet, no objects, no people."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 76,
+          "pitch": -1,
+          "fov": 40
+        },
+        "prompt": "Subject: the emergency rack on the steel wall, seen close and square-on: a horizontal steel frame with four clamps in a row for upright oxygen tanks. Three clamps each hold one tall, slim, pale grey oxygen cylinder with a valve on top, exactly as in the reference. One clamp hangs open and is plainly empty: a bare gap in the row, with the wall plating showing behind it. Exactly three cylinders, no more. No fourth cylinder lying or standing anywhere in frame. No hands, no people."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -90,
+          "pitch": -9,
+          "fov": 35
+        },
+        "prompt": "Subject: the screen of the waist-high console, glowing cyan, seen close from in front: a cargo manifest as a long list of small rows of tiny glyphs that cannot be read, each row with a small box icon at its left; one row near the middle is picked out by a bright amber highlight bar, with a small amber biohazard-style trefoil symbol beside it. The dark metal casing and a few console keys frame the screen. No legible words or numbers. No hands, no people."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 114,
+          "pitch": -10,
+          "fov": 35
+        },
+        "prompt": "Subject: the screen of the waist-high maintenance console, glowing green-teal, seen close from in front: a diagram of pipes, valves and one large tank drawn in thin lines, with three small amber warning triangles clustered at the same point of the pipework, and beside the diagram a short list of tiny log lines that cannot be read. The dark metal casing and a few console keys frame the screen. No legible words or numbers. No bottle, flask or cup anywhere. No hands, no people."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": 136,
+          "pitch": 1,
+          "fov": 25
+        },
+        "prompt": "Subject: the small wall-mounted security terminal on the dark steel wall plating, seen close: a narrow scuffed metal box with one small red-lit screen and a keypad under it. The screen shows a short checklist of tiny rows that cannot be read, each with a small green tick, except one row that is highlighted in red with a small red cross and a tiny outline icon of a pistol beside it. No legible words or numbers. No real weapon, no holster, no hands, no people."
+      }
+    ]
+  }
+}

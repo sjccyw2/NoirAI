@@ -36,6 +36,155 @@ export const CASE_011: Scenario = {
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case11/Crimescene.jpeg',
   killerId: 's_002',
+  // The cold open. It shows the discovery, never the murder, and nothing in it
+  // points towards or away from any suspect.
+  opening: [
+    {
+      image: 'open/01-street.png',
+      caption: '香港，1988年。尖沙咀。',
+      say: '香港，一九八八年。尖沙咀落緊大雨，霓虹燈將成條街染到一片血紅。金龍海鮮酒家入面龍蛇混雜，空氣中有煙味、白蘭地味，仲有火藥味。',
+    },
+    {
+      image: 'open/02-biu.png',
+      caption: '喪彪，義安社龍頭大哥。',
+      say: 'VIP八八八號房，義安社龍頭大哥喪彪擺咗一圍酒「講數」，話要同對頭傾掂地盤嘅事。',
+    },
+    {
+      image: 'lineup',
+      caption: '在場，得五個人。',
+      say: '在場嘅，得五個人。敵對幫派嘅老大。喪彪自己嘅頭馬。一個臥底警員。一個夜總會女歌手。仲有一個啱啱入職嘅侍應。',
+    },
+    {
+      image: 'open/04-blackout.png',
+      caption: '夜晚九點正，全場停電。',
+      say: '夜晚九點正，成間酒樓突然停電，黑到伸手不見五指。足足黑咗五分鐘。',
+    },
+    {
+      image: 'open/05-found.png',
+      caption: '五分鐘後，喪彪死咗。',
+      say: '到啲燈著返，喪彪攤喺主位張凳度，條頸畀半個打爛咗嘅酒樽割開，已經冇咗氣。',
+    },
+    {
+      image: 'lineup',
+      caption: '邊個係黑暗中咬人嗰隻狼？',
+      say: '五個人，個個都有理由想佢死。但係趁黑落手嘅，得一個。督察，呢單案交畀你：搵出嗰隻喺黑暗入面咬人嘅狼。',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  // Exhibits 6 and 7 (the forensic findings) and 10 (the letter in the staff
+  // changing room) are not things in this room, so they have no hotspot.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: -25, pitch: -8 },
+    greeting: '到喇，阿頭。現場冇人郁過。你四圍睇吓，見到咩啱眼就撳落去，或者直接問我。',
+    hotspots: [
+      {
+        clue: 0,
+        yaw: -60,
+        pitch: -36,
+        label: '打爛咗嘅酒樽',
+        line: '阿頭，睇吓枱面呢支XO白蘭地，打爛咗，樽頸仲有血漬。不過啲指模畀人抹得乾乾淨淨，一個都套唔到。',
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: -118,
+        pitch: 9,
+        label: '走廊電箱',
+        line: '出面走廊個電箱，阿頭，有人為破壞嘅痕跡：條保險絲畀人成條拔走咗。',
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: -28,
+        pitch: -8,
+        label: '腰間嘅手槍',
+        line: '喪彪支手槍仲插喺腰間，阿頭，連保險掣都未開。即係話，佢反應都嚟唔切。',
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: -134,
+        pitch: -62,
+        label: '染血嘅紙',
+        line: '地下有張紙，阿頭，沾咗血。係地下錢莊嘅欠單，上面寫住嗰位女歌手嘅名。',
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: 160,
+        pitch: -27,
+        label: '侍應圍裙',
+        line: '餐車上面搭住條侍應圍裙，阿頭。個袋入面有把螺絲批，仲要係全新嘅。',
+        photo: 'scene/clue-5.png',
+      },
+      {
+        clue: 5,
+        yaw: -9,
+        pitch: -31,
+        label: '圓枱座位',
+        line: '今晚點坐，我問清楚咗，阿頭。喪彪坐主位；佢右手邊係頭馬阿強，左手邊係Rose；對面係羅森；近房門嗰個位，係陳Sir。',
+        photo: 'scene/clue-6.png',
+      },
+      {
+        clue: 8,
+        yaw: 94,
+        pitch: -8,
+        label: '半開嘅公事包',
+        line: '矮櫃上面有個公事包，阿頭，打開咗一半。入面露出份文件：一份協議草稿，寫住「尖東合作分成」。',
+        photo: 'scene/clue-9.png',
+      },
+      {
+        clue: 9,
+        yaw: 47,
+        pitch: -29,
+        label: '紅酒杯',
+        line: '枱面呢隻紅酒杯，阿頭，啲酒差唔多冇郁過。杯邊淨係留低一圈唇印，啲唇膏色好鮮。',
+        photo: 'scene/clue-10.png',
+      },
+    ],
+    extras: [
+      { name: '屍體', detail: '喪彪，攤喺主位張凳度，恤衫上面有血。頸動脈畀打爛咗嘅酒樽割破，失血過多。死亡時間係九點零二分，即係停電嗰陣。' },
+      { name: '圓枱同枱面啲餸', detail: '一圍酒席食到一半：燒鵝、幾籠點心、茶壺、茶杯、筷子，仲有啲玻璃碎。除咗已經講過嘅證物，冇嘢幫到手。' },
+      { name: '房門同走廊', detail: '房門打開咗，出面係酒樓條後走廊，得支光管同啲水喉。除咗牆上個電箱，冇嘢幫到手。' },
+      { name: '窗', detail: '閂實咗。出面係尖沙咀條街，落緊大雨，一街都係霓虹燈，仲有架巴士。暫時睇唔出有咩幫到手。' },
+      { name: '牆上塊金龍牌匾同紅燈籠', detail: '酒樓嘅裝飾，冇嘢特別。' },
+      { name: '啲凳、地氈、矮櫃、餐車同上面啲碗碟', detail: '酒樓嘅傢俬同架生，本身冇嘢唔妥。' },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    panels: [
+      {
+        image: 'finale/iem50-1.png',
+        caption: '八點半。阿強黑晒面。',
+        say: '八點半，開席。喪彪當住成枱人面前，攬住Rose講鹹濕笑話。坐喺佢右手邊嘅頭馬阿強，黑晒面：Rose係阿強嘅女人，而大佬一直壓住佢，唔畀佢上位。',
+      },
+      {
+        image: 'finale/iem50-2.png',
+        caption: '八點四十五分。走廊。',
+        say: '八點四十五分，阿強話去廁所，喺走廊截住侍應明仔。明仔爭大耳窿一身債。阿強塞錢畀佢：九點正，拉電閘。',
+      },
+      {
+        image: 'finale/iem50-3.png',
+        caption: '九點正。保險絲畀人拔走。',
+        say: '九點正，明仔用把新螺絲批撬開電箱，拔走保險絲。成間酒樓即刻黑晒。佢以為強哥淨係想整蠱吓大佬。',
+      },
+      {
+        image: 'finale/iem50-4.png',
+        caption: '九點零二分。黑暗入面。',
+        say: '黑暗入面，陳Sir頂住房門，羅森坐定定叼住雪茄，Rose縮喺枱底尖叫。阿強拎起枱面支XO，喺枱邊敲爛，由右至左，一下割落大佬條頸。',
+      },
+      {
+        image: 'finale/iem50-5.png',
+        caption: '坐喺喪彪右手邊嘅，得佢一個。',
+        say: '九點零五分，燈著返，喪彪已經斷咗氣。樽頸啲指模抹得乾乾淨淨。但係傷口由右向左，兇手喺佢右手邊。坐嗰個位嘅得一個人：頭馬，阿強。',
+      },
+    ],
+  },
   globalTimeline: [
     { time: "8:30 PM", description: "晚宴開始。喪彪當眾羞辱羅森 (Rival Boss) 和 Rose (Singer)，還講黃色笑話，暗示自己睡過Rose，引得場面一陣尷尬。", witnesses: ["all"] },
     { time: "8:45 PM", description: "阿強 (頭馬) 離開包廂去廁所，但在走廊遇到服務生明仔。", witnesses: ["s_002", "s_005"] },

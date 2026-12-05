@@ -154,8 +154,15 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await say('Conan, bring me Mary.');
     await page.locator('.nameplate-name', { hasText: "Mary O'Connell" }).waitFor({ timeout: 8000 });
     await say('Conan, note that down.'); // nothing said yet, so nothing to pin, and no navigation
+    // The room tone is low in the interrogation room, drops further while she answers, and comes back after.
+    await page.waitForFunction(() => !globalThis.__soundState().ducked, null, { timeout: 8000 });
+    const room = await page.evaluate(() => globalThis.__soundState());
+    assert.ok(room.bed === 'tape' && room.level <= 0.06, `the tape hiss is kept very low under a live microphone: ${JSON.stringify(room)}`);
+    const madeWay = page.waitForFunction(() => globalThis.__soundState().ducked, null, { timeout: 8000 });
     await say('Where were you?');
+    await madeWay;
     await page.getByText(/I was exactly where I said I was/).waitFor();
+    await page.waitForFunction(() => !globalThis.__soundState().ducked, null, { timeout: 8000 });
     await say('Conan, note that down.');
     await page.getByText('Noted. It is in your notes.').waitFor();
 

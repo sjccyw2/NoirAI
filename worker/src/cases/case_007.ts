@@ -32,6 +32,150 @@ The official cause of death is suffocation—the car's climate control system su
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case7/Crimescene.jpeg',
   killerId: 's_002',
+  // The cold open. It shows the discovery, never the killing, and nothing in it
+  // points towards or away from any suspect.
+  opening: [
+    {
+      image: 'open/01-fog.png',
+      caption: 'San Francisco, 2024. Fog.',
+      say: 'San Francisco, twenty twenty-four. Fog rolls in over the Golden Gate. But in this town, the only thing thicker than the fog is ambition.',
+    },
+    {
+      image: 'open/02-miles.png',
+      caption: 'Miles Thorne, CEO of Nebula Corp.',
+      say: "Miles Thorne runs Nebula Corp, the world's leading A.I. startup. He is about to announce a breakthrough that will make human coding obsolete.",
+    },
+    {
+      image: 'open/03-pod.png',
+      caption: 'The Nebula Pod. Unhackable.',
+      say: 'Down in the company garage waits his newest creation. The Nebula Pod, a car that drives itself. Bulletproof windows. Unhackable. Or so they claim.',
+    },
+    {
+      image: 'lineup',
+      caption: 'Five people in his orbit.',
+      say: 'Around him, five people. His lead engineer. His co-founder. A tech journalist. His brother. And a security guard.',
+    },
+    {
+      image: 'open/05-found.png',
+      caption: 'Dead in a locked car.',
+      say: 'Tonight, Miles Thorne is found in the passenger seat of the pod, dead. The car is locked from the inside. Its climate control has sucked out all the oxygen.',
+    },
+    {
+      image: 'lineup',
+      caption: 'One of them did it.',
+      say: 'Did his own creation turn on him? Or did somebody override it? Five people. One of them did it. Go and debug this one, detective.',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: 8, pitch: -6 },
+    greeting: "Here we are, boss. Nebula's garage, and the pod itself. Look around, and tap anything that catches your eye, or just ask me.",
+    hotspots: [
+      {
+        clue: 0,
+        yaw: -6,
+        pitch: -13,
+        label: 'USB drive',
+        line: "A USB drive, boss, sitting in the cup holder. It holds an offline backup of the pod's safety-system code, and the recent patches to it.",
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: -13,
+        pitch: -4,
+        label: 'Dashboard screen',
+        line: "The pod's own logs, boss, up on the dash. A manual override at five to eleven that night. Issued by the system master account, Nebula Root, from a device on Nebula's secure internal admin network.",
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: 36,
+        pitch: -10,
+        label: 'Door-release handle',
+        line: 'Forensics flagged this, boss. Deep scratches all round the emergency door-release handle. But the logs show no manual release event to go with them. That suggests the mechanism failed.',
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: -122,
+        pitch: -25,
+        label: 'His phone',
+        line: "His phone, boss. There's a text on it from Elena, sent at twelve minutes past ten that night. It says: we need to talk. Now.",
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: 90,
+        pitch: 5,
+        label: 'Wall terminal',
+        line: "This terminal reads Nebula's internal server logs, boss. They show a safety-system update, partly rolled back. It's labelled door release failsafe patch, and it was started at half past ten that night.",
+        photo: 'scene/clue-5.png',
+      },
+      {
+        clue: 5,
+        yaw: -156,
+        pitch: -21,
+        label: 'Laptop',
+        line: "Miles's laptop, boss. There's an email draft on it, never sent, addressed to the board. The title: data breach and illegal sale of user data.",
+        photo: 'scene/clue-6.png',
+      },
+      {
+        clue: 6,
+        yaw: -83,
+        pitch: -57,
+        label: 'Lens cap',
+        line: 'By this concrete pillar, boss, the one facing the pod: a lens cap, off a camera. The investigators found it lying right here.',
+        photo: 'scene/clue-7.png',
+      },
+    ],
+    extras: [
+      { name: 'The body', detail: 'Miles Thorne, CEO of Nebula Corp, slumped in the passenger seat of the pod, his face blue. No wound on him. Asphyxiation: oxygen deprivation. Time of death, eleven at night.' },
+      { name: 'The pod', detail: "The Nebula Pod, the prototype of his new self-driving car. It was found sealed, locked from the inside, and its windows are bulletproof. First reports say the air supply system malfunctioned. The door has been opened since to get to him." },
+      { name: 'The folding table', detail: "The forensic team's table. His laptop and his phone are laid out on it." },
+      { name: 'The charging posts', detail: 'Electric car chargers along the wall. Nothing about them that helps yet.' },
+      { name: 'The steel door and the ramp', detail: 'A steel door in the wall, shut, and the ramp up to the street. Nothing about them that helps yet.' },
+      { name: 'The police tape, the pillars, the lights and the floor', detail: "A company parking garage, taped off. Concrete, strip lights and old oil stains. Nothing out of place." },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    panels: [
+      {
+        image: 'finale/y32az-1.png',
+        caption: '10:15 PM. Through the glass.',
+        say: "A quarter past ten. Elena Vance confronts Miles through the pod's window. He knows she sells user data to the government. He will lock her out, and go public.",
+      },
+      {
+        image: 'finale/y32az-2.png',
+        caption: '10:30 PM. A bug, quietly patched.',
+        say: "Half past ten. Upstairs, Dev Patel patches in secret. His bug can jam the pod's emergency door release, and he wants it gone before launch.",
+      },
+      {
+        image: 'finale/y32az-3.png',
+        caption: '10:45 PM. A lens behind the pillar.',
+        say: 'A quarter to eleven. Sarah Jenkins, trespassing for a scoop, shoots from behind a pillar and drops her lens cap. The guard is dozing.',
+      },
+      {
+        image: 'finale/y32az-4.png',
+        caption: '10:55 PM. NEBULA_ROOT.',
+        say: 'Five to eleven. From her office, Elena logs in as Nebula Root, the master key only she and Miles hold. She overrides the climate control. The pod drains its air.',
+      },
+      {
+        image: 'finale/y32az-5.png',
+        caption: 'The release never opens.',
+        say: "Miles claws at the emergency release. Dev's bug holds it shut. By eleven o'clock, he is dead.",
+      },
+      {
+        image: 'finale/y32az-6.png',
+        caption: 'Two master keys. One was in the pod.',
+        say: 'The pod was never hacked. It obeyed. Two people held the master key. One was locked inside. The other was Elena Vance.',
+      },
+    ],
+  },
   globalTimeline: [
     { time: "10:00 PM", description: "Miles enters the garage to test the Pod alone.", witnesses: ["s_005"] },
     { time: "10:15 PM", description: "Elena (Co-founder) argues with Miles through the car window.", witnesses: ["s_002"] },

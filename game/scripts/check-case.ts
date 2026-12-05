@@ -1,0 +1,144 @@
+// Checks one case's cold open, scene walk and closing comic: the authored text in
+// worker/src/cases/<case>.ts and the art it points at. It needs no key and no build,
+// and it reads only that case, so it can be run while other cases are being worked on.
+//   npx tsx scripts/check-case.ts case_002
+// Exits 1 if anything is wrong. Lines marked "note" are things to look at, not failures.
+import { existsSync } from 'node:fs';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import sharp from 'sharp';
+import { CASES } from '../../worker/src/cases';
+import { languageFor } from '../../worker/src/casting';
+import { buildLiveSession } from '../../worker/src/live';
+import { sceneActorInstructions, sceneTextInstructions } from '../../worker/src/prompts';
+import type { Env } from '../../worker/src/types';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const repo = resolve(here, '../..');
+const caseId = process.argv[2];
+const c = CASES.find((x) => x.id === caseId);
+if (!c) {
+  console.error(`usage: check-case.ts <case id>. Cases: ${CASES.map((x) => x.id).join(', ')}`);
+  process.exit(2);
+}
+
+const problems: string[] = [];
+const notes: string[] = [];
+const bad = (text: string) => problems.push(text);
+const note = (text: string) => notes.push(text);
+
+const folder = join(repo, dirname(decodeURIComponent((c.crimeSceneUrl ?? '').split('/Mystery-Game/')[1] ?? '')));
+const cjk = languageFor(c.id) !== 'en';
+/** Length as a reader meets it: words in English, characters in Chinese. */
+const size = (text: string) => (cjk ? text.replace(/\s/g, '').length : text.trim().split(/\s+/).length);
+const escaped = (text: string) => JSON.stringify(text).slice(1, -1);
+
+async function picture(image: string, what: string, ratio: number, minWidth: number): Promise<void> {
+  const file = join(folder, image);
+  if (!existsSync(file)) return bad(`${what}: no file at ${file}`);
+  const meta = await sharp(file).metadata();
+  const [w, h] = [meta.width ?? 0, meta.height ?? 0];
+  if (Math.abs(w / h - ratio) > 0.01) bad(`${what}: ${image} is ${w}x${h}, expected a ${ratio === 2 ? '2:1' : ratio === 1 ? 'square' : '2:3 upright'} picture`);
+  if (w < minWidth) bad(`${what}: ${image} is only ${w} px wide, expected at least ${minWidth}`);
+}
+
+/** Everything that is part of the solution. None of it may be in the opening or at the scene. */
+const solution = [
+  ...c.suspects.flatMap((s) => [s.secret, s.truthPayload, s.motive, s.postGameReveal, s.timeline]),
+  ...c.globalTimeline.map((e) => e.description),
+  ...(c.finale?.panels ?? []).map((p) => p.say),
+].filter((text) => text && text.length > 12);
+const env = { OPENAI_API_KEY: 'check' } as Env;
+
+// ---- The cold open ----
+if (!c.opening?.length) bad('no opening');
+else {
+  const panels = c.opening;
+  if (panels.length < 5 || panels.length > 7) bad(`opening: ${panels.length} panels, expected 5 to 7`);
+  if (!panels.some((p) => p.image === 'lineup')) bad('opening: no "lineup" panel showing the suspects');
+  if (panels.at(-1)?.image !== 'lineup') note('opening: the last panel is usually the lineup ("one of them did it")');
+  for (const [i, p] of panels.entries()) {
+    if (!p.caption.trim() || !p.say.trim()) bad(`opening panel ${i + 1}: caption and say are both needed`);
+    if (p.caption.length > (cjk ? 20 : 44)) bad(`opening panel ${i + 1}: caption is ${p.caption.length} characters, too long to letter on a phone: "${p.caption}"`);
+    if (p.image !== 'lineup') await picture(p.image, `opening panel ${i + 1}`, 2 / 3, 1024);
+  }
+  const total = panels.reduce((n, p) => n + size(p.say), 0);
+  const [lo, hi] = cjk ? [150, 320] : [90, 150];
+  if (total < lo || total > hi) bad(`opening: the narration is ${total} ${cjk ? 'characters' : 'words'}, expected ${lo} to ${hi} (about 45 seconds read aloud)`);
+  const session = JSON.stringify(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'narrator', mode: 'narration', script: 'opening' }, env));
+  for (const hidden of solution) if (session.includes(escaped(hidden))) bad(`opening: contains solution text: "${hidden.slice(0, 60)}…"`);
+  for (const s of c.suspects.filter((x) => x.isKiller)) {
+    const first = s.name.split(/\s+/).find((part) => part.length > 3 && !/^(Dr|Mr|Mrs|Ms|Lady|Lord|Sir|Captain|Director)\.?$/.test(part));
+    const said = panels.map((p) => `${p.caption} ${p.say}`).join(' ');
+    const others = c.suspects.filter((x) => !x.isKiller).some((x) => x.name.split(/\s+/).some((part) => part.length > 3 && said.includes(part)));
+    if (first && said.includes(first) && !others) bad('opening: names the killer and none of the other suspects');
+  }
+}
+
+// ---- The scene walk ----
+if (!c.scene) bad('no scene');
+else {
+  const scene = c.scene;
+  await picture(scene.panorama, 'panorama', 2, 4096);
+  if (scene.hspan !== 360 || scene.vspan !== 180) bad('scene: hspan and vspan must be 360 and 180 (a full equirectangular panorama)');
+  if (!scene.greeting.trim()) bad('scene: no greeting');
+  if (size(scene.greeting) > (cjk ? 70 : 32)) bad('scene: the greeting is too long; one or two short sentences');
+  if (scene.extras.length < 3) bad('scene: list at least three extras (the body, the way in, the furniture …) so Conan has an answer for the obvious questions');
+  const clues = c.crimeScene.clues;
+  const seen = new Set<number>();
+  if (scene.hotspots.length < Math.min(4, clues.length)) bad(`scene: only ${scene.hotspots.length} hotspots`);
+  if (scene.hotspots.length > 9) bad(`scene: ${scene.hotspots.length} hotspots is too many to find on a phone; keep the nine most physical exhibits`);
+  for (const [i, h] of scene.hotspots.entries()) {
+    const at = `hotspot ${i + 1} (${h.label})`;
+    if (!Number.isInteger(h.clue) || h.clue < 0 || h.clue >= clues.length) bad(`${at}: clue ${h.clue} is not an index into crimeScene.clues (0 to ${clues.length - 1})`);
+    if (seen.has(h.clue)) bad(`${at}: clue ${h.clue} already has a hotspot`);
+    seen.add(h.clue);
+    if (Math.abs(h.yaw) > 180 || Math.abs(h.pitch) > 80) bad(`${at}: yaw ${h.yaw}, pitch ${h.pitch} is out of range`);
+    if (h.label.length > (cjk ? 14 : 32)) bad(`${at}: the label is too long for its tag`);
+    if (size(h.line) > (cjk ? 110 : 45)) bad(`${at}: the line is ${size(h.line)} ${cjk ? 'characters' : 'words'}; keep it to what Conan can say in about ten seconds`);
+    await picture(h.photo, at, 1, 1000);
+    for (const [j, o] of scene.hotspots.entries()) {
+      if (j <= i) continue;
+      const rad = Math.PI / 180;
+      const cos = Math.sin(h.pitch * rad) * Math.sin(o.pitch * rad) + Math.cos(h.pitch * rad) * Math.cos(o.pitch * rad) * Math.cos((h.yaw - o.yaw) * rad);
+      const apart = Math.acos(Math.min(1, Math.max(-1, cos))) / rad;
+      if (apart < 8) bad(`${at} and hotspot ${j + 1} (${o.label}) are only ${apart.toFixed(1)} degrees apart; their markers would overlap`);
+    }
+  }
+  if (seen.size < clues.length) note(`scene: ${clues.length - seen.size} of ${clues.length} exhibits have no hotspot (${clues.map((_, i) => i).filter((i) => !seen.has(i)).join(', ')}); the case file lists them as bagged by the constables`);
+  const texts = [JSON.stringify(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'scene' }, env)), escaped(sceneTextInstructions(c, []))];
+  for (const text of texts) {
+    for (const hidden of solution) if (text.includes(escaped(hidden))) bad(`scene: contains solution text: "${hidden.slice(0, 60)}…"`);
+    if (text.includes(escaped(c.crimeScene.backgroundStory))) bad('scene: contains the background story');
+  }
+  if (sceneActorInstructions(c).length >= 12000) bad(`scene: Conan's instructions are ${sceneActorInstructions(c).length} characters; shorten the lines or the extras to stay under 12000`);
+}
+
+// ---- The closing comic ----
+if (!c.finale?.panels.length) bad('no finale');
+else {
+  const panels = c.finale.panels;
+  if (panels.length < 4 || panels.length > 6) bad(`finale: ${panels.length} panels, expected 4 to 6`);
+  const prefixes = new Set<string>();
+  for (const [i, p] of panels.entries()) {
+    const match = /^finale\/([a-z0-9]{5})-\d\.png$/.exec(p.image);
+    if (!match) bad(`finale panel ${i + 1}: "${p.image}" must be finale/<five random letters and digits>-<n>.png so it cannot be guessed`);
+    else prefixes.add(match[1]);
+    if (p.caption.length > (cjk ? 20 : 44)) bad(`finale panel ${i + 1}: caption is ${p.caption.length} characters, too long: "${p.caption}"`);
+    await picture(p.image, `finale panel ${i + 1}`, 2 / 3, 1024);
+  }
+  if (prefixes.size > 1) bad('finale: the panels must share one random prefix');
+  if (c.id !== 'case_001' && prefixes.has('x4m9t')) bad("finale: x4m9t is case 1's prefix; make up another");
+  const total = panels.reduce((n, p) => n + size(p.say), 0);
+  const [lo, hi] = cjk ? [150, 320] : [90, 150];
+  if (total < lo || total > hi) bad(`finale: the narration is ${total} ${cjk ? 'characters' : 'words'}, expected ${lo} to ${hi}`);
+}
+
+for (const kind of ['comic', 'scene']) {
+  if (!existsSync(resolve(here, `../art/${c.id}.${kind}.json`))) bad(`no game/art/${c.id}.${kind}.json: the prompts the art was made from must be committed with it`);
+}
+
+for (const text of notes) console.log(`note  ${text}`);
+for (const text of problems) console.log(`FAIL  ${text}`);
+console.log(problems.length ? `${c.id}: ${problems.length} problem(s).` : `${c.id}: all checks passed.`);
+process.exit(problems.length ? 1 : 0);

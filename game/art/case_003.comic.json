@@ -1,0 +1,92 @@
+{
+  "note": "Source prompts for the Case 3 motion-comic panels (cold open and closing comic). Regenerate with `COMIC=case_003 npx tsx scripts/comic-art.ts [name …]` (needs an OpenAI key with image access). `refs` are reference pictures, relative to the repo root, sent with the prompt to the image edit endpoint so faces and rooms stay the same. Words in {braces} are filled in from `shared`. The look is the black-and-white film-noir look of Case3/Crimescene.jpeg, which every panel takes as a reference. Order matters: 02-jimmy is the reference for Jimmy Moretti's face (the scene photograph hides it under his hat) in 03-backstage and in onrtc-1 and onrtc-4, so it must exist in Case3/open before those are made. What went wrong along the way: (1) 05-found was refused by the image model's safety system while the prompt said the body was found dead with a stocking wound tight round his neck; it now says he sits perfectly still with a stocking round his collar like a loosened necktie, and went through. (2) The first accepted 05-found looked in from the corridor through an open doorway and so showed a second door beside the body (the room has one), and gave him both shoes; the prompt now keeps the reference's viewpoint, opens the one door beside him, and spells out the sock and the loose shoe. (3) onrtc-2 was refused when the singer's portrait was sent as a reference for her room together with the words sheer silk stocking; it now describes her room in words and sends no picture of her. (4) The first onrtc-4 mirrored the dressing room (mirror left, door right); the prompt now gives the layout of the scene photograph. Every other panel is its first take. Image generation is not repeatable: a rerun gives a new take of the same picture, so look at it before committing it (Johnny's face against his portrait, hands, no lettering, no extra people). Fair-play rules the prompts enforce: the cold open shows no suspect, no piano and no other musician; no banknotes; no bottle or glass; the matchbook is never shown; the dressing room has one door; nothing gory (onrtc-4 is the moment before).",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a photorealistic black-and-white film still, New York 1924, in exactly the look of the reference photograph of the dressing room: film noir, deep black shadows, soft silver-grey mid-tones with a very faint warm tone, hard pools of light from bare bulbs and stage lamps with a soft halo round each, cigarette smoke hanging in the air, fine film grain, shallow depth of field. Monochrome only: no colour at all, no red, no orange. Real people and real materials, not an illustration, not a painting.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dark and empty (floor or shadow): no face, no hand and no important object down there. No text, lettering, numbers, signs, captions, speech bubbles, borders, panel frames or watermark anywhere in the image.",
+    "room": "The room is Jimmy Moretti's small shabby dressing room from the reference photograph of the dressing room: rough dark plaster walls, bare dark floorboards, a dark panelled wooden door with a round knob, a wooden dressing table with a mirror framed by bare glowing light bulbs, face-cream jars and a hairbrush on the table, a dark overcoat hanging from a wall hook. The mirror glass is clouded and shows only haze.",
+    "corridor": "The place is the narrow backstage corridor of a 1924 Harlem speakeasy: rough dark plaster walls, bare dark floorboards, old pipes running along the ceiling, one bare light bulb hanging from a cord, dark panelled wooden doors with round knobs.",
+    "stage": "The place is the small low stage of a smoky 1924 Harlem speakeasy: a heavy dark velvet curtain hanging in deep folds behind, bare dark stage boards, a hard round spotlight cutting through cigarette smoke.",
+    "jimmy": "Jimmy Moretti is the man from the reference photograph of the dressing room, with the same hat and suit: a lean, handsome Italian-American man of about thirty-five, a sharp jaw, clean-shaven, dark eyes, black hair slicked back under a grey fedora with a dark band, a grey herringbone three-piece suit, and a white shirt with the collar open and no tie.",
+    "johnny": "Johnny Keys is exactly the man in the reference portrait of the thin man at the piano: about thirty, thin and pale, a long narrow face with hollow cheeks, large wary deep-set eyes, a high forehead, a long straight nose, dark hair slicked flat back, clean-shaven, a long thin neck and very long thin fingers. He wears a plain mid-grey suit jacket and trousers, a white shirt and a thin dark tie.",
+    "tommy": "Tommy is exactly the man in the reference portrait of the heavy man in a tuxedo: a huge, thick-necked man of about forty, a broad heavy face, a flattened broken nose with a dark scab across its bridge, thick lumpy ears that stick out, dark hair slicked back, and a black tuxedo jacket and black waistcoat stretched tight over a white shirt with no tie.",
+    "sax": "a brass tenor saxophone",
+    "nodrink": "No bottle, glass, flask or cup anywhere. No banknotes or coins. No matchbook, no cigarette."
+  },
+  "panels": {
+    "01-street": {
+      "out": "Case3/open/01-street.png",
+      "refs": [
+        "Case3/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference photograph only for its black-and-white look and photographic finish; do not show the room or the man from it. A new picture: a side street in Harlem, New York, on a wet night in 1924. A row of dark brownstone house fronts with iron railings and fire escapes runs away into mist. In the very centre of the picture a short flight of worn stone steps leads down from the pavement to a plain, heavy basement door below street level, with a small closed sliding peephole slot at eye height; one bare bulb in a wire cage burns above the door and its light spills up the steps and across the wet pavement. A thin line of warm light and a curl of cigarette smoke leak from under the door. One gas street lamp glows in a halo of mist further up the street, and one black 1920s motor car is parked at the kerb beyond it, dark and empty. The street is completely deserted: no people at all. The door carries no sign, no number and no lettering; there are no shop signs, posters or street signs anywhere. The lower part of the picture is wet black pavement and gutter in shadow. {style} {frame}"
+    },
+    "02-jimmy": {
+      "out": "Case3/open/02-jimmy.png",
+      "refs": [
+        "Case3/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference photograph for its black-and-white look and for the man: his hat, his suit and his saxophone. This new picture shows him earlier that night, alive, on stage. {stage} {jimmy} He stands alone in the spotlight in the middle of the picture, seen from the knees up, facing us. He has just taken the mouthpiece from his lips at the end of a solo: {sax} hangs in front of his chest from a leather strap round his neck, both his hands on its keys, his head a little tilted, his hat pushed back so that his whole face is clearly lit, and he gives the crowd a wide, easy, charming smile with a wink in it: a man who knows the room loves him. Smoke curls through the spotlight above him. He is the only person in the picture: no other musician, no piano, no drums, no microphone, no audience, no waiter. {nodrink} The lower part of the picture is the dark front edge of the stage and black shadow. {style} {frame}"
+    },
+    "03-backstage": {
+      "out": "Case3/open/03-backstage.png",
+      "refs": [
+        "Case3/Crimescene.jpeg",
+        "Case3/open/02-jimmy.png"
+      ],
+      "prompt": "Two reference pictures: the first gives the black-and-white look and the dark panelled door; the second shows Jimmy Moretti, his hat, his suit and his saxophone. A new picture, during the intermission: {corridor} We look down the corridor. In the middle of the picture Jimmy walks away from us towards a closed door at the far end, seen full length from behind: we see only his back, the back of his grey fedora and his grey suit, never his face. {sax} hangs from his right hand at his side, and his left hand is just reaching for the round door knob. The bare bulb above throws his long shadow back along the floorboards towards us. {jimmy} He is completely alone: nobody else in the corridor, no figure in any doorway, every other door shut. {nodrink} The lower part of the picture is dark floorboards and his shadow. {style} {frame}"
+    },
+    "05-found": {
+      "out": "Case3/open/05-found.png",
+      "refs": [
+        "Case3/Crimescene.jpeg"
+      ],
+      "prompt": "The reference photograph recomposed as an upright picture: the same room, the same man, the same pose, seen from the same side, at the quiet moment he is found. {room} The door is in the same wall as in the reference, just to the left of the man; it is the room's only door, and it now stands half open, swung inwards, with the dark corridor beyond it empty, and a hard slab of light from the corridor falls in through it across the floorboards. In the middle of the picture Jimmy Moretti sits on the floor, slumped back against the plaster wall exactly as in the reference, perfectly still: his grey fedora tipped forward over his face so that his face is hidden, his head sunk on his chest, his grey suit, his legs stretched out across the floorboards, his hands limp. A long dark sheer silk stocking lies round his collar like a loosened necktie, its two ends hanging down his white shirt front. {sax} lies across his legs, and a snapped leather strap lies on the floorboards beside it. He has exactly two legs and two feet: his right foot wears a black leather shoe, his left foot is in a dark sock only, and his other black shoe lies on its side on the floorboards a little way from his feet. To the right, the dressing table and its mirror ringed with glowing bulbs light the room. The rest of the floor is bare boards in deep shadow. A still, silent picture. No other person anywhere: nobody in the doorway, nobody in the corridor, nobody in the mirror. Only one door in the picture. {nodrink} The lower part of the picture is dark floorboards in shadow. {style} {frame}"
+    },
+    "onrtc-1": {
+      "out": "Case3/finale/onrtc-1.png",
+      "refs": [
+        "Case3/JohnnyKeys.png",
+        "Case3/open/02-jimmy.png",
+        "Case3/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the thin pale man at the piano is Johnny Keys; the second shows Jimmy Moretti on stage; the third gives the black-and-white look. Keep both men's faces exactly as in their references. The scene, on the empty stage before the show, at a dark grand piano: {johnny} He sits at the keyboard right of centre, seen from the waist up in three-quarter view, his face clearly lit, and he has twisted round on the stool to look up at the other man with tight lips and burning, resentful eyes; his left hand still rests on the keys and his right hand is half raised, reaching after his music. {jimmy} He stands over the pianist, left of centre and higher in the frame, leaning one elbow on the top of the piano, his hat pushed back, grinning down at him, mocking and sure of himself; in his raised right hand, held up out of the pianist's reach, he holds two sheets of handwritten sheet music that he has just lifted from the piano's music stand. The music stand is now empty. The sheets show only staves and tiny notes, no words. Only these two men; no saxophone in this picture, no audience. {stage} {nodrink} The lower part of the picture is the dark side of the piano and shadow. {style} {frame}"
+    },
+    "onrtc-2": {
+      "out": "Case3/finale/onrtc-2.png",
+      "refs": [
+        "Case3/JohnnyKeys.png",
+        "Case3/Crimescene.jpeg"
+      ],
+      "prompt": "Two reference pictures: the portrait of the thin pale man at the piano is Johnny Keys, and his face must be exactly that man's; the second gives the black-and-white look only (the room and the man on the floor are not in this picture). The scene, in the singer's empty backstage dressing room at the club: a pale painted dressing table with a tall mirror, two small lamps with pale shades, powder jars and a hairbrush, and a plain wooden chair with stage clothes laid over its back. {johnny} He stands alone beside the chair in the middle of the picture, fully dressed in his suit, seen from the waist up, in three-quarter view, his face clearly lit by the lamp: he glances back over his shoulder towards the door, wary, lips pressed thin. With the long fingers of his right hand he is quietly taking one long, dark, fine silk stage stocking from the back of the chair, where its pair still hangs; it trails down from his hand like a dark silk ribbon. His left hand is at his side. He is the only person in the picture: nobody else, and no reflection of anyone in the mirror, which shows only the dim room. {nodrink} The lower part of the picture is the dark seat of the chair and shadow. {style} {frame}"
+    },
+    "onrtc-3": {
+      "out": "Case3/finale/onrtc-3.png",
+      "refs": [
+        "Case3/JohnnyKeys.png",
+        "Case3/TommyTheWall.png",
+        "Case3/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the thin pale man at the piano is Johnny Keys; the portrait of the heavy man in a tuxedo is Tommy, the bouncer; the third gives the black-and-white look. Keep both faces exactly as in their portraits. The scene: {corridor} At the far end of the corridor, in the upper middle of the picture, the back door of the club stands open onto a dark brick alley. {tommy} He fills that doorway, half turned away from us and facing out into the alley, so that we see his broad back and his heavy face in three-quarter profile, grinning, one big hand holding the door open and the other waving in two men in flat caps and rough jackets who are coming in from the alley, dim and out of focus beyond him. He is not looking down the corridor. {johnny} Much nearer the camera, in the middle of the picture and seen from the thighs up, Johnny slips along the corridor wall towards us, away from the bouncer, shoulders drawn in, walking softly; his face is clearly lit by the hanging bulb and his eyes are turned sideways, back towards the bouncer, to see whether he has been noticed. One end of a dark sheer silk stocking hangs out of his jacket pocket. Only these people: Johnny, Tommy and the two dim men in the alley. {nodrink} The lower part of the picture is dark floorboards in shadow. {style} {frame}"
+    },
+    "onrtc-4": {
+      "out": "Case3/finale/onrtc-4.png",
+      "refs": [
+        "Case3/JohnnyKeys.png",
+        "Case3/open/02-jimmy.png",
+        "Case3/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the thin pale man at the piano is Johnny Keys, and his face must be exactly that man's; the second shows Jimmy Moretti; the third shows Jimmy's dressing room and gives the black-and-white look. The scene, inside the dressing room, a tense and silent moment: {room} The room is laid out exactly as in the third reference: the door in the back wall at the left of the picture, the dark overcoat on its hook beside the door, and the dressing table with its lit mirror against the wall at the right of the picture. {jimmy} He sits on a wooden stool at the dressing table in the nearer part of the room, right of centre, facing the mirror at the right, seen from behind and a little to one side, so that we see his back, his grey fedora and a little of his cheek, not his whole face. {sax} rests across his knees. He holds up a handwritten sheet of music in one hand, looking at it, relaxed and unaware of the man behind him. {johnny} He has just come in through the door at the left and stands a few steps behind Jimmy, left of centre and higher in the frame, the dark door behind him, seen from the knees up, his face clearly lit by the mirror bulbs: white, set and cold with fury, his eyes fixed on the back of Jimmy's head. He holds one dark sheer silk stocking stretched between his two hands at waist height, an end wound round each fist. Nothing has happened yet: no violence, no struggle. Only these two men, and no reflection of anyone in the clouded mirror. The sheet shows only staves and tiny notes, no words. {nodrink} The lower part of the picture is dark floorboards in shadow. {style} {frame}"
+    },
+    "onrtc-5": {
+      "out": "Case3/finale/onrtc-5.png",
+      "refs": [
+        "Case3/JohnnyKeys.png",
+        "Case3/Crimescene.jpeg"
+      ],
+      "prompt": "Two reference pictures: the portrait of the thin pale man at the piano is Johnny Keys, and his face must be exactly that man's; the second gives the black-and-white look only (the room and the man on the floor are not in this picture). The end of the case: {johnny} He sits alone at a dark grand piano on the empty stage, in the middle of the picture, seen from the knees up in three-quarter view, as in his portrait. Both his long hands lie flat and still on the closed lid of the keyboard. He looks up towards someone standing just out of frame: caught, drained, with nothing left to say. The long dark shadow of that standing man, in a coat and a brimmed hat, falls across the stage boards, over the side of the piano and up the dark velvet curtain close beside the pianist's shoulder, so that the shadow's head and hat are near the middle of the picture, well inside the frame; the detective himself is not seen, only his shadow. The piano's music stand is empty: no sheet music anywhere. One hard stage light from above. No one else, no saxophone. {stage} {nodrink} Quiet and final. The lower part of the picture is the dark side of the piano and shadow. {style} {frame}"
+    }
+  }
+}

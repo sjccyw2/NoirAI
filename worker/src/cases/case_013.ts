@@ -42,6 +42,162 @@ No weapon. No blood. Just five executives with five very good reasons to keep th
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case13/Crimescene.jpeg',
   killerId: 's_005',
 
+  // The cold open. Public facts only, and it favours nobody.
+  opening: [
+    {
+      image: 'open/01-tower.png',
+      caption: 'San Francisco, 2025. QKO week.',
+      say: 'San Francisco, twenty twenty-five. SkyLattice is a high-flying software company that says it operationalizes trust. Nobody fully understands it. Everyone pretends they do.',
+    },
+    {
+      image: 'open/02-ethan.png',
+      caption: 'Ethan Rourke, founder and boy genius.',
+      say: 'Its founder is Ethan Rourke, the beloved boy genius. For weeks, rumors have swirled of something fishy at SkyLattice. The alleged source: Orchid Capital, a short-seller.',
+    },
+    {
+      image: 'open/03-reset.png',
+      caption: 'An "Integrity Reset."',
+      say: "Yesterday, Ethan warned his executives. Today's board update would include an integrity reset. Everyone understood. Someone would be named the scapegoat.",
+    },
+    {
+      image: 'lineup',
+      caption: 'Five executives. Five jobs to keep.',
+      say: 'Five people heard him. The head of sales. The head of HR. The technology chief. The finance chief. And the executive assistant.',
+    },
+    {
+      image: 'open/05-found.png',
+      caption: '9:18 AM. Dead in the War Room.',
+      say: 'This morning, at eighteen past nine, Ethan collapses in the War Room, in front of a whiteboard that reads Q four domination. He is dead.',
+    },
+    {
+      image: 'lineup',
+      caption: 'One of them did it.',
+      say: 'No weapon. No blood. Just poison, and five very good reasons to keep a job. One of them did it. The board wants a name, detective. Give them the right one.',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  // Exhibit 8 (the folder in Celeste's HR office) is not in this room and has no hotspot.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: 40, pitch: -25 },
+    greeting: 'Here we are, boss. The War Room, thirty-fourth floor, just as they left it. Look around, and tap anything that catches your eye, or just ask me.',
+    hotspots: [
+      {
+        clue: 0,
+        yaw: -75,
+        pitch: 10,
+        label: 'Whiteboard',
+        line: 'The whiteboard, boss. Q four domination. Under that, reset, trust, with board in brackets. And one line is underlined: single throat to choke.',
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: -66,
+        pitch: -55,
+        label: 'Printouts and clippings',
+        line: 'A printed screenshot of an anonymous X post, boss. It reads: Orchid Capital said SkyLattice is cooking the books and cooking the data. And scattered round it, negative news clippings on SkyLattice.',
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: 5,
+        pitch: -48,
+        label: 'Small green bottle',
+        line: "A small bottle of wellness juice, boss, here on the conference table. Thick green stuff. And it's finished.",
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: 28,
+        pitch: -49,
+        label: 'Espresso cup',
+        line: "An espresso cup, boss, near Ethan's seat. Empty, with a faint ring of crema. And it's still warm.",
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: -23,
+        pitch: -40,
+        label: 'Water bottle',
+        line: 'A plastic water bottle on the table, boss. Half finished.',
+        photo: 'scene/clue-5.png',
+      },
+      {
+        clue: 5,
+        yaw: -118,
+        pitch: -13,
+        label: 'Snack table',
+        line: 'The communal snack table, boss. Several drink powders, all opened, and a spread of biohacker snacks.',
+        photo: 'scene/clue-6.png',
+      },
+      {
+        clue: 6,
+        yaw: 78,
+        pitch: -62,
+        label: 'Snack bar on a napkin',
+        line: "A biohacker snack bar, boss, on a napkin near Ethan's notebook. Partly eaten. And there are more drink powder wrappers in the trash.",
+        photo: 'scene/clue-7.png',
+      },
+      {
+        clue: 7,
+        yaw: 125.5,
+        pitch: 1,
+        label: 'Badge reader',
+        line: 'The security badge logs, boss. They show that several of the executives passed by the executive pantry corridor this morning.',
+        photo: 'scene/clue-8.png',
+      },
+      {
+        clue: 9,
+        yaw: -159,
+        pitch: -5,
+        label: 'Printer',
+        line: "The printer log, boss. A file named Finance Exceptions was printed at eight twenty this morning, under Arjun's badge.",
+        photo: 'scene/clue-10.png',
+      },
+    ],
+    extras: [
+      { name: 'The body', detail: 'Ethan Rourke, founder and chief executive, on his back on the carpet in his tipped-over chair. No wound, no blood, no weapon. Sudden cardiac arrest: a fatal arrhythmia brought on by poison. He collapsed at nine eighteen, during prep for the quarterly kickoff. He was seen sweating and irritable shortly before, and at first it was put down to stress.' },
+      { name: 'The conference table and chairs', detail: 'Where the kickoff prep was held. Apart from the exhibits, there are only closed laptops and a speakerphone on the table. Nothing that helps yet.' },
+      { name: "Ethan's notebook", detail: 'Open by his seat, next to the snack bar. Nothing in it that helps yet.' },
+      { name: 'The door', detail: 'The door out to the thirty-fourth floor corridor. Nothing wrong with it.' },
+      { name: 'The windows', detail: 'Floor to ceiling, thirty-four floors up. San Francisco outside under a grey sky. Nothing about them that helps yet.' },
+      { name: 'The wood panelling, the cabinets, the picture at the far end, the carpet and the ceiling lights', detail: 'Expensive, and nothing out of place.' },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    panels: [
+      {
+        image: 'finale/1dwyo-1.png',
+        caption: 'For weeks, she fed the rumors.',
+        say: 'Nobody ever proved Orchid Capital exists. For weeks, Stephanie Rowley has fed the rumors to reporters herself, to make the board replace Ethan. Her stock, three million dollars, only vests when she retires at sixty.',
+      },
+      {
+        image: 'finale/1dwyo-2.png',
+        caption: '7:05 PM. Her name on the letter.',
+        say: 'The evening before the kickoff, through the glass wall of the HR office, she sees a termination letter, for cause, with her name on it. Fired for cause, she loses it all.',
+      },
+      {
+        image: 'finale/1dwyo-3.png',
+        caption: "7:25 AM. The founder's green juice.",
+        say: "Next morning, at twenty-five past seven, alone in the executive pantry, she prepares Ethan's green wellness juice, as always. Nobody else ever touches it. Today, it is poisoned.",
+      },
+      {
+        image: 'finale/1dwyo-4.png',
+        caption: '8:50 AM. He finishes the bottle.',
+        say: 'In the War Room, Ethan has an espresso, some water, a few bites of a snack bar. And he finishes his green juice. At eighteen past nine, he collapses.',
+      },
+      {
+        image: 'finale/1dwyo-5.png',
+        caption: 'Only one person made his juice.',
+        say: "Everyone could reach the coffee and the snacks. Only one person made Ethan's juice, every morning, alone. The quiet one everybody underestimated. Stephanie Rowley.",
+      },
+    ],
+  },
+
   globalTimeline: [
     {
       time: 'DAY BEFORE — 4:30 PM',

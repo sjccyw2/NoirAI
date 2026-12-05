@@ -12,7 +12,7 @@ import { MOCK } from './api';
 import { asset, caseById } from './cases';
 import { LiveSession } from './live/session';
 import type { ComicPanel, NarrationScript, PublicSuspect } from './shared';
-import { play } from './sound';
+import { play, voiceLevel } from './sound';
 import { useStore } from './store';
 import { Icon } from './ui';
 import './comic.css';
@@ -248,6 +248,7 @@ class Player {
       o.lines.forEach((_, i) => this.cues.push(Math.max(i ? this.cues[i - 1] : 0, o.audio!.cues[i] ?? (i ? this.cues[i - 1] + o.lines[i - 1].ms / 1000 : 0))));
       const track = new Audio(asset(o.audio.src));
       track.preload = 'auto';
+      track.addEventListener('timeupdate', () => voiceLevel(1)); // a recorded narrator: the room tone makes way for it too
       track.addEventListener('error', () => {
         // The recording cannot be had: carry on without it.
         if (this.dead) return;

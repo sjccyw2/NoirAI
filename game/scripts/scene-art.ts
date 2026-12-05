@@ -8,6 +8,8 @@
 //   npx tsx scripts/scene-art.ts retouch                             the small clone-stamp repairs listed in the JSON
 //   OPENAI_API_KEY=sk-... npx tsx scripts/scene-art.ts clues [1 …]   the close-ups, each drawn from a detail of the panorama
 //   npx tsx scripts/scene-art.ts check [dir]                         the panorama with the case's hotspots marked, to look at
+//   npx tsx scripts/scene-art.ts grid [dir]                          the panorama with yaw and pitch lines, and phone views all round, for measuring hotspots
+//   npx tsx scripts/scene-art.ts look <yaw> <pitch> [fov] [file]     one phone-sized view of the panorama (default fov 60)
 // CASE=case_001 picks the case. SCENE_OUT=dir writes there instead of over the committed art.
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -15,6 +17,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { CASES } from '../../worker/src/cases';
+import { allow, charge } from './ledger';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, '../..');
@@ -30,8 +33,8 @@ const spec = JSON.parse(readFileSync(resolve(here, `../art/${caseId}.scene.json`
     projection: { hspan: number; vspan: number };
     seam: { band: number; dead: number; sample: number; smooth: number };
   };
-  guard: { reference: string; box: [number, number, number, number]; size: string; quality: string; mask: [number, number][]; feather: number; prompt: string };
-  retouch: { what: string; box: [number, number, number, number]; from: [number, number]; feather: number }[];
+  guard?: { reference: string; box: [number, number, number, number]; size: string; quality: string; mask: [number, number][]; feather: number; prompt: string };
+  retouch?: { what: string; box: [number, number, number, number]; from: [number, number]; feather: number }[];
   closeups: { size: string; quality: string; common: string; clues: { file: string; view: View; references?: string[]; prompt: string }[] };
 };
 
@@ -49,6 +52,7 @@ const png = (r: Raw) => sharp(r.data, { raw: { width: r.width, height: r.height,
 
 /** One image from the edit endpoint: the prompt, drawn from one or more reference images. */
 async function edit(prompt: string, references: Buffer[], size: string, quality: string): Promise<Buffer> {
+  allow(caseId);
   const form = new FormData();
   form.set('model', process.env.IMAGE_MODEL ?? spec.model);
   for (const [i, ref] of references.entries()) form.append('image[]', new Blob([new Uint8Array(ref)], { type: 'image/png' }), `ref${i}.png`);
@@ -63,6 +67,7 @@ async function edit(prompt: string, references: Buffer[], size: string, quality:
   });
   const data: any = await res.json().catch(() => ({}));
   if (!res.ok || !data?.data?.[0]?.b64_json) throw new Error(data?.error?.message ?? String(res.status));
+  charge(caseId, size === spec.panorama.size ? 'panorama' : 'scene picture', size, quality, data.usage, references.length);
   return Buffer.from(data.data[0].b64_json, 'base64');
 }
 
@@ -170,6 +175,7 @@ async function panorama(): Promise<void> {
 /** Repaints the door opening so the guard standing in it is the comic's guard, and pastes only the opening back. */
 async function guard(): Promise<void> {
   const g = spec.guard;
+  if (!g) throw new Error(`${caseId} has no guard step`);
   const [x0, y0, x1, y1] = g.box;
   const [w, h] = [x1 - x0, y1 - y0];
   const [editWidth, editHeight] = g.size.split('x').map(Number);
@@ -200,7 +206,7 @@ async function guard(): Promise<void> {
 /** Clone-stamp repairs: each copies a patch of the panorama from `from` over `box`, feathered at the edges. */
 async function retouch(): Promise<void> {
   const pano = await raw(panoramaPath());
-  for (const patch of spec.retouch) {
+  for (const patch of spec.retouch ?? []) {
     const [x0, y0, x1, y1] = patch.box;
     const [w, h] = [x1 - x0, y1 - y0];
     const source = await sharp(pano.data, { raw: { width: pano.width, height: pano.height, channels: 3 } })
@@ -218,7 +224,7 @@ async function retouch(): Promise<void> {
     }
   }
   await png(pano).toFile(join(out, spec.panorama.file));
-  console.log(`wrote ${join(out, spec.panorama.file)} with ${spec.retouch.length} repair(s)`);
+  console.log(`wrote ${join(out, spec.panorama.file)} with ${(spec.retouch ?? []).length} repair(s)`);
 }
 
 async function closeup(n: number, pano: Raw): Promise<void> {
@@ -260,6 +266,42 @@ async function check(dir: string): Promise<void> {
   console.log(`wrote hotspots.jpg and ${views.length} phone views to ${dir}`);
 }
 
+/** The panorama with a labelled yaw and pitch line every 30 degrees (ticks every 10), flat and as phone views all round. */
+async function grid(dir: string): Promise<void> {
+  mkdirSync(dir, { recursive: true });
+  const { hspan, vspan } = spec.panorama.projection;
+  const source = await sharp(panoramaPath()).metadata();
+  const [W, H] = [source.width ?? 0, source.height ?? 0];
+  const xOf = (yaw: number) => (yaw / hspan + 0.5) * W;
+  const yOf = (pitch: number) => (0.5 - pitch / vspan) * H;
+  const lines: string[] = [];
+  for (let yaw = -180; yaw <= 180; yaw += 10) {
+    const main = yaw % 30 === 0;
+    lines.push(`<line x1="${xOf(yaw)}" y1="0" x2="${xOf(yaw)}" y2="${H}" stroke="${main ? 'cyan' : 'rgba(0,255,255,0.35)'}" stroke-width="${W / (main ? 1400 : 2800)}"/>`);
+    if (main) for (const pitch of [60, 15, -30, -75]) lines.push(`<text x="${xOf(yaw) + W / 400}" y="${yOf(pitch)}" font-family="monospace" font-size="${W / 110}" fill="yellow" stroke="black" stroke-width="${W / 4000}" paint-order="stroke">${yaw}</text>`);
+  }
+  for (let pitch = -80; pitch <= 80; pitch += 10) {
+    const main = pitch % 30 === 0;
+    lines.push(`<line x1="0" y1="${yOf(pitch)}" x2="${W}" y2="${yOf(pitch)}" stroke="${main ? 'magenta' : 'rgba(255,0,255,0.35)'}" stroke-width="${W / (main ? 1400 : 2800)}"/>`);
+    if (main) for (let yaw = -165; yaw < 180; yaw += 60) lines.push(`<text x="${xOf(yaw)}" y="${yOf(pitch) - H / 300}" font-family="monospace" font-size="${W / 110}" fill="white" stroke="black" stroke-width="${W / 4000}" paint-order="stroke">p${pitch}</text>`);
+  }
+  const marked = await raw(
+    await sharp(panoramaPath())
+      .composite([{ input: Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">${lines.join('')}</svg>`) }])
+      .png()
+      .toBuffer(),
+  );
+  await png(marked).resize({ width: 2048 }).jpeg({ quality: 88 }).toFile(join(dir, 'grid.jpg'));
+  // Four quarter-width strips at full detail, so small objects can be placed to a degree or two.
+  for (let i = 0; i < 4; i++) {
+    await png(marked).extract({ left: Math.round((i * W) / 4), top: 0, width: Math.round(W / 4), height: H }).resize({ width: 1024 }).jpeg({ quality: 88 }).toFile(join(dir, `grid-yaw${-180 + i * 90}to${-90 + i * 90}.jpg`));
+  }
+  const pano = await raw(panoramaPath());
+  for (const yaw of [0, 60, 120, 180, -120, -60]) await png(look(pano, { yaw, pitch: -8, fov: 60 }, 780, 1688)).jpeg({ quality: 88 }).toFile(join(dir, `view-yaw${yaw}.jpg`));
+  await png(look(pano, { yaw: 0, pitch: -70, fov: 60 }, 780, 1688)).jpeg({ quality: 88 }).toFile(join(dir, 'view-floor.jpg'));
+  console.log(`wrote grid.jpg, four grid strips and seven phone views (view-yaw180.jpg shows the join) to ${dir}`);
+}
+
 const [step, ...rest] = process.argv.slice(2);
 try {
   if (step === 'panorama') await panorama();
@@ -276,8 +318,15 @@ try {
     }));
     if (failed) process.exit(1);
   } else if (step === 'check') await check(rest[0] ? resolve(rest[0]) : join(tmpdir(), `scene-check-${caseId}`));
-  else {
-    console.error('usage: scene-art.ts panorama | guard | retouch | clues [n …] | check [dir]');
+  else if (step === 'grid') await grid(rest[0] ? resolve(rest[0]) : join(tmpdir(), `scene-grid-${caseId}`));
+  else if (step === 'look') {
+    const [yaw, pitch, fov] = rest.slice(0, 3).map(Number);
+    if (!Number.isFinite(yaw) || !Number.isFinite(pitch)) throw new Error('usage: look <yaw> <pitch> [fov] [file]');
+    const file = resolve(rest[3] ?? join(tmpdir(), `scene-look-${caseId}.jpg`));
+    await png(look(await raw(panoramaPath()), { yaw, pitch, fov: Number.isFinite(fov) ? fov : 60 }, 780, 1688)).jpeg({ quality: 88 }).toFile(file);
+    console.log(`wrote ${file}`);
+  } else {
+    console.error('usage: scene-art.ts panorama | guard | retouch | clues [n …] | check [dir] | grid [dir] | look <yaw> <pitch> [fov] [file]');
     process.exit(2);
   }
 } catch (e) {

@@ -32,6 +32,145 @@ The villa is isolated, the gates locked. The killer is one of the family members
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case5/Crimescene.png',
   killerId: 's_005',
+  // The cold open. It shows the discovery, never the murder, and nothing in it
+  // points towards or away from any suspect.
+  opening: [
+    {
+      image: 'open/01-estate.png',
+      caption: 'Tuscany, 2024. The Rossi Estate.',
+      say: 'Tuscany, twenty twenty-four. The sun sets over the Rossi Estate and paints the vineyards blood orange. Five generations of the finest Chianti.',
+    },
+    {
+      image: 'open/02-giovanni.png',
+      caption: 'Giovanni Rossi, the patriarch.',
+      say: 'Giovanni Rossi rules his family with an iron fist. Tonight he has gathered them all. Dinner is at half past seven, and he has a major change to announce: to the business, and to his will.',
+    },
+    {
+      image: 'open/03-gates.png',
+      caption: 'An isolated villa. Locked gates.',
+      say: 'The villa stands alone in the hills, and its gates are locked.',
+    },
+    {
+      image: 'lineup',
+      caption: 'Five people inside the gates.',
+      say: 'Inside them are five people. The daughter. The son. The wife. The winemaker. And the uncle.',
+    },
+    {
+      image: 'open/05-found.png',
+      caption: '7:00 PM. A shot in the wine cellar.',
+      say: "At seven o'clock, a single gunshot echoes from below. Giovanni Rossi lies dead in his ancient wine cellar, shot once in the chest. The air smells of oak, and of gunpowder.",
+    },
+    {
+      image: 'lineup',
+      caption: 'One of them did it.',
+      say: 'Nobody came in. Nobody left. One of them did it. The vintage is ruined, detective. But justice can still be served.',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: -5, pitch: -22 },
+    greeting: "Here we are, boss. The Rossi wine cellar, just as they found it. Look around, and tap anything that catches your eye, or just ask me.",
+    hotspots: [
+      {
+        clue: 0,
+        yaw: -54,
+        pitch: -44,
+        label: 'Broken bottle',
+        line: 'A wine bottle, boss, shattered on the floor right by the body. And not just any bottle. Barolo, nineteen forty-five.',
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: 62,
+        pitch: -19,
+        label: 'Shell casing',
+        line: "Under this barrel, boss: a spent casing. Nine millimetre. Just the one, and it's rolled right underneath.",
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: 96,
+        pitch: -30,
+        label: 'Muddy boot prints',
+        line: 'Muddy boot prints, boss. Big ones. They lead from the garden entrance into the cellar. And look at the right heel: heavily worn.',
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: -103,
+        pitch: -10,
+        label: 'Paper under the lamp',
+        line: "On the tasting table, boss: a will. A revised one. And nobody's signed it.",
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: -122,
+        pitch: -19,
+        label: 'Leather ledger',
+        line: "A leather-bound ledger, boss, and with it a printed email. Somebody complaining that a Rossi bottle, sold not long ago, is 'obviously counterfeit'. Their words.",
+        photo: 'scene/clue-5.png',
+      },
+      {
+        clue: 5,
+        yaw: -148,
+        pitch: -26,
+        label: 'Crumpled slip',
+        line: 'A crumpled betting slip, boss. From a bookmaker in Siena.',
+        photo: 'scene/clue-6.png',
+      },
+      {
+        clue: 6,
+        yaw: -80,
+        pitch: 3,
+        label: 'Barrels at the back',
+        line: "This row of barrels, boss, near the back of the cellar. Have a sniff. It's faint, but it's there: vinegar.",
+        photo: 'scene/clue-7.png',
+      },
+    ],
+    extras: [
+      { name: 'The body', detail: 'Giovanni Rossi, on his back on the cellar floor. A single gunshot wound to the chest, nine millimetre. Time of death, seven in the evening.' },
+      { name: 'The garden door', detail: 'The garden entrance to the cellar. The muddy boot prints come in this way. Nothing else about it that helps yet.' },
+      { name: 'The stairs', detail: 'Stone steps up into the villa. Nothing on them that helps yet.' },
+      { name: 'The tasting table and its lamp', detail: 'An old wooden tasting table with a brass lamp. The will, the ledger and the betting slip are all that is on it.' },
+      { name: 'The other barrels', detail: "Oak barrels of the estate's wine, row on row. Apart from the row near the back, nothing odd about them." },
+      { name: 'The walls, the lamps and the floor', detail: 'Old stone, iron lamps, worn flagstones. Cool down here, and it smells of oak and gunpowder. Nothing else out of place.' },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    panels: [
+      {
+        image: 'finale/d7r10-1.png',
+        caption: 'Thirty years of humiliation.',
+        say: "Thirty years ago, Giovanni Rossi took his brother's share of the inheritance. For thirty years, Dante lived with the humiliation. And with an old army pistol, nine millimetre, unregistered, locked in his wardrobe.",
+      },
+      {
+        image: 'finale/d7r10-2.png',
+        caption: 'Just before seven. Boots on the path.',
+        say: 'Just before seven. Marco is in his room, pleading with his bookie. Isabella and Luca are shut in the pantry. Sofia is in the garden, glued to her phone. She barely looks up as a pair of big muddy boots walks past, toward the cellar.',
+      },
+      {
+        image: 'finale/d7r10-3.png',
+        caption: '7:00 PM. The garden door.',
+        say: "Seven o'clock. Dante comes in through the garden entrance, tracking mud across the stone. His brother is alone among the barrels.",
+      },
+      {
+        image: 'finale/d7r10-4.png',
+        caption: 'One shot.',
+        say: 'After thirty years, he finally snaps. One shot, to the chest.',
+      },
+      {
+        image: 'finale/d7r10-5.png',
+        caption: 'The worn right heel was his.',
+        say: 'By ten past seven he is back on the terrace, finishing his cigar. But the mud remembers. Large boots, the right heel worn down. Only Dante Rossi wears boots like that.',
+      },
+    ],
+  },
   globalTimeline: [
     { time: "6:30 PM", description: "Isabella and Luca slip into the pantry together and stay there, unseen, until just after 7:00 PM (Affair alibi).", witnesses: ["s_003", "s_004"] },
     { time: "6:45 PM", description: "Marco argues with Giovanni about selling the land, then storms to his room and stays on the phone with his bookie from 6:45 to 7:05 PM.", witnesses: ["s_002", "s_001"] },

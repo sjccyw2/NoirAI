@@ -33,6 +33,159 @@ The tea house is on an island in the center of a lake, accessible only by a sing
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case10/Crimescene.jpeg',
   killerId: 's_003',
+  // The cold open. It shows the discovery, never the poisoning, and nothing in it
+  // points towards or away from any suspect.
+  opening: [
+    {
+      image: 'open/01-kyoto.png',
+      caption: 'Kyoto, 1600. The blossoms are falling.',
+      say: 'Kyoto, sixteen hundred. The cherry blossoms are falling like snow. The age of Warring States is ending, but peace is a fragile thing, often bought with blood.',
+    },
+    {
+      image: 'open/02-tanaka.png',
+      caption: 'Lord Tanaka, a powerful daimyo.',
+      say: 'Lord Tanaka is a powerful daimyo. He keeps a private tea house, for a ritual of harmony, respect, purity and tranquility.',
+    },
+    {
+      image: 'open/03-bridge.png',
+      caption: 'An island. A single bridge.',
+      say: 'The tea house stands on an island in a lake. A single wooden bridge leads to it, and his samurai guard that bridge.',
+    },
+    {
+      image: 'lineup',
+      caption: "Five in the lord's shadow.",
+      say: "Five people stand in the lord's shadow. His bodyguard. A geisha. His tea master. His son. And an emissary from a rival clan.",
+    },
+    {
+      image: 'open/05-found.png',
+      caption: 'Sunset. Dead at his own tea table.',
+      say: 'By sunset, Lord Tanaka is dead, still on his knees, his tea cup overturned. No blood. No wound. Only a trickle of black foam at his lips.',
+    },
+    {
+      image: 'lineup',
+      caption: 'One of them did it.',
+      say: 'Poison. Someone turned the ceremony into a ritual of death. One of them did it. Here, honor hides the truth, detective. Cut through it.',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: -5, pitch: -12 },
+    greeting: 'Here we are, boss. The tea house, just as it was found. Look around, and tap anything that catches your eye, or just ask me.',
+    hotspots: [
+      {
+        clue: 0,
+        yaw: 14,
+        pitch: -22,
+        label: 'Bamboo whisk',
+        line: "The bamboo whisk, boss. There are traces of a fine dark powder on it, some herb, and on the tatami nearby. And the smell: sharply bitter, like medicine.",
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: -15,
+        pitch: -62,
+        label: 'Spilled matcha',
+        line: "The spilled matcha, boss. Words have been traced in it with a fingertip, right there on the tatami. A haiku: 'Trust breaks like the cup...' And there it trails off.",
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: -93,
+        pitch: -46,
+        label: 'Loose string',
+        line: "A length of string, boss. It's off a shamisen, the lute they play here. And it's broken.",
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: -146,
+        pitch: -27,
+        label: 'Hairpin',
+        line: 'A lacquered hairpin, boss, just the one, lying near the threshold. And look at the tip: slightly bent, as if it had been driven into something hard.',
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: 146,
+        pitch: -41,
+        label: 'Lifted tatami mat',
+        line: "There's a compartment under this mat, boss. Clearly meant to hide a scroll or a document. And it's empty. Whatever was kept in there is missing.",
+        photo: 'scene/clue-5.png',
+      },
+      {
+        clue: 5,
+        yaw: -36,
+        pitch: 0,
+        label: 'Scrap on the bridge post',
+        line: "A small fragment of parchment, boss, caught between the planks of the bridge post. And it bears a crest: the Shogun's.",
+        photo: 'scene/clue-6.png',
+      },
+      {
+        clue: 6,
+        yaw: 57,
+        pitch: -23,
+        label: 'Crumpled slip',
+        line: "A crumpled slip of paper, boss, near the veranda where visitors knelt. It's a tally slip from a gambling den. And it's stained with sake.",
+        photo: 'scene/clue-7.png',
+      },
+      {
+        clue: 7,
+        yaw: 89,
+        pitch: -28,
+        label: 'Paper in the brazier',
+        line: "A letter in Lord Tanaka's brazier, boss, half burned. What's left is written in a threatening tone. It demands that he yield land, or be exposed.",
+        photo: 'scene/clue-8.png',
+      },
+    ],
+    extras: [
+      { name: 'The body', detail: 'Lord Tanaka, still on his knees, slumped across his low tea table. No blood and no wound on him, only a trickle of black foam at his lips. Poison: a bitter herbal toxin in the matcha. He died at sunset.' },
+      { name: 'The tea bowl', detail: 'His tea bowl, overturned on the tatami, with the matcha spilled out of it.' },
+      { name: 'The low table', detail: 'The tea table he fell across. Nothing on it but the whisk.' },
+      { name: 'The bridge', detail: 'The only way onto the island: a single wooden bridge, guarded by his samurai. Only four people crossed it today.' },
+      { name: 'The veranda and the lake', detail: 'The tea house is open to the veranda on this side, with the lake all round the island. Nothing about them that helps yet.' },
+      { name: 'The doorway', detail: 'The way in to the tea house, with the threshold just inside it. Nothing about it that helps yet.' },
+      { name: 'The paper screens, the alcove with its cherry twig, the low bench, the mats and the beams', detail: 'Plain and spare, as a tea house should be, and nothing out of place.' },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    panels: [
+      {
+        image: 'finale/s4sic-1.png',
+        caption: 'The fifth hour. The tea master arrives.',
+        say: 'The fifth hour. Sato, the tea master, crosses the bridge to prepare the evening ceremony. Long ago, Lord Tanaka disgraced his clan and made servants of them. Sato has waited twenty years.',
+      },
+      {
+        image: 'finale/s4sic-2.png',
+        caption: 'Wolfsbane, kept for twenty years.',
+        say: 'Only his hands may touch the utensils. He dusts the bamboo whisk with wolfsbane, a bitter poison, and lays everything out in perfect order.',
+      },
+      {
+        image: 'finale/s4sic-3.png',
+        caption: 'A quarter past. The son, and a scroll.',
+        say: 'A quarter past five. Hiro comes to beg forgiveness. While his father meditates, eyes closed, he lifts the tatami and steals the hidden land deed, to pay his gambling debts.',
+      },
+      {
+        image: 'finale/s4sic-4.png',
+        caption: 'Sunset. He whisks the tea himself.',
+        say: 'At sunset, alone, Lord Tanaka whisks the tea himself, and drinks. Dying, he traces a last line in the spilled matcha.',
+      },
+      {
+        image: 'finale/s4sic-5.png',
+        caption: 'Moonrise. The geisha, too late.',
+        say: 'At moonrise, Hana the geisha creeps back to avenge her father, hairpin in hand. Someone has been there before her.',
+      },
+      {
+        image: 'finale/s4sic-6.png',
+        caption: 'The tea was bitter, like his life.',
+        say: "Only one man prepared that whisk. Sato restored his family's honor with poison. The tea was bitter, he says. Like my life.",
+      },
+    ],
+  },
   globalTimeline: [
     {
       time: "4:00 PM",

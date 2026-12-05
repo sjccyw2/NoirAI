@@ -39,6 +39,161 @@ export const CASE_012: Scenario = {
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case12/Crimescene.jpeg',
   killerId: 's_002',
+  // The cold open. It shows the discovery, never the killing, and nothing in it
+  // points towards or away from any suspect.
+  opening: [
+    {
+      image: 'open/01-beijing.png',
+      caption: '北京，2024年冬。',
+      say: '北京，二零二四年冬。一场罕见的大雪，盖住了紫禁城的红墙黄瓦。二环里一座深宅大院，林家四合院，静得像冻住了。',
+    },
+    {
+      image: 'open/02-lin.png',
+      caption: '林老先生，书法家，古董收藏家。',
+      say: '这里住着林老先生，当代最有名的书法家和古董收藏家。他有一幅画卷，传说是苏东坡的真迹，就要在一场私人拍卖会上出售。',
+    },
+    {
+      image: 'lineup',
+      caption: '和林家有牵连的五个人。',
+      say: '和这座院子有牵连的，有五个人。他的儿子。他的门生。一位房地产商。家里的管家。还有一位鉴定专家。',
+    },
+    {
+      image: 'open/04-snow.png',
+      caption: '雪地上，只有一行脚印。',
+      say: '昨夜十一点以后，雪势骤然变大，到午夜前后才渐渐停下。今天一早，院子里厚厚的积雪上，只有一行脚印，是管家的。',
+    },
+    {
+      image: 'open/05-found.png',
+      caption: '书房反锁。林老先生死了。',
+      say: '书房的门从里面反锁着，窗户也锁得死死的。林老先生倒在里面，死于钝器重击，凶器是他书桌上那方端砚。他手里，还紧紧攥着那幅残破的画卷。',
+    },
+    {
+      image: 'lineup',
+      caption: '凶手就在他们当中。',
+      say: '一间密室，一院无痕的雪，五个人。凶手就在他们当中。侦探，真相被大雪盖住了，等你来揭开。',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  // Exhibits 8 and 10 to 14 (the weather record, the things found in the side
+  // room, at the gate, in the hutong, on a phone and in a coat pocket) are not
+  // things in this room, so they have no hotspot.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: 8, pitch: -20 },
+    greeting: '到了，头儿。书房里什么都没动过。您四处看看，瞧见什么就点一下，或者直接问我。',
+    hotspots: [
+      {
+        clue: 0,
+        yaw: -43,
+        pitch: -17,
+        label: '桌上的端砚',
+        line: '一方古董端砚，头儿，沉得很。您看这边缘，有一块血迹，还粘着头发。这就是凶器。',
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: -98,
+        pitch: -30,
+        label: '法医报告',
+        line: '法医的报告出来了，头儿。头上只有一处致命的钝器伤，没有明显的防御伤。伤口的形状，跟向后跌倒、撞在端砚边缘上对得上。',
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: -16,
+        pitch: 13,
+        label: '锁死的窗户',
+        line: '窗户是锁死的，头儿。门呢，是从里面插上的门栓。门锁完好，没有撬过的痕迹。',
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: 47,
+        pitch: 5,
+        label: '门里侧的门栓',
+        line: '您瞧门里头这根门栓，头儿。上面有一圈油渍，不大自然。木纹上还有细小的划痕，像是被极细的线来回磨过好多次。',
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: 49,
+        pitch: -58,
+        label: '手中的画卷',
+        line: '他手里攥着的是《寒食帖》，头儿。鉴定过了，是赝品。可墨迹新得很，估计就是这一两天里才写成的。',
+        photo: 'scene/clue-5.png',
+      },
+      {
+        clue: 5,
+        yaw: -53,
+        pitch: -55,
+        label: '地上的印章',
+        line: '书桌旁的地上掉着一枚闲章，头儿，刻的是个“云”字。印面上的墨迹还没干，看样子刚用过不久。',
+        photo: 'scene/clue-6.png',
+      },
+      {
+        clue: 6,
+        yaw: 72,
+        pitch: -15,
+        label: '雪地上的脚印',
+        line: '您往院子里看，头儿。雪地上通到书房的，只有管家今早发现尸体时踩出来的那一行脚印。厚厚的雪面上，再没有别的足迹。',
+        photo: 'scene/clue-7.png',
+      },
+      {
+        clue: 8,
+        yaw: 113,
+        pitch: 4,
+        label: '墙上的智能面板',
+        line: '这面板上能查到走廊那个智能开关的记录，头儿。昨晚十一点左右，通往书房的走廊灯被人打开了几分钟。可那会儿，所有住户的口供都说，不是睡下了，就是不在家。',
+        photo: 'scene/clue-9.png',
+      },
+    ],
+    extras: [
+      { name: '遗体', detail: '林老先生，倒在书桌旁的地上。头部遭钝器重击致死。死亡时间在昨晚十一点到凌晨一点之间。' },
+      { name: '书房的门', detail: '书房只有这一扇门，通向院子。' },
+      { name: '门外的院子', detail: '院子里积着厚厚一层雪。昨晚北京下了一场大雪。' },
+      { name: '书桌上的笔墨纸张', detail: '林老先生写字用的东西：毛笔、宣纸、镇纸。除了那方端砚，没有什么不对劲的。' },
+      { name: '墙上的山水画', detail: '林老先生收藏的画，都好好地挂着。眼下看不出什么能帮上忙的。' },
+      { name: '博古架、藏书、桌椅、卧榻和灯', detail: '藏书和古董，样样值钱，没有什么不对劲的。' },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    panels: [
+      {
+        image: 'finale/q98p3-1.png',
+        caption: '晚上十点。师徒争吵。',
+        say: '晚上十点，书房。林老要拍卖的那幅“真迹”，其实是门生云峰临的。师父明明知道，还是要当真迹卖。云峰觉得，这是亵渎艺术。两人越吵越凶。',
+      },
+      {
+        image: 'finale/q98p3-2.png',
+        caption: '十点半。有人进不了门。',
+        say: '十点半，林伟回到大门外。没带钥匙，抽了根烟就走了。陈教授刚到胡同口，见他在踹门，也掉头回去。两个人都没进院子。',
+      },
+      {
+        image: 'finale/q98p3-3.png',
+        caption: '争执中，他推了师父一把。',
+        say: '师父把云峰写的东西全扫到地上。云峰一冲动，猛地推开他。林老向后跌倒，头撞在端砚的边缘上，再没起来。',
+      },
+      {
+        image: 'finale/q98p3-4.png',
+        caption: '十一点。一根鱼线，一间密室。',
+        say: '十一点，云峰走出书房，用极细的鱼线和一点润滑油，从门缝外拉上了屋里的门栓。起夜的管家看见了，却不忍心说。雪下大了，盖住了他的脚印。',
+      },
+      {
+        image: 'finale/q98p3-5.png',
+        caption: '清晨七点。新雪上一行脚印。',
+        say: '午夜，雪停了。早上七点，管家去书房送茶，在新雪上踩出了唯一的一行脚印。',
+      },
+      {
+        image: 'finale/q98p3-6.png',
+        caption: '凶手，是得意门生云峰。',
+        say: '门，是从外面闩上的。雪，是后来才下的。书桌旁那枚“云”字闲章，正是云峰的私章。凶手，就是云峰。',
+      },
+    ],
+  },
   globalTimeline: [
     { time: "10:00 PM", description: "林老先生在书房与云峰 (得意门生) 争吵。", witnesses: ["s_004"] },
     { time: "10:30 PM", description: "林伟 (败家子) 在院门外徘徊，抽烟，因为没带钥匙进不来。", witnesses: ["s_005"] },

@@ -1,0 +1,86 @@
+{
+  "note": "Source prompts for the Case 4 motion-comic panels (cold open and closing comic). Regenerate with `COMIC=case_004 npx tsx scripts/comic-art.ts [name …]` (needs an OpenAI key with image access). `refs` are reference pictures, relative to the repo root, sent with the prompt to the image edit endpoint so faces and rooms stay the same. Words in {braces} are filled in from `shared`. The look is the painted science-fiction look of Case4/Crimescene.png, which every panel takes as a reference. Commander Halloway is only a silhouette in the scene photograph, so his face is invented in 02-halloway and that panel is the reference for him in the closing comic; ku97w-3 is the reference for Lt. Chen's clothes and the Bridge in ku97w-5. Those must exist in Case4/ before the panels that use them are made. Image generation is not repeatable: a rerun gives a new take of the same picture, so look at it before committing it (Chen's face against her portrait, Unit 9's cracked eye, hands, no lettering). Fair-play rules the prompts enforce: the cold open shows no suspect, no robot, no tablet, no tool, no weapon and no jar; the body is only ever a far silhouette with no suit; the emergency rack and its tanks are never shown in the comic, because the case file does not say who took the missing one; nothing gory. Takes: every committed panel is its first take except ku97w-2, whose first take copied the wall cylinder from the scene photograph beside the hatch; the prompt was changed to forbid it and the second take is the committed one.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a semi-realistic, painterly digital illustration, cinematic science-fiction concept art, in exactly the look of the reference picture of the airlock bay: dark blue-grey steel, deep navy shadows, cold blue-white strip lights, cyan-teal light from screens and holograms, small amber lamps, and wherever space is seen the burning orange-red glow of a giant star. Smooth painted surfaces with fine detail, believable faces and hands. Not a photograph, not a cartoon, not anime, no outlines.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dark and empty (deck plating, the front of a console or shadow): no face, no hand and no important object down there. No text, lettering, numbers, glyphs that read as words, signs, captions, speech bubbles, borders, panel frames or watermark anywhere in the image; any screen or hologram shows only tiny abstract dots and dashes.",
+    "bay": "The place is the bay of Airlock 3 from the reference picture of the airlock bay: dark blue-grey steel wall plating, a dark steel floor of large plates with ventilation grilles, cold blue-white strip lights in the ceiling, and in the far wall the great round airlock hatch, a thick circular steel frame with small amber lamps at its top and bottom and one large round window, through which the huge burning orange-red giant star is seen against black space.",
+    "halloway": "Commander Halloway is a tall, broad-shouldered man of about sixty with dark brown skin, a square, deeply lined, stern face, close-cropped white hair, clean-shaven, and steady dark eyes. He wears the station's uniform: a dark navy-blue zip-fronted jacket with a high stand collar, thin silver piping, short silver bars on each shoulder, one round silver badge on the chest and under it a small row of coloured medal ribbons, with dark navy trousers.",
+    "chen": "Lt. Chen is exactly the woman in the reference portrait of the officer holding a tablet: an East Asian woman in her late thirties with black hair pulled back into a low ponytail and a few loose strands at her temples, dark eyes and a tense, worried face. She wears the station's uniform, crisp and spotless: a dark navy-blue zip-fronted jacket with a high stand collar, thin silver piping, short silver bars on each shoulder and one round silver badge on the chest.",
+    "unit9": "Unit 9 is exactly the robot in the reference portrait of the metal face: a humanoid maintenance robot whose head is made of scratched, dull grey metal plates shaped like a calm, expressionless human face; one of its eyes is a dark lens and the other is a cracked lens that glows blue-white, with fine cracks spreading out from it across the plating; two small red lights on its cheeks; a neck of exposed black cables; scuffed grey shoulder and chest plating."
+  },
+  "panels": {
+    "01-station": {
+      "out": "Case4/open/01-station.png",
+      "refs": [
+        "Case4/Crimescene.png"
+      ],
+      "prompt": "Use the reference picture only for its colours and painted finish; do not show the room from it. A new picture: deep space in the year 2150. Filling the upper two thirds of the picture, the immense red giant star Betelgeuse: a boiling orange-red sphere with darker mottled patches and bright flares along its rim, so vast that only part of it fits in the frame. In front of it, in the very centre of the picture and small against it, one lonely space station: a long spine of dark grey steel modules with one ring round its middle, a few solar panels and a thin antenna mast, seen in three-quarter view, half in silhouette against the star, with a handful of tiny cold blue-white lit windows. Black space and a scatter of faint stars around it. No other ship, no shuttle, no planet, no moon, no people, no drifting figure. The hull carries no markings, numbers or lettering. The lower part of the picture is black, empty space. {style} {frame}"
+    },
+    "02-halloway": {
+      "out": "Case4/open/02-halloway.png",
+      "refs": [
+        "Case4/Crimescene.png"
+      ],
+      "prompt": "Use the reference picture for its colours, its painted finish and its station architecture; this new picture is another part of the same space station, earlier, and the man in it is alive and well. The place is an observation gallery of Deep Space Station 12: dark blue-grey steel wall plating, cold blue-white strip lights in the ceiling, and one tall window onto black space with the burning orange-red giant star outside. {halloway} He stands alone in the middle of the picture, upright as a ramrod, hands clasped behind his back, his body turned three-quarters towards the window and his head turned towards us, so that his whole face is clearly seen, lit cold blue-white from one side and warm orange from the star on the other. His mouth is set and his eyes are hard and watchful: a decorated war hero and a strict disciplinarian. We see him from the knees up. No other person, no robot. He holds nothing: no tablet, no tool, no weapon, and he wears no holster. The lower part of the picture is dark deck plating in shadow. {style} {frame}"
+    },
+    "04-mother": {
+      "out": "Case4/open/04-mother.png",
+      "refs": [
+        "Case4/Crimescene.png"
+      ],
+      "prompt": "Use the reference picture for its colours, its painted finish and its station architecture; do not show the round hatch or the drifting man. A new picture: a small unmanned monitoring alcove on the same space station, where the station's own computer watches everything. In the middle of the upper half of the picture, floating in front of a dark steel wall, a large circular hologram, the eye of the station's AI: several thin concentric rings of cyan light turning slowly round a bright core, with the innermost ring turned red and pulsing like an alarm. Below it, set into the wall, a bank of nine small security monitors in three rows of three. Every one of the nine monitors shows exactly the same picture: the same empty steel corridor, seen from the same high corner, with the same band of grey static across it, as if one piece of footage were being played over and over on all of them. One small amber warning lamp glows on the wall beside them. The alcove is completely empty: no person, no robot, no chair, nobody on any monitor. The lower part of the picture is the dark, blank front of a steel console in shadow. {style} {frame}"
+    },
+    "05-found": {
+      "out": "Case4/open/05-found.png",
+      "refs": [
+        "Case4/Crimescene.png"
+      ],
+      "prompt": "The reference picture recomposed as an upright picture: the same room, the same moment. {bay} The round hatch is shut and fills the middle of the picture, seen square-on from inside the bay. Through its round window, against the huge orange-red star, small and far away, the dark silhouette of one man drifting in space, limbs loose, exactly as in the reference: he wears no spacesuit, no helmet and no backpack. Nothing gory. The wall on either side of the hatch is plain steel plating: no tank, no rack, no screen, no hologram, no paper. On the floor plates in front of the hatch, a few long dark scuff marks lead towards it, low-key in the shadow. The bay is completely empty: no person inside the room, no robot, no tool, no weapon. The lower part of the picture is the dark steel floor in shadow. {style} {frame}"
+    },
+    "ku97w-1": {
+      "out": "Case4/finale/ku97w-1.png",
+      "refs": [
+        "Case4/Lt.Chen.png",
+        "Case4/open/02-halloway.png",
+        "Case4/Crimescene.png"
+      ],
+      "prompt": "Three reference pictures: the portrait of the woman officer holding a tablet is Lt. Chen; the second shows Commander Halloway; the third shows the same space station, for the colours, the painted finish and the architecture only. Keep both faces exactly as in their reference pictures. The scene: the Commander's small, bare office on the station: dark blue-grey steel walls, one cold strip light, a plain steel desk, and a narrow window with the orange-red glow of the star. {halloway} He stands behind the desk, left of centre, leaning forward on one fist; with his other hand he holds a thin glowing data slate out across the desk towards her, its screen showing only a small chart of amber bars. His face, in three-quarter view, is cold and unforgiving. {chen} She stands in front of the desk, right of centre, rigid at attention, turned three-quarters towards us so that her face is clearly seen: her eyes are fixed on the slate, wide and frightened, her jaw tight. Her arms are at her sides and her hands are empty. Only these two people. No weapon. The lower part of the picture is the dark front of the desk and the deck in shadow. {style} {frame}"
+    },
+    "ku97w-2": {
+      "out": "Case4/finale/ku97w-2.png",
+      "refs": [
+        "Case4/open/02-halloway.png",
+        "Case4/Crimescene.png"
+      ],
+      "prompt": "Two reference pictures: the first shows Commander Halloway, and his face must be exactly that man's; the second shows the bay of Airlock 3. The scene, a little before the airlock opens: he is alone in the bay, alive, getting ready for a routine spacewalk. {bay} Through the round window there is only the star and black space: nobody is outside, no drifting figure. {halloway} He stands right of centre, close to the round hatch, seen from the knees up, his body turned towards the hatch and his head in profile, calm and businesslike, one hand raised to a small lit control panel on the wall beside the hatch. He is in his uniform: no spacesuit, no helmet. He is unaware of any danger. The floor plates are clean, with no scuff marks. Unlike the reference picture, the walls carry no tank, no gas cylinder, no vertical pipe and no rack anywhere: the wall beside the hatch has only that one small control panel on plain steel plating. No hologram and no paper on the walls. No other person, no robot, no weapon. The lower part of the picture is the dark steel floor in shadow. {style} {frame}"
+    },
+    "ku97w-3": {
+      "out": "Case4/finale/ku97w-3.png",
+      "refs": [
+        "Case4/Lt.Chen.png",
+        "Case4/Crimescene.png"
+      ],
+      "prompt": "Two reference pictures: the portrait of the woman officer holding a tablet is Lt. Chen, and her face must be exactly that face; the second shows the same space station, for the colours and the painted finish only. The scene: the Bridge of the station, as behind her in her portrait: wide dark windows onto black space with the orange-red giant star off to one side, and banks of consoles with small cyan and amber lights. {chen} She is alone at the main console in the middle of the picture, seen from the front across the console, from the waist up. She leans over it; her right hand is pressed flat on one glowing red control pad, her left hand grips the edge of the console. Her face is lit red from below, clearly seen, her eyes fixed down on her right hand, her lips pressed tight: frightened, and decided. On a small screen beside her hand, a simple red outline of a round hatch flashes. Five fingers on each hand. The Bridge behind her is empty: no other person, no robot. No weapon. The lower part of the picture is the dark, blank front of the console in shadow. {style} {frame}"
+    },
+    "ku97w-4": {
+      "out": "Case4/finale/ku97w-4.png",
+      "refs": [
+        "Case4/Unit9.png",
+        "Case4/Crimescene.png"
+      ],
+      "prompt": "Two reference pictures: the portrait of the metal face is Unit 9, the station's maintenance robot, and its face must be exactly that face; the second shows the same space station, for the colours and the painted finish only. The scene: {unit9} Unit 9 stands alone in a narrow recharge alcove of dark steel, in the middle of the picture, facing us, seen from the waist up, with two thick black power cables plugged into sockets behind its shoulders. In the air in front of its chest floats one small translucent cyan holographic panel of scrolling log lines, shown only as rows of tiny dots and dashes; most rows are broken and glitching, and one single row is picked out in bright amber. Its head is tilted a little down towards the panel, and the cracked eye glows blue-white as it reads. Dim racks of cables and small red and blue status lights behind it, out of focus. No one else, no person, no weapon, no tool in its hands. The lower part of the picture is shadow. {style} {frame}"
+    },
+    "ku97w-5": {
+      "out": "Case4/finale/ku97w-5.png",
+      "refs": [
+        "Case4/Lt.Chen.png",
+        "Case4/finale/ku97w-3.png",
+        "Case4/Crimescene.png"
+      ],
+      "prompt": "Three reference pictures: the portrait of the woman officer holding a tablet is Lt. Chen, and her face must be exactly that face; the second shows her on the Bridge, for her clothes and the room; the third shows the same space station, for the colours and the painted finish only. The end of the case: {chen} She stands alone in the middle of the picture on the dim Bridge, facing us squarely, seen from the knees up, perfectly still. Her right hand hangs at her side holding her tablet, its screen dark; her left hand hangs open and empty. She looks straight at us: caught, the efficient mask gone, her eyes wide and wet, her mouth a little open, with nothing left to say. Behind her, out of focus, the wide dark window with the burning orange-red giant star, and the dim consoles. Five fingers on each hand. No one else is seen: no other person, no robot. No weapon. Quiet and final. The lower part of the picture is the dark deck in shadow. {style} {frame}"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "note": "Source prompts for the Case 13 motion-comic panels (cold open and closing comic). Regenerate with `COMIC=case_013 npx tsx scripts/comic-art.ts [name …]` (needs an OpenAI key with image access). `refs` are reference pictures, relative to the repo root, sent with the prompt to the image edit endpoint so faces and rooms stay the same. Words in {braces} are filled in from `shared`. The look is the plain daylight office photography of Case13/Crimescene.jpeg, which every panel takes as a reference. Order matters: 02-ethan is the reference for Ethan in 03-reset, 05-found and 1dwyo-4, and 1dwyo-1 is the reference for Stephanie's clothes and build in 1dwyo-2 to 1dwyo-5, so those two must exist in Case13/ before the panels that use them are made. All nine committed panels are first takes. Image generation is not repeatable: a rerun gives a new take of the same picture, so look at it before committing it (Stephanie's face against her portrait, hands, no lettering, no extra people, no extra cups or bottles). Fair-play rules the prompts enforce: the cold open shows no suspect, and nothing to eat or drink (05-found is shot from knee height so the table top cannot be seen); wherever the whiteboard, a letter, a phone or a printout is seen it carries only scrawl or blur that cannot be read, though the case's own photograph shows the whiteboard's words; no company names or logos; in the closing comic the green juice is one small unlabelled glass bottle, and 1dwyo-4 shows the four things Ethan had (espresso, water, snack bar, juice) and no others. 1dwyo-4 is framed tight on Ethan and Stephanie: the other four executives were in the room and are simply out of frame.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a photorealistic present-day editorial photograph in exactly the look of the reference photograph of the conference room: clean, sharp and naturally lit, soft grey overcast daylight, warm walnut wood, tan leather, pale beige carpet, white ceilings, neutral true-to-life colour with no heavy grade, no orange and teal, no film-noir gloom. Real people and real materials; not an illustration, not a painting, not a 3D render.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dark and empty (dark walnut, floor or shadow): no face, no hand and no important object down there. No text, lettering, numbers, signs, captions, speech bubbles, borders, panel frames or watermark anywhere in the image. No company names, brand names, logos or trademarks on anything. Any whiteboard, screen, slide, phone or sheet of paper shows only loose scrawl or blur that cannot be read.",
+    "room": "The room is the War Room from the reference photograph of the conference room: a long executive conference room on the 34th floor with walnut wood wall panelling, one long white whiteboard set into the panelled wall, a very long polished walnut conference table, tan leather swivel chairs on chrome frames, pale beige carpet, a white ceiling with recessed downlights, and floor-to-ceiling windows with slim grey mullions looking out on downtown office towers and the bay under a grey sky.",
+    "ethan": "Ethan Rourke is the man from the reference photograph of the conference room: a boyish, clean-shaven man of about forty with short dark curly hair, in a slim navy suit, a pale blue shirt and a purple tie.",
+    "stephanie": "Stephanie Rowley is exactly the woman in the reference portrait: a Black woman of about fifty with a slim oval face, high cheekbones, warm dark brown eyes, and dark hair smoothed back from a side parting into a low bun; quiet, precise and composed. She wears a charcoal-grey tailored blazer over a plain cream round-necked top.",
+    "juice": "one small glass bottle of thick dark green juice with no label",
+    "scrawl": "The whiteboard carries three short lines of loose black marker scrawl that cannot be read, the lowest one underlined."
+  },
+  "panels": {
+    "01-tower": {
+      "out": "Case13/open/01-tower.png",
+      "refs": [
+        "Case13/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference photograph only for its colour and photographic finish; do not show the room or the man from it. A new picture: the financial district of San Francisco on a grey, overcast morning in 2025, seen from the street looking up. In the very centre of the picture one tall, slim, sheer office tower of pale glass and steel, an invented building and not a real landmark, rises far above its neighbours, and its top floors disappear into low drifting fog. Lesser office towers stand at either side; at the foot of the picture a steep city street runs away between them, empty and in shadow, with overhead wires. No famous building, no pyramid-shaped tower, no bridge. No signs, no logos and no lettering on any building or anywhere in the street; no people near us, no vehicles near us. The lower part of the picture is the dark, shaded street. {style} {frame}"
+    },
+    "02-ethan": {
+      "out": "Case13/open/02-ethan.png",
+      "refs": [
+        "Case13/Crimescene.jpeg"
+      ],
+      "prompt": "The same room and the same man as the reference photograph, but on an earlier day, and he is alive and well. {room} {ethan} He stands alone at the head of the long table in the middle of the picture, facing us, in front of the whiteboard: weight on one leg, one hand in his trouser pocket, the other hand holding a capped marker loosely at his side, chin up, with the easy, pleased, boyish smile of a founder who has never once been wrong. His whole face is clearly seen in the soft daylight. {scrawl} The table top in front of him is bare polished walnut apart from one closed plain laptop: no cup, no bottle, no glass, no food, no papers. No other person in the room; the chairs are empty. We see him from across the end of the table at chest height, from the thighs up; the dark walnut table top fills the bottom of the picture. {style} {frame}"
+    },
+    "03-reset": {
+      "out": "Case13/open/03-reset.png",
+      "refs": [
+        "Case13/Crimescene.jpeg",
+        "Case13/open/02-ethan.png"
+      ],
+      "prompt": "Two reference pictures: the first is the conference room; the second shows Ethan Rourke alive in it. Late afternoon, the day before. {room} {ethan} We look across the long table at the whiteboard wall. Ethan stands at the whiteboard beyond the table, in the upper middle of the picture, turned three-quarters away from us so that we see his back and a little of his profile, his right arm raised, drawing one firm marker line under the lowest of three short lines of loose scrawl. {scrawl} On our side of the table, in the lower middle of the picture, stands a row of exactly five empty tan leather chairs seen from behind, side by side, pulled out a little and turned to face him: five chairs, nobody sitting in them. The table top between is bare apart from five closed plain laptops, one in front of each chair: no cup, no bottle, no glass, no food. He is the only person in the picture. The lower part of the picture is the shadowed carpet behind the chairs. {style} {frame}"
+    },
+    "05-found": {
+      "out": "Case13/open/05-found.png",
+      "refs": [
+        "Case13/Crimescene.jpeg",
+        "Case13/open/02-ethan.png"
+      ],
+      "prompt": "Two reference pictures: the first is the conference room with the man lying on the carpet; the second shows the same man, Ethan Rourke, alive. The first reference recomposed as an upright picture: the same room, the same man, the same moment. {room} {ethan} He lies on his back on the pale carpet beside the long table, in the middle of the picture, exactly as in the first reference: still in his tan leather chair, which has tipped over backwards, his knees hooked over the seat and his shoes in the air, one arm flung out on the carpet, his head towards us and turned a little so we see his face, eyes closed, face slack, motionless: dead. We see him from the window side of the room, from a low viewpoint at about knee height, so that the long table is seen edge-on behind him and nothing on its top can be seen; beyond the table, the walnut wall with the whiteboard. {scrawl} No cup, bottle, glass, food or papers are visible anywhere. No blood, no wound, no weapon, nothing violent. No other person anywhere in the room. The lower part of the picture is plain carpet in soft shadow. {style} {frame}"
+    },
+    "1dwyo-1": {
+      "out": "Case13/finale/1dwyo-1.png",
+      "refs": [
+        "Case13/StephanieRowley.png",
+        "Case13/Crimescene.jpeg"
+      ],
+      "prompt": "Two reference pictures: the portrait is Stephanie Rowley, and her face must be exactly that woman's; the second shows the company's offices, for the walnut, the windows and the photographic finish only (the conference table and the man are not in this picture). An evening some weeks earlier, after hours. {stephanie} She sits alone at her assistant's desk outside the executive offices, in the middle of the picture, seen from the waist up in three-quarter view. The floor behind her is dim and empty; her face is lit from below by the phone she holds in both hands, thumbs typing a message, with a small, private, satisfied look. We see only the back of the phone. On the desk beside her a closed laptop, a neat stack of folders and a desk lamp; behind her, out of focus, walnut panelling and a tall window with the lights of downtown office towers at dusk. Nobody else. No cup, no bottle. Keep the same true-to-life photographic finish, in evening light. The lower part of the picture is the dark front of the desk. {style} {frame}"
+    },
+    "1dwyo-2": {
+      "out": "Case13/finale/1dwyo-2.png",
+      "refs": [
+        "Case13/StephanieRowley.png",
+        "Case13/finale/1dwyo-1.png",
+        "Case13/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait is Stephanie Rowley, and her face must be exactly that woman's; the second shows her at her desk, for her clothes and build; the third shows the company's offices, for the walnut and the photographic finish. The evening before the kickoff, in the office corridor. We look out from inside a small glass-walled office, across its desk, through the glass wall into the corridor. {stephanie} She stands in the corridor just beyond the glass, in the upper middle of the picture, seen from the waist up, a stack of printed decks held against her chest with one arm. She has stopped in mid-step and is looking down through the glass at the desk, her face clearly seen in three-quarter view: very still, eyes wide, lips pressed together, the look of someone reading her own name where it should not be. Inside the office, on the walnut desk in the lower middle of the picture, lies one open red folder with a single printed letter in it, its lines of print blurred so that nothing can be read. The office is empty: the chair is pushed in and nobody sits there. Only one person in the picture. Evening light, the corridor lamps on. The lower part of the picture is the dark front edge of the desk. {style} {frame}"
+    },
+    "1dwyo-3": {
+      "out": "Case13/finale/1dwyo-3.png",
+      "refs": [
+        "Case13/StephanieRowley.png",
+        "Case13/finale/1dwyo-1.png",
+        "Case13/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait is Stephanie Rowley, and her face must be exactly that woman's; the second shows her at her desk, for her clothes and build; the third shows the company's offices, for the walnut and the photographic finish. Early morning in the executive pantry: a small, smart office kitchenette with walnut cabinets, a pale stone counter and grey dawn light from a window. {stephanie} She stands alone at the counter in the middle of the picture, seen from the waist up in three-quarter view, her face clearly seen, calm and intent, eyes lowered to her hands. On the counter in front of her stands {juice}, full, with its cap off. Her left hand steadies the bottle; her right hand, held just above its open neck, tips a small folded paper so that a pinch of fine white powder slides into the juice. Beside the bottle on the counter: the bottle's cap, a blender jug with green dregs in it, and a few leaves of kale and a piece of ginger on a board. Two hands, five fingers on each. That bottle is the only bottle in the picture: no second bottle, no cup, no glass. Nobody else. The lower part of the picture is the dark walnut front of the counter. {style} {frame}"
+    },
+    "1dwyo-4": {
+      "out": "Case13/finale/1dwyo-4.png",
+      "refs": [
+        "Case13/open/02-ethan.png",
+        "Case13/StephanieRowley.png",
+        "Case13/finale/1dwyo-1.png",
+        "Case13/Crimescene.jpeg"
+      ],
+      "prompt": "Four reference pictures: the first shows Ethan Rourke alive in the War Room; the portrait is Stephanie Rowley, and her face must be exactly that woman's; the third shows her at her desk, for her clothes and build; the fourth shows the War Room. The kickoff prep, a tight shot at the long table. {room} {ethan} He sits at the table in the middle of the picture, seen from the chest up in three-quarter view, alive, head tipped back, draining the last mouthful from {juice}, which he holds to his lips in one hand; the bottle is nearly empty. On the table in front of him: one small white espresso cup on a saucer, empty; one clear plastic water bottle with no label, half full; an open notebook; and a paper napkin with a partly eaten snack bar on it. {stephanie} She stands a few steps behind him by the walnut wall, in softer focus and higher in the frame, a tablet held against her chest with both arms, her face clearly seen in three-quarter view, composed, her eyes on the bottle in his hand. Only these two people are in the picture. No other cup, glass or bottle. The lower part of the picture is the dark walnut table top, bare. {style} {frame}"
+    },
+    "1dwyo-5": {
+      "out": "Case13/finale/1dwyo-5.png",
+      "refs": [
+        "Case13/StephanieRowley.png",
+        "Case13/finale/1dwyo-1.png",
+        "Case13/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait is Stephanie Rowley, and her face must be exactly that woman's; the second shows her at her desk, for her clothes and build; the third shows the War Room. The end of the case. {room} {stephanie} She stands alone at the head of the long table in the middle of the picture, facing us squarely, seen from the thighs up, perfectly still, her hands folded in front of her over a slim leather folio. She looks straight at us: caught, calm, not denying it, still the most composed person in the building. On the bare walnut table beside her, well above the bottom of the picture, stands one small empty glass bottle with green dregs in it and no label, its cap beside it, alone. Behind her, out of focus, the whiteboard and the grey windows. {scrawl} Every chair is empty and no one else is seen. No cup, no other bottle, no papers. Quiet and final. The lower part of the picture is the dark walnut table top. {style} {frame}"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "note": "Source prompts and settings for the Case 6 scene walk: the 360° panorama (Case6/scene/panorama.png) and the seven close-up evidence pictures (clue-1.png … clue-7.png, one per exhibit, in the order of crimeScene.clues). Regenerate with `CASE=case_006 npx tsx scripts/scene-art.ts panorama | guard | clues [n …] | check | grid` (needs an OpenAI key with image access). The case's location is 'Main Stage / Dressing Room'; the panorama is the one place Case6/Crimescene.jpeg shows: the main stage, with Carlotta's dressing room seen through its open archway in the wings, as in that painting. The throat spray, the letter on the mirror and the torn contract are inside the arch; the wastebasket stands just outside it ('near the dressing rooms'); the gown hem is on the body; the fallen sandbag lies in the left wing. The ticket-sales ledger was not found on the stage, so it has a carrier: a police sergeant on guard in the left wing holds it open. The curtain is up and the house is empty (the police have cleared and sealed the theatre). What was automatic and what was by hand: (1) Panorama: the prompt below was sent to the image edit endpoint with Case6/Crimescene.jpeg as the reference, at 3840x1920, quality high; the committed image is the first and only take. The model put things further round than the prompt's angles ask (the body is close and fills yaw -75 to 50, so the sandbag landed near -124, the sergeant near -95, the dressing-room arch from 85 to 140 and the wastebasket near 153); nothing overlaps and nothing sits on the join, which is clean. (2) `guard` here is not a guard: the script's repaint step was used on the top of the vanity mirror. The model had stuck the silver lily hairpin on the upper left corner of the mirror frame and hung the letter from a dark hook at the upper right; the clue says the letter is pinned with the hairpin. The edit removes the ornament on the left and pins the letter with the hairpin; only those two patches are pasted back (the mask is one polygon covering both, joined by a zero-width bridge). The box and mask were measured by hand on the first panorama; one take. Running `guard` again on the committed panorama would repaint an already repaired mirror. (3) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each clue). All were accepted on their first generation except clue 6, redone once: the first take drew an engraving of an opera house on the crumpled paper, which is meant to be a bank notice. (4) Hotspot yaw/pitch in worker/src/cases/case_006.ts were measured by hand on the finished panorama with the degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the repaint box, the clue views and the hotspots all have to be measured again. Fair-play rules the prompt enforces: the atomiser is the only bottle anywhere; one letter, one hairpin, one torn document, one wastebasket; only one sandbag on the floor; nobody but the dead woman and the sergeant; no reflection in the mirror; no legible writing. Known small things: Carlotta's bodice has a small red jewelled brooch (it is also in the cold open's 05-found; it is not blood); the sergeant's collar tabs carry tiny number-like marks; the close-up of the ledger shows figures that look like digits but say nothing.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case6/scene",
+  "reference": "Case6/Crimescene.jpeg",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same place: the stage of the Opera Garnier in Paris, 1890, late in the evening, after the performance was stopped and the house was cleared, in exactly the same look as the reference painting: a nineteenth-century academic oil painting with finely modelled realism, soft visible brushwork, warm chiaroscuro, deep umber and near-black shadows, crimson velvet, old gold ornament, ivory whites and golden gaslight. The camera stands on the wooden stage boards at eye height, in the middle of the stage, a few steps from the body. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the dark fly loft high above the stage, with beams and ropes; the bottom edge is the worn wooden stage floor. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the open front of the stage. Beyond a row of small glowing footlight lamps along the stage edge lies the great auditorium exactly as in the reference: tiers of gilded boxes with crimson drapes, gilt columns, wall candelabra and a crystal chandelier, softly lit. The house is completely empty: every box and every seat is empty, no audience, nobody at all. Tied-back crimson velvet house curtains with gold fringe hang at both sides of the opening. On the stage boards a few steps in front of the camera, between the camera and the footlights, lies the same woman as in the reference (dark hair pinned up, an ivory satin gown trimmed with strings of pearls, a long pearl necklace), on her side exactly as in the reference, one hand at her throat, eyes closed, dead; no blood, no wound. Her head is towards the right and the wide skirt of her gown is spread across the boards towards the left, so that the hem of the skirt lies flat on the floor, clearly seen, about 20 degrees left of centre.\n- About 50 degrees left, on the open stage floor: one heavy canvas sandbag lying fallen on its side on the boards, slumped and dented, with a length of thick hemp rope tied to its neck and trailing loosely across the floor.\n- Left quarter of the image (90 degrees to the left): the left wing of the stage: dark timber frames and flats, a pin rail with coiled ropes, pulleys, and ropes rising into the darkness; high above, two canvas sandbags hang from their ropes as counterweights, as in the reference.\n- Left rear (about 135 degrees left): one Paris police sergeant of 1890 stands on guard in front of the dark back wall: a man of about forty with a dark moustache, in a dark blue buttoned tunic with a single row of silver buttons, a short dark cape and a kepi cap. He stands still, facing the camera, and holds a large leather-bound account ledger open in both hands in front of his chest.\n- Right quarter of the image (from about 55 to 100 degrees right): the right wing of the stage, and in it, close to the camera and large in the picture, the wide rounded archway from the reference, opening straight into the singer's dressing room, which is lit by a warm gas lamp. Inside, facing the camera: the vanity table from the reference, with a large oval mirror in a carved dark wooden frame. Pinned to the upper left of the mirror frame is one single sheet of cream letter paper with a few lines of handwriting too small to read, held by one slender silver hairpin whose head is a tiny spray of lily flowers. Standing alone at the right-hand end of the vanity table top: one single throat-spray bottle, a small clear glass atomiser bottle with a brass nozzle and a dark rubber squeeze bulb on a short tube. Also on the table: a silver hairbrush, a powder puff and a small jewel box. In front of the vanity, a small upholstered chair with a dark shawl thrown over its back. On the dressing-room floor just inside the archway, to the left of the chair, lie the torn halves of a document: a large sheet of thick cream paper with a red wax seal, torn right across.\n- Just outside the archway on its right-hand side (about 110 degrees right), against the dark timber wall of the wing: one small wicker wastebasket standing on the floor, with one crumpled ball of cream paper lying in it, clearly seen over the rim.\n- Far left and far right edges (directly behind the camera): the back of the stage: a tall painted scenery backdrop of a deep blue night sky with pale stars and a crescent moon, dim and plain, with nothing in front of it.\n\nStrict rules: the throat-spray bottle on the vanity table is the only bottle anywhere; no other bottle, perfume flask, jar, glass, cup, decanter or vase anywhere, and no bottle lying on any floor. The sandbag on the left is the only thing fallen on the stage floor; the hanging sandbags stay hanging. Only one letter on the mirror, only one torn document, only one wastebasket. No people other than the dead woman on the boards and the one police sergeant: the auditorium, the boxes, the wings and the dressing room are empty, and nobody is reflected in the mirror. No weapon, no blood. No legible writing or lettering anywhere, and no painter's signature."
+  },
+  "guard": {
+    "reference": "Case6/Crimescene.jpeg",
+    "box": [
+      3141,
+      705,
+      3549,
+      977
+    ],
+    "size": "1536x1024",
+    "quality": "high",
+    "mask": [
+      [
+        150,
+        130
+      ],
+      [
+        510,
+        130
+      ],
+      [
+        510,
+        300
+      ],
+      [
+        1030,
+        300
+      ],
+      [
+        1030,
+        190
+      ],
+      [
+        1350,
+        190
+      ],
+      [
+        1350,
+        470
+      ],
+      [
+        1030,
+        470
+      ],
+      [
+        1030,
+        300
+      ],
+      [
+        510,
+        300
+      ],
+      [
+        510,
+        480
+      ],
+      [
+        150,
+        480
+      ]
+    ],
+    "feather": 7,
+    "prompt": "Edit the first image, a detail of an oil painting: the top of a vanity mirror in a carved dark wooden frame, with one sheet of letter paper hanging at its upper right. Make two changes only. (1) Remove the silver ornament that is stuck on the upper left corner of the mirror frame: leave only the plain curved wooden frame and the plain grey-green wall behind it there. (2) The letter is now pinned to the frame by one slender silver hairpin, pushed slantwise through the top edge of the sheet: a thin two-pronged silver hairpin, about a third as long as the sheet is wide, whose head is a small spray of three tiny silver lily flowers, bright and easy to see against the paper. Remove the dark hook that held the letter before. It is the only pin in the picture. Keep everything else in the first image exactly as it is: the frame, the mirror glass, the letter in the same place with the same unreadable handwriting, the wall, the colours and the brushwork. The second image is only a reference for the painted look. No text, no signature."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Close-up evidence picture made at the crime scene shown in the reference image, which is a detail of the same place: the stage of the Opera Garnier and the dressing room off its wings, Paris 1890, at night. Keep exactly the same objects, materials, painted look, palette and lighting as the reference: a nineteenth-century academic oil painting with finely modelled realism and soft brushwork, deep umber shadows, crimson velvet, old gold, ivory whites, warm golden gaslight. Framed square, close, as a detective would look at the thing, with the background soft. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing anywhere, and no painter's signature.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": 131,
+          "pitch": -3,
+          "fov": 25
+        },
+        "prompt": "Subject: the throat-spray bottle standing on the dark wooden vanity table, exactly as in the reference: one small clear ribbed glass atomiser bottle with a brass spray nozzle and a dark rubber squeeze bulb on a short brass tube, with a little clear liquid in it. The edge of the dark shawl on the chair back is out of focus at the bottom of the frame, and the carved mirror frame and the plain wall are soft behind. It is the only bottle: no other bottle, perfume flask, jar, glass or cup anywhere in frame. No hands, no people."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -124,
+          "pitch": -40,
+          "fov": 45
+        },
+        "prompt": "Subject: the heavy canvas sandbag lying fallen on its side on the worn wooden stage boards, slumped and dented, its neck bound with thick hemp rope, and a length of the same rope trailing loosely away across the floor and out of the frame. Nothing else on the floor. No hands, no feet, no people."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 123,
+          "pitch": 16,
+          "fov": 25
+        },
+        "prompt": "Subject: the single sheet of cream letter paper pinned to the upper corner of the carved wooden mirror frame, exactly as in the reference, held by one slender silver hairpin whose head is a small spray of tiny silver lily flowers, delicate and bright in the lamplight. The letter carries a few lines of slanting ink handwriting and the flourish of a signature at the bottom, none of which can be read. One letter and one pin only. The mirror glass shows only dim lamplight: no reflection of anyone. No hands, no people."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": 98,
+          "pitch": -40,
+          "fov": 30
+        },
+        "prompt": "Subject: the two torn halves of one document lying on the floor, exactly as in the reference: a large sheet of thick cream paper torn right across, its torn edges ragged, covered with close lines of formal ink writing that cannot be read, with a round red wax seal on one half. Nothing else on the floor but the foot of a chair leg at the edge of the frame. No hands, no feet, no people."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": -64,
+          "pitch": -52,
+          "fov": 35
+        },
+        "prompt": "Subject: the hem of the ivory satin performance gown where it lies on the stage boards, seen close. Along the very edge of the skirt, just above its narrow lace trim, a short stretch of the hem has been freshly sewn up again with a row of small hand stitches in a thread of a slightly different shade, a little whiter and cooler than the warm ivory thread of the seams beside it, so that the new stitching just shows against the satin. Strings of small pearls trim the skirt above. Only the fabric and the wooden floor are in frame: no foot, no shoe, no hands, no face, no needle, no pins, no scissors, no spool."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": 153,
+          "pitch": -34,
+          "fov": 30
+        },
+        "prompt": "Subject: the small wicker wastebasket standing on the floor against the dark timber wall, seen from above at an angle, exactly as in the reference, with one crumpled ball of cream paper lying in it. The paper is a crushed printed notice: in its creases can be seen part of a plain printed heading with a small scrollwork flourish, a few ruled lines with a column of ink figures, and part of a smudged red ink stamp struck across it, all too crushed, broken and small to read. No picture of a building, a crest or a person on the paper. One paper only, and nothing else in the basket. No hands, no feet, no people."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": -92,
+          "pitch": 0,
+          "fov": 30
+        },
+        "prompt": "Subject: the large leather-bound account ledger held open in the police sergeant's two hands, exactly as in the reference, seen close from in front and a little above. Its two open pages are ruled in columns and filled with rows of small ink figures that cannot be read; many of the figures are scratched out with strokes of the pen, and new figures are written over and beside them in fresher, darker, glossier ink. In frame: the open book, the two hands that hold it, with five fingers each, and the dark blue buttoned tunic and dark cape behind it. His face is out of frame. No legible numbers or words. No other people."
+      }
+    ]
+  }
+}

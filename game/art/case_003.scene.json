@@ -1,0 +1,80 @@
+{
+  "note": "Source prompts and settings for the Case 3 scene walk: the 360° panorama (Case3/scene/panorama.png) and the five close-up evidence photographs (clue-1.png … clue-5.png, one per exhibit, in the order of crimeScene.clues). Regenerate with `CASE=case_003 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` (needs an OpenAI key with image access). The reference is Case3/Crimescene.jpeg (a JPEG, not a PNG; the scripts read either). What was automatic and what was by hand: (1) Panorama: three takes over three small prompt changes; the committed image is the third. Take 1 drew the matchbook full of matches, as the scene photograph has it (the exhibit says empty), so the matchbook wording was made blunter. Take 2 was right but the bare floorboards straight below the camera came out as concentric rings; the prompt now puts a plain round rug there, which hides the pinch at the nadir (the rug has a small notch where the projection closes). The image model's safety system refused the prompt twice in a row while it said the man was dead with a stocking wound tight round his neck; the wording below (a still man, a stocking knotted at his collar like a necktie, nothing violent) went through. Like Cases 1 and 2 the picture is drawn rather like a wide-angle view wrapped round, so the door and the skirting boards bow a little in the phone views; verticals are straight and the join at 180 (the radiator) is clean. No repaint and no retouch were needed. (2) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each clue). All were accepted on their first generation except clue 5, redone once because the first take put the base of a cut-glass tumbler on the corner of the dressing table. (3) Hotspot yaw/pitch in worker/src/cases/case_003.ts were measured by hand on the finished panorama with the degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the clue views and the hotspots all have to be measured again. Fair-play rules the prompt enforces: the matchbook is empty; no banknotes or coins on the floor (the scene photograph has some; the exhibits are IOUs, not cash); one strap, one torn sheet of music, one wastebasket, one stocking, one loose shoe; no drinking glass and no liquor bottle (the dressing table does carry one small stoppered scent bottle among the jars, as the scene photograph does; the prompt's \"no bottle\" did not remove it and it contradicts nothing); nobody but the man on the floor, and nothing in the mirror; one door, no window; no legible writing (the matchbook cover carries a small bird emblem instead of the club's name, which Conan says).",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case3/scene",
+  "reference": "Case3/Crimescene.jpeg",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: a small, shabby backstage dressing room in a Harlem speakeasy, New York 1924, at night, in exactly the same look as the reference photograph: a photoreal black-and-white film-noir photograph with a very faint warm tone, deep black shadows, soft silver-grey mid-tones, glowing bare bulbs with a soft halo, a little cigarette haze, fine film grain. Monochrome only, no colour anywhere. Rough dark plaster walls with a dark wooden skirting board, bare dark wooden floorboards. The camera stands in the middle of the room at eye height. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the dark plaster ceiling, the bottom edge is the dark floorboards. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the front wall. The same man as in the reference sits on the floor, slumped back against the wall exactly as in the reference, perfectly still: a grey fedora with a dark band tipped forward over his face, a grey three-piece suit, a white shirt, his head sunk on his chest, his legs stretched out across the floorboards towards the camera, his hands limp. A long dark sheer silk stocking is knotted round his collar like a necktie, its two ends hanging down his shirt front. His brass tenor saxophone lies across his lap and legs. His right foot wears a black leather shoe; his left foot is in a dark sock only, with no shoe. A dark overcoat hangs from a hook on the wall above and beside him.\n- On the floorboards in front of him and a little to the left (about 20 degrees left, well below the horizon): one leather saxophone neck strap lying on the floor, snapped in two, its broken ends frayed and its metal hook lying beside it.\n- About 50 degrees left: in the same front wall, the room's only door, a dark panelled wooden door with a round knob, closed. On the floorboards just inside the door, by itself: one small used-up paper matchbook: just a little folded piece of printed card lying open on the boards, its inside bare, blank cardboard with nothing in it at all. Every match has been torn out and is gone: no matchsticks, no match heads, no row of matches, no loose matches near it. Its cover is printed with a small bird emblem and no words.\n- On the floorboards to the right of his legs (about 25 degrees right, well below the horizon): his other shoe, one black leather lace-up shoe lying on its side by itself, with a small folded stack of handwritten paper slips tucked inside it and sticking out of its opening.\n- About 55 degrees right, on the floorboards in front of the dressing table: one sheet of handwritten sheet music, staves and notes, torn in half from top to bottom, the two torn halves lying close together.\n- Right quarter of the image (about 80 degrees right): against the right wall, the wooden dressing table from the reference with its mirror framed by bare glowing light bulbs, and on the table face-cream jars, a hairbrush, a comb and a powder puff. The mirror glass is old, clouded and smoky and shows only dim grey haze: no reflection of any person or figure.\n- About 115 degrees right, on the floor beside the dressing table: one round galvanised metal wastebasket, as in the reference, with one torn-out newspaper clipping standing up out of it among crumpled paper, a column of tiny blurred print with one small blurred photograph.\n- Left quarter of the image (about 100 degrees to the left): the left wall, with a simple iron clothes rail holding three or four men's stage jackets on hangers, and beside it a plain wooden chair with an open, empty saxophone case lying on its seat.\n- Left rear (about 145 degrees left): a worn leather armchair in the corner.\n- Far left and far right edges (directly behind the camera): plain cracked plaster wall with an old cast-iron steam radiator.\n\nIn the middle of the room, directly below the camera and filling the bottom edge of the image, lies a worn, plain, dark round rug with a frayed edge and nothing on it. The things on the floor lie on the bare floorboards beyond the rug's edge, out towards the walls, a good two paces from the camera, not at the camera's feet. The floorboards are straight planks. The room is a plain rectangular box: four flat walls that meet at four straight corners.\n\nStrict rules: no people other than the still man on the floor, no figure in the mirror, in the doorway or anywhere. Only one door, closed. No window. Exactly one saxophone strap, one torn sheet of music in two halves and no other sheet music anywhere, one matchbook, one wastebasket, one loose shoe. The matchbook is empty: no matches anywhere, no cigarettes, no ashtray. The stocking at his collar is the only stocking in the room. No banknotes, no coins, no money anywhere. No bottle, glass, flask, cup or jug anywhere. Nothing violent or gory anywhere. No posters, no pictures on the walls, no clock. No legible writing or lettering anywhere: the sheet music shows only notes, the newspaper only blurred print, the paper slips only an unreadable scrawl."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken at the crime scene shown in the reference image, which is a detail of the same room: a shabby backstage dressing room in a Harlem speakeasy, New York 1924, at night. Keep exactly the same objects, materials and lighting as the reference: a black-and-white film-noir photograph with a very faint warm tone, deep black shadows, soft grey mid-tones, bare dark floorboards, fine film grain. Monochrome only, no colour. Framed square, close, as a detective would photograph the thing, with shallow depth of field. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing anywhere.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -22,
+          "pitch": -53,
+          "fov": 40
+        },
+        "prompt": "Subject: the broken leather saxophone neck strap lying on the bare dark floorboards, seen from above at an angle: a worn dark leather strap that has snapped right through in one place, its two broken ends lying a little apart, ragged and frayed where the leather tore, with a small metal snap hook on one end. At most the edge of the brass saxophone bell at the edge of the frame; nothing else on the floor. No hands, no people."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": 63,
+          "pitch": -39,
+          "fov": 30
+        },
+        "prompt": "Subject: the one black leather lace-up man's shoe standing by itself on the bare floorboards, seen close, with a small folded stack of handwritten paper slips tucked inside it and sticking up out of its opening: plain cream slips of notepaper, each with a few lines of hurried ink handwriting and a looping signature at the bottom, none of which can be read. They are handwritten notes of debt, not money: no banknotes, no printed bills, no coins. No foot in the shoe, no second shoe, no hands, no people."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 94,
+          "pitch": -51,
+          "fov": 40
+        },
+        "prompt": "Subject: the one sheet of handwritten sheet music lying on the bare floorboards, seen from above at an angle, torn in half from top to bottom: the two halves lie side by side with their ragged torn edges facing each other. Hand-ruled staves with inked notes, and at the top of the page a short title written in a looping hand that cannot be read. No other paper on the floor. No hands, no people."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -54,
+          "pitch": -41,
+          "fov": 25
+        },
+        "prompt": "Subject: the small paper matchbook lying open on the bare floorboards near the foot of the dark panelled door, seen close: its cover flap standing up, printed with a small emblem of a canary bird and no words; inside, bare grey card with a row of short torn paper stubs where the matches were. It is completely empty: no matchsticks, no match heads, no loose or burnt matches near it, no cigarette, no ash. No hands, no people."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 132,
+          "pitch": -20,
+          "fov": 35
+        },
+        "prompt": "Subject: the round galvanised metal wastebasket seen close from slightly above, with one torn-out newspaper clipping standing up out of it among balls of crumpled paper: narrow columns of tiny blurred newsprint that cannot be read, and in the middle one small, soft, grainy news photograph of a man in a dark overcoat and hat being led away between two uniformed policemen, their faces too small and blurred to make out. No legible headline. At most the bare wooden corner and leg of the dressing table at the edge of the frame, with nothing standing on it: no jar, no glass, no bottle in frame. No hands, no people."
+      }
+    ]
+  },
+  "floorRepair": {
+    "what": "The rug under the camera came out with a notch in its edge, like a heart, and showed in most views of the floor. It was repainted as one round rug. Nothing else moved.",
+    "how": "Not a step of scene-art.ts: a straight-down view of the panorama (yaw 0, pitch -90, field of view 110, 1024x1024) was sent to the edit endpoint with the prompt below, and the result was projected back through a feathered ellipse (centre 505,437; radii 200 and 150 in that view).",
+    "prompt": "This is a photograph looking straight down at the dark wooden floor of a 1920s backstage dressing room, in a black-and-white film-noir look. Change only one thing: the small dark rug in the middle is misshapen, with a notch in its lower edge like a heart. Replace it with one perfectly round, plain, dark, worn rug with a short even fringe all the way round, centred in the same place and slightly smaller than the old one, lying flat on the floorboards. Everything else stays exactly as it is, in the same place and at the same size: the saxophone, the legs and shoes, the leather strap, the matchbook, the shoe with the folded papers, the torn sheet music, the radiator, the armchair and the wastebasket. Same lighting, same grain, same black-and-white tone. No lettering."
+  }
+}

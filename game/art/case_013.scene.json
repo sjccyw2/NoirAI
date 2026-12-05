@@ -1,0 +1,197 @@
+{
+  "note": "Source prompts and settings for the Case 13 scene walk: the 360° panorama (Case13/scene/panorama.png) and nine close-up evidence photographs, one per hotspot (clue-1.png … clue-8.png and clue-10.png; the number is the exhibit's place in crimeScene.clues, and exhibit 9, the folder in Celeste's HR office, is not in this room and has no hotspot or picture). Regenerate with `CASE=case_013 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` (needs an OpenAI key with image access). What was automatic and what was by hand: (1) Panorama: the prompt below was sent to the image edit endpoint with Case13/Crimescene.jpeg as the reference, at 3840x1920, quality high. Two takes were made; the committed one is the first. (The second used a reworded camera paragraph asking for the camera to stand further back from the table; it came out the same shape, with more juice left in the bottle and the badge reader and printer close to the join, and was dropped.) The model stands the camera over the near end of the table, not a step behind it, so the things on the table are 40 to 62 degrees below the horizon; and it draws the room rather like a wide-angle view wrapped round, so in the phone views the long walls and the table's sides bow a little and the rear wall behind the camera is faceted. Verticals are straight and the join at 180 is clean. (2) Floor repair, by hand, with a script that is not in the repository: as drawn, the table's near edge had a concave bite with a small point directly under the camera, which showed whenever the player looked down at the exhibits. A straight-down view of the panorama (pitch -90, field of view 110 degrees, 1024x1024, yaw 0 at the top) was sent to the edit endpoint with the prompt under `floorRepair`, and the result was projected back into the panorama through the feathered polygon given there (in pixels of that straight-down view), so only the table's near edge and the carpet next to it changed; nothing on the table moved. One take. (3) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each clue); all nine were accepted on their first generation (they were made before the floor repair, which touched none of them). (4) Hotspot yaw/pitch in worker/src/cases/case_013.ts were measured by hand on the finished panorama with the degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the floor repair, the clue views and the hotspots all have to be done again. Fair-play rules the prompt enforces: exactly one espresso cup, one plastic water bottle and one small green juice bottle, and no other cup, bottle, glass or shaker anywhere; no food on the conference table but the one snack bar; nobody but the dead man; one door; no screen; no brand names or logos; and no legible writing: the whiteboard, which the case's own photograph shows with its words, carries only unreadable scrawl here, and Conan reads it out.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case13/scene",
+  "reference": "Case13/Crimescene.jpeg",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: the 34th-floor executive conference room, the \"War Room\", of a San Francisco software company in 2025, on an overcast morning, in exactly the same photoreal look as the reference photograph: warm walnut wood wall panelling, a very long polished walnut conference table, tan leather swivel chairs on chrome frames, pale beige carpet, a white ceiling with recessed downlights, and soft grey daylight from floor-to-ceiling windows with downtown office towers outside. The camera stands at eye height in the middle of the room's width, at the near end of the long conference table, one step back from the head of the table, looking down the length of the table. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the white ceiling, the bottom edge is the beige carpet. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the long walnut table runs away from the camera to the far end wall, which is floor-to-ceiling windows with a grey sky and office towers. Tan leather chairs stand pushed in along both sides. The near end of the table is close to the camera and spreads wide across the lower middle of the image. On the near end of the table top, each thing standing well apart from the others with bare wood between them, from left to right:\n  (a) about 35 degrees left of centre: one printed sheet of paper showing a screenshot of a social-media post (a small grey avatar circle and a few lines of tiny blurred text), lying among four or five scattered newspaper and magazine clippings with tiny blurred headlines;\n  (b) about 12 degrees left of centre, further up the table: one clear plastic water bottle with its cap on, half full of water, with no label;\n  (c) about 8 degrees right of centre, near the camera: one small squat glass juice bottle, empty, its cap lying beside it, the inside of the glass coated with the dregs of a thick dark green juice, with no label;\n  (d) about 25 degrees right of centre: one small white espresso cup on a white saucer, empty, with a faint brown ring of crema inside it;\n  (e) about 40 degrees right of centre, at the right-hand edge of the table, in front of an empty place where the chair is missing: one open notebook with a pen across it, and right beside the notebook a white paper napkin with one partly eaten snack bar lying on it, a few bites gone, its plain wrapper peeled back.\n  Further up the table there are only a few closed laptops, pens and one black speakerphone.\n- Right of centre (about 55 to 70 degrees right), on the carpet between the table and the window wall: the same man as in the reference (about forty, short dark curly hair, navy suit, pale blue shirt, loosened purple tie) lies on his back on the carpet, still in his tan leather chair, which has tipped over backwards, his knees hooked over the seat, one arm flung out on the carpet, eyes closed, dead; no blood, no wound.\n- Right quarter of the image (90 degrees to the right): the long window wall: floor-to-ceiling glass with slim grey mullions and a low sill, grey overcast sky, office towers and the bay far off.\n- Right rear (about 135 degrees right): the walnut-panelled rear wall of the room with the room's single door in it, closed: a plain walnut door with a brushed-steel lever handle. On the wall right beside the door, at chest height, one small black access-card reader with a single small green light.\n- Far left and far right edges of the image (directly behind the camera): plain walnut panelled rear wall with nothing on it.\n- Left rear (about 140 degrees left): a low walnut cabinet standing against the rear wall with one grey office laser printer on top of it, a few blank sheets in its output tray.\n- Left (about 110 degrees left): against the long left wall, a narrow walnut snack table loaded with supplements and snacks: several opened tubs and torn-open sachets of drink powder in bright plain colours with scoops beside them, a little spilled powder, protein bars and snack bars in plain wrappers, and small bowls of nuts and seeds. On the carpet beside the snack table stands one small black wastebasket with a few torn, empty drink-powder sachets in it.\n- Left quarter of the image (about 45 to 85 degrees left): the long walnut-panelled left wall with one long white whiteboard set into it, as in the reference, and a marker tray under it. On the whiteboard there are three short lines of loose black marker handwriting, scrawled so loosely that not one word can be read, and the lowest line is underlined.\n\nStrict rules: exactly one espresso cup, exactly one plastic water bottle and exactly one small green juice bottle in the whole room, all three on the near end of the conference table; no other cup, mug, paper coffee cup, glass, can, bottle, flask, jug or shaker anywhere, not on the table and not on the snack table. No food on the conference table other than the one snack bar on its napkin: no crisp packets, no sweets, no fruit. No people other than the dead man on the carpet: nobody at the door, nobody at the windows, no reflections of people. No television, monitor or projector screen. Only one door. No weapon, no blood, no pills, no syringe, no medicine bottle. No company names, brand names, logos or trademarks on anything: every tub, sachet, wrapper, laptop and machine is plain, with no printing on it. No legible writing or lettering anywhere: the whiteboard handwriting, the printed sheet and the clippings are unreadable scrawl and blur."
+  },
+  "floorRepair": {
+    "what": "The concave bite in the near edge of the conference table, directly under the camera, filled in so the table ends in one straight edge.",
+    "view": {
+      "yaw": 0,
+      "pitch": -90,
+      "fov": 110,
+      "size": "1024x1024"
+    },
+    "quality": "high",
+    "mask": [
+      [
+        55,
+        420
+      ],
+      [
+        100,
+        425
+      ],
+      [
+        200,
+        520
+      ],
+      [
+        300,
+        548
+      ],
+      [
+        400,
+        510
+      ],
+      [
+        512,
+        470
+      ],
+      [
+        620,
+        500
+      ],
+      [
+        700,
+        540
+      ],
+      [
+        790,
+        500
+      ],
+      [
+        835,
+        435
+      ],
+      [
+        875,
+        435
+      ],
+      [
+        850,
+        520
+      ],
+      [
+        820,
+        600
+      ],
+      [
+        700,
+        640
+      ],
+      [
+        512,
+        650
+      ],
+      [
+        300,
+        660
+      ],
+      [
+        150,
+        620
+      ],
+      [
+        90,
+        540
+      ]
+    ],
+    "feather": 7,
+    "prompt": "Edit this photograph, which was taken looking straight down at the end of a polished walnut conference table standing on pale beige carpet. The near end of the table has a deep notch in the middle of its edge: a concave bite with a small point. Remove the notch: fill it with the same polished walnut table top, continuing the wood grain and the soft reflections, so that the end of the table is one smooth, very gently rounded edge running straight across from the lower left corner of the table to the lower right corner of the table, with the same thin bevelled edge and the same soft shadow on the carpet beneath it. Change nothing else: every object on the table (the newspaper clippings and the printed sheet, the two bottles and the cap, the cup and saucer, the notebook and pen, the napkin and snack bar), the wastebasket, the hand and sleeve at the right, the furniture and the carpet stay exactly where they are and exactly as they are. No new objects. No text."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken at the crime scene shown in the reference image, which is a detail of the same room: the 34th-floor executive conference room of a San Francisco software company, 2025, in soft grey overcast daylight from tall windows. Keep exactly the same objects, materials, colours and lighting as the reference: polished walnut wood, tan leather, pale beige carpet, white ceiling. Framed square, close, as a detective would photograph the thing, with shallow depth of field. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing anywhere, and no company names, brand names or logos: every package, bottle and machine is plain.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -75,
+          "pitch": 10,
+          "fov": 45
+        },
+        "prompt": "Subject: the long white whiteboard set into the walnut-panelled wall, seen square-on and close: three short lines of loose black marker handwriting, scrawled so loosely that not one word or letter can be read, exactly as in the reference, with the lowest line underlined by one firm marker stroke; under the board the marker tray with a few capped markers. No legible words, letters or numbers anywhere on the board. No people."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -64,
+          "pitch": -54,
+          "fov": 45
+        },
+        "prompt": "Subject: papers lying on the polished walnut conference table, seen from above at an angle: on top, one printed sheet that is a printout of a screenshot of a single social-media post, with a small round grey avatar, a few lines of tiny blurred text and one blurred picture; under and around it four or five scattered newspaper and magazine clippings with blurred headlines and blurred photographs. Nothing can be read: no legible words, names, handles or logos, and no recognisable app or newspaper design. No hands, no people, no cup or bottle in frame."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 5,
+          "pitch": -48,
+          "fov": 28
+        },
+        "prompt": "Subject: the one small glass juice bottle standing on the polished walnut table with its metal cap lying beside it. The bottle has been drunk empty: only a thin streaky film of thick dark green juice clings to the inside of the glass and a last smear of green dregs sits in the base. No label on the bottle. Nothing else in frame: no other bottle, cup or glass, no hands, no people."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": 28,
+          "pitch": -49,
+          "fov": 26
+        },
+        "prompt": "Subject: the one small white espresso cup on its white saucer on the polished walnut table, seen from a little above so that we look into it. The cup is empty: a faint brown ring of crema round the inside and a thin stain at the bottom, no coffee left. No spoon, no sugar. Nothing else in frame: no other cup, bottle or glass, no hands, no people."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": -23,
+          "pitch": -40,
+          "fov": 30
+        },
+        "prompt": "Subject: the one clear plastic water bottle standing on the polished walnut table, its white cap screwed on, half full of water, the upper half empty, with no label on it. The long table and the chairs are out of focus behind it. Nothing else in frame: no other bottle, cup or glass, no hands, no people."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -118,
+          "pitch": -13,
+          "fov": 45
+        },
+        "prompt": "Subject: the narrow walnut snack table against the walnut-panelled wall, exactly as in the reference: three big opened tubs of drink powder in plain white, yellow and pink with their lids off, small plastic scoops, little spills of powder on the wood, a couple of torn-open powder sachets, and protein bars and snack bars in plain foil wrappers. All packaging is plain coloured with no printing at all. No cup, glass, bottle or shaker anywhere on it. No people."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": 76,
+          "pitch": -60,
+          "fov": 36
+        },
+        "prompt": "Subject: one partly eaten snack bar lying on a white paper napkin on the polished walnut table, seen from above at an angle: a dense seed-and-nut bar with a few bites gone, its plain silver foil wrapper peeled back, a few crumbs on the napkin. Beside the napkin, at the edge of the frame, the corner of an open ruled notebook with nothing written on the visible page, and a black pen. No printing on the wrapper. No hands, no people, no cup or bottle in frame."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": 126,
+          "pitch": 1,
+          "fov": 26
+        },
+        "prompt": "Subject: the small black access-card reader fixed to the walnut wall panel beside the door frame at chest height, seen close and almost square-on: a plain matt black plastic box with one small green light glowing near its top, exactly as in the reference. At the side of the frame the edge of the walnut door with its brushed-steel lever handle, out of focus. No lettering, symbols, logo, keypad or screen on the reader. No card, no hand, no people."
+      },
+      {
+        "file": "clue-10.png",
+        "view": {
+          "yaw": -159,
+          "pitch": -5,
+          "fov": 30
+        },
+        "prompt": "Subject: the grey office laser printer standing on the low walnut cabinet against the walnut-panelled wall, seen from the front at a slight angle, exactly as in the reference: a short stack of plain white sheets lying in its output tray, the top sheet blank. The printer's small control panel is dark. No lettering, model name, logo or readable display anywhere on the printer, and nothing printed on the paper. No people."
+      }
+    ]
+  }
+}

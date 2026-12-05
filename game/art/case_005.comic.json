@@ -1,0 +1,87 @@
+{
+  "note": "Source prompts for the Case 5 motion-comic panels (cold open and closing comic). Regenerate with `COMIC=case_005 npx tsx scripts/comic-art.ts [name …]` (needs an OpenAI key with image access). `refs` are reference pictures, relative to the repo root, sent with the prompt to the image edit endpoint so faces and rooms stay the same. Words in {braces} are filled in from `shared`. The look is the photoreal, amber-lamplit look of Case5/Crimescene.png, which every panel takes as a reference (for the out-of-doors panels, for its finish only). No panel depends on another panel. Image generation is not repeatable: a rerun gives a new take of the same picture, so look at it before committing it (Dante's and Sofia's faces against their portraits, hands, no lettering, a dark bottom fifth). What happened along the way: the four opening panels and d7r10-3, -4 and -5 were kept on their first take. d7r10-1 was first written as Dante sitting on his bed with the pistol in his hands; the image model's safety system refused it (self-harm, violence), so the pistol now lies on a shelf of the open wardrobe and nobody touches it; first take of that prompt kept. d7r10-2 took three takes: the first cut Sofia off at the shins with pale trousers filling the bottom of the picture, and the first two drew the cellar door up a flight of steps, where the panorama and d7r10-3 have steps going down into the cellar; the prompt now asks for a hedge across the bottom and a sunken stairwell. Fair-play rules the prompts enforce: the cold open shows no suspect, no gun and no bottle but the broken one beside the body in 05-found; in the closing comic the pistol is never raised or pointed at anyone, Giovanni is seen alive only from behind, and the moment of the shot is told by the broken bottle, the casing and the boots walking away; no blood. 05-found is the scene photograph recomposed upright and, like that photograph, shows a small dark stain on the dead man's jacket.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a photorealistic cinematic film still, Tuscany, present day, in exactly the look and finish of the reference photograph of the wine cellar: warm amber-gold lamplight, deep brown-black shadows, rich but natural colour, soft falloff of light, shallow depth of field, fine detail in stone, wood, cloth and skin. Real people and real materials, not an illustration, not a painting, not a cartoon.",
+    "dusk": "The time is dusk: the sun is just down, the sky is deep blood-orange and gold at the horizon turning to dusky violet-blue above, and the last warm light lies low across the land.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dark and empty (floor, ground or shadow): no face, no hand and no important object down there. No text, lettering, numbers, signs, captions, speech bubbles, borders, panel frames or watermark anywhere in the image.",
+    "cellar": "The place is the ancient wine cellar of the Rossi estate from the reference photograph of the cellar: rough honey-brown stone walls and a low stone vault, a floor of big worn flagstones, rows of large oak barrels lying on their sides on low wooden cradles along the walls, and black iron wall lamps throwing warm amber pools of light up the stone.",
+    "giovanni": "Giovanni Rossi is the man from the reference photograph of the cellar: a lean, hard-faced man of about seventy with thin grey-white hair brushed back from a high forehead, a long stern lined face with a trace of grey stubble and no beard, wearing a dark olive-brown tweed three-piece suit, a white shirt, a dark burgundy tie and brown leather shoes.",
+    "dante": "Dante Rossi is exactly the man in the reference portrait of the silver-haired, bearded man with the cigar: about seventy, thick silver-grey hair swept straight back, a short full grey-white beard and moustache, a deeply lined, weathered face, pale grey-blue eyes under heavy brows. He wears an old dark charcoal tweed jacket with a matching waistcoat, a small dull brass pin on the left lapel, a cream shirt open at the collar with no tie, and dark trousers tucked into heavy old brown leather riding boots that reach almost to the knee.",
+    "sofia": "Sofia Rossi is exactly the woman in the reference portrait of the blonde woman with the phone: late twenties, a sleek straight blonde bob with a centre parting, full careful make-up, a pale silk blouse with a pink floral print, a fine diamond necklace, gold rings and bracelets, holding a smartphone in a glittering jewelled case.",
+    "pistol": "an old military semi-automatic pistol of worn dark blued steel with dark chequered grips",
+    "nobottle": "No bottle, no wine glass, no jug and no cup anywhere in the picture."
+  },
+  "panels": {
+    "01-estate": {
+      "out": "Case5/open/01-estate.png",
+      "refs": [
+        "Case5/Crimescene.png"
+      ],
+      "prompt": "Use the reference photograph only for its photographic finish; do not show the cellar or the man from it. A new picture, out of doors: the Rossi wine estate in the rolling hills of Tuscany. In the upper middle of the picture, on the crest of a hill, stands a big old stone villa with a terracotta-tiled roof and dark green shutters, a few of its windows lit warm, with a row of tall dark cypress trees beside it. Below it and all round it, long straight rows of grapevines run down the slope towards us, and beyond it soft hills fade into haze. {dusk} The low light paints the vine rows blood orange. No people, no vehicles, no animals, no signs. The lower part of the picture is the dark, shadowed vine rows nearest to us. {style} {frame}"
+    },
+    "02-giovanni": {
+      "out": "Case5/open/02-giovanni.png",
+      "refs": [
+        "Case5/Crimescene.png"
+      ],
+      "prompt": "The same cellar and the same man as the reference photograph, but earlier that day, and he is alive and well. {cellar} {giovanni} He stands alone in the middle of the picture in the aisle between the barrels, facing us, upright and unbending, seen from the knees up, his right hand resting flat on the top of a big barrel beside him and his left hand in his trouser pocket. His chin is raised and his cold, proud, unsmiling eyes look straight ahead, just past the camera: a hard old man who owns everything he sees and shares none of it. His whole face is clearly seen in the lamplight. Nothing in his hands. {nobottle} No papers, no table. No other person. The lower part of the picture is the dark flagstone floor in shadow. {style} {frame}"
+    },
+    "03-gates": {
+      "out": "Case5/open/03-gates.png",
+      "refs": [
+        "Case5/Crimescene.png"
+      ],
+      "prompt": "Use the reference photograph only for its photographic finish; do not show the cellar or the man from it. A new picture, out of doors: the main gates of an old Tuscan wine estate, seen from the road outside. In the middle of the picture, a pair of tall, heavy, black wrought-iron gates, shut tight, hung between two old stone pillars, each pillar topped with a small iron lantern glowing warm. A thick iron chain is wound round the two gates where they meet and fastened with one big old padlock. Through the bars, a pale gravel drive lined with tall dark cypress trees climbs away to a stone villa on the hill, small in the distance, with a few lit windows. {dusk} Nobody is there: no people, no cars, no animals. The gates and pillars carry no name, no crest, no sign, no number and no lettering. The lower part of the picture is the dark gravel of the road in shadow. {style} {frame}"
+    },
+    "05-found": {
+      "out": "Case5/open/05-found.png",
+      "refs": [
+        "Case5/Crimescene.png"
+      ],
+      "prompt": "The reference photograph recomposed as an upright picture: the same cellar, the same man, the same moment, seen from a few steps away down the aisle between the barrels. {cellar} {giovanni} He lies flat on his back on the flagstones in the middle of the picture, a little above the centre, exactly as in the reference photograph: eyes closed, face slack, one hand resting on his chest and the other arm lying out on the stone, motionless: dead. On the floor near his outflung hand lies one wine bottle of dark green glass, broken, with a few curved shards and a small dark puddle of spilled red wine. That is the only bottle in the picture. Rows of big barrels stand on either side and an iron wall lamp glows on the stone wall beyond him. No blood, no wound, nothing gory; no gun and no weapon of any kind. No other person anywhere. The lower part of the picture is bare dark flagstones in shadow. {style} {frame}"
+    },
+    "d7r10-1": {
+      "out": "Case5/finale/d7r10-1.png",
+      "refs": [
+        "Case5/DanteRossi.png",
+        "Case5/Crimescene.png"
+      ],
+      "prompt": "Two reference pictures: the portrait of the silver-haired, bearded man with the cigar is Dante Rossi, and his face must be exactly that man's; the second, a wine cellar, is only for the photographic finish (the cellar and the man lying in it are not in this picture). The scene: a plain, sparsely furnished bedroom in an old Tuscan villa, in the evening. Against a bare plaster wall stands a tall old dark wooden wardrobe with both its doors open. {dante} He stands beside the open wardrobe in the middle of the picture, seen from the knees up, turned three-quarters towards us, his face clearly seen in the warm light of one small lamp, his left hand holding the edge of the wardrobe door. He looks into the wardrobe with a hard, brooding, bitter face: an old soldier remembering an old wrong. He is not smoking in this picture. Inside the wardrobe, clearly seen beside him, an old olive-green army tunic hangs on a hanger, and on a shelf at chest height, on an unfolded square of oil-stained grey cloth, lies a keepsake of his army days: {pistol}. The pistol lies flat on its cloth on the shelf; nobody is touching it. The last orange light of evening comes through a small shuttered window. Only this one man. The lower part of the picture is the dark floorboards in shadow. {style} {frame}"
+    },
+    "d7r10-2": {
+      "out": "Case5/finale/d7r10-2.png",
+      "refs": [
+        "Case5/SofiaRossi.png",
+        "Case5/Crimescene.png"
+      ],
+      "prompt": "Two reference pictures: the portrait of the blonde woman with the phone is Sofia Rossi, and her face must be exactly that woman's; the second, a wine cellar, is only for the photographic finish (the cellar and the man lying in it are not in this picture). The scene: the garden of an old Tuscan villa. {dusk} {sofia} She stands left of centre in the nearer part of the picture, seen from the waist up, turned three-quarters towards us, holding her phone up in front of her in both hands at chest height, her face lit cool by its screen and clearly seen, her eyes down on the screen, completely absorbed in it. Her face is about a third of the way across the picture from the left, well inside the frame. A low clipped box hedge in deep shadow runs right across the bottom of the picture in front of her and hides her below the waist. Behind her and to the right, further back and in softer focus, a gravel path runs along the foot of the villa's old stone wall to the garden entrance of the wine cellar. The cellar lies under the ground: its entrance is a sunken stairwell cut into the ground beside the path, a short flight of worn stone steps that descends below the level of the gravel between two low stone kerbs to an old plank door at the bottom, standing open, so that only the top half of the arched doorway shows above the ground, glowing with warm lamplight from below. Nothing leads upwards: there are no steps going up and no raised doorstep. On that path a tall old man walks away from us towards the top of the sunken steps, seen only from behind, small in the frame: silver-grey hair, an old dark charcoal tweed jacket, dark trousers tucked into heavy brown leather riding boots that reach almost to the knee, the boots plastered from sole to ankle with thick, pale, wet mud, plain to see even at this distance. His face is not seen at all. One tall cypress. Only these two people. Nothing in the man's hands is seen. The whole bottom fifth of the picture is the dark hedge and shadow. {style} {frame}"
+    },
+    "d7r10-3": {
+      "out": "Case5/finale/d7r10-3.png",
+      "refs": [
+        "Case5/DanteRossi.png",
+        "Case5/Crimescene.png"
+      ],
+      "prompt": "Two reference pictures: the portrait of the silver-haired, bearded man with the cigar is Dante Rossi, and his face must be exactly that man's; the second shows the wine cellar and, lying in it, Giovanni Rossi in his olive-brown tweed suit. The scene, inside the cellar, a few minutes earlier, while Giovanni is still alive: {cellar} At the far end, in the middle of the picture, a heavy old plank door stands wide open on three stone steps that come down from a garden under a deep blue evening sky. {dante} He has just come down the steps and stands full length in the open doorway, in the middle of the picture, facing into the cellar, his face in three-quarter view and clearly seen in the warm lamplight, cold and set. His right arm hangs straight down at his side, and in that hand, pointing at the floor, he holds {pistol}. He is not smoking. His riding boots are caked with wet mud, and two or three muddy boot prints mark the flagstones just inside the threshold behind and beneath him. In the near foreground at the left side of the picture, dark and out of focus, seen from behind, is the back of the head and one shoulder of Giovanni Rossi: thin grey-white hair and an olive-brown tweed jacket, turned towards the door; his face is not seen. Big barrels on either side. Only these two men. Nobody is hurt: no blood, no flash, no smoke. The pistol is not raised and is not pointed at anyone. {nobottle} The lower part of the picture is dark flagstones in shadow. {style} {frame}"
+    },
+    "d7r10-4": {
+      "out": "Case5/finale/d7r10-4.png",
+      "refs": [
+        "Case5/Crimescene.png",
+        "Case5/DanteRossi.png"
+      ],
+      "prompt": "Two reference pictures: the first shows the wine cellar, its flagstone floor, its barrels and the broken wine bottle; the second is Dante Rossi, for his clothes and his muddy brown riding boot only (his face is not in this picture). A low, close shot along the flagstone floor of the cellar, the moment after. In sharp focus in the middle of the picture: one wine bottle of dark green glass lying shattered on the flagstones, broken into several large curved pieces, with a stained old cream paper label too faded to read, and dark red wine running out of it into a spreading puddle between the stones. A little to one side of it, one small spent brass pistol cartridge casing lies on its side on the stone, rolling away towards the dark gap under the wooden cradle of a big barrel. In the soft, out-of-focus background, further up the aisle, a man walks away from us towards an open plank door and the deep blue dusk beyond it; he is seen only from behind and only from the waist down: dark trousers tucked into heavy old brown leather riding boots that reach almost to the knee, caked with mud, and his right hand hanging at his side holding {pistol} pointed at the floor. No face anywhere in the picture. No body, no fallen person, no hand on the floor. No blood: the red liquid is plainly wine from the broken bottle. Only one bottle and only one casing. The lower part of the picture is dark, out-of-focus flagstones. {style} {frame}"
+    },
+    "d7r10-5": {
+      "out": "Case5/finale/d7r10-5.png",
+      "refs": [
+        "Case5/DanteRossi.png",
+        "Case5/Crimescene.png"
+      ],
+      "prompt": "Two reference pictures: the portrait of the silver-haired, bearded man with the cigar is Dante Rossi, and his face must be exactly that man's; the second, a wine cellar, is only for the photographic finish (the cellar and the man lying in it are not in this picture). The end of the case, on the stone terrace of the villa, with the vineyards and hills far below, as in the background of the portrait. The sky is the last deep dusky blue of evening with a thin band of orange at the horizon. {dante} He sits alone in an old wrought-iron chair in the middle of the picture, seen from the shins up, facing us, leaning back, with his right ankle crossed over his left knee so that the heavy brown riding boot lies across his lap in the middle of the picture with its sole and heel turned towards us: the boot is caked with drying mud and the heel is plainly worn down on one side. In his right hand, resting on the arm of the chair, a lit cigar with a thread of smoke rising. He looks straight at us with pale, steady eyes: calm, caught, and not sorry. His face is lit by the warm light of a lantern on the terrace wall. One cigar only. Two hands, five fingers on each. No gun, no glass, no bottle, no table. Nobody else. The lower part of the picture is the dark stone of the terrace floor in shadow. {style} {frame}"
+    }
+  }
+}

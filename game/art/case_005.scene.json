@@ -1,0 +1,93 @@
+{
+  "note": "Source prompts and settings for the Case 5 scene walk: the 360° panorama (Case5/scene/panorama.png) and the seven close-up evidence photographs (clue-1.png … clue-7.png, one per exhibit, in the order of crimeScene.clues). Regenerate with `CASE=case_005 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` (needs an OpenAI key with image access). What was automatic and what was by hand: (1) Panorama: the prompt below was sent to the image edit endpoint with Case5/Crimescene.png as the reference, at 3840x1920, quality high. Three takes were made. The first two had everything in place but a bad join behind the camera (the first prompt asked for a lamp and barrel ends at the edges and got two half barrels fused into one; in the second the tasting table was cut off at the join), so the prompt was changed to ask for bare wall and floor at both edges and to move the table round towards the left quarter; the committed image is the third take, the only one made with this final prompt. The model places things about 20 to 30 degrees further left than the prompt's angles for the left half (the table landed at -170 to -90, the bottle at -54, the small barrels at -100 to -67) and further right for the right half (casing at 62, garden door at 100, stairs at 140); nothing overlaps and the join at 180 is plain wall. Seen through a phone the long barrel cradle and the table edge bow a little, as in Case 2; verticals are straight. No repaint and no retouch were needed. (2) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each clue); all seven were accepted on their first generation. The close-up of the bottle shows it more plainly smashed than the panorama does (there it lies on its side with shards and spilled wine, as in Crimescene.png). (3) Hotspot yaw/pitch in worker/src/cases/case_005.ts were measured by hand on the finished panorama with the degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the clue views and the hotspots have to be measured again. Fair-play rules the prompt enforces: one bottle (the shattered one) and no glass or other vessel; one casing; no gun; nothing on the tasting table but the lamp, the will, the ledger with its printed sheet and the slip; one trail of boot prints, no boots standing about; nobody but the dead man; no blood; no legible writing.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case5/scene",
+  "reference": "Case5/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: the ancient wine cellar of the Rossi estate, Tuscany, in the evening, in exactly the same photoreal look as the reference photograph: rough honey-brown stone walls, a floor of big worn flagstones, rows of large oak barrels lying on their sides on low wooden cradles, black iron wall lamps throwing warm amber pools of light up the stone, deep brown shadows. The cellar is one long rectangular room with a low stone-vaulted ceiling. The camera stands in the middle of the cellar at eye height. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the stone vault of the ceiling, the bottom edge is the flagstone floor. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): one long side wall of the cellar, with a row of large oak barrels on cradles against it and two iron wall lamps above them. On the open flagstone floor in front of the barrels, a few steps from the camera, lies the same man as in the reference (about seventy, thin grey-white hair, clean-shaven, dark olive-brown tweed three-piece suit, white shirt, dark tie, brown shoes), flat on his back, his head to the left and his feet to the right, eyes closed, one hand resting on his chest and the other arm lying out on the stone, dead. No blood and no wound are to be seen.\n- On the floor a little left of the body (about 20 degrees left of centre): one wine bottle of dark green glass lying shattered on the flagstones, its neck snapped off and several curved shards around it, with an old stained cream paper label, in a small dark puddle of spilled red wine.\n- About 35 degrees right of centre: on the floor in the shadow under the last barrel at the right-hand end of that row, between the two beams of its cradle, one small spent brass pistol cartridge casing glints.\n- Right quarter of the image (90 degrees to the right): the end wall of the cellar, with the garden entrance: one heavy old plank door with iron hinges, standing wide open onto three stone steps that go up into a garden at dusk, with a deep blue evening sky, the dark shapes of a hedge and one cypress tree. From the threshold of this door a clear trail of large muddy boot prints crosses the flagstones towards the body (on the floor between about 55 and 80 degrees right): big, broad prints of a man's heavy boots, sole and heel, in wet brown mud, left and right alternately, in one line coming in from the door.\n- Right rear (about 135 degrees right): in the long wall behind, a stone archway with a flight of worn stone steps going up into the dark towards the villa above, and beside it more big barrels on cradles.\n- Left of centre and further back (about 50 degrees left), near the back of the cellar: a separate short row of five smaller, older, darker oak barrels lying side by side on a low rack against the far end wall, under one iron wall lamp, set apart from the big barrels.\n- Left quarter of the image (between about 70 and 125 degrees left), close to the camera: a long, heavy tasting table of old dark wood, seen from above at an angle, with a brass banker's lamp with a brass shade glowing at one end. Three things lie on the table, well apart from one another along its length: under the lamp at the right-hand end (about 80 degrees left) one single large sheet of cream paper covered with lines of small unreadable handwriting; in the middle of the table (about 100 degrees left) one thick, closed, worn brown leather-bound ledger with one folded sheet of white printed paper lying on top of its cover; at the left-hand end (about 120 degrees left) one small crumpled, creased slip of thin white paper. Behind the table, the end wall and more barrels.\n- Far left and far right edges (directly behind the camera, beyond 150 degrees either way; the outer tenth of the image on each side): nothing but one flat, plain, evenly lit rough stone wall above and bare flagstone floor below, identical at both edges: no barrel, no lamp, no table, no door and no corner of the room at or near the edges. The whole tasting table, with its legs and both of its ends, lies inside the left half of the image and ends well before the left edge, with open floor between its end and the edge, and the barrels on the right end well before the right edge.\n\nStrict rules: the shattered bottle on the floor is the only bottle anywhere in the cellar; no other bottle, no bottle racks, no wine glasses, no jug, no cup, no corkscrew. Nothing on the tasting table except the lamp, the sheet of paper, the ledger with its printed sheet, and the crumpled slip: no pen, no second book, no other papers. Only one cartridge casing. No gun, no pistol, no weapon of any kind anywhere. No people other than the dead man on the floor: nobody in the doorway, on the steps or in the garden. Only one trail of boot prints, and no boots or shoes standing anywhere. No blood. No chairs, no stools, no crates, no hoses, no tools. No legible writing or lettering anywhere."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken at the crime scene shown in the reference image, which is a detail of the same room: the ancient wine cellar of the Rossi estate, Tuscany, in the evening, lit by warm lamps. Keep exactly the same objects, materials, warm amber palette and lighting as the reference: rough honey-brown stone, worn flagstones, old oak. Framed square, close, as a detective would photograph the thing, with shallow depth of field. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing anywhere.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -54,
+          "pitch": -44,
+          "fov": 30
+        },
+        "prompt": "Subject: the same wine bottle as in the reference, lying on its side on the worn flagstones, seen close: a very old bottle of dark green glass that is plainly smashed. The glass of its body is cracked right through and a large piece of its side and base has broken away, leaving jagged edges, with several curved shards of dark green glass lying beside it. A stained, yellowed old paper label still clings to the bottle, its print too faded to read. Dark red wine has run out of it into a small puddle between the stones, with a few splashed drops. The red liquid is plainly wine. It is the only bottle: no second bottle, no glass, no cork, no hand, no people."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": 62,
+          "pitch": -19,
+          "fov": 25
+        },
+        "prompt": "Subject: one single spent brass pistol cartridge casing lying on its side on the flagstone floor, in the shadow at the foot of the wooden cradle under a big oak barrel: a short, straight-walled, empty brass case with an open mouth, catching a glint of lamplight. The dark curve of the barrel and the beam of its cradle are above and behind it, out of focus. Only this one casing: no bullet, no second casing, no gun, no hand, no people."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 96,
+          "pitch": -32,
+          "fov": 45
+        },
+        "prompt": "Subject: the muddy boot prints on the worn flagstones, seen from above at an angle: four or five big, broad prints of a man's heavy boots in wet brown mud, left and right alternately, in one line coming towards the camera from the open garden door. In every right-foot print the heel mark is worn right down: a shallow, lopsided, smeared heel, plainly different from the square, crisp heel marks of the left foot. Nothing else on the floor: no boots, no shoes, no feet, no people."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -103,
+          "pitch": -10,
+          "fov": 30
+        },
+        "prompt": "Subject: the single large sheet of cream paper lying on the old wooden tasting table in the pool of light from the brass banker's lamp, seen close from above at an angle: a formal legal document, a heading and many close lines of small writing that cannot be read, and at the foot of the page one long empty signature line with nothing written on it at all: the document is unsigned. Besides the sheet, only the brass foot of the lamp and the worn table top are in frame. No pen, no ink, no seal, no stamp, no hand, no glass, no people."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": -122,
+          "pitch": -19,
+          "fov": 32
+        },
+        "prompt": "Subject: the thick, worn, brown leather-bound ledger lying closed on the old wooden tasting table, and lying on its cover one sheet of white office paper that has been folded and opened out again: a printed email, a short block of header lines at the top and a few paragraphs of small black print that cannot be read. Seen close from above at an angle. No pen, no hand, no other papers, no second book, no people."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -148,
+          "pitch": -26,
+          "fov": 25
+        },
+        "prompt": "Subject: the small crumpled slip of thin white paper lying on the old wooden tasting table, seen close: a printed betting slip that has been crushed in a fist and has half opened out again, deeply creased, with rows of small faint print, a few ruled boxes and figures that cannot be read. Nothing else in frame but the worn, scarred table top. No hand, no money, no pen, no other paper, no people."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": -80,
+          "pitch": 2,
+          "fov": 40
+        },
+        "prompt": "Subject: the short row of smaller, older, darker oak barrels lying side by side on a low wooden rack against the stone end wall near the back of the cellar, seen from a few steps away under the glow of one iron wall lamp: dark stained staves, rusty iron hoops, wooden bungs in their heads. No bottles, no glasses, no jugs, no tools, no hoses, no people, and no lettering, numbers or chalk marks on the barrels."
+      }
+    ]
+  }
+}

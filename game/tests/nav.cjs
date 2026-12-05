@@ -19,7 +19,7 @@ const BASE = `http://localhost:${PORT}/?mock`;
 const shots = process.env.SHOTS;
 const cases = require('../src/generated/cases.json');
 const c1 = cases.find((c) => c.id === 'case_001'); // has an opening comic and a scene to walk
-const c2 = cases.find((c) => c.id === 'case_002'); // has neither: it opens on a written briefing
+const c2 = cases.find((c) => !c.opening && !c.scene); // a case with neither opens on a written briefing; every case shipped today has both, so this may be undefined
 
 const HOME = '#/';
 const FILES = '#/files';
@@ -206,16 +206,16 @@ const opened = { briefed: true, log: {}, revealed: {}, pressure: {}, pins: [] };
         await context.close();
       }
 
-      // ---- A case with a written briefing in place of a comic.
-      {
+      // ---- A case with a written briefing in place of a comic, if there is one.
+      if (c2) {
         const context = await start(viewport, undefined, FILES);
         await dossier(c2);
-        await at('#/case/case_002/brief', 'a new case without a comic opens on its briefing');
+        await at(`#/case/${c2.id}/brief`, 'a new case without a comic opens on its briefing');
         await press('Case files');
         await at(FILES, 'the briefing goes back to the case files');
         await dossier(c2);
         await press('Open the case file');
-        await at('#/case/case_002', 'the briefing leads on to the case file');
+        await at(`#/case/${c2.id}`, 'the briefing leads on to the case file');
         assert.equal(await page.locator('.revisit-item').count(), 1, 'a case with no comic and no scene offers only its briefing to go back over');
         await press('Case files');
         await at(FILES, 'the case file goes to the case files, not back to the briefing');

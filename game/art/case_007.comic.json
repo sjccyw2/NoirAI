@@ -1,0 +1,98 @@
+{
+  "note": "Source prompts for the Case 7 motion-comic panels (cold open and closing comic). Regenerate with `COMIC=case_007 npx tsx scripts/comic-art.ts [name …]` (needs an OpenAI key with image access). `refs` are reference pictures, relative to the repo root, sent with the prompt to the image edit endpoint so faces and places stay the same. Words in {braces} are filled in from `shared`. The look is the cold teal photoreal look of Case7/Crimescene.jpeg (this case's scene photograph is a JPEG), which every panel but one takes as a reference: y32az-2 takes Case7/open/03-pod.png for the look instead, because with the scene photograph (which shows the body) the image model's safety system refused that panel. Order matters: 02-miles is the reference for Miles Thorne's face in 05-found, y32az-1 and y32az-5; 03-pod is the look reference for y32az-2; Case7/scene/clue-3.png (the scene walk's close-up of the door-release handle) is the reference for the handle in y32az-5; y32az-4 is the reference for Elena's office and clothes in y32az-6. Those must exist in Case7/ before the panels that use them are made. Takes: every panel was kept on its first generation except three, each redone once after a change to its prompt: 02-miles (the first take was a distant full-length figure; now a medium shot), y32az-3 (the first take had her on the pod's side of the pillar, aiming away from it) and y32az-5 (the first take showed the door's open edge with the garage beyond; the pod must be sealed). The prompts below are the ones the kept pictures were made from. Image generation is not repeatable: a rerun gives a new take of the same picture, so look at it before committing it (Elena's, Dev's and Sarah's faces against their portraits, hands, no lettering). Fair-play rules the prompts enforce: the cold open shows no suspect and nobody but Miles; no lettering, names, logos, brand names or licence plates anywhere (the portraits and the scene photograph carry a company name and a branded can: none of that is carried over); the pod's doors are shut in every picture before the body is found; nothing gory.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a photorealistic cinematic film still, San Francisco 2024, at night, in exactly the look of the reference photograph of the parking garage: a cold teal-blue and steel-grey colour grade, deep blue-black shadows, cool fluorescent or screen light, a thin haze in the air, a damp sheen on hard surfaces, and small accents of warm amber. Real people and real materials, crisp detail, shallow depth of field. Not an illustration, not a painting, not a cartoon.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dark and empty (floor, concrete or shadow): no face, no hand and no important object down there. No text, lettering, numbers, signs, logos, brand names, licence plates, captions, speech bubbles, borders, panel frames or watermark anywhere in the image; any screen shows only tiny abstract lines that cannot be read.",
+    "garage": "The place is the underground parking garage from the reference photograph of the garage: bare grey concrete walls, ceiling and square pillars, cold teal-blue fluorescent strip lights overhead, a thin haze, a dark damp concrete floor with white painted bay lines, and slim electric charging posts with small blue lights along one wall.",
+    "pod": "The pod is the car from the reference photograph of the garage: a sleek, low, dark graphite-grey electric prototype with a long glass cabin, thin teal light lines along its flank and inside its cabin, and dark multi-spoke wheels. It carries no name, badge, logo, lettering or licence plate.",
+    "miles": "Miles Thorne is the man from the reference photograph of the garage: about forty, lean, with short dark-brown hair, a clean-shaven angular face and a strong jaw, wearing a dark charcoal blazer over a plain grey crew-neck top, and dark trousers.",
+    "elena": "Elena Vance is exactly the woman in the reference portrait of the woman with the dark bob: early forties, a pale, composed, sharp-featured face, cool grey-blue eyes, dark brown hair cut in a sleek chin-length bob parted at the side, wearing a tailored dark charcoal suit jacket over a black top, with a small silver flower-shaped brooch on the lapel.",
+    "dev": "Dev Patel is exactly the man in the reference portrait of the tired man in a hoodie: about thirty, South Asian, tousled black hair, a short black beard, dark tired eyes with shadows under them, wearing a plain dark charcoal hooded sweatshirt with nothing printed on it.",
+    "sarah": "Sarah Jenkins is exactly the woman in the reference portrait of the woman in the olive jacket: late thirties, a tired, lightly freckled face, grey-green eyes, dark brown hair in a loose messy bun with strands falling round her face, wearing an olive-green utility jacket over a plain dark T-shirt with nothing printed on it."
+  },
+  "panels": {
+    "01-fog": {
+      "out": "Case7/open/01-fog.png",
+      "refs": [
+        "Case7/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference photograph only for its colour grade and photographic finish; do not show the garage, the car or the man from it. A new picture: San Francisco at night in 2024, seen from the headlands above the bay. In the middle of the picture the Golden Gate Bridge: its two tall towers and sweeping suspension cables rise out of a thick, slow bank of fog that rolls in from the ocean and hides the roadway and the water. Small amber lamps glow along the cables and at the tops of the towers. Beyond the bridge, the lights of the city's towers show faintly through the fog, cold white and teal, under a dark overcast sky. No people, no cars close to us, no ships, no aircraft. No signs. The lower part of the picture is the dark hillside in shadow and drifting fog. {style} {frame}"
+    },
+    "02-miles": {
+      "out": "Case7/open/02-miles.png",
+      "refs": [
+        "Case7/Crimescene.jpeg"
+      ],
+      "prompt": "The same garage, the same car and the same man as the reference photograph, but earlier, and he is alive and well. {garage} {pod} The pod stands side-on across the picture behind him with all its doors shut and its cabin softly lit and empty. {miles} He stands alone in the middle of the picture, in front of the pod, facing us, leaning back lightly against its flank with his arms folded across his chest, chin up, looking straight ahead just past the camera with a faint, closed-lipped, confident smile: a famous young founder, sure of himself and used to winning. His whole face is clearly seen in the cold light of the strip lights. No other person anywhere. No police tape, no evidence markers, no camera. He holds nothing: no phone, no laptop, no cup. A medium shot from chest height, close to him: he fills the middle of the frame from mid-thigh to the top of his head, his head in the upper third of the picture and his face large and clearly readable; we do not see his feet. The pod behind him is cropped by the left and right edges of the picture. The dark lower body of the pod and the shadow under it fill the bottom of the picture. {style} {frame}"
+    },
+    "03-pod": {
+      "out": "Case7/open/03-pod.png",
+      "refs": [
+        "Case7/Crimescene.jpeg"
+      ],
+      "prompt": "The same garage and the same car as the reference photograph, but earlier: a calm picture of the machine itself, with nobody there. {garage} {pod} The pod stands alone in its parking bay in the middle of the picture, seen in three-quarter view from the front, low and gleaming, every door shut tight and flush, its thin headlights lit, the teal light lines glowing along its flank, the strip lights reflected in its dark glass. Its cabin is softly lit and empty: nobody inside. One charging cable runs from a charging post on the wall behind into its flank. The garage is completely empty: no people at all, no other cars. No police tape, no evidence markers, no camera, nothing lying on the floor. The lower part of the picture is the dark damp floor with a faint reflection of the headlights. {style} {frame}"
+    },
+    "05-found": {
+      "out": "Case7/open/05-found.png",
+      "refs": [
+        "Case7/Crimescene.jpeg",
+        "Case7/open/02-miles.png"
+      ],
+      "prompt": "Two reference pictures: the first is the garage with the pod and the dead man; the second shows the same man, Miles Thorne, alive, for his face and clothes. The moment he is found, recomposed as an upright picture: unlike the first reference, the pod is still sealed, every door shut tight. {garage} {pod} We stand close to the flank of the pod and look in through the big side window of its cabin, which fills the middle of the picture. {miles} Behind the glass he sits slumped back in the seat, his head fallen against the headrest and turned a little towards us, eyes closed, face slack and pale with a faint bluish tinge to the lips and skin, his hands lying loose in his lap, motionless: dead. The inside of the glass is lightly misted. The teal light lines inside the cabin still glow. The round beam of a flashlight held by someone out of frame falls across the glass and across his face. No other person is seen, not even a hand. No police tape, no evidence markers, no camera. No blood, no wound, nothing gory. The lower part of the picture is the dark door panel of the pod and the dark floor. {style} {frame}"
+    },
+    "y32az-1": {
+      "out": "Case7/finale/y32az-1.png",
+      "refs": [
+        "Case7/ElenaVance.png",
+        "Case7/open/02-miles.png",
+        "Case7/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the woman with the dark bob is Elena Vance; the second shows Miles Thorne alive beside the pod; the third shows the garage and the pod. Keep her face exactly as in her portrait. The scene, in the garage: {garage} {pod} The pod stands sealed, every door shut. We look along its flank from near its front wheel. {elena} She stands outside the pod beside its closed door, right of centre, bent a little towards the side window, one hand flat on the edge of the roof, her face in three-quarter view and clearly seen in the cold light: furious, controlled, in the middle of saying something hard. {miles} He sits inside the cabin behind the closed glass, left of centre and a little lower, alive, turned towards her, looking up at her with a hard, unmoved face. The glass is between them. Only these two people. No police tape, no evidence markers, no camera, nothing in her hands. The lower part of the picture is the dark flank of the pod and the dark floor. {style} {frame}"
+    },
+    "y32az-2": {
+      "out": "Case7/finale/y32az-2.png",
+      "refs": [
+        "Case7/DevPatel.png",
+        "Case7/open/03-pod.png"
+      ],
+      "prompt": "Two reference pictures: the portrait of the tired man in a hoodie is Dev Patel, and his face must be exactly that man's; the second is for the colour grade and photographic finish only (the garage and the car are not in this picture). The scene, late at night in a dark, empty open-plan office upstairs: {dev} He sits alone at his desk in the middle of the picture, hunched towards a wide monitor, both hands on the keyboard, his face in three-quarter view lit teal-white by the screen, tense and furtive, eyes fixed on his work, like someone quietly correcting his own mistake before anybody notices. The monitor in front of him is seen at an angle and shows rows of tiny code lines that cannot be read and, beside them, a simple line drawing of a car door with one small amber warning dot at its handle. A second monitor glows behind. The office around him is dark: empty chairs, dark desks, a window with fog and blurred city lights. No other person. No drink can, no cup, no bottle, no food. Nothing printed on his hoodie. The lower part of the picture is the dark edge of the desk and shadow. {style} {frame}"
+    },
+    "y32az-3": {
+      "out": "Case7/finale/y32az-3.png",
+      "refs": [
+        "Case7/SarahJenkins.png",
+        "Case7/Crimescene.jpeg"
+      ],
+      "prompt": "Two reference pictures: the portrait of the woman in the olive jacket is Sarah Jenkins, and her face must be exactly that woman's; the second shows the garage and the pod. The scene, in the garage: {garage} One big square concrete pillar stands in the near foreground, a little right of centre. {pod} The pod stands in its bay in the background on the left of the picture, on the far side of the pillar, smaller and in softer focus, every door shut, its headlights and cabin lights just come on, glowing in the haze. {sarah} She is on our side of the pillar, the side away from the pod, so that the pillar hides her from it: she stands close against the concrete, knees a little bent, and leans out past the pillar's left edge to aim a black camera with a long lens away from us, straight at the pod in the background. We see her from the side: her face in clear profile, turned towards the pod, intent and wary, lit by the pod's distant glow, her eye at the viewfinder. Both her hands are on the camera, and the lens points into the picture, towards the pod, not towards us. On the concrete floor behind her heel lies one small round black lens cap, a flat solid disc, that she has just dropped; it lies about a quarter of the way up the picture. Only this one woman is seen. No police tape, no evidence markers. No lettering or logo on the camera. The lower part of the picture is the dark floor in shadow. {style} {frame}"
+    },
+    "y32az-4": {
+      "out": "Case7/finale/y32az-4.png",
+      "refs": [
+        "Case7/ElenaVance.png",
+        "Case7/Crimescene.jpeg"
+      ],
+      "prompt": "Two reference pictures: the portrait of the woman with the dark bob is Elena Vance, and her face must be exactly that woman's; the second is for the colour grade and photographic finish only (the garage, the car and the man in it are not in this picture). The scene, late at night in her corner office high in a glass tower: {elena} She stands alone in the middle of the picture, seen from the waist up, turned three-quarters towards us, holding a slim dark tablet in her left hand, tilted towards her, and pressing one fingertip of her right hand to its screen. The glow of the tablet lights her face from below, cold teal with a touch of amber: calm, icy, decided, her eyes on the screen. We see the tablet from the side and a little behind, so its screen shows only as a glow. Behind her, floor-to-ceiling windows with fog and the blurred lights of the city far below; the glass is bare, with no lettering and no logo on it. The office is dark: the edge of a desk, an empty chair. No other person. Five fingers on each hand. The lower part of the picture is shadow. {style} {frame}"
+    },
+    "y32az-5": {
+      "out": "Case7/finale/y32az-5.png",
+      "refs": [
+        "Case7/scene/clue-3.png",
+        "Case7/open/02-miles.png",
+        "Case7/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the first is the red emergency door-release handle on the inside of the pod's door, with scratches round it (in that picture the door stands open; here it is shut); the second shows Miles Thorne, whose hand and arm these are; the third shows the garage and the pod, for the colour grade. A close, tense shot inside the sealed pod, at the inside of its closed door. The door is shut tight in its frame and fills the picture from edge to edge: there is no gap, no open edge of the door and no view past it; the garage is seen only as a cold blur through the misted glass of the door's own window. In sharp focus in the middle of the picture: a man's right hand, in a dark charcoal blazer sleeve, hooked round the bright red emergency release handle set in the pale grey door trim and pulling hard, knuckles white; the handle does not give. Round the handle the trim is clawed with fresh scratches, exactly as in the first reference. Above it the side window, shut, misted on the inside. At the left edge of the middle of the picture, out of focus, the man's shoulder and the back of his head, turned away from us towards the door: we do not see his face. An amber warning light glows somewhere in the cabin. One hand only, five fingers. No blood, no broken nails, no wound, nothing gory. No lettering or symbol on the handle or the door. No other person. The lower part of the picture is the dark lower door panel in shadow. {style} {frame}"
+    },
+    "y32az-6": {
+      "out": "Case7/finale/y32az-6.png",
+      "refs": [
+        "Case7/ElenaVance.png",
+        "Case7/finale/y32az-4.png",
+        "Case7/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the woman with the dark bob is Elena Vance, and her face must be exactly that woman's; the second shows her in her office, for the room and her clothes; the third is for the colour grade only. The end of the case: {elena} She stands alone in the middle of the picture in her dark corner office, facing us squarely, seen from the knees up, perfectly still, her arms at her sides. Her right hand holds the slim tablet loosely against her leg, its screen gone black. She looks straight at us with her cool grey-blue eyes: caught, icy, and not denying it. Behind her the floor-to-ceiling windows, the fog and the blurred city lights, and across the glass and the side of her face a faint flicker of red and blue light from police cars far below. The glass is bare, with no lettering and no logo on it. No one else is seen. Quiet and final. The lower part of the picture is the dark floor and shadow. {style} {frame}"
+    }
+  }
+}

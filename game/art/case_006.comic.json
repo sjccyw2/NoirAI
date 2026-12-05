@@ -1,0 +1,92 @@
+{
+  "note": "Source prompts for the Case 6 motion-comic panels (cold open and closing comic). Regenerate with `COMIC=case_006 npx tsx scripts/comic-art.ts [name …]` (needs an OpenAI key with image access). `refs` are reference pictures, relative to the repo root, sent with the prompt to the image edit endpoint so faces and rooms stay the same. Words in {braces} are filled in from `shared`. The look is the nineteenth-century oil-painting look of Case6/Crimescene.jpeg and the portraits. Order matters: the scene close-ups Case6/scene/clue-1.png (the throat spray) and clue-3.png (the letter and hairpin on the mirror) are references for the closing comic, so the scene art comes first; 1g697-1 is the reference for Elise's clothes and build in the other closing panels; 02-carlotta is the reference for Carlotta alive in 1g697-4. Image generation is not repeatable: a rerun gives a new take of the same picture, so look at it before committing it (Elise's face against her portrait, hands, one bottle, no lettering, a calm bottom fifth). Retakes so far: 02-carlotta once (the first take showed the dressing room behind her, with several bottles on the vanity and no letter on the mirror, at a time when the letter was already pinned there); 1g697-1 once (several bottles on the vanity; the retake takes clue-1 as a reference); 1g697-4 once (the pearl-trimmed skirt filled the bottom fifth). Fair-play rules the prompts enforce: the cold open shows no suspect, no dressing room, no mirror and no bottle, and nothing on the stage floor; wherever the vanity is seen the atomiser is the only bottle; the mirror has no letter before 1g697-2 and is kept out of frame after it; Elise wears the lily hairpin in 1g697-1 only (in 1g697-2 it pins the letter); nothing gory.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a nineteenth-century academic oil painting on canvas, in exactly the look of the reference painting of the opera stage: realistic, finely modelled people and faces, believable hands, soft visible brushwork, warm chiaroscuro, deep umber and near-black shadows, crimson velvet reds, old gold, ivory whites, golden gaslight and candlelight. Not a photograph, not a cartoon, no outlines, nothing modern.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dark and empty (floor boards, fabric in shadow or plain shadow): no face, no hand and no important object down there. No text, lettering, numbers, signs, captions, speech bubbles, borders, panel frames, painter's signature or watermark anywhere in the image.",
+    "stage": "The place is the stage of the Opera Garnier from the reference painting: worn wooden stage boards, a row of small glowing footlight lamps along the stage edge, heavy crimson velvet house curtains with gold fringe, and beyond them the gilded auditorium with tiers of boxes, crimson drapes, gilt columns and a crystal chandelier.",
+    "wings": "The place is the wings of the Opera Garnier stage, as on the right-hand side of the reference painting of the stage: dark timber frames, hemp ropes rising into the dark fly loft, wooden pulleys, coils of rope on a pin rail, and canvas sandbags hanging high up from ropes as counterweights.",
+    "dressingroom": "The room is Madame Carlotta's private dressing room, the one seen through the rounded archway in the reference painting of the stage: plain grey-green plaster walls, a warm gas wall lamp, a dark carved wooden vanity table with a large oval mirror in a carved dark wooden frame, and a small upholstered chair.",
+    "carlotta": "Madame Carlotta is the woman from the reference painting of the stage: a handsome woman in her late thirties with dark brown hair pinned up in curls and dressed with small pearls, a pale face with strong dark brows, wearing an off-the-shoulder ivory satin gown with a wide full skirt trimmed all over with strings of pearls, a long rope of pearls round her neck and pearl bracelets.",
+    "elise": "Elise Daaé is exactly the young woman in the reference portrait: about twenty, a soft heart-shaped face with pale skin and rosy cheeks, very large dark brown eyes under straight dark brows, a small full mouth, and light chestnut-brown hair pinned up in loose curls with long ringlets falling beside her neck. She wears a cream lace dress with a high lace collar and puffed sleeves with lace cuffs.",
+    "spray": "one small clear glass atomiser bottle with a brass spray nozzle and a dark rubber squeeze bulb on a short tube",
+    "onlybottle": "That atomiser is the only bottle in the whole picture: no second bottle, perfume flask, jar, glass, cup, decanter or vase."
+  },
+  "panels": {
+    "01-opera": {
+      "out": "Case6/open/01-opera.png",
+      "refs": [
+        "Case6/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference painting only for its colours and painted finish; do not show the stage or the woman from it. A new picture: the Palais Garnier opera house in Paris on a clear evening in 1890, seen from the square in front of it. The grand facade stands in the middle of the picture and fills its width: a ground-floor arcade of round arches, above it a loggia of paired columns, gilded winged statue groups at the two corners of the roof, and the low green copper dome rising behind; every window and arch glows with warm golden light. Tall cast-iron gas street lamps stand in the square with soft halos in a light evening mist, and their gold light lies on wet cobblestones. A few horse-drawn carriages wait at the steps and a few tiny figures in evening dress go up towards the doors, far away and small, their faces not seen. A deep blue-black night sky. The building carries no lettering, no inscriptions, no posters and no banners. The lower part of the picture is wet dark cobblestones in shadow. {style} {frame}"
+    },
+    "02-carlotta": {
+      "out": "Case6/open/02-carlotta.png",
+      "refs": [
+        "Case6/Crimescene.jpeg"
+      ],
+      "prompt": "The same stage and the same woman as the reference painting, but earlier that evening, and she is alive, well and singing. {stage} {carlotta} She stands alone in the middle of the stage and in the middle of the picture, seen full length from the wings, small enough that the dark stage boards fill the bottom fifth of the picture. She faces out towards the auditorium on the left of the picture, so we see her whole face in three-quarter profile, lit warm from below by the footlights: head lifted, mouth open in full song, one arm stretched out towards the house with an open hand, the other hand holding a fold of her skirt; radiant, commanding and proud, a great diva at the height of her power. Beyond her the gilded auditorium glows, out of focus; the audience is only a soft dark blur of indistinct shapes in the boxes, with no distinct faces. On the right of the picture, behind her, there is only the dark side of the stage in deep shadow: plain dark timber and a few ropes. No doorway, no archway, no dressing room, no mirror, no table, no lamp and no sandbag anywhere in the picture. No other person on the stage. She holds nothing but her skirt. Nothing lies on the stage floor. The lower part of the picture is dark stage boards in shadow. {style} {frame}"
+    },
+    "03-wings": {
+      "out": "Case6/open/03-wings.png",
+      "refs": [
+        "Case6/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference painting for its colours, its painted finish and the look of its backstage; do not show the woman from it. A new picture: {wings} We stand deep in the dark wings and look along them towards the stage. Ropes and pulleys overhead, two sandbags hanging high up, a rail of opera costumes in shadow at one side, and one gas lamp in a wire cage glowing on a timber post. In the distance, through a tall narrow gap between two dark scenery flats and a fold of crimson curtain, a thin slice of the brightly lit stage glows gold, with nobody on it. The wings are completely empty: no people at all, no figure, no shadow of a person. Nothing lies on the floor: no fallen sandbag, no paper, no bottle. No mirror, no dressing table, no doorway into a dressing room. The lower part of the picture is dark floor boards in shadow. {style} {frame}"
+    },
+    "05-found": {
+      "out": "Case6/open/05-found.png",
+      "refs": [
+        "Case6/Crimescene.jpeg"
+      ],
+      "prompt": "The reference painting recomposed as an upright picture: the same stage, the same woman, a moment later, when the curtain has come down. {carlotta} She lies on the stage boards on her side exactly as in the reference painting, in the middle of the picture and a little below its centre, one hand at her throat, the other arm flung out along the boards, her eyes closed, her face calm, motionless: dead. Her whole figure is inside the picture, well away from the edges. Behind her the great crimson velvet house curtain is down and closed, hanging in heavy folds with gold fringe along its hem, and fills the upper half of the picture; the auditorium is hidden behind it. Warm golden light falls on her from the wings at one side; dark timber and a few hanging ropes at the other side. No blood, no wound, nothing violent. No other person anywhere. No bottle, no paper, no sandbag and nothing else on the stage floor. The lower part of the picture is dark stage boards in shadow. {style} {frame}"
+    },
+    "1g697-1": {
+      "out": "Case6/finale/1g697-1.png",
+      "refs": [
+        "Case6/EliseDaae.png",
+        "Case6/Crimescene.jpeg",
+        "Case6/scene/clue-1.png"
+      ],
+      "prompt": "Three reference pictures: the portrait of the young woman is Elise Daaé, and her face must be exactly that face; the second is the opera stage with the dressing-room archway at the back of it, for the place and the painted look (the woman lying on the stage is not in this picture); the third shows the one throat-spray bottle that stands on the vanity table. The scene, backstage, earlier that evening: {elise} A slender silver hairpin with a head of tiny lily flowers is tucked into her hair above her ear. She is slipping alone through the rounded archway into the lamplit dressing room: she stands in the archway in the middle of the picture, seen from the knees up, one hand on the edge of the arch, her body already turned to go in, glancing back over her shoulder towards us to make sure that nobody sees her: wide watchful eyes, lips pressed together. Her face is clearly seen in three-quarter view, lit warm by the lamp inside. Through the arch behind her, out of focus: {dressingroom} Nothing is pinned to the mirror. On the vanity table stands {spray}, small in the distance, and beside it only a hairbrush and a small jewel box. {onlybottle} Round the arch, the dark wings: timber and hanging ropes. No one else. The lower part of the picture is dark floor boards in shadow. {style} {frame}"
+    },
+    "1g697-2": {
+      "out": "Case6/finale/1g697-2.png",
+      "refs": [
+        "Case6/EliseDaae.png",
+        "Case6/finale/1g697-1.png",
+        "Case6/scene/clue-3.png"
+      ],
+      "prompt": "Three reference pictures: the portrait of the young woman is Elise Daaé, and her face must be exactly that face; the second shows her at the dressing-room archway, for her clothes and build; the third shows the letter pinned to the mirror with a silver hairpin, for the mirror, the letter and the pin. The scene, inside the dressing room: {dressingroom} {elise} She stands at the vanity mirror in the middle of the picture, seen from the waist up in three-quarter view, reaching up with her right hand to push a slender silver hairpin with a head of tiny lily flowers through the top of one single sheet of cream letter paper, fixing it to the carved wooden frame of the mirror, while her left hand holds the sheet flat. Her face is clearly seen in the lamplight: intent, lips just parted, with a small secret satisfaction. There is no pin in her hair now. The handwriting on the letter is a few small lines that cannot be read. We see the mirror at a slant, so its glass shows only a dim blur of lamplight and no reflection of her. Behind her at one side, an ivory satin gown trimmed with strings of pearls stands on a dressmaker's stand. No one else. One letter only. The lower part of the picture is shadow and the dark front of the vanity table. {style} {frame}"
+    },
+    "1g697-3": {
+      "out": "Case6/finale/1g697-3.png",
+      "refs": [
+        "Case6/scene/clue-1.png",
+        "Case6/finale/1g697-1.png"
+      ],
+      "prompt": "Two reference pictures: the first shows the throat-spray bottle standing on the vanity table; the second shows Elise Daaé, whose hands these are (her face is not in this picture). A close, tense picture across the top of the dark wooden vanity table. In sharp focus in the middle of the picture stands {spray}, exactly the bottle in the first reference, with its brass spray top unscrewed and lying beside it on the wood. A slender young woman's hand in a cream lace cuff tips a small folded paper packet so that a thin stream of fine white powder runs into the open neck of the bottle, while her other hand steadies the bottle. Only her two hands and her lace-cuffed forearms are seen, coming in from the upper left; her face is out of frame. Five fingers on each hand. Behind, soft and out of focus: the lower edge of the carved mirror frame and the glow of the gas lamp. {onlybottle} Nothing else stands on the table. Low warm light, long shadows. The lower part of the picture is the dark edge and front of the vanity table. {style} {frame}"
+    },
+    "1g697-4": {
+      "out": "Case6/finale/1g697-4.png",
+      "refs": [
+        "Case6/EliseDaae.png",
+        "Case6/open/02-carlotta.png",
+        "Case6/scene/clue-1.png",
+        "Case6/finale/1g697-1.png"
+      ],
+      "prompt": "Four reference pictures: the portrait of the young woman is Elise Daaé, and her face must be exactly that face; the second shows Madame Carlotta alive on the stage; the third shows the throat-spray bottle; the fourth shows Elise at the dressing-room archway, for her clothes and the room. The scene, inside the dressing room, a little later: {dressingroom} {carlotta} She stands at her vanity table left of centre, alive and in her costume, in profile, chin a little lifted and lips parted, holding {spray} in her right hand a hand's breadth in front of her parted lips, her fingers squeezing the rubber bulb, a faint fine mist at the nozzle; she is calm and thinking only of her voice, and notices nothing. {elise} There is no pin in her hair. She stands a few steps behind Carlotta, right of centre, in the archway, her hands clasped in front of her, meek and still; her face is turned towards us in three-quarter view and clearly seen, and her large eyes are fixed on the bottle. The picture reads at a glance as: the young woman watches the singer use the spray. Only these two people. {onlybottle} The mirror is out of the picture. Both women are cut off at mid-thigh by the bottom edge of the picture: a close view, waist and shoulders filling the frame, no feet and no floor seen. The light falls only on their faces and shoulders; below the waist the skirts sink into deep shadow, so that the bottom fifth of the picture is almost black, with no pearls, no hands and no furniture showing there. {style} {frame}"
+    },
+    "1g697-5": {
+      "out": "Case6/finale/1g697-5.png",
+      "refs": [
+        "Case6/EliseDaae.png",
+        "Case6/finale/1g697-1.png",
+        "Case6/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the young woman is Elise Daaé, and her face must be exactly that face; the second shows her backstage, for her clothes and build; the third is the opera stage with the singer lying on it, for the place and the painted look. The end of the case: {wings} {elise} There is no pin in her hair. She stands alone in the dark wings in the middle of the picture, seen from the knees up, turned three-quarters towards us, half in shadow, one hand resting on a hanging rope. Her face is clearly seen, lit from one side by the golden light of the stage: very still, her large eyes wide, her lips closed, with the faintest trace of something that is not grief. Far behind her, through the gap between two dark scenery flats, small and out of focus, Madame Carlotta lies fallen on the lit stage floor in her ivory gown, motionless, as in the third reference. No blood, no wound. No one else: no audience seen, no stagehands. The lower part of the picture is dark floor boards in shadow. {style} {frame}"
+    }
+  }
+}

@@ -30,6 +30,130 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case8/Crimescene.png',
   killerId: 's_003',
+  // The cold open. It shows the discovery, never the murder, and nothing in it
+  // points towards or away from any suspect.
+  opening: [
+    {
+      image: 'open/01-deadwood.png',
+      caption: 'Deadwood, Dakota Territory, 1870.',
+      say: 'Deadwood, Dakota Territory, eighteen seventy. At the Gem Saloon, fortunes are won on the turn of a card, and lost at the barrel of a gun.',
+    },
+    {
+      image: 'open/02-sheriff.png',
+      caption: 'Sheriff "Iron" Bill Cody.',
+      say: 'Upstairs, Sheriff Iron Bill Cody sits down to a high-stakes game. He is known for two things: terrible luck at cards, and a lightning-fast draw.',
+    },
+    {
+      image: 'open/03-chair.png',
+      caption: 'One door, guarded. One window, a sheer drop.',
+      say: 'He never sits with his back to the door. Tonight his chair faces it. There is one door, and it is guarded. Behind him, the window opens onto a sheer drop.',
+    },
+    {
+      image: 'lineup',
+      caption: 'Five in the room with him.',
+      say: 'Five people are in the room with him. The gambler. The saloon girl. The lawman. The rancher. And the outlaw.',
+    },
+    {
+      image: 'open/05-found.png',
+      caption: '10:00 PM. A single shot.',
+      say: "At ten o'clock, one gunshot. The Sheriff is slumped over the table, a bullet in his back. Under his hand, a royal flush.",
+    },
+    {
+      image: 'lineup',
+      caption: 'One of them did it.',
+      say: 'Outside, a lynch mob is forming. One of them did it. Find out who, detective, before the town hangs the wrong man.',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: -8, pitch: -12 },
+    greeting: "Here it is, boss. The poker room, just as it was when the shot was fired. Look around, and tap anything that catches your eye, or just ask me.",
+    hotspots: [
+      {
+        clue: 0,
+        yaw: -74,
+        pitch: -13,
+        label: 'Beaded purse',
+        line: "A lady's beaded reticule, boss. And hidden inside it, a Derringer pistol. See the clasp? It's bent, as if somebody forced it open in a hurry.",
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: 38,
+        pitch: -50,
+        label: 'Deck of cards',
+        line: "I've been through the deck, boss. There are five aces in it. Somebody at this table was cheating.",
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: -20,
+        pitch: -8,
+        label: "The Sheriff's back",
+        line: "He's seated facing the door, boss. That chair pushed back behind him says someone was standing at his back. And the hole in his vest is ringed with powder burns: a close shot, from directly behind.",
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: -44,
+        pitch: -50,
+        label: 'Ace of spades',
+        line: 'The ace of spades, boss. Slightly bent, and smudged at the corner.',
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: 86,
+        pitch: -38,
+        label: 'Crumpled paper',
+        line: 'A crumpled paper, boss. A court ruling from a land dispute. And where the signature should be, there is just one shaky letter: a J.',
+        photo: 'scene/clue-5.png',
+      },
+    ],
+    extras: [
+      { name: 'The body', detail: "Sheriff Bill Cody, slumped over the poker table in his chair. One gunshot, in the back, at about ten o'clock." },
+      { name: 'The cards under his hand', detail: "The Sheriff's last hand, face up: a royal flush. The winning hand." },
+      { name: 'The door', detail: "The only door into the room, and it was guarded. The Sheriff's chair faces it." },
+      { name: 'The window', detail: "Behind the Sheriff's chair, one side of it standing open. It opens onto a sheer drop." },
+      { name: 'The poker table, chips and coins', detail: 'A high-stakes game, stopped dead. Nothing else about it that helps yet.' },
+      { name: 'The whiskey bottles and glasses', detail: "Cheap whiskey, the players' drinks. Nothing odd about them." },
+      { name: 'The lamps, curtains and the other chairs', detail: 'Saloon furnishings, and nothing out of place among them.' },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    panels: [
+      {
+        image: 'finale/2r3xs-1.png',
+        caption: "9:30 PM. Kitty's Derringer is gone.",
+        say: "Deputy Clay takes Black Jack's money, and Sheriff Cody is getting curious. By half past nine, Miss Kitty's Derringer is gone from her purse. It is in the deputy's boot.",
+      },
+      {
+        image: 'finale/2r3xs-2.png',
+        caption: '9:55 PM. "Guarding" the Sheriff.',
+        say: "At five to ten he walks into the poker room and stands directly behind the Sheriff's chair. Guarding him, he says.",
+      },
+      {
+        image: 'finale/2r3xs-3.png',
+        caption: '10:00 PM. Every eye on the cards.',
+        say: "Ten o'clock. The final card is dealt, and every eye goes to the Sheriff's royal flush. The deputy draws the Derringer and fires once, into his back.",
+      },
+      {
+        image: 'finale/2r3xs-4.png',
+        caption: '10:05 PM. Black Jack grabs for the pot.',
+        say: "Black Jack lunges for the pot. In the uproar the deputy blends in, and the Derringer goes back into Miss Kitty's purse, to frame her.",
+      },
+      {
+        image: 'finale/2r3xs-5.png',
+        caption: 'Only one man stood behind him.',
+        say: 'He wanted the badge, the town, and the gold-rich deed in that pot. But the shot came from behind, and only one man stood behind Iron Bill Cody: his own deputy.',
+      },
+    ],
+  },
   globalTimeline: [
     { time: "9:00 PM", description: "The game begins. Tension is high.", witnesses: ["all"] },
     { time: "9:30 PM", description: "Miss Kitty serves drinks. Slips a note to the Gambler.", witnesses: ["s_002", "s_001"] },
