@@ -27,75 +27,59 @@
     "clues": []
   },
   "guard": {
-    "what": "The model drew the brandy bottle whole, as the reference picture has it. The exhibit is a broken bottle with blood on its neck, so the bottle was repainted as the broken-off top half.",
+    "what": "The model drew six chairs. Five people sat at the table (exhibit 5), so the spare chair by the sideboard was painted out.",
     "reference": "Case11/Crimescene.jpeg",
     "box": [
-      1001,
-      1255,
-      1547,
-      1619
+      2630,
+      1045,
+      3190,
+      1885
     ],
-    "size": "1536x1024",
+    "size": "1024x1536",
     "quality": "high",
     "mask": [
       [
-        400,
-        340
+        420,
+        295
       ],
       [
-        440,
-        300
+        610,
+        295
       ],
       [
-        505,
-        262
+        805,
+        405
       ],
       [
-        640,
-        258
-      ],
-      [
-        940,
-        298
-      ],
-      [
-        1065,
-        418
-      ],
-      [
-        1310,
-        465
-      ],
-      [
-        1372,
+        855,
         520
       ],
       [
-        1368,
-        612
+        795,
+        800
       ],
       [
-        1255,
-        652
+        745,
+        1150
       ],
       [
-        1040,
-        638
+        725,
+        1528
       ],
       [
-        840,
-        694
+        375,
+        1528
       ],
       [
-        550,
-        630
+        325,
+        1150
       ],
       [
-        410,
-        515
+        338,
+        870
       ]
     ],
     "feather": 7,
-    "prompt": "Edit the first image, a detail of a hand-inked comic-book picture of a restaurant table with a crimson tablecloth. Replace the whole brown bottle lying on the table with a broken one. Only the top half of the bottle is left: the neck and the shoulders, ending in a jagged, splintered broken edge where the body of the bottle has been smashed off. It lies on its side in the same place, with the neck pointing the same way (to the right) and the mouth of the bottle exactly where it is now. There is a dark red smear of blood on the neck. No label at all and no writing of any kind. Where the lower half of the bottle and its label used to be there is now only the crimson tablecloth, with two or three more small brown glass shards on it. Keep everything else in the first image exactly as it is, line for line: the tablecloth, the plates, the cups, the chopsticks, the other shards, the lazy Susan, and the same ink outlines, colours and lighting. The second image shows the room this detail comes from, for its drawing style only: copy nothing else from it, and in particular not its bottle and not its lettering. No text."
+    "prompt": "Edit the first image, a detail of a hand-inked comic-book picture of a restaurant room. Remove the dark wooden chair that stands in the middle of the picture, completely, with its shadow. Where it stood, continue what is behind it: the low dark lacquered sideboard with its gold-trimmed doors and brass ring handles, the dark wood wall below the window, the dark red carpet, and the hanging folds of the crimson tablecloth at the left. Nothing takes the chair's place: no chair, no stool, no object, no person. Keep everything else in the first image exactly as it is, line for line: the table and tablecloth, the wine glass, the sideboard, the briefcase and its papers, the window, the carpet, and the same ink outlines, colours and lighting. The second image shows the room this detail comes from, for its drawing style only: copy nothing else from it. No text."
   }
 }
