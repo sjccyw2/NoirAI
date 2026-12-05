@@ -71,5 +71,10 @@
         "prompt": "Subject: the round galvanised metal wastebasket seen close from slightly above, with one torn-out newspaper clipping standing up out of it among balls of crumpled paper: narrow columns of tiny blurred newsprint that cannot be read, and in the middle one small, soft, grainy news photograph of a man in a dark overcoat and hat being led away between two uniformed policemen, their faces too small and blurred to make out. No legible headline. At most the bare wooden corner and leg of the dressing table at the edge of the frame, with nothing standing on it: no jar, no glass, no bottle in frame. No hands, no people."
       }
     ]
+  },
+  "floorRepair": {
+    "what": "The rug under the camera came out with a notch in its edge, like a heart, and showed in most views of the floor. It was repainted as one round rug. Nothing else moved.",
+    "how": "Not a step of scene-art.ts: a straight-down view of the panorama (yaw 0, pitch -90, field of view 110, 1024x1024) was sent to the edit endpoint with the prompt below, and the result was projected back through a feathered ellipse (centre 505,437; radii 200 and 150 in that view).",
+    "prompt": "This is a photograph looking straight down at the dark wooden floor of a 1920s backstage dressing room, in a black-and-white film-noir look. Change only one thing: the small dark rug in the middle is misshapen, with a notch in its lower edge like a heart. Replace it with one perfectly round, plain, dark, worn rug with a short even fringe all the way round, centred in the same place and slightly smaller than the old one, lying flat on the floorboards. Everything else stays exactly as it is, in the same place and at the same size: the saxophone, the legs and shoes, the leather strap, the matchbook, the shoe with the folded papers, the torn sheet music, the radiator, the armchair and the wastebasket. Same lighting, same grain, same black-and-white tone. No lettering."
   }
 }
