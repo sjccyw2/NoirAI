@@ -73,11 +73,11 @@
       {
         "file": "clue-6.png",
         "view": {
-          "yaw": -15,
-          "pitch": -24,
-          "fov": 60
+          "yaw": -22,
+          "pitch": -28,
+          "fov": 100
         },
-        "prompt": "Subject: the whole round banquet table and the seats round it, drawn from a little higher up and further back than the reference so that the full circle of the crimson tablecloth and all five dark wooden chairs are in frame, like a seating plan seen in life. At the far side, the head seat: the high-backed chair with the dead man slumped back in it, small in the frame, black suit, head tipped back, no wound and no gore shown. One empty chair close on his right hand (to the left of him as we look) and one empty chair close on his left hand (to the right of him as we look). One empty chair at the near side of the table, opposite him, with its back to us. One empty chair at the left side of the table, nearest the open door, which can be seen at the left edge. Exactly five chairs, no more. On the table the lazy Susan with the bamboo steamers and the roast goose, plates, small white teacups. No people other than the dead man."
+        "prompt": "Subject: the round banquet table and the seats round it, as a seating plan seen in life. Redraw the reference, which is a very wide-angle view of exactly this, as a clean undistorted picture from the same standpoint, keeping the same room and the same things in the same places: the far wall with its teal paint, dark wood wainscot and the carved golden dragon plaque; the dead man in the high-backed head seat at the far side of the table, small in the frame, slumped back in his black suit, no wound and no gore shown; one empty dark wooden chair on his right hand (left of him as we look) and one on his left hand (right of him as we look); the back of one empty chair at the near side of the table, at the bottom of the picture, opposite him; and one empty chair at the left side of the table, nearest the open door at the left edge. Exactly five chairs in all, the same plain square-backed dark wooden chairs as in the reference: do not add a chair anywhere. The crimson tablecloth, the lazy Susan with the bamboo steamers and the roast goose, plates and small white teacups stay as they are; the broken bottle neck lies at the left of the table and the one stemmed wine glass stands at the right. No people other than the dead man."
       },
       {
         "file": "clue-9.png",

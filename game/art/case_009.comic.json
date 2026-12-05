@@ -1,0 +1,100 @@
+{
+  "note": "DRAFT",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a comic-book illustration in exactly the look of the reference picture of the airlock: clean, confident black ink outlines, inked hatching and scuff marks on the metal, cel colouring with soft painted shading, believable proportions, faces and hands. A cold palette: steel blue-grey and slate, cold blue-white lamp light, cyan glow from screens, and small accents of red hazard light. Not a photograph, not a 3D render, not anime, not a children's cartoon. The picture fills the whole frame edge to edge: no white margin and no torn-paper border.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dark and empty (floor, steel or shadow): no face, no hand and no important object down there. No text, lettering, numbers, signs, captions, speech bubbles, borders, panel frames or watermark anywhere in the image; any sign is a blank plate and any screen or hologram shows only tiny abstract marks.",
+    "airlock": "The room is Airlock 4 from the reference picture of the airlock: riveted steel wall panels with rounded corners, a slatted steel floor grating, a massive sealed steel outer door with a heavy rounded frame and one big round porthole window with a bolted rim, its glass edged with frost and icicles, and on the wall to the right of the door a recessed steel box holding one big manual override lever, with a red hazard lamp glowing above it.",
+    "corridor": "The place is a narrow corridor inside Station Zero, an Antarctic research station in 2040: riveted steel wall panels with rounded corners, a slatted steel floor grating, pipes and cable trunking along the ceiling, cold blue-white strip lights, and at the far end one heavy steel airlock hatch with rounded corners, shut, with a red hazard lamp glowing above it.",
+    "thorne": "Dr. Aris Thorne is a lean man of about fifty-five with a weathered, deeply lined, narrow face, short-cropped iron-grey hair, a short neat grey beard and pale tired eyes. He wears a plain dark navy station jumpsuit zipped to the collar: no coat, no parka, no hood, no gloves, no helmet.",
+    "li": "Dr. Yuan Li is exactly the woman in the reference portrait of the woman in a white lab coat: an East Asian woman of about forty with a strong oval face, high cheekbones, arched dark brows, intense pale grey-blue eyes, and dark brown hair pulled up into a high bun with a few loose strands falling beside her face. She wears a white lab coat, open, over a dark charcoal high-collared top zipped up the front.",
+    "boris": "Boris the cook is exactly the man in the reference portrait of the bearded man holding a loaf: a very large, heavy-set man of about fifty with thick wavy brown hair, a big full brown beard and moustache, ruddy cheeks and small bright blue eyes. He wears a red checked flannel shirt with the sleeves rolled up and a stained white bib apron.",
+    "unit4": "Unit 4 is exactly the robot in the reference portrait of the white robot: a slim humanoid medical droid of smooth glossy white plastic with dark grey joints, a smooth bald head with a simple friendly moulded face, two round eyes that glow bright blue, and a large red cross on its chest plate.",
+    "case": "one small flat steel sample case, the size of a thick book, with a narrow window in its lid through which a faint toxic-green glow shows"
+  },
+  "panels": {
+    "01-station": {
+      "out": "Case9/open/01-station.png",
+      "refs": [
+        "Case9/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference picture only for its drawn look and colours; do not show the room or the man from it. A new picture: Station Zero, a research station in Antarctica in the year 2040, seen from outside on the ice in the middle of the polar night, in a violent blizzard. In the centre of the picture stands one large geodesic dome of dark steel triangles and frosted panels, half buried in drifted snow, with a few small windows glowing cold blue-white and one low boxy annexe with a single red lamp at its side; a thin antenna mast rises from the dome and bends in the wind. Snow drives sideways across the whole picture in long streaks. The sky is black; there is no sun, no moon, no aurora. No people, no vehicles, no aircraft, no animals, no flag. The dome carries no name, number or lettering. The lower part of the picture is dark wind-carved snow and ice in shadow. {style} {frame}"
+    },
+    "02-thorne": {
+      "out": "Case9/open/02-thorne.png",
+      "refs": [
+        "Case9/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference picture only for its drawn look and colours; do not show that room. A new picture: the ice-core laboratory of Station Zero, a few hours earlier. {thorne} He is alive and well, and alone. He stands behind a steel laboratory bench in the middle of the picture, facing us, holding in both bare hands a long clear cylinder of ancient ice, an ice core about as long as his forearm, with fine dark layers in it, raised to chest height. He has lifted his eyes from it and stares just past the camera, brows drawn, lips parted: a careful man who has just understood something that frightens him. His whole face is clearly seen in the cold blue-white light. Behind him, out of focus, tall racks of ice-core cylinders in frosted steel tubes and one small cyan screen. No vial, no test tube, no flask, no syringe, nothing glowing green. No other person, no robot. We see him from in front at chest height, from the waist up; the bench top crosses the picture about two thirds of the way down and the dark front of the bench fills the bottom of the picture. {style} {frame}"
+    },
+    "03-airlock": {
+      "out": "Case9/open/03-airlock.png",
+      "refs": [
+        "Case9/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference picture for its drawn look, its colours and its steel panelling; this new picture is the corridor that leads to that airlock, seen from inside the station. {corridor} We look straight down the empty corridor at the hatch, which stands in the middle of the picture. The red hazard lamp above the hatch is lit and throws red light down the steel walls and along the floor grating towards us; a thin breath of frost mist creeps along the floor from under the hatch. The corridor is completely empty: no people, no robot, no footprints, nothing lying on the floor. The hatch has no window and carries no number, sign or lettering. The lower part of the picture is the dark floor grating with a faint red reflection. {style} {frame}"
+    },
+    "05-found": {
+      "out": "Case9/open/05-found.png",
+      "refs": [
+        "Case9/Crimescene.jpeg",
+        "Case9/open/02-thorne.png"
+      ],
+      "prompt": "Two reference pictures: the first is the airlock with the frozen man seen through its porthole; the second shows that man, Dr. Aris Thorne, when he was alive. This picture is the first reference recomposed as an upright picture: the moment he is found. We stand inside the airlock and look straight at the outer door. {airlock} The big round porthole is in the middle of the picture, a little above centre, and fills most of its width. Through its frosted glass, in the black night and the driving snow just outside, stands Dr. Thorne, frozen solid: rigid in mid-stride, arms out from his sides, his jumpsuit, hair and beard white with frost and ice, his eyes wide and his mouth open in terror. {thorne} No blood, no wound, nothing gory. The red hazard lamp glows at the upper right. Nobody is inside the airlock: no person, no robot, no hand, no shadow of anyone. We do not see the floor: the lower part of the picture is the dark lower panel of the steel door in shadow. {style} {frame}"
+    },
+    "2h704-1": {
+      "out": "Case9/finale/2h704-1.png",
+      "refs": [
+        "Case9/Dr.YuanLi.png",
+        "Case9/open/02-thorne.png",
+        "Case9/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the woman in a white lab coat is Dr. Yuan Li; the second shows Dr. Aris Thorne; the third is for the drawn look and colours only. Keep both faces exactly as in their references. The scene, in the station's bio-lab at night, the room behind Dr. Li in her portrait: steel benches, glassware, translucent cyan holographic displays of cells and helices glowing in the air behind. An argument. {li} She stands on the left of the picture, turned three-quarters towards us, leaning forward over the lab bench with one hand spread protectively over {case}, which lies on the bench between them, her eyes blazing at him, her mouth open in mid-sentence. {thorne} He stands on the right, across the corner of the bench, turned three-quarters towards us, jaw set, one arm stretched out pointing at the case, the other hand flat on the bench. Her face is about a third of the way across the picture and his about two thirds; both are clearly seen. Only these two people. The lower part of the picture is the dark front of the bench in shadow. {style} {frame}"
+    },
+    "2h704-2": {
+      "out": "Case9/finale/2h704-2.png",
+      "refs": [
+        "Case9/open/02-thorne.png",
+        "Case9/open/03-airlock.png",
+        "Case9/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the first shows Dr. Aris Thorne; the second shows the corridor that leads to the airlock; the third is for the drawn look and colours. Keep his face exactly as in the first reference. The scene: we stand at the airlock end of that corridor and look back along it. {thorne} He walks towards us down the middle of the corridor, in the middle of the picture, seen from the knees up, alone, grim and resolved, carrying {case} gripped in his right hand at his side. Red light from the hazard lamp behind the camera falls on his face and chest; behind him the corridor runs back into cold blue-white light: riveted steel wall panels, slatted floor grating, pipes along the ceiling. Nobody else is in the corridor: no second person, no robot, no figure in any doorway. The lower part of the picture is the dark floor grating. {style} {frame}"
+    },
+    "2h704-3": {
+      "out": "Case9/finale/2h704-3.png",
+      "refs": [
+        "Case9/Dr.YuanLi.png",
+        "Case9/Crimescene.jpeg"
+      ],
+      "prompt": "Two reference pictures: the portrait of the woman in a white lab coat is Dr. Yuan Li, and her face must be exactly that face; the second is the airlock. The scene, inside the airlock, the moment after: {airlock} {li} She stands just right of centre beside the manual override box, seen from the knees up, turned three-quarters towards us. Her right hand grips the big override lever, which she has just thrown all the way down; her left arm clutches {case} tight against her chest. Her face, lit red by the hazard lamp, is clearly seen: breathing hard, hair coming loose, eyes wide and fixed on the porthole. In the porthole, left of centre, through the frosted glass: the dark shape of a man outside in the black night and the driving snow, only a silhouette, one open hand pressed flat against the outside of the glass. No blood, no wound, no weapon, nothing gory. Only these two figures: the woman inside and the silhouette outside. The lower part of the picture is the dark floor grating in shadow. {style} {frame}"
+    },
+    "2h704-4": {
+      "out": "Case9/finale/2h704-4.png",
+      "refs": [
+        "Case9/Dr.YuanLi.png",
+        "Case9/Boris.png",
+        "Case9/open/03-airlock.png"
+      ],
+      "prompt": "Three reference pictures: the portrait of the woman in a white lab coat is Dr. Yuan Li; the portrait of the bearded man holding a loaf is Boris the cook; the third shows the corridor that leads to the airlock. Keep both faces exactly as in their portraits. The scene, looking down that corridor towards the airlock hatch at its far end, with its red lamp: {li} She walks away from the hatch towards us down the middle of the corridor, left of centre, seen from the knees up, very pale and shaken, eyes down, lips pressed tight, clutching {case} against her chest with both arms. {boris} He stands half out of an open side doorway on the right side of the corridor, a little further back than her, warm yellow light from the room behind him on his shoulder; he has stopped and silently watches her go by, brows raised, mouth shut. He holds nothing. She does not see him. Her face is about a third of the way across the picture and his about two thirds; both are clearly seen and well inside the frame. Only these two people. The lower part of the picture is the dark floor grating. {style} {frame}"
+    },
+    "2h704-5": {
+      "out": "Case9/finale/2h704-5.png",
+      "refs": [
+        "Case9/Unit4.png",
+        "Case9/Crimescene.jpeg"
+      ],
+      "prompt": "Two reference pictures: the portrait of the white robot is Unit 4, and it must be exactly that robot; the second is for the drawn look, the colours and the steel panelling. The scene: {unit4} Unit 4 stands docked in a narrow charging alcove recessed into a steel corridor wall, in the middle of the picture, seen from the knees up, facing us, arms at its sides, a thick charging cable plugged into each shoulder from the alcove behind. The corridor is dark, but the droid is awake: its two round eyes glow bright blue, and a small round camera lens set in the top of its chest plate, above the red cross, glows blue too. Its head is turned a little to one side, looking past us, and a faint red glow from a hazard lamp somewhere out of frame falls across one side of its white face and chest. Nobody else is seen: no person, no shadow. No screens with writing. The lower part of the picture is the dark base of the alcove and the floor grating. {style} {frame}"
+    },
+    "2h704-6": {
+      "out": "Case9/finale/2h704-6.png",
+      "refs": [
+        "Case9/Dr.YuanLi.png",
+        "Case9/finale/2h704-1.png",
+        "Case9/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the woman in a white lab coat is Dr. Yuan Li, and her face must be exactly that face; the second shows her in the bio-lab, for the room and her clothes; the third is for the drawn look and colours. The end of the case: {li} She stands alone in the middle of the picture in the dim bio-lab, seen from the waist up, turned a little to one side. In her right hand, raised in front of her chest, she holds up one small sealed glass sample vial between finger and thumb; a toxic-green glow from the vial lights her face from below. She gazes at the vial, not at us, with a fixed, fervent, possessive stare and the faintest smile: a fanatic with her prize. Her left hand hangs at her side. Five fingers on each hand. Behind her, out of focus, the cyan holographic displays and the dark benches of the lab. Exactly one vial; no one else is seen. Quiet and final. The lower part of the picture is the dark front of a bench and shadow. {style} {frame}"
+    }
+  }
+}

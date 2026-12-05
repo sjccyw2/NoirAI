@@ -32,6 +32,145 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case6/Crimescene.jpeg',
   killerId: 's_001',
+  opening: [
+    {
+      image: 'open/01-opera.png',
+      caption: 'Paris, 1890. The Opera Garnier.',
+      say: 'Paris, eighteen ninety. The Opera Garnier is the jewel of the city, a palace of velvet and gold.',
+    },
+    {
+      image: 'open/02-carlotta.png',
+      caption: 'Madame Carlotta, legendary soprano.',
+      say: 'Tonight is the premiere of The Queen of the Night, and the comeback of the legendary soprano, Madame Carlotta.',
+    },
+    {
+      image: 'open/03-wings.png',
+      caption: 'Backstage, a snake pit.',
+      say: 'Backstage is a snake pit of jealousy and ambition. Everyone envies her voice, her wealth, or her influence.',
+    },
+    {
+      image: 'lineup',
+      caption: 'Five in the house tonight.',
+      say: 'Five of them are in the house tonight. The understudy. The patron. The costume designer. The stage manager. And the director.',
+    },
+    {
+      image: 'open/05-found.png',
+      caption: '9:30 PM. The final aria.',
+      say: 'At half past nine, in the middle of her high C, Carlotta clutches her throat and falls. By the time the curtain comes down, she is dead.',
+    },
+    {
+      image: 'lineup',
+      caption: 'One of them did it.',
+      say: 'Arsenic, in the throat spray she kept on her vanity table. The theatre is sealed, and the killer is still in the building. One of them did it. The show must go on, detective. But first, tell us who.',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: 0, pitch: -15 },
+    greeting: "Here we are, boss. The great stage, and nobody's touched a thing. Look around, and tap anything that catches your eye, or just ask me.",
+    hotspots: [
+      {
+        clue: 0,
+        yaw: 85,
+        pitch: -8,
+        label: 'Bottle on the vanity',
+        line: "Her throat spray, boss, on the vanity table where she kept it. And the bottle's been tainted. Arsenic.",
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: -50,
+        pitch: -25,
+        label: 'Fallen sandbag',
+        line: 'A sandbag, boss. It came down earlier this evening and landed near Madame Carlotta. By accident, they say.',
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: 75,
+        pitch: 5,
+        label: 'Note on the mirror',
+        line: "A threatening letter, pinned to her mirror, and signed The Phantom. It's a fake, boss. And look what's holding it up: a delicate silver hairpin, set with tiny lilies.",
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: 70,
+        pitch: -25,
+        label: 'Torn papers',
+        line: 'Torn papers, boss. It was a contract, for a world tour. Somebody has ripped it up.',
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: -20,
+        pitch: -30,
+        label: 'Hem of her gown',
+        line: "Her performance gown, boss. Look at the hem. It's been freshly altered, and the thread doesn't quite match the rest of the costume.",
+        photo: 'scene/clue-5.png',
+      },
+      {
+        clue: 5,
+        yaw: 110,
+        pitch: -25,
+        label: 'Wastebasket',
+        line: "A wastebasket, here by the dressing rooms. And in it, crumpled up, a bank notice. Overdue. The name on it is Baron de Chagny's.",
+        photo: 'scene/clue-6.png',
+      },
+      {
+        clue: 6,
+        yaw: -135,
+        pitch: -5,
+        label: 'The gendarme',
+        line: "The gendarme has something for you, boss. The ticket-sales ledger. It's full of scratched-out figures, with fresh ink corrections on top.",
+        photo: 'scene/clue-7.png',
+      },
+    ],
+    extras: [
+      { name: 'The body', detail: 'Madame Carlotta, lying on the stage where she fell in the middle of her final aria, one hand still at her throat. No wound on her. Arsenic poisoning. Time of death, half past nine.' },
+      { name: 'Her pearls', detail: 'Strings of pearls, part of the costume, and all still on her. Nothing about them that helps yet.' },
+      { name: 'The dressing room, the vanity table and the mirror', detail: "Madame Carlotta's private dressing room, straight off the wings. The vanity table is where she kept her throat spray." },
+      { name: 'The auditorium, the boxes and the chandelier', detail: 'Empty now. The police have sealed the theatre. Nothing out there that helps yet.' },
+      { name: 'The curtain and the footlights', detail: 'The house curtain and the footlights. Nothing out of place.' },
+      { name: 'The ropes, the pulleys and the hanging sandbags', detail: 'The stage rigging, for flying the scenery. The bags still hanging are where they belong.' },
+      { name: 'The gendarme himself', detail: 'One of the police who sealed the theatre. He is minding the evidence. He saw nothing himself.' },
+      { name: 'The chair, the scenery and the stage floor', detail: 'Nothing out of place.' },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    panels: [
+      {
+        image: 'finale/1g697-1.png',
+        caption: '8:45 PM. The diva is at warm-ups.',
+        say: 'A quarter to nine. Carlotta is away at her warm-ups. Her understudy, Elise Daaé, slips alone into the private dressing room, as she has for weeks.',
+      },
+      {
+        image: 'finale/1g697-2.png',
+        caption: 'A crooked hem. A forged threat.',
+        say: "She has been spoiling the diva's costumes, seam by seam. Tonight she alters the hem of the gown, and pins a forged Phantom letter to the mirror with her own lily hairpin.",
+      },
+      {
+        image: 'finale/1g697-3.png',
+        caption: 'Then, the little bottle.',
+        say: 'Then she turns to the throat spray. Carlotta uses it before every act. Elise laces it with arsenic.',
+      },
+      {
+        image: 'finale/1g697-4.png',
+        caption: '9:15 PM. Only Elise is watching.',
+        say: 'A quarter past nine. Carlotta takes up the spray before she goes on. Only Elise is there to see it.',
+      },
+      {
+        image: 'finale/1g697-5.png',
+        caption: 'The understudy wanted the spotlight.',
+        say: 'At half past nine, on her high note, Carlotta falls. Elise Daaé knew she would never shine in that shadow. So the understudy dropped the curtain on Madame Carlotta.',
+      },
+    ],
+  },
   globalTimeline: [
     { time: "8:00 PM", description: "Carlotta screams at the Costume Designer about a hemline.", witnesses: ["s_003", "s_004"] },
     { time: "8:30 PM", description: "The Patron visits Carlotta's room, she laughs at his proposal.", witnesses: ["s_002"] },

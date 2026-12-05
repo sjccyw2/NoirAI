@@ -32,6 +32,151 @@ Thorne had just discovered something deep in the ice core samples—something th
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case9/Crimescene.jpeg',
   killerId: 's_002',
+  // The cold open. It shows the discovery, never the killing, and nothing in it
+  // points towards or away from any suspect.
+  opening: [
+    {
+      image: 'open/01-station.png',
+      caption: 'Station Zero, Antarctica, 2040.',
+      say: 'Station Zero, Antarctica, twenty forty. Six months of darkness. Outside the dome, the wind howls at a hundred miles an hour, and it never stops.',
+    },
+    {
+      image: 'open/02-thorne.png',
+      caption: 'Dr. Aris Thorne, lead climatologist.',
+      say: 'Doctor Aris Thorne is the lead climatologist. Deep in the ice cores he has found something, and it scares him. He orders the samples burned. Someone overrides the order.',
+    },
+    {
+      image: 'open/03-airlock.png',
+      caption: '4:00 AM. Airlock 4 opens.',
+      say: 'At four in the morning, the station log records airlock four opening. From the inside.',
+    },
+    {
+      image: 'lineup',
+      caption: 'Five trapped by the storm.',
+      say: 'The storm has the whole crew trapped. A pilot. A biologist. The station chief. The cook. And a medical droid.',
+    },
+    {
+      image: 'open/05-found.png',
+      caption: 'Frozen outside the airlock.',
+      say: 'Thorne is found outside the airlock, frozen solid, his face a mask of terror. No suit. Sixty below zero. Someone pushed him out into the night, and locked the door behind him.',
+    },
+    {
+      image: 'lineup',
+      caption: 'One of them did it.',
+      say: 'One of them did it. And until the storm breaks, detective, you are locked in with all five. Find out who.',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: 0, pitch: -5 },
+    greeting: "Here we are, boss. Airlock four, just as it was found. Look around, and tap anything that catches your eye, or just ask me.",
+    hotspots: [
+      {
+        clue: 0,
+        yaw: 15,
+        pitch: -55,
+        label: 'Broken vial',
+        line: 'A sample vial, boss. Shattered. Mind your feet: it held a virus. An ancient one, and dormant.',
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: 48,
+        pitch: 2,
+        label: 'Override lever',
+        line: "The airlock's manual override lever, boss. Not a fingerprint on it. Somebody has wiped it clean.",
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: -52,
+        pitch: -59,
+        label: 'Torn page',
+        line: "A page torn out of Thorne's journal, boss. It reads: It's alive. We must burn it.",
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: -70,
+        pitch: -31,
+        label: 'Open vent',
+        line: "Look what was hidden in the vents, boss. A comms device. Encrypted, and tuned to a network outside the station. Nobody knows whose.",
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: 76,
+        pitch: -16,
+        label: 'Bag of glittering dust',
+        line: 'I had this one bagged for you, boss. Fine mineral dust, and look how it glitters. It was scattered near the hangar airlock.',
+        photo: 'scene/clue-5.png',
+      },
+      {
+        clue: 5,
+        yaw: 117,
+        pitch: -20,
+        label: 'Bagged blister pack',
+        line: 'This came out of the trash bin in Command Ops, boss. A blister pack of anti-anxiety medication, crumpled up.',
+        photo: 'scene/clue-6.png',
+      },
+      {
+        clue: 6,
+        yaw: -99,
+        pitch: 6,
+        label: 'Maintenance terminal',
+        line: "The maintenance log, boss. Unit Four is listed as in charging mode. But at four in the morning, its optical sensors switched on. Briefly.",
+        photo: 'scene/clue-7.png',
+      },
+    ],
+    extras: [
+      { name: 'The body', detail: 'Doctor Aris Thorne, outside the outer door, frozen solid. No protective suit on him. Hypothermia, rapid freezing. Time of death, four in the morning.' },
+      { name: 'The outer door and its porthole', detail: 'The exterior door of airlock four. The station log shows it was opened from the inside at four in the morning. It is sealed again now.' },
+      { name: 'The storm outside', detail: 'Wind at a hundred miles an hour and sixty below zero. Nobody is leaving the station and nobody is coming.' },
+      { name: 'The inner hatch', detail: 'The way back into the station. Nothing about it that helps yet.' },
+      { name: 'The suit lockers', detail: 'Cold-weather suits. Thorne went out without one.' },
+      { name: 'The work bench', detail: 'Just a bench. The two bags on it were brought here from other parts of the station.' },
+      { name: 'The hazard lamp, the wall panels, the lights and the floor grating', detail: 'Station issue, and nothing out of place.' },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    panels: [
+      {
+        image: 'finale/2h704-1.png',
+        caption: '3:00 AM. The bio-lab.',
+        say: 'Three in the morning, in the bio-lab. Thorne wants the virus burned. Doctor Yuan Li has already overridden his order, in secret. They argue.',
+      },
+      {
+        image: 'finale/2h704-2.png',
+        caption: '3:45 AM. He takes the samples.',
+        say: 'At a quarter to four, Thorne takes the samples to airlock four. He means to dump them into the storm by hand.',
+      },
+      {
+        image: 'finale/2h704-3.png',
+        caption: '4:00 AM. She follows him.',
+        say: "Li follows. At four o'clock they struggle. She hits him, throws the manual override, and pushes him out into sixty below. Then she wipes the lever clean.",
+      },
+      {
+        image: 'finale/2h704-4.png',
+        caption: '4:15 AM. Seen by the cook.',
+        say: 'A quarter past four. Boris, the cook, sees her coming back from the airlock, pale. He has secrets of his own, and says nothing.',
+      },
+      {
+        image: 'finale/2h704-5.png',
+        caption: 'Unit 4 recorded everything.',
+        say: 'Unit Four was listed as charging. But its sensors woke at four, and recorded it all. Its confidentiality protocol kept it silent.',
+      },
+      {
+        image: 'finale/2h704-6.png',
+        caption: 'She killed to save the virus.',
+        say: 'Thorne saw something to burn. Doctor Li saw a weapon, with a shadowy organization waiting on her hidden comms device. She pushed him out to save the sample.',
+      },
+    ],
+  },
   globalTimeline: [
     { time: "03:00 AM", description: "Thorne argues with Dr. Li about the sample.", witnesses: ["s_002"] },
     { time: "03:30 AM", description: "Commander Rex checks the perimeter sensors.", witnesses: ["s_003"] },

@@ -84,6 +84,7 @@ It shows what really happened, in order, as the killer's `postGameReveal` and th
 - 4 to 6 panels, 90 to 150 words in all. The last caption lands the point.
 - The killer's face must be the face in their portrait. Send the portrait as a reference and say so in the prompt.
 - Show the act without gore: the hand at the glass, the figure in the doorway, the moment before or after. The image model refuses graphic violence.
+- Never ask for a wound, blood or a weapon touching a person, in any picture: the request is refused outright. Where an exhibit is a wound (powder burns, a bruise), put the marker on the body or the clothing and let Conan's line carry the detail.
 - The file names must not be guessable, because the pictures are published with the site and only their names keep them from being looked up early: `finale/<five random lowercase letters and digits>-<n>.png`, one new prefix per case.
 
 ## Making the comic pictures
@@ -110,7 +111,7 @@ This checks the text and the files for one case: lengths, picture sizes, hotspot
 
 ## What it costs
 
-Each image is paid for: about $0.20 for a comic picture, about $0.13 for a close-up and about $1 for a panorama at high quality. A case's finished art is about $3.50; retakes usually double or triple that.
+Each image is paid for. At high quality, by the token counts the API reports: about $0.06 to $0.07 for a comic picture or a close-up (more with several reference pictures) and about $0.10 for a panorama. A case's finished art comes to about $1; with retakes, $1 to $2.50.
 
 The art scripts record every image they make in `game/.art-ledger.jsonl` (not committed), priced from the token counts the API reports. `npx tsx scripts/ledger.ts` prints the total by case. To hold a run to a budget, write `game/.art-budget.json`:
 

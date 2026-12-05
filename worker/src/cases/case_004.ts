@@ -31,6 +31,139 @@ Someone on this station overrode the safety protocols, manually disabled the saf
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case4/Crimescene.png',
   killerId: 's_001',
+  // The cold open. It shows the discovery, never the killing, and nothing in it
+  // points towards or away from any suspect.
+  opening: [
+    {
+      image: 'open/01-station.png',
+      caption: 'Deep Space Station 12, 2150.',
+      say: 'The year twenty-one fifty. Deep Space Station Twelve circles the red giant Betelgeuse, a lonely outpost in the silence of the void.',
+    },
+    {
+      image: 'open/02-halloway.png',
+      caption: 'Commander Halloway, war hero.',
+      say: 'Its commander is Halloway. A decorated war hero, and a strict disciplinarian. His crew is small, isolated, and sick from staring too long into the dark.',
+    },
+    {
+      image: 'lineup',
+      caption: 'Five aboard with him.',
+      say: 'Five share the station with him. His executive officer. The engineer. A xenobiologist. A maintenance bot. And the security chief.',
+    },
+    {
+      image: 'open/04-mother.png',
+      caption: 'Cycle 45:00. Airlock 3 cycles.',
+      say: "At station cycle forty-five hundred, Mother, the station's AI, records Airlock Three cycling. The safeties have been overridden. And the security cameras are running on a loop.",
+    },
+    {
+      image: 'open/05-found.png',
+      caption: 'Spaced. Without a suit.',
+      say: 'Commander Halloway is outside, without a suit. A frozen silhouette, drifting away against the burning star.',
+    },
+    {
+      image: 'lineup',
+      caption: 'One of them did it.',
+      say: 'Five of them, trapped together in a tin can. One of them is a killer. Find out who, detective, before the station cycles out of range.',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: 0, pitch: -8 },
+    greeting: 'Here we are, boss. Airlock Three, lower deck, just as it was found. Look around, and tap anything that catches your eye, or just ask me.',
+    hotspots: [
+      {
+        clue: 0,
+        yaw: -43,
+        pitch: 5,
+        label: 'Log screen and paper scrap',
+        line: "Mother's system log, boss. A remote override cycled Airlock Three at cycle forty-five hundred. It's partly corrupted: all it confirms is a master code. And this scrap of paper by the airlock: a handwritten sequence, looks like a code. No label on it.",
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: 10,
+        pitch: -43,
+        label: 'Scuff marks',
+        line: 'Scuff marks on the floor, boss. Looks like there was a struggle.',
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: 71,
+        pitch: -2,
+        label: 'Emergency rack',
+        line: 'The emergency rack, boss. One oxygen tank is missing. And the station logs say Halloway never checked one out. Looks like his EVA prep was interrupted.',
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: -90,
+        pitch: -9,
+        label: 'Cargo console',
+        line: 'A manifest log, boss. It shows something called Biological Sample X was loaded. Secretly.',
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: 114,
+        pitch: -10,
+        label: 'Maintenance console',
+        line: 'Maintenance reports, boss. Faint alcohol fumes, picked up again and again near the water recycler on the lower deck.',
+        photo: 'scene/clue-5.png',
+      },
+      {
+        clue: 5,
+        yaw: 137,
+        pitch: 1,
+        label: 'Security terminal',
+        line: "An internal security audit, boss. There's a sidearm missing from the weapons locker. It was last signed out to Vance, two cycles ago.",
+        photo: 'scene/clue-6.png',
+      },
+    ],
+    extras: [
+      { name: 'The body', detail: 'Commander Halloway, outside, drifting away from the station against the red star. Ejected from Airlock 3 without a suit. Asphyxiation and freezing. Time of death, station cycle forty-five hundred.' },
+      { name: 'The round airlock hatch', detail: "Airlock 3, shut again now. Mother, the station's AI, recorded it cycling at cycle forty-five hundred. The safety protocols were overridden." },
+      { name: 'The security cameras', detail: 'No use to us. The footage of this area was looped.' },
+      { name: 'The star in the window', detail: 'Betelgeuse, the red giant the station orbits. Nothing about it that helps yet.' },
+      { name: 'The corridor door', detail: 'The way in from the lower deck corridor. Shut. Nothing about it that helps yet.' },
+      { name: 'The control panels beside the hatch', detail: "The airlock's own controls. Nothing on them that helps yet." },
+      { name: 'The three oxygen tanks still in the rack', detail: 'Emergency tanks, in their clamps. One clamp is empty.' },
+      { name: 'The lockers, the floor grilles, the lights and the wall plating', detail: 'Standard station fittings, and nothing out of place.' },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    panels: [
+      {
+        image: 'finale/ku97w-1.png',
+        caption: "44:00. The Commander's office.",
+        say: 'Forty-four hundred. Commander Halloway orders Lieutenant Chen to his office. He has found her falsified fuel reports. She is deep in debt to a gambling syndicate, and he means to court-martial her.',
+      },
+      {
+        image: 'finale/ku97w-2.png',
+        caption: 'A routine EVA at Airlock 3.',
+        say: 'The Commander goes down to Airlock Three, to prepare for a routine spacewalk. Chen goes to the Bridge. Her career is over. Prison is waiting. She panics.',
+      },
+      {
+        image: 'finale/ku97w-3.png',
+        caption: '45:00. One command from the Bridge.',
+        say: "At forty-five hundred, from the Bridge console, she sends a remote override to Airlock Three, signed with her own executive officer's key. The safeties drop. The airlock cycles, with the Commander still inside.",
+      },
+      {
+        image: 'finale/ku97w-4.png',
+        caption: 'Unit 9 kept the logs.',
+        say: 'The others were hiding smaller things. A moonshine still. A lost pistol. A smuggled alien pet. But Unit Nine reads the logs that Mother flags as corrupted. Only one account was active on the Bridge.',
+      },
+      {
+        image: 'finale/ku97w-5.png',
+        caption: 'The weapon was the station itself.',
+        say: "She never had to touch him. The murder weapon was the station itself. And the hand on the console was Lieutenant Chen's.",
+      },
+    ],
+  },
   globalTimeline: [
     { time: "44:00", description: "Halloway orders Chen to his office to discuss 'irregularities'.", witnesses: ["s_001"] },
     { time: "44:30", description: "McCoy goes to lower deck to check his moonshine still.", witnesses: ["s_002"] },

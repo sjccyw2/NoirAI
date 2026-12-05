@@ -1,0 +1,93 @@
+{
+  "note": "DRAFT",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case9/scene",
+  "reference": "Case9/Crimescene.jpeg",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: the inside of Airlock 4, the exterior airlock bay of Station Zero, an Antarctic research station in the year 2040, at night in a storm, in exactly the same look as the reference picture: a comic-book illustration with clean black ink outlines, inked hatching and scuff marks on the metal, and cel colouring with soft painted shading; a cold palette of steel blue-grey and slate, lit by cold blue-white lamps, with small accents of red hazard light and one toxic-green glow. Riveted steel wall panels with rounded corners, a slatted steel floor grating, pipes and cable trunking on the ceiling. The picture fills the whole image edge to edge: no white margin, no torn-paper border, no frame. The camera stands in the middle of the room at eye height. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the steel ceiling, the bottom edge is the floor grating. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the outer door wall, exactly as in the reference. A massive steel airlock door with a heavy rounded frame, shut and sealed, and in it one big round porthole window with a bolted rim, its glass edged with frost and small icicles. Through the porthole: the black Antarctic night, driving snow, and close outside the door the same man as in the reference, frozen solid, standing rigid in mid-stride with his arms out from his sides, coated in white frost and ice, wearing only ordinary dark station coveralls: no protective suit, no helmet, no gloves, no hood. No blood, no wound.\n- About 35 degrees right of centre, on the wall beside the door at eye height: the manual override, as in the reference: a recessed steel box holding one big horizontal pull-down lever handle, clean bare metal. Above it a red hazard lamp glows, and between them a red warning plate showing only a plain warning triangle.\n- On the floor grating a little right of centre, a couple of steps in front of the camera: one shattered glass sample vial, a small test-tube broken in two pieces with a few glass splinters round it, and a faint toxic-green glow from the residue in it, as in the reference.\n- On the floor grating about 25 degrees left of centre, a couple of steps in front of the camera: one single torn sheet of journal paper, creased, with a ragged torn edge and a few lines of small hurried handwriting.\n- About 60 degrees left, low on the wall just above the floor: a ventilation opening whose slatted grille cover has been taken off and leans against the wall beside it. Inside the dark open duct, plainly visible, sits one small handheld comms device: a chunky grey radio-like unit with a short stub antenna and one small green-lit screen.\n- Left quarter of the image (90 degrees to the left), on the left side wall at eye height: one wall-mounted maintenance terminal, a flat screen in a steel frame glowing cyan, showing rows of tiny unreadable log entries with one row highlighted in amber.\n- Left rear (about 135 degrees left): the inner hatch back into the station: one heavy steel door with rounded corners, shut, with a small blue lamp above it.\n- Right quarter of the image (90 degrees to the right): against the right side wall, a plain steel work bench at waist height, about a metre and a half long, its top otherwise bare. On it lie exactly two clear sealed plastic evidence bags, flat, far apart, one at each end of the bench. The bag at the left end holds a small heap of fine mineral dust that glitters and sparkles. The bag at the right end holds one small crumpled silver blister pack of pills.\n- Right rear (about 135 degrees right): a row of tall open suit lockers with bulky orange cold-weather suits hanging in them and helmets on the shelf above.\n- Far left and far right edges (directly behind the camera): plain riveted steel wall panel with one vertical strip light.\n\nStrict rules: exactly one broken vial and no other vial, tube, bottle or flask anywhere. Exactly one sheet of paper on the floor and no other paper, book or notebook anywhere. No dust, powder, glitter, sand or snow on the floor anywhere: the only glittering dust is inside its evidence bag on the bench. No trash bin. Nobody inside the room: no person, no robot, no droid, no figure in any doorway; the only figure is the frozen man outside the porthole. No security camera. No weapon, no blood, no footprints. Only two doors: the outer door with the porthole and the inner hatch. No legible writing or lettering anywhere: every sign is a blank plate or a plain symbol, every screen shows only tiny abstract marks, and the handwriting on the torn page is too small to read."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Close-up evidence picture made at the crime scene shown in the reference image, which is a detail of the same room: Airlock 4 of Station Zero, an Antarctic research station, 2040, at night. Keep exactly the same objects, materials, drawn look, palette and lighting as the reference: a comic-book illustration with clean black ink outlines, inked hatching and scuff marks on the metal, and cel colouring with soft painted shading; a cold palette of steel blue-grey and slate, lit by cold blue-white lamps, with small accents of red hazard light and one toxic-green glow. Framed square, close, as a detective would photograph the thing. The picture fills the whole frame: no white margin, no border. No text overlays, captions, labels, evidence markers, rulers or numbers.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": 18,
+          "pitch": -55,
+          "fov": 40
+        },
+        "prompt": "Subject: the shattered glass sample vial lying on the slatted steel floor grating, seen from above at an angle: one small glass test-tube broken in two pieces, with a few glass splinters between them and a faint toxic-green glow from the thin residue left inside the larger piece, which lights the grating round it. Exactly one broken vial: no second vial, tube, bottle or stopper. No powder, dust, glitter or liquid pool on the floor. No hands, no feet, no people."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": 48,
+          "pitch": 2,
+          "fov": 30
+        },
+        "prompt": "Subject: the airlock's manual override lever in its recessed steel box on the wall, seen close and square-on: one big horizontal pull-down handle of bare brushed metal. The handle is perfectly clean, as if wiped: no fingerprints, no smudges, no frost, no dirt on it, while the box and the wall around it are scuffed and worn. The edge of the red warning plate with its plain triangle shows at the top of the frame, lit by the red hazard lamp. No words or lettering anywhere. No hands, no cloth, no people."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": -52,
+          "pitch": -59,
+          "fov": 35
+        },
+        "prompt": "Subject: the single torn page from a journal lying on the slatted steel floor grating, seen from above: cream paper, creased, with one ragged torn edge. The scribble on the page in the reference is replaced by one short handwritten message in hurried black ink, large enough to read easily, on three lines, spelled exactly: \"It's alive.\" then \"We must\" then \"burn it.\" Nothing else is written on the page: no date, no signature, no other lines. Nothing else on the floor. No hands, no feet, no people."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -70,
+          "pitch": -31,
+          "fov": 35
+        },
+        "prompt": "Subject: the small handheld comms device sitting inside the dark open ventilation duct low in the wall, exactly as in the reference: a chunky grey radio-like unit with a short stub antenna and one small screen glowing green with a few tiny abstract marks. The square duct opening frames it, and the slatted grille cover that was taken off leans against the wall at the left edge of the frame. No words or lettering on the device. No hands, no cables, no second device, no people."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 76,
+          "pitch": -16,
+          "fov": 30
+        },
+        "prompt": "Subject: the clear sealed plastic evidence bag lying flat on the bare steel work bench, seen close from above at an angle. Inside it, a small heap of fine mineral dust that glitters and sparkles with tiny points of light. The bag is plain: no label, no printing, no writing. Nothing else lies on the bench in frame, and there is no dust outside the bag. No hands, no people."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": 117,
+          "pitch": -20,
+          "fov": 30
+        },
+        "prompt": "Subject: the clear sealed plastic evidence bag lying flat on the bare steel work bench, seen close from above at an angle. Inside it, one small crumpled silver foil blister pack of round white pills: the foil is bent and creased, and several of its pockets have been pressed out and are empty. The bag and the foil are plain: no label, no printing, no writing. Nothing else lies on the bench in frame; the orange suits in the lockers are an out-of-focus blur behind. No hands, no people."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": -99,
+          "pitch": 6,
+          "fov": 35
+        },
+        "prompt": "Subject: the wall-mounted maintenance terminal, seen close and square-on: a flat screen in a scuffed steel frame, glowing cyan, showing a log as rows of tiny abstract marks that cannot be read, with one row near the middle highlighted in amber. Three small blank buttons under the screen. No legible words or numbers anywhere. No hands, no people."
+      }
+    ]
+  }
+}

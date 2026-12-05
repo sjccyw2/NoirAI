@@ -30,6 +30,129 @@ The club is locked down. The patrons are restless. The police are on their way, 
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case3/Crimescene.jpeg',
   killerId: 's_004',
+  // The cold open. It shows the discovery, never the murder, and nothing in it
+  // points towards or away from any suspect.
+  opening: [
+    {
+      image: 'open/01-street.png',
+      caption: 'New York, 1924. Prohibition.',
+      say: 'New York, nineteen twenty-four. Prohibition has turned the city dry. So the city drinks in basements. In Harlem, behind a plain door, The Blue Velvet swings to hot jazz and cold gin.',
+    },
+    {
+      image: 'open/02-jimmy.png',
+      caption: 'Jimmy "The Fingers" Moretti.',
+      say: 'The star of the house is Jimmy Moretti. The Fingers. He plays the saxophone like a man possessed. He owes money to the mob, and he breaks hearts for sport.',
+    },
+    {
+      image: 'open/03-backstage.png',
+      caption: 'Intermission.',
+      say: 'Tonight, between sets, Jimmy goes back to his dressing room. He does not come out.',
+    },
+    {
+      image: 'lineup',
+      caption: 'Five faces in the club tonight.',
+      say: 'Five faces in the club tonight. The owner. The singer. The bouncer. The pianist. And a dirty cop.',
+    },
+    {
+      image: 'open/05-found.png',
+      caption: '9:45 PM. The music has stopped.',
+      say: 'He is found on his dressing room floor, a silk stocking wrapped tight around his neck. Dead since a quarter to ten.',
+    },
+    {
+      image: 'lineup',
+      caption: 'One of them did it.',
+      say: 'The club is locked down. The police are coming, and up here they are just another gang with badges. One of these five did it. Name the killer, detective, before the paddy wagons arrive.',
+    },
+  ],
+  // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
+  // facts and nothing more. Yaw and pitch are set from the finished panorama.
+  scene: {
+    panorama: 'scene/panorama.png',
+    hspan: 360,
+    vspan: 180,
+    start: { yaw: 5, pitch: -15 },
+    greeting: "Here we are, boss. Jimmy's dressing room, just as they found it. Look around, and tap anything that catches your eye, or just ask me.",
+    hotspots: [
+      {
+        clue: 0,
+        yaw: -38,
+        pitch: -65,
+        label: 'Leather strap',
+        line: "A saxophone strap, boss. Lying on the floor, and it's broken.",
+        photo: 'scene/clue-1.png',
+      },
+      {
+        clue: 1,
+        yaw: 62,
+        pitch: -57,
+        label: 'His other shoe',
+        line: "Look what's in his shoe, boss. A stack of IOUs. And every one of them is signed by Jimmy.",
+        photo: 'scene/clue-2.png',
+      },
+      {
+        clue: 2,
+        yaw: 103,
+        pitch: -58,
+        label: 'Torn sheet music',
+        line: "Sheet music, boss, torn in half. It's a new song. The title on it is The Traitor's Blues.",
+        photo: 'scene/clue-3.png',
+      },
+      {
+        clue: 3,
+        yaw: -56,
+        pitch: -45,
+        label: 'Matchbook',
+        line: "A matchbook, boss, lying near the door. Empty. It's from The Silver Canary. That's a rival speakeasy.",
+        photo: 'scene/clue-4.png',
+      },
+      {
+        clue: 4,
+        yaw: 142,
+        pitch: -23,
+        label: 'Wastebasket',
+        line: "A newspaper clipping in Jimmy's trash, boss. A rival gang boss got arrested, it says, after new evidence turned up.",
+        photo: 'scene/clue-5.png',
+      },
+    ],
+    extras: [
+      { name: 'The body', detail: "Jimmy Moretti, the club's star saxophone player, on the floor against the wall. Strangled. That's a silk stocking wrapped tight around his neck. Time of death, a quarter to ten, during the intermission." },
+      { name: 'The saxophone', detail: "Jimmy's saxophone, lying across his legs. Nothing about it that helps yet." },
+      { name: 'The door', detail: 'The dressing room door, the way in and out. Nothing about it that helps yet.' },
+      { name: 'The dressing table and mirror', detail: 'Jars, a brush, a powder puff, and a mirror ringed with bulbs. Nothing there that helps yet.' },
+      { name: 'The coat on the hook, the jackets on the rail and the saxophone case', detail: "Jimmy's coat, his stage jackets and the empty case for his saxophone. Nothing in them that helps yet." },
+      { name: 'The armchair, the chair, the radiator and the walls', detail: 'Old and worn, and nothing that helps us. There is no window in here.' },
+    ],
+  },
+  // The ending. Never sent to the browser until an accusation has been filed.
+  finale: {
+    panels: [
+      {
+        image: 'finale/onrtc-1.png',
+        caption: 'Every note was Johnny\'s.',
+        say: "Johnny Keys wrote The Traitor's Blues. Every note. Jimmy Moretti meant to play it tonight under his own name. And Jimmy had found out that Johnny was selling the boss's secrets to the Silver Canary. Hand over the song, or Jimmy talks.",
+      },
+      {
+        image: 'finale/onrtc-2.png',
+        caption: "A stocking from Lola's room.",
+        say: "So Johnny takes a silk stocking from Lola LaRue's dressing room. One of the fancy pair she only wears on stage.",
+      },
+      {
+        image: 'finale/onrtc-3.png',
+        caption: '9:40 PM. Past the bouncer.',
+        say: 'At twenty to ten, Tommy is at the back door, letting his pals in for free. Behind his back, Johnny slips through to the dressing rooms.',
+      },
+      {
+        image: 'finale/onrtc-4.png',
+        caption: '9:45 PM. The dressing room.',
+        say: 'A quarter to ten. The sheet music tears in half. Then those long fingers pull the stocking tight.',
+      },
+      {
+        image: 'finale/onrtc-5.png',
+        caption: 'The song was his. So was the murder.',
+        say: 'He said he was tuning the piano. But nobody heard a note. The stocking pointed at Lola. The torn song pointed home. The killer is Johnny Keys.',
+      },
+    ],
+  },
   globalTimeline: [
     { time: "9:00 PM", description: "First set ends. Jimmy goes backstage, winking at the crowd.", witnesses: ["all"] },
     { time: "9:15 PM", description: "Lola argues with Jimmy about the baby. Leaves crying.", witnesses: ["s_002", "s_003"] },
