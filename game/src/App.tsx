@@ -59,10 +59,11 @@ export function App() {
   }, []);
   useEffect(() => setSoundEnabled(sound), [sound]);
   useEffect(() => {
-    if (view.name === 'home' || view.name === 'files') ambience('rain', 0.5);
+    // The room tone sits well under a speaking voice everywhere, and drops further while one is speaking (voiceLevel in sound.ts).
+    if (view.name === 'home' || view.name === 'files') ambience('rain', 0.35);
     // Under a live microphone the tape hiss stays very low, so it is never mistaken for someone speaking.
-    else if (view.name === 'room' || view.name === 'gathering') ambience('tape', input === 'voice' ? 0.12 : 0.4);
-    else ambience(bedFor(view.caseId), 0.45);
+    else if (view.name === 'room' || view.name === 'gathering') ambience('tape', input === 'voice' ? 0.05 : 0.14);
+    else ambience(bedFor(view.caseId), 0.28);
   }, [view, input]);
   useEffect(() => {
     if (view.name === 'room' || view.name === 'gathering') play('door', 0.05);

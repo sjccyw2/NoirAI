@@ -4,6 +4,7 @@ import { createPortal } from 'react-dom';
 import { asset, caseNumber } from './cases';
 import { LiveSession } from './live/session';
 import type { PublicCase } from './shared';
+import { voiceLevel } from './sound';
 import { useStore } from './store';
 
 const PATHS: Record<string, string> = {
@@ -190,7 +191,10 @@ function Recording({ src }: { src: string }) {
         preload="metadata"
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
-        onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
+        onTimeUpdate={(e) => {
+          setTime(e.currentTarget.currentTime);
+          voiceLevel(1); // the room tone makes way for the recording
+        }}
         onLoadedMetadata={(e) => setLength(e.currentTarget.duration)}
       />
       <button className="narration-toggle" onClick={toggle} aria-label={playing ? 'Pause the narration' : 'Play the narration'}>

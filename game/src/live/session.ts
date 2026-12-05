@@ -6,6 +6,7 @@
 // only brokers the handshake, so the OpenAI key never reaches the browser.
 import { MOCK, api } from '../api';
 import type { SessionRequest } from '../shared';
+import { voiceLevel } from '../sound';
 import { MockTransport } from './mock';
 
 export type LiveStatus = 'connecting' | 'live' | 'standby' | 'closed' | 'error';
@@ -258,7 +259,7 @@ class RtcTransport implements Transport {
     this.audio.srcObject = stream;
     this.audio.autoplay = true;
     void this.audio.play().catch(() => undefined);
-    // Measure loudness so the portrait can respond to the voice.
+    // Measure loudness so the portrait can respond to the voice and the room tone can drop under it.
     try {
       this.context = new AudioContext();
       const analyser = this.context.createAnalyser();
@@ -272,11 +273,13 @@ class RtcTransport implements Transport {
         analyser.getByteTimeDomainData(data);
         let sum = 0;
         for (const v of data) sum += (v - 128) * (v - 128);
-        handlers.onLevel(Math.min(1, Math.sqrt(sum / data.length) / 40));
+        const level = Math.min(1, Math.sqrt(sum / data.length) / 40);
+        voiceLevel(level); // the room tone makes way for the voice
+        handlers.onLevel(level);
       };
       tick();
     } catch {
-      /* the level meter is decorative */
+      /* without the meter the portrait stays still and the room tone stays at its (low) set level */
     }
   }
 

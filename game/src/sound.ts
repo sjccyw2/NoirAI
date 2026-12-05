@@ -29,6 +29,7 @@ const FADE = 0.6; // seconds of the end folded into the start, so the loop has n
 
 let ctx: AudioContext | null = null;
 let master: GainNode;
+let bedBus: GainNode; // every bed goes through this, so the room tone can drop under a voice without touching the effects
 let noise: AudioBuffer; // a second of white noise, the raw material for the effects
 const beds = new Map<Bed, AudioBuffer>();
 let playing: { bed: Bed; source: AudioBufferSourceNode; gain: GainNode } | null = null;
@@ -148,6 +149,9 @@ function start() {
   limiter.threshold.value = -10;
   limiter.ratio.value = 8;
   master.connect(limiter).connect(ctx.destination);
+  bedBus = ctx.createGain();
+  bedBus.gain.value = ducked ? DUCK : 1;
+  bedBus.connect(master);
   noise = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
   const data = noise.getChannelData(0);
   for (let i = 0; i < data.length; i++) data[i] = white();
@@ -196,17 +200,46 @@ function apply() {
   const gain = ctx.createGain();
   gain.gain.value = 0;
   gain.gain.setTargetAtTime(wanted.level, now, 0.9);
-  source.connect(gain).connect(master);
+  source.connect(gain).connect(bedBus);
   source.start();
   playing = { bed: wanted.bed, source, gain };
   played.push(`bed:${wanted.bed}`);
 }
 
-/** Sets the room tone. `level` is how present it is: about 0.5 at the desk, far less under a live microphone. */
+/** Sets the room tone. `level` is how present it is: about 0.3 at the desk, far less in a room where people talk. */
 export function ambience(bed: Bed, level = 0.5) {
   wanted = { bed, level };
   apply();
 }
+
+// ---- making way for a voice --------------------------------------------------
+
+const DUCK = 0.15; // how much of the room tone is left while somebody is speaking
+const HOLD = 900; // milliseconds it stays down after the last sound of the voice, so it does not pump between words
+let ducked = false;
+let release: ReturnType<typeof setTimeout> | undefined;
+
+function duck(on: boolean) {
+  ducked = on;
+  // Down quickly, back up slowly.
+  if (ctx) bedBus.gain.setTargetAtTime(on ? DUCK : 1, ctx.currentTime, on ? 0.06 : 0.5);
+}
+
+/**
+ * Told how loud a character's voice is, many times a second while it plays. The
+ * room tone drops out of its way and comes back in the pause after. It comes
+ * back by itself when the reports stop, so a voice that is cut off cannot leave
+ * the room silent.
+ */
+export function voiceLevel(level: number) {
+  if (level < 0.04) return;
+  if (!ducked) duck(true);
+  clearTimeout(release);
+  release = setTimeout(() => duck(false), HOLD);
+}
+
+/** For the automated tests: whether the room tone is held down, and what it is set to. */
+(globalThis as { __soundState?: () => { ducked: boolean; bed?: Bed; level?: number } }).__soundState = () => ({ ducked, bed: wanted?.bed, level: wanted?.level });
 
 // ---- effects ----------------------------------------------------------------
 

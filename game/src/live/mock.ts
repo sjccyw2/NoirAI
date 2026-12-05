@@ -2,6 +2,7 @@
 // interface be exercised, by hand or in automated tests, with no server, no
 // microphone and no cost. Type in the box in the room to play the detective.
 import type { SessionRequest } from '../shared';
+import { voiceLevel } from '../sound';
 import type { LiveHandlers, Transport } from './session';
 
 declare global {
@@ -43,7 +44,9 @@ export class MockTransport implements Transport {
     for (const word of text.split(' ')) {
       if (!this.open) return;
       this.emit({ type: 'session.output_transcript.delta', delta: `${word} ` });
-      this.handlers.onLevel(0.3 + Math.random() * 0.6);
+      const level = 0.3 + Math.random() * 0.6;
+      voiceLevel(level);
+      this.handlers.onLevel(level);
       await sleep(45);
     }
     this.handlers.onLevel(0);
