@@ -1,0 +1,104 @@
+{
+  "note": "DRAFT",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a hand-drawn illustration in fine black ink line and soft watercolour wash on cream paper, like a Chinese picture book, in exactly the look of the reference picture of the snowy courtyard: muted blue-greys and snow whites, warm amber lamplight, dark rosewood browns and the soft red of lacquered doors, with believable, carefully drawn faces and hands. Not a photograph, not 3D, not anime, not a cartoon.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dim and empty (floor, snow or shadow): no face, no hand and no important object down there. No text, lettering, numbers, signs, captions, speech bubbles, borders, panel frames or watermark anywhere in the image, and no red seal chop, signature or stamp in any corner; any calligraphy, scroll or book shows only loose abstract brush marks that cannot be read.",
+    "room": "The room is Master Lin's study in a traditional Beijing courtyard house, the room behind the red door and the lit lattice window of the reference picture of the courtyard: grey square stone floor tiles, pale plastered walls with dark wooden posts, a dark timber-beamed ceiling with one round paper lantern hanging from it, a wide window of square-patterned wooden lattice with frosted panes, and under the window a long dark rosewood writing desk with two brass ring drawer pulls, a pot of writing brushes, a sheet of rice paper under two paperweights and a small desk lamp with a pale ribbed shade. To one side a tall open rosewood shelf with blue-and-white porcelain vases and stacks of thread-bound books; the door is a tall double-leaf wooden door lacquered soft red.",
+    "courtyard": "The place is the courtyard of the reference picture: a square courtyard deep in snow inside grey brick walls topped with snow-covered grey tiles, a small tiled gatehouse with a brown wooden double gate in the far wall, one bare tree on the left, and on the right the front of the study with its soft red lacquered double door on stone steps, its red posts, its snow-covered tiled eave and its warm lit lattice window.",
+    "lin": "Master Lin is a thin, upright old man of about seventy with a long lined face, high cheekbones, white hair combed straight back, thin white eyebrows and a clean-shaven chin. He wears a dark navy padded Chinese jacket with a stand collar and a row of knot buttons down the front, grey trousers and black cloth shoes.",
+    "yun": "Yun Feng is exactly the man in the reference portrait of the young man in a grey gown: a slim man of about thirty with a calm, fine-boned face, straight dark brows, short black hair swept up and back from his forehead, clean-shaven. He wears a charcoal-grey Chinese long gown of cotton and linen with a stand collar and knotted frog buttons fastening across the right side of the chest, white inner cuffs showing at the wrists with faint grey ink smudges on them, and has long, fine fingers.",
+    "liu": "The housekeeper is exactly the woman in the reference portrait of the old woman in a scarf: a plain, sturdy woman in her sixties with a round, weathered, deeply lined face, dark circles under anxious eyes, grey-streaked black hair pulled back into a bun with loose strands, a dark plum-brown patterned scarf knotted at her neck and a plain grey padded cotton jacket with a knot button.",
+    "linwei": "Lin Wei is exactly the man in the reference portrait of the man with a cigarette: about forty, untidy black hair falling over his forehead, an anxious, creased face with stubble on the chin, wearing a navy-blue quilted down jacket, open, over a white shirt and a dark zip-up top.",
+    "chen": "Professor Chen is exactly the man in the reference portrait of the man in round glasses: in his sixties, black hair combed neatly back, round dark-rimmed glasses, a stern lined face, a thick dark grey knitted scarf wound round his neck and a dark grey herringbone tweed overcoat.",
+    "inkstone": "one large, thick, heavy rectangular inkstone of dark purple-black stone with a shallow oval ink well in its top",
+    "oneinkstone": "That inkstone is the only inkstone in the picture. No teapot, cups or glasses, no phone, no knife or other weapon."
+  },
+  "panels": {
+    "01-beijing": {
+      "out": "Case12/open/01-beijing.png",
+      "refs": [
+        "Case12/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference picture for its look and for the kind of house; this is a new, wider picture. Beijing on a winter night in 2024, in heavy snow, seen from just above the rooftops. In the middle of the picture, a traditional courtyard house: four low buildings with snow-covered grey tiled roofs round a square courtyard deep in smooth, untouched snow, inside grey brick walls, with one bare tree in the courtyard and warm amber light glowing in one lattice window. Around it, the snow-covered roofs and narrow lanes of the old city, dim and quiet. In the far distance, at the top of the picture against the dark blue-grey sky, a long soft-red palace wall and one palace corner tower with tiers of yellow glazed tiles under snow. Snow falls thickly across the whole picture. No people, no cars, no footprints anywhere. The lower part of the picture is dark snow-covered roofs in shadow. {style} {frame}"
+    },
+    "02-lin": {
+      "out": "Case12/open/02-lin.png",
+      "refs": [
+        "Case12/Crimescene.jpeg",
+        "Case12/scene/clue-1.png"
+      ],
+      "prompt": "Two reference pictures: the first is the snowy courtyard, for the look and for the house; the second is a detail of the desk inside its study, for the desk, the inkstone and the window. A new picture, inside the study on a winter evening, lamps lit, dark blue snowy dusk behind the frosted window. {room} {lin} He is alive and well. He stands alone behind his writing desk in the middle of the picture, facing us, holding an old paper handscroll open between his two hands at chest height, a hand's width of it unrolled to show columns of brush marks that cannot be read; his head is raised and he looks just past the camera with a proud, stubborn, closed-lipped look: a famous old master who knows what the thing is worth. His whole face is clearly seen in the warm lamplight. On the desk in front of him, to one side, stands {inkstone}, clean, with no stain on it. {oneinkstone} No other person in the room. We see him from in front of the desk at chest height; the desk top crosses the picture about two thirds of the way down and the dark front of the desk fills the bottom of the picture. {style} {frame}"
+    },
+    "04-snow": {
+      "out": "Case12/open/04-snow.png",
+      "refs": [
+        "Case12/Crimescene.jpeg"
+      ],
+      "prompt": "The reference picture recomposed as an upright picture, early the next morning. {courtyard} The snow has stopped falling: the air is clear and still under a pale grey dawn sky. The snow in the courtyard lies deep, smooth and untouched, except for one single line of footprints that crosses it from the gate, in the upper left, to the stone steps of the study door, right of centre, exactly as in the reference. The red door of the study is shut. The gate stands slightly ajar. Exactly one line of footprints; nothing else disturbs the snow. No people anywhere. The lower part of the picture is smooth, untouched snow in soft blue shadow. {style} {frame}"
+    },
+    "05-found": {
+      "out": "Case12/open/05-found.png",
+      "refs": [
+        "Case12/Crimescene.jpeg",
+        "Case12/open/02-lin.png",
+        "Case12/scene/clue-1.png"
+      ],
+      "prompt": "Three reference pictures: the first is the snowy courtyard, for the look; the second shows Master Lin alive at his desk in his study; the third is a detail of that desk with the inkstone. A new picture: the same study in the grey light of the next morning, the desk lamp still lit. {room} {lin} He lies dead on his back on the grey floor tiles in front of his desk, in the middle of the picture, his head towards the desk and his face turned away from us, so that we see only his white hair and the side of his head. One arm is stretched out across the floor, and its hand still grips an old paper handscroll, partly unrolled and torn across, covered with brush marks that cannot be read. On the desk above him stands {inkstone}, with one small dark red-brown smear on its near edge. {oneinkstone} The lattice window behind the desk is shut and pale with snow light. No blood on the floor, no wound to be seen, nothing gory. No other person in the room. We look from a few steps away, from standing height; the lower part of the picture is bare grey floor tiles in shadow. {style} {frame}"
+    },
+    "q98p3-1": {
+      "out": "Case12/finale/q98p3-1.png",
+      "refs": [
+        "Case12/YunFeng.png",
+        "Case12/open/02-lin.png",
+        "Case12/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the young man in a grey gown is Yun Feng, and his face must be exactly that face; the second shows Master Lin in his study; the third is the snowy courtyard, for the look. The scene, in the study late in the evening, lamps lit, darkness and falling snow behind the frosted window: a bitter quarrel between master and pupil. {room} An old paper handscroll lies unrolled across the desk between them, covered with brush marks that cannot be read. {yun} He stands at the left end of the desk, left of centre, seen from the thighs up in three-quarter view, his face clearly seen: pale, hurt and angry, brows drawn, mouth open in mid-sentence, one long-fingered hand pressed flat on the scroll as if to keep it from being taken. {lin} He stands behind the desk, right of centre, turned towards the younger man, chin raised, jaw set, one hand gripping the other end of the scroll, the other hand raised with a pointing finger, cold and stubborn. On the desk near the old man stands {inkstone}, clean. {oneinkstone} Only these two people. The lower part of the picture is the dark front of the desk and the floor in shadow. {style} {frame}"
+    },
+    "q98p3-2": {
+      "out": "Case12/finale/q98p3-2.png",
+      "refs": [
+        "Case12/LinWei.png",
+        "Case12/ProfessorChen.png",
+        "Case12/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the man with a cigarette is Lin Wei; the portrait of the man in round glasses is Professor Chen; the third is the snowy courtyard, for the look and for the grey brick walls. Keep both faces exactly as in their portraits. The scene, at night, in the narrow hutong lane outside the main gate of the house, light snow falling, one street lamp: {linwei} He stands in front of the big shut wooden double gate under its small tiled roof, a little left of centre, seen from the knees up in three-quarter view, his face clearly seen in the lamplight: shut out and furious, shoulders hunched against the cold, a lit cigarette between his lips with a thread of smoke, one fist still resting against the gate he has been pounding. {chen} He is much further away and smaller, down the lane on the right side of the picture, where he has just come round the corner and stopped short under the street lamp, a small full-length figure looking towards the gate, uneasy, already half turning to go back. The gate is shut tight. The gate, the walls and the lane carry no sign, number or lettering. Only these two people. The lower part of the picture is trampled snow in the lane, in shadow. {style} {frame}"
+    },
+    "q98p3-3": {
+      "out": "Case12/finale/q98p3-3.png",
+      "refs": [
+        "Case12/YunFeng.png",
+        "Case12/open/05-found.png",
+        "Case12/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the young man in a grey gown is Yun Feng, and his face must be exactly that face; the second shows the study with Master Lin lying on the floor by his desk; the third is the snowy courtyard, for the look. The scene, in the lamplit study at night, the moment after: {yun} He stands frozen in the middle of the picture, a step back from the desk, seen from the knees up, facing us, both hands still half raised in front of his chest, palms forward and fingers spread, as they were when he pushed; his head is turned down and to one side, and he stares in horror at the floor by the desk, eyes wide, lips parted. {room} Behind him the writing desk, and at its edge {inkstone}. On the floor beside the desk, further back and partly hidden by the desk, the old man lies still on his back: we see only his dark navy padded sleeve, his thin hand gripping a torn paper handscroll, and his legs in grey trousers and black cloth shoes; his head and face are hidden behind the desk. Two or three loose sheets of rice paper with brush marks lie scattered on the floor near the desk. Nobody is touching anybody. No blood, no wound, nothing gory. {oneinkstone} Only these two people. The lower part of the picture is the grey floor tiles in shadow. {style} {frame}"
+    },
+    "q98p3-4": {
+      "out": "Case12/finale/q98p3-4.png",
+      "refs": [
+        "Case12/YunFeng.png",
+        "Case12/AuntieLiu.png",
+        "Case12/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the young man in a grey gown is Yun Feng; the portrait of the old woman in a scarf is the housekeeper; the third is the snowy courtyard with the red study door. Keep both faces exactly as in their portraits. The scene, at eleven at night, outside the shut red double door of the study, the snow just beginning to fall hard: {yun} He stands on the stone steps close against the shut door, in the middle of the picture, seen from the knees up in three-quarter view, his face clearly seen, tense and intent. Both his hands are raised to the narrow crack where the two red door leaves meet, at chest height, and he draws a single hair-thin, almost invisible fishing line out through the crack, pulling it taut and sideways; the line shows only as one thin bright glint between his fingers and the crack. The door is shut. {liu} She is far away and small, in the background on the left side of the picture, across the dark courtyard: a small figure standing in a dimly lit doorway of another building, one hand on the door frame, watching him, stricken. {courtyard} It is night; the snow falls thickly, and a short line of his fresh footprints on the steps is already filling with new snow. Only these two people. No bottle, no tools, no knife. The lower part of the picture is the snowy stone steps in shadow. {style} {frame}"
+    },
+    "q98p3-5": {
+      "out": "Case12/finale/q98p3-5.png",
+      "refs": [
+        "Case12/AuntieLiu.png",
+        "Case12/Crimescene.jpeg"
+      ],
+      "prompt": "Two reference pictures: the portrait of the old woman in a scarf is the housekeeper, and her face must be exactly that face; the second is the snowy courtyard. The scene, at seven the next morning: the snow has stopped, the air is still, and a pale grey dawn lies over the courtyard. {courtyard} {liu} She walks alone across the deep, smooth, untouched snow in the middle of the courtyard, coming from the gate towards the study door, in the middle of the picture, a full-length figure seen in three-quarter view from the front, her face clearly seen, tired and unsuspecting. She carries a small wooden tray with a covered tea bowl in both hands. Behind her, one single line of her own footprints leads back across the snow to the gate; the snow in front of her and everywhere else is perfectly smooth. Exactly one line of footprints. The red study door is shut. Nobody else anywhere. The lower part of the picture is smooth, untouched snow in soft blue shadow. {style} {frame}"
+    },
+    "q98p3-6": {
+      "out": "Case12/finale/q98p3-6.png",
+      "refs": [
+        "Case12/YunFeng.png",
+        "Case12/Crimescene.jpeg"
+      ],
+      "prompt": "Two reference pictures: the portrait of the young man in a grey gown is Yun Feng, and his face must be exactly that face; the second is the snowy courtyard, for the look. The end of the case: {yun} He sits alone and very still at a plain dark wooden writing table in his own small, bare side room, in the middle of the picture, seen from the waist up, facing us, his long hands lying open on the table edge. On the table in front of him, laid out in a row: one small square seal of pale honey-coloured stone standing on its carved end, a small coil of hair-thin clear fishing line, and one small glass bottle of oil with a dark ink smudge on it. He has lowered his eyes to the little seal: caught, quiet, not denying it, with sorrow in his face. The long dark shadow of a standing man in a long coat falls across the table and up the pale plastered wall beside him, the shadow's head well inside the frame; the man himself is not seen. A small paper-shaded lamp gives a warm light; a lattice window behind shows pale snow light. What is carved on the seal cannot be seen. No one else, no scroll, no inkstone, no cup. Quiet and final. The lower part of the picture is the dark front of the table in shadow. {style} {frame}"
+    }
+  }
+}
