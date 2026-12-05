@@ -48,7 +48,7 @@ The tea house is on an island in the center of a lake, accessible only by a sing
     },
     {
       image: 'open/03-bridge.png',
-      caption: 'One island. One bridge. Always guarded.',
+      caption: 'An island. A single bridge.',
       say: 'The tea house stands on an island in a lake. A single wooden bridge leads to it, and his samurai guard that bridge.',
     },
     {
@@ -182,7 +182,7 @@ The tea house is on an island in the center of a lake, accessible only by a sing
       {
         image: 'finale/s4sic-6.png',
         caption: 'The tea was bitter, like his life.',
-        say: "Only one man touched that whisk. Sato restored his family's honor with poison. The tea was bitter, he says. Like my life.",
+        say: "Only one man prepared that whisk. Sato restored his family's honor with poison. The tea was bitter, he says. Like my life.",
       },
     ],
   },

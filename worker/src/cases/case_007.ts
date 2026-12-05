@@ -88,7 +88,7 @@ The official cause of death is suffocation—the car's climate control system su
         yaw: -13,
         pitch: -4,
         label: 'Dashboard screen',
-        line: "The pod's own logs, boss, up on the dash. A manual override at five to eleven. Issued by the system master account, Nebula Root, from a device on Nebula's secure internal admin network.",
+        line: "The pod's own logs, boss, up on the dash. A manual override at five to eleven that night. Issued by the system master account, Nebula Root, from a device on Nebula's secure internal admin network.",
         photo: 'scene/clue-2.png',
       },
       {
@@ -104,7 +104,7 @@ The official cause of death is suffocation—the car's climate control system su
         yaw: -122,
         pitch: -25,
         label: 'His phone',
-        line: "His phone, boss. There's a text on it from Elena, sent at twelve minutes past ten. It says: we need to talk. Now.",
+        line: "His phone, boss. There's a text on it from Elena, sent at twelve minutes past ten that night. It says: we need to talk. Now.",
         photo: 'scene/clue-4.png',
       },
       {
@@ -112,7 +112,7 @@ The official cause of death is suffocation—the car's climate control system su
         yaw: 90,
         pitch: 5,
         label: 'Wall terminal',
-        line: "This terminal reads Nebula's internal server logs, boss. They show a safety-system update, partly rolled back. It's labelled door release failsafe patch, and it was started at half past ten.",
+        line: "This terminal reads Nebula's internal server logs, boss. They show a safety-system update, partly rolled back. It's labelled door release failsafe patch, and it was started at half past ten that night.",
         photo: 'scene/clue-5.png',
       },
       {
@@ -137,7 +137,7 @@ The official cause of death is suffocation—the car's climate control system su
       { name: 'The pod', detail: "The Nebula Pod, the prototype of his new self-driving car. It was found sealed, locked from the inside, and its windows are bulletproof. First reports say the air supply system malfunctioned. The door has been opened since to get to him." },
       { name: 'The folding table', detail: "The forensic team's table. His laptop and his phone are laid out on it." },
       { name: 'The charging posts', detail: 'Electric car chargers along the wall. Nothing about them that helps yet.' },
-      { name: 'The steel door and the ramp', detail: 'The ways in and out of the garage: a door into the building and the ramp up to the street. Nothing about them that helps yet.' },
+      { name: 'The steel door and the ramp', detail: 'A steel door in the wall, shut, and the ramp up to the street. Nothing about them that helps yet.' },
       { name: 'The police tape, the pillars, the lights and the floor', detail: "A company parking garage, taped off. Concrete, strip lights and old oil stains. Nothing out of place." },
     ],
   },

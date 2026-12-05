@@ -1,0 +1,100 @@
+{
+  "note": "Source prompts for the Case 10 motion-comic panels (cold open and closing comic). Regenerate with `COMIC=case_010 npx tsx scripts/comic-art.ts [name …]` (needs an OpenAI key with image access). `refs` are reference pictures, relative to the repo root, sent with the prompt to the image edit endpoint so faces and rooms stay the same. Words in {braces} are filled in from `shared`. The look is the drawn, sunset-lit look of Case10/Crimescene.jpeg, which every panel takes as a reference. Order matters: 02-tanaka, 03-bridge and 05-found are references for the closing comic, and so is the hairpin close-up Case10/scene/clue-4.png, so those must exist in Case10/ before the panels that use them are made. Image generation is not repeatable: a rerun gives a new take of the same picture, so look at it before committing it (faces against the portraits, hands, one tea bowl, no lettering). Fair-play rules the prompts enforce: the cold open shows no suspect and no guard; wherever the tea table is seen there is at most one tea bowl and one whisk, and no kettle, teapot, caddy or second cup; no sword or other weapon; the scroll is seen only in Hiro's hands in s4sic-3; the hairpin only in Hana's hand in s4sic-5; nothing gory; no legible writing.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a detailed hand-drawn digital illustration in the style of a Japanese period anime film or graphic novel, in exactly the look of the reference picture of the tea house: fine dark ink outlines, soft shading with painterly gradients, rich warm light, reddish-brown wood, straw-gold tatami, skies of amber, rose pink and dusky mauve. Believable anatomy, faces and hands, five fingers on each hand. Not a photograph, not 3D, not chibi.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dark and empty (tatami, floorboards or water in shadow): no face, no hand and no important object down there. No text, lettering, numbers, characters, calligraphy, signs, seals, captions, speech bubbles, borders, panel frames or watermark anywhere in the image.",
+    "room": "The room is Lord Tanaka's small private tea house from the reference picture of the tea house: straw-gold tatami mats with dark cloth borders, reddish-brown wooden posts and beams, sliding shoji screens of white paper in dark wooden lattice, one low square wooden tea table, and one side slid open onto a narrow wooden veranda with a plain wooden railing, beyond which lie a still lake, a far wooded shore with low hills, and a single arched wooden bridge on wooden piles.",
+    "tanaka": "Lord Tanaka is the man from the reference picture of the tea house: a strongly built man of about fifty with a broad, hard, clean-shaven face, heavy dark brows, and black hair oiled and drawn back into a small topknot at the crown, wearing a plain dark charcoal-grey kimono with a pale grey under-collar and a brown sash. He carries no sword.",
+    "sato": "Sato the tea master is exactly the man in the reference portrait of the bald old man: about seventy, thin, completely bald, a long lined face with heavy-lidded, downcast, tired eyes, thin grey eyebrows, deep creases beside the mouth and a calm, faint, closed-lipped smile. He wears a plain grey-brown kimono with a pale grey under-collar and a dark brown sash.",
+    "hiro": "Hiro is exactly the young man in the reference portrait of the young man with messy hair: early twenties, shaggy untidy black hair falling over his forehead, wide anxious dark eyes with shadows under them, a pale unshaven face. He wears a crumpled, stained pale grey kimono, torn at one shoulder, with a dark brown sash.",
+    "hana": "Hana is exactly the woman in the reference portrait of the geisha: a white-painted face, red lips, rose-red eye shadow, amber-brown eyes, glossy black hair dressed high in a large coiffure with pink and white blossom ornaments and a silver comb, and a blue-grey kimono patterned with flowers and a white crane over a pale patterned collar.",
+    "onebowl": "one plain pale ceramic tea bowl",
+    "onlybowl": "That bowl is the only cup or bowl in the whole picture: no second bowl, no cup, no teapot, no kettle, no ladle, no tea caddy, no tray, no flask. Only one whisk. No sword, no dagger, no weapon of any kind. No scroll, no book, no hanging scroll."
+  },
+  "panels": {
+    "01-kyoto": {
+      "out": "Case10/open/01-kyoto.png",
+      "refs": [
+        "Case10/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference picture only for its drawn look and its colours; do not show the room or the man from it. A new picture: Kyoto, Japan, in the spring of the year 1600, late in the afternoon, seen from a rise among cherry trees. In the middle of the picture, in the middle distance, rises one tall five-storey wooden pagoda above a sea of low grey-tiled roofs and wooden townhouses that stretches away to misty wooded hills under a soft gold and rose sky. Framing it at the top and sides, the dark boughs of old cherry trees in full blossom, and everywhere pale pink petals drifting on the wind across the whole picture like falling snow. No people at all. No banners, no signs, no lanterns with writing. The lower part of the picture is a dark tiled roof ridge and a stone wall in deep shadow, with a few fallen petals. {style} {frame}"
+    },
+    "02-tanaka": {
+      "out": "Case10/open/02-tanaka.png",
+      "refs": [
+        "Case10/Crimescene.jpeg"
+      ],
+      "prompt": "The same room and the same man as the reference picture, but earlier that day, in clear golden afternoon light, and he is alive and well. {room} {tanaka} He kneels alone on the tatami in the formal seiza position behind his low tea table, in the middle of the picture, facing us, his back perfectly straight, his hands resting on his thighs, his head raised and his eyes open, looking straight ahead just past the camera with a stern, proud, composed face: a powerful lord at ease in his own house. His whole face is clearly seen in the light. Behind him the open side of the tea house, the veranda railing, the calm lake and the arched wooden bridge. The table top in front of him is completely bare: nothing on it. No bowl, no cup, no whisk, no teapot, no kettle, no tray anywhere in the picture. No sword, no weapon, no scroll, no paper. No other person in the room or outside. We see him from in front at the height of his chest, from the knees up; the dark front of the low table and the tatami in shadow fill the bottom of the picture. {style} {frame}"
+    },
+    "03-bridge": {
+      "out": "Case10/open/03-bridge.png",
+      "refs": [
+        "Case10/Crimescene.jpeg"
+      ],
+      "prompt": "Use the reference picture for its drawn look, its colours and the design of its wooden bridge; this new picture is seen from outside, from the garden shore of the lake, in golden late-afternoon light. In the middle of the picture, across the still water, lies one small garden island with a single small wooden tea house on it: a low building with a grey-tiled roof with upturned eaves, paper shoji screens and a narrow veranda, among a few rocks, a pine and one cherry tree in blossom. One single long arched wooden bridge on wooden piles, with plain railings and tall capped posts, exactly like the bridge in the reference, runs from the near shore at the lower left of the picture across the water to the island: it is the only way across. There is no other bridge, no boat, no stepping stones. Nobody is on the bridge, on the island or on the shore: no people at all. Pale cherry petals drift across the picture on the wind and float on the water. Beyond the island, a far wooded shore and low hills under a gold and rose sky. The lower part of the picture is dark still water and the shadowed bank. {style} {frame}"
+    },
+    "05-found": {
+      "out": "Case10/open/05-found.png",
+      "refs": [
+        "Case10/Crimescene.jpeg"
+      ],
+      "prompt": "The reference picture recomposed as an upright picture: the same room, the same man, the same moment, at sunset. {room} {tanaka} He kneels at the low tea table in the middle of the picture and is slumped forward across it exactly as in the reference picture: his head resting on the table top, turned to one side, eyes closed, one arm stretched out along the table and the other hanging down to the tatami, motionless: dead. On the table near his outstretched hand lies one small bamboo tea whisk. On the tatami below his hanging hand {onebowl} lies overturned on its side, with a small puddle of bright green matcha tea spilled from it. {onlybowl} Behind him, through the open side of the tea house, the veranda railing, the lake and the arched wooden bridge under a deep rose and violet sunset sky with the sun touching the hills. No blood, no wound, nothing gory. No other person anywhere: nobody in the room, on the veranda or on the bridge. We see him from a few steps away, from slightly above; the tatami in warm shadow fills the bottom of the picture. {style} {frame}"
+    },
+    "s4sic-1": {
+      "out": "Case10/finale/s4sic-1.png",
+      "refs": [
+        "Case10/Sato.png",
+        "Case10/open/03-bridge.png",
+        "Case10/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the bald old man is Sato the tea master, and his face must be exactly that man's; the second shows the island, the tea house and the single wooden bridge; the third shows the tea house and the bridge from inside, for the drawn look and the colours. The scene, in golden late-afternoon light: {sato} He walks alone along the arched wooden bridge towards the island, coming towards us down the middle of the bridge, in the middle of the picture, seen from the knees up, unhurried and serene, his eyes lowered. In both thin old hands he carries, at his waist, a small bundle wrapped in a plain dark blue cloth and knotted on top. Behind him the bridge with its plain railings and capped posts runs back over the still lake to the far garden shore, where cherry trees are in blossom; a few petals drift on the air. Only this one person: nobody else on the bridge or the shore. No sword, no weapon. The lower part of the picture is the dark planks of the bridge in shadow. {style} {frame}"
+    },
+    "s4sic-2": {
+      "out": "Case10/finale/s4sic-2.png",
+      "refs": [
+        "Case10/Sato.png",
+        "Case10/Crimescene.jpeg"
+      ],
+      "prompt": "Two reference pictures: the portrait of the bald old man is Sato the tea master, and his face must be exactly that man's; the second shows the tea house, its low table and its bamboo whisk. The scene, inside the tea house in late-afternoon light, quiet and intent: {room} {sato} He kneels alone at the low tea table, in the middle of the picture, seen from the waist up across the corner of the table, his bald head bent a little and his whole face clearly seen, calm, his eyes on his work. In his left hand he holds a small bamboo tea whisk upright by its handle over the table; with the thumb and two fingertips of his right hand he sprinkles a pinch of fine dark greenish-brown powder down onto the whisk's curled bamboo tines, a few grains falling through the light. On the table beside the whisk lie a small square of folded brown paper, opened flat, with a little heap of the same dark powder on it, and {onebowl}, upright and empty. {onlybowl} Two hands only, five fingers on each. No one else is in the picture. The lower part of the picture is the dark front of the table and the tatami in shadow. {style} {frame}"
+    },
+    "s4sic-3": {
+      "out": "Case10/finale/s4sic-3.png",
+      "refs": [
+        "Case10/Hiro.png",
+        "Case10/open/02-tanaka.png",
+        "Case10/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the young man with messy black hair is Hiro, and his face must be exactly that man's; the second shows his father, Lord Tanaka, alive, kneeling at his tea table in the tea house; the third shows the same tea house with one tatami mat lifted over a hiding place in the floor. The scene, inside the tea house in low golden light, tense and silent: {room} {hiro} He crouches on the tatami in the nearer part of the room, right of centre, seen from the knees up. With his left hand he holds up the lifted end of one tatami mat, showing the dark shallow wooden compartment in the floor beneath it; with his right hand he draws out of it one rolled scroll, a closed roll of paper on a wooden roller, wrapped in plain olive-green cloth. His face, in three-quarter view, is turned back over his shoulder towards his father, wide-eyed, frightened of being heard. {tanaka} He kneels in the seiza position at the low table further back, left of centre, his back straight, his hands on his thighs, his eyes closed, his face calm and still, deep in meditation, turned away from his son and unaware of him. On the table in front of him stand one small bamboo tea whisk and {onebowl}, upright and empty. {onlybowl} The scroll in the young man's hand is the only scroll, closed, with no writing on it. Only these two people. The lower part of the picture is tatami in deep shadow. {style} {frame}"
+    },
+    "s4sic-4": {
+      "out": "Case10/finale/s4sic-4.png",
+      "refs": [
+        "Case10/open/02-tanaka.png",
+        "Case10/Crimescene.jpeg"
+      ],
+      "prompt": "Two reference pictures: the first shows Lord Tanaka alive, kneeling at his tea table in the tea house; the second shows the same tea house at sunset. The scene, at sunset, a man alone with his tea: {room} {tanaka} He kneels alone in the seiza position at the low tea table, in the middle of the picture, seen from the knees up in three-quarter view, alive and composed. With both hands he raises {onebowl} to his lips and drinks from it, his eyes half closed; the bowl hides his mouth and a little bright green tea shows at its rim. On the table in front of him lies one small bamboo tea whisk, its tines wet with green tea. {onlybowl} Behind him, through the open side of the tea house, the red sun is going down behind the hills across the lake, and the sky is deep rose and violet. No one else is in the picture, inside or outside. No blood, nothing violent. The lower part of the picture is the dark front of the table and the tatami in shadow. {style} {frame}"
+    },
+    "s4sic-5": {
+      "out": "Case10/finale/s4sic-5.png",
+      "refs": [
+        "Case10/Hana.png",
+        "Case10/scene/clue-4.png",
+        "Case10/open/05-found.png",
+        "Case10/Crimescene.jpeg"
+      ],
+      "prompt": "Four reference pictures: the portrait of the geisha is Hana, and her face must be exactly that woman's; the second shows her lacquered hairpin, a long slim black pin with a round red head; the third shows Lord Tanaka dead, slumped across his tea table; the fourth shows the tea house, for the room and the drawn look. The scene, the same tea house later that night, under a rising moon, in cold blue moonlight with deep shadows: we look from inside the dark room towards its doorway. {hana} She has just stepped into the open doorway of the tea house, in the middle of the picture, seen from the knees up, and has stopped dead on the wooden threshold. In her raised right hand she grips the black lacquered hairpin from the second reference like a dagger, point downward, by her shoulder; her left hand holds the edge of the sliding paper door. Her face, clearly seen in the moonlight, has lost its smile: her eyes are wide and her lips parted, staring down into the room at the man at the table. Behind her, through the doorway, a moonlit garden with a cherry tree in blossom and the round moon low in a deep blue sky. In the near foreground at the lower left, dark and half in shadow, seen from behind, the slumped shoulders and topknot of Lord Tanaka, lying forward across his low table, motionless, as in the third reference, with {onebowl} overturned on the tatami beside him. {onlybowl} She holds only the one hairpin. No blood, no wound, nothing gory. Only these two figures. The lower part of the picture is tatami in deep blue shadow. {style} {frame}"
+    },
+    "s4sic-6": {
+      "out": "Case10/finale/s4sic-6.png",
+      "refs": [
+        "Case10/Sato.png",
+        "Case10/finale/s4sic-2.png",
+        "Case10/Crimescene.jpeg"
+      ],
+      "prompt": "Three reference pictures: the portrait of the bald old man is Sato the tea master, and his face must be exactly that man's; the second shows him in the tea house, for his clothes and build; the third shows the tea house, for the room and the drawn look (the dead man and the table are not in this picture). The end of the case, at night, lit by cold moonlight through the paper screens: {sato} He kneels alone in the formal seiza position on the tatami in front of a wall of shoji screens, in the middle of the picture, seen from the knees up, facing us, very still, his thin old hands folded in his lap. He looks up towards someone standing just out of frame: caught, and at peace with it, with the same faint, calm, bitter smile. On the tatami in front of his knees lies one small square of brown paper, opened flat and empty. The long dark shadow of that standing man, in a kimono and a broad round straw travelling hat, falls across the tatami, over the old man's knees and up the paper screens close beside his shoulder, so that the shadow's head and hat are near the middle of the picture, well inside the frame; the standing man himself is not seen, only his shadow. No one else, no bowl, no cup, no whisk, no table, no sword, no weapon, no scroll. Quiet and final. The lower part of the picture is tatami and shadow. {style} {frame}"
+    }
+  }
+}
