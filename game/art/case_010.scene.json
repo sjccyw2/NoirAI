@@ -24,6 +24,79 @@
     "size": "1024x1024",
     "quality": "high",
     "common": "Close-up evidence picture made at the crime scene shown in the reference image, which is a detail of the same room: Lord Tanaka's private tea house on a garden island, Kyoto, 1600, at sunset. Keep exactly the same objects, materials, drawn look, palette and lighting as the reference: a detailed hand-drawn digital illustration in the style of a Japanese period anime film, fine dark ink outlines, soft shading, warm amber and rose-pink sunset light, straw-gold tatami, reddish-brown wood. Framed square, close, as a detective would look at the thing, with the background softly out of focus. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing anywhere: any brush marks are blurred strokes that cannot be read.",
-    "clues": []
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": 14,
+          "pitch": -22,
+          "fov": 30
+        },
+        "prompt": "Subject: the small bamboo tea whisk lying on its side on the low wooden tea table, seen close. Its fine curled bamboo tines are dusted with traces of a fine dark greenish-brown herbal powder, a little of the same powder lies on the table top beside it, and a few more grains are scattered on the straw tatami just beyond the table's edge. At the edge of the frame only the still fingertips of the dead man's hand; not his face. No bowl, no cup, no second whisk, no spoon, no scoop, no jar or packet."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -15,
+          "pitch": -58,
+          "fov": 45
+        },
+        "prompt": "Subject: the puddle of bright green matcha tea spilled on the straw tatami, seen from above at an angle, with the overturned ceramic tea bowl lying on its side at its edge, as in the reference. In the wet green somebody has traced a short line with a fingertip: a row of finger-drawn strokes where the green has been wiped away down to the mat, as in the reference. The strokes are smeared and cannot be read as letters or characters of any language. No hand, no people, no second bowl, no whisk."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": -93,
+          "pitch": -50,
+          "fov": 45
+        },
+        "prompt": "Subject: the long thin pale string lying in loose curls on the straw tatami, seen from above at an angle: a single twisted silk string from a stringed musical instrument, with one end frayed where it snapped. Nothing else lies on the mat: no instrument, no plectrum, no tuning peg, no people."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -146,
+          "pitch": -27,
+          "fov": 25
+        },
+        "prompt": "Subject: the single lacquered hairpin lying on the bare wooden boards of the threshold in the open doorway, seen close, as in the reference: a long slim black lacquer pin with a round red lacquer head. Its pointed tip is slightly bent to one side, as if it had been driven into something hard. Only one hairpin: no comb, no second pin, no other ornament, no strands of hair, no feet, no people. No blood."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 146,
+          "pitch": -41,
+          "fov": 45
+        },
+        "prompt": "Subject: the secret compartment under the lifted tatami mat, seen from above at an angle, as in the reference: the end of the mat is folded back on itself, and beneath it a shallow rectangular box lined with dark wooden boards is sunk into the floor, open and completely empty: bare boards and a little dust, nothing in it. No scroll, no paper, no box, no cloth, no coins, no object of any kind in or beside it. No hands, no people."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -36,
+          "pitch": 0,
+          "fov": 25
+        },
+        "prompt": "Subject: the small torn scrap of pale parchment caught in the crack between two upright planks of the big wooden bridge post, seen close, as in the reference: a ragged-edged fragment with one small dark round crest stamped on it, a simple circular family emblem of three leaves, and no writing at all. The wooden railing of the bridge and the lake under the sunset sky are out of focus behind. No people, no hands."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": 57,
+          "pitch": -23,
+          "fov": 30
+        },
+        "prompt": "Subject: the crumpled slip of cream paper lying on the straw tatami by the edge of the veranda, seen close: a small gambling tally slip, creased and crumpled, with a few columns of small brush tally strokes and dots that cannot be read, blotched with brownish damp stains where sake has been spilled on it, as in the reference. No cup, no flask, no dice, no coins, no hands, no people."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": 89,
+          "pitch": -28,
+          "fov": 30
+        },
+        "prompt": "Subject: the half-burned letter in the round dark iron brazier, seen close, as in the reference: a sheet of letter paper standing among the glowing red charcoal, half of it burned away, its edges charred black and curling, with a thin wisp of smoke rising; on what is left of it, a few lines of brush writing too blurred and broken to read. The square wooden frame of the sunken hearth surrounds the brazier. No leaping flames, no kettle, no tongs, no hands, no people."
+      }
+    ]
   }
 }

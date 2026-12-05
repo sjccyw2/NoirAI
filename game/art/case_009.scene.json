@@ -20,6 +20,117 @@
     },
     "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: the inside of Airlock 4, the exterior airlock bay of Station Zero, an Antarctic research station in the year 2040, at night in a storm, in exactly the same look as the reference picture: a comic-book illustration with clean black ink outlines, inked hatching and scuff marks on the metal, and cel colouring with soft painted shading; a cold palette of steel blue-grey and slate, lit by cold blue-white lamps, with small accents of red hazard light and one toxic-green glow. Riveted steel wall panels with rounded corners, a slatted steel floor grating, pipes and cable trunking on the ceiling. The picture fills the whole image edge to edge: no white margin, no torn-paper border, no frame. The camera stands in the middle of the room at eye height. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the steel ceiling, the bottom edge is the floor grating. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the outer door wall, exactly as in the reference. A massive steel airlock door with a heavy rounded frame, shut and sealed, and in it one big round porthole window with a bolted rim, its glass edged with frost and small icicles. Through the porthole: the black Antarctic night, driving snow, and close outside the door the same man as in the reference, frozen solid, standing rigid in mid-stride with his arms out from his sides, coated in white frost and ice, wearing only ordinary dark station coveralls: no protective suit, no helmet, no gloves, no hood. No blood, no wound.\n- About 35 degrees right of centre, on the wall beside the door at eye height: the manual override, as in the reference: a recessed steel box holding one big horizontal pull-down lever handle, clean bare metal. Above it a red hazard lamp glows, and between them a red warning plate showing only a plain warning triangle.\n- On the floor grating a little right of centre, a couple of steps in front of the camera: one shattered glass sample vial, a small test-tube broken in two pieces with a few glass splinters round it, and a faint toxic-green glow from the residue in it, as in the reference.\n- On the floor grating about 25 degrees left of centre, a couple of steps in front of the camera: one single torn sheet of journal paper, creased, with a ragged torn edge and a few lines of small hurried handwriting.\n- About 60 degrees left, low on the wall just above the floor: a ventilation opening whose slatted grille cover has been taken off and leans against the wall beside it. Inside the dark open duct, plainly visible, sits one small handheld comms device: a chunky grey radio-like unit with a short stub antenna and one small green-lit screen.\n- Left quarter of the image (90 degrees to the left), on the left side wall at eye height: one wall-mounted maintenance terminal, a flat screen in a steel frame glowing cyan, showing rows of tiny unreadable log entries with one row highlighted in amber.\n- Left rear (about 135 degrees left): the inner hatch back into the station: one heavy steel door with rounded corners, shut, with a small blue lamp above it.\n- Right quarter of the image (90 degrees to the right): against the right side wall, a plain steel work bench at waist height, about a metre and a half long, its top otherwise bare. On it lie exactly two clear sealed plastic evidence bags, flat, far apart, one at each end of the bench. The bag at the left end holds a small heap of fine mineral dust that glitters and sparkles. The bag at the right end holds one small crumpled silver blister pack of pills.\n- Right rear (about 135 degrees right): a row of tall open suit lockers with bulky orange cold-weather suits hanging in them and helmets on the shelf above.\n- Far left and far right edges (directly behind the camera): plain riveted steel wall panel with one vertical strip light.\n\nStrict rules: exactly one broken vial and no other vial, tube, bottle or flask anywhere. Exactly one sheet of paper on the floor and no other paper, book or notebook anywhere. No dust, powder, glitter, sand or snow on the floor anywhere: the only glittering dust is inside its evidence bag on the bench. No trash bin. Nobody inside the room: no person, no robot, no droid, no figure in any doorway; the only figure is the frozen man outside the porthole. No security camera. No weapon, no blood, no footprints. Only two doors: the outer door with the porthole and the inner hatch. No legible writing or lettering anywhere: every sign is a blank plate or a plain symbol, every screen shows only tiny abstract marks, and the handwriting on the torn page is too small to read."
   },
+  "guard": {
+    "reference": "Case9/open/05-found.png",
+    "box": [
+      1700,
+      650,
+      2396,
+      1346
+    ],
+    "size": "1024x1024",
+    "quality": "high",
+    "mask": [
+      [
+        847,
+        484
+      ],
+      [
+        836,
+        571
+      ],
+      [
+        802,
+        652
+      ],
+      [
+        749,
+        721
+      ],
+      [
+        680,
+        774
+      ],
+      [
+        599,
+        808
+      ],
+      [
+        512,
+        819
+      ],
+      [
+        425,
+        808
+      ],
+      [
+        345,
+        774
+      ],
+      [
+        275,
+        721
+      ],
+      [
+        222,
+        652
+      ],
+      [
+        188,
+        571
+      ],
+      [
+        177,
+        484
+      ],
+      [
+        188,
+        397
+      ],
+      [
+        222,
+        317
+      ],
+      [
+        275,
+        247
+      ],
+      [
+        344,
+        194
+      ],
+      [
+        425,
+        160
+      ],
+      [
+        512,
+        149
+      ],
+      [
+        599,
+        160
+      ],
+      [
+        680,
+        194
+      ],
+      [
+        749,
+        247
+      ],
+      [
+        802,
+        316
+      ],
+      [
+        836,
+        397
+      ]
+    ],
+    "feather": 9,
+    "prompt": "Edit the first image, a detail of a comic-book illustration: a round frosted porthole in a steel airlock door, with a frozen man seen outside in the snow at night. Change only the man himself. He is now the man seen through the porthole in the second image, Dr. Aris Thorne: lean, about fifty-five, a narrow lined face, short-cropped iron-grey hair and a short grey beard, both white with frost, wearing a plain dark navy jumpsuit zipped to the collar and crusted with frost and ice; bare head and bare hands: no hood, no cap, no helmet, no gloves. He is frozen solid: keep him in exactly the same place, the same size and the same rigid mid-stride pose as the man in the first image, arms out from his sides, his eyes wide and his mouth open in terror. No blood, no wound. Keep everything else in the first image exactly as it is: the porthole rim and its bolts, the frost and icicles on the glass, the snow, the dark hills, the night sky and the steel door. Same drawn look, ink lines and cold blue colours. No text."
+  },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",

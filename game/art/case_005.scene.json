@@ -24,6 +24,70 @@
     "size": "1024x1024",
     "quality": "high",
     "common": "Photoreal close-up evidence photograph taken at the crime scene shown in the reference image, which is a detail of the same room: the ancient wine cellar of the Rossi estate, Tuscany, in the evening, lit by warm lamps. Keep exactly the same objects, materials, warm amber palette and lighting as the reference: rough honey-brown stone, worn flagstones, old oak. Framed square, close, as a detective would photograph the thing, with shallow depth of field. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing anywhere.",
-    "clues": []
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -54,
+          "pitch": -44,
+          "fov": 30
+        },
+        "prompt": "Subject: the same wine bottle as in the reference, lying on its side on the worn flagstones, seen close: a very old bottle of dark green glass that is plainly smashed. The glass of its body is cracked right through and a large piece of its side and base has broken away, leaving jagged edges, with several curved shards of dark green glass lying beside it. A stained, yellowed old paper label still clings to the bottle, its print too faded to read. Dark red wine has run out of it into a small puddle between the stones, with a few splashed drops. The red liquid is plainly wine. It is the only bottle: no second bottle, no glass, no cork, no hand, no people."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": 62,
+          "pitch": -19,
+          "fov": 25
+        },
+        "prompt": "Subject: one single spent brass pistol cartridge casing lying on its side on the flagstone floor, in the shadow at the foot of the wooden cradle under a big oak barrel: a short, straight-walled, empty brass case with an open mouth, catching a glint of lamplight. The dark curve of the barrel and the beam of its cradle are above and behind it, out of focus. Only this one casing: no bullet, no second casing, no gun, no hand, no people."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 96,
+          "pitch": -32,
+          "fov": 45
+        },
+        "prompt": "Subject: the muddy boot prints on the worn flagstones, seen from above at an angle: four or five big, broad prints of a man's heavy boots in wet brown mud, left and right alternately, in one line coming towards the camera from the open garden door. In every right-foot print the heel mark is worn right down: a shallow, lopsided, smeared heel, plainly different from the square, crisp heel marks of the left foot. Nothing else on the floor: no boots, no shoes, no feet, no people."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -103,
+          "pitch": -10,
+          "fov": 30
+        },
+        "prompt": "Subject: the single large sheet of cream paper lying on the old wooden tasting table in the pool of light from the brass banker's lamp, seen close from above at an angle: a formal legal document, a heading and many close lines of small writing that cannot be read, and at the foot of the page one long empty signature line with nothing written on it at all: the document is unsigned. Besides the sheet, only the brass foot of the lamp and the worn table top are in frame. No pen, no ink, no seal, no stamp, no hand, no glass, no people."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": -122,
+          "pitch": -19,
+          "fov": 32
+        },
+        "prompt": "Subject: the thick, worn, brown leather-bound ledger lying closed on the old wooden tasting table, and lying on its cover one sheet of white office paper that has been folded and opened out again: a printed email, a short block of header lines at the top and a few paragraphs of small black print that cannot be read. Seen close from above at an angle. No pen, no hand, no other papers, no second book, no people."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -148,
+          "pitch": -26,
+          "fov": 25
+        },
+        "prompt": "Subject: the small crumpled slip of thin white paper lying on the old wooden tasting table, seen close: a printed betting slip that has been crushed in a fist and has half opened out again, deeply creased, with rows of small faint print, a few ruled boxes and figures that cannot be read. Nothing else in frame but the worn, scarred table top. No hand, no money, no pen, no other paper, no people."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": -80,
+          "pitch": 2,
+          "fov": 40
+        },
+        "prompt": "Subject: the short row of smaller, older, darker oak barrels lying side by side on a low wooden rack against the stone end wall near the back of the cellar, seen from a few steps away under the glow of one iron wall lamp: dark stained staves, rusty iron hoops, wooden bungs in their heads. No bottles, no glasses, no jugs, no tools, no hoses, no people, and no lettering, numbers or chalk marks on the barrels."
+      }
+    ]
   }
 }

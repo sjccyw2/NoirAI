@@ -95,7 +95,7 @@ The tea house is on an island in the center of a lake, accessible only by a sing
       {
         clue: 2,
         yaw: -93,
-        pitch: -50,
+        pitch: -46,
         label: 'Loose string',
         line: "A length of string, boss. It's off a shamisen, the lute they play here. And it's broken.",
         photo: 'scene/clue-3.png',

@@ -56,12 +56,12 @@ The club is locked down. The patrons are restless. The police are on their way, 
     {
       image: 'open/05-found.png',
       caption: '9:45 PM. The music has stopped.',
-      say: 'He is found on his dressing room floor, a silk stocking wrapped tight around his neck. Dead since a quarter to ten.',
+      say: 'He is found on the floor, a silk stocking wrapped tight around his neck. Dead since a quarter to ten.',
     },
     {
       image: 'lineup',
       caption: 'One of them did it.',
-      say: 'The club is locked down. The police are coming, and up here they are just another gang with badges. One of these five did it. Name the killer, detective, before the paddy wagons arrive.',
+      say: 'The club is locked down. The police are coming, and here they are just another gang with badges. One of these five did it. Name the killer, detective, before the paddy wagons arrive.',
     },
   ],
   // The scene walk. Each hotspot is one exhibit; its line carries that exhibit's
