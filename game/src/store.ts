@@ -1,5 +1,6 @@
 // Game state. Everything the player has done lives in the browser's local
 // storage; the server keeps nothing.
+import './legacy'; // carries progress saved under the game's old name over, before anything reads it
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import type { AccuseResponse, Conflict, GatherState, Statement } from './shared';
@@ -178,6 +179,6 @@ export const useStore = create<Store>()(
       unpin: (caseId, pinId) => get().patchCase(caseId, (c) => ({ ...c, pins: c.pins.filter((p) => p.id !== pinId) })),
       resetCase: (caseId) => set((s) => ({ cases: { ...s.cases, [caseId]: emptyCase() } })),
     }),
-    { name: 'noir-ai-v2', partialize: (s) => ({ cases: s.cases, input: s.input, sound: s.sound }) },
+    { name: 'five-liars', partialize: (s) => ({ cases: s.cases, input: s.input, sound: s.sound }) },
   ),
 );

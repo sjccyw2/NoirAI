@@ -426,7 +426,7 @@ class Player {
     this.connected = this.voiced = this.readOut = false;
     this.pace = 'wait';
     // The mock narrator is not given the script by a server; it is left where he can find it.
-    if (MOCK) window.__noirMockScript = panels.map((p) => p.say).join(' ');
+    if (MOCK) window.__mockScript = panels.map((p) => p.say).join(' ');
     const mine = () => !this.dead && take === this.take && this.session === live;
     const live: LiveSession = new LiveSession(
       { caseId, characterId: 'narrator', mode: 'narration', script },

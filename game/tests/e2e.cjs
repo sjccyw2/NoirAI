@@ -259,6 +259,17 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.goForward();
     await page.reload();
     await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+    // Progress saved when the game was called Noir AI is carried over to the new name, once.
+    await page.evaluate(() => {
+      localStorage.setItem('noir-ai-v2', localStorage.getItem('five-liars'));
+      localStorage.removeItem('five-liars');
+      localStorage.setItem('noir.code', 'old-code');
+    });
+    await page.reload();
+    await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+    const kept = await page.evaluate(() => ({ old: localStorage.getItem('noir-ai-v2'), code: localStorage.getItem('five-liars.code'), oldCode: localStorage.getItem('noir.code') }));
+    assert.deepEqual(kept, { old: null, code: 'old-code', oldCode: null }, 'old saves and the access code move to the new names');
+    assert.equal(await page.title(), 'Five Liars', 'the page carries the new name');
 
     // On the case list, the status stamp sits on the photograph and never over the typed label.
     await page.goto(`http://localhost:${PORT}/?mock#/files`);

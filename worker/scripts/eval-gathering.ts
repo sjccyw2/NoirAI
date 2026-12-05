@@ -19,7 +19,7 @@ class Scene {
   constructor(public found: string[]) {}
   async send(event: GatherEvent): Promise<GatherResponse> {
     const res = await worker.fetch(
-      new Request('https://noir.test/api/gathering', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ caseId: C, transcript: this.transcript, found: this.found, state: this.state, event }) }),
+      new Request('https://fiveliars.test/api/gathering', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ caseId: C, transcript: this.transcript, found: this.found, state: this.state, event }) }),
       env,
     );
     const out = (await res.json()) as GatherResponse & { error?: string };

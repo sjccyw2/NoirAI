@@ -2,6 +2,7 @@
 // deployed one below; VITE_API_BASE replaces it at build time (local
 // development), and ?api=https://… replaces it for one device (testing).
 import { CASES } from './cases';
+import { LEGACY_KEY_HEADER } from './legacy';
 import type { AccuseResponse, CommandRequest, CommandResponse, GatherRequest, GatherResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
 
 /** The deployed Worker. Not a secret: it only answers with the access code. */
@@ -13,17 +14,20 @@ export const MOCK = params.has('mock');
 
 function resolveBase(): string {
   const override = params.get('api');
-  if (override) localStorage.setItem('noir.api', override);
-  const base = override || localStorage.getItem('noir.api') || import.meta.env.VITE_API_BASE || DEPLOYED_API_BASE;
+  if (override) localStorage.setItem('five-liars.api', override);
+  const base = override || localStorage.getItem('five-liars.api') || import.meta.env.VITE_API_BASE || DEPLOYED_API_BASE;
   return base.replace(/\/+$/, '');
 }
 
 export const API_BASE = resolveBase();
 
 export const accessCode = {
-  get: () => localStorage.getItem('noir.code') ?? '',
-  set: (code: string) => localStorage.setItem('noir.code', code),
+  get: () => localStorage.getItem('five-liars.code') ?? '',
+  set: (code: string) => localStorage.setItem('five-liars.code', code),
 };
+
+/** The header the access code travels in. */
+const KEY_HEADER = 'X-Five-Liars-Key';
 
 export class ApiError extends Error {
   constructor(
@@ -35,15 +39,23 @@ export class ApiError extends Error {
 }
 
 async function call<T>(path: string, body?: unknown): Promise<T> {
-  let res: Response;
-  try {
-    res = await fetch(`${API_BASE}${path}`, {
+  const send = (keyHeader: string) =>
+    fetch(`${API_BASE}${path}`, {
       method: body === undefined ? 'GET' : 'POST',
-      headers: body === undefined ? {} : { 'Content-Type': 'application/json', 'X-Noir-Key': accessCode.get() },
+      headers: body === undefined ? {} : { 'Content-Type': 'application/json', [keyHeader]: accessCode.get() },
       body: body === undefined ? undefined : JSON.stringify(body),
     });
+  let res: Response;
+  try {
+    res = await send(KEY_HEADER);
   } catch {
-    throw new ApiError(0, 'Could not reach the game server. Check your connection and try again.');
+    try {
+      // A server from before the rename refuses the new header outright, which looks like a dropped connection.
+      if (body === undefined) throw new Error('unreachable');
+      res = await send(LEGACY_KEY_HEADER);
+    } catch {
+      throw new ApiError(0, 'Could not reach the game server. Check your connection and try again.');
+    }
   }
   const data = await res.json().catch(() => ({}));
   if (!res.ok) throw new ApiError(res.status, (data as { error?: string }).error ?? `Server error ${res.status}.`);

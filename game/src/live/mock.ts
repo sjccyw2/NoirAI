@@ -6,11 +6,11 @@ import type { LiveHandlers, Transport } from './session';
 
 declare global {
   interface Window {
-    __noirMock?: { say: (text: string) => void };
+    __mockEar?: { say: (text: string) => void };
     /** Mock mode: how many readers (the narrator, a character saying one line) are open, for the tests. */
-    __noirMockReaders?: number;
+    __mockReaders?: number;
     /** Mock mode: what the narrator reads for a comic. The real narrator gets the script from the Worker. */
-    __noirMockScript?: string;
+    __mockScript?: string;
   }
 }
 
@@ -26,8 +26,8 @@ export class MockTransport implements Transport {
     private handlers: LiveHandlers,
   ) {
     // Readers hear nobody, so they never take over the box that stands in for the microphone.
-    if (request.mode !== 'line' && request.mode !== 'narration') window.__noirMock = this.ear;
-    else window.__noirMockReaders = (window.__noirMockReaders ?? 0) + 1;
+    if (request.mode !== 'line' && request.mode !== 'narration') window.__mockEar = this.ear;
+    else window.__mockReaders = (window.__mockReaders ?? 0) + 1;
     void this.begin();
   }
 
@@ -55,7 +55,7 @@ export class MockTransport implements Transport {
     if (this.request.mode === 'line') await this.speak(this.request.line ?? '');
     if (this.request.mode === 'partner' && !this.request.history?.length) await this.speak('Boss. Coffee here is terrible. What do you need?');
     if (this.request.mode === 'narration') {
-      const comic = this.request.script && this.request.script !== 'briefing' ? window.__noirMockScript : undefined;
+      const comic = this.request.script && this.request.script !== 'briefing' ? window.__mockScript : undefined;
       await this.speak(comic ?? 'London, 1885. The city is a labyrinth of shadows and gaslight. This is the mock narrator reading the briefing.');
     }
     if (this.request.mode === 'scene') await this.speak('Here we are, boss. Look around, and tap anything that catches your eye.');
@@ -90,8 +90,8 @@ export class MockTransport implements Transport {
   setMuted(): void {}
 
   async close(): Promise<void> {
-    if (this.open && (this.request.mode === 'line' || this.request.mode === 'narration')) window.__noirMockReaders = Math.max(0, (window.__noirMockReaders ?? 1) - 1);
+    if (this.open && (this.request.mode === 'line' || this.request.mode === 'narration')) window.__mockReaders = Math.max(0, (window.__mockReaders ?? 1) - 1);
     this.open = false;
-    if (window.__noirMock === this.ear) delete window.__noirMock;
+    if (window.__mockEar === this.ear) delete window.__mockEar;
   }
 }

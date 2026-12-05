@@ -68,7 +68,8 @@ function corsHeaders(request: Request, env: Env): Record<string, string> {
   return {
     'Access-Control-Allow-Origin': ok ? origin || '*' : allowed[0] ?? 'null',
     'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-    'Access-Control-Allow-Headers': 'Content-Type, X-Noir-Key',
+    // X-Noir-Key is the header's name from before the game was renamed; copies of the game loaded before then still send it.
+    'Access-Control-Allow-Headers': 'Content-Type, X-Five-Liars-Key, X-Noir-Key',
     'Access-Control-Max-Age': '86400',
     Vary: 'Origin',
   };
@@ -508,7 +509,7 @@ export default {
 
       if (!pathname.startsWith('/api/')) throw new RequestError(404, 'Not found.');
       if (request.method !== 'POST') throw new RequestError(405, 'Use POST.');
-      if (env.ACCESS_CODE && !sameSecret(request.headers.get('X-Noir-Key') ?? '', env.ACCESS_CODE)) {
+      if (env.ACCESS_CODE && !sameSecret(request.headers.get('X-Five-Liars-Key') ?? request.headers.get('X-Noir-Key') ?? '', env.ACCESS_CODE)) {
         throw new RequestError(401, 'Wrong access code.');
       }
       if (!env.OPENAI_API_KEY && pathname !== '/api/accuse') {
