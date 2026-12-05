@@ -1,17 +1,17 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { ApiError, MOCK, api } from '../api';
+import { MOCK, api } from '../api';
 import { PARTNER, PARTNER_FIRST, PARTNER_NAME, PARTNER_ROLE, asset, caseById, partnerPortrait } from '../cases';
 import { type Conversation, LiveSession, type LiveStatus } from '../live/session';
 import { TextSession } from '../live/text';
-import type { CommandResponse, Progress, SessionMode, Turn } from '../shared';
-import { useStore } from '../store';
+import type { CommandResponse, Progress, Turn } from '../shared';
+import { type RoomMode, useStore } from '../store';
 import { play } from '../sound';
 import { Corner, Icon, Key } from '../ui';
 
 interface Props {
   caseId: string;
   characterId: string;
-  mode: Exclude<SessionMode, 'narration'>;
+  mode: RoomMode;
 }
 
 const STATUS: Record<LiveStatus, string> = {
@@ -24,9 +24,6 @@ const STATUS: Record<LiveStatus, string> = {
 
 // Speech recognition does not always spell the partner's name the same way.
 const WAKE = /\b(conan|konan|conon|connan|conin)\b/i;
-
-/** An accusation in progress: null until the detective has said who. */
-type Accusing = { accuse: string | null } | undefined;
 
 export function Room({ caseId, characterId, mode }: Props) {
   const c = caseById(caseId)!;
@@ -59,14 +56,11 @@ export function Room({ caseId, characterId, mode }: Props) {
   const [draft, setDraft] = useState('');
   // Anything said to the partner on the way in from a suspect's room.
   const [handoff] = useState(() => (isPartner ? useStore.getState().handoff : null));
-  const [accusing, setAccusing] = useState<Accusing>(handoff && handoff.accuse !== undefined ? { accuse: handoff.accuse } : undefined);
 
   const session = useRef<Conversation | null>(null);
   const stage = useRef<HTMLDivElement>(null);
   const judging = useRef(false);
-  const accusingRef = useRef<Accusing>(accusing);
   const later = useRef<ReturnType<typeof setTimeout>>(undefined);
-  accusingRef.current = accusing;
 
   const judge = useCallback(async () => {
     if (mode !== 'interrogation' || judging.current) return;
@@ -124,33 +118,16 @@ export function Room({ caseId, characterId, mode }: Props) {
           }
           return true;
         }
+        case 'gather':
         case 'accuse':
-          if (isPartner) setAccusing({ accuse: suspectId });
-          else {
-            useStore.getState().setHandoff({ text: said, accuse: suspectId });
-            soon(() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' }));
-          }
+          // The killer is named in front of everyone: Conan fetches them all into one room.
+          soon(() => go({ name: 'gathering', caseId }));
           return true;
-        case 'cancel':
-          setAccusing(undefined);
-          return true;
-        case 'confirm': {
-          const accused = accusingRef.current?.accuse;
-          if (!accused) return false;
-          try {
-            const verdict = await api.accuse(caseId, accused);
-            patchCase(caseId, (s) => ({ ...s, result: verdict }));
-            go({ name: 'verdict', caseId });
-          } catch (err) {
-            setToast(err instanceof ApiError ? err.message : 'The accusation could not be filed. Try again.');
-          }
-          return true;
-        }
         default:
           return false;
       }
     },
-    [caseId, characterId, go, isPartner, name, patchCase, pin],
+    [caseId, characterId, go, isPartner, name, pin],
   );
 
   /** Works out whether something the detective said was a command, and carries it out. */
@@ -160,7 +137,7 @@ export function Room({ caseId, characterId, mode }: Props) {
       // With a suspect, only lines addressed to the partner by name are commands.
       if (!isPartner && !WAKE.test(said)) return false;
       try {
-        const result = await api.command({ caseId, where: isPartner ? 'partner' : 'suspect', utterance: said, pending: accusingRef.current });
+        const result = await api.command({ caseId, where: isPartner ? 'partner' : 'suspect', utterance: said });
         return await act(result, said);
       } catch {
         return false; // commands are a convenience; the conversation carries on without them
@@ -294,7 +271,6 @@ export function Room({ caseId, characterId, mode }: Props) {
   const clock = `${String(Math.floor(elapsed / 60)).padStart(2, '0')}:${String(elapsed % 60).padStart(2, '0')}`;
   const ended = status === 'closed' || status === 'error';
   const otherPins = state.pins.filter((p) => p.sourceId !== characterId);
-  const accused = accusing?.accuse ? c.suspects.find((s) => s.id === accusing.accuse)?.name : undefined;
   const statusLabel = thinking && !ended ? 'Thinking' : typing && !ended ? 'Quiet mode' : muted && !ended ? 'Your microphone is off' : STATUS[status];
   const idle = !caption.user && !caption.assistant && !ended && !thinking && status !== 'connecting';
 
@@ -318,19 +294,14 @@ export function Room({ caseId, characterId, mode }: Props) {
       </div>
 
       <div className="subtitles" aria-live="polite">
-        {accusing && (
-          <p className="intent" role="status">
-            {accused ? `Accusing ${accused}. ${typing ? 'Type' : 'Say'} yes to close the case, or no to keep investigating.` : `Naming the killer: ${typing ? 'type' : 'say'} who.`}
-          </p>
-        )}
         {caption.user && <p className="subtitle subtitle-you">{caption.user}</p>}
         {caption.assistant && <p className="subtitle">{caption.assistant}</p>}
         {idle && log.length === 0 && mode === 'interrogation' && (
           <p className="subtitle subtitle-hint">{typing ? 'Type your first question below.' : 'Speak when you are ready. They can hear you.'}</p>
         )}
-        {idle && isPartner && !accusing && (
+        {idle && isPartner && (
           <p className="subtitle subtitle-hint">
-            {typing ? 'Ask' : 'Ask aloud'} what you are missing, or {typing ? 'type' : 'say'} "{PARTNER_FIRST}, bring me {c.suspects[0].name.split(' ').at(-1)}", "back to the case file" or "I'm ready to name the killer".
+            {typing ? 'Ask' : 'Ask aloud'} what you are missing, or {typing ? 'type' : 'say'} "{PARTNER_FIRST}, bring me {c.suspects[0].name.split(' ').at(-1)}", "back to the case file" or, when you know who did it, "let's bring the suspects in".
           </p>
         )}
         {idle && mode === 'interrogation' && log.length > 0 && !typing && (

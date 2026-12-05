@@ -9,7 +9,7 @@
 // engine starts on the first press and plays whatever bed was asked for by then.
 
 export type Bed = 'rain' | 'wind' | 'hum' | 'night' | 'tape';
-export type Effect = 'key' | 'keyHeavy' | 'keyUp' | 'type' | 'space' | 'bell' | 'tap' | 'paper' | 'door' | 'tapeOn' | 'tapeOff' | 'pin' | 'reveal' | 'stamp' | 'solved' | 'failed';
+export type Effect = 'key' | 'keyHeavy' | 'keyUp' | 'type' | 'space' | 'bell' | 'tap' | 'paper' | 'door' | 'tapeOn' | 'tapeOff' | 'pin' | 'reveal' | 'stamp' | 'solved' | 'failed' | 'lamp' | 'stir' | 'point' | 'accusation';
 
 /** What a case sounds like from the desk. Anything not listed gets rain on the window. */
 const CASE_BEDS: Record<string, Bed> = {
@@ -379,6 +379,32 @@ const EFFECTS: Record<Effect, (at: number) => void> = {
     swell(at + 1.0, [hz(-12), hz(0), hz(4), hz(7), hz(12)], { gain: 0.24, rise: 0.7, hold: 1.2, fall: 2.4, cutoff: 2200 });
     struck(at + 1.0, hz(-24), 0.3, 2.5);
     struck(at + 1.7, hz(16), 0.09, 2);
+  },
+  // A lamp swung round onto someone: the switch, and the filament coming up.
+  lamp: (at) => {
+    burst(at, { type: 'bandpass', from: 2100, q: 3, gain: 0.16, decay: 0.025 });
+    tone(at, { from: 150, to: 90, gain: 0.22, decay: 0.06 });
+    tone(at + 0.03, { wave: 'triangle', from: 100, to: 120, gain: 0.05, attack: 0.08, decay: 0.45, cutoff: 600 });
+  },
+  // The room stirring: chairs shifting and breath drawn, when something lands.
+  stir: (at) => {
+    burst(at, { type: 'bandpass', from: 420, to: 700, q: 0.8, gain: 0.2, attack: 0.12, decay: 0.5 });
+    burst(at + 0.14, { type: 'bandpass', from: 900, to: 1500, q: 1.2, gain: 0.1, attack: 0.1, decay: 0.35 });
+    burst(at + 0.3, { type: 'lowpass', from: 300, gain: 0.16, attack: 0.03, decay: 0.12 });
+    tone(at + 0.3, { from: 90, to: 60, gain: 0.12, decay: 0.1 });
+  },
+  // A point made and written down: one low piano note under the pencil.
+  point: (at) => {
+    burst(at, { type: 'bandpass', from: 3000, q: 1, gain: 0.18, attack: 0.02, decay: 0.08 });
+    struck(at + 0.05, hz(-7), 0.2, 1.4);
+    struck(at + 0.05, hz(5), 0.07, 1.1);
+  },
+  // "It was you." Tremolo strings on a tight cluster, and two low piano octaves landing under them.
+  accusation: (at) => {
+    swell(at, [hz(-12), hz(-6), hz(1), hz(6), hz(13)], { gain: 0.26, rise: 0.12, hold: 0.9, fall: 1.8, cutoff: 1800 });
+    struck(at, hz(-24), 0.36, 2.4);
+    struck(at + 0.02, hz(-36), 0.3, 2.6);
+    burst(at, { type: 'lowpass', from: 400, gain: 0.3, decay: 0.15 });
   },
   // The wrong name: the chord sinks instead.
   failed: (at) => {

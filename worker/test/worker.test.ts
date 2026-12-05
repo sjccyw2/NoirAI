@@ -7,6 +7,7 @@ import { buildLiveSession } from '../src/live';
 import {
   commandInstructions,
   commandSchema,
+  gatheringInstructions,
   partnerTextInstructions,
   statementsInstructions,
   suspectActorInstructions,
@@ -170,6 +171,89 @@ describe('statements board', () => {
       { a: 'st1', b: 'st2', exhibit: null, note: 'His two accounts differ.' },
       { a: 'st2', b: null, exhibit: 1, note: 'Does not fit the glass.' },
     ]);
+  });
+});
+
+describe('the gathering', () => {
+  afterEach(() => vi.unstubAllGlobals());
+  const headers = { 'X-Noir-Key': 'letmein' };
+  const fresh = { cleared: [], accused: null, why: false, how: false };
+  const director = (beat: Record<string, unknown>) => {
+    const spy = vi.fn(async (_url: string, _init?: RequestInit) => new Response(JSON.stringify({ output_text: JSON.stringify({ addressed: null, lines: [], cleared: [], why: false, how: false, naming: null, breaks: false, ...beat }) }), { status: 200 }));
+    vi.stubGlobal('fetch', spy);
+    return spy;
+  };
+  const gather = async (state: unknown, event: unknown, found: string[] = []) => {
+    const res = await post('/api/gathering', { caseId: 'case_001', transcript: [], found, state, event }, headers);
+    return { status: res.status, body: (await res.json()) as any };
+  };
+
+  it('gives the stage director the truth, what was admitted in private, and the scene so far', () => {
+    const c = CASES[0];
+    const text = gatheringInstructions(c, ['s_002'], { ...fresh, cleared: ['s_002'] }, [{ speaker: 'detective', text: 'UNIQUE-SPEECH-1' }], { type: 'say', text: 'UNIQUE-SPEECH-2', to: 's_004' });
+    expect(text).toContain('THE KILLER');
+    expect(text).toContain('UNIQUE-SPEECH-1');
+    expect(text).toContain('UNIQUE-SPEECH-2');
+    expect(text.match(/admitted the secret to the detective in private: yes/g)).toHaveLength(1);
+    expect(text).toContain('the killer does not confess in this beat');
+  });
+
+  it('counts what the detective establishes, never clears the killer, and never takes back a point', async () => {
+    director({ cleared: ['s_002', 's_003', 'nobody'], how: true, addressed: 's_002', lines: [{ speaker: 's_002', text: '"All right. (sighs) It is true."' }, { speaker: 'detective', text: 'not a suspect' }] });
+    const first = await gather(fresh, { type: 'say', text: 'You were in the linen closet.', to: null });
+    expect(first.body.state).toEqual({ cleared: ['s_002'], accused: null, why: false, how: true });
+    expect(first.body.lines).toEqual([{ speaker: 's_002', text: 'All right. It is true.' }]); // stage directions and quotation marks removed
+    expect(first.body.spotlight).toBe('s_002');
+    expect(first.body.outcome).toBe('continue');
+    director({});
+    const second = await gather(first.body.state, { type: 'say', text: 'Let me think.', to: null });
+    expect(second.body.state).toEqual(first.body.state);
+  });
+
+  it('treats naming as a question to confirm: only Conan speaks, and nobody is accused yet', async () => {
+    director({ naming: 's_003', lines: [{ speaker: 's_003', text: 'I confess.' }, { speaker: 'conan', text: 'Dr. Vane. Is that your accusation, boss?' }] });
+    const out = await gather({ ...fresh, why: true, how: true }, { type: 'say', text: 'It was you, doctor.', to: null });
+    expect(out.body.naming).toBe('s_003');
+    expect(out.body.spotlight).toBe('s_003');
+    expect(out.body.state.accused).toBeNull();
+    expect(out.body.outcome).toBe('continue');
+    expect(out.body.lines.map((l: { speaker: string }) => l.speaker)).toEqual(['conan']);
+  });
+
+  it('breaks the killer only when accused with both why and how, and collapses on an innocent', async () => {
+    director({ breaks: true, why: true, how: true });
+    expect((await gather(fresh, { type: 'accuse', suspectId: 's_003' })).body).toMatchObject({ outcome: 'continue', state: { accused: 's_003', why: false, how: false } }); // an accusation proves nothing by itself
+    expect((await gather({ ...fresh, why: true }, { type: 'accuse', suspectId: 's_003' })).body.outcome).toBe('continue');
+    expect((await gather({ ...fresh, why: true, how: true }, { type: 'accuse', suspectId: 's_003' })).body.outcome).toBe('broken');
+    expect((await gather({ ...fresh, why: true, how: true }, { type: 'accuse', suspectId: 's_004' })).body.outcome).toBe('wrong');
+    director({ how: true });
+    expect((await gather({ ...fresh, accused: 's_003', why: true }, { type: 'say', text: 'The cyanide went in the brandy at eleven.', to: 's_003' })).body.outcome).toBe('broken');
+    director({});
+    expect((await gather({ ...fresh, accused: 's_003' }, { type: 'close' })).body.outcome).toBe('unproven');
+  });
+
+  it('refuses a second accusation, an empty speech, an unknown person, and closing with nobody accused', async () => {
+    const spy = director({});
+    expect((await gather({ ...fresh, accused: 's_004' }, { type: 'accuse', suspectId: 's_003' })).status).toBe(400);
+    expect((await gather(fresh, { type: 'say', text: '  ', to: null })).status).toBe(400);
+    expect((await gather(fresh, { type: 'accuse', suspectId: 's_999' })).status).toBe(404);
+    expect((await gather(fresh, { type: 'close' })).status).toBe(400);
+    expect((await gather(fresh, { type: 'dance' })).status).toBe(400);
+    expect(spy).not.toHaveBeenCalled();
+  });
+
+  it('has one character say one written line, and the listener say nothing', () => {
+    const line = buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 's_004', mode: 'line', line: 'I took the <watch>, sir.' }, env) as any;
+    expect(line.wake_policy).toBeUndefined(); // speaks at once
+    expect(line.input[0].content[0].text).toContain('<say>I took the watch, sir.</say>');
+    expect(line.instructions).toContain('Do not add, drop or change a word');
+    // The actor reading a line is given the words and the character's manner, never the secret behind them.
+    for (const s of CASES[0].suspects) for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive]) expect(JSON.stringify(line)).not.toContain(JSON.stringify(hidden).slice(1, -1));
+    expect(() => buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 's_004', mode: 'line' }, env)).toThrow();
+    const listener = buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 'partner', mode: 'listen' }, env) as any;
+    expect(listener.instructions).toContain('Stay silent');
+    expect(JSON.stringify(listener)).not.toContain(CASES[0].suspects[2].truthPayload);
+    expect(() => buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 's_004', mode: 'listen' }, env)).toThrow();
   });
 });
 

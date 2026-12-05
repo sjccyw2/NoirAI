@@ -188,9 +188,11 @@ class RtcTransport implements Transport {
     cancelled: () => boolean,
   ): Promise<RtcTransport> {
     let mic: MediaStream;
-    if (request.mode === 'narration') {
-      // The narrator must not hear anyone, or it would stop reading and start
-      // talking. It is sent a silent track: no microphone, no permission prompt.
+    const reader = request.mode === 'narration' || request.mode === 'line';
+    if (reader) {
+      // A reader (the narrator, or an actor given one line) must not hear anyone,
+      // or it would stop reading and start talking. It is sent a silent track:
+      // no microphone, no permission prompt.
       mic = silence();
     } else {
       try {
@@ -205,14 +207,16 @@ class RtcTransport implements Transport {
     const pc = new RTCPeerConnection();
     const channel = pc.createDataChannel('oai-events');
     const transport = new RtcTransport(pc, channel, mic);
+    // The listener at the gathering only writes down what the detective says; it is never heard.
+    transport.audio.muted = request.mode === 'listen';
 
     pc.addEventListener('track', (e) => transport.play(new MediaStream([e.track]), handlers));
     mic.getAudioTracks().forEach((track) => pc.addTrack(track, mic));
 
     // Suspects wait for the detective to speak; the partner (first visit) and a confessing killer speak first.
-    const waits = request.mode === 'interrogation' || (request.mode === 'partner' && Boolean(request.history?.length));
+    const waits = request.mode === 'interrogation' || request.mode === 'listen' || (request.mode === 'partner' && Boolean(request.history?.length));
     channel.addEventListener('open', () => {
-      if (request.mode === 'narration') transport.send({ type: 'session.input_audio.mute' });
+      if (reader) transport.send({ type: 'session.input_audio.mute' });
       handlers.onStatus(waits ? 'standby' : 'live');
     });
     channel.addEventListener('message', (e) => {
@@ -291,19 +295,27 @@ class RtcTransport implements Transport {
   }
 }
 
+// One silent source serves every reader. The gathering opens a short session
+// for each line spoken, so each takes a copy of this track instead of building
+// (and leaking) an audio context of its own.
+let quiet: { context: AudioContext; track: MediaStreamTrack } | undefined;
+
 /** An audio stream that carries nothing. */
 function silence(): MediaStream {
-  const context = new AudioContext();
-  const destination = context.createMediaStreamDestination();
-  // A connected source keeps the track alive in every browser; its volume is zero.
-  const source = context.createConstantSource();
-  const mute = context.createGain();
-  mute.gain.value = 0;
-  source.connect(mute).connect(destination);
-  source.start();
-  const stream = destination.stream;
-  stream.getAudioTracks()[0]?.addEventListener('ended', () => void context.close().catch(() => undefined));
-  return stream;
+  if (!quiet || quiet.track.readyState === 'ended' || quiet.context.state === 'closed') {
+    const context = new AudioContext();
+    const destination = context.createMediaStreamDestination();
+    // A connected source keeps the track alive in every browser; its volume is zero.
+    const source = context.createConstantSource();
+    const mute = context.createGain();
+    mute.gain.value = 0;
+    source.connect(mute).connect(destination);
+    source.start();
+    quiet = { context, track: destination.stream.getAudioTracks()[0] };
+  }
+  if (quiet.context.state === 'suspended') void quiet.context.resume().catch(() => undefined);
+  // Closing a session stops its copy; the source carries on for the next reader.
+  return new MediaStream([quiet.track.clone()]);
 }
 
 function gathered(pc: RTCPeerConnection): Promise<void> {

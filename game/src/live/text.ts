@@ -2,13 +2,14 @@
 // where one text model applies the same rules as the spoken game and writes
 // the character's reply. No microphone, no audio, a fraction of the cost.
 import { ApiError, api } from '../api';
-import type { Progress, SessionMode, Turn } from '../shared';
+import type { Progress, Turn } from '../shared';
+import type { RoomMode } from '../store';
 import type { Conversation, LiveHandlers } from './session';
 
 interface TextRequest {
   caseId: string;
   characterId: string;
-  mode: Exclude<SessionMode, 'narration'>;
+  mode: RoomMode;
   revealed?: boolean;
   progress?: Progress;
   /** Something already said to the partner on the way in. */

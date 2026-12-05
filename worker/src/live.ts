@@ -4,8 +4,11 @@
 import { getCase } from './cases';
 import { languageFor, voiceFor } from './casting';
 import {
+  LISTENER_INSTRUCTIONS,
   NO_BACKEND_INSTRUCTIONS,
   confessionActorInstructions,
+  lineActorInstructions,
+  lineOpening,
   narratorInstructions,
   narratorOpening,
   partnerActorInstructions,
@@ -85,6 +88,19 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     backend = NO_BACKEND_INSTRUCTIONS;
     input = [developer(narratorOpening(scenario))];
     wakeOnSpeech = false; // the narrator starts reading at once
+  } else if (req.mode === 'line') {
+    // The gathering: one line, written by the stage director, said in this character's voice.
+    if (req.characterId !== 'partner' && !scenario.suspects.some((s) => s.id === req.characterId)) throw new RequestError(404, 'Unknown character.');
+    const line = typeof req.line === 'string' ? req.line.replace(/[<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 500) : '';
+    if (!line) throw new RequestError(400, 'There is no line to say.');
+    instructions = lineActorInstructions(scenario, req.characterId);
+    backend = NO_BACKEND_INSTRUCTIONS;
+    input = [developer(lineOpening(line))];
+    wakeOnSpeech = false; // the line is said at once
+  } else if (req.mode === 'listen') {
+    if (req.characterId !== 'partner') throw new RequestError(400, 'Listening requires characterId "partner".');
+    instructions = LISTENER_INSTRUCTIONS;
+    backend = NO_BACKEND_INSTRUCTIONS;
   } else if (req.mode === 'partner') {
     if (req.characterId !== 'partner') throw new RequestError(400, 'Partner mode requires characterId "partner".');
     instructions = partnerActorInstructions(scenario);
