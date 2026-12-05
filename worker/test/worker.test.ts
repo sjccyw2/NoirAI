@@ -42,6 +42,21 @@ function solution(c: Scenario): string[] {
 }
 const escaped = (text: string) => JSON.stringify(text).slice(1, -1);
 
+/**
+ * A case with no opening, scene or closing comic, for as long as `run` takes.
+ * Every real case has all three, so the paths for a case without them are
+ * tested on a copy of one with the three taken out.
+ */
+async function withBareCase<T>(run: (c: Scenario) => T | Promise<T>): Promise<T> {
+  const bare: Scenario = { ...CASES[1], id: 'case_bare', opening: undefined, scene: undefined, finale: undefined };
+  CASES.push(bare);
+  try {
+    return await run(bare);
+  } finally {
+    CASES.splice(CASES.indexOf(bare), 1);
+  }
+}
+
 /** Stubs the model: every call to OpenAI is recorded and answered with `answer`. */
 function stubModel(answer: unknown, status = 200) {
   const calls: any[] = [];
@@ -424,23 +439,24 @@ describe('narrator scripts', () => {
   });
 
   it('answers 400 for a script the case does not have, and for an unknown one', async () => {
-    const noComics = CASES.find((c) => !c.opening && !c.finale)!;
-    for (const script of ['opening', 'closing'] as const) {
-      let status = 0;
-      try {
-        buildLiveSession({ ...base, caseId: noComics.id, script }, env);
-      } catch (err) {
-        status = (err as RequestError).status;
+    await withBareCase(async (noComics) => {
+      for (const script of ['opening', 'closing'] as const) {
+        let status = 0;
+        try {
+          buildLiveSession({ ...base, caseId: noComics.id, script }, env);
+        } catch (err) {
+          status = (err as RequestError).status;
+        }
+        expect(status, script).toBe(400);
       }
-      expect(status, script).toBe(400);
-    }
-    expect(narrationText(noComics, 'briefing')).toBe(noComics.introText);
-    const spy = vi.fn();
-    vi.stubGlobal('fetch', spy);
-    expect((await post('/api/session', { ...base, caseId: noComics.id, script: 'closing' }, headers)).status).toBe(400);
-    expect((await post('/api/session', { ...base, script: 'epilogue' }, headers)).status).toBe(400);
-    expect(spy).not.toHaveBeenCalled();
-    vi.unstubAllGlobals();
+      expect(narrationText(noComics, 'briefing')).toBe(noComics.introText);
+      const spy = vi.fn();
+      vi.stubGlobal('fetch', spy);
+      expect((await post('/api/session', { ...base, caseId: noComics.id, script: 'closing' }, headers)).status).toBe(400);
+      expect((await post('/api/session', { ...base, script: 'epilogue' }, headers)).status).toBe(400);
+      expect(spy).not.toHaveBeenCalled();
+      vi.unstubAllGlobals();
+    });
   });
 });
 
@@ -506,14 +522,14 @@ describe('the scene', () => {
       }
     };
     expect(status({ ...base, characterId: 's_003' })).toBe(400);
-    expect(status({ ...base, caseId: 'case_002' })).toBe(404);
+    await withBareCase((bare) => expect(status({ ...base, caseId: bare.id })).toBe(404));
     expect(status({ ...base, caseId: 'nope' })).toBe(404);
   });
 
   it('refuses a question about a case with no scene, an unknown case, and an empty question, without calling the model', async () => {
     const { spy } = stubModel({ reply: 'x', clue: null });
     expect((await post('/api/scene', { caseId: 'nope', question: 'Hello?', found: [] }, headers)).status).toBe(404);
-    expect((await post('/api/scene', { caseId: 'case_002', question: 'Hello?', found: [] }, headers)).status).toBe(404);
+    await withBareCase(async (bare) => expect((await post('/api/scene', { caseId: bare.id, question: 'Hello?', found: [] }, headers)).status).toBe(404));
     expect((await post('/api/scene', { caseId: 'case_001', question: '   ', found: [] }, headers)).status).toBe(400);
     expect((await post('/api/scene', { caseId: 'case_001', found: [] }, headers)).status).toBe(400);
     expect((await post('/api/scene', { caseId: 'case_001', question: 'Hello?', found: [] })).status).toBe(401);
@@ -564,6 +580,52 @@ describe('the scene', () => {
   });
 });
 
+describe('every case with an opening, a scene or a closing comic', () => {
+  it('keeps the solution out of the opening and the scene', () => {
+    for (const c of CASES) {
+      if (c.opening) {
+        const opening = JSON.stringify(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'narrator', mode: 'narration', script: 'opening' }, env));
+        for (const hidden of solution(c)) expect(opening, `${c.id} opening: ${hidden}`).not.toContain(escaped(hidden));
+        expect(c.opening.some((p) => p.image === 'lineup'), `${c.id} shows the suspects`).toBe(true);
+      }
+      if (c.scene) {
+        const spoken = JSON.stringify(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'scene' }, env));
+        const typed = escaped(sceneTextInstructions(c, []));
+        for (const text of [spoken, typed]) {
+          for (const hidden of solution(c)) expect(text, `${c.id} scene: ${hidden}`).not.toContain(escaped(hidden));
+          expect(text, `${c.id} scene: background story`).not.toContain(escaped(c.crimeScene.backgroundStory));
+        }
+        expect(sceneActorInstructions(c).length, `${c.id} scene instructions`).toBeLessThan(12000);
+      }
+    }
+  });
+
+  it('points every hotspot at a different real exhibit, within the panorama', () => {
+    for (const c of CASES) {
+      const spots = c.scene?.hotspots ?? [];
+      const clues = spots.map((h) => h.clue);
+      expect(new Set(clues).size, `${c.id}: one hotspot per exhibit`).toBe(clues.length);
+      for (const h of spots) {
+        expect(Number.isInteger(h.clue) && h.clue >= 0 && h.clue < c.crimeScene.clues.length, `${c.id}: ${h.label}`).toBe(true);
+        expect(Math.abs(h.yaw) <= 180 && Math.abs(h.pitch) <= 80, `${c.id}: ${h.label} is in view`).toBe(true);
+      }
+    }
+  });
+
+  it('gives each closing comic file names that cannot be guessed, different for every case', () => {
+    const prefixes = new Set<string>();
+    for (const c of CASES) {
+      if (!c.finale) continue;
+      const own = new Set(c.finale.panels.map((p) => /^finale\/([a-z0-9]{5})-\d\.png$/.exec(p.image)?.[1]));
+      expect(own.size, `${c.id}: one prefix`).toBe(1);
+      const [prefix] = own;
+      expect(prefix, `${c.id}: file names`).toBeTruthy();
+      expect(prefixes.has(prefix!), `${c.id}: prefix used by another case`).toBe(false);
+      prefixes.add(prefix!);
+    }
+  });
+});
+
 describe('the verdict', () => {
   const accuse = async (body: Record<string, unknown>) => {
     const res = await worker.fetch(new Request('http://w/api/accuse', { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify({ caseId: 'case_001', suspectId: 's_003', ...body }) }), env);
@@ -588,10 +650,11 @@ describe('the verdict', () => {
   });
 
   it('answers as before for a case with no closing comic', async () => {
-    const c = CASES.find((x) => !x.finale)!;
-    const out = await accuse({ caseId: c.id, suspectId: c.killerId });
-    expect(out.status).toBe(200);
-    expect(out.body.correct).toBe(true);
-    expect(Object.keys(out.body).sort()).toEqual(['accused', 'correct', 'killer', 'suspects']);
+    await withBareCase(async (c) => {
+      const out = await accuse({ caseId: c.id, suspectId: c.killerId });
+      expect(out.status).toBe(200);
+      expect(out.body.correct).toBe(true);
+      expect(Object.keys(out.body).sort()).toEqual(['accused', 'correct', 'killer', 'suspects']);
+    });
   });
 });
