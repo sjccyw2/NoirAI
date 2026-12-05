@@ -7,14 +7,14 @@ const LANGUAGE: Record<string, string> = { yue: 'Spoken in Cantonese', zh: 'Spok
 /** The case files, dealt out on the desk. */
 export function Files() {
   const go = useStore((s) => s.go);
-  const back = useStore((s) => s.back);
+  const up = useStore((s) => s.up);
   const cases = useStore((s) => s.cases);
   const solved = CASES.filter((c) => cases[c.id]?.result?.correct).length;
 
   return (
     <main className="desk files">
       <nav className="topbar">
-        <button className="btn btn-quiet" onClick={() => back({ name: 'home' })}><Icon name="back" />Title</button>
+        <button className="btn btn-quiet" onClick={() => up({ name: 'home' })}><Icon name="back" />Title</button>
         <Corner />
       </nav>
       <div className="files-head">

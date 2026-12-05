@@ -388,6 +388,19 @@
   transform: scale(0.94);
 }
 
+/* The way out, back to where the comic was opened from. It names the place, so it is not taken for "the picture before". */
+.comic-exit {
+  width: auto;
+  padding: 0.18rem 0.95rem 0 0.6rem;
+  font-family: var(--typed-face);
+  font-size: 0.95rem;
+  letter-spacing: 0.03em;
+}
+
+.comic-exit .icon {
+  margin-top: -0.18rem;
+}
+
 .comic-skip {
   width: auto;
   margin-left: auto;
