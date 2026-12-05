@@ -106,7 +106,7 @@ No weapon. No blood. Just five executives with five very good reasons to keep th
         yaw: 5,
         pitch: -48,
         label: 'Small green bottle',
-        line: "A small bottle of wellness juice, boss, here on the conference table. Thick green stuff. And it's finished, every drop.",
+        line: "A small bottle of wellness juice, boss, here on the conference table. Thick green stuff. And it's finished.",
         photo: 'scene/clue-3.png',
       },
       {
@@ -163,7 +163,7 @@ No weapon. No blood. Just five executives with five very good reasons to keep th
       { name: 'The conference table and chairs', detail: 'Where the kickoff prep was held. Apart from the exhibits, there are only closed laptops and a speakerphone on the table. Nothing that helps yet.' },
       { name: "Ethan's notebook", detail: 'Open by his seat, next to the snack bar. Nothing in it that helps yet.' },
       { name: 'The door', detail: 'The door out to the thirty-fourth floor corridor. Nothing wrong with it.' },
-      { name: 'The windows', detail: 'Floor to ceiling, thirty-four floors up, and sealed. San Francisco outside under a grey sky. Nothing about them that helps yet.' },
+      { name: 'The windows', detail: 'Floor to ceiling, thirty-four floors up. San Francisco outside under a grey sky. Nothing about them that helps yet.' },
       { name: 'The wood panelling, the cabinets, the picture at the far end, the carpet and the ceiling lights', detail: 'Expensive, and nothing out of place.' },
     ],
   },
