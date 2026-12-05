@@ -55,15 +55,13 @@ export function Scene({ caseId }: { caseId: string }) {
   const scene = caseById(caseId)?.scene;
   useEffect(() => {
     if (scene) return;
-    const board = { name: 'board', caseId } as const;
-    history.replaceState(history.state, '', pathOf(board));
-    useStore.getState().sync(board);
+    useStore.getState().replace({ name: 'board', caseId });
   }, [scene, caseId]);
   return scene ? <Walk key={caseId} caseId={caseId} scene={scene} /> : null;
 }
 
 function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
-  const go = useStore((s) => s.go);
+  const up = useStore((s) => s.up);
   const patchCase = useStore((s) => s.patchCase);
   const input = useStore((s) => s.input);
   const setInput = useStore((s) => s.setInput);
@@ -361,7 +359,8 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
 
   // ---- Keys ----
 
-  const toFile = () => go({ name: 'board', caseId });
+  // The scene belongs to the case file: every way out of it goes there, whether this is the first walk or the fifth.
+  const toFile = () => up({ name: 'board', caseId });
 
   function where() {
     const p = pano.current;

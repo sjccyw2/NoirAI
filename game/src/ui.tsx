@@ -36,6 +36,15 @@ export function Icon({ name, filled }: { name: keyof typeof PATHS; filled?: bool
   );
 }
 
+/** The game's title, as lettering: five letters in LIARS, and one of them is not like the others. */
+export function Wordmark() {
+  return (
+    <h1 className="wordmark">
+      <img src={asset('art/wordmark.webp')} alt="Five Liars" width={960} height={672} />
+    </h1>
+  );
+}
+
 /**
  * A round control with its name underneath, like the buttons on a phone call.
  * Styled as a typewriter key: it sits proud of the surface and sinks when pressed.

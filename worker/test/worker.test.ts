@@ -27,7 +27,7 @@ const env: Env = { OPENAI_API_KEY: 'test', ALLOWED_ORIGINS: 'https://game.exampl
 const post = (path: string, body: unknown, headers: Record<string, string> = {}) =>
   worker.fetch(new Request(`http://w${path}`, { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(body) }), env);
 
-const headers = { 'X-Noir-Key': 'letmein' };
+const headers = { 'X-Five-Liars-Key': 'letmein' };
 const CASE1 = CASES[0];
 const KILLER = CASE1.suspects.find((x) => x.isKiller)!;
 const MARY = CASE1.suspects.find((x) => x.id === 's_004')!;
@@ -161,21 +161,21 @@ describe('quiet mode and commands', () => {
   });
 
   it('refuses a typed exchange with nothing in it, and an unknown character', async () => {
-    const headers = { 'X-Noir-Key': 'letmein' };
+    const headers = { 'X-Five-Liars-Key': 'letmein' };
     expect((await post('/api/talk', { caseId: 'case_001', characterId: 's_001', mode: 'interrogation', message: '' }, headers)).status).toBe(400);
     expect((await post('/api/talk', { caseId: 'case_001', characterId: 'nobody', mode: 'interrogation', message: 'Hello' }, headers)).status).toBe(404);
     expect((await post('/api/talk', { caseId: 'case_001', characterId: 's_001', mode: 'confession', message: '' }, headers)).status).toBe(400);
   });
 
   it('treats an empty remark as no command without calling the model', async () => {
-    const res = await post('/api/command', { caseId: 'case_001', where: 'partner', utterance: '   ' }, { 'X-Noir-Key': 'letmein' });
+    const res = await post('/api/command', { caseId: 'case_001', where: 'partner', utterance: '   ' }, { 'X-Five-Liars-Key': 'letmein' });
     expect(await res.json()).toEqual({ action: 'none', suspectId: null });
   });
 });
 
 describe('statements board', () => {
   afterEach(() => vi.unstubAllGlobals());
-  const headers = { 'X-Noir-Key': 'letmein' };
+  const headers = { 'X-Five-Liars-Key': 'letmein' };
   const talk = { s_002: [{ role: 'user', text: 'Where were you?' }, { role: 'assistant', text: 'In the cargo hold until midnight, alone.' }] };
 
   it('is written from the interviews and the public file only, never the solution', () => {
@@ -223,7 +223,7 @@ describe('statements board', () => {
 
 describe('the gathering', () => {
   afterEach(() => vi.unstubAllGlobals());
-  const headers = { 'X-Noir-Key': 'letmein' };
+  const headers = { 'X-Five-Liars-Key': 'letmein' };
   const fresh = { cleared: [], accused: null, why: false, how: false };
   const director = (beat: Record<string, unknown>) => {
     const spy = vi.fn(async (_url: string, _init?: RequestInit) => new Response(JSON.stringify({ output_text: JSON.stringify({ addressed: null, lines: [], cleared: [], why: false, how: false, naming: null, breaks: false, ...beat }) }), { status: 200 }));
@@ -368,11 +368,13 @@ describe('session config', () => {
 describe('http', () => {
   it('rejects a missing or wrong access code', async () => {
     expect((await post('/api/accuse', { caseId: 'case_001', suspectId: 's_001' })).status).toBe(401);
-    expect((await post('/api/accuse', { caseId: 'case_001', suspectId: 's_001' }, { 'X-Noir-Key': 'nope' })).status).toBe(401);
+    expect((await post('/api/accuse', { caseId: 'case_001', suspectId: 's_001' }, { 'X-Five-Liars-Key': 'nope' })).status).toBe(401);
   });
 
   it('returns the verdict for an accusation', async () => {
-    const res = await post('/api/accuse', { caseId: 'case_001', suspectId: 's_001' }, { 'X-Noir-Key': 'letmein' });
+    // A copy of the game loaded before the rename still sends the code under the old header name.
+    expect((await post('/api/accuse', { caseId: 'case_001', suspectId: 's_001' }, { 'X-Noir-Key': 'letmein' })).status).toBe(200);
+    const res = await post('/api/accuse', { caseId: 'case_001', suspectId: 's_001' }, { 'X-Five-Liars-Key': 'letmein' });
     const body = (await res.json()) as any;
     expect(res.status).toBe(200);
     expect(body.correct).toBe(false);
@@ -389,7 +391,7 @@ describe('http', () => {
   });
 
   it('refuses malformed session requests before calling OpenAI', async () => {
-    const res = await post('/api/session', { caseId: 'case_001', characterId: 's_001', mode: 'interrogation', sdp: 'nope' }, { 'X-Noir-Key': 'letmein' });
+    const res = await post('/api/session', { caseId: 'case_001', characterId: 's_001', mode: 'interrogation', sdp: 'nope' }, { 'X-Five-Liars-Key': 'letmein' });
     expect(res.status).toBe(400);
   });
 });

@@ -165,7 +165,7 @@ export class LiveSession implements Conversation {
 
   say(text: string): void {
     // Speech is the input here; only the mock transport accepts typed lines.
-    if (MOCK) window.__noirMock?.say(text);
+    if (MOCK) window.__mockEar?.say(text);
   }
 
   async close(reason?: string): Promise<void> {

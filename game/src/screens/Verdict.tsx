@@ -18,7 +18,8 @@ const BEAT_MS = 2200;
 export function Verdict({ caseId }: { caseId: string }) {
   const c = caseById(caseId)!;
   const go = useStore((s) => s.go);
-  const back = useStore((s) => s.back);
+  const replace = useStore((s) => s.replace);
+  const up = useStore((s) => s.up);
   const resetCase = useStore((s) => s.resetCase);
   const patchCase = useStore((s) => s.patchCase);
   const state = useStore((s) => s.cases[caseId]);
@@ -48,7 +49,7 @@ export function Verdict({ caseId }: { caseId: string }) {
       <main className="desk verdict">
         <div className="sheet warrant">
           <p className="typed">This case is still open.</p>
-          <button className="btn btn-ink" onClick={() => go({ name: 'board', caseId })}>Go to the case file</button>
+          <button className="btn btn-ink" onClick={() => replace({ name: 'board', caseId })}>Go to the case file</button>
         </div>
       </main>
     );
@@ -117,8 +118,9 @@ export function Verdict({ caseId }: { caseId: string }) {
   return (
     <main className="desk verdict">
       <nav className="topbar">
-        <button className="btn btn-quiet" onClick={() => back({ name: 'files' })}><Icon name="back" />Case files</button>
-        <button className="btn btn-quiet" onClick={() => { resetCase(caseId); go({ name: c.opening ? 'open' : 'brief', caseId }); }}>Start this case over</button>
+        <button className="btn btn-quiet" onClick={() => up({ name: 'files' })}><Icon name="back" />Case files</button>
+        {/* The verdict and the case file sit side by side under the case files: each opens in the other's place. */}
+        <button className="btn btn-quiet" onClick={() => replace({ name: 'board', caseId })}><Icon name="folder" />Case file</button>
         <Corner />
       </nav>
 
@@ -184,6 +186,11 @@ export function Verdict({ caseId }: { caseId: string }) {
               })}
             </ul>
           </section>
+
+          <footer className="verdict-foot">
+            <button className="btn btn-ink" onClick={() => replace({ name: 'board', caseId })}><Icon name="folder" />Open the case file</button>
+            <button className="link" onClick={() => { resetCase(caseId); replace({ name: c.opening ? 'open' : 'brief', caseId }); }}>Start this case over</button>
+          </footer>
         </div>
       </div>
     </main>

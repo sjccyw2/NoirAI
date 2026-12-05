@@ -49,6 +49,12 @@
       "width": 1600,
       "transparent": false,
       "prompt": "Photorealistic studio portrait photograph with warm, slightly desaturated colour grading: a likeable detective in his early forties with a friendly open face, bright amused eyes with laugh lines, a warm genuine smile, tousled dark hair with a little grey at the temples and a neat short beard. He wears a well-loved tan trench coat over a soft knitted waistcoat, a loosened tie and a brown fedora tipped back on his head, and holds a mug of coffee as if about to offer you one. He looks straight into the camera, relaxed and approachable, the colleague everyone is glad to see. Plain warm studio backdrop, soft flattering light, shallow depth of field. Head and shoulders, centred in a landscape frame with space around him. No text, no lettering."
+    },
+    "wordmark": {
+      "size": "1536x1024",
+      "width": 960,
+      "transparent": true,
+      "prompt": "A bold game logotype in very heavy, condensed grotesque capitals, warm cream white with a subtle worn letterpress texture. Stacked on two lines, FIVE above LIARS, tightly set, both lines the same width. Exactly one letter, the A in LIARS, is printed in deep oxblood red instead of cream; every other letter is cream. The image contains ONLY the lettering, centred, on a fully transparent background: no scene, no objects, no frame, no border, no background texture, no tagline, no other text, letters, numbers, signatures or logos. The lettering must read exactly \"FIVE LIARS\", two words, spelled F-I-V-E L-I-A-R-S, large, filling most of the width, and perfectly legible."
     }
   },
   "partner": {

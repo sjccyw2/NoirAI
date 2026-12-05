@@ -1,7 +1,7 @@
 {
-  "name": "Noir AI",
-  "short_name": "Noir AI",
-  "description": "A voice-first detective game. Question five suspects out loud and find the killer.",
+  "name": "Five Liars",
+  "short_name": "Five Liars",
+  "description": "Question the suspects. Find the truth. A voice-first detective game.",
   "start_url": ".",
   "scope": ".",
   "display": "fullscreen",

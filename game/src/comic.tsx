@@ -29,6 +29,8 @@ export interface ComicProps {
   doneLabel: string;
   /** The player finished or skipped the comic. */
   onDone: () => void;
+  /** A way out without going on: where the comic was opened from. Names the place, "Case files". */
+  exit?: { label: string; go: () => void };
 }
 
 // ---- Pace ----
@@ -426,7 +428,7 @@ class Player {
     this.connected = this.voiced = this.readOut = false;
     this.pace = 'wait';
     // The mock narrator is not given the script by a server; it is left where he can find it.
-    if (MOCK) window.__noirMockScript = panels.map((p) => p.say).join(' ');
+    if (MOCK) window.__mockScript = panels.map((p) => p.say).join(' ');
     const mine = () => !this.dead && take === this.take && this.session === live;
     const live: LiveSession = new LiveSession(
       { caseId, characterId: 'narrator', mode: 'narration', script },
@@ -666,7 +668,7 @@ function Shot(props: { panel: ComicPanel; index: number; ms: number; suspects: P
   );
 }
 
-export function Comic({ caseId, panels, audio, script, doneLabel, onDone }: ComicProps) {
+export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit }: ComicProps) {
   const sound = useStore((s) => s.sound);
   const setSound = useStore((s) => s.setSound);
   const suspects = useMemo(() => caseById(caseId)?.suspects ?? [], [caseId]);
@@ -709,6 +711,12 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone }: Comi
     left.current = true;
     player.current?.destroy();
     done.current();
+  };
+  const goBack = () => {
+    if (left.current) return;
+    left.current = true;
+    player.current?.destroy();
+    exit?.go();
   };
 
   // Dissolve: the new picture fades in over the old one, which is then taken away.
@@ -833,6 +841,12 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone }: Comi
           ))}
         </ol>
         <div className="comic-controls">
+          {exit && (
+            <button className="comic-chip comic-exit" aria-label={`Back to the ${exit.label.toLowerCase()}`} onClick={goBack}>
+              <Icon name="back" />
+              <span>{exit.label}</span>
+            </button>
+          )}
           <button className="comic-chip" aria-label={still.paused ? 'Play' : 'Pause'} onClick={() => player.current?.togglePause()}>
             <Icon name={still.paused ? 'play' : 'pause'} filled />
           </button>

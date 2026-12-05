@@ -1,6 +1,10 @@
-# Noir AI
+# Five Liars
+
+*Question the suspects. Find the truth.*
 
 A voice-first detective game. You sit across from five suspects and question them out loud; they answer in their own voices and lie until you give them a reason not to. Thirteen cases, each a hand-authored logic puzzle with one killer.
+
+The game was first called Noir AI. Three things still carry that name, because renaming them changes an address and has to be done by the owner in GitHub or Cloudflare, not in the code: the repository (`NoirAI`, and so the game's address), the Cloudflare Worker (`noirai`, and so the server's address), and the folder holding the original Gemini version. Progress saved under the old name is carried over the first time the renamed game is opened (`game/src/legacy.ts`).
 
 ## How it works
 

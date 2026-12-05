@@ -41,7 +41,7 @@ const conversations: Record<string, Turn[]> = {
 };
 
 const res = await worker.fetch(
-  new Request('https://noir.test/api/statements', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ caseId: 'case_001', conversations }) }),
+  new Request('https://fiveliars.test/api/statements', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ caseId: 'case_001', conversations }) }),
   env,
 );
 const out = (await res.json()) as StatementsResponse & { error?: string };

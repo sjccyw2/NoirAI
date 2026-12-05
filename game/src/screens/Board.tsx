@@ -11,7 +11,8 @@ const PRESSURE = ['Questioned', 'Uneasy', 'Rattled', 'Broken'];
 export function Board({ caseId }: { caseId: string }) {
   const c = caseById(caseId)!;
   const go = useStore((s) => s.go);
-  const back = useStore((s) => s.back);
+  const replace = useStore((s) => s.replace);
+  const up = useStore((s) => s.up);
   const state = useStore((s) => s.cases[caseId]) ?? useStore.getState().caseState(caseId);
   const patchCase = useStore((s) => s.patchCase);
   const unpin = useStore((s) => s.unpin);
@@ -62,18 +63,26 @@ export function Board({ caseId }: { caseId: string }) {
   const nameOf = (id: string) => c.suspects.find((s) => s.id === id)?.name ?? '';
   const kept = c.suspects.filter((s) => state.revealed[s.id]).length + state.pins.length;
   const found = new Set(state.found ?? []);
+  // A closed case keeps its file: the gathering is over, and its place is taken by the way to the verdict.
+  const closed = Boolean(state.result);
+  // The verdict sits beside the case file, not under it: it opens in the file's place, so its way back is still the case files.
+  const toVerdict = () => replace({ name: 'verdict', caseId });
 
   return (
     <main className="desk board">
       <nav className="topbar">
-        <button className="btn btn-quiet" onClick={() => back({ name: 'files' })}><Icon name="back" />Case files</button>
+        <button className="btn btn-quiet" onClick={() => up({ name: 'files' })}><Icon name="back" />Case files</button>
         <div className="topbar-actions">
           <button className="btn btn-quiet" onClick={() => setReading(true)}><Icon name="file" />Case briefing</button>
           <button className="btn btn-partner" onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
             <img src={asset(partnerPortrait(caseId))} alt="" />
             Ask {PARTNER_FIRST}
           </button>
-          <button className="btn btn-stamp" onClick={() => setGathering(true)}>Gather the suspects</button>
+          {closed ? (
+            <button className="btn btn-stamp" onClick={toVerdict}>See the verdict</button>
+          ) : (
+            <button className="btn btn-stamp" onClick={() => setGathering(true)}>Gather the suspects</button>
+          )}
         </div>
         <Corner />
       </nav>
@@ -86,8 +95,23 @@ export function Board({ caseId }: { caseId: string }) {
               <h1 className="folder-title">{c.title}</h1>
               <p className="typed">{c.era}</p>
             </div>
-            <p className="stamp stamp-ink">Homicide</p>
+            <p className="stamp stamp-ink">{closed ? 'Closed' : 'Homicide'}</p>
           </header>
+
+          {/* Everything already seen can be gone back over, as often as the player likes. */}
+          <nav className="revisit" aria-label="Go back over">
+            <span className="typed-label">Go back over</span>
+            {c.opening && (
+              <button className="revisit-item" onClick={() => go({ name: 'open', caseId })}><Icon name="play" filled />The opening</button>
+            )}
+            {c.scene && (
+              <button className="revisit-item" onClick={() => go({ name: 'scene', caseId })}><Icon name="zoom" />The scene</button>
+            )}
+            <button className="revisit-item" onClick={() => setReading(true)}><Icon name="file" />The briefing</button>
+            {closed && (
+              <button className="revisit-item" onClick={toVerdict}><Icon name="accuse" />The verdict</button>
+            )}
+          </nav>
 
           <div className="folder-grid">
             <section className="scene" aria-label="The scene">
@@ -238,7 +262,11 @@ export function Board({ caseId }: { caseId: string }) {
         <Key label={PARTNER_FIRST} title={`Ask ${PARTNER_FIRST}`} onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
           <img src={asset(partnerPortrait(caseId))} alt="" />
         </Key>
-        <Key icon="accuse" label="Gather" title="Gather the suspects" tone="oxblood" onClick={() => setGathering(true)} />
+        {closed ? (
+          <Key icon="accuse" label="Verdict" title="See the verdict" tone="oxblood" onClick={toVerdict} />
+        ) : (
+          <Key icon="accuse" label="Gather" title="Gather the suspects" tone="oxblood" onClick={() => setGathering(true)} />
+        )}
       </div>
 
       {reading && (

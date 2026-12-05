@@ -30,7 +30,7 @@ type Naming = string | null | undefined;
 
 export function Gathering({ caseId }: { caseId: string }) {
   const c = caseById(caseId)!;
-  const back = useStore((s) => s.back);
+  const up = useStore((s) => s.up);
   const replace = useStore((s) => s.replace);
   const patchCase = useStore((s) => s.patchCase);
   const input = useStore((s) => s.input);
@@ -202,7 +202,7 @@ export function Gathering({ caseId }: { caseId: string }) {
     [direct, name, turnTo],
   );
 
-  const leave = useCallback(() => back({ name: 'board', caseId }), [back, caseId]);
+  const leave = useCallback(() => up({ name: 'board', caseId }), [up, caseId]);
 
   /** Something the detective said, start to finish. */
   const hear = useCallback(

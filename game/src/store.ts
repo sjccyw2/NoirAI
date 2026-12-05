@@ -1,5 +1,6 @@
 // Game state. Everything the player has done lives in the browser's local
 // storage; the server keeps nothing.
+import './legacy'; // carries progress saved under the game's old name over, before anything reads it
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import type { AccuseResponse, Conflict, GatherState, Statement } from './shared';
@@ -96,6 +97,43 @@ export function viewOf(hash: string, isCase: (id: string) => boolean): View {
   return { name: 'board', caseId };
 }
 
+/**
+ * The map of the game. Every screen belongs to exactly one other, and its back
+ * button goes there:
+ *
+ *   title
+ *   └ case files
+ *      └ case file ─ opening, scene walk, briefing, a suspect's room, Conan, the gathering
+ *      └ verdict ─ the killer's confession
+ *
+ * A closed case opens on its verdict, and the verdict and the case file each
+ * have a door to the other, so everything in a case can be gone back over.
+ */
+export function parentOf(view: View): View {
+  switch (view.name) {
+    case 'home':
+    case 'files':
+      return { name: 'home' };
+    case 'board':
+    case 'verdict':
+      return { name: 'files' };
+    case 'room':
+      return view.mode === 'confession' ? { name: 'verdict', caseId: view.caseId } : { name: 'board', caseId: view.caseId };
+    default:
+      return { name: 'board', caseId: view.caseId };
+  }
+}
+
+/** What the browser's history entry for a screen carries. */
+interface Mark {
+  depth?: number;
+  /** The address of the screen this one was entered from. */
+  prev?: string;
+}
+const mark = (): Mark => (history.state as Mark | null) ?? {};
+/** Set while `up` steps back through the browser's history, until the browser reports where it landed. */
+let leavingFor: View | null = null;
+
 const emptyCase = (): CaseState => ({ briefed: false, log: {}, revealed: {}, pressure: {}, pins: [] });
 
 let counter = 0;
@@ -117,12 +155,16 @@ interface Store {
   setSound: (sound: boolean) => void;
   handoff: Handoff | null;
   setHandoff: (handoff: Handoff | null) => void;
-  /** Go to a screen, adding it to the browser history. */
+  /** Go into a screen from the one that leads to it (case files to a case, a case file to a room). */
   go: (view: View) => void;
-  /** Go to a screen in place of the current one, so Back does not return to a scene that is over. */
+  /** Move on to the next screen in place of this one, so nothing leads back to a scene that is over. */
   replace: (view: View) => void;
-  /** Leave the current screen: browser Back if we came from inside the game, otherwise go to `fallback`. */
-  back: (fallback: View) => void;
+  /**
+   * Leave a screen for the one it belongs to. Every screen has one such place
+   * (see `parentOf`), and its back button always goes there, however the
+   * player arrived.
+   */
+  up: (parent: View) => void;
   /** Called when the browser moves through history. */
   sync: (view: View) => void;
   caseState: (caseId: string) => CaseState;
@@ -145,22 +187,35 @@ export const useStore = create<Store>()(
       handoff: null,
       setHandoff: (handoff) => set({ handoff }),
       go: (view) => {
-        const depth = ((history.state as { depth?: number } | null)?.depth ?? 0) + 1;
-        history.pushState({ depth }, '', pathOf(view));
+        // Each entry remembers the screen it was entered from, so `up` can tell whether stepping back lands on the parent.
+        history.pushState({ depth: (mark().depth ?? 0) + 1, prev: pathOf(get().view) }, '', pathOf(view));
         set({ view });
       },
       replace: (view) => {
         history.replaceState(history.state, '', pathOf(view));
         set({ view });
       },
-      back: (fallback) => {
-        if (((history.state as { depth?: number } | null)?.depth ?? 0) > 0) history.back();
-        else {
-          history.replaceState({ depth: 0 }, '', pathOf(fallback));
-          set({ view: fallback });
+      up: (parent) => {
+        if ((mark().depth ?? 0) > 0 && mark().prev === pathOf(parent)) {
+          // The parent is the screen we came in from: step back to it, so the browser's history stays in step.
+          leavingFor = parent;
+          history.back();
+        } else {
+          // We came by another road (a link, a reload, a scene that led on to this one): the parent takes this screen's place.
+          history.replaceState(history.state, '', pathOf(parent));
+          set({ view: parent });
         }
       },
-      sync: (view) => set({ view }),
+      sync: (view) => {
+        const meant = leavingFor;
+        leavingFor = null;
+        // Stepping back for `up` must land on the parent; if the history held something else there, put the parent in its place.
+        if (meant && pathOf(view) !== pathOf(meant)) {
+          history.replaceState(history.state, '', pathOf(meant));
+          view = meant;
+        }
+        set({ view });
+      },
       caseState: (caseId) => get().cases[caseId] ?? emptyCase(),
       patchCase: (caseId, patch) =>
         set((s) => ({ cases: { ...s.cases, [caseId]: patch(s.cases[caseId] ?? emptyCase()) } })),
@@ -178,6 +233,6 @@ export const useStore = create<Store>()(
       unpin: (caseId, pinId) => get().patchCase(caseId, (c) => ({ ...c, pins: c.pins.filter((p) => p.id !== pinId) })),
       resetCase: (caseId) => set((s) => ({ cases: { ...s.cases, [caseId]: emptyCase() } })),
     }),
-    { name: 'noir-ai-v2', partialize: (s) => ({ cases: s.cases, input: s.input, sound: s.sound }) },
+    { name: 'five-liars', partialize: (s) => ({ cases: s.cases, input: s.input, sound: s.sound }) },
   ),
 );
