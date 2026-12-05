@@ -73,7 +73,8 @@ export function charge(caseId: string, what: string, size: string, quality: stri
     ? (imageIn * PRICE.imageIn + textIn * PRICE.textIn + out * PRICE.imageOut) / 1e6
     : (guessOut(size, quality) * PRICE.imageOut + references * 1500 * PRICE.imageIn + 600 * PRICE.textIn) / 1e6;
   const entry: Entry = { at: new Date().toISOString(), caseId, what, size, quality, usd: Math.round(usd * 10000) / 10000, reported };
-  appendFileSync(ledgerFile, `${JSON.stringify(entry)}\n`);
+  // The API's own figures are kept beside the price, so the sum can be checked against the bill.
+  appendFileSync(ledgerFile, `${JSON.stringify({ ...entry, usage: usage ?? null })}\n`);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
