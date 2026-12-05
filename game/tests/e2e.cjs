@@ -106,7 +106,8 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await shot('2a-zoom');
     await page.keyboard.press('Escape');
     await page.getByRole('dialog').waitFor({ state: 'detached' });
-    await page.getByRole('button', { name: 'Open the case file' }).first().click();
+    // Read again once the case is open, the briefing belongs to the case file and says so.
+    await page.getByRole('button', { name: 'Back to the case file' }).first().click();
 
     await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
     assert.equal(await page.locator('.mugshot').count(), 5, 'five suspects in the file');

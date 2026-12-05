@@ -175,19 +175,24 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       assert.equal(hash(), '#/case/case_001/scene', 'the comic leads to the scene');
       assert.equal((await stored()).cases.case_001.briefed, true, 'the case is open from then on');
 
-      // Skip goes to the same place; and leaving by the browser's Back hangs up on the narrator.
+      // The comic is over: the scene took its place, so the browser's Back goes to the case files, not into the comic again.
       await page.goBack();
+      await page.waitForFunction(() => location.hash === '#/files');
+      // It can be watched again from the case file. Leaving by the browser's Back hangs up on the narrator.
+      await page.getByRole('button', { name: /The Midnight Whistle/ }).click();
+      await page.getByRole('button', { name: 'The opening' }).click();
       await comic().waitFor();
       await atPace('live');
       await page.goBack();
       await comic().waitFor({ state: 'detached' });
       await page.waitForFunction(() => !window.__mockReaders);
-      assert.equal(hash(), '#/files');
+      assert.equal(hash(), '#/case/case_001', 'Back from the comic, watched again, is the case file');
+      // Watched again, Skip goes back to the case file it was opened from.
       await page.goForward();
       await comic().waitFor();
       await page.getByRole('button', { name: 'Skip' }).click();
       await comic().waitFor({ state: 'detached' });
-      assert.equal(hash(), '#/case/case_001/scene', 'Skip leads to the scene');
+      assert.equal(hash(), '#/case/case_001', 'Skip, the second time, leads back to the case file');
       await context.close();
     }
 

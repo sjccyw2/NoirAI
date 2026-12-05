@@ -469,7 +469,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
       // Leaving early is allowed, with no questions asked, and the scene is as it was left on coming back.
       await tap(page.getByRole('button', { name: 'Open the case file' }));
       await page.waitForFunction((id) => location.hash === `#/case/${id}`, CASE);
-      await page.goBack();
+      await tap(page.getByRole('button', { name: 'The scene', exact: true }));
       await page.locator('.walk.is-ready').waitFor();
       await count(3);
       assert.equal(await page.locator('.mark.is-found').count(), 3, 'the tags are still on what was found');

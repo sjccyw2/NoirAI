@@ -33,8 +33,8 @@ export function Room({ caseId, characterId, mode }: Props) {
   const role = isPartner ? PARTNER_ROLE : suspect!.role;
   const backdrop = asset(isPartner ? partnerPortrait(caseId) : suspect!.portrait);
 
-  const go = useStore((s) => s.go);
-  const back = useStore((s) => s.back);
+  const replace = useStore((s) => s.replace);
+  const up = useStore((s) => s.up);
   const addLine = useStore((s) => s.addLine);
   const pin = useStore((s) => s.pin);
   const patchCase = useStore((s) => s.patchCase);
@@ -98,17 +98,18 @@ export function Room({ caseId, characterId, mode }: Props) {
       switch (action) {
         case 'question':
           if (!suspectId || suspectId === characterId) return false;
-          soon(() => go({ name: 'room', caseId, characterId: suspectId, mode: 'interrogation' }));
+          // One room gives way to the next, so leaving the new one still leads to the case file.
+          soon(() => replace({ name: 'room', caseId, characterId: suspectId, mode: 'interrogation' }));
           return true;
         case 'partner':
           useStore.getState().setHandoff({ text: said });
-          soon(() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' }));
+          soon(() => replace({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' }));
           return true;
         case 'file':
-          soon(() => go({ name: 'board', caseId }));
+          soon(() => up({ name: 'board', caseId }));
           return true;
         case 'briefing':
-          soon(() => go({ name: 'brief', caseId }));
+          soon(() => replace({ name: 'brief', caseId }));
           return true;
         case 'pin': {
           const last = [...(useStore.getState().caseState(caseId).log[characterId] ?? [])].reverse().find((l) => l.role === 'assistant');
@@ -121,13 +122,13 @@ export function Room({ caseId, characterId, mode }: Props) {
         case 'gather':
         case 'accuse':
           // The killer is named in front of everyone: Conan fetches them all into one room.
-          soon(() => go({ name: 'gathering', caseId }));
+          soon(() => replace({ name: 'gathering', caseId }));
           return true;
         default:
           return false;
       }
     },
-    [caseId, characterId, go, isPartner, name, pin],
+    [caseId, characterId, replace, up, isPartner, name, pin],
   );
 
   /** Works out whether something the detective said was a command, and carries it out. */
@@ -266,7 +267,7 @@ export function Room({ caseId, characterId, mode }: Props) {
   };
 
   const leaveTo = mode === 'confession' ? ({ name: 'verdict', caseId } as const) : ({ name: 'board', caseId } as const);
-  const leave = () => back(leaveTo);
+  const leave = () => up(leaveTo);
   const leaveLabel = mode === 'confession' ? 'Back to the verdict' : 'Back to the case file';
   const clock = `${String(Math.floor(elapsed / 60)).padStart(2, '0')}:${String(elapsed % 60).padStart(2, '0')}`;
   const ended = status === 'closed' || status === 'error';
