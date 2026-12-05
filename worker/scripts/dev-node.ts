@@ -31,4 +31,4 @@ createServer(async (req, res) => {
   const response = await worker.fetch(request, env);
   res.writeHead(response.status, Object.fromEntries(response.headers));
   res.end(Buffer.from(await response.arrayBuffer()));
-}).listen(port, () => console.log(`Noir worker (node) on http://localhost:${port}`));
+}).listen(port, () => console.log(`Five Liars worker (node) on http://localhost:${port}`));

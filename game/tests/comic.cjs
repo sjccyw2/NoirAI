@@ -49,7 +49,7 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       await context.addInitScript((json) => {
         if (sessionStorage.getItem('seeded')) return;
         sessionStorage.setItem('seeded', '1');
-        localStorage.setItem('noir-ai-v2', json);
+        localStorage.setItem('five-liars', json);
       }, JSON.stringify({ state: { cases: {}, input: 'voice', sound: true, ...saved }, version: 0 }));
     }
     page = await context.newPage();
@@ -68,7 +68,7 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
   const tapBack = () => page.mouse.click(page.viewportSize().width * 0.12, page.viewportSize().height * 0.45);
   const dealt = () => page.locator('.comic-shot-lineup').last().locator('.comic-place.is-shown');
   const pips = () => page.locator('.comic-pips span').evaluateAll((els) => els.map((el) => new DOMMatrix(getComputedStyle(el).transform).a));
-  const stored = () => page.evaluate(() => JSON.parse(localStorage.getItem('noir-ai-v2')).state);
+  const stored = () => page.evaluate(() => JSON.parse(localStorage.getItem('five-liars')).state);
   const hash = () => new URL(page.url()).hash;
 
   try {
@@ -107,7 +107,7 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
 
       // The narrator reads, and the pictures follow him.
       await atPace('live');
-      assert.ok(await page.evaluate(() => Boolean(window.__noirMockReaders)), 'a narrator session is open');
+      assert.ok(await page.evaluate(() => Boolean(window.__mockReaders)), 'a narrator session is open');
       await shot('1-panel');
       await atPanel(2);
       assert.equal(await pace(), 'live', 'the second panel came up by following the narrator');
@@ -136,7 +136,7 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       await tapNext();
       await atPanel(LINEUP + 1, 2000);
       await atPace('timer', 2000);
-      await page.waitForFunction(() => !window.__noirMockReaders);
+      await page.waitForFunction(() => !window.__mockReaders);
       await tapBack();
       await atPanel(LINEUP, 2000);
       // The keyboard does the same.
@@ -181,7 +181,7 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       await atPace('live');
       await page.goBack();
       await comic().waitFor({ state: 'detached' });
-      await page.waitForFunction(() => !window.__noirMockReaders);
+      await page.waitForFunction(() => !window.__mockReaders);
       assert.equal(hash(), '#/files');
       await page.goForward();
       await comic().waitFor();
@@ -202,7 +202,7 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       const began = Date.now();
       assert.equal(await pace(), 'timer', 'in quiet mode the comic runs on a timer from the start');
       await page.waitForTimeout(1500);
-      assert.equal(await page.evaluate(() => Boolean(window.__noirMockReaders)), false, 'no narrator session is opened in quiet mode');
+      assert.equal(await page.evaluate(() => Boolean(window.__mockReaders)), false, 'no narrator session is opened in quiet mode');
       assert.equal(await panel(), 1);
       assert.equal((await page.locator('.comic-say').innerText()).replace(/\s+/g, ' ').trim(), PANELS[0].say, 'the subtitle carries the story');
       await atPanel(2, 14000);
@@ -217,7 +217,7 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       await atPace('live');
       await page.getByRole('button', { name: 'Turn sound off' }).click();
       await atPace('timer', 2000);
-      await page.waitForFunction(() => !window.__noirMockReaders);
+      await page.waitForFunction(() => !window.__mockReaders);
       await context.close();
     }
 
@@ -305,7 +305,7 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       await page.getByRole('button', { name: 'Skip' }).click();
       await page.getByRole('heading', { name: 'Your case in front of the room' }).waitFor();
       assert.equal(await comic().count(), 0);
-      await page.waitForFunction(() => !window.__noirMockReaders);
+      await page.waitForFunction(() => !window.__mockReaders);
       await context.close();
     }
 

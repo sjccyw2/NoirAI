@@ -13,6 +13,7 @@ import { caseById } from './cases';
 import { installKeys } from './keys';
 import { ambience, bedFor, installSound, play, setSoundEnabled } from './sound';
 import { useStore, viewOf } from './store';
+import { Wordmark } from './ui';
 
 type Gate = 'checking' | 'open' | 'locked' | 'unconfigured' | 'unreachable';
 
@@ -94,7 +95,7 @@ export function App() {
   if (gate !== 'open') {
     return (
       <main className="gate">
-        <h1 className="wordmark">Noir AI</h1>
+        <Wordmark />
         {gate === 'locked' && (
           <form onSubmit={unlock} className="gate-form">
             <label htmlFor="code">Enter the access code to open the case files.</label>

@@ -42,7 +42,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
     await page.locator('.walk.is-ready').waitFor();
     return { context, page, errors };
   }
-  const store = (page) => page.evaluate((id) => JSON.parse(localStorage.getItem('noir-ai-v2')).state.cases[id] ?? {}, CASE);
+  const store = (page) => page.evaluate((id) => JSON.parse(localStorage.getItem('five-liars')).state.cases[id] ?? {}, CASE);
   const view = (page) => page.evaluate(() => window.__pano.view());
   /** Waits for the camera to come to rest. */
   const settle = (page) =>
@@ -452,7 +452,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
       await tap(page.getByRole('button', { name: 'Type instead' }));
       await page.getByLabel('Ask Conan').fill('Any tea?');
       await page.keyboard.press('Enter');
-      await page.waitForFunction((id) => JSON.parse(localStorage.getItem('noir-ai-v2')).state.cases[id].sceneLog.at(-1).role === 'assistant', CASE);
+      await page.waitForFunction((id) => JSON.parse(localStorage.getItem('five-liars')).state.cases[id].sceneLog.at(-1).role === 'assistant', CASE);
       assert.equal((await page.locator('.walk-line').innerText()).trim(), 'Nothing there that helps us, boss.', 'his answer is his caption');
       await count(2);
       state = await store(page);
