@@ -17,6 +17,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { CASES } from '../../worker/src/cases';
+import { allow, charge } from './ledger';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, '../..');
@@ -51,6 +52,7 @@ const png = (r: Raw) => sharp(r.data, { raw: { width: r.width, height: r.height,
 
 /** One image from the edit endpoint: the prompt, drawn from one or more reference images. */
 async function edit(prompt: string, references: Buffer[], size: string, quality: string): Promise<Buffer> {
+  allow(caseId);
   const form = new FormData();
   form.set('model', process.env.IMAGE_MODEL ?? spec.model);
   for (const [i, ref] of references.entries()) form.append('image[]', new Blob([new Uint8Array(ref)], { type: 'image/png' }), `ref${i}.png`);
@@ -65,6 +67,7 @@ async function edit(prompt: string, references: Buffer[], size: string, quality:
   });
   const data: any = await res.json().catch(() => ({}));
   if (!res.ok || !data?.data?.[0]?.b64_json) throw new Error(data?.error?.message ?? String(res.status));
+  charge(caseId, size === spec.panorama.size ? 'panorama' : 'scene picture', size, quality, data.usage, references.length);
   return Buffer.from(data.data[0].b64_json, 'base64');
 }
 

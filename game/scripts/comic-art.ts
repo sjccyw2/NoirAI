@@ -16,6 +16,7 @@ import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { basename, dirname, extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { allow, charge } from './ledger';
 
 type Panel = { out: string; refs?: string[]; prompt: string };
 type Spec = {
@@ -29,7 +30,8 @@ type Spec = {
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, '../..');
-const spec = JSON.parse(readFileSync(resolve(here, `../art/${process.env.COMIC ?? 'case_001'}.comic.json`), 'utf8')) as Spec;
+const caseId = process.env.COMIC ?? 'case_001';
+const spec = JSON.parse(readFileSync(resolve(here, `../art/${caseId}.comic.json`), 'utf8')) as Spec;
 const model = process.env.IMAGE_MODEL ?? spec.model;
 const quality = process.env.IMAGE_QUALITY ?? spec.quality;
 const draftDir = process.env.COMIC_OUT;
@@ -57,6 +59,7 @@ const mime = (file: string) => (({ '.png': 'image/png', '.webp': 'image/webp' })
 async function request(name: string): Promise<Buffer> {
   const panel = spec.panels[name];
   const refs = panel.refs ?? [];
+  allow(caseId);
   let res: Response;
   if (refs.length) {
     // With reference pictures: the edit endpoint, which keeps faces and rooms.
@@ -85,6 +88,7 @@ async function request(name: string): Promise<Buffer> {
     error.retry = res.status === 429 || res.status >= 500;
     throw error;
   }
+  charge(caseId, name, spec.size, quality, data.usage, refs.length);
   return Buffer.from(data.data[0].b64_json, 'base64');
 }
 

@@ -105,4 +105,16 @@ npx tsx scripts/check-case.ts case_00N
 
 This checks the text and the files for one case: lengths, picture sizes, hotspot positions, the unguessable file names, and that no solution text has reached the opening or the scene. It needs no key and reads only that case.
 
+## What it costs
+
+Each image is paid for: about $0.20 for a comic picture, about $0.13 for a close-up and about $1 for a panorama at high quality. A case's finished art is about $3.50; retakes usually double or triple that.
+
+The art scripts record every image they make in `game/.art-ledger.jsonl` (not committed), priced from the token counts the API reports. `npx tsx scripts/ledger.ts` prints the total by case. To hold a run to a budget, write `game/.art-budget.json`:
+
+```
+{ "total": 112, "perCase": 8, "cases": { "case_002": 11 } }
+```
+
+Once the total, or a case's share, has been spent, the scripts refuse to make another image.
+
 The scripts reach OpenAI through `fetch`. Behind an HTTPS proxy, set `NODE_USE_ENV_PROXY=1`.

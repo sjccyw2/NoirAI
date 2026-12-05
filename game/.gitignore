@@ -2,3 +2,5 @@ node_modules/
 dist/
 public/cases/
 src/generated/
+.art-ledger.jsonl
+.art-budget.json
