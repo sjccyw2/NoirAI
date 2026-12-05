@@ -72,10 +72,10 @@ const white = () => Math.random() * 2 - 1;
 function render(c: AudioContext, bed: Bed): AudioBuffer {
   const rate = c.sampleRate;
   switch (bed) {
-    // Rain against a window: a steady hiss, a low wash from the street, and single drops on the glass.
+    // Rain against a window: a soft patter, a low wash from the street, and single drops on the glass.
     case 'rain': {
-      const hissHp = highpass(1400, rate);
-      const hissLp = lowpass(7000, rate);
+      const hissHp = highpass(600, rate);
+      const hissLp = lowpass(2600, rate);
       const washLp = lowpass(260, rate);
       const dropHp = highpass(2200, rate);
       let drop = 0;
@@ -83,7 +83,7 @@ function render(c: AudioContext, bed: Bed): AudioBuffer {
         if (Math.random() < 22 / rate) drop = 0.5 + Math.random() * 0.5;
         drop *= 0.9975;
         const gust = 0.8 + 0.2 * Math.sin((2 * Math.PI * i) / (rate * LOOP));
-        return gust * (0.2 * hissLp(hissHp(white())) + 0.9 * washLp(white())) + 0.22 * drop * dropHp(white());
+        return gust * (0.26 * hissLp(hissHp(white())) + 0.9 * washLp(white())) + 0.16 * drop * dropHp(white());
       });
     }
     // Wind: noise through a band that wanders, rising and falling.
@@ -128,13 +128,55 @@ function render(c: AudioContext, bed: Bed): AudioBuffer {
         return 0.5 * air(white()) + 0.05 * chirp(4300, 1.0, 0) + 0.035 * chirp(3900, 1.4, 0.5);
       });
     }
-    // The interrogation room: the hiss of a tape that is running.
+    // The interrogation room: the close air of a small room with a tape running, and only a trace of the tape's hiss.
     case 'tape': {
       const hp = highpass(3000, rate);
+      const airHp = highpass(200, rate);
+      const airLp = lowpass(1100, rate);
       const rumble = lowpass(90, rate);
-      return loop(c, (i) => 0.16 * hp(white()) + 0.6 * rumble(white()) * (0.8 + 0.2 * Math.sin((2 * Math.PI * 4 * i) / (rate * LOOP))));
+      return loop(c, (i) => 0.3 * airLp(airHp(white())) + 0.02 * hp(white()) + 0.6 * rumble(white()) * (0.8 + 0.2 * Math.sin((2 * Math.PI * 4 * i) / (rate * LOOP))));
     }
   }
+}
+
+// ---- how the room tone breathes ----------------------------------------------
+
+// A bed is a short loop, and a loop at one level is a constant hiss. So every bed
+// passes through a filter that keeps it soft and a gain that rises and falls, both
+// moved by three slow tides whose lengths never line up: the sound comes forward,
+// recedes almost to nothing, and does not repeat in any way the ear can follow.
+const TIDES: [seconds: number, share: number][] = [
+  [13, 0.55],
+  [21, 0.3],
+  [34, 0.15],
+];
+const SWELL_MID = 0.62; // the swell moves between about 0.3 and 0.95 of the level a screen asks for
+const SWELL_DEPTH = 0.33;
+const TONE_HZ = 1500; // the filter opens to about 2.7 kHz at the top of a swell and closes to about 850 Hz at the bottom
+const TONE_CENTS = 1000;
+
+/** What every bed passes through after its own level. Built on whichever context is rendering, so it can be measured offline. */
+function bedChain(c: BaseAudioContext): { input: GainNode; output: AudioNode } {
+  const input = c.createGain();
+  const tone = c.createBiquadFilter();
+  tone.type = 'lowpass';
+  tone.frequency.value = TONE_HZ;
+  tone.Q.value = 0.5;
+  const swell = c.createGain();
+  swell.gain.value = SWELL_MID;
+  for (const [seconds, share] of TIDES) {
+    const tide = c.createOscillator();
+    tide.frequency.value = 1 / seconds;
+    const toSwell = c.createGain();
+    toSwell.gain.value = SWELL_DEPTH * share;
+    const toTone = c.createGain();
+    toTone.gain.value = TONE_CENTS * share;
+    tide.connect(toSwell).connect(swell.gain);
+    tide.connect(toTone).connect(tone.detune);
+    tide.start();
+  }
+  input.connect(tone).connect(swell);
+  return { input, output: swell };
 }
 
 // ---- starting and stopping --------------------------------------------------
@@ -151,7 +193,9 @@ function start() {
   master.connect(limiter).connect(ctx.destination);
   bedBus = ctx.createGain();
   bedBus.gain.value = ducked ? DUCK : 1;
-  bedBus.connect(master);
+  const chain = bedChain(ctx);
+  bedBus.connect(chain.input);
+  chain.output.connect(master);
   noise = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
   const data = noise.getChannelData(0);
   for (let i = 0; i < data.length; i++) data[i] = white();
@@ -206,7 +250,7 @@ function apply() {
   played.push(`bed:${wanted.bed}`);
 }
 
-/** Sets the room tone. `level` is how present it is: about 0.3 at the desk, far less in a room where people talk. */
+/** Sets the room tone. `level` is how present it is at the top of a swell: about 0.15 at the desk, far less in a room where people talk. */
 export function ambience(bed: Bed, level = 0.5) {
   wanted = { bed, level };
   apply();
@@ -492,3 +536,54 @@ async function levels() {
   return out;
 }
 (globalThis as { __soundLevels?: typeof levels }).__soundLevels = levels;
+
+/**
+ * Renders a bed for a while, as it is heard (`shaped`) or as the bare loop, and
+ * reports how it moves: the level of each second in the band a phone speaker
+ * carries, the quietest and loudest of them, and how much of it is hiss.
+ * `await __soundBreath('rain', 0.3)` in the console.
+ */
+async function breath(bed: Bed, level: number, seconds = 68, shaped = true) {
+  const rate = 44100;
+  const offline = new OfflineAudioContext(1, rate * seconds, rate);
+  const source = offline.createBufferSource();
+  source.buffer = render(offline as unknown as AudioContext, bed);
+  source.loop = true;
+  const gain = offline.createGain();
+  gain.gain.value = level;
+  source.connect(gain);
+  if (shaped) {
+    const chain = bedChain(offline);
+    gain.connect(chain.input);
+    chain.output.connect(offline.destination);
+  } else gain.connect(offline.destination);
+  source.start();
+  const data = (await offline.startRendering()).getChannelData(0);
+  // Two poles each way: what a small speaker gives back (300 Hz to 8 kHz), and the part of that which is hiss (above 2.5 kHz).
+  const band = [highpass(300, rate), highpass(300, rate), lowpass(8000, rate), lowpass(8000, rate)];
+  const top = [highpass(2500, rate), highpass(2500, rate)];
+  const perSecond: number[] = [];
+  let heard = 0;
+  let hiss = 0;
+  let second = 0;
+  for (let i = 0; i < data.length; i++) {
+    const v = band.reduce((x, f) => f(x), data[i]);
+    const h = top.reduce((x, f) => f(x), v);
+    heard += v * v;
+    hiss += h * h;
+    second += v * v;
+    if ((i + 1) % rate === 0) {
+      perSecond.push(+(10 * Math.log10(second / rate + 1e-12)).toFixed(1));
+      second = 0;
+    }
+  }
+  const settled = perSecond.slice(2); // the filters and the fade take a moment
+  return {
+    mean: +(10 * Math.log10(heard / data.length + 1e-12)).toFixed(1),
+    quietest: Math.min(...settled),
+    loudest: Math.max(...settled),
+    hissShare: +Math.sqrt(hiss / heard).toFixed(2),
+    perSecond,
+  };
+}
+(globalThis as { __soundBreath?: typeof breath }).__soundBreath = breath;
