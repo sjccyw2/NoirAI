@@ -148,7 +148,7 @@ The tea house is on an island in the center of a lake, accessible only by a sing
       { name: 'The bridge', detail: 'The only way onto the island: a single wooden bridge, guarded by his samurai. Only four people crossed it today.' },
       { name: 'The veranda and the lake', detail: 'The tea house is open to the veranda on this side, with the lake all round the island. Nothing about them that helps yet.' },
       { name: 'The doorway', detail: 'The way in to the tea house, with the threshold just inside it. Nothing about it that helps yet.' },
-      { name: 'The paper screens, the alcove, the mats and the beams', detail: 'Plain and spare, as a tea house should be, and nothing out of place.' },
+      { name: 'The paper screens, the alcove with its cherry twig, the low bench, the mats and the beams', detail: 'Plain and spare, as a tea house should be, and nothing out of place.' },
     ],
   },
   // The ending. Never sent to the browser until an accusation has been filed.
