@@ -137,9 +137,9 @@ Thorne had just discovered something deep in the ice core samples—something th
       { name: 'The outer door and its porthole', detail: 'The exterior door of airlock four. The station log shows it was opened from the inside at four in the morning. It is sealed again now.' },
       { name: 'The storm outside', detail: 'Wind at a hundred miles an hour and sixty below zero. Nobody is leaving the station and nobody is coming.' },
       { name: 'The inner hatch', detail: 'The way back into the station. Nothing about it that helps yet.' },
-      { name: 'The suit lockers', detail: 'Cold-weather suits. Thorne went out without one.' },
+      { name: 'The suit lockers', detail: 'Cold-weather suits and helmets, hanging in their lockers. Thorne went out without one.' },
       { name: 'The work bench', detail: 'Just a bench. The two bags on it were brought here from other parts of the station.' },
-      { name: 'The hazard lamp, the wall panels, the lights and the floor grating', detail: 'Station issue, and nothing out of place.' },
+      { name: 'The red hazard lamp and warning plate, the wall panels, the pipes, the lights and the floor grating', detail: 'Station issue, and nothing out of place.' },
     ],
   },
   // The ending. Never sent to the browser until an accusation has been filed.
