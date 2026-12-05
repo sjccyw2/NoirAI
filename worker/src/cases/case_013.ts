@@ -160,11 +160,11 @@ No weapon. No blood. Just five executives with five very good reasons to keep th
     ],
     extras: [
       { name: 'The body', detail: 'Ethan Rourke, founder and chief executive, on his back on the carpet in his tipped-over chair. No wound, no blood, no weapon. Sudden cardiac arrest: a fatal arrhythmia brought on by poison. He collapsed at nine eighteen, during prep for the quarterly kickoff. He was seen sweating and irritable shortly before, and at first it was put down to stress.' },
-      { name: 'The conference table and chairs', detail: 'Where the kickoff prep was held. Apart from the things already pointed out, there are only laptops, pens and a speakerphone on it. Nothing that helps yet.' },
+      { name: 'The conference table and chairs', detail: 'Where the kickoff prep was held. Apart from the exhibits, there are only closed laptops and a speakerphone on the table. Nothing that helps yet.' },
       { name: "Ethan's notebook", detail: 'Open by his seat, next to the snack bar. Nothing in it that helps yet.' },
       { name: 'The door', detail: 'The door out to the thirty-fourth floor corridor. Nothing wrong with it.' },
       { name: 'The windows', detail: 'Floor to ceiling, thirty-four floors up, and sealed. San Francisco outside under a grey sky. Nothing about them that helps yet.' },
-      { name: 'The wood panelling, the carpet and the ceiling lights', detail: 'Expensive, and nothing out of place.' },
+      { name: 'The wood panelling, the cabinets, the picture at the far end, the carpet and the ceiling lights', detail: 'Expensive, and nothing out of place.' },
     ],
   },
   // The ending. Never sent to the browser until an accusation has been filed.

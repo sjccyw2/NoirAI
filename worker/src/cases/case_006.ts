@@ -138,7 +138,9 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
       { name: 'The curtain and the footlights', detail: 'The house curtain and the footlights. Nothing out of place.' },
       { name: 'The ropes, the pulleys and the hanging sandbags', detail: 'The stage rigging, for flying the scenery. The bags still hanging are where they belong.' },
       { name: 'The gendarme himself', detail: 'One of the police who sealed the theatre. He is minding the evidence. He saw nothing himself.' },
-      { name: 'The chair, the scenery and the stage floor', detail: 'Nothing out of place.' },
+      { name: 'The lamp, the hand mirror, the powder puff, the jewel box and the lace on the vanity table', detail: "Madame Carlotta's own things. Nothing out of place." },
+      { name: 'The chair and the shawl', detail: 'Her chair at the vanity table, with a dark shawl over the back. Nothing about them that helps yet.' },
+      { name: 'The painted night sky at the back, and the stage floor', detail: "Scenery for tonight's opera, and bare boards. Nothing out of place." },
     ],
   },
   // The ending. Never sent to the browser until an accusation has been filed.

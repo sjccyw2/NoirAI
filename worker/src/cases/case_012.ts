@@ -155,8 +155,8 @@ export const CASE_012: Scenario = {
       { name: '书房的门', detail: '书房只有这一扇门，通向院子。' },
       { name: '门外的院子', detail: '院子里积着厚厚一层雪。昨晚北京下了一场大雪。' },
       { name: '书桌上的笔墨纸张', detail: '林老先生写字用的东西：毛笔、宣纸、镇纸。除了那方端砚，没有什么不对劲的。' },
-      { name: '墙上的字画', detail: '林老先生的字和他收藏的画，都好好地挂着。眼下看不出什么能帮上忙的。' },
-      { name: '书架、博古架、桌椅和灯', detail: '藏书和古董，样样值钱，没有什么不对劲的。' },
+      { name: '墙上的山水画', detail: '林老先生收藏的画，都好好地挂着。眼下看不出什么能帮上忙的。' },
+      { name: '博古架、藏书、桌椅、卧榻和灯', detail: '藏书和古董，样样值钱，没有什么不对劲的。' },
     ],
   },
   // The ending. Never sent to the browser until an accusation has been filed.

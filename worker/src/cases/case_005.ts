@@ -151,8 +151,8 @@ The villa is isolated, the gates locked. The killer is one of the family members
       },
       {
         image: 'finale/d7r10-2.png',
-        caption: '6:50 PM. Boots on the garden path.',
-        say: 'Ten to seven. Marco is in his room, pleading with his bookie. Isabella and Luca are shut in the pantry. Sofia is in the garden, glued to her phone. She barely looks up as a pair of big muddy boots walks past, toward the cellar.',
+        caption: 'Just before seven. Boots on the path.',
+        say: 'Just before seven. Marco is in his room, pleading with his bookie. Isabella and Luca are shut in the pantry. Sofia is in the garden, glued to her phone. She barely looks up as a pair of big muddy boots walks past, toward the cellar.',
       },
       {
         image: 'finale/d7r10-3.png',

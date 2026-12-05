@@ -51,6 +51,7 @@ The player stands in the middle of the crime scene, looks around, and taps marke
 - Start from Case 1's panorama prompt and keep its wording about the projection ("full 360 x 180 degree equirectangular panorama", the edges joining, the camera at eye height in the middle of the room).
 - Keep the model as `gpt-image-2.6-sunburst`. The `flare` model draws a wide-angle picture, not a true panorama.
 - Name every exhibit in the prompt and say where it is. Spread them round the room, at least 10 degrees apart, between 65 degrees below the horizon and 30 above. Nothing important straight up, straight down or on the join behind the camera.
+- Ask in so many words for bare wall and floor at the left and right edges of the image, or furniture ends up cut in half on the join behind the camera.
 - Say what must not be there. If a clue says "the only glass", the prompt says no second glass, bottle or cup, and you check.
 - Keep the look of the case's own scene photograph. Keep the body as that photograph has it, with no gore.
 
@@ -84,7 +85,7 @@ It shows what really happened, in order, as the killer's `postGameReveal` and th
 - 4 to 6 panels, 90 to 150 words in all. The last caption lands the point.
 - The killer's face must be the face in their portrait. Send the portrait as a reference and say so in the prompt.
 - Show the act without gore: the hand at the glass, the figure in the doorway, the moment before or after. The image model refuses graphic violence.
-- Never ask for a wound, blood or a weapon touching a person, in any picture: the request is refused outright. Where an exhibit is a wound (powder burns, a bruise), put the marker on the body or the clothing and let Conan's line carry the detail.
+- Never ask for a wound, blood, a weapon touching a person, or a person sitting alone with a weapon in their hands, in any picture: the request is refused outright. A weapon lying on a shelf or held low at the side passes. Where an exhibit is a wound (powder burns, a bruise), put the marker on the body or the clothing and let Conan's line carry the detail.
 - The file names must not be guessable, because the pictures are published with the site and only their names keep them from being looked up early: `finale/<five random lowercase letters and digits>-<n>.png`, one new prefix per case.
 
 ## Making the comic pictures
