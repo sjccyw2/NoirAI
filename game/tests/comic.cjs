@@ -17,21 +17,20 @@ const PANELS = c1.opening.panels;
 const LINEUP = PANELS.findIndex((p) => p.image === 'lineup') + 1; // panels are counted from one on screen
 const LAST = PANELS.length;
 
-// What the Worker sends back after an accusation in a case with an ending.
-const verdict = (accusedId, made) => {
+// What the Worker sends back after an accusation in a case with a closing comic.
+const verdict = (accusedId) => {
   const person = (id) => ({ id, name: c1.suspects.find((s) => s.id === id).name, secret: 'Placeholder secret.', reveal: 'Placeholder explanation.' });
   return {
     correct: accusedId === 's_003',
     killer: person('s_003'),
     accused: person(accusedId),
     suspects: c1.suspects.map((s) => person(s.id)),
-    finale: {
-      deductions: ['When the poison was taken', 'Who was alone with him then', 'The drink it was in', 'Why it was done'].map((label, i) => ({ label, made: made.includes(i) })),
-      panels: PANELS.filter((p) => p.image !== 'lineup').slice(0, 3),
-    },
+    finale: { panels: PANELS.filter((p) => p.image !== 'lineup').slice(0, 3) },
   };
 };
-const fileOf = (result) => ({ briefed: true, log: {}, revealed: {}, pressure: {}, pins: [], result });
+// How the gathering went: whose secrets came out, whether the method and motive were shown, and how it ended.
+const room = (accused, cleared, how, why, outcome) => ({ cleared, accused, how, why, outcome });
+const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, pressure: {}, pins: [], result, ...(summation ? { summation } : {}) });
 
 (async () => {
   if (shots) fs.mkdirSync(shots, { recursive: true });
@@ -108,7 +107,7 @@ const fileOf = (result) => ({ briefed: true, log: {}, revealed: {}, pressure: {}
 
       // The narrator reads, and the pictures follow him.
       await atPace('live');
-      assert.ok(await page.evaluate(() => Boolean(window.__noirMock)), 'a narrator session is open');
+      assert.ok(await page.evaluate(() => Boolean(window.__noirMockReaders)), 'a narrator session is open');
       await shot('1-panel');
       await atPanel(2);
       assert.equal(await pace(), 'live', 'the second panel came up by following the narrator');
@@ -137,7 +136,7 @@ const fileOf = (result) => ({ briefed: true, log: {}, revealed: {}, pressure: {}
       await tapNext();
       await atPanel(LINEUP + 1, 2000);
       await atPace('timer', 2000);
-      await page.waitForFunction(() => !window.__noirMock);
+      await page.waitForFunction(() => !window.__noirMockReaders);
       await tapBack();
       await atPanel(LINEUP, 2000);
       // The keyboard does the same.
@@ -182,7 +181,7 @@ const fileOf = (result) => ({ briefed: true, log: {}, revealed: {}, pressure: {}
       await atPace('live');
       await page.goBack();
       await comic().waitFor({ state: 'detached' });
-      await page.waitForFunction(() => !window.__noirMock);
+      await page.waitForFunction(() => !window.__noirMockReaders);
       assert.equal(hash(), '#/files');
       await page.goForward();
       await comic().waitFor();
@@ -203,7 +202,7 @@ const fileOf = (result) => ({ briefed: true, log: {}, revealed: {}, pressure: {}
       const began = Date.now();
       assert.equal(await pace(), 'timer', 'in quiet mode the comic runs on a timer from the start');
       await page.waitForTimeout(1500);
-      assert.equal(await page.evaluate(() => Boolean(window.__noirMock)), false, 'no narrator session is opened in quiet mode');
+      assert.equal(await page.evaluate(() => Boolean(window.__noirMockReaders)), false, 'no narrator session is opened in quiet mode');
       assert.equal(await panel(), 1);
       assert.equal((await page.locator('.comic-say').innerText()).replace(/\s+/g, ' ').trim(), PANELS[0].say, 'the subtitle carries the story');
       await atPanel(2, 14000);
@@ -218,7 +217,7 @@ const fileOf = (result) => ({ briefed: true, log: {}, revealed: {}, pressure: {}
       await atPace('live');
       await page.getByRole('button', { name: 'Turn sound off' }).click();
       await atPace('timer', 2000);
-      await page.waitForFunction(() => !window.__noirMock);
+      await page.waitForFunction(() => !window.__noirMockReaders);
       await context.close();
     }
 
@@ -245,9 +244,9 @@ const fileOf = (result) => ({ briefed: true, log: {}, revealed: {}, pressure: {}
       await context.close();
     }
 
-    // ---------- The verdict: the stamp, the closing comic, then how much of the proof was made ----------
+    // ---------- The verdict: the stamp, the closing comic, then the case made in front of the room ----------
     for (const viewport of [{ width: 390, height: 844 }, { width: 1440, height: 900 }]) {
-      const context = await open(viewport, { cases: { case_001: fileOf(verdict('s_003', [0, 1, 3])) } });
+      const context = await open(viewport, { cases: { case_001: fileOf(verdict('s_003'), room('s_003', ['s_004'], true, true, 'broken')) } });
       await page.goto(`${BASE}#/case/case_001/verdict`);
       // The beat: the stamp and the one line, for about two seconds.
       await page.locator('.verdict-beat').waitFor();
@@ -271,17 +270,17 @@ const fileOf = (result) => ({ briefed: true, log: {}, revealed: {}, pressure: {}
       await page.getByRole('button', { name: 'See the verdict' }).click();
       await comic().waitFor({ state: 'detached' });
 
-      // The sheet: everything the verdict had, and near the top, the case the detective made.
+      // The sheet: everything the verdict had, and near the top, the case the detective made in the room.
       await page.getByRole('heading', { name: 'Case closed' }).waitFor();
-      await page.getByRole('heading', { name: 'Your case against Dr. Silas Vane' }).waitFor();
-      const section = page.locator('.verdict-case');
-      assert.deepEqual(await section.locator('.verdict-points li .stamp').allTextContents(), ['Made', 'Made', 'Missed', 'Made'], 'each step of the proof is marked made or missed');
-      assert.equal(await section.locator('.verdict-points li').count(), 4);
-      await section.getByText('Sound', { exact: true }).waitFor(); // all but one
-      await section.getByText('The drink it was in').waitFor();
+      await page.getByRole('heading', { name: 'Your case in front of the room' }).waitFor();
+      const section = page.locator('.summation');
+      assert.equal(await section.locator('.summation-points li').count(), 4);
+      assert.equal(await section.locator('.summation-points li.is-made').count(), 3, 'the name, the method and the motive are ticked; the other secrets are not all out');
+      await section.getByText('Sound', { exact: true }).waitFor(); // the killer broke, with secrets still kept
+      await section.getByText(/Brought the others' secrets into the open: 1 of 4/).waitFor();
       const order = await page.evaluate(() => {
         const top = (sel) => document.querySelector(sel).getBoundingClientRect().top;
-        return [top('.verdict-head'), top('.verdict-case'), top('.verdict-killer'), top('.secrets')];
+        return [top('.verdict-head'), top('.summation'), top('.verdict-killer'), top('.secrets')];
       });
       assert.ok(order[0] < order[1] && order[1] < order[2] && order[2] < order[3], `the case section sits near the top, above what happened: ${order.map(Math.round)}`);
       await page.getByRole('heading', { name: 'What happened' }).waitFor();
@@ -295,7 +294,7 @@ const fileOf = (result) => ({ briefed: true, log: {}, revealed: {}, pressure: {}
 
       // Seen once: a reload opens the sheet directly.
       await page.reload();
-      await page.getByRole('heading', { name: 'Your case against Dr. Silas Vane' }).waitFor();
+      await page.getByRole('heading', { name: 'Your case in front of the room' }).waitFor();
       await page.waitForTimeout(600);
       assert.equal((await page.locator('.verdict-beat').count()) + (await comic().count()), 0, 'no beat and no comic the second time');
 
@@ -304,26 +303,37 @@ const fileOf = (result) => ({ briefed: true, log: {}, revealed: {}, pressure: {}
       await comic().waitFor();
       assert.equal(await panel(), 1);
       await page.getByRole('button', { name: 'Skip' }).click();
-      await page.getByRole('heading', { name: 'Your case against Dr. Silas Vane' }).waitFor();
+      await page.getByRole('heading', { name: 'Your case in front of the room' }).waitFor();
       assert.equal(await comic().count(), 0);
-      await page.waitForFunction(() => !window.__noirMock);
+      await page.waitForFunction(() => !window.__noirMockReaders);
       await context.close();
     }
 
-    // ---------- The grades, a wrong accusation, and a case with no ending ----------
+    // ---------- The grades, a wrong accusation, and a case with no closing comic ----------
     {
-      // Every point made, half of them, one, none.
-      for (const [made, word] of [[[0, 1, 2, 3], 'Airtight'], [[0, 2], 'Thin'], [[1], 'A lucky guess'], [[], 'A lucky guess']]) {
-        const context = await open({ width: 390, height: 844 }, { cases: { case_001: { ...fileOf(verdict('s_003', made)), closingSeen: true } } });
+      const others = c1.suspects.filter((x) => x.id !== 's_003').map((x) => x.id);
+      // Every secret out and a confession; the right name never proved.
+      for (const [summation, word, stamp] of [
+        [room('s_003', others, true, true, 'broken'), 'Airtight', 'Case closed'],
+        [room('s_003', [], true, false, 'unproven'), 'Circumstantial', 'Unproven'],
+      ]) {
+        const context = await open({ width: 390, height: 844 }, { cases: { case_001: { ...fileOf(verdict('s_003'), summation), closingSeen: true } } });
         await page.goto(`${BASE}#/case/case_001/verdict`);
-        await page.locator('.verdict-grade').getByText(word, { exact: true }).waitFor();
-        assert.equal(await page.locator('.verdict-points .stamp-ok').count(), made.length);
-        if (made.length === 2) await page.locator('.verdict-case').scrollIntoViewIfNeeded().then(() => shot('9b-verdict-thin'));
+        await page.getByRole('heading', { name: stamp }).waitFor();
+        await page.locator('.summation-grade').getByText(word, { exact: true }).waitFor();
+        if (word === 'Circumstantial') await page.locator('.summation').scrollIntoViewIfNeeded().then(() => shot('9b-verdict-unproven'));
         await context.close();
       }
 
-      // The wrong suspect: a tap moves the beat on; the proof is listed without marks.
-      let context = await open({ width: 390, height: 844 }, { cases: { case_001: fileOf(verdict('s_001', [0])) } });
+      // The right name that never stuck still gets its beat and its comic, under the stamp it earned.
+      let context = await open({ width: 390, height: 844 }, { cases: { case_001: fileOf(verdict('s_003'), room('s_003', [], false, false, 'unproven')) } });
+      await page.goto(`${BASE}#/case/case_001/verdict`);
+      await page.locator('.verdict-beat').getByRole('heading', { name: 'Unproven' }).waitFor();
+      await page.getByText('You named Dr. Silas Vane, and you were right, but you could not make it stick.').waitFor();
+      await context.close();
+
+      // The wrong suspect: a tap moves the beat on, and the sheet says the case collapsed.
+      context = await open({ width: 390, height: 844 }, { cases: { case_001: fileOf(verdict('s_001'), room('s_001', [], false, false, 'wrong')) } });
       await page.goto(`${BASE}#/case/case_001/verdict`);
       await page.getByRole('heading', { name: 'Wrong suspect' }).waitFor();
       await page.getByText('You named Lady Eleanor Blackwood. The killer was Dr. Silas Vane.').waitFor();
@@ -331,24 +341,22 @@ const fileOf = (result) => ({ briefed: true, log: {}, revealed: {}, pressure: {}
       await page.locator('.verdict-beat').click();
       await comic().waitFor({ timeout: 1000 });
       await page.getByRole('button', { name: 'Skip' }).click();
-      await page.getByRole('heading', { name: 'What would have proved it' }).waitFor();
-      assert.equal(await page.locator('.verdict-case .verdict-points li').count(), 4);
-      assert.equal(await page.locator('.verdict-case .stamp').count(), 0, 'nothing is stamped made or missed when the wrong person was named');
+      await page.locator('.summation-grade').getByText('Collapsed', { exact: true }).waitFor();
       await page.getByRole('heading', { name: 'Why Lady Eleanor Blackwood is innocent' }).waitFor();
       assert.equal(await page.getByRole('button', { name: 'Hear the confession' }).count(), 0);
       await page.getByRole('button', { name: 'Watch what happened again' }).waitFor();
-      await page.locator('.verdict-case').scrollIntoViewIfNeeded();
+      await page.locator('.summation').scrollIntoViewIfNeeded();
       await shot('9c-verdict-wrong');
       await context.close();
 
-      // A case with no ending looks as it always did: the sheet at once, no case section, nothing to watch.
-      const plain = verdict('s_003', []);
+      // A case with no closing comic looks as it always did: the sheet at once, nothing to watch.
+      const plain = verdict('s_003');
       delete plain.finale;
       context = await open({ width: 390, height: 844 }, { cases: { case_001: fileOf(plain) } });
       await page.goto(`${BASE}#/case/case_001/verdict`);
       await page.getByRole('heading', { name: 'Case closed' }).waitFor();
       await page.getByRole('button', { name: 'Hear the confession' }).waitFor();
-      assert.equal((await page.locator('.verdict-beat').count()) + (await comic().count()) + (await page.locator('.verdict-case').count()), 0, 'no beat, no comic and no case section without an ending');
+      assert.equal((await page.locator('.verdict-beat').count()) + (await comic().count()), 0, 'no beat and no comic without a closing comic');
       assert.equal(await page.getByRole('button', { name: 'Watch what happened again' }).count(), 0);
       await context.close();
     }

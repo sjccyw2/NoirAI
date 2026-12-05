@@ -557,56 +557,7 @@
   text-wrap: balance;
 }
 
-/* ---------- The verdict sheet: how much of the proof was made ---------- */
-
-.verdict-case {
-  display: grid;
-  gap: 0.9rem;
-}
-
-.verdict-case .section-title {
-  margin-bottom: 0;
-}
-
-.verdict-grade {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1rem;
-}
-
-.verdict-grade .stamp {
-  flex: none;
-  font-size: 1.3rem;
-}
-
-.verdict-points {
-  display: grid;
-}
-
-.verdict-points li {
-  display: grid;
-  grid-template-columns: 4.6rem minmax(0, 1fr);
-  gap: 0.75rem;
-  align-items: start;
-  padding: 0.7rem 0 0.55rem;
-  border-top: 1px solid rgb(28 32 35 / 0.28);
-}
-
-.verdict-points .stamp {
-  justify-self: start;
-  margin-top: 0.05rem;
-}
-
-.verdict-points li.is-missed .typed:last-child {
-  color: var(--type-soft);
-}
-
-/* A wrong accusation: the points are only listed, by number. */
-.verdict-points-plain li {
-  grid-template-columns: 1.6rem minmax(0, 1fr);
-  gap: 0.4rem;
-}
+/* ---------- The verdict sheet ---------- */
 
 .verdict-actions {
   display: flex;

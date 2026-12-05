@@ -4,11 +4,11 @@
 import { getCase } from './cases';
 import { languageFor, voiceFor } from './casting';
 import {
-  ACCUSATION_BEGINS,
+  LISTENER_INSTRUCTIONS,
   NO_BACKEND_INSTRUCTIONS,
-  accusationActorInstructions,
-  accusationDirectorInstructions,
   confessionActorInstructions,
+  lineActorInstructions,
+  lineOpening,
   narrationText,
   narratorInstructions,
   narratorOpening,
@@ -73,17 +73,6 @@ const developer = (text: string): InputItem => ({
 
 const SCRIPTS: NarrationScript[] = ['briefing', 'opening', 'closing'];
 
-/**
- * How many turns at the end of a restored conversation belong to the
- * accusation itself rather than the questioning before it. The browser may
- * send it as `accusationTurns`; without it, everything restored is taken to
- * be earlier questioning (voice) or is left unmarked (quiet mode).
- */
-export function accusationTurns(body: unknown, restored: number): number | null {
-  const n = (body as { accusationTurns?: unknown } | null)?.accusationTurns;
-  return typeof n === 'number' && Number.isInteger(n) && n >= 0 ? Math.min(n, restored) : null;
-}
-
 export function buildLiveSession(req: SessionRequest, env: Env): Record<string, unknown> {
   const scenario = getCase(req.caseId);
   if (!scenario) throw new RequestError(404, 'Unknown case.');
@@ -121,6 +110,19 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
       input = [developer(sceneOpening(scenario))];
       wakeOnSpeech = false; // Conan speaks first
     }
+  } else if (req.mode === 'line') {
+    // The gathering: one line, written by the stage director, said in this character's voice.
+    if (req.characterId !== 'partner' && !scenario.suspects.some((s) => s.id === req.characterId)) throw new RequestError(404, 'Unknown character.');
+    const line = typeof req.line === 'string' ? req.line.replace(/[<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 500) : '';
+    if (!line) throw new RequestError(400, 'There is no line to say.');
+    instructions = lineActorInstructions(scenario, req.characterId);
+    backend = NO_BACKEND_INSTRUCTIONS;
+    input = [developer(lineOpening(line))];
+    wakeOnSpeech = false; // the line is said at once
+  } else if (req.mode === 'listen') {
+    if (req.characterId !== 'partner') throw new RequestError(400, 'Listening requires characterId "partner".');
+    instructions = LISTENER_INSTRUCTIONS;
+    backend = NO_BACKEND_INSTRUCTIONS;
   } else if (req.mode === 'partner') {
     if (req.characterId !== 'partner') throw new RequestError(400, 'Partner mode requires characterId "partner".');
     instructions = partnerActorInstructions(scenario);
@@ -147,20 +149,6 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
       backend = NO_BACKEND_INSTRUCTIONS;
       input = [developer('The detective has just named you as the killer. Begin your confession now.')];
       wakeOnSpeech = false;
-    } else if (req.mode === 'accusation') {
-      const revealed = req.revealed === true;
-      instructions = accusationActorInstructions(scenario, suspect, { mode: directorMode, revealed });
-      backend = accusationDirectorInstructions(scenario, suspect, { mode: directorMode, revealed });
-      // Deciding whether the case has been made means keeping count of the points across the whole
-      // accusation. The small director model was measured to break too late or too early at "all
-      // but one"; the stronger one held (scripts/eval-accusation.ts). One short conversation a game.
-      directorModel = env.ACCUSATION_MODEL || env.PARTNER_MODEL || 'gpt-6.2-sol';
-      // The earlier questioning is restored, then a line marks where the accusation
-      // begins: only what the detective says after it counts towards the case.
-      const since = accusationTurns(req, history.length) ?? 0;
-      input = historyItems(history.slice(0, history.length - since));
-      input.push(developer(`${ACCUSATION_BEGINS(suspect)} Wait for the detective to speak.`));
-      input.push(...historyItems(history.slice(history.length - since)));
     } else {
       const revealed = req.revealed === true;
       instructions = suspectActorInstructions(scenario, suspect, { mode: directorMode, revealed });

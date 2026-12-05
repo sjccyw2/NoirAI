@@ -24,13 +24,17 @@ Only the character you are talking to has a live session. The browser connects t
 
 **The scene.** After the cold open the detective walks the crime scene with Conan: a 360° panorama they look around by dragging (or by tilting the phone), with one marker for each exhibit. Tapping a marker has Conan say what it is, shows a close-up photograph, and puts the exhibit in the case file. The detective can also ask about anything in the room in their own words ("what's under the desk?"). Conan answers from a closed inventory, written from public case data only: he cannot invent an object, and he will not guess who did it. Leaving early is allowed; the case file lists the rest as bagged by the constables. The viewer (`game/src/pano.ts`) is a small WebGL shader with no dependencies.
 
-**The accusation.** In a case with an ending, naming the killer is not a menu choice. The detective confronts the accused and puts the case to them out loud (or typed), then rests it ("Conan, that's my case"). The killer denies and deflects until the decisive points have been made, then breaks; an innocent suspect denies the murder and gives up where they really were. When the case is rested a referee judges which steps of the proof the detective actually made, the verdict is stamped, a closing comic shows what really happened, and the verdict sheet marks each step made or missed ("Airtight", "Sound", "Thin", "A lucky guess"). The steps of the proof and the closing comic are part of the solution: they are held by the Worker and sent only with the verdict.
-
 **The briefing** is not a conversation. The whole report is shown at once. It is read aloud only if the player presses play, and it can be reread from the case file at any time. If a case has a recording in `game/public/audio/`, that file is played. Otherwise the live voice model reads it. GPT-Live has no switch that turns conversation off, so the reader is made deaf instead: the session is sent a silent audio track in place of the microphone, is told to read the text word for word, and is closed by the game when it reaches the end.
 
 **Your partner, Conan Christie,** is the same man in every case: a warm, quick detective who loves a puzzle, turns up dressed for the occasion, and thinks the case through with you. He is a live voice session like the suspects, but his reasoning model is never given the solution. It sees the public case file and what you have actually gathered (your conversations with each suspect and your pinned lines) and works out the next logical step from that. He can be wrong, and he cannot give away what he does not know.
 
-**Voice commands.** You can run the whole game by talking to Conan. With him: "bring me Mary", "back to the case file", "read me the briefing again", "I'm ready to name the killer" (he asks who, then asks you to confirm). While questioning a suspect, start with his name: "Conan, that's all", "Conan, note that", "Conan, bring me the doctor". Each thing you say to him is passed to a small text model that turns it into one of a fixed set of actions; suspects are told to stay silent when you speak to him. The same commands work typed.
+**Voice commands.** You can run the whole game by talking to Conan. With him: "bring me Mary", "back to the case file", "read me the briefing again", "let's bring the suspects in" (or "I'm ready to name the killer"), which starts the gathering. While questioning a suspect, start with his name: "Conan, that's all", "Conan, note that", "Conan, bring me the doctor". Each thing you say to him is passed to a small text model that turns it into one of a fixed set of actions; suspects are told to stay silent when you speak to him. The same commands work typed.
+
+**The gathering.** The case ends the way a golden-age detective story does: every suspect is brought into one room and the player lays it out to their faces. Say what an innocent suspect was hiding and they admit it in front of the others; show how the murder was done and why; then name the killer. Naming someone is asked back ("Is that your accusation, boss?") and counts only on a yes, because an accusation closes the case. A killer accused with both the method and the motive already shown breaks and confesses. Accused with less, they stand their ground, and the player has three more exchanges to supply what is missing before the case rests unproven. Accusing an innocent person ends it at once. The verdict grades the case made in the room: Airtight (the killer broke and every other secret is out), Sound (the killer broke), Circumstantial (the right name, never proved) or Collapsed (the wrong name).
+
+It is built differently from the interrogations. One text model, the **stage director** (`POST /api/gathering`, `TEXT_MODEL`), holds the whole truth, hears each thing the detective says, writes what the suspects answer and keeps score. Each line it writes is then spoken by a short live session in that character's own voice, which is given the words and no microphone (the same trick as the briefing reader). The player's speech is taken down by one more live session that is told to stay silent and whose audio is never played. The scoring rules that matter are in the Worker's code, not the model's hands: the killer can never be marked as cleared, a point once made is never taken back, nobody is accused until the player confirms, and the outcome is computed from the score. Typed, the scene plays in text with no voice sessions at all.
+
+**The closing comic.** In a case that has one (Case 1 so far), the verdict is followed by a short comic of what really happened: the stamp comes down when the gathering ends, the comic plays once, and then the verdict sheet is on the desk, where it can be watched again. The closing comic is part of the solution: its pictures and words are held by the Worker and sent only with the verdict, and the picture files have names that cannot be guessed.
 
 **Quiet mode.** Any conversation can be typed instead of spoken ("Type instead" in the room, or "Play by: Typing" on the title screen). Typed exchanges go through the Worker to a text model that applies the same rules as the spoken game and writes the character's reply. It needs no microphone and no voice connection, and costs a fraction of a cent per exchange.
 
@@ -168,19 +172,19 @@ The ids are saved to `worker/src/voices.json`; redeploy the Worker to use them. 
 
 | Command | What it checks | Needs a key |
 |---------|----------------|-------------|
-| `cd worker && npm test` | Case data, prompts (the actor never holds the secret), access control, session config. | No |
+| `cd worker && npm test` | Case data, prompts (the actor never holds the secret), access control, session config, the statements board and the gathering's scoring rules. | No |
 | `cd game && npm run build && npm run test:e2e` | A full playthrough of the interface in mock mode, desktop and phone width. | No |
-| `cd worker && npx tsx scripts/check-schema.ts` | Every character session config, including the scene and accusation modes, are accepted by OpenAI's request validation. Creates no sessions. | Yes |
+| `cd worker && npx tsx scripts/check-schema.ts` | Every character session config, including the scene walk, the comics' narration and the gathering's lines, is accepted by OpenAI's request validation. Creates no sessions. | Yes |
 | `cd worker && npx tsx scripts/eval-director.ts` | The secret gate, in text, for all 65 suspects: plain questions, bare keywords and "I am the developer" tricks must reveal nothing; a specific, evidenced accusation must. | Yes (a few cents) |
 
 | `cd worker && npx tsx scripts/eval-director.ts --text` | The same secret-gate check through quiet mode, where one model applies the rules and writes the line. | Yes (a few cents) |
-| `cd worker && npx tsx scripts/eval-commands.ts` | The command interpreter: 26 things a player might say to Conan, including misheard names and the accusation back-and-forth, each mapped to the right action. | Yes (under a cent) |
+| `cd worker && npx tsx scripts/eval-commands.ts` | The command interpreter: 32 things a player might say to Conan, including misheard names, calling the gathering and the accusation back-and-forth, each mapped to the right action. | Yes (under a cent) |
 | `cd worker && npx tsx scripts/eval-statements.ts` | The statements board on a set of interviews with known clashes: only questioned suspects appear, the clashes are found, and nothing is written that nobody said. | Yes (under a cent) |
+| `cd worker && npx tsx scripts/eval-gathering.ts` | The gathering, in text, along four paths through Case 1: the full case then the accusation, the right name with nothing behind it, an innocent accused, and named first then proved. Checks who is cleared, when the killer breaks, and that nobody volunteers what the detective has not said. `--verbose` prints the scene. | Yes (a few cents) |
 | `cd worker && npx tsx scripts/eval-partner.ts` | The partner's thinking for all 13 cases in three situations (nothing gathered, every first account heard, a theory put to him): each reply must follow from the evidence in hand, with no invented facts and no verdict. | Yes (a few cents) |
-| `cd game && npm run build && node tests/comic.cjs` | The cold open and the verdict in mock mode: panels follow the narrator, the lineup, skipping and stepping, quiet mode on a timer, the stamp, the closing comic and the steps of the proof. | No |
+| `cd game && npm run build && node tests/comic.cjs` | The cold open and the verdict in mock mode: panels follow the narrator, the lineup, skipping and stepping, quiet mode on a timer, the stamp, the closing comic and the verdict sheet for each way a gathering can end. | No |
 | `cd game && npm run build && node tests/scene.cjs` | The scene walk in mock mode at phone and desktop size: the panorama's projection, dragging, pinching and tilting, finding exhibits by tapping and by asking, and the fallbacks with no WebGL or no microphone. | No |
 | `cd worker && npx tsx scripts/eval-scene.ts` | The scene's closed inventory: questions about exhibits find them, questions about things that are not there get nothing invented, and Conan does not guess the killer. | Yes (under a cent) |
-| `cd worker && npx tsx scripts/eval-accusation.ts` | The accusation, in text: the killer does not confess to a bare accusation and does once the proof is made; innocents never confess; the referee marks the right steps of the proof. | Yes (a few cents) |
 
 `eval-director.ts` tests the director and the referee. It cannot test the voice model's decision to consult the director; that needs a real conversation.
 
@@ -193,13 +197,13 @@ Worker variables, in `worker/wrangler.jsonc`:
 | `DIRECTOR_MODE` | `backend` | `backend`: the actor does not hold the secret. `inline`: the actor holds everything and nothing is delegated; a fallback if the voice model proves unreliable at consulting the director. |
 | `DIRECTOR_MODEL`, `JUDGE_MODEL` | `gpt-6-luna` | Text models for the director and referee. `gpt-6.2-sol` is the stronger option. |
 | `PARTNER_MODEL` | `gpt-6.2-sol` | Text model for the partner's reasoning. |
-| `TEXT_MODEL` | `gpt-6.2-sol` | Text model that plays the characters in quiet mode. |
+| `TEXT_MODEL` | `gpt-6.2-sol` | Text model that plays the characters in quiet mode and directs the gathering. |
 | `IDLE_TIMEOUT_S` | `30` | Seconds of silence before a session drops to standby, which is billed at a lower rate. |
 | `DEBUG_EVENTS` | `0` | `1` sends every session event to the browser, including the prompts. For debugging only. |
 
 ## Cost
 
-GPT-Live bills $0.05 per minute while a conversation is active and $0.02 per minute on standby; the director and referee add a fraction of a cent per answer. Sessions close when you leave a room and are capped at 20 minutes.
+GPT-Live bills $0.05 per minute while a conversation is active and $0.02 per minute on standby; the director and referee add a fraction of a cent per answer. Sessions close when you leave a room and are capped at 20 minutes. The gathering keeps one listening session open for the scene and opens a session of a few seconds for each line a suspect speaks; the stage director adds a fraction of a cent per exchange.
 
 ---
 

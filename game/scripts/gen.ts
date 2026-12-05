@@ -115,9 +115,6 @@ for (const c of CASES) {
       if (json.includes(JSON.stringify(hidden).slice(1, -1))) throw new Error(`The ending leaked into public data: ${c.id}`);
     }
   }
-  for (const d of c.finale?.deductions ?? []) {
-    if (json.includes(JSON.stringify(d.label).slice(1, -1))) throw new Error(`The ending leaked into public data: ${c.id}`);
-  }
 }
 writeFileSync(join(outData, 'cases.json'), json);
 console.log(`Wrote ${publicCases.length} public cases and their images.`);

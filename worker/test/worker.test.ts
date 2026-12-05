@@ -7,13 +7,9 @@ import worker from '../src/index';
 import { RequestError, buildLiveSession } from '../src/live';
 import {
   NO_BACKEND_INSTRUCTIONS,
-  accusationActorInstructions,
-  accusationDirectorInstructions,
-  accusationTextInstructions,
-  argumentInstructions,
-  argumentSchema,
   commandInstructions,
   commandSchema,
+  gatheringInstructions,
   narrationText,
   partnerTextInstructions,
   sceneActorInstructions,
@@ -41,7 +37,6 @@ function solution(c: Scenario): string[] {
   return [
     ...c.suspects.flatMap((x) => [x.secret, x.truthPayload, x.motive, x.postGameReveal, x.timeline]),
     ...c.globalTimeline.map((e) => e.description),
-    ...(c.finale?.deductions ?? []).flatMap((d) => [d.label, d.test]),
     ...(c.finale?.panels ?? []).map((p) => p.say),
   ];
 }
@@ -208,6 +203,89 @@ describe('statements board', () => {
       { a: 'st1', b: 'st2', exhibit: null, note: 'His two accounts differ.' },
       { a: 'st2', b: null, exhibit: 1, note: 'Does not fit the glass.' },
     ]);
+  });
+});
+
+describe('the gathering', () => {
+  afterEach(() => vi.unstubAllGlobals());
+  const headers = { 'X-Noir-Key': 'letmein' };
+  const fresh = { cleared: [], accused: null, why: false, how: false };
+  const director = (beat: Record<string, unknown>) => {
+    const spy = vi.fn(async (_url: string, _init?: RequestInit) => new Response(JSON.stringify({ output_text: JSON.stringify({ addressed: null, lines: [], cleared: [], why: false, how: false, naming: null, breaks: false, ...beat }) }), { status: 200 }));
+    vi.stubGlobal('fetch', spy);
+    return spy;
+  };
+  const gather = async (state: unknown, event: unknown, found: string[] = []) => {
+    const res = await post('/api/gathering', { caseId: 'case_001', transcript: [], found, state, event }, headers);
+    return { status: res.status, body: (await res.json()) as any };
+  };
+
+  it('gives the stage director the truth, what was admitted in private, and the scene so far', () => {
+    const c = CASES[0];
+    const text = gatheringInstructions(c, ['s_002'], { ...fresh, cleared: ['s_002'] }, [{ speaker: 'detective', text: 'UNIQUE-SPEECH-1' }], { type: 'say', text: 'UNIQUE-SPEECH-2', to: 's_004' });
+    expect(text).toContain('THE KILLER');
+    expect(text).toContain('UNIQUE-SPEECH-1');
+    expect(text).toContain('UNIQUE-SPEECH-2');
+    expect(text.match(/admitted the secret to the detective in private: yes/g)).toHaveLength(1);
+    expect(text).toContain('the killer does not confess in this beat');
+  });
+
+  it('counts what the detective establishes, never clears the killer, and never takes back a point', async () => {
+    director({ cleared: ['s_002', 's_003', 'nobody'], how: true, addressed: 's_002', lines: [{ speaker: 's_002', text: '"All right. (sighs) It is true."' }, { speaker: 'detective', text: 'not a suspect' }] });
+    const first = await gather(fresh, { type: 'say', text: 'You were in the linen closet.', to: null });
+    expect(first.body.state).toEqual({ cleared: ['s_002'], accused: null, why: false, how: true });
+    expect(first.body.lines).toEqual([{ speaker: 's_002', text: 'All right. It is true.' }]); // stage directions and quotation marks removed
+    expect(first.body.spotlight).toBe('s_002');
+    expect(first.body.outcome).toBe('continue');
+    director({});
+    const second = await gather(first.body.state, { type: 'say', text: 'Let me think.', to: null });
+    expect(second.body.state).toEqual(first.body.state);
+  });
+
+  it('treats naming as a question to confirm: only Conan speaks, and nobody is accused yet', async () => {
+    director({ naming: 's_003', lines: [{ speaker: 's_003', text: 'I confess.' }, { speaker: 'conan', text: 'Dr. Vane. Is that your accusation, boss?' }] });
+    const out = await gather({ ...fresh, why: true, how: true }, { type: 'say', text: 'It was you, doctor.', to: null });
+    expect(out.body.naming).toBe('s_003');
+    expect(out.body.spotlight).toBe('s_003');
+    expect(out.body.state.accused).toBeNull();
+    expect(out.body.outcome).toBe('continue');
+    expect(out.body.lines.map((l: { speaker: string }) => l.speaker)).toEqual(['conan']);
+  });
+
+  it('breaks the killer only when accused with both why and how, and collapses on an innocent', async () => {
+    director({ breaks: true, why: true, how: true });
+    expect((await gather(fresh, { type: 'accuse', suspectId: 's_003' })).body).toMatchObject({ outcome: 'continue', state: { accused: 's_003', why: false, how: false } }); // an accusation proves nothing by itself
+    expect((await gather({ ...fresh, why: true }, { type: 'accuse', suspectId: 's_003' })).body.outcome).toBe('continue');
+    expect((await gather({ ...fresh, why: true, how: true }, { type: 'accuse', suspectId: 's_003' })).body.outcome).toBe('broken');
+    expect((await gather({ ...fresh, why: true, how: true }, { type: 'accuse', suspectId: 's_004' })).body.outcome).toBe('wrong');
+    director({ how: true });
+    expect((await gather({ ...fresh, accused: 's_003', why: true }, { type: 'say', text: 'The cyanide went in the brandy at eleven.', to: 's_003' })).body.outcome).toBe('broken');
+    director({});
+    expect((await gather({ ...fresh, accused: 's_003' }, { type: 'close' })).body.outcome).toBe('unproven');
+  });
+
+  it('refuses a second accusation, an empty speech, an unknown person, and closing with nobody accused', async () => {
+    const spy = director({});
+    expect((await gather({ ...fresh, accused: 's_004' }, { type: 'accuse', suspectId: 's_003' })).status).toBe(400);
+    expect((await gather(fresh, { type: 'say', text: '  ', to: null })).status).toBe(400);
+    expect((await gather(fresh, { type: 'accuse', suspectId: 's_999' })).status).toBe(404);
+    expect((await gather(fresh, { type: 'close' })).status).toBe(400);
+    expect((await gather(fresh, { type: 'dance' })).status).toBe(400);
+    expect(spy).not.toHaveBeenCalled();
+  });
+
+  it('has one character say one written line, and the listener say nothing', () => {
+    const line = buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 's_004', mode: 'line', line: 'I took the <watch>, sir.' }, env) as any;
+    expect(line.wake_policy).toBeUndefined(); // speaks at once
+    expect(line.input[0].content[0].text).toContain('<say>I took the watch, sir.</say>');
+    expect(line.instructions).toContain('Do not add, drop or change a word');
+    // The actor reading a line is given the words and the character's manner, never the secret behind them.
+    for (const s of CASES[0].suspects) for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive]) expect(JSON.stringify(line)).not.toContain(JSON.stringify(hidden).slice(1, -1));
+    expect(() => buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 's_004', mode: 'line' }, env)).toThrow();
+    const listener = buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 'partner', mode: 'listen' }, env) as any;
+    expect(listener.instructions).toContain('Stay silent');
+    expect(JSON.stringify(listener)).not.toContain(CASES[0].suspects[2].truthPayload);
+    expect(() => buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 's_004', mode: 'listen' }, env)).toThrow();
   });
 });
 
@@ -486,288 +564,34 @@ describe('the scene', () => {
   });
 });
 
-describe('the accusation', () => {
-  afterEach(() => vi.unstubAllGlobals());
-  const base = { caseId: 'case_001', sdp: 'v=0', mode: 'accusation' as const };
-  const earlier = [{ role: 'user' as const, text: 'Where were you at eleven?' }, { role: 'assistant' as const, text: 'Examining his lordship.' }];
-
-  it('does not hand the actor the confession, the secret or the proof, killer or not', () => {
-    for (const s of CASE1.suspects) {
-      const actor = accusationActorInstructions(CASE1, s, { mode: 'backend', revealed: false });
-      for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive, ...CASE1.finale!.deductions.map((d) => d.test), ...CASE1.finale!.panels.map((p) => p.say)]) expect(actor, `${s.id}: ${hidden}`).not.toContain(hidden);
-      expect(actor).not.toContain('IS the killer');
-      expect(actor).not.toContain('is NOT the killer');
-      expect(actor).toContain(s.timeline);
-      expect(actor).toContain('Never admit to the killing');
-      expect(actor).toContain('Delegate to the backend before every answer');
-    }
-    // The same words for the guilty and the innocent, apart from who they are: nothing in the actor's prompt says which.
-    const strip = (s: (typeof CASE1.suspects)[number]) => accusationActorInstructions(CASE1, s, { mode: 'backend', revealed: false }).split('Where you stand:')[1];
-    expect(strip(KILLER)).toBe(strip(MARY));
-  });
-
-  it('gives the killer\'s director the decisive points and makes the confession conditional on them', () => {
-    const director = accusationDirectorInstructions(CASE1, KILLER, { mode: 'backend', revealed: false });
-    expect(director).toContain('IS the killer');
-    for (const d of CASE1.finale!.deductions) expect(director).toContain(d.test);
-    expect(director).toContain('BREAKS when every point has landed, or every point but one');
-    expect(director).toContain("the timing of the killing and Dr. Silas Vane's opportunity are both among the points landed");
-    expect(director).toContain('Until then there is no confession');
-    expect(director).toContain('anything said before the accusation began');
-    expect(director).toContain(KILLER.postGameReveal);
-    expect(director).toContain('[breaking]');
-  });
-
-  it('has the director work the decisive points out for itself in a case with no authored ending', () => {
-    const c = CASES.find((x) => !x.finale)!;
-    const director = accusationDirectorInstructions(c, c.suspects.find((x) => x.isKiller)!, { mode: 'backend', revealed: false });
-    expect(director).toContain('Work them out from the ground truth');
-    expect(director).toContain('BREAKS when every point has landed, or every point but one');
-  });
-
-  it('forbids an innocent suspect to confess, has them give up where they really were, and keeps the solution from them', () => {
-    for (const s of CASE1.suspects.filter((x) => !x.isKiller)) {
-      for (const prompt of [accusationDirectorInstructions(CASE1, s, { mode: 'backend', revealed: false }), accusationTextInstructions(CASE1, s, false)]) {
-        expect(prompt).toContain(`${s.name} is NOT the killer`);
-        expect(prompt).toContain('denies the killing absolutely, every time, and never confesses to it');
-        expect(prompt).toContain(s.truthPayload);
-        expect(prompt).toContain('do not name or hint at anyone else as the killer');
-        // They cannot give away what they are not given: not the killer's part, not the proof, not the ending.
-        expect(prompt).not.toContain('IS the killer');
-        for (const hidden of [KILLER.postGameReveal, KILLER.secret, KILLER.motive, KILLER.truthPayload, ...CASE1.finale!.deductions.map((d) => d.test), ...CASE1.finale!.panels.map((p) => p.say)]) expect(prompt, hidden).not.toContain(hidden);
-        for (const e of CASE1.globalTimeline.filter((e) => !e.witnesses.includes(s.id) && !e.witnesses.includes('all'))) expect(prompt).not.toContain(e.description);
-      }
-    }
-  });
-
-  it('makes the accused wait for the detective and marks where the accusation begins', () => {
-    for (const s of [KILLER, MARY]) {
-      const fresh = buildLiveSession({ ...base, characterId: s.id }, env) as any;
-      expect(fresh.wake_policy).toEqual({ type: 'speech' });
-      expect(fresh.input).toHaveLength(1);
-      expect(fresh.input[0].role).toBe('developer');
-      expect(fresh.input[0].content[0].text).toContain('The accusation begins here.');
-      expect(fresh.instructions).toBe(accusationActorInstructions(CASE1, s, { mode: 'backend', revealed: false }));
-      expect(fresh.delegation.responses.instructions).toBe(accusationDirectorInstructions(CASE1, s, { mode: 'backend', revealed: false }));
-      // Prompts stay off the data channel here too.
-      expect(fresh.client.data_channel.allowed_server_events.map((e: { type: string }) => e.type)).not.toContain('session.started');
-    }
-    // The earlier questioning comes before the mark; anything already said in the accusation comes after it.
-    const roles = (session: any) => session.input.map((i: { role: string }) => i.role);
-    expect(roles(buildLiveSession({ ...base, characterId: 's_003', history: earlier }, env))).toEqual(['user', 'assistant', 'developer']);
-    // `accusationTurns` is read from the request defensively; it is not in the shared contract yet.
-    const resumed = { ...base, characterId: 's_003', history: [...earlier, { role: 'user' as const, text: 'You were alone with him.' }, { role: 'assistant' as const, text: 'That proves nothing.' }], accusationTurns: 2 };
-    expect(roles(buildLiveSession(resumed as any, env))).toEqual(['user', 'assistant', 'developer', 'user', 'assistant']);
-    expect(roles(buildLiveSession({ ...resumed, accusationTurns: 99 } as any, env))).toEqual(['developer', 'user', 'assistant', 'user', 'assistant']);
-    expect(roles(buildLiveSession({ ...resumed, accusationTurns: 'two' } as any, env))).toEqual(['user', 'assistant', 'user', 'assistant', 'developer']);
-  });
-
-  it('uses the stronger director for the accusation unless told otherwise, and leaves the interrogation alone', () => {
-    const model = (e: Env, mode: 'accusation' | 'interrogation') => (buildLiveSession({ ...base, mode, characterId: 's_003' }, e) as any).delegation.responses.model;
-    expect(model(env, 'accusation')).toBe('gpt-6.2-sol');
-    expect(model({ ...env, DIRECTOR_MODEL: 'small' }, 'accusation')).toBe('gpt-6.2-sol');
-    expect(model({ ...env, PARTNER_MODEL: 'strong' }, 'accusation')).toBe('strong');
-    expect(model({ ...env, PARTNER_MODEL: 'strong', ACCUSATION_MODEL: 'chosen' } as Env, 'accusation')).toBe('chosen');
-    expect(model(env, 'interrogation')).toBe('gpt-6-luna');
-    expect(model({ ...env, DIRECTOR_MODEL: 'small' }, 'interrogation')).toBe('small');
-  });
-
-  it('gives the inline actor the rules itself when there is no director', () => {
-    const inline = buildLiveSession({ ...base, characterId: 's_003' }, { ...env, DIRECTOR_MODE: 'inline' }) as any;
-    expect(inline.instructions).toContain('BREAKS when every point has landed');
-    expect(inline.instructions).toContain('Do not delegate');
-    expect(inline.delegation.responses.instructions).toBe(NO_BACKEND_INSTRUCTIONS);
-    for (const s of CASE1.suspects) expect(accusationActorInstructions(CASE1, s, { mode: 'inline', revealed: false }).length).toBeLessThan(12000);
-  });
-
-  it('applies the same rules in quiet mode, with nothing left over from the voice set-up', () => {
-    const killer = accusationTextInstructions(CASE1, KILLER, false);
-    expect(killer).toContain('BREAKS when every point has landed, or every point but one');
-    expect(killer).toContain(`Write only what ${KILLER.name} says next`);
-    expect(killer).not.toContain('voice model');
-    expect(killer).not.toContain('bracketed mood word');
-    expect(killer).not.toContain('## Task instructions');
-  });
-
-  it('never lets the accused speak first in quiet mode, and refuses an unknown character', async () => {
-    const { spy } = stubModel('x');
-    expect((await post('/api/talk', { caseId: 'case_001', characterId: 's_003', mode: 'accusation', message: '' }, headers)).status).toBe(400);
-    expect((await post('/api/talk', { caseId: 'case_001', characterId: 'partner', mode: 'accusation', message: 'It was you.' }, headers)).status).toBe(404);
-    expect(spy).not.toHaveBeenCalled();
-  });
-
-  it('marks where the accusation began in a typed exchange when the game says, and leaves it unmarked when it does not', async () => {
-    const history = [...earlier, { role: 'user', text: 'You were alone with him.' }, { role: 'assistant', text: 'That proves nothing.' }];
-    const { calls } = stubModel('[cornered] Dr. Silas Vane: "I deny it."');
-    const res = await post('/api/talk', { caseId: 'case_001', characterId: 's_003', mode: 'accusation', message: 'There was no water glass.', history, accusationTurns: 2 }, headers);
-    expect(await res.json()).toEqual({ reply: 'I deny it.' }); // the mood tag, the name label and the quotes are not part of the line
-    expect(calls[0].instructions).toBe(accusationTextInstructions(CASE1, KILLER, false));
-    const input = calls[0].input as string;
-    expect(input.indexOf('Earlier questioning:')).toBe(0);
-    expect(input.indexOf('Examining his lordship.')).toBeLessThan(input.indexOf('The accusation begins here.'));
-    expect(input.indexOf('The accusation begins here.')).toBeLessThan(input.indexOf('You were alone with him.'));
-    expect(input).toContain('DETECTIVE: There was no water glass.');
-
-    await post('/api/talk', { caseId: 'case_001', characterId: 's_003', mode: 'accusation', message: 'There was no water glass.', history }, headers);
-    expect(calls[1].input).toMatch(/^Conversation so far:/);
-    expect(calls[1].input).not.toContain('The accusation begins here.');
-    // The interrogation is untouched by any of this.
-    await post('/api/talk', { caseId: 'case_001', characterId: 's_003', mode: 'interrogation', message: 'Where were you?', history, accusationTurns: 2 }, headers);
-    expect(calls[2].instructions).toBe(suspectTextInstructions(CASE1, KILLER, false));
-    expect(calls[2].input).not.toContain('The accusation begins here.');
-  });
-});
-
 describe('the verdict', () => {
-  afterEach(() => vi.unstubAllGlobals());
-  const labels = CASE1.finale!.deductions.map((d) => d.label);
-  const accuse = async (body: Record<string, unknown>, e: Env = env) => {
-    const res = await worker.fetch(new Request('http://w/api/accuse', { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify({ caseId: 'case_001', suspectId: 's_003', ...body }) }), e);
+  const accuse = async (body: Record<string, unknown>) => {
+    const res = await worker.fetch(new Request('http://w/api/accuse', { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify({ caseId: 'case_001', suspectId: 's_003', ...body }) }), env);
     return { status: res.status, body: (await res.json()) as any };
   };
-  const made = (out: { body: any }) => out.body.finale.deductions.map((d: { made: boolean }) => d.made);
-
-  it('reports which steps of the proof the detective made, from one strict call to the referee', async () => {
-    const { calls } = stubModel({ p1: true, p2: false, p3: true, p4: false });
-    const out = await accuse({ argument: ['The surgeon says between five past and a quarter past.', '(shows evidence) A half-empty glass of brandy.', '   ', 42] });
-    expect(out.status).toBe(200);
-    expect(out.body.correct).toBe(true);
-    expect(out.body.finale.deductions).toEqual(labels.map((label, i) => ({ label, made: [true, false, true, false][i] })));
-    expect(calls).toHaveLength(1);
-    expect(calls[0].text.format.strict).toBe(true);
-    expect(calls[0].text.format.schema).toEqual(argumentSchema(CASE1));
-    expect(calls[0].text.format.schema.required).toEqual(['p1', 'p2', 'p3', 'p4']);
-    expect(calls[0].instructions).toBe(argumentInstructions(CASE1, KILLER));
-    for (const d of CASE1.finale!.deductions) expect(calls[0].instructions).toContain(d.test);
-    expect(calls[0].instructions).toContain('A bare accusation');
-    expect(calls[0].instructions).toContain('(shows evidence)');
-    // Only the detective's own lines are judged, blank and non-text entries dropped.
-    expect(calls[0].input).toBe('1. The surgeon says between five past and a quarter past.\n2. (shows evidence) A half-empty glass of brandy.');
-  });
 
   it('judges against the person actually accused, right or wrong', async () => {
-    const { calls } = stubModel({ p1: true, p2: false, p3: false, p4: false });
-    const out = await accuse({ suspectId: 's_004', argument: ['You were alone with him.'] });
-    expect(out.body.correct).toBe(false);
-    expect(made(out)).toEqual([true, false, false, false]);
-    expect(calls[0].instructions).toContain(`"you" means ${MARY.name}`);
+    expect((await accuse({})).body.correct).toBe(true);
+    const wrong = await accuse({ suspectId: 's_001' });
+    expect(wrong.body.correct).toBe(false);
+    expect(wrong.body.accused.id).toBe('s_001');
+    expect(wrong.body.killer.id).toBe('s_003');
   });
 
-  it('caps the argument at the last forty lines of six hundred characters', async () => {
-    const { calls } = stubModel({ p1: false, p2: false, p3: false, p4: false });
-    await accuse({ argument: Array.from({ length: 55 }, (_, i) => `line ${i} ${'y'.repeat(900)}`) });
-    const lines = (calls[0].input as string).split('\n');
-    expect(lines).toHaveLength(40);
-    expect(lines[0]).toMatch(/^1\. line 15 /);
-    expect(lines.at(-1)).toMatch(/^40\. line 54 /);
-    for (const line of lines) expect(line.length).toBeLessThanOrEqual(600 + 4);
-  });
-
-  it('returns the verdict with nothing made, without calling the model, when there is no argument or no key', async () => {
-    const { spy } = stubModel({ p1: true, p2: true, p3: true, p4: true });
-    for (const body of [{}, { argument: [] }, { argument: ['  ', ''] }, { argument: 'It was the doctor.' }, { argument: null }]) {
-      const out = await accuse(body);
-      expect(out.status).toBe(200);
-      expect(out.body.killer.id).toBe('s_003');
-      expect(made(out)).toEqual([false, false, false, false]);
-    }
-    const noKey = await accuse({ argument: ['You were alone with him.'] }, { ...env, OPENAI_API_KEY: '' });
-    expect(noKey.status).toBe(200);
-    expect(noKey.body.correct).toBe(true);
-    expect(noKey.body.suspects).toHaveLength(5);
-    expect(made(noKey)).toEqual([false, false, false, false]);
-    expect(noKey.body.finale.panels).toHaveLength(CASE1.finale!.panels.length);
-    expect(spy).not.toHaveBeenCalled();
-  });
-
-  it('never fails on the model: an upstream error, a thrown fetch or a garbled answer all leave nothing made', async () => {
-    const argument = ['You were alone with him between five past and a quarter past.'];
-    stubModel(null, 500);
-    let out = await accuse({ argument });
-    expect(out.status).toBe(200);
-    expect(made(out)).toEqual([false, false, false, false]);
-
-    vi.stubGlobal('fetch', vi.fn(async () => { throw new Error('network down'); }));
-    out = await accuse({ argument });
-    expect(out.status).toBe(200);
-    expect(made(out)).toEqual([false, false, false, false]);
-
-    for (const answer of ['not json', '[]', 'null', { p1: 'true', p2: 1, p3: null }, { p1: true }]) {
-      stubModel(answer);
-      out = await accuse({ argument });
-      expect(out.status).toBe(200);
-      // Only a literal true for a step counts; anything missing or malformed is not made.
-      expect(made(out)).toEqual([answer !== null && typeof answer === 'object' && !Array.isArray(answer) && (answer as any).p1 === true, false, false, false]);
-    }
-  });
-
-  it('sends the ending\'s panels with their site paths, and the captions and lines as authored', async () => {
+  it('sends the closing comic with its site paths, and the captions and lines as authored', async () => {
     const out = await accuse({});
     const authored = CASE1.finale!.panels;
     expect(out.body.finale.panels).toEqual(authored.map((p) => ({ image: artPath('case_001', p.image), caption: p.caption, say: p.say })));
     expect(out.body.finale.panels[0].image).toBe('cases/case_001/finale-x4m9t-1.webp');
     for (const p of out.body.finale.panels) expect(p.image).toMatch(/^cases\/case_001\/finale-[a-z0-9-]+\.webp$/);
     expect('audio' in out.body.finale).toBe(Boolean(CASE1.finale!.audio));
-    // How each step is tested is the referee's business; the browser gets the label and the result only.
-    for (const d of CASE1.finale!.deductions) expect(JSON.stringify(out.body)).not.toContain(escaped(d.test));
   });
 
-  it('answers as before for a case with no ending, with or without an argument', async () => {
-    const { spy } = stubModel({ p1: true });
+  it('answers as before for a case with no closing comic', async () => {
     const c = CASES.find((x) => !x.finale)!;
-    const out = await accuse({ caseId: c.id, suspectId: c.killerId, argument: ['It was you.'] });
+    const out = await accuse({ caseId: c.id, suspectId: c.killerId });
     expect(out.status).toBe(200);
     expect(out.body.correct).toBe(true);
     expect(Object.keys(out.body).sort()).toEqual(['accused', 'correct', 'killer', 'suspects']);
-    expect(spy).not.toHaveBeenCalled();
-  });
-});
-
-describe('resting the case', () => {
-  afterEach(() => vi.unstubAllGlobals());
-  const enumOf = (accusing?: boolean) => commandSchema(CASE1, accusing).properties.action.enum as readonly string[];
-
-  it('is offered to the interpreter only while the detective is putting the case to the accused', () => {
-    expect(enumOf()).not.toContain('rest');
-    expect(enumOf(false)).not.toContain('rest');
-    expect(enumOf(true)).toContain('rest');
-    expect(commandInstructions(CASE1, 'suspect', undefined)).not.toContain('- rest:');
-    expect(commandInstructions(CASE1, 'suspect', undefined, false)).not.toContain('- rest:');
-    expect(commandInstructions(CASE1, 'partner', undefined, true)).not.toContain('- rest:');
-    const accusing = commandInstructions(CASE1, 'suspect', undefined, true);
-    expect(accusing).toContain('- rest:');
-    expect(accusing).toContain("that's my case");
-    expect(accusing).toContain('A bare "that\'s all" or "I\'m done here" is still partner');
-    for (const s of CASE1.suspects) expect(accusing).not.toContain(s.secret);
-  });
-
-  it('carries out rest only when accusing, whatever the model answers', async () => {
-    const command = async (body: Record<string, unknown>) => {
-      const { calls } = stubModel({ action: 'rest', suspectId: null });
-      const res = await post('/api/command', { caseId: 'case_001', utterance: "Conan, that's my case.", ...body }, headers);
-      return { out: await res.json(), sent: calls[0] };
-    };
-    const accusing = await command({ where: 'suspect', accusing: true });
-    expect(accusing.out).toEqual({ action: 'rest', suspectId: null });
-    expect(accusing.sent.text.format.schema.properties.action.enum).toContain('rest');
-    expect(accusing.sent.instructions).toContain('- rest:');
-
-    for (const body of [{ where: 'suspect' }, { where: 'suspect', accusing: false }, { where: 'suspect', accusing: 'yes' }, { where: 'partner', accusing: true }, { where: 'partner' }]) {
-      const { out, sent } = await command(body);
-      expect(out, JSON.stringify(body)).toEqual({ action: 'none', suspectId: null });
-      expect(sent.text.format.schema.properties.action.enum).not.toContain('rest');
-      expect(sent.instructions).not.toContain('- rest:');
-    }
-  });
-
-  it('leaves "that\'s all" meaning what it always meant, accusing or not', async () => {
-    for (const accusing of [true, undefined]) {
-      stubModel({ action: 'partner', suspectId: null });
-      const res = await post('/api/command', { caseId: 'case_001', where: 'suspect', utterance: "Conan, that's all.", accusing }, headers);
-      expect(await res.json()).toEqual({ action: 'partner', suspectId: null });
-    }
-    stubModel({ action: 'dance', suspectId: null });
-    const res = await post('/api/command', { caseId: 'case_001', where: 'suspect', utterance: 'Conan, dance.', accusing: true }, headers);
-    expect(await res.json()).toEqual({ action: 'none', suspectId: null });
   });
 });

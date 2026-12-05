@@ -2,7 +2,7 @@
 // deployed one below; VITE_API_BASE replaces it at build time (local
 // development), and ?api=https://… replaces it for one device (testing).
 import { CASES } from './cases';
-import type { AccuseResponse, CommandRequest, CommandResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
+import type { AccuseResponse, CommandRequest, CommandResponse, GatherRequest, GatherResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
 
 /** The deployed Worker. Not a secret: it only answers with the access code. */
 const DEPLOYED_API_BASE = 'https://noirai.oakaystudio.workers.dev';
@@ -77,9 +77,9 @@ export const api = {
     const suspects = CASES.find((c) => c.id === req.caseId)?.suspects ?? [];
     const named = suspects.find((s) => s.name.toLowerCase().split(/[\s.']+/).some((part) => part.length > 2 && text.includes(part)));
     let action: CommandResponse['action'] = 'none';
-    if (req.accusing && /my case|rest/.test(text)) action = 'rest';
-    else if (req.pending?.accuse && /\b(yes|sure|certain)\b/.test(text)) action = 'confirm';
+    if (req.pending?.accuse && /\b(yes|sure|certain)\b/.test(text)) action = 'confirm';
     else if (req.pending && /\b(no|not yet|never mind)\b/.test(text)) action = 'cancel';
+    else if (/suspects in|everyone together|gather/.test(text)) action = 'gather';
     else if (/name the killer|accuse/.test(text) || (req.pending && named)) action = 'accuse';
     else if (/(bring|fetch|get) /.test(text) && named) action = 'question';
     else if (/back to the (case )?file/.test(text)) action = 'file';
@@ -98,6 +98,49 @@ export const api = {
       .map((x, i) => ({ id: `st${i + 1}`, suspectId: x.suspectId, when: `11:${String(i * 10).padStart(2, '0')} PM`, minute: 1380 + i * 10, claim: `Says: ${x.line.slice(0, 60)}`, quote: x.line.slice(0, 160) }));
     const conflicts = statements.length > 1 ? [{ a: 'st1', b: 'st2', exhibit: null, note: 'These two accounts cannot both be true (mock mode).' }] : [];
     return new Promise((resolve) => setTimeout(() => resolve({ statements, conflicts }), 200));
+  },
+  /** The gathering: what the room says next, and how the detective's case stands. */
+  gathering: (req: GatherRequest): Promise<GatherResponse> => {
+    if (!MOCK) return call<GatherResponse>('/api/gathering', req);
+    // Mock mode: a room that follows simple cues, so the whole scene can be played without a server.
+    const suspects = CASES.find((c) => c.id === req.caseId)?.suspects ?? [];
+    const killer = 's_003';
+    const state = { ...req.state, cleared: [...req.state.cleared] };
+    const lines: GatherResponse['lines'] = [];
+    let spotlight: string | null = null;
+    let naming: string | null = null;
+    const e = req.event;
+    if (e.type === 'open') {
+      lines.push({ speaker: 'conan', text: 'Everyone is here, boss. The floor is yours.' }, { speaker: suspects[0].id, text: 'Must you keep us here with the door shut?' });
+    } else if (e.type === 'say') {
+      const text = e.text.toLowerCase();
+      const named = suspects.find((s) => s.name.toLowerCase().split(/[\s.']+/).some((part) => part.length > 2 && text.includes(part)));
+      const who = named?.id ?? e.to;
+      if (/\bhow\b|poison/.test(text)) state.how = true;
+      if (/\bwhy\b|because/.test(text)) state.why = true;
+      if (!state.accused && who && /killed|murder|it was you|did it/.test(text)) {
+        naming = who;
+        lines.push({ speaker: 'conan', text: 'Is that your accusation, boss?' });
+      } else if (who && who !== killer && /secret|lied|hiding/.test(text)) {
+        if (!state.cleared.includes(who)) state.cleared.push(who);
+        lines.push({ speaker: who, text: 'All right. It is true. But I never laid a hand on him.' });
+      } else if (state.accused === killer) {
+        lines.push({ speaker: killer, text: state.why && state.how ? 'Enough. Yes. It was me.' : 'You have proved nothing at all.' });
+      } else if (who) {
+        lines.push({ speaker: who, text: 'I have nothing to add to what I told you.' });
+      }
+      spotlight = naming ?? who ?? null;
+    } else if (e.type === 'accuse') {
+      state.accused = e.suspectId;
+      spotlight = e.suspectId;
+      if (e.suspectId !== killer) lines.push({ speaker: e.suspectId, text: 'Me? You are out of your mind. I can prove where I was.' }, { speaker: 'conan', text: 'That is not how it went, boss.' });
+      else lines.push({ speaker: killer, text: state.why && state.how ? 'Enough. Yes. It was me.' : 'A fine story. Now explain how, and why.' });
+    } else {
+      lines.push({ speaker: killer, text: 'An accusation is not a case. Good evening.' }, { speaker: 'conan', text: 'We will have to let it stand for now.' });
+    }
+    const outcome: GatherResponse['outcome'] =
+      e.type === 'close' ? 'unproven' : state.accused && state.accused !== killer ? 'wrong' : state.accused === killer && state.why && state.how ? 'broken' : 'continue';
+    return new Promise((resolve) => setTimeout(() => resolve({ lines, spotlight, naming, state, outcome }), 250));
   },
   judge: (caseId: string, suspectId: string, exchange: Turn[]): Promise<JudgeResponse> => {
     if (MOCK) {
@@ -118,31 +161,23 @@ export const api = {
     const hit = spots.find((h) => h.label.toLowerCase().split(/\s+/).some((word) => word.length > 3 && text.includes(word)));
     return new Promise((resolve) => setTimeout(() => resolve(hit ? { reply: hit.line, clue: hit.clue } : { reply: 'Nothing there that helps us, boss.', clue: null }), 250));
   },
-  /** File the accusation. `argument` is what the detective said when putting the case to the accused. */
-  accuse: (caseId: string, suspectId: string, argument?: string[]): Promise<AccuseResponse> => {
+  accuse: (caseId: string, suspectId: string): Promise<AccuseResponse> => {
     if (MOCK) {
       const blank = (id: string) => ({ id, name: id, secret: 'Placeholder secret.', reveal: 'Placeholder explanation (mock mode).' });
       const c = CASES.find((x) => x.id === caseId);
-      const said = (argument ?? []).join(' ').toLowerCase();
       return Promise.resolve({
         correct: suspectId === 's_003',
         killer: blank('s_003'),
         accused: blank(suspectId),
         suspects: ['s_001', 's_002', 's_003', 's_004', 's_005'].map(blank),
-        // Mock mode: two made-up steps of proof, and the opening's panels standing in for the ending's.
+        // Mock mode: the opening's panels stand in for the closing comic's.
         ...(c?.finale
           ? {
-              finale: {
-                deductions: [
-                  { label: 'When the poison was taken (mock mode)', made: /11|eleven|time|window/.test(said) },
-                  { label: 'Who was alone with the victim (mock mode)', made: /alone|only/.test(said) },
-                ],
-                panels: (c.opening?.panels ?? []).filter((p) => p.image !== 'lineup').slice(0, 3),
-              },
+              finale: { panels: (c.opening?.panels ?? []).filter((p) => p.image !== 'lineup').slice(0, 3) },
             }
           : {}),
       });
     }
-    return call<AccuseResponse>('/api/accuse', { caseId, suspectId, argument });
+    return call<AccuseResponse>('/api/accuse', { caseId, suspectId });
   },
 };

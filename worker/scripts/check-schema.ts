@@ -23,7 +23,7 @@ const history = [
 // What varies between the configs of one character: the narrator's script, and
 // for an accusation, whether some of the restored conversation already belongs
 // to it (which puts the line that marks its beginning in the middle).
-type Target = [characterId: string, mode: SessionMode, extra?: { script?: NarrationScript; accusationTurns?: number; history?: typeof history }];
+type Target = [characterId: string, mode: SessionMode, extra?: { script?: NarrationScript; line?: string; history?: typeof history }];
 
 let failures = 0;
 let checked = 0;
@@ -38,12 +38,10 @@ for (const scenario of CASES) {
     ...(scenario.opening?.length ? [['narrator', 'narration', { script: 'opening' }] as Target] : []),
     ...(scenario.finale?.panels.length ? [['narrator', 'narration', { script: 'closing' }] as Target] : []),
     ...(scenario.scene ? [['partner', 'scene', { history: [] }] as Target, ['partner', 'scene'] as Target] : []),
-    // Any suspect can be accused: with nothing restored, after the questioning, and part-way through.
-    ...scenario.suspects.flatMap((s): Target[] => [
-      [s.id, 'accusation', { history: [] }],
-      [s.id, 'accusation'],
-      [s.id, 'accusation', { accusationTurns: 2, history: [...history, ...history] }],
-    ]),
+    // The gathering: a suspect and the partner each saying one written line, and the silent listener.
+    [scenario.suspects[0].id, 'line', { line: 'I was in the dining car, as I told the constable.' }],
+    ['partner', 'line', { line: 'I was in the dining car, as I told the constable.' }],
+    ['partner', 'listen'],
   ];
   for (const [characterId, mode, extra] of targets) {
     const session = buildLiveSession({ caseId: scenario.id, characterId, mode, sdp, history, revealed: false, ...extra }, env);
@@ -61,7 +59,7 @@ for (const scenario of CASES) {
     byMode[`${kind} total`] = (byMode[`${kind} total`] ?? 0) + 1;
     if (!ok) {
       failures++;
-      console.log(`FAIL ${scenario.id} ${characterId} ${kind}${extra?.accusationTurns ? ' (resumed)' : ''}: ${res.status} ${data?.error?.code ?? ''} ${data?.error?.message} ${data?.error?.param ?? ''}`);
+      console.log(`FAIL ${scenario.id} ${characterId} ${kind}: ${res.status} ${data?.error?.code ?? ''} ${data?.error?.message} ${data?.error?.param ?? ''}`);
     }
   }
 }

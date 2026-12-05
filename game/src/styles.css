@@ -1546,43 +1546,6 @@ main {
   gap: 1rem;
 }
 
-.accuse-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr));
-  gap: 0.9rem;
-  margin: 0.5rem 0;
-}
-
-.accuse-pick {
-  width: 100%;
-  border: 0;
-  outline: 3px solid transparent;
-  display: grid;
-  gap: 0.35rem;
-  color: var(--type);
-  font-weight: 750;
-  font-stretch: 82%;
-  line-height: 1.15;
-  text-align: left;
-  transition: outline-color 120ms, transform 120ms;
-}
-
-.accuse-pick img {
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: 50% 20%;
-  filter: grayscale(1) contrast(1.05);
-}
-
-.accuse-pick.is-picked {
-  outline-color: var(--stamp);
-  transform: rotate(-1.5deg) scale(1.03);
-}
-
-.accuse-pick.is-picked img {
-  filter: none;
-}
-
 .warrant-actions {
   display: flex;
   flex-wrap: wrap;
@@ -2086,6 +2049,287 @@ main {
   }
 }
 
+/* ---------- The gathering ---------- */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.summons {
+  display: grid;
+  gap: 0.25rem;
+  padding-left: 1.75rem;
+}
+
+/* Everyone in one room: the scene of the crime behind them, dark and out of focus, and a lamp for whoever is on the spot. */
+.gathering {
+  grid-template-rows: auto minmax(0, 1fr) auto auto auto;
+}
+
+.gathering-backdrop {
+  object-position: 50% 50%;
+  transform: scale(1.08);
+  filter: blur(7px) brightness(0.34) saturate(0.55);
+  transition: none;
+}
+
+.gathering-stage {
+  position: relative;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: clamp(0.6rem, 1.5vw, 1rem);
+  padding: 0 clamp(1rem, 4vw, 3.5rem);
+}
+
+/* The case as it stands, ticked off as each part is shown. */
+.docket {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.6rem;
+  font-size: 0.9375rem;
+  color: var(--fog);
+  text-shadow: 0 1px 3px #000;
+}
+
+.docket li {
+  transition: color 300ms;
+}
+
+.docket .is-made,
+.summation-points .is-made {
+  color: var(--lamp);
+}
+
+.parade {
+  min-height: 0;
+  max-height: 30rem;
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  gap: clamp(0.3rem, 1vw, 0.75rem);
+}
+
+.parade li {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  transition: flex-grow 380ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.parade li.is-lit {
+  flex-grow: 2.3;
+}
+
+.parade-head {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 2px;
+  background: #050607;
+  box-shadow: 0 10px 24px rgb(0 0 0 / 0.6);
+  cursor: pointer;
+}
+
+.parade-head img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 16%;
+  /* In the dark until the lamp is on them. */
+  filter: grayscale(0.9) brightness(0.38) contrast(1.1);
+  transition: filter 380ms;
+}
+
+.parade-head:hover:not(:disabled) img {
+  filter: grayscale(0.7) brightness(0.55) contrast(1.1);
+}
+
+.is-lit .parade-head img {
+  filter: brightness(calc(0.95 + var(--voice) * 0.2)) contrast(1.05);
+}
+
+/* The lamp: a hard pool of light from above, and a hot edge along the top of the frame. */
+.is-lit .parade-head::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(to bottom, rgb(255 226 160 / 0.24), transparent 34%),
+    linear-gradient(to top, rgb(6 8 9 / 0.85), transparent 30%);
+  box-shadow: inset 0 3px 0 var(--lamp);
+  pointer-events: none;
+}
+
+.is-speaking .parade-head {
+  box-shadow: 0 0 0 calc(1px + var(--voice) * 4px) rgb(242 184 79 / 0.55), 0 10px 24px rgb(0 0 0 / 0.6);
+}
+
+.is-accused .parade-head {
+  box-shadow: 0 0 0 3px var(--stamp), 0 10px 24px rgb(0 0 0 / 0.6);
+}
+
+.parade-name {
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.5rem 0.5rem 0.4rem;
+  background: linear-gradient(to top, rgb(6 8 9 / 0.92), transparent);
+  font-family: var(--typed-face);
+  font-size: 0.8125rem;
+  color: var(--fog);
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.is-lit .parade-name {
+  color: var(--lamp);
+}
+
+.parade-stamp {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  top: 56%;
+  transform: translate(-50%, -50%) rotate(-9deg);
+  background: rgb(241 233 214 / 0.92);
+  font-size: 0.95rem;
+  white-space: nowrap;
+  animation: stamp-down 260ms cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+
+@keyframes stamp-down {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) rotate(-9deg) scale(1.9);
+  }
+}
+
+.gathering-plate {
+  padding-top: 0.75rem;
+}
+
+.gathering-plate .nameplate-name {
+  font-size: clamp(1.7rem, 4.2vw, 3rem);
+}
+
+.gathering-conan {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.gathering-conan img {
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 20%;
+  box-shadow: 0 0 0 calc(2px + var(--voice) * 4px) rgb(242 184 79 / 0.6);
+}
+
+.gathering-conan .nameplate-role {
+  margin: 0;
+}
+
+.gathering .subtitles {
+  min-height: 6.5rem;
+}
+
+/* Who is speaking, above their words. */
+.subtitle-who {
+  display: block;
+  margin-bottom: 0.15rem;
+  font-family: var(--typed-face);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lamp);
+}
+
+.gathering-intent {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.8rem 1rem 0.75rem;
+  background: rgb(11 15 17 / 0.9);
+  border-left: 6px solid var(--stamp);
+  color: var(--paper);
+  backdrop-filter: blur(8px);
+}
+
+.gathering-intent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.chances {
+  margin-left: 0.35rem;
+  color: var(--lamp);
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+
+/* The lights go down on the room before the verdict. */
+.gathering-curtain {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  background: #000;
+  pointer-events: none;
+  animation: curtain 1.4s ease-in 0.4s both;
+}
+
+@keyframes curtain {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.86;
+  }
+}
+
+/* The verdict's account of how the case was made. */
+.summation {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.summation-grade .stamp {
+  font-size: 1.5rem;
+  border-width: 4px;
+}
+
+.summation-points {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.summation-points li {
+  color: var(--type);
+  opacity: 0.6;
+}
+
+.summation-points .is-made {
+  color: var(--ok);
+  opacity: 1;
+}
+
 @media (max-width: 40rem) {
   /* The room on a phone: status at the top, the face, the words, and a row of keys across the bottom. */
   .room-head {
@@ -2138,6 +2382,38 @@ main {
   }
   .subtitles {
     min-height: 6rem;
+  }
+
+  /* The gathering on a phone: five narrow frames, and the one on the spot widens. */
+  .docket {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.15rem 0.75rem;
+    font-size: 0.78rem;
+  }
+  .parade li.is-lit {
+    flex-grow: 3.2;
+  }
+  .parade li:not(.is-lit) .parade-name {
+    font-size: 0.68rem;
+    padding-inline: 0.25rem;
+  }
+  .parade-stamp {
+    font-size: 0.8rem;
+  }
+  .parade li:not(.is-lit) .parade-stamp {
+    font-size: 0.5rem;
+    padding: 0.1rem 0.2rem;
+  }
+  .gathering .subtitles {
+    min-height: 5rem;
+  }
+  .gathering .subtitle {
+    font-size: 1.1rem;
+  }
+  .gathering .subtitle-hint,
+  .gathering .subtitle-you {
+    font-size: 0.9rem;
   }
 
   /* The case file on a phone: its actions move from the top bar into a dock. */
@@ -2201,7 +2477,7 @@ main {
   }
 }
 
-/* ---- Cases with a scene walk and a spoken accusation ---- */
+/* ---- Cases with a scene walk ---- */
 
 /* The scene photograph on the case file opens the scene itself. */
 .scene-walk {
@@ -2236,9 +2512,4 @@ main {
 /* An exhibit the detective found themselves gets a red pencil tick. */
 .tag-card.is-found .typed-label {
   color: var(--stamp);
-}
-
-.intent-back {
-  margin-left: 0.4rem;
-  color: inherit;
 }

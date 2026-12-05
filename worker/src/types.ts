@@ -113,16 +113,8 @@ export interface SceneWalk {
   extras: { name: string; detail: string }[];
 }
 
-/** One step of the argument that proves the case. */
-export interface Deduction {
-  /** Short statement shown on the verdict: "The poison was swallowed between 11:05 and 11:15". */
-  label: string;
-  /** What the detective must have said, in substance, for this to count. For the referee. */
-  test: string;
-}
-
+/** How the case ends once the verdict is in. */
 export interface Finale {
-  deductions: Deduction[];
   /** The comic of what really happened. Image paths are below the case's art folder and are named so they cannot be guessed. */
   panels: ComicPanel[];
   /** A recorded narration (site-relative path, also named so it cannot be guessed) and the second at which each panel begins. */
@@ -162,7 +154,7 @@ export interface PublicCase {
   opening?: PublicComic;
   /** The scene walk, when the case has one. Images are site-relative paths. */
   scene?: SceneWalk;
-  /** True when the case ends with a spoken accusation and a closing comic. */
+  /** True when the verdict is followed by a comic of what really happened. */
   finale?: boolean;
 }
 
@@ -178,11 +170,12 @@ export interface PublicComic {
  * interrogation  questioning a suspect
  * partner        talking the case over with the partner at his desk
  * scene          walking the crime scene with the partner (characterId "partner")
- * accusation     the detective has named this suspect and is putting the case to them
  * confession     the killer, after a correct accusation
  * narration      the narrator reading a script aloud (characterId "narrator")
+ * line           the gathering: a character says one given line and nothing else
+ * listen         the gathering: a silent session whose only job is to turn the detective's speech into text
  */
-export type SessionMode = 'interrogation' | 'partner' | 'scene' | 'accusation' | 'confession' | 'narration';
+export type SessionMode = 'interrogation' | 'partner' | 'scene' | 'confession' | 'narration' | 'line' | 'listen';
 
 /** What the narrator reads: the written briefing, the cold open, or (after the verdict) what really happened. */
 export type NarrationScript = 'briefing' | 'opening' | 'closing';
@@ -218,8 +211,8 @@ export interface SessionRequest {
   handoff?: string;
   /** Narration only: which script to read. Defaults to the briefing. */
   script?: NarrationScript;
-  /** Accusation only: how many turns at the end of `history` were said since the accusation began. */
-  accusationTurns?: number;
+  /** Line mode only: the words to say. */
+  line?: string;
 }
 
 export interface SessionResponse {
@@ -231,14 +224,12 @@ export interface SessionResponse {
 export interface TalkRequest {
   caseId: string;
   characterId: string; // "s_001" … or "partner"
-  mode: 'interrogation' | 'partner' | 'accusation' | 'confession';
+  mode: 'interrogation' | 'partner' | 'confession';
   /** What the detective typed. Empty to let the character open (the partner's greeting, a confession). */
   message: string;
   history?: Turn[];
   revealed?: boolean;
   progress?: Progress;
-  /** Accusation only: how many turns at the end of `history` were said since the accusation began. */
-  accusationTurns?: number;
 }
 
 export interface TalkResponse {
@@ -254,9 +245,9 @@ export type CommandAction =
   | 'briefing' // read the briefing again
   | 'pin' // note down what was just said
   | 'accuse' // name the killer
+  | 'gather' // bring all the suspects in for the summation
   | 'confirm' // yes, file the accusation
-  | 'cancel' // no, not yet
-  | 'rest'; // while putting the case to the accused: "Conan, that's my case"
+  | 'cancel'; // no, not yet
 
 export interface CommandRequest {
   caseId: string;
@@ -265,13 +256,58 @@ export interface CommandRequest {
   utterance: string;
   /** Set while the partner is waiting to hear who the killer is, or for a yes or no. */
   pending?: { accuse: string | null };
-  /** True while the detective is putting their case to the accused; only then can they rest it. */
-  accusing?: boolean;
 }
 
 export interface CommandResponse {
   action: CommandAction;
   suspectId: string | null;
+}
+
+// ---- The gathering: the summation in front of all the suspects ----
+
+/** A line in the scene. `speaker` is "detective", "conan" or a suspect id. */
+export interface GatherLine {
+  speaker: string;
+  text: string;
+}
+
+/** Where the scene stands. Kept by the game and sent back with each request; the Worker stores nothing. */
+export interface GatherState {
+  /** Innocent suspects whose secret has been aired and admitted in front of everyone. */
+  cleared: string[];
+  /** The suspect formally accused, once the detective has confirmed it. */
+  accused: string | null;
+  /** The detective has stated the real motive. */
+  why: boolean;
+  /** The detective has stated how and when it was really done. */
+  how: boolean;
+}
+
+export type GatherEvent =
+  | { type: 'open' } // everyone has just been brought in
+  | { type: 'say'; text: string; to: string | null } // the detective speaks; `to` is whoever they are facing
+  | { type: 'accuse'; suspectId: string } // the detective has formally accused someone, and confirmed it
+  | { type: 'close' }; // the killer is accused but the case has not been made, and the detective has run out of road
+
+export interface GatherRequest {
+  caseId: string;
+  transcript: GatherLine[];
+  /** Suspect ids whose secret the detective had already got out of them in private. */
+  found: string[];
+  state: GatherState;
+  event: GatherEvent;
+}
+
+export interface GatherResponse {
+  /** What is said in reply, in order: at most three lines. */
+  lines: GatherLine[];
+  /** Whom the detective is now addressing, for the spotlight. */
+  spotlight: string | null;
+  /** The detective has just named this suspect as the killer; the game asks them to confirm. */
+  naming: string | null;
+  state: GatherState;
+  /** continue: the scene goes on. broken: the killer confesses. unproven: right person, case not made. wrong: an innocent was accused. */
+  outcome: 'continue' | 'broken' | 'unproven' | 'wrong';
 }
 
 /** Something a suspect told the detective about where they were or what they saw. */
@@ -342,8 +378,6 @@ export interface SceneResponse {
 export interface AccuseRequest {
   caseId: string;
   suspectId: string;
-  /** What the detective said when putting the case to the accused: their own lines, in order. */
-  argument?: string[];
 }
 
 export interface AccuseResponse {
@@ -351,10 +385,8 @@ export interface AccuseResponse {
   killer: { id: string; name: string; reveal: string };
   accused: { id: string; name: string; reveal: string };
   suspects: { id: string; name: string; secret: string; reveal: string }[];
-  /** Cases with an ending: how much of the proof the detective actually made, and the comic of what happened. */
+  /** Cases with a closing comic: what really happened, in pictures. */
   finale?: {
-    /** Each step of the proof, and whether the detective's argument made it. */
-    deductions: { label: string; made: boolean }[];
     /** Site-relative image paths. */
     panels: ComicPanel[];
     audio?: { src: string; cues: number[] };
@@ -369,8 +401,6 @@ export interface Env {
   DIRECTOR_MODEL?: string;
   PARTNER_MODEL?: string;
   TEXT_MODEL?: string;
-  /** The director while a suspect is being accused. Defaults to PARTNER_MODEL, then gpt-6.2-sol. */
-  ACCUSATION_MODEL?: string;
   JUDGE_MODEL?: string;
   DIRECTOR_MODE?: string;
   IDLE_TIMEOUT_S?: string;

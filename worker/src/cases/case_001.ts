@@ -142,24 +142,6 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
-    deductions: [
-      {
-        label: 'The poison was swallowed between 11:05 and 11:15',
-        test: 'The detective says when the poison was taken: the surgeon puts it between about 11:05 and 11:15 PM, or equivalently that cyanide kills within ten to twenty minutes of a death at 11:30.',
-      },
-      {
-        label: 'Dr. Vane was alone with Blackwood in those minutes',
-        test: 'The detective says that Dr. Vane was the one in the carriage with Blackwood during that window (his check-up, from 11:00 to about 11:15), or that nobody else was with Blackwood then.',
-      },
-      {
-        label: 'The sedative in water was a lie: the brandy was the only drink',
-        test: 'The detective points out that the story of a sedative in water cannot be true, because there was no water glass, only the brandy; or that the brandy was untouched when Pendelton left at 11:00 and half drunk when the maid came in at 11:20.',
-      },
-      {
-        label: 'Blackwood knew about the opium and held it over him',
-        test: "The detective gives the motive: Blackwood knew of Vane's opium habit, or was threatening to expose him or have his medical licence taken away.",
-      },
-    ],
     panels: [
       {
         image: 'finale/x4m9t-1.png',

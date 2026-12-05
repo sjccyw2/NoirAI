@@ -2,7 +2,10 @@
 // storage; the server keeps nothing.
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { AccuseResponse, Conflict, SessionMode, Statement } from './shared';
+import type { AccuseResponse, Conflict, GatherState, Statement } from './shared';
+
+/** The three kinds of conversation held in a room. */
+export type RoomMode = 'interrogation' | 'partner' | 'confession';
 
 export interface LogLine {
   id: string;
@@ -23,8 +26,6 @@ export interface CaseState {
   found?: number[];
   /** Questions put to the partner at the scene, and his answers. */
   sceneLog?: LogLine[];
-  /** Set when an accusation is under way: who, and where in that suspect's log the accusation began. */
-  accusation?: { suspectId: string; from: number };
   /** The closing comic has been watched. */
   closingSeen?: boolean;
   log: Record<string, LogLine[]>;
@@ -35,10 +36,9 @@ export interface CaseState {
   /** The statements board in the notes: what each suspect has claimed and what clashes. */
   board?: { /** which lines it was written up from */ basis: string; statements: Statement[]; conflicts: Conflict[] };
   result?: AccuseResponse;
+  /** How the gathering went: what the detective established in front of everyone before the case closed. */
+  summation?: GatherState & { outcome: 'broken' | 'unproven' | 'wrong' };
 }
-
-/** The ways of sitting across from a character. */
-export type RoomMode = Exclude<SessionMode, 'narration' | 'scene'>;
 
 export type View =
   | { name: 'home' }
@@ -50,6 +50,7 @@ export type View =
   | { name: 'brief'; caseId: string }
   | { name: 'board'; caseId: string }
   | { name: 'room'; caseId: string; characterId: string; mode: RoomMode }
+  | { name: 'gathering'; caseId: string }
   | { name: 'verdict'; caseId: string };
 
 // Each screen has its own address (after the #), so the browser's Back and
@@ -67,8 +68,9 @@ export function pathOf(view: View): string {
     case 'room':
       if (view.mode === 'partner') return `#/case/${view.caseId}/partner`;
       if (view.mode === 'confession') return `#/case/${view.caseId}/confession/${view.characterId}`;
-      if (view.mode === 'accusation') return `#/case/${view.caseId}/accuse/${view.characterId}`;
       return `#/case/${view.caseId}/room/${view.characterId}`;
+    case 'gathering':
+      return `#/case/${view.caseId}/gathering`;
     case 'verdict':
       return `#/case/${view.caseId}/verdict`;
     case 'files':
@@ -87,10 +89,10 @@ export function viewOf(hash: string, isCase: (id: string) => boolean): View {
   if (page === 'open') return { name: 'open', caseId };
   if (page === 'scene') return { name: 'scene', caseId };
   if (page === 'verdict') return { name: 'verdict', caseId };
+  if (page === 'gathering') return { name: 'gathering', caseId };
   if (page === 'partner') return { name: 'room', caseId, characterId: 'partner', mode: 'partner' };
   if (page === 'room' && characterId) return { name: 'room', caseId, characterId, mode: 'interrogation' };
   if (page === 'confession' && characterId) return { name: 'room', caseId, characterId, mode: 'confession' };
-  if (page === 'accuse' && characterId) return { name: 'room', caseId, characterId, mode: 'accusation' };
   return { name: 'board', caseId };
 }
 
@@ -102,8 +104,6 @@ const uid = () => `${Date.now().toString(36)}${(counter++).toString(36)}`;
 /** Something the detective said to their partner while leaving a suspect, carried into the partner's room. */
 export interface Handoff {
   text: string;
-  /** Set when they asked to name the killer: the suspect named, or null if they have not said who yet. */
-  accuse?: string | null;
 }
 
 interface Store {
@@ -119,6 +119,8 @@ interface Store {
   setHandoff: (handoff: Handoff | null) => void;
   /** Go to a screen, adding it to the browser history. */
   go: (view: View) => void;
+  /** Go to a screen in place of the current one, so Back does not return to a scene that is over. */
+  replace: (view: View) => void;
   /** Leave the current screen: browser Back if we came from inside the game, otherwise go to `fallback`. */
   back: (fallback: View) => void;
   /** Called when the browser moves through history. */
@@ -145,6 +147,10 @@ export const useStore = create<Store>()(
       go: (view) => {
         const depth = ((history.state as { depth?: number } | null)?.depth ?? 0) + 1;
         history.pushState({ depth }, '', pathOf(view));
+        set({ view });
+      },
+      replace: (view) => {
+        history.replaceState(history.state, '', pathOf(view));
         set({ view });
       },
       back: (fallback) => {
