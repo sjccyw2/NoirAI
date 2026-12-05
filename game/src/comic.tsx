@@ -669,6 +669,10 @@ function Shot(props: { panel: ComicPanel; index: number; ms: number; suspects: P
   );
 }
 
+/** A swipe is a drag of at least this far across the screen, and plainly more across than up or down. */
+const SWIPE_PX = 40;
+const SWIPE_SLOPE = 1.5;
+
 export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit }: ComicProps) {
   const sound = useStore((s) => s.sound);
   const setSound = useStore((s) => s.setSound);
@@ -688,6 +692,9 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit }
   const done = useRef(onDone);
   done.current = onDone;
   const left = useRef(false);
+  /** Where a finger (or the mouse) went down, while it may still turn out to be a swipe; and when the last swipe was. */
+  const drag = useRef<{ id: number; x: number; y: number } | null>(null);
+  const swipedAt = useRef(0);
 
   // The player lives as long as this comic is on screen. Leaving, by any road, hangs up on the narrator and stops the recording.
   useEffect(() => {
@@ -801,12 +808,42 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit }
   const line = lines[still.index];
   const noFocus = (e: React.MouseEvent) => e.preventDefault(); // a tap on the picture should not move keyboard focus onto it
 
+  // A swipe turns the pictures as well, the way it does in a phone's stories: drag left for the next one, right for the one before.
+  // It can start anywhere but on a control, and a second finger (a pinch) calls it off.
+  const onDragStart = (e: React.PointerEvent) => {
+    const onControl = Boolean((e.target as Element).closest('button:not(.comic-zone), a'));
+    drag.current = e.isPrimary && e.button === 0 && !onControl ? { id: e.pointerId, x: e.clientX, y: e.clientY } : null;
+  };
+  const onDragEnd = (e: React.PointerEvent) => {
+    const from = drag.current;
+    drag.current = null;
+    if (!from || from.id !== e.pointerId) return;
+    const dx = e.clientX - from.x;
+    const dy = e.clientY - from.y;
+    if (Math.abs(dx) < SWIPE_PX || Math.abs(dx) < SWIPE_SLOPE * Math.abs(dy)) return;
+    swipedAt.current = performance.now();
+    byKeyboard.current = false;
+    if (dx > 0) player.current?.prev();
+    else if (ready) leave(); // past the end of a comic that has played out is the way on, as it is for the arrow key
+    else player.current?.next();
+  };
+  // A drag with a mouse ends in a click on whatever it was let go over. That click is part of the swipe, not a tap.
+  const afterSwipe = (e: React.MouseEvent) => {
+    if (performance.now() - swipedAt.current > 400) return;
+    e.preventDefault();
+    e.stopPropagation();
+  };
+
   return (
     <main
       className={`comic ${still.paused ? 'is-paused' : ''}`}
       data-panel={still.index + 1}
       data-pace={still.pace}
       style={{ '--words': `${wordsHeight}px` } as React.CSSProperties}
+      onPointerDown={onDragStart}
+      onPointerUp={onDragEnd}
+      onPointerCancel={() => void (drag.current = null)}
+      onClickCapture={afterSwipe}
     >
       <div className="comic-stage" aria-hidden="true">
         {layers.map((layer) => {
@@ -829,7 +866,7 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit }
       </div>
       <div className="comic-shade" aria-hidden="true" />
 
-      {/* The left third of the picture goes back; the rest goes on. */}
+      {/* The left third of the picture goes back; the rest goes on. A swipe does the same from anywhere. */}
       <button className="comic-zone comic-zone-back" tabIndex={-1} aria-label="Back one picture" onMouseDown={noFocus} onClick={() => player.current?.prev()} />
       <button className="comic-zone comic-zone-next" tabIndex={-1} aria-label="Next picture" onMouseDown={noFocus} onClick={() => player.current?.next()} />
 

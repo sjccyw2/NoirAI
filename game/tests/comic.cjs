@@ -196,6 +196,112 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       await context.close();
     }
 
+    // ---------- Swiping, as in a phone's stories: left for the next picture, right for the one before ----------
+    {
+      const viewport = { width: 390, height: 844 };
+      const context = await open(viewport, { input: 'text' }, { hasTouch: true, isMobile: true });
+      await page.goto(`${BASE}#/case/case_001/open`);
+      await comic().waitFor();
+      assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('.comic')).touchAction), 'pan-y pinch-zoom', 'a sideways drag is left to the comic');
+      // Real touches, sent the way a finger sends them: down, a run of moves, up.
+      const touch = await context.newCDPSession(page);
+      const drag = async (from, to, steps = 8) => {
+        const at = (k) => [{ x: Math.round(from.x + ((to.x - from.x) * k) / steps), y: Math.round(from.y + ((to.y - from.y) * k) / steps) }];
+        await touch.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: at(0) });
+        for (let k = 1; k <= steps; k++) {
+          await touch.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: at(k) });
+          await page.waitForTimeout(12);
+        }
+        await touch.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+      };
+      const mid = viewport.height * 0.45;
+      const still = async (n, why) => (await page.waitForTimeout(350), assert.equal(await panel(), n, why));
+
+      await drag({ x: 300, y: mid }, { x: 110, y: mid });
+      await atPanel(2, 2000);
+      await still(2, 'a swipe turns one picture, not two');
+      await drag({ x: 330, y: mid }, { x: 240, y: mid + 20 }); // a short one, and not quite level
+      await atPanel(3, 2000);
+      await drag({ x: 90, y: mid }, { x: 290, y: mid });
+      await atPanel(2, 2000);
+      // It goes by the direction of the swipe, not by where on the picture it is made.
+      await drag({ x: 130, y: mid }, { x: 20, y: mid }); // leftwards, inside the third that a tap would go back from
+      await atPanel(3, 2000);
+      await drag({ x: 250, y: mid }, { x: 370, y: mid }); // rightwards, where a tap would go on
+      await atPanel(2, 2000);
+      // It can start on the words as well as on the picture.
+      const words = await page.locator('.comic-words').boundingBox();
+      await drag({ x: 300, y: words.y + words.height / 2 }, { x: 120, y: words.y + words.height / 2 });
+      await atPanel(3, 2000);
+      // A drag up or down is not a swipe, and neither is a nudge.
+      await drag({ x: 200, y: 600 }, { x: 215, y: 300 });
+      await still(3, 'a drag up the screen turns nothing');
+      await drag({ x: 200, y: 300 }, { x: 260, y: 520 });
+      await still(3, 'nor does a slanting one');
+      await drag({ x: 200, y: mid }, { x: 176, y: mid }, 3);
+      await still(3, 'nor does a nudge');
+      // A swipe that starts on a control is left to the control.
+      const pause = await page.getByRole('button', { name: 'Pause' }).boundingBox();
+      await drag({ x: pause.x + pause.width / 2, y: pause.y + pause.height / 2 }, { x: pause.x + pause.width / 2 - 120, y: pause.y + pause.height / 2 });
+      await still(3, 'a drag off a button turns nothing');
+      // Taps go on working beside it.
+      await page.touchscreen.tap(viewport.width * 0.8, mid);
+      await atPanel(4, 2000);
+      await page.touchscreen.tap(viewport.width * 0.12, mid);
+      await atPanel(3, 2000);
+      // Back from the first picture there is nowhere to go.
+      await drag({ x: 90, y: mid }, { x: 290, y: mid });
+      await atPanel(2, 2000);
+      await drag({ x: 90, y: mid }, { x: 290, y: mid });
+      await atPanel(1, 2000);
+      await drag({ x: 90, y: mid }, { x: 290, y: mid });
+      await still(1, 'a swipe back from the first picture stays on it');
+      // To the end: a swipe past the last picture brings up the way on, and one more takes it.
+      for (let n = 2; n <= LAST; n++) {
+        await drag({ x: 300, y: mid }, { x: 110, y: mid });
+        await atPanel(n, 2000);
+      }
+      const walk = page.getByRole('button', { name: 'Walk the scene' });
+      assert.equal(await walk.isVisible(), false);
+      await drag({ x: 300, y: mid }, { x: 110, y: mid });
+      await walk.waitFor({ timeout: 2000 });
+      assert.equal(await panel(), LAST);
+      await drag({ x: 90, y: mid }, { x: 290, y: mid });
+      await atPanel(LAST - 1, 2000); // and back is still back
+      await drag({ x: 300, y: mid }, { x: 110, y: mid });
+      await atPanel(LAST, 2000);
+      await drag({ x: 300, y: mid }, { x: 110, y: mid });
+      await walk.waitFor({ timeout: 2000 });
+      await drag({ x: 300, y: mid }, { x: 110, y: mid });
+      await comic().waitFor({ state: 'detached' });
+      assert.equal(hash(), '#/case/case_001/scene', 'a swipe on from a comic that has played out leads to the scene');
+      await context.close();
+    }
+
+    // ---------- A drag with the mouse is a swipe too, and the click that ends it is not also a tap ----------
+    {
+      const context = await open({ width: 1440, height: 900 }, { input: 'text' });
+      await page.goto(`${BASE}#/case/case_001/open`);
+      await comic().waitFor();
+      const pull = async (fromX, toX) => {
+        await page.mouse.move(fromX, 400);
+        await page.mouse.down();
+        await page.mouse.move((fromX + toX) / 2, 402, { steps: 4 });
+        await page.mouse.move(toX, 404, { steps: 4 });
+        await page.mouse.up();
+      };
+      await pull(1100, 900); // down and up over the same part of the picture: the browser sends a click after it
+      await atPanel(2, 2000);
+      await page.waitForTimeout(350);
+      assert.equal(await panel(), 2, 'a drag with the mouse turns one picture, not two');
+      await pull(200, 420);
+      await atPanel(1, 2000);
+      await page.waitForTimeout(450);
+      await tapNext(); // an ordinary click, soon after, is still a click
+      await atPanel(2, 2000);
+      await context.close();
+    }
+
     // ---------- Quiet mode: no narrator, the comic runs on its timer ----------
     {
       const context = await open({ width: 390, height: 844 });
