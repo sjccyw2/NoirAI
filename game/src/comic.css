@@ -29,7 +29,9 @@
   -webkit-user-select: none;
   -webkit-touch-callout: none;
   -webkit-tap-highlight-color: transparent;
-  touch-action: manipulation;
+  /* A sideways drag is a swipe and belongs to the comic; the browser keeps the pinch. */
+  touch-action: pan-y pinch-zoom;
+  overscroll-behavior: none;
 }
 
 /* ---------- The picture ---------- */
