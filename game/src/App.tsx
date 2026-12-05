@@ -59,11 +59,11 @@ export function App() {
   }, []);
   useEffect(() => setSoundEnabled(sound), [sound]);
   useEffect(() => {
-    // The room tone sits well under a speaking voice everywhere, and drops further while one is speaking (voiceLevel in sound.ts).
-    if (view.name === 'home' || view.name === 'files') ambience('rain', 0.35);
-    // Under a live microphone the tape hiss stays very low, so it is never mistaken for someone speaking.
-    else if (view.name === 'room' || view.name === 'gathering') ambience('tape', input === 'voice' ? 0.05 : 0.14);
-    else ambience(bedFor(view.caseId), 0.28);
+    // The room tone is quiet everywhere, rises and falls by itself (bedChain in sound.ts), and drops further while a voice is speaking (voiceLevel).
+    if (view.name === 'home' || view.name === 'files') ambience('rain', 0.18);
+    // Under a live microphone the room's air stays very low, so it is never mistaken for someone speaking.
+    else if (view.name === 'room' || view.name === 'gathering') ambience('tape', input === 'voice' ? 0.04 : 0.08);
+    else ambience(bedFor(view.caseId), 0.15);
   }, [view, input]);
   useEffect(() => {
     if (view.name === 'room' || view.name === 'gathering') play('door', 0.05);

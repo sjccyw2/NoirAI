@@ -191,6 +191,13 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     // Sound: room tone for the place, keys, paper, the door, the tape machine, and a cue when a suspect cracks.
     const sounds = await page.evaluate(() => globalThis.__sounds);
     for (const cue of ['bed:rain', 'bed:tape', 'key', 'keyHeavy', 'keyUp', 'tap', 'bell', 'paper', 'door', 'tapeOn', 'pin', 'reveal']) assert.ok(sounds.includes(cue), `played ${cue}: ${sounds.join(' ')}`);
+    // The room tone is not a constant hiss: it rises and falls, and little of it is in the hiss range.
+    for (const [bed, level] of [['rain', 0.18], ['tape', 0.04], ['hum', 0.15], ['night', 0.15]]) {
+      const heard = await page.evaluate(([b, l]) => globalThis.__soundBreath(b, l, 45), [bed, level]);
+      assert.ok(heard.loudest - heard.quietest >= 6, `${bed} ebbs and flows by at least 6 dB: ${JSON.stringify({ ...heard, perSecond: undefined })}`);
+      assert.ok(heard.hissShare <= 0.25, `${bed} is mostly below the hiss range: ${heard.hissShare}`);
+      assert.ok(heard.loudest <= -40, `${bed} stays quiet even at the top of a swell: ${heard.loudest} dB`);
+    }
     await page.getByRole('button', { name: 'Turn sound off' }).click();
     await page.getByRole('button', { name: 'Turn sound on' }).click();
 
