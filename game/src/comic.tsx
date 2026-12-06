@@ -13,6 +13,7 @@ import { asset, caseById } from './cases';
 import { LiveSession } from './live/session';
 import type { ComicPanel, NarrationScript, PublicSuspect } from './shared';
 import { play, voiceLevel } from './sound';
+import { keepAwake } from './awake';
 import { useStore } from './store';
 import { Icon } from './ui';
 import './comic.css';
@@ -747,6 +748,11 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit }
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => player.current?.setSound(sound), [sound]);
+
+  // A comic that is playing keeps the screen on: it can run for minutes with nobody touching the phone. Paused, or
+  // played out and waiting for the player to go on, it lets the phone dim as it normally would.
+  const playing = !still.paused && !still.finished;
+  useEffect(() => (playing ? keepAwake() : undefined), [playing]);
 
   const leave = () => {
     if (left.current) return;

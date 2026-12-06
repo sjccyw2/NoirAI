@@ -7,6 +7,7 @@
 import { MOCK, api } from '../api';
 import type { SessionRequest } from '../shared';
 import { rouseSound, soundContext, voiceLevel } from '../sound';
+import { keepAwake } from '../awake';
 import { MockTransport } from './mock';
 
 export type LiveStatus = 'connecting' | 'live' | 'standby' | 'closed' | 'error';
@@ -76,6 +77,8 @@ export class LiveSession implements Conversation {
   private cap?: ReturnType<typeof setTimeout>;
   /** The line being put up, until it is up (or has failed). */
   private opening?: Promise<void>;
+  /** A conversation by voice is held without touching the phone, so it keeps the screen on while it lasts. */
+  private awake?: () => void;
 
   constructor(
     private request: Omit<SessionRequest, 'sdp'>,
@@ -86,6 +89,7 @@ export class LiveSession implements Conversation {
 
   async start(): Promise<void> {
     this.handlers.onStatus('connecting');
+    if (!this.closed) this.awake = keepAwake();
     // A transport that reports an error is finished: release the microphone and the connection.
     const handlers: LiveHandlers = {
       ...this.handlers,
@@ -115,6 +119,7 @@ export class LiveSession implements Conversation {
   private async fail(detail?: string): Promise<void> {
     if (this.closed) return;
     this.closed = true;
+    this.awake?.();
     clearTimeout(this.cap);
     this.assembler.flushAll();
     await this.transport?.close().catch(() => undefined);
@@ -180,6 +185,7 @@ export class LiveSession implements Conversation {
   async close(reason?: string): Promise<void> {
     if (this.closed) return;
     this.closed = true;
+    this.awake?.();
     clearTimeout(this.cap);
     this.assembler.flushAll();
     // Closed while still being put up: it is taken down as soon as it is up, and the next line waits for that too.

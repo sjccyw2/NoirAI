@@ -22,6 +22,23 @@ const BASE = `http://localhost:${PORT}/`;
 const standIn = () => {
   localStorage.setItem('five-liars.api', 'http://stand-in.invalid');
   const T = (window.__t = { audios: [], lines: [], sessions: [], mics: [], contexts: 0 });
+  // The screen lock a phone offers, counted.
+  T.wake = { held: 0, asked: 0 };
+  Object.defineProperty(navigator, 'wakeLock', {
+    configurable: true,
+    value: {
+      request: async () => {
+        T.wake.asked += 1;
+        T.wake.held += 1;
+        const lock = new EventTarget();
+        lock.release = async () => {
+          T.wake.held -= 1;
+          lock.dispatchEvent(new Event('release'));
+        };
+        return (T.wake.last = lock);
+      },
+    },
+  });
   // Every audio context the game makes: each one takes one of the browser's few audio outputs.
   const NativeContext = window.AudioContext;
   window.AudioContext = function (...a) {
@@ -302,6 +319,8 @@ const standIn = () => {
       await lines(1);
       await page.waitForTimeout(600);
       audible(await voice(), 'before any refusal');
+      // A conversation by voice is held without touching the phone, so it keeps the screen on.
+      assert.equal(await page.evaluate(() => window.__t.wake.held), 1, 'the screen is kept on while the line is open');
       const current = () => page.evaluate(() => window.__t.audios.findLastIndex((a) => a.srcObject));
       const first = await current();
       const fail = () => page.evaluate(() => [...window.__t.audios].reverse().find((a) => a.srcObject).dispatchEvent(new Event('error')));
@@ -334,13 +353,20 @@ const standIn = () => {
       await hide(true);
       await page.waitForTimeout(1500); // longer than the check that restarts a paused player
       assert.equal(await page.evaluate(() => [...window.__t.audios].reverse().find((a) => a.srcObject).paused), true, 'put away, the player rests');
+      // A browser takes the screen lock away from a page that is put away. It is asked for again when the page is back.
+      const asked = await page.evaluate(() => window.__t.wake.last.release().then(() => window.__t.wake.asked));
+      assert.equal(await page.evaluate(() => window.__t.wake.held), 0);
       await hide(false);
       await page.waitForTimeout(600);
       audible(await voice(), 'brought back');
+      assert.deepEqual(await page.evaluate(() => [window.__t.wake.held, window.__t.wake.asked]), [1, asked + 1], 'and the screen is kept on again');
       assert.match(await page.locator('#voicecheck').textContent(), /paused by browser 0x, remade 4x, out via player/);
 
       // And through all of it the game has made one audio context: the sound engine's, which the meter shares.
       assert.equal(await page.evaluate(() => window.__t.contexts), 1, 'one audio context for the whole game');
+      // The conversation over, the phone may dim again.
+      await page.goto(`${BASE}#/files`);
+      await page.waitForFunction(() => window.__t.wake.held === 0, null, { timeout: 6000 });
       await context.close();
     }
 
