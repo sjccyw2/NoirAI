@@ -74,6 +74,8 @@ export class LiveSession implements Conversation {
   private assembler: Assembler;
   private closed = false;
   private cap?: ReturnType<typeof setTimeout>;
+  /** The line being put up, until it is up (or has failed). */
+  private opening?: Promise<void>;
 
   constructor(
     private request: Omit<SessionRequest, 'sdp'>,
@@ -90,9 +92,15 @@ export class LiveSession implements Conversation {
       onStatus: (status, detail) => (status === 'error' ? void this.fail(detail) : this.handlers.onStatus(status, detail)),
     };
     try {
-      this.transport = MOCK
-        ? new MockTransport(this.request, (e) => this.onEvent(e), handlers)
-        : await RtcTransport.open(this.request, (e) => this.onEvent(e), handlers, () => this.closed);
+      if (MOCK) this.transport = new MockTransport(this.request, (e) => this.onEvent(e), handlers);
+      else {
+        const opening = RtcTransport.open(this.request, (e) => this.onEvent(e), handlers, () => this.closed);
+        this.opening = opening.then(
+          () => undefined,
+          () => undefined,
+        );
+        this.transport = await opening;
+      }
       if (this.closed) {
         await this.transport.close();
         return;
@@ -174,20 +182,72 @@ export class LiveSession implements Conversation {
     this.closed = true;
     clearTimeout(this.cap);
     this.assembler.flushAll();
+    // Closed while still being put up: it is taken down as soon as it is up, and the next line waits for that too.
+    if (!this.transport && this.opening) letGo(this.opening, !isReader(this.request));
     await this.transport?.close();
     this.handlers.onStatus('closed', reason);
   }
+}
+
+// ---- One line at a time ----
+//
+// A phone has one microphone and one audio route, and takes a moment to hand
+// them from one use to the next. A line that is put up while the last one is
+// still being taken down (Conan at the scene straight after the narrator, or
+// Conan called over in the middle of an interrogation) can come up connected
+// and talking, with its words on the screen, and make no sound. So a new line
+// waits until the one before has let go, and a beat longer.
+
+const SETTLE_MS = 250;
+const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+/** A reader (the narrator, or an actor given one line) has no microphone. */
+const isReader = (request: Pick<SessionRequest, 'mode'>) => request.mode === 'narration' || request.mode === 'line';
+
+/** Resolves when every line taken down so far has let go; the second counts only lines that held the microphone. */
+let released = { all: Promise.resolve(), mic: Promise.resolve() };
+
+function letGo(done: Promise<unknown>, heldMic: boolean): void {
+  const settled = done.then(
+    () => wait(SETTLE_MS),
+    () => wait(SETTLE_MS),
+  );
+  const after = (earlier: Promise<void>) => Promise.all([earlier, settled]).then(() => undefined);
+  released = { all: after(released.all), mic: heldMic ? after(released.mic) : released.mic };
+}
+
+/**
+ * Waits for the lines before this one to let go. One reader may follow another
+ * without waiting (the gathering's lines come one straight after the next);
+ * anything involving a microphone waits its turn. It never waits long: a line
+ * that will not come down must not stop the next from going up.
+ */
+async function turn(reader: boolean): Promise<number> {
+  const began = performance.now();
+  const limit = wait(2000);
+  for (;;) {
+    const now = reader ? released.mic : released.all;
+    await Promise.race([now, limit]);
+    if (now === (reader ? released.mic : released.all) || performance.now() - began >= 2000) break;
+  }
+  return Math.round(performance.now() - began);
 }
 
 class RtcTransport implements Transport {
   private audio = new Audio();
   private context?: AudioContext;
   private raf = 0;
+  private gone?: Promise<void>;
+  /** How playing the voice went: for the retry, and for the voice check. */
+  private played = 'not yet';
+  private retry?: () => void;
+  private waited = 0;
+  private check?: () => void;
 
   private constructor(
     private pc: RTCPeerConnection,
     private channel: RTCDataChannel,
     private mic: MediaStream,
+    private request: Omit<SessionRequest, 'sdp'>,
   ) {}
 
   static async open(
@@ -197,7 +257,10 @@ class RtcTransport implements Transport {
     cancelled: () => boolean,
   ): Promise<RtcTransport> {
     let mic: MediaStream;
-    const reader = request.mode === 'narration' || request.mode === 'line';
+    const reader = isReader(request);
+    // The line before this one lets go of the microphone and the loudspeaker first.
+    const waited = await turn(reader);
+    if (cancelled()) throw new Error('cancelled');
     if (reader) {
       // A reader (the narrator, or an actor given one line) must not hear anyone,
       // or it would stop reading and start talking. It is sent a silent track:
@@ -215,9 +278,11 @@ class RtcTransport implements Transport {
 
     const pc = new RTCPeerConnection();
     const channel = pc.createDataChannel('oai-events');
-    const transport = new RtcTransport(pc, channel, mic);
+    const transport = new RtcTransport(pc, channel, mic, request);
+    transport.waited = waited;
     // The listener at the gathering only writes down what the detective says; it is never heard.
     transport.audio.muted = request.mode === 'listen';
+    transport.check = voiceCheck?.watch(() => transport.vitals());
 
     pc.addEventListener('track', (e) => transport.play(new MediaStream([e.track]), handlers));
     mic.getAudioTracks().forEach((track) => pc.addTrack(track, mic));
@@ -256,9 +321,35 @@ class RtcTransport implements Transport {
   }
 
   private play(stream: MediaStream, handlers: LiveHandlers): void {
+    // The voice plays from an element that is part of the page, as a phone expects of anything it is to play inline.
+    this.audio.setAttribute('playsinline', '');
+    this.audio.hidden = true;
+    document.body.appendChild(this.audio);
     this.audio.srcObject = stream;
     this.audio.autoplay = true;
-    void this.audio.play().catch(() => undefined);
+    // If the browser will not start it (no touch since the page loaded, or the audio route was busy), the next
+    // touch or key does, and so does the voice arriving on the line.
+    const start = () =>
+      void this.audio.play().then(
+        () => {
+          this.played = 'playing';
+          this.retry?.();
+        },
+        (err: unknown) => {
+          this.played = `refused: ${err instanceof Error ? err.name : 'unknown'}`;
+          if (this.retry) return;
+          const again = () => this.audio.paused && start();
+          window.addEventListener('pointerdown', again, true);
+          window.addEventListener('keydown', again, true);
+          this.retry = () => {
+            window.removeEventListener('pointerdown', again, true);
+            window.removeEventListener('keydown', again, true);
+            this.retry = undefined;
+          };
+        },
+      );
+    start();
+    stream.getAudioTracks().forEach((track) => track.addEventListener('unmute', () => this.audio.paused && start()));
     // Measure loudness so the portrait can respond to the voice and the room tone can drop under it.
     try {
       this.context = new AudioContext();
@@ -293,18 +384,90 @@ class RtcTransport implements Transport {
     this.mic.getAudioTracks().forEach((t) => (t.enabled = !muted));
   }
 
-  async close(): Promise<void> {
+  close(): Promise<void> {
+    // The next line waits for this one to be down (see "One line at a time").
+    if (!this.gone) letGo((this.gone = this.takeDown()), !isReader(this.request));
+    return this.gone;
+  }
+
+  private async takeDown(): Promise<void> {
     cancelAnimationFrame(this.raf);
+    this.retry?.();
+    this.check?.();
     this.send({ type: 'session.close' });
     // Give the close request a moment to leave before tearing the connection down.
-    await new Promise((r) => setTimeout(r, 250));
+    await wait(250);
     this.mic.getTracks().forEach((t) => t.stop());
     this.channel.close();
     this.pc.close();
+    this.audio.pause();
     this.audio.srcObject = null;
-    void this.context?.close().catch(() => undefined);
+    this.audio.remove();
+    // The meter's audio context is part of what the phone has to let go of.
+    await Promise.race([this.context?.close().catch(() => undefined), wait(300)]);
+  }
+
+  /** What the line is doing, for the voice check: is the voice arriving, and is it being played? */
+  private async vitals(): Promise<string[]> {
+    const mic = this.mic.getAudioTracks()[0];
+    let arriving = 'no figures';
+    try {
+      for (const r of (await this.pc.getStats()).values()) {
+        if (r.type === 'inbound-rtp' && r.kind === 'audio') arriving = `${r.packetsReceived ?? 0} packets, energy ${Number(r.totalAudioEnergy ?? 0).toFixed(3)}`;
+      }
+    } catch {
+      /* some browsers have no figures to give */
+    }
+    const heard = this.audio.srcObject instanceof MediaStream ? this.audio.srcObject.getAudioTracks()[0] : undefined;
+    return [
+      `${this.request.characterId} / ${this.request.mode}`,
+      `line ${this.pc.connectionState}, waited ${this.waited} ms`,
+      `mic ${isReader(this.request) ? 'none (reader)' : mic ? `${mic.readyState}${mic.muted ? ' MUTED' : ''}${mic.enabled ? '' : ' off'}` : 'missing'}`,
+      `arriving ${arriving}`,
+      `track ${heard ? `${heard.readyState}${heard.muted ? ' MUTED' : ''}` : 'none'}`,
+      `player ${this.played}${this.audio.paused ? ' PAUSED' : ''}${this.audio.muted ? ' muted' : ''} at ${this.audio.currentTime.toFixed(1)} s, vol ${this.audio.volume}`,
+      `meter ${this.context?.state ?? 'none'}`,
+    ];
   }
 }
+
+// ---- The voice check ----
+//
+// With ?voicecheck in the address, a small readout in the corner says what the
+// open voice line is doing: whether the voice is arriving from OpenAI and
+// whether the phone is playing it. It is for telling a silent server from a
+// silent phone on a device nobody can attach a debugger to.
+
+const voiceCheck = (() => {
+  const KEY = 'five-liars.voicecheck';
+  try {
+    if (new URLSearchParams(location.search).has('voicecheck')) sessionStorage.setItem(KEY, '1');
+    if (!sessionStorage.getItem(KEY)) return undefined;
+  } catch {
+    return undefined;
+  }
+  const watched = new Set<() => Promise<string[]>>();
+  let box: HTMLPreElement | undefined;
+  let last: string[] = ['no voice line open yet'];
+  const draw = async () => {
+    if (!box) {
+      box = document.createElement('pre');
+      box.id = 'voicecheck';
+      box.style.cssText =
+        'position:fixed;left:6px;top:6px;z-index:99;margin:0;padding:6px 8px;max-width:calc(100vw - 12px);font:11px/1.35 ui-monospace,Menlo,monospace;color:#d8ffd0;background:rgba(0,0,0,.82);border-radius:6px;pointer-events:none;white-space:pre-wrap';
+      document.body.appendChild(box);
+    }
+    if (watched.size) last = (await Promise.all([...watched].map((read) => read()))).map((lines) => lines.join('\n'));
+    box.textContent = `VOICE CHECK${watched.size ? '' : ' (line closed; last reading)'}\n${last.join('\n--\n')}`;
+  };
+  setInterval(() => void draw(), 1000);
+  return {
+    watch(read: () => Promise<string[]>): () => void {
+      watched.add(read);
+      return () => void watched.delete(read);
+    },
+  };
+})();
 
 // One silent source serves every reader. The gathering opens a short session
 // for each line spoken, so each takes a copy of this track instead of building
