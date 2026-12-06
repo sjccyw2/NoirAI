@@ -6,7 +6,7 @@
     "s_004": "voice_6b0db794d3fc8191b0b932da0906e318",
     "s_005": "voice_6b0db7adf1dc81919981aaac112da7c8"
   },
-  "partner": "voice_6b1277160a908191804bafb63247a5a5",
+  "narrator": "voice_6b1277160a908191804bafb63247a5a5",
   "case_002": {
     "s_001": "voice_6b12c2332c2c81918907c74c4e3dc37a",
     "s_002": "voice_6b12c24857548191a203e8586b663626",
@@ -90,5 +90,6 @@
     "s_004": "voice_6b12c6ad7a848191a23e772995e319bf",
     "s_005": "voice_6b12c6c3519c819199cad8bf74879cbb",
     "s_002": "voice_6b12c745c2148191910260e26698ad25"
-  }
+  },
+  "partner": "voice_6b15c4d24e0081919f8527ea22281594"
 }

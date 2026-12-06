@@ -27,7 +27,7 @@ export interface CaseCasting {
   accent: string;
   /** Built-in voices to draw from, in preference order, per presentation. */
   pool: { f: string[]; m: string[] };
-  /** Built-in voice for the player's partner. */
+  /** Built-in voice for the player's partner and the narrator, where there are no designed voices (the Chinese-language cases). */
   partner: string;
   cast: Record<string, Cast>;
 }
@@ -210,7 +210,7 @@ export const CASTING: Record<string, CaseCasting> = {
   },
 };
 
-// { case_001: { s_001: "voice_…" }, …, partner: "voice_…" }
+// { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
 const designed = voicesJson as unknown as Record<string, Record<string, string>>;
 
 export type VoiceRef = string | { id: string };
@@ -218,6 +218,19 @@ export type VoiceRef = string | { id: string };
 /** The player's partner is the same man in every case. */
 export const PARTNER_CAST = {
   name: 'Conan Christie',
+  design:
+    'An adult man in his early forties with a warm Italian accent in fluent English. Rich, lively, expressive baritone with a smile in it. Animated, musical, quick-witted delivery with a storyteller\'s flair, like the best company at a long dinner.',
+  accent: 'Speak fluent English with a warm Italian accent: musical, expressive and full of colour, never a caricature.',
+  /** Where the accent comes from, and the habit that goes with it. For Conan speaking his own mind, not for a line he is given to read. */
+  habit:
+    'He grew up in Naples and has worked in English ever since. When something surprises or delights him, one Italian word may slip out ("allora", "ecco", "mamma mia"): at most one in a reply, not in every reply, and never a word the boss would need translated.',
+};
+
+/**
+ * The reader of the comics and the case briefing. It is nobody in the story, and it is not Conan: a calm reading
+ * voice for the file, so that Conan can be as lively as he likes.
+ */
+export const NARRATOR_CAST = {
   design:
     'An adult man in his early forties with a soft English accent. Warm, bright, friendly baritone with a smile in it. Easy, quick-witted, relaxed delivery, like good company on a long evening.',
   accent: 'Speak English with a soft, warm English accent.',
@@ -255,9 +268,9 @@ function builtInVoice(caseId: string, suspectId: string): string {
 export function voiceFor(caseId: string, characterId: string): VoiceRef {
   const casting = CASTING[caseId];
   if (!casting) return 'marin';
-  if (characterId === 'partner') {
-    // Designed voices are English-only, so the Chinese-language cases keep a built-in voice.
-    const custom = (designed.partner as unknown as string | undefined) ?? undefined;
+  if (characterId === 'partner' || characterId === 'narrator') {
+    // Designed voices are English-only, so the Chinese-language cases keep a built-in voice (one for both).
+    const custom = (designed as unknown as Record<string, string | undefined>)[characterId];
     return custom && casting.language === 'en' ? { id: custom } : casting.partner;
   }
   const custom = designed[caseId]?.[characterId];
@@ -269,6 +282,7 @@ export function accentFor(caseId: string, characterId: string): string {
   const casting = CASTING[caseId];
   if (!casting) return '';
   if (characterId === 'partner') return casting.language === 'en' ? PARTNER_CAST.accent : '';
+  if (characterId === 'narrator') return casting.language === 'en' ? NARRATOR_CAST.accent : '';
   return casting.cast[characterId]?.accent ?? casting.accent;
 }
 

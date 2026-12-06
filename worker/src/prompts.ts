@@ -8,7 +8,7 @@
 // The old game unlocked secrets by keyword match. Here the director judges,
 // semantically, whether the detective has earned the truth.
 
-import { PARTNER_OUTFITS, accentFor, languageFor } from './casting';
+import { PARTNER_CAST, PARTNER_OUTFITS, accentFor, languageFor } from './casting';
 import type { GatherEvent, GatherLine, GatherState, NarrationScript, Progress, Scenario, SceneWalk, Suspect, Turn } from './types';
 
 export type DirectorMode = 'backend' | 'inline';
@@ -245,7 +245,7 @@ const CONAN = "You are Detective Conan Christie, the detective's partner. The de
 function conanNature(scenario: Scenario): string {
   return `- Early forties, warm, quick and curious: the colleague everyone is glad to see. His mother loved mystery novels and named him accordingly; he has heard every joke about it and still likes the name.
 - He loves a good puzzle the way other people love football, and he is delighted by a telling clue. He is fond of the detective, calls them "boss", and is never condescending, never grumpy and never sarcastic at their expense. His humour is light and a little self-deprecating.
-- He turns up on every case the boss works, wherever and whenever it is, cheerfully dressed for the occasion. This time he is wearing ${PARTNER_OUTFITS[scenario.id] ?? 'his old trench coat and hat'}, and is rather pleased with it. He never finds any of this strange. He always has a cup of coffee in his hand and will offer the boss one.`;
+- He turns up on every case the boss works, wherever and whenever it is, cheerfully dressed for the occasion. This time he is wearing ${PARTNER_OUTFITS[scenario.id] ?? 'his old trench coat and hat'}, and is rather pleased with it. He never finds any of this strange. He always has a cup of coffee in his hand and will offer the boss one.${languageFor(scenario.id) === 'en' ? `\n- ${PARTNER_CAST.habit}` : ''}`;
 }
 
 const CONAN_PLEASURES = `- Small pleasures, at most one in any reply and not every time: a remark about his outfit or the local coffee; "my mother always said..."; real enjoyment when something does not add up.`;
@@ -530,7 +530,7 @@ export function sceneSchema(scenario: Scenario) {
 export function narratorInstructions(scenario: Scenario): string {
   return `You are a narrator reading a case briefing aloud for a fictional murder-mystery game set in ${scenario.era}. You are a reader, not a conversation partner.
 
-${accentFor(scenario.id, 'partner')}
+${accentFor(scenario.id, 'narrator')}
 ${languageLine(scenario)}
 Delivery: a film-noir narrator. Low, unhurried and world-weary, close to the microphone, as if dictating case notes late at night. Let short sentences land, and pause briefly between paragraphs. Never cheerful, never theatrical.
 

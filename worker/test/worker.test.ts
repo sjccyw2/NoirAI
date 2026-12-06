@@ -10,7 +10,9 @@ import {
   commandInstructions,
   commandSchema,
   gatheringInstructions,
+  lineActorInstructions,
   narrationText,
+  partnerActorInstructions,
   partnerTextInstructions,
   sceneActorInstructions,
   sceneSchema,
@@ -314,6 +316,32 @@ describe('session config', () => {
     expect(allowed).not.toContain('session.started');
     expect(allowed).not.toContain('session.closed');
     expect(allowed).not.toContain('response.event');
+  });
+
+  it('gives the narrator a reading voice of his own and Conan a different, Italian one', () => {
+    const narrator = buildLiveSession({ ...base, characterId: 'narrator', mode: 'narration' }, env) as any;
+    const partner = buildLiveSession({ ...base, characterId: 'partner', mode: 'partner' }, env) as any;
+    const scene = buildLiveSession({ ...base, characterId: 'partner', mode: 'scene' }, env) as any;
+    expect(narrator.audio.output.voice.id).toMatch(/^voice_/);
+    expect(partner.audio.output.voice.id).toMatch(/^voice_/);
+    expect(partner.audio.output.voice).not.toEqual(narrator.audio.output.voice);
+    expect(scene.audio.output.voice).toEqual(partner.audio.output.voice);
+    expect(narrator.instructions).toContain('soft, warm English accent');
+    expect(narrator.instructions).not.toContain('Italian');
+    for (const conan of [partner, scene]) {
+      expect(conan.instructions).toContain('warm Italian accent');
+      expect(conan.instructions).toContain('Naples');
+    }
+    // A line he is given to say at the gathering is said as written: the accent, without the habit of adding a word.
+    const line = lineActorInstructions(CASE1, 'partner');
+    expect(line).toContain('warm Italian accent');
+    expect(line).not.toContain('mamma mia');
+    // The Chinese-language cases have no designed voices: one built-in voice reads and speaks, and nobody is Italian.
+    for (const c of CASES.filter((x) => CASTING[x.id].language !== 'en')) {
+      expect(voiceFor(c.id, 'narrator')).toBe(CASTING[c.id].partner);
+      expect(voiceFor(c.id, 'partner')).toBe(CASTING[c.id].partner);
+      expect(partnerActorInstructions(c)).not.toContain('Italian');
+    }
   });
 
   it('makes suspects wait for the detective and lets the partner greet first', () => {

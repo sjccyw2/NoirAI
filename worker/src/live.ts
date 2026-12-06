@@ -172,8 +172,8 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
   const session: Record<string, unknown> = {
     model: env.LIVE_MODEL || 'gpt-live-1.1',
     instructions,
-    // The narrator reads in the partner's voice: one familiar voice for the file and for the hints.
-    audio: { output: { voice: voiceFor(scenario.id, req.characterId === 'narrator' ? 'partner' : req.characterId) } },
+    // The narrator has a reading voice of his own; Conan's is a different, livelier one.
+    audio: { output: { voice: voiceFor(scenario.id, req.characterId) } },
     delegation: {
       type: 'responses',
       // Give the director a moment before the voice model fills the silence itself.
