@@ -172,6 +172,10 @@ cd worker && OPENAI_API_KEY=sk-... npx tsx scripts/design-voices.ts case_001
 
 The ids are saved to `worker/src/voices.json`; redeploy the Worker to use them. All 65 suspects and the partner have designed voices. Add `partner` to the command to create Conan Christie's voice. Creating voices is free, but OpenAI allows 100 per organisation and the game has 65 characters, so the script takes cases by name.
 
+**One voice line at a time.** A phone has one microphone and one audio route and takes a moment to hand them from one use to the next. A voice line is therefore put up only after the one before it has been taken down, plus a quarter of a second (`game/src/live/session.ts`); otherwise a line that follows another directly, such as Conan at the scene after the narrator or Conan called over in the middle of an interrogation, can connect, show its words and make no sound. One reader may follow another without waiting, so the gathering keeps its pace.
+
+**Voice check.** If a character's words appear but nothing is heard, open the game with `?voicecheck` in the address (for example `https://…/play/?voicecheck`). A small readout in the corner then shows, for the open voice line, whether sound is arriving from OpenAI (`arriving … energy`), whether the phone is playing it (`player`), and the state of the microphone. It stays on until the tab is closed.
+
 ## Tests
 
 | Command | What it checks | Needs a key |
@@ -189,6 +193,7 @@ The ids are saved to `worker/src/voices.json`; redeploy the Worker to use them. 
 | `cd game && npm run build && node tests/comic.cjs` | The cold open and the verdict in mock mode: panels follow the narrator, the lineup, skipping and stepping by tap, swipe and key, quiet mode on a timer, the stamp, the closing comic and the verdict sheet for each way a gathering can end. | No |
 | `cd game && npm run build && node tests/scene.cjs` | The scene walk in mock mode at phone and desktop size: the panorama's projection, dragging, pinching and tilting, finding exhibits by tapping and by asking, and the fallbacks with no WebGL or no microphone. | No |
 | `cd worker && npx tsx scripts/eval-scene.ts` | The scene's closed inventory: questions about exhibits find them, questions about things that are not there get nothing invented, and Conan does not guess the killer. | Yes (under a cent) |
+| `cd game && npm run build && node tests/voice.cjs` | The real voice line (WebRTC) against a stand-in for OpenAI that lives in the page: the narrator, Conan at the scene straight after the comic, a suspect, Conan called over by voice mid-interrogation. Each line goes up only after the one before has let go of the microphone and the loudspeaker, the voice is played, a refused playback starts on the next touch, and `?voicecheck` shows its readout. Desktop Chromium only, so it shows the order of events, not that a phone is happy. | No |
 
 `eval-director.ts` tests the director and the referee. It cannot test the voice model's decision to consult the director; that needs a real conversation.
 

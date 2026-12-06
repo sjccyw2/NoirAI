@@ -694,7 +694,7 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit }
   const left = useRef(false);
   /** Where a finger (or the mouse) went down, while it may still turn out to be a swipe; and when the last swipe was. */
   const drag = useRef<{ id: number; x: number; y: number } | null>(null);
-  const swipedAt = useRef(0);
+  const swipedAt = useRef(-Infinity); // never: a tap in the page's first moments is not the end of a swipe
 
   // The player lives as long as this comic is on screen. Leaving, by any road, hangs up on the narrator and stops the recording.
   useEffect(() => {
