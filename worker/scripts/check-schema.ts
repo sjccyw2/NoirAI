@@ -23,7 +23,7 @@ const history = [
 // What varies between the configs of one character: the narrator's script, and
 // for an accusation, whether some of the restored conversation already belongs
 // to it (which puts the line that marks its beginning in the middle).
-type Target = [characterId: string, mode: SessionMode, extra?: { script?: NarrationScript; line?: string; history?: typeof history }];
+type Target = [characterId: string, mode: SessionMode, extra?: { script?: NarrationScript; from?: number; handoff?: string; line?: string; history?: typeof history }];
 
 let failures = 0;
 let checked = 0;
@@ -37,6 +37,9 @@ for (const scenario of CASES) {
     // The opening and the ending, in the cases that have them.
     ...(scenario.opening?.length ? [['narrator', 'narration', { script: 'opening' }] as Target] : []),
     ...(scenario.finale?.panels.length ? [['narrator', 'narration', { script: 'closing' }] as Target] : []),
+    // A comic picked up at a later panel, and the partner called over mid-interrogation with a conversation behind him.
+    ...((scenario.opening?.length ?? 0) > 1 ? [['narrator', 'narration', { script: 'opening', from: 1 }] as Target] : []),
+    ['partner', 'partner', { handoff: 'Conan, what should I ask next?' }],
     ...(scenario.scene ? [['partner', 'scene', { history: [] }] as Target, ['partner', 'scene'] as Target] : []),
     // The gathering: a suspect and the partner each saying one written line, and the silent listener.
     [scenario.suspects[0].id, 'line', { line: 'I was in the dining car, as I told the constable.' }],

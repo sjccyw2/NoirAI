@@ -45,6 +45,8 @@ const MS_PER_GLYPH = 240;
 const START_MS = 4000;
 /** A little longer if the line to him is already open and he is about to speak. */
 const START_MS_CONNECTED = 6500;
+/** Turning the pictures by hand calls the narrator for the panel the player stops on, this long after the last turn. */
+const RECALL_MS = 450;
 /** The fastest the pictures chase the transcript, in words a second. Speech is about 2.5; text can arrive in bursts. */
 const FOLLOW_WORDS_PER_S = 3.6;
 /** The beat between the end of a line and the cut to the next picture, unless the next line starts first. */
@@ -223,6 +225,9 @@ class Player {
   private lineEndedAt = 0;
   /** He has read to the end and been hung up on; the pictures may still be catching up. */
   private readOut = false;
+  /** He was called and never spoke (no line to be had): he is not called again for this comic. */
+  private unreachable = false;
+  private recalling: ReturnType<typeof setTimeout> | undefined;
 
   // Recording.
   private track: HTMLAudioElement | null = null;
@@ -280,6 +285,7 @@ class Player {
   destroy(): void {
     this.dead = true;
     cancelAnimationFrame(this.raf);
+    clearTimeout(this.recalling);
     this.hangUp();
     if (this.track) {
       this.track.pause();
@@ -315,10 +321,12 @@ class Player {
       this.show(i);
       this.followTrack(this.cues[i]);
     } else {
-      // A live reading cannot: the narrator is stopped and the comic goes on by timer from here.
+      // A live reading cannot be moved to another place. The narrator is hung up on and, if he can be had,
+      // called again to read from this panel on; otherwise the comic goes on by timer from here.
       this.hangUp();
       this.pace = 'timer';
       this.show(i);
+      this.recall();
     }
     this.publish();
   }
@@ -337,6 +345,8 @@ class Player {
       this.then = performance.now();
       if (this.pace === 'audio') void this.track?.play().catch(() => this.pace === 'audio' && this.toTimer());
       else if (this.canTrack() && !this.finished) this.followTrack(this.cues[this.index] + this.frac * this.cueSpan(this.index));
+      // Let go, a live reading starts again at the top of the panel it was held on.
+      else if (this.pace !== 'live') this.recall();
     }
     this.publish();
   }
@@ -350,11 +360,8 @@ class Player {
       if (this.pace !== 'timer') this.toTimer();
     } else if (!this.o.quiet && !this.finished) {
       if (this.canTrack()) this.followTrack(this.cues[this.index] + this.frac * this.cueSpan(this.index));
-      // A live reading can only start at the top, so he is called only if we are still there.
-      else if (!this.track && this.index === 0 && this.frac < 0.3) {
-        this.frac = 0;
-        this.callNarrator();
-      }
+      // A live reading starts at the top of the panel that is up.
+      else this.recall();
     }
     this.publish();
   }
@@ -421,24 +428,48 @@ class Player {
 
   // -- The live narrator --
 
-  private callNarrator(): void {
+  /**
+   * After the pictures were turned by hand, or held and let go, or the sound came back: the narrator is called
+   * to read from the panel that is up. He is called a moment later, so that turning several pictures quickly
+   * calls him once, for the one the player stops on. Until he speaks the panel waits, as the first one does.
+   */
+  private recall(): void {
+    clearTimeout(this.recalling);
+    if (this.dead || this.finished || this.unreachable || !this.sound || this.o.quiet || this.track || !this.o.lines.length) return;
+    const line = this.o.lines[this.index];
+    if (!line.size && this.index === this.end) return; // nothing left to read
+    this.hangUp();
+    this.pace = 'wait';
+    this.waited = 0;
+    this.connected = false;
+    this.frac = 0;
+    this.elapsed = 0;
+    if (this.paused) return; // he is called when the comic is let go
+    this.recalling = setTimeout(() => {
+      if (!this.dead && !this.paused && !this.session && this.pace === 'wait') this.callNarrator(this.index);
+    }, RECALL_MS);
+  }
+
+  private callNarrator(from = 0): void {
     const take = ++this.take;
-    const { caseId, panels, script, words } = this.o;
-    this.heard = this.reached = this.turnFrom = 0;
+    const { caseId, panels, script, words, lines } = this.o;
+    // He reads from the top of a panel; the words before it count as heard.
+    this.heard = this.reached = this.turnFrom = lines[from]?.start ?? 0;
     this.waited = 0;
     this.connected = this.voiced = this.readOut = false;
     this.pace = 'wait';
     // The mock narrator is not given the script by a server; it is left where he can find it.
-    if (MOCK) window.__mockScript = panels.map((p) => p.say).join(' ');
+    if (MOCK) window.__mockScript = panels.slice(from).map((p) => p.say).join(' ');
     const mine = () => !this.dead && take === this.take && this.session === live;
     const live: LiveSession = new LiveSession(
-      { caseId, characterId: 'narrator', mode: 'narration', script },
+      { caseId, characterId: 'narrator', mode: 'narration', script, ...(from ? { from } : {}) },
       {
         onStatus: (status) => {
           if (!mine()) return;
           if (status === 'live') this.connected = true;
           if (status === 'error' || status === 'closed') {
             // He is gone, by a fault or because the line was closed from the far end.
+            if (status === 'error' && this.pace === 'wait') this.unreachable = true;
             this.session = null;
             if (this.heard >= 0.9 * words.length && this.pace === 'live') this.readToEnd();
             else if (this.pace === 'wait' || (this.pace === 'live' && !this.readOut)) this.toTimer(this.pace === 'wait' ? this.waited : 0);
@@ -466,6 +497,7 @@ class Player {
   }
 
   private hangUp(): void {
+    clearTimeout(this.recalling);
     const live = this.session;
     this.session = null;
     void live?.close();
@@ -486,6 +518,8 @@ class Player {
   private awaitVoice(dt: number): void {
     this.waited += dt;
     if (this.waited < (this.connected ? START_MS_CONNECTED : START_MS)) return;
+    // He did not come. The comic goes on without him, and does not wait for him again.
+    this.unreachable = true;
     this.hangUp();
     this.toTimer(this.waited);
   }

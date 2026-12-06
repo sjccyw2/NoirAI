@@ -203,6 +203,47 @@ const wait = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 /** A reader (the narrator, or an actor given one line) has no microphone. */
 const isReader = (request: Pick<SessionRequest, 'mode'>) => request.mode === 'narration' || request.mode === 'line';
 
+// The microphone is not given back the moment a line comes down. It is kept for a few seconds, and a line that
+// goes up in that time takes it over: turning from a suspect to Conan and back is one stretch of listening, not
+// a microphone switched off and on again, which a phone answers by moving the sound to another route.
+const KEEP_MIC_MS = 4000;
+let kept: { mic: MediaStream; timer: ReturnType<typeof setTimeout> } | undefined;
+
+function dropMic(): void {
+  if (!kept) return;
+  clearTimeout(kept.timer);
+  kept.mic.getTracks().forEach((t) => t.stop());
+  kept = undefined;
+}
+
+function keepMic(mic: MediaStream): void {
+  dropMic();
+  if (!mic.getAudioTracks().some((t) => t.readyState === 'live')) return void mic.getTracks().forEach((t) => t.stop());
+  mic.getAudioTracks().forEach((t) => (t.enabled = false)); // held, not listened to
+  kept = { mic, timer: setTimeout(dropMic, KEEP_MIC_MS) };
+}
+
+/** The microphone the last line left behind, if it is still good. */
+function takeMic(): MediaStream | undefined {
+  const mic = kept?.mic;
+  if (!kept || !mic) return undefined;
+  clearTimeout(kept.timer);
+  kept = undefined;
+  const track = mic.getAudioTracks()[0];
+  if (track && track.readyState === 'live' && !track.muted) {
+    track.enabled = true;
+    return mic;
+  }
+  mic.getTracks().forEach((t) => t.stop());
+  return undefined;
+}
+
+// A page that is put away gives the microphone back at once.
+if (typeof window !== 'undefined') {
+  window.addEventListener('pagehide', dropMic);
+  document.addEventListener('visibilitychange', () => document.visibilityState === 'hidden' && dropMic());
+}
+
 /** Resolves when every line taken down so far has let go; the second counts only lines that held the microphone. */
 let released = { all: Promise.resolve(), mic: Promise.resolve() };
 
@@ -267,12 +308,16 @@ class RtcTransport implements Transport {
       // no microphone, no permission prompt.
       mic = silence();
     } else {
-      try {
-        mic = await navigator.mediaDevices.getUserMedia({
-          audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
-        });
-      } catch {
-        throw new Error('The microphone is blocked. Allow microphone access for this site, then try again.');
+      const left = takeMic();
+      if (left) mic = left;
+      else {
+        try {
+          mic = await navigator.mediaDevices.getUserMedia({
+            audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
+          });
+        } catch {
+          throw new Error('The microphone is blocked. Allow microphone access for this site, then try again.');
+        }
       }
     }
 
@@ -397,9 +442,11 @@ class RtcTransport implements Transport {
     this.send({ type: 'session.close' });
     // Give the close request a moment to leave before tearing the connection down.
     await wait(250);
-    this.mic.getTracks().forEach((t) => t.stop());
     this.channel.close();
     this.pc.close();
+    // A reader's silent track is stopped; a real microphone is kept a few seconds for the line that follows.
+    if (isReader(this.request)) this.mic.getTracks().forEach((t) => t.stop());
+    else keepMic(this.mic);
     this.audio.pause();
     this.audio.srcObject = null;
     this.audio.remove();
@@ -441,7 +488,8 @@ class RtcTransport implements Transport {
 const voiceCheck = (() => {
   const KEY = 'five-liars.voicecheck';
   try {
-    if (new URLSearchParams(location.search).has('voicecheck')) sessionStorage.setItem(KEY, '1');
+    // Anywhere in the address will do, including run onto the end of another setting ("?api=…?voicecheck").
+    if (/[?&#]voice(check|test)\b/i.test(location.href)) sessionStorage.setItem(KEY, '1');
     if (!sessionStorage.getItem(KEY)) return undefined;
   } catch {
     return undefined;
