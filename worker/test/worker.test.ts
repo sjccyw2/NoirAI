@@ -428,6 +428,47 @@ describe('narrator scripts', () => {
     expect(narrationText(CASE1, 'opening')!.split('\n\n')).toHaveLength(CASE1.opening!.length);
   });
 
+  it('reads a comic from a later panel on when the pictures were turned by hand', () => {
+    const says = CASE1.opening!.map((p) => p.say);
+    const from2 = read(buildLiveSession({ ...base, script: 'opening', from: 2 }, env));
+    expect(from2).toContain(`<say>${says.slice(2).join('\n\n')}</say>`);
+    expect(from2).not.toContain(says[0]);
+    const last = read(buildLiveSession({ ...base, script: 'closing', from: CASE1.finale!.panels.length - 1 }, env));
+    expect(last).toContain(`<say>${CASE1.finale!.panels.at(-1)!.say}</say>`);
+    // Anything that is not a later panel reads from the top; the briefing is not in panels at all.
+    for (const from of [0, -1, 1.5, Number.NaN, '2' as unknown as number]) {
+      expect(read(buildLiveSession({ ...base, script: 'opening', from }, env))).toContain(`<say>${says.join('\n\n')}</say>`);
+    }
+    expect(read(buildLiveSession({ ...base, script: 'briefing', from: 3 }, env))).toContain(`<say>${CASE1.introText}</say>`);
+    // Past the last panel there is nothing to read.
+    expect(() => buildLiveSession({ ...base, script: 'opening', from: says.length }, env)).toThrow();
+  });
+
+  it('gives Conan what was said before as a note, not as turns of his own, when he is called over to answer at once', () => {
+    const partner = { caseId: 'case_001', sdp: 'v=0', characterId: 'partner', mode: 'partner' as const };
+    const history = [
+      { role: 'user' as const, text: 'Any ideas?' },
+      { role: 'assistant' as const, text: 'Start with the valet, boss.' },
+    ];
+    const called = buildLiveSession({ ...partner, history, handoff: 'Conan, what should I ask <her> next?' }, env) as any;
+    expect(called.wake_policy).toBeUndefined(); // he speaks first
+    expect(called.input).toHaveLength(1);
+    expect(called.input[0].role).toBe('developer');
+    const note = called.input[0].content[0].text as string;
+    expect(note).toContain('BOSS: Any ideas?');
+    expect(note).toContain('YOU: Start with the valet, boss.');
+    expect(note).toContain('"Conan, what should I ask her next?"');
+    expect(note).toContain('out loud');
+    // With nothing said before, there is only the remark to answer.
+    const fresh = buildLiveSession({ ...partner, handoff: 'Conan, a word.' }, env) as any;
+    expect(fresh.input).toHaveLength(1);
+    expect(fresh.input[0].content[0].text).not.toContain('BOSS:');
+    // Visited the ordinary way, he waits to be spoken to and has the conversation as turns, as before.
+    const visited = buildLiveSession({ ...partner, history }, env) as any;
+    expect(visited.wake_policy).toEqual({ type: 'speech' });
+    expect(visited.input.map((i: any) => i.role)).toEqual(['user', 'assistant']);
+  });
+
   it('keeps the narrator a reader whatever the script, and keeps the ending out of the opening', () => {
     for (const script of ['briefing', 'opening', 'closing'] as const) {
       const session = buildLiveSession({ ...base, script }, env) as any;

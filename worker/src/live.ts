@@ -92,10 +92,12 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     if (req.characterId !== 'narrator') throw new RequestError(400, 'Narration requires characterId "narrator".');
     const script = req.script ?? 'briefing';
     if (!SCRIPTS.includes(script)) throw new RequestError(400, 'Unknown script.');
-    if (!narrationText(scenario, script)) throw new RequestError(400, 'This case has no such script.');
+    // A comic may be picked up at a later panel. Anything that is not a whole panel number starts at the top.
+    const from = script !== 'briefing' && Number.isInteger(req.from) && req.from! > 0 ? req.from! : 0;
+    if (!narrationText(scenario, script, from)) throw new RequestError(400, from ? 'There is nothing left to read from there.' : 'This case has no such script.');
     instructions = narratorInstructions(scenario);
     backend = NO_BACKEND_INSTRUCTIONS;
-    input = [developer(narratorOpening(scenario, script))];
+    input = [developer(narratorOpening(scenario, script, from))];
     wakeOnSpeech = false; // the narrator starts reading at once
   } else if (req.mode === 'scene') {
     if (req.characterId !== 'partner') throw new RequestError(400, 'Scene mode requires characterId "partner".');
@@ -130,10 +132,17 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     // Reasoning over the whole case is harder than playing one suspect; it can use a stronger model.
     directorModel = env.PARTNER_MODEL || directorModel;
     input = historyItems(history);
-    const handoff = typeof req.handoff === 'string' ? req.handoff.trim().slice(0, 400) : '';
+    const handoff = typeof req.handoff === 'string' ? req.handoff.replace(/[<>]/g, '').trim().slice(0, 400) : '';
     if (handoff) {
-      // The detective turned to Conan mid-interrogation; he answers what was said.
-      input.push(developer(`The boss has just turned to you from questioning a suspect and said: "${handoff}". Answer that now, briefly, in character.`));
+      // The detective turned to Conan mid-interrogation; he answers what was said, at once and aloud.
+      // What the two of them said before is given to him as a note rather than as turns of his own. Here he
+      // speaks without being spoken to, and a voice model that is shown its earlier turns as written text and
+      // then prompted in writing may answer in writing: words on the screen and no voice. (A precaution: the
+      // cause of that silence has not been pinned down.)
+      const earlier = history.length
+        ? `For reference only, what you and the boss have said to each other so far:\n${history.map((t) => `${t.role === 'user' ? 'BOSS' : 'YOU'}: ${t.text.replace(/\s+/g, ' ')}`).join('\n')}\n\n`
+        : '';
+      input = [developer(`${earlier}The boss has just turned to you from questioning a suspect and said: "${handoff}". Answer that now, out loud, briefly, in character.`)];
       wakeOnSpeech = false;
     } else if (!history.length) {
       input = [developer('The boss has just walked over to your desk. Greet them in one short line, in character, then wait.')];

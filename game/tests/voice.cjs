@@ -52,7 +52,7 @@ const standIn = () => {
   const getUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
   navigator.mediaDevices.getUserMedia = (c) => {
     T.mics.push({ earlier: T.lines.map(state), playing: T.audios.filter((a) => a.srcObject).length });
-    return getUserMedia(c);
+    return getUserMedia(c).then((stream) => ((T.mics.at(-1).track = stream.getAudioTracks()[0]), stream));
   };
 
   const tone = () => {
@@ -146,14 +146,13 @@ const standIn = () => {
     assert.ok(v.arrived > 0, `${what}: sound is arriving on the line`);
     assert.equal(v.playing, 1, `${what}: one voice at a time`);
   };
-  /** Every earlier line was down, microphone and all, when the newest one went up. */
-  const inTurn = async (what, mic = true) => {
-    const { session, asked } = await page.evaluate(() => ({ session: window.__t.sessions.at(-1).earlier, asked: window.__t.mics.at(-1) }));
-    assert.ok(session.every((s) => s.startsWith('closed')), `${what}: every earlier line was closed before this one was offered: ${session}`);
-    if (!mic) return;
-    assert.ok(asked.earlier.slice(0, -1).every((s) => s.startsWith('closed') && !s.includes('live')) || asked.earlier.every((s) => s.startsWith('closed') && !s.includes('live')), `${what}: the microphone was asked for only after the line before had let go of it: ${asked.earlier}`);
-    assert.equal(asked.playing, 0, `${what}: and after its voice had stopped`);
+  /** Every earlier line was down when the newest one went up, and nothing was still playing. */
+  const inTurn = async (what) => {
+    const earlier = await page.evaluate(() => window.__t.sessions.at(-1).earlier);
+    assert.ok(earlier.every((s) => s.startsWith('closed')), `${what}: every earlier line was closed before this one was offered: ${earlier}`);
   };
+  /** How many times the microphone has been asked for, and whether each one handed over is still on. */
+  const mics = () => page.evaluate(() => window.__t.mics.map((m) => m.track?.readyState ?? 'pending'));
 
   try {
     // ---------- The cold open, then the scene: Conan speaks first, straight after the narrator is hung up ----------
@@ -176,6 +175,8 @@ const standIn = () => {
       audible(conan, 'Conan at the scene');
       assert.equal(conan.mic, 'live', 'and he can hear the detective');
       await inTurn('Conan at the scene');
+      const asked = await page.evaluate(() => window.__t.mics.at(-1));
+      assert.ok(asked.earlier.every((line) => line.startsWith('closed')) && asked.playing === 0, `the microphone was asked for only after the narrator's line was down and silent: ${JSON.stringify(asked)}`);
       await context.close();
     }
 
@@ -197,6 +198,10 @@ const standIn = () => {
       audible(conan, 'Conan, called over by voice');
       assert.equal(conan.mic, 'live', 'and he can hear the detective');
       await inTurn('Conan, called over by voice');
+      // One stretch of listening: the microphone the suspect's line had is handed on, not switched off and on again.
+      assert.deepEqual(await mics(), ['live'], 'the microphone was asked for once and is still on');
+      const handed = await page.evaluate(() => window.__t.lines.at(-1).getSenders()[0].track === window.__t.mics[0].track && window.__t.mics[0].track.enabled);
+      assert.ok(handed, 'Conan listens on the microphone the suspect was heard on');
 
       // From Conan straight to another suspect: again one line at a time.
       await page.evaluate(() => (location.hash = '#/case/case_001/room/s_002'));
@@ -205,6 +210,17 @@ const standIn = () => {
       await page.waitForTimeout(600);
       audible(await voice(), 'the next suspect');
       await inTurn('the next suspect');
+      assert.deepEqual(await mics(), ['live'], 'still the one microphone');
+      // Leaving for the case file gives the microphone back a few seconds later, not at once and not never.
+      await page.evaluate(() => (location.hash = '#/case/case_001'));
+      await page.waitForTimeout(1500);
+      assert.deepEqual(await mics(), ['live'], 'kept for a moment, in case another line follows');
+      await page.waitForTimeout(4000);
+      assert.deepEqual(await mics(), ['ended'], 'then given back');
+      // A line that goes up after that asks for it afresh.
+      await page.evaluate(() => (location.hash = '#/case/case_001/room/s_003'));
+      await lines(4);
+      assert.deepEqual(await mics(), ['ended', 'live']);
       await context.close();
     }
 
@@ -223,9 +239,12 @@ const standIn = () => {
     }
 
     // ---------- The voice check: ?voicecheck puts a readout of the open line on the screen ----------
+    // Written the way it was once typed: run onto the end of the server's address. The address is tidied and
+    // remembered tidy, and the check is still switched on.
     {
       const context = await open('?voicecheck');
-      await page.goto(`${BASE}?voicecheck#/case/case_001/partner`);
+      await page.goto(`${BASE}?api=http://stand-in.invalid?voicecheck#/case/case_001/partner`);
+      assert.equal(await page.evaluate(() => localStorage.getItem('five-liars.api')), 'http://stand-in.invalid', 'the server address is kept without what was run onto it');
       await lines(1);
       await page.waitForFunction(() => /arriving \d+ packets, energy [0-9.]*[1-9]/.test(document.querySelector('#voicecheck')?.textContent ?? ''), null, { timeout: 8000 });
       const readout = await page.locator('#voicecheck').textContent();
@@ -236,7 +255,10 @@ const standIn = () => {
       await context.close();
       // Without it there is nothing on the screen.
       const plain = await open();
+      // An address remembered with something run onto it, from before it was tidied, is put right on the next visit.
+      await plain.addInitScript(() => localStorage.setItem('five-liars.api', 'http://stand-in.invalid?voicetest'));
       await page.goto(`${BASE}#/case/case_001/partner`);
+      assert.equal(await page.evaluate(() => localStorage.getItem('five-liars.api')), 'http://stand-in.invalid');
       await lines(1);
       await page.waitForTimeout(1500);
       assert.equal(await page.locator('#voicecheck').count(), 0, 'no readout unless asked for');

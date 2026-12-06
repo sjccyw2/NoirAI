@@ -12,11 +12,26 @@ const params = new URLSearchParams(location.search);
 
 export const MOCK = params.has('mock');
 
+/** A server address without anything that got stuck to the end of it: "https://host/path", no "?…" and no "#…". */
+function address(text: string | null): string {
+  if (!text) return '';
+  try {
+    const url = new URL(text.trim());
+    return /^https?:$/.test(url.protocol) ? `${url.origin}${url.pathname}`.replace(/\/+$/, '') : '';
+  } catch {
+    return '';
+  }
+}
+
 function resolveBase(): string {
-  const override = params.get('api');
-  if (override) localStorage.setItem('five-liars.api', override);
-  const base = override || localStorage.getItem('five-liars.api') || import.meta.env.VITE_API_BASE || DEPLOYED_API_BASE;
-  return base.replace(/\/+$/, '');
+  // ?api=… names another server and is remembered. An address typed with something else run onto the end of it
+  // ("…workers.dev?voicecheck") is tidied, and so is one that was remembered that way.
+  const override = address(params.get('api'));
+  const stored = localStorage.getItem('five-liars.api');
+  const kept = override || address(stored);
+  if (kept && kept !== stored) localStorage.setItem('five-liars.api', kept);
+  else if (!kept && stored) localStorage.removeItem('five-liars.api');
+  return (kept || import.meta.env.VITE_API_BASE || DEPLOYED_API_BASE).replace(/\/+$/, '');
 }
 
 export const API_BASE = resolveBase();

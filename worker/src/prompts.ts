@@ -552,15 +552,16 @@ Do not delegate. There is no backend that can help you. Reading the text is the 
  * order with a blank line between panels. Null if the case has no such script.
  * The closing comic is the solution; it is read only after the verdict.
  */
-export function narrationText(scenario: Scenario, script: NarrationScript): string | null {
+export function narrationText(scenario: Scenario, script: NarrationScript, from = 0): string | null {
   if (script === 'briefing') return scenario.introText;
   const panels = script === 'opening' ? scenario.opening : scenario.finale?.panels;
-  const text = (panels ?? []).map((p) => p.say.trim()).filter(Boolean).join('\n\n');
+  // A comic can be read from any panel on: the player may turn the pictures by hand.
+  const text = (panels ?? []).slice(from).map((p) => p.say.trim()).filter(Boolean).join('\n\n');
   return text || null;
 }
 
-export function narratorOpening(scenario: Scenario, script: NarrationScript = 'briefing'): string {
-  return `Read the following exactly, without an introduction or explanation: <say>${narrationText(scenario, script) ?? ''}</say>`;
+export function narratorOpening(scenario: Scenario, script: NarrationScript = 'briefing', from = 0): string {
+  return `Read the following exactly, without an introduction or explanation: <say>${narrationText(scenario, script, from) ?? ''}</say>`;
 }
 
 // ---------------------------------------------------------------------------

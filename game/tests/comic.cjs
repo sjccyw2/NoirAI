@@ -132,14 +132,19 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       assert.ok(prints.every((r) => r.w >= 100 && r.x >= 0 && r.right <= viewport.width && r.y > 60 && r.bottom <= words.y + 8), `every print is a proper size, on screen and clear of the words: ${JSON.stringify(prints)}`);
       if (!phone) assert.ok(prints.every((r) => Math.abs(r.y - prints[0].y) < 24), 'on a wide window the five stand in one row');
 
-      // Moving by hand: the right of the picture goes on, the left third goes back. The live narrator is stopped, and the comic carries on by timer.
+      // Moving by hand: the right of the picture goes on, the left third goes back. A live reading cannot be moved,
+      // so the narrator is hung up on and called again to read from the panel the player has turned to.
+      const reading = () => page.evaluate(() => window.__mockScript);
+      const fromPanel = (n) => PANELS.slice(n - 1).map((p) => p.say).join(' ');
       await tapNext();
       await atPanel(LINEUP + 1, 2000);
-      await atPace('timer', 2000);
-      await page.waitForFunction(() => !window.__mockReaders);
+      await atPace('live', 4000);
+      assert.equal(await reading(), fromPanel(LINEUP + 1), 'the narrator reads on from the panel turned to');
+      assert.equal(await page.evaluate(() => window.__mockReaders), 1, 'one narrator: the one before was hung up on');
+      await page.waitForFunction(() => document.querySelectorAll('.comic-say .is-said').length > 2, null, { timeout: 5000 }); // and the words light as he says them
       await tapBack();
       await atPanel(LINEUP, 2000);
-      // The keyboard does the same.
+      // The keyboard does the same. Turning several pictures quickly calls him once, for the one the player stops on.
       await page.keyboard.press('ArrowRight');
       await atPanel(LINEUP + 1, 2000);
       await page.keyboard.press('ArrowLeft');
@@ -147,14 +152,24 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       await page.keyboard.press('Space');
       await atPanel(LINEUP + 1, 2000);
       await tapBack(); // a touch again, so the keyboard is not what is in use when the comic ends
+      assert.equal(await page.evaluate(() => window.__mockReaders ?? 0), 0, 'nobody is called while the pictures are still being turned');
+      await atPace('live', 4000);
+      assert.equal(await reading(), fromPanel(LINEUP), 'he is called for the panel the player stopped on');
+      assert.equal(await page.evaluate(() => window.__mockReaders), 1);
+      assert.ok((await dealt().count()) < 5, 'read again, the line-up deals the suspects out again');
 
-      // Pause holds the panel; play lets it go.
+      // Pause holds the panel; play lets it go, and the narrator starts the panel again.
       await page.getByRole('button', { name: 'Pause' }).click();
+      await page.waitForFunction(() => !window.__mockReaders);
       const held = [await pips(), await page.waitForTimeout(900), await pips()];
       assert.deepEqual(held[0], held[2], 'a paused comic does not move');
       await page.getByRole('button', { name: 'Play' }).click();
-      await page.waitForTimeout(400);
-      assert.notDeepEqual(await pips(), held[0], 'and plays on when let go');
+      await atPace('live', 4000);
+      assert.equal(await reading(), fromPanel(LINEUP), 'let go, he reads the panel that was held from its top');
+      await page.waitForFunction((was) => {
+        const now = [...document.querySelectorAll('.comic-pips span')].map((el) => new DOMMatrix(getComputedStyle(el).transform).a);
+        return now[was.at] > 0.05;
+      }, { at: LINEUP - 1 }, { timeout: 5000 }); // and the comic plays on
 
       // The last panel does not go anywhere by itself: when it has played out, the way on appears.
       for (let n = LINEUP + 1; n <= LAST; n++) {
@@ -329,6 +344,14 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       await page.getByRole('button', { name: 'Turn sound off' }).click();
       await atPace('timer', 2000);
       await page.waitForFunction(() => !window.__mockReaders);
+      // Turned on again, he reads the panel that is up, wherever the comic has got to.
+      await tapNext();
+      await atPanel(2, 2000);
+      await page.waitForTimeout(700);
+      assert.equal(await page.evaluate(() => window.__mockReaders ?? 0), 0, 'with the sound off, turning a picture calls nobody');
+      await page.getByRole('button', { name: 'Turn sound on' }).click();
+      await atPace('live', 4000);
+      assert.equal(await page.evaluate(() => window.__mockScript), PANELS.slice(1).map((p) => p.say).join(' '), 'the narrator picks up at the panel that is up');
       await context.close();
     }
 

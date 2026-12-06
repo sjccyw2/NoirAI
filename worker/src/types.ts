@@ -211,6 +211,8 @@ export interface SessionRequest {
   handoff?: string;
   /** Narration only: which script to read. Defaults to the briefing. */
   script?: NarrationScript;
+  /** Narration of a comic only: the panel to start reading from, counted from 0. The player turned the pictures by hand. */
+  from?: number;
   /** Line mode only: the words to say. */
   line?: string;
 }
