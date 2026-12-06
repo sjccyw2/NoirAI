@@ -331,6 +331,7 @@ describe('session config', () => {
     for (const conan of [partner, scene]) {
       expect(conan.instructions).toContain('warm Italian accent');
       expect(conan.instructions).toContain('Naples');
+      expect(conan.instructions).toContain('His father was a Scot');
     }
     // A line he is given to say at the gathering is said as written: the accent, without the habit of adding a word.
     const line = lineActorInstructions(CASE1, 'partner');
