@@ -52,6 +52,21 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
         localStorage.setItem('five-liars', json);
       }, JSON.stringify({ state: { cases: {}, input: 'voice', sound: true, ...saved }, version: 0 }));
     }
+    await context.addInitScript(() => {
+      // The screen lock a phone offers, counted: how many are held at once, and how often one was asked for.
+      const W = (window.__wake = { held: 0, asked: 0 });
+      const request = async () => {
+        W.asked += 1;
+        W.held += 1;
+        const lock = new EventTarget();
+        lock.release = async () => {
+          W.held -= 1;
+          lock.dispatchEvent(new Event('release'));
+        };
+        return lock;
+      };
+      Object.defineProperty(navigator, 'wakeLock', { configurable: true, value: { request } });
+    });
     page = await context.newPage();
     page.on('pageerror', (e) => errors.push(String(e)));
     size = `${viewport.width}x${viewport.height}`;
@@ -159,11 +174,15 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       assert.ok((await dealt().count()) < 5, 'read again, the line-up deals the suspects out again');
 
       // Pause holds the panel; play lets it go, and the narrator starts the panel again.
+      // A comic that is playing keeps the phone's screen on (nobody is touching it); a paused one lets it dim.
+      assert.equal(await page.evaluate(() => window.__wake.held), 1, 'the screen is kept on while the comic plays, by one lock');
       await page.getByRole('button', { name: 'Pause' }).click();
       await page.waitForFunction(() => !window.__mockReaders);
       const held = [await pips(), await page.waitForTimeout(900), await pips()];
       assert.deepEqual(held[0], held[2], 'a paused comic does not move');
+      await page.waitForFunction(() => window.__wake.held === 0, null, { timeout: 5000 });
       await page.getByRole('button', { name: 'Play' }).click();
+      await page.waitForFunction(() => window.__wake.held === 1, null, { timeout: 5000 });
       await atPace('live', 4000);
       assert.equal(await reading(), fromPanel(LINEUP), 'let go, he reads the panel that was held from its top');
       await page.waitForFunction((was) => {

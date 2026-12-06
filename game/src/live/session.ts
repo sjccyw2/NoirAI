@@ -6,7 +6,8 @@
 // only brokers the handshake, so the OpenAI key never reaches the browser.
 import { MOCK, api } from '../api';
 import type { SessionRequest } from '../shared';
-import { voiceLevel } from '../sound';
+import { rouseSound, soundContext, voiceLevel } from '../sound';
+import { keepAwake } from '../awake';
 import { MockTransport } from './mock';
 
 export type LiveStatus = 'connecting' | 'live' | 'standby' | 'closed' | 'error';
@@ -76,6 +77,8 @@ export class LiveSession implements Conversation {
   private cap?: ReturnType<typeof setTimeout>;
   /** The line being put up, until it is up (or has failed). */
   private opening?: Promise<void>;
+  /** A conversation by voice is held without touching the phone, so it keeps the screen on while it lasts. */
+  private awake?: () => void;
 
   constructor(
     private request: Omit<SessionRequest, 'sdp'>,
@@ -86,6 +89,7 @@ export class LiveSession implements Conversation {
 
   async start(): Promise<void> {
     this.handlers.onStatus('connecting');
+    if (!this.closed) this.awake = keepAwake();
     // A transport that reports an error is finished: release the microphone and the connection.
     const handlers: LiveHandlers = {
       ...this.handlers,
@@ -115,6 +119,7 @@ export class LiveSession implements Conversation {
   private async fail(detail?: string): Promise<void> {
     if (this.closed) return;
     this.closed = true;
+    this.awake?.();
     clearTimeout(this.cap);
     this.assembler.flushAll();
     await this.transport?.close().catch(() => undefined);
@@ -180,6 +185,7 @@ export class LiveSession implements Conversation {
   async close(reason?: string): Promise<void> {
     if (this.closed) return;
     this.closed = true;
+    this.awake?.();
     clearTimeout(this.cap);
     this.assembler.flushAll();
     // Closed while still being put up: it is taken down as soon as it is up, and the next line waits for that too.
@@ -275,6 +281,8 @@ async function turn(reader: boolean): Promise<number> {
 
 class RtcTransport implements Transport {
   private audio = new Audio();
+  private stream?: MediaStream;
+  /** The game's one audio context, where the voice is metered. */
   private context?: AudioContext;
   private raf = 0;
   private gone?: Promise<void>;
@@ -293,6 +301,14 @@ class RtcTransport implements Transport {
   private startedAt = 0;
   private watch?: ReturnType<typeof setInterval>;
   private arrived = { packets: 0, at: 0, rate: 0 };
+  /** Times the player was refused a way out and made afresh, and the next try if one is waiting. */
+  private remakes = 0;
+  private remaking?: ReturnType<typeof setTimeout>;
+  /** The page is put away: the player rests and gives its audio output back. */
+  private resting = false;
+  private rest?: () => void;
+  /** Takes down the notice that the browser has no audio output to give, if this line put it up. */
+  private hinted?: () => void;
 
   private constructor(
     private pc: RTCPeerConnection,
@@ -376,65 +392,38 @@ class RtcTransport implements Transport {
   }
 
   private play(stream: MediaStream, handlers: LiveHandlers): void {
-    // The voice plays from an element that is part of the page, as a phone expects of anything it is to play inline.
-    this.audio.setAttribute('playsinline', '');
-    this.audio.hidden = true;
-    document.body.appendChild(this.audio);
-    this.audio.srcObject = stream;
-    this.audio.autoplay = true;
-    // If the browser will not start it (no touch since the page loaded, or the audio route was busy), the next
-    // touch or key does, and so does the voice arriving on the line.
-    const start = () =>
-      void this.audio.play().then(
-        () => {
-          this.played = 'playing';
-          this.retry?.();
-        },
-        (err: unknown) => {
-          this.played = `refused: ${err instanceof Error ? err.name : 'unknown'}`;
-          if (this.retry) return;
-          const again = () => this.audio.paused && start();
-          window.addEventListener('pointerdown', again, true);
-          window.addEventListener('keydown', again, true);
-          this.retry = () => {
-            window.removeEventListener('pointerdown', again, true);
-            window.removeEventListener('keydown', again, true);
-            this.retry = undefined;
-          };
-        },
-      );
-    start();
-    stream.getAudioTracks().forEach((track) => track.addEventListener('unmute', () => this.audio.paused && start()));
-
-    // A phone's browser may pause the player by itself: it lost the loudspeaker to a notification sound, to
-    // another tab, or to the system for a reason of its own. A voice line is not a song that can be picked up
-    // later, so it is started again at once. If it is paused a second time the player is not to be relied on:
-    // it is kept running without sound (which a browser has no cause to pause, and which keeps the voice coming
-    // off the line) and the voice is sent to the loudspeaker through the audio context instead.
+    this.stream = stream;
     this.startedAt = performance.now();
-    const note = (what: string) => {
-      this.events.push(`${what} ${((performance.now() - this.startedAt) / 1000).toFixed(1)}`);
-      if (this.events.length > 7) this.events.shift();
-    };
-    for (const type of ['playing', 'waiting', 'stalled', 'ended', 'error', 'emptied']) this.audio.addEventListener(type, () => note(type));
-    this.audio.addEventListener('pause', () => {
-      if (this.gone) return; // taken down by the game
-      this.pauses += 1;
-      note(`PAUSE${document.hidden ? '(hidden)' : ''}`);
-      if (this.pauses >= 2) this.throughContext();
-      if (this.pauses <= 6) start(); // past that it is left to the slower check below, so the two cannot chase each other
-    });
-    // And should it be found paused all the same, it is started again.
+    this.mount();
+    stream.getAudioTracks().forEach((track) => track.addEventListener('unmute', () => this.audio.paused && !this.resting && this.start()));
+    // Should the player be found paused all the same, it is started again.
+    let beat = 0;
     this.watch = setInterval(() => {
-      if (!this.gone && this.audio.paused && this.audio.srcObject && !document.hidden && this.played !== 'not yet' && !this.retry) start();
+      if (this.gone || this.resting) return;
+      if (!this.remaking && this.audio.paused && this.audio.srcObject && this.played !== 'not yet' && !this.retry) this.start();
+      // A player that has run for a few seconds since it was last made has its output: the notice can go.
+      if (this.hinted && !this.remaking && !this.audio.paused && this.audio.currentTime > 2.5) this.hinted = void this.hinted();
+      // The audio context may have been refused an output too, when it was made.
+      if (beat++ % 3 === 2) rouseSound();
     }, 700);
+    // A page that is put away stops playing and gives its audio output back; it picks up when it is brought back.
+    const rest = () => {
+      this.resting = document.hidden;
+      if (this.resting) this.audio.pause();
+      else if (!this.remaking) this.start();
+    };
+    document.addEventListener('visibilitychange', rest);
+    this.rest = () => document.removeEventListener('visibilitychange', rest);
 
-    // Measure loudness so the portrait can respond to the voice and the room tone can drop under it.
+    // Measure loudness so the portrait can respond to the voice and the room tone can drop under it. The meter
+    // lives in the game's one audio context: a context of its own would take an audio output the voice needs.
     try {
-      this.context = new AudioContext();
-      const analyser = this.context.createAnalyser();
+      const context = soundContext();
+      if (!context) return;
+      this.context = context;
+      const analyser = context.createAnalyser();
       analyser.fftSize = 256;
-      this.source = this.context.createMediaStreamSource(stream);
+      this.source = context.createMediaStreamSource(stream);
       this.source.connect(analyser);
       const data = new Uint8Array(analyser.fftSize);
       let frame = 0;
@@ -455,13 +444,94 @@ class RtcTransport implements Transport {
     }
   }
 
+  private note(what: string): void {
+    this.events.push(`${what} ${((performance.now() - this.startedAt) / 1000).toFixed(1)}`);
+    if (this.events.length > 8) this.events.shift();
+  }
+
+  /** Starts the player. If the browser will not (no touch since the page loaded), the next touch or key does. */
+  private start(): void {
+    const el = this.audio;
+    void el.play().then(
+      () => {
+        if (el !== this.audio) return;
+        this.played = 'playing';
+        this.retry?.();
+      },
+      (err: unknown) => {
+        if (el !== this.audio) return;
+        this.played = `refused: ${err instanceof Error ? err.name : 'unknown'}`;
+        if (this.retry) return;
+        const again = () => this.audio.paused && !this.resting && this.start();
+        window.addEventListener('pointerdown', again, true);
+        window.addEventListener('keydown', again, true);
+        this.retry = () => {
+          window.removeEventListener('pointerdown', again, true);
+          window.removeEventListener('keydown', again, true);
+          this.retry = undefined;
+        };
+      },
+    );
+  }
+
+  /** Puts the player in the page and the voice in the player. */
+  private mount(): void {
+    const el = this.audio;
+    // The voice plays from an element that is part of the page, as a phone expects of anything it is to play inline.
+    el.setAttribute('playsinline', '');
+    el.hidden = true;
+    document.body.appendChild(el);
+    el.srcObject = this.stream ?? null;
+    el.autoplay = !this.resting;
+    const mine = () => el === this.audio && !this.gone;
+    for (const type of ['playing', 'waiting', 'stalled', 'ended', 'emptied']) el.addEventListener(type, () => mine() && this.note(type));
+    // The browser could not give the player an audio output: it has only so many, across all its tabs, and holds
+    // on to the last line's for some seconds. A player that has failed stays failed, whatever it reports, so a
+    // new one is made, a little later each time, until an output has come free.
+    el.addEventListener('error', () => {
+      if (!mine()) return;
+      this.note(`ERROR${el.error ? `(${el.error.code})` : ''}`);
+      this.remake();
+    });
+    // The browser may also pause the player by itself, when something else takes the loudspeaker. A voice line
+    // is not a song that can be picked up later, so it is started again at once. Paused a second time, the
+    // player is kept running without sound (which keeps the voice coming off the line) and the voice is sent
+    // to the loudspeaker through the audio context instead.
+    el.addEventListener('pause', () => {
+      if (!mine() || this.resting || this.remaking) return;
+      this.pauses += 1;
+      this.note('PAUSE');
+      if (this.pauses >= 2) this.throughContext();
+      if (this.pauses <= 6) this.start(); // past that it is left to the slower check, so the two cannot chase each other
+    });
+    if (!this.resting) this.start();
+  }
+
+  private remake(): void {
+    if (this.remaking || this.remakes >= REMAKE_TRIES) return;
+    if (this.remakes >= HINT_AFTER) this.hinted = noOutputHint.show();
+    this.remaking = setTimeout(() => {
+      this.remaking = undefined;
+      if (this.gone) return;
+      const old = this.audio;
+      const fresh = new Audio();
+      fresh.muted = old.muted;
+      this.audio = fresh; // from here the old one's reports are ignored
+      old.pause();
+      old.srcObject = null;
+      old.remove();
+      this.note('REMADE');
+      this.mount();
+    }, REMAKE_AFTER_MS[Math.min(this.remakes++, REMAKE_AFTER_MS.length - 1)]);
+  }
+
   /** Sends the voice to the loudspeaker through the audio context, with the player kept running but silent. */
   private throughContext(): void {
     if (this.byContext || this.request.mode === 'listen' || !this.source || !this.context) return;
     this.byContext = true;
     this.audio.muted = true;
     this.source.connect(this.context.destination);
-    if (this.context.state !== 'running') void this.context.resume().catch(() => undefined);
+    rouseSound();
   }
 
   send(event: Record<string, unknown>): void {
@@ -483,7 +553,10 @@ class RtcTransport implements Transport {
   private async takeDown(): Promise<void> {
     cancelAnimationFrame(this.raf);
     clearInterval(this.watch);
+    clearTimeout(this.remaking);
+    this.hinted?.();
     this.retry?.();
+    this.rest?.();
     this.check?.();
     this.send({ type: 'session.close' });
     // Give the close request a moment to leave before tearing the connection down.
@@ -496,8 +569,12 @@ class RtcTransport implements Transport {
     this.audio.pause();
     this.audio.srcObject = null;
     this.audio.remove();
-    // The meter's audio context is part of what the phone has to let go of.
-    await Promise.race([this.context?.close().catch(() => undefined), wait(300)]);
+    // The meter comes out of the shared audio context, which stays.
+    try {
+      this.source?.disconnect();
+    } catch {
+      /* already out */
+    }
   }
 
   /** What the line is doing, for the voice check: is the voice arriving, and is it being played? */
@@ -525,7 +602,7 @@ class RtcTransport implements Transport {
       `arriving ${arriving}`,
       `track ${heard ? `${heard.readyState}${heard.muted ? ' MUTED' : ''}` : 'none'}`,
       `player ${this.played}${this.audio.paused ? ' PAUSED' : ''}${this.audio.muted ? ' muted' : ''} at ${this.audio.currentTime.toFixed(1)} s, vol ${this.audio.volume}`,
-      `paused by browser ${this.pauses}x, out via ${this.byContext ? 'CONTEXT' : 'player'}`,
+      `paused by browser ${this.pauses}x, remade ${this.remakes}x, out via ${this.byContext ? 'CONTEXT' : 'player'}`,
       `meter ${this.context?.state ?? 'none'}, level ${this.level.toFixed(2)}`,
       `page ${document.visibilityState}, session ${session}, ${browser()}`,
       `log ${this.events.join(', ') || '-'}`,
@@ -541,7 +618,44 @@ class RtcTransport implements Transport {
 // silent phone on a device nobody can attach a debugger to.
 
 /** Which build of the voice line this is, so a readout can be matched to the code that made it. */
-const VERSION = 'v3';
+const VERSION = 'v4';
+/** How long after each refusal a new player is tried. An output the last line held comes free within about five seconds. */
+const REMAKE_AFTER_MS = [500, 1200, 2000, 3000, 4500, 6000];
+/** After the last of those it goes on at that pace, for about a minute and a half in all. */
+const REMAKE_TRIES = 18;
+/** Refused this many times running, the player is told why there may be no voice. */
+const HINT_AFTER = 3;
+
+// A notice for when the browser has no audio output to give the voice. The words still arrive, so the game goes
+// on; this says why it is silent and what frees an output. Lines share it: it stays while any of them needs it.
+const noOutputHint = (() => {
+  let box: HTMLDivElement | undefined;
+  let wanted = 0;
+  return {
+    show(): () => void {
+      wanted += 1;
+      if (!box) {
+        box = document.createElement('div');
+        box.id = 'voicehint';
+        box.setAttribute('role', 'status');
+        box.textContent = 'The voice cannot be played just now: this browser has no sound output free. Closing other tabs that play sound, older tabs of this game among them, brings it back.';
+        box.style.cssText =
+          'position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom, 0px) + 96px);z-index:98;width:max-content;max-width:min(92vw,420px);padding:8px 12px;font:13px/1.4 system-ui,sans-serif;color:#f4ead8;background:rgba(20,16,12,.92);border:1px solid rgba(244,234,216,.25);border-radius:8px;pointer-events:none;text-align:center';
+        document.body.appendChild(box);
+      }
+      let done = false;
+      return () => {
+        if (done) return;
+        done = true;
+        wanted -= 1;
+        if (!wanted) {
+          box?.remove();
+          box = undefined;
+        }
+      };
+    },
+  };
+})();
 const browser = () => {
   const ua = navigator.userAgent;
   return `${/Android/.test(ua) ? 'Android' : /iPhone|iPad/.test(ua) ? 'iOS' : 'desktop'} ${ua.match(/(?:Chrome|CriOS|Version)\/(\d+)/)?.[0] ?? ''}`;
@@ -580,14 +694,15 @@ const voiceCheck = (() => {
 })();
 
 // One silent source serves every reader. The gathering opens a short session
-// for each line spoken, so each takes a copy of this track instead of building
-// (and leaking) an audio context of its own.
+// for each line spoken, so each takes a copy of this track. The source lives in
+// the game's one audio context: a context of its own would take, and keep, one
+// of the browser's few audio outputs.
 let quiet: { context: AudioContext; track: MediaStreamTrack } | undefined;
 
 /** An audio stream that carries nothing. */
 function silence(): MediaStream {
-  if (!quiet || quiet.track.readyState === 'ended' || quiet.context.state === 'closed') {
-    const context = new AudioContext();
+  const context = soundContext() ?? quiet?.context ?? new AudioContext();
+  if (!quiet || quiet.track.readyState === 'ended' || quiet.context !== context || context.state === 'closed') {
     const destination = context.createMediaStreamDestination();
     // A connected source keeps the track alive in every browser; its volume is zero.
     const source = context.createConstantSource();
@@ -597,7 +712,7 @@ function silence(): MediaStream {
     source.start();
     quiet = { context, track: destination.stream.getAudioTracks()[0] };
   }
-  if (quiet.context.state === 'suspended') void quiet.context.resume().catch(() => undefined);
+  rouseSound();
   // Closing a session stops its copy; the source carries on for the next reader.
   return new MediaStream([quiet.track.clone()]);
 }

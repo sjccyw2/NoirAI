@@ -202,11 +202,35 @@ function start() {
   apply();
 }
 
+/**
+ * The game's one audio context, for anything else that needs one (the voice line's meter and its silent track).
+ * A browser has only so many audio outputs, shared by all its tabs (ten in Chrome on Android), and keeps hold of
+ * one for some seconds after it is last used. Every audio context takes one. A voice line that opened contexts
+ * of its own could leave none for the voice itself: the words arrived and the player was refused.
+ */
+export function soundContext(): AudioContext | undefined {
+  start();
+  return ctx ?? undefined;
+}
+
+/**
+ * Wakes the engine if the browser has left it suspended. A context whose last waking failed (no audio output was
+ * free for it) takes no notice of being woken again until it has first been told to rest.
+ */
+export function rouseSound() {
+  const c = ctx;
+  if (!c || c.state !== 'suspended' || document.hidden) return;
+  void c
+    .suspend()
+    .then(() => (document.hidden ? undefined : c.resume()))
+    .catch(() => undefined);
+}
+
 /** Called once by the app: wakes the engine on the first press and rests it while the tab is hidden. */
 export function installSound() {
   const wake = () => {
     start();
-    if (ctx?.state === 'suspended' && !document.hidden) void ctx.resume();
+    rouseSound();
   };
   window.addEventListener('pointerdown', wake, true);
   window.addEventListener('keydown', wake, true);
