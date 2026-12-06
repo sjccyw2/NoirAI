@@ -283,6 +283,16 @@ class RtcTransport implements Transport {
   private retry?: () => void;
   private waited = 0;
   private check?: () => void;
+  /** The voice as the meter hears it, and the same again sent to the loudspeaker when the player cannot be relied on. */
+  private source?: MediaStreamAudioSourceNode;
+  private byContext = false;
+  private level = 0;
+  /** Times the browser paused the player by itself, and what the player has reported lately. */
+  private pauses = 0;
+  private events: string[] = [];
+  private startedAt = 0;
+  private watch?: ReturnType<typeof setInterval>;
+  private arrived = { packets: 0, at: 0, rate: 0 };
 
   private constructor(
     private pc: RTCPeerConnection,
@@ -395,12 +405,37 @@ class RtcTransport implements Transport {
       );
     start();
     stream.getAudioTracks().forEach((track) => track.addEventListener('unmute', () => this.audio.paused && start()));
+
+    // A phone's browser may pause the player by itself: it lost the loudspeaker to a notification sound, to
+    // another tab, or to the system for a reason of its own. A voice line is not a song that can be picked up
+    // later, so it is started again at once. If it is paused a second time the player is not to be relied on:
+    // it is kept running without sound (which a browser has no cause to pause, and which keeps the voice coming
+    // off the line) and the voice is sent to the loudspeaker through the audio context instead.
+    this.startedAt = performance.now();
+    const note = (what: string) => {
+      this.events.push(`${what} ${((performance.now() - this.startedAt) / 1000).toFixed(1)}`);
+      if (this.events.length > 7) this.events.shift();
+    };
+    for (const type of ['playing', 'waiting', 'stalled', 'ended', 'error', 'emptied']) this.audio.addEventListener(type, () => note(type));
+    this.audio.addEventListener('pause', () => {
+      if (this.gone) return; // taken down by the game
+      this.pauses += 1;
+      note(`PAUSE${document.hidden ? '(hidden)' : ''}`);
+      if (this.pauses >= 2) this.throughContext();
+      if (this.pauses <= 6) start(); // past that it is left to the slower check below, so the two cannot chase each other
+    });
+    // And should it be found paused all the same, it is started again.
+    this.watch = setInterval(() => {
+      if (!this.gone && this.audio.paused && this.audio.srcObject && !document.hidden && this.played !== 'not yet' && !this.retry) start();
+    }, 700);
+
     // Measure loudness so the portrait can respond to the voice and the room tone can drop under it.
     try {
       this.context = new AudioContext();
       const analyser = this.context.createAnalyser();
       analyser.fftSize = 256;
-      this.context.createMediaStreamSource(stream).connect(analyser);
+      this.source = this.context.createMediaStreamSource(stream);
+      this.source.connect(analyser);
       const data = new Uint8Array(analyser.fftSize);
       let frame = 0;
       const tick = () => {
@@ -410,6 +445,7 @@ class RtcTransport implements Transport {
         let sum = 0;
         for (const v of data) sum += (v - 128) * (v - 128);
         const level = Math.min(1, Math.sqrt(sum / data.length) / 40);
+        this.level = level;
         voiceLevel(level); // the room tone makes way for the voice
         handlers.onLevel(level);
       };
@@ -417,6 +453,15 @@ class RtcTransport implements Transport {
     } catch {
       /* without the meter the portrait stays still and the room tone stays at its (low) set level */
     }
+  }
+
+  /** Sends the voice to the loudspeaker through the audio context, with the player kept running but silent. */
+  private throughContext(): void {
+    if (this.byContext || this.request.mode === 'listen' || !this.source || !this.context) return;
+    this.byContext = true;
+    this.audio.muted = true;
+    this.source.connect(this.context.destination);
+    if (this.context.state !== 'running') void this.context.resume().catch(() => undefined);
   }
 
   send(event: Record<string, unknown>): void {
@@ -437,6 +482,7 @@ class RtcTransport implements Transport {
 
   private async takeDown(): Promise<void> {
     cancelAnimationFrame(this.raf);
+    clearInterval(this.watch);
     this.retry?.();
     this.check?.();
     this.send({ type: 'session.close' });
@@ -460,20 +506,29 @@ class RtcTransport implements Transport {
     let arriving = 'no figures';
     try {
       for (const r of (await this.pc.getStats()).values()) {
-        if (r.type === 'inbound-rtp' && r.kind === 'audio') arriving = `${r.packetsReceived ?? 0} packets, energy ${Number(r.totalAudioEnergy ?? 0).toFixed(3)}`;
+        if (r.type !== 'inbound-rtp' || r.kind !== 'audio') continue;
+        const packets = Number(r.packetsReceived ?? 0);
+        const now = performance.now();
+        if (this.arrived.at) this.arrived.rate = Math.round(((packets - this.arrived.packets) * 1000) / Math.max(1, now - this.arrived.at));
+        this.arrived = { ...this.arrived, packets, at: now };
+        arriving = `${packets} packets (${this.arrived.rate}/s), energy ${Number(r.totalAudioEnergy ?? 0).toFixed(3)}`;
       }
     } catch {
       /* some browsers have no figures to give */
     }
     const heard = this.audio.srcObject instanceof MediaStream ? this.audio.srcObject.getAudioTracks()[0] : undefined;
+    const session = (navigator as { mediaSession?: { playbackState?: string } }).mediaSession?.playbackState ?? '-';
     return [
-      `${this.request.characterId} / ${this.request.mode}`,
+      `${this.request.characterId} / ${this.request.mode}  ${VERSION}`,
       `line ${this.pc.connectionState}, waited ${this.waited} ms`,
       `mic ${isReader(this.request) ? 'none (reader)' : mic ? `${mic.readyState}${mic.muted ? ' MUTED' : ''}${mic.enabled ? '' : ' off'}` : 'missing'}`,
       `arriving ${arriving}`,
       `track ${heard ? `${heard.readyState}${heard.muted ? ' MUTED' : ''}` : 'none'}`,
       `player ${this.played}${this.audio.paused ? ' PAUSED' : ''}${this.audio.muted ? ' muted' : ''} at ${this.audio.currentTime.toFixed(1)} s, vol ${this.audio.volume}`,
-      `meter ${this.context?.state ?? 'none'}`,
+      `paused by browser ${this.pauses}x, out via ${this.byContext ? 'CONTEXT' : 'player'}`,
+      `meter ${this.context?.state ?? 'none'}, level ${this.level.toFixed(2)}`,
+      `page ${document.visibilityState}, session ${session}, ${browser()}`,
+      `log ${this.events.join(', ') || '-'}`,
     ];
   }
 }
@@ -484,6 +539,13 @@ class RtcTransport implements Transport {
 // open voice line is doing: whether the voice is arriving from OpenAI and
 // whether the phone is playing it. It is for telling a silent server from a
 // silent phone on a device nobody can attach a debugger to.
+
+/** Which build of the voice line this is, so a readout can be matched to the code that made it. */
+const VERSION = 'v3';
+const browser = () => {
+  const ua = navigator.userAgent;
+  return `${/Android/.test(ua) ? 'Android' : /iPhone|iPad/.test(ua) ? 'iOS' : 'desktop'} ${ua.match(/(?:Chrome|CriOS|Version)\/(\d+)/)?.[0] ?? ''}`;
+};
 
 const voiceCheck = (() => {
   const KEY = 'five-liars.voicecheck';

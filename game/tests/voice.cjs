@@ -40,6 +40,12 @@ const standIn = () => {
     };
     Object.defineProperty(HTMLMediaElement.prototype, 'autoplay', { get: () => false, set: () => undefined });
   }
+  // What the game sends straight to the loudspeaker through an audio context.
+  const connect = AudioNode.prototype.connect;
+  AudioNode.prototype.connect = function (to, ...rest) {
+    if (to === this.context.destination && this instanceof MediaStreamAudioSourceNode) T.toSpeaker = (T.toSpeaker ?? 0) + 1;
+    return connect.call(this, to, ...rest);
+  };
   const NativePC = window.RTCPeerConnection;
   window.RTCPeerConnection = function (...a) {
     const pc = new NativePC(...a);
@@ -246,12 +252,35 @@ const standIn = () => {
       await page.goto(`${BASE}?api=http://stand-in.invalid?voicecheck#/case/case_001/partner`);
       assert.equal(await page.evaluate(() => localStorage.getItem('five-liars.api')), 'http://stand-in.invalid', 'the server address is kept without what was run onto it');
       await lines(1);
-      await page.waitForFunction(() => /arriving \d+ packets, energy [0-9.]*[1-9]/.test(document.querySelector('#voicecheck')?.textContent ?? ''), null, { timeout: 8000 });
+      await page.waitForFunction(() => /arriving \d+ packets \(\d+\/s\), energy [0-9.]*[1-9]/.test(document.querySelector('#voicecheck')?.textContent ?? ''), null, { timeout: 8000 });
       const readout = await page.locator('#voicecheck').textContent();
       assert.match(readout, /partner \/ partner/);
       assert.match(readout, /line connected/);
       assert.match(readout, /mic live/);
       assert.match(readout, /player playing at/);
+      assert.match(readout, /paused by browser 0x, out via player/);
+
+      // A browser that pauses the player by itself (a phone does, when something else takes the loudspeaker):
+      // the voice is started again at once.
+      const pauseIt = () => page.evaluate(() => [...window.__t.audios].reverse().find((a) => a.srcObject).pause());
+      await pauseIt();
+      await page.waitForTimeout(400);
+      audible(await voice(), 'paused once by the browser');
+      assert.equal(await page.evaluate(() => window.__t.toSpeaker ?? 0), 0);
+      // Paused a second time, the player is kept running without sound and the voice goes out through the audio context.
+      await pauseIt();
+      await page.waitForTimeout(400);
+      const second = await voice();
+      assert.ok(second.player && !second.player.paused && second.player.muted && second.moved > 0.4 && second.arrived > 0, `paused twice, the player runs on, silent: ${JSON.stringify(second)}`);
+      assert.equal(await page.evaluate(() => window.__t.toSpeaker), 1, 'and the voice is sent to the loudspeaker once, through the audio context');
+      await page.waitForFunction(() => /paused by browser 2x, out via CONTEXT/.test(document.querySelector('#voicecheck')?.textContent ?? ''), null, { timeout: 4000 });
+      assert.match(await page.locator('#voicecheck').textContent(), /log .*PAUSE [0-9.]+.*PAUSE [0-9.]+/);
+      // However often it is paused after that, it is found and started again, and nothing is sent out twice.
+      for (let i = 0; i < 8; i++) await pauseIt();
+      await page.waitForTimeout(1200);
+      const after = await voice();
+      assert.ok(!after.player.paused && after.player.muted, 'still running');
+      assert.equal(await page.evaluate(() => window.__t.toSpeaker), 1);
       await context.close();
       // Without it there is nothing on the screen.
       const plain = await open();
