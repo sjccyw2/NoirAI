@@ -72,6 +72,8 @@ const [c1, c2] = cases;
       await page.locator('.lineup').waitFor();
       await page.locator('#dev').waitFor();
       assert.match(await page.locator('#voicecheck').textContent(), /VOICE CHECK/, 'the voice check is part of the panel');
+      // The keys that record his lines and the comics are there, and are not offered without the real voice (tests/voice.cjs runs them).
+      assert.deepEqual(await page.locator('#dev-rec button:visible').evaluateAll((keys) => keys.map((k) => `${k.textContent}${k.disabled ? ' (off)' : ''}`)), ['Rec tour (off)', 'Rec comics 01 (off)', 'Rec all comics (off)']);
       assert.equal(await page.locator('.setup').count(), 0, 'this player has had the tour');
       await shot('panel');
       // A screen that writes its last lines down as it is left must not bring the old game back.

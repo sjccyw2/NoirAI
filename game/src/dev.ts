@@ -9,6 +9,10 @@
 //   Gathering      goes straight to the gathering of the case on screen.
 //   Ending         closes the case on screen as solved and goes to its
 //                  verdict: the stamp, the closing comic, the verdict sheet.
+//   Rec …          records Conan's lines on the tour, or the narrator's
+//                  reading of the comics, through the live voice model, and
+//                  downloads the takes as one zip (record.ts). For the case
+//                  on screen, or for every case.
 //   (readout)      the voice check: what the open voice line is doing, for
 //                  telling a silent server from a silent phone on a device
 //                  nobody can attach a debugger to. `?voicecheck` still
@@ -19,7 +23,7 @@
 // of its keys is used, so the game is seen as a player sees it. It is plain DOM
 // outside the game's own page, so it is in reach whatever the game is doing,
 // Conan's tour included.
-import { ApiError, api } from './api';
+import { ApiError, MOCK, api } from './api';
 import { CASES } from './cases';
 import { WIPE } from './fresh';
 import { type View, useStore } from './store';
@@ -41,7 +45,9 @@ const CSS = `
 #dev{position:fixed;left:6px;top:6px;z-index:99;max-width:calc(100vw - 12px);font:11px/1.35 ui-monospace,Menlo,monospace;color:#d8ffd0;pointer-events:none}
 #dev.is-shut{left:0;top:42%}
 #dev.is-shut>:not(#dev-bar),#dev.is-shut #dev-bar>:not(#dev-fold){display:none}
-#dev-bar{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px}
+#dev-bar,#dev-rec{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px}
+#dev.is-recording #dev-rec>:not(#dev-stop),#dev:not(.is-recording) #dev-stop{display:none}
+#dev-stop{color:#ffb0a0;border-color:rgba(255,176,160,.6)}
 #dev button{pointer-events:auto;font:inherit;font-size:12px;color:inherit;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px;padding:5px 8px;min-height:28px;cursor:pointer;touch-action:manipulation}
 #dev button:active{background:#1d3a1d}
 #dev button:disabled{opacity:.5}
@@ -85,8 +91,22 @@ const panel = (() => {
   const readout = make('pre', 'voicecheck');
   note.setAttribute('role', 'status');
   clear.title = 'Forget everything this browser has saved of the game and start again at the cover, as a first visit. The server address and access code are kept. The microphone permission is the browser\'s to forget: reset it in the site settings.';
+  // Recording: his tour lines, the comics of the case on screen, or every case's comics.
+  const rec = make('div', 'dev-rec');
+  const recTour = make('button', 'dev-rec-tour', 'Rec tour');
+  const recCase = make('button', 'dev-rec-case');
+  const recAll = make('button', 'dev-rec-all', 'Rec all comics');
+  const stop = make('button', 'dev-stop', 'Stop and save');
+  recTour.title = "Record every line Conan says aloud on the tour, in his own voice, and download the takes as a zip. A few minutes.";
+  recAll.title = 'Record the narrator reading the opening and closing comic of every case, a panel a take, and download the takes as a zip. About forty minutes: keep this tab in front.';
+  stop.title = 'Stop after the take in hand and download what has been recorded so far.';
+  for (const key of [recTour, recCase, recAll]) {
+    key.disabled = MOCK;
+    if (MOCK) key.title = 'Recording needs the real voice: open the game without ?mock.';
+  }
+  rec.append(recTour, recCase, recAll, stop);
   bar.append(fold, clear, gathering, ending);
-  box.append(bar, note, readout);
+  box.append(bar, rec, note, readout);
 
   const shut = () => {
     try {
@@ -102,6 +122,8 @@ const panel = (() => {
     fold.setAttribute('aria-expanded', String(!shut()));
     gathering.textContent = `Gathering ${n}`;
     gathering.title = `Go straight to the gathering of case ${n}. A closed case is opened again; what was gathered is kept.`;
+    recCase.textContent = `Rec comics ${n}`;
+    if (!MOCK) recCase.title = `Record the narrator reading the opening and closing comic of case ${n}, a panel a take, and download the takes as a zip.`;
     ending.textContent = `Ending ${n}`;
     ending.title = `Close case ${n} as solved and go to its verdict: the stamp, the closing comic and the verdict sheet.`;
   };
@@ -165,6 +187,36 @@ const panel = (() => {
       ending.disabled = false;
     }
   };
+
+  /** Runs a recording and hands over the zip. The recorder is fetched when it is first wanted: most visits never record. */
+  const run = async (wanted: 'tour' | { comics: string[] }, name: string) => {
+    if (box.classList.contains('is-recording')) return;
+    box.classList.add('is-recording');
+    // Somewhere with no voice line of its own, so that nothing else is said or heard while the takes are made.
+    store().replace({ name: 'files' });
+    try {
+      const { record } = await import('./record');
+      const going = record(wanted, (text) => (note.textContent = text));
+      stop.onclick = () => {
+        note.textContent = 'Stopping after this take…';
+        going.stop();
+      };
+      const { zip, takes, missing } = await going.done;
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(zip);
+      link.download = `five-liars-takes-${name}.zip`;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(link.href), 60_000);
+      note.textContent = `Recorded ${takes} takes: ${link.download} is in your downloads.${missing.length ? `\nNot recorded (run it again for these): ${missing.join(', ')}` : ''}`;
+    } catch (err) {
+      note.textContent = err instanceof Error ? err.message : 'The recording could not be made.';
+    } finally {
+      box.classList.remove('is-recording');
+    }
+  };
+  recTour.onclick = () => void run('tour', 'tour');
+  recCase.onclick = () => void run({ comics: [target()] }, `comics-${number(target())}`);
+  recAll.onclick = () => void run({ comics: CASES.map((c) => c.id) }, 'comics-all');
 
   const mount = () => {
     document.head.appendChild(style);

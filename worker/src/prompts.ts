@@ -250,10 +250,18 @@ function conanNature(scenario: Scenario): string {
 
 const CONAN_PLEASURES = `- Small pleasures, at most one in any reply and not every time: a remark about his outfit or the local coffee; "my mother always said..."; real enjoyment when something does not add up.`;
 
+/**
+ * How Conan sounds, whatever he is saying. Without this the voice model reads him in a pleasant, even voice, which
+ * is not the man: he is the lively one in the room.
+ */
+const CONAN_DELIVERY =
+  'Delivery: animated and full of colour, with a smile that can be heard. Your voice moves: it lifts with delight or surprise, drops to a conspiratorial murmur over a suspicion, and quickens when you are on to something. Big, warm energy and a storyteller\'s relish for a good detail. Never flat, never sleepy, never a calm, even reading voice.';
+
 function conanVoice(scenario: Scenario): string {
   return `This case is set in ${scenario.era}.
 ${accentFor(scenario.id, 'partner')}
-${languageLine(scenario)}`;
+${languageLine(scenario)}
+${CONAN_DELIVERY}`;
 }
 
 export function partnerActorInstructions(scenario: Scenario): string {
@@ -552,16 +560,17 @@ Do not delegate. There is no backend that can help you. Reading the text is the 
  * order with a blank line between panels. Null if the case has no such script.
  * The closing comic is the solution; it is read only after the verdict.
  */
-export function narrationText(scenario: Scenario, script: NarrationScript, from = 0): string | null {
+export function narrationText(scenario: Scenario, script: NarrationScript, from = 0, only = false): string | null {
   if (script === 'briefing') return scenario.introText;
   const panels = script === 'opening' ? scenario.opening : scenario.finale?.panels;
   // A comic can be read from any panel on: the player may turn the pictures by hand.
-  const text = (panels ?? []).slice(from).map((p) => p.say.trim()).filter(Boolean).join('\n\n');
+  // `only` reads that one panel and stops, which is how the comics are recorded: one take a panel.
+  const text = (panels ?? []).slice(from, only ? from + 1 : undefined).map((p) => p.say.trim()).filter(Boolean).join('\n\n');
   return text || null;
 }
 
-export function narratorOpening(scenario: Scenario, script: NarrationScript = 'briefing', from = 0): string {
-  return `Read the following exactly, without an introduction or explanation: <say>${narrationText(scenario, script, from) ?? ''}</say>`;
+export function narratorOpening(scenario: Scenario, script: NarrationScript = 'briefing', from = 0, only = false): string {
+  return `Read the following exactly, without an introduction or explanation: <say>${narrationText(scenario, script, from, only) ?? ''}</say>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -816,7 +825,8 @@ const LINE_SETTINGS = {
   // The tour of the first case: Conan and a detective who is new, before any of it has started.
   tour: {
     scene: 'The scene: the case has not started yet. The detective is new, and Conan is showing them round and telling them how the work is done: what the things in front of them are for, and what to say to him. Nobody else is listening.',
-    feeling: 'the way a friendly colleague shows a newcomer the ropes: warm, easy and unhurried, glad to have them there',
+    feeling:
+      'the way a born host shows a new partner round when he is thrilled to have them: big, warm energy, playful and musical, quick on his feet, delighted by every detail. The voice rises and falls and has a smile in it. Lively, never flat, never sleepy, never a calm, even reading voice',
   },
 } as const;
 
@@ -828,7 +838,7 @@ export function lineActorInstructions(scenario: Scenario, characterId: string, s
   const suspect = scenario.suspects.find((s) => s.id === characterId);
   const who = suspect
     ? `${suspect.name}, ${suspect.role}. Temperament: ${suspect.personality}`
-    : 'Conan Christie, the detective\'s partner: warm, quick and wry, an old hand who has seen this done before.';
+    : 'Conan Christie, the detective\'s partner: warm, quick and wry, an old hand who has seen this done before, and the liveliest voice in any room.';
   return `You are a voice actor in a murder mystery set in ${scenario.era}, delivering one line as ${who}
 
 ${accentFor(scenario.id, characterId)}

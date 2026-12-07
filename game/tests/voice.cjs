@@ -11,10 +11,14 @@
 // It runs in desktop Chromium, which forgives what a phone does not, so it shows the order of events and
 // that the voice plays. It cannot show that a phone is happy.
 const { chromium } = require('playwright');
-const { spawn } = require('node:child_process');
+const { spawn, execFileSync } = require('node:child_process');
 const assert = require('node:assert');
 const path = require('node:path');
+const fs = require('node:fs');
+const os = require('node:os');
 const toured = require('./toured.cjs');
+const RECORDING = toured.recording;
+const c1 = require('../src/generated/cases.json')[0];
 
 const PORT = 4186;
 const BASE = `http://localhost:${PORT}/`;
@@ -86,25 +90,37 @@ const standIn = () => {
     return getUserMedia(c).then((stream) => ((T.mics.at(-1).track = stream.getAudioTracks()[0]), stream));
   };
 
-  const tone = () => {
+  const tone = (s) => {
     const ctx = (T.ctx ??= new NativeContext());
     const osc = ctx.createOscillator();
     const out = ctx.createMediaStreamDestination();
     osc.connect(out);
     osc.start();
+    s.hush = () => osc.stop(); // the voice stops; the line stays up, silent
     return out.stream.getAudioTracks()[0];
   };
   const answer = async (req) => {
     const far = new NativePC();
-    const s = { mode: req.mode, who: req.characterId, setting: req.setting, at: performance.now(), earlier: T.lines.slice(0, -1).map(state) };
+    const s = { mode: req.mode, who: req.characterId, setting: req.setting, script: req.script, from: req.from, only: req.only, at: performance.now(), earlier: T.lines.slice(0, -1).map(state) };
     T.sessions.push(s);
-    far.addTrack(tone());
+    far.addTrack(tone(s));
     far.ondatachannel = (e) => {
       const ch = (s.channel = e.channel);
       const send = (ev) => ch.readyState === 'open' && ch.send(JSON.stringify(ev));
       s.say = (text) => text.split(' ').forEach((w, i) => setTimeout(() => send({ type: 'session.output_transcript.delta', delta: `${w} ` }), 60 * i));
       s.hear = (text) => send({ type: 'session.input_transcript.delta', delta: text });
       ch.onopen = () => {
+        // While a recording is being made (window.__reads is set), a reader says the words it was given, briskly,
+        // and then falls silent, as the real one does. Otherwise the stand-in's voice never stops.
+        const given = !window.__reads ? undefined : req.mode === 'line' ? req.line : req.mode === 'narration' && req.only ? window.__reads[req.script]?.[req.from] : undefined;
+        if (given) {
+          const words = given.split(' ');
+          return void setTimeout(() => {
+            send({ type: 'session.started' });
+            words.forEach((w, i) => setTimeout(() => send({ type: 'session.output_transcript.delta', delta: `${w} ` }), 15 * i));
+            setTimeout(s.hush, 15 * words.length + 300);
+          }, 200);
+        }
         const first = req.mode !== 'interrogation' && req.mode !== 'listen' && !(req.mode === 'partner' && req.history?.length && !req.handoff);
         if (first) setTimeout(() => (send({ type: 'session.started' }), s.say(`This is ${req.characterId} speaking first.`)), 300);
       };
@@ -123,6 +139,11 @@ const standIn = () => {
     await new Promise((r) => setTimeout(r, 300)); // the Worker and OpenAI take a moment
     if (u.endsWith('/api/health')) return json({ ok: true, keyConfigured: true, locked: false });
     if (u.endsWith('/api/session')) return json(await answer(body));
+    // The ending's words come with a verdict. Here they are made up: the real ones are the Worker's secret.
+    if (u.endsWith('/api/accuse') && window.__reads) {
+      const nobody = { id: 's_001', name: 'Nobody', secret: '', reveal: '' };
+      return json({ correct: false, killer: nobody, accused: nobody, suspects: [], finale: { panels: window.__reads.closing.map((say) => ({ image: 'lineup', caption: '', say })) } });
+    }
     if (u.endsWith('/api/command')) return json({ action: /^\s*conan\b/i.test(body.utterance) ? 'partner' : 'none' });
     return json({ error: 'not in the stand-in' }, 404);
   };
@@ -260,6 +281,8 @@ const standIn = () => {
       const context = await open();
       // A first-time player who has been through the setup. (Added after the profile's "tour already had", so it is the one that counts.)
       await context.addInitScript(() => localStorage.setItem('five-liars.tour', JSON.stringify({ state: { on: true, seen: ['setup'] }, version: 0 })));
+      // His lines as they are said when none has been recorded: live. (The next part is the same with recordings.)
+      await context.route('**/audio/tour/index.json', (route) => route.fulfill({ json: [] }));
       await page.goto(`${BASE}#/case/case_001/partner`);
       await page.reload();
       await page.getByRole('dialog', { name: 'Conan shows you round' }).waitFor();
@@ -291,6 +314,107 @@ const standIn = () => {
       assert.ok(asked.earlier.every((line) => line.startsWith('closed')) && asked.playing === 0, `the microphone was asked for only after his last tour line was down and silent: ${JSON.stringify(asked)}`);
       assert.deepEqual(await mics(), ['live'], 'asked for once');
       await context.close();
+    }
+
+    // ---------- Conan's tour with his lines recorded: they play at once, with no line put up, and the desk's own line follows ----------
+    {
+      const context = await open();
+      await context.addInitScript(() => localStorage.setItem('five-liars.tour', JSON.stringify({ state: { on: true, seen: ['setup'] }, version: 0 })));
+      const keys = await page.evaluate(() => window.__tourKeys());
+      await context.route('**/audio/tour/index.json', (route) => route.fulfill({ json: keys }));
+      await context.route('**/audio/tour/*.mp3', (route) => route.fulfill({ contentType: 'audio/wav', body: RECORDING }));
+      await page.goto(`${BASE}#/case/case_001/partner`);
+      await page.reload();
+      await page.getByRole('dialog', { name: 'Conan shows you round' }).waitFor();
+      // No live session to wait for: the recording is playing a moment after the words are up.
+      await page.waitForFunction(() => window.__recorded === 1, null, { timeout: 3000 });
+      await page.waitForTimeout(600);
+      assert.equal(await page.evaluate(() => window.__soundState().ducked), true, 'the room tone makes way for him');
+      await page.getByRole('button', { name: 'Next', exact: true }).click();
+      await page.waitForTimeout(700);
+      assert.equal(await page.evaluate(() => window.__recorded), 1, 'the line before is cut off and the next one plays: one voice');
+      assert.deepEqual(await page.evaluate(() => [window.__t.sessions.length, window.__t.mics.length]), [0, 0], 'no voice line is put up for a recorded line, and no microphone asked for');
+      await page.getByRole('button', { name: 'Got it' }).click();
+      await lines(1);
+      await page.getByText('This is partner speaking first.').waitFor({ timeout: 5000 });
+      assert.equal(await page.evaluate(() => window.__recorded), 0, 'his recording has stopped');
+      const desk = await voice();
+      assert.equal(desk.who, 'partner:partner');
+      audible(desk, 'Conan at his desk, after a recorded tour');
+      assert.equal(desk.mic, 'live');
+      assert.equal(await page.evaluate(() => window.__t.contexts), 1, 'the recordings play in the game\'s one audio context');
+      await context.close();
+    }
+
+    // ---------- Recording, from developer mode: the tour's lines and a case's comics, a take each, into a zip; then filed ----------
+    {
+      const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'five-liars-takes-'));
+      const reads = { opening: c1.opening.panels.map((p) => p.say), closing: ['The first of it.', 'And the rest of it, which nobody here could know.'] };
+      const context = await open('?dev');
+      await context.addInitScript((reads) => (window.__reads = reads), reads);
+      await page.reload();
+      const unpack = async (button, name) => {
+        const [download] = await Promise.all([page.waitForEvent('download', { timeout: 300000 }), button.click()]);
+        assert.equal(download.suggestedFilename(), name);
+        const zip = path.join(tmp, name);
+        await download.saveAs(zip);
+        const dir = path.join(tmp, name.replace('.zip', ''));
+        execFileSync('unzip', ['-q', '-o', zip, '-d', dir]);
+        return { zip, dir, list: JSON.parse(fs.readFileSync(path.join(dir, 'takes.json'), 'utf8')) };
+      };
+      const plain = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '');
+
+      // The tour: every line he can say aloud, once each, in his voice and as on the tour.
+      const wanted = await page.evaluate(() => [...new Set(window.__tourKeys())]);
+      const tour = await unpack(page.locator('#dev-rec-tour'), 'five-liars-takes-tour.zip');
+      assert.deepEqual(tour.list.takes.map((t) => t.key), wanted, 'one take for each line of the tour');
+      assert.deepEqual(tour.list.missing, []);
+      for (const take of tour.list.takes) {
+        assert.equal(take.file, `tour/${take.key}.webm`);
+        assert.equal(plain(take.heard), plain(take.text), 'what was said is what was written');
+        assert.ok(fs.statSync(path.join(tour.dir, take.file)).size > 2000, `${take.file} holds a recording`);
+      }
+      let sessions = await page.evaluate(() => window.__t.sessions.map((s) => ({ who: `${s.who}:${s.mode}`, setting: s.setting, earlier: s.earlier })));
+      assert.equal(sessions.length, wanted.length, 'one session a take');
+      assert.ok(sessions.every((s) => s.who === 'partner:line' && s.setting === 'tour' && s.earlier.every((line) => line.startsWith('closed'))), 'each is a reader in his voice, put up after the one before came down');
+      assert.equal(await page.evaluate(() => window.__t.mics.length), 0, 'recording asks for no microphone');
+      await page.getByText(`Recorded ${wanted.length} takes`).waitFor();
+
+      // A case's comics, stopped part-way: what was finished is still handed over.
+      const [stopped] = await Promise.all([
+        unpack(page.locator('#dev-rec-case'), 'five-liars-takes-comics-01.zip'),
+        page.getByText('Recording 3 of').waitFor({ timeout: 60000 }).then(() => page.locator('#dev-stop').click()),
+      ]);
+      assert.deepEqual(stopped.list.takes.map((t) => `${t.kind} ${t.panel}`), ['opening 0', 'opening 1'], 'the take that was cut off is not kept');
+      // And in full: the opening's panels and the ending's, one take a panel.
+      const comics = await unpack(page.locator('#dev-rec-case'), 'five-liars-takes-comics-01.zip');
+      assert.deepEqual(comics.list.takes.map((t) => `${t.kind} ${t.panel}`), [...reads.opening.map((_, i) => `opening ${i}`), ...reads.closing.map((_, i) => `closing ${i}`)]);
+      assert.deepEqual(comics.list.takes.map((t) => t.text), [...reads.opening, ...reads.closing]);
+      sessions = (await page.evaluate(() => window.__t.sessions.map((s) => `${s.who}:${s.mode}:${s.script}:${s.from}:${s.only}`))).slice(-(reads.opening.length + reads.closing.length));
+      assert.deepEqual(sessions, [...reads.opening.map((_, i) => `narrator:narration:opening:${i}:true`), ...reads.closing.map((_, i) => `narrator:narration:closing:${i}:true`)], `the narrator reads one panel a session: ${sessions}`);
+      await context.close();
+
+      // Filed: trimmed, the comic's panels joined with the second each starts at, and the tour's lines listed.
+      const out = path.join(tmp, 'audio');
+      const caseFile = path.join(__dirname, '../../worker/src/cases/case_001.ts');
+      const caseBefore = fs.readFileSync(caseFile, 'utf8');
+      const said = execFileSync(process.execPath, [path.join(__dirname, '../node_modules/tsx/dist/cli.mjs'), 'scripts/takes.ts', tour.zip, comics.zip], { cwd: path.join(__dirname, '..'), env: { ...process.env, TAKES_OUT: out }, stdio: ['ignore', 'pipe', 'pipe'] }).toString();
+      const length = (file) => Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]).toString());
+      assert.deepEqual(JSON.parse(fs.readFileSync(path.join(out, 'tour/index.json'), 'utf8')), [...wanted].sort(), 'the tour\'s recordings are listed for the game');
+      for (const key of wanted) {
+        const seconds = length(path.join(out, `tour/${key}.mp3`));
+        assert.ok(seconds > 0.3 && seconds < 3, `tour/${key}.mp3 is the take with the quiet cut away: ${seconds} s`);
+      }
+      const cues = JSON.parse(fs.readFileSync(path.join(out, 'case_001-opening.json'), 'utf8'));
+      assert.equal(cues.length, reads.opening.length);
+      assert.ok(cues[0] === 0 && cues.every((cue, i) => i === 0 || cue > cues[i - 1] + 0.6), `each panel starts after the one before and its pause: ${cues}`);
+      const whole = length(path.join(out, 'case_001-opening.mp3'));
+      assert.ok(whole > cues.at(-1) + 0.8 && whole < cues.at(-1) + 4, `the opening is one file as long as its panels: ${whole} s, cues ${cues}`);
+      // The ending here was recorded from made-up words, not the case's own: it is left out, and the case is untouched.
+      assert.match(said, /case_001 opening: 6 panels/);
+      assert.deepEqual(fs.readdirSync(out).sort(), ['case_001-opening.json', 'case_001-opening.mp3', 'tour']);
+      assert.equal(fs.readFileSync(caseFile, 'utf8'), caseBefore);
+      fs.rmSync(tmp, { recursive: true, force: true });
     }
 
     // ---------- A browser that will not start the voice by itself: the next touch does ----------

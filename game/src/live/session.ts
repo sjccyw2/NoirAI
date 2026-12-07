@@ -24,6 +24,8 @@ export interface LiveHandlers {
   onThinking: (thinking: boolean) => void;
   /** Loudness of the character's voice, 0 to 1, about 30 times a second. */
   onLevel: (level: number) => void;
+  /** The voice itself, as it arrives. Only a recording being made wants it (record.ts). */
+  onStream?: (stream: MediaStream) => void;
 }
 
 // GPT-Live sends transcript fragments with no end-of-turn marker, so a line is
@@ -356,7 +358,11 @@ class RtcTransport implements Transport {
     transport.audio.muted = request.mode === 'listen';
     transport.check = voiceCheck?.watch(() => transport.vitals());
 
-    pc.addEventListener('track', (e) => transport.play(new MediaStream([e.track]), handlers));
+    pc.addEventListener('track', (e) => {
+      const stream = new MediaStream([e.track]);
+      handlers.onStream?.(stream);
+      transport.play(stream, handlers);
+    });
     mic.getAudioTracks().forEach((track) => pc.addTrack(track, mic));
 
     // Suspects wait for the detective to speak; the partner (first visit) and a confessing killer speak first.

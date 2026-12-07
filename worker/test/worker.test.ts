@@ -342,6 +342,12 @@ describe('session config', () => {
     expect(tour.instructions).toContain('showing them round');
     expect(tour.instructions).not.toContain('Tension is high');
     expect(tour.instructions).toContain('Do not add, drop or change a word');
+    // He is the lively one: the tour is not read in a calm voice, and neither is anything he says for himself.
+    expect(tour.instructions).toContain('never a calm, even reading voice');
+    expect(tour.instructions).not.toContain('unhurried');
+    for (const mode of ['partner', 'scene'] as const) {
+      expect((buildLiveSession({ ...base, characterId: 'partner', mode }, env) as any).instructions).toContain('Delivery: animated and full of colour');
+    }
     expect(tour.audio.output.voice).toEqual(partner.audio.output.voice);
     expect((buildLiveSession({ ...base, characterId: 's_004', mode: 'line', line: 'I took the watch, sir.', setting: 'tour' }, env) as any).instructions).toContain('Tension is high');
     expect(line).toContain('Tension is high');
@@ -472,6 +478,11 @@ describe('narrator scripts', () => {
     expect(from2).not.toContain(says[0]);
     const last = read(buildLiveSession({ ...base, script: 'closing', from: CASE1.finale!.panels.length - 1 }, env));
     expect(last).toContain(`<say>${CASE1.finale!.panels.at(-1)!.say}</say>`);
+    // One panel by itself, for a recording made a take at a time: the first, one in the middle, and never the briefing.
+    expect(read(buildLiveSession({ ...base, script: 'opening', only: true }, env))).toContain(`<say>${says[0]}</say>`);
+    expect(read(buildLiveSession({ ...base, script: 'opening', from: 2, only: true }, env))).toContain(`<say>${says[2]}</say>`);
+    expect(read(buildLiveSession({ ...base, script: 'briefing', only: true }, env))).toContain(`<say>${CASE1.introText}</say>`);
+    expect(() => buildLiveSession({ ...base, script: 'opening', from: says.length, only: true }, env)).toThrow();
     // Anything that is not a later panel reads from the top; the briefing is not in panels at all.
     for (const from of [0, -1, 1.5, Number.NaN, '2' as unknown as number]) {
       expect(read(buildLiveSession({ ...base, script: 'opening', from }, env))).toContain(`<say>${says.join('\n\n')}</say>`);

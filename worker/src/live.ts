@@ -94,10 +94,12 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     if (!SCRIPTS.includes(script)) throw new RequestError(400, 'Unknown script.');
     // A comic may be picked up at a later panel. Anything that is not a whole panel number starts at the top.
     const from = script !== 'briefing' && Number.isInteger(req.from) && req.from! > 0 ? req.from! : 0;
-    if (!narrationText(scenario, script, from)) throw new RequestError(400, from ? 'There is nothing left to read from there.' : 'This case has no such script.');
+    // One panel by itself: a take for a recording.
+    const only = script !== 'briefing' && req.only === true;
+    if (!narrationText(scenario, script, from, only)) throw new RequestError(400, from ? 'There is nothing left to read from there.' : 'This case has no such script.');
     instructions = narratorInstructions(scenario);
     backend = NO_BACKEND_INSTRUCTIONS;
-    input = [developer(narratorOpening(scenario, script, from))];
+    input = [developer(narratorOpening(scenario, script, from, only))];
     wakeOnSpeech = false; // the narrator starts reading at once
   } else if (req.mode === 'scene') {
     if (req.characterId !== 'partner') throw new RequestError(400, 'Scene mode requires characterId "partner".');
