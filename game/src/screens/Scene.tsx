@@ -6,6 +6,7 @@ import { type Pano, canTilt, createPano } from '../pano';
 import type { Hotspot, SceneWalk, Turn } from '../shared';
 import { play } from '../sound';
 import { type LogLine, pathOf, useStore } from '../store';
+import { Coach, useTouring } from '../tour';
 import { Corner, Icon, Key } from '../ui';
 import '../scene.css';
 
@@ -92,6 +93,8 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
   const [note, setNote] = useState('');
   const tiltable = useMemo(canTilt, []);
   const typing = input === 'text' || fallback;
+  // The first time at the first scene, Conan says what the keys are for before the walk begins.
+  const touring = useTouring('scene', caseId);
 
   const stage = useRef<HTMLElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -271,7 +274,8 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
 
   // The voice line: Conan is with the detective for the whole walk, and greets them himself when it opens.
   useEffect(() => {
-    if (typing) return;
+    // While he is showing the detective round, the line waits: one voice at a time.
+    if (typing || touring) return;
     let current = true;
     const conversation = new LiveSession(
       { caseId, characterId: PARTNER, mode: 'scene' },
@@ -331,7 +335,7 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
       window.removeEventListener('pagehide', leave);
       void conversation.close();
     };
-  }, [typing, attempt, caseId, consult, record, reveal]);
+  }, [typing, touring, attempt, caseId, consult, record, reveal]);
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -508,7 +512,7 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
 
       <header className="walk-top">
         <button className="btn btn-quiet walk-back" aria-label="Back to the case file" onClick={toFile}><Icon name="back" /><span>Case file</span></button>
-        <p className="walk-count" role="status">
+        <p className="walk-count" role="status" data-tour="count">
           <b>{count} of {spots.length}</b> exhibits found
         </p>
         <Corner />
@@ -532,7 +536,7 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
         {done && <button className="btn btn-lamp btn-large walk-on" onClick={toFile}>Open the case file</button>}
 
         {(typing || MOCK) && (
-          <form className="say walk-say" onSubmit={submit}>
+          <form className="say walk-say" onSubmit={submit} data-tour="say">
             <input
               value={draft}
               onChange={(e) => setDraft(e.target.value)}
@@ -546,10 +550,10 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
 
         <div className="dock walk-dock">
           {!typing && (
-            <Key icon={muted ? 'micOff' : 'mic'} label={muted ? 'Unmute' : 'Mute'} title={muted ? 'Turn microphone on' : 'Mute microphone'} on={muted} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }} />
+            <Key tour="mute" icon={muted ? 'micOff' : 'mic'} label={muted ? 'Unmute' : 'Mute'} title={muted ? 'Turn microphone on' : 'Mute microphone'} on={muted} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }} />
           )}
           <span className={`walk-where${nudge && !done ? ' is-nudging' : ''}`}>
-            <Key label="Where?" title="Where should I look?" onClick={where}>
+            <Key tour="where" label="Where?" title="Where should I look?" onClick={where}>
               <svg className="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12zM12 9.2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6z" />
               </svg>
@@ -562,12 +566,14 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
               </svg>
             </Key>
           )}
-          <Key icon={typing ? 'mic' : 'keys'} label={typing ? 'Speak' : 'Type'} title={typing ? 'Speak instead' : 'Type instead'} onClick={switchInput} />
-          {!done && <Key icon="folder" label="Case file" title="Open the case file" onClick={toFile} />}
+          <Key tour="input" icon={typing ? 'mic' : 'keys'} label={typing ? 'Speak' : 'Type'} title={typing ? 'Speak instead' : 'Type instead'} onClick={switchInput} />
+          {!done && <Key tour="file" icon="folder" label="Case file" title="Open the case file" onClick={toFile} />}
         </div>
       </footer>
 
       {note && <p className="toast walk-note" role="status">{note}</p>}
+
+      {touring && <Coach stop="scene" />}
 
       {shown && (
         <aside className="sheet walk-card" key={shown.clue} ref={card} tabIndex={-1} role="dialog" aria-label={`Exhibit ${number(shown)}: ${shown.label}`}>

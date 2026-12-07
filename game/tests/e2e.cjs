@@ -4,6 +4,7 @@ const { chromium } = require('playwright');
 const { spawn } = require('node:child_process');
 const assert = require('node:assert');
 const path = require('node:path');
+const toured = require('./toured.cjs');
 
 const PORT = 4179;
 const shots = process.env.SHOTS; // directory to save screenshots into, optional
@@ -12,7 +13,7 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
   const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { cwd: path.join(__dirname, '..'), stdio: 'ignore' });
   await new Promise((r) => setTimeout(r, 2500));
   const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+  const page = await (await toured(await browser.newContext({ viewport: { width: 1440, height: 900 } }))).newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(String(e)));
   // Screenshots wait out the short fade between screens.

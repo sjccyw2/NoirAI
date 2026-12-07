@@ -14,6 +14,7 @@ const { chromium } = require('playwright');
 const { spawn } = require('node:child_process');
 const assert = require('node:assert');
 const path = require('node:path');
+const toured = require('./toured.cjs');
 
 const PORT = 4186;
 const BASE = `http://localhost:${PORT}/`;
@@ -95,7 +96,7 @@ const standIn = () => {
   };
   const answer = async (req) => {
     const far = new NativePC();
-    const s = { mode: req.mode, who: req.characterId, at: performance.now(), earlier: T.lines.slice(0, -1).map(state) };
+    const s = { mode: req.mode, who: req.characterId, setting: req.setting, at: performance.now(), earlier: T.lines.slice(0, -1).map(state) };
     T.sessions.push(s);
     far.addTrack(tone());
     far.ondatachannel = (e) => {
@@ -137,7 +138,7 @@ const standIn = () => {
   const errors = [];
   let page;
   const open = async (search = '') => {
-    const context = await browser.newContext({ viewport: { width: 390, height: 844 }, permissions: ['microphone'], hasTouch: true, isMobile: true });
+    const context = await toured(await browser.newContext({ viewport: { width: 390, height: 844 }, permissions: ['microphone'], hasTouch: true, isMobile: true }));
     await context.addInitScript(standIn);
     page = await context.newPage();
     page.on('pageerror', (e) => errors.push(String(e)));
@@ -251,6 +252,44 @@ const standIn = () => {
       await page.evaluate(() => (location.hash = '#/case/case_001/room/s_003'));
       await lines(4);
       assert.deepEqual(await mics(), ['ended', 'live']);
+      await context.close();
+    }
+
+    // ---------- Conan's tour, at his desk: each thing he says is a reader's line, and the desk's own line waits for the last ----------
+    {
+      const context = await open();
+      // A first-time player who has been through the setup. (Added after the profile's "tour already had", so it is the one that counts.)
+      await context.addInitScript(() => localStorage.setItem('five-liars.tour', JSON.stringify({ state: { on: true, seen: ['setup'] }, version: 0 })));
+      await page.goto(`${BASE}#/case/case_001/partner`);
+      await page.reload();
+      await page.getByRole('dialog', { name: 'Conan shows you round' }).waitFor();
+      await lines(1);
+      await page.waitForTimeout(800);
+      const first = await voice();
+      assert.equal(first.who, 'partner:line');
+      assert.equal(await page.evaluate(() => window.__t.sessions[0].setting), 'tour', 'the Worker is told he is showing someone round');
+      audible(first, 'Conan, showing the detective round');
+      assert.equal(await page.evaluate(() => window.__t.mics.length), 0, 'nothing he says on the tour asks for the microphone');
+      await page.getByRole('button', { name: 'Next', exact: true }).click();
+      await lines(2);
+      await page.waitForTimeout(800);
+      const second = await voice();
+      assert.equal(second.who, 'partner:line');
+      audible(second, "Conan's next line");
+      await inTurn("Conan's next line");
+      assert.equal(await page.evaluate(() => window.__t.mics.length), 0, 'still no microphone');
+      // The tour over, the desk's own line goes up: after his last line is down, and only then is the microphone asked for.
+      await page.getByRole('button', { name: 'Got it' }).click();
+      await lines(3);
+      await page.getByText('This is partner speaking first.').waitFor({ timeout: 5000 });
+      const desk = await voice();
+      assert.equal(desk.who, 'partner:partner');
+      audible(desk, 'Conan at his desk, after the tour');
+      assert.equal(desk.mic, 'live', 'and now he can hear the detective');
+      await inTurn('Conan at his desk, after the tour');
+      const asked = await page.evaluate(() => window.__t.mics.at(-1));
+      assert.ok(asked.earlier.every((line) => line.startsWith('closed')) && asked.playing === 0, `the microphone was asked for only after his last tour line was down and silent: ${JSON.stringify(asked)}`);
+      assert.deepEqual(await mics(), ['live'], 'asked for once');
       await context.close();
     }
 

@@ -6,6 +6,7 @@ const { spawn } = require('node:child_process');
 const assert = require('node:assert');
 const fs = require('node:fs');
 const path = require('node:path');
+const toured = require('./toured.cjs');
 
 const PORT = 4182;
 const BASE = `http://localhost:${PORT}/?mock`;
@@ -43,7 +44,7 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
 
   /** A fresh browser profile at a given size. `saved` is what is already in the game's storage: cases, input, sound. */
   const open = async (viewport, saved, options = {}) => {
-    const context = await browser.newContext({ viewport, deviceScaleFactor: 1, ...options });
+    const context = await toured(await browser.newContext({ viewport, deviceScaleFactor: 1, ...options }));
     if (saved) {
       // Seeded once, so that a reload keeps whatever the game has saved since.
       await context.addInitScript((json) => {

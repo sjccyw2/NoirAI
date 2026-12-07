@@ -10,6 +10,7 @@ const { spawn } = require('node:child_process');
 const assert = require('node:assert');
 const fs = require('node:fs');
 const path = require('node:path');
+const toured = require('./toured.cjs');
 
 const PORT = 4181;
 const CASE = 'case_001';
@@ -34,7 +35,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
 
   /** Opens the scene in a fresh browser profile. */
   async function arrive(options, url = address()) {
-    const context = await browser.newContext({ deviceScaleFactor: 1, ...options });
+    const context = await toured(await browser.newContext({ deviceScaleFactor: 1, ...options }));
     const page = await context.newPage();
     const errors = [];
     page.on('pageerror', (e) => errors.push(String(e)));
@@ -576,7 +577,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
     // ---------- Stuck: after twenty seconds without a find the "Where?" key lights up, and nothing moves by itself ----------
     step('Stuck');
     {
-      const context = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true, isMobile: true });
+      const context = await toured(await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true, isMobile: true }));
       const page = await context.newPage();
       await page.clock.install();
       await page.goto(address());
@@ -609,7 +610,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
     // ---------- No WebGL: the picture is shown flat, and the walk still works ----------
     step('No WebGL');
     {
-      const context = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true, isMobile: true });
+      const context = await toured(await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true, isMobile: true }));
       await context.addInitScript(() => {
         const real = HTMLCanvasElement.prototype.getContext;
         HTMLCanvasElement.prototype.getContext = function (type, ...rest) {
@@ -648,7 +649,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
 
     // WebGL that starts but cannot compile its shader (an old or broken driver) falls back the same way, and the picture is seen.
     {
-      const context = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
+      const context = await toured(await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 }));
       await context.addInitScript(() => {
         for (const C of [window.WebGL2RenderingContext, window.WebGLRenderingContext]) if (C) C.prototype.getShaderParameter = () => false;
       });
@@ -682,7 +683,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
     step('No microphone and no voice line');
     // Not mock mode: the game's server is answered by the test, and the browser has no microphone to give.
     {
-      const context = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true, isMobile: true });
+      const context = await toured(await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true, isMobile: true }));
       const page = await context.newPage();
       const errors = [];
       page.on('pageerror', (e) => errors.push(String(e)));
@@ -720,7 +721,7 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
     {
       const other = require('../src/generated/cases.json').find((c) => !c.scene);
       if (other) {
-        const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
+        const context = await toured(await browser.newContext({ viewport: { width: 390, height: 844 } }));
         const page = await context.newPage();
         await page.goto(`${base}?mock#/case/${other.id}/scene`);
         await page.waitForFunction((id) => location.hash === `#/case/${id}`, other.id);

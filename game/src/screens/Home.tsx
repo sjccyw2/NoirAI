@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { CASES, PARTNER_FIRST, asset, caseNumber } from '../cases';
 import { useStore } from '../store';
+import { TOUR_CASE, useTour } from '../tour';
 import { canFullScreen, Corner, Icon, Wordmark } from '../ui';
 
 /** The cover: a title screen with a menu, as a game has. The case files are a place you go to. */
@@ -11,6 +12,13 @@ export function Home() {
   const setInput = useStore((s) => s.setInput);
   const [leaving, setLeaving] = useState(false);
   const [help, setHelp] = useState(false);
+  const touring = useTour((s) => s.on);
+  const restartTour = useTour((s) => s.restart);
+  const first = CASES[0];
+  /** The first case, from its beginning. */
+  const firstCase = { name: first.opening ? 'open' : 'brief', caseId: TOUR_CASE } as const;
+  // Someone who has not opened the first case yet, with the tour still to come, is shown where to begin.
+  const begin = touring && !cases[TOUR_CASE]?.briefed;
 
   // The most recently opened case that is still unsolved.
   const open = [...CASES].reverse().find((c) => cases[c.id]?.briefed && !cases[c.id]?.result);
@@ -43,6 +51,12 @@ export function Home() {
         <p className="cover-line">Question the suspects. Find the truth.</p>
 
         <nav className="menu" aria-label="Main menu">
+          {begin && (
+            <button className="menu-item menu-item-first" onClick={() => enter(firstCase)}>
+              <span className="menu-label">Start here</span>
+              <span className="menu-note">Case {caseNumber(TOUR_CASE)}, {first.title}. {PARTNER_FIRST} shows you round.</span>
+            </button>
+          )}
           {open && (
             <button className="menu-item" onClick={() => enter({ name: 'board', caseId: open.id })}>
               <span className="menu-label">Continue</span>
@@ -81,7 +95,20 @@ export function Home() {
             {!canFullScreen() && !matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches && (
               <p className="howto-tip typed">To play full screen on an iPhone, tap Share, then "Add to Home Screen", and open the game from there.</p>
             )}
-            <button className="btn btn-ink" onClick={() => setHelp(false)}>Close</button>
+            <div className="howto-tour">
+              <button className="btn btn-ink" onClick={() => setHelp(false)}>Close</button>
+              {/* The tour of the first case, for anyone who skipped it or would like it again. A closed case keeps its verdict; the tour is in its file. */}
+              <button
+                className="btn btn-ink"
+                onClick={() => {
+                  restartTour();
+                  setHelp(false);
+                  enter(cases[TOUR_CASE]?.briefed ? { name: 'board', caseId: TOUR_CASE } : firstCase);
+                }}
+              >
+                Have {PARTNER_FIRST} show you round
+              </button>
+            </div>
           </div>
         </div>
       )}

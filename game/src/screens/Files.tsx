@@ -1,5 +1,6 @@
 import { CASES, asset, caseNumber } from '../cases';
 import { useStore } from '../store';
+import { TOUR_CASE, useTour } from '../tour';
 import { Corner, Icon } from '../ui';
 
 const LANGUAGE: Record<string, string> = { yue: 'Spoken in Cantonese', zh: 'Spoken in Mandarin' };
@@ -10,6 +11,8 @@ export function Files() {
   const up = useStore((s) => s.up);
   const cases = useStore((s) => s.cases);
   const solved = CASES.filter((c) => cases[c.id]?.result?.correct).length;
+  // On a first visit the first case is marked as the place to begin: Conan shows a new detective round in it.
+  const touring = useTour((s) => s.on);
 
   return (
     <main className="desk files">
@@ -24,7 +27,7 @@ export function Files() {
       <ul className="dossiers">
         {CASES.map((c, i) => {
           const state = cases[c.id];
-          const status = state?.result ? (state.result.correct ? 'Closed' : 'Wrong suspect') : state?.briefed ? 'Open' : '';
+          const status = state?.result ? (state.result.correct ? 'Closed' : 'Wrong suspect') : state?.briefed ? 'Open' : touring && c.id === TOUR_CASE ? 'Start here' : '';
           return (
             <li key={c.id} style={{ '--deal': i } as React.CSSProperties}>
               <button
@@ -43,7 +46,7 @@ export function Files() {
                     <span className="dossier-summary">{c.summary}</span>
                     {LANGUAGE[c.language] && <span className="typed dossier-lang">{LANGUAGE[c.language]}</span>}
                   </span>
-                  {status && <span className={`stamp ${status === 'Closed' ? 'stamp-ok' : status === 'Open' ? 'stamp-open' : ''}`}>{status}</span>}
+                  {status && <span className={`stamp ${status === 'Closed' || status === 'Start here' ? 'stamp-ok' : status === 'Open' ? 'stamp-open' : ''}`}>{status}</span>}
                 </span>
               </button>
             </li>

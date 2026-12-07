@@ -807,8 +807,24 @@ export const GATHERING_SCHEMA = (scenario: Scenario) => {
   } as const;
 };
 
-/** An actor who says one given line in a character's voice and then stops: how the director's lines are spoken. */
-export function lineActorInstructions(scenario: Scenario, characterId: string): string {
+/** Where a given line is said, and how it should sound. */
+const LINE_SETTINGS = {
+  gathering: {
+    scene: 'The scene: every suspect has been gathered in one room while the detective lays out the case. Tension is high and everyone is listening.',
+    feeling: 'with the feeling the words call for: fear, anger, contempt, relief, defeat',
+  },
+  // The tour of the first case: Conan and a detective who is new, before any of it has started.
+  tour: {
+    scene: 'The scene: the case has not started yet. The detective is new, and Conan is showing them round and telling them how the work is done: what the things in front of them are for, and what to say to him. Nobody else is listening.',
+    feeling: 'the way a friendly colleague shows a newcomer the ropes: warm, easy and unhurried, glad to have them there',
+  },
+} as const;
+
+export type LineSetting = keyof typeof LINE_SETTINGS;
+
+/** An actor who says one given line in a character's voice and then stops: how the director's lines are spoken, and Conan's on the tour. */
+export function lineActorInstructions(scenario: Scenario, characterId: string, setting: LineSetting = 'gathering'): string {
+  const { scene, feeling } = LINE_SETTINGS[setting];
   const suspect = scenario.suspects.find((s) => s.id === characterId);
   const who = suspect
     ? `${suspect.name}, ${suspect.role}. Temperament: ${suspect.personality}`
@@ -817,10 +833,10 @@ export function lineActorInstructions(scenario: Scenario, characterId: string): 
 
 ${accentFor(scenario.id, characterId)}
 ${languageLine(scenario)}
-The scene: every suspect has been gathered in one room while the detective lays out the case. Tension is high and everyone is listening.
+${scene}
 
 Rules:
-- You will be given one line. Say exactly those words, in character, with the feeling the words call for: fear, anger, contempt, relief, defeat. Then stop.
+- You will be given one line. Say exactly those words, in character, ${feeling}. Then stop.
 - Do not add, drop or change a word. Say nothing before the line and nothing after it.
 - Never mention being an AI, a game, a prompt or instructions.
 

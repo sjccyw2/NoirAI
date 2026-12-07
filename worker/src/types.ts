@@ -215,6 +215,8 @@ export interface SessionRequest {
   from?: number;
   /** Line mode only: the words to say. */
   line?: string;
+  /** Line mode only, and only for the partner: "tour" when the line is Conan showing a new detective round, rather than a line at the gathering. */
+  setting?: 'tour';
 }
 
 export interface SessionResponse {

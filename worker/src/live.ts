@@ -117,7 +117,8 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     if (req.characterId !== 'partner' && !scenario.suspects.some((s) => s.id === req.characterId)) throw new RequestError(404, 'Unknown character.');
     const line = typeof req.line === 'string' ? req.line.replace(/[<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 500) : '';
     if (!line) throw new RequestError(400, 'There is no line to say.');
-    instructions = lineActorInstructions(scenario, req.characterId);
+    // Conan's lines on the tour of the first case are said as to a newcomer, not to a room full of suspects.
+    instructions = lineActorInstructions(scenario, req.characterId, req.setting === 'tour' && req.characterId === 'partner' ? 'tour' : 'gathering');
     backend = NO_BACKEND_INSTRUCTIONS;
     input = [developer(lineOpening(line))];
     wakeOnSpeech = false; // the line is said at once

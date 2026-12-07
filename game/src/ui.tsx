@@ -58,11 +58,13 @@ export function Key(props: {
   tone?: 'oxblood';
   on?: boolean;
   disabled?: boolean;
+  /** The name Conan knows this key by on the tour of the first case (tour.tsx). */
+  tour?: string;
   onClick: () => void;
   children?: React.ReactNode;
 }) {
   return (
-    <span className="key-wrap">
+    <span className="key-wrap" data-tour={props.tour}>
       <button
         className={`key ${props.tone ? `key-${props.tone}` : ''} ${props.on ? 'is-on' : ''}`}
         aria-label={props.title ?? props.label}
@@ -112,7 +114,7 @@ export function Corner() {
   const label = on ? 'Leave full screen' : 'Full screen';
   const soundLabel = sound ? 'Turn sound off' : 'Turn sound on';
   return (
-    <span className="corner">
+    <span className="corner" data-tour="corner">
       <button className="btn btn-quiet btn-icon" aria-label={soundLabel} title={soundLabel} onClick={() => setSound(!sound)}>
         <Icon name={sound ? 'sound' : 'soundOff'} />
       </button>
