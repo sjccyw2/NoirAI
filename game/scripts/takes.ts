@@ -1,8 +1,9 @@
 // Files the takes recorded from developer mode (src/record.ts) as the audio the game plays.
-//   npx tsx scripts/takes.ts <five-liars-takes-….zip, or a folder it was unpacked into> [more of them …]
+//   npx tsx scripts/takes.ts <five-liars-takes-….zip, or a folder it was unpacked into> [more of them …] [--tempo=1.2]
 // Needs ffmpeg and, for a zip, unzip.
 //
-// Each take is trimmed of the quiet before and after it. Then:
+// Each take is trimmed of the quiet before and after it. Conan's tour lines are then played a fifth faster than he
+// said them (pitch kept); --tempo sets another speed, for the comics as well, which are otherwise left as recorded. Then:
 //   Conan's tour lines   public/audio/tour/<key>.mp3, and index.json listing every line that has one
 //   a case's opening     public/audio/<case>-opening.mp3 and .json   (picked up by the build)
 //   a case's ending      public/audio/<case>-<token>.mp3, and the `audio` line in the case's `finale`
@@ -11,7 +12,7 @@
 // the voice. A comic is filed only when every panel has a take whose words are still the words in the case: one
 // recorded from an older script, or part of one, is left out and said so.
 // Afterwards: rebuild `play/` (npm run build:pages) and redeploy the Worker.
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
@@ -31,12 +32,20 @@ interface Take {
 }
 
 const PAUSE = 0.6; // seconds of quiet between a comic's panels
+// How fast the takes are played, against how they were said: the pitch is kept. Conan's tour runs a fifth faster
+// than he said it, which is how it sounded best; the narrator is left as he read. `--tempo=1.1` sets both for a run.
+const asked = Number(process.argv.find((a) => a.startsWith('--tempo='))?.split('=')[1]);
+if (process.argv.some((a) => a.startsWith('--tempo=')) && !(asked >= 0.5 && asked <= 2)) {
+  console.error('--tempo takes a number from 0.5 to 2, for example --tempo=1.2');
+  process.exit(1);
+}
+const TEMPO = { tour: asked || 1.2, comic: asked || 1 };
 const here = dirname(fileURLToPath(import.meta.url));
 // TAKES_OUT files them somewhere else, and leaves the Worker's cases alone: for trying a zip out, and for the tests.
 const elsewhere = process.env.TAKES_OUT;
 const out = elsewhere ? resolve(elsewhere) : resolve(here, '../public/audio');
 mkdirSync(out, { recursive: true });
-const sources = process.argv.slice(2);
+const sources = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 if (!sources.length) {
   console.error('Name the zip of takes (or the folder it was unpacked into).');
   process.exit(1);
@@ -48,11 +57,25 @@ const same = (a: string, b: string) => a.replace(/\s+/g, ' ').trim() === b.repla
 
 const work = mkdtempSync(join(tmpdir(), 'takes-'));
 let wavs = 0;
-/** A take with the quiet at each end cut away (a twentieth of a second is left), as a WAV. */
-function trimmed(file: string): string {
+/**
+ * A take with the quiet before and after it cut away, as a WAV. Where the voice starts and stops is measured, and a
+ * margin is left at each end: a twentieth of a second before, a quarter after, so that a last word said softly, and
+ * the way it dies away, are kept. (A filter that strips silence by itself took such words off.)
+ */
+function trimmed(file: string, tempo: number): string {
+  const whole = join(work, `${wavs++}.wav`);
+  ffmpeg('-i', file, '-ar', '24000', '-ac', '1', whole);
+  const length = seconds(whole);
+  const heard = spawnSync('ffmpeg', ['-hide_banner', '-nostats', '-i', whole, '-af', 'silencedetect=noise=-50dB:d=0.2', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
+  const quiet = [...heard.matchAll(/silence_start: ([\d.]+)[\s\S]*?silence_end: ([\d.]+)/g)].map((m) => [Number(m[1]), Number(m[2])]);
+  // The quiet that runs to the very end has a start and no end.
+  const last = heard.match(/silence_start: ([\d.]+)(?![\s\S]*silence_end)/);
+  const from = quiet.length && quiet[0][0] < 0.05 ? Math.max(0, quiet[0][1] - 0.05) : 0;
+  const to = last ? Math.min(length, Number(last[1]) + 0.25) : quiet.length && quiet.at(-1)![1] > length - 0.05 ? Math.min(length, quiet.at(-1)![0] + 0.25) : length;
   const wav = join(work, `${wavs++}.wav`);
-  const cut = 'silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05';
-  ffmpeg('-i', file, '-af', `${cut},areverse,${cut},areverse`, '-ar', '24000', '-ac', '1', wav);
+  // Cut first, then change the speed: the cut points are times in the take as it was recorded.
+  const cut = `atrim=start=${from.toFixed(3)}:end=${Math.max(to, from + 0.1).toFixed(3)},asetpts=PTS-STARTPTS`;
+  ffmpeg('-i', whole, '-af', tempo === 1 ? cut : `${cut},atempo=${tempo}`, '-ar', '24000', '-ac', '1', wav);
   return wav;
 }
 // Speech needs little: mono at 64 kbit/s keeps a comic's reading near half a megabyte.
@@ -99,7 +122,7 @@ for (const take of takes.filter((t) => t.kind === 'tour')) {
     continue;
   }
   mkdirSync(tourDir, { recursive: true });
-  mp3('-i', trimmed(take.path), join(tourDir, `${take.key}.mp3`));
+  mp3('-i', trimmed(take.path, TEMPO.tour), join(tourDir, `${take.key}.mp3`));
   filed++;
 }
 if (existsSync(tourDir)) {
@@ -137,7 +160,7 @@ for (const c of CASES) {
       left++;
       continue;
     }
-    const files = perPanel.map((take) => (take ? trimmed(take.path) : null));
+    const files = perPanel.map((take) => (take ? trimmed(take.path, TEMPO.comic) : null));
     // A panel with nothing to say starts where the next one does.
     const spoken = files.filter((f): f is string => Boolean(f));
     const spokenCues = (name: string) => {
