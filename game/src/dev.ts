@@ -1,0 +1,203 @@
+// Developer mode: a small panel for whoever is working on the game.
+//
+// `?dev` in the address switches it on, and it stays on until the tab is
+// closed. It has three keys and a readout:
+//
+//   Clear memory   forgets everything this browser has saved of the game and
+//                  starts again at the cover, as someone who has never played.
+//                  For going through the first visit and Conan's tour again.
+//   Gathering      goes straight to the gathering of the case on screen.
+//   Ending         closes the case on screen as solved and goes to its
+//                  verdict: the stamp, the closing comic, the verdict sheet.
+//   (readout)      the voice check: what the open voice line is doing, for
+//                  telling a silent server from a silent phone on a device
+//                  nobody can attach a debugger to. `?voicecheck` still
+//                  switches the panel on, as it did when this was all there was.
+//
+// With no case on screen, the two skips go to the first case. The panel folds
+// down to a small tab at the left edge (the DEV key), and folds itself when one
+// of its keys is used, so the game is seen as a player sees it. It is plain DOM
+// outside the game's own page, so it is in reach whatever the game is doing,
+// Conan's tour included.
+import { ApiError, api } from './api';
+import { CASES } from './cases';
+import { WIPE } from './fresh';
+import { type View, useStore } from './store';
+
+const KEY = 'five-liars.dev';
+const SHUT = 'five-liars.dev.shut';
+
+const on = (() => {
+  try {
+    // Anywhere in the address will do, including run onto the end of another setting ("?api=…?voicecheck").
+    if (/[?&#](dev|voice(check|test))\b/i.test(location.href)) sessionStorage.setItem(KEY, '1');
+    return Boolean(sessionStorage.getItem(KEY));
+  } catch {
+    return false;
+  }
+})();
+
+const CSS = `
+#dev{position:fixed;left:6px;top:6px;z-index:99;max-width:calc(100vw - 12px);font:11px/1.35 ui-monospace,Menlo,monospace;color:#d8ffd0;pointer-events:none}
+#dev.is-shut{left:0;top:42%}
+#dev.is-shut>:not(#dev-bar),#dev.is-shut #dev-bar>:not(#dev-fold){display:none}
+#dev-bar{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px}
+#dev button{pointer-events:auto;font:inherit;font-size:12px;color:inherit;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px;padding:5px 8px;min-height:28px;cursor:pointer;touch-action:manipulation}
+#dev button:active{background:#1d3a1d}
+#dev button:disabled{opacity:.5}
+#dev.is-shut #dev-fold{border-left:0;border-radius:0 5px 5px 0;padding:6px 5px;opacity:.75}
+#dev-note,#voicecheck{margin:0;padding:6px 8px;background:rgba(0,0,0,.82);border-radius:6px;white-space:pre-wrap}
+#dev-note{margin-bottom:4px;color:#ffe9a8}
+#dev-note:empty{display:none}
+`;
+
+const store = () => useStore.getState();
+const number = (caseId: string) => String(CASES.findIndex((c) => c.id === caseId) + 1).padStart(2, '0');
+/** The case the skips act on: the one on screen, or the first. */
+function target(): string {
+  const view = store().view;
+  return 'caseId' in view ? view.caseId : CASES[0].id;
+}
+
+/** Puts a screen up afresh. It goes by way of the case files, so that a screen already showing is made again from the start. */
+function jump(view: View) {
+  store().replace({ name: 'files' });
+  setTimeout(() => store().go(view), 60);
+}
+
+const panel = (() => {
+  if (!on) return undefined;
+  const make = <K extends keyof HTMLElementTagNameMap>(tag: K, id: string, text = '') => {
+    const el = document.createElement(tag);
+    el.id = id;
+    el.textContent = text;
+    return el;
+  };
+  const style = document.createElement('style');
+  style.textContent = CSS;
+  const box = make('div', 'dev');
+  const bar = make('div', 'dev-bar');
+  const fold = make('button', 'dev-fold');
+  const clear = make('button', 'dev-clear', 'Clear memory');
+  const gathering = make('button', 'dev-gathering');
+  const ending = make('button', 'dev-ending');
+  const note = make('div', 'dev-note');
+  const readout = make('pre', 'voicecheck');
+  note.setAttribute('role', 'status');
+  clear.title = 'Forget everything this browser has saved of the game and start again at the cover, as a first visit. The server address and access code are kept. The microphone permission is the browser\'s to forget: reset it in the site settings.';
+  bar.append(fold, clear, gathering, ending);
+  box.append(bar, note, readout);
+
+  const shut = () => {
+    try {
+      return Boolean(sessionStorage.getItem(SHUT));
+    } catch {
+      return false;
+    }
+  };
+  const label = () => {
+    const n = number(target());
+    box.classList.toggle('is-shut', shut());
+    fold.textContent = shut() ? 'DEV' : 'DEV: hide';
+    fold.setAttribute('aria-expanded', String(!shut()));
+    gathering.textContent = `Gathering ${n}`;
+    gathering.title = `Go straight to the gathering of case ${n}. A closed case is opened again; what was gathered is kept.`;
+    ending.textContent = `Ending ${n}`;
+    ending.title = `Close case ${n} as solved and go to its verdict: the stamp, the closing comic and the verdict sheet.`;
+  };
+
+  const setShut = (to: boolean) => {
+    try {
+      if (to) sessionStorage.setItem(SHUT, '1');
+      else sessionStorage.removeItem(SHUT);
+    } catch {
+      /* it stays as it is */
+    }
+    label();
+  };
+  fold.onclick = () => setShut(!shut());
+
+  clear.onclick = () => {
+    try {
+      sessionStorage.setItem(WIPE, '1');
+    } catch {
+      return void (note.textContent = 'This browser will not let the game use its storage, so there is nothing to clear.');
+    }
+    // Each of the three keys folds the panel away as it goes, so that what it leads to is seen as a player sees it.
+    setShut(true);
+    // Back to the cover, with the address's settings (?mock, ?api=…) as they were. The forgetting happens as the page loads (fresh.ts).
+    history.replaceState(null, '', location.pathname + location.search);
+    location.reload();
+  };
+
+  gathering.onclick = () => {
+    const caseId = target();
+    store().patchCase(caseId, (c) => ({ ...c, briefed: true, result: undefined, summation: undefined, closingSeen: undefined }));
+    note.textContent = '';
+    setShut(true);
+    jump({ name: 'gathering', caseId });
+  };
+
+  ending.onclick = async () => {
+    const caseId = target();
+    const suspects = CASES.find((c) => c.id === caseId)!.suspects.map((s) => s.id);
+    ending.disabled = true;
+    note.textContent = 'Asking the server for the verdict…';
+    try {
+      // The game does not know who did it. The verdict on anyone names the killer; the verdict on the killer is the one wanted.
+      let verdict = await api.accuse(caseId, suspects[0]);
+      if (!verdict.correct) verdict = await api.accuse(caseId, verdict.killer.id);
+      const killer = verdict.killer.id;
+      // As if the gathering had gone as well as it can: everyone else cleared, the method and motive shown, the killer broken.
+      store().patchCase(caseId, (c) => ({
+        ...c,
+        briefed: true,
+        closingSeen: false,
+        result: verdict,
+        summation: { cleared: suspects.filter((id) => id !== killer), accused: killer, how: true, why: true, outcome: 'broken' },
+      }));
+      note.textContent = '';
+      setShut(true);
+      jump({ name: 'verdict', caseId });
+    } catch (err) {
+      note.textContent = err instanceof ApiError ? err.message : 'The verdict could not be fetched.';
+    } finally {
+      ending.disabled = false;
+    }
+  };
+
+  const mount = () => {
+    document.head.appendChild(style);
+    document.body.appendChild(box);
+    label();
+  };
+  if (document.body) mount();
+  else document.addEventListener('DOMContentLoaded', mount);
+  // The skips say which case they act on, and that changes with the screen.
+  useStore.subscribe(label);
+  return { readout };
+})();
+
+// ---- The voice check ----
+
+/**
+ * The voice check's readout. An open voice line hands over a way of reading how it is doing, and the panel shows
+ * the answer once a second until the line takes it back. Undefined when developer mode is off, so that a line does
+ * no measuring nobody will read.
+ */
+export const voiceCheck = panel && (() => {
+  const watched = new Set<() => Promise<string[]>>();
+  let last: string[] = ['no voice line open yet'];
+  const draw = async () => {
+    if (watched.size) last = (await Promise.all([...watched].map((read) => read()))).map((lines) => lines.join('\n'));
+    panel.readout.textContent = `VOICE CHECK${watched.size ? '' : ' (line closed; last reading)'}\n${last.join('\n--\n')}`;
+  };
+  void draw();
+  setInterval(() => void draw(), 1000);
+  return {
+    watch(read: () => Promise<string[]>): () => void {
+      watched.add(read);
+      return () => void watched.delete(read);
+    },
+  };
+})();

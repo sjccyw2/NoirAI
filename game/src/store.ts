@@ -1,5 +1,6 @@
 // Game state. Everything the player has done lives in the browser's local
 // storage; the server keeps nothing.
+import './fresh'; // developer mode's "Clear memory": forgets the saved game, before anything reads it
 import './legacy'; // carries progress saved under the game's old name over, before anything reads it
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';

@@ -8,6 +8,7 @@ import { MOCK, api } from '../api';
 import type { SessionRequest } from '../shared';
 import { rouseSound, soundContext, voiceLevel } from '../sound';
 import { keepAwake } from '../awake';
+import { voiceCheck } from '../dev';
 import { MockTransport } from './mock';
 
 export type LiveStatus = 'connecting' | 'live' | 'standby' | 'closed' | 'error';
@@ -612,10 +613,10 @@ class RtcTransport implements Transport {
 
 // ---- The voice check ----
 //
-// With ?voicecheck in the address, a small readout in the corner says what the
-// open voice line is doing: whether the voice is arriving from OpenAI and
-// whether the phone is playing it. It is for telling a silent server from a
-// silent phone on a device nobody can attach a debugger to.
+// In developer mode (?dev or ?voicecheck in the address, see dev.ts) a readout
+// says what the open voice line is doing: whether the voice is arriving from
+// OpenAI and whether the phone is playing it. The line supplies the reading
+// (`vitals`); the panel shows it.
 
 /** Which build of the voice line this is, so a readout can be matched to the code that made it. */
 const VERSION = 'v4';
@@ -660,38 +661,6 @@ const browser = () => {
   const ua = navigator.userAgent;
   return `${/Android/.test(ua) ? 'Android' : /iPhone|iPad/.test(ua) ? 'iOS' : 'desktop'} ${ua.match(/(?:Chrome|CriOS|Version)\/(\d+)/)?.[0] ?? ''}`;
 };
-
-const voiceCheck = (() => {
-  const KEY = 'five-liars.voicecheck';
-  try {
-    // Anywhere in the address will do, including run onto the end of another setting ("?api=…?voicecheck").
-    if (/[?&#]voice(check|test)\b/i.test(location.href)) sessionStorage.setItem(KEY, '1');
-    if (!sessionStorage.getItem(KEY)) return undefined;
-  } catch {
-    return undefined;
-  }
-  const watched = new Set<() => Promise<string[]>>();
-  let box: HTMLPreElement | undefined;
-  let last: string[] = ['no voice line open yet'];
-  const draw = async () => {
-    if (!box) {
-      box = document.createElement('pre');
-      box.id = 'voicecheck';
-      box.style.cssText =
-        'position:fixed;left:6px;top:6px;z-index:99;margin:0;padding:6px 8px;max-width:calc(100vw - 12px);font:11px/1.35 ui-monospace,Menlo,monospace;color:#d8ffd0;background:rgba(0,0,0,.82);border-radius:6px;pointer-events:none;white-space:pre-wrap';
-      document.body.appendChild(box);
-    }
-    if (watched.size) last = (await Promise.all([...watched].map((read) => read()))).map((lines) => lines.join('\n'));
-    box.textContent = `VOICE CHECK${watched.size ? '' : ' (line closed; last reading)'}\n${last.join('\n--\n')}`;
-  };
-  setInterval(() => void draw(), 1000);
-  return {
-    watch(read: () => Promise<string[]>): () => void {
-      watched.add(read);
-      return () => void watched.delete(read);
-    },
-  };
-})();
 
 // One silent source serves every reader. The gathering opens a short session
 // for each line spoken, so each takes a copy of this track. The source lives in
