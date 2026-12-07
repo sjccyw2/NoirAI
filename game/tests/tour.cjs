@@ -17,6 +17,7 @@ const PORT = 4183;
 const BASE = `http://localhost:${PORT}/`;
 const shots = process.env.SHOTS; // directory to save screenshots into, optional
 const cases = require('../src/generated/cases.json');
+const RECORDING = require('./toured.cjs').recording;
 const c1 = cases[0];
 const other = cases[1];
 const suspect = c1.suspects[0];
@@ -84,8 +85,11 @@ const EVERYTHING = 1 + SCENE().length + FILE.length + ROOM().length + DESK.lengt
   const tour = () => page.evaluate(() => JSON.parse(localStorage.getItem('five-liars.tour')).state);
   const game = () => page.evaluate(() => JSON.parse(localStorage.getItem('five-liars')).state);
   const coach = () => page.getByRole('dialog', { name: 'Conan shows you round' });
-  /** How many of Conan's lines are being read aloud right now, and whether the place has its own line up. */
-  const voices = () => page.evaluate(() => ({ readers: window.__mockReaders ?? 0, line: Boolean(window.__mockEar) }));
+  /**
+   * How many of Conan's lines are being said aloud right now, and whether the place has its own line up. A line of
+   * his is a recording where it has one, and a reader's session where it has not: either way it is his one voice.
+   */
+  const voices = () => page.evaluate(() => ({ readers: ((window.__mockReaders ?? 0) + (window.__recorded ?? 0)), line: Boolean(window.__mockEar) }));
   const fits = async (what) => {
     const wide = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     assert.ok(wide <= 0, `${what}: nothing runs off the side of the screen (${wide}px)`);
@@ -132,7 +136,7 @@ const EVERYTHING = 1 + SCENE().length + FILE.length + ROOM().length + DESK.lengt
     }
     await fits(what);
     // One voice: his, read aloud where the detective plays by voice, and never the place's own line under it.
-    if (speaking) await page.waitForFunction(() => window.__mockReaders === 1, null, { timeout: 5000 }).catch(() => assert.fail(`${what}: he says the line aloud`));
+    if (speaking) await page.waitForFunction(() => ((window.__mockReaders ?? 0) + (window.__recorded ?? 0)) === 1, null, { timeout: 5000 }).catch(() => assert.fail(`${what}: he says the line aloud`));
     const v = await voices();
     assert.ok(v.readers <= 1 && (speaking || v.readers === 0), `${what}: ${speaking ? 'one reader at most' : 'nothing is read aloud to a typist'}: ${v.readers}`);
     assert.equal(v.line, false, `${what}: the place's own line waits for him`);
@@ -144,7 +148,7 @@ const EVERYTHING = 1 + SCENE().length + FILE.length + ROOM().length + DESK.lengt
     await coach().waitFor({ state: 'detached' });
     assert.equal(await page.evaluate(() => document.getElementById('root').inert), false, `${size} ${stop}: the screen is the detective's again`);
     // His last line is hung up, and then the place puts its own line up.
-    await page.waitForFunction(() => Boolean(window.__mockEar) && !window.__mockReaders, null, { timeout: 8000 }).catch(() => assert.fail(`${size} ${stop}: the place's own line goes up once he has finished`));
+    await page.waitForFunction(() => Boolean(window.__mockEar) && !((window.__mockReaders ?? 0) + (window.__recorded ?? 0)), null, { timeout: 8000 }).catch(() => assert.fail(`${size} ${stop}: the place's own line goes up once he has finished`));
   };
 
   try {
@@ -169,7 +173,7 @@ const EVERYTHING = 1 + SCENE().length + FILE.length + ROOM().length + DESK.lengt
       assert.equal(await page.locator('.comic').count(), 0, 'the comic waits');
       await says('Conan Christie, your partner');
       await page.getByText('He is saying this aloud').waitFor();
-      await page.waitForFunction(() => window.__mockReaders === 1, null, { timeout: 5000 });
+      await page.waitForFunction(() => ((window.__mockReaders ?? 0) + (window.__recorded ?? 0)) === 1, null, { timeout: 5000 });
       await shot('setup-hello');
       await press('Next');
       await says('Which will it be?');
@@ -190,7 +194,7 @@ const EVERYTHING = 1 + SCENE().length + FILE.length + ROOM().length + DESK.lengt
       // They are still keys: the lamp does not get in the way of pressing one.
       await press('Turn sound off');
       await page.getByRole('button', { name: 'Turn sound on' }).waitFor();
-      await page.waitForFunction(() => !window.__mockReaders, null, { timeout: 5000 }); // with the sound off he stops talking
+      await page.waitForFunction(() => !((window.__mockReaders ?? 0) + (window.__recorded ?? 0)), null, { timeout: 5000 }); // with the sound off he stops talking
       await press('Turn sound on');
       await shot('setup-keys');
       await press('Next');
@@ -241,6 +245,44 @@ const EVERYTHING = 1 + SCENE().length + FILE.length + ROOM().length + DESK.lengt
       await context.close();
     }
 
+    // ---------- His lines recorded: they are played, at once, and no reader is called up ----------
+    {
+      const context = await open(DESKTOP);
+      const keys = await page.evaluate(() => window.__tourKeys());
+      const asked = [];
+      await context.route('**/audio/tour/index.json', (route) => route.fulfill({ json: keys }));
+      await context.route('**/audio/tour/*.mp3', (route) => (asked.push(route.request().url().split('/').pop()), route.fulfill({ contentType: 'audio/wav', body: RECORDING })));
+      await page.reload();
+      await page.getByRole('button', { name: /Start here/ }).click();
+      await page.locator('.setup').waitFor();
+      const voice = () => page.evaluate(() => ({ recorded: window.__recorded ?? 0, readers: window.__mockReaders ?? 0 }));
+      // His first words are heard within a moment of being read: nothing has to be connected first.
+      await page.waitForFunction(() => window.__recorded === 1, null, { timeout: 1500 }).catch(() => assert.fail('the recording of his first line plays at once'));
+      assert.ok(asked.length >= 9, `everything he may say during the setup is fetched ahead of time: ${asked.length}`);
+      await press('Next');
+      await page.waitForTimeout(500);
+      assert.deepEqual(await voice(), { recorded: 1, readers: 0 }, 'the next line cuts the last one off: one voice, and it is the recording');
+      await press('By voice');
+      await press('Allow the microphone');
+      await press('Next');
+      await press('Next');
+      await press('Roll it');
+      await page.locator('.comic').waitFor();
+      assert.equal((await voice()).recorded, 0, 'he stops when the comic begins');
+      await press('Skip');
+      await page.locator('.walk.is-ready').waitFor({ timeout: 20000 });
+      await coach().waitFor();
+      await page.waitForFunction(() => window.__recorded === 1, null, { timeout: 2000 });
+      assert.equal((await voice()).readers, 0, 'no reader is called up for a line that is recorded');
+      // A line with no recording (reworded since, say) is still said, by a reader as before.
+      await context.unroute('**/audio/tour/*.mp3');
+      await context.route('**/audio/tour/*.mp3', (route) => route.fulfill({ status: 404, body: 'not found' }));
+      await page.reload();
+      await coach().waitFor();
+      await page.waitForFunction(() => window.__mockReaders === 1 && !window.__recorded, null, { timeout: 5000 }).catch(() => assert.fail('a line whose recording cannot be had is said live'));
+      await context.close();
+    }
+
     // ---------- A first visit, by typing, on a phone ----------
     {
       const context = await open(PHONE, { hasTouch: true, isMobile: true });
@@ -252,7 +294,7 @@ const EVERYTHING = 1 + SCENE().length + FILE.length + ROOM().length + DESK.lengt
       // A typist is not asked for the microphone, and Conan says nothing aloud from here on.
       await says('up here');
       assert.equal((await game()).input, 'text', 'the choice is kept');
-      await page.waitForFunction(() => !window.__mockReaders, null, { timeout: 5000 });
+      await page.waitForFunction(() => !((window.__mockReaders ?? 0) + (window.__recorded ?? 0)), null, { timeout: 5000 });
       await fits('the keys on a phone');
       await shot('setup-keys');
       await press('Next');

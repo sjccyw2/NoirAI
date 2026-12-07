@@ -213,6 +213,8 @@ export interface SessionRequest {
   script?: NarrationScript;
   /** Narration of a comic only: the panel to start reading from, counted from 0. The player turned the pictures by hand. */
   from?: number;
+  /** Narration of a comic only: read the panel at `from` and stop there. Each panel of a recording is a take of its own. */
+  only?: boolean;
   /** Line mode only: the words to say. */
   line?: string;
   /** Line mode only, and only for the partner: "tour" when the line is Conan showing a new detective round, rather than a line at the gathering. */

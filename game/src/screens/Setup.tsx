@@ -3,7 +3,7 @@ import { MOCK } from '../api';
 import { PARTNER_NAME, PARTNER_ROLE, asset, partnerPortrait } from '../cases';
 import { rouseSound, soundContext } from '../sound';
 import { useStore } from '../store';
-import { TOUR_CASE, Words, finishSetup, useConanVoice, useSpot, useTour } from '../tour';
+import { SETUP_LINES, TOUR_CASE, Words, finishSetup, readyVoice, useConanVoice, useSpot, useTour } from '../tour';
 import { canFullScreen, Corner, Icon } from '../ui';
 
 /** Where the two of them have got to. */
@@ -13,21 +13,6 @@ type At = 'hello' | 'how' | 'mic' | 'keys' | 'go';
  * while, heard, or refused.
  */
 type Mic = 'ask' | 'asking' | 'listening' | 'quiet' | 'heard' | 'blocked';
-
-const HELLO = 'Boss! There you are. Conan Christie, your partner. Five people in this one, and every one of them is lying about something. Before we go in, let me show you how we work.';
-const HOW = "This is a talking job. You ask your questions out loud, and they answer you. If you can't talk where you are, you can type instead. Which will it be?";
-const MIC: Record<Mic, string> = {
-  ask: "Then I'll need to hear you. Your browser is about to ask whether this game may use the microphone. Say yes, boss.",
-  asking: "Then I'll need to hear you. Your browser is about to ask whether this game may use the microphone. Say yes, boss.",
-  listening: 'Now say something. Anything at all.',
-  quiet: "I can't hear you yet, boss. Speak up, or check which microphone the browser is using.",
-  heard: 'Loud and clear, boss.',
-  blocked: "It's blocked, boss. Allow the microphone for this site in the browser's settings and try again. Or type for now.",
-};
-const KEYS = 'Two keys up here, on every screen. One turns the sound on or off. The other fills the screen with the game.';
-const KEYS_ONE = 'The key up here is on every screen. It turns the sound on or off.';
-const ROLL = "First, how we got here. It plays by itself. Tap the right of the picture to go on, the left to go back, and Skip is at the top if you're in a hurry. I'll be waiting at the scene.";
-const READY = "That's all you need. Let's get to work, boss.";
 
 /** How long the microphone is given to hear a word before Conan says he cannot hear one. */
 const QUIET_MS = 8000;
@@ -94,10 +79,12 @@ export function Setup({ opening, exit }: { opening: boolean; exit: { label: stri
     hangUp.current = undefined;
   };
 
-  const line = at === 'hello' ? HELLO : at === 'how' ? HOW : at === 'mic' ? MIC[mic] : at === 'keys' ? (canFullScreen() ? KEYS : KEYS_ONE) : opening ? ROLL : READY;
+  const L = SETUP_LINES;
+  const line = at === 'hello' ? L.hello : at === 'how' ? L.how : at === 'mic' ? L.mic[mic] : at === 'keys' ? (canFullScreen() ? L.keys : L.keysOne) : opening ? L.roll : L.ready;
   // While the microphone is open he keeps quiet, or it would be him it heard.
   const open = at === 'mic' && (mic === 'asking' || mic === 'listening' || mic === 'quiet');
   useConanVoice(open ? '' : line, stage);
+  useEffect(() => readyVoice('setup'), []);
   const speaking = sound && input === 'voice';
 
   const spot = useSpot(at, at === 'keys' ? 'corner' : undefined);

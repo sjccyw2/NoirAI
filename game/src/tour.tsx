@@ -9,14 +9,16 @@
 // While he is talking the place waits: its own voice line is not put up until
 // he has finished, so there is never more than one voice, and a suspect never
 // hears him. What he says is written here and shown on a slip of paper. Where
-// the detective plays by voice with the sound on he also says it aloud: each
-// line is a short reader's session in his voice, as at the gathering.
+// the detective plays by voice with the sound on he also says it aloud. His
+// lines are recorded (live/recorded.ts) and play at once; one that has not
+// been recorded is a short reader's session in his voice, as at the gathering.
 import { type RefObject, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { CASES, PARTNER, PARTNER_FIRST, asset, partnerPortrait } from './cases';
 import { type Spoken, speakLine } from './live/line';
+import { playRecorded, preload, voiceKey } from './live/recorded';
 import { useStore } from './store';
 import './tour.css';
 
@@ -42,14 +44,14 @@ interface Step {
 
 const STOPS: Record<Stop, Step[]> = {
   scene: [
-    { id: 'scene.look', say: 'This is the room as it was found, boss. Drag to look around.' },
-    { id: 'scene.find', target: 'count', say: 'Anything that catches the light is worth a look. Tap it and it goes in the file. The count is up here.' },
-    { id: 'scene.where', target: 'where', say: "Lost? Press Where and I'll point." },
+    { id: 'scene.look', say: 'Here we are, boss! The room, exactly as it was found. Drag to look around.' },
+    { id: 'scene.find', target: 'count', say: 'Anything that catches the light is worth a look! Tap it, and into the file it goes. The count is up here.' },
+    { id: 'scene.where', target: 'where', say: "Lost? No shame in it! Press Where and I'll point." },
     {
       id: 'scene.ask',
       target: { voice: 'mute', text: 'say' },
       say: {
-        voice: `Or just ask me. "${PARTNER_FIRST}, what's on the desk?" I'm listening the whole time, unless you press Mute.`,
+        voice: `Or just ask me! "${PARTNER_FIRST}, what's on the desk?" I'm listening the whole time, unless you press Mute.`,
         text: `Or ask me. Type it here: "What's on the desk?"`,
       },
     },
@@ -63,18 +65,18 @@ const STOPS: Record<Stop, Step[]> = {
     },
   ],
   file: [
-    { id: 'file.suspects', target: 'suspects', say: "Here they are, boss. Five people, five stories. Tap a face and I'll sit them down for you." },
+    { id: 'file.suspects', target: 'suspects', say: "Ecco! Here they are, boss. Five people, five stories, and not one of them straight. Tap a face and I'll sit them down for you." },
     { id: 'file.exhibits', target: 'exhibits', say: 'Everything from the scene. Any of it can go on the table when a story needs testing.' },
     { id: 'file.notes', target: 'notes', say: "Your notes. What each of them claims goes down here by the clock, and whatever can't both be true gets a red ring." },
-    { id: 'file.conan', target: 'conan', say: "And me. When you want to think it through, I'm right here." },
-    { id: 'file.gather', target: 'gather', say: 'When you know who did it, gather them all and say it to their faces. One accusation a case, boss, so no hurry.' },
+    { id: 'file.conan', target: 'conan', say: "And me! When you want to think it through, I'm right here, coffee in hand." },
+    { id: 'file.gather', target: 'gather', say: 'And when you know who did it? Gather them all, and say it to their faces! One accusation a case, boss, so no hurry.' },
   ],
   room: [
     {
       id: 'room.talk',
       say: {
-        voice: "Before you go in, boss. In there you just talk. Ask where they were, what they saw. They all lie a little. Press on something specific and they crack.",
-        text: "Before you go in, boss. In there you type your question and send it. Ask where they were, what they saw. They all lie a little. Press on something specific and they crack.",
+        voice: "Before you go in, boss! In there you just talk. Ask where they were, what they saw. They all lie a little. But press on something specific, and they crack.",
+        text: "Before you go in, boss! In there you type your question and send it. Ask where they were, what they saw. They all lie a little. But press on something specific, and they crack.",
       },
     },
     { id: 'room.evidence', target: 'evidence', say: 'Evidence puts an exhibit on the table, or something another suspect told you.' },
@@ -89,13 +91,35 @@ const STOPS: Record<Stop, Step[]> = {
     },
   ],
   partner: [
-    { id: 'partner.think', say: "My desk. Ask me what doesn't add up. I only know what you know, boss, but I've a good nose for a hole in a story." },
+    { id: 'partner.think', say: "My desk! Ask me what doesn't add up. I only know what you know, boss, but I have a very good nose for a hole in a story." },
     {
       id: 'partner.commands',
-      say: `Or tell me what to do. "Bring me Mary." "Back to the case file." "Read me the briefing again." And when you're sure: "Let's bring the suspects in." That's the tour, boss. The rest is yours.`,
+      say: `Or tell me what to do. "Bring me Mary." "Back to the case file." "Read me the briefing again." And when you're sure: "Let's bring the suspects in." That's the tour, boss! The rest is yours.`,
     },
   ],
 };
+
+/**
+ * What he says during the setup, before the case opens (screens/Setup.tsx). The microphone has a line for each
+ * thing it can be doing: not asked for yet, being asked for, open and waiting for a word, still waiting after a
+ * while, heard, or refused.
+ */
+export const SETUP_LINES = {
+  hello: 'Boss! There you are! Conan Christie, your partner. Allora: five people in this one, and every single one of them is lying about something. Wonderful, no? Before we go in, let me show you how we work.',
+  how: "This is a talking job, boss! You ask your questions out loud, and they answer you, to your face. Can't talk where you are? Then you type. So, which will it be?",
+  mic: {
+    ask: 'Then I need to hear you! Your browser is about to ask whether this game may use the microphone. Say yes, boss. Trust me.',
+    asking: 'Then I need to hear you! Your browser is about to ask whether this game may use the microphone. Say yes, boss. Trust me.',
+    listening: 'Now say something. Anything at all.',
+    quiet: "I can't hear you yet, boss. Speak up, or check which microphone the browser is using.",
+    heard: 'Loud and clear, boss! Beautiful.',
+    blocked: "It's blocked, boss. Allow the microphone for this site in the browser's settings and try again. Or type for now.",
+  },
+  keys: 'Two keys up here, on every screen. One turns the sound on or off. The other fills the whole screen with the game, which is how I like it.',
+  keysOne: 'The key up here is on every screen. It turns the sound on or off.',
+  roll: "First, how we got here. Sit back, it plays by itself! Tap the right of the picture to go on, the left to go back, and Skip is at the top if you're in a hurry. I'll be waiting at the scene.",
+  ready: "That's all you need! Let's get to work, boss.",
+} as const;
 
 /** The setup is one stop as far as the record goes: done or not. */
 const SETUP = 'setup';
@@ -146,11 +170,30 @@ export function useTouring(stop: Stop, caseId: string): boolean {
 
 const pick = (value: Either | undefined, typing: boolean) => (typeof value === 'object' ? (typing ? value.text : value.voice) : value);
 
+/** What he says aloud at a stop: the lines as a detective who speaks is given them. A typist is not spoken to. */
+const aloud = (stop: Stop) => STOPS[stop].map((step) => pick(step.say, false) ?? '');
+
+/**
+ * Every line of the tour that he can say aloud, in the order he comes to them: what there is to record. While the
+ * microphone is open he keeps quiet, so the two lines for that are not among them.
+ */
+export function tourLines(): string[] {
+  const { hello, how, mic, keys, keysOne, roll, ready } = SETUP_LINES;
+  return [hello, how, mic.ask, mic.heard, mic.blocked, keys, keysOne, roll, ready, ...(Object.keys(STOPS) as Stop[]).flatMap(aloud)];
+}
+
+/** For the automated tests: the names his lines' recordings go by, so a test can stand in for them. */
+(globalThis as { __tourKeys?: () => string[] }).__tourKeys = () => tourLines().map(voiceKey);
+
+/** Has what he will say next fetched ahead of time (where it has been recorded), so he never keeps the detective waiting. */
+export const readyVoice = (at: Stop | typeof SETUP) => preload(at === SETUP ? tourLines().slice(0, 9) : aloud(at));
+
 // ---- His voice ----
 
 /**
  * Has Conan say a line aloud while it is the one on screen, where the detective plays by voice and the sound is on.
- * His loudness is written to `--voice` on the stage, so his picture can answer to it.
+ * A line that has been recorded is played at once. One that has not is said by a live session in his voice, which
+ * takes a few seconds to come up. His loudness is written to `--voice` on the stage, so his picture can answer to it.
  */
 export function useConanVoice(line: string, stage: RefObject<HTMLElement | null>): void {
   const sound = useStore((s) => s.sound);
@@ -158,14 +201,25 @@ export function useConanVoice(line: string, stage: RefObject<HTMLElement | null>
   useEffect(() => {
     if (!line || !sound || input !== 'voice') return;
     let spoken: Spoken | undefined;
-    // A beat first: someone tapping through does not call him up for lines they never wait to hear.
+    let left = false;
+    let live: ReturnType<typeof setTimeout> | undefined;
+    const onLevel = (level: number) => stage.current?.style.setProperty('--voice', level.toFixed(3));
+    // A moment for the words to arrive on the screen, and then he says them.
     const soon = setTimeout(() => {
-      spoken = speakLine({ caseId: TOUR_CASE, characterId: PARTNER, line, setting: 'tour' }, { onLevel: (level) => stage.current?.style.setProperty('--voice', level.toFixed(3)) });
-    }, 350);
+      void playRecorded(line, { onLevel }).then((recorded) => {
+        if (left) return recorded?.cancel();
+        if (recorded) return void (spoken = recorded);
+        // Not recorded. A beat more before a live session is asked for: someone tapping through does not call
+        // him up for lines they never wait to hear.
+        live = setTimeout(() => (spoken = speakLine({ caseId: TOUR_CASE, characterId: PARTNER, line, setting: 'tour' }, { onLevel })), 230);
+      });
+    }, 120);
     const leave = () => spoken?.cancel();
     window.addEventListener('pagehide', leave);
     return () => {
+      left = true;
       clearTimeout(soon);
+      clearTimeout(live);
       window.removeEventListener('pagehide', leave);
       spoken?.cancel();
       stage.current?.style.setProperty('--voice', '0');
@@ -313,6 +367,7 @@ export function Coach({ stop }: { stop: Stop }) {
   // A step about something this screen does not have is passed over without a word.
   const spot = useSpot(step?.id ?? '', step && pick(step.target, typing), slip, () => step && see(step.id));
   useConanVoice(spot ? line : '', stage);
+  useEffect(() => readyVoice(stop), [stop]);
   useFloor();
   // When he has finished, the page is put back where it was, not left wherever his last point happened to be.
   useEffect(() => {

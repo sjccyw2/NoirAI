@@ -1,0 +1,173 @@
+// Files the takes recorded from developer mode (src/record.ts) as the audio the game plays.
+//   npx tsx scripts/takes.ts <five-liars-takes-….zip, or a folder it was unpacked into> [more of them …]
+// Needs ffmpeg and, for a zip, unzip.
+//
+// Each take is trimmed of the quiet before and after it. Then:
+//   Conan's tour lines   public/audio/tour/<key>.mp3, and index.json listing every line that has one
+//   a case's opening     public/audio/<case>-opening.mp3 and .json   (picked up by the build)
+//   a case's ending      public/audio/<case>-<token>.mp3, and the `audio` line in the case's `finale`
+//                        (worker/src/cases), which the Worker sends with the verdict
+// A comic's panels are joined with a short pause, and the second each starts at is noted, so the pictures follow
+// the voice. A comic is filed only when every panel has a take whose words are still the words in the case: one
+// recorded from an older script, or part of one, is left out and said so.
+// Afterwards: rebuild `play/` (npm run build:pages) and redeploy the Worker.
+import { execFileSync } from 'node:child_process';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { CASES } from '../../worker/src/cases';
+import { voiceKey } from '../src/live/key';
+
+interface Take {
+  file: string;
+  kind: 'tour' | 'opening' | 'closing';
+  caseId: string;
+  panel?: number;
+  key?: string;
+  text: string;
+  heard: string;
+  seconds: number;
+}
+
+const PAUSE = 0.6; // seconds of quiet between a comic's panels
+const here = dirname(fileURLToPath(import.meta.url));
+// TAKES_OUT files them somewhere else, and leaves the Worker's cases alone: for trying a zip out, and for the tests.
+const elsewhere = process.env.TAKES_OUT;
+const out = elsewhere ? resolve(elsewhere) : resolve(here, '../public/audio');
+mkdirSync(out, { recursive: true });
+const sources = process.argv.slice(2);
+if (!sources.length) {
+  console.error('Name the zip of takes (or the folder it was unpacked into).');
+  process.exit(1);
+}
+
+const ffmpeg = (...args: string[]) => execFileSync('ffmpeg', ['-y', '-loglevel', 'error', ...args]);
+const seconds = (file: string) => Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', file]).toString().trim());
+const same = (a: string, b: string) => a.replace(/\s+/g, ' ').trim() === b.replace(/\s+/g, ' ').trim();
+
+const work = mkdtempSync(join(tmpdir(), 'takes-'));
+let wavs = 0;
+/** A take with the quiet at each end cut away (a twentieth of a second is left), as a WAV. */
+function trimmed(file: string): string {
+  const wav = join(work, `${wavs++}.wav`);
+  const cut = 'silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05';
+  ffmpeg('-i', file, '-af', `${cut},areverse,${cut},areverse`, '-ar', '24000', '-ac', '1', wav);
+  return wav;
+}
+// Speech needs little: mono at 64 kbit/s keeps a comic's reading near half a megabyte.
+const mp3 = (...inputAndOutput: string[]) => ffmpeg(...inputAndOutput.slice(0, -1), '-ac', '1', '-b:a', '64k', inputAndOutput.at(-1)!);
+
+// ---- Read the takes ----
+
+const takes: (Take & { path: string })[] = [];
+for (const source of sources) {
+  let dir = resolve(source);
+  if (!existsSync(dir)) {
+    console.error(`${source}: not found`);
+    process.exit(1);
+  }
+  if (statSync(dir).isFile()) {
+    const unpacked = mkdtempSync(join(work, 'zip-'));
+    execFileSync('unzip', ['-q', '-o', dir, '-d', unpacked]);
+    dir = unpacked;
+  }
+  const list = JSON.parse(readFileSync(join(dir, 'takes.json'), 'utf8')) as { takes: Take[]; missing?: string[] };
+  if (list.missing?.length) console.warn(`${source}: the recorder could not get ${list.missing.join(', ')}`);
+  for (const take of list.takes) {
+    // A name from a file someone was sent is not trusted to stay inside its folder.
+    const path = resolve(dir, take.file);
+    if (!path.startsWith(`${dir}/`) || !existsSync(path)) {
+      console.warn(`${take.file}: listed, but not there`);
+      continue;
+    }
+    takes.push({ ...take, path });
+  }
+}
+
+let filed = 0;
+let left = 0;
+
+// ---- Conan's tour lines ----
+
+const tourDir = join(out, 'tour');
+for (const take of takes.filter((t) => t.kind === 'tour')) {
+  // The name must follow from the words, or the game would never ask for it.
+  if (take.key !== voiceKey(take.text)) {
+    console.warn(`${take.file}: its name does not match its words; left out`);
+    left++;
+    continue;
+  }
+  mkdirSync(tourDir, { recursive: true });
+  mp3('-i', trimmed(take.path), join(tourDir, `${take.key}.mp3`));
+  filed++;
+}
+if (existsSync(tourDir)) {
+  const keys = readdirSync(tourDir).filter((f) => f.endsWith('.mp3')).map((f) => f.slice(0, -4)).sort();
+  writeFileSync(join(tourDir, 'index.json'), `${JSON.stringify(keys)}\n`);
+  console.log(`tour: ${keys.length} lines have a recording`);
+}
+
+// ---- The comics ----
+
+/** Joins a comic's takes, a pause after each, into one file, and returns the second each panel starts at. */
+function join_(name: string, files: string[]): number[] {
+  const cues: number[] = [];
+  let at = 0;
+  for (const file of files) {
+    cues.push(Number(at.toFixed(2)));
+    at += seconds(file) + PAUSE;
+  }
+  const inputs = files.flatMap((f) => ['-i', f]);
+  const filter = `${files.map((_, i) => `[${i}:a]apad=pad_dur=${PAUSE}[a${i}]`).join(';')};${files.map((_, i) => `[a${i}]`).join('')}concat=n=${files.length}:v=0:a=1[out]`;
+  mp3(...inputs, '-filter_complex', filter, '-map', '[out]', join(out, `${name}.mp3`));
+  return cues;
+}
+
+for (const c of CASES) {
+  for (const kind of ['opening', 'closing'] as const) {
+    const mine = takes.filter((t) => t.caseId === c.id && t.kind === kind);
+    if (!mine.length) continue;
+    const says = (kind === 'opening' ? (c.opening ?? []) : (c.finale?.panels ?? [])).map((p) => p.say);
+    // The last take of a panel wins, so a comic recorded again in a later zip replaces the earlier one.
+    const perPanel = says.map((say, i) => (say.trim() ? mine.findLast((t) => t.panel === i) : undefined));
+    const wrong = says.flatMap((say, i) => (say.trim() && (!perPanel[i] || !same(perPanel[i]!.text, say)) ? [i + 1] : []));
+    if (wrong.length) {
+      console.warn(`${c.id} ${kind}: panel ${wrong.join(', ')} ${perPanel[wrong[0] - 1] ? 'was recorded from other words than the case has now' : 'has no take'}; the comic is left out`);
+      left++;
+      continue;
+    }
+    const files = perPanel.map((take) => (take ? trimmed(take.path) : null));
+    // A panel with nothing to say starts where the next one does.
+    const spoken = files.filter((f): f is string => Boolean(f));
+    const spokenCues = (name: string) => {
+      const cues = join_(name, spoken);
+      let next = 0;
+      return files.map((f) => cues[f ? next++ : Math.min(next, cues.length - 1)]);
+    };
+    if (kind === 'opening') {
+      const cues = spokenCues(`${c.id}-opening`);
+      writeFileSync(join(out, `${c.id}-opening.json`), JSON.stringify(cues));
+    } else {
+      // Named after the ending's art, so the address cannot be guessed from the case's id alone.
+      const token = c.finale!.panels[0]?.image.split('/').pop()?.split('-')[0] ?? 'closing';
+      const name = `${c.id}-${token}`;
+      const cues = spokenCues(name);
+      const line = `audio: { src: 'audio/${name}.mp3', cues: ${JSON.stringify(cues)} },`;
+      // The Worker sends the recording's address with the verdict: it goes into the case's `finale`.
+      const file = resolve(here, `../../worker/src/cases/${c.id}.ts`);
+      const source = readFileSync(file, 'utf8');
+      const had = /^(\s*)finale: \{\n\s*audio: \{[^\n]*\},\n/m;
+      const fresh = /^(\s*)finale: \{\n/m;
+      const next = had.test(source) ? source.replace(had, `$1finale: {\n$1  ${line}\n`) : source.replace(fresh, `$1finale: {\n$1  ${line}\n`);
+      if (elsewhere) console.log(`${c.id}: its finale would be given\n    ${line}`);
+      else if (next === source && !source.includes(line)) console.warn(`${c.id}: add this to its finale in worker/src/cases by hand:\n    ${line}`);
+      else writeFileSync(file, next);
+    }
+    console.log(`${c.id} ${kind}: ${spoken.length} panels`);
+    filed += spoken.length;
+  }
+}
+
+rmSync(work, { recursive: true, force: true });
+console.log(`${filed} takes filed${left ? `, ${left} left out` : ''}. Now rebuild play/ (npm run build:pages)${takes.some((t) => t.kind === 'closing') ? ' and redeploy the Worker' : ''}.`);

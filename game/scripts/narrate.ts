@@ -2,7 +2,10 @@
 // model, and saves it to public/audio/<case>.mp3. The recordings are committed,
 // so players hear them instantly and nothing is generated at play time.
 //   OPENAI_API_KEY=sk-... npx tsx scripts/narrate.ts [case_001 …] [--force]
-// Needs a key whose project can use the TTS model below.
+// Needs a key whose project can use the TTS model below. It reads in one of
+// OpenAI's stock voices: the game's own designed voices exist only in the live
+// model, and are recorded from developer mode instead (src/record.ts, then
+// scripts/takes.ts).
 //
 // Cases with a cold open or a closing comic also get those recorded, one take
 // per panel joined with a short pause, along with the second each panel starts
