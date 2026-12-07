@@ -15,7 +15,8 @@ export interface Spoken {
 }
 
 export function speakLine(
-  request: { caseId: string; characterId: string; line: string },
+  /** `setting` is "tour" when the line is Conan showing a new detective round, not a line at the gathering. */
+  request: { caseId: string; characterId: string; line: string; setting?: 'tour' },
   on: { onLevel: (level: number) => void; onProgress?: (heard: string) => void },
 ): Spoken {
   const total = request.line.replace(/\s+/g, ' ').length;
@@ -39,7 +40,7 @@ export function speakLine(
 
   let spokenBefore = 0; // characters in parts of the line already closed off as finished
   const session = new LiveSession(
-    { caseId: request.caseId, characterId: request.characterId, mode: 'line', line: request.line },
+    { caseId: request.caseId, characterId: request.characterId, mode: 'line', line: request.line, ...(request.setting ? { setting: request.setting } : {}) },
     {
       onStatus: (status) => {
         // If the voice cannot be reached the words are still on the screen; the scene goes on.

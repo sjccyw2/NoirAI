@@ -337,6 +337,14 @@ describe('session config', () => {
     const line = lineActorInstructions(CASE1, 'partner');
     expect(line).toContain('warm Italian accent');
     expect(line).not.toContain('mamma mia');
+    // On the tour of the first case he is showing a newcomer round, not addressing a room full of suspects. Only he gives the tour.
+    const tour = buildLiveSession({ ...base, characterId: 'partner', mode: 'line', line: 'Drag to look around, boss.', setting: 'tour' }, env) as any;
+    expect(tour.instructions).toContain('showing them round');
+    expect(tour.instructions).not.toContain('Tension is high');
+    expect(tour.instructions).toContain('Do not add, drop or change a word');
+    expect(tour.audio.output.voice).toEqual(partner.audio.output.voice);
+    expect((buildLiveSession({ ...base, characterId: 's_004', mode: 'line', line: 'I took the watch, sir.', setting: 'tour' }, env) as any).instructions).toContain('Tension is high');
+    expect(line).toContain('Tension is high');
     // The Chinese-language cases have no designed voices: one built-in voice reads and speaks, and nobody is Italian.
     for (const c of CASES.filter((x) => CASTING[x.id].language !== 'en')) {
       expect(voiceFor(c.id, 'narrator')).toBe(CASTING[c.id].partner);

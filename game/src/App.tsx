@@ -8,11 +8,13 @@ import { Gathering } from './screens/Gathering';
 import { Home } from './screens/Home';
 import { Room } from './screens/Room';
 import { Scene } from './screens/Scene';
+import { Setup } from './screens/Setup';
 import { Verdict } from './screens/Verdict';
 import { caseById } from './cases';
 import { installKeys } from './keys';
 import { ambience, bedFor, installSound, play, setSoundEnabled } from './sound';
 import { useStore, viewOf } from './store';
+import { TOUR_CASE, useSetupDue } from './tour';
 import { Wordmark } from './ui';
 
 type Gate = 'checking' | 'open' | 'locked' | 'unconfigured' | 'unreachable';
@@ -22,6 +24,7 @@ export function App() {
   const [gate, setGate] = useState<Gate>(MOCK ? 'open' : 'checking');
   const [code, setCode] = useState('');
   const [wrong, setWrong] = useState(false);
+  const setupDue = useSetupDue();
 
   // Keep the screen in step with the address bar: on load, and whenever the
   // player uses the browser's Back or Forward buttons.
@@ -119,6 +122,21 @@ export function App() {
           </p>
         )}
       </main>
+    );
+  }
+
+  // A first visit to the first case: before any of it, Conan introduces himself and settles how the detective will play.
+  // The verdict and what follows it are not part of the investigation, and are left alone.
+  const investigating = view.name === 'open' || view.name === 'scene' || view.name === 'brief' || view.name === 'board' || (view.name === 'room' && view.mode !== 'confession');
+  if (setupDue && investigating && view.caseId === TOUR_CASE) {
+    const fresh = !useStore.getState().caseState(TOUR_CASE).briefed;
+    // The way out is the way out of the screen he is standing in front of.
+    const out = view.name === 'board' || ((view.name === 'open' || view.name === 'brief') && fresh) ? ({ name: 'files' } as const) : ({ name: 'board', caseId: TOUR_CASE } as const);
+    return (
+      <Setup
+        opening={view.name === 'open' && Boolean(caseById(TOUR_CASE)?.opening)}
+        exit={{ label: out.name === 'files' ? 'Case files' : 'Case file', go: () => useStore.getState().up(out) }}
+      />
     );
   }
 

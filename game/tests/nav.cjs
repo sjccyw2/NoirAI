@@ -13,6 +13,7 @@ const { spawn } = require('node:child_process');
 const assert = require('node:assert');
 const fs = require('node:fs');
 const path = require('node:path');
+const toured = require('./toured.cjs');
 
 const PORT = 4184;
 const BASE = `http://localhost:${PORT}/?mock`;
@@ -50,7 +51,7 @@ const opened = { briefed: true, log: {}, revealed: {}, pressure: {}, pins: [] };
   let size = '';
 
   const start = async (viewport, saved, hash = '') => {
-    const context = await browser.newContext({ viewport, deviceScaleFactor: 1, reducedMotion: 'reduce' });
+    const context = await toured(await browser.newContext({ viewport, deviceScaleFactor: 1, reducedMotion: 'reduce' }));
     await context.addInitScript((json) => {
       if (sessionStorage.getItem('seeded')) return;
       sessionStorage.setItem('seeded', '1');

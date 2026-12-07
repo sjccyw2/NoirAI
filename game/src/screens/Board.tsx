@@ -3,6 +3,7 @@ import { api } from '../api';
 import { PARTNER, PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait } from '../cases';
 import type { Turn } from '../shared';
 import { useStore } from '../store';
+import { Coach, useTouring } from '../tour';
 import { Corner, Icon, Key, Report, Zoomable } from '../ui';
 
 const PRESSURE = ['Questioned', 'Uneasy', 'Rattled', 'Broken'];
@@ -18,6 +19,8 @@ export function Board({ caseId }: { caseId: string }) {
   const unpin = useStore((s) => s.unpin);
   const [reading, setReading] = useState(false);
   const [gathering, setGathering] = useState(false);
+  // The first time at the first case file, Conan says what is on the desk.
+  const touring = useTouring('file', caseId);
 
   // Arriving here by a link or reload counts as having opened the file.
   useEffect(() => {
@@ -74,14 +77,14 @@ export function Board({ caseId }: { caseId: string }) {
         <button className="btn btn-quiet" onClick={() => up({ name: 'files' })}><Icon name="back" />Case files</button>
         <div className="topbar-actions">
           <button className="btn btn-quiet" onClick={() => setReading(true)}><Icon name="file" />Case briefing</button>
-          <button className="btn btn-partner" onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
+          <button className="btn btn-partner" data-tour="conan" onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
             <img src={asset(partnerPortrait(caseId))} alt="" />
             Ask {PARTNER_FIRST}
           </button>
           {closed ? (
             <button className="btn btn-stamp" onClick={toVerdict}>See the verdict</button>
           ) : (
-            <button className="btn btn-stamp" onClick={() => setGathering(true)}>Gather the suspects</button>
+            <button className="btn btn-stamp" data-tour="gather" onClick={() => setGathering(true)}>Gather the suspects</button>
           )}
         </div>
         <Corner />
@@ -142,7 +145,7 @@ export function Board({ caseId }: { caseId: string }) {
             <div className="folder-main">
               <section aria-labelledby="h-suspects">
                 <h2 id="h-suspects" className="section-title section-title-ink">Persons of interest</h2>
-                <ul className="lineup">
+                <ul className="lineup" data-tour="suspects">
                   {c.suspects.map((s, i) => {
                     const lines = state.log[s.id]?.length ?? 0;
                     const secret = state.revealed[s.id];
@@ -174,7 +177,7 @@ export function Board({ caseId }: { caseId: string }) {
                     <button className="link" onClick={() => go({ name: 'scene', caseId })}>Walk the scene{found.size ? ' again' : ''}</button>
                   </p>
                 )}
-                <ol className="exhibits">
+                <ol className="exhibits" data-tour="exhibits">
                   {c.crimeScene.clues.map((clue, i) => (
                     <li key={i} className={`tag-card ${c.scene && found.has(i) ? 'is-found' : ''}`}>
                       <span className="typed-label">Exhibit {i + 1}{c.scene && found.has(i) ? ' · found by you' : ''}</span>
@@ -185,7 +188,7 @@ export function Board({ caseId }: { caseId: string }) {
               </section>
             </div>
 
-            <aside className="pad" aria-labelledby="h-notes">
+            <aside className="pad" aria-labelledby="h-notes" data-tour="notes">
               <h2 id="h-notes" className="pad-title">Notes</h2>
 
               <section aria-labelledby="h-statements">
@@ -259,13 +262,13 @@ export function Board({ caseId }: { caseId: string }) {
       {/* On a phone the three actions live in a dock at the bottom, within reach of a thumb. */}
       <div className="dock dock-fixed" role="group" aria-label="Case actions">
         <Key icon="file" label="Briefing" title="Case briefing" onClick={() => setReading(true)} />
-        <Key label={PARTNER_FIRST} title={`Ask ${PARTNER_FIRST}`} onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
+        <Key tour="conan" label={PARTNER_FIRST} title={`Ask ${PARTNER_FIRST}`} onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
           <img src={asset(partnerPortrait(caseId))} alt="" />
         </Key>
         {closed ? (
           <Key icon="accuse" label="Verdict" title="See the verdict" tone="oxblood" onClick={toVerdict} />
         ) : (
-          <Key icon="accuse" label="Gather" title="Gather the suspects" tone="oxblood" onClick={() => setGathering(true)} />
+          <Key tour="gather" icon="accuse" label="Gather" title="Gather the suspects" tone="oxblood" onClick={() => setGathering(true)} />
         )}
       </div>
 
@@ -300,6 +303,8 @@ export function Board({ caseId }: { caseId: string }) {
           </div>
         </div>
       )}
+
+      {touring && <Coach stop="file" />}
     </main>
   );
 }

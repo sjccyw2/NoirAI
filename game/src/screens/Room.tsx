@@ -6,6 +6,7 @@ import { TextSession } from '../live/text';
 import type { CommandResponse, Progress, Turn } from '../shared';
 import { type RoomMode, useStore } from '../store';
 import { play } from '../sound';
+import { Coach, useTouring } from '../tour';
 import { Corner, Icon, Key } from '../ui';
 
 interface Props {
@@ -43,6 +44,9 @@ export function Room({ caseId, characterId, mode }: Props) {
   const state = useStore((s) => s.cases[caseId]) ?? useStore.getState().caseState(caseId);
   const log = state.log[characterId] ?? [];
   const typing = input === 'text';
+  // The first time at a suspect's door, or at his own desk, in the first case: Conan has a word before anyone else speaks.
+  const stop = isPartner ? 'partner' : 'room';
+  const touring = useTouring(stop, caseId) && mode !== 'confession';
 
   const [status, setStatus] = useState<LiveStatus>('connecting');
   const [detail, setDetail] = useState('');
@@ -148,6 +152,8 @@ export function Room({ caseId, characterId, mode }: Props) {
   );
 
   useEffect(() => {
+    // While he is showing the detective round, the conversation waits: one voice at a time, and a suspect never hears him.
+    if (touring) return;
     const current = useStore.getState().caseState(caseId);
     const turns = (): Turn[] =>
       (useStore.getState().caseState(caseId).log[characterId] ?? [])
@@ -224,7 +230,7 @@ export function Room({ caseId, characterId, mode }: Props) {
       void conversation.close();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [attempt, typing]);
+  }, [attempt, typing, touring]);
 
   // A running clock, like a tape counter: spoken conversations are billed by the minute.
   useEffect(() => {
@@ -272,7 +278,7 @@ export function Room({ caseId, characterId, mode }: Props) {
   const clock = `${String(Math.floor(elapsed / 60)).padStart(2, '0')}:${String(elapsed % 60).padStart(2, '0')}`;
   const ended = status === 'closed' || status === 'error';
   const otherPins = state.pins.filter((p) => p.sourceId !== characterId);
-  const statusLabel = thinking && !ended ? 'Thinking' : typing && !ended ? 'Quiet mode' : muted && !ended ? 'Your microphone is off' : STATUS[status];
+  const statusLabel = touring ? 'Not recording yet' : thinking && !ended ? 'Thinking' : typing && !ended ? 'Quiet mode' : muted && !ended ? 'Your microphone is off' : STATUS[status];
   const idle = !caption.user && !caption.assistant && !ended && !thinking && status !== 'connecting';
 
   return (
@@ -341,15 +347,17 @@ export function Room({ caseId, characterId, mode }: Props) {
             <Key icon={muted ? 'micOff' : 'mic'} label={muted ? 'Unmute' : 'Mute'} title={muted ? 'Turn microphone on' : 'Mute microphone'} on={muted} disabled={ended} onClick={() => { session.current?.setMuted(!muted); setMuted(!muted); }} />
           )}
           {mode === 'interrogation' && (
-            <Key icon="folder" label="Evidence" title="Show evidence" on={drawer === 'evidence'} disabled={ended} onClick={() => setDrawer(drawer === 'evidence' ? null : 'evidence')} />
+            <Key tour="evidence" icon="folder" label="Evidence" title="Show evidence" on={drawer === 'evidence'} disabled={ended} onClick={() => setDrawer(drawer === 'evidence' ? null : 'evidence')} />
           )}
-          <Key icon="list" label="Transcript" on={drawer === 'transcript'} onClick={() => setDrawer(drawer === 'transcript' ? null : 'transcript')} />
+          <Key tour="transcript" icon="list" label="Transcript" on={drawer === 'transcript'} onClick={() => setDrawer(drawer === 'transcript' ? null : 'transcript')} />
           <Key icon={typing ? 'mic' : 'keys'} label={typing ? 'Speak' : 'Type'} title={typing ? 'Speak instead' : 'Type instead'} onClick={() => switchInput(typing ? 'voice' : 'text')} />
-          <Key icon="leave" label="Leave" title={leaveLabel} tone="oxblood" onClick={leave} />
+          <Key tour="leave" icon="leave" label="Leave" title={leaveLabel} tone="oxblood" onClick={leave} />
         </div>
       </footer>
 
       {toast && <p className="toast" role="status">{toast}</p>}
+
+      {touring && <Coach stop={stop} />}
 
       {drawer === 'evidence' && (
         <aside className="drawer" aria-label="Evidence to show">

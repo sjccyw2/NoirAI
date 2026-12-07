@@ -1,0 +1,239 @@
+/*
+  The tour of the first case. Conan's words come on a slip of typed paper with
+  his photograph at the corner, the lamp is turned on whatever he is talking
+  about, and the rest of the desk falls into shadow until he has finished.
+*/
+.tour {
+  --voice: 0;
+  position: fixed;
+  inset: 0;
+  z-index: 60; /* over every sheet, drawer and enlarged photograph; under the film grain */
+}
+
+/* Takes every press meant for the screen behind. With no one thing to light, it is the shadow too. */
+.tour-shade {
+  position: absolute;
+  inset: 0;
+}
+
+.tour-shade.is-dim {
+  background: rgb(6 8 9 / 0.74);
+  animation: arrive 220ms ease-out both;
+}
+
+/* The lamp: a pool of light the size of the thing, and shadow as far as the screen goes. */
+.tour-lamp {
+  position: absolute;
+  border-radius: 0.9rem;
+  pointer-events: none;
+  box-shadow:
+    0 0 0 200vmax rgb(6 8 9 / 0.74),
+    0 0 0 2px var(--lamp),
+    0 0 1.5rem 0.25rem rgb(242 184 79 / 0.45);
+  animation: tour-lamp 2.6s ease-in-out infinite;
+}
+
+@keyframes tour-lamp {
+  50% {
+    box-shadow:
+      0 0 0 200vmax rgb(6 8 9 / 0.74),
+      0 0 0 2px var(--lamp),
+      0 0 2.4rem 0.55rem rgb(242 184 79 / 0.6);
+  }
+}
+
+/* In Conan's own room nothing is dimmed and nothing is held back: the lamp only points. */
+.tour-bare {
+  pointer-events: none;
+}
+
+.tour-bare .tour-lamp {
+  box-shadow:
+    0 0 0 2px var(--lamp),
+    0 0 1.5rem 0.25rem rgb(242 184 79 / 0.5);
+  animation: none;
+}
+
+/* ---------- The slip ---------- */
+
+.tour .tour-slip {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: min(27rem, calc(100vw - 1.5rem));
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.85rem 0.9rem;
+  padding: 1rem 1.1rem 0.95rem;
+  box-shadow: var(--lift-high);
+  /* Measured before it is shown, then put beside the thing it is about. */
+  visibility: hidden;
+}
+
+.tour .tour-slip.is-placed {
+  visibility: visible;
+  animation: tour-slip 240ms ease-out both;
+}
+
+@keyframes tour-slip {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem) rotate(-0.6deg);
+  }
+}
+
+/* His photograph, as on his key in the case file. The ring answers to his voice. */
+.tour-face {
+  width: 3.4rem;
+  height: 3.4rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 20%;
+  box-shadow:
+    0 0 0 2px var(--type),
+    0 0 0 calc(2px + var(--voice) * 7px) rgb(242 184 79 / 0.75);
+  transition: box-shadow 140ms linear;
+}
+
+.tour-words {
+  display: grid;
+  gap: 0.3rem;
+  align-content: start;
+}
+
+.tour-line {
+  font-family: var(--typed-face);
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+/* Something the detective can say to him: run over with a marker. */
+.tour-cue {
+  quotes: '\201C' '\201D';
+  padding: 0.05em 0.2em 0;
+  background: rgb(242 184 79 / 0.38);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.subtitle .tour-cue {
+  background: none;
+  padding: 0;
+  color: var(--lamp);
+}
+
+.tour-foot {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 0.8rem;
+  border-top: 1px dashed rgb(27 28 26 / 0.35);
+}
+
+.tour-count {
+  margin-left: auto;
+  font-size: 0.8125rem;
+  color: var(--type-soft);
+}
+
+.tour-foot .btn {
+  min-width: 6.5rem;
+}
+
+/* ---------- Before the case: Conan's room ---------- */
+
+/* A long line of his must never push the keys off the bottom of a small screen. */
+.setup .subtitle {
+  font-size: clamp(1.15rem, 2.4vw, 1.7rem);
+}
+
+.setup .subtitle-hint {
+  font-size: 0.9375rem;
+}
+
+/* The way back sits on the left, as on every other screen. */
+.setup-back {
+  margin-right: auto;
+}
+
+.setup-foot {
+  gap: 0.9rem;
+}
+
+.setup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3.65rem; /* the row keeps its height from one step to the next */
+}
+
+.setup-skip {
+  font-size: 0.875rem;
+  color: var(--fog);
+}
+
+/* The microphone, heard: a bar that rises with the detective's voice. */
+.setup-meter {
+  --level: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--fog);
+  font-size: 0.9375rem;
+}
+
+.setup-level {
+  --level: 0;
+  position: relative;
+  width: min(14rem, 50vw);
+  height: 0.5rem;
+  border-radius: 999px;
+  background: rgb(241 233 214 / 0.16);
+  overflow: hidden;
+}
+
+.setup-level::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--lamp);
+  transform-origin: left;
+  transform: scaleX(var(--level));
+  transition: transform 90ms linear;
+}
+
+/* ---------- A first visit: where to begin ---------- */
+
+.menu-item-first .menu-note {
+  color: var(--lamp);
+}
+
+.howto-tour {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+@media (max-width: 40rem) {
+  .tour .tour-slip {
+    padding: 0.9rem 0.95rem 0.85rem;
+    gap: 0.7rem 0.75rem;
+  }
+  .tour-face {
+    width: 2.9rem;
+    height: 2.9rem;
+  }
+  .tour-line {
+    font-size: 1rem;
+  }
+  .setup-actions .btn-large {
+    min-height: 3rem;
+    padding-inline: 1.25rem;
+    font-size: 0.875rem;
+  }
+}
