@@ -47,6 +47,42 @@ export function Wordmark() {
 }
 
 /**
+ * The face of the key that gathers the suspects: a lamp hung over a dark room, its light falling in a cone on the
+ * people brought in to stand under it. `id` keeps the gradients' names apart where two of these are on a page.
+ */
+export function Spotlight({ id = 'spot' }: { id?: string }) {
+  return (
+    <svg className="spot" viewBox="0 0 60 60" aria-hidden="true">
+      <defs>
+        <linearGradient id={`${id}-beam`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#fff6d8" stopOpacity="0.95" />
+          <stop offset="0.55" stopColor="#ffd98a" stopOpacity="0.5" />
+          <stop offset="1" stopColor="#f2b84f" stopOpacity="0.16" />
+        </linearGradient>
+        <radialGradient id={`${id}-pool`} cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stopColor="#fff3cc" stopOpacity="0.95" />
+          <stop offset="0.6" stopColor="#f2b84f" stopOpacity="0.55" />
+          <stop offset="1" stopColor="#f2b84f" stopOpacity="0" />
+        </radialGradient>
+      </defs>
+      {/* The light: a cone from the lamp's mouth, and the pool it makes on the floor. */}
+      <path d="M25.5 15.5h9L53 49H7z" fill={`url(#${id}-beam)`} />
+      <ellipse cx="30" cy="48.5" rx="24" ry="6.5" fill={`url(#${id}-pool)`} />
+      {/* The people under it, as shapes against the light. */}
+      <g fill="#120d06">
+        <path d="M19.2 38.2a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 0 1-4.6 0zM18 49.5c0-5 1.2-8 3.5-8s3.5 3 3.5 8z" />
+        <path d="M27.4 35a2.6 2.6 0 1 1 5.2 0 2.6 2.6 0 0 1-5.2 0zM26 50.5c0-6.6 1.4-11.7 4-11.7s4 5.1 4 11.700z" />
+        <path d="M36.2 38.200a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 0 1-4.6 0zM35 49.5c0-5 1.2-8 3.5-8s3.500 3 3.500 8z" />
+      </g>
+      {/* The lamp: a flex from the ceiling, a shade, and the glow at its mouth. */}
+      <path d="M30 0v7" stroke="#8d949a" strokeWidth="1.6" />
+      <path d="M26.500 7h7l3.300 8.200H23.200z" fill="#2a3035" stroke="#c9cdd0" strokeWidth="1.1" strokeLinejoin="round" />
+      <ellipse cx="30" cy="15.400" rx="5.200" ry="1.500" fill="#fffbe8" />
+    </svg>
+  );
+}
+
+/**
  * A round control with its name underneath, like the buttons on a phone call.
  * Styled as a typewriter key: it sits proud of the surface and sinks when pressed.
  */
@@ -55,7 +91,8 @@ export function Key(props: {
   /** Full name for screen readers when the visible label is short. */
   title?: string;
   icon?: keyof typeof PATHS;
-  tone?: 'oxblood';
+  /** oxblood: what cannot be undone. spot: the gathering, a dark room with one lamp. */
+  tone?: 'oxblood' | 'spot';
   on?: boolean;
   disabled?: boolean;
   /** The name Conan knows this key by on the tour of the first case (tour.tsx). */

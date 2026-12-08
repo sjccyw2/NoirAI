@@ -906,7 +906,7 @@ ${caseNotes(scenario, { conversations: conversations ?? {}, pins: [], secretsFou
 # What to write
 statements: one entry for each distinct claim a SUSPECT made, in their own lines, about their own movements or about where another person was. Nothing the detective said counts, and a suspect repeating the detective's words back as a question does not count.
 - suspectId: who said it.
-- when: the time as they gave it, short ("11:00 to 11:30 PM", "just before midnight"). If they gave no time, say what they did give ("all evening", "after dinner").
+- when: the time they gave, short, with every clock time in figures and AM or PM, never in words: "11:00 PM", "10:30 to 11:15 PM", "until 12:00 AM", "just before 12:00 AM" (not "eleven o'clock", "half past ten" or "midnight"). If they gave no clock time, say what they did give ("all evening", "after dinner").
 - minute: minutes after midnight when the claimed period starts (11:00 PM is 1380). An approximate clock time counts ("a little after eleven" is 1385), and if they gave only the end of a period ("until midnight"), use that. Null only if they gave no clock time at all.
 - claim: one plain sentence of at most 16 words in the third person, starting with "Says" or "Admits", containing only what they said. If they have changed their story, write the earlier and the later claim as separate entries, the later starting with "Now says" or "Admits".
 - quote: the single line of theirs that carries the claim, copied exactly, at most 160 characters; an empty string if no one line does.

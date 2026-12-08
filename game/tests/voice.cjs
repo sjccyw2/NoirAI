@@ -18,7 +18,8 @@ const fs = require('node:fs');
 const os = require('node:os');
 const toured = require('./toured.cjs');
 const RECORDING = toured.recording;
-const c1 = require('../src/generated/cases.json')[0];
+const cases = require('../src/generated/cases.json');
+const c1 = cases[0];
 
 const PORT = 4186;
 const BASE = `http://localhost:${PORT}/`;
@@ -379,6 +380,19 @@ const standIn = () => {
       assert.ok(sessions.every((s) => s.who === 'partner:line' && s.setting === 'tour' && s.earlier.every((line) => line.startsWith('closed'))), 'each is a reader in his voice, put up after the one before came down');
       assert.equal(await page.evaluate(() => window.__t.mics.length), 0, 'recording asks for no microphone');
       await page.getByText(`Recorded ${wanted.length} takes`).waitFor();
+
+      // Which case's comics: any of them, chosen from the list. It is the first until one is chosen, and then it stays put.
+      {
+        const pick = page.locator('#dev-rec-pick');
+        assert.equal(await pick.locator('option').count(), cases.length, 'every case is in the list');
+        assert.equal(await page.locator('#dev-rec-case').textContent(), 'Rec comics 01');
+        await pick.selectOption(cases[1].id);
+        assert.equal(await page.locator('#dev-rec-case').textContent(), 'Rec comics 02', 'the key records the case chosen');
+        await page.evaluate(() => (location.hash = '#/'));
+        assert.equal(await pick.inputValue(), cases[1].id, 'and a change of screen does not move it');
+        await pick.selectOption(c1.id);
+        assert.equal(await page.locator('#dev-rec-case').textContent(), 'Rec comics 01');
+      }
 
       // A case's comics, stopped part-way: what was finished is still handed over.
       const [stopped] = await Promise.all([

@@ -403,6 +403,19 @@ main {
   background: radial-gradient(circle at 50% 26%, #c24133 0%, #7e1c12 58%, #520f09 100%);
 }
 
+/* The key that gathers the suspects: a dark room and one lamp, shining down on whoever is brought in. */
+.key-spot {
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 108%, #4b3510 0%, #1d1609 46%, #07090a 100%);
+}
+
+.key .spot {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  filter: drop-shadow(0 0 3px rgb(255 214 130 / 0.45));
+}
+
 /* The partner's key carries his face. */
 .key img {
   width: 100%;
@@ -1440,13 +1453,22 @@ main {
   display: none;
 }
 
+/* The time is what the eye looks for down the page: typed, dark and on a slip of its own, clear of the handwriting. */
 .pad-when {
-  margin-right: 0.45rem;
+  display: inline-block;
+  margin-right: 0.5rem;
+  padding: 0.18rem 0.4rem 0.1rem;
+  border-radius: 2px;
   font-family: var(--typed-face);
-  font-size: 0.75rem;
-  letter-spacing: 0.04em;
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
-  opacity: 0.7;
+  vertical-align: 0.12em;
+  color: #14181d;
+  background: rgb(255 252 240 / 0.72);
+  box-shadow: 0 0 0 1px rgb(29 42 74 / 0.28);
 }
 
 .pad-who {
@@ -1704,6 +1726,11 @@ main {
   color: #fbf1c9;
   text-shadow: 0 1px 2px #000, 0 0 14px rgb(0 0 0 / 0.8);
   text-wrap: pretty;
+}
+
+/* Words waiting for the voice that says them (Setup.tsx): their room is kept, so nothing moves when they come. */
+.subtitle.is-held {
+  visibility: hidden;
 }
 
 .subtitle-you {

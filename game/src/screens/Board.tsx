@@ -1,10 +1,11 @@
+import { inFigures } from '../clock';
 import { useEffect, useState } from 'react';
 import { api } from '../api';
 import { PARTNER, PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait } from '../cases';
 import type { Turn } from '../shared';
 import { useStore } from '../store';
 import { Coach, useTouring } from '../tour';
-import { Corner, Icon, Key, Report, Zoomable } from '../ui';
+import { Corner, Icon, Key, Report, Spotlight, Zoomable } from '../ui';
 
 const PRESSURE = ['Questioned', 'Uneasy', 'Rattled', 'Broken'];
 
@@ -203,7 +204,7 @@ export function Board({ caseId }: { caseId: string }) {
                     <li key={st.id} className={marks(st.id).length ? 'is-marked' : ''}>
                       <details>
                         <summary>
-                          <span className="pad-when">{st.when}</span>
+                          <span className="pad-when">{inFigures(st.when, st.minute)}</span>
                           <span className="pad-who">{nameOf(st.suspectId)}</span>
                           <span className="pad-claim">
                             {st.claim}
@@ -268,7 +269,7 @@ export function Board({ caseId }: { caseId: string }) {
         {closed ? (
           <Key icon="accuse" label="Verdict" title="See the verdict" tone="oxblood" onClick={toVerdict} />
         ) : (
-          <Key tour="gather" icon="accuse" label="Gather" title="Gather the suspects" tone="oxblood" onClick={() => setGathering(true)} />
+          <Key tour="gather" label="Gather" title="Gather the suspects" tone="spot" onClick={() => setGathering(true)}><Spotlight /></Key>
         )}
       </div>
 
