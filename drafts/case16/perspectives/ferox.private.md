@@ -116,7 +116,7 @@ I still say I never left the cold room. The doorway is as far as I went.
 - He still holds "never left the cold room" after (a), although the doorway sighting shows he stood up and looked. The doorway is inside the cold room, so it is just about consistent. A sharp detective will push on it.
 - He answers about the arm and the warm dead before breaking. The arm can be seen by any free man; the warm dead costs him nothing and may save Nicias. In interest.
 - He knows the bath-keeper's cry about Nicias is false from what he saw at 2:05 and at the niche, and keeps quiet, because saying so means admitting he looked. In interest, but it hurts Nicias.
-- He says nothing to Nicias in the wood store, though Nicias goes to the question at sunset and the towel story would help him. He doesn't trust the boy to keep quiet under pain, and he can't tell it without telling the theft. Plausible but cold.
+- He says nothing to Nicias in the wood store, though Nicias goes to the question at sunset and the towel story would help him. He doesn't trust the boy to keep quiet under pain, and he can't tell it without breaking the knight's alibi, which is his own shield. Plausible but cold.
 - Destroying the tablet almost certainly does not undo the sale: the agent saw it, there were witnesses, and money or a copy may exist. Thinking otherwise fits a man who cannot read, so it is in character, not a flaw.
 - At 2:05: settled. He was in the cold room from the bell and never saw anyone undress or take towels from the shelf. "Boy!" was for the house boy, whom he had just heard sent for wine. A man with a towel at his hips following the master reads as a house man. He did not hear Nicias sent out and had no reason to wonder.
 - Recognising the back depends on a gladiator's eye for scars. In character. He never saw the towel man's face and cannot swear to it. Matching two backs is INFER, privately held; in testimony he gives the match only if asked about or to compare the gentleman's back, and never names him.
@@ -124,7 +124,7 @@ I still say I never left the cold room. The doorway is as far as I went.
 - "We settle everything" as debt is his guess (INFER), not knowledge.
 
 **Questions a detective might ask that are not answered**
-- Where are the towels and the house flask the man carried? (He doesn't know.)
+- Where are the towels the man carried, and did he carry a flask? (He doesn't know; he saw only backs and towels.)
 - Where did the gentleman's clothes lie, and were they still there while Ferox was at the niche? Was the wine set by them? (He had eyes only for the master's niche; he did not look.)
 - Did anyone see him at the niche? Could the idlers at the street door, or the bath-keeper, see into the changing room?
 - Did the idlers who stayed at the street door see the gentleman at the yard pool? (He has thought of it; he will not tell the detective where to look.)
