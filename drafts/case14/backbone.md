@@ -3,7 +3,7 @@
 Venice, Shrove Tuesday 1756. A masked ball at Ca' Zanardi. Suggested difficulty: Medium.
 Shape: an impossible poisoning. Three hundred people watched her take nothing all night.
 
-**This file holds the solution.** The briefs in `briefs/` hold only what is public. Version 3, after one round of suspect audits, a blind solve and an adversarial review (see `tests/`).
+**This file holds the solution.** The briefs in `briefs/` hold only what is public. Version 4, after suspect audits, two blind solves and two adversarial reviews (see `tests/`).
 
 ## Truth
 
@@ -15,7 +15,7 @@ He painted his gout liniment on the button of her mask. A wager he had shaped hi
 
 ## The false trail
 
-Old Count Zanardi has gout too and uses the same liniment, on the Senator's own recommendation; a jar of it stands in his cabinet off the ballroom. Both Zanardis needed the mask out of Lucrezia's mouth. So the first reading of the case is that the losers put something on the button to make her spit it out, and it went too far. Lucrezia believed exactly that while she sat there, which is one reason she would not let go. The Senator says it aloud the moment the surgeon names the poison. It is cleared by one fact: the maid's fingers were dead before the mask ever reached Ca' Zanardi.
+Old Count Zanardi has gout too and uses the same liniment, on the Senator's own recommendation; a jar of it stands in his cabinet off the ballroom. Both Zanardis needed the mask out of Lucrezia's mouth. So the first reading of the case is that the losers put something on the button to make her spit it out, and it went too far. Lucrezia believed exactly that while she sat there, which is one reason she would not let go. The Senator says it aloud the moment the surgeon names the poison. It is cleared by two facts: the maid's fingers were dead before the mask ever reached Ca' Zanardi, and from two minutes to six until eight the mask lay in a locked room.
 
 ## Ground rules
 
@@ -23,10 +23,11 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 - **Midnight.** Carnival ends at the first bell of San Marco, and everyone unmasks.
 - **Debts of honour** from the faro tables are settled before Lent, that is, by Ash Wednesday morning. A lady who does not pay is named in every casino and shut out of them.
 - **The wager.** Struck a week ago at the Ridotto and written on a paper both sides signed: five hundred zecchini a side that Donna Lucrezia cannot keep silent, in a moretta, from nine until the first bell at the Zanardi ball. She loses if the mask leaves her mouth. Contessa Zanardi holds the stakes and the paper, and takes the mask when it is over, so that it can be seen there was no strap or gum. Half of Venice has side bets, so the room watched her mouth all night.
-- **The liniment.** The apothecary at the Golden Head steeps monkshood root in brandy for gouty joints. It is painted on with a small brush. It deadens whatever it touches, skin or mouth, within a quarter of an hour, for hours. Wet, it smells of brandy. Dry, it is a hard brown gum with little taste, which softens slowly in the mouth. The apothecary's warning: never taste it; a lick takes a man's speech before it takes his life.
+- **The liniment.** The apothecary at the Golden Head steeps monkshood root in brandy for gouty joints. It is painted on with a small brush. It deadens whatever it touches within a quarter of an hour: skin for two or three hours, a mouth that holds it for as long as it is held. Wet, it smells of brandy, and in a closed room the smell hangs for hours. In about an hour it dries to a dull brown film, like varnish that never quite hardens, with a faint smell close to and little taste. In the mouth it gives itself up slowly. The apothecary's warning: never taste it; a lick takes a man's speech before it takes his life.
 - **The cavalier servente.** A married noblewoman has an official gentleman escort who is not her husband. He attends her toilette, carries her things and takes her to the ball. She goes with him; her husband follows separately.
 - **The law.** A Venetian noble is forbidden any contact with a foreign ambassador's household. The penalty is death or exile, and the State Inquisitors pay informers.
 - **Gloves.** Everyone at a ball is gloved. A maid packing a mask at home is not.
+- **Keys.** At Ca' Balbi the master carries a key to every door on his watch chain. Lucrezia has the only other key to her own rooms. The maid has none and waits to be let in. The liniment closet has one key, the master's.
 
 ## The people: what each wants, fears, and cannot help
 
@@ -36,8 +37,9 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 - **Cannot help:** talking. She is quick, funny, and unable to keep a good story. She is not political; the law on ambassadors is to her one more rule that everyone breaks.
 - **What she found:** ten days ago, hunting for money in her husband's desk, letters from a Frenchman fixing suppers at a casino at San Barnaba and naming sums. To her it means two things: her husband has had gold while she was being dunned, and the gravest Senator in Venice keeps secret suppers. The second is the better story.
 - **What she does:** she threatens to tell unless he pays. He says the gold is gone, raises five hundred on the family silver, and offers her a choice: it pays half her debts, or it is her stake in a wager that pays them all. She takes the wager. She practises daily. On Monday night she tells him, laughing, that win or lose she will tell the story anyway at midnight, when all Venice will be waiting to hear her speak; it is too good to waste. She means no harm by it.
-- **On the night:** her mouth tingles, then burns. She takes it for a trick by the other side, something put on the button to make her spit it out, and will not give them the satisfaction; besides, she needs the money. At half past eleven she has had enough. Her husband's five hundred changes her mind.
-- **She could not have done it herself:** from half past five until eight she was never out of someone's sight; the liniment is locked up; she loathed it; and a deadened mouth holds a button worse, not better.
+- **Her precaution:** young Zanardi's attempt to buy her at twenty to six convinces her the other side will try anything. She carries the mask up herself, locks her dressing room on it, and keeps the key in her pocket until eight. From then the case never leaves her lap. It does not cross her mind to fear her husband: he has five hundred on her.
+- **On the night:** her mouth tingles, then burns. In pain, with young Zanardi capering in front of her, she blames him, and will not give him the satisfaction; besides, she needs the money. At half past eleven she has had enough. Her husband's five hundred changes her mind.
+- **She could not have done it herself:** from half past five until eight she was never out of someone's sight; the liniment is locked up and she had tried that closet for money and could not get in; she loathed the stuff; and a deadened mouth holds a button worse, not better.
 
 ### Senator Alvise Balbi, 55 (killer)
 - **Wants:** to stay alive and keep his seat.
@@ -46,10 +48,12 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 - **Temperament:** cold, patient, courteous. He does nothing in a hurry, and he always has a second plan.
 - **The wager:** at the Ridotto, three days after the quarrel, he turns young Zanardi's joke into a wager: "Then wager on it. And make it the moretta, so there is no cheating." His hope is that she wins, pays her debts and is content. The moretta also keeps her mouth shut at the largest gathering of the season.
 - **The decision:** Monday night, at her mirror, when she says she will tell it anyway. He sees that money was never going to stop her.
-- **Why this way:** a wife who dies at home after supper points at her husband. A lady who collapses at a ball after three hours of strain, tightly laced, having taken nothing, will be called overcome. He believes the liniment takes the voice first, so even if she gives up early she will not be able to tell anything clearly. His second plan, if poison is ever suspected: the Zanardi had the motive, and a jar of the same liniment in their own house. He sent old Zanardi to the Golden Head himself last winter.
-- **What he could not foresee:** that the loser would kiss the mask; that a physician among the guests would know monkshood; that the maid would pick the mask up by its button.
-- **Afterwards:** at 12:05, before the poison is named, he tries once to take the mask home: "Her things come home with her." Refused. Once Bassi names monkshood he goes to the second plan and never asks again.
-- **Public story:** he came home from the Broglio at six, supped with his wife, sat with her until she left, and followed her to the ball. She won. Somebody who needed her mouth open doctored the mask. He saw young Zanardi leaving his house as he arrived.
+- **Why this way:** a wife who dies at home after supper points at her husband. A lady who collapses at a ball after three hours of strain, tightly laced, having taken nothing, will be called overcome. He believes the liniment takes the voice first, so even if she gives up early she will not be able to tell anything clearly. He decides the same night that if she falters he will buy the time with an offer she cannot refuse. His second plan, if poison is ever suspected: the Zanardi had the motive, a jar of the same liniment in their own house, and the opportunity, because the mask was to spend Tuesday afternoon at a mask-maker's shop where anyone's zecchini could reach it. He sent old Zanardi to the Golden Head himself last winter.
+- **Why he went on when he found the door locked:** there was no other night. At midnight she would talk. He used his own key and locked the door behind him. Only his wife and the maid knew it had been locked; one would be dead and the other is a servant.
+- **What he could not foresee:** that the loser would kiss the mask; that a physician among the guests would know monkshood; that the maid would pick the mask up by its button; that his wife had tried the mask for twenty-five minutes after it came home, in front of the very man he meant to blame; that she had told two people about the locked door; and that nobody would be allowed home that night.
+- **Afterwards:** at 12:05, before the poison is named, he tries once to take the mask home: "Her things come home with her." Refused. He never asks again. When Bassi names monkshood he says nothing; he kneels by his wife. He lays out the second plan calmly in the morning.
+- **Public story:** he came home from the Broglio at six, supped with his wife, sat with her until she left, and followed her to the ball. She won. Somebody who needed her mouth open doctored the mask, most likely at the mask-maker's that afternoon. He saw young Zanardi leaving his house as he arrived. He does not mention leaving the table, his hands, or any liniment until he is asked.
+- **Under questioning:** asked if he left the table: ten minutes, to dress his hands. With what: a liniment from the Golden Head; old Zanardi uses the same. Asked about his keys: he has the keys of his own house, naturally, and did not use one. Asked about the spot on her cloth: chocolate, he supposes; they take it up there at half past four. Asked if the closet is locked: not always. The last three are lies or evasions that other people can break.
 - **Secret (not the crime):** he has met M. de Vauclair, secretary to the French ambassador, at a casino at San Barnaba, and taken money for what was said in the Senate.
 - **What breaks it:** "French gold" and "San Barnaba" put to him together, from the maid or the Cavaliere.
 - **Once it is out:** he admits the suppers, calls it a private loan between gentlemen, says his wife knew nothing. He never admits the killing in questioning.
@@ -58,10 +62,10 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 - **Wants:** five hundred zecchini he believes is free money.
 - **Fears:** his uncle learning where the stake came from.
 - **Flaw:** a gambler's certainty and a young man's vanity. He would sooner lose with a flourish than be seen to mind.
-- **So:** he stakes rent money he collected for his uncle. Frightened as the day comes, he calls on her at twenty to six. She comes down to him already masked, on her last practice, and sits silent while he talks for a quarter of an hour and finally offers two hundred to lose. Then she takes the mask out and laughs at him. All night at the ball he tries to make her open her mouth. When the mask falls he sweeps it up and kisses it, "to the victor". Within minutes his lips are dead, and he shouts that the mask was doctored and the wager is void.
+- **So:** he stakes rent money he collected for his uncle. Frightened as the day comes, he calls on her at twenty to six. She comes down to him already masked, on her last practice, and sits silent while he talks for a quarter of an hour and finally offers two hundred to lose. Then she takes the mask out and laughs at him, and tells him she will lock her door on it in case he has bought her servants too. All night at the ball he tries to make her open her mouth. When the mask falls he sweeps it up and kisses it, "to the victor". Within minutes his lips are dead, and he shouts that the mask was doctored and the wager is void.
 - **Public story:** he did not see her that day until the ball; the mask was doctored and he owes nothing.
 - **Lie and reason:** he hides the visit, the bribe and the source of his stake. Any of them finishes him at the tables and at home. The lie is weak: the maid let him in and the Senator saw him leave. He tells it out of panic and vanity.
-- **Once it is out:** she had the mask in her teeth the whole time he was there, from when she came down until five to six, and was perfectly well; she handed it to the maid herself. He never touched it. Her words on taking it out: "Twenty-five minutes, and you talking all the while. Keep your two hundred. Win or lose, I shall have all Venice listening at midnight, and my husband knows what I shall say." The moretta was the Senator's idea.
+- **Once it is out:** she had the mask in her teeth the whole time he was there, from when she came down until five to six, and was perfectly well; she carried it out of the room in her own hand. He never touched it. Her words on taking it out: "Twenty-five minutes, and you talking all the while. Keep your two hundred. Win or lose, I shall have all Venice listening at midnight, and my husband knows what I shall say. And I shall lock my door on this, in case you have bought my servants too." The moretta was the Senator's idea.
 
 ### Cavaliere Girolamo Dolfin, 41
 - **Wants:** to remain her cavaliere. She is his whole place in the world.
@@ -73,7 +77,7 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 - **Public story:** he attended her toilette, brought her to the ball, stood by her all night. She seemed tired, no more.
 - **Lie and reason:** he hides what she told him, because understanding it shows what he is, and keeping it back is itself an offence.
 - **What breaks it:** young Zanardi or the Contessa saying who pays for his velvet; the maid's account of Monday.
-- **Once it is out:** the story, the signs, the snapped fan; and that the maid dropped the fan at the Zanardi water gate, saying her fingers were dead, before anyone had gone in.
+- **Once it is out:** the story, the signs, the snapped fan; that the maid dropped the fan at the Zanardi water gate, saying her fingers were dead, before anyone had gone in; and what Lucrezia said in the gondola: that she had sat masked through young Zanardi's visit, that she had locked her room on the mask afterwards with the key in her own pocket, and that the maid had fancied a smell of brandy in there at eight, which was nonsense, since the room had been locked. He also knows the closet: she once tried it for hidden money and could not get in, and joked that her husband kept his paint locked up like the Doge's ring.
 
 ### Contessa Isabella Zanardi, 38
 - **Wants:** to get through the night without anyone learning the house of Zanardi is ruined.
@@ -93,7 +97,7 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 - **Public story:** she took the mask to Grillo's and brought it straight back; her hands were cold at the water gate.
 - **Lie and reason:** the small theft; fear of being blamed for the button; fear of the Senator.
 - **What breaks it:** Grillo's ledger; or being told plainly that she was the last to touch the mask. The gallows outweighs the Senator.
-- **Once it is out:** everything in the timeline below from two o'clock to a quarter to nine. In particular: she carried the mask up at 5:57 with her bare hand and felt nothing; she picked it up by the button at eight with the same hand, and by the water gate it was dead. It is the deadness her master curses in his own knuckles. And ten days ago, through a door: "French gold", "San Barnaba", "then I shall tell", and afterwards a smell of burnt paper.
+- **Once it is out:** everything in the timeline below from two o'clock to a quarter to nine. In particular: she handled the button at the stall and at four o'clock and felt nothing; her mistress locked the room at two minutes to six and unlocked it herself at eight; when Zanetta picked the mask up by the button then, the room smelt of brandy, and by the water gate her fingers were dead. They came back about eleven. It is the deadness her master curses in his own knuckles. And ten days ago, through a door: "French gold", "San Barnaba", "then I shall tell", and afterwards a smell of burnt paper.
 
 ## Sacred timeline
 
@@ -112,14 +116,14 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 | 4:30–5:30 | The toilette: Lucrezia, Girolamo, Monsieur Pascal, Zanetta. Chocolate for all from one pot. About five she tries the new button for a few minutes: "It sits well." | Dressing room | Girolamo, Zanetta |
 | 5:30 | Girolamo and Pascal leave together. Zanetta shakes out the powdered cloth and lays a fresh one. Lucrezia sets the mask in her teeth for a last practice. | Dressing room | Zanetta |
 | 5:40 | Marcantonio calls. Zanetta shows him into the salon and fetches her mistress, who comes down masked and sits silent. He talks, and ends by offering two hundred zecchini to lose. Zanetta, in the hall, hears "two hundred". | Downstairs salon | Marcantonio, Zanetta |
-| 5:55 | Lucrezia takes the mask out and laughs at him. She hands the mask to Zanetta: "On my table." | Downstairs salon | Marcantonio, Zanetta |
-| 5:57 | Marcantonio leaves. Zanetta carries the mask up bare-handed, lays it button upward on the fresh cloth, and comes down to serve. | | Zanetta |
+| 5:55 | Lucrezia takes the mask out and laughs at him: she will lock her door on it. She keeps it in her own hand. | Downstairs salon | Marcantonio, Zanetta |
+| 5:57 | Tonio shows Marcantonio out. Lucrezia goes up with Zanetta, lays the mask button upward on the fresh cloth, locks the dressing-room door and puts the key in her pocket. Both come down. | Dressing room | Zanetta |
 | 6:00 | Alvise comes home from the Broglio. His gondola passes Marcantonio's at the water gate. He goes straight in to supper. | Water gate | Alvise, Marcantonio |
-| 6:00–7:00 | Supper. Alvise eats. Lucrezia, laced into her gown, takes nothing: "Not a morsel, and not the mask either till nine. It is on my table and I am resting my jaw." Zanetta serves. Old Tonio the footman sits at the stair-foot by the door. | Dining room | Alvise, Zanetta |
-| 6:15–6:25 | Alvise rises: "My hands. I must paint them before the canal." Upstairs he unlocks his closet, paints his own knuckles, carries the brush along the passage and paints the button. A drop falls on the fresh cloth. He locks up and comes down. | Closet, dressing room | Alvise; Zanetta sees him go and return |
+| 6:00–7:00 | Supper. Alvise eats. Lucrezia, laced into her gown, takes nothing: "Not a morsel, and not the mask either till nine. It is locked in my room and I am resting my jaw." Zanetta serves from the sideboard; the cook brings the dishes to the door. Old Tonio the footman sits at the stair-foot by the door. | Dining room | Alvise, Zanetta |
+| 6:15–6:25 | Alvise rises: "My hands. I must paint them before the canal." Upstairs he unlocks his closet, paints his own knuckles, carries the brush along the passage, lets himself into her dressing room with his own key and paints the button. A drop falls on the fresh cloth. He locks her door again, locks the closet and comes down. | Closet, dressing room | Alvise; Zanetta sees him go and return |
 | 7:00–8:00 | All three in the salon: Lucrezia at patience, Alvise with a book, Zanetta sewing a ribbon on the Signora's cloak. Nobody goes up. | Downstairs salon | Alvise, Zanetta |
-| 8:00 | Lucrezia and Zanetta go up together. The dressing room smells of brandy. Lucrezia: "Who has been drinking in my room?" Zanetta picks the mask up by its button, bare-handed, and lays it in its case. Lucrezia takes the case and keeps it in her own lap from then on. Zanetta puts on her mittens for the boat. | Dressing room | Zanetta |
-| 8:30 | Girolamo arrives and takes Lucrezia to the ball by gondola, Zanetta with them. Lucrezia tells them about young Zanardi's visit. Alvise follows in his own gondola. | | Girolamo, Zanetta |
+| 8:00 | Lucrezia and Zanetta go up together. Lucrezia unlocks the door. Zanetta: "It smells of brandy in here, Signora." Lucrezia, drenched in orange-flower water and in a hurry: "Nonsense. The room has been locked." Zanetta picks the mask up by its button, bare-handed, and lays it in its case. Lucrezia takes the case and keeps it in her own lap from then on. Zanetta puts on her mittens for the boat. | Dressing room | Zanetta |
+| 8:30 | Girolamo arrives and takes Lucrezia to the ball by gondola, Zanetta with them. Lucrezia tells them about young Zanardi's visit, the locked door, and Zanetta's fancy about brandy. Alvise follows in his own gondola. | | Girolamo, Zanetta |
 | 8:45 | At the Zanardi water gate Zanetta drops the fan on the step: "My fingers are dead." Girolamo picks it up. Zanetta goes to the servants' hall. | Water gate | Girolamo, Zanetta |
 | 9:00 | By the third pillar Isabella reads the terms. Lucrezia looks round the company: "At midnight I shall have a story for you all worth more than five hundred zecchini." She holds the mask up for the room and sets it in her teeth herself. Nobody else touches it. She makes a small face. | Ballroom | all; the face, Girolamo |
 | From 9:15 | Her lips tingle. She takes it for the ache she knows from practising. | | |
@@ -131,50 +135,52 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 | 12:00 AM | The first bell. She lets the mask fall and raises her arms. Marcantonio sweeps the mask up, kisses the inside, bows: "To the victor." She opens her mouth to speak, cannot, and falls. | Ballroom | all |
 | 12:02 | Alvise and Girolamo are at her side. The host sends for Dottor Bassi, a guest. Marcantonio cries that his lips are dead, the mask was doctored and there is no wager. | Ballroom | all |
 | 12:05 | Isabella picks up the mask in her handkerchief. Alvise: "Her things come home with her." She refuses: by the terms it stays with the stakeholder. She tells Bassi to look at the mouth. | Ballroom | Isabella, Alvise |
-| 12:20 | Lucrezia dies without speaking. Bassi finds lips and tongue swollen and without feeling, and names monkshood. Alvise: "Then it was put there by someone who needed her mouth open." | Ballroom | all |
-| 12:30 | Bassi examines Marcantonio's lips and finds them without feeling. | Ballroom | all |
+| 12:20 | Lucrezia dies without speaking. Bassi finds lips and tongue swollen and without feeling, and names monkshood. Alvise says nothing. | Ballroom | all |
+| 12:30 | Bassi examines Marcantonio's lips and finds them without feeling, and has the Contessa show him the mask: a dull brown film round the shank of the button. | Ballroom | all |
+| 1:00 AM | An officer of the night watch arrives. Nobody of the party is allowed to leave Ca' Zanardi. At dawn he goes to Ca' Balbi with old Tonio and fetches what is on the card table. | | all |
 
 ## What everyone believes
 
-She was poisoned; the surgeon is certain. But nothing passed her lips from the afternoon's chocolate, taken from the same pot as three other people. The Zanardi say the mask was doctored and there is no wager. The Senator agrees it was doctored, says his wife won all the same, and asks who needed her to drop it.
+She was poisoned; the surgeon is certain. But nothing passed her lips from the afternoon's chocolate, taken from the same pot as three other people. The Zanardi say the mask was doctored and there is no wager. The Senator agrees it was doctored, says his wife won all the same, and asks who needed her to drop it, and where the mask had been that afternoon.
 
 ## Exhibits
 
 The scene is the ballroom at Ca' Zanardi the morning after. Things fetched from Ca' Balbi lie on a card table.
 
 1. The body at the foot of the third pillar. Lips and tongue swollen and grey.
-2. The moretta, from the Contessa's cabinet. The horn button is bitten deep. Round its shank, where teeth did not reach, a hard brown gum that smells faintly of spirit.
+2. The moretta, from the Contessa's cabinet. The horn button is bitten deep. Round its shank, where teeth did not reach, a dull brown film, tacky to the glove, that smells faintly of spirit.
 3. Her fan, snapped at the guard. It was whole when she arrived.
 4. A glass of malvasia on a tray, untouched.
-5. Dottor Bassi's note: monkshood. It began in the mouth, not the stomach. Signor Marcantonio Zanardi's lips were without feeling when examined at half past twelve.
-6. The wager paper: the terms, both signatures, the mask to go to the stakeholder; and added at 11:30, "Sen. Balbi adds 500 to the lady's purse if she holds to the bell."
+5. Dottor Bassi's note: monkshood. It began in the mouth, not the stomach; taken a little at a time from something held in the mouth, it would work over hours. Signor Marcantonio Zanardi's lips were without feeling at half past twelve. The mask, shown to him then by the Contessa, had a tacky brown film round the shank of its button.
+6. The wager paper: the terms, both signatures, the mask to go to the stakeholder; and added at 11:30, in the Senator's words, "Five hundred more from my own purse to my wife, if she holds to the bell."
 7. The stakes purse, counted this morning: seven hundred zecchini, where the paper says a thousand.
-8. Found on the body: a folded list in her hand of what she owed and to whom, nine hundred zecchini in all, "due Ash Wednesday".
+8. Found in her pocket: a door key; and a folded list in her hand of what she owed and to whom, nine hundred zecchini in all, "due Ash Wednesday".
 9. In the Count's cabinet off the ballroom: an apothecary's jar from the Golden Head, "Tincture of monkshood in spirit. For the joints," and a small brush.
-10. From Ca' Balbi: the lace cloth off her dressing table. Clean, no hair powder on it; one small tacky brown spot that smells of brandy. With it, an old mask button bitten clean through.
+10. Fetched from Ca' Balbi at dawn: the lace cloth off her dressing table. Clean, no hair powder on it; one small tacky brown spot that smells of brandy. With it, an old mask button bitten clean through.
 11. Grillo's ledger for the week: no work for the house of Balbi.
+12. On the Senator's person, in plain sight: his watch chain, with a ring of house keys.
 
-The Senator's own jar is not an exhibit. The player learns of it from Zanetta, from Isabella, or from the Senator himself, who brings up the Count's jar to point away.
+The Senator's own jar is not an exhibit. The player learns of it from Zanetta, from Isabella, or from the Senator himself when asked what he dresses his hands with. His watch chain, with its ring of keys, is in plain sight on him.
 
 ## Solution chain
 
 1. Nothing passed her lips, yet the poison began in her mouth. One thing was in her mouth for three hours.
 2. Marcantonio's dead lips, in the surgeon's note, confirm it was the button.
 3. The maid's fingers were dead at the Zanardi water gate, before the mask had been in that house at all. The Cavaliere heard her say so when nobody knew of any poison. So it was done at Ca' Balbi, by eight o'clock. The Zanardi jar is a false trail.
-4. From half past five until five to six she had the button in her teeth in front of young Zanardi, and was well for three hours after; the maid carried it upstairs in her bare hand and felt nothing. So it was done after 5:57. The spot on a cloth that was fresh at half past five says the same, and says where.
-5. From 5:57 to eight the mask lay upstairs. Lucrezia, the maid and the Senator were downstairs together the whole time, except for ten minutes at a quarter past six when the Senator went up to paint his hands with the same liniment.
-6. He says he went only to his closet. Her dressing room smelt of his liniment, and a drop of it is on her cloth.
+4. From half past five until five to six she had the button in her teeth in front of young Zanardi, and was well for three hours after. So it was done after 5:57, at home, not at any mask-maker's. The spot on a cloth that was fresh at half past five says the same, and says where.
+5. From 5:57 to eight the mask lay in her dressing room, and she had locked the door and kept the key: young Zanardi heard her say she would, the Cavaliere heard her say she had, the maid saw it, and the key is in her pocket. There is one other key, on the Senator's watch chain.
+6. In those two hours he went upstairs once, for ten minutes at a quarter past six, to paint his hands with the same liniment. He says he went only to his closet and that the spot is chocolate. The cloth was laid fresh an hour after the chocolate, and the room smelt of his liniment at eight.
 7. The wager was part of the weapon: he made it the moretta; at half past eleven he paid her to keep it in; at five past twelve he tried to take it home.
 8. Why: the maid's overheard words and the Cavaliere's account. She was going to tell at midnight.
 
 ## Elimination
 
 - **Isabella:** her only visit to Ca' Balbi was at three, when the mask was out of the house, at a stall nobody knew of. At nine she never touched it. The maid's fingers clear her house.
-- **Marcantonio:** in Ca' Balbi for seventeen minutes, downstairs; for all the time the mask was in the room it was in her teeth, and she handed it to the maid herself. The button was clean when he left. And he kissed it.
+- **Marcantonio:** in Ca' Balbi for seventeen minutes, downstairs; for all the time the mask was in the room it was in her teeth or her hand. The button was clean when he left, and then it was locked up. He did not buy the maid: she had no key either. And he kissed it.
 - **Girolamo:** left at half past five, before the last practice proved the button clean; did not return until the case was in her own lap. He had money on her and lost his place in the world when she died.
-- **Zanetta:** the same hand carried the mask up clean at 5:57 and came away deadened at eight, and she complained of it aloud before anyone knew what it meant. From six to eight she was serving at table or sitting with her mistress. She has no key to the liniment and no reason; her mistress's death costs her everything.
+- **Zanetta:** she has no key to her mistress's rooms and none to the liniment. She was never alone with the mask after it came out of her mistress's mouth: her mistress carried it up, locked it in, unlocked it and watched it packed. She pointed out the smell of brandy to the woman she is supposed to have been poisoning, and complained of her dead fingers aloud before anyone knew what they meant. Her mistress's death costs her everything.
 - **Lucrezia herself:** never alone from half past five to eight; no key; and nobody numbs her own mouth to grip a button better.
-- **Alvise:** the only person upstairs between 5:57 and eight, for ten minutes, by his own account to use that liniment. He shaped the wager, paid her to hold, tried to take the mask, lied about her room, and had the reason.
+- **Alvise:** the only other key to a locked room; the only person upstairs between 5:57 and eight, for ten minutes, by his own account to use that liniment. He shaped the wager, paid her to hold, tried to take the mask, lied about her room, and had the reason.
 
 ## Rulings and liberties
 
@@ -182,6 +188,8 @@ The Senator's own jar is not an exhibit. The player learns of it from Zanetta, f
 - A void wager saves Isabella: five hundred goes back to the Senator from the seven hundred she holds, and her nephew waits. A won wager leaves her three hundred short.
 - The fan Zanetta dropped was handled in mittens; the fan signs do not touch the mouth.
 - Lucrezia's first practice at five was brief; the proof that the button was clean is the twenty-five minutes from 5:30.
+- The purse was counted at dawn by the officer in the Count's presence. Isabella has not been told the figure; being told it is what breaks her.
+- Zanetta's fingers recovered by about eleven; Marcantonio's lips after an hour or so.
 - Period liberties: a written wager paper is plausible, a club betting book is not, so it is a paper. A monkshood liniment for gout is a few years early for 1756. The Broglio on Shrove Tuesday afternoon is a convenience.
 
 ## Open points

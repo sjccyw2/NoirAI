@@ -47,12 +47,13 @@ Half of Venice laid side bets. It was the talk of the last week of Carnival. Luc
 | 12:00 AM | The first bell. She lets the mask fall and raises both arms. Marcantonio sweeps up the mask, kisses the inside of it, bows and says, "To the victor." She opens her mouth to speak. No sound comes. She falls. |
 | 12:02 | The Senator and the Cavaliere are at her side. The host sends for Dottor Bassi. Marcantonio cries out that his lips have gone dead, that the mask was doctored, and that there is no wager. |
 | 12:05 | The Contessa takes up the mask in her handkerchief and locks it away with the wager paper. |
-| 12:20 | Lucrezia dies without having spoken. Dottor Bassi finds her lips and tongue swollen and without feeling, and says it is monkshood. The Senator says: "Then it was put there by someone who needed her mouth open." |
-| 12:30 | Dottor Bassi examines young Zanardi's lips and finds them without feeling. |
+| 12:20 | Lucrezia dies without having spoken. Dottor Bassi finds her lips and tongue swollen and without feeling, and says it is monkshood. |
+| 12:30 | Dottor Bassi examines young Zanardi's lips and finds them without feeling. The Contessa shows him the mask. |
+| 1:00 | An officer of the night watch arrives. Nobody of the party is allowed to leave Ca' Zanardi; all six households' people spend the night there. At dawn the officer goes to Ca' Balbi with old Tonio and brings back some things. |
 
 ## What is being said this morning
 
 - She was poisoned. But from half past four in the afternoon, when she took chocolate at her toilette from the same pot as the others in the room, nothing passed her lips. She ate no supper. A lady in a moretta cannot eat or drink, and three hundred people with money on it never saw the mask leave her mouth.
 - The Zanardi say the mask was doctored and the wager is void.
-- The Senator agrees the mask was doctored. He says his wife won all the same, and asks who gained by making her drop it.
+- The Senator agrees the mask was doctored. He says his wife won all the same, and asks who gained by making her drop it, and where the mask had been that afternoon.
 - A detective has been called in, with a partner. They will question each of the five.
