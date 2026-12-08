@@ -1,0 +1,189 @@
+# Case 15 (provisional): The Hour Twice
+
+The airship *Aurora*, Frankfurt to Recife and Rio de Janeiro, third night out, 1936. Suggested difficulty: Medium.
+Shape: an impossible crime. At the minute on the dead man's watch, every suspect was in one room, with the Captain.
+
+**This file holds the solution.** The briefs in `briefs/` hold only what is public. Version 2, rebuilt from each person's wants, fears and limits before any testing.
+
+## Truth
+
+Dorothy Hale, a newspaper correspondent who is really the daughter of a partner Viktor Brandt ruined, stabbed Brandt in his cabin at 1:40 in the morning.
+
+## Trick
+
+That night the ship's clocks went back from 2:00 to 1:00, so the hour from one to two happened twice. She killed him in the first, and his watch broke in the fall at 1:40. She sat in the bar through the second, and at 1:40 by the bar clock asked the time aloud and bought the room a drink. The watch tells the truth. The hour happened twice.
+
+## The false trails
+
+- **The wife.** Greta Brandt was the last to see him alive, quarrelled with him, was being cut out of his will, and hides it. Once the player sees that the death was in the first hour, she is the obvious answer, until the piano clears her.
+- **The stopped watch.** A smashed watch is the oldest trick there is: the player will suspect the hands were moved. They were not. An independent clock next door read the same minute.
+- **The neighbour, the airman and the barman** each have a better visible motive than a reporter who never met the man before this voyage.
+
+## Ground rules
+
+- **The clocks.** Flying west, the ship's clocks are put back one hour every night at 2:00 AM, which becomes 1:00. The purser's notice is on every dinner table. Stewards change the public clocks; passengers change their own watches when they think of it. Before tonight's change the ship is one hour behind Greenwich; after it, two.
+- **Greenwich.** The navigators and the radio room keep Greenwich time and never change it. Radiograms are stamped in Greenwich time.
+- **The bar and smoking room** are on the lower deck behind an air-lock door that only the bar steward may work. There is one way in and out, past his counter. He keeps a register of everyone who passes the door and every drink, in the order it happens, with the time on the bar clock; each night when he turns the clock he rules a line across the page.
+- **No flame.** Matches and lighters are taken from passengers at Frankfurt, and the bags are searched for them. The ship is lifted by hydrogen.
+- **The night steward** has a pantry at the head of the stairs on the upper deck. He walks the deck every half hour, answers bells, and keeps a sheet of both in the order they happen. He too rules a line when he changes the corridor clocks. A radiogram that is not answered he wedges in the door jamb at the latch, where it falls if the door is opened.
+- **The upper deck.** Cabins along a corridor, windowless, one door each; the walls are fabric over foam and sound carries. Brandt has No. 11, Dr. Roth No. 12 next to it, Mrs. Brandt No. 14 opposite, Miss Hale No. 9, Sir Hugh No. 6. The lounge, with its piano, is at the end; the writing room opens off it through an arch and also has its own door to the corridor.
+- **Crossing the Line.** The Captain has asked the passengers to the bar for a toast at half past one, new time.
+
+"Old time" below is before the change; "new time" is after it.
+
+## The people: what each wants, fears, and cannot help
+
+### Viktor Brandt, 58 (victim)
+- A Zurich financier on his way to Rio to sell the licence for a light alloy that Dr. Roth invented and Brandt owns on paper.
+- **Wants:** the sale; and the pleasure of other people's helplessness.
+- **Cannot help:** contempt. The law has always been on his side, so he keeps no guard against anyone. He keeps the letter a bereaved father sent him in 1930 as a curiosity.
+- **This voyage:** on the first night he recognised Miss Hale ("You have your father's eyes") and wired Pinkerton's in New York to confirm it. He means to enjoy telling her editor. Tonight at dinner he told her, across the table, that he was expecting a telegram about her. He lets her in at 1:36 because he wants to tell her he knows.
+
+### Miss Dorothy Hale, 29 (killer)
+- Born Dorothy Halloran. In 1929 Brandt stripped her father, Frank Halloran of Pittsburgh, of their joint company by a clause in the partnership deed; Halloran shot himself in a hotel room; her mother died two years later. She took her mother's name, became a reporter, and spent six years finding that nothing Brandt did can be printed without papers she does not have.
+- **Wants:** Brandt dead, and not to hang for it.
+- **Fears:** being put off at Recife as Halloran's daughter before she has done it.
+- **Temperament:** clever, controlled, patient; a reporter's eye for how a place runs.
+- **How she got the idea:** on the second night she sat at the bar at two o'clock, watched the steward turn the clock and rule his line, and asked, "So we get that hour twice?" "Every night, Miss, going west."
+- **Why tonight:** Brandt's remark at dinner means her name will be out within a day whatever she does. So motive cannot be hidden, and only an alibi will serve. Tonight the Captain's toast puts everyone who matters in one room for the whole of the second hour.
+- **Her plan:** kill him between one and two, old time; see that his watch stops at that minute; be in the bar, loudly, at the same minute of the second hour. Whoever investigates at Rio will put the watch beside the register.
+- **What she did:** at 1:15 she slipped into the dark writing room by its corridor door, took a paper knife from the rack, and waited behind the door. The piano covered her. She watched the steward make his half-past round and then, at 1:35, go into No. 12. At 1:36 she knocked at No. 11: "Five minutes, Mr. Brandt, or I print it." He let her in, and turned to the desk for the carbon of his wire to show her. She struck him under the left shoulder blade. He fell against the desk and the floor; his watch broke on the desk edge. It was 1:40. At 1:42 the steward knocked. She stood still. He went away. At 1:45 she went to her own cabin and waited for the clocks to change. At 1:08, new time, she walked into the bar.
+- **What she could not foresee:** that the steward was in the next cabin when Brandt fell, with a man looking at an unchanged clock; that a radiogram would be wedged in the door at 1:05, proving nobody opened it afterwards; that the wife would be at a piano all through.
+- **Public story:** she hardly knew him; he had refused her an interview. She was in her cabin writing up her notes by hand until she heard the steward call the hour; then she came down for the toast and stayed to the end.
+- **Discipline:** she does not know what the detective knows about the watch and never names a minute unprompted. Asked where she was at twenty to two, she says: in the bar; ask anyone.
+- **Secret (not the crime):** she is Halloran's daughter and booked this passage to face Brandt.
+- **What breaks it:** the opened radiogram; or "your father's eyes" from Mrs. Brandt or Dr. Roth.
+- **Once it is out:** she admits who she is, says she meant to print the story at Rio, and that she was in the bar at twenty to two with the Captain. She never admits the killing in questioning.
+
+### Greta Brandt, 34
+- American, from Chicago; his second wife, five years married.
+- **Wants:** to leave him, with something to live on.
+- **Fears:** being cut off penniless in a foreign country; and now, being taken for his killer.
+- **Temperament:** proud, impulsive; when she is upset she plays.
+- **So:** at 12:58 she went to his cabin and told him she would leave him at Rio. He said, "Then you leave as you came. I am writing to Keller this minute," and showed her the page. She left at 1:05, went to the lounge and played the piano without stopping until the steward came through at about two, old time, to say the clocks had gone back and the bar had its hour again. She fetched a wrap from her cabin and went down. Miss Hale was just ahead of her on the stairs, coming from the cabins.
+- **Public story:** she could not sleep and played the piano from about one until the steward called the hour. She last spoke to her husband at dinner.
+- **Lie and reason:** she hides the visit and the will. They make her the last person to see him alive, with a reason.
+- **What breaks it:** the unfinished letter on his desk; Dr. Roth hearing a woman's raised voice next door at one.
+- **Once it is out:** he was alive and writing at 1:05, old time. On the first night he dropped his fork at the sight of Miss Hale and said, "You have your father's eyes." Tonight he told her he expected a telegram about her. While Greta played, the writing room behind the arch was dark, Miss Hale's typewriter under its cover; about a quarter past one the corridor door of that room clicked and nobody put on a light. Viktor kept a letter from 1930 signed Calloway: "You killed my boy."
+
+### Dr. Emil Roth, 51
+- A metallurgist of Zurich. The alloy is his life's work; by his contract it belongs to Brandt.
+- **Wants:** his drawings back before they are sold.
+- **Fears:** being left with nothing, and being called a thief.
+- **Temperament:** precise, nervous, a martyr to headaches. He says exactly what he saw and when.
+- **So:** at 11:30, while Brandt held forth in the lounge, he opened the sample case in No. 11 with the key he kept when he built it, and took the folder of drawings. It is under his mattress. At one he heard a woman's raised voice next door and Brandt's laugh. Then the piano began and did not stop, and his head with it. At 1:33 he rang. The steward was in his cabin from 1:35. At about 1:36 someone knocked next door, a low voice, and Brandt let them in. At 1:40 a heavy fall and a crack; Roth looked at his travelling clock: twenty to two. The steward knocked next door, got no answer, and left. Three-quarters of an hour later Roth went down for the toast and found the bar clock an hour behind his own; he put his clock back when he went to bed.
+- **Public story:** all of that except the folder. He has a witness and says so at once. He never touched the case.
+- **Lie and reason:** the theft; it gives him the strongest motive aboard.
+- **What breaks it:** the inventory in the sample case; Mrs. Brandt seeing him leave the lounge at half past eleven and come back white.
+- **Once it is out:** what Brandt said to him over brandy on the first night: "That girl is Frank Halloran's daughter or I'm a Dutchman. I have wired New York. And you, Doctor, will get what your contract gives you." He kept it back because he could not repeat one half without the other. He also knows the valve business: Brandt's firm made the gas valves for the airship in which Sir Hugh Calloway's son died.
+
+### Sir Hugh Calloway, 62
+- A retired naval airship officer. His son Peter died in the loss of an airship in 1930; Brandt's firm supplied its gas valves, and the inquiry blamed the weather.
+- **Wants:** Brandt dead.
+- **Fears:** his bag being opened.
+- **Temperament:** taciturn, exact, a man who answers the question asked and no more.
+- **So:** he booked this passage on seeing Brandt's name, with his service revolver wrapped in his pyjamas; the searchers were looking for matches. On the first night aboard he understood what he had known all his life: nobody fires a revolver inside a ship full of hydrogen. He decided to do it on the field at Rio. He sits in the smoking room every night because he cannot sleep.
+- **Public story:** he knew of the man. He was in the smoking room from half past twelve until the party broke up; the steward's book will show it.
+- **Lie and reason:** he hides that he knew Brandt and why he is aboard.
+- **What breaks it:** the 1930 letter, from Mrs. Brandt; the valves, from Dr. Roth; the bar steward recalling that he asked which cabin was Mr. Brandt's.
+- **Once it is out:** "Which twenty to two? There were two last night." Ship's time is a courtesy to passengers; the navigators keep Greenwich. A message stamped 02:55 Greenwich came in at five to two by the old clock. And Miss Hale, who asked the steward the time at twenty to two, had a watch on her wrist that said twenty to three: she had not put it back.
+
+### Kurt Lindner, 33
+- The bar steward.
+- **Wants:** to keep his post.
+- **Fears:** the register being read by someone who understands the ticks in its margin.
+- **So:** he sells some of the ship's stock for his own pocket and is carrying champagne to sell at Rio. On the second night Brandt saw him pocket the Argentines' money and told him he would speak to the company at Rio. Miss Hale was at the bar and saw it.
+- **Public story:** he never left the bar; he cannot, he works the door. Sir Hugh was in the smoking room from half past twelve and the four Argentine gentlemen at their cards from before midnight. At twenty to two everybody was there, the Captain too; Miss Hale asked him the time herself.
+- **Lie and reason:** he keeps to the simple version and keeps the book shut when he can.
+- **What breaks it:** the ticks; Sir Hugh having bought a bottle from him for cash; Miss Hale having seen Brandt catch him.
+- **Once it is out:** he reads the book line by line. The line is where he turned the clock. Before it: Sir Hugh and the Argentines, nobody else, and nobody through the door. After it: Miss Hale at 1:08, two brandies one after the other; Mrs. Brandt at 1:10; Dr. Roth at 1:25; the Captain at 1:27. And the night before, Miss Hale watched him turn the clock and asked, "So we get that hour twice?"
+
+## Sacred timeline
+
+| Ship's clock | Greenwich | What happened | Where | Seen by |
+|--------------|-----------|---------------|-------|---------|
+| First night, dinner | | Miss Hale has arranged to sit at Brandt's table. He drops his fork: "You have your father's eyes." Later, over brandy, he tells Roth who she is and that he has wired New York. | Dining room | Greta, Roth, Dorothy |
+| Second night, 2:00 | | Dorothy watches Kurt turn the bar clock: "So we get that hour twice?" Earlier that night Brandt catches Kurt pocketing cash. | Bar | Kurt, Dorothy |
+| Third night, dinner | | Brandt, across the table: "Miss Hale, I am expecting a telegram about you. We must have a talk when it comes." | Dining room | Greta, Roth, Dorothy; Sir Hugh at the next table |
+| 11:00–12:15 | | Brandt holds forth in the lounge. | Lounge | Greta, others |
+| 11:30 PM | 00:30 | Roth opens the sample case in No. 11 and takes the folder. Greta sees him leave the lounge and come back white. | No. 11 | Roth |
+| 12:30 old | 01:30 | Sir Hugh goes into the smoking room. The Argentine card party has been there since 11:50. | Smoking room | Sir Hugh, Kurt |
+| 12:55 old | 01:55 | The night steward brings Brandt mineral water. He is writing. | No. 11 | *night steward* |
+| 12:58–1:05 old | 01:58–02:05 | Greta tells Brandt she is leaving him. "Then you leave as you came. I am writing to Keller this minute." Roth hears a woman's raised voice. | No. 11 | Greta; Roth through the wall |
+| 1:05 old | 02:05 | Greta begins to play. She does not stop until the clocks are changed. | Lounge | Greta; heard along the corridor |
+| 1:15 old | 02:15 | Dorothy enters the dark writing room by its corridor door and takes a paper knife. Greta hears the door click. | Writing room | Dorothy |
+| 1:30 old | 02:30 | The steward's round: Mrs. Brandt at the piano; the writing room dark; a light under No. 11, and a cough. | Corridor | *night steward* |
+| 1:33 old | 02:33 | Roth rings. The steward is in No. 12 from 1:35 to 1:42. | No. 12 | Roth, *night steward* |
+| 1:36 old | 02:36 | Dorothy knocks at No. 11. "Five minutes, Mr. Brandt, or I print it." He lets her in. | No. 11 | Dorothy; Roth and the steward hear a knock and voices |
+| 1:40 old | 02:40 | She stabs him. He falls; the watch breaks. Next door Roth looks at his clock. The piano is playing. | No. 11 | Dorothy; Roth, *night steward* |
+| 1:42 old | 02:42 | The steward knocks at No. 11. No answer. He goes back to his pantry. | Corridor | *night steward* |
+| 1:45 old | 02:45 | Dorothy goes to No. 9 and waits. | Corridor | Dorothy |
+| 1:50 old | 02:50 | Sir Hugh's third whisky. | Smoking room | Kurt |
+| 1:55 old | 02:55 | A radiogram for Brandt is received and stamped. | Radio room | radio stamp |
+| 2:00 old = 1:00 new | 03:00 | The clocks go back. Kurt turns the bar clock and rules his line. The night steward changes the corridor clocks, rules his line, and calls through the lounge that the bar has its hour again. Greta stops playing. | Bar, upper deck | Kurt, Sir Hugh; Greta |
+| 1:05 new | 03:05 | The steward knocks at No. 11 with the radiogram. No answer. He wedges it in the door. | Corridor | *night steward* |
+| 1:08 new | 03:08 | Dorothy comes into the bar and takes two brandies, one after the other. | Bar | Dorothy, Kurt, Sir Hugh |
+| 1:10 new | 03:10 | Greta comes in; Miss Hale was just ahead of her on the stairs. | Bar | Greta, Kurt |
+| 1:25 new | 03:25 | Roth comes in. | Bar | Roth, Kurt |
+| 1:27 new | 03:27 | The Captain comes in. Toast at 1:30. | Bar | all |
+| 1:40 new | 03:40 | Dorothy: "Kurt, what time do you make it? Twenty to two? Then another round for everybody, on me." Her own wristwatch says twenty to three. | Bar | all; the watch, Sir Hugh |
+| 1:50 new | 03:50 | The Captain leaves. | Bar | all |
+| 2:15 new | 04:15 | The party breaks up. | Bar | all |
+| 2:20 new | 04:20 | The night steward, seeing the light still on and the radiogram still in the door, goes in and finds Brandt dead. | No. 11 | *night steward* |
+| 2:30 new | 04:30 | The ship's doctor: dead not less than half an hour, not more than about two hours. | No. 11 | *doctor* |
+| Morning | | The Captain tells the passengers only that Mr. Brandt was found dead in his cabin, stabbed with a paper knife from the writing room. He asks the detective, a passenger, to look into it before Recife. The chief steward hands over the books with his own summary. | | |
+
+## What the detective is told, and what the suspects are told
+
+The chief steward's summary, given to the detective only: Mr. Brandt's watch was broken in his fall and stopped at 1:40. By the bar register, the Captain's own word and four Argentine gentlemen, at 1:40 Sir Hugh Calloway, Mrs. Brandt, Dr. Roth, Miss Hale and the bar steward were all in the bar. Nobody who had anything to do with Mr. Brandt could have been in his cabin.
+
+The suspects have not been told about the watch. That matters: Dr. Roth, who knows perfectly well that he heard the fall before the clocks changed, has no reason to say so, because nobody has told him anyone thinks otherwise. He simply tells his evening in order.
+
+## Exhibits
+
+The scene is Brandt's cabin. The books and other things have been laid on the bunk by the chief steward.
+
+1. The body beside the desk, a paper knife with the ship's crest under the left shoulder blade.
+2. His wristwatch, the glass broken against the desk edge, stopped at 1:40.
+3. The cabin door: a radiogram still wedged in the jamb at the latch when the steward opened it. Stamp: received 02:55 Greenwich. Unopened. (Opened: "YOUR INQUIRY STOP FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE CHILD DOROTHY BORN 1907 STOP PRESENT NAME AND WHEREABOUTS NOT KNOWN STOP PINKERTON NEW YORK")
+4. On the desk, an unfinished letter: "Dear Keller, My wife has this night told me that she means to leave me. You will therefore strike"
+5. Under the bunk, the sample case, lock unforced. Six ingots, and an inventory in Brandt's hand: "6 ingots. Folder of drawings." There is no folder.
+6. From his pocket, the passenger list, with a pencil mark beside one name: Miss D. Hale, New York.
+7. The purser's notice from a dinner table: "Tonight at 2:00 AM ship's clocks will be put back one hour. The bar will remain open for the Captain's toast on crossing the Line at 1:30."
+8. The bar register for the night, in the order written: 11:50 Señor Ortega's party of four in, cards. 12:30 Sir H. Calloway in. 12:32 whisky. 1:15 whisky. 1:50 whisky. A ruled line. 1:08 Miss Hale in; brandy; 1:09 brandy. 1:10 Mrs. Brandt in. 1:25 Dr. Roth in. 1:27 Captain in. 1:30 toast. 1:40 round for the room, Miss Hale. 1:50 Captain out. 2:15 all out. Small ticks in the margin beside some drinks.
+9. The night steward's sheet, in the order written: 12:55 No. 11 mineral water. 1:00 round. 1:30 round: Mrs. B. at piano, writing room dark, No. 11 light and cough. 1:33 bell No. 12. 1:35 to 1:42 No. 12, headache powder; 1:40 heavy noise from No. 11; knocked, no answer. A ruled line. 1:05 radiogram No. 11, no answer, left in door. 1:30 round, No. 11 light. 2:00 round, No. 11 light. 2:20 No. 11 light still on, radiogram still in door; entered; found.
+10. The ship's doctor's note, 2:30: dead not less than half an hour and not more than about two hours. One wound. Little blood; the knife was left in.
+11. The writing room: a rack for six paper knives holding five. Miss Hale's typewriter on the desk under its cover.
+12. The chief steward's summary, as above.
+
+## Solution chain
+
+1. The summary says nobody could have done it: the watch says 1:40, and at 1:40 all five were in the bar.
+2. The register and the steward's sheet each run backwards once, at a ruled line. The notice says why. The hour from one to two happened twice.
+3. Which 1:40? The steward wrote the noise from No. 11 above his line. Dr. Roth heard the fall, and went down to the toast three-quarters of an hour later. His clock, not yet put back, read the same minute as the broken watch, so nobody moved its hands. And the radiogram was wedged in the door at 1:05, new time, and was still there at 2:20: nobody opened that door in the second hour. He died at the first 1:40.
+4. At the first 1:40 Sir Hugh and the bar steward were behind the air-lock with four card players. Dr. Roth had the night steward in his cabin. Mrs. Brandt was at the piano; the steward saw her there at half past one, and he and Roth heard her playing when Brandt fell.
+5. Someone knocked at No. 11 at 1:36 and was let in. It was none of those four. Miss Hale says she was alone in her cabin.
+6. She learned the night before that the hour comes twice. At the second 1:40 she asked the time aloud with a watch on her wrist, and bought the room a drink to fix it.
+7. Why: the pencil mark, "your father's eyes", the telegram he was expecting, and the telegram itself.
+
+## Elimination
+
+At the first 1:40:
+- **Sir Hugh:** in the smoking room since 12:30, behind a door only the steward can work; the register, the steward and the Argentines.
+- **Kurt:** at his counter; he cannot leave it without shutting six people in. Sir Hugh and the Argentines.
+- **Greta:** at the piano from 1:05 until the clocks changed; seen by the night steward at 1:30, heard by him and by Roth at the moment of the fall.
+- **Roth:** in No. 12 with the night steward from 1:35 to 1:42; the sheet and his own word.
+- **Dorothy:** alone, by her own account; and somebody was let into No. 11 at 1:36.
+- **A later hand:** nobody opened the door after 1:05, new time; before it, the fall, the two unanswered knocks, and the agreement of two clocks fix the minute.
+
+## Rulings and liberties
+
+- The Captain was in the bar only from 1:27 to 1:50, new time. He is a navigator and would see the trick at once if he were asked to think about it; he has left the matter to the chief steward and the detective.
+- The night steward is asleep and is not questioned; his sheet speaks for him. He did not go in at 1:42 because Brandt had sworn at him the night before for knocking twice.
+- Period liberties: the ship, her layout, the air-locked smoking room, the piano, the nightly clock change and the Line-crossing toast follow the real Rio service of 1936. The ship is fictional and her flag is not mentioned. Sir Hugh's son's airship is not named.
+
+## Open points
+
+- The statements board sorts by clock time, so it will show the first and second hours interleaved and ring Dr. Roth against the register. I would leave that as it is and count it as part of the puzzle; it needs your agreement.
+- The radiogram is both the clock and the motive. If that is too much weight on one exhibit, the text inside can be made vaguer.
+- Title: *The Hour Twice* replaces *Lighter Than Air*.
