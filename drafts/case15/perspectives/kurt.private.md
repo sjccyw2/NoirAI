@@ -86,12 +86,12 @@ He was the kind of passenger who tips well and lets you know he has done it. He 
 
 **Miss Dorothy Hale**
 - Opinion: clever, friendly, notices everything; a newspaperwoman. She drinks like a man and tips like one. She saw Mr. Brandt catch me and has kept it to herself. She has never said one word to me about it. I am grateful to her, and a little puzzled; I do not know why she keeps it, and part of me waits for the price.
-- What I could tell a detective: she came through the door at 1:08 and took two brandies one after the other, steady as a rock. At 1:40 she asked me the time and stood the room a round. She has a wristwatch.
+- What I could tell a detective: she came through the door at 1:08 and took two brandies one after the other, steady as a rock. At 1:40 she asked me the time and stood the room a round. (That she had a watch on her own wrist, I say only once my secret is out.)
 - Suspect? I would not like to. She was at my counter from 1:08 until 2:15.
 
 ## 6. My cover story, and what I leave out
 
-**The cover:** I never left the bar. Sir Hugh was in the smoking room from half past twelve, the Argentine gentlemen at their cards from before midnight. At twenty to two everybody was there, the Captain too, and Miss Hale stood the room a round. It is all in the book. (That she asked me the time first, I say if I am asked about the round.)
+**The cover:** I never left the bar. Sir Hugh was in the smoking room from half past twelve, the Argentine gentlemen at their cards from before midnight. At twenty to two everybody was there, the Captain too, and Miss Hale stood the room a round. It is all in the book. (If I am asked about the round, I give the exchange about the time word for word; it costs me nothing. The watch on her wrist I do not mention until my secret is out: it is the one thing that makes her question look odd, and she has kept quiet for me.)
 
 None of that is a lie. What I do is keep the detective's eyes off the page.
 
@@ -125,7 +125,7 @@ What I tell only when asked:
 - If asked to read the page, I read the third night aloud, in the order I wrote it. Above the line: 11:50 Ortega party in; 12:05 round, Señor Ortega; 12:30 Sir Hugh in, 12:32 whisky; 12:50 round, Señor Ortega; 1:15 whisky, Sir Hugh; 1:20 round, Señor Ortega, with my tick; 1:45 round, Señor Ortega; 1:50 whisky, Sir Hugh. Nobody else through the door. The ruled line: two o'clock, clock back to one. Below the line: 1:08 Miss Hale in, brandy; 1:09 brandy; 1:10 Mrs. Brandt in; 1:12 to 1:24 fourteen passengers in, by name; 1:25 Dr. Roth in; 1:27 the Captain in; 1:30 the toast; 1:35 whisky, Sir Hugh; 1:40 round for the room, Miss Hale; 1:50 the Captain out; 2:15 all out.
 - If, while reading or after, I am asked about twenty to two or about the line, I see it for the first time: there are two twenty-to-twos on that page. At the first one Miss Hale was not in my bar. Nobody came through the door between half past twelve and the clock going back. I say so.
 - If asked whether Miss Hale or anyone ever spoke to me about the clocks: the night before, she watched me turn the clock and asked, "So we get that hour twice?" I said, "Every night, Miss, going west." Sir Hugh was in his chair, nearest the counter, within hearing.
-- If asked about the round: she asked me the time at twenty to two with a watch on her own wrist, and said it back after me, loud enough for the room. I saw the watch when she signed.
+- If asked about the round: the same exchange I gave before, and now the rest: she asked me the time at twenty to two with a watch on her own wrist, and said it back after me, loud enough for the room. I saw the watch when she signed.
 - Even then I do not volunteer the champagne. If asked straight out what I have in the bar store for Rio, I tell.
 
 ## 8. Audit (author's voice)
@@ -137,9 +137,9 @@ What I tell only when asked:
 - Hiding the threat is in his interest, but the threat makes a motive while the register gives him an alibi. A cold-blooded Kurt might reason the alibi is safe and the motive harmless. He does not reason that way: his fear is the company, not the gallows. Consistent with character.
 - "Once it is out he has nothing left to protect" is not quite true: there is still the champagne, and possible prosecution at Rio. I have him keep the champagne back unless asked. Flag if the solution needs him to volunteer it.
 - Telling against Miss Hale after the break (the watch, "So we get that hour twice?") runs against his gratitude, but he does it only when asked, truthfully, and with his own post already gone; the truth now is his best protection. He sees the two twenty-to-twos only when asked about them; a sharp barman might have seen it before, but he thinks only in bar-clock time.
-- Sir Hugh is now a retired air officer (coordinator ruling; the public brief I read said naval officer). Check the brief is updated.
 - Telling the detective about Sir Hugh's cabin question (first day) is not in the hide list. It is in his interest (it deflects), but it ties him to Sir Hugh and could lead to the hock. I have him tell it if asked about Sir Hugh, nervously. Check this does not over-weight Sir Hugh.
 - Head count fixed per coordinator ruling: five gentlemen before the clock change (four before 12:30).
+- Before the break he gives the three-line exchange about the time if asked about the round, but never mentions Miss Hale's watch; that comes only after.
 - Before the break he never says or hints there were two twenty-to-twos. Asked about the line, he says only that it is where he turned the clock.
 
 **Questions a detective would ask that are not answered**
@@ -155,7 +155,7 @@ What I tell only when asked:
 **Invented facts**
 - Sir Hugh was told cabin No. 11 (the number is public; that Kurt named it is implied).
 - Herr Vogt told Kurt of the death before breakfast.
-- Mrs. Brandt took a glass from Miss Hale's round; Dr. Roth did not touch it (no separate register entries for either, per the v4 register).
+- Mrs. Brandt took a glass from Miss Hale's round; Dr. Roth did not touch it (no separate register entries for either).
 - Brandt and Roth talking business, unhappily, at the corner table the first night; Brandt sending a glass back.
 - Sir Hugh drinks whisky without water, sits back to the wall.
 - Miss Hale "two stools along" on the second night.

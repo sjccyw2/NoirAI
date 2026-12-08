@@ -42,7 +42,7 @@ The last time I spoke to my husband was at dinner. That is all I know. I didn't 
 "Nobody. The doors were all shut."
 
 **Did you see Dr. Roth after the lounge broke up?**
-"Not until the bar."
+"Not from midnight, when he left the lounge, until the bar."
 
 **The writing room?**
 "It was dark, through the arch behind me. Miss Hale's typewriter was on the desk with its cover on. About a quarter past one I heard the corridor door in there click. Nobody turned on a light and nobody came through. I thought it was the steward looking in. Now I don't know. He came round properly at half past."
@@ -105,5 +105,5 @@ And, if asked again about the others, everything she has already said: the fork 
 - On being asked when she last saw him: "He'd put his pen down and he looked at me—at dinner, I mean, he was talking about writing letters." (A start before she catches it: she has seen him at his desk.)
 - "He was writing to Zurich, I expect. He was always writing to Zurich when he was angry with me." (True; Keller is in Zurich.)
 - "It was ten past one by the bar clock when I came in, and Miss Hale had come in just ahead of me." (Fixes her arrival in the bar, and Miss Hale's just before.)
-- "The door clicked and nobody put the light on. Huber always puts the light on." (The quarter-past-one visitor was probably not the steward.)
+- "The door clicked and nobody put the light on. It wasn't Huber; he came by the lounge at half past and nodded to me." (The quarter-past-one visitor was probably not the steward.)
 - "You can hear everything through these walls. That's what I hate about this ship." (Said with feeling; she is afraid she was overheard.)

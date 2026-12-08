@@ -13,7 +13,7 @@ I am precise. I say what I saw and when I saw it. I have headaches that come lik
 Times are by my own travelling clock, which I set by the ship's clocks each night and had not yet put back on the third night.
 
 **First night**
-- SAW: At dinner, the table of four (Brandt, Mrs. Brandt, myself, Miss Hale). Brandt looked at Miss Hale, dropped his fork, and said, "You have your father's eyes." Miss Hale smiled as if it were a compliment she did not understand. Mrs. Brandt looked at her plate.
+- SAW: At dinner, the table of four (Brandt, Mrs. Brandt, myself, Miss Hale). Brandt looked at Miss Hale, dropped his fork, and said, "You have your father's eyes." Miss Hale went still and did not answer. Mrs. Brandt looked at her plate.
 - TOLD: Later, over brandy, alone with me, Brandt said: "That girl is Frank Halloran's daughter or I'm a Dutchman. I have wired New York. And you, Doctor, will get what your contract gives you."
 - TOLD: Some time on this voyage or before it, Brandt has told me the Halloran story his way: a Pittsburgh partner, 1929, who "had not the stomach for a bad year" and shot himself.
 - SAW: On the passenger list, the name Sir Hugh Calloway. I knew the name at once.
@@ -133,7 +133,7 @@ Then I stop. A lie with no use left in it is only stupid. I tell everything: the
 - Roth's opinion that Sir Hugh never looked at their table.
 - Salary and fare home as his only reward; the contract assigning inventions to "the firm".
 - The second night was uneventful.
-- The case's packing (specimens in green baize, bars in the bottom tray, papers on top), used as a slip in the testimony.
+- The case's packing (six ingots in the bottom tray, wrapped in green baize, the folder on top), used as a slip in the testimony.
 - His travelling clock is twenty years old, in a leather case.
 - Huber "looked at the wall" when he said "He has company" (texture only).
 - Roth counting the piano's repeats; "a slither" for the paper at the door (texture only).

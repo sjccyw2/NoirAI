@@ -8,7 +8,7 @@ The scene is Mr. Brandt's cabin, No. 11. The books and other things have been la
 2. His wristwatch. The glass was broken against the desk edge as he fell: splinters of it lie on the desk edge and under the body. The hands are jammed at 1:40 and will not turn.
 3. The cabin door: a radiogram that was still wedged in the jamb at the latch when the night steward opened the door at 2:20. (The night steward leaves an unanswered message that way.) Stamp: received 02:55 Greenwich. Unopened. If the detective opens it: "YOUR INQUIRY STOP FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER STOP PRESENT NAME AND WHEREABOUTS NOT KNOWN STOP PINKERTON NEW YORK"
 4. On the desk, an unfinished letter, the pen beside it: "Dear Keller, My wife has this night told me that she means to leave me. You will therefore strike"
-5. Under the bunk, a sample case, lock unforced. Six metal ingots. A typed inventory is pasted inside the lid: "6 ingots. Folder A: drawings, 14 sheets." There is no folder. Brandt's key to the case is on the ring in his pocket.
+5. Under the bunk, a sample case, lock unforced. Six metal ingots in green baize in the bottom tray. A typed inventory is pasted inside the lid: "6 ingots. Folder A: drawings, 14 sheets." There is no folder. Brandt's key to the case is on the ring in his pocket.
 6. From his pocket, the passenger list, with a pencil mark beside one name: Sir H. Calloway, London.
 7. The purser's notice from a dinner table: "Tonight at 2:00 AM ship's clocks will be put back one hour. The bar will remain open for the Captain's toast on crossing the Line at 1:30."
 8. The bar register for the night, in the order written:

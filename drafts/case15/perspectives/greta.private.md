@@ -61,7 +61,7 @@ Now he is dead, and I am afraid of something worse. I was the last person to see
 - HEARD, a few minutes after the steward called (about five past one by the clocks as they now stood), while I was in No. 14 looking for the wrap: a knock across the way, at my husband's door, and steps going on along the corridor. I thought nothing of it at the time. I did not look out.
 - I went down.
 - SAW: Miss Hale was a few steps ahead of me on the stairs, coming from the cabin corridor. I cannot say which cabin.
-- I did not see Dr. Roth from a quarter past twelve until the bar.
+- I did not see Dr. Roth from midnight, when he left the lounge, until the bar.
 
 **In the bar.**
 - SAW: It was ten past one by the bar clock when I came in.
@@ -146,7 +146,7 @@ What I then tell, readily and in full: everything in section 2. The visit at 12:
 
 **Questions a detective might ask that the brief does not answer**
 - Where did Viktor go after a quarter past twelve? (She assumes his cabin; she did not see him go.)
-- Resolved by ruling: nobody in the corridor at 12:58 or 1:05; No. 11's door shut, not locked, when she left; she did not see Roth from 12:15 until the bar; Miss Hale came from the cabin corridor, cabin unknown; she wears no watch at night (lounge clock, cabin clock, bar clock only); no gramophone or self-playing instrument aboard.
+- Resolved by ruling: nobody in the corridor at 12:58 or 1:05; No. 11's door shut, not locked, when she left; she did not see Roth from midnight, when he left the lounge, until the bar; Miss Hale came from the cabin corridor, cabin unknown; she wears no watch at night (lounge clock, cabin clock, bar clock only); no gramophone or self-playing instrument aboard.
 
 **Invented facts**
 - Maiden name Novak; she played hotel piano in Chicago before marriage (texture).
@@ -157,4 +157,3 @@ What I then tell, readily and in full: everything in section 2. The visit at 12:
 - Viktor did not say what the bar steward stole.
 - Miss Hale "went still" at the fork remark (manner only).
 - That the one piece was a Chopin nocturne, and the grey wrap.
-- Huber, the night steward, normally puts on the light when he looks into a room (used in a slip; drop it if it conflicts with his file).

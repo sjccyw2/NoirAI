@@ -106,6 +106,8 @@ I never looked at it that way. I don't know what that means. I'm only telling yo
 
 ### If asked about the round
 
+(Before the break he gave the exchange; now he adds the watch.)
+
 "She said, 'Kurt, what time do you make it?' I said, 'Twenty to two, Miss.' And she said, 'Twenty to two? Then another round for everybody, on me.' Loud, so the room heard. And she had a watch on her own wrist, sir. I saw it when she signed."
 
 ## 5. Things he lets slip

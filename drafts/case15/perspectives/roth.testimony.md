@@ -99,4 +99,4 @@ Everything else I told you is true. The steward was in my room at twenty to two 
 - "It did not stop once from the time it began until the steward was in the corridor at about two. I counted the repeats." (The piano played without a break from soon after one until about two by his clock; whoever played was at the keys the whole time.)
 - "Whoever was at the piano did not stop for the fall." (The pianist was at the keys at 1:40 by the old time.)
 - "When he talked to whoever came in, it was his good-business voice. He was not afraid of them. He thought he had them." (Brandt knew or expected the visitor, and felt in command.)
-- Asked about the case: "The specimens are wrapped in green baize, the bars in the bottom tray, the papers on top." (Too exact for a man who says he has not opened it since Frankfurt.)
+- Asked about the case: "The six ingots in the bottom tray, wrapped in green baize, and the folder on top." (Too exact for a man who says he has not opened it since Frankfurt.)

@@ -68,7 +68,7 @@ That night the ship's clocks went back from 2:00 to 1:00, so the hour from one t
 - **Public story:** she could not sleep and played the piano from about one until the steward called the hour. She last saw her husband in the lounge at a quarter past twelve.
 - **Lie and reason:** she hides the visit and the will. They make her the last person to see him alive, with a reason. Pride and panic.
 - **What breaks it:** the unfinished letter; the steward's note of raised voices at No. 11 on his one o'clock round; Dr. Roth hearing a woman's raised voice next door.
-- **Once it is out:** he was alive at 1:05. The writing-room door clicked at a quarter past one and nobody put on a light. Before and after, freely: the fork and "You have your father's eyes"; the telegram remark; Roth leaving the lounge at half past eleven and coming back white; the 1930 letter signed Calloway, "You killed my boy"; Viktor saying he had caught the bar steward stealing.
+- **Once it is out:** he was alive at 1:05, and she was at the piano from then on. Before and after, freely, because none of it hurts her: the writing-room door clicked at a quarter past one and nobody put on a light; the fork and "You have your father's eyes"; the telegram remark; Roth leaving the lounge at half past eleven and coming back white; the 1930 letter signed Calloway, "You killed my boy"; Viktor saying he had caught the bar steward stealing.
 
 ### Dr. Emil Roth, 51
 - A metallurgist of Zurich. The alloy is his life's work; by his contract it belongs to Brandt.
@@ -80,7 +80,7 @@ That night the ship's clocks went back from 2:00 to 1:00, so the hour from one t
 - **Lie and reason:** the theft; it gives him the strongest motive aboard. He also keeps back what Brandt told him on the first night, because he cannot repeat one half without the other.
 - **The two clocks:** he has not been told about the watch, so to him there is no puzzle. Put to him that the register has him in the bar at twenty to two: "Both are true. I was in my cabin at twenty to two by my clock, and in the bar at twenty to two by the bar clock. I had not put my clock back."
 - **What breaks it:** the typed inventory in the lid of the case, with the folder gone and the lock unforced, when he built the case; Mrs. Brandt seeing him leave the lounge at half past eleven and come back white.
-- **Once it is out:** what Brandt said to him over brandy on the first night: "That girl is Frank Halloran's daughter or I'm a Dutchman. I have wired New York. And you, Doctor, will get what your contract gives you." And the valves: Brandt's firm made them for the airship in which a young officer named Calloway died.
+- **Once it is out:** what Brandt said to him over brandy on the first night: "That girl is Frank Halloran's daughter or I'm a Dutchman. I have wired New York. And you, Doctor, will get what your contract gives you." The valves he gives freely from the start, because they point away from him: Brandt's firm made them for the airship in which a young officer named Calloway died.
 
 ### Sir Hugh Calloway, 62
 - A retired Air Commodore who began in the Navy's airships before the war. His son Peter, a Flight Lieutenant, died in the loss of an airship in 1930; Brandt's firm supplied its gas valves, and the inquiry blamed the weather.
@@ -101,17 +101,17 @@ That night the ship's clocks went back from 2:00 to 1:00, so the hour from one t
 - **Public story:** he never left the bar; he cannot, he works the door. Sir Hugh was in the smoking room from half past twelve and the Argentine gentlemen at their cards from before midnight. At twenty to two everybody was there, the Captain too, and Miss Hale stood the room a round.
 - **Lie and reason:** he keeps to the simple version, offers to read from the book rather than hand it over, and calls the ticks his count of the stock.
 - **What breaks it:** pressing on what the ticks count; Mrs. Brandt saying her husband caught the bar steward stealing.
-- **Once it is out:** the ticks, the hock he sold Sir Hugh, Brandt's threat; and that he never left the counter. The rest only when asked. Asked to read the page, he reads it as written. Asked about twenty to two or the line while it is open, he sees it: "There's two twenty-to-twos on this page", and at the first Miss Hale was not in his bar. Asked whether anyone spoke to him about the clocks: Miss Hale's question on the second night. Asked about the round: the exchange about the time, and the watch on her own wrist.
+- **Once it is out:** the ticks, the hock he sold Sir Hugh, Brandt's threat; and that he never left the counter. The rest only when asked. Asked to read the page, he reads it as written. Asked about twenty to two or the line while it is open, he sees it: "There's two twenty-to-twos on this page", and at the first Miss Hale was not in his bar. Asked whether anyone spoke to him about the clocks: Miss Hale's question on the second night. Asked about the round, before or after, he gives the exchange about the time; the watch on her own wrist he gives only after.
 
 ### Not suspects
-- **Huber, the night steward.** Brandt complained of him on the second night and Herr Vogt told him to leave No. 11 alone unless rung for. So he knocked with a pretext, did not go in, and passed the door three more times. Ashamed, he reported only the finding and went off watch.
+- **Huber, the night steward.** Brandt complained of him on the second night and Herr Vogt told him to leave No. 11 alone unless rung for. So he knocked with a pretext, did not go in, and passed the door four more times. Ashamed, he reported only the finding and went off watch.
 - **Herr Vogt, the chief steward.** A hotel man, anxious to clear the passengers. He wrote his summary at dawn from the watch, the bar register and the Captain's word, and has not been through Huber's sheet.
 
 ## Sacred timeline
 
 | Ship's clock | Greenwich | What happened | Where | Known to |
 |--------------|-----------|---------------|-------|----------|
-| First night, dinner | | Brandt drops his fork: "You have your father's eyes." Later, over brandy, he tells Roth who she is. Sir Hugh asks Kurt which cabin is Brandt's, and buys a bottle of hock for cash. | Dining room, bar | Greta, Roth, Dorothy; Kurt, Sir Hugh |
+| First day and night | | On the first day Sir Hugh asks Kurt which cabin is Brandt's. At dinner Brandt drops his fork: "You have your father's eyes." Miss Hale goes still and does not answer. Later, over brandy, he tells Roth who she is. Sir Hugh buys a bottle of hock for cash. | Dining room, bar | Greta, Roth, Dorothy; Kurt, Sir Hugh |
 | Second night | | Brandt catches Kurt pocketing cash. At 2:00 Dorothy watches Kurt turn the clock: "So we get that hour twice?" | Bar | Kurt, Dorothy, Sir Hugh |
 | Third night, dinner | | "Miss Hale, I am expecting a telegram about you. We must have a talk when it comes." | Dining room | Greta, Roth, Dorothy; Sir Hugh at the next table |
 | 11:00 to 12:15 | | Brandt holds forth in the lounge. | Lounge | most of the company |
@@ -186,5 +186,5 @@ The list is in `briefs/exhibits.md`. The scene is No. 11. In short: (1) the body
 ## Open points for the owner
 
 1. **The statements board.** The game sorts statements by clock time, which will interleave the two hours. Left as it is, the board misleads the player in the way the chief steward was misled, which suits the case; labelled "before the clocks went back" and "after", it gives the trick away. Recommendation: leave it unlabelled.
-2. **Difficulty.** A careful reader of the two books can find the doubled hour before questioning anyone. The first test player did, and rated the case Easy; the exhibits have since been made quieter (no ruled line or minute on the steward's sheet, no name or year in the radiogram). A second blind test has not yet been run.
+2. **Difficulty.** A careful reader of the two books can find the doubled hour before questioning anyone. The first test player did, and rated the case Easy; the exhibits have since been made quieter (no ruled line or minute on the steward's sheet, no first name or year of birth in the radiogram). A second blind test has not yet been run.
 3. **Title.** *The Hour Twice* replaces the working title.

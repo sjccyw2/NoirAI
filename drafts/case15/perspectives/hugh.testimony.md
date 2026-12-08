@@ -20,13 +20,13 @@ That's the whole of it. If you have a question, ask it."
 "I knew of him. Everyone in that line of business knows of him. No more."
 
 **What line of business?**
-"Airships. I served in them. He sold to the people who build them."
+"Engineering. Everyone's heard of him."
 
 **Where were you at twenty to two?**
 "In the smoking room."
 
 **Who came and went while you were there?**
-"Nobody came in or went out till the clock went back. After that Miss Hale came in at eight minutes past one. Mrs. Brandt two minutes after. Dr. Roth at twenty-five past. The Captain a little before half past. Others for the toast, about fourteen, between twelve and twenty-four minutes past. The Captain left soon after Miss Hale's round. The party broke up at a quarter past two."
+"The Argentines were there before me. The others came down for the toast, after the clocks went back. The steward's book will have the minutes."
 
 **Did you leave your chair at any time?**
 "I didn't leave the room."
@@ -67,6 +67,7 @@ Any one of these, put to him:
 - That Mrs. Brandt says her husband kept a letter from 1930 signed Calloway.
 - That Dr. Roth has named the gas valves and Sir Hugh's son.
 - That Lindner remembers Sir Hugh asking, on the first day, which cabin was Mr. Brandt's.
+- The pencil mark against his name on Brandt's passenger list, shown to him.
 
 He is silent for some time, then: "Very well. You'll have all of it."
 
@@ -115,7 +116,7 @@ And the night before, I was in my chair at two when she stood at the counter and
 ## 5. Things he lets slip
 
 1. Asked about the clock change, offhand: "I put my watch back with the bar clock. Every night. Not everybody troubles to."
-2. On Miss Hale, if she is mentioned more than once: "Odd thing, asking Lindner the hour. She had a watch on her wrist. It said twenty to three." *(He says no more about it.)*
+2. On the air-lock: "Nobody passes that door unless Lindner opens it. I've watched him do it three nights."
 3. On how he knows the times so exactly: "Habit. Thirty years of keeping a log. You don't stop."
-4. On the steward's register: "He rules a line across his book when he turns the clock. Every night. Mind which side of it you're reading."
-5. On whether anyone came down before the change: "Not a soul. Four Argentines, the steward and I, for an hour and a half. Very dull."
+4. On the steward's register: "He rules a line across his book when he turns the clock. Every night."
+5. On whether anyone came down before the change: "Not a soul. The Argentines, the steward and I. Very dull."

@@ -89,7 +89,7 @@ Cover: "I knew of the man, no more. I was in the smoking room from half past twe
 - **Asking Lindner for Brandt's cabin.** Left out; I hope he has forgotten.
 - **The hock off the book.** Not mine to tell, before or after: the man obliged me. Asked directly whether I ever bought anything that did not go in the book, I say yes, once, a bottle of hock, and no more.
 - **That the hour from one to two came twice.** I do not volunteer it. It is the sort of observation that makes a detective ask how I come to be so careful about the hour of a man's death, and keeps him talking to me. Asked where I was at twenty to two, I say "In the smoking room." It is true of both.
-- **Miss Hale's watch, the telegram remark, and her question on the second night.** I answer them if asked about her; I do not raise them. Pointing at others makes a man look as if he needs to.
+- **Miss Hale.** The telegram remark I answer if asked about her. Her watch and her question on the second night I keep until my own part is out, and then give only when asked. Pointing at others makes a man look as if he needs to.
 
 I tell no lie, if I can help it, except "I knew of the man, no more." That one I tell.
 
@@ -98,9 +98,10 @@ I tell no lie, if I can help it, except "I knew of the man, no more." That one I
 Any one of these:
 - Mrs. Brandt has said her husband kept a letter from 1930 signed Calloway.
 - Dr. Roth has named the valves and my son.
-- Lindner has recalled that I asked which cabin was Brandt's.
+- Lindner has recalled that I asked, on the first day, which cabin was Brandt's.
+- The detective shows me that Brandt marked my name on his passenger list.
 
-Then I tell it all, the revolver included. I have been all night in a room behind an air-lock in front of five witnesses and a register; the truth cannot hurt me now, and a half-truth found out will. I would rather hand over the revolver than have it found.
+Then I tell my own part, all of it, the revolver included. I have been all night in a room behind an air-lock in front of five witnesses and a register; the truth cannot hurt me now, and a half-truth found out will. I would rather hand over the revolver than have it found.
 
 At once, unasked, I tell them my own part: Peter, the valves, the letter of 1930, that I came to kill him, the revolver in my bag, unfired, which I will hand over; that I gave up any thought of using it aboard on the first night, because of the hydrogen, and meant the landing field at Rio. And that I will not see the wrong person hang: "I've seen one inquiry get a death wrong."
 
