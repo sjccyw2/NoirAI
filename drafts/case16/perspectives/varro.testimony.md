@@ -4,7 +4,7 @@
 
 "You'll forgive me if I'm brief. I have an election tomorrow, and a dead rival tonight, and neither one is my doing.
 
-Felix asked me here this morning in the forum, in front of half the town. 'Let the town see what friends we are.' So I came. We threw the ball in the yard, the physician and I, until the bell. At the bell we went in to undress. I don't go into the heat. I had a fever in Judaea that nearly killed me, and since then a hot room turns my stomach. So I sent the cloakroom boy out to the corner for a cup of honeyed wine, not the house stuff, and I went to the cold plunge. Felix's gladiator was in there, and I stayed there with him until the screaming started. Then I ran in with everyone else and saw him lying in the water. The physician said he'd only just died.
+Felix asked me here this morning in the forum, in front of half the town. 'Let the town see what friends we are.' So I came. We threw the ball in the yard, the physician and I, until the bell. At the bell we went in to undress. I don't go into the heat. I had a fever in Judaea that nearly killed me, and since then a hot room turns my stomach. So I sent the cloakroom boy out to the corner for a cup of honeyed wine, not the house stuff, and I went to the cold plunge. Felix's gladiator was in there, and I stayed there with him until the screaming started, apart from a turn at the yard pool when the ox left me no room. Then I ran in with everyone else and saw him lying in the water. The physician said he'd only just died.
 
 As for who did it, the clerk has already told you. The slave went in with him. The slave came out. I'd look no further than that, and I'm not paid to look at all."
 
@@ -20,7 +20,7 @@ As for who did it, the clerk has already told you. The slave went in with him. T
 "No. Nor the hot room. I don't go through that door. Ask anyone who knows me; I haven't sat in a hot room since Judaea."
 
 **The wine. Why send the boy out?**
-"Because the house wine here would take the paint off a door, and I had a thirsty hour in the yard. Is that a crime now? I told him to set it by my clothes, and he did. I never touched it. I forgot all about it, and then there was a dead man to think about."
+"Because the house wine here would take the paint off a door, and I had a thirsty hour in the yard. Is that a crime now? I told him to set it by my clothes. It was standing there when I went back to dress. I never touched it. I forgot all about it, and then there was a dead man to think about."
 
 **What happened to your forearm?**
 "I slipped on the cold-room steps and caught myself on the edge. They're wet, and the stone is rough. I've had worse from a horse. If you want to see a real wound, I'll show you my left shoulder blade. That was Judaea."
@@ -41,7 +41,7 @@ As for who did it, the clerk has already told you. The slave went in with him. T
 "Felix kept that boy dangling for years. Your freedom next year, Nicias, and then the price went up again. Everyone in the house knew it. Put a slave like that alone with his master and a hot plunge, and you don't need me to finish the sentence. The clerk didn't."
 
 **The gladiator?**
-"Felix sold him to Capua this morning. I heard him laughing about it in the forum. And he had promised the man his freedom. If you're looking for a grudge with arms on it, there it is. Though as it happens he was in the cold plunge with me."
+"Felix sold him this morning to Lentulus, the agent of a Capuan school. I heard him laughing about it in the forum. And he had promised the man his freedom. If you're looking for a grudge with arms on it, there it is. Though as it happens he was in the cold plunge with me."
 
 **The yard pool. Who saw you there?**
 "Whoever was about. I didn't count heads. I wasn't planning to need witnesses for a dip in a pool."
@@ -49,17 +49,21 @@ As for who did it, the clerk has already told you. The slave went in with him. T
 **The bath-keeper swears nobody was in the yard after the bell, and her boy found you in neither room.**
 "A bath-keeper counting towels and scolding a boy. Her word against mine. I was in the yard pool. I'm a Cassius, and I say so. If her eye is so sharp, ask her where it was while her own patron drowned."
 
+**The clerk's record has the idlers at the street door, free men, saying nobody was in the yard after the bell.**
+"Loafers waiting for a gladiator. They were watching the door, not the pool. Since when does a Cassius need a crowd of street-corner idlers to vouch for his bath?"
+
 **Who killed Felix?**
 "The slave who was with him, as the clerk found. I have no better answer, and you'll need a better one than mine to change it."
 
 ## 3. What breaks the secret
 
-Any one of these:
-- Felix's own note that mentions "the Varro loan".
-- The slave Nicias's account of Felix's true books.
-- Januarius saying whose money it really was.
+**Felix's note alone does not break him.** Shown the note ("Januarius: Varro loan, 250 out, 300 written. Ask him."), he admits only a loan from Januarius, an ordinary thing: "Yes, Januarius lent me money. He lends to half the town, and a candidate borrows at election time. What a moneylender writes in the margin is a moneylender's business." He does not say whose money it was, or that he is ruined.
 
-Put to him with that in hand, he stops holding the line on money. He does not give way on anything else.
+**What breaks it** is either of these:
+- The slave Nicias's account of Felix's true books.
+- Januarius himself saying whose money it really was.
+
+Put to him with either in hand, he stops holding the line on money. He does not give way on anything else.
 
 ## 4. After the secret is out
 
@@ -73,8 +77,8 @@ So write it down. Varro is poor. That's a scandal, not a murder. The slave kille
 
 ## 5. Things he lets slip
 
-1. **"I came with one man and a litter. My father never went to the baths with fewer than twelve, and Felix had to remark on it at the door."** He says it as a sneer at Felix's manners. It also shows a house that has quietly been sold off.
+1. **"I came on foot with one man behind me. My father never went to the baths but in a litter, with twelve."** He says it bitterly, as a complaint about the times. It also shows a house that has quietly been sold off.
 2. **The honeyed wine stood untouched by his clothes.** He says "I never touched it. I forgot all about it." With the boy's account, it shows he was not at his niche when it arrived, or after.
 3. **His ring was off for a while and tucked into his folded toga.** He calls it ordinary, but he says it plainly. A man without a ring looks like a slave from behind.
-4. **The scratches are three lines on the inside of his right forearm.** He calls them a slip on the steps and offers his left shoulder instead. The pattern looks like a hand.
+4. **The scratches are three lines on the inside of his right forearm.** He calls them a slip on the steps and offers his left shoulder blade instead. The pattern looks like a hand.
 5. **"Felix never looked at a slave. He'd shout 'Boy!' over his shoulder and take whatever was put in his hand."** He says it to sneer at Felix. It also means that whoever carried his towels need not have been the slave he expected.

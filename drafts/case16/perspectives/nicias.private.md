@@ -45,7 +45,7 @@ I fear sunset. At sunset they will put me to the question, because my master is 
 - SAW: I went through the warm room, dim as always, past Syrus at the nearer bench and the freedman Januarius and the physician on the benches. I did not look at their faces and I do not know if they looked at me.
 
 **A little after (2:33), the hot room.**
-- SAW: My master was face down in the hot plunge. On the rim stood a plain house flask, the kind from the attendants' shelf.
+- SAW: My master was face down in the hot plunge. On the rim, where I leave his own flask, stood a plain house flask, the kind from the attendants' shelf.
 - DID: I dropped the strigils in the doorway and screamed. I did not touch him. I was in the room less than a minute. My tunic is dry.
 - SAW / HEARD: Everyone came. The physician felt him and said, "Hot as a loaf. He died this moment." Januarius said, "Hold the slave."
 - HEARD (2:36): Before I had said a word, my mother cried out in front of everyone: "He never left the changing room. I had him under my eye from the bell."
@@ -53,12 +53,14 @@ I fear sunset. At sunset they will put me to the question, because my master is 
 - DID TO ME: They searched me. They found the satchel, the tablet and the coins. I am held in the wood store with Ferox.
 
 **Since.**
-- TOLD: The clerk's finding: that I went into the hot room with my master a little after the bell, came out, and went in again later. I know that is false. At a little after the bell I was at the other end of the town.
+- TOLD: The clerk's finding: that I went into the hot room with my master a little after the bell, came out, and went in again later. I know that is false. At a little after the bell I was halfway down the street to the Stabian gate.
 - INFER: So somebody went in with my master in my place, and the two free men on the benches took that somebody for me.
 - TOLD: The clerk has written that my mother and I cannot both be right, and gives weight to neither. He has taken her tally board from the counter.
 - I have not been able to speak to my mother since. I do not know what more she has said.
 
 **What I make of my mother's words.** She lied for me, and I know why. She heard "Hold the slave" and threw the first thing she had over me, the way you throw a cloak over a fire. It is false: she marked me in at the street door at the half hour with her own hand, and her board will say so. But it has made me look a liar, and her too, and I cannot explain why she would say it without saying whose son I am. So I say only that she is mistaken.
+
+**What I make of "Hold the slave."** Januarius saw the satchel pass and saw me go to the back door. Of all the people in that house, he knew best that I had been sent out at the bell. And he was the first to say "Hold the slave," and then he told the clerk that I went in with my master. He could tell them where I was at the bell if he chose. He does not choose.
 
 ## 3. What I believe happened, and why
 
@@ -66,11 +68,11 @@ Somebody went into the hot room with my master a little after the bell, stripped
 
 INFER: With me gone, my master would have called for the house boy to carry his towels. That is his habit when I am not there. Whether the boy came, or someone came instead, I do not know.
 
-INFER: The somebody had the house's things, not my master's. My master's strigils and his own flask, with his name on it, were dry in the niche. Had I gone in with him, I would have carried that flask. The flask on the rim was a house flask from the shelf. And I had already oiled him in the yard; he needed no more oil before the scraping. Whoever carried that flask in carried the house's things because my master's were not his to take.
+INFER: The somebody had the house's things, not my master's. My master's own flask, with his name on it, was still in the niche. I would have carried that flask in and left it on the rim; any slave of his house would have. The flask on the rim was a house flask from the shelf. So whoever settled my master in the plunge was not his own slave.
 
-INFER: Who could pass for me in that dim warm room? Anyone stripped to a towel, with his arms full and no ring on his hand. Towels and house flasks lie on the shelf and in the basket by the warm-room door for anyone to pick up. The gentleman Varro was at the next niche when I was sent out; he saw me go. Ferox was somewhere in the house, and Ferox had reason to hate my master if he knew about this morning. Januarius was on the bench and could not have been the one, but he may have seen exactly who it was and said "the slave" anyway, because I am the one person who can show the fifty thousand he has taken, and my master had found it.
+INFER: Who could pass for me in that dim warm room? Anyone stripped to a towel, with his arms full and no ring on his hand. Towels and house flasks lie on the shelf and in the basket by the warm-room door for anyone to pick up. The gentleman Varro was at the next niche when I was sent out; he may have seen me go. Ferox went into the cold room at the bell, and Ferox had reason to hate my master: he stood there this morning and watched himself sold. Januarius was on the bench and could not have been the one. But he knew I had been sent out, so he knew the man who went in was not me, and he said "the slave" anyway. I am the one person who can show the fifty thousand he has taken, and my master had found it.
 
-I do not know who. I think it is the gentleman Varro or Ferox, and I think Januarius is glad it is me they hold.
+I do not know who. I think it is the gentleman Varro or Ferox, and I know Januarius is lying when he puts me in that room.
 
 ## 4. What I think of my master
 
@@ -84,14 +86,14 @@ He was a hard man who liked me. Both are true. He had Januarius teach me my lett
 - Do I suspect him? Yes. He had the most to lose from "settling", and he was free in the changing room when I left.
 
 **Gnaeus Marcius Januarius.**
-- Opinion: Old in the house, careful, greedy in small ways that add up to large ones. He was a slave himself once and he forgets nothing. He taught me my letters, and now I can read his sums better than he would like. Until my master's nephew comes from Puteoli, he has the keys, and so he has me.
-- What I could tell a detective: The fifty thousand. Varro's bond says 300,000; my master's book says 250,000 went out. The difference is Januarius helping himself. My master found it himself, laying the bond beside the book. Januarius knows I know. He was the one who said "Hold the slave." He also knows who my mother is.
-- Do I suspect him? Of killing, no; he was on the bench. Of lying about who went in, yes, or at least of being glad to see me blamed.
+- Opinion: Thirty years in my master's service, careful, greedy in small ways that add up to large ones. He was a slave himself once and he forgets nothing. He taught me my letters, and now I can read his sums better than he would like. Until my master's nephew comes from Puteoli, he has the keys, and so he has me.
+- What I could tell a detective: The fifty thousand. Varro's bond says 300,000; my master's book says 250,000 went out. The difference is Januarius helping himself. My master found it himself, laying the bond beside the book. Januarius knows I know. He was the one who said "Hold the slave," and he had watched me take the satchel and go to the back door at the bell. He also knows who my mother is.
+- Do I suspect him? Of killing, no; he was on the bench. Of lying about who went in, yes. He knows I was sent out.
 
 **Ferox.**
 - Opinion: Brave in the arena and slow outside it. Children follow him in the street. He has been good to me in the wood store, in his way; he shared his water.
-- What I could tell a detective: My master sold him this morning to a trainer's agent from Capua, after promising him the wooden sword at tomorrow's games. And his back is known to the whole town; he could not strip in a room with free men without being known.
-- Do I suspect him? Perhaps. If he learned of the sale, he had reason. I have not told him, and he has not asked me.
+- What I could tell a detective: My master sold him this morning to Lentulus, agent of a Capuan school, after promising him the wooden sword at tomorrow's games, and Ferox stood by and watched the tablet sealed. At the bell he went into the cold room, as he does before a fight. And his back is known to the whole town; he could not strip in a room with free men without being known.
+- Do I suspect him? Perhaps. He had reason. In the wood store he has not spoken of it, and I have not asked.
 
 **Marcia Hedone.**
 - Opinion: My mother. She bore me in my master's house before she was freed, and so I stayed his. She is sharp with her slaves and soft with me only when nobody is looking. She keeps my savings in her strongbox and knows where they come from, and she has never once told me to stop.
@@ -114,6 +116,7 @@ What I leave out or lie about, and why:
 - **The coins.** I say they are my savings, that I always carry them sewn in, that a slave who leaves his money anywhere loses it. This is a lie: my savings are in my mother's strongbox. Reason: each purse is two denarii short by my hand. Theft from a master is a second death for a slave.
 - **The tablet.** I say it is a list of my master's business accounts, names and sums, as any secretary carries. A half-truth.
 - **My mother.** I do not say Hedone is my mother. Reason: a mother's word for her son is worth nothing, and if they know, they will drag her into the question with me, call her lie a plot, and look into her strongbox.
+- **That Januarius saw me sent out.** I say only, bitterly, that the freedman could tell them where I was at the bell if he chose. To say what he saw, I would have to say what passed from hand to hand.
 - **The Varro loan and Januarius's fifty.** I hint that the detective should ask the freedman about my master's accounts with the gentleman Varro. I do not give the sums. Reason: a slave who accuses his master's freedman and a gentleman of an old house, with nothing but a book in his own hand, dies faster, and the book itself would show the purses.
 - **That the gentleman Varro was at the next niche.** I say he was in the changing room at the bell and I do not know what he saw. I do not press it. Reason: I do not know if he heard the words "by the furnace yard", and I do not want a candidate for duumvir to know I am pointing at him.
 
@@ -125,15 +128,15 @@ It breaks if:
 - my mother says she keeps my savings in her strongbox, which makes my "I always carry them" a lie.
 
 Once one of these is out, the rest protects nothing, and the errand is my only proof I was not in the hot room. So I tell everything:
-- The twelve names in order, ending with the fuller by the Stabian gate (listed in the testimony).
-- That my master said, "Go now, by the furnace yard. Back by the half hour," and the gentleman Varro was undressing at the next niche.
-- That I knocked, Glaucus let me out by the back door and barred it behind me; that the last name was the fuller by the Stabian gate, and from there the street door is nearer than the lane, so I ran to it, late.
+- The twelve names in order, door after door down the one street, from Sittius at the corner by the baths to the fuller by the Stabian gate (listed in the testimony).
+- That my master said, "Go now, by the furnace yard. Back by the half hour," and the gentleman Varro was undressing at the next niche, and Januarius, passing through, saw the satchel change hands and saw me go to the back door.
+- That I knocked, Glaucus let me out by the back door and barred it behind me; that the last name was the fuller by the Stabian gate, and from there the street door is nearer than the lane, so I ran to it, late, past the idlers still at the door.
 - That I kept two denarii from each purse, twenty-four, as I have done before.
-- That my master's strigils and his own flask, marked with his name, were dry in the niche, and a plain house flask stood on the rim: whoever attended my master had the house's things, not his.
-- That had I gone in at the start I would have been stripped to a towel, and that I came through at the end dressed and dusty.
+- That my master's own flask, marked with his name, was still in the niche beside the strigils, where it should not have been, and a plain house flask stood on the rim where his own should have been.
+- That had I gone in at the start I would have been stripped to a towel and carried his own flask, and that I came through at the end dressed and dusty. I do not say who the other man was, because I do not know.
 - If asked who would have attended my master with me gone: he would have called for the house boy to carry his towels.
 - The true book: the gentleman Varro's loan, 250,000 of my master's money written as 300,000 in Januarius's name, the fifty being Januarius's; that my master found the fifty himself, laying the bond beside the book; and that my master said this morning they would settle everything after the vote.
-- That Felix sold Ferox this morning to Capua.
+- That Felix sold Ferox this morning to Lentulus of Capua, with Ferox watching.
 - That Marcia Hedone is my mother, and keeps my savings, and Januarius knows it; and that she lied about the changing room to save me.
 
 ## 8. Audit (author's voice)
@@ -141,26 +144,27 @@ Once one of these is out, the rest protects nothing, and the errand is my only p
 **Places where he may act against his own interest, or the design pushes him:**
 1. **Hiding the errand (resolved).** A slave's word counts for nothing until the torturers have it, so speaking now buys him nothing. The errand is a crime, the twelve will deny it, and the short purses make him the thieving slave a magistrate expects to be the killer. Speaking adds a theft and a motive and gives him no witness, and he was told to keep quiet. The tablet only turns into an alibi once a free man reads it for himself, which is exactly when he gives way. This now holds together.
 2. **Withholding the Januarius fifty.** It is the best answer to "why would Januarius say 'Hold the slave'?" and points away from him. I have him hint at it ("ask the freedman about the accounts") without giving the sums, and justify it as fear of accusing a free man without proof. The flag remains.
-3. **The strigils and the house flask.** The brief places these in the "tells everything" list, but they help him and give nothing away about the errand. A self-interested Nicias would say them early. In the testimony he says plainly what he saw in the hot room (the house flask, the strigils he dropped) and keeps back only the inference about the dry strigils in the niche until later. The caller may want to change this.
+3. **The house flask.** Before the break he says only what he saw: a house flask on the rim, and his master's own flask in his hand. He does not explain why that matters. Following the coordinator's ruling, the comparison (his flask left in the niche; a house flask where his should be; what he would have worn) comes after the break. A sharper, self-interested Nicias might argue it sooner; his excuse is that arguing it means explaining why he didn't carry the flask in at the bell.
+8. **Januarius saw him sent out.** Naming that plainly would help him. He holds back to the bitter hint, because saying what Januarius saw means describing the satchel.
 4. **Varro at the next niche.** This also helps him, and on its own it does not reveal the errand. I have him mention Varro's presence vaguely and hold back the detail, out of fear of a powerful man. Borderline.
 5. **Glaucus and the counter.** He names both as witnesses to his leaving and his return from the start, because this is plainly in his interest. Neither reveals the errand.
 6. **Skimming on the day of the most important errand of the year.** Risky, but habit and greed for freedom fit. Not against character.
 7. **Not explaining Hedone's lie.** It costs him: the clerk now weighs his word at nothing. But the only explanation is "she is my mother", which drags her in and, as he sees it, makes her word worthless anyway. So he keeps quiet, and it fits his character.
 
-**Knowledge check:** What the whisper was about is tagged INFER. So is "Felix would have called the house boy": he knows the habit, not the event. He doesn't see who was in the changing room or the yard at 2:30 to 2:32. He doesn't know what Ferox knows about the sale, or what Hedone has said beyond her outcry.
+**Knowledge check:** What the whisper was about is tagged INFER. So is "Felix would have called the house boy": he knows the habit, not the event. He doesn't see who was in the changing room or the yard at 2:30 to 2:32. He doesn't know what Hedone has said beyond her outcry. He knows Januarius saw the satchel because he saw him looking; what Januarius made of it is his own reading.
 
 **Unanswered questions a detective would ask:**
 - Who was in the yard and the changing room when he came back (2:30 to 2:32)? Where were Varro and Ferox then?
-- Where was Ferox at the bell? (I have him say he did not notice; he was taking the satchel.)
+- Did he see Ferox come out of the cold room, or Varro leave his niche, before he was let out?
 - How thick was the steam; did the house flask look used; were towels lying in the hot room?
 - Did Januarius, the physician or Syrus speak to him as he passed at 2:32?
 - When did Felix lay the bond beside the book, and what did he say to Januarius about it?
-- When is Ferox to be handed over to the Capuan agent, and for what price?
+- When is Ferox to be handed over to Lentulus, and for what price?
 - What were the three prices, and how much is in his mother's strongbox?
 
-**Invented facts (the coordinator has accepted these):** the twelve names, trades and order; the twelve were warned to be at their doors; he wrote the Ferox sale into the book and has not told Ferox; he saw Varro's bond; he never told Felix about the fifty, because Felix found it himself.
+**Invented facts (the coordinator has accepted these):** the twelve names, trades and order, now along one street from Sittius at the corner by the baths to Crescens by the gate; the twelve were warned to be at their doors; he wrote the Ferox sale into the book; he saw Varro's bond; he never told Felix about the fifty, because Felix found it himself.
 
 **Invented facts still open:**
-- That Ferox shared his water in the wood store.
+- That Ferox shared his water in the wood store, and has not spoken of the sale there.
 - Texture: Felix never beat him; children follow Ferox in the street; Varro "polite as to a door"; Hedone's lie "like a cloak thrown over a fire".
 - No prices or savings amounts are given.
