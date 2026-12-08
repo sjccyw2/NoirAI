@@ -13,31 +13,34 @@ I fear sunset. At sunset they will put me to the question, because my master is 
 **Morning, the forum.**
 - HEARD: My master said to the gentleman Varro, in front of all of us, "After the vote, Cassius, we settle everything." Then he leaned to the gentleman's ear and said something more, low. I did not catch it.
 - INFER: I know what it was about. I keep the book. The gentleman Varro's whole campaign runs on a loan of 250,000 sesterces of my master's money, written as 300,000 in the name of the freedman Januarius. "Settle everything" after the vote means that loan.
-- SAW / I wrote it in the book: This morning my master sold the gladiator Ferox to a trainer's agent from Capua, after promising him the wooden sword at tomorrow's games. Januarius drew up the sale tablet; I entered it in the book. I do not know if Ferox has been told.
+- SAW / I wrote it in the book: This morning in the forum my master sold the gladiator Ferox to Lentulus, agent of a Capuan school, after promising him the wooden sword at tomorrow's games. Januarius drew up the sale tablet; I entered it in the book. Ferox stood by and watched it sealed.
 - KNOW (from before today): My master found Januarius's fifty thousand himself, by laying the gentleman Varro's bond beside my book. I never had to tell him. I do not know what he meant to do about it.
 
 **Half past one (1:30), the baths.**
-- SAW: We arrived: my master, Januarius, the physician Demetrios, Ferox, and I. The gentleman Varro came with one slave, who stayed outside with the litter. Nobody else was admitted; my master had the whole house.
+- SAW: We arrived: my master, Januarius, the physician Demetrios, Ferox, and I. The gentleman Varro came on foot with one slave, who waited at the street door, where the usual idlers had gathered to watch the gladiator. Nobody else was admitted; my master had the whole house.
 
 **Before the bell, the yard.**
-- SAW / DID: My master stripped and I oiled him. The gentleman Varro and the physician threw the ball in their tunics. Ferox stripped and lifted stones. Januarius sat with his tablets. Nobody wrestled.
+- SAW / DID: My master stripped and I oiled him for exercise, as always. The gentleman Varro and the physician threw the ball in their tunics. Ferox stripped and lifted stones. Januarius sat with his tablets. Nobody wrestled.
 
 **At the bell (2:00), the changing room.**
 - DID / HEARD: My master gave me a satchel of twelve purses and a wax tablet of names and sums, and said low: "Go now, by the furnace yard. Back by the half hour."
 - SAW: The gentleman Varro was undressing at the next niche. I do not know if he heard.
-- DID: On any other bath day I would have stripped to a towel, carried his towels and oil in behind him, settled him, come out, and gone in again at the half hour to scrape him. Today I never undressed. I left his bronze strigils and his own flask, the one marked with his name, in his niche, where they wait until the half hour.
+- SAW: Ferox went into the cold room, as he does the day before a fight.
+- SAW: Januarius was walking through the changing room to the warm room, near enough to see the satchel pass from my master's hand to mine, and to see me go to the back door. He saw. I saw him see.
+- DID: On any other bath day I would have stripped to a towel, carried his towels and his own flask, the one marked with his name, in behind him, settled him in the plunge, left the flask on the rim, come out, and gone in again at the half hour with the strigils to scrape him. Today I never undressed. His bronze strigils stayed in his niche, where they always wait until the half hour. His flask stayed there with them, because there was nobody to carry it in.
 - DID / SAW: I knocked at the back door of the changing room. Glaucus the stoker opened it from the furnace-yard side, let me out, and barred it behind me.
 
-**From the bell to the half hour (2:00 to 2:30), across the town.**
-- DID: I ran the round. Each of the twelve men took his purse and pressed his seal in the wax beside his name. They were waiting at their doors; my master had warned them to be there. The last was Crescens the fuller, by the Stabian gate. I was late by then.
+**From the bell to the half hour (2:00 to 2:30), down the long street.**
+- DID: I ran the round, down the street that runs from the baths to the Stabian gate, shop after shop. Each of the twelve men was waiting at his door; my master had warned them to be there. Each took his purse and pressed his seal in the wax beside his name. The first was Sittius the innkeeper at the corner by the baths; the last was Crescens the fuller, by the gate. I was late by then.
 - DID: From each purse I kept two denarii, as I have done before. Twenty-four denarii, sewn into the hem of my tunic.
 
 **At the half hour (2:30), the street door.**
-- DID: From the Stabian gate the street door is nearer than the lane, so I ran to the street door. I was dusty.
+- DID: From the Stabian gate the street door is nearer than the lane, so I ran back up the street to the street door. I was dusty.
+- SAW: Some of the idlers who had come to stare at the gladiator were still hanging about the street door when I ran in.
 - SAW: My mother, Marcia Hedone, marked her board at the counter as I came in. I did not stop to speak to her.
 
 **Just after the half hour (2:32), the changing room and the warm room.**
-- SAW / DID: I took my master's own bronze strigils and his own flask from the niche. They were where I had left them, and dry. He had gone in without them.
+- SAW / DID: The strigils were in the niche, as they always are at the half hour. But his own flask was still beside them, and that was wrong: on any bath day it goes in with him at the bell. I took both.
 - DID: I did not stop to strip. I went through still in my tunic, dusty from the road.
 - SAW: I went through the warm room, dim as always, past Syrus at the nearer bench and the freedman Januarius and the physician on the benches. I did not look at their faces and I do not know if they looked at me.
 
