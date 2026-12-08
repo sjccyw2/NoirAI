@@ -7,7 +7,7 @@ Working drafts, not yet game data. Case numbers are provisional.
 | 14 | `../case14/backbone.md` | Venice, Carnival 1756 | Impossible poisoning | A lady's mask is held by a button in her teeth | Husband |
 | 15 | `../case15/backbone.md` | Airship over the Atlantic, 1936 | Impossible crime: everyone has an alibi | Flying west, one hour of the night happens twice | Stranger with an old grievance |
 | 16 | `../case16/backbone.md` | Pompeii bathhouse, AD 79 | The man nobody counted | Naked, a man of rank looks like a slave | Political rival |
-| 17 | `17-hut.md` | Codebreaking station, 1943 | Forged dying message | A cipher machine never prints the key pressed | Junior colleague, private grief |
+| 17 | `../case17/backbone.md` | Codebreaking station, 1943 | Forged dying message | A cipher machine never prints the key pressed, and the forger was never told | Junior colleague, private grief |
 | 18 | `18-cooking-show.md` | New Orleans TV studio, 2026 | Impossible crime: everyone is on tape | A microphone can stay where its wearer does not | Ex-wife and business partner |
 
 ## Rules every backbone follows
