@@ -1,0 +1,135 @@
+# Squadron Leader Rupert Carrington: private file
+
+## 1. Who I am, what I want, what I fear
+
+I am Rupert Carrington, Squadron Leader, thirty-eight, a regular. I joined to fly and to command, and in 1941 they gave me a wooden hut full of professors, a spring lock and a book of passes. I am the duty and security officer of Hut 9, and the welfare officer too, which means the telegrams come across my desk before they reach the people they're for.
+
+I do not understand what these people do and I am not supposed to. I understand doors, keys, gates and records. I keep them properly.
+
+What I want is a posting: a station, a squadron, anything with aeroplanes on it, and a clean record to carry there. What I fear most is a spy found in my hut on my watch. That is the end of an officer. No one asks whether the security officer could have known. They ask why he didn't.
+
+## 2. What I did, saw and heard tonight
+
+All times by a station clock.
+
+- **Midnight.** [SAW] Watch came on as usual. Pike in his office, Miss Marlowe at the teleprinter, Miss Pym in registry, Lisle and Wolski in the watch room. Hargreaves in and out with slips. I was in the duty room with the door shut.
+- **02:40.** [SAW / HEARD] Pike came into the duty room and shut the door behind him. He said: "There is a leak in this hut. I shall name him to the Commander at eight. Until then nobody from this hut passes the gate." I said: "Who?" Pike said: "No. You'd have him in irons and the whole Park talking by four."
+- **02:42.** [SAW / HEARD] While Pike was still standing there I rang the main gate and gave the order: nobody from Hut 9 passes out before eight.
+- **About 02:44.** [SAW] Pike left. He did not say goodbye. He never did.
+- **02:44 to 02:55.** [INFER, of myself] I did nothing. I told nobody, searched nothing, watched nobody. I sat at the desk and thought about a spy in my hut and what it would do to me. I did not see anyone pass the duty-room door; it was shut. I did not hear the bell, and it did not ring all night.
+- **02:55.** I booked a scrambler call to Group Captain Fenwick, my wife's uncle, night duty officer at the Directorate of Postings, Air Ministry.
+- **03:02 to 03:36.** [HEARD] Connected at 03:02. I talked until 03:36. I asked to be posted before the week was out. I could not tell him why. He promised nothing. He asked me twice whether I was "in some sort of bother, Rupert," and I said no, twice.
+- **03:37.** [HEARD] The telephone rang as I put it down. "Corporal Hobbs, main gate, sir. I've a Mr. Lisle of Hut 9 here wanting out. Been here since two minutes past three." [TOLD] He said he had rung me three times and found the line engaged. I said: "Hold him. I'm coming down."
+- **03:37.** [INFER] So Lisle was the man.
+- **03:37 to 03:42.** I sat a moment. Then I stood and buttoned my tunic and was reaching for my cap.
+- **03:42.** [HEARD] A woman screamed at the north end. The Wren, as it turned out.
+- **03:43.** [SAW] I reached Pike's office. Miss Marlowe, Dr. Wolski and Miss Pym were at the door already. Pike was in his chair, pitched forward over his machine, head and left forearm on the keys. Back of the head stove in. His right hand on the desk at the mouth of the machine, a strip of tape under it. [SAW] The poker was off its hook and standing in the coals of the corridor stove, stove door ajar.
+- **03:43.** [SAW] I read the strip aloud: "Lisle. He's typed the man's name." I took the strip up. [SAW / felt] It had stuck to the desk under the dead man's hand; I had to peel it off.
+- **03:43.** [HEARD] Hargreaves said: "He was alive at five past three, sir. He signed my slip." I said: "You're upset, Hargreaves. Sit down."
+- **03:44.** I rang the gate and had Lisle brought up under escort.
+- **03:52.** [SAW] Lisle arrived under escort. I put him in the duty room. He is held there now.
+- **Afterwards.** I sent for the guard corporal's gate book and locked it in my safe. [SAW] It shows my order at 02:42, Lisle at the gate at 03:02, and the corporal's three calls to me. I have not shown it to the Commander.
+- **04:00.** [SAW] The medical officer came.
+- **About 04:15.** [SAW] The Commander came. I made my report: Pike struck from behind at his machine some time after five past three; dying, he typed his killer's name; the strip under his hand reads LISLE; Lisle taken at the main gate trying to leave the station. I handed the strip to the Commander. I did not give him the minute Lisle reached the gate.
+
+## 3. What I believe happened, and why
+
+Lisle is the leak, Pike found him out, and Lisle killed him and ran.
+
+- [TOLD] Pike said there was a leak and that he would name "him". Him. A man. The men on the night watch in this hut are Lisle, Wolski and myself.
+- [SAW] Pike's last act was to type a name, and the name is LISLE. A dying man doesn't type a name for nothing.
+- [TOLD] Lisle was at the gate trying to get off the station in the middle of the watch, with no pass and no reason given to me.
+- [INFER] Flight. An innocent man finishes his watch.
+
+There is a thing I don't look at. If the girl is right that Pike was alive at five past three, Lisle was already at the gate, half a mile off, and had been for three minutes. I tell myself the girl is muddled. Wrens get their times wrong. She'd just found a dead man. And Lisle is clever; clever men find ways. I don't know how. That's what the proper people are for.
+
+## 4. What I think of Dr. Pike
+
+A cold fish and a better man than me at his own trade, which I never pretended to follow. He treated me as a doorman with a rank. Tonight he came to me with the one thing that was my business, and even then he wouldn't trust me with the name. "You'd have him in irons and the whole Park talking by four." He may have been right. That is what galls.
+
+I'm sorry he's dead. I'd be sorrier if I weren't so frightened of what his death means for me.
+
+## 5. The other four
+
+**Miss Enid Marlowe**, teleprinter.
+- Opinion: the best of them. Quiet, punctual, never a complaint. "Wish I had ten of her."
+- Concrete thing: [SAW, as welfare officer] she lost a brother in the Navy last week. She had the telegram on Monday and asked for no leave. I don't remember the ship.
+- Suspect? No. A woman, for one thing; Pike said "him". And she's had enough this week.
+
+**Mr. Julian Lisle**, translator.
+- Opinion: a Cambridge type, too pleased with his own German. Lodges in the village, which I never liked: off the station every day, nobody knows who he talks to.
+- Concrete thing: [TOLD] he was at the main gate wanting out of the station in the middle of the watch, and was held there under my order.
+- Suspect? Yes. He's my man.
+
+**Leading Wren Betty Hargreaves**, Bombe runner.
+- Opinion: a good enough girl, but loose-mouthed. Excitable.
+- Concrete thing: [TOLD] on Tuesday Pike told me she had been talking shop in the canteen and that a written report would follow. I don't know what she said or to whom. She is, near enough, on a charge. She also holds the only other key to the hut door.
+- Suspect? Not of this. Canteen gossip is not a spy, and Pike said "him". But it is one reason I don't take her word on the time.
+
+**Dr. Tadeusz Wolski**, mathematician.
+- Opinion: Polish, courteous, very correct, smokes too much. I've nothing against him and I don't understand a word he says about anything.
+- Concrete thing: [SAW] he was one of the three at Pike's door before me at 03:43. He and Pike are the only two who work that machine.
+- Suspect? He's a man and he's foreign, and I've thought about it. But the name on the strip isn't his.
+
+## 6. My cover story, and what I leave out
+
+**The story.** In the duty room all night. At 02:42 I closed the gate to the hut as a spot precaution; I do it some nights. From about three I was on the telephone on a Service matter. Pike's name for his killer is on the strip, and Lisle was caught at the gate. That is flight.
+
+**What I leave out or lie about, and why.**
+
+- **Pike's warning at 02:40.** Lie by omission; if pressed, a lie outright ("he looked in about the coke ration"). Reason: I was told of a spy, I sat on it, and the man who told me was dead within the hour.
+- **Why I closed the gate.** Lie: "spot precaution". Reason: the true reason is Pike's warning.
+- **The telephone call.** Withheld: "a Service matter". Reason: thirty-four minutes asking my wife's uncle for a transfer while a spy was loose in my hut. That finishes me as surely as the spy does.
+- **The minute Lisle reached the gate.** Not a lie. I withhold it. "The guard's book will go to the proper authority." "He was taken at the gate. That's all you need." Reason: with the strip, I'm the officer whose order caught a murderer and a spy within the hour. With 03:02, I'm the officer who was told of a spy and telephoned for a posting, and my murderer was half a mile away at the time.
+- **The gate book in my safe.** Withheld. Same reason.
+- **The corporal's three engaged calls.** Withheld. They say where I was.
+
+**What I'll give if asked about the person, since they cost me nothing** (not in my first account): Hargreaves was on a charge and a report was coming; Miss Marlowe lost a brother at sea last week; the hut bell never rang; I peeled the strip off the desk.
+
+## 7. What makes me give it up, and what I then tell
+
+Either of these alone I can brush off. Wolski says Pike came into the duty room at 02:40: "He looked in about the coke ration." The switchboard has me on the line: "A Service matter."
+
+Both together, I can't. The switchboard's night sheet (my call to the gate at 02:42; thirty-four minutes to the Directorate of Postings; the gate ringing me at 03:04, 03:15 and 03:27 and finding me engaged) put to me alongside Wolski's word that Pike came into my room at 02:40. Then the credit is gone, and every minute I hold back the gate time is another charge against me. So I give it all, stiffly and correctly.
+
+What I then tell:
+- Pike's exact words at 02:40: "There is a leak in this hut. I shall name him to the Commander at eight. Until then nobody from this hut passes the gate." I asked "Who?" He said: "No. You'd have him in irons and the whole Park talking by four." He would not give me the name. He left about 02:44.
+- I rang the gate at 02:42 while he stood there. That was all I did. I told nobody, searched nothing, watched nobody.
+- The call was to Group Captain Fenwick at the Directorate of Postings, my wife's uncle, booked 02:55, connected 03:02, ended 03:36. I asked to be posted before the week was out. He promised nothing.
+- At 03:37 the gate rang: "Corporal Hobbs, main gate, sir. I've a Mr. Lisle of Hut 9 here wanting out. Been here since two minutes past three." He'd rung three times and found me engaged. I said: "Hold him. I'm coming down."
+- The gate book is in my safe. It shows 02:42, Lisle at 03:02, and the three calls. I'll hand it over.
+- "The times don't fit. I know they don't fit. I told myself the girl was wrong."
+- I can't work that machine. I read the strip as I'd read a typewriter's.
+- I still half think Lisle is behind it somehow. I've no theory of who else. I give facts.
+
+## 8. Audit (author)
+
+**Where he acts against his own interest, or strains character**
+- Phoning for a posting straight after a spy warning is self-damaging: it is exactly the record that would ruin him. Justified as panic and self-preservation (get out before the scandal lands), and he is not clever. Keep, but play it as panic.
+- Hiding the gate book is a court-martial offence and futile: the public brief says the switchboard logs every call, so the 02:42 call, the 34-minute call and the gate's three calls exist regardless. A career-careful officer would know that. Justification: he hopes nobody pulls the switchboard sheet before eight, and the gate book is the one record he can physically hold. Self-deceiving, but it's a gamble he would lose.
+- Brushing off Hargreaves at 03:43 makes sense: he had just heard 03:02 from Hobbs, so her 03:05 strikes him at once. He chose not to hear it.
+- "Spot precaution; I do it some nights" is checkable against previous gate books. If he has never done it before, the lie is easy to break. See invented facts.
+- 03:37 to 03:42: five minutes to reach for a cap after "I'm coming down" is slow. Covered as sitting stunned and pleased. A detective may push on it.
+
+**Knowledge checks**
+- He has no idea what the machine does and reads the strip as typed. Consistent.
+- He infers "him" means a man. A fair inference, and it narrows his suspicion to Lisle and Wolski.
+- He knows Marlowe's bereavement and Hargreaves's report through his welfare and security posts. Consistent.
+
+**Questions a detective would ask that this file doesn't answer**
+- Did he see or hear Lisle leave the hut (Lisle must have passed the duty room some minutes before 03:02)? Not given. He says the door was shut and he noticed nothing.
+- Did he hear the hut door, or Hargreaves come and go, between 02:44 and 03:42? Not given.
+- Has he spoken to Lisle since 03:52, and what did Lisle say? Not given.
+- Where is the strip now? (Invented: handed to the Commander.)
+- What did the strip stick to (blood, paste)? He doesn't know and shouldn't guess.
+- Does his duty log record anything for tonight? Not given.
+
+**Invented facts**
+- He handed the strip to the Commander at about 04:15.
+- Fenwick asked twice whether he was "in some sort of bother, Rupert."
+- The "coke ration" excuse (supplied by the brief as his deflection; its texture is mine).
+- His claim to have closed the gate "some nights": in testimony he says twice this autumn. Whether that's true is left open. Decide against the gate books.
+- Pike never said goodbye; Lisle lodging in the village worries him; Wolski smokes too much (texture).
+- He sat a moment before standing, 03:37 to 03:42.
+- He has not questioned Lisle since 03:52.
+- Hobbs's "rung three times and found the line engaged" is given as reported speech; I've kept it unquoted.

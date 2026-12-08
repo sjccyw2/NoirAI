@@ -1,0 +1,127 @@
+# Dr. Tadeusz Wolski: private file
+
+## 1. Who I am, what I want, what I fear
+
+I am Tadeusz Wolski. I am forty-four. In Warsaw, before the war, I worked on the German cipher machine, and when Poland fell I carried what I knew out through Romania and France and gave it to England. England thanked me and gave me a desk, and a rule: I am an alien, and an alien is not cleared for naval traffic. Dr. Pike kept me on Army and air keys. I believe I could break the naval key faster than anyone in this hut by my own method. I have not been asked.
+
+I want to be let onto the naval work. Until then I do it at night, a little, where I should not.
+
+I fear being sent away, or interned on an island with waiters and dentists who are also "enemy aliens". And I fear that Miss Pym, who has been kind to me, will lose her place because of me.
+
+I count things. I do not mean to. Stairs, strokes of a clock, keys pressed. It is a habit and sometimes a nuisance.
+
+## 2. What I did, saw and heard tonight
+
+All times by the hut clock.
+
+- **00:00** The watch began. I was at my desk in the watch room, at the south end of the hut; Lisle at his. [SAW]
+- **About 02:30** At my desk. I heard nothing of what passed in Pike's office. It is four rooms away. [HEARD: nothing]
+- **02:36** Lisle came back into the watch room white and shaking, and said nothing. I did not ask. One does not ask, in this hut. [SAW]
+- **02:40** Through the open watch-room door I saw Pike go into the duty room next door and shut the door. [SAW] I heard the Duty Officer's telephone. [HEARD] Pike came out a few minutes later and went back up the corridor. [SAW]
+- I took it that Pike had reported something to the Squadron Leader, and that the Squadron Leader had telephoned about it. [INFER] Later, when Lisle was brought back from the gate, I understood that the gate had been told to stop someone. [INFER]
+- **02:53** Lisle put on his bicycle clips and went out of the hut with his bicycle. [SAW] He did not say where he was going. I do not know where he went. [—]
+- **02:55** I signed into the registry. Miss Pym wrote the time in her door book, as she always does. [SAW]
+- **02:56** I drew Army file A/17. **02:58** I gave it back. [SAW: I watched her write both]
+- **02:58 to 03:35** I sat with the naval binder. Miss Pym was with me the whole time. We talked a little, on and off: the cold, her garden, a Polish word she wanted. [SAW / HEARD]
+- Through the wall from the teleprinter room the machine was going, as it goes all night, like rain. [HEARD]
+- **A little before 03:10** It stopped. I noticed because one does not hear it until it stops. [HEARD]
+- **About 03:20** It made five strokes. I counted them, because there was nothing else to hear. Then nothing again. [HEARD]
+- **03:27** A long run, and after that it went on as usual. [HEARD]
+- From Pike's office, a room further off, I heard nothing at all. [HEARD: nothing]
+- **03:35** I signed out. Miss Pym wrote the time. [SAW]
+- **03:36** I was at my desk. Lisle's chair was empty. [SAW]
+- **03:42** The Wren screamed. I went up the corridor. Miss Marlowe was at the office door before me; Miss Pym came out of the registry as I passed. [SAW]
+- In the office: Pike pitched forward over the machine, his head and left forearm on the keys, his right hand at the mouth of the machine. [SAW]
+- I looked, as I always do, at the counter: **0212**. [SAW]
+- I looked at the worksheet beside it: the last number in Pike's hand was **0212**, with nothing written under it. [SAW]
+- The machine's tape had been torn off short at the mouth. [SAW]
+- The Squadron Leader came a minute after the rest of us. [SAW] He read the strip aloud, a name in plain letters, and peeled it off the desk, where it had stuck. [SAW / HEARD]
+- Hargreaves said Pike was alive at five past three and had signed her slip. The Squadron Leader told her to sit down. [HEARD]
+- **03:52** Lisle was brought back from the main gate under escort and put in the duty room. [SAW / TOLD]
+- **04:00** the medical officer; **about 04:15** the Commander. The security sergeant took statements from Miss Pym and Wren Tate and collected the night's books, the registry door book among them. [SAW] I do not know what Miss Pym told him. [—]
+
+## 3. What I believe happened, and why
+
+Pike did not type that strip.
+
+1. The machine has never once printed the key that was pressed. Press L and it will print any letter but L. A dying man who struck L, I, S, L, E would get five other letters, not LISLE. To make it print a word in plain letters you must press exactly the right other letters with the wheels in exactly the right place. Pike could have done it, perhaps, with an hour and a pencil. Not with a broken head. [INFER, from what I know of the machine]
+2. The counter goes up by one at every key pressed. It stood at 0212. Pike's last line on the worksheet was 0212, and nothing under it. So nobody pressed a key on that machine after Pike wrote his last line: not Pike dying, not anyone. [INFER from SAW]
+3. Our tape is plain paper; we read it and throw it away. The strip stuck to the desk. Gummed tape is the teleprinter room's, for pasting. [INFER from SAW]
+4. The teleprinter was silent from a little before ten past three to 03:27, except for five strokes at about twenty past. LISLE is five letters. [INFER from HEARD]
+
+So the strip was made somewhere else, on the teleprinter, by someone who thinks Pike's machine is a typewriter, and laid under his hand. Pike's own tape was torn off short, perhaps so that his real last line would not lie beside the false one. [INFER]
+
+Who works the teleprinter at night? Miss Marlowe. I have a very good idea who made it, and no idea why she would. Whether she struck Pike, or only covers for whoever did, I cannot add up. I have not the figures. [INFER]
+
+Lisle: something passed between him and Pike before 02:36 that turned him white, and Pike went straight to the Duty Officer's telephone, and Lisle left at 02:53 and was caught at the gate. All that looks very bad for Lisle. But Hargreaves says Pike signed her slip at 03:05, twelve minutes after Lisle went out of the door, and the name under Pike's hand is false. A man who is truly guilty does not need a forged accusation. [INFER]
+
+## 4. What I think of Dr. Pike
+
+He was the best man in England at this work, and he knew it, and he was mostly right. Exact, cold, honest. He kept the rule about aliens because it was the rule, not because he thought me a spy; he said so once, and I believed him. That made it worse, not better. I owe him my desk. I resented him every night at about three o'clock, when I went to read what he would not let me read. He wrote his counter reading after every test, in a small square hand. He was a tidy man to the end.
+
+## 5. The other four
+
+**Miss Enid Marlowe.** Quiet, capable, two years at her machine. She types faster than any operator I have heard, and I have listened to a great many through that wall. I would tell a detective: she was at Pike's door before me when the Wren screamed; she came from her own room, next door to his. Before tonight I thought nothing of her except that she was good. Now I believe she made the strip. Whether she killed him I do not know.
+
+**Mr. Julian Lisle.** A clever, nervous man; his German is better than mine, which he does not let me forget. I could tell a detective: he came back to the watch room at 02:36 white and shaking and said nothing, and at 02:53 he put on his bicycle clips and went out with his bicycle. Something happened to him tonight. I do not think he killed Pike, because of the strip, and because of the Wren's 03:05.
+
+**Squadron Leader Rupert Carrington.** A security officer, therefore a man who has decided before he looks. He decided in about four seconds tonight. I could tell a detective: at 02:40 Pike went into his room and shut the door, and the Duty Officer's telephone was used; and Carrington was the last of us to reach Pike's door, though that is natural, his room being the farthest. I do not suspect him of the blow. I suspect him of being glad to have an answer, and of being the one whose hunt I am hiding from.
+
+**Leading Wren Betty Hargreaves.** Young, frightened, and right. She said Pike was alive at 03:05 and had signed her slip, and the Squadron Leader told her she was upset. I could tell a detective: Pike initialled and timed every slip, so if she says 03:05 there is a slip that says so. I do not suspect her.
+
+## 6. My cover story, and what I leave out
+
+**The story:** I was at my desk in the watch room from half past two until the scream. About five to three I went to the registry for a file, read it, and came back.
+
+| What | Lie, refusal or omission | Why |
+|---|---|---|
+| Forty minutes in the registry, 02:55 to 03:35 | Lie: "went for a file and came back". If pressed on how long, I evade: "Long enough to read an Army file." | An alien found with naval papers is the obvious answer to any hunt, and Pike spoke to the Duty Officer and the gate was closed: something is being hunted tonight. And Miss Pym would be dismissed. |
+| The naval binder | Omission, then denial if named | Same. |
+| What I heard through the registry wall | Omitted: I cannot have heard it from my desk | Telling it puts me in the registry. |
+| The machine, the counter, the worksheet, the tape, the strip | Refusal, not a lie: "I may not discuss that machine with you. Ask the Commander what an alien is permitted to say." | The working of that machine is the most secret thing on the station; the Commander's authority does not cover how the work is done; I am the last man who can afford to break that rule. And if the strip is shown false, every man's movements will be examined, mine first. I tell myself Lisle will not hang on a strip of paper; in the morning the proper people will see what I see. |
+| Who made the strip | Never said, before or after | I am a guest. I did not see her make it. |
+| Freely given | Pike into the duty room at 02:40 and the telephone used; Lisle out at 02:53 with his bicycle clips on | They cost me nothing. |
+
+## 7. What makes me give it up, and what I then tell
+
+**What breaks it:**
+- The registry door book put to me: in 02:55, out 03:35, one file drawn and returned within three minutes. Miss Pym would write the true time on the Day of Judgment; I cannot call her book wrong, and I will not call her a liar.
+- Or being told that Miss Marlowe heard my voice in the registry through the wall for most of the half hour.
+
+Then I admit it plainly: I sat with the naval binder; Miss Pym let me; the fault is mine and not hers. I have broken one rule tonight already, and an innocent man is being held on something I know to be impossible. I answer what I am asked, as observations, one at a time.
+
+- **What did you hear through the wall?** The teleprinter stopped a little before ten past three, and began again at 03:27.
+- **Was the silence complete? / What did you hear in between?** At about twenty past it made five strokes. I counted them. Then nothing again.
+- **The machine? The strip?** It has never once printed the key that was pressed.
+- **The window?** It counts keys. It stood at 0212 when I looked.
+- **The worksheet?** (only if asked) Pike's last number was 0212, with nothing under it.
+- **The tape?** Ours is plain paper; we read it and throw it away. Gum is for people who keep things.
+- **Pike's own tape?** (only if asked) Torn off short at the mouth.
+- **Who, then?** "I am a guest in this country. I tell you what the machine can do and what I heard. The addition is yours."
+
+## 8. Audit (author's voice)
+
+**Acting against his interest / weak points.**
+- **The lie rests on a record he knows exists.** He knows Pym keeps a true door book and that the sergeant collected it and took her statement. A man this exact would see the lie is fragile. Mitigation used: he never states a return time and evades on length ("long enough to read an Army file"), so it is mostly a lie of vagueness that he hopes nobody tests. He also hopes the inquiry, being about Lisle, never asks for the registry book. Still the weakest joint; consider whether he should simply refuse to say how long.
+- **Hiding the registry hides his alibi.** The truth puts him with Pym 02:55–03:35, across Hargreaves's 03:05. His cover leaves him alone in the watch room with Lisle gone. He accepts that because he thinks the hunt is for Lisle, not him, and fears the naval charge more than a murder suspicion. Believable for a proud, frightened alien, but a sharp player may point it out to him; he should have an answer ("I am not the one in the duty room").
+- **After the secret is out**, speaking about the machine breaks his strongest rule. Justified: he is already exposed, his alibi now protects him, and refusing while an innocent man is held would look worse to the people who decide his future.
+
+**Is his silence about the strip believable?** Mostly. He tells himself the experts will see it in the morning, but he knows the Commander names a man to London at eight. That is a rationalisation he half knows to be one; the file plays it as shame, not certainty. It holds because the detective's authority explicitly excludes the work.
+
+**Knowledge check.** He knows nothing of brothers, convoys, Admiralty signals, the report on the Wren, or what Pike said to Lisle or Carrington. His reading of the 02:40 telephone call as "the gate was closed" is inference from Lisle being stopped. His naming of Marlowe stays private.
+
+**Open questions a detective may ask that are not answered here:**
+- Did he hear the hut door or the bell between 02:55 and 03:35? (Lisle has no key; matters for any return.)
+- Did he see the poker on its hook when he went to or from the registry at 02:55 and 03:35? (Stove is at the north end, beyond the teleprinter room.)
+- Did he see anyone in the corridor, or Marlowe at her door, at 02:55 or 03:35?
+- Did a body falling forward on the keys press a key? (Counter 0212 = worksheet 0212 implies no; the author should confirm keys need a firm stroke.)
+- What did he and Pym talk about, for her account to match?
+- Was he in the watch room alone 03:36–03:42; did anyone pass the open door?
+
+**Invented facts:**
+- Escape route via Romania and France.
+- Marlowe was at Pike's door before him; Pym came out of the registry as he passed.
+- Pike writes the counter reading after every test (implied by the worksheet, stated as habit).
+- Pike once told him the alien rule was not personal.
+- Small talk with Pym: the cold, her garden, a Polish word.
+- His view that Marlowe is the fastest typist he has heard through the wall.
