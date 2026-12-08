@@ -127,26 +127,24 @@ What I then tell, and no more:
 5. **Her false belief about his machine** (that it prints what is pressed) is the engine of the frame. She never voices or doubts it. It is consistent with "nobody has ever told her and she has never asked". She does not know that this belief, if it is wrong, sinks the strip.
 6. **Typing on her own machine with the registry the other side of her wall.** She knows sound carries (she hears the kettle and Wolski). The five strokes after eleven minutes of silence are exactly what Pym or Wolski would notice. Her prepared answer ("I run the keys to see the tape is feeding") covers it thinly. Reason holds only because there was no other machine she could use.
 7. **Telling Hargreaves on Monday** is against interest in hindsight, but it was before any thought of harm. Not a flaw.
-8. **"Voices, not words" at 02:30** is a lie that a detective can test: she freely gives Wolski's voice and Pike's steps and (in slips) his pencil. The lie is necessary: admitting words means admitting she knew Lisle's motive, which makes her the only source of the frame. Her reason holds; the lie is brittle.
-9. **Not pointing at Lisle** is correct for her interest and in character.
+8. **"Voices, not words" at 02:30** is a lie that a detective can test against another witness's account of what that wall carries. She no longer undercuts it herself: of his office she says only "One hears that someone is there", and never mentions his chair or pencil aloud. She does give Wolski's voice and Pike's steps, and (as a slip) how long the quarrel lasted and that she stopped typing throughout. The lie is necessary: admitting words means admitting she knew Lisle's motive. Her reason holds; the lie is brittle.
+9. **Not pointing at Lisle, or at anyone** (she does not say who else works his machine) is correct for her interest and in character.
 
 **Risks she ran, and whether the reason holds:**
 
 - The 03:17 visit and the 03:18 return with the poker: no reasoning; grief. 
 - Tearing and burning his tape (03:22 to 03:23): holds; it makes her strip look like the last thing printed. It also destroys whatever he was working on, which Wolski may miss.
-- Poker in the coals, stove door ajar: holds (prints, blood, and to draw the fire for his tape). But a poker standing in a stove is itself odd and drew attention at once.
+- Poker in the coals, stove door ajar: holds (she did not wipe it; she stood its end in the coals, and the door ajar draws the fire for his tape). But a poker standing in a stove is itself odd and drew attention at once.
 - 21-minute gap on an IMMEDIATE: holds only as the lesser evil to not sending.
-- Relying on Lisle being in the hut: she believed him two doors down. He was not, and that helped her (it looked like flight). Luck, not planning.
-- Walking the corridor at 03:17, 03:18, 03:20, 03:22, 03:23, 03:25: anyone coming out of the registry or watch room would have seen her. She did not check before 03:17.
+- Relying on Lisle being in the hut: she believed him two doors down. He had left the hut at 02:53, while she was at tea; she did not hear the door. His absence helped her (it looked like flight). Luck, not planning.
+- Walking the corridor at 03:17, 03:18, 03:20, 03:22, 03:23, 03:25: the stove end is a dead end, and nobody comes north of the registry door at night except the runner, who had just gone back across the yard. That is why she met nobody. She did not reason it out at the time; it was luck in the shape of routine.
+- Blood: one blow at the base of the skull; no blood on her that she could see.
 
 **Questions a detective would ask that are not answered above:**
 
-- Blood: was any on her hands, cuffs or sleeve? Did she wash, and where? (There is no water in her room in the brief.)
-- Did she wipe the poker hook or the poker grip before putting it in the coals?
 - Did she touch the desk, his chair, his shoulder, when laying the strip?
-- Did she hear the hut door at any time between 02:30 and 03:42 (Lisle leaving)? Not given. I have her not remember.
+- Did she touch the poker hook (it was not wiped either)?
 - Where did Pike go at about 02:40? She does not know.
-- Who was in the canteen during her tea break, 02:45 to 03:00, to confirm it? Not given.
 - What length is a torn teleprinter strip, and does hers have blank feed either side of LISLE? Not given; she would not volunteer it.
 - Where is the telegram now? Not given. I have kept it at her lodgings (invented).
 - Did Pike, on Monday in the queue, hear her? His "Then I am sorry for it" suggests he had not; unknown.

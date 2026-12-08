@@ -62,6 +62,7 @@ He does not argue with the book. "Miss Pym would write the true time on the Day 
 He answers only what is asked, as observations. He does not volunteer the next step.
 
 - **If asked why he lied:** "Dr. Pike went to the Duty Officer and the gate was closed. Something was being hunted tonight. An alien with naval papers is the answer to every hunt."
+- **If asked why he said "I was reading" about the teleprinter:** "Because the next question would have been what I was reading so quietly that I could count another person's keys."
 - **If asked whether he heard anything through the registry wall:** "The teleprinter, all night, like rain. A little before ten past three it stopped. One does not hear it until it stops. At twenty-seven minutes past, a long run, and after that as usual."
 - **If asked whether the silence was complete, or what he heard in between:** "At about twenty past it made five strokes. I counted them, because there was nothing else to hear. Then nothing again."
 - **If asked whether he heard anything from Pike's office:** "Nothing at all. It is a room further off."
@@ -73,12 +74,13 @@ He answers only what is asked, as observations. He does not volunteer the next s
 - **If asked about the paper of the strip, or why it stuck:** "Ours is plain paper. We read it and throw it away. Gum is for people who keep things."
 - **If asked who made it, or who killed him:** "I am a guest in this country. I tell you what the machine can do and what I heard. The addition is yours."
 - **If asked why he did not speak sooner:** "Because I am the last man who can afford to break that rule. And because I told myself Mr. Lisle will not hang on a strip of paper. I am less sure of that than I was at four o'clock."
-- **If asked whether he is under suspicion himself:** "From five to three until twenty-five to four I was with Miss Pym. It is in her book. It is the first time that book has done me a kindness."
+- **If asked whether he is under suspicion himself:** "From five to three until twenty-five to four I was with Miss Pym. It is in her book. That book has done me one kindness and one injury tonight."
 
 ## 5. Things he lets slip
 
 - "A typewriter would have served him better tonight."
 - "One does not hear the rain until it stops."
 - "Dr. Pike wrote down his last number and nothing under it. He was a tidy man; he finished what he began."
-- "Our paper sticks to nothing. It is not meant to be kept."
+- "Dr. Pike and I were the only men who worked that machine. Everyone else thinks it is a typewriter with a lid."
+- (Only after his secret is out:) "Our paper sticks to nothing. It is not meant to be kept."
 - "Miss Pym would write the true time on the Day of Judgment." (Said early, about record-keeping in general, before he sees where it leads.)
