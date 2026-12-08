@@ -15,7 +15,7 @@ He painted his gout liniment on the button of her mask. A wager he had shaped hi
 
 ## The false trail
 
-Old Count Zanardi has gout too and uses the same liniment, on the Senator's own recommendation; a jar of it stands in his cabinet off the ballroom. Both Zanardis needed the mask out of Lucrezia's mouth. So the first reading of the case is that the losers put something on the button to make her spit it out, and it went too far. Lucrezia believed exactly that while she sat there, which is one reason she would not let go. The Senator says it aloud the moment the surgeon names the poison. It is cleared by two facts: the maid's fingers were dead before the mask ever reached Ca' Zanardi, and from two minutes to six until eight the mask lay in a locked room.
+Old Count Zanardi has gout too and uses the same liniment, on the Senator's own recommendation; a jar of it stands in his cabinet off the ballroom. Both Zanardis needed the mask out of Lucrezia's mouth. So the first reading of the case is that the losers put something on the button to make her spit it out, and it went too far. Lucrezia believed exactly that while she sat there, which is one reason she would not let go. The Senator lays it out, calmly, the next morning. It is cleared by two facts: the maid's fingers were dead before the mask ever reached Ca' Zanardi, and from two minutes to six until eight the mask lay in a locked room.
 
 ## Ground rules
 
@@ -27,7 +27,7 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 - **The cavalier servente.** A married noblewoman has an official gentleman escort who is not her husband. He attends her toilette, carries her things and takes her to the ball. She goes with him; her husband follows separately.
 - **The law.** A Venetian noble is forbidden any contact with a foreign ambassador's household. The penalty is death or exile, and the State Inquisitors pay informers.
 - **Gloves.** Everyone at a ball is gloved. A maid packing a mask at home is not.
-- **Keys.** At Ca' Balbi the master carries a key to every door on his watch chain. Lucrezia has the only other key to her own rooms. The maid has none and waits to be let in. The liniment closet has one key, the master's.
+- **Keys.** At Ca' Balbi the master carries a key to every door on his watch chain. Lucrezia has the only other key to her own rooms. The maid has none and waits to be let in. The liniment closet has one key, the master's. Her dressing room has one door, onto the passage; its window gives on the canal, three floors up. There is one staircase, and old Tonio sits at the foot of it.
 
 ## The people: what each wants, fears, and cannot help
 
@@ -154,7 +154,7 @@ The scene is the ballroom at Ca' Zanardi the morning after. Things fetched from 
 4. A glass of malvasia on a tray, untouched.
 5. Dottor Bassi's note: monkshood. It began in the mouth, not the stomach; taken a little at a time from something held in the mouth, it would work over hours. Signor Marcantonio Zanardi's lips were without feeling at half past twelve. The mask, shown to him then by the Contessa, had a tacky brown film round the shank of its button.
 6. The wager paper: the terms, both signatures, the mask to go to the stakeholder; and added at 11:30, in the Senator's words, "Five hundred more from my own purse to my wife, if she holds to the bell."
-7. The stakes purse, under the Contessa's seal. Opened and counted: seven hundred zecchini, where the paper says a thousand.
+7. The stakes purse, under the Contessa's seal. (When the detective has the seal broken: seven hundred zecchini, where the paper says a thousand.)
 8. Found in her pocket: a door key; and a folded list in her hand of what she owed and to whom, nine hundred zecchini in all, "due Ash Wednesday".
 9. In the Count's cabinet off the ballroom: an apothecary's jar from the Golden Head, "Tincture of monkshood in brandy. For the joints," and a small brush.
 10. Fetched from Ca' Balbi at dawn: the lace cloth off her dressing table. Clean, no hair powder on it; one small tacky brown spot that smells of brandy. With it, an old mask button bitten clean through.
@@ -190,6 +190,7 @@ The Senator's own jar is not an exhibit. The player learns of it from Zanetta, f
 - Lucrezia's first practice at five was brief; the proof that the button was clean is the twenty-five minutes from 5:30.
 - The purse stays under Isabella's seal until the detective has it opened. Her stall is rational: if the wager is voided first, nobody ever counts. Having it counted in front of her is what breaks her.
 - Zanetta's fingers recovered by about eleven; Marcantonio's lips after an hour or so.
+- Texture proposed by the suspect authors and approved: Isabella broke and renewed her own seal on Monday when she took the three hundred, and keeps purse, paper and mask in a locked cabinet in her closet; her cover reason for the three o'clock call is arranging the chair and the reading of the terms; Marcantonio was at home and then at Florian's before 5:40; Girolamo lodges at San Pantalon, where his landlady brushed his coat about seven.
 - Period liberties: a written wager paper is plausible, a club betting book is not, so it is a paper. A monkshood liniment for gout is a few years early for 1756. The Broglio on Shrove Tuesday afternoon is a convenience.
 
 ## Open points

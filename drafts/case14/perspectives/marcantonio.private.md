@@ -18,12 +18,12 @@ What I fear: that anyone learns the five hundred was not mine. I collected about
 
 **The week between.**
 - Everyone said she was practising with the mask every day. [TOLD] I laughed at it. By Sunday I had stopped laughing.
-- (Earlier in Carnival, about a fortnight before it ended (proposed)) I saw Cavaliere Dolfin come out of the door under the arcade where the Inquisitors' secretary keeps his office. [SAW] He has no rents and dresses better than I do. [SAW] I drew the obvious conclusion. [INFER] No proof.
+- (Earlier in Carnival, about a fortnight before it ended) I saw Cavaliere Dolfin come out of the door under the arcade where the Inquisitors' secretary keeps his office. [SAW] He has no rents and dresses better than I do. [SAW] I drew the obvious conclusion. [INFER] No proof.
 - Monday: I saw my aunt pay the musicians and the chandler in gold, counted out on the table. [SAW] I wondered where she found it. The house is short of money; how short, I do not know. [INFER]
-- For some weeks my uncle has had a jar of liniment from the Golden Head in his cabinet off the ballroom: brown stuff, painted on with a brush, smelling of brandy. He complains it kills the feeling in his fingers. [SAW, HEARD] It was Senator Balbi who recommended that apothecary to him. [TOLD, by my uncle] My uncle said the Senator swore by the stuff himself. (proposed) [TOLD]
+- For some weeks my uncle has had a jar of liniment from the Golden Head in his cabinet off the ballroom: brown stuff, painted on with a brush, smelling of brandy. He complains it kills the feeling in his fingers. [SAW, HEARD] It was Senator Balbi who recommended that apothecary to him. [TOLD, by my uncle] My uncle said the Senator swore by the stuff himself. [TOLD]
 
 **Shrove Tuesday.**
-- Early afternoon: at home at Ca' Zanardi, then coffee at Florian's, trying to look easy. (proposed)
+- Early afternoon: at home at Ca' Zanardi, then coffee at Florian's, trying to look easy.
 - 5:40 PM: I reached Ca' Balbi. The maid, Zanetta, showed me into the downstairs salon and went to fetch her mistress. [SAW] I waited about three minutes. I did not leave the room. [my own act]
 - Lucrezia came down already masked, the moretta in her teeth. Her last practice. She sat down facing me and did not make a sound. [SAW]
 - I talked for about twelve minutes. I joked, I pleaded, and in the end I offered her two hundred zecchini to let the mask slip before the bell. [my own act] She sat there with the button in her teeth and her eyes laughing at me. [SAW]
@@ -33,7 +33,7 @@ What I fear: that anyone learns the five hundred was not mine. I collected about
 - I have not bribed or spoken to any Balbi servant, then or since. [my own act]
 - About 6:00: as my gondola pulled out of the Balbi water gate, the Senator's gondola was coming in. We saw each other. He inclined his head. [SAW]
 - About 6:15 to 8:30: at the Ridotto, seen by many. I played a little and lost a little of the rent money. [my own act]
-- About 8:40: back to Ca' Zanardi by gondola for the ball. (proposed)
+- About 8:40: back to Ca' Zanardi by gondola for the ball.
 
 **The ball.**
 - About 8:45: Lucrezia arrived with the Cavaliere and her maid, the mask case in her own lap. [SAW] The Senator a few minutes later. [SAW]
@@ -120,7 +120,7 @@ Then I tell all of it. That I went to buy her. That I offered two hundred. Her w
 1. He no longer denies the visit; that problem is gone. What remains: by hiding all of her 5:55 words he also hides the two lines that help him most, "my husband knows what I shall say" and the lock line. A sharper liar would quote those and drop "keep your two hundred." He doesn't, because the lock line ("bought my servants") invites the question of what he came to buy, and he is not quick enough to cut the speech under questioning. That is in character, but close to the edge. The same goes for not saying she carried the mask out in her own hand, which also helps him.
 2. Crying "doctored" at 12:02 serves the wager but makes everyone ask who had the mask. He said it before she died and before he had thought it through.
 3. He guesses at 12:20 that the liniment is the poison. His grounds are that his lips feel the way his uncle describes his fingers, plus Bassi saying monkshood. He does not know for certain what is in the jar.
-4. "Balbi has the same at home" depends on his uncle having told him so (proposed). Without that, it is a guess.
+4. "Balbi has the same at home" depends on his uncle having told him so. Without that, it is a guess.
 
 **Knowledge check:** he knows nothing of what happened at Ca' Balbi after 6:00, who got through her locked door, what the officer brought back at dawn, or what was said in the gondola.
 

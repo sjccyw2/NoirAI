@@ -15,7 +15,7 @@ I am afraid of two things now. That someone breaks my seal and counts the purse 
 - I wrote what I was told on a paper, and both sides signed it. Five hundred a side. Silence in a moretta from nine to the first bell at my ball. She loses if the mask leaves her mouth. I hold the stakes and the paper, and when it is over I take the mask, "so that it can be seen there was no strap or gum". [HEARD; I wrote it]
 - I did not hear who first proposed the moretta. When I arrived it was already part of it. [HEARD]
 - I was handed 1,000 zecchini in coin: 500 from Marcantonio, and 500 for Lucrezia, which the Senator counted out himself. I wrote the receipt of the thousand on the paper in my own hand. [SAW]
-- I sealed the purse with my own seal and kept it in the locked cabinet in my own closet. The key is on my chatelaine. (proposed) [my own act]
+- I sealed the purse with my own seal and kept it in the locked cabinet in my own closet. The key is on my chatelaine. [my own act]
 
 **Before the ball**
 - Last winter the Senator sent Lorenzo to the apothecary at the Golden Head for his gout. A jar of the liniment has stood in Lorenzo's cabinet off the ballroom ever since, with its brush. The label says "Tincture of monkshood in brandy. For the joints." [SAW]
@@ -40,7 +40,7 @@ I am afraid of two things now. That someone breaks my seal and counts the purse 
 - I was sure she meant the emeralds. Six hours earlier she had said the word to my face. [INFER]
 - She took the mask from the case in her lap, held it up for the room to see, and set it in her teeth with her own hand. I did not touch it. Nobody did. [SAW]
 - 9:00 to 11:30. I was the hostess. I went from room to room and came back to the pillar when I could. I saw Marcantonio clowning at her, and her shaking with silent laughter. (proposed: the paper lay on a small table by her chair) [SAW]
-- 11:00. I was not at the pillar. I was told afterwards that she refused a glass of malvasia. (proposed) [TOLD]
+- 11:00. I was not at the pillar. I was told afterwards that she refused a glass of malvasia. [TOLD]
 - 11:30. I was at the pillar. She swayed and lifted a hand towards the mask. I thought: she will drop it, and I am saved. The Senator called out, "Five hundred more from my own purse to my wife, if she holds to the bell." I wrote it on the paper. She nodded and lowered her hand. The room cheered. I did not. [SAW / HEARD]
 - 12:00. First bell. She let the mask fall and raised both arms. Marcantonio swept it up, kissed the inside of it, bowed: "To the victor." She opened her mouth. No sound. She fell. [SAW / HEARD]
 - 12:02. The Senator and the Cavaliere were at her side. Lorenzo sent for Dottor Bassi. Marcantonio cried that his lips had gone dead, that the mask was doctored, that there was no wager. [SAW / HEARD]
@@ -137,7 +137,7 @@ Either one, and there is nothing left to protect. Then I tell everything:
 
 **Against her interest or beyond her character**
 1. The 3:00 request is now framed as a convenience, which is the best cover she could manage. Lucrezia sees through it, and that is still a risk Isabella chose to take. It holds as desperation.
-2. Keeping the seal on is a rational stall: it costs her nothing unless the detective overrides it. Her resealing on Monday (proposed) is what lets the seal look unbroken.
+2. Keeping the seal on is a rational stall: it costs her nothing unless the detective overrides it. Her resealing on Monday is what lets the seal look unbroken.
 3. Making Bassi look at the mouth turns a fit into a poisoning with a poison she keeps in her own house. She did not know the poison at 12:05, so the act stands; the regret at 12:20 carries it.
 4. She protects Marcantonio while privately unsure of him. That is consistent, since he also holds her secret.
 

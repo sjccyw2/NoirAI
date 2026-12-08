@@ -23,7 +23,7 @@ At the water gate my hands were so cold I dropped her fan. I said my fingers wer
 "She had hers, sir. I've none. I always wait to be let in." (She does not mention the master's.)
 
 **Q: Who else came to the house?**
-"Nobody after the gentlemen left, sir. Tonio sits at the stair-foot by the door all evening; ask him. The Contessa called at three, Tonio says, but I was out with the mask."
+"Nobody after Signor Zanardi left, sir, a little before six. There is the one staircase, and Tonio sits at the foot of it by the door all evening; ask him. The Contessa called at three, Tonio says, but I was out with the mask."
 
 **Q: Where were you during supper?**
 "At the sideboard, sir, the whole hour. Cook brings the dishes to the door. I never left the room."
@@ -63,7 +63,7 @@ At five to six she called me in, laughing, with the mask in her own hand, and to
 
 At supper she said, 'Not a morsel, and not the mask either till nine. It is locked in my room and I am resting my jaw.' The master heard her. I never left the dining room. A quarter past six, he got up: 'My hands. I must paint them before the canal.' He was gone ten minutes. I didn't see where he went upstairs. Tonio was at the stair-foot all evening. Nobody else went up. From seven we were all in the salon.
 
-At eight she unlocked the door herself, and the room smelt of brandy. I said so. I said, 'It smells of brandy in here, Signora.' She was all orange-flower water and in a hurry, and she said, 'Nonsense. The room has been locked.' I picked the mask up by the button, bare-handed, with her watching, and put it in the case. At the water gate my fingertips were dead, the right worst, and I dropped her fan, and the Cavaliere picked it up. I said it was the cold. I believed it. They came back about eleven.
+At eight she unlocked the door herself. There is only the one door to that room, sir, and the window is three floors over the canal. The moment it opened the room smelt of brandy, before I had touched a thing. I said so. I said, 'It smells of brandy in here, Signora.' She was all orange-flower water and in a hurry, and she said, 'Nonsense. The room has been locked.' I picked the mask up by the button, bare-handed, with her watching, and put it in the case. At the water gate my fingertips were dead, the right worst, and I dropped her fan, and the Cavaliere picked it up. I said it was the cold. I believed it. They came back about eleven.
 
 The master paints his knuckles from a jar in his closet, and nobody has a key to that but him. The Signora tried it once, looking for money, and couldn't get in. He curses that his fingers are dead for hours after. She called it old man's paint. She said it made him smell like a boatman, and she wouldn't have his hands near her.
 
