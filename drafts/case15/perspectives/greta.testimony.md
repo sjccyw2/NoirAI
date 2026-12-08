@@ -94,7 +94,7 @@ At two minutes to one I crossed the corridor to No. 11. I told him I was going t
 
 I walked out at five past one. He was alive. He was at his desk. He put the pen down and looked at me as if I'd been a fly. I shut the door behind me; I didn't lock it. There was nobody in the corridor, not when I went in and not when I came out.
 
-I went straight to the lounge and played from five past one until the steward called the hour, and I didn't stop. I didn't stop when the writing-room door clicked at a quarter past, I didn't stop when Huber went by at half past and nodded. I played until he called that the clocks had gone back, at two by the lounge clock. Then I fetched a wrap from my cabin and went down. Miss Hale was a few steps ahead of me on the stairs, coming from the cabin corridor. It was ten past one by the bar clock when I came in. She drank two brandies straight off. At about twenty to two she asked Kurt the time and bought a round.
+I went straight to the lounge and played from five past one until the steward called the hour, the same Chopin over and over, and I didn't stop. I didn't stop when the writing-room door clicked at a quarter past, I didn't stop when Huber went by at half past and nodded. I played until he called that the clocks had gone back, at two by the lounge clock. Then I went to my cabin for a wrap. While I was looking for it, a few minutes after he'd called, I heard a knock across the way, at Viktor's door, and steps going on down the corridor. I thought nothing of it. I didn't look out. Then I went down. Miss Hale was a few steps ahead of me on the stairs, coming from the cabin corridor, and she went through the air-lock just before me. It was ten past one by the bar clock when I came in. She was on her second brandy, the first glass empty beside it. At about twenty to two she asked Kurt the time and bought a round.
 
 I didn't tell you because it looks like what it looks like: I was the last one to see him, and I had a reason. But I'd rather you have it. He was alive when I left him, and from then on I was at that piano, and someone came into that dark writing room behind me while I played."
 
@@ -102,7 +102,7 @@ And, if asked again about the others, everything she has already said: the fork 
 
 ## 5. Things she lets slip
 
-- On being asked when she last saw him: "He was still at his desk, writing, when—at dinner, I mean, he was talking about writing letters." (A start before she catches it: she has seen him at his desk.)
+- On being asked when she last saw him: "He'd put his pen down and he looked at me—at dinner, I mean, he was talking about writing letters." (A start before she catches it: she has seen him at his desk.)
 - "He was writing to Zurich, I expect. He was always writing to Zurich when he was angry with me." (True; Keller is in Zurich.)
 - "It was ten past one by the bar clock when I came in, and Miss Hale had come in just ahead of me." (Fixes her arrival in the bar, and Miss Hale's just before.)
 - "The door clicked and nobody put the light on. Huber always puts the light on." (The quarter-past-one visitor was probably not the steward.)

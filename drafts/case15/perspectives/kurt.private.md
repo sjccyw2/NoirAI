@@ -131,11 +131,13 @@ What I tell only when asked:
 ## 8. Audit (author's voice)
 
 **Against his interest, or beyond him**
-- Breakers (v4): pressing on the ticks; Miss Hale's account of the second night; Mrs. Brandt's account of what her husband told her. Sir Hugh does not volunteer the hock, which is in his own interest too; Kurt confesses it himself once broken, as part of explaining the ticks.
+- Breakers (v5): pressing on the ticks; Mrs. Brandt's account of what her husband told her. Sir Hugh does not volunteer the hock, and Miss Hale does not volunteer the second night; Kurt confesses both himself once broken.
+- After the break he volunteers only his own guilt and his alibi. The read-aloud, the two twenty-to-twos, the clock exchange and the round each need a question. This fits a frightened man answering what he is asked; it also fits his gratitude to Miss Hale, which makes him slow to say anything that points at her.
 - Keeping the book shut. Refusing the register outright to a detective the Captain has appointed would draw more attention to it, not less. I have him offer to read it out and hand it over if pressed. The brief's "keeps the book shut when he can" is honoured as reluctance, not refusal.
 - Hiding the threat is in his interest, but the threat makes a motive while the register gives him an alibi. A cold-blooded Kurt might reason the alibi is safe and the motive harmless. He does not reason that way: his fear is the company, not the gallows. Consistent with character.
 - "Once it is out he has nothing left to protect" is not quite true: there is still the champagne, and possible prosecution at Rio. I have him keep the champagne back unless asked. Flag if the solution needs him to volunteer it.
-- Pointing at Miss Hale after the break (the watch, "So we get that hour twice?") is in his interest: she betrayed his secret, or could have, and it turns eyes away from him. But it depends on him seeing the two twenty-to-twos while reading aloud. The brief says he sees it only then; I keep it so. A sharp barman might have seen it before; he did not, because he thinks only in bar-clock time.
+- Telling against Miss Hale after the break (the watch, "So we get that hour twice?") runs against his gratitude, but he does it only when asked, truthfully, and with his own post already gone; the truth now is his best protection. He sees the two twenty-to-twos only when asked about them; a sharp barman might have seen it before, but he thinks only in bar-clock time.
+- Sir Hugh is now a retired air officer (coordinator ruling; the public brief I read said naval officer). Check the brief is updated.
 - Telling the detective about Sir Hugh's cabin question (first day) is not in the hide list. It is in his interest (it deflects), but it ties him to Sir Hugh and could lead to the hock. I have him tell it if asked about Sir Hugh, nervously. Check this does not over-weight Sir Hugh.
 - Head count fixed per coordinator ruling: five gentlemen before the clock change (four before 12:30).
 - Before the break he never says or hints there were two twenty-to-twos. Asked about the line, he says only that it is where he turned the clock.
