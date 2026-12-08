@@ -8,15 +8,18 @@ This morning in the forum he said to Varro, "After the vote, Cassius, we settle 
 
 I lay on the bench from just after the bell. Felix went through with his slave. The slave came out. Later the slave went in again, and screamed. We ran in. He was face down in the hot plunge. Demetrios said, "Hot as a loaf. He died this moment." I said, "Hold the slave." That is the law, and I am sorry for it.
 
-You should know that the bath-woman is the boy's mother. Whatever she tells you for him, weigh it accordingly."
+You should know that the bath-woman is the boy's mother. She cried out for him before he had opened his mouth, and he says he was not even in the house. Weigh her accordingly."
 
 ## 2. Pressed, still holding
 
 **What exactly did you see pass the bench?**
-"Felix, going through to the hot room, a little after I lay down (about 2:06). A man a pace behind him with towels at his shoulder and a flask of the house oil. As a slave walks. Then, when Syrus had moved to my legs (about 2:16), the man came back out with the towels and dropped them in the basket by the door."
+"Felix, going through to the hot room, a little after I lay down (about 2:06). A man a pace behind him with towels at his shoulder and a flask of the house oil. As a slave walks. Then, when Syrus had moved to my legs (about 2:16), the man came back out with the towels in his arms and went into the changing room, and I heard them go into the basket by the door."
 
 **Did you see the slave's face?**
-"I was face down with my cheek on my arm, sir. I saw the floor. But who else carries Felix's towels behind him? The boy has done it since he was twelve."
+"I was face down with my cheek on my arm, sir, and that room is dim. I saw what passes at the height of a bench. But who else carries Felix's towels in, settles him, comes out, and goes in again at the half hour? The boy has done it every bath day since he was twelve."
+
+**What did you hear?**
+"Through the door, the water take a heavy man. Felix going into the plunge. Then nothing but the furnace. That door is heavy; they keep it shut for the heat."
 
 **Are you sure it was Nicias?**
 "I told the clerk what I saw: his slave. I have not changed a word of it. If you want me to swear to a face, I cannot. Nobody can swear to a face from a massage bench."
@@ -25,10 +28,10 @@ You should know that the bath-woman is the boy's mother. Whatever she tells you 
 "Not once, from just after the bell (about 2:02) to the scream. Ask Syrus; his hands were on me the whole time. Ask Demetrios; he was on the other bench."
 
 **When did the slave come out?**
-"When Syrus had done my back and begun my legs. Ten minutes after he went in, perhaps (about 2:16). Then nothing until the end, when he went in again (about 2:32) and screamed."
+"When Syrus had done my back and begun my legs. There is no clock in there; I go by where Syrus had got to. Ten minutes after he went in, perhaps (about 2:16). Then nothing until the end, when he went in again (about 2:32) and screamed."
 
 **Felix's money, and who keeps the books?**
-"I manage it. Nicias keeps the day-book in his hand; Felix liked a Greek hand. The accounts are in order. You may see them once the heir is named; until then I would not let any man take them out of the house."
+"I manage it. Nicias keeps the day-book in his hand; Felix liked a Greek hand. The accounts are in order. Felix had no children; his heir is his brother's son at Puteoli, who has never seen a page of them. Until he comes, I have the keys, and I would not let any man take the books out of the house."
 
 **The loan to Varro?**
 "A private loan, between Varro and me. Three hundred thousand, for his campaign. Candidates need money and do not like to say from whom. It is a matter between free men, and it does not end with Felix."
@@ -37,16 +40,13 @@ You should know that the bath-woman is the boy's mother. Whatever she tells you 
 "What everyone heard: "After the vote, Cassius, we settle everything." Then he spoke into Varro's ear. I did not hear it. Felix liked a whisper in public; it made people wonder."
 
 **The bath-keeper?**
-"Marcia Hedone. Felix freed her. She bore Nicias in his house before that; I have known it nineteen years. Felix holds the mortgage on these baths. She is a good woman and the boy's mother, and a mother will say anything."
+"Marcia Hedone. Felix freed her. She bore Nicias in his house before that; I have known it nineteen years. Felix holds the mortgage on these baths. She is a good woman and the boy's mother, and a mother will say anything. You heard her: he never left the changing room. The boy says he was out of the house. They cannot both be right, and only one of them has a son."
 
 **The gladiator?**
-"Felix sold Ferox to Capua this morning. He had promised him the wooden sword. I would not stand too close to Ferox today."
+"Felix sold Ferox to Capua this morning, and laughed about it. He had promised him the wooden sword. I drew up the tablet myself; Felix sealed it and put it in his belt-case. I would not stand too close to Ferox today."
 
 **Who gains by Felix's death?**
-"His heir, whoever the will names. The boy, who was promised his freedom three times and cheated of it three times. The gladiator, perhaps, though he is no less sold. Not me. I lose my patron and my place."
-
-**Why did you say "Hold the slave"?**
-"Because the law says the slaves who were with a murdered master are held. I said it before anyone could run. It was the right thing to say."
+"His brother's son at Puteoli, who has never seen the books. The boy, who was promised his freedom three times and cheated of it three times. The gladiator, perhaps, though he is no less sold. Not me. I lose my patron and my place."
 
 ## 3. What breaks the secret
 

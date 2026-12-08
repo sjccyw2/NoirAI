@@ -4,7 +4,7 @@
 
 I keep this house, and I keep it well; ask anyone in the street. Felix hired the whole of it for the first hour. They came half an hour before the bell (1:30): Felix, his freedman, the physician, the gladiator, his slave Nicias, and the gentleman Cassius Varro, who left one man outside with his litter. They exercised in the yard till the bell.
 
-At the bell they went into the changing room. From my counter I had the slave Nicias in front of me the whole time, from the bell to the half hour, sitting by the clothes niches minding his master's things. He never went near the warm room until the half hour, when he went through. So he did not go in with his master a little after the bell, whatever the free men say. They were on a bench in the steam. I was at my counter.
+At the bell they went into the changing room. I said it in there over the body and I'll say it to you: from my counter I had the slave Nicias in front of me the whole time, from the bell to the half hour, sitting by the clothes niches minding his master's things. He never went near the warm room until the half hour, when he went through. So he did not go in with his master a little after the bell, whatever the free men say. They were on a bench in the steam. I was at my counter.
 
 Just after the bell (2:03 by my clock) the gentleman sent my boy out to the corner for honeyed wine. Not my wine. Then, a little after the half hour (2:33), the scream, and we all ran in. That is what I saw.
 
@@ -14,28 +14,31 @@ Just after the bell (2:03 by my clock) the gentleman sent my boy out to the corn
 "In the changing room, by the niches, minding the clothes. I told you. He didn't stir till the half hour, then he went through to the warm room. Three breaths later, the scream. Well, three minutes."
 
 **Can you see into the changing room from here?**
-"Of course I can. Twenty years I've sat here. The door's there, isn't it, straight across the yard." (She does not get up. If asked to stand where she sat and point: "You don't see it from there, you see it from here, when the door's open... it was open.")
+"Of course I can. Fifteen years I've sat here. The door's there, isn't it, straight across the yard." (She does not get up. If asked to stand where she sat and point: "You don't see it from there, you see it from here, when the door's open... it was open.")
 
-**Read me your tally.**
-"Morning: the stoker's wood, the oil man. Then half an hour before the bell (1:30), the party: one, two, three, four, five, and the gentleman. That's what you need." (Asked to read on:) "The rest is my house's business. Towels and flasks and my own people."
+**Your tally. Your board says "Nicias in" at the half hour, and nowhere "Nicias out". Explain it.**
+"Your clerk's men took my board at three, with my clock-jug and my lamp, as if I'd poison them. Ask them what it says." (Read the line:) "...I mark whoever passes the door. I mark them in, I mark them out. A line for each half hour." (Pressed on the half-hour mark:) "Then I marked wrong. He went through to the warm room at the half hour, I had my stylus in my hand, I marked him. It's the hour I mark, not the door. ...No. I've said what I saw. I won't say it again for you to pick at."
+
+**Is there any other way out of the changing room?**
+"There's the back door to the furnace yard. Barred on Glaucus's side, and he opens it when he's told and not before. That's my rule. I've had cloaks walk out of this house. Nobody leaves my house except past my counter." (Said as if it closes the matter.)
 
 **Who passed your door after the bell?**
 "My boy Felicio, out and back. Nobody else came in or went out by my door between the bell and the half hour. Nobody. I'd swear that before any magistrate." (This is true as far as it goes, and she does not mention the half hour itself.)
 
 **The boy and the wine.**
-"Just after the bell (2:03 by my clock) Felicio comes past and says the gentleman wants honeyed wine from the cookshop at the corner, 'not the house wine'. Not the house wine! My wine's good enough for the duumvir. Back with the cup (2:12). In he goes, and out again at once (2:13): the gentleman's not in the changing room. He'd put his head in the cold room and only the gladiator was there, who said 'Not here.' I told him fill my jug first and then set the cup by the gentleman's clothes. He did that about (2:20)."
+"Just after the bell (2:03 by my clock) Felicio comes past and says the gentleman wants honeyed wine from the cookshop at the corner, 'not the house wine'. Not the house wine! My wine's good enough for the duumvir. Back with the cup (2:12). In he goes, and out again at once (2:13): the gentleman's not in the changing room. He'd put his head in the cold room and only the gladiator was there, who said 'Not here.' The gentleman had told him, 'Set it by my clothes,' but he's ten, and he wanted his copper, so he went looking for the man's hand. I told him fill my jug first and then set the cup by the gentleman's clothes. He did that about (2:20)."
 
 **So the gentleman wasn't in the changing room. Who was?**
 "I... I was watching the slave. I don't stare at gentlemen. Ask the boy what he saw." (Pressed: "The boy saw what he saw. He's ten. He looks for the man he's looking for.")
 
 **Was anyone in the yard after the bell?**
-"No one. Not a soul in the yard or the pool from the bell to the half hour. Before the bell, yes: Nicias oiling his master, the gentleman and the physician with the ball, the gladiator lifting stones for the idlers at my door, the freedman on the bench with his tablets. Nobody wrestled. Write that, people will tell you they wrestled; they didn't."
+"No one. Not a soul in the yard or the pool from the bell to the half hour. Before the bell, yes: Felix stripped and Nicias oiling him, the gentleman and the physician at ball in their tunics, the gladiator stripped and lifting stones for the idlers at my door, the freedman on the bench with his tablets. Nobody wrestled. Write that, people will tell you they wrestled; they didn't."
 
 **The towels and flasks.**
-"I counted after. I always count. Six towels and one house flask gone off the attendants' shelf, no token left for any of them. And six towels soaking wet in the basket by the warm-room door. Not my boy; he was at the corner. Who soaks six towels to dry himself? Nobody."
+"I counted after. I always count. Six towels and one house flask gone off the attendants' shelf, no token left for any of them. And six towels soaking wet in the basket in the changing room, by the warm-room door. Not my boy; he was at the corner. Who soaks six towels to dry himself? Nobody."
 
 **The gentleman Varro.**
-"Old family. One litter slave, where his father kept twelve. I noticed; you would. The gold ring, and gentleman's closed boots, in a bath yard. He played ball with the physician. Then he sends my boy off for wine, and then he's not where his clothes are. You tell me."
+"Old family. One litter slave, where his father kept twelve. I noticed; you would. The gold ring, and gentleman's closed boots, in a bath yard. Felix wore his ring too, oiled and naked; the gentleman kept his tunic on to play ball with the physician. Then he sends my boy off for wine, and then he's not where his clothes are. You tell me."
 
 **The gladiator.**
 "Ferox. Lifted stones for the idlers at my door before the bell; they love him. When my boy looked into the cold room he was alone in there and said 'Not here.' That's all I know of him today."
@@ -50,9 +53,11 @@ Just after the bell (2:03 by my clock) the gentleman sent my boy out to the corn
 
 Any one of these:
 - Januarius tells the detective she is Nicias's mother.
-- The detective puts to her that Nicias himself says he was out of the house, and that her story and his cannot both stand.
-- Her tally board is read through: a mark for Nicias coming in at the half hour, and no mark for him going out.
-- She is made to sit at her counter and shown that it does not see into the changing room.
+- The detective puts her own board in front of her: "Nicias in" at the half hour, no mark for him going out.
+- She is made to sit at her counter and look: it sees the door of the changing room, not into it.
+- She is shown that her son's errand can be proved without her (the sealed tablet with twelve fresh seals), so that the truth serves him better than her story.
+
+(Being told that Nicias says he was out of the house does not break her. She has heard it since they took him, and holds against it.)
 
 ## 4. After the secret is out
 
@@ -62,11 +67,13 @@ He's my son. I bore him in Felix's house, before I was freed, so he stayed Felix
 
 I can't see into the changing room from here. I didn't see him from the bell to the half hour. Not once.
 
-What I saw is this. At the half hour (2:30) he came in by the street door. From outside. Hot, dusty to the ankles, a satchel at his side, flat, empty. I made my mark; there it is on the board. He didn't stop. He went in, and three minutes after (2:33) he screamed. There's no mark for him going out because he didn't go out my door. I don't know which way he went or where. But he was out. He was out the whole time. He can't have gone in with his master a little after the bell, because he wasn't in this house.
+Why did I say it? Because what I had was no good to him. I hadn't seen him, and then he walks in at my door from the street. A slave goes in with his master, slips out the back, comes round the front: that's what they'd say. So I said the other thing, before he'd opened his mouth, and then I couldn't take it back.
+
+What I saw is this. At the half hour (2:30) he came in by the street door. From outside. Hot, dusty to the ankles, a satchel at his side, flat, empty. I made my mark; it's on the board your clerk has. He didn't stop. He went in, and three minutes after (2:33) he screamed. There's no mark for him going out because he didn't go out my door. Then he went out the back, and Glaucus opens that only when he's told. I don't know who told him, or where my son went. But he was out. He was out the whole time. He can't have gone in with his master a little after the bell, because he wasn't in this house.
 
 Gods. That's better for him than what I said, isn't it.
 
-And the rest is the same as I told you, and it's true. Nobody in the yard after the bell. Nobody through my door but my boy. At (2:13) my boy said the gentleman was in neither the changing room nor the cold room; only the gladiator, who said 'Not here.' Six towels and a house flask gone with no token, six towels soaked in the basket by the warm-room door. The gentleman came with one litter slave. And Felix said to me this morning, 'After the vote I take the baths. You may keep the counter.'
+And the rest is the same as I told you, and it's true. Nobody in the yard after the bell. Nobody through my door but my boy. At (2:13) my boy said the gentleman was in neither the changing room nor the cold room; only the gladiator, who said 'Not here.' Six towels and a house flask gone with no token, six towels soaked in the basket in the changing room, by the warm-room door. The gentleman came with one litter slave. And Felix said to me this morning, 'After the vote I take the baths. You may keep the counter.'
 
 One more thing, since you'll find it. I keep my son's savings in my strongbox. He brings them a little at a time, from what passes through his hands. It's for his freedom. It isn't for running.
 
@@ -77,5 +84,5 @@ Don't let them put him on the cross."
 - Correcting the clerk's finding, before she has decided to: "Went in with him? He wasn't even... he wasn't near him."
 - When asked who was in the changing room besides the slave: "I was watching the slave", then a pause, as if she knows that a woman watching a room would have seen the gentleman too.
 - "Nobody came in by my door between the bell and the half hour," with a stress on "between", as if the half hour itself were another matter.
-- She glances at her tally board and puts her hand flat on it when it is mentioned.
+- When the tally is mentioned she looks toward the bare nail where the board used to hang, and away again.
 - On Felix's price: "He always raised it. Every time you asked." (Said of loans in general, but it is about the boy.)

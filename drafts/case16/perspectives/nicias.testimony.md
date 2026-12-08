@@ -4,11 +4,11 @@
 
 "Sir, I did not go into the hot room with my master after the bell. I was not in the house. Whoever they saw, it was not me.
 
-At the bell (2:00) we were in the changing room. My master sent me out on his business. He told me to go by the furnace yard and be back by the half hour. I went out by the service passage, and Glaucus the stoker barred the door behind me. Ask him.
+At the bell (2:00) we were in the changing room. My master sent me out on his business. He told me to go by the furnace yard and be back by the half hour. I knocked at the back door, and Glaucus the stoker let me out and barred it behind me. Ask him.
 
-I did what my master sent me to do. When I came back the back door was still barred, so I came round to the street door at the half hour (2:30). The bath-keeper marked me in at her counter. Her board will show it.
+I did what my master sent me to do. I came back by the street door at the half hour (2:30), late and running. The bath-keeper marked me in at her counter. She says I never left the changing room. She is mistaken, sir. She marked me in at the street door herself, and her board will show it.
 
-I took my master's strigils and my flask from his niche and went through to scrape him, the way I always do. He was face down in the hot plunge. I dropped the strigils and screamed. I did not touch him. Look at my tunic, sir: it is dry.
+I took my master's strigils and his flask from his niche and went through to scrape him, the way I always do. He was face down in the hot plunge. I dropped the strigils and screamed. I did not touch him. Look at my tunic, sir: it is dry.
 
 Then they all came, and the freedman said to hold me, and here I am."
 
@@ -24,16 +24,16 @@ Then they all came, and the freedman said to hold me, and here I am."
 "Across the town, sir. I will not put my master's affairs in the street. If you ask the men he does business with, they will tell you what they like."
 
 **Who saw you leave?**
-"Glaucus the stoker. He barred the service door behind me as I went into the furnace yard. And my master, who sent me. The gentleman Varro was in the changing room at the bell, undressing. I don't know what he saw. I was not looking at him."
+"Glaucus the stoker. I knocked, he opened the back door and let me out into the furnace yard, and he barred it behind me. And my master, who sent me. The gentleman Varro was in the changing room at the bell, undressing. I don't know what he saw. I was not looking at him."
 
 **Who saw you come back?**
-"The bath-keeper at the counter. She marked her board when I came in at the street door. I was dusty from the road; anyone in the yard would have seen it. I came in by the street door only because the back was still barred."
+"The bath-keeper at the counter. She marked her board when I came in at the street door. I was dusty from the road; anyone in the yard would have seen it. The street door was the nearer way from where I was, and I was late."
 
 **What did you see in the hot room?**
-"My master, face down in the hot plunge. On the rim, a plain flask, a house one from the shelf, not mine. Mine was in my hand. I dropped his strigils in the doorway. I screamed. I did not go near the water. I was in there less time than it takes to say this."
+"My master, face down in the hot plunge. On the rim, a plain flask, a house one from the shelf, not his. His was in my hand, with his name on it. I dropped his strigils in the doorway. I screamed. I did not go near the water. I was in there less time than it takes to say this."
 
 **Did you go in with your master a little after the bell?**
-"No. They say they saw his slave go in with him. They saw a man in a tunic behind my master and thought, 'There is Nicias.' Why would they look twice at a slave? But it was not me. I was at the other end of the town."
+"No. They say they saw his slave go in with him. They saw a man with towels behind my master and thought, 'There is Nicias.' Why would they look twice at a slave? But it was not me. I was at the other end of the town."
 
 **The coins sewn in your hem?**
 "My savings, sir. A slave who leaves his money lying in a niche doesn't have it long. I keep it on me."
@@ -56,10 +56,13 @@ Then they all came, and the freedman said to hold me, and here I am."
 **The bath-keeper, Hedone?**
 "She keeps the house. She was at her counter when I came in. She marks everyone. She was my master's freedwoman, as you know." *(He says nothing more, and does not ask after her.)*
 
+**The bath-keeper says you never left the changing room. Which of you is lying?**
+"She is mistaken, sir. I was not in the changing room. She marked me in at the street door at the half hour with her own hand. The clerk has her board; read it." *(Asked why she would say such a thing:)* "I can't speak for a free woman, sir."
+
 ## 3. What breaks the secret
 
 Any one of these:
-- The detective reads the tablet for what it is: twelve names, twelve sums, and twelve seals pressed fresh today, the round of men who carry the districts tomorrow.
+- The detective reads the tablet for what it is and shows he believes the round: twelve names, twelve sums, and twelve seals pressed fresh today, the round of men who carry the districts tomorrow.
 - The detective counts the coins in his hem against the purses: twenty-four denarii, two from each of twelve.
 - Hedone says she keeps his savings in her strongbox, which shows his "I keep it on me" to be a lie.
 
@@ -69,13 +72,15 @@ Once one is out he stops holding anything back. The errand is now the only proof
 
 "Then I'll tell you all of it, sir, because I have nothing left to save.
 
-At the bell (2:00), in the changing room, my master gave me a satchel of twelve purses and that tablet, and said low: 'Go now, by the furnace yard. Back by the half hour.' The gentleman Varro was undressing at the next niche. I left my master's strigils and my flask in his niche to scrape him when I came back, as I always do. I went out by the service passage. Glaucus barred the door behind me.
+At the bell (2:00), in the changing room, my master gave me a satchel of twelve purses and that tablet, and said low: 'Go now, by the furnace yard. Back by the half hour.' The gentleman Varro was undressing at the next niche. I never undressed. I left my master's strigils and his own flask, the one with his name on it, in his niche, for the half hour. I knocked at the back door; Glaucus let me out and barred it behind me.
 
 The twelve are the men who deliver the districts tomorrow. Each was waiting at his door. Each took his purse and pressed his seal in the wax beside his name, in this order: Sittius the innkeeper by the Marine gate; Fuficius the felt-maker; Gavius who hires out mules; Rusticus the baker; Paquius at the cook-shop; Verus the garland-seller; Statius the smith; Aelius who runs the porters; Primus the carpenter; Sabinus the oil-seller; Lollius the potter; and last, Crescens the fuller, by the Stabian gate. They will all swear they never saw me. Their seals say otherwise.
 
 From each purse I kept two denarii. Twenty-four. I have done it before. That is theft, and I know what it costs a slave.
 
-When I came back the back door was still barred, so I came round to the street door at the half hour (2:30). The bath-keeper marked me. Just after (2:32) I took my master's own bronze strigils and my flask from the niche. They were dry, sir. He had gone in without them. I went through the warm room, past the freedman and the physician. At the plunge (2:33) there was a plain house flask on the rim. So whoever went in with my master a little after the bell carried the house's things, not his. And I had oiled my master in the yard myself before the bell. He needed no more oil. That flask was carried for show, so that whoever carried it would look like me.
+Crescens was the last, and from the Stabian gate the street door is nearer than the lane. I was late, so I ran, and came in at the street door at the half hour (2:30). The bath-keeper marked me. Just after (2:32) I took my master's own bronze strigils and his flask from the niche. They were dry, sir. He had gone in without them. I went through the warm room as I was, in my tunic, dusty, past the freedman and the physician. At the plunge (2:33) there was a plain house flask on the rim. If I had gone in with him at the start, I would have been stripped to a towel with my arms full of his towels, and I would have carried his own flask, not a house one. So whoever went in with my master a little after the bell carried the house's things, not his. And I had oiled my master in the yard myself before the bell. He needed no more oil.
+
+Who would have gone in with him? With me gone, my master would have called for the house boy to carry his towels. That was his way. Whether the boy came, I don't know; I was at the other end of the town.
 
 Now the book. I keep my master's true book. The gentleman Varro's whole campaign runs on a loan of 250,000 sesterces of my master's money, written as 300,000 in the name of the freedman Januarius. The extra fifty is Januarius helping himself. He knows I know. This morning in the forum my master said to the gentleman, 'After the vote, Cassius, we settle everything,' and then something in his ear I did not catch. That loan is what they would settle.
 

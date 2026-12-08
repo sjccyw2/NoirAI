@@ -20,13 +20,13 @@ As for who did it, the clerk has already told you. The slave went in with him. T
 "No. Nor the hot room. I don't go through that door. Ask anyone who knows me; I haven't sat in a hot room since Judaea."
 
 **The wine. Why send the boy out?**
-"Because the house wine here would take the paint off a door, and I had a thirsty hour in the yard. Is that a crime now? He brought it. I never touched it. I forgot all about it, and then there was a dead man to think about."
+"Because the house wine here would take the paint off a door, and I had a thirsty hour in the yard. Is that a crime now? I told him to set it by my clothes, and he did. I never touched it. I forgot all about it, and then there was a dead man to think about."
 
 **What happened to your forearm?**
-"I slipped on the cold-room steps and caught myself on the edge. They're wet, and the stone is rough. I've had worse from a horse. If you want to see a real wound, I'll show you my left shoulder. That was Judaea."
+"I slipped on the cold-room steps and caught myself on the edge. They're wet, and the stone is rough. I've had worse from a horse. If you want to see a real wound, I'll show you my left shoulder blade. That was Judaea."
 
 **And your ring?**
-"On my finger, where it belongs. I take it off to undress, the same as any man who doesn't want it lost in a bath. Then I put it back on. Nobody has to tell a Cassius when to wear his ring."
+"On my finger, where it belongs. I take it off and put it in the fold of my toga, the same as any man who doesn't want it lost in a bath. Then I put it back on. Nobody has to tell a Cassius when to wear his ring."
 
 **What did Felix say to you in the forum this morning?**
 "You heard it, half the town heard it: 'After the vote, Cassius, we settle everything.' He meant the rivalry, I suppose. Who sits in the chair. He leaned in and said something else, about the vote. Felix liked talking in men's ears. It meant nothing."
@@ -44,7 +44,10 @@ As for who did it, the clerk has already told you. The slave went in with him. T
 "Felix sold him to Capua this morning. I heard him laughing about it in the forum. And he had promised the man his freedom. If you're looking for a grudge with arms on it, there it is. Though as it happens he was in the cold plunge with me."
 
 **The yard pool. Who saw you there?**
-"Whoever was about. Hedone at her counter, the stoker, I can't say. I didn't count heads. I wasn't planning to need witnesses for a dip in a pool."
+"Whoever was about. I didn't count heads. I wasn't planning to need witnesses for a dip in a pool."
+
+**The bath-keeper swears nobody was in the yard after the bell, and her boy found you in neither room.**
+"A bath-keeper counting towels and scolding a boy. Her word against mine. I was in the yard pool. I'm a Cassius, and I say so. If her eye is so sharp, ask her where it was while her own patron drowned."
 
 **Who killed Felix?**
 "The slave who was with him, as the clerk found. I have no better answer, and you'll need a better one than mine to change it."
@@ -64,13 +67,13 @@ Put to him with that in hand, he stops holding the line on money. He does not gi
 
 Felix told me so this morning, in my ear: 'Januarius lends what I give him to lend.' He wanted me to know he held the leash. I won't pretend I liked it.
 
-But understand this. He had promised me until July, and whatever else Felix was, he kept his word about money. That was his whole trade. Now he's dead and I owe his heirs, and they've given me no word at all. They'll want it called in by the Kalends. A dead creditor is the worst thing that can happen to a debtor. If I had wanted to save myself, the last man in Pompeii I'd kill is the one who'd agreed to wait.
+But understand this. He had promised me until July, and whatever else Felix was, he kept his word about money. That was his whole trade. Now he's dead and I owe a nephew at Puteoli I've never met, who has given me no word at all. He'll want it called in by the Kalends. A dead creditor is the worst thing that can happen to a debtor. If I had wanted to save myself, the last man in Pompeii I'd kill is the one who'd agreed to wait.
 
 So write it down. Varro is poor. That's a scandal, not a murder. The slave killed him."
 
 ## 5. Things he lets slip
 
-1. **"I asked the gladiator how long he'd been in, and he said since the bell."** He says it as proof of his alibi. But a man who had been in the room since the bell himself would have no reason to ask.
+1. **"I came with one man and a litter. My father never went to the baths with fewer than twelve, and Felix had to remark on it at the door."** He says it as a sneer at Felix's manners. It also shows a house that has quietly been sold off.
 2. **The honeyed wine stood untouched by his clothes.** He says "I never touched it. I forgot all about it." With the boy's account, it shows he was not at his niche when it arrived, or after.
 3. **His ring was off for a while and tucked into his folded toga.** He calls it ordinary, but he says it plainly. A man without a ring looks like a slave from behind.
 4. **The scratches are three lines on the inside of his right forearm.** He calls them a slip on the steps and offers his left shoulder instead. The pattern looks like a hand.

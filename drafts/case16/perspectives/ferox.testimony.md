@@ -18,6 +18,9 @@
 **Did you see Nicias after the bell?**
 "At the start, in the changing room. After that, no. I don't keep the boy. He's the master's shadow, not mine."
 
+**The bath-keeper says Nicias never left the changing room. Is that true?**
+"She said so, loud, before the boy opened his mouth. I heard her." (Shrug.) "I was in the cold room. Ask her what she was looking at."
+
 **Did you go to your master's clothes? His niche?**
 "Why would I? I've got nothing in his niche." (Too quick.) "I don't touch his things. A slave who touches his master's things gets stripes, and I've got enough."
 
@@ -51,30 +54,34 @@ His reaction: a long breath out. "So. Then it doesn't matter anymore. Sit down. 
 
 ## 4. After the secret is out
 
-"Yes. I took it. The tablet. He sold me in the forum this morning and put the sale in his belt-case, and I watched him tie the thread. I can't read, but I know what I saw go in. I thought: no tablet, no sale. Not till the crowd has its say tomorrow.
+"Yes. I took it. The tablet. He sold me in the forum this morning. Januarius wrote it, the master sealed it, laughing, and put it in his belt-case, and I watched him tie the thread. I can't read, but I know what I saw go in. I thought: no tablet, no sale. Not till the crowd has its say tomorrow.
 
-"At the bell I didn't go to the cold room. I stood behind a pillar in the changing room and waited for it to empty. Januarius and the doctor went through to the warm room. The boy Nicias was there at first, then I didn't see him. The gentleman sent the cloakroom boy out for wine, a few breaths after the bell (about 2:03).
+"At the bell I didn't go to the cold room. I stood behind a pillar in the changing room and waited for it to empty. Januarius and the doctor went through to the warm room. The boy Nicias was there at first, then I didn't see him, not once, and I was there till about 2:10. Whatever the bath-keeper says. The gentleman sent the cloakroom boy out for wine, a few breaths after the bell (about 2:03).
 
-"Then, a little after the bell (about 2:05), the master called over his shoulder, 'Boy! Towels and oil,' and walked off toward the warm room without looking round. A man took a stack of towels and a house flask off the shelf, put the towels up on his left shoulder, and went after him. I saw his back, a few steps, no more. No brand. No stripes. Clean skin. One old sword-cut on the left shoulder. A blade did that, and it healed well, years ago. I know cuts. It wasn't Nicias; the boy's never been near a sword. I took him for some house man. I didn't care. I had my chance.
+"Then, a little after the bell (about 2:05), the master called over his shoulder, 'Boy! Towels and oil,' and walked off toward the warm room without looking round. A man with a towel knotted at his hips, the way the attendants wear it, took towels and a house flask off the shelf. Five towels up on his right shoulder beside his face, the flask in his hand. He went after him. I saw his back, a few steps, no more. No brand. No stripes. Clean skin. One old sword-cut across the left shoulder blade, clear of the towels. A blade did that, and it healed well, years ago. I know cuts. It wasn't Nicias; the boy's never been near a sword. I took him for some house man. I didn't care. I had my chance.
 
-"I went to the master's niche. I broke the thread on his belt-case and took the sale. There was another little tablet. I left it. I snapped the sale in two. Then I went into the cold room, about 2:10. Empty. Nobody. I pushed the halves down the drain and got in the water.
+"I went to the master's niche. I broke the thread on his belt-case and took the sale. There was another little tablet. I left it. I left the case lying open in the niche. I snapped the sale in two over my knee. Then I went into the cold room, about 2:10. Empty. Nobody. I pushed the halves down the drain and got in the water.
 
 "About 2:12 the cloakroom boy put his head in with a cup. He was looking for the gentleman. I said, 'Not here.'
 
-"A little past the quarter (about 2:18) the gentleman came in. Red to the chest, like a man out of the hot room. Breathing hard. Three fresh scores on his right forearm, bleeding. The gold ring on his hand. He asked me how long I'd been there. I was thinking of the belt-case, so I said, 'Since the bell.' He looked at me and said, 'Then we have been here together since the bell, you and I.' He said he'd only stepped out to the yard pool. He held his arm under the water. When he turned to get in, I saw his back. Clean. One old sword-cut on the left shoulder. Same place. Same kind of cut.
+"A little past the quarter (about 2:18) the gentleman came in. Red to the chest, like a man out of the hot room. Breathing hard. Three fresh scores on his right forearm, bleeding. The gold ring on his hand. He asked me how long I'd been in. I was thinking of the belt-case, so I said, 'Since the bell.' He looked at me and said, 'Then we have been here together since the bell, you and I. I stepped out to the yard pool, no more.' He held his arm under the water. Then we sat. Neither of us said a word till the boy screamed.
 
-"The yard pool doesn't make a man red in March. And those scores on his arm were nails. I've had them in a clinch, from a man with nothing left but his hands. A man held face down in hot water claws at the arm that holds him.
+"Those scores on his arm were nails. Not a strigil. I've had nails in a clinch, from a man with nothing left but his hands.
 
-"Then the boy screamed, at the half hour, and we ran. The doctor said, 'Hot as a loaf. He died this moment.' He's wrong. A man who dies in the heat stays warm. I've seen the dead at noon on the sand still warm at evening. My master died a little after the bell, when that man with the towels went in behind him.
+"And the doctor said, 'Hot as a loaf. He died this moment.' Maybe. But a man who dies in the heat stays warm. I've seen the dead at noon on the sand still warm at evening.
 
-"I never saw the face. I saw a back, twice. That's what I've got.
+"That's what I saw. I'm a slave. My word is nothing. Find a free mouth to say the same. Before sunset."
 
-"Now listen. I'm a slave. My word is nothing. Under the question it's worth what pain makes it. So don't stand on my word. Find a free mouth to say the same. Look at his forearm before it heals. Ask the bath-keeper if anyone saw him at the yard pool. Ask the boy with the wine where he looked for the gentleman and didn't find him. Ask the two in the warm room what the slave carrying the towels looked like from behind. Do it before sunset, or they'll hurt the boy and me for something that man did."
+**Only if asked whether he saw the gentleman's back, or asked to compare the two:**
+"I saw it. When he turned to get into the water. Clean skin. One old cut across the left shoulder blade. Same place. Same kind of cut." (A beat.) "I don't name a gentleman. I tell you what backs I saw."
+
+**If asked straight out who killed his master:**
+"I don't name a gentleman. I tell you what backs I saw."
 
 ## 5. Things he lets slip
 
-1. On the sale, before he catches himself: "He sealed it and put it in his belt-case. I watched him do it. Right there in the forum." (He knows exactly where the tablet was.)
+1. On the sale, before he catches himself: "Januarius wrote it up. He sealed it, laughing, and put it in his belt-case. I watched him do it. Right there in the forum." (He knows exactly where the tablet was.)
 2. On reading: "I can write my name. That's all the letters I've got. Paper means nothing to me unless I see it go in somewhere." (Explains why one tablet in the case would be left and one taken.)
-3. On the gentleman, admiring a fighter's way: "He's got a soldier's back, that one. An old blade-cut on the left shoulder, healed clean. Judaea, I'd guess. No brand, no stripes. A free man's skin."
+3. On the gentleman, a fighter sizing up a soldier: "He served in Judaea. He'll tell you so if you stand still long enough. He's been in close with a blade, that one; you can see it in how he moves. Not a man who only gave orders from a horse."
 4. On the scratches: "Fresh. Three of them. Not a strigil. Nails do that." He stops there.
 5. On the changing room: "The gentleman sent the cloakroom boy out for wine right after the bell. Gentlemen want wine before the bath, not after."
