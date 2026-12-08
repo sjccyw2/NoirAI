@@ -1,0 +1,39 @@
+# Backbones for five new cases (draft)
+
+Working drafts, not yet game data. Case numbers are provisional.
+
+| # | File | Setting | Puzzle shape | Method | Killer's tie to victim |
+|---|------|---------|--------------|--------|------------------------|
+| 14 | `14-venice.md` | Venice, Carnival 1756 | Victim "seen alive" after death | Stiletto | Oldest friend and peer |
+| 15 | `15-zeppelin.md` | Airship over the Atlantic, 1936 | Impossible crime: everyone has an alibi | Block of ice | Stranger with an old grievance |
+| 16 | `16-rome.md` | Pompeii bathhouse, AD 79 | The man nobody counted | Drowning | Political rival |
+| 17 | `17-hut.md` | Codebreaking station, 1943 | Forged dying message | Stove poker | Junior colleague, private grief |
+| 18 | `18-cooking-show.md` | New Orleans TV studio, 2026 | Accident that was aimed; unwitting accomplice | Allergen and a dummy injector | Ex-wife and business partner |
+
+## Rules every backbone follows
+
+Taken from `Case Creation Pipeline.docx` and the shape of `worker/src/types.ts`.
+
+1. Five suspects, one killer, no accomplice who knows it is murder.
+2. The killer's secret is not the crime itself.
+3. An innocent lies only for a reason, and stops lying once the secret is out.
+4. Every secret, once out, moves the player closer to the truth.
+5. Each exhibit is useful but does not point at a person on its own.
+6. "How" can be said in one sentence at the gathering; "why" in another.
+7. The cold open and the partner may only use public facts. Where a case depends on a false belief, that belief rests on a reported fact that is true as a report.
+
+## Sections in each file
+
+- **Truth** and **Trick**: one sentence each.
+- **Ground rules**: facts about the place that the logic depends on.
+- **Sacred timeline**: what really happened, where, and who saw it. People in italics are not suspects.
+- **What everyone believes**: the false story the player starts with.
+- **The five**: tie, motive, public story, the lie and its reason, the secret, and what they give once it is out.
+- **Exhibits**: the scene inventory.
+- **Solution chain**: the steps a careful player takes.
+- **Elimination**: why each innocent cannot have done it.
+- **Open points**: decisions still to make.
+
+## Next stage
+
+One subagent per suspect, given the ground rules, the timeline rows that suspect witnessed, and nothing else, writes that suspect's perspective: what they saw and heard, what they wrongly believe, and what they think of the victim and of each of the other four. A sixth agent, given only the public facts and the finished perspectives, tries to solve the case blind.
