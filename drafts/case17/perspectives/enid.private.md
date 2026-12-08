@@ -46,7 +46,7 @@ Tonight, Wednesday 10 November, every time by the hut clock:
 - 03:20. Back in my room, with his sheet. I blotted the corner. SAW. It has to go: it is in his hand and cannot be rewritten; the runner knows I was given it; an unsent IMMEDIATE would be chased within the hour. A tea stain on a paper from that desk is the most ordinary thing in the hut. INFER. I did not lock my door at any time from 03:17 to 03:25; I was only next door. Nobody came. SAW.
 - 03:21. Line key down, so nothing would be sent. Typed L I S L E, then the space bar six or seven times to bring it out to the tearing edge, as at the end of every signal. Tore it off. I did not think of the sound; after two years I no longer hear my own machine.
 - 03:22. In his office I tore off the tape that hung from his machine, short at the mouth, so mine would look like the last thing printed. In my fingers it was plain paper. No gum. SAW. Then I knew my strip was the wrong paper. INFER. I went on: a strip lies face up, and nobody turns it over. INFER. I slid my strip under the half-curled fingertips of his right hand, on the dry side of the desk, without lifting them. SAW.
-- 03:23. Put his tape into the stove. Stood the poker in the coals: fire cleans iron, and a poker left in a fire is nobody's doing. INFER. Left the stove door ajar. SAW.
+- 03:23. Put his tape into the stove. Stood the poker in the coals: I could not hang it back on its hook with blood and hair on it, and fire cleans iron. INFER. Left the stove door ajar. SAW.
 - 03:25. Back at my machine. I met nobody in the corridor. SAW.
 - About 03:26. Line key up. His answer, word for word, finished at 03:27. I pasted my office copy on the form and pinned his sheet to it, as always with a signal handed in written. SAW.
 - 03:33 and 03:39. The two routine signals that had waited in my tray finished. SAW (log).
@@ -145,7 +145,7 @@ What I then tell, and no more:
 9. **Typing LISLE and the space bar on her own machine with the registry through the wall.** She did not think of the sound; after two years she no longer hears her own machine. Her "running the keys" answer covers it thinly, given the machine was silent from 03:09.
 10. **Not going next door at 03:39; standing at 03:41 and stopping at her own door.** In interest: she must not be the one who finds him. But the chair scrape a minute before the scream may be heard and asked about; her answer is true but loose.
 11. **"Voices, not words" at 02:30**: necessary; brittle against another witness.
-12. **The poker in the coals.** Her reasoning ("fire cleans iron, and a poker left in a fire is nobody's doing") ignores the hut rule that Miss Pym makes up the stove at a quarter past every hour and nobody else touches it. Pym made it up at 03:15 and would have hung the poker back; a poker in the coals at 03:42 is somebody's doing, between 03:15 and 03:42. Flag: is it in character for an exact woman who knows the rule to overlook it? I have it as shock.
+12. **The poker in the coals.** Ruled: she could not hang it back on its hook with blood and hair on it, and fire cleans iron. She knows a poker in the coals at that hour is somebody's doing; she judged it better than a marked poker on the hook.
 13. **Not pointing at Lisle, or anyone**: correct and in character.
 
 **Risks she ran, and whether the reason holds:**

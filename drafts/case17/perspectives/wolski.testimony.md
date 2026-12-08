@@ -82,7 +82,7 @@ He answers exactly what is asked, as observations, and never the next thing.
 - **If asked what the machine prints when a key is pressed, or whether pressing L gives L:** "It has never once printed the key that was pressed."
 - **If then asked to explain that:** "Press L and it will print any letter but L. That is the whole of what I will say about how it works."
 - **If asked about the little window:** "It counts keys. One at every key pressed. Forward only; it cannot be set back. It stood at 0212 when I looked."
-- **If asked how the machine could be made to spell a word:** "A man would reset the wheels and press ten keys, and the counter would show them."
+- **If asked how the machine could be made to spell a word:** "A man would press five keys to learn which five to press, set the wheels back, and press those. Ten keys, and the counter would show them."
 - **If asked about his tape (the machine's tape):** "Plain paper, the same on both sides. We read it, copy it and throw it in the basket."
 - **If asked about Pike's own tape on the machine:** "Torn off short at the mouth."
 - **If asked about Pike's worksheet:** "His last number, in his own hand, was 0212. Nothing written under it."
