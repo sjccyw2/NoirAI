@@ -8,7 +8,7 @@ At the bell (2:00) we were in the changing room. My master sent me out on his bu
 
 I did what my master sent me to do. I came back by the street door at the half hour (2:30), late and running. The bath-keeper marked me in at her counter. She says I never left the changing room. She is mistaken, sir. She marked me in at the street door herself, and her board will show it.
 
-I took my master's strigils and his flask from his niche and went through to scrape him, the way I always do. He was face down in the hot plunge. I dropped the strigils and screamed. I did not touch him. Look at my tunic, sir: it is dry.
+I took my master's things from his niche and went through to scrape him, the way I always do. He was face down in the hot plunge. I dropped everything and screamed. I did not touch him. Look at my tunic, sir: it is dry.
 
 Then they all came, and the freedman said to hold me, and here I am."
 
@@ -27,10 +27,10 @@ Then they all came, and the freedman said to hold me, and here I am."
 "Glaucus the stoker. I knocked, he opened the back door and let me out into the furnace yard, and he barred it behind me. And my master, who sent me. The gentleman Varro was in the changing room at the bell, undressing. I don't know what he saw. I was not looking at him. And the freedman Januarius was walking through to the warm room just then. He could tell you where I was at the bell, sir, if he chose."
 
 **Who saw you come back?**
-"The bath-keeper at the counter. She marked her board when I came in at the street door. I was dusty from the road. Some of the idlers who come to stare at the gladiator were still standing about the street door when I ran in; they'll have seen me. The street door was the nearer way from where I was, and I was late."
+"The bath-keeper at the counter. She marked her board when I came in at the street door. I was dusty from the road. Some of the idlers who come to stare at the gladiator were still standing about the street door when I ran in, and the clerk's man has their word for it. The street door was the nearer way from where I was, and I was late. Much good it does me. The clerk says a slave who kills goes out by the back and comes in by the front, and nobody can say when I went out. Somebody can, sir. The freedman could, if he chose."
 
 **What did you see in the hot room?**
-"My master, face down in the hot plunge. On the rim, a plain flask, a house one from the shelf, not his. His was in my hand, with his name on it. I dropped his strigils in the doorway. I screamed. I did not go near the water. I was in there less time than it takes to say this."
+"My master, face down in the hot plunge. On the rim, a plain flask, a house one from the shelf. I dropped his strigils and his flask in the doorway. I screamed. I did not go near the water. I was in there less time than it takes to say this."
 
 **Did you go in with your master a little after the bell?**
 "No. They say they saw his slave go in with him. It was not me. I was not in the house."
@@ -78,19 +78,19 @@ The twelve are the men who deliver the districts tomorrow. They keep shops along
 
 From each purse I kept two denarii. Twenty-four. I have done it before. That is theft, and I know what it costs a slave.
 
-Crescens was the last, and from the Stabian gate the street door is nearer than the lane. I was late, so I ran back up the street, past the idlers still at the door, and came in at the street door at the half hour (2:30). The bath-keeper marked me. Just after (2:32) I went to the niche. The strigils were there, as they should be. But his own flask was there too, and it should not have been. On any bath day it goes in with him at the bell, in my hand, and I leave it on the rim of the plunge. I took both and went through the warm room as I was, in my tunic, dusty, past the freedman and the physician. At the plunge (2:33), on the rim where I leave his flask, there was a plain house flask from the shelf. If I had gone in with him at the start, I would have been stripped to a towel, and I would have carried his own flask, not a house one. Whoever settled my master in the plunge was not his own slave. Who it was, I don't know.
+Crescens was the last, and from the Stabian gate the street door is nearer than the lane. I was late, so I ran back up the street, past the idlers still at the door, and came in at the street door at the half hour (2:30). The bath-keeper marked me. Just after (2:32) I went to the niche. The strigils were there, as they should be. But his own flask was there too, and it should not have been. On any bath day it goes in with him at the bell, in my hand, and I leave it on the rim of the plunge. I took both and went through the warm room as I was, in my tunic, dusty, past the freedman and the physician. At the plunge (2:33), on the rim where I leave his flask, there was a plain house flask from the shelf. I dropped his strigils and his own flask in the doorway. If I had gone in with him at the start, I would have been stripped to a towel, and I would have carried his own flask, not a house one. Whoever settled my master in the plunge was not his own slave. Who it was, I don't know.
 
 Who would have gone in with him? With me gone, my master would have called for the house boy to carry his towels. That was his way. Whether the boy came, I don't know; I was down by the Stabian gate.
 
-Now the book. I keep my master's true book. The gentleman Varro's whole campaign runs on a loan of 250,000 sesterces of my master's money, written as 300,000 in the name of the freedman Januarius. The extra fifty is Januarius helping himself. My master found it himself, laying the bond beside my book. Januarius knows I know. And until my master's nephew comes from Puteoli, Januarius has the keys. This morning in the forum my master said to the gentleman, 'After the vote, Cassius, we settle everything,' and then something in his ear I did not catch. That loan is what they would settle.
+Now the book. I keep my master's true book. The gentleman Varro's whole campaign runs on a loan of 250,000 sesterces of my master's money, written as 300,000 in the name of the freedman Januarius. The extra fifty is Januarius helping himself. My master found it himself, laying the bond beside my book. Januarius knows I know. And until my master's nephew comes from Puteoli, Januarius has the keys. This morning in the forum my master said to the gentleman, 'After the vote, Cassius, we settle everything,' and then something in his ear I did not catch. That loan is what they would settle. The bond can be called on demand. After the forum this morning my master had me draw up the demand, dated for the day after the vote. That is what 'we settle everything' meant. Whatever the gentleman tells you about having until July, my master meant to call the money in, win or lose.
 
-This morning my master also sold Ferox to Lentulus of Capua, after promising him the wooden sword. Ferox watched it sealed. And Januarius, who said 'Hold the slave', saw me sent out at the bell with his own eyes.
+This morning my master also sold Ferox to Lentulus, agent of a Capuan school, after promising him the wooden sword. Ferox watched it sealed. And Januarius, who said 'Hold the slave', saw me sent out at the bell with his own eyes.
 
 And Marcia Hedone is my mother. She bore me in my master's house before she was freed, so I stayed his. She keeps my savings in her strongbox, and she knows where they come from. Januarius knows she is my mother. Hardly anyone else does. What she cried out about the changing room was for me. It was not true, and she knew her own board would say so. Please, sir, leave her out of the question if you can."
 
 ## 5. Things he lets slip
 
-1. "His flask was still in the niche, sir, beside the strigils. It should never have been there at the half hour." *(Said while describing his return, then he stops.)*
+1. "I didn't even stop to strip. On any other day I'd have been in a towel since the bell." *(Said while describing his return, then he stops.)*
 2. "He stripped and I oiled him myself in the yard before the bell, for exercise, as always. Nobody wrestled; the gentleman Varro threw the ball with the physician, in their tunics." *(Said when asked about the morning, in passing.)*
 3. "I ran the whole way back from the Stabian gate." *(Said without thinking; he will not explain why he was there.)*
 4. "I went past her counter without a word. There wasn't time. She'll think I..." *(He stops, and does not finish.)*
