@@ -50,8 +50,10 @@
 "The piano. The steward calling the hour. You hear everything through those walls and attend to nothing, or you'd never sleep."
 
 **Who would want him dead?**
-"I'd rather not make guesses about people. But since you ask what I saw: on the second night Mr. Brandt caught Kurt with his hand in the Argentine gentlemen's money, and told him he'd speak to the company at Rio. I don't say that to hang a working man. You asked.
-"And Mr. and Mrs. Brandt kept separate cabins and hardly spoke a word to each other in three days. Dr. Roth looked at Mr. Brandt across the table like a man who's being robbed and has to smile about it. I don't know what their business was. I'd have liked to."
+"I'd rather not make guesses about people. But since you ask what I saw: Mr. and Mrs. Brandt kept separate cabins and hardly spoke a word to each other in three days. Dr. Roth looked at Mr. Brandt across the table like a man who's being robbed and has to smile about it. I don't know what their business was. I'd have liked to."
+
+**What about the bar steward?** *(Only if asked directly.)*
+"I saw some business over a round on the second night. I didn't follow it. He's a good barman."
 
 *(If asked to show her watch, she holds out her wrist without comment. It is an hour fast.)*
 

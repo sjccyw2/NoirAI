@@ -58,9 +58,8 @@ It is all in the book, sir. Everyone through the door, every drink."
 
 ## 3. What breaks the secret
 
-Any one of these:
+Either of these:
 - The detective asks what the ticks are and will not take "my own count of the stock" for an answer: asks what they are counting, why some nights have more, why they are not in the purser's columns.
-- The detective tells him Miss Hale has said she saw Mr. Brandt catch him with Señor Ortega's money on the second night.
 - The detective tells him Mrs. Brandt has said her husband told her he had caught the bar steward stealing and would speak to the company at Rio.
 
 (Sir Hugh does not give him away over the hock. Kurt tells it himself once he breaks.)

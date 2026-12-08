@@ -29,13 +29,14 @@ Times are by my own travelling clock, which I set by the ship's clocks each nigh
 - DID: I was back in the lounge within ten minutes. My hands were shaking and I held my glass in both of them.
 - DID, midnight: I left the lounge for my cabin, No. 12. Brandt was still talking.
 - HEARD, about a quarter past twelve: Brandt came back to No. 11. After that he moved about and coughed, alone as far as I could hear, until about one. I did not hear anyone come back with him.
+- HEARD, 12:55: The night steward bringing something to No. 11 (I learned it was his mineral water): a knock, Brandt's "Come", the door. Then the steward going away.
 - HEARD, about one o'clock: Through the wall, a woman's voice raised in No. 11, angry, and Brandt laughing. I could not make out the words. It lasted a few minutes.
-- HEARD, soon after: The piano began in the lounge. It went on and on. It went through my head like a nail.
+- HEARD, soon after: The piano began in the lounge. One piece, over and over. It went through my head like a nail.
 - DID, 1:33: I rang for the night steward.
 - HEARD, about 1:34, alone, before the steward came: A knock next door. A low voice; I could not say a man's or a woman's. Brandt's voice letting someone in.
 - SAW, 1:35: Huber, the night steward, came in. He mixed me a headache powder at my washstand.
 - HEARD, 1:35 to 1:40: Brandt talking next door, pleased with himself, the way he talks when he has the upper hand. No words I could make out; the piano was still going. Huber heard him too. He looked at the wall and said, "He has company." He did not hear the knock; that was before he came in.
-- HEARD, 1:40: Brandt's voice broke off in the middle of a sentence. Then a heavy fall next door and a sharp crack. I looked at my clock: twenty to two. The piano was still playing.
+- HEARD, 1:40: Brandt's voice broke off in the middle of a sentence. Then a heavy fall next door and a sharp crack, small and hard, like glass on wood. I do not know what it was. I looked at my clock: twenty to two. The piano was still playing.
 - SAW/HEARD, 1:40 to 1:42: Huber said he had better see. He went out. I heard him knock next door and say, "Mr. Brandt? Shall I take the glass, sir?" Nobody answered: not Brandt, and not the visitor either. He came back for his tray and explained: on the night before, the second night, Mr. Brandt had sworn at him for knocking twice, so he would not knock again. He left. My clock said 1:42.
 - HEARD, about 1:45, three minutes after Huber had gone: the door of No. 11 opened and closed, softly. After that, nothing from next door at all.
 - INFER (at the time): the visitor had left; Brandt had knocked something over and would not answer the steward out of temper; all was well. That is why I lay down.

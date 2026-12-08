@@ -47,9 +47,9 @@ What I fear: that somebody opens my bag. That the inquiry widens until it reache
 - 1:25. Dr. Roth came in. (SAW)
 - A little before 1:30. The Captain came in. At 1:30, the toast. I stood for it at my chair. (SAW)
 - 1:35. A fourth whisky, just after the toast. (SAW)
-- 1:40 by the bar clock. Miss Hale said: "Kurt, what time do you make it? Twenty to two? Then another round for everybody, on me." (HEARD) She had a watch on her own wrist and it said twenty to three. She had not put it back. (SAW)
+- 1:40 by the bar clock. Miss Hale, at the counter: "Kurt, what time do you make it?" Lindner: "Twenty to two, Miss." Miss Hale: "Twenty to two? Then another round for everybody, on me." (HEARD) My chair is the one nearest the counter; from it I saw she had a watch on her own wrist and it said twenty to three. She had not put it back. (SAW)
 - Soon after, the Captain left. (SAW)
-- 2:15. The party broke up and we came up. In the cabin corridor the night steward and Herr Vogt were at the door of No. 11. Those of us with cabins on that corridor were asked to go to them. I went to No. 6. (SAW)
+- 2:15. The party broke up. The air-lock passes one person or party at a time, so we came up over the next few minutes. I reached the corridor soon after, and a few minutes later, at about twenty past, saw the night steward and Herr Vogt at the door of No. 11. Those of us with cabins on that corridor were asked to go to them. I went to No. 6. (SAW)
 
 **This morning**
 - At breakfast the Captain said Brandt had been found dead in his cabin at twenty past two by the night steward, stabbed with a paper knife from the writing room. (TOLD) He told us nothing else. I do not know when Brandt died.
