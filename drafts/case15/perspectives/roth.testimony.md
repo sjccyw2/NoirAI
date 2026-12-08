@@ -2,25 +2,25 @@
 
 ## 1. First account
 
-"I will tell it in order, and I will give you the times by my travelling clock, because that is what I looked at.
+"I will tell it in order, by my travelling clock, because that is what I looked at.
 
-After dinner I sat in the lounge from eleven. Mr. Brandt was talking; he liked an audience. At midnight I went to my cabin, No. 12. It is next to his. The walls are cloth, you can hear everything.
+From eleven I sat in the lounge while Mr. Brandt talked. At midnight I went to my cabin, No. 12, next to his. The walls are cloth. He came in about a quarter past and moved about, coughing, alone.
 
-About one o'clock there was a woman's voice next door, raised, and Brandt laughing. I could not make out the words. A few minutes. Then someone began on the piano in the lounge and did not stop. I have headaches. It went through my head like a nail.
+About one, a woman's voice next door, angry, and Brandt laughing. I could not make out the words. Then someone began on the piano in the lounge and did not stop. I have headaches; it went through my head like a nail.
 
-At 1:33 I rang for the steward. Huber came at 1:35 and mixed me a powder. While he was there, at about 1:36, someone knocked next door. A low voice; I could not tell you man or woman. Brandt let them in and talked, very pleased with himself.
+At 1:33 I rang. Huber, the steward, came at 1:35 and mixed me a powder. About 1:36 someone knocked next door; a low voice, man or woman I cannot say, and Brandt let them in. Huber said, 'He has company.' Brandt talked, very pleased with himself.
 
-At 1:40 there was a heavy fall next door and a sharp crack. I looked at my clock: twenty to two. Huber went and knocked. No answer. He said Brandt had sworn at him for knocking twice the night before, took his tray and left at 1:42.
+At 1:40 his voice stopped in the middle of a sentence. Then a heavy fall and a sharp crack. I looked at my clock: twenty to two. Huber went and knocked. Nobody answered. He took his tray and left at 1:42.
 
-I took the powder and lay down. Later I remembered the Captain's toast and went down to the bar, and stayed until the party ended. That is all."
+About 1:45 the door of No. 11 opened and closed, softly. Then nothing. I thought the visitor had gone and all was well, so I took the powder and lay down. Later I went down for the Captain's toast and stayed until the party ended. That is all."
 
 ## 2. Pressed, still holding
 
 **What exactly did you hear, and when?**
-"About one, a woman's voice raised in his cabin and him laughing. Soon after, the piano. At about 1:36 a knock, a low voice, Brandt letting someone in and talking. At 1:40 a heavy fall and a crack, like wood, or a head on wood. I looked at the clock. Twenty to two."
+"About one, a woman's voice raised in his cabin, angry, and him laughing. Soon after, the piano. At about 1:36 a knock, a low voice, Brandt letting someone in and talking. At 1:40 he stopped in the middle of a sentence, as if someone had shut a door on it. Then a heavy fall and a crack, like wood, or a head on wood. I looked at the clock. Twenty to two. At 1:42 the steward knocked and nobody answered. At about 1:45 his door opened and closed, quietly. After that, nothing at all."
 
 **Who was with you?**
-"Huber, the night steward. I rang at 1:33, he came at 1:35 and was mixing my powder when the knock came and when the fall came. Ask him. He went out and knocked on Brandt's door himself. He left at 1:42."
+"Huber, the night steward. I rang at 1:33, he came at 1:35 and was mixing my powder when the knock came and when the fall came. He heard the visitor as well as I did; he said, 'He has company.' Ask him. He went out and knocked on Brandt's door himself. He left at 1:42."
 
 **The voice at the door. Man or woman?**
 "I have thought about it all night. Low. Quiet. It could have been either. I will not guess for you, because if I guess wrong someone hangs."
@@ -32,7 +32,10 @@ I took the powder and lay down. Later I remembered the Captain's toast and went 
 "It started soon after the woman's voice and did not stop until about two by my clock, when I heard the steward in the corridor. I did not see who played. Whoever it was, they were playing at twenty to two; it did not stop for the fall."
 
 **You did nothing after the fall?**
-"The steward knocked. No answer. He told me Brandt had cursed him for knocking twice. I thought: he has knocked something over, and he will shout at anyone who goes in. I had a powder in me and my head was splitting. I lay down. I wish to God I had not."
+"The steward knocked. Nobody answered, not Brandt and not his visitor. He told me Brandt had cursed him for knocking twice. Three minutes after he had gone, about 1:45, I heard the door of No. 11 open and close, softly. Then quiet. I thought: the visitor has gone, Brandt knocked something over and is sulking, all is well. My head was splitting. I took the powder and lay down. I wish to God I had not."
+
+**Did you hear anyone leave his cabin?**
+"Yes. About 1:45 by my clock, three minutes after the steward. The door opened and shut, gently, the way you close a door on a sleeping child. No footsteps I could swear to; the piano was still going. After that, not a sound from No. 11." (Quieter.) "At the time I thought nothing of it. Since breakfast I have understood it. When the steward knocked, someone was standing in there with him on the floor, and kept still, and waited. Then walked out past my door. I have not slept."
 
 **The bar register has you in the bar at twenty to two.**
 (Puzzled.) "That is impossible. At twenty to two I was in my cabin with the steward." (A pause; then exact.) "Ah. No. Your register is in the ship's time after the clocks went back. The fall was at twenty to two before the clocks were put back. My clock was right then; everyone's was. The clocks went back at two. I left my cabin at 2:25 by my clock, and the bar clock said 1:25, and I remembered the notice. So the fall was first, and the toast was three-quarters of an hour later. I was in the bar at your twenty to two, yes, and I was in my cabin at mine."

@@ -84,14 +84,14 @@ There's two twenty-to-twos on this page, sir. There's one up here, above the lin
 
 And I'll tell you something else. The night before, she sat right there and watched me turn the clock and rule my line, and she said, 'So we get that hour twice?' And I said, 'Every night, Miss, going west.'
 
-Last night she said, 'Kurt, what time do you make it? Twenty to two? Then another round for everybody, on me.' Loud, so the room heard. And she had a watch on her own wrist, sir. I saw it when she signed.
+Last night she said, 'Kurt, what time do you make it?' I said, 'Twenty to two, Miss.' And she said, 'Twenty to two? Then another round for everybody, on me.' Loud, so the room heard. And she had a watch on her own wrist, sir. I saw it when she signed.
 
 I don't know what that means. I'm only telling you what's on the page."
 
 ## 5. Things he lets slip
 
 - "She drank them like medicine." (About Miss Hale's two brandies at 1:08, said in passing, before anything is broken. Her hand was steady.)
-- "I said twenty to two. I always give the bar clock; that's the only clock I go by." (Said if asked how he knew the time; he never looks at a watch.)
+- "I said twenty to two. I always give the bar clock; that's the only clock I go by." (Said if asked how he knew the time; he owns no watch.)
 - "The Captain wanted the clocks done before the toast, so I put mine back at two like every night." (Said casually when describing the toast, before he is asked about the line.)
 - "Sir Hugh asked me his way to Mr. Brandt's cabin the first day." (Said with a little start, if Sir Hugh is mentioned more than once; he wishes at once he had not.)
 - "Miss Hale's always last to bed in my bar." (Said while praising her as a customer; true of the second night, when she stayed past two.)
