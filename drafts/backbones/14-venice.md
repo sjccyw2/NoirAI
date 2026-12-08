@@ -1,133 +1,131 @@
-# Case 14 (provisional): The Scarlet Cloak
+# Case 14 (provisional): The Silent Wager
 
-Venice, Shrove Tuesday 1756. Suggested difficulty: Hard.
-Shape: the victim is "seen alive" after he is dead.
+Venice, Shrove Tuesday 1756. A masked ball at Ca' Zanardi. Suggested difficulty: Medium.
+Shape: an impossible poisoning. Three hundred people watched her take nothing all night.
 
 ## Truth
 
-Senator Alvise Foscarin stabbed his oldest friend, Count Lorenzo Zanardi, in the Count's study at 11:00 PM, because at dawn the Count meant to denounce him to the State Inquisitors for secret dealings with the French embassy.
+Senator Alvise Balbi poisoned his wife, Donna Lucrezia, the greatest talker in Venice, because she had found his secret dealings with the French embassy and had promised the company a story at midnight.
 
 ## Trick
 
-At midnight Alvise stood on the gallery in the dead man's scarlet cloak and mask and raised the toast, so the death seemed to fall after the unmasking, when Alvise sat barefaced at the card table.
+He painted his gout liniment on the button of her mask. A wager he had shaped himself obliged her to hold that button in her teeth from nine until midnight, and when she faltered he raised the stakes.
 
 ## Ground rules
 
-- **The bauta.** Every guest wears the same white mask, black cloak and tricorn hat. The mask muffles the voice. Only the host wears a scarlet cloak.
-- **Midnight.** Carnival ends at midnight. At the first bell of San Marco everyone unmasks. Before midnight nobody can swear to a face; after it everybody can.
-- **The private stair.** It runs from the ballroom up to the gallery, the Count's study, an anteroom and the guest room. Beppo the footman stands at its foot and admits only a mask that shows one of five ivory tokens. The holders are the Contessa, Chiara, Marcantonio, Alvise and Ashby. Beppo sees tokens, not faces.
-- **The servants' toast.** By household custom the servants are called to the kitchen at midnight. Beppo is away from 11:58 PM to 12:10 AM. Alvise, a friend of thirty years, knows this.
+- **The moretta.** A lady's black oval mask with no straps. It is held on by a button clenched between the teeth. While she wears it she cannot speak, eat or drink. If she opens her mouth, it falls.
+- **Midnight.** Carnival ends at the first bell of San Marco, and everyone unmasks.
+- **The wager.** Struck a week ago at the Ridotto and written in the betting book: five hundred zecchini a side that Donna Lucrezia cannot keep silent, in a moretta, from nine until the first bell at the Zanardi ball. She loses if the mask leaves her mouth. The Contessa Zanardi holds the stakes and the book. Half of Venice has side bets, so the whole room watched her mouth all night.
+- **Monkshood liniment.** The Senator rubs it into his gouty knuckles. It deadens whatever it touches, skin or mouth, within the hour. He wears chamois gloves to apply it and keeps the jar locked in his closet, the key on his watch chain.
+- **The cavalier servente.** A married noblewoman has an official gentleman escort who is not her husband. He attends her toilette, carries her fan and takes her to the ball.
 - **The law.** A Venetian noble is forbidden any contact with a foreign ambassador's household. The penalty is death or exile.
-- **The Count.** Aged 58, middling height, the same build as Alvise. His right shoulder has been injured since October and he cannot lift that arm above his chest. He never misses a chance to make a speech. He drinks his chocolate the moment it arrives.
-- **The household's tapers** burn about a thumb's breadth each quarter-hour.
 
 ## Sacred timeline
 
 | Time | What happened | Where | Seen by |
 |------|---------------|-------|---------|
-| 9:00 PM | The ball begins. All guests in bauta; the Count alone in scarlet. | Ballroom | all |
-| 10:00 | Alvise holds the faro bank; Marcantonio plays. | Card room | Alvise, Marcantonio |
-| 10:30 | The Count murmurs to Alvise: "Come up at eleven." | Card room door | Alvise (Marcantonio sees them speak, hears nothing) |
-| 10:35 | The Contessa stirs laudanum into the Count's chocolate and gives the tray to the maid. | Still-room | Contessa |
-| 10:40 | The Count goes up. | Private stair | all, *Beppo* |
-| 10:45 | The maid brings the chocolate and lights a fresh taper. The Count has hung his cloak, mask and hat on a chair and is writing. She leaves at 10:50. | Study | *Zanetta* |
-| 10:55 | Alvise leaves the bank and goes up, masked, showing his token. | Private stair | *Beppo* (a black mask) |
-| 11:00 | The Count tells Alvise the denunciation goes to the lion's mouth at dawn and that he has the night to flee. He turns back to his desk. Alvise takes a stiletto from the cabinet of arms and stabs him in the back. | Study | Alvise |
-| 11:00–11:30 | The Contessa, the one white domino in the room, leads the furlana. | Ballroom | all |
-| 11:00–11:50 | Chiara and Ashby load her trunk into a hired gondola. | Water gate | Chiara, Ashby, *Tonio the gondolier* |
-| 11:02–11:07 | Alvise pockets the letter, snuffs the taper, and hides the scarlet cloak, gilt-edged mask and hat in the chest in the anteroom. | Study, anteroom | Alvise |
-| 11:08 | Alvise comes down and is back at the bank by 11:10. | Private stair | *Beppo* (a black mask) |
-| 11:15 | Marcantonio leaves the table. | Card room | Alvise |
-| 11:18 | Marcantonio goes up to beg or steal. He finds the study dark and his uncle dead in shirt and waistcoat, the stiletto in his back, no cloak. He takes his bundle of gambling notes and a purse from the desk. | Study | Marcantonio; *Beppo* (a black mask, in a hurry) |
-| 11:26 | Marcantonio comes down; at the table again by 11:30. | Private stair | *Beppo*, Alvise |
-| 11:50 | Chiara and Ashby come back up, separately. Chiara joins her stepmother; Ashby stands by the musicians. | Ballroom | Chiara, Ashby, Contessa |
-| 11:52 | Alvise leaves the table "for the toast". | Card room | Marcantonio |
-| 11:55 | Alvise goes up. | Private stair | *Beppo* (a black mask) |
-| 11:58 | Beppo leaves his post. | | |
-| 12:00 AM | The bells. A scarlet figure on the gallery raises a glass high in its right hand, says nothing, and withdraws. Everyone unmasks. The Contessa, Chiara and Marcantonio stand barefaced at the foot of the gallery, by custom. Ashby is barefaced by the musicians. | Ballroom, gallery | all |
-| 12:01–12:04 | Alvise pulls out the stiletto, fastens the cloak round the body, lays mask and hat beside it, takes a pinch of snuff at the balustrade, and comes down barefaced. Nobody is at the foot of the stair. | Study, gallery, stair | Alvise; Ashby sees him arrive from the direction of the stair |
-| 12:06 | Alvise is at the faro table, barefaced. Marcantonio joins him at 12:08. They play until the scream. | Card room | Alvise, Marcantonio, other players |
-| 12:10 | Beppo returns. Chiara slips down to the water gate to wait. | | Chiara |
-| 12:15–12:25 | Ashby goes up for his valise and comes down. | Private stair | *Beppo* (barefaced) |
-| 12:30 | The Contessa goes up to fetch her husband for supper and finds him. | Study | Contessa |
+| Ten days before | Lucrezia finds letters in her husband's desk and begins to drop hints at him. | Ca' Balbi | Alvise |
+| A week before | Marcantonio says nobody could silence her for an hour. Alvise laughs: "Then wager on it. And make it the moretta, so there is no cheating." The wager is struck. Alvise backs his wife. | The Ridotto | Alvise, Marcantonio, Girolamo, Isabella |
+| Monday | Lucrezia tells Girolamo: "At midnight, when I may talk again, I shall tell them whom my husband sups with at San Barnaba." | Ca' Balbi | Girolamo |
+| Tuesday, 2:00 PM | The mask's button is cracked. Zanetta takes the mask out to have a new one fitted. | Ca' Balbi | Zanetta |
+| 3:00–3:20 | Isabella calls to settle the terms. The mask case stands empty. | Ca' Balbi | Isabella, Zanetta's absence noted |
+| 3:30 | A stall by the Rialto fits a horn button. Zanetta was told to go to Grillo's shop; she keeps the difference. | Rialto | Zanetta |
+| 4:00 | Zanetta is home and lays the mask on the dressing table. | Dressing room | Zanetta |
+| 4:30–5:30 | The toilette: Lucrezia, Girolamo, the hairdresser, Zanetta. All take chocolate from one pot. Nobody is alone with the mask. | Dressing room | Girolamo, Zanetta, *hairdresser* |
+| 5:00 | Lucrezia holds the mask in her teeth for a minute to try the new button. "It sits well." She feels nothing. | Dressing room | Girolamo, Zanetta |
+| 5:30 | Girolamo goes home to dress. | | Girolamo, Zanetta |
+| 5:40–5:55 | Marcantonio calls and offers her two hundred zecchini to lose. She laughs at him. He is shown in and out by Zanetta and never goes upstairs. | Downstairs salon | Marcantonio, Zanetta |
+| 6:00–7:00 | Supper. Alvise eats. Lucrezia, laced into her gown, takes nothing. | Dining room | Alvise, Zanetta serving |
+| 6:15–6:25 | Alvise leaves the table "for his drops", goes up in his chamois gloves and paints the button. | Dressing room | Alvise; Zanetta sees him go up and come down |
+| 8:00 | Zanetta packs the mask in its case, holding it by the button. Her fingertips go dead for the rest of the night. | Dressing room | Zanetta |
+| 8:30 | Girolamo returns and takes Lucrezia to the ball by gondola. Alvise follows. | | Girolamo |
+| 9:00 | Isabella reads the terms. Lucrezia says, "At midnight I shall have a story for you all worth more than five hundred zecchini," takes the mask from its case with her own hand and sets it in her teeth. | Ballroom | all |
+| 9:00–11:00 | Marcantonio does everything he can to make her laugh or speak. | Ballroom | all |
+| 10:30 | With her fan, in their private signs, Lucrezia tells Girolamo that her mouth burns. He takes it for the strain and signs back: courage. | Ballroom | Girolamo |
+| 11:00 | Marcantonio offers her a glass of malvasia. She refuses it. | Ballroom | all |
+| 11:30 | She sways and lifts a hand to the mask. Alvise calls out that he adds five hundred zecchini to her purse if she holds to the bell. Isabella writes it in the book. Lucrezia lowers her hand. | Ballroom | all |
+| 12:00 AM | The first bell. The mask falls. She opens her mouth to claim her winnings, cannot speak, and collapses. | Ballroom | all |
+| 12:01 | Marcantonio picks up the mask and presses it to his own lips, "to the victor", before he sees she is dying. His lips are numb for an hour. | Ballroom | Marcantonio, all |
+| 12:20 | She is dead. | Ballroom | all |
 
 ## What everyone believes
 
-The Count was alive at midnight, because three hundred people saw him. He was dead at half past. In that half hour everyone was barefaced, and only the Englishman went up the private stair. Alvise and Marcantonio were at the card table together the whole time.
+She was poisoned; the surgeon is certain of it. But from four in the afternoon, when she took chocolate from the same pot as two other people, nothing passed her lips. A lady in a moretta cannot eat or drink, and three hundred people with money on it never saw the mask leave her mouth. The talk is of young Zanardi, who owed her five hundred zecchini from the moment the bell rang.
 
 ## The five
 
-### Senator Alvise Foscarin (killer)
-- **Tie:** the Count's friend since boyhood. "We shared a tailor."
-- **Motive:** exposure means death or exile.
-- **Public story:** at the faro bank from ten until the bells, in the ballroom for the toast, unmasked with the rest, back at the table until the scream. He adds, helpfully, that the nephew left the table for a quarter of an hour after eleven.
-- **Secret:** for two years he has met the secretary of the French ambassador at a private casino at San Barnaba, and sold him the Senate's talk to cover his losses.
-- **Once it is out:** he admits the meetings and says Lorenzo forgave him.
+### Senator Alvise Balbi (killer)
+- **Tie:** her husband, twenty years older.
+- **Motive:** she knew, and she could not keep a secret.
+- **Public story:** the fond husband who backed his wife to win and doubled her purse. He supped with her at six and left the table only to fetch his drops.
+- **Secret:** he has met the secretary of the French ambassador at a casino at San Barnaba and sold him the Senate's talk.
+- **Once it is out:** he admits the meetings and says his wife knew nothing of them.
 
 ### Marcantonio Zanardi
-- **Tie:** nephew and heir.
-- **Motive:** deep in debt; the Count had bought up his gambling notes and held them over him.
-- **Public story:** at the faro table all night, except for the toast with the family.
-- **Lie and reason:** he hides his trip upstairs, because he robbed a dead man and said nothing.
-- **Secret:** at 11:20 he found his uncle dead and took the notes and a purse.
-- **Once it is out:** the Count was dead by 11:20, in his shirt, with no cloak, the stiletto still in him and the taper cold. Alvise's chair at the bank stood empty from just before eleven until ten past.
+- **Tie:** the host's nephew; the man who bet against her.
+- **Motive:** he could not pay if she won.
+- **Public story:** he did not see her that day until the ball.
+- **Lie and reason:** he hides the visit, because he tried to buy the result with money that was not his.
+- **Secret:** he staked his uncle's money, and at 5:40 he offered her two hundred to lose.
+- **Once it is out:** the moretta was the Senator's idea, at the Ridotto, laughing. He spent the night trying to get the mask out of her mouth. When it fell he kissed it, and his lips went dead for an hour.
+
+### Cavaliere Girolamo Dolfin
+- **Tie:** her cavalier servente for six years.
+- **Motive:** she had told him she would take a younger escort after Carnival.
+- **Public story:** he attended her toilette, brought her to the ball and stood by her all night. She seemed tired, no more.
+- **Lie and reason:** he hides what she told him, because of how he comes to carry such things.
+- **Secret:** he reports the talk of noble houses to the State Inquisitors. He kept back what Lucrezia told him on Monday, for her sake.
+- **Once it is out:** her story was about her husband and San Barnaba. At five she held the mask in her teeth and was well. At half past ten she signalled that her mouth burned. At half past eleven she meant to take it off, and her husband's offer stopped her.
 
 ### Contessa Isabella Zanardi
-- **Tie:** the young second wife.
-- **Motive:** an unhappy marriage; she inherits the use of the house.
-- **Public story:** hostess in the ballroom all night; she sent the chocolate up by the maid as always.
-- **Lie and reason:** she denies going near the still-room, because she drugged the chocolate and fears being called a poisoner.
-- **Secret:** she put laudanum in the chocolate so that he would sleep through his daughter's elopement.
-- **Once it is out:** he always drank it at once, yet the cup is full. At midnight she wondered why he was not asleep, and why his bad arm was suddenly well.
+- **Tie:** the hostess and stakeholder; Lucrezia's rival in society.
+- **Motive:** Lucrezia knew the Zanardi jewels are paste.
+- **Public story:** she held the stakes and the book and did nothing else.
+- **Lie and reason:** she hides the state of the purse.
+- **Secret:** the Zanardi are ruined. She spent part of the stake money on the musicians and could not have paid the winner in full.
+- **Once it is out:** she hands over the betting book: the terms, with the moretta written in at the Senator's wish, and his entry at 11:30. When she called at three the mask was out of the house for a new button.
 
-### Chiara Zanardi
-- **Tie:** the daughter.
-- **Motive:** he was sending her to a convent the day after Carnival.
-- **Public story:** dancing all night; after the toast she sat alone with a headache.
-- **Lie and reason:** she hides the elopement.
-- **Secret:** she was at the water gate from eleven with Ashby and a gondolier, and has her late mother's pearls in the trunk.
-- **Once it is out:** she and Ashby are placed for the true hour. "Father has not lifted that arm above his chest since October. And he did not look at me."
-
-### Mr. Edmund Ashby
-- **Tie:** the English house guest, courting Chiara.
-- **Motive:** the Count had found him out and ordered him to leave Venice.
-- **Public story:** watching the dancing; after the toast he went up for a handkerchief.
-- **Lie and reason:** he hides the elopement, and what is in the valise.
-- **Secret:** he is not the young lord he claims to be. He is the lord's tutor; the pupil died of fever in Rome and Ashby has lived on his letters of credit since.
-- **Once it is out:** he stood by the musicians at the bells and Alvise was not there; Alvise appeared a few minutes later from the direction of the private stair. He has also seen Alvise at the casino at San Barnaba with the French secretary, and thought nothing of it.
+### Zanetta
+- **Tie:** Lucrezia's maid.
+- **Motive:** none anyone knows; she had charge of the mask.
+- **Public story:** she took the mask to Grillo's for a new button and brought it straight back.
+- **Lie and reason:** Grillo's ledger has no such job. She went to a cheap stall and kept the difference.
+- **Secret:** a small theft from her mistress.
+- **Once it is out:** the button was new at half past three. At a quarter past six the Senator left the table and went up in his gout gloves. When she packed the mask at eight her fingers went dead, the way his knuckles do. The liniment jar is locked in his closet and he keeps the key.
 
 ## Exhibits
 
-1. The body, face down in a scarlet cloak, stabbed once in the back; a stiletto from the Count's own cabinet beside it.
-2. The cloak: the cloth is whole. The coat and shirt beneath are pierced. There is only a smear of blood on the lining.
-3. A fresh taper, snuffed, burned down barely a thumb's breadth.
-4. A cup of chocolate, full, cold, a skin on it.
-5. The blotter: the mirror image of a last line, "…on three nights at San Barnaba with the secretary of the minister of France…". No letter on the desk.
-6. A desk drawer forced; a ribbon that once tied a bundle of papers.
-7. In the anteroom: a chest with its lid ajar and a scarlet thread caught in the hinge.
-8. On the gallery balustrade: the empty toast glass and a few grains of orange-scented snuff.
-9. Beppo's account of the stair: three black masks with tokens before midnight (one up just before eleven and down ten minutes later; one up at about twenty past and down in a hurry; one up just before the bells); his own absence for the servants' toast; the Englishman up at a quarter past twelve.
-10. At the water gate: a hired gondola still waiting, a lady's trunk aboard, the gondolier paid from eleven "for two passengers".
+1. The body at the foot of the third pillar. The lips and tongue are swollen and blistered.
+2. The moretta beside her. The button on the inside is bitten deep and stained darker than the horn around it.
+3. Her fan, snapped at the guard.
+4. A glass of malvasia on a tray, untouched.
+5. The surgeon's finding: monkshood; it began in the mouth; nothing in the stomach but the afternoon's chocolate.
+6. The betting book: the terms of the wager; the side bets; and at 11:30, "Sen. Balbi adds 500 to the lady's purse if she holds to the bell."
+7. The stakes purse, lighter than the book says.
+8. At Ca' Balbi, her dressing table: the empty mask case and three chocolate cups.
+9. At Ca' Balbi, the Senator's closet: an apothecary's jar of gout liniment, a third gone, and a pair of chamois gloves.
+10. Grillo's ledger for the week: no work for the house of Balbi.
 
 ## Solution chain
 
-1. The taper and the chocolate say he died soon after 10:45. Marcantonio confirms it.
-2. So the figure at midnight was not the Count. The uncut cloak, the raised arm and the silence agree.
-3. Whoever wore the cloak knew he was dead and knew where the cloak was. That is the killer.
-4. The wearer was the Count's size, was not seen barefaced in the ballroom at the bells, and held a token.
-5. Alvise left the bank just before eleven, was not by the musicians at midnight, and takes Seville snuff.
-6. The blotter and Ashby's sighting give the reason.
+1. Nothing passed her lips, yet the poison began in her mouth. One thing was in her mouth for three hours.
+2. The button was new at 3:30 and harmless at 5:00, when she tried it. At 8:00 it deadened the maid's fingers. It was painted between those hours.
+3. Only the household was in the house then. The maid touched it bare-handed. The Senator went upstairs at 6:15 in his gloves.
+4. What deadens the mouth is what deadens his knuckles.
+5. The wager was part of the weapon. He made it the moretta, and at 11:30 he paid her to keep it in.
+6. Girolamo supplies the story she meant to tell.
 
 ## Elimination
 
-- **Contessa:** dancing in the only white domino at eleven; barefaced at the foot of the gallery at midnight.
-- **Chiara:** at the water gate at eleven; barefaced beside her stepmother at midnight.
-- **Marcantonio:** at the table at eleven (Alvise himself says he left only at 11:15); barefaced with the family at midnight.
-- **Ashby:** at the water gate at eleven; a head taller than the Count, so the cloak would not fit; barefaced by the musicians at midnight.
-- **Alvise:** no one saw his face from 11:52 until 12:06.
+- **Isabella:** her only visit was at three, when the mask was out of the house.
+- **Marcantonio:** never upstairs; he needed the mask out of her mouth, and he kissed the button himself.
+- **Girolamo:** last near the mask at 5:30, never alone with it, and it was still harmless at 5:00 in front of him.
+- **Zanetta:** she handled the poisoned button bare-handed, and the liniment is locked away from her.
+- **Alvise:** alone upstairs from 6:15 to 6:25, with the liniment, the gloves and the reason.
 
 ## Open points
 
-- Whether the snuff is one clue too many.
-- Whether Beppo's account should be a written exhibit or something the partner reports.
-- Whether Ashby's false identity is wanted, or a simpler secret (penniless, already married) would do.
+- This is a fifth poisoning for the game. The delivery is new; the category is not.
+- The husband with the liniment may be guessed early. If so, the jar can be moved out of the exhibits and left for Zanetta to mention.
+- Whether Girolamo should be an informer, or simply a man too discreet to repeat a lady's confidence.
+- The host, Count Zanardi, is not a suspect here. He can open the cold open as the man whose ball it is.

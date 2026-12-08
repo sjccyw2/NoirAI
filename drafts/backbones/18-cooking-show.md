@@ -1,130 +1,124 @@
-# Case 18 (provisional): Chef's Privilege
+# Case 18 (provisional): Room Tone
 
 New Orleans, 2026. The taping of the finale of the television cooking contest *Last Plate Standing*. Suggested difficulty: Medium.
-Shape: an accident that was aimed, carried out through someone who did not know what she was doing.
+Shape: an impossible crime. Every suspect was being recorded when it happened.
 
 ## Truth
 
-Chef Odette Leclair, a judge on the show and Marcel Devereux's ex-wife and business partner, killed him by exposing him to shellfish, to which he was secretly and violently allergic, because on Monday he was selling the restaurants built on her cooking and paying her off at book value.
+Chef Odette Leclair, a judge on the show and Marcel Devereux's ex-wife and business partner, stabbed him in his dressing room at 12:30 PM, during a break in taping, because on Monday he was selling the restaurants built on her cooking and paying her off at book value.
 
 ## Trick
 
-She swapped his adrenaline injector for a dummy and emptied the medic's kit. Then she talked a desperate finalist into dusting shrimp powder on the plate meant for Odette's own seat, knowing that Marcel traded plates with her at every tasting.
+Everyone on the floor wore a live microphone, each recorded on its own track, and the tracks place all of them in the studio. Odette unclipped hers and left it under her jacket on her chair at the judges' table. Her microphone stayed in the studio and she did not.
 
 ## Ground rules
 
-- **The allergy is a secret.** Marcel's name stands for gumbo and crawfish. He developed a severe shellfish allergy five years ago and hid it. His confidential medical rider names the only people told: the showrunner, the set medic, and his emergency contact, Odette.
-- **The finale theme** is "Land and Garden: no shellfish". Breaking it means instant disqualification. The showrunner set it for his safety without saying why.
-- **Chef's privilege.** At every tasting Marcel trades plates with the judge on his right, who is Odette. The crew call it Marcel's tax. It has been cut from every broadcast episode on the lawyers' advice, so viewers have never seen it.
-- **Plate tags.** The kitchen marks each plate under the rim with the seat it is for: J1, J2, J3. Marcel sits at J1, Odette at J2.
-- **Doors.** The judges' dressing room opens only to a judge's key card, and the lock keeps a log. The green room next to it is open. The medic's kit lives there, and the medic logs its contents each morning.
-- **Cameras.** Everything on the studio floor is filmed. The dressing rooms, the green room and the walk-in refrigerator are not. A corridor camera covers the dressing-room doors. The showrunner controls both the raw footage and the edit.
-- **A trainer injector** is a dummy made for practice. It has no needle and no drug.
+- **Microphones.** Each judge, the host and both finalists wear a small microphone and transmitter all day. The sound department records each on a separate channel and logs when a pack is live, muted or off. Wearers can mute their own pack; people do, to gossip or to use the bathroom.
+- **What a worn microphone hears.** The wearer's voice, breath and the rustle of their clothes, and anyone speaking within a few feet.
+- **The break.** The one-hour final cook was stopped at 12:20 for a lighting reset, with the show clock frozen at 34:10, and resumed at 12:45. Cameras do not roll during a reset. The broadcast shows the hour as continuous.
+- **The control room** is recorded too: the showrunner's talkback channel runs all day.
+- **Dressing rooms** are down a corridor off the studio floor. There is no camera in the corridor.
+- **Kitchen gloves** are worn by everyone who handles food on the set, judges included.
+- **The law.** Rigging a televised contest of skill is a federal offence in the United States.
 
 ## Sacred timeline
 
 | Time | What happened | Where | Seen by |
 |------|---------------|-------|---------|
 | Wednesday | Remy tells Ana the finale theme in advance. | By phone | Remy, Ana |
-| Thursday, 9:00 PM | At the wrap party Odette asks Remy what happens if a finalist breaks the theme rule. "Instant disqualification." | Studio bar | Odette, Remy |
-| Thursday, 11:30 PM | Odette finds Tasha in the walk-in. "A disqualification is the only way you beat her. One trace of shellfish and she is out. Put it on the plate for my seat and I will make sure it is noticed." She gives her an unlabelled spice tin. Odette wears kitchen gloves. | Walk-in | Odette, Tasha; Ana, hiding stock she made in advance, sees them leave together and hears "…seat two…" |
-| Thursday, until 2:00 AM | Dana is in the edit bay with two editors. | Edit bay | Dana, *editors* |
-| Friday, 8:05 AM | Marcel arrives and hangs up his chef's coat, the injector in its inside pocket. | Judges' dressing room | key-card log |
-| 8:20 | Odette arrives. | Judges' dressing room | key-card log |
-| 9:00 | The medic checks the kit: two injectors present. | Green room | *medic* (kit log) |
-| 10:40–10:50 | Tasha cuts her finger at prep. The medic goes to the floor with a first-aid pouch and leaves the kit in the green room. Marcel is on the floor recording trailers. | Studio floor | Tasha, Ana, Remy, *medic* |
-| 10:42 | Odette enters the dressing room and puts a trainer, with a genuine label stuck on it, in Marcel's coat. She takes both injectors from the kit next door. | Dressing room, green room | key-card log; corridor camera |
-| 12:00 PM | The final cook begins. Dana is in the control room with the crew until the end. | Studio floor, control room | all |
-| 1:00 | Plating. | Studio floor | all |
-| 1:04 | While the cameras are being moved, Tasha leans over the pass and dusts the plate of Ana's dish tagged J2. | The pass | Tasha; Ana sees her lean across |
-| 1:12 | The plates are set down. Marcel trades plates with Odette, as he always does. | Judges' table | all (raw footage) |
-| 1:14 | Marcel tastes Ana's dish. | Judges' table | all |
-| 1:17 | He clears his throat and flushes. | Judges' table | all |
-| 1:19 | He collapses. Odette calls for help for more than a minute, then takes the injector from his coat and uses it. Nothing happens. | Judges' table | all (raw footage) |
-| 1:20 | Dana calls the medic, whom she had ordered to stay out of shot, and an ambulance. | Control room | Dana |
-| 1:22 | The medic reaches him and finds no injectors in the kit. | Judges' table | all |
-| 1:31 | The ambulance arrives. | | |
-| 1:58 | Marcel is pronounced dead at hospital. | | |
-| That evening | Dana has the footage cut as a tribute: the trade of plates looks like a sudden whim and Odette's rescue looks instant. She tells the police one camera card is corrupted. | Edit bay | Dana |
+| Friday, 11:45 AM | The final cook begins. | Studio floor | all |
+| 12:20 PM | Dana calls a hold for lighting. The clock stops at 34:10. Off the record, she sends the culinary producer to rescue Tasha's broken sauce. | Studio floor, control room | all |
+| 12:21 | Marcel says to Odette as he passes, "Monday, then. Don't make a scene." A production assistant walks him to his dressing room. He switches his pack off. | Judges' table, corridor | Odette; *production assistant*; sound log |
+| 12:20–12:45 | Dana is in the control room with the director and crew. | Control room | Dana (talkback channel) |
+| 12:20–12:45 | Tasha remakes her sauce with the culinary producer talking her through it. | Tasha's station | Tasha (her channel), *culinary producer* |
+| 12:20–12:30 | Ana works at her station. Remy jokes with the camera crew. | Studio floor | Ana, Remy (their channels) |
+| 12:24 | Odette unclips her pack, lays it under her jacket on her chair at the judges' table, and walks to the corridor. | Judges' table | Odette |
+| 12:27 | She enters Marcel's dressing room. They argue about the sale. | Marcel's dressing room | Odette |
+| 12:30 | She stabs him once with the chef's knife from the case on his dressing table. She is wearing kitchen gloves. | Marcel's dressing room | Odette |
+| 12:31–12:35 | Remy and Ana mute their packs and meet at the judges' table, which is empty: a jacket on a chair and nobody in it. He reminds her that he gave her the theme and has forty thousand dollars on her to win. Odette's pack, two feet away, records every word. | Judges' table | Remy, Ana; Odette's channel |
+| 12:35 | Tasha looks up at the frozen clock and sees the judges' table: Remy and Ana walking away from it, a jacket on Odette's chair. | Studio floor | Tasha |
+| 12:38 | Odette returns, puts on her jacket and clips on the pack. | Judges' table | Odette |
+| 12:44 | The production assistant goes to call Marcel back and finds him dead. | Marcel's dressing room | *production assistant* |
+| That evening | Dana tells the police that taping ran without a break, and has the hour cut so that it looks continuous. | Edit bay | Dana |
 
 ## What everyone believes
 
-It was a terrible accident. A finalist broke the no-shellfish rule, or someone tampered with her dish; the plate was meant for Odette, who is not allergic to anything; on a whim Marcel took it instead. Odette did everything she could. Then the hospital found that the injector in his pocket was a dummy.
+Marcel left the floor for a few minutes and was killed in his dressing room. But the showrunner says taping never stopped, and the sound department's recordings put the host, both finalists and the other judge on the studio floor the whole time, with the showrunner in the control room. Whoever did it was none of the five.
 
 ## The five
 
 ### Chef Odette Leclair (killer)
 - **Tie:** judge; Marcel's ex-wife; owner of 49 per cent of his restaurant group.
 - **Motive:** the sale closing on Monday, and twenty years of her work under his name.
-- **Public story:** she was in her dressing room and on the floor like everyone; the tampered plate was hers; she tried to save him.
-- **Secret:** since his allergy began she has cooked and tasted every dish that carries his name. He cannot eat his own food. The brand is hers and she can never say so.
-- **Once it is out:** she admits being his palate, and so admits knowing about the allergy. She says the sale hurt but she had made her peace with it.
+- **Public story:** she spent the break at the judges' table going over her scoring notes. Her microphone was live the whole time; they can play it back.
+- **Secret:** Marcel lost his sense of taste five years ago. Since then she has cooked and tasted everything that carries his name, and signalled him his verdicts at the judges' table. The brand is hers and she can never say so.
+- **Once it is out:** she admits being his palate. She says the sale hurt but she had made her peace with it.
+
+### Dana Whitlock
+- **Tie:** showrunner and executive producer.
+- **Motive:** Marcel was taking the format to a rival network.
+- **Public story:** taping ran straight through; nobody left the floor.
+- **Lie and reason:** what happened in the break is a crime.
+- **Secret:** she stopped the clock for twenty-five minutes and used it to have a producer save a finalist's dish, because a close finale rates better. The show is rigged.
+- **Once it is out:** there was a break from 12:20 to 12:45. She hands over the floor manager's running order and the sound department's log and recordings for those minutes.
 
 ### Tasha Broussard
 - **Tie:** finalist; a local line cook who needs the prize money.
 - **Motive:** Marcel mocked her on air all season.
-- **Public story:** she cooked her own dish and went nowhere near Ana's.
-- **Lie and reason:** she thinks she killed him.
-- **Secret:** she dusted shrimp powder on one of Ana's plates to get her disqualified.
-- **Once it is out:** it was Odette's idea, Odette's tin, and Odette who said which plate. Tasha had no idea anyone was allergic.
-
-### Ana Reyes
-- **Tie:** finalist and favourite. She once worked in Marcel's kitchen and was sacked.
-- **Motive:** an old humiliation; and it was her dish that killed him.
-- **Public story:** her dish was clean, and the camera on her station proves it.
-- **Lie and reason:** she hides why she was in the walk-in on Thursday night.
-- **Secret:** she knew the theme two days early, from Remy, and brought in stock she had made beforehand.
-- **Once it is out:** on Thursday night she saw Odette and Tasha leave the walk-in together and heard "seat two". On Friday she saw Tasha lean over her plates at the pass.
+- **Public story:** she fixed her sauce herself and never left her station.
+- **Lie and reason:** she had help she was not allowed.
+- **Secret:** a producer rebuilt her sauce for her during the break.
+- **Once it is out:** her own channel has the producer's voice beside hers for the whole break. At 12:35 she looked up at the clock and saw the judges' table: Remy and Ana walking away, and Chef Odette's jacket on a chair with nobody in it.
 
 ### Remy Castille
 - **Tie:** the host.
 - **Motive:** Marcel was having him replaced next season.
-- **Public story:** on the floor, on camera, all day.
-- **Lie and reason:** he hides his dealings with Ana.
+- **Public story:** on the floor with the crew all through; his pack dropped out for a few minutes, a technical fault.
+- **Lie and reason:** he muted it on purpose.
 - **Secret:** he has forty thousand dollars riding on Ana to win, and leaked her the theme to protect the bet.
-- **Once it is out:** a disqualified Ana or a cancelled finale loses him the money, so he wanted neither. Marcel traded plates with Odette every single week, and it was always cut. On Thursday Odette asked him what the penalty was for breaking the theme rule. He never knew Marcel was allergic; he thought the rule was a sponsor's whim.
+- **Once it is out:** he and Ana went to the judges' table to talk because it was the one empty place on the floor. Nobody was sitting there. He repeats what they said, and it matches Odette's channel word for word.
 
-### Dana Whitlock
-- **Tie:** showrunner and executive producer.
-- **Motive:** Marcel was taking the format to a rival network; and a death in the finale is the most-watched hour of her career.
-- **Public story:** in the control room all through the taping. One camera card was corrupted.
-- **Lie and reason:** the missing footage shows her own negligence.
-- **Secret:** against the medical rider she ordered the medic to stay off the floor, and afterwards had the footage cut to hide the delay.
-- **Once it is out:** she hands over the raw footage. Marcel traded plates in all eleven episodes. Odette waited seventy seconds before using the injector. The corridor camera shows Odette at the dressing-room door at 10:42.
+### Ana Reyes
+- **Tie:** finalist and favourite. She once worked in Marcel's kitchen and was sacked.
+- **Motive:** an old humiliation.
+- **Public story:** at her station; her pack dropped out for a few minutes.
+- **Lie and reason:** she muted it on purpose.
+- **Secret:** she knew the theme two days early, from Remy.
+- **Once it is out:** the same four minutes, from her side. Odette was not at the table. Ana remembers the jacket because she nearly sat on it.
 
 ## Exhibits
 
-1. Three plates of Ana's dish on the judges' table. The one at Marcel's seat is tagged J2 under the rim.
-2. The injector from Marcel's coat: a trainer with no needle, a genuine label stuck over its own.
-3. The medic's kit log: two injectors at 9:00 AM, none at 1:22 PM.
-4. The confidential medical rider: severe shellfish allergy; told only to D. Whitlock, the set medic and O. Leclair.
-5. The key-card log for the judges' dressing room: Marcel 8:05; Odette 8:20; wardrobe 9:10; Odette 10:42; Marcel 11:15.
-6. The finale theme card: "Land and Garden. No shellfish. Violation means disqualification."
-7. An unlabelled spice tin of dried shrimp powder, wiped clean, in the bin beside the pass.
-8. The editors' cut list: "Episodes 1 to 11: trim the plate swap, per legal."
-9. In Marcel's bag: a sale agreement for Devereux Hospitality, closing Monday, with O. Leclair's share redeemed at book value.
-10. The first-aid record: T. Broussard, cut finger, 10:40.
+1. The body in the dressing room; one wound from his own chef's knife, taken from the open case on the dressing table. No prints on the handle.
+2. Marcel's microphone pack on the dressing table, switched off.
+3. The broadcast cut: the show clock runs from 60:00 to 00:00 without a pause.
+4. The floor manager's running order: "12:20 HOLD, lighting. Clock stopped 34:10. 12:45 resume."
+5. The sound log for 12:20 to 12:45. Devereux: off from 12:21. Leclair: live throughout. Broussard: live throughout. Castille: muted 12:31 to 12:35. Reyes: muted 12:31 to 12:35.
+6. The sound department's note on channel 2 (Leclair), 12:24 to 12:38: "Room tone only. At 12:31 a man and a woman, low and close, for four minutes: '…I gave you the theme…', '…forty thousand…'. Chef Leclair is not heard. No breath, no clothing noise."
+7. Odette's scoring sheet on the judges' table: no marks made during the break.
+8. At Tasha's station: a split sauce in the bin, and a sticky note in someone else's handwriting, "Mount with cold butter, OFF the heat."
+9. On Remy's phone, a message to Ana at 12:30: "Table. Two minutes. Mute your pack."
+10. In Marcel's bag: a sale agreement for Devereux Hospitality, closing Monday, with O. Leclair's share redeemed at book value.
 
 ## Solution chain
 
-1. The dummy injector and the empty kit make it murder, by someone who knew of the allergy. The rider leaves Dana and Odette.
-2. The plate was tagged for Odette's seat. It reached Marcel by a trade of plates.
-3. The trade was no whim. He did it every week; the broadcast hid it.
-4. So whoever chose the J2 plate was aiming at Marcel. Tasha dusted it, and says who chose it. Ana partly confirms her.
-5. The key-card log puts Odette alone with Marcel's coat at 10:42, while the kit sat unattended next door.
-6. The sale agreement and the truth about whose cooking it was give the reason.
+1. The hour was not continuous. There was a twenty-five-minute break, and Marcel died in it.
+2. In the break, the recordings account for everyone: Tasha and Dana by voice throughout, Remy and Ana except for four muted minutes, Odette by a channel that never went quiet.
+3. But Odette's channel holds Remy and Ana's four minutes, close and clear, and not a sound from Odette.
+4. Ask her what they said beside her. She cannot answer.
+5. Ask them. The table was empty; that is why they chose it. Tasha saw the jacket on the chair.
+6. So the microphone was at the table and she was not. The same recording that removes her alibi gives Remy and Ana theirs.
+7. The sale agreement and the truth about whose palate it was give the reason.
 
 ## Elimination
 
-- **Tasha:** not on the rider; no key card for the judges' room; she wanted a disqualification, and got the idea, the tin and the seat from someone else.
-- **Ana:** not on the rider; no key card; her station camera shows a clean dish.
-- **Remy:** not on the rider; on camera all day; his money needed Ana to win.
-- **Dana:** on the rider, but in the edit bay on Thursday night and the control room on Friday; she does not appear on the dressing-room log.
-- **Odette:** knew the allergy, knew the trade, named the seat, and was at the coat.
+- **Dana:** on the talkback channel in the control room, with the director and crew.
+- **Tasha:** on her own channel throughout, the producer's voice beside hers.
+- **Remy and Ana:** live on their own channels except from 12:31 to 12:35, and for those minutes Odette's channel has them both at the judges' table.
+- **Odette:** her channel proves where her microphone was, and three people say she was not with it.
 
 ## Open points
 
-- **The cold open as the broadcast cut.** The comic would be the tribute edit, with a timecode burned into each panel, and the timecodes would not run in order. That is the unreliable narrator. It needs a decision on how much the panels may mislead.
-- A modern case has fingerprints and laboratories. I have had Odette wear kitchen gloves and wipe the tin; we should decide what the lab is allowed to settle.
-- Tasha's testimony is the hinge. If that is too much weight on one witness, Odette's question to Remy and Ana's "seat two" can be made stronger.
+- **The cold open as the broadcast cut.** The comic would show the hour as viewers saw it, clock running without a pause. That is the unreliable narrator: true as a report of what was broadcast, false as a record of what happened.
+- Exhibit 6 is strong. If it gives too much away, it can be shortened to the log entry alone, leaving the player to ask for the recording.
+- A modern case has fingerprints and laboratories. Gloves cover the knife; we should decide whether anything else needs covering.
 - The city. New Orleans gives accents and food; it could move.

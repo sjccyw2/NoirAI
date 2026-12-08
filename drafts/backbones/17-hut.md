@@ -9,13 +9,14 @@ Enid Marlowe, a cipher-machine operator, killed Dr. Ambrose Pike at his desk at 
 
 ## Trick
 
-She reset the checking machine in front of him and typed LISLE on it herself. An hour earlier she had overheard Pike accuse Julian Lisle of passing secrets, so she knew Lisle had a motive, and that whatever he had really been doing that night he could not say.
+She left a strip in the machine under his hand that reads LISLE. But that machine never prints what is typed into it: a dying man who pressed L-I-S-L-E would have left five letters of nonsense. She typed the nonsense that comes out as his name. An hour earlier she had overheard Pike accuse Julian Lisle of passing secrets, so she knew Lisle had a motive, and that whatever he had really been doing that night he could not say.
 
 ## Ground rules
 
 - **Secrecy.** Everyone has signed the Official Secrets Act. Nobody may say what their work is, even to another room of the same hut. Every suspect's first answer is a cover story, and for four of them the cover story is their duty.
 - **The records do not lie.** The gate sentry logs every person in and out. The switchboard logs every trunk call. The registry book times and double-initials every file. The Bombe room keeps a run sheet. The cipher room logs each message with the time it was finished.
-- **The checking machine** on Pike's desk prints on a paper strip. Its wheels move one step with each key pressed. A strip can be read back only by someone who starts the wheels where the sender started them. The day's setting sheet gives the standard start, A-A-A. Operators are drilled to return the wheels to it before any new message.
+- **The machine.** The checking machine on Pike's desk prints on a paper strip, and it never prints the letter that is pressed. Type sense and it prints nonsense; type that nonsense again from the same wheel position and it prints the sense. Its wheels move one step with each key, and a counter shows how many keys have been pressed.
+- **The cipher room's work** is the second half of that: all night the operators type the enemy's nonsense in and read plain language off the strip. To an operator, a strip is a thing that reads in clear.
 - **The hut:** a wooden hut with one corridor. From one end: registry, cipher room, Pike's office, watch room, duty officer's room. A coke stove stands in the corridor outside Pike's office, its poker on a hook. The partition between the cipher room and Pike's office is thin.
 - **The Bombe room** is a separate brick building across the yard. A Wren carries each result slip to Pike's desk, where he initials it with the time.
 - **The cipher room** has two operators at night. Their tea breaks are staggered, a quarter of an hour each.
@@ -40,19 +41,19 @@ She reset the checking machine in front of him and typed LISLE on it herself. An
 | 3:08–3:40 | Betty and her partner change the Bombe's menus at 3:12, 3:19 and 3:27. | Bombe room | Betty (run sheet) |
 | 3:14 | Enid finishes a message. The next two intercepts sit in her tray. | Cipher room | Enid (her log) |
 | 3:15 | Joan leaves for her tea break. | | *Joan* |
-| 3:17 | Enid takes the poker from its hook and goes into Pike's office. He is at the checking machine with his back to the door, part-way through testing slip 7. | Corridor, Pike's office | Enid |
+| 3:17 | Enid takes the poker from its hook and goes into Pike's office. He is at the checking machine with his back to the door, part-way through testing slip 7. His worksheet shows the counter at 212. | Corridor, Pike's office | Enid |
 | 3:18 | One blow to the base of the skull. | Pike's office | Enid |
-| 3:19–3:23 | She returns the wheels to A-A-A, types L-I-S-L-E, puts the strip under his right hand, and stands the poker in the coals of the stove. | Pike's office, corridor | Enid |
+| 3:19–3:23 | She types L-I-S-L-E; the machine prints five letters of nonsense. She tears that strip off, turns the wheels back five steps, and types the nonsense; the machine prints LISLE. She puts that strip under his right hand, burns the first in the stove, and stands the poker in the coals. | Pike's office, corridor | Enid |
 | 3:27 | Her log resumes. | Cipher room | Enid |
 | 3:30 | Joan comes back and finds Enid at her machine. | Cipher room | *Joan* |
-| 3:40 | Betty brings slip 8 and finds Pike dead. She takes from his desk his draft report recommending her dismissal, and notices the wheels stand at A-A-F and that the poker is off its hook. | Pike's office | Betty |
+| 3:40 | Betty brings slip 8 and finds Pike dead. She takes from his desk his draft report recommending her dismissal, and notices that the strip reads LISLE and that the poker is off its hook. | Pike's office | Betty |
 | 3:42 | Betty raises the alarm. | | all |
 | 3:44 | Lisle cycles back in. | Gate | Lisle, *sentry* (gate log) |
-| 3:50 | Station security run the strip from the standard start. It reads LISLE. | | all |
+| 3:50 | Carrington reads the strip and has Lisle held at the gate. | | all |
 
 ## What everyone believes
 
-Pike was struck down at his machine and, dying, typed his killer's name in cipher. The cipher has been read. The name is Lisle.
+Pike was struck down at his machine and, dying, typed his killer's name. It is there on the strip under his hand: Lisle.
 
 ## The five
 
@@ -69,7 +70,7 @@ Pike was struck down at his machine and, dying, typed his killer's name in ciphe
 - **Public story:** at his desk in the watch room all night.
 - **Lie and reason:** the truth hangs him.
 - **Secret:** he has been passing decrypts to the Soviet embassy. After the quarrel he cycled to a call box to warn his contact.
-- **Once it is out:** he was a mile away from 3:02 to 3:44. "I may be a traitor. I am not fool enough to be named by my own machine." He and Pike were shouting; anyone in the cipher room heard it all.
+- **Once it is out:** he was a mile away from 3:02 to 3:44. "If Pike had wanted to name me he would have pressed my name, and that strip would be gibberish. Somebody made the machine say it." He and Pike were shouting; anyone in the cipher room heard it all.
 
 ### Squadron Leader Rupert Carrington
 - **Tie:** the hut's duty and security officer.
@@ -77,7 +78,7 @@ Pike was struck down at his machine and, dying, typed his killer's name in ciphe
 - **Public story:** walking the perimeter. The gate log shows nothing out of the ordinary.
 - **Lie and reason:** he is hiding what he did with Pike's warning.
 - **Secret:** told of a leak at 2:40, he did nothing about it. He spent twenty-three minutes on a secure line asking a patron to move him before the scandal broke. He has kept the gate log locked in his safe unread.
-- **Once it is out:** he hands over the gate log, which shows Lisle out at 3:02 and in at 3:44. Pike never told him the name. The switchboard log covers his own time.
+- **Once it is out:** he hands over the gate log, which shows Lisle out at 3:02 and in at 3:44. Pike never told him the name. He cannot work the machine; he read the strip as he would read a typewriter's.
 
 ### Leading Wren Betty Hargreaves
 - **Tie:** a Bombe operator and the runner between the Bombe room and Pike's desk.
@@ -85,7 +86,7 @@ Pike was struck down at his machine and, dying, typed his killer's name in ciphe
 - **Public story:** she brought the slips, found him at 3:40 and gave the alarm at once.
 - **Lie and reason:** she did not give the alarm at once.
 - **Secret:** she spent two minutes beside the body and took the report about herself.
-- **Once it is out:** when she found him the wheels stood at A-A-F, the poker was gone from its hook and the stove door was ajar. At 3:05 he was alive and gave her the message about the convoy file for the cipher room.
+- **Once it is out:** when she found him the strip already read LISLE, the poker was gone from its hook and the stove door was ajar. At 3:05 he was alive and gave her the message about the convoy file for the cipher room.
 
 ### Dr. Tadeusz Wolski
 - **Tie:** a Polish mathematician who helped break the cipher before the war and is now kept on the fringe as a foreigner.
@@ -93,17 +94,17 @@ Pike was struck down at his machine and, dying, typed his killer's name in ciphe
 - **Public story:** at his desk in the watch room.
 - **Lie and reason:** he was reading what he is forbidden to read, and the registry clerk who lets him would be sacked with him.
 - **Secret:** he spends his nights in the registry working on traffic he is not cleared for.
-- **Once it is out:** Lisle's chair was empty and his bicycle gone. The registry book shows the convoy file drawn that afternoon by "E.M." of the cipher room. He explains the wheels: a strip that reads from the standard start was typed by someone who put the wheels back first, and Pike was in the middle of a test.
+- **Once it is out:** Lisle's chair was empty and his bicycle gone. The registry book shows the convoy file drawn that afternoon by "E.M." of the cipher room. He explains the machine: it has never once printed the key that was pressed, and the only people in the hut who make it print English are the operators.
 
 ## Exhibits
 
 1. The body, slumped over the checking machine. One blow to the base of the skull. The surgeon: he lost consciousness at once.
-2. The strip under his right hand: five letters of cipher. Read from the standard start, LISLE.
-3. The machine's wheels, standing at A-A-F.
-4. Pike's worksheet for slip 7, half finished: "testing from Q-D-K".
-5. The day's setting sheet: standard start A-A-A.
-6. Slip 7, initialled by Pike, 3:05.
-7. The poker, standing in the coals of the corridor stove. Its hook is empty.
+2. The strip under his right hand, torn from the machine: L I S L E.
+3. The machine's counter, standing at 222.
+4. Pike's worksheet for slip 7, half finished; his last entry gives the counter at 212.
+5. Slip 7, initialled by Pike, 3:05.
+6. The poker, standing in the coals of the corridor stove. Its hook is empty.
+7. In the stove's ash pan, a curl of burnt paper tape.
 8. On the desk, a decrypt stamped "copy 3 of 3" with a pencilled cross in the margin.
 9. An empty folder cover on the desk, labelled "Discipline — W.R.N.S.".
 10. The cipher room log: messages finished at 3:02, 3:09, 3:14, 3:27, 3:33.
@@ -112,10 +113,11 @@ Pike was struck down at his machine and, dying, typed his killer's name in ciphe
 
 1. Lisle lies about being at his desk, and the gate log shows why: he was off the station from 3:02 to 3:44. Pike was alive at 3:05.
 2. So the name on the strip is false.
-3. Pike did not type it. He was unconscious at once, and he was testing from Q-D-K; the strip reads from A-A-A and the wheels stand five steps past it. Someone put the wheels back first, as operators are drilled to.
-4. Whoever chose that name knew Pike had accused Lisle. Carrington was told of a leak but not the name. The cipher room heard it through the wall.
-5. Enid's log has a thirteen-minute hole while her colleague was at tea.
-6. The convoy file, her initials in the registry, Pike's message at 3:05 and the name *Pelham* give the reason.
+3. Pike could not have made it. He was unconscious at once, and that machine never prints the key pressed: for the strip to read LISLE, someone typed five letters of exactly the right nonsense.
+4. The counter agrees. Ten keys were pressed after Pike's last entry, and the strip shows five. The other five went into the stove.
+5. Whoever chose that name knew Pike had accused Lisle. Carrington was told of a leak but not the name. The cipher room heard it through the wall.
+6. Enid's log has a thirteen-minute hole while her colleague was at tea, and making that machine print English is her trade.
+7. The convoy file, her initials in the registry, Pike's message at 3:05 and the name *Pelham* give the reason.
 
 ## Elimination
 
@@ -127,7 +129,6 @@ Pike was struck down at his machine and, dying, typed his killer's name in ciphe
 
 ## Open points
 
-- **The cold open.** I would let it say the cipher has been read and names one of the five. That breaks the present rule that the opening favours nobody. It is fair, since the strip truly reads LISLE, but a player who goes straight to the gathering and names him loses. The alternative is to leave the strip unread until a suspect reads it for the player.
-- Whether Enid should also be the one who offers to read the strip, truthfully and a little too readily.
-- Three exhibits concern the machine. The partner will need two plain sentences that explain the wheels.
+- **The cold open.** The strip reads LISLE in plain letters, so the opening cannot avoid naming one of the five. That breaks the present rule that the opening favours nobody. It is fair, since the strip truly reads so, but a player who goes straight to the gathering and names him loses.
+- The partner will need one plain sentence for the machine: "it never prints the key you press."
 - Whether Lisle should be shown any sympathy. He is a traitor and not the killer; the player decides what to do with that.
