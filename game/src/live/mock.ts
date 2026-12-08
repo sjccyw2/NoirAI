@@ -12,6 +12,8 @@ declare global {
     __mockReaders?: number;
     /** Mock mode: what the narrator reads for a comic. The real narrator gets the script from the Worker. */
     __mockScript?: string;
+    /** For the automated tests: has the comics set their recordings aside, so the live reading can be tried on a case that has one. */
+    __noRecordings?: boolean;
   }
 }
 

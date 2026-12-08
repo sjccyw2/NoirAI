@@ -153,6 +153,7 @@ The tea house is on an island in the center of a lake, accessible only by a sing
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_010-s4sic.mp3', cues: [0,12.42,21.44,33.22,41.35,49.96] },
     panels: [
       {
         image: 'finale/s4sic-1.png',

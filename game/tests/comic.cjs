@@ -42,9 +42,13 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
   let page;
   let size = '';
 
-  /** A fresh browser profile at a given size. `saved` is what is already in the game's storage: cases, input, sound. */
-  const open = async (viewport, saved, options = {}) => {
+  /**
+   * A fresh browser profile at a given size. `saved` is what is already in the game's storage: cases, input, sound.
+   * The comics' recordings are set aside, so that the live narrator reads, unless `recordings` is asked for.
+   */
+  const open = async (viewport, saved, { recordings = false, ...options } = {}) => {
     const context = await toured(await browser.newContext({ viewport, deviceScaleFactor: 1, ...options }));
+    if (!recordings) await context.addInitScript(() => (window.__noRecordings = true));
     if (saved) {
       // Seeded once, so that a reload keeps whatever the game has saved since.
       await context.addInitScript((json) => {
@@ -237,7 +241,7 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       const context = await open(viewport, { input: 'text' }, { hasTouch: true, isMobile: true });
       await page.goto(`${BASE}#/case/case_001/open`);
       await comic().waitFor();
-      assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('.comic')).touchAction), 'pan-y pinch-zoom', 'a sideways drag is left to the comic');
+      assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('.comic')).touchAction), 'pinch-zoom', 'a drag, and a finger held down, are left to the comic');
       // Real touches, sent the way a finger sends them: down, a run of moves, up.
       const touch = await context.newCDPSession(page);
       const drag = async (from, to, steps = 8) => {
@@ -334,6 +338,103 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       await page.waitForTimeout(450);
       await tapNext(); // an ordinary click, soon after, is still a click
       await atPanel(2, 2000);
+      await context.close();
+    }
+
+    // ---------- Held down, the comic runs at twice its speed until it is let go ----------
+    {
+      // On its timer, with a mouse.
+      let context = await open({ width: 1440, height: 900 }, { input: 'text' });
+      await page.goto(`${BASE}#/case/case_001/open`);
+      await comic().waitFor();
+      const isFast = (want, timeout = 2000) => page.waitForFunction((fast) => document.querySelector('.comic')?.classList.contains('is-fast') === fast, want, { timeout });
+      const over = async (read, ms) => {
+        const from = await read();
+        await page.waitForTimeout(ms);
+        return (await read()) - from;
+      };
+      const firstPip = async () => (await pips())[0];
+      const plain = await over(firstPip, 800);
+      await page.mouse.move(1100, 400);
+      await page.mouse.down();
+      await page.waitForTimeout(250);
+      assert.equal(await comic().evaluate((el) => el.classList.contains('is-fast')), false, 'a press is not a hold until it has lasted a moment');
+      await isFast(true);
+      await page.locator('.comic-fast').getByText('2×').waitFor();
+      const fast = await over(firstPip, 800);
+      assert.ok(fast > 1.6 * plain && fast < 2.4 * plain, `held down, the timer runs twice as fast: ${plain.toFixed(3)} then ${fast.toFixed(3)}`);
+      await shot('fast');
+      await page.mouse.up();
+      await isFast(false);
+      assert.equal(await page.locator('.comic-fast').count(), 0);
+      await page.waitForTimeout(450);
+      assert.equal(await panel(), 1, 'letting go ends the hold and is not also a tap: the picture is not turned');
+      const again = await over(firstPip, 800);
+      assert.ok(again > 0.7 * plain && again < 1.3 * plain, `let go, it runs at its own speed again: ${again.toFixed(3)}`);
+      await tapNext(); // an ordinary tap still turns the picture
+      await atPanel(2, 2000);
+      // A press that moves is a drag, however long it lasts: it does not hurry the comic.
+      await page.mouse.move(1100, 400);
+      await page.mouse.down();
+      await page.mouse.move(1070, 402, { steps: 3 });
+      await page.waitForTimeout(700);
+      assert.equal(await comic().evaluate((el) => el.classList.contains('is-fast')), false, 'a drag is not a hold');
+      await page.mouse.move(900, 404, { steps: 4 });
+      await page.mouse.up();
+      await atPanel(3, 2000);
+      // Paused, there is nothing to hurry.
+      await page.waitForTimeout(450); // the click that ends a drag is not a tap; this one is its own
+      await page.getByRole('button', { name: 'Pause' }).click();
+      await page.getByRole('button', { name: 'Play' }).waitFor();
+      await page.mouse.move(700, 400);
+      await page.mouse.down();
+      await page.waitForTimeout(700);
+      assert.equal(await comic().evaluate((el) => el.classList.contains('is-fast')), false, 'a paused comic is not hurried');
+      await page.mouse.up();
+      await context.close();
+
+      // On a recording, with a finger: the recording itself is played faster, and the pictures keep to its clock.
+      context = await open({ width: 390, height: 844 }, undefined, { recordings: true, hasTouch: true, isMobile: true });
+      await context.addInitScript(() => {
+        const Real = window.Audio;
+        window.__tracks = [];
+        window.Audio = function Audio(...args) {
+          const track = new Real(...args);
+          window.__tracks.push(track);
+          return track;
+        };
+        window.Audio.prototype = Real.prototype;
+      });
+      await page.goto(`${BASE}#/files`);
+      await page.getByRole('button', { name: /The Midnight Whistle/ }).click();
+      await comic().waitFor();
+      await atPace('audio');
+      const track = (what) => page.evaluate((key) => window.__tracks.at(-1)[key], what);
+      const clock = () => track('currentTime');
+      await page.waitForFunction(() => window.__tracks.at(-1).currentTime > 0.3, null, { timeout: 8000 });
+      assert.equal(await page.evaluate(() => Boolean(window.__mockReaders)), false, 'a comic with a recording calls no narrator');
+      const cdp = await context.newCDPSession(page);
+      const finger = (type, points = [{ x: 300, y: 420 }]) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : points });
+      await finger('touchStart');
+      await isFast(true);
+      assert.equal(await track('playbackRate'), 2, 'the recording is played at twice its speed');
+      const hurried = await over(clock, 1000);
+      assert.ok(hurried > 1.5 && hurried < 2.5, `a second of holding is two of the recording: ${hurried.toFixed(2)}`);
+      assert.equal(await pace(), 'audio', 'and the pictures still follow it');
+      await page.locator('.comic-fast').getByText('2×').waitFor();
+      await shot('fast-finger');
+      await finger('touchEnd');
+      await isFast(false);
+      assert.equal(await track('playbackRate'), 1, 'let go, the recording is played as it was made');
+      await page.waitForTimeout(450);
+      assert.equal(await panel(), 1, 'lifting the finger does not turn the picture');
+      // Held through the end of a picture, the next one comes up by the recording's clock, twice as soon.
+      await finger('touchStart');
+      await isFast(true);
+      await atPanel(2, 6000);
+      assert.equal(await comic().evaluate((el) => el.classList.contains('is-fast')), true, 'the hold lasts across pictures');
+      await finger('touchEnd');
+      await isFast(false);
       await context.close();
     }
 

@@ -143,6 +143,7 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_002-j706s.mp3', cues: [0,13.19,21.47,35.63,45.92] },
     panels: [
       {
         image: 'finale/j706s-1.png',

@@ -125,6 +125,7 @@ The club is locked down. The patrons are restless. The police are on their way, 
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_003-onrtc.mp3', cues: [0,14.73,21.3,30.11,36.87] },
     panels: [
       {
         image: 'finale/onrtc-1.png',

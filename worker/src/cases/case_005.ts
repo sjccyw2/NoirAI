@@ -143,6 +143,7 @@ The villa is isolated, the gates locked. The killer is one of the family members
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_005-d7r10.mp3', cues: [0,12.87,29.02,36.65,41.97] },
     panels: [
       {
         image: 'finale/d7r10-1.png',

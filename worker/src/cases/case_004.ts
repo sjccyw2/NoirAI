@@ -136,6 +136,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_004-ku97w.mp3', cues: [0,12.86,21.99,35.66,48.09] },
     panels: [
       {
         image: 'finale/ku97w-1.png',

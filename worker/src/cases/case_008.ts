@@ -126,6 +126,7 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_008-2r3xs.mp3', cues: [0,11.05,18.06,27.89,36.92] },
     panels: [
       {
         image: 'finale/2r3xs-1.png',

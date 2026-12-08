@@ -169,6 +169,7 @@ No weapon. No blood. Just five executives with five very good reasons to keep th
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_013-1dwyo.mp3', cues: [0,13.55,23.66,34.69,44.03] },
     panels: [
       {
         image: 'finale/1dwyo-1.png',
