@@ -37,6 +37,6 @@ Mr. Brandt did not come down.
 
 ## This morning
 
-- When the party came up to bed at a quarter past two, those with cabins on that corridor found the night steward and Herr Vogt at the door of No. 11 and were asked to go to their cabins. Herr Vogt told Mrs. Brandt there and then that her husband was dead.
+- The party broke up at a quarter past two and came up to bed over the next few minutes. At twenty past the night steward, seeing Mr. Brandt's light still on, went into No. 11 and found him, and fetched Herr Vogt. Those still in the corridor or looking out of their cabins saw the two of them at the door and were asked to stay in their cabins. Herr Vogt told Mrs. Brandt there and then that her husband was dead.
 - At breakfast the Captain told the passengers that Mr. Brandt had been found dead in his cabin by the night steward at twenty past two, stabbed with one of the paper knives from the writing room. He said nothing more: not when it happened, nor what was found.
 - He has asked a detective who is among the passengers, travelling with a partner, to look into it before the ship reaches Recife. They will question each of the five.

@@ -219,7 +219,7 @@ These override everything above, including Version 3.
 10. **What breaks Dorothy.** The dinner lines alone do not: "He said I had my father's eyes. Perhaps he knew my father; he never said." She gives way when the name Halloran is put to her: the radiogram, or Dr. Roth's account of what Brandt told him.
 11. **Sir Hugh** is a retired Air Commodore who began in the Navy's airships before the war; his son Peter was a Flight Lieutenant. He was in his chair on the second night and heard Miss Hale ask, "So we get that hour twice?" He converts Greenwich times only when he is given one. He does not volunteer the bottle of hock; he answers truthfully if asked.
 12. **Kurt's secret** can be broken by pressing on the ticks, by Miss Hale's account of the second night, or by Mrs. Brandt repeating that her husband caught the bar steward stealing.
-13. **The night.** The party came up at 2:15; those on the corridor found Huber and Vogt at the door of No. 11 and were sent to their cabins; Vogt told Mrs. Brandt at once.
+13. **The night.** The party came up over the few minutes after 2:15. At 2:20 Huber went in and found him and fetched Vogt; those in the corridor or looking out saw the two of them at the door within a few minutes and were sent to their cabins; Vogt told Mrs. Brandt at once.
 14. **The passenger list** has two pencil marks: Sir H. Calloway and Miss D. Hale. Brandt knew the name of the man who wrote to him in 1930.
 15. **The inventory** is typed by Roth and pasted in the lid of the case. Brandt's key is on his ring.
 
