@@ -122,26 +122,27 @@ And I become exact, because an inquiry once got my son's death wrong and I will 
 - Helping once exposed: he is glad Brandt is dead, so why help catch the killer? Answer given: his son's death was misrecorded, and he will not stand for a wrong finding. This must come through in play or he reads as a convenience.
 - Withholding the double hour before exposure is in his interest (it draws attention), but it may look like obstruction afterwards. He would say: "You didn't ask which."
 
+- Keeping the hock back even after he has told everything else is mildly against his stated rule of "all of it", but it is in character: it is the steward's secret, not his, and it does not touch the night of the death.
+
 **Perception**
-- Reading Miss Hale's wristwatch from his chair needs him close to the counter. Invented: his chair is nearest the counter.
+- Reading Miss Hale's wristwatch from his chair needs him close to the counter. Invented: his chair is nearest the counter. The same placing lets him hear her question on the second night.
 - He knows she was not in the bar before 1:08 only because nobody came in during his watch; he knows nothing of where she, Mrs. Brandt or Roth actually were.
+- He says "I did not leave the room", not "my chair": a washroom opens off the bar inside the air-lock. If he used it, his "nobody came in or went out" has short gaps. Not stated whether he did.
 
 **Unanswered questions a detective would ask**
-- Where was he between dinner and 12:30? Did he pass anyone in the corridor going down? (Not given; he must not invent movements of others.)
+- Who else was in the lounge after dinner, and was Brandt still there when he left at a quarter past twelve?
 - Did any of Hale, Mrs. Brandt or Roth leave the bar between arrival and 2:15? Not given; he names only the Captain leaving.
-- Did he go to the lavatory in nearly two hours and three whiskies? Is there one inside the air-lock?
-- Who else came for the toast? He gives "a dozen or so", not names.
+- Did he use the washroom, and when?
+- Who were the fourteen toast guests? He gives a count, not names.
 - What did Lindner tell him on day one, and did Lindner seem to remember it?
-- Did he hear anything from the upper deck, or from Brandt's cabin, on any night? He is in No. 6, some way from No. 11.
-- Was his whisky entered in the book? (Invented: yes.)
+- Did he hear anything from Brandt's cabin, on any night? He is in No. 6, some way from No. 11.
+- What exactly did he see at the door of No. 11? (Timing note: the party came up at 2:15 and found Huber and Vogt already at the door, while the brief says the body was found at 2:20; someone should reconcile.)
 
 **Invented facts**
-- His rank (Captain, RN) and twenty years in airships.
+- Twenty years in airships; going over to the Air Force "with them" in 1918 (the service history is given, the wording is mine).
 - The Frankfurt searchers did not unroll the pyjamas.
 - His back was half to Miss Hale at dinner.
 - His chair is the one nearest the counter.
-- His three whiskies and his register entry went in the book.
 - He stood at his chair for the toast.
-- He went straight to bed at 2:15.
-- The "dozen or so" other passengers arrived between 1:10 and 1:25 new time (consistent with the brief, but not stated there).
+- That at 2:15 he went straight to No. 6 without lingering in the corridor.
 - Opinions and texture about Mrs. Brandt (never laughed at his jokes), Roth, Lindner.

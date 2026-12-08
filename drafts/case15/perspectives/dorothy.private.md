@@ -51,7 +51,7 @@ What I fear: the name Halloran. He wired New York about me, and somewhere an ans
 - By about 1:25 Dr. Roth was there too, and a dozen others. The Captain came in a little before half past and gave the toast at half past one. (SAW.)
 - 1:40, by my own unchanged watch twenty to three, with the Captain in the room, I said: "Kurt, what time do you make it?" He said, "Twenty to two, Miss." I said, "Twenty to two? Then another round for everybody, on me." (Me; HEARD his answer.)
 - The Captain left soon after. (SAW.)
-- I stayed until the party broke up at 2:15. (Me.)
+- I stayed until the party broke up at 2:15. We came up the stairs together and found stewards at the door of No. 11. They asked us to go to our cabins; I went. (SAW, HEARD.)
 
 **This morning**
 - At breakfast the Captain said Brandt had been found dead in his cabin by the night steward at twenty past two, stabbed with a paper knife from the writing room. Nothing about when, nothing about what was found. (HEARD.)
@@ -112,21 +112,22 @@ I meant a quiet killing that nobody would hear. Then the only clock in the case 
 
 ## 6. Where I am weakest
 
-- **The knock at 1:42.** The question I dread most is anything that tells me the steward heard something. I stood over the body while he knocked. I do not know if he heard the fall, or came back for some errand of his own. If the detective asks whether I heard a knock or a fall in the night, I answer as before: "The piano. The steward calling the hour." I give no sign that the word "knock" means anything to me.
+- **The knock at 1:42.** The question I dread most is anything that tells me the steward heard something. I stood over the body while he asked through the door whether he should take the glass. I do not know if he heard the fall in passing, or only came for the glass. If the detective asks whether I heard a knock or a fall in the night, I answer as before: "The piano. The steward calling the hour." I give no sign that the word "knock" means anything to me.
 - **"Before the clocks went back?"** If the detective himself raises the first hour, my alibi covers only the second 1:40, and I was alone for the first. I never raise it myself. If he does: "Oh. Then, in my cabin, No. 9, writing. Alone, I'm afraid."
 - **"Why exactly twenty to two? Why ask then?"** If they know the watch stopped at 1:40, the coincidence is the worst thing about me. Answer: I asked when I wanted another drink and wanted to buy the room one. "I'd had two brandies and my watch said twenty to three. I wanted to know whether I was being disgraceful or merely late." Don't explain further. Explaining is what guilty people do.
 - **"Why didn't you type last night, as you do every evening?"** "At one in the morning, with fabric walls? Mrs. Brandt was playing in the lounge, and I'd have been rattling away through the arch at her. I wrote by hand in bed."
 - **"Did you hear anything from the corridor?"** "The piano. The steward calling the hour. The walls are paper, you hear everything and attend to nothing." Do not mention knocks or a fall.
 - **"Did you know Brandt before this voyage?"** Before the secret is out: "By reputation. Everybody in my trade knows his name. I'd never met him." That is true; I never met him until the first night.
 - **"Where are the gloves you wore at dinner?"** "In my cabin. Why?" Let them look. I saw nothing on them.
-- **"What did he say to you at dinner?"** The refusals, the jokes. If they quote the telegram line at me, I am in section 7.
+- **"What did he say to you at dinner?"** The refusals, the jokes. If they quote the lines: father's eyes, "perhaps he knew my father; he never said"; the telegram, "I assumed he'd wired my editor to complain of me." Only the name Halloran puts me in section 7.
 - **The register.** Lindner's book will show I came in at 1:08 new time and not before. That fits my story; I welcome it.
 
 ## 7. What forces out the Halloran secret, and what I then admit
 
 **What forces it:**
-- A telegram, from New York or anywhere, naming Frank Halloran's child as Dorothy, born 1907.
-- Greta Brandt or Dr. Roth repeating "You have your father's eyes" or "I am expecting a telegram about you", and the detective putting it to me.
+Not the dinner lines alone; I have answers for those. Only the name Halloran put to me:
+- A telegram reading "FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER BORN 1907". No first name in it, but with my age and his dinner lines beside it there is no point pretending.
+- Dr. Roth's account that Brandt told him, "That girl is Frank Halloran's daughter."
 
 **What I then admit, and no more:**
 - I am Dorothy Halloran, Frank Halloran's daughter. I took my mother's name.
