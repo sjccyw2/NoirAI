@@ -107,5 +107,5 @@ I accuse nobody. That's what I saw."
 1. Asked about the clock change, offhand: "I put my watch back with the bar clock. Every night. Not everybody troubles to."
 2. On Miss Hale, if she is mentioned more than once: "Odd thing, asking Lindner the hour. She had a watch on her wrist. It said twenty to three." *(He says no more about it.)*
 3. On how he knows the times so exactly: "Habit. Thirty years of keeping a log. You don't stop."
-4. On the steward's register: "His book's a fair record. Mostly." *(If asked what he means: "A steward sells a bottle now and then. Ask him.")*
+4. On the steward's register: "He rules a line across his book when he turns the clock. Every night. Mind which side of it you're reading."
 5. On whether anyone came down before the change: "Not a soul. Four Argentines, the steward and I, for an hour and a half. Very dull."
