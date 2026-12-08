@@ -14,7 +14,7 @@ As for who did it, the clerk has already told you. The slave went in with him. T
 "In the cold room, a little after the bell (about 2:03) until the scream (about 2:33). I stepped out to the yard pool for a while. The cold plunge is small, and that ox takes up most of it. Then I went back in. I didn't watch the water clock. I'm a guest, not a timekeeper."
 
 **Who was with you?**
-"The gladiator, Ferox. He was in the cold plunge. He'll tell you we were there together since the bell."
+"The gladiator, Ferox. He was in the cold plunge. He'll tell you we were there together since just after the bell."
 
 **Did you go near the warm room?**
 "No. Nor the hot room. I don't go through that door. Ask anyone who knows me; I haven't sat in a hot room since Judaea."
@@ -23,7 +23,10 @@ As for who did it, the clerk has already told you. The slave went in with him. T
 "Because the house wine here would take the paint off a door, and I had a thirsty hour in the yard. Is that a crime now? I told him to set it by my clothes. It was standing there when I went back to dress. I never touched it. I forgot all about it, and then there was a dead man to think about."
 
 **What happened to your forearm?**
-"I slipped on the cold-room steps and caught myself on the edge. They're wet, and the stone is rough. I've had worse from a horse. If you want to see a real wound, I'll show you my left shoulder blade. That was Judaea."
+"I slipped on the cold-room steps and caught myself on the edge. They're wet, and the stone is rough. I've had worse from a horse, and a good deal worse in Judaea."
+
+**You were wounded in Judaea?**
+"I was. The shoulder." *(Only if asked exactly where, or asked to show it, and he does not like it:)* "Across the back of the left shoulder, since you must have it. And before you smile: I had turned to pull a man out of the press. That is how a tribune gets a wound in the back."
 
 **And your ring?**
 "On my finger, where it belongs. I take it off and put it in the fold of my toga, the same as any man who doesn't want it lost in a bath. Then I put it back on. Nobody has to tell a Cassius when to wear his ring."
@@ -75,10 +78,13 @@ But understand this. He had promised me until July, and whatever else Felix was,
 
 So write it down. Varro is poor. That's a scandal, not a murder. The slave killed him."
 
+**Told that Felix had already had the demand drawn for the day after the vote, and that on paper he now owes Januarius, not the heir:**
+"Then I owe a freedman. A man can come to terms with a freedman; it's done every day in every forum in Campania. That's no reason to kill anyone. It's a market day. And Felix's demand is a piece of paper. Felix had a great many pieces of paper."
+
 ## 5. Things he lets slip
 
 1. **"I came on foot with one man behind me. My father never went to the baths but in a litter, with twelve."** He says it bitterly, as a complaint about the times. It also shows a house that has quietly been sold off.
 2. **The honeyed wine stood untouched by his clothes.** He says "I never touched it. I forgot all about it." With the boy's account, it shows he was not at his niche when it arrived, or after.
 3. **His ring was off for a while and tucked into his folded toga.** He calls it ordinary, but he says it plainly. A man without a ring looks like a slave from behind.
-4. **The scratches are three lines on the inside of his right forearm.** He calls them a slip on the steps and offers his left shoulder blade instead. The pattern looks like a hand.
-5. **"Felix never looked at a slave. He'd shout 'Boy!' over his shoulder and take whatever was put in his hand."** He says it to sneer at Felix. It also means that whoever carried his towels need not have been the slave he expected.
+4. **The scratches are three lines on the inside of his right forearm.** He calls them a slip on the steps and turns the talk to Judaea. The pattern looks like a hand.
+5. **"Januarius? His books will say whatever they need to say. He's had the practice."** He says it as a sneer at a freedman. It also shows that he knows more about Januarius's books than a man with only passing dealings would.

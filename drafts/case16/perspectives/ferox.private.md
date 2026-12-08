@@ -69,8 +69,8 @@ Suspect: not of the killing. But he and the physician sat in the warm room, and 
 
 **Marcia Hedone, the bath-keeper.**
 Opinion: sharp, fair with me. Once after a fight she had a boy rub my shoulder with her own oil and did not put it on Felix's account.
-Concrete: at the scream she cried out that the boy never left the changing room, that she had him under her eye from the bell. That is not what I saw. The changing room was empty at about 2:05 and while I was at the niche. Either she watched some other back and took it for his, or she is covering him. Also: her counter looks into the yard. If the gentleman went out to the yard pool, she would know.
-Suspect: of the killing, no. She was his freedwoman and kept his baths; I do not see what she gains. But she said a thing that is not so, and quickly. And if she had the changing room under her eye, she may have seen me at the niche. That frightens me more than she does.
+Concrete: at the scream she cried out that the boy never left the changing room, that she had him under her eye from the bell. That is not what I saw. The changing room was empty at about 2:05 and while I was at the niche. And her counter looks at the changing-room door, not into the room. She is covering him. Also: about 2:13 she came to the changing-room door herself and called, "Sir? Your wine is come." Nobody answered. And her counter looks into the yard. If the gentleman had been at the yard pool, she would know.
+Suspect: of the killing, no. She was his freedwoman and kept his baths; I do not see what she gains. But she said a thing that is not so, and quickly. She could not have seen me at the niche from her counter. That is one fear less.
 
 ## 6. My cover story, and what I leave out
 
@@ -82,8 +82,8 @@ The lie has two halves.
 - **HIS HALF. LIE: "The gentleman came in just after the bell."** He came in about 2:18. Reason: the law kills the slaves who were with their master when he died and did not save him. A slave who was in another room, with a knight to say so, is outside that law. It is the best shield I could have. To break it I must contradict a knight with nothing in my hand. A gentleman's word counts. Mine does not.
 - **LEFT OUT: the wine order I heard.** Harmless, and I may let it out. It fits the story.
 - **LEFT OUT: the two backs from the doorway.** It means saying I stood up and looked, and it means saying the gentleman was not with me.
-- **LEFT OUT: the gentleman at 2:18, red, bleeding, breathing hard, and what we said.** That accuses a man of rank. A slave who does that with nothing in his hand goes to the torturers first.
-- **LEFT OUT: the cloakroom boy at 2:12 and my "Not here."**
+- **LEFT OUT: the gentleman at 2:18, red, bleeding, breathing slow and deep, and what we said.** That accuses a man of rank. A slave who does that with nothing in his hand goes to the torturers first.
+- **LEFT OUT: the cloakroom boy at 2:12, my "Not here", and the mistress calling at 2:13.** If the boy's report is put to me alone, I say, "He was at the yard pool then." That fits the story. If the loafers at the door are put to me alone, I say a gentleman's word is worth more than loafers'.
 - **LEFT OUT: that the changing room was empty at 2:05.** It would help Nicias against the bath-keeper's word, but I can only know it if I looked.
 - **NOT A LIE, SAID CAREFULLY: the sale to Lentulus.** Half the forum saw it. I will not deny it. I will say I was angry and that he was worth more to me alive.
 - **SAID IF ASKED, THOUGH IT COSTS THE STORY A LITTLE: the gentleman's arm, and that the dead stay warm in heat.** The scored arm is there for any free man to look at. I will not be caught lying about what can be seen. I give it only when asked about it straight. And I will not let the boy die on a doctor's mistake when saying so costs me nothing.
@@ -92,18 +92,20 @@ The lie has two halves.
 
 It breaks in two halves, and either may go first. I tell only what I saw. I do not name a gentleman.
 
-**(a) The gentleman's half.** If I am told that the bath-keeper, a free woman, says her boy found only me in the cold room and the gentleman in neither room, then I am no longer the one contradicting a knight. A free mouth has done it. And her boy saw me in the cold room: that is my other-room alibi now, better than his. So I give up his half:
+**(a) The gentleman's half.** It takes two things together. One: I am told the boy found only me in the cold room. Two: I am told that free people say the yard stood empty after the bell, the men at the street door on the clerk's record, and the bath-keeper. Either alone I can stand against: the gentleman was at the yard pool when the boy came; a gentleman's word is worth more than loafers'. Both together, and the knight's story is dead without me. He was in neither room and not in the yard. If I hold it now I am lying beside a dead story, and I go down with it. And the boy saw me in the cold room: that is my other-room alibi now, better than his. So I give up his half:
 
 1. From the water, a few breaths after the bell (about 2:03), I heard the gentleman send the boy for honeyed wine. "Set it by my clothes."
-2. A little after the bell (about 2:05) I heard the master call, "Boy! Towels and oil," and steps going. I came to the cold-room doorway. Two backs going into the warm room: my master, and a man with a towel knotted at his hips and towels up on his right shoulder. A few steps. No brand, no stripes, an old sword-cut across the left shoulder blade. Nobody else in the changing room. I took him for a house man. I supposed the gentleman had gone out to the yard.
+2. A little after the bell (about 2:05) I heard the master call, "Boy! Towels and oil," and steps going. I came to the cold-room doorway. Two backs going into the warm room: my master, and a man with a towel knotted at his hips and towels up on his right shoulder. A few steps. No brand, no stripes, an old cut on the back, a blade's. Nobody else in the changing room. I took him for a house man. I supposed the gentleman had gone out to the yard. Where the cut lay, across the left shoulder blade, I say only if asked to describe it exactly, or to compare it with the gentleman's back.
 3. About 2:12 the boy put his head in with the cup. I said, "Not here."
-4. About 2:18 the gentleman came in, red to the chest, breathing hard, three fresh scores on his right forearm, the ring on. I said, "The boy was looking for you, sir. With your wine." He said, "Then we have been here together since the bell, you and I. I stepped out to the yard pool, no more." Then silence till the scream.
+4. Just after (about 2:13) the mistress called from the changing-room door: "Sir? Your wine is come." Nobody answered.
+5. About 2:18 the gentleman came in, red to the chest, breathing slow and deep like a man holding it down, three fresh scores on his right forearm, the ring on. I said, "The boy was looking for you, sir. With your wine. Then the mistress called." He said, "Then we have been here together since the bell, you and I. I stepped out to the yard pool, no more." Then silence till the scream.
 
 I still say I never left the cold room. The doorway is as far as I went.
 
 **(b) My half.** If I am shown the broken seal-thread and the two halves of the tablet from the drain, I give up my four minutes: a little after the bell (about 2:06 to 2:10), with the room empty, I went to the niche, broke the thread, took the sale tablet, left the other one, snapped the sale over my knee, went back in, pushed the halves down the drain, got back in the water. Nobody in the changing room the whole time.
 
 **In both:**
+- Only if asked to describe the doorway back exactly: the cut lay across the left shoulder blade.
 - Only if asked whether I saw the gentleman's back, or asked to compare: when he turned to get into the water, clean skin, one old cut across the left shoulder blade. Same place. Same kind of cut. And then: "I don't name a gentleman. I tell you what backs I saw."
 - If it comes up: the scores were nails, not a strigil. A man who dies in the heat stays warm.
 - "I am a slave. My word is nothing. Find a free mouth to say the same. Before sunset."
@@ -113,7 +115,9 @@ I still say I never left the cold room. The doorway is as far as I went.
 **Acting against interest / beyond character / impossible knowledge**
 - Keeping the lie while held: settled. The law kills the slaves who were with their master when he died. A slave in another room, with a knight to say so, is outside it. The alibi is the best protection he could have; breaking it means contradicting a knight with no proof and confessing a theft. Holding it is in his interest.
 - At 2:18 he accepts the gentleman's "together since the bell" before he knows of any murder, because it covers his own four minutes. In interest.
-- Giving up the gentleman's half on (a) is in interest: a free woman has already broken the alibi, and her boy's sight of him in the cold room is a better other-room alibi than a knight he would now be caught lying for.
+- Breaker (a) needs both pieces. The boy's report alone contradicts nobody: the shared story already has the gentleman at the yard pool, so he answers "He was at the yard pool then." The street-door men alone are loafers against a knight. Together they kill the yard-pool story without him. Giving up the gentleman's half then is in interest: holding it ties him to a dead lie, and the boy's sight of him in the cold room is a better other-room alibi than a knight he would be caught lying for.
+- The mistress's call at 2:13 is a second voice of the house, and a free one, finding the gentleman gone. He mentions it only after (a).
+- After (a) he gives the doorway scar only as "an old cut on the back, a blade's". Its place, across the left shoulder blade, comes only when asked to describe it exactly or to compare. This keeps the match in the detective's hands.
 - He still holds "never left the cold room" after (a), although the doorway sighting shows he stood up and looked. The doorway is inside the cold room, so it is just about consistent. A sharp detective will push on it.
 - He answers about the arm and the warm dead before breaking. The arm can be seen by any free man; the warm dead costs him nothing and may save Nicias. In interest.
 - He knows the bath-keeper's cry about Nicias is false from what he saw at 2:05 and at the niche, and keeps quiet, because saying so means admitting he looked. In interest, but it hurts Nicias.
@@ -127,18 +131,18 @@ I still say I never left the cold room. The doorway is as far as I went.
 **Questions a detective might ask that are not answered**
 - Where are the towels the man carried, and did he carry a flask? (He doesn't know; he saw only backs and towels.)
 - Where did the gentleman's clothes lie, and were they still there while Ferox was at the niche? Was the wine set by them? (He had eyes only for the master's niche; he did not look.)
-- Did anyone see him at the niche? Could the idlers at the street door, or the bath-keeper, see into the changing room?
-- Did the idlers who stayed at the street door see the gentleman at the yard pool? (He has thought of it; he will not tell the detective where to look.)
+- Did anyone see him at the niche? (The bath-keeper's counter does not see into the changing room. The idlers were at the street door.)
 - What was on the second tablet? (He can't read; he doesn't know.)
 - Did the gentleman say anything more in the cold room, or after the scream? Has he repeated "since the bell" to anyone? (Left open: he doesn't know what Varro told the clerk.)
 - Could the towel man have been Syrus the masseur? (He can only say what the back looked like; he doesn't know Syrus's back.)
-- Did the bath-keeper see him at the niche, if she had the changing room under her eye?
+- Where did the bath-keeper go after her call at 2:13, and did she see the wine set by the gentleman's clothes? (He doesn't know.)
 
 **Invented facts (now accepted)**
 - Varro kept his tunic on in the yard (now in the public brief).
 - Ferox left the opened belt-case in the niche with the thread hanging, and snapped the tablet over his knee; a second small tablet was left in the case.
 - Januarius drew up the sale tablet; Felix sealed it, laughing; Nicias stood by; the buyer was Lentulus, agent of a Capuan school.
 - After 2:18 they sat silent in the cold water until the scream.
+- Ferox reads the slow, deep breath as a fighter hiding that he's blown (texture on the given fact).
 - Ferox stood up and came to the doorway at 2:05 (given); I have him call the doorway "inside the cold room" so that he can still say he never left it.
 - Hedone once had his shoulder oiled without charging Felix (an anecdote, texture only).
 - He does not know what Varro told the clerk or anyone else.

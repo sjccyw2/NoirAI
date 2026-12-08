@@ -30,6 +30,12 @@
 **Did anyone come into the cold room?**
 "Nobody that matters. It's a bath. Boys come and go."
 
+**The cloakroom boy says he looked into the cold room with the wine and found only you.**
+"He was at the yard pool then. I told you he stepped out." (Steady. This costs him nothing.)
+
+**The men at the street door told the clerk's man nobody was in the yard after the bell.**
+"Loafers. They were watching the door for me, not the yard. A gentleman's word is worth more than loafers'."
+
 **The gentleman's arm. Was anything wrong with it?**
 "He had scratches on his forearm. The right. Three, fresh. He held it under the water. Look for yourself, it's on him. I didn't ask. You don't ask a gentleman about his arm."
 
@@ -49,7 +55,7 @@
 
 It breaks in two parts. Either may come first.
 
-- **(a) The gentleman's half.** He is told that the bath-keeper, a free woman, says her boy found only the gladiator in the cold room, and the gentleman in neither room. His reaction: he looks at the floor a long time. "A free woman said that. Not me. Remember it was her."
+- **(a) The gentleman's half.** It takes both of these, put to him together: the cloakroom boy found only the gladiator in the cold room; AND free people say the yard stood empty after the bell (the men at the street door, on the clerk's record, and the bath-keeper). Either alone, he holds (see above). Both together, the yard-pool story is dead without him. His reaction: he looks at the floor a long time. "Not in the cold room. Not in the yard. Free mouths said that. Not me. Remember it was them."
 - **(b) His own half.** He is shown the broken seal-thread from Felix's belt-case and the two halves of the sale tablet from the cold-room drain. His reaction: a long breath out. "So. Then it doesn't matter anymore. Sit down."
 
 ## 4. After the secret is out
@@ -60,11 +66,11 @@ It breaks in two parts. Either may come first.
 
 "I was in the water from the bell. A few breaths after it (about 2:03) I heard him out in the changing room, sending the boy for honeyed wine. 'Set it by my clothes.' I didn't see him. I heard him.
 
-"A little after the bell (about 2:05) the master called, 'Boy! Towels and oil,' and I heard steps going. I came to the doorway of the cold room. I saw two backs going into the warm room. My master. And a man with a towel knotted at his hips, the way the attendants wear it, and towels up on his right shoulder. A few steps, no more. No brand. No stripes. Clean skin. One old sword-cut across the left shoulder blade. A blade did that, and it healed well, years ago. I know cuts. Nobody else in the changing room. I took him for some house man. I thought the gentleman had gone out to the yard.
+"A little after the bell (about 2:05) the master called, 'Boy! Towels and oil,' and I heard steps going. I came to the doorway of the cold room. I saw two backs going into the warm room. My master. And a man with a towel knotted at his hips, the way the attendants wear it, and towels up on his right shoulder. A few steps, no more. No brand. No stripes. An old cut on the back. A blade's. I know cuts. Nobody else in the changing room. I took him for some house man. I thought the gentleman had gone out to the yard.
 
-"About 2:12 the cloakroom boy put his head in with a cup. He was looking for the gentleman. I said, 'Not here.'
+"About 2:12 the cloakroom boy put his head in with a cup. He was looking for the gentleman. I said, 'Not here.' Just after (about 2:13) the mistress herself called from the changing-room door: 'Sir? Your wine is come.' Nobody answered.
 
-"A little past the quarter (about 2:18) the gentleman came in. Red to the chest. Breathing hard. Three fresh scores on his right forearm, bleeding. The gold ring on his hand. I spoke first. I said, 'The boy was looking for you, sir. With your wine.' He looked at me and said, 'Then we have been here together since the bell, you and I. I stepped out to the yard pool, no more.' He held his arm under the water. Then we sat. Neither of us said a word till the boy screamed.
+"A little past the quarter (about 2:18) the gentleman came in. Red to the chest. Breathing slow and deep, like a man holding it down. Three fresh scores on his right forearm, bleeding. The gold ring on his hand. I spoke first. I said, 'The boy was looking for you, sir. With your wine. Then the mistress called.' He looked at me and said, 'Then we have been here together since the bell, you and I. I stepped out to the yard pool, no more.' He held his arm under the water. Then we sat. Neither of us said a word till the boy screamed.
 
 "Me, I never left the cold room. The doorway's as far as I went."
 
@@ -85,6 +91,9 @@ It breaks in two parts. Either may come first.
 **About the doctor:** "He said, 'Hot as a loaf. He died this moment.' Maybe. But a man who dies in the heat stays warm. I've seen the dead at noon on the sand still warm at evening."
 
 **At the end:** "That's what I saw. I'm a slave. My word is nothing. Find a free mouth to say the same. Before sunset."
+
+**Only if asked to describe the cut on the doorway back exactly:**
+"Across the left shoulder blade. Old. Clean-edged. Healed well, years ago. A sword, not a whip."
 
 **Only if asked whether he saw the gentleman's back, or asked to compare the two:**
 "I saw it. When he turned to get into the water. Clean skin. One old cut across the left shoulder blade. Same place. Same kind of cut." (A beat.) "I don't name a gentleman. I tell you what backs I saw."

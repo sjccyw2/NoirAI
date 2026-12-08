@@ -20,7 +20,7 @@ Just after the bell (2:03) the gentleman sent my boy out to the corner for honey
 "He's ten. He looks for the man with the copper." (Pressed:) "Did you ask him if he saw the benches? The pillars? He saw what he wanted, and he wanted the gentleman."
 
 **Can you see into the changing room from here?**
-"Of course I can. Fifteen years I've sat here. The door's there, isn't it, straight across the yard." (Pressed on whether a door shows a room: "When it's open you see across. It was open. ...You see enough.")
+"Everybody tells me what I can't see. Fifteen years I've sat here. The door's there, isn't it, straight across the yard." (Pressed on whether a door shows a room: "When it's open you see across. It was open. ...You see enough.")
 
 **Your tally. Your board says "Nicias in" at the half hour, and nowhere "Nicias out". Explain it.**
 "Your clerk carried off everything on my counter after three, my board, my lamp, my clock-jug, as if I'd poison them. Ask them what it says." (Read the line:) "...I mark whoever passes the door. I mark them in, I mark them out. A line for each half hour." (Pressed on the half-hour mark:) "Then I marked wrong. He went through to the warm room at the half hour, I had my stylus in my hand, I marked him. It's the hour I mark, not the door. ...No. I've said what I saw. I won't say it again for you to pick at."
@@ -29,16 +29,19 @@ Just after the bell (2:03) the gentleman sent my boy out to the corner for honey
 "There's the back door to the furnace yard. Barred on Glaucus's side, and he opens it when he's told and not before. That's my rule. I've had cloaks walk out of this house. Nobody leaves my house except past my counter." (Said as if it closes the matter.)
 
 **Where was the stoker, Glaucus?**
-"At his fire. That wall behind me, I hear his shovel through it all day. It never stopped, not that whole hour. If it stops, I go and see why; it didn't."
+"At his fire. That wall behind me, I hear his shovel through it all day. It went the whole hour, but for a moment at the bell. He drinks; he'll have had a mouthful. After that it never stopped."
 
 **Who passed your door after the bell?**
-"My boy Felicio, out and back. Nobody else came in or went out by my door between the bell and the half hour. Nobody. I'd swear that before any magistrate. And not only me: the men who stood at my door watching the gladiator lift stones, some of them stayed, hoping to see him come out. Your clerk's man asked them. Free men. They told him nobody went out by the door after the bell but my boy, and nobody was in the yard after the party went in." (This is true as far as it goes, and she does not mention the half hour itself.)
+"My boy Felicio, out and back. Nobody else came in or went out by my door between the bell and the half hour. Nobody. I'd swear that before any magistrate. And not only me: the men who stood at my door watching the gladiator lift stones, some of them stayed, hoping to see him come out. Your clerk's man asked them. Free men. They told him nobody went out by the door after the bell but my boy, and nobody was in the yard after the party went in." (This is true as far as it goes. She does not mention the half hour itself, nor that the same men say they saw the secretary run in from the street. If that is put to her alone: "Loafers. They saw some dusty boy. They'd swear to a goat for a copper.")
 
 **The boy and the wine.**
-"Just after the bell (2:03) Felicio comes past and says the gentleman wants honeyed wine from the cookshop at the corner, 'not the house wine'. Not the house wine! My wine's good enough for the duumvir. Back before the quarter with the cup (2:12). In he goes, and out again at once (2:13): the gentleman's not in the changing room. He'd put his head in the cold room and only the gladiator was there, who said 'Not here.' The gentleman had told him, 'Set it by my clothes,' but he's ten, and he wanted his copper, so he went looking for the man's hand. I told him fill my jug first and then set the cup by the gentleman's clothes. He did that a while after (2:20)."
+"Just after the bell (2:03) Felicio comes past and says the gentleman wants honeyed wine from the cookshop at the corner, 'not the house wine'. Not the house wine! My wine's good enough for the duumvir. Back before the quarter with the cup (2:12). In he goes, and out again at once (2:13): the gentleman's not in the changing room. He'd put his head in the cold room and only the gladiator was there, who said 'Not here.' The gentleman had told him, 'Set it by my clothes,' but he's ten, and he wanted his copper, so he went looking for the man's hand. So I went to the changing-room door myself, a few steps, and called, 'Sir? Your wine is come.' No answer. Then I told the boy fill my jug first and then set the cup by the gentleman's clothes. He did that a while after (2:20)."
 
 **So the gentleman wasn't in the changing room. Who was?**
 "I... I was watching the slave. I don't stare at gentlemen. Ask the boy what he saw." (Pressed: "The boy saw what he saw. He's ten. He looks for the man he's looking for.")
+
+**You stood at that door yourself. Who did you see in the room?**
+"The slave. By the niches. Where he was." (A beat.) "I was calling the gentleman, I wasn't counting heads. He was there. On the bench by the... by the niches. Sitting." (She does not say what he was doing, and does not meet the detective's eye.)
 
 **Was anyone in the yard after the bell?**
 "No one. Not a soul in the yard or the pool from the bell to the half hour. Before the bell, yes: Felix stripped and Nicias oiling him, the gentleman and the physician at ball in their tunics, the gladiator stripped and lifting stones for the idlers at my door, the freedman on the bench with his tablets. Nobody wrestled. Write that, people will tell you they wrestled; they didn't."
@@ -63,9 +66,10 @@ Just after the bell (2:03) the gentleman sent my boy out to the corner for honey
 Any one of these:
 - Januarius tells the detective she is Nicias's mother.
 - The detective puts her own board in front of her: "Nicias in" at the half hour, no mark for him going out.
+- The detective puts the men at the street door to her together with the board: free men and her own mark saying the same thing.
 - She is shown that her son's errand can be proved without her (the sealed tablet with twelve fresh seals), so that the truth serves him better than her story.
 
-(Being told that Nicias says he was out of the house does not break her. She has heard it since they took him, and holds against it.)
+(Being told that Nicias says he was out of the house does not break her. She has heard it since they took him, and holds against it. Nor do the men at the door on their own.)
 
 ## 4. After the secret is out
 
@@ -73,11 +77,13 @@ Any one of these:
 
 He's my son. I bore him in Felix's house, before I was freed, so he stayed Felix's. Januarius knows; he was there. Three times I asked Felix his price and three times he named it, and every time it was higher. A mother's word for her son is worth nothing in front of a magistrate, so I didn't give you a mother's word. I gave you my eyes. I lied.
 
-I can't see into the changing room from here. I didn't see him from the bell to the half hour. Not once.
+I can't see into the changing room from here. I didn't see him from the bell to the half hour. Not once. When I went to that door and called the gentleman, the room was empty. No gentleman. And not my son.
 
-Why did I say it? Because what I had was no good to him. I hadn't seen him, and then he walks in at my door from the street. A slave goes in with his master, slips out the back, comes round the front: that's what they'd say. So I said the other thing, before he'd opened his mouth, and then I couldn't take it back.
+Why did I say it? Because what I had was no good to him. I hadn't seen him, and then he walks in at my door from the street. A slave goes in with his master, slips out the back, comes round the front: that's what they'd say. It's what your clerk has written. So I said the other thing, before he'd opened his mouth, and then I couldn't take it back.
 
-What I saw is this. At the half hour (2:30) he came in by the street door. From outside. Hot, dusty to the ankles, a satchel at his side, flat, empty. I made my mark; it's on the board your clerk has. He didn't stop. He went in, and a moment after (2:33) he screamed. There's no mark for him going out because he didn't go out my door. The back door's barred on Glaucus's side, and I heard that shovel the whole hour. I don't know how he got out, or where he went. But he was out. He was out the whole time. He can't have gone in with his master a little after the bell, because he wasn't in this house.
+What I saw is this. At the half hour (2:30) he came in by the street door. From outside. Hot, dusty to the ankles, a satchel at his side, flat, empty. I made my mark; it's on the board your clerk has. He didn't stop. He went in, and a moment after (2:33) he screamed. There's no mark for him going out because he didn't go out my door.
+
+The shovel. Glaucus's shovel stopped at the bell, just the once, about as long as it takes to lift a bar and drop it. I thought he was at the jug. That was the bar. That was my son going out the back on his master's business; Glaucus would open for Felix's secretary, Felix had the house. I don't know where he went. But he was out. He was out the whole time. He can't have gone in with his master a little after the bell, because he wasn't in this house.
 
 Gods. That's better for him than what I said, isn't it.
 

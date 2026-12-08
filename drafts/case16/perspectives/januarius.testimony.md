@@ -69,7 +69,7 @@ At the bell, in the changing room, Felix handed the boy a satchel and sent him t
 
 It was not Nicias. I have known that boy all his nineteen years and walked behind his brown feet in sandals since he could walk. The man who went in behind Felix, a little after I lay down (about 2:06), had the towels on his right shoulder, his right hand up to steady them, and the flask hanging low in his left, swinging a little. His feet were white to the ankle bone, and grey hair on the shins. I saw the left hand past his knees: on the ring finger there was a broad white band, the band of a heavy ring, worn for years. He said nothing, not a word. Through the door I heard water thrown about; I took it for Felix wallowing, as he always did. Then only the furnace. When Syrus had moved to my legs (about 2:16) the same man came out, the towel still knotted at his hips, the wet towels held up in both arms, and I heard them go into the basket outside the door. After that I saw nothing of him. Nicias came through only at the end (about 2:32), dressed, with dust on his feet, the strigils and his master's flask in his hands, and a moment later screamed.
 
-The loan. Two hundred and fifty thousand of Felix's money went to Varro's campaign, in my name, because a candidate cannot be seen borrowing from his rival. I wrote the note for three hundred thousand. The fifty was to be mine.
+The loan. Two hundred and fifty thousand of Felix's money went to Varro's campaign, in my name, because a candidate cannot be seen borrowing from his rival. I wrote the bond for three hundred thousand. The fifty was to be mine.
 
 Whose feet they were is your work, not mine. I saw feet and a hand.
 
@@ -78,10 +78,13 @@ I said nothing before because every road out of my mouth ended in the books. I w
 **If asked who in the house wears a heavy ring and closed boots:**
 "You have eyes. Count them yourself."
 
+**If asked what Felix's death does to the loan:**
+"Speaking as a man of business: on paper, Varro now owes me, not Felix. Three hundred thousand, in my name. The heir at Puteoli has never seen a book. And a man who owes me, and knows what I took, can expect easy terms. That is what it does to the loan. Who held whom under the water is another question, and not one I answer."
+
 ## 5. Things he lets slip
 
 - "He had the towel knotted at his hips going in, like Hedone's people. At the end the boy came through in his tunic. Changed, I suppose." (Said while describing the routine; the boy was dressed when he went in at the end.)
 - "I heard the towels go into the basket. Wet through; they landed like a sack of fish. Wetter than a man drying his master gets them." (Said when describing the slave coming out.)
 - "When the boy came through at the end he had his master's strigils and his master's flask in his hands, and dust on him; he'd been in the street, I suppose, running some errand." (Said in passing about the scream.)
-- "I wrote the note myself; I write all of Felix's notes. Nicias only copies the figures into the book." (Said when defending the accounts.)
+- "I wrote the bond myself; I draw up all of Felix's bonds. Nicias only copies the figures into the book." (Said when defending the accounts.)
 - "The slave never said a word going in. Not 'master', not 'the oil is warm'. The boy usually chatters at him." (Said when asked what he heard; a small oddity a detective can pull on.)
