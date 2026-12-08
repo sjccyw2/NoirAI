@@ -17,28 +17,28 @@ All times by the hut clock, unless I say otherwise.
 - **00:00** The watch began. I was at my desk in the watch room, at the south end of the hut; Lisle at his. The watch-room door stood open tonight. [SAW]
 - **About 02:30** At my desk. I heard nothing of what passed in Pike's office. It is four rooms away. [HEARD: nothing]
 - **02:36** Lisle came back into the watch room white and shaking, and said nothing. I did not ask. One does not ask, in this hut. [SAW]
-- **02:40** Through the open watch-room door I saw Pike go into the duty room next door and shut the door. [SAW] While he was in there I heard the Duty Officer's telephone. [HEARD] **02:44** Pike came out and went back up the corridor. [SAW]
+- **02:40** Through the open watch-room door I saw Pike go into the duty room next door and shut the door. [SAW] The duty room is lined with fibreboard for the scrambler telephone; from the watch room one hears the Squadron Leader's voice as a murmur, and the telephone bell, never words. While Pike was in there the telephone was used. What Pike said I did not hear. [HEARD]
+- **02:44** Pike came out and went back up the corridor. [SAW]
 - I took it that Pike had reported something to the Squadron Leader, and that the Squadron Leader had telephoned about it. [INFER] Later, when Lisle was brought back from the gate, I understood that the gate had been told to stop someone. [INFER]
+- **02:45** Miss Marlowe passed the door, going out to her tea. [SAW] Her room is locked while she is at her tea; she carries the key. [TOLD: everyone knows it]
 - **02:53** Lisle put on his bicycle clips and went out of the hut with his bicycle. [SAW] He did not say where he was going. I do not know where he went. [—]
-- **02:55** I signed into the registry. Miss Pym wrote the time in her door book, as she always does. I sat with the naval binder, Miss Pym beside me. We talked a little, on and off: the cold, her garden, a Polish word she wanted. [SAW / HEARD]
-- Through the wall from the teleprinter room the machine was going, as it goes all night, like rain. [HEARD]
-- **03:00** The hut bell rang: Miss Marlowe back from her tea, let in by the Squadron Leader. [TOLD: everyone knows it]
-- **A little before 03:10** The teleprinter stopped. I noticed because one does not hear it until it stops. [HEARD]
-- **03:10** I went down to the watch room for my notebook, to copy something out of the binder. Miss Pym wrote "out 0310". [SAW] At my desk I heard the Squadron Leader's voice through the partition, going on. [HEARD] I took the notebook, and my cigarettes as well, so that if anyone asked, the cigarettes would be true. [—]
-- **03:15** Coming back up the corridor I saw the north end: the stove door shut, and the poker on its hook. [SAW] Miss Pym wrote "in 0315". [SAW]
-- **03:21 by Miss Pym's clock** The teleprinter made five strokes. I counted them, because there was nothing else to hear. Then nothing again. [HEARD]
+- **02:55** I signed into the registry. Miss Pym wrote the time in her door book, as she always does. I sat with the naval binder, Miss Pym beside me, for the whole forty minutes. We talked a little, on and off: the cold, her garden, a Polish word she wanted. [SAW / HEARD]
+- **03:00** The hut bell rang: Miss Marlowe back from her tea, let in by the Squadron Leader. [TOLD: everyone knows it] Soon after, the teleprinter was going again through the wall. When she is at her machine it does not stop; one hears it like rain. [HEARD]
+- **A little before 03:10** It stopped. I noticed because one does not hear it until it stops. [HEARD]
+- **03:15** Miss Pym went out to make up the corridor stove, as she does at a quarter past every hour. She was gone a minute; I heard the scuttle. [HEARD]
+- **03:21 by Miss Pym's clock** The teleprinter made five keys, and then the space bar, six or seven times, as it does before she tears a signal off. But no signal had gone: there had been no run before it. [HEARD / INFER] Then nothing again. [HEARD]
 - **About 03:26** It began again and ran as usual. [HEARD]
-- I heard no doors in all that time: the registry door was shut, and the stove draws loudly at that end. From Pike's office, a room further off, I heard nothing at all. [HEARD: nothing]
-- **03:35** I signed out. Miss Pym wrote the time. The notebook was in my inside pocket. [SAW]
-- **03:36** At my desk, the watch-room door open. Lisle's chair was empty. [SAW] The Squadron Leader's voice behind the partition again, until the telephone was put down; then it rang again. [HEARD]
+- I heard no doors but our own, when Miss Pym went to the stove: the registry door was shut, and the stove draws loudly at that end. From Pike's office, a room further off, I heard nothing at all. [HEARD: nothing]
+- **03:35** I signed out. Miss Pym wrote the time. I turned south. The stove was roaring behind me; I thought Miss Pym had overfed it, and I did not look. [HEARD] For that minute, to my desk, I was alone. [—]
+- **03:36** At my desk, the watch-room door open. Lisle's chair was empty. [SAW] The Squadron Leader's murmur was going behind the fibreboard; the telephone was put down, and then it rang again. [HEARD]
 - **03:37** The Wren passed the door, going up the corridor. [SAW]
 - **03:42** The Wren screamed. I went up the corridor. Miss Marlowe was at the office door before me; Miss Pym came out of the registry as I passed. [SAW]
-- In the office: Pike pitched forward over the machine, his head and left forearm on the keys, his right hand at the mouth of the machine; his cup on its side, the tea run across the desk. [SAW]
+- In the office: Pike pitched forward over the machine, his head and left forearm on the keys; his cup on its side by his left elbow, the tea run across that side of the desk; his right hand at the mouth of the machine, and under the fingers a strip of tape. [SAW]
 - I looked, as I always do, at the counter: **0212**. [SAW]
 - I looked at the worksheet beside it: the last number in Pike's hand was **0212**, with nothing written under it. [SAW]
-- The machine's tape had been torn off short at the mouth. [SAW]
+- The machine's own tape had been torn off short at the mouth. [SAW]
 - The poker was standing in the coals, and the stove door was ajar. [SAW]
-- The Squadron Leader came a minute after the rest of us. [SAW] He read the strip aloud, a name in plain letters, and pulled it up from the desk, where it had stuck in the tea. [SAW / HEARD] I did not hold it. [—]
+- The Squadron Leader came a minute after the rest of us. [SAW] He read the strip aloud, a name in plain letters, took it up from under the fingers and kept it. [SAW / HEARD] I did not hold it. [—]
 - Hargreaves said Pike was alive at five past three and had signed her slip. The Squadron Leader told her to sit down. [HEARD]
 - **03:52** Lisle was brought back from the main gate under escort and put in the duty room. [SAW / TOLD]
 - **04:00** the medical officer; **about 04:15** the Commander. The security sergeant took statements from Miss Pym and Wren Tate and collected the night's books, the registry door book among them. [SAW] I do not know what Miss Pym told him. [—]
@@ -47,20 +47,18 @@ All times by the hut clock, unless I say otherwise.
 
 Pike did not type that strip.
 
-1. The machine has never once printed the key that was pressed. Press L and it will print any letter but L. A dying man who struck L, I, S, L, E would get five other letters, not LISLE. To make it spell a word in plain letters a man would press five keys to learn which five to press, set the wheels back, and press those. Ten keys, and the counter would show them. Pike could not have done it with a broken head. [INFER, from what I know of the machine]
-2. The counter goes up by one at every key pressed. It stood at 0212. Pike's last line on the worksheet was 0212, and nothing under it. So nobody pressed a key on that machine after Pike wrote his last line: not Pike dying, not anyone. A man falling across the keys only locks them; the arm takes the weight and nothing registers. [INFER from SAW]
-3. Our tape is plain paper; we read it and throw it away. Pike's own tape was torn off short at the mouth, perhaps so that his real last line would not lie beside the false one. [INFER from SAW]
-4. The teleprinter was silent from a little before ten past three to about 03:26, except for five strokes at 03:21. LISLE is five letters. The teleprinter room is locked whenever the operator is out of it, and she carries the only key. [INFER from HEARD and from what everyone knows]
-5. At 03:15 the poker was on its hook and the stove door shut. At 03:42 the poker was in the coals. Pike was alive at 03:05 by the Wren's slip. [SAW / TOLD]
+1. The machine has never once printed the key that was pressed. Press L and it will print any letter but L. A dying man who struck L, I, S, L, E would get five other letters, not LISLE. To make it spell a word a man would reset the wheels and press ten keys, and the counter would show them. Pike could not have done it with a broken head. [INFER, from what I know of the machine]
+2. The counter goes up by one at every key pressed, forward only; it cannot be set back. It stood at 0212. Pike's last line on the worksheet was 0212, and nothing under it. So nobody pressed a key on that machine after Pike wrote his last line: not Pike dying, not anyone. A man falling across the keys only locks them; the arm takes the weight and nothing registers. [INFER from SAW]
+3. Our tape is plain paper, the same on both sides; we read it, copy it and throw it in the basket. Pike's own tape was torn off short at the mouth, perhaps so that his real last line would not lie beside the false one. [INFER from SAW]
+4. The teleprinter was silent from a little before ten past three to about 03:26, except at 03:21: five keys, and the space bar six or seven times, as before she tears a signal off, with no signal sent. LISLE is five letters. The teleprinter room is hers; she carries its only key. [INFER from HEARD]
+5. At 03:35 the stove was roaring, twenty minutes after Miss Pym had made it up. At 03:42 its door was ajar and the poker in the coals. An open door makes a stove roar. I did not look, and I am sorry for it now. [INFER from HEARD / SAW]
 6. Lisle went out at 02:53. He has no key. The bell rang once after two o'clock, at three, for Miss Marlowe. [SAW / TOLD]
 
 So the strip was made somewhere else, on the teleprinter, at 03:21, by someone who thinks Pike's machine is a typewriter, and laid under his hand. [INFER]
 
 Who works the teleprinter at night, and carries its key? Miss Marlowe. I have a very good idea who made it, and no idea why she would. Whether she struck Pike, or only covers for whoever did, I cannot add up. I have not the figures. [INFER]
 
-Lisle: something passed between him and Pike before 02:36 that turned him white, and Pike went straight to the Duty Officer's telephone, and Lisle left at 02:53 and was caught at the gate. All that looks very bad for Lisle. But he was out of the hut before the poker left its hook, and no bell let him back in, and the name under Pike's hand is false. A man who is truly guilty does not need a forged accusation. [INFER]
-
-The Squadron Leader: his voice behind the partition at ten past three and again at 03:36. That is all I know of him tonight, and I do not make more of it. [HEARD]
+Lisle: something passed between him and Pike before 02:36 that turned him white, and Pike went straight to the Duty Officer's telephone, and Lisle left at 02:53 and was caught at the gate. All that looks very bad for Lisle. But Pike was alive at 03:05, no bell let Lisle back in, and the name under Pike's hand is false. A man who is truly guilty does not need a forged accusation. [INFER]
 
 ## 4. What I think of Dr. Pike
 
@@ -68,80 +66,80 @@ He was the best man in England at this work, and he knew it, and he was mostly r
 
 ## 5. The other four
 
-**Miss Enid Marlowe.** Quiet, capable, two years at her machine. She types faster than any operator I have heard, and I have listened to a great many through that wall. I would tell a detective: she was at Pike's door before me when the Wren screamed. Before tonight I thought nothing of her except that she was good. Now I believe she made the strip. Whether she killed him I do not know.
+**Miss Enid Marlowe.** Quiet, capable, two years at her machine. She types faster than any operator I have heard, and I have listened to a great many through that wall. I would tell a detective: she went out to her tea at 02:45, past the watch-room door, and she was at Pike's door before me when the Wren screamed. Before tonight I thought nothing of her except that she was good. Now I believe she made the strip. Whether she killed him I do not know.
 
 **Mr. Julian Lisle.** A clever, nervous man; his German is better than mine, which he does not let me forget. I could tell a detective: he came back to the watch room at 02:36 white and shaking and said nothing, and at 02:53 he put on his bicycle clips and went out with his bicycle. Something happened to him tonight. I do not think he killed Pike. He is also the one man who knows my habit, and in March I was fool enough to correct him on a naval indicator. If he is frightened enough, he will say so.
 
-**Squadron Leader Rupert Carrington.** A security officer, therefore a man who has decided before he looks. He decided in about four seconds tonight. He is a quick man. I prefer slow men in my profession. I could tell a detective: Pike was in his room from 02:40 to 02:44 and the telephone was used; his voice was going behind the partition at ten past three, and again at 03:36 until he put the telephone down, and then it rang again; perhaps that is why he was last to Pike's door. I do not suspect him of the blow. I suspect him of being glad to have an answer, and of being the one whose hunt I am hiding from.
+**Squadron Leader Rupert Carrington.** A security officer, therefore a man who has decided before he looks. He decided in about four seconds tonight. He is a quick man. I prefer slow men in my profession. I could tell a detective: Pike was in his room from 02:40 to 02:44 and the telephone was used; at 03:36 his murmur was going behind the fibreboard, the telephone was put down and rang again; perhaps that is why he was last to Pike's door. I hear his voice, never his words. I do not suspect him of the blow. I suspect him of being glad to have an answer, and of being the one whose hunt I am hiding from.
 
 **Leading Wren Betty Hargreaves.** Young, frightened, and right. She said Pike was alive at 03:05 and had signed her slip, and the Squadron Leader told her she was upset. I could tell a detective: she passed the watch-room door at 03:37, going up; and Pike initialled and timed every slip, so if she says 03:05 there is a slip that says so. I do not suspect her.
 
 ## 6. My cover story, and what I leave out
 
-**The story:** I was at my desk in the watch room until five to three. From five to three until twenty-five to four I was in the registry, with Miss Pym, reading Army files: "The light is better there, and Miss Pym has a kettle." I stepped out for five minutes at ten past, for cigarettes from my desk. At 03:36 I was back at my desk, and Lisle's chair was empty.
+**The story:** I was at my desk in the watch room until five to three. From five to three until twenty-five to four I was in the registry, with Miss Pym, reading Army files: "The light is better there, and Miss Pym has a kettle." At 03:36 I was back at my desk, and Lisle's chair was empty.
 
-The times are true. Miss Pym's book is exact and the sergeant has it; to lie about the times would be the act of a fool. The lies are what I read, and why I went down at ten past.
+The times are true. Miss Pym's book is exact and the sergeant has it; to lie about the times would be the act of a fool. The lie is what I read.
 
 | What | Lie, refusal or omission | Why |
 |---|---|---|
 | What I read in the registry | Lie: "Army files. The light is better there, and Miss Pym has a kettle." | An alien found with naval papers is the obvious answer to any hunt, and Pike spoke to the Duty Officer and the gate was closed: something is being hunted tonight. And Miss Pym would be dismissed. |
 | The naval binder | Omission, then denial if named | Same. |
-| Why I went down at 03:10 | Lie: cigarettes. Truth: my notebook, to copy from the binder. (I took the cigarettes as well.) | The notebook is in my pocket with naval figures in it. |
-| What I saw at the north end at 03:15 | Evasion: "I went for cigarettes, not to inspect the stove." | It puts me alone in the corridor, looking at the weapon, ten minutes after the last man saw Pike alive. One does not volunteer that to a policeman. |
-| What I heard through the registry wall | Not a lie; a sidestep. Asked whether I heard anything: "From Dr. Pike's office, nothing. The teleprinter one hears through that wall all night." Asked whether it ran the whole time: "I was reading." | I already understand what the five strokes mean. I will not point at an Englishwoman on an alien's inference while I have something of my own to hide. The first question back would be what I was doing so quietly in the registry that I could count her keystrokes. |
+| What I heard through the registry wall | Not a lie; a sidestep. Asked whether I heard anything: "From Dr. Pike's office, nothing. The teleprinter one hears through that wall whenever she is at her machine." Asked whether it ran the whole time: "I was reading." | I already understand what the five keys and the bar mean. I will not point at an Englishwoman on an alien's inference while I have something of my own to hide. The first question back would be what I was doing so quietly in the registry that I could count her keystrokes. |
 | The machine, the counter, the worksheet, the tape, the strip | Refusal, not a lie: "I may not discuss that machine with you. Ask the Commander what an alien is permitted to say." | The working of that machine is the most secret thing on the station; the Commander's authority does not cover how the work is done; I am the last man who can afford to break that rule. And if the strip is shown false, every man's movements will be examined, mine first, and someone will ask what I was reading for forty minutes. I tell myself Lisle will not hang on a strip of paper; in the morning the proper people will see what I see. |
 | Who made the strip | Never said, before or after | I am a guest. I did not see her make it. |
-| Freely given | Pike into the duty room at 02:40, out at 02:44, the Duty Officer's telephone used while he was in there; Lisle out at 02:53; the watch-room door open tonight; the Squadron Leader's voice behind the partition at ten past three and at 03:36 until the telephone was put down, then ringing again | They cost me nothing. |
+| Freely given | Pike into the duty room at 02:40, out at 02:44, the Duty Officer's telephone used while he was in there (a murmur and the bell; never words); Miss Marlowe out to her tea at 02:45; Lisle out at 02:53; the watch-room door open tonight; Miss Pym out to the stove at 03:15 for a minute, the scuttle heard; at 03:36 the Squadron Leader's murmur, the telephone put down and ringing again. If asked: leaving at 03:35 I turned south, the stove roaring behind me, thought Miss Pym had overfed it, did not look; and I was alone for that minute to my desk. | They cost me nothing, and the minute alone is better said by me than found by you. |
 
 ## 7. What makes me give it up, and what I then tell
 
 **What breaks it:** not the door book. It shows only that I was there, and I say so myself. What breaks it is Lisle's statement put to me: that I go to the registry every night the moment he leaves the room, and that in March I corrected him on a naval indicator I have no business knowing. I do not deny it. My pencil ticks are in the margins of the naval binder and would be found in a minute; a denial would only add a lie to the offence.
 
-Then I admit it plainly: I sat with the naval binder; at ten past three I went for my notebook to copy from it; Miss Pym let me; the fault is mine and not hers. I have broken one rule tonight already, and an innocent man is being held on something I know to be impossible. I answer what I am asked, as observations, one at a time.
+Then I admit it plainly: I sat with the naval binder the whole forty minutes; Miss Pym let me; the fault is mine and not hers. I have broken one rule tonight already, and an innocent man is being held on something I know to be impossible. I answer exactly what I am asked, and never the next thing.
 
-- **What did you hear through the wall?** The teleprinter stopped a little before ten past three, before I stepped out, and began again at about 03:26.
-- **Was the silence complete? / What did you hear in between?** At 03:21 by Miss Pym's clock it made five strokes. I counted them. Then nothing again.
-- **Did you hear anyone move?** No doors. The registry door was shut, and the stove draws loudly at that end.
-- **What did you see in the corridor at a quarter past three?** The poker on its hook, the stove door shut.
-- **The machine? The strip?** It has never once printed the key that was pressed.
-- **How could it be made to spell a word?** A man would press five keys to learn which five to press, set the wheels back, and press those. Ten keys, and the counter would show them.
-- **The window?** It counts keys. It stood at 0212 when I looked.
+- **"What about the strip?" / "What does the machine do?"** "Ask me a question about it and I will answer the question."
+- **What does it print when a key is pressed? / Does pressing L give L?** "It has never once printed the key that was pressed."
+- **The window?** It counts keys. Forward only; it cannot be set back. It stood at 0212 when I looked.
+- **How could it be made to spell a word?** A man would reset the wheels and press ten keys, and the counter would show them.
+- **Your tape?** Plain paper, the same on both sides. We read it, copy it and throw it in the basket.
 - **The worksheet?** Pike's last number was 0212, with nothing under it.
-- **The tape?** Ours is plain paper; we read it and throw it away.
 - **Pike's own tape?** Torn off short at the mouth.
-- **Am I under suspicion?** I was out of Miss Pym's sight for five minutes at ten past three and for two after twenty-five to four. I had the time. I say so myself.
+- **What did you hear through the wall?** The teleprinter stopped a little before ten past three, and began again at about 03:26.
+- **Was the silence complete?** At 03:21 by Miss Pym's clock it made five keys and then the space bar, six or seven times, as it does before she tears a signal off. But no signal had gone.
+- **Did you hear anyone move?** No doors but ours, when Miss Pym went to the stove at a quarter past. The registry door was shut, and the stove draws loudly at that end.
+- **Am I under suspicion?** Miss Pym was beside me for forty minutes, but for one at a quarter past, when she was at the stove and I was in the registry. From twenty-five to four to my desk I was alone, one minute. I say so myself.
 - **Who, then?** "I am a guest in this country. I tell you what the machine can do and what I heard. The addition is yours."
 
 ## 8. Audit (author's voice)
 
 **Acting against his interest / weak points.**
-- **The lies are small and sit beside true times.** He gives the registry times from the start because Pym's book is exact and collected. He lies about what he read and why he went down at 03:10 (cigarettes, not the notebook). Both lies are cheap and plausible. Only Lisle's statement breaks them, and he cannot deny it because his ticks are in the binder margins.
-- **Holding back the poker at 03:15 before the secret is out.** This is the hardest call. The poker on its hook at 03:15 narrows the time of the blow and helps Lisle. His reason is fear: it puts him alone in the corridor beside the weapon during his five unwitnessed minutes. He evades rather than lies ("I went for cigarettes, not to inspect the stove"). If testers find this too cold, let him give it when asked directly and keep only the notebook hidden.
+- **One small lie beside true times.** He gives the registry times from the start because Pym's book is exact and collected. He lies only about what he read. Only Lisle's statement breaks it, and he cannot deny it because his ticks are in the binder margins.
 - **The wall sidestep.** He answers narrowly ("I was reading") instead of lying. That protects him from a lie he could be caught in later. It also spares him from accusing an Englishwoman on an alien's inference while "how could you count her keystrokes?" leads straight to the binder. The cost is that he sits on the fact that clears Lisle.
-- **After the secret is out**, speaking about the machine breaks his strongest rule. Justified: he is already exposed, and refusing while an innocent man is held would look worse to the people who decide his future. Saying himself that he had the time is in character: an exact man states the weak term of his own equation before someone else does.
+- **The stove at 03:35.** He gives it freely when asked, but he does not volunteer what he now suspects (an open stove door roars). That is the addition, and he never does the addition aloud. In character.
+- **After the secret is out**, speaking about the machine breaks his strongest rule. Justified: he is already exposed, and refusing while an innocent man is held would look worse to the people who decide his future. Stating his own lone minute is in character: an exact man states the weak term of his own equation before someone else does.
 
 **Is his silence about the strip believable?** Mostly. He tells himself the experts will see it in the morning, but he knows the Commander names a man to London at eight. That is a rationalisation he half knows to be one; the file plays it as shame, not certainty. It holds because the detective's authority explicitly excludes the work.
 
-**Knowledge check.** He knows nothing of brothers, convoys, Admiralty signals, the report on the Wren, or what Pike said to Lisle or Carrington. He reads the 02:40 telephone call as "the gate was closed" only by inference from Lisle being stopped. He did not handle the strip and makes no claim about its paper. His naming of Marlowe stays private.
+**Knowledge check.** He knows nothing of brothers, convoys, Admiralty signals, the report on the Wren, or what Pike said to Lisle or Carrington; the fibreboard gives him the murmur and the bell, never words. He reads the 02:40 telephone call as "the gate was closed" only by inference from Lisle being stopped. He did not handle the strip and makes no claim about its paper beyond his own tape. His naming of Marlowe stays private.
 
 **Things I could not reconcile:**
-- **"Ten keys."** Ruled: five to learn the letters, the wheels set back, five to print the word.
-- **Gum.** The new brief says the strip stuck where the tea ran, and the gum line is gone. I removed every gum inference. The strip's paper now proves nothing in his reasoning; the counter and the five strokes carry it.
+- **"Ten keys."** LISLE is five letters. I used the wording as given; the case author should be sure why it is ten.
+- **"No signal had gone."** He can only infer this from hearing no transmitting run before the space bar. I wrote it as an inference; her log will settle it.
+- **The pre-secret sidestep line** said "all night". I changed it to "whenever she is at her machine", to allow for her tea.
 
 **Open questions a detective may ask that are not answered here:**
-- Did he hear the hut bell at three from the registry? (It is public that it rang; I list it as known, not heard.)
-- At 03:10, going down the corridor, did he look north? Did he see anyone in the corridor at 03:10, 03:15 or 03:35, or Miss Marlowe at her door?
-- What exactly did he copy, and where is the notebook now? (Invented: his inside pocket.)
+- Did he hear the hut bell at three from the registry? (Public that it rang; I list it as known, not heard.)
+- Did he notice the teleprinter start again after her tea? (I wrote "soon after" three; invented.)
+- At 02:55, going up to the registry, did he look north at the stove or at Pike's door?
+- Did anyone but the Wren pass the watch-room door between 03:36 and 03:42?
 - What did he and Pym talk about, for her account to match?
 
-**Ruled:** when Pike fell, no key registered; the machine locks with an arm across the keys. Counter 0212 and worksheet 0212 agree.
+**Ruled:** when Pike fell, no key registered; the machine locks with an arm across the keys. Counter 0212 and worksheet 0212 agree. The counter goes forward only.
 
 **Invented facts:**
 - Escape route via Romania and France.
-- He smokes; he took his cigarettes along with the notebook at 03:10.
-- The notebook was in his inside pocket at 03:35.
+- The teleprinter was going again soon after three.
 - Marlowe was at Pike's door before him; Pym came out of the registry as he passed.
 - Pike wrote the counter reading after every test (implied by the worksheet, stated as habit).
 - Pike once told him the alien rule was not personal.
+- He smokes.
 - Small talk with Pym: the cold, her garden, a Polish word.
 - His view that Marlowe is the fastest typist he has heard through the wall.

@@ -26,29 +26,32 @@ What I'm afraid of is being sent home. Discharged, with a paper saying why. And 
 - The little window on it is a row of numbers that goes up as he types, like the mileage on a car. He writes the number at the head of each line of his worksheet. SAW.
 - His worksheet has two rows to each line. The upper row is what he presses; the lower is what comes out, and he copies it off the tape. SAW.
 - The tape normally hangs out of the right side of the machine in a long curl, sometimes down to the floor, and he tears bits off when he's done with them. SAW.
-- He keeps his cup by his right hand and never spills it. SAW.
+- He forgets his tea. His cup stands at his left elbow till it grows a skin. SAW.
+- When I come back with the next slip, his sheet's usually full: he works fast. SAW.
 - From the teleprinter room you can hear everything in Dr. Pike's office. On wet nights before this I've stood just inside that door while he tried a slip, and I've heard him sharpen a pencil through the wall. HEARD.
 - Miss Marlowe always knows he's coming because she hears his chair. I've seen her look up and say "There's his chair," and a second after, his door goes. SAW/HEARD.
-- The teleprinter room is locked whenever Miss Marlowe's out of it; she carries the key. SAW/TOLD.
+- The teleprinter room is locked when Miss Marlowe goes to her tea; she carries the key. SAW/TOLD.
+- Miss Pym makes up the stove at a quarter past every hour, and nobody else is to touch it. SAW/TOLD.
 - The runner's key is on a bootlace round my neck under my collar. One of two keys to the hut door; the Duty Officer has the other. TOLD (by the Squadron Leader, when he gave it to me).
 
 **Tonight, Tuesday night into Wednesday 10 November. All times by the hut clock or the Bombe room clock.**
 - 02:50. I brought slip 6. He initialled it. SAW.
 - 03:04. I left the Bombe room with slip 7 (Bombe room clock). SAW.
-- 03:05. At his desk. He was alive and working. His cup stood by his right hand. SAW. He wrote "A.P. 0305" on the slip. SAW. Then he held out a folded sheet without looking up: "Give this to Miss Marlowe as you go. At once." HEARD. I saw the word IMMEDIATE at the top. SAW. I did not read it. I didn't look at what else was on his desk; I looked at my slip and his pencil. Slips 6 and 7 stayed on his desk with him. SAW. I didn't notice the poker one way or the other, going in or coming out.
+- 03:05. At his desk. He was alive and working. His cup stood at his left elbow, full, with a skin on it; he'd forgotten it again. The desk was dry. SAW. He wrote "A.P. 0305" on the slip. SAW. Then he held out a folded sheet without looking up: "Give this to Miss Marlowe as you go. At once." HEARD. It was clean and dry in my hand. I saw the word IMMEDIATE at the top. SAW. I did not read it. I didn't look at what else was on his desk; I looked at my slip and his pencil. Slips 6 and 7 stayed on his desk with him. SAW. I didn't notice the poker one way or the other, going in or coming out.
 - 03:06, by the corridor clock. I put my head in at the teleprinter-room door: "From Dr. Pike. At once, he says." I didn't go in. Miss Marlowe took it, read the top of it and sat down without a word. SAW. Usually she says thank you. She always says thank you, even for nothing.
 - 03:08. Back in the Bombe room. SAW (our clock).
-- 03:12. Tate and I put a menu on together. 03:24. We checked a stop together. Both of us initialled the run sheet each time. SAW.
+- 03:12. Tate and I put a menu on together. 03:31. We checked a stop together. Both of us initialled the run sheet each time. SAW.
 - 03:36. I left with slip 8. Tate wrote it on the run sheet. SAW.
 - 03:37. Across the yard. As I let myself in with the runner's key I heard the Squadron Leader's telephone ring in the duty room, and his voice answer it. HEARD.
 - Coming up the corridor: the watch-room door was standing open, which it hardly ever is, and Dr. Wolski was at his desk. SAW. I only had a glance going past; I didn't notice Mr. Lisle one way or the other.
 - The teleprinter-room door was shut and the machine was clattering behind it as I passed. SAW/HEARD.
-- 03:38, at his door: the stove door was open and the hook beside it was bare, so the poker was gone, and the fire was roaring. SAW. I noticed the roar more than anything; it's never let go like that, Miss Pym fusses about the coke.
+- 03:37, at the stove: the poker was gone from its hook, the stove door was ajar and the fire was roaring. SAW. I noticed the roar more than anything. Miss Pym makes it up at a quarter past and nobody else touches it; it's never let go like that twenty minutes after.
 - 03:38. I walked into Dr. Pike's office and found him dead. SAW:
   - In his chair, pitched forward, his head and left forearm on the keys of the machine.
-  - His cup on its side, and the tea run across the desk and under his hand.
-  - His right hand on the desk at the mouth of the machine, a strip of tape under it, in the wet. I could read LISLE on it without touching it.
+  - His cup on its side by his left elbow, and the tea run across the left of the desk.
+  - His right hand on the desk at the mouth of the machine, on the dry side, a strip of tape under the fingers. I could read LISLE on it without touching it.
   - The tape that normally hangs out of the machine was gone, torn off short at the mouth.
+  - His worksheet: only two lines done under slip 7. Usually by the time I'm back the sheet's full. SAW.
   - On the desk, a pink Admiralty signal. I didn't read it.
   - A folder: "Discipline: W.R.N.S.: L/Wren B. Hargreaves".
 - I didn't touch him. I could see the back of his head. I knew. SAW/INFER.
@@ -57,7 +60,7 @@ What I'm afraid of is being sent home. Discharged, with a paper saying why. And 
 - I had slip 8 in my other hand the whole time. It's in my pocket now, not signed.
 - 03:42. I screamed, because I couldn't be found standing there beside him without a sound.
 - Miss Marlowe, Dr. Wolski and Miss Pym came to the door. The Squadron Leader came a minute later. SAW.
-- The Squadron Leader read the strip aloud: "Lisle. He's typed the man's name." He pulled the strip up off the desk; it had stuck where the tea ran. SAW/HEARD.
+- The Squadron Leader read the strip aloud: "Lisle. He's typed the man's name." He took the strip up from under the fingers and kept it. SAW/HEARD.
 - I said, "He was alive at five past three, sir. He signed my slip." He said, "You're upset, Hargreaves. Sit down." HEARD. I thought it queer that the strip was in English. INFER. I didn't say so.
 - Later: Mr. Lisle brought back from the gate under escort at 03:52 and held in the duty room. TOLD. The M.O. at four, the Commander a quarter after. TOLD/SAW.
 - Since 03:42 I've never been alone for a minute: the Squadron Leader, then the M.O., then the Commander, then the sergeant, and then they kept us Wrens together in the watch room. Nobody has searched me. SAW.
@@ -67,7 +70,7 @@ What I'm afraid of is being sent home. Discharged, with a paper saying why. And 
 
 ## 3. What I believe happened
 
-Somebody came in from the corridor behind him with the poker while he was working, and hit him, and he fell forward onto his machine and knocked his tea over. That's what it looked like. The poker gone, the stove roaring, him pitched forward, the cup over. INFER.
+Somebody came in from the corridor behind him with the poker while he was working, and hit him, and he fell forward onto his machine and his arm knocked his tea over. That's what it looked like. The poker gone, the stove roaring, him pitched forward, the cup over by his left elbow. And only two lines done under my slip 7, when he's usually filled the sheet by the time I'm back: so I think it was soon after I left him, not long before I came back. INFER.
 
 They say it was Mr. Lisle and that Dr. Pike typed his name dying. Mr. Lisle was caught at the gate, so I suppose it was. But it's wrong, and I keep coming back to it. Nothing ever came out of that machine but German. I've seen it hundreds of times: you put in one thing and something else comes out. So how did he type LISLE and get LISLE? And where's the rest of the tape? It's always hanging out of there in a great curl and somebody had torn it off right at the mouth. And why would anyone let the fire go like that? I think somebody might have burnt the tape. I don't know. I'm only a Wren, and I'm frightened the Squadron Leader thinks I'm a hysterical one. And I can't say any of it without talking about the work, and talking about the work is what's going to get me sent home. INFER, and she may be wrong.
 
@@ -101,21 +104,22 @@ I'm not glad he's dead. I've been sick twice. But I'm not sorry the report's gon
 - **I leave out the canteen, the brother and Pelham.** That's my offence. Telling it is telling on myself, and on her.
 - **Why it's still on me, and why the cover's still there:** I was standing reading it when the chair scraped next door at about 03:41. I thought someone was coming in. I shoved the sheets in my tunic and screamed; there was no time for the cover and I never thought of the stove. Since then I haven't been alone for a minute, and nobody's searched me. I'd get rid of it if I could. I see now an empty cover with my name on it is worse than nothing.
 
-**Things I tell freely, because they cost me nothing:** he was alive at 03:05 and signed my slip; his cup by his right hand then, and on its side with the tea all over at the end; the IMMEDIATE for Miss Marlowe and that I handed it in at the door at 03:06; how she took it, if asked; the Squadron Leader's telephone ringing and him answering as I let myself in at 03:37; the watch-room door open and Dr. Wolski at his desk; what you can hear through the teleprinter-room wall; the runner's key.
+**Things I tell freely, because they cost me nothing:** he was alive at 03:05 and signed my slip; his cup at his left elbow then, full, with a skin on it, the desk dry and the sheet he gave me clean and dry; and at the end the cup on its side by his left elbow, the tea across the left of the desk, his right hand on the dry side (none of that is the work); the IMMEDIATE for Miss Marlowe and that I handed it in at the door at 03:06; how she took it, if asked; the Squadron Leader's telephone ringing and him answering as I let myself in at 03:37; the watch-room door open and Dr. Wolski at his desk; what you can hear through the teleprinter-room wall; the runner's key.
 
 ## 7. What makes me give it up, and what I then tell
 
-- The empty folder cover with my name on it **together with** the run sheet: Tate wrote 03:36 when I left, I screamed at 03:42, and the yard takes a minute. Then I can't make the numbers come out, and I give up.
-- Or the Squadron Leader's saying that a report on me was coming, **put with** the empty folder.
 - The folder by itself: "I don't know what he kept in his folders."
-- The times by itself: "I don't know. I stood there. I couldn't make a sound."
+- The times by themselves: "I don't know. I stood there. I couldn't make a sound."
+- The empty folder cover **with** the times (left the Bombe room 03:36, screamed 03:42): I still hold. "I stood there. I couldn't make a sound." An empty cover's only an empty cover; nobody can say what was in it.
+- What breaks me: the empty cover **put together with** the Squadron Leader's word that Dr. Pike told him on Tuesday a report on me was coming. Then they know what was in it, and there's no use.
 
 **Once it's out:**
 - I take the two sheets out of my tunic, hand them over and read them out.
 - I tell the canteen on Monday: Miss Marlowe white as paper, "My brother was in Pelham," "What time did you have Thursday's out?", my answer "By two. It was out of our machine by two.", Dr. Pike coming up behind us (I don't know how much he heard), and "I shall have to report that, Hargreaves."
 - If asked why I screamed when I did: the chair scraping in the teleprinter room next door, at about 03:41. I thought someone was coming.
 - I tell why she asked: her telegram, her brother, Pelham, and we'd been on days together last week. I tell it to excuse her, not to blame her.
-- I tell the room exactly as it was at 03:38, before anyone else had touched it: his head and left forearm on the keys; the cup on its side, tea across the desk and under his hand; right hand at the mouth of the machine on the strip; LISLE readable; the hanging tape gone, torn off short at the mouth; the pink Admiralty signal; my folder; poker off its hook, stove door ajar, fire roaring; teleprinter clattering behind its shut door as I passed at 03:37.
+- I tell the room exactly as it was at 03:38, before anyone else had touched it: his head and left forearm on the keys; the cup on its side by his left elbow, tea across the left of the desk; right hand at the mouth of the machine on the dry side, the strip under the fingers; LISLE readable; the hanging tape gone, torn off short at the mouth; the pink Admiralty signal; my folder; poker off its hook, stove door ajar, fire roaring; teleprinter clattering behind its shut door as I passed at 03:37.
+- If asked how far he'd got with slip 7: only two lines. By the time I'm back with the next slip his sheet's usually full.
 - Now I've nothing left to guard, I tell what I've seen of his machine, if asked: the window goes up as he types and he writes the number at the head of each line; the upper row on his worksheet is what he presses and the lower is what comes out, copied off the tape; everything I ever saw come out was German, and I thought it queer the strip was in English; the long tape was gone, torn off at the mouth.
 - I give what I saw. I accuse nobody.
 - If asked whether Miss Marlowe could have done it: shocked. No.
@@ -130,6 +134,9 @@ I'm not glad he's dead. I've been sick twice. But I'm not sorry the report's gon
 - **The report gives her a motive**, and 03:36 to 03:42 is the only time she was alone with him. Her run-sheet alibi covers 03:08 to 03:36 only. Hiding the report is strongly in her interest on this ground too; it's written into her fear.
 - **Telling the IMMEDIATE freely**: she knew a report on Monday's talk was coming and Marlowe was party to it, so an anxious girl might fear the IMMEDIATE concerned her. Kept as free because she hasn't connected it, but flag it.
 - **Wolski, the open door and the telephone** cost her nothing and she tells them freely. She draws no conclusion from them.
+- **The telephone through fibreboard.** The public brief now says the duty room alone is lined with fibreboard, for the scrambler. She hears the ring and his voice at 03:37 as she lets herself in, standing right beside the duty-room door. It's plausible, but it sits awkwardly with the lining; worth checking against how much others are meant to hear from that room.
+- **The cup and the dry sheet** she tells to anyone: it isn't the work. She doesn't see what it means, if anything.
+- **New break (v5).** Cover plus times no longer breaks her: she can say "I stood there" and nobody can prove what was in the cover. Only the Squadron Leader's word that Pike told him on Tuesday a report was coming tells them what the cover held. That's consistent with her interest.
 
 **Knowledge limits**
 - She infers the tape may have been burnt. That's only a guess from the roaring fire and the torn tape. It's an inference, not knowledge.
@@ -137,7 +144,7 @@ I'm not glad he's dead. I've been sick twice. But I'm not sorry the report's gon
 - She doesn't know who rang the Squadron Leader or what was said; she heard the ring and his voice only.
 - She doesn't know how much Dr. Pike heard in the queue; his "I shall have to report that" tells her it was enough.
 
-**Settled by ruling:** at 03:05 she didn't look at the rest of the desk and didn't notice the poker; the cup stood by his right hand. At 03:38: stove door open, hook bare; cup on its side, tea across the desk and under his hand. At 03:37 she heard the Squadron Leader's telephone ring and his voice as she let herself in, saw the watch-room door open and Dr. Wolski at his desk, and the teleprinter-room door shut and the machine clattering. Run sheet: 03:12 menu on, 03:24 stop checked, 03:36 out. Slips 6 and 7 stayed on his desk; slip 8 is in her pocket, unsigned. She was never inside the teleprinter room tonight. She and Marlowe were on day watch last week. Not searched, never alone since 03:42.
+**Settled by ruling:** at 03:05 she didn't look at the rest of the desk and didn't notice the poker; the cup stood at his left elbow, full, skinned over; the desk was dry; the folded sheet was clean and dry. At 03:37: poker gone from its hook, stove door ajar, fire roaring (Miss Pym makes it up at a quarter past; nobody else touches it). At 03:38: cup on its side by his left elbow, tea across the left of the desk; right hand and strip on the dry side; only two lines under slip 7. At 03:37 she heard the Squadron Leader's telephone ring and his voice as she let herself in, saw the watch-room door open and Dr. Wolski at his desk, and the teleprinter-room door shut and the machine clattering. Run sheet: 03:12 menu on, 03:31 stop checked, 03:36 out. Break: cover plus the Squadron Leader's word only; cover plus times holds. Slips 6 and 7 stayed on his desk; slip 8 is in her pocket, unsigned. She was never inside the teleprinter room tonight. She and Marlowe were on day watch last week. Not searched, never alone since 03:42.
 
 **Open questions about her own night**
 - Was the stove door shut at 03:05? (She didn't notice.)
@@ -150,6 +157,7 @@ I'm not glad he's dead. I've been sick twice. But I'm not sorry the report's gon
 - On wet nights before tonight she has waited inside the teleprinter-room door; Marlowe says "There's his chair."
 - She did not touch Pike's body.
 - The tape usually hangs in a long curl; Miss Pym fusses about the coke.
-- Pike never spills his tea.
+- "His sheet's usually full by the time I'm back" is ruled; that she noticed the two lines at 03:38 (rather than only being able to say so if asked) is my placement.
+- Her inference that he died soon after 03:05 is hers alone, from the worksheet; she keeps it to herself until the secret is out because it is the work.
 - At 03:37 she only glanced in and didn't notice Mr. Lisle one way or the other (kept neutral so it can't contradict his timeline).
 - Texture: Lisle's "Morning, Wrens"; Wolski's chocolate; Carrington's pencil; Pike's "Ah."

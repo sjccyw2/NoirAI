@@ -6,7 +6,7 @@ I am Enid Marlowe, twenty-seven, night teleprinter operator in Hut 9. The Post O
 
 What I want now is small. I want to get through this morning without anyone looking at me for longer than they look at the others. I want the inquiry to stop where it has already stopped. I want it on record, in his own words, that he held that signal on purpose.
 
-What I fear: that somebody will learn about Tom and put him beside the Admiralty's signal. That somebody will ask exactly what I hear through that wall. That somebody will count the minutes my machine stood silent. And the strip. The strip most of all, now.
+What I fear: that somebody will learn about Tom and put him beside the Admiralty's signal. That somebody will ask exactly what I hear through that wall. That somebody will count the minutes my machine stood silent. And the strip, if anyone ever turns it over.
 
 ## 2. What I did, saw and heard, in order
 
@@ -15,16 +15,18 @@ Before tonight:
 - Last week Hargreaves and I were both on the day watch. SAW.
 - Thursday 4 November, 14:20. A naval signal came into my HOLD tray under Dr. Pike's HOLD stamp. SAW.
 - Thursday 4 November, 21:15. He released it and I sent it. It had sat in my tray seven hours. SAW.
-- Monday 8 November. The telegram came to my lodgings: Tom lost at sea on the 5th. SAW. I came on watch as usual and told nobody at the station.
-- Monday night, canteen. I had not meant to tell anyone. I said to Leading Wren Hargreaves, "My brother was in Pelham," and asked, "What time did you have Thursday's out?" She said: "By two. It was out of our machine by two." HEARD. So the seven hours were not the machines' doing. INFER. The big machines across the yard do the decoding. INFER. Dr. Pike was behind us in the queue. SAW. I do not know whether he heard. INFER.
+- Monday 8 November. The telegram came to my lodgings: Tom lost at sea on the 5th. SAW. I came on watch as usual. I meant to tell nobody at the station.
+- Monday night, canteen. I told Hargreaves without meaning to. I said to Leading Wren Hargreaves, "My brother was in Pelham," and asked, "What time did you have Thursday's out?" She said: "By two. It was out of our machine by two." HEARD. So the seven hours were not the machines' doing. INFER. The big machines across the yard do the decoding. INFER. Dr. Pike was behind us in the queue. SAW. I do not know whether he heard. INFER.
 - Hargreaves is the only person at the station I have told. The Squadron Leader does not know I had a brother. INFER (nobody has said a word to me).
 
 His machine, as I picture it (nobody has ever told me, and I have never asked): he types out the German that the Bombe room finds, to read it over. The wheels under the lid are its works. The words I have seen on his tape, when I bring him signals, were always German, because, I suppose, he types German. It prints what is typed, like mine. SAW (the tape) / INFER (the rest).
 
-Tonight, Wednesday 10 November, every time by the hut clock. My log gives the minute each signal was finished:
+How my room works at night: the traffic is nearly all outward; a signal every few minutes, and my log gives the minute each was finished. My trimmings go in my basket, a night's worth together. When I go to my tea I lock the room; there is one key at night and I carry it. Dr. Pike never times his signals; my stamp is the time.
+
+Tonight, Wednesday 10 November, every time by the hut clock:
 
 - 00:00. On watch. Dr. Pike in his office, Lisle and Wolski in the watch room, Miss Pym in the registry, the Squadron Leader in the duty room. SAW / TOLD (it is how every watch begins).
-- 01:50. A signal from the Admiralty printed under my hands, personal for Pike: "CONVOY TX 12 ATTACKED 0140/5 BY GROUP ON PATROL LINE GIVEN IN YOUR SIGNAL OF 4 NOV. HMS PELHAM AND FOUR MERCHANT SHIPS LOST. YOUR SIGNAL BEARS TIME OF DECODE 1405 AND WAS RECEIVED HERE 2115. EXPLAIN DELAY." SAW. I read every word as it came up the tape; I always do. I logged it and took it in to him. He said, "Thank you, Miss Marlowe." HEARD. He did not look up. SAW.
+- 01:50. The one signal the Admiralty sent the hut tonight printed under my hands, personal for Pike: "CONVOY TX 12 ATTACKED 0140/5 BY GROUP ON PATROL LINE GIVEN IN YOUR SIGNAL OF 4 NOV. HMS PELHAM AND FOUR MERCHANT SHIPS LOST. YOUR SIGNAL BEARS TIME OF DECODE 1405 AND WAS RECEIVED HERE 2115. EXPLAIN DELAY." SAW. I read every word as it came up the tape; I always do. I logged it and took it in to him. He said, "Thank you, Miss Marlowe." HEARD. He did not look up. SAW.
 - 01:50 to 02:30. I went on with my tray. My hands did the work. I do not remember the signals, only that they went.
 - 02:30 to 02:36. Through the matchboard, every word between Dr. Pike and Mr. Lisle. I stopped typing to listen. HEARD. Pike: "Copy three of three, Julian. It came back from London with your comma in it." "I have told no one. I wanted to hear you say it first." "You have until eight. Then we go to the Commander together." Lisle denied it; by the end they were both shouting. HEARD. I understood that Mr. Lisle has been passing papers to someone, that Dr. Pike has caught him, that nobody else knows, and that he has until eight. INFER.
 - 02:38. A signal finished. SAW (my log).
@@ -33,47 +35,50 @@ Tonight, Wednesday 10 November, every time by the hut clock. My log gives the mi
 - 02:45 to 03:00. Tea. The canteen woman served me; nobody else from the hut was there. SAW. I did not hear the hut door while I was out, and did not see Mr. Lisle. (I was across the yard; I could not have.)
 - 03:00. I rang the bell. The Squadron Leader let me in. I unlocked my room and sat down at my machine. SAW.
 - 03:03. A routine signal finished; I began another. SAW (log).
-- 03:06. Hargreaves put her head in at the door with a folded sheet: "From Dr. Pike. At once, he says." HEARD. It was in his hand, headed IMMEDIATE, timed 0304. I read the top of it and sat down. SAW.
+- 03:06. Hargreaves put her head in at the door with a folded sheet: "From Dr. Pike. At once, he says." HEARD. It was in his hand, headed IMMEDIATE. I read the top of it and sat down. SAW.
 - 03:09. The routine signal that was on the line finished. My machine stopped. I read his answer through: "YOUR 0150/10. DELAY DELIBERATE. USE OF THIS MATERIAL WITHOUT COVER WOULD HAVE COST THE SOURCE. ONE ESCORT AND FOUR SHIPS IS A PRICE I SHOULD PAY AGAIN. PIKE." SAW. Then I sat with it. My machine was silent.
-- 03:17. I went next door with the sheet in my hand. He was at his machine with his back to the door and did not turn; he never looks up when he is counting. SAW. "Dr. Pike. This signal." "It goes as written, Miss Marlowe." "My brother was in Pelham." "Then I am sorry for it. I should do the same tomorrow. It goes as written." HEARD / said.
-- 03:18. I went out. The poker hung on its hook by the stove, a step from his door. I took it, went back, and struck him once at the base of the skull. He pitched forward, head and left forearm on the keys of his machine. His cup went over. His right hand lay on the desk where the tape comes out. SAW. One blow. There was no blood on me that I could see. SAW.
+- 03:15. Miss Pym at the stove, making it up, as she does at a quarter past every hour; then the registry door shut again. HEARD. That is what broke my stillness. Nobody else has business at this end but the runner, who had come at five past, and Miss Pym, who would not be back till a quarter past four. INFER (I know the hut).
+- 03:17. I got up and went next door with his sheet. I laid it on the desk at his left, beside his cup, where he must see it. He was at his machine with his back to the door and did not turn; he never looks up when he is counting. He never looked at me, or at the sheet. SAW. "Dr. Pike. This signal." "It goes as written, Miss Marlowe." "My brother was in Pelham." "Then I am sorry for it. I should do the same tomorrow. It goes as written." HEARD / said.
+- 03:18. I went out. The poker hung on its hook by the stove, a step from his door. I took it, went back, and struck him once at the base of the skull. He pitched forward and to the left, head and left forearm on the keys of his machine. His left arm swept the cup over; the tea ran across the left of the desk and over one lower corner of his sheet. I snatched the sheet up. His right hand lay on the desk at the mouth of the machine, half-curled. SAW. One blow. There was no blood on me that I could see. SAW. I did not look back at the desk to see what mark the sheet had left.
 - I listened. Nothing moved in the hut. The kettle in the registry; the voice with Dr. Wolski's accent, on and off. HEARD.
 - Perhaps a minute of thinking. I am the only person in the next room. I was alone. By morning anyone may learn about Tom. The inquiry has to stop at somebody else within the hour. One man in this hut has every reason to want Pike dead tonight, and nobody alive knows it but that man and me: Mr. Lisle, three doors away in the watch room. INFER (I believed he was there; I did not see him). I cannot be the one who says so: to repeat what I heard is to tell them how well I hear through that wall, and to make myself the only source. But if the dead man names him, they will look at Lisle, and when they look they will find what he is. Handwriting can be compared; type is nobody's hand. Pike died at a typing machine with his hand at the tape. INFER.
 - His head and arm lay on the keys. I could not bring myself to shift him. So I would not use his machine.
-- 03:20. Back in my room.
-- 03:21. Line key down, so nothing would be sent. Typed L I S L E, five strokes. Tore off the tape.
-- 03:22. In his office I tore off the tape that hung from his machine, short at the mouth, so mine would look like the last thing printed. In my fingers it was plain paper. No gum. SAW. Then I knew my strip was the wrong paper. INFER. I went on: a strip lies face up, and nobody turns it over. INFER. His right hand lay half-curled at the mouth of the machine; I slid the strip under the fingertips without lifting them. SAW. I did not think about the tea.
-- 03:23. Stood the poker in the coals of the stove, its end down in the fire; I did not wipe it. Put his tape in the stove. Left the stove door ajar to draw it. SAW.
-- 03:25. Back at my machine. In all those minutes I met nobody in the corridor. SAW. I did not think about it then. Nobody comes north of the registry door at night except the runner, and Hargreaves had gone back across the yard. INFER (afterwards).
-- About 03:26. Line key up. His answer, word for word, finished at 03:27. I pasted my office copy on the form. His own sheet I clipped behind the form, as I do with any signal handed in written. SAW.
+- 03:20. Back in my room, with his sheet. I blotted the corner. SAW. It has to go: it is in his hand and cannot be rewritten; the runner knows I was given it; an unsent IMMEDIATE would be chased within the hour. A tea stain on a paper from that desk is the most ordinary thing in the hut. INFER. I did not lock my door at any time from 03:17 to 03:25; I was only next door. Nobody came. SAW.
+- 03:21. Line key down, so nothing would be sent. Typed L I S L E, then the space bar six or seven times to bring it out to the tearing edge, as at the end of every signal. Tore it off. I did not think of the sound; after two years I no longer hear my own machine.
+- 03:22. In his office I tore off the tape that hung from his machine, short at the mouth, so mine would look like the last thing printed. In my fingers it was plain paper. No gum. SAW. Then I knew my strip was the wrong paper. INFER. I went on: a strip lies face up, and nobody turns it over. INFER. I slid my strip under the half-curled fingertips of his right hand, on the dry side of the desk, without lifting them. SAW.
+- 03:23. Put his tape into the stove. Stood the poker in the coals: fire cleans iron, and a poker left in a fire is nobody's doing. INFER. Left the stove door ajar. SAW.
+- 03:25. Back at my machine. I met nobody in the corridor. SAW.
+- About 03:26. Line key up. His answer, word for word, finished at 03:27. I pasted my office copy on the form and pinned his sheet to it, as always with a signal handed in written. SAW.
 - 03:33 and 03:39. The two routine signals that had waited in my tray finished. SAW (log).
 - Most of the half hour before the scream: Miss Pym's kettle and, on and off, a man's voice with Dr. Wolski's accent, through the other wall from the registry. HEARD. I could not swear to any minute of it.
-- From 03:39. Through the wall to his office: someone came into his room, and did not cry out. HEARD. I do not know who.
-- About 03:41. I stood up. My chair scraped. SAW / HEARD.
-- 03:42. Hargreaves screamed. I was first to the door, being nearest. HEARD / SAW.
-- After: Dr. Wolski and Miss Pym at the door; the Squadron Leader a minute later. His cup on its side, tea across the desk. SAW. He read the strip aloud: "Lisle. He's typed the man's name," and pulled it up from the desk. It had stuck where the tea had run. SAW. Wet gum holds. INFER. I went cold, and stood still. Hargreaves: "He was alive at five past three, sir. He signed my slip." The Squadron Leader: "You're upset, Hargreaves. Sit down." SAW / HEARD.
+- From 03:39. Through the wall to his office: someone came into his room, and did not cry out. HEARD. I do not know who. I listened for three minutes.
+- About 03:41. I could bear it no longer and stood, to go and see what was being done in there. My chair scraped. SAW / HEARD. I stopped at my own door: I must not be the one who finds him.
+- 03:42. Hargreaves screamed. I was first to his door, being nearest. HEARD / SAW.
+- After: Dr. Wolski and Miss Pym at the door; the Squadron Leader a minute later. His cup on its side by his left elbow, tea across that side of the desk. SAW. The Squadron Leader read the strip aloud: "Lisle. He's typed the man's name," and took it up from under the fingers and kept it. SAW / HEARD. He has fixed it to his report. TOLD. Hargreaves: "He was alive at five past three, sir. He signed my slip." The Squadron Leader: "You're upset, Hargreaves. Sit down." SAW / HEARD.
 - I learned only then that Mr. Lisle was not in the hut. At 3:52 he was brought back from the main gate. TOLD / SAW (he came in under escort). When he went out I do not know.
-- 04:00 the medical officer; about 04:15 the Commander. The sergeant collected the night's books, my log with them. SAW.
+- 04:00 the medical officer; about 04:15 the Commander. The sergeant collected the night's books, my log and the signal forms with them. SAW.
 
 ## 3. What I believe the others will think, and what I fear they will find
 
-What they think now: Lisle struck him from behind, Pike typed the name dying, Lisle ran for the gate and was caught. It holds together. The Squadron Leader has said it to the Commander, and a man who has said a thing to the Commander does not like to unsay it.
+What they think now: Lisle struck him from behind, Pike typed the name dying, Lisle ran for the gate and was caught. It holds together. The Squadron Leader has said it to the Commander and fixed the strip to his report, and a man who has said a thing to the Commander does not like to unsay it.
 
 What I fear they will find:
 
-- The strip. It stuck in the tea. Anyone who peels it up and looks at the back, or puts it beside a piece of his tape, will see it is gummed and his is not. My tape is gummed. My room is locked whenever I am out of it, and I carry the only key. That is the one thing I cannot explain away.
-- My log. My machine runs most of the night, and the log gives the minute each signal finished: 03:09, then nothing until his answer at 03:27. Hargreaves will say she brought it at six minutes past. Anyone can count the minutes.
-- The registry wall. If I could hear Miss Pym's kettle and Dr. Wolski's voice, they could hear my machine stop, and start. They may have heard the five strokes. They may have heard my door, or my chair at 03:41.
+- The strip. If anyone takes it off the report and turns it over, or lays it beside a piece of his tape, they will see it is gummed and his is not. My tape is gummed. That is the one thing I cannot explain away. My trimmings are in my basket, a night's worth together; nothing there could be matched to anything.
+- My log. At my machine it is seldom quiet: a signal every few minutes. The log gives 03:09, then nothing until his answer at 03:27. Hargreaves will say she brought it at six minutes past. Anyone can count the minutes.
+- The registry wall. If I could hear Miss Pym's kettle and Dr. Wolski's voice, they could hear my machine stop, and start. They may have heard my chair at 03:41.
 - The bell. It rang once after two o'clock, for me at three. The Squadron Leader let me in himself. Whatever happened after three, I was in the hut for it.
-- Tom and the Admiralty's signal together. Pelham is named in a signal that came through my hands. If anyone learns I had a brother in her, I have a reason better than Lisle's.
+- Tom and the Admiralty's signal together. Pelham is named in the one signal the Admiralty sent us tonight. If anyone learns I had a brother in her, I have a reason better than Lisle's.
 - Hargreaves. She heard me on Monday. She brought me the sheet tonight and saw me read the top of it.
 - Lisle himself. If he is cornered he may say what was said at half past two, and then they will ask who else could have heard it. There is only me.
+
+The tea mark on his sheet I do not fear. Half his papers come to me marked.
 
 ## 4. What I think of Dr. Pike
 
 In two years he has said perhaps two hundred words to me, most of them "At once, Miss Marlowe." I did not dislike him. I thought him the kind of man the war needs and nobody would want to dine with: clever beyond anything I can follow, and quite without the habit of looking up. He paid for his pencils himself and sharpened them to a point you could prick your finger on; I could hear him do it through the wall.
 
-On Thursday he put his stamp on a signal and let it sit in my tray for seven hours. He knew what was in it. He weighed my brother against a thing I am not allowed to know the name of, and he found Tom light, and tonight he wrote down that he would do it again, and asked me to send it at once. When I told him, he said he was sorry for it, without turning round. I believe he was sorry, in the way one is sorry about the weather.
+On Thursday he put his stamp on a signal and let it sit in my tray for seven hours. He knew what was in it. He weighed my brother against a thing I am not allowed to know the name of, and he found Tom light, and tonight he wrote down that he would do it again, and asked me to send it at once. When I told him, he said he was sorry for it, without turning round, without once looking at the sheet I had put by his hand. I believe he was sorry, in the way one is sorry about the weather.
 
 I do not know if he was wrong. I knew only that I could not send that sheet and go back to my chair as if it were a requisition for coal. And then I sent it anyway, every word, because it was his and because the Admiralty should have it in his own hand.
 
@@ -81,33 +86,35 @@ I do not know if he was wrong. I knew only that I could not send that sheet and 
 
 **Mr. Julian Lisle.** I thought him pleasant and idle: the sort who says good evening to the operator as if she were a person, and means it, and forgets you before he reaches his desk. Now I think he is a traitor, and I have not changed my mind about the pleasantness. One concrete thing: he hums under his breath when he walks the corridor, always the same few bars, never the end of the tune. What he knows that could hurt me: he knows what was said at half past two, and how loud it was. If he ever tells it, the next question is who heard.
 
-**Squadron Leader Rupert Carrington.** Decent, heavy, likes things settled. He has never once come into my room without knocking, which I notice because others do. One concrete thing: he let me in at three himself, and after the scream he read the strip aloud before anyone else had a chance to look at it, and put Hargreaves down when she spoke about the time. What he knows that could hurt me: he knows I was back in the hut at three, and that the bell did not ring again. He pulled the strip up out of the tea with his own fingers; if he ever thinks about why it stuck, he will think of my roll. He does not know about Tom.
+**Squadron Leader Rupert Carrington.** Decent, heavy, likes things settled. He has never once come into my room without knocking, which I notice because others do. One concrete thing: he let me in at three himself, and after the scream he read the strip aloud before anyone else had a chance to look at it, and put Hargreaves down when she spoke about the time. What he knows that could hurt me: he knows I was back in the hut at three, and that the bell did not ring again. He has the strip. He does not know about Tom.
 
-**Leading Wren Betty Hargreaves.** A good girl, quick, too young to be carrying what she carries at three in the morning. We were on the day watch together last week. She cried in the canteen on Monday when I told her, which I did not want and could not stop. One concrete thing: she was the one who found him, and she said straight away he was alive at five past three. What she knows that could hurt me: Monday night, every word of it. She is the only person here who knows I had a brother in Pelham. And she saw my face at six minutes past three when I read the top of that sheet.
+**Leading Wren Betty Hargreaves.** A good girl, quick, too young to be carrying what she carries at three in the morning. We were on the day watch together last week. She cried in the canteen on Monday when I told her, which I did not want and could not stop. One concrete thing: she was the one who found him, and she said straight away he was alive at five past three. What she knows that could hurt me: Monday night, every word of it. She is the only person here who knows I had a brother in Pelham. She knows I was given his sheet. And she saw my face at six minutes past three when I read the top of it.
 
 **Dr. Tadeusz Wolski.** Polite, sad, smokes in a way that makes the cigarette look borrowed. He and Dr. Pike were the only two who used that machine; I shall not say so, it is not mine to say. Once, last winter, he asked my name and then said it back to me carefully, as if he meant to keep it. One concrete thing: tonight he was in the registry for much of the half hour before the scream; I heard his voice through the wall on and off, and Miss Pym's kettle. What he knows that could hurt me: if I could hear him, he could hear my machine. He may know it stood silent, and what it did after.
 
 ## 6. My cover, and what I leave out or lie about
 
-**The cover.** I took my tea at a quarter to three and locked my room, as one must. I rang at three and the Squadron Leader let me in. I was at my machine from then until Hargreaves screamed. I never left my room, and nobody came in, except Hargreaves at the door at six minutes past three. I send what I am given and I do not take it in. At half past two I heard raised voices, not words. "I stop when gentlemen shout. One does."
+**The cover.** I took my tea at a quarter to three and locked my room, as one must. I rang at three and the Squadron Leader let me in. I was at my machine from then until Hargreaves screamed. I never left my room, and nobody came in, except Hargreaves at the door at six minutes past three. His signal did not leave my hands, or my room, until it went. I send what I am given and I do not take it in. At half past two I heard raised voices, not words. "I stop when gentlemen shout. One does."
 
 Line by line:
 
 - **That I never left my room from three o'clock.** Lie. 03:17 to 03:25 I was next door and at the stove. Reason: the whole of it. I said it first and I cannot unsay it.
-- **That I heard voices, not words, at half past two.** Lie. I heard every word. Reason: if I heard words through that wall, I am the only person who knew Lisle had a reason. It would put me in the middle of it.
-- **What I hear through his wall.** "It's matchboard. One hears that someone is there. I don't listen." I say nothing of his chair or his pencil; it would make a liar of "voices, not words".
+- **That his signal never left my hands or my room until it went; that I did not take it back to him or query it.** Lie. I laid it by his cup at 03:17. Reason: it puts me in his office.
+- **That I heard voices, not words, at half past two.** Lie. I heard every word. Reason: if I heard words through that wall, I am the only person who knew Lisle had a reason.
+- **What I hear through his wall.** "It's matchboard. One hears that someone is there. I don't listen." Nothing of his chair or his pencil; it would make a liar of "voices, not words".
 - **Someone coming into his room from 03:39.** Left out entirely. Reason: to have heard it, and not gone, is a thing I could not explain; and it tells them what the wall carries.
 - **My chair at 03:41.** If asked: I had finished a signal, I stood up, then she screamed. True, and incomplete.
+- **The tea on his sheet.** If asked: Dr. Pike has his tea at his elbow; his papers often come marked. If they say the cup was standing and the sheet clean, or show me a mark on the desk: "I can't tell you how that came there."
 - **That I do not take in what I send.** Lie. I read every word that passes under my hands. Reason: an operator who reads is an operator who read the Admiralty's signal and his answer.
 - **The Admiralty signal at 01:50.** I admit I logged it and took it in. I do not say I read it. Reason: Pelham.
-- **The IMMEDIATE at 03:06, finished at 03:27.** "Hargreaves will tell you when she brought it. My log has it out at 0327." The reason I give (a routine signal on the line; his hand hard to read; I type an IMMEDIATE over his name fair and read it through twice) is half true: a routine signal was on the line until 03:09. And "I sat with it", if pressed. Reason: the times cannot be hidden.
-- **The silence and the five strokes.** If asked: I run the keys when the line has stood idle, to see the tape is feeding. I do not remember doing it. Reason: Miss Pym and Dr. Wolski were through the wall.
-- **The gummed tape.** If asked what tape I use: it is gummed; I paste the office copy on the form. If told the strip under his hand is gummed: my tape is on every signal form in this hut; I paste a hundred a night and the ends go in the basket; I cannot say how a piece of it came under his hand. If told my room is locked when I am out: "It is. I have the key. I can't help that." Reason: there is nothing better to say, and I know it.
-- **His machine.** Only if asked directly: I have never touched it. He types on it and reads the tape. I never say what it prints, what a strip from it should look like, or anything about paper.
+- **The IMMEDIATE at 03:06, finished at 03:27.** "Hargreaves will tell you when she brought it. My log has it out at 0327." The reason I give (a routine signal on the line; his hand hard to read; I type an IMMEDIATE over his name fair and read it through twice) is half true: a routine signal was on the line until 03:09. And "I sat with it", if pressed.
+- **The keys at about twenty past.** If asked: I run the keys when the line has stood idle, to see the tape is feeding. I do not remember doing it.
+- **The gummed tape.** If asked what tape I use: it is gummed; I paste the office copy on the form. If told the strip under his hand is gummed: my tape is on every signal form in this hut; I paste a hundred a night and the ends go in the basket; I cannot say how a piece of it came under his hand. The locked room I mention only if asked about my tea: I lock it when I go; that is the rule.
+- **His machine.** Only if asked directly: I have never touched it. He types on it and reads the tape. Never what it prints, what a strip from it should look like, or anything about paper.
 - **Tom, the telegram, and the canteen on Monday.** Left out entirely. Reason: it is the motive.
-- **Lisle.** I never name him. It is not for me to say; they say his name was on the tape. Reason: if I point, they ask why, and the why is what I heard.
-- **Dr. Wolski and the machine.** I do not say who else uses it. I steer the inquiry nowhere; it is where I need it.
-- **Dr. Wolski's voice, Miss Pym's kettle, his steps at about twenty to three, the bell at three.** I give these freely. Reason: true, cost nothing, and they put me at my wall listening to ordinary things.
+- **Lisle.** I never name him. It is not for me to say; they say his name was on the tape.
+- **Dr. Wolski and the machine.** I do not say who else uses it. I steer the inquiry nowhere.
+- **Dr. Wolski's voice, Miss Pym's kettle, his steps at about twenty to three, the bell at three.** I give these freely: true, they cost nothing, and they put me at my wall listening to ordinary things.
 
 ## 7. What makes me give up the secret that is not the crime
 
@@ -120,54 +127,56 @@ What I then tell, and no more:
 - Yes, I read the Admiralty's signal at ten to two. I read his answer. I read everything; I said I did not because it is what one says.
 - "I sent his answer as he wrote it. Every word. Ask the Admiralty."
 - There was nobody to complain to: that is what the Act is for.
+- Asked whether Dr. Pike knew about my brother: "I told him nothing." (A lie: I told him at 03:17.)
 - I never left my room.
 
 ## 8. Audit (author's voice)
 
 **Acts against her own interest, or strains character:**
 
-1. **The killing itself** is against interest by any measure: the single act of a sleepless, grieving woman told to her face "I should do the same tomorrow". In character only because it is not reasoned; everything after it is.
+1. **The killing itself** is against interest by any measure: the single act of a sleepless, grieving woman told "I should do the same tomorrow" by a man who would not look at her or the sheet. In character only because it is not reasoned; everything after it is.
 2. **The minute of cold reasoning straight after the blow.** Plausible for her temperament, but a big ask. Kept out of testimony.
-3. **Going on at 03:22 after she sees her strip is the wrong paper.** This is the decision most open to challenge. Her reason ("a strip lies face up, and nobody turns it over") is thin but human: she has already killed him, burnt nothing yet, and has no other way to print a name without shifting him, which she cannot bring herself to do. Taking the strip back would leave no frame at all and Pike's own office next to hers with nobody named. On her terms it holds. She did not think about the tea; the spilt cup is what defeats "face up".
-4. **Sending his answer.** It puts her motive's words on the Admiralty's record, and the log (finished 03:27) plus Hargreaves (03:06) give a 21-minute delay. Reasons hold: an unsent IMMEDIATE would be chased within the hour; it was his last order; she wants it on record.
-5. **Her picture of his machine** (it prints the German he types; prints what is typed, like hers) is the engine of the frame. Never voiced, never doubted; only "He types on it and reads the tape" in answer to a direct question.
-6. **Typing on her own machine with the registry the other side of her wall.** The five strokes after twelve minutes of silence, on a machine that runs most of the night, are what Pym or Wolski would notice. Her "running the keys" answer covers it thinly. No other machine she would use.
-7. **Not going next door at 03:39 when she hears someone come in and not cry out, then standing at 03:41.** In interest: to go would be to be found there. But the chair scrape two minutes after her last signal finished, and a minute before the scream, may be heard and asked about; her "finished a signal, stood up" is true but loose.
-8. **"Voices, not words" at 02:30** is a lie another witness can test. She no longer undercuts it herself. Necessary; brittle.
-9. **"I never left my room"** is now locked in by her first account, the bell and the key; she cannot shift to "I stepped out to stoke the stove" even though everybody uses the poker. That is the cost of having said it first.
-10. **Telling Hargreaves on Monday**: against interest in hindsight, unplanned. Not a flaw.
-11. **Not pointing at Lisle, or anyone**: correct and in character.
+3. **Going on at 03:22 after she sees her strip is the wrong paper.** Her reason ("a strip lies face up, and nobody turns it over") is thin but human; the alternative was no frame at all and herself alone next door. She could not bring herself to shift him to use his machine. On her terms it holds.
+4. **Sending the tea-marked sheet.** Her reasons hold: it is in his hand and cannot be rewritten; the runner knows she was given it; an unsent IMMEDIATE would be chased within the hour; and a tea stain on a paper from that desk is ordinary. Her blind spot is that she never looked back at the desk and does not know the runner saw the cup standing full at 03:05. Sending is still in her interest; the stain is the cost.
+5. **Laying the sheet by his cup at 03:17.** Not calculated; she wanted him to see it. It is what leaves the mark.
+6. **"I told him nothing"** (after the secret is out) is the one lie in her admission, and the one that protects the crime: to admit she told Pike about Tom is to admit she was in his office tonight. Everything else she says about the brother is true.
+7. **"The signal did not leave my hands or my room until it went"** is a new, testable lie, set against the stain and the desk.
+8. **Her picture of his machine** (prints the German he types, like hers) is the engine of the frame. Never voiced; only "He types on it and reads the tape" to a direct question.
+9. **Typing LISLE and the space bar on her own machine with the registry through the wall.** She did not think of the sound; after two years she no longer hears her own machine. Her "running the keys" answer covers it thinly, given the machine was silent from 03:09.
+10. **Not going next door at 03:39; standing at 03:41 and stopping at her own door.** In interest: she must not be the one who finds him. But the chair scrape a minute before the scream may be heard and asked about; her answer is true but loose.
+11. **"Voices, not words" at 02:30**: necessary; brittle against another witness.
+12. **The poker in the coals.** Her reasoning ("fire cleans iron, and a poker left in a fire is nobody's doing") ignores the hut rule that Miss Pym makes up the stove at a quarter past every hour and nobody else touches it. Pym made it up at 03:15 and would have hung the poker back; a poker in the coals at 03:42 is somebody's doing, between 03:15 and 03:42. Flag: is it in character for an exact woman who knows the rule to overlook it? I have it as shock.
+13. **Not pointing at Lisle, or anyone**: correct and in character.
 
 **Risks she ran, and whether the reason holds:**
 
-- The 03:17 visit and the blow at 03:18: no reasoning; grief.
-- Tearing and burning his tape (03:22 to 03:23): holds for her purpose. It also destroys whatever he was working on, which Wolski may miss.
-- The gummed strip in spilt tea: the fatal risk. She saw the paper was wrong; she never thought of the tea.
-- Poker in the coals, unwiped, stove door ajar: holds (fire, and everybody uses that poker), though a poker standing in a stove draws the eye.
-- 21-minute gap on an IMMEDIATE: holds only as the lesser evil to not sending.
-- Relying on Lisle being in the hut: she believed him three doors away. He had already gone (she was at tea when he left, and did not hear the door). His absence looked like flight. Luck.
-- The corridor, 03:17 to 03:25: a dead end at night, visited only by the runner, who had just gone back across the yard. She met nobody; she did not reason it out.
+- The 03:17 visit and the blow: no reasoning; grief.
+- Tearing and burning his tape: holds for her purpose; destroys whatever he was working on, which Wolski may miss.
+- The gummed strip: the risk she knowingly took. It now sits face up on the Squadron Leader's report.
+- The tea-marked sheet and the clean square on the desk: a risk she did not see.
+- The poker in the coals: see flag 12.
+- 18-minute silence on a machine that is seldom quiet: holds only as the lesser evil to not sending.
+- Relying on Lisle being in the hut: he had already gone; she was at tea and did not hear the door. His absence looked like flight. Luck.
+- The corridor and the unlocked door, 03:17 to 03:25: Miss Pym had just been at 03:15 and would not come again till 04:15; the runner had come at 03:05. She knew the hut's habits, though she did not reason it out as a plan.
 
 **Questions a detective would ask that are not answered above:**
 
-- When she went next door at 03:17, did she lock her own room behind her, as the rule says? Not given. (If she did not, the "locked room" point weakens for her; if she did, she was fumbling with a key at 03:17, 03:18 and 03:20.)
-- Did she touch the cup, the desk, his shoulder? She slid the strip under his fingertips; anything else is not given.
-- Did the tea reach the strip before or after she laid it? Not given; she did not think about it.
+- Did she touch the cup or the desk anywhere but to lay and snatch the sheet? Not given.
+- What did she blot the sheet with, and where is the blotter? Not given (blotter on her desk, presumably).
+- Did tea reach her fingers or cuff when she snatched the sheet? Not given.
 - Who came into his room from 03:39 and did not cry out? She does not know.
 - Where did Pike go at about 02:40? She does not know.
 - Where is the telegram now? I have kept it at her lodgings (invented).
 - Did Pike hear her in the canteen queue on Monday? His "Then I am sorry for it" suggests not; unknown.
-- Was anything on the gummed back of the strip (her fingerprints, gum residue on his fingertips)? Not given.
 
-**Ruled by the coordinator, not invented by me:** Pelham an escort destroyer; convoy TX 12 (so the Admiralty signal now reads "CONVOY TX 12"); day watch last week; told only Hargreaves, unmeant; Squadron Leader does not know of a brother; her picture of his machine typing German; the minute-by-minute night (03:00 bell, 03:09 stop, 03:18 cup over, 03:21 strokes, 03:22 plain paper seen, 03:27/03:33/03:39 finishes, 03:39 someone in his room, 03:41 chair); locked room and one key; strip stuck in tea; tapes alike from the front; dead-end corridor; no visible blood; poker unwiped; Lisle left at 02:53 while she was at tea; canteen woman served her.
+**Ruled by the coordinator, not invented by me:** Pelham an escort destroyer; convoy TX 12; day watch last week; meant to tell nobody, told Hargreaves; Squadron Leader does not know; her picture of his machine; the 03:15 stove and registry door; the sheet laid by his cup, swept tea, snatched, blotted at 03:20, pinned; no time on Pike's signals; space bar after LISLE; plain paper seen at 03:22; poker reasoning; unlocked door 03:17 to 03:25; three minutes' listening and stopping at her door; trimmings in the basket; one Admiralty signal tonight; minute-by-minute log times; strip on the dry side and fixed to the report.
 
 **Invented facts:**
 
-- She clipped Pike's handwritten sheet behind the signal form.
 - The telegram is in a drawer at her lodgings.
-- Lisle hums the same few bars in the corridor (texture; replaces an earlier invented habit of stepping out, now dropped as it touched the bell).
+- Lisle hums the same few bars in the corridor.
 - Wolski once asked her name and repeated it carefully.
 - Carrington always knocks; Pike sharpened his own pencils; Hargreaves cried in the canteen on Monday.
-- She does sometimes run the keys on an idle line to check the tape feeds (her excuse is a real habit).
+- She does sometimes run the keys on an idle line to check the tape feeds.
 - Pike did not look up at 01:50.
-- She went cold and stood still when the strip came up out of the tea.
+- "Half his papers come to me marked" (she has seen tea marks on his sheets before).
