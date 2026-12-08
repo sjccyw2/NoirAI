@@ -90,6 +90,8 @@
 .walk:not(.is-ready) .mark {
   opacity: 0;
   pointer-events: none;
+  /* Gone at once. A marker out of view waits in the middle of the screen, and one that faded out would be seen there. */
+  transition: none;
 }
 
 /* Not yet found: a catch of light, the way glass or metal shows up in a dim room. */

@@ -52,6 +52,11 @@ function apart(a: { yaw: number; pitch: number }, b: { yaw: number; pitch: numbe
 }
 
 /** The crime scene, walked with the partner. A case without one goes straight to its file. */
+/** About how far into a tag its punched hole is, in pixels: the tag hangs from the thing by it (0.66rem). */
+const HOLE = 10.5;
+/** A marker counts as on the screen until it is this many pixels past the edge, which leaves room for its glow and shadow. */
+const EDGE = 8;
+
 export function Scene({ caseId }: { caseId: string }) {
   const scene = caseById(caseId)?.scene;
   useEffect(() => {
@@ -118,16 +123,28 @@ function Walk({ caseId, scene }: { caseId: string; scene: SceneWalk }) {
   /** Puts each marker where its place in the picture is on screen right now. */
   const place = useCallback(() => {
     const p = pano.current;
-    if (!p) return;
-    for (const h of spots) {
+    const box = canvas.current;
+    if (!p || !box) return;
+    const width = box.clientWidth;
+    const height = box.clientHeight;
+    // Measured before anything is moved, so that the page is laid out once a frame and not once a marker.
+    const sized = spots.map((h) => {
       const el = marks.current.get(h.clue);
-      if (!el) continue;
+      return el ? { h, el, w: el.offsetWidth, tall: el.offsetHeight, found: el.classList.contains('is-found') } : null;
+    });
+    for (const mark of sized) {
+      if (!mark) continue;
+      const { h, el, w, tall, found } = mark;
       const at = p.project(h.yaw, h.pitch);
-      el.classList.toggle('is-off', !at.visible);
-      // A marker out of view waits, unseen, in the middle of the screen, so that reaching it with the Tab key never scrolls the page.
       // A glint sits on the thing itself. A tag hangs beside it by its punched hole, so the thing can still be seen.
-      const hang = el.classList.contains('is-found') ? 'translate(-0.66rem, -50%)' : 'translate(-50%, -50%)';
-      el.style.transform = at.visible ? `translate3d(${at.x.toFixed(1)}px, ${at.y.toFixed(1)}px, 0) ${hang}` : 'translate3d(50vw, 40vh, 0) translate(-50%, -50%)';
+      // A marker is out of view once the whole of it is past the edge, not when its place in the picture is: a tag
+      // is carried off the screen, never taken away while half of it still shows.
+      const left = found ? HOLE : w / 2;
+      const on = at.x + (w - left) > -EDGE && at.x - left < width + EDGE && at.y + tall / 2 > -EDGE && at.y - tall / 2 < height + EDGE;
+      el.classList.toggle('is-off', !on);
+      // A marker out of view waits, unseen, in the middle of the screen, so that reaching it with the Tab key never scrolls the page.
+      const hang = found ? 'translate(-0.66rem, -50%)' : 'translate(-50%, -50%)';
+      el.style.transform = on ? `translate3d(${at.x.toFixed(1)}px, ${at.y.toFixed(1)}px, 0) ${hang}` : 'translate3d(50vw, 40vh, 0) translate(-50%, -50%)';
     }
   }, [spots]);
 

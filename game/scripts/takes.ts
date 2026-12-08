@@ -2,8 +2,9 @@
 //   npx tsx scripts/takes.ts <five-liars-takes-….zip, or a folder it was unpacked into> [more of them …] [--tempo=1.2]
 // Needs ffmpeg and, for a zip, unzip.
 //
-// Each take is trimmed of the quiet before and after it. Conan's tour lines are then played a fifth faster than he
-// said them (pitch kept); --tempo sets another speed, for the comics as well, which are otherwise left as recorded. Then:
+// Each take is trimmed of the quiet before and after it. Conan's tour lines are then played faster than he said them,
+// pitch kept: a tenth faster before the case opens, a fifth faster at the stops. --tempo sets one speed for everything,
+// the comics as well, which are otherwise left as recorded. Then:
 //   Conan's tour lines   public/audio/tour/<key>.mp3, and index.json listing every line that has one
 //   a case's opening     public/audio/<case>-opening.mp3 and .json   (picked up by the build)
 //   a case's ending      public/audio/<case>-<token>.mp3, and the `audio` line in the case's `finale`
@@ -19,6 +20,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CASES } from '../../worker/src/cases';
 import { voiceKey } from '../src/live/key';
+import { SETUP_LINES } from '../src/setupLines';
 
 interface Take {
   file: string;
@@ -39,7 +41,11 @@ if (process.argv.some((a) => a.startsWith('--tempo=')) && !(asked >= 0.5 && aske
   console.error('--tempo takes a number from 0.5 to 2, for example --tempo=1.2');
   process.exit(1);
 }
-const TEMPO = { tour: asked || 1.2, comic: asked || 1 };
+// The speed each kind of take is played at. Conan said his lines before the case opens (the setup) about a twelfth
+// faster than the ones he says at the stops, so they are sped up less: heard, the whole tour then runs at one pace.
+const TEMPO = { setup: asked || 1.1, tour: asked || 1.2, comic: asked || 1 };
+const strings = (value: unknown): string[] => (typeof value === 'string' ? [value] : Object.values(value as object).flatMap(strings));
+const SETUP = new Set(strings(SETUP_LINES).map(voiceKey));
 const here = dirname(fileURLToPath(import.meta.url));
 // TAKES_OUT files them somewhere else, and leaves the Worker's cases alone: for trying a zip out, and for the tests.
 const elsewhere = process.env.TAKES_OUT;
@@ -122,7 +128,7 @@ for (const take of takes.filter((t) => t.kind === 'tour')) {
     continue;
   }
   mkdirSync(tourDir, { recursive: true });
-  mp3('-i', trimmed(take.path, TEMPO.tour), join(tourDir, `${take.key}.mp3`));
+  mp3('-i', trimmed(take.path, SETUP.has(take.key) ? TEMPO.setup : TEMPO.tour), join(tourDir, `${take.key}.mp3`));
   filed++;
 }
 if (existsSync(tourDir)) {
