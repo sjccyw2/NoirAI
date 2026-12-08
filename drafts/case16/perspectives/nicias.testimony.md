@@ -30,7 +30,7 @@ Then they all came, and the freedman said to hold me, and here I am."
 "The bath-keeper at the counter. She marked her board when I came in at the street door. I was dusty from the road. Some of the idlers who come to stare at the gladiator were still standing about the street door when I ran in, and the clerk's man has their word for it. The street door was the nearer way from where I was, and I was late. Much good it does me. The clerk says a slave who kills goes out by the back and comes in by the front, and nobody can say when I went out. Somebody can, sir. The freedman could, if he chose."
 
 **What did you see in the hot room?**
-"My master, face down in the hot plunge. On the rim, a plain flask, a house one from the shelf. I dropped his strigils and his flask in the doorway. I screamed. I did not go near the water. I was in there less time than it takes to say this."
+"My master, face down in the hot plunge. On the rim, a plain flask, a house one from the shelf. I dropped what I was carrying in the doorway. I screamed. I did not go near the water. I was in there less time than it takes to say this."
 
 **Did you go in with your master a little after the bell?**
 "No. They say they saw his slave go in with him. It was not me. I was not in the house."
@@ -45,7 +45,7 @@ Then they all came, and the freedman said to hold me, and here I am."
 *(He hesitates.)* "Men seal what they receive, sir. That is how accounts are kept."
 
 **Januarius?**
-"The freedman has managed my master's affairs for thirty years. He was on the bench in the warm room. He was the one who said to hold me, before anyone had asked me a single question. And he passed through the changing room at the bell, as near to me as you are now. He knows I was not with my master, sir. He could tell you where I was at the bell, if he chose. If you want to know why, sir, ask him about my master's accounts with the gentleman Varro. I would not say more than that about a free man."
+"The freedman has managed my master's affairs for thirty years. He was on the bench in the warm room. He was the one who said to hold me, before anyone had asked me a single question. And he passed through the changing room at the bell, as near to me as you are now. He could tell you where I was at the bell, if he chose. If you want to know why, sir, ask him about my master's accounts with the gentleman Varro. I would not say more than that about a free man."
 
 **The gentleman Varro?**
 "My master's guest, and the other candidate. This morning in the forum my master said to him, 'After the vote, Cassius, we settle everything.' Everyone heard that. He threw the ball with the physician in the yard before the bell, in his tunic. At the bell he was in the changing room."

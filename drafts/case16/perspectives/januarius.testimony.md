@@ -11,7 +11,7 @@ I lay on the bench from just after the bell. Felix went through with his slave. 
 ## 2. Pressed, still holding
 
 **What exactly did you see pass the bench?**
-"Felix, going through to the hot room, a little after I lay down (about 2:06). A man a pace behind him with towels at his shoulder and a flask of the house oil. As a slave walks. Then, when Syrus had moved to my legs (about 2:16), the man came back out with the towels in his arms and went into the changing room, and I heard them go into the basket by the door."
+"Felix, going through to the hot room, a little after I lay down (about 2:06). A man a pace behind him with towels at his shoulder and a flask. As a slave walks. Then, when Syrus had moved to my legs (about 2:16), the man came back out with the towels in his arms and went into the changing room, and I heard them go into the basket by the door."
 
 **Did you see the slave's face?**
 "I was face down with my cheek on my arm, sir, and that room is dim. I saw what passes at the height of a bench. But who else carries Felix's towels in, settles him, comes out, and goes in again at the half hour? The boy has done it every bath day since he was twelve."
@@ -74,6 +74,8 @@ The loan. Two hundred and fifty thousand of Felix's money went to Varro's campai
 Whose feet they were is your work, not mine. I saw feet and a hand.
 
 I said nothing before because every road out of my mouth ended in the books. I will not pretend otherwise."
+
+**If asked whether it could have been the gladiator:** "Ferox? His feet are as brown and broad as a farm cart. These were white."
 
 **If asked who in the house wears a heavy ring and closed boots:**
 "You have eyes. Count them yourself."

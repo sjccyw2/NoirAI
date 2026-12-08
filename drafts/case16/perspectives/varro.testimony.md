@@ -50,7 +50,7 @@ As for who did it, the clerk has already told you. The slave went in with him. T
 "Whoever was about. I didn't count heads. I wasn't planning to need witnesses for a dip in a pool."
 
 **The bath-keeper swears nobody was in the yard after the bell, and her boy found you in neither room.**
-"A bath-keeper counting towels and scolding a boy. Her word against mine. I was in the yard pool. I'm a Cassius, and I say so. If her eye is so sharp, ask her where it was while her own patron drowned."
+"A bath-keeper counting towels and scolding a boy. Her word against mine. I was in the yard pool. I'm a Cassius, and I say so. If her eye is so sharp, ask her where it was all that hour."
 
 **The clerk's record has the idlers at the street door, free men, saying nobody was in the yard after the bell.**
 "Loafers waiting for a gladiator. They were watching the door, not the pool. Since when does a Cassius need a crowd of street-corner idlers to vouch for his bath?"
@@ -85,6 +85,6 @@ So write it down. Varro is poor. That's a scandal, not a murder. The slave kille
 
 1. **"I came on foot with one man behind me. My father never went to the baths but in a litter, with twelve."** He says it bitterly, as a complaint about the times. It also shows a house that has quietly been sold off.
 2. **The honeyed wine stood untouched by his clothes.** He says "I never touched it. I forgot all about it." With the boy's account, it shows he was not at his niche when it arrived, or after.
-3. **His ring was off for a while and tucked into his folded toga.** He calls it ordinary, but he says it plainly. A man without a ring looks like a slave from behind.
+3. **His ring was off for a while and tucked into his folded toga.** He calls it ordinary, but he says it plainly.
 4. **The scratches are three lines on the inside of his right forearm.** He calls them a slip on the steps and turns the talk to Judaea. The pattern looks like a hand.
 5. **"Januarius? His books will say whatever they need to say. He's had the practice."** He says it as a sneer at a freedman. It also shows that he knows more about Januarius's books than a man with only passing dealings would.
