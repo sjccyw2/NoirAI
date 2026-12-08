@@ -21,13 +21,16 @@ The mask was poisoned. So there was no fair wager. The stakes go back to those w
 "Where the chair should stand, which pillar, how loud I should read. She teased me about my flowers. Nothing worth your time."
 
 **Q: Where are the stakes?**
-"They were taken from me this morning to be counted, by your order. I gave them up as they were given to me."
+"The officer counted them at dawn with my husband. I was seeing to the Balbi people. The stakes are as I received them."
 
 **Q: May I see the wager paper?**
 "You may read it here, in my hand. It stays with me until the wager is settled. Those are the terms; I wrote them."
 
 **Q: Why did you take the mask?**
 "The terms give it to me when it is over, so it can be seen there was no strap or gum. And by then everyone was reaching for it. I used my handkerchief. You heard what my nephew said about his lips."
+
+**Q: Has anyone else seen the mask since?**
+"Dottor Bassi, at half past twelve. He asked and I showed it to him in my handkerchief. There was a brown film round the shank of the button, dull and tacky. He wrote it down. Then I locked it away again with the paper, and there it is."
 
 **Q: Did anyone ask you for it?**
 "The Senator. 'Her things come home with her.' She was still breathing. I said no, the terms are the terms. He did not ask again."
@@ -49,7 +52,7 @@ The mask was poisoned. So there was no fair wager. The stakes go back to those w
 
 ## 3. What breaks the secret
 
-- She is shown this morning's count, seven hundred zecchini, against her own written receipt for a thousand on the wager paper.
+- She is told the figure from the dawn count: seven hundred zecchini, against her own written receipt for a thousand on the wager paper.
 - Or she is told that Marcantonio says he saw her pay the musicians and the chandler in gold on Monday.
 
 Either one is enough. She stops defending.
@@ -60,7 +63,7 @@ Either one is enough. She stops defending.
 
 Seven hundred. Yes. On Monday the musicians would not tune a string and the chandler would not bring one candle without gold in his hand. There is no gold in this house, Signore. There has not been for two years. These emeralds are glass. The real ones were sold. Lucrezia knew. Lucrezia knew everything.
 
-So I took three hundred from the stakes and paid them myself. Marcantonio was in the room. I meant to put it back. I did not know how.
+So I took three hundred from the stakes and paid them myself. Marcantonio was in the room. I asked him to say nothing. I might as well have asked the canal. I meant to put it back. I did not know how.
 
 That is why I went to Ca' Balbi at three. I asked her, if she won, to take three hundred of it in a note of hand until Easter. She said, 'Coin, my dear, or I shall wonder aloud what became of the Zanardi emeralds.' She also told me her mask was out of the house being fitted with a new button; she had bitten the old one through. I left at twenty past three and never went back. I was here all afternoon with half the tradesmen in Venice.
 
@@ -70,11 +73,11 @@ At half past eleven she was swaying. She reached for the mask, and I thought, sh
 
 When my nephew said the mask was doctored, I saw that there would be no wager and I wouldn't have to find three hundred zecchini I don't have. That is why I took the mask. The Senator said, 'Her things come home with her.' I refused him. He asked once and never again. Then I made Bassi look at her mouth, for the same reason. I am not proud of how quickly I thought of it.
 
-At twenty past twelve Bassi said monkshood, and the Senator said someone needed her mouth open. I nearly fainted. There's a jar of it in my husband's cabinet with its brush, for his knuckles. The Senator sent him to the Golden Head for it last winter and keeps the same at home. The two of them compare their hands like old women. And who needed her mouth open before the bell? I did. My nephew did. I know I didn't do it. I'd like to know as much of everyone.
+At twenty past twelve Bassi said monkshood. The Senator said nothing, not a word. I nearly fainted. At half past I showed Bassi the mask: brown, sticky stuff round the button. And this morning the Senator says it was put there by someone who needed her mouth open. There's a jar of it in my husband's cabinet with its brush, for his knuckles. The Senator sent him to the Golden Head for it last winter and keeps the same at home. The two of them compare their hands like old women. And who needed her mouth open before the bell? I did. My nephew did. I know I didn't do it. I'd like to know as much of everyone.
 
 Marcantonio has no income. I have wondered where he found five hundred in coin. The Cavaliere wears new velvet every year and has no rents. I believe the secretary of the Inquisitors pays for it, as he pays other poor gentlemen to listen in good houses. I can't prove it. I did not hear who first said 'moretta' at the Ridotto.
 
-Here is the paper. Here is the key. The mask is where I put it, and nobody has touched it since."
+Here is the paper. Here is the key. The mask is where I put it. Nobody has touched it since, except to show Bassi."
 
 ## 5. Things she lets slip
 

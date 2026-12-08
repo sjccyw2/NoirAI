@@ -77,13 +77,13 @@ She was the best company in Venice and the most dangerous. She never forgot a th
 
 **Senator Alvise Balbi.**
 - Opinion: Grave, correct, cold as a church floor. He endured her the way he endures his knuckles.
-- One thing I could tell: he recommended the monkshood liniment to my husband and keeps the same jar at home. At 11:30 he raised the stakes just as she was giving up. At 12:05, before any poison was named, he asked for the mask: "Her things come home with her."
+- One thing I could tell: he recommended the monkshood liniment to my husband and keeps the same jar at home. At 11:30 he raised the stakes just as she was giving up. At 12:05, before any poison was named, he asked for the mask: "Her things come home with her." At 12:20, when Bassi said monkshood, he said nothing at all.
 - Do I suspect him? Yes, more than I say aloud. It suits me that he should, since he is the one saying she won and asking who gained. But the liniment cuts both ways, and I keep it to myself until I must.
 
 **Marcantonio Zanardi.**
 - Opinion: My husband's nephew. Charming, idle, in debt everywhere. He would bet on two flies on a window.
 - One thing I could tell: he has no income, yet he put five hundred zecchini in coin into my hand at the Ridotto. I have wondered where he got it.
-- Do I suspect him? I do not want to. He kissed the inside of the mask in front of three hundred people, and nobody kisses a mask he has poisoned. But he needed her to lose as much as I did, and he knows the cabinet off the ballroom as well as I do. He also saw me pay the musicians in gold. I protect him because he is family, and because he can ruin me.
+- Do I suspect him? I do not want to. He kissed the inside of the mask in front of three hundred people, and nobody kisses a mask he has poisoned. But he needed her to lose as much as I did, and he knows the cabinet off the ballroom as well as I do. He also saw me pay the musicians in gold, and I have had to ask him to hold his tongue about it. I protect him because he is family, and because he can ruin me.
 
 **Cavaliere Girolamo Dolfin.**
 - Opinion: Handsome, attentive, of a good name and no money. Six years carrying her fan.
@@ -101,31 +101,32 @@ The cover: I held the stakes and the paper, as the terms require, and did nothin
 
 | What | Lie or omission | Why |
 |------|-----------------|-----|
-| The purse holds 700, not 1,000 | Omission. If asked: "The stakes were handed over to be counted this morning, as they were given to me." | It makes me a thief of trust money, and leads straight to why we have no cash. |
-| The 300 paid on Monday | Omission | Same. And Marcantonio saw it. |
+| The purse holds 700, not 1,000 | Lie, until I am told the figure: "The stakes are as I received them." | It makes me a thief of trust money, and leads straight to why we have no cash. Nobody has told me what the count was, and while nobody tells me, I can hope it was not set against the paper. |
+| The 300 paid on Monday | Omission | Same. Marcantonio saw it; I have asked him to keep quiet, and I do not trust him to. |
 | The reason for my call at three | Lie: I went about the chair and the reading of the terms. (proposed wording) | Tonio saw me, so I cannot deny the call. The real reason shows the stakes were short. |
 | The emeralds | Omission | It exposes the house and gives me a motive. |
 | That I thought the midnight story was mine | Omission. "I supposed some scandal; she always had one." | Motive. |
 | The mask out of the house that afternoon | Held back at first. It comes out when tampering is pressed. | It helps the void, but it shows I knew where the mask was that day. |
 | The jar of monkshood in Lorenzo's cabinet | Never volunteered. If it is put to me: anyone of three hundred could walk into that cabinet; the mask never left her lap and mouth in this house; and the Senator has the same jar at home, because he recommended it. | Poison in my house, plus my motive. |
 | Where Marcantonio got his 500 | Omission | Family. |
-| Refusing the Senator the mask; making Bassi look | Told freely, but without the real reason for Bassi ("I would not have a poisoning called a fit") | Both are true and both serve the void. |
+| Refusing the Senator the mask; making Bassi look; showing Bassi the mask at 12:30 | Told freely, but without the real reason for Bassi ("I would not have a poisoning called a fit") | All true, and all serve the void. The brown film on the button is the best thing I have. |
 | The paper | I let it be read in my presence. I do not hand it over. | My receipt for a thousand in coin is written on it. |
 
 ## 7. What makes me give up the secret
 
-- Being shown this morning's count, seven hundred, against my own receipt for a thousand on the paper.
+- Being told the dawn count: seven hundred, against my own receipt for a thousand on the paper.
 - Or being told that Marcantonio has said he saw me pay the musicians and the chandler in gold on Monday.
 
 Either one, and there is nothing left to protect. Then I tell everything:
 - The house is ruined. The emeralds are paste; the real ones were sold two years ago. Lucrezia knew.
-- On Monday I took 300 from the stakes and paid the musicians and the chandler in gold. Marcantonio saw. The purse holds 700.
+- On Monday I took 300 from the stakes and paid the musicians and the chandler in gold. Marcantonio saw, and I asked him to say nothing. The purse holds 700.
 - At three I asked her to take 300 of her winnings in a note of hand until Easter. She said: coin, or she would wonder aloud about the emeralds. She told me the mask was out of the house for a new button.
 - I left at 3:20 and never went back. I was in my house all afternoon with thirty people round me.
 - At nine I thought the midnight story was mine.
 - At 11:30 I hoped she would drop it. The Senator's offer stopped her.
 - At 12:05 I took the mask because a doctored mask meant no wager. The Senator said, "Her things come home with her." He asked once. Then I made Bassi look at her mouth, for the same reason.
-- At 12:20 I understood what I had done, and where monkshood stands in my house.
+- At 12:20 Bassi said monkshood, and the Senator said nothing. I understood what I had done, and where monkshood stands in my house.
+- At 12:30 I showed Bassi the mask: a dull brown film, tacky, round the shank of the button. He wrote it down. It has been locked up since.
 - The jar is in Lorenzo's cabinet with its brush. The Senator sent him for it last winter and has the same at home.
 - I did not hear who first proposed the moretta.
 - Marcantonio has no income, and I do not know where his 500 came from.
@@ -136,16 +137,18 @@ Either one, and there is nothing left to protect. Then I tell everything:
 
 **Against her interest or beyond her character**
 1. At three she asks for a note of hand for exactly three hundred. A holder of coin stakes has no reason to ask that unless the coin is short, so she as good as confesses to Lucrezia. It holds only as desperation, on the view that Lucrezia already knows the worst.
-2. The purse has already been counted. If she knows that, keeping up "untouched" is close to irrational. I have her not present at the count and not told the figure, hoping the count is never set against the receipt. A sharper woman might get ahead of it with a half-truth ("I borrowed against it; the Count will make it good"). Consider letting her try that before she breaks.
-3. Marcantonio saw her pay. It is natural for her to have asked him to keep quiet, but that is not given. I have left it out.
-4. Making Bassi look at the mouth turns a fit into a poisoning with a poison she keeps in her own house. She did not know the poison at 12:05, so the act stands; the regret at 12:20 carries it.
-5. She protects Marcantonio while privately unsure of him. That is consistent, since he also holds her secret.
+2. She knows the purse was counted at dawn, so "as I received them" can be disproved within the hour. Holding it is human (she has not been told the figure, and hopes) but not shrewd. A sharper woman would get ahead of it with a half-truth ("I borrowed against it; the Count will make it good").
+3. Lorenzo watched the count and has told her nothing. That fits "notices nothing" only if he did not know the purse should hold a thousand. Otherwise it is beyond his character.
+4. Asking Marcantonio to keep quiet is in her interest, but it tells an unreliable gambler that the gold matters.
+5. Making Bassi look at the mouth turns a fit into a poisoning with a poison she keeps in her own house. She did not know the poison at 12:05, so the act stands; the regret at 12:20 carries it.
+6. She protects Marcantonio while privately unsure of him. That is consistent, since he also holds her secret.
 
 **Questions a detective would ask that the brief does not answer**
 - Where were the purse, paper and mask kept, and who has a key? (proposed: closet cabinet, key on her chatelaine)
-- Was she present at this morning's count? (proposed: no)
+- Where was she during the dawn count? (proposed: seeing to the Balbi people)
 - Where did the mask lie between Marcantonio's kiss and 12:05?
+- When exactly did she ask Marcantonio to keep quiet? (proposed: later in the week, after Monday)
 - Is Lorenzo's cabinet off the ballroom locked during a ball? Did anyone go in that night?
 - Was she at the pillar at 11:00? (proposed: no)
 - What story did she give Tonio, or Lucrezia's household, for the call?
-- Has the mask been touched since 12:05? I have her say no.
+- Has the mask been touched since 12:05? I have her say only to show it to Bassi at 12:30, still in her handkerchief.

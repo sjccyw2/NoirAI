@@ -63,9 +63,10 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 - **Fears:** his uncle learning where the stake came from.
 - **Flaw:** a gambler's certainty and a young man's vanity. He would sooner lose with a flourish than be seen to mind.
 - **So:** he stakes rent money he collected for his uncle. Frightened as the day comes, he calls on her at twenty to six. She comes down to him already masked, on her last practice, and sits silent while he talks for a quarter of an hour and finally offers two hundred to lose. Then she takes the mask out and laughs at him, and tells him she will lock her door on it in case he has bought her servants too. All night at the ball he tries to make her open her mouth. When the mask falls he sweeps it up and kisses it, "to the victor". Within minutes his lips are dead, and he shouts that the mask was doctored and the wager is void.
-- **Public story:** he did not see her that day until the ball; the mask was doctored and he owes nothing.
-- **Lie and reason:** he hides the visit, the bribe and the source of his stake. Any of them finishes him at the tables and at home. The lie is weak: the maid let him in and the Senator saw him leave. He tells it out of panic and vanity.
-- **Once it is out:** she had the mask in her teeth the whole time he was there, from when she came down until five to six, and was perfectly well; she carried it out of the room in her own hand. He never touched it. Her words on taking it out: "Twenty-five minutes, and you talking all the while. Keep your two hundred. Win or lose, I shall have all Venice listening at midnight, and my husband knows what I shall say. And I shall lock my door on this, in case you have bought my servants too." The moretta was the Senator's idea.
+- **Public story:** he called at Ca' Balbi at twenty to six to pay his respects; she received him masked and silent, and was perfectly well; he never touched the mask. It was doctored, and he owes nothing. (He does not deny the visit: the Senator saw him leave and the maid let him in.)
+- **Lie and reason:** he hides why he went and whose money it was: the two hundred he offered her to lose, and that both it and his stake are his uncle's rents. Either finishes him at the tables and at home. He leaves out everything she said when she took the mask out, because every part of it leads to the bribe.
+- **What breaks it:** the maid's "two hundred" through the door; the Cavaliere repeating what Lucrezia said in the gondola; his aunt asking where he found five hundred.
+- **Once it is out:** her words on taking the mask out, which he had kept back: "Twenty-five minutes, and you talking all the while. Keep your two hundred. Win or lose, I shall have all Venice listening at midnight, and my husband knows what I shall say. And I shall lock my door on this, in case you have bought my servants too." The moretta was the Senator's idea.
 
 ### Cavaliere Girolamo Dolfin, 41
 - **Wants:** to remain her cavaliere. She is his whole place in the world.
@@ -86,7 +87,7 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 - **So:** she needs Lucrezia to lose, since her own nephew would wait for his winnings. At three she calls to ask whether Lucrezia, if she wins, would take three hundred of it in a note of hand until Easter. Lucrezia says, "Coin, my dear, or I shall wonder aloud what became of the Zanardi emeralds." The emeralds are paste. When Lucrezia falls, Isabella sees at once that a doctored mask means no wager. She takes up the mask in her handkerchief, refuses it to the Senator, and makes the surgeon look at the mouth. She regrets it within the hour, when he names a poison that stands in her own husband's cabinet.
 - **Public story:** she held the stakes and the paper and did nothing else; the mask was tampered with and there is no wager.
 - **Lie and reason:** she hides the state of the purse and why she called at three.
-- **What breaks it:** the purse counted against the paper; her nephew's remark that she paid the musicians in gold.
+- **What breaks it:** the seal broken and the purse counted in front of her; her nephew's remark that she paid the musicians in gold.
 - **Once it is out:** when she called at three the mask was out of the house. She never touched it at nine: Lucrezia held it up for the room and put it in herself. At 12:05, with his wife still breathing, the Senator asked for the mask. Her husband's liniment came from the Golden Head on the Senator's advice; the two of them compare their knuckles like old women.
 
 ### Zanetta, 22
@@ -153,7 +154,7 @@ The scene is the ballroom at Ca' Zanardi the morning after. Things fetched from 
 4. A glass of malvasia on a tray, untouched.
 5. Dottor Bassi's note: monkshood. It began in the mouth, not the stomach; taken a little at a time from something held in the mouth, it would work over hours. Signor Marcantonio Zanardi's lips were without feeling at half past twelve. The mask, shown to him then by the Contessa, had a tacky brown film round the shank of its button.
 6. The wager paper: the terms, both signatures, the mask to go to the stakeholder; and added at 11:30, in the Senator's words, "Five hundred more from my own purse to my wife, if she holds to the bell."
-7. The stakes purse, counted this morning: seven hundred zecchini, where the paper says a thousand.
+7. The stakes purse, under the Contessa's seal. Opened and counted: seven hundred zecchini, where the paper says a thousand.
 8. Found in her pocket: a door key; and a folded list in her hand of what she owed and to whom, nine hundred zecchini in all, "due Ash Wednesday".
 9. In the Count's cabinet off the ballroom: an apothecary's jar from the Golden Head, "Tincture of monkshood in spirit. For the joints," and a small brush.
 10. Fetched from Ca' Balbi at dawn: the lace cloth off her dressing table. Clean, no hair powder on it; one small tacky brown spot that smells of brandy. With it, an old mask button bitten clean through.
@@ -188,7 +189,7 @@ The Senator's own jar is not an exhibit. The player learns of it from Zanetta, f
 - A void wager saves Isabella: five hundred goes back to the Senator from the seven hundred she holds, and her nephew waits. A won wager leaves her three hundred short.
 - The fan Zanetta dropped was handled in mittens; the fan signs do not touch the mouth.
 - Lucrezia's first practice at five was brief; the proof that the button was clean is the twenty-five minutes from 5:30.
-- The purse was counted at dawn by the officer in the Count's presence. Isabella has not been told the figure; being told it is what breaks her.
+- The purse stays under Isabella's seal until the detective has it opened. Her stall is rational: if the wager is voided first, nobody ever counts. Having it counted in front of her is what breaks her.
 - Zanetta's fingers recovered by about eleven; Marcantonio's lips after an hour or so.
 - Period liberties: a written wager paper is plausible, a club betting book is not, so it is a paper. A monkshood liniment for gout is a few years early for 1756. The Broglio on Shrove Tuesday afternoon is a convenience.
 

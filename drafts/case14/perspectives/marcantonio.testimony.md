@@ -8,7 +8,7 @@
 
 "From nine I did my best. Jokes, scandal, wine at eleven. She shook and held. At half past eleven she was going, she was lifting her hand to it, and her husband bought her another half hour for five hundred zecchini.
 
-"At the bell I lost, so I did it properly. I picked up the mask, kissed it, bowed. Then my mouth went dead. Bassi felt my lips himself at half past twelve; ask him. That mask was poisoned, and a doctored mask is no wager. And a man who poisons a mask doesn't kiss it."
+"At the bell I lost, so I did it properly. I picked up the mask, kissed it, bowed. Then my mouth went dead. Bassi felt my lips himself at half past twelve, with my aunt showing him the mask; ask him. They came back after an hour or so. That mask was poisoned, and a doctored mask is no wager. And a man who poisons a mask doesn't kiss it."
 
 ## 2. Pressed, still holding
 
@@ -25,10 +25,10 @@
 "Because I'd lost, and a gentleman who loses smiles. If I'd known what was on it I'd have kissed my own boot first."
 
 **Q: What did you feel?**
-"Pins and needles inside a few minutes, then nothing, as if my lips belonged to someone else. About an hour. Bassi will tell you."
+"Pins and needles inside a few minutes, then nothing, as if my lips belonged to someone else. An hour or so before they came back. Bassi will tell you."
 
-**Q: The Senator says it was put there by someone who needed her mouth open.**
-"Of course he does. Who chose the moretta? Who paid her to keep it in at half past eleven, when she was trying to take it out? I needed her mouth open, yes. I didn't need her dead. Dead, she can't lose."
+**Q: The Senator says the mask was doctored by someone who needed her mouth open, and that he saw you leaving his house at six.**
+"Of course he does. Who chose the moretta? Who paid her to keep it in at half past eleven, when she was trying to take it out? I needed her mouth open, yes. I didn't need her dead. Dead, she can't lose. As for six o'clock, a man in grief sees whatever gondola he wants to see."
 
 **Q: At about half past ten she pointed her fan at you. Why?**
 "To laugh at me. She'd been laughing at me for an hour and a half. A flick of the fan, like brushing off a fly."
@@ -47,11 +47,11 @@
 
 ## 3. What breaks the secret
 
-- **The Senator** saying he saw Marcantonio's gondola leave the Balbi water gate at six.
+- **The Senator's** account, put to him plainly and in detail, that he saw Marcantonio's gondola leave the Balbi water gate at six and that Marcantonio saw him.
 - **Zanetta** saying she let him in at 5:40, or that she heard "two hundred."
 - **The Cavaliere** repeating what Lucrezia said about his call in the gondola on the way to the ball.
 
-Any one is enough. He holds for a sentence, then gives up, and quickly sees that the truth helps him more than the lie did.
+Any one, put to him directly, is enough. He holds for a sentence, then gives up, and quickly sees that the truth helps him more than the lie did.
 
 ## 4. After the secret is out
 
@@ -59,11 +59,11 @@ Any one is enough. He holds for a sentence, then gives up, and quickly sees that
 
 "She came down already masked. The moretta in her teeth, her last practice. She sat down facing me and didn't make a sound. I talked for twelve minutes, I suppose. I joked, I begged, and in the end I offered her two hundred zecchini to let it slip before the bell. There. Now you know what I am.
 
-"At five to six by the salon clock she took the mask out with her own hand and laughed, really laughed, and said: 'Twenty-five minutes, and you talking all the while. Keep your two hundred. Win or lose, I shall have all Venice listening at midnight, and my husband knows what I shall say.' Then she called the maid in and gave her the mask, herself, and said, 'On my table.' I never touched it. I was never alone with it. The maid showed me out at three minutes to six.
+"At five to six by the salon clock she took the mask out with her own hand and laughed, really laughed, and said: 'Twenty-five minutes, and you talking all the while. Keep your two hundred. Win or lose, I shall have all Venice listening at midnight, and my husband knows what I shall say.' Then: 'And I shall lock my door on this, in case you have bought my servants too.' She kept the mask in her own hand, called her maid, and carried it out of the room herself. The maid went up with her. Old Tonio showed me out at three minutes to six. I never touched that mask. I was never alone with it. And I have bought nobody, not her maid, not Tonio, not a boy in her kitchen. I never spoke to one of them, then or since.
 
-"Do you see? That button was in her mouth the whole time I was in the room, and she took it out well, laughing, and walked away from me. Whatever was put on it was put on after I'd gone.
+"Do you see? That button was in her mouth the whole time I was in the room, and she took it out well, laughing, and walked away from me. She carried it upstairs in her own hand and said she'd lock it away from anyone I might have bought. Whatever was put on it was put on after I'd gone, behind her door.
 
-"And as my gondola pulled out of the water gate at six, the Senator's was coming in. He saw me. He inclined his head. Then last night he stood over her and talked about someone who needed her mouth open.
+"And as my gondola pulled out of the water gate at six, the Senator's was coming in. He saw me. He inclined his head. Last night he said nothing. This morning he's telling all Venice he saw me at his gate.
 
 "The money. Eight hundred in rents I collected for my uncle, and I never handed it over. Five hundred is with my aunt as the stake. The two hundred is here, in this purse. The rest went at the tables. If the wager stands I've robbed him.
 

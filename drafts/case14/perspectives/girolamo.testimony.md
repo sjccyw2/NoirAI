@@ -12,7 +12,7 @@ I came to Ca' Balbi at half past four for her toilette. Monsieur Pascal was doin
 
 I came back at half past eight. She had the mask case in her lap and would let nobody touch it. She was afraid the other side would play some trick. We went by gondola, the three of us. At the water gate the girl dropped the fan, poor thing, her hands were frozen.
 
-At the ball I stood beside her chair all night. You know the rest; everyone saw it. Towards the end she seemed tired. Three hours in a moretta, with that boy capering in front of her: anyone would be. At midnight she let the mask fall, opened her mouth, and fell. She could not speak.
+At the ball I stood beside her chair all night. You know the rest; everyone saw it. Towards the end she seemed tired. Three hours in a moretta, with that boy capering in front of her: anyone would be. At midnight she let the mask fall, opened her mouth, and fell. She could not speak. We were kept here all night, all of us; I have not slept.
 
 I know of no quarrel. She always had a story for midnight. That was Lucrezia."
 
@@ -50,8 +50,11 @@ I know of no quarrel. She always had a story for midnight. That was Lucrezia."
 **A hundred zecchini is a great deal for a man of small means.**
 "It is. I have a little family money. I wanted to stand with her in front of the Ridotto." (He changes the subject if he can.)
 
-**What did you make of the Senator's words at the end?**
-"That someone needed her mouth open? It is what anyone would think. The Zanardi had a thousand reasons." (He says no more about the Senator.)
+**The Senator asks where the mask was that afternoon. Where was it?**
+"On her dressing table while I was there. After that, in her teeth while the boy was with her, and then she locked her room on it. She told us so in the gondola; she was very pleased with herself. She had the key in her pocket all evening." (He says it as her chatter and moves on.)
+
+**What did the Senator do when the doctor named the poison?**
+"I was looking at her, Signore, not at him." (He does not meet the detective's eye.)
 
 **Who else was at Ca' Balbi that evening?**
 (Only if he feels himself suspected:) "She told us in the gondola that young Zanardi called at twenty to six and offered her two hundred to lose. She went down to him with the mask already in her teeth and sat through twenty-five minutes of him without a sound. She was very proud of that. And at her toilette she said the Contessa had called at three, to pay the stakes by note of hand, and that she had told her: coin, my dear, or I shall wonder aloud what became of the Zanardi emeralds. I would rather not say what she meant by that."
@@ -85,13 +88,17 @@ At nine, when she put the mask in her teeth, she made a little face, as if at a 
 
 At half past eleven she had had enough. Her hand went up to the mask and she looked at him, at her husband. And he called out five hundred more. I thought he had bought her silence, that she would tell some other story. I was glad. God help me, I was glad. At a quarter to twelve the fan broke in her hand.
 
-At five past twelve, with her dying on the floor, he said to the Contessa, 'Her things come home with her.' He wanted the mask. The Contessa would not give it. At twenty past he had his answer ready: someone who needed her mouth open.
+At five past twelve, with her dying on the floor, he said to the Contessa, 'Her things come home with her.' He wanted the mask. The Contessa would not give it. At twenty past, when Bassi said monkshood, everyone in that room cried out or crossed himself. He said nothing. Not one word. And this morning he asks where the mask was that afternoon, so that you will think of the boy.
 
-And the water gate." (He stops.) "The girl said, 'My fingers are dead.' Dead. The boy said his lips had gone dead. The doctor said without feeling. Whatever was on that mask was on her hands first, through her mittens, before a quarter to nine.
+In the gondola she told us, laughing, that after the boy left she carried the mask up herself and locked her room on it, and kept the key in her pocket. 'Let them try.' And she said" (he stops) "she said Zanetta fancied the room smelt of brandy when they went up at eight, and she told her nonsense, it had been locked.
 
-The Senator paints his knuckles for the gout. A brown stuff that smells of brandy. Lucrezia called it old man's paint and would not have his hands near her. I do not know what is in it. You should find out, and you should ask that girl what she touched last night, and whose.
+It had been locked. There are two keys to those rooms. One was in her pocket. The other is on her husband's watch chain, with every key in that house. The girl has none.
 
-I believe he killed her. I did not see him do anything. I do not know where he was after six. I know why he would."
+The Senator paints his knuckles for the gout. A brown stuff that smells of brandy. Lucrezia called it old man's paint and would not have his hands near her. He keeps it locked in a closet; she tried it once for money and could not get in. Like the Doge's ring, she said.
+
+And at the water gate the girl said, 'My fingers are dead.' She had her mittens on. Dead. The boy said his lips had gone dead. The doctor said without feeling. Whatever the girl touched in that room at eight, she touched before she put her mittens on.
+
+I do not know what is in that paint. Find out. Ask the girl what she touched. I believe he killed her. I did not see him do anything. I know why he would, and I know he had the key."
 
 ---
 
@@ -101,4 +108,5 @@ I believe he killed her. I did not see him do anything. I do not know where he w
 2. **"She made a little face when she put it in, at nine. A bad taste, I suppose; the thing had been in a box all evening."** Said while describing the start of the wager, as colour.
 3. **"She went down to the boy with the mask in her teeth at twenty to six and sat through twenty-five minutes of him."** Said in her praise. Puts the mask in her mouth, without complaint, after he and Pascal had left.
 4. **"The fan broke in her hand at a quarter to twelve."** Said as "nerves", before he can think about why.
-5. **"Her things come home with her, he said. And the Contessa would not."** Said while describing the floor at five past twelve, and then he looks away.
+5. **"She had even locked her room on the thing, after the boy went. Kept the key in her pocket all evening. 'Let them try.'"** Said fondly, as a sample of her spirit.
+6. **"Her things come home with her, he said. And the Contessa would not."** Said while describing the floor at five past twelve, and then he looks away.
