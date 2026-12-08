@@ -2,15 +2,15 @@
 
 ## 1. First account
 
-"Sit down, please. You will forgive me if I do not rise.
+"Sit down, please. You will forgive me if I do not rise. I have not been home, and I have not slept.
 
-"I came home from the Broglio at six. As my gondola came in to the water gate, young Zanardi's was leaving it. I saw him; he saw me. I should like to know what he was doing at my door.
+"I will tell you what I know, and then I will tell you what I think.
 
-"I supped with my wife. She took nothing; she was laced for the ball. She said the mask was on her table and she would not touch it till nine. We sat in the salon until eight. She went with the Cavaliere, as is proper, and I followed.
+"I was at the Broglio all afternoon and came home at six. As my gondola came in to the water gate, young Zanardi's was leaving it. I saw him; he saw me. I supped with my wife. She took nothing; she was laced for the ball. We sat in the salon until eight, she at patience, I with a book. She went to Ca' Zanardi with the Cavaliere, as is proper, and I followed.
 
-"You know the rest; three hundred people do. She held that mask three hours with that boy capering in front of her. At half past eleven she faltered and I called five hundred more. She held. At the bell she let it fall, and she could not speak, and at twenty past twelve she was dead.
+"You know the rest; three hundred people saw it. She held that mask three hours. At half past eleven she faltered and I called five hundred more. She held. At the bell she could not speak, and at twenty past twelve she was dead.
 
-"Dottor Bassi says monkshood. Then someone put it on that mask to open her mouth before midnight, and I do not have to tell you who needed it open. The Zanardi say the wager is void. I say she won it, dying. And I say: ask what stands in the Count's cabinet off his ballroom."
+"Now what I think. Dottor Bassi says monkshood, on the mask. Then it was put there by someone who needed her mouth open before midnight. That mask spent Tuesday afternoon at a mask-maker's shop, where anyone's money could reach it. And the young man who had wagered five hundred against her was leaving my house as I came home. The Zanardi say the wager is void. I say she won it, dying."
 
 ## 2. Pressed, still holding
 
@@ -18,22 +18,28 @@
 "Ten minutes, to dress my hands. Ask the maid."
 
 **Dress them with what?**
-"A liniment from the apothecary at the Golden Head. Lorenzo Zanardi uses the same; I sent him there myself last winter."
+"A liniment from the Golden Head. Old Zanardi uses the same."
 
-**Why paint your hands at a quarter past six, when you did not leave until half past eight?**
-"It must dry hard before a glove goes over it, or the glove is ruined and the hand no better."
+**How do you know what Count Zanardi uses?**
+"I sent him there myself last winter. He complained of his hands at his own table."
 
 **(The label of the Count's jar read to him.) Is that what you use?**
-"Yes. The same. A good many old men in Venice paint their hands with it. One of them keeps it beside his ballroom."
+"Yes. The same. A good many old men in Venice paint their hands with it."
 
-**Who can get into your closet?**
-"It is not always locked. I am not a careful man with keys."
+**Is your closet kept locked?**
+"Not always."
 
-**Did you go into your wife's dressing room?**
-"No. To my closet and back down."
+**What keys do you carry?**
+"I have the keys of my own house, naturally. I did not use one."
+
+**Was your wife's room locked that evening?**
+"I did not try her door. I went to my closet and back down."
+
+**There is a brown spot on the lace cloth on her dressing table.**
+"Chocolate, I should think. They take it up there at half past four."
 
 **Whose idea was the moretta?**
-"Marcantonio's wager. I may have said moretta. It was a joke about my wife's tongue; nothing else would have held it."
+"Marcantonio's wager. I may have said moretta. It was a joke about my wife's tongue."
 
 **She owed nine hundred. Why did you not pay it?**
 "Because I could not. I raised five hundred on the family silver and put it in front of her: half her debts paid, or a stake that paid them all. She chose the stake. She usually did."
@@ -41,7 +47,7 @@
 **Why the five hundred at half past eleven?**
 "I had eight hundred on her. Of course I wished her to hold."
 
-**You asked the Contessa for the mask. Why?**
+**You asked the Contessa for the mask.**
 "Once, at five past twelve, before anyone had said poison. Her things come home with her. The Contessa said the terms gave it to her, and she was right. I did not ask again."
 
 **What story did she mean, at nine o'clock?**
@@ -67,12 +73,12 @@ The words "French gold" and "San Barnaba" put to him together. Either one alone 
 
 "My wife knew nothing of it. Whatever story she meant to tell at midnight, it was not that one.
 
-"You may hand me to the Inquisitors, and I shall go into exile or worse. But it was a loan, and it has nothing to do with a mask, and it does not tell you who went to my water gate at six o'clock."
+"You may hand me to the Inquisitors, and I shall go into exile or worse. But it was a loan, and it has nothing to do with a mask, and it does not tell you who was leaving my water gate at six o'clock."
 
 ## 5. Things he lets slip
 
-- "It lay on her table all evening on a clean lace cloth, button up, for anyone to reach." (He says he never went into her dressing room.)
-- "The apothecary warns you: never taste it. A lick takes a man's speech before it takes his life." (He knows exactly why she could not speak, and he knew it before Tuesday.)
-- "Nobody went up between seven and eight. We were all three in the salon." (That narrows who could have reached the mask after supper to the people at that table.)
+- "When I came back to the table she had not stirred from her chair. She never did leave a table while there was talk at it." (Her key stayed in her pocket from 6:15 to 6:25.)
+- "Zanetta has no keys. My wife kept her own." (Only two keys open that room.)
+- "This chain has not been off my waistcoat since I dressed on Tuesday morning." (Said while turning his watch to check the hour.)
+- "We heard nobody on the stairs between seven and eight. It is an old house; every step talks." (Nobody else went up while the room was shut.)
 - "At half past eleven she was not looking at the mask. She was looking at me." (Said as a fond memory.)
-- "It was the button, surely; that is the only part that is in the mouth." (Nobody has told him where on the mask the poison was.)
