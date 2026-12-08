@@ -59,20 +59,21 @@ Once the theft is in front of him, he stops defending the clerk's version.
 
 "Very well. You have the book, so let us be men of business.
 
-It was not Nicias. I have walked behind that boy's brown feet in sandals since he could walk. The man who went in behind Felix, a little after I lay down (about 2:06), had feet white to the ankle bone. Boot feet. A man who lives in closed boots, as gentlemen do. Grey hair on the shins. He held the flask low and I saw his hand: on the ring finger there was a white band, where a ring has sat for years and was taken off to bathe. When Syrus had moved to my legs (about 2:16) the same man came out, the towels wet now and held up at his face, and he dropped them in the basket by the door. Nicias came through only at the end (about 2:32), dressed, with dust on his feet and the strigils in his hand, and a moment later screamed.
+It was not Nicias. I have walked behind that boy's brown feet in sandals since he could walk. The man who went in behind Felix, a little after I lay down (about 2:06), had feet white to the ankle bone, and grey hair on the shins. He held the flask low and I saw his hand: on the ring finger there was a white band, where a ring has sat for years. He said nothing, not a word. When Syrus had moved to my legs (about 2:16) the same man came out with the towels wet through, held up in both arms, and I heard them go into the basket outside the door. Nicias came through only at the end (about 2:32), dressed, with dust on his feet and the strigils in his hand, and a moment later screamed.
 
 The loan. Two hundred and fifty thousand of Felix's money went to Varro's campaign, in my name, because a candidate cannot be seen borrowing from his rival. I wrote the note for three hundred thousand. The fifty was to be mine.
 
-The forum. Felix said, "After the vote, Cassius, we settle everything," and then spoke into his ear. I did not hear it. I believe he told him the money was Felix's, not mine.
-
-Whose feet? Only one man in this house today wears the gold ring and a gentleman's boots. I believe they were Publius Cassius Varro's. I cannot swear to a face I did not see.
+Whose feet they were is your work, not mine. I saw feet and a hand.
 
 I said nothing before because every road out of my mouth ended in the books. I will not pretend otherwise."
 
+**If asked who in the house today wore the gold ring and closed boots:**
+"Felix and Cassius Varro. Felix was walking in front."
+
 ## 5. Things he lets slip
 
-- "Felix always took the hot room alone for the first half hour. He did not like company in there." (Said while explaining why only the slave went in; a detective may ask why Felix needed anyone at all.)
-- "The towels went into the basket by the door, wet through. Wetter than a man drying his master gets them." (Said when describing the slave coming out.)
+- "He had the towel knotted at his hips going in, like Hedone's people. At the end the boy came through in his tunic. Changed, I suppose." (Said while describing the routine; the boy was dressed when he went in at the end.)
+- "I heard the towels go into the basket. Wet through; they landed like a sack of fish. Wetter than a man drying his master gets them." (Said when describing the slave coming out.)
 - "When the boy came through at the end he had his master's strigils in his hand and dust on him; he'd been in the street, I suppose, running some errand." (Said in passing about the scream.)
 - "I wrote the note myself; I write all of Felix's notes. Nicias only copies the figures into the book." (Said when defending the accounts.)
 - "The slave never said a word going in. Not 'master', not 'the oil is warm'. The boy usually chatters at him." (Said when asked what he heard; a small oddity a detective can pull on.)

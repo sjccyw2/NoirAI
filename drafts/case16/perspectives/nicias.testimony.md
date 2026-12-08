@@ -48,7 +48,7 @@ Then they all came, and the freedman said to hold me, and here I am."
 "The freedman has managed my master's affairs for many years. He was on the bench in the warm room. He was the one who said to hold me, before anyone had asked me a single question. If you want to know why, sir, ask him about my master's accounts with the gentleman Varro. I would not say more than that about a free man."
 
 **The gentleman Varro?**
-"My master's guest, and the other candidate. This morning in the forum my master said to him, 'After the vote, Cassius, we settle everything.' Everyone heard that. He threw the ball with the physician in the yard before the bell. At the bell he was in the changing room."
+"My master's guest, and the other candidate. This morning in the forum my master said to him, 'After the vote, Cassius, we settle everything.' Everyone heard that. He threw the ball with the physician in the yard before the bell, in his tunic. At the bell he was in the changing room."
 
 **The gladiator, Ferox?**
 "He is held with me. He has been decent to me in there. What I can tell you is in my master's books: this morning my master sold him to a trainer's agent from Capua. He had promised him the wooden sword at tomorrow's games. I don't know if Ferox has been told. I have not told him."
@@ -82,16 +82,16 @@ Crescens was the last, and from the Stabian gate the street door is nearer than 
 
 Who would have gone in with him? With me gone, my master would have called for the house boy to carry his towels. That was his way. Whether the boy came, I don't know; I was at the other end of the town.
 
-Now the book. I keep my master's true book. The gentleman Varro's whole campaign runs on a loan of 250,000 sesterces of my master's money, written as 300,000 in the name of the freedman Januarius. The extra fifty is Januarius helping himself. He knows I know. This morning in the forum my master said to the gentleman, 'After the vote, Cassius, we settle everything,' and then something in his ear I did not catch. That loan is what they would settle.
+Now the book. I keep my master's true book. The gentleman Varro's whole campaign runs on a loan of 250,000 sesterces of my master's money, written as 300,000 in the name of the freedman Januarius. The extra fifty is Januarius helping himself. My master found it himself, laying the bond beside my book. Januarius knows I know. And until my master's nephew comes from Puteoli, Januarius has the keys. This morning in the forum my master said to the gentleman, 'After the vote, Cassius, we settle everything,' and then something in his ear I did not catch. That loan is what they would settle.
 
 This morning my master also sold Ferox to a trainer's agent from Capua, after promising him the wooden sword.
 
-And Marcia Hedone is my mother. She bore me in my master's house before she was freed, so I stayed his. She keeps my savings in her strongbox, and she knows where they come from. Januarius knows she is my mother. Hardly anyone else does. Please, sir, leave her out of the question if you can."
+And Marcia Hedone is my mother. She bore me in my master's house before she was freed, so I stayed his. She keeps my savings in her strongbox, and she knows where they come from. Januarius knows she is my mother. Hardly anyone else does. What she cried out about the changing room was for me. It was not true, and she knew her own board would say so. Please, sir, leave her out of the question if you can."
 
 ## 5. Things he lets slip
 
 1. "His strigils were still in the niche, sir, dry as bone. He'd gone in without them." *(Said while describing his return, then he stops.)*
-2. "I oiled him myself in the yard before the bell. Nobody wrestled; the gentleman Varro threw the ball with the physician." *(Said when asked about the morning, in passing.)*
+2. "He stripped and I oiled him myself in the yard before the bell. Nobody wrestled; the gentleman Varro threw the ball with the physician, in their tunics." *(Said when asked about the morning, in passing.)*
 3. "I ran the whole way back from the Stabian gate." *(Said without thinking; he will not explain why he was there.)*
 4. "I went past her counter without a word. There wasn't time. She'll think I..." *(He stops, and does not finish.)*
 5. "Januarius was quick enough to say 'Hold the slave.' He'd sooner I never opened a book again."

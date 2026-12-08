@@ -121,3 +121,4 @@ What I do not tell: whose feet. The owner of those feet may be my magistrate tom
 **Invented facts (all others now come from the rulings):**
 - Varro's face "went still" at the whisper.
 - Nicias usually chatters to Felix going in (used as a slip in testimony).
+- The wet towels landed heavily in the basket (sound texture, used as a slip).
