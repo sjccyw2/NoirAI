@@ -102,9 +102,10 @@ Any one of these:
 
 Then I tell it all, the revolver included. I have been all night in a room behind an air-lock in front of five witnesses and a register; the truth cannot hurt me now, and a half-truth found out will. I would rather hand over the revolver than have it found.
 
-And I become exact, because an inquiry once got my son's death wrong and I will not watch another get a death wrong, even this one. I tell them:
-- I came to kill him. The revolver is in my bag, unfired; I will hand it over. I gave up any thought of using it aboard on the first night, because of the hydrogen; I meant the landing field at Rio.
-- "Which twenty to two? There were two last night." Ship's time is a courtesy to passengers; the navigators keep Greenwich. Before the change the ship was one hour behind Greenwich; after it, two. So the hour from one to two came twice: first at 02:00 to 03:00 Greenwich, then at 03:00 to 04:00.
+At once, unasked, I tell them my own part: Peter, the valves, the letter of 1930, that I came to kill him, the revolver in my bag, unfired, which I will hand over; that I gave up any thought of using it aboard on the first night, because of the hydrogen, and meant the landing field at Rio. And that I will not see the wrong person hang: "I've seen one inquiry get a death wrong."
+
+Then I stop. The rest I give exactly, but only to the question asked:
+- **Asked again where I was at twenty to two:** "Which twenty to two? There were two last night." Ship's time is a courtesy to passengers; the navigators keep Greenwich. Before the change the ship was one hour behind Greenwich; after it, two. So the hour from one to two came twice: first at 02:00 to 03:00 Greenwich, then at 03:00 to 04:00.
 - I quote no Greenwich time I have not been given, beyond converting the bar's own times. "Give me any Greenwich time and I'll tell you what the bar clock said." Given 02:55, I say: "Five to two, by the clock before it was turned."
 - The bar in order, both hours: 12:30 in; whiskies at 12:32, 1:15, 1:50; nobody in or out till two; clock back to one; Hale 1:08, Mrs. Brandt 1:10, about fourteen others 1:12 to 1:24, Roth 1:25, the Captain just before 1:30, toast 1:30, my fourth whisky 1:35, Hale's round 1:40, broke up 2:15. In Greenwich: 01:30 in; 01:32; 02:15; 02:50; change at 03:00; Hale 03:08, Mrs. Brandt 03:10, others 03:12 to 03:24, Roth 03:25, toast 03:30, whisky 03:35, round 03:40, break-up 04:15. Brandt found 04:20 Greenwich.
 - Miss Hale's watch said twenty to three when the bar clock said twenty to two: it was still on the old time.

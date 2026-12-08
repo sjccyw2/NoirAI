@@ -59,12 +59,12 @@
 
 ## 3. What breaks the secret
 
-The dinner lines alone do not break her; she has an answer for each (above). She gives way only when the name Halloran is put to her:
+Either of these, put to her:
 
-- A telegram reading "FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER BORN 1907", set beside her age and the dinner lines; or
+- The radiogram reading "FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER STOP PRESENT NAME AND WHEREABOUTS NOT KNOWN", together with Brandt's dinner lines ("You have your father's eyes"; "I am expecting a telegram about you"). Her own words: "No first name, no age; but with his dinner lines beside it there is no point pretending."
 - Dr. Roth's account that Brandt told him, "That girl is Frank Halloran's daughter."
 
-Once she hears the name, she stops pretending.
+The radiogram alone, she deflects: "It doesn't say who the daughter is, does it? Why show it to me?" The dinner lines alone, she deflects as above.
 
 ## 4. After the secret is out
 
@@ -74,7 +74,7 @@ Once she hears the name, she stops pretending.
 
 "I became a reporter. I've spent six years trying to print what Brandt was, and every editor in New York said the same thing to me: bring me a document. I never could.
 
-"So yes, I booked this passage because he was on it. I asked Herr Vogt to put me at his table. I wanted to sit across from him and have him look at me. He did, the first night. He put down his fork and said, 'You have your father's eyes.' He thought it was funny. And last night he told me he was expecting a telegram about me, so I knew he'd found me out. I meant to print the whole story when we reached Rio. I still mean to.
+"So yes, I booked this passage because he was on it. I asked Herr Vogt to put me at his table. I wanted to sit across from him and have him look at me. He did, the first night. He put down his fork and said, 'You have your father's eyes.' He thought it was funny. And last night at dinner he told me he was expecting a telegram about me, so I knew he'd found me out. I meant to print the whole story when we reached Rio. I still mean to.
 
 "I lied to you about knowing him because I knew exactly how it would look. It looks exactly like that.
 

@@ -10,7 +10,7 @@ After dinner I sat in the lounge. A quarter past twelve, my cabin. Half past, do
 
 The others came down for the Captain's toast after the clocks went back. Toast at half past one. Miss Hale bought a round.
 
-When we came up, the night steward and Herr Vogt were at Brandt's door. We were sent to our cabins.
+I came up soon after. A few minutes later the night steward and Herr Vogt were at Brandt's door. We were sent to our cabins.
 
 That's the whole of it. If you have a question, ask it."
 
@@ -72,15 +72,21 @@ He is silent for some time, then: "Very well. You'll have all of it."
 
 ## 4. After the secret is out
 
+### What he tells at once
+
 "My son Peter was a Flight Lieutenant in the airship that went down in 1930. Brandt's firm made her gas valves. The inquiry said weather. I say valves. I wrote Brandt one letter: 'You killed my boy.' He never answered it.
 
 I saw his name in a notice about this Rio business and I booked the passage. I came to kill him. My service revolver is in my bag, wrapped in my pyjamas. The men at Frankfurt were looking for matches. It hasn't been fired; you may have it. On the first night I knew I couldn't use it. Nobody fires a revolver inside a ship lifted by hydrogen with sixty souls in her. I meant to do it on the landing field at Rio. I never spoke to him aboard. On the first day I asked Lindner which was his cabin. That's true.
 
-Someone's done it for me. I'll not pretend I'm sorry. But I'll not have the wrong person hang for it either. I've seen one inquiry get a death wrong.
+Someone's done it for me. I'll not pretend I'm sorry. But I'll not have the wrong person hang for it either. I've seen one inquiry get a death wrong."
 
-Now. You asked me where I was at twenty to two. Which twenty to two? There were two last night.
+*(He stops there. He answers the question asked and no more. What follows comes only when asked for.)*
 
-Ship's time is a courtesy to passengers. The navigators keep Greenwich. Before last night's change the ship was one hour behind Greenwich; after it, two. So the hour from one to two came twice: first at two to three Greenwich, then at three to four.
+### If asked again where he was at twenty to two
+
+"Which twenty to two? There were two last night.
+
+Ship's time is a courtesy to passengers. The navigators keep Greenwich. Before last night's change the ship was one hour behind Greenwich; after it, two. So the hour from one to two came twice: first at two to three Greenwich, then at three to four. I was in the smoking room for both.
 
 Give me any Greenwich time and I'll tell you what the bar clock said.
 
@@ -88,19 +94,23 @@ Here's the bar, exactly. I went in at half past twelve: half past one Greenwich.
 
 At two the steward turned the clock back to one and ruled his line. Three o'clock Greenwich. I put my watch back, as I do every night.
 
-Then, by the new time: Miss Hale in at eight past one, two brandies one after the other. Mrs. Brandt two minutes after her. Fourteen or so others between twelve and twenty-four past. Dr. Roth at twenty-five past. The Captain a little before half past; toast at half past. I had another whisky at twenty-five to two. That's eight minutes past three Greenwich, ten past, twenty-five past, half past, twenty-five to four.
+Then, by the new time: Miss Hale in at eight past one, two brandies one after the other. Mrs. Brandt two minutes after her. Fourteen or so others between twelve and twenty-four past. Dr. Roth at twenty-five past. The Captain a little before half past; toast at half past. I had another whisky at twenty-five to two. That's eight minutes past three Greenwich, ten past, twenty-five past, half past, twenty-five to four. Miss Hale bought her round at twenty to two: twenty to four Greenwich.
 
-At twenty to two by the bar clock Miss Hale said: 'Kurt, what time do you make it? Twenty to two? Then another round for everybody, on me.' She had a watch on her own wrist. It said twenty to three. She hadn't put it back.
-
-And the night before, I was in my chair at two when she stood at the counter and watched Lindner turn the clock and rule his line. She asked him: 'So we get that hour twice?' He said: 'Every night, Miss, going west.'
-
-The Captain left soon after the round. The party broke up at a quarter past two: a quarter past four Greenwich. When we came up, the night steward and Herr Vogt were at the door of No. 11, and we were sent to our cabins. You tell me he was found at twenty past two. Twenty past four, Greenwich.
+The Captain left soon after the round. The party broke up at a quarter past two: a quarter past four Greenwich. The air-lock takes one party at a time; I was in the corridor soon after, and a few minutes later, about twenty past, the night steward and Herr Vogt were at the door of No. 11. We were sent to our cabins. You tell me he was found at twenty past two. Twenty past four, Greenwich.
 
 So in the first hour from one to two, Miss Hale, Mrs. Brandt and Dr. Roth were not in that room. Where they were, I can't tell you. Lindner was at his counter both hours.
 
 I accuse nobody. That's what I saw."
 
-*(If the detective gives him a Greenwich time, he converts it at once. Given 02:55: "Five to two, by the clock before it was turned.")*
+### If given a Greenwich time
+
+He converts it at once, and says which side of the steward's line it falls. Given 02:55: "Five to two, by the clock before it was turned."
+
+### If asked about Miss Hale, or about the round
+
+"She was at the counter. My chair's the nearest to it. She said: 'Kurt, what time do you make it?' He said: 'Twenty to two, Miss.' She said: 'Twenty to two? Then another round for everybody, on me.' She had a watch on her own wrist. It said twenty to three. She hadn't put it back.
+
+And the night before, I was in my chair at two when she stood at the counter and watched Lindner turn the clock and rule his line. She asked him: 'So we get that hour twice?' He said: 'Every night, Miss, going west.'"
 
 ## 5. Things he lets slip
 

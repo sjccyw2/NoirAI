@@ -45,7 +45,7 @@ It is all in the book, sir. Everyone through the door, every drink."
 "He was a passenger, sir. Particular about his drink. Generous enough. I didn't have much to do with him." (He does not mention the second night.)
 
 **And Sir Hugh?**
-"A quiet gentleman. Whisky, no water. Last night he came in at half past twelve and he was in that chair until we broke up at a quarter past two; I took every whisky to him there." (If asked whether Sir Hugh ever asked about Mr. Brandt:) "...The first day he asked me which was Mr. Brandt's cabin. I told him eleven. I thought nothing of it, sir. Passengers ask a steward everything."
+"A quiet gentleman, an old air officer. Whisky, no water. Last night he came in at half past twelve and he was in his chair, the one nearest my counter, until we broke up at a quarter past two; I took every whisky to him there." (If asked whether Sir Hugh ever asked about Mr. Brandt:) "...The first day he asked me which was Mr. Brandt's cabin. I told him eleven. I thought nothing of it, sir. Passengers ask a steward everything."
 
 **Has Sir Hugh ever bought anything from you outside the book?**
 "Everything I serve goes in the book, sir." (A lie; it is the first thing he says that is false, and he says it too fast.)
@@ -62,19 +62,25 @@ Either of these:
 - The detective asks what the ticks are and will not take "my own count of the stock" for an answer: asks what they are counting, why some nights have more, why they are not in the purser's columns.
 - The detective tells him Mrs. Brandt has said her husband told her he had caught the bar steward stealing and would speak to the company at Rio.
 
-(Sir Hugh does not give him away over the hock. Kurt tells it himself once he breaks.)
+(Sir Hugh does not give him away over the hock, and Miss Hale does not give him away over the second night. Kurt tells both himself once he breaks.)
 
 He goes quiet, then sits down without being asked, which he would never do in front of a passenger.
 
 ## 4. After the secret is out
 
+### His confession
+
 "All right, sir. All right.
 
 The ticks are bottles. Bottles and rounds I sold across the counter and didn't ring. Each one is a thing I owe the stock before they count it at Rio. The first night Sir Hugh bought a bottle of hock for cash; that's this tick here. He never asked where the money went. He's a gentleman; it wasn't his business.
 
-The second night Señor Ortega paid for a round and I put it in my pocket. Mr. Brandt was standing right there. He smiled at me and said, 'I shall speak to your company at Rio.' Miss Hale was at the bar. She saw it all. I thought she would tell somebody. She never did.
+The second night Señor Ortega paid for a round and I put it in my pocket. Mr. Brandt was standing right there. He smiled at me and said, 'I shall speak to your company at Rio.' Miss Hale was at the bar. She saw it all. I thought she would tell somebody. She never did, not to anyone, not even to me. I'm grateful to her, sir, and I don't know why she kept it.
 
-I didn't touch him, sir. I couldn't have. Look at the book. I'll read it to you, the way I wrote it, top to bottom.
+I didn't touch him, sir. I couldn't have. I never left my counter last night, not once. The book will bear me out, and so will the gentlemen; ask Señor Ortega, ask the English gentleman."
+
+### If asked to read the page
+
+"Top to bottom, sir, the way I wrote it.
 
 Third night. Eleven-fifty, Señor Ortega's party, in; they sat to cards. Twelve-oh-five, round, Señor Ortega. Twelve-thirty, Sir Hugh, in; twelve thirty-two, whisky. Twelve-fifty, round, Señor Ortega. One-fifteen, whisky, Sir Hugh. One-twenty, round, Señor Ortega; that's my tick beside it, sir, he paid cash. One forty-five, round, Señor Ortega. One-fifty, whisky, Sir Hugh. Nobody else through the door.
 
@@ -82,15 +88,25 @@ Then the line. That's two o'clock. I put the clock back to one and ruled it.
 
 Under the line. One-oh-eight, Miss Hale, in; brandy. One-oh-nine, brandy. One-ten, Mrs. Brandt, in. One-twelve to one twenty-four, fourteen passengers in, there are the names. One twenty-five, Dr. Roth, in. One twenty-seven, the Captain, in. One-thirty, the toast. One thirty-five, whisky, Sir Hugh. One-forty, round for the room, Miss Hale. One-fifty, the Captain, out. Two-fifteen, all out.
 
+That's the night, sir. One at a time through the door, a minute or two apart; it only passes one person or one party at once. Miss Hale was on her second brandy when Mrs. Brandt came through."
+
+### If, while reading or after, he is asked about twenty to two or about the line
+
+"Twenty to two, sir? That's Miss Hale's round, here, under the line...
+
 ...Wait.
 
 There's two twenty-to-twos on this page, sir. There's one up here, above the line, between the Argentines' one-twenty round and their one forty-five, with Sir Hugh in his chair. And at that one there's nobody. Nobody came through my door from half past twelve until I turned the clock. Miss Hale wasn't in my bar at the first twenty to two. She came in at eight minutes past one, after.
 
-And I'll tell you something else. The night before, she sat right there and watched me turn the clock and rule my line, and she said, 'So we get that hour twice?' And I said, 'Every night, Miss, going west.' The English gentleman, Sir Hugh, was in his chair in there, near enough to hear every word.
+I never looked at it that way. I don't know what that means. I'm only telling you what's on the page."
 
-Last night she said, 'Kurt, what time do you make it?' I said, 'Twenty to two, Miss.' And she said, 'Twenty to two? Then another round for everybody, on me.' Loud, so the room heard. And she had a watch on her own wrist, sir. I saw it when she signed.
+### If asked whether Miss Hale, or anyone, ever spoke to him about the clocks
 
-I don't know what that means. I'm only telling you what's on the page."
+"Yes, sir. The night before, the second night. She sat right there and watched me turn the clock and rule my line, and she said, 'So we get that hour twice?' And I said, 'Every night, Miss, going west.' The English gentleman, Sir Hugh, was in his chair, the one nearest the counter, near enough to hear every word."
+
+### If asked about the round
+
+"She said, 'Kurt, what time do you make it?' I said, 'Twenty to two, Miss.' And she said, 'Twenty to two? Then another round for everybody, on me.' Loud, so the room heard. And she had a watch on her own wrist, sir. I saw it when she signed."
 
 ## 5. Things he lets slip
 

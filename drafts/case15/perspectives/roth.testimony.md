@@ -17,7 +17,10 @@ About 1:45 the door of No. 11 opened and closed, softly. Then nothing. I thought
 ## 2. Pressed, still holding
 
 **What exactly did you hear, and when?**
-"About one, a woman's voice raised in his cabin, angry, and him laughing. Soon after, the piano. I rang at 1:33. At about 1:34, before the steward came, a knock next door, a low voice, Brandt letting someone in. From 1:35 Brandt talking. At 1:40 he stopped in the middle of a sentence, as if someone had shut a door on it. Then a heavy fall and a crack, like wood, or a head on wood. I looked at the clock. Twenty to two. Just after, the steward knocked and asked if he should take the glass; nobody answered. At about 1:45 his door opened and closed, quietly. After that, nothing from inside. About five past two, the steward knocked again, no answer, and I heard paper pushed into the door, and his steps going on."
+"About one, a woman's voice raised in his cabin, angry, and him laughing. Soon after, the piano. I rang at 1:33. At about 1:34, before the steward came, a knock next door, a low voice, Brandt letting someone in. From 1:35 Brandt talking. At 1:40 he stopped in the middle of a sentence, as if someone had shut a door on it. Then a heavy fall and a crack, small and hard, like glass on wood. What it was I do not know. I looked at the clock. Twenty to two. Just after, the steward knocked and asked if he should take the glass; nobody answered. At about 1:45 his door opened and closed, quietly. After that, nothing from inside. About five past two, the steward knocked again, no answer, and I heard paper pushed into the door, and his steps going on."
+
+**What did you hear before one o'clock?**
+"He came in at about a quarter past twelve and moved about, coughing. Alone, as far as I could hear. At five to one by my clock the night steward brought him something; a knock, Brandt said 'Come', the door, a glass set down, and the steward went away. Then, about one, the woman."
 
 **Who was with you?**
 "Huber, the night steward. I rang at 1:33, he came at 1:35 and was mixing my powder when the fall came. The knock at Brandt's door was a minute before he came in; I was alone for that. But he heard Brandt talking to someone; he said, 'He has company.' Ask him. He went out and knocked on Brandt's door himself and asked if he should take the glass. He left at 1:42."
@@ -29,7 +32,7 @@ About 1:45 the door of No. 11 opened and closed, softly. Then nothing. I thought
 "I don't know. Raised, angry or excited, I could not hear words through the wall with my head as it was. Brandt laughed. He often laughed when other people were upset."
 
 **The piano?**
-"It started soon after the woman's voice and did not stop until about two by my clock, when I heard the steward in the corridor. I did not see who played. Whoever it was, they were playing at twenty to two; it did not stop for the fall."
+"One piece, over and over. It started soon after the woman's voice and did not stop until about two by my clock, when I heard the steward in the corridor. I did not see who played. Whoever it was, they were playing at twenty to two; it did not stop for the fall."
 
 **You did nothing after the fall?**
 "The steward knocked. Nobody answered, not Brandt and not his visitor. He came back for his tray and told me why he would not knock again: the night before, Brandt had sworn at him for knocking twice. Not last night; the night before. Three minutes after he had gone, about 1:45, I heard the door of No. 11 open and close, softly. Then quiet. I thought: the visitor has gone, Brandt knocked something over and is sulking, all is well. My head was splitting. I took the powder and lay down. I wish to God I had not."
@@ -44,7 +47,7 @@ About 1:45 the door of No. 11 opened and closed, softly. Then nothing. I thought
 "Twenty-five past two by my clock. The bar clock said twenty-five past one."
 
 **Your clock. Show me.**
-"A travelling clock, in a leather case; I have had it twenty years. It keeps good time. I had not put it back on the third night. We came up from the party at a quarter past two, by the ship's clocks, and at about twenty past I found the night steward and Herr Vogt at Brandt's open door. They sent me to my cabin, and I put my clock back then. The steward saw it at twenty to two; he was standing beside it when I looked."
+"A travelling clock, in a leather case; I have had it twenty years. It keeps good time. I had not put it back on the third night. The party broke up at a quarter past two by the ship's clocks and we came up over the next few minutes. At about twenty past I reached the corridor and found the night steward and Herr Vogt at Brandt's open door. They sent me to my cabin, and I put my clock back then. The steward saw it at twenty to two; he was standing beside it when I looked."
 
 **Did you see anyone on your way down to the bar?**
 "Nobody. Not in the corridor, not on the stairs. I was holding the rail; my head."

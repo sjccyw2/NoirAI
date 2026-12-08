@@ -24,13 +24,13 @@ All times are by the bar clock, which is the only clock I live by. I own no watc
 - Mr. Brandt was at the counter and saw it. He smiled at me and said, "I shall speak to your company at Rio." [SAW / HEARD]
 - Miss Hale was at the bar, two stools along, and saw it too. I watched her eyes go from my hand to his face. [SAW]
 - At two she was still there. She watched me turn the clock back to one and rule my line across the page. She asked, "So we get that hour twice?" I said, "Every night, Miss, going west." [SAW / HEARD]
-- Sir Hugh was in his chair in the smoking room then, within hearing of the counter. [SAW]
+- Sir Hugh was in his chair, the one nearest the counter, within hearing. [SAW]
 - I did not sleep much. [my own state]
 
 **Third night (the night of the toast)**
 - 11:50: Señor Ortega and his three friends came through the door and sat down to cards. They did not leave until the end. [SAW, entered]
 - 12:05: a round for the Argentine table. [SAW, entered]
-- 12:30: Sir Hugh came through the door and took his chair in the smoking room. [SAW, entered]
+- 12:30: Sir Hugh came through the door and took his chair, the one nearest the counter. [SAW, entered]
 - 12:32: whisky for Sir Hugh. [SAW, entered]
 - 12:50: a round for the Argentine table. [SAW, entered]
 - 1:15: whisky for Sir Hugh. [SAW, entered]
@@ -40,7 +40,7 @@ All times are by the bar clock, which is the only clock I live by. I own no watc
 - Nobody else came through the door. I did not leave my counter. I cannot leave it: the door only opens when I work it, and if I go, the five gentlemen inside are shut in until I come back. The washroom opens off the bar, on our side of the air-lock, so nobody needs me or the door for that. [SAW / my own act]
 - 2:00: I turned the bar clock back to 1:00 and ruled my line across the page, as every night. [my own act]
 - 1:08: Miss Hale came through the door, the first after the line. A brandy, and at 1:09 another. Her hand was steady; she drank them like medicine. [SAW, entered]
-- 1:10: Mrs. Brandt came through the door. [SAW, entered]
+- 1:10: Mrs. Brandt came through the door. Miss Hale was on her second brandy. The air-lock passes one person or one party at a time, a minute or two apart. [SAW, entered]
 - 1:12 to 1:24: fourteen other passengers came down for the toast; I wrote each one in by name and time. [SAW, entered]
 - 1:25: Dr. Roth. [SAW, entered]
 - 1:27: the Captain. [SAW, entered]
@@ -80,7 +80,7 @@ He was the kind of passenger who tips well and lets you know he has done it. He 
 - Suspect? He has the cabin next door. But he was in my bar from 1:25. Not really.
 
 **Sir Hugh Calloway**
-- Opinion: an old Navy gentleman; civil, few words, drinks whisky with no water and sits with his back to the wall. He has been good to me; he paid cash for the hock and asked no questions, which makes him dangerous to me.
+- Opinion: the English gentleman, a retired air officer; civil, few words, drinks whisky with no water and sits with his back to the wall. He has been good to me; he paid cash for the hock and asked no questions, which makes him dangerous to me.
 - What I could tell a detective: on the first day he asked me which cabin was Mr. Brandt's. On the third night he came in at 12:30 and did not leave his chair until the party broke up.
 - Suspect? The cabin question bothers me. But he sat in my smoking room the whole night. If anyone in this ship cannot have done it, it is Sir Hugh. That is what the book says.
 

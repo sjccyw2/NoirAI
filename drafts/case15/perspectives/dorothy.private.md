@@ -31,11 +31,11 @@ What I fear: the name Halloran. He wired New York about me, and somewhere an ans
 - Until 1:15: in my cabin, No. 9. Evening dress, evening gloves.
 - About 1:05: the piano started in the lounge. Greta Brandt; she plays the same few things. (HEARD; that it was Greta is INFER from her style, confirmed later when I saw her on the stairs.)
 - 1:15: I went into the writing room by its corridor door. The latch clicked once; it always does. I left the door ajar after me so it would not click again. The room was dark. I took a paper knife from the rack on the desk by feel. I type at that desk every evening and know where everything sits. I stood behind the corridor door and watched the corridor through the gap. The piano went on through the arch; it covered me. (Me; HEARD the click and the piano.)
-- 1:30: I watched through the gap of the door as the night steward, Huber, walked the corridor on his round. (SAW.)
-- I waited until his steps had died away toward his pantry at the head of the stairs. That is the safest moment there is: he would not be round again for half an hour. (HEARD; the reasoning is mine.)
-- 1:34: I crossed and knocked at No. 11. I said, low, under the piano, "Five minutes, Mr. Brandt, or I print it." He let me in. He was amused. He told me he knew who I was and that he had wired New York, and he turned to his desk to find the carbon of the wire to show me. He talked the whole time; I heard nothing through the wall from No. 12 and had no reason to listen for it. (Me; HEARD.)
-- 1:40: I struck him under the left shoulder blade. He fell against the desk and then to the floor. I had meant it to be quiet. The fall was not. His wristwatch broke against the edge of the desk as he went down. I looked: it had stopped at 1:40. I had meant to break it myself. I did not need to. I tried the hands, to be sure; they were jammed. I left the knife in him. My gloves were on. (Me; SAW.)
-- 1:42: a knock at the door, and the steward's voice: "Mr. Brandt? Shall I take the glass, sir?" I was standing over him. I stood still. He went away. I took him for a steward come for a glass. I could not tell whether he had heard the fall in passing. (HEARD; why he came I do not know.)
+- 1:30: As the night steward's steps came along the corridor on his half-hour round, I eased the door to, and stood still in the dark till he had passed. (HEARD.)
+- I waited until his steps had died away toward his pantry at the head of the stairs, then opened the door again. That is the safest moment there is: he would not be round again for half an hour. (HEARD; the reasoning is mine.)
+- 1:34: I crossed and knocked at No. 11. I said, low, under the piano, "Five minutes, Mr. Brandt, or I print it." He let me in. He was amused. I had my say. When I had finished he told me he knew who I was and that he had wired New York. Then he turned his back on me, sat down at his desk and took up his pen to go on with a letter, as if I were not there. I heard nothing through the wall from No. 12 and had no reason to listen for it. (Me; HEARD, SAW.)
+- 1:40: I struck him then, under the left shoulder blade. He fell against the desk and then to the floor. I had meant it to be quiet. The fall was not. His wristwatch broke against the edge of the desk as he went down. I looked: it had stopped at 1:40. I had meant to break it myself. I did not need to. I tried the hands, to be sure; they were jammed. I left the knife in him. My gloves were on. (Me; SAW.)
+- 1:42: a knock at the door, and the steward's voice: "Mr. Brandt? Shall I take the glass, sir?" I was standing over him. I stood still. He went away. His voice was bored, routine, and he did not try the handle. A man who had heard a crash would have. I took him for a steward come for a glass. (HEARD; the judgement is INFER.)
 - I thought it through standing there. The plan still stood. At worst the watch can be read two ways and nothing puts me in this cabin. At best I have the Captain for a witness. So I went on with it. (INFER.)
 - 1:45: I went back along the corridor to No. 9 and shut myself in. (Me.)
 - I looked at my gloves under the lamp. They were clean. I put them at the bottom of my case all the same and went down later without gloves. (Me; SAW.)
@@ -43,9 +43,11 @@ What I fear: the name Halloran. He wired New York about me, and somewhere an ans
 
 **The clock change**
 - About 2:00 old time: I heard the steward come along the corridor changing the clocks, and call into the lounge that the bar had its hour again. The piano stopped. (HEARD.)
-- A few minutes later I heard him knock at No. 11 again, and go away. I do not know why he went back. It frightened me more than the first knock. (HEARD; the reason I do not know.)
+
 
 **After the clock change (new time)**
+- About 1:05: from my cabin I heard the steward knock at No. 11 again, and go on. It frightened me more than the first knock. But no alarm followed, no running feet, and I took it for a message left. (HEARD; the reason I do not know.)
+- I went down and did what I had planned, to the letter. The plan was all that was holding me together. (Me.)
 - 1:08: I went down to the bar. Greta Brandt was a few steps behind me on the stairs. Lindner wrote me in at the door. (SAW; INFER that he wrote me in, it is his habit.)
 - I had two brandies, one after the other. Sir Hugh was in the smoking room. The Argentines were at cards. (SAW.)
 - By about 1:25 Dr. Roth was there too, and a dozen others. The Captain came in a little before half past and gave the toast at half past one. (SAW.)
@@ -59,7 +61,7 @@ What I fear: the name Halloran. He wired New York about me, and somewhere an ans
 
 ## 3. What I think of Brandt
 
-He was not a monster. That is what took me six years to accept. He was a careful, cheerful man who had never once in his life been made to pay for anything, and who thought that was because he was clever. When he said "You have your father's eyes" he was not frightened. He was pleased, the way a man is pleased to meet a dog he once owned. He turned his back on me to find a piece of paper. He thought the worst a Halloran could do to him was a story.
+He was not a monster. That is what took me six years to accept. He was a careful, cheerful man who had never once in his life been made to pay for anything, and who thought that was because he was clever. When he said "You have your father's eyes" he was not frightened. He was pleased, the way a man is pleased to meet a dog he once owned. He turned his back on me and went on with his letter. He thought the worst a Halloran could do to him was a story.
 
 I do not feel what I expected to feel. I feel tired, and very clear.
 
@@ -75,7 +77,7 @@ I do not feel what I expected to feel. I feel tired, and very clear.
 - Use: I say exactly that. Whatever their business is, it was not a happy one for Roth. And his cabin is next door to Brandt's.
 - Danger: he heard both lines at dinner. Worse, Brandt may have told him my name. If Roth says "Halloran" to the detective, I am done hiding.
 
-**Sir Hugh Calloway.** Retired navy, alone at the next table, eats slowly and listens to everything. Polite to me in the way older Englishmen are polite to American girls with notebooks.
+**Sir Hugh Calloway.** A retired air officer, alone at the next table, eats slowly and listens to everything. Polite to me in the way older Englishmen are polite to American girls with notebooks.
 - Concrete: he sat in the smoking room all through the toast with his pipe at the electric lighter.
 - Use: little. I have nothing against him and nothing on him. If asked, he was in the smoking room when I came down; that helps me, since it places me in the bar.
 - Danger: he may have heard the telegram line from the next table. He is the sort who remembers.
