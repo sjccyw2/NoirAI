@@ -47,30 +47,44 @@
 
 ## 3. What breaks the secret
 
-- He is shown the broken seal-thread from Felix's belt-case and the two halves of the sale tablet taken from the cold-room drain.
-- Or he is told that the bath-keeper's boy reported, at the time, that only the gladiator was in the cold room and the gentleman was not.
+It breaks in two parts. Either may come first.
 
-His reaction: a long breath out. "So. Then it doesn't matter anymore. Sit down. I'll tell it straight."
+- **(a) The gentleman's half.** He is told that the bath-keeper, a free woman, says her boy found only the gladiator in the cold room, and the gentleman in neither room. His reaction: he looks at the floor a long time. "A free woman said that. Not me. Remember it was her."
+- **(b) His own half.** He is shown the broken seal-thread from Felix's belt-case and the two halves of the sale tablet from the cold-room drain. His reaction: a long breath out. "So. Then it doesn't matter anymore. Sit down."
 
 ## 4. After the secret is out
 
-"Yes. I took it. The tablet. He sold me in the forum this morning. Januarius wrote it, the master sealed it, laughing, and put it in his belt-case, and I watched him tie the thread. I can't read, but I know what I saw go in. I thought: no tablet, no sale. Not till the crowd has its say tomorrow.
+### (a) After the gentleman's half
 
-"At the bell I didn't go to the cold room. I stood behind a pillar in the changing room and waited for it to empty. Januarius and the doctor went through to the warm room. The boy Nicias was there at first, then I didn't see him, not once, and I was there till about 2:10. Whatever the bath-keeper says. The gentleman sent the cloakroom boy out for wine, a few breaths after the bell (about 2:03).
+"All right. The gentleman wasn't with me. Not till a little past the quarter.
 
-"Then, a little after the bell (about 2:05), the master called over his shoulder, 'Boy! Towels and oil,' and walked off toward the warm room without looking round. A man with a towel knotted at his hips, the way the attendants wear it, took towels and a house flask off the shelf. Five towels up on his right shoulder beside his face, the flask in his hand. He went after him. I saw his back, a few steps, no more. No brand. No stripes. Clean skin. One old sword-cut across the left shoulder blade, clear of the towels. A blade did that, and it healed well, years ago. I know cuts. It wasn't Nicias; the boy's never been near a sword. I took him for some house man. I didn't care. I had my chance.
+"I was in the water from the bell. A few breaths after it (about 2:03) I heard him out in the changing room, sending the boy for honeyed wine. 'Set it by my clothes.' I didn't see him. I heard him.
 
-"I went to the master's niche. I broke the thread on his belt-case and took the sale. There was another little tablet. I left it. I left the case lying open in the niche. I snapped the sale in two over my knee. Then I went into the cold room, about 2:10. Empty. Nobody. I pushed the halves down the drain and got in the water.
+"A little after the bell (about 2:05) the master called, 'Boy! Towels and oil,' and I heard steps going. I came to the doorway of the cold room. I saw two backs going into the warm room. My master. And a man with a towel knotted at his hips, the way the attendants wear it, and towels up on his right shoulder. A few steps, no more. No brand. No stripes. Clean skin. One old sword-cut across the left shoulder blade. A blade did that, and it healed well, years ago. I know cuts. Nobody else in the changing room. I took him for some house man. I thought the gentleman had gone out to the yard.
 
 "About 2:12 the cloakroom boy put his head in with a cup. He was looking for the gentleman. I said, 'Not here.'
 
-"A little past the quarter (about 2:18) the gentleman came in. Red to the chest, like a man out of the hot room. Breathing hard. Three fresh scores on his right forearm, bleeding. The gold ring on his hand. He asked me how long I'd been in. I was thinking of the belt-case, so I said, 'Since the bell.' He looked at me and said, 'Then we have been here together since the bell, you and I. I stepped out to the yard pool, no more.' He held his arm under the water. Then we sat. Neither of us said a word till the boy screamed.
+"A little past the quarter (about 2:18) the gentleman came in. Red to the chest. Breathing hard. Three fresh scores on his right forearm, bleeding. The gold ring on his hand. I spoke first. I said, 'The boy was looking for you, sir. With your wine.' He looked at me and said, 'Then we have been here together since the bell, you and I. I stepped out to the yard pool, no more.' He held his arm under the water. Then we sat. Neither of us said a word till the boy screamed.
 
-"Those scores on his arm were nails. Not a strigil. I've had nails in a clinch, from a man with nothing left but his hands.
+"Me, I never left the cold room. The doorway's as far as I went."
 
-"And the doctor said, 'Hot as a loaf. He died this moment.' Maybe. But a man who dies in the heat stays warm. I've seen the dead at noon on the sand still warm at evening.
+**If pressed on "never left":** "I said the doorway. Leave it there." (He holds this until (b).)
 
-"That's what I saw. I'm a slave. My word is nothing. Find a free mouth to say the same. Before sunset."
+### (b) After his own half
+
+"Yes. I took it. The tablet. He sold me in the forum this morning. Januarius wrote it, Nicias stood by, the master sealed it, laughing, and put it in his belt-case, and I watched him tie the thread. I can't read, but I know what I saw go in. I thought: no tablet, no sale. Not till the crowd has its say tomorrow.
+
+"I went into the cold plunge at the bell and waited for the changing room to empty. A little after the bell (about 2:06), it was empty. I got out and went to the master's niche. I broke the thread on his belt-case and took the sale. There was another little tablet. I left it. I left the case lying open in the niche. I snapped the sale in two over my knee. Nobody in the changing room the whole time. I went back in, about 2:10, pushed the halves down the drain and got back in the water. Four minutes. That's all I was out."
+
+(If (b) comes first, he still holds the gentleman's half: "I was out four minutes for that, and back. The gentleman, you ask the gentleman.")
+
+### In either, once asked
+
+**About the scores:** "Nails. Not a strigil. I've had nails in a clinch, from a man with nothing left but his hands."
+
+**About the doctor:** "He said, 'Hot as a loaf. He died this moment.' Maybe. But a man who dies in the heat stays warm. I've seen the dead at noon on the sand still warm at evening."
+
+**At the end:** "That's what I saw. I'm a slave. My word is nothing. Find a free mouth to say the same. Before sunset."
 
 **Only if asked whether he saw the gentleman's back, or asked to compare the two:**
 "I saw it. When he turned to get into the water. Clean skin. One old cut across the left shoulder blade. Same place. Same kind of cut." (A beat.) "I don't name a gentleman. I tell you what backs I saw."
@@ -80,8 +94,8 @@ His reaction: a long breath out. "So. Then it doesn't matter anymore. Sit down. 
 
 ## 5. Things he lets slip
 
-1. On the sale, before he catches himself: "Januarius wrote it up. He sealed it, laughing, and put it in his belt-case. I watched him do it. Right there in the forum." (He knows exactly where the tablet was.)
+1. On the sale, before he catches himself: "Januarius wrote it up. The boy Nicias stood by. He sealed it, laughing, and put it in his belt-case. I watched him do it. Right there in the forum." (He knows exactly where the tablet was.)
 2. On reading: "I can write my name. That's all the letters I've got. Paper means nothing to me unless I see it go in somewhere." (Explains why one tablet in the case would be left and one taken.)
 3. On the gentleman, a fighter sizing up a soldier: "He served in Judaea. He'll tell you so if you stand still long enough. He's been in close with a blade, that one; you can see it in how he moves. Not a man who only gave orders from a horse."
 4. On the scratches: "Fresh. Three of them. Not a strigil. Nails do that." He stops there.
-5. On the changing room: "The gentleman sent the cloakroom boy out for wine right after the bell. Gentlemen want wine before the bath, not after."
+5. On the changing room: "I heard the gentleman send the cloakroom boy for honeyed wine right after the bell. 'Set it by my clothes.' Gentlemen want wine before the bath, not after."
