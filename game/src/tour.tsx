@@ -88,8 +88,8 @@ const STOPS: Record<Stop, Step[]> = {
       id: 'room.commands',
       target: 'leave',
       say: {
-        voice: `And I'm right outside. Start with my name. "${PARTNER_FIRST}, note that" keeps the last answer. "${PARTNER_FIRST}, bring me the doctor" changes suspects. "${PARTNER_FIRST}, that's all" and we step out. Leave does the same.`,
-        text: `And I'm right outside. Type my name first. "${PARTNER_FIRST}, note that" keeps the last answer. "${PARTNER_FIRST}, bring me the doctor" changes suspects. "${PARTNER_FIRST}, that's all" and we step out. Leave does the same.`,
+        voice: `And I'm right outside. Start with my name. "${PARTNER_FIRST}, note that" keeps the last answer. "${PARTNER_FIRST}, bring me the doctor" changes suspects. "${PARTNER_FIRST}, that's all" and we step out.`,
+        text: `And I'm right outside. Type my name first. "${PARTNER_FIRST}, note that" keeps the last answer. "${PARTNER_FIRST}, bring me the doctor" changes suspects. "${PARTNER_FIRST}, that's all" and we step out. Back does the same.`,
       },
     },
   ],

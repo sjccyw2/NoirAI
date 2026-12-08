@@ -534,7 +534,7 @@ export function Gathering({ caseId }: { caseId: string }) {
           {accused ? (
             <Key icon="leave" label="Rest case" title="Rest your case: say no more" disabled={over || busy || Boolean(speaking)} onClick={() => void direct({ type: 'close' })} />
           ) : (
-            <Key icon="leave" label="Leave" title="Send everyone away and go back to the case file" onClick={leave} />
+            <Key icon="back" label="Back" title="Send everyone away and go back to the case file" onClick={leave} />
           )}
         </div>
       </footer>
