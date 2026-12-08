@@ -40,11 +40,13 @@ Now he is dead, and I am afraid of something worse. I was the last person to see
 **A quarter past twelve to 12:58.**
 - I went to my cabin, No. 14, and sat on the bunk and made up my mind. (Invented, see audit.)
 
-**12:58 (my travelling clock in No. 14).** I crossed the corridor to No. 11.
+**12:58 (my travelling clock in No. 14; I wear no watch at night).** I crossed the corridor to No. 11.
+- SAW: Nobody in the corridor.
 - HEARD: I told him I would leave him at Rio. He said, "Then you leave as you came. I am writing to Keller this minute."
 - SAW: He showed me the page he had begun. I saw Keller's name at the top and did not need to read the rest. Keller is his lawyer in Zurich.
 - I raised my voice. HEARD: He laughed.
-- I left at 1:05. SAW: He was alive, sitting at his desk, writing.
+- I left at 1:05. SAW: He was alive, sitting at his desk, writing. I shut the door behind me; I did not lock it.
+- SAW: Nobody in the corridor.
 
 **1:05 to about 2:00 (lounge clock).** I went straight down the corridor to the lounge and played.
 - SAW: Nobody else in the lounge.
@@ -56,7 +58,8 @@ Now he is dead, and I am afraid of something worse. I was the last person to see
 **About 2:00 by the lounge clock.**
 - HEARD/SAW: The night steward came along changing the clocks and called through that they had gone back and the bar had its hour again.
 - I stopped, went to No. 14 for a wrap, and went down.
-- SAW: Miss Hale was a few steps ahead of me on the stairs, coming from the direction of the cabins.
+- SAW: Miss Hale was a few steps ahead of me on the stairs, coming from the cabin corridor. I cannot say which cabin.
+- I did not see Dr. Roth from a quarter past twelve until the bar.
 
 **In the bar.**
 - SAW: It was ten past one by the bar clock when I came in.
@@ -105,6 +108,8 @@ What I leave out or lie about:
 - **That I told him I was leaving and he was cutting me off; the letter to Keller.** Left out. It is a reason to kill him, and a reason that would end with his death.
 - **That I raised my voice.** Left out. Same reason. I am afraid someone heard it through these cloth walls.
 - **"From about one."** A softening: it was five past. Nobody can prove the five minutes, and "about one" makes the lounge cover the time I was across the corridor.
+- **Twenty to two.** Asked where I was at twenty to two, I say the bar, where Miss Hale had just bought a round. I do not bring up the hour before the clocks went back; if asked about it, I say I was at the piano. Once the secret is out I say plainly I played from five past one until the steward called the hour.
+- **The piano.** Nothing aboard plays by itself and there is no gramophone; if asked, it was me.
 - **What I did between a quarter past twelve and one.** I say I was in my cabin, which is true, and I do not say I was sitting there making up my mind.
 - Everything else I tell straight: the piano, the click, the steward's nod, the stairs, the bar, Roth at half past eleven, Miss Hale, the theft, the alloy. Even the Calloway letter, if asked about Sir Hugh. Those things point away from me, and I have no reason to hide them.
 

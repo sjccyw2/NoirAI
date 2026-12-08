@@ -30,14 +30,14 @@ What I fear: the telegram. He wired New York about me, and somewhere an answer i
 **Last night, before the clocks went back (old time)**
 - Until 1:15: in my cabin, No. 9. Evening dress, evening gloves.
 - About 1:05: the piano started in the lounge. Greta Brandt; she plays the same few things. (HEARD; that it was Greta is INFER from her style, confirmed later when I saw her on the stairs.)
-- 1:15: I went into the writing room by its corridor door. The latch clicked; it always does. The room was dark. I took a paper knife from the rack on the desk by feel. I type at that desk every evening and know where everything sits. I stood behind the corridor door. The piano went on through the arch; it covered me. (Me; HEARD the click and the piano.)
+- 1:15: I went into the writing room by its corridor door. The latch clicked once; it always does. I left the door ajar after me so it would not click again. The room was dark. I took a paper knife from the rack on the desk by feel. I type at that desk every evening and know where everything sits. I stood behind the corridor door and watched the corridor through the gap. The piano went on through the arch; it covered me. (Me; HEARD the click and the piano.)
 - 1:30: I watched through the gap of the door as the night steward, Huber, walked the corridor on his round. (SAW.)
-- 1:35: I saw him knock at and go into No. 12, Dr. Roth's cabin. I took it as my chance. I did not stop to think what he could hear from in there. (SAW.)
-- 1:36: I knocked at No. 11. I said, "Five minutes, Mr. Brandt, or I print it." He let me in. He was amused. He told me he knew who I was and that he had wired New York, and he turned to his desk to find the carbon of the wire to show me. (Me; HEARD.)
-- I struck him under the left shoulder blade. He fell against the desk and then to the floor. His wristwatch broke against the edge of the desk as he went down. I looked: it had stopped at 1:40. I had meant to break it myself. I did not need to. I left the knife in him. My gloves were on. (Me; SAW.)
-- 1:42: a knock at the door. The steward, by the voice. I stood still. He went away. (HEARD.)
+- 1:35: I saw him knock at and go into No. 12, Dr. Roth's cabin. I took it as my chance: the one moment I could be sure the corridor was empty. I did not stop to think what he could hear from in there. (SAW.)
+- 1:36: I crossed and knocked at No. 11. I said, low, under the piano, "Five minutes, Mr. Brandt, or I print it." He let me in. He was amused. He told me he knew who I was and that he had wired New York, and he turned to his desk to find the carbon of the wire to show me. (Me; HEARD.)
+- I struck him under the left shoulder blade. He fell against the desk and then to the floor. I had meant it to be quiet. The fall was not. His wristwatch broke against the edge of the desk as he went down. I looked: it had stopped at 1:40. I had meant to break it myself. I did not need to. I left the knife in him. My gloves were on. (Me; SAW.)
+- 1:42: a knock at the door. I was standing over him. The steward, by the voice. I stood still. He went away. I do not know whether he had heard the fall through the wall or had simply come back for something. I could not undo it. The thing was done, and the alibi was all I had left, so I went on with it. (HEARD; why he knocked I do not know.)
 - 1:45: I went back along the corridor to No. 9 and shut myself in. (Me.)
-- I looked at my gloves under the lamp. I saw nothing on them. I put them in the bottom of my case all the same and went down later without gloves. (Me; SAW.) [invented, see audit]
+- I looked at my gloves under the lamp. They were clean. I put them at the bottom of my case all the same and went down later without gloves. (Me; SAW.)
 - I did not put my wristwatch back. That was deliberate. (Me.)
 
 **The clock change**

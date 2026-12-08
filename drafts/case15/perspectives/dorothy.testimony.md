@@ -48,7 +48,7 @@
 "And Mr. and Mrs. Brandt kept separate cabins and hardly spoke a word to each other in three days. Dr. Roth looked at Mr. Brandt across the table like a man who's being robbed and has to smile about it. I don't know what their business was. I'd have liked to."
 
 **Can we see your watch? Your evening gloves?**
-"Of course. The watch is still wrong, you'll see. The gloves are in my case. What on earth do you want with my gloves?"
+"Of course. The watch is still wrong, you'll see. The gloves are at the bottom of my case. What on earth do you want with my gloves?"
 
 ## 3. What breaks the secret
 
@@ -78,5 +78,5 @@ Asked about either line before then, she deflects ("he said a good many things")
 1. **"He'd wired New York about me."** After the secret is out, she says Brandt "had wired New York" rather than only that he was "expecting a telegram". At dinner he only said he was expecting one. She learned about the wire from him, in his cabin. Means something only beside the carbon on his desk or the radio-room record of an outgoing wire.
 2. **"Five minutes' warning, and then I'd print it."** Describing how she would have got her interview, she uses the phrase she said at his door. Means something only if someone in No. 12 heard a woman's voice at No. 11.
 3. **The latch.** On the writing room: "That corridor door clicks like a cocked pistol; you can hear it all down the corridor." Shows how well she knows the room, and that she knows it could be heard. Useful only if someone heard the door click.
-4. **"You'd have to come at a man like that from behind."** Said as an opinion about Brandt's arrogance, before she has been told where the wound was. Means something only beside the doctor's report.
+4. **The night steward's round.** Explaining why she heard nobody pass, she says, "Huber comes round on the half hour; you could set your watch by him, if your watch were right." She knows his habit to the minute. Means something only beside Huber's own account of where he was at half past one, and the question of who was watching the corridor.
 5. **Her watch.** It is still an hour fast this morning, and she says she heard the steward call the hour from her cabin. A woman who heard the hour called, and was about to be in a room full of clocks, chose to leave her own watch alone. Means something only once the question about the time is set beside the stopped watch.

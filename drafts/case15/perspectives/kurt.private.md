@@ -10,7 +10,7 @@ What I fear: the company. If they learn I have been selling the ship's stock acr
 
 ## 2. What I did, saw and heard, in order
 
-All times are by the bar clock, which is the only clock I live by.
+All times are by the bar clock, which is the only clock I live by. I own no watch.
 
 **First day**
 - Sir Hugh Calloway came to the counter and asked me which cabin was Mr. Brandt's. I told him No. 11. He thanked me and said nothing else about it. [HEARD]

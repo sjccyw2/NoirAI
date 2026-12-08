@@ -77,9 +77,9 @@ Faced with either, she stops, sits still for a moment, and tells it all.
 
 At two minutes to one I crossed the corridor to No. 11. I told him I was going to leave him at Rio. He said, 'Then you leave as you came. I am writing to Keller this minute.' Keller is his lawyer in Zurich. He held up the page he had started; I saw Keller's name and didn't need to read the rest. He was cutting me off. I'd be in Rio with a trunk and nothing in it. I shouted at him. He laughed. That's what he did when you shouted.
 
-I walked out at five past one. He was alive. He was sitting at his desk with his pen, writing that letter, as if I'd been a fly.
+I walked out at five past one. He was alive. He was sitting at his desk with his pen, writing that letter, as if I'd been a fly. I shut the door behind me; I didn't lock it. There was nobody in the corridor, not when I went in and not when I came out.
 
-I went straight to the lounge and played, and I didn't stop. I didn't stop when the writing-room door clicked at a quarter past, I didn't stop when Huber went by at half past and nodded. I played until he called that the clocks had gone back, at two by the lounge clock. Then I fetched a wrap from my cabin and went down. Miss Hale was a few steps ahead of me on the stairs, coming from the cabins. It was ten past one by the bar clock when I came in. She drank two brandies straight off. At about twenty to two she asked Kurt the time and bought a round.
+I went straight to the lounge and played from five past one until the steward called the hour, and I didn't stop. I didn't stop when the writing-room door clicked at a quarter past, I didn't stop when Huber went by at half past and nodded. I played until he called that the clocks had gone back, at two by the lounge clock. Then I fetched a wrap from my cabin and went down. Miss Hale was a few steps ahead of me on the stairs, coming from the cabin corridor. It was ten past one by the bar clock when I came in. She drank two brandies straight off. At about twenty to two she asked Kurt the time and bought a round.
 
 I didn't tell you because it looks like what it looks like: I was the last one to see him, and I had a reason. But I'd rather you have it. He was alive when I left him, and from then on I was at that piano, and someone came into that dark writing room behind me while I played."
 

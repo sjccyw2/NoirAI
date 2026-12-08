@@ -25,10 +25,11 @@ Times are by my own travelling clock, which I set by the ship's clocks each nigh
 - HEARD: At dinner Brandt said across the table: "Miss Hale, I am expecting a telegram about you. We must have a talk when it comes." She did not answer him at once. I looked at my soup.
 - SAW: From eleven Brandt held forth in the lounge. Mrs. Brandt was there.
 - DID, 11:30: I left the lounge, went along the corridor to No. 11, knelt, pulled the sample case from under the bunk and opened it with the key I kept when I built it. I took the folder of drawings. I did not force anything. I locked the case again and pushed it back.
-- DID: I put the folder under my own mattress in No. 12.
+- DID: I went into No. 12 and put the folder in my own portfolio, among my working papers. Drawings in my own hand look like mine; nobody would look twice at them there.
 - DID: I was back in the lounge within ten minutes. My hands were shaking and I held my glass in both of them.
 - DID, midnight: I left the lounge for my cabin, No. 12. Brandt was still talking.
-- HEARD, about one o'clock: Through the wall, a woman's voice raised in No. 11, and Brandt laughing. I could not make out the words. It lasted a few minutes.
+- HEARD, about a quarter past twelve: Brandt came back to No. 11. After that he moved about and coughed, alone as far as I could hear, until about one. I did not hear anyone come back with him.
+- HEARD, about one o'clock: Through the wall, a woman's voice raised in No. 11, angry, and Brandt laughing. I could not make out the words. It lasted a few minutes.
 - HEARD, soon after: The piano began in the lounge. It went on and on. It went through my head like a nail.
 - DID, 1:33: I rang for the night steward.
 - SAW, 1:35: Huber, the night steward, came in. He mixed me a headache powder at my washstand.
