@@ -1,3 +1,4 @@
+import { gradeOf, starRow } from '../grade';
 import { useEffect, useState } from 'react';
 import { asset, caseById, caseNumber } from '../cases';
 import { Comic } from '../comic';
@@ -56,30 +57,13 @@ export function Verdict({ caseId }: { caseId: string }) {
   }
   const killer = c.suspects.find((s) => s.id === result.killer.id)!;
   const found = Object.keys(state.revealed).length;
-  // How the case stood when the room emptied: graded on what was shown in front of everyone, not only on the name.
-  const sum = state.summation;
-  const others = c.suspects.length - 1;
-  const proven = !sum || sum.outcome === 'broken';
-  const grade = !sum
-    ? null
-    : !result.correct
-      ? { name: 'Collapsed', line: 'You accused an innocent person in front of everyone, and the killer left the room with the rest.' }
-      : sum.outcome !== 'broken'
-        ? { name: 'Circumstantial', line: `The right name, but you never showed ${!sum.how && !sum.why ? 'how it was done or why' : !sum.how ? 'how it was done' : 'why'}. ${result.killer.name} admitted nothing.` }
-        : sum.cleared.length >= others
-          ? { name: 'Airtight', line: 'Every secret in the open, the method and the motive shown, and a confession in front of witnesses.' }
-          : { name: 'Sound', line: `You showed how and why, and the killer broke. ${others - sum.cleared.length} of the others left that room with their secrets intact.` };
-  const points: [boolean, string][] = sum
-    ? [
-        [result.correct, 'Named the killer'],
-        [sum.how, 'Showed how it was done'],
-        [sum.why, 'Showed why'],
-        [sum.cleared.length >= others, `Brought the others' secrets into the open: ${sum.cleared.length} of ${others}`],
-      ]
-    : [];
-  const stamp = !result.correct ? 'Wrong suspect' : proven ? 'Case closed' : 'Unproven';
+  // How the case stood when the room emptied: marked out of five on what was shown in front of everyone (grade.ts).
+  const grade = gradeOf(c, result, state.summation);
+  const confessed = !state.summation || state.summation.outcome === 'broken';
+  // Naming the killer closes the case, whatever else was or was not shown.
+  const stamp = !result.correct ? 'Wrong suspect' : 'Case closed';
   const line = result.correct
-    ? `You named ${result.killer.name}, and you were right${proven ? '.' : ', but you could not make it stick.'}`
+    ? `You named ${result.killer.name}, and you were right.${confessed ? '' : ' They admitted nothing, but the case is closed.'}`
     : `You named ${result.accused.name}. The killer was ${result.killer.name}.`;
 
   if (step === 'beat') {
@@ -88,7 +72,7 @@ export function Verdict({ caseId }: { caseId: string }) {
       <main className="desk verdict verdict-beat" onClick={() => setStep('comic')}>
         <div className="sheet verdict-slip">
           <p className="typed">Case no. {caseNumber(caseId)}, {c.title}</p>
-          <h1 className={`verdict-stamp ${result.correct && proven ? 'is-ok' : ''}`}>{stamp}</h1>
+          <h1 className={`verdict-stamp ${result.correct ? 'is-ok' : ''}`}>{stamp}</h1>
           <p className="verdict-line">{line}</p>
         </div>
       </main>
@@ -129,18 +113,25 @@ export function Verdict({ caseId }: { caseId: string }) {
         <div className="folder-body">
           <header className="verdict-head">
             <p className="typed">{c.title}</p>
-            <h1 className={`verdict-stamp ${result.correct && proven ? 'is-ok' : ''}`}>{stamp}</h1>
+            <h1 className={`verdict-stamp ${result.correct ? 'is-ok' : ''}`}>{stamp}</h1>
             <p className="verdict-line">{line}</p>
           </header>
 
           {grade && (
             <section className="sheet summation" aria-labelledby="h-summation">
               <h2 id="h-summation" className="section-title section-title-ink">Your case in front of the room</h2>
-              <p className="summation-grade"><span className={`stamp ${grade.name === 'Airtight' || grade.name === 'Sound' ? 'stamp-ok' : ''}`}>{grade.name}</span></p>
+              <p className="summation-grade">
+                <span className="summation-stars" role="img" aria-label={`${grade.stars} of ${grade.of} stars`}>{starRow(grade.stars, grade.of)}</span>
+                <span className={`stamp ${grade.stars >= 3 ? 'stamp-ok' : ''}`}>{grade.name}</span>
+              </p>
               <p className="typed">{grade.line}</p>
               <ul className="summation-points typed">
-                {points.map(([made, label]) => (
-                  <li key={label} className={made ? 'is-made' : ''}><span aria-hidden="true">{made ? '☒' : '☐'}</span> {label}<span className="sr-only">{made ? ' (done)' : ' (not done)'}</span></li>
+                {grade.points.map((point) => (
+                  <li key={point.label} className={point.made ? 'is-made' : ''}>
+                    <span aria-hidden="true">{point.made ? '★' : '☆'}</span> {point.label}
+                    <span className="sr-only">{point.made ? ' (earned)' : ' (missed)'}</span>
+                    {!point.made && point.missed && <span className="summation-missed">{point.missed}</span>}
+                  </li>
                 ))}
               </ul>
             </section>

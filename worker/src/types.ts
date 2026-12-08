@@ -287,13 +287,20 @@ export interface GatherState {
   why: boolean;
   /** The detective has stated how and when it was really done. */
   how: boolean;
+  /**
+   * With the killer accused, Conan asks for how and then why (gather.ts). These are the questions he moved on from
+   * because the detective could not answer them in the tries allowed.
+   */
+  passed?: ('how' | 'why')[];
+  /** Tries already spent on the question in hand. */
+  tries?: number;
 }
 
 export type GatherEvent =
   | { type: 'open' } // everyone has just been brought in
   | { type: 'say'; text: string; to: string | null } // the detective speaks; `to` is whoever they are facing
   | { type: 'accuse'; suspectId: string } // the detective has formally accused someone, and confirmed it
-  | { type: 'close' }; // the killer is accused but the case has not been made, and the detective has run out of road
+  | { type: 'close' }; // the killer is accused and the detective rests the case with something still unshown
 
 export interface GatherRequest {
   caseId: string;
@@ -312,7 +319,10 @@ export interface GatherResponse {
   /** The detective has just named this suspect as the killer; the game asks them to confirm. */
   naming: string | null;
   state: GatherState;
-  /** continue: the scene goes on. broken: the killer confesses. unproven: right person, case not made. wrong: an innocent was accused. */
+  /**
+   * continue: the scene goes on. broken: the killer confesses. unproven: the right person, with how or why left
+   * unshown; the case is closed all the same. wrong: an innocent was accused.
+   */
   outcome: 'continue' | 'broken' | 'unproven' | 'wrong';
 }
 

@@ -289,12 +289,12 @@ export function Board({ caseId }: { caseId: string }) {
             <p className="typed-label">Summons</p>
             <h2 id="h-gather" className="report-title">Gather the suspects</h2>
             <p className="typed">
-              All {c.suspects.length} are brought into one room and the door is shut. Then it is yours to lay out, to their faces:
+              All {c.suspects.length} are brought into one room and the door is shut. Name the one who killed {c.crimeScene.victimName}, to their face: the right name closes the case. The case is then marked out of five stars:
             </p>
             <ol className="summons typed">
-              <li>what each of them was hiding,</li>
-              <li>how {c.crimeScene.victimName} was killed, and why,</li>
-              <li>and which of them did it.</li>
+              <li>the killer named,</li>
+              <li>how it was done, and why: {PARTNER_FIRST} will ask you for each,</li>
+              <li>and what the others were hiding, said to their faces before you accuse.</li>
             </ol>
             <p className="typed">You can send them away and keep investigating at any time, until you accuse someone. An accusation closes the case, right or wrong.</p>
             <div className="warrant-actions">

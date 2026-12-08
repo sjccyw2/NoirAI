@@ -85,14 +85,40 @@ const WHY = 'And he had every reason. Doctor, you are an opium addict. Blackwood
   const named = await s.say('I know who did it. Dr. Vane, you killed him.');
   check(named.naming === 's_003', 'naming the doctor is recognised');
   const defence = await s.send({ type: 'accuse', suspectId: 's_003' });
-  check(defence.outcome === 'continue' && defence.lines.some((l) => l.speaker === 's_003'), 'the killer defends himself and the scene goes on');
+  check(defence.outcome === 'continue' && defence.lines.some((l) => l.speaker === 's_003'), 'the killer denies it and the scene goes on');
+  const ask = defence.lines.filter((l) => l.speaker === 'conan').map((l) => l.text).join(' ').toLowerCase();
+  check(/\bhow\b/.test(ask), 'Conan asks how it was done');
   await s.say('You did it because you are a bad man, and you did it somehow.');
-  check(s.last.outcome === 'continue' && !s.state.why && !s.state.how, 'hand-waving establishes nothing');
+  check(s.last.outcome === 'continue' && !s.state.why && !s.state.how, 'hand-waving establishes nothing, and there is a try left');
+  check(!(s.state.passed ?? []).length && s.state.tries === 1, 'one try at how is spent');
+  check(s.last.lines.some((l) => l.speaker === 'conan'), 'Conan says something is missing');
+  await s.say('He just did it. With his hands. I am sure of it.');
+  check(s.last.outcome === 'continue' && (s.state.passed ?? []).includes('how'), 'after two misses Conan leaves how');
+  check(/\bwhy\b|reason|motive/.test(s.last.lines.filter((l) => l.speaker === 'conan').map((l) => l.text).join(' ').toLowerCase()), 'and asks why');
+  await s.say('Because he is wicked.');
+  check(s.last.outcome === 'continue' && !s.state.why, 'a first miss at why leaves a try');
+  await s.say('Because he wanted to.');
+  check(s.last.outcome === 'unproven', 'after why is missed twice the case closes on the name alone');
   const said = s.spoken();
-  check(!/opium|licen[cs]e|addict/.test(said), 'nobody supplies the motive the detective has not stated');
+  check(!/opium|licen[cs]e|addict|cyanide|brandy|sedative/.test(said), 'nobody supplies what the detective has not stated');
   check(!/\bi (killed|poisoned|did it)\b/.test(s.spoken('s_003').replace(/\b(how|why|that|whether|if|say|prove) i (killed|poisoned|did it)/g, '')), 'the killer has admitted nothing');
-  const close = await s.send({ type: 'close' });
-  check(close.outcome === 'unproven', 'closing leaves the case unproven');
+}
+
+// B2. The right name, how missed, why made.
+{
+  console.log('\nB2. The right name, the motive only');
+  const s = new Scene([]);
+  await s.send({ type: 'open' });
+  await s.say('Dr. Vane. You murdered Lord Blackwood.');
+  await s.send({ type: 'accuse', suspectId: 's_003' });
+  await s.say(WHY, 's_003');
+  check(s.last.outcome === 'continue' && s.state.why && !s.state.how, 'why is credited though how was asked, and the scene goes on');
+  check(s.state.tries === 0 && !(s.state.passed ?? []).length, 'a try that shows something new costs nothing');
+  await s.say('I cannot say how.');
+  await s.say('I do not know how he did it.');
+  check(s.last.outcome === 'unproven' && s.state.why && !s.state.how, 'how missed twice: closed with the motive shown');
+  const rest = await new Scene([]).send({ type: 'open' });
+  check(rest.outcome === 'continue', 'a fresh scene still opens');
 }
 
 // C. The wrong name.

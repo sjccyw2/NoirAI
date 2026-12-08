@@ -163,6 +163,15 @@ export function tourLines(): string[] {
   return [hello, how, mic.ask, mic.heard, mic.blocked, keys, keysOne, roll, ready, ...(Object.keys(STOPS) as Stop[]).flatMap(aloud)];
 }
 
+/**
+ * THROWAWAY. Lines to be said again as they will read once the new take is filed, for developer mode's "Rec Back
+ * line" key (dev.ts). The room's last line now ends on the Back key; until its take is in, the tour says the line
+ * without that sentence. Once the take is filed, its wording goes into `room.commands` above and this goes, with the key.
+ */
+export const RETAKES: string[] = [
+  `And I'm right outside. Start with my name. "${PARTNER_FIRST}, note that" keeps the last answer. "${PARTNER_FIRST}, bring me the doctor" changes suspects. "${PARTNER_FIRST}, that's all" and we step out. Back does the same.`,
+];
+
 /** For the automated tests: the names his lines' recordings go by, so a test can stand in for them. */
 (globalThis as { __tourKeys?: () => string[] }).__tourKeys = () => tourLines().map(voiceKey);
 

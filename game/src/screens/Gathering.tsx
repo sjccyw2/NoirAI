@@ -4,9 +4,15 @@
 // the truth, decides who answers and what they say, and keeps score of what
 // the detective has established: whose secrets are out, how it was done, why,
 // and who stands accused. Each answer is then said aloud in that character's
-// own voice. The player's words reach the game through a silent listener that
+// own voice.
+//
+// Naming the killer is what closes the case. Once the right person stands
+// accused, Conan asks for the rest one question at a time, how it was done and
+// then why, a couple of tries each (worker/src/gather.ts); with both shown the
+// killer confesses. What was and was not shown is marked on the verdict sheet. The player's words reach the game through a silent listener that
 // only writes them down.
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { asking } from '../../../worker/src/gather';
 import { ApiError, MOCK, api } from '../api';
 import { PARTNER, PARTNER_FIRST, asset, caseById, partnerPortrait } from '../cases';
 import { speakLine, type Spoken } from '../live/line';
@@ -18,8 +24,6 @@ import { Corner, Key } from '../ui';
 
 // Speech recognition does not always spell the partner's name the same way.
 const WAKE = /\b(conan|konan|conon|connan|conin)\b/i;
-/** How many answers the accused killer gives before the detective is out of road. */
-const CHANCES = 3;
 /** Someone summing up pauses for breath: wait this long after a finished line before the room answers. */
 const BREATH_MS = 700;
 
@@ -45,7 +49,6 @@ export function Gathering({ caseId }: { caseId: string }) {
   const [you, setYou] = useState('');
   const [naming, setNaming] = useState<Naming>(undefined);
   const [busy, setBusy] = useState(true);
-  const [left, setLeft] = useState(CHANCES);
   const [over, setOver] = useState(false);
   const [status, setStatus] = useState<LiveStatus>('connecting');
   const [detail, setDetail] = useState('');
@@ -62,7 +65,6 @@ export function Gathering({ caseId }: { caseId: string }) {
   const transcript = useRef<GatherLine[]>([]);
   const spotRef = useRef<string | null>(null);
   const namingRef = useRef<Naming>(undefined);
-  const leftRef = useRef(CHANCES);
   const overRef = useRef(false);
   const mutedRef = useRef(false);
   const listener = useRef<LiveSession | null>(null);
@@ -177,18 +179,12 @@ export function Gathering({ caseId }: { caseId: string }) {
         name(res.naming);
         play('accusation');
       }
-      if (event.type === 'accuse') play(res.outcome === 'broken' ? 'reveal' : 'stir', 0.1);
+      // An accusation that does not end the scene there and then is the right one: the detective has the killer.
+      if (event.type === 'accuse') play(res.outcome === 'wrong' ? 'stir' : 'reveal', 0.1);
 
       await perform(res.lines);
       if (!alive.current) return;
       if (res.outcome !== 'continue') return conclude(res.outcome);
-
-      // The killer stands accused but unbroken: each answer he gives uses up one of the detective's chances.
-      if (event.type === 'say' && res.state.accused && res.lines.length) {
-        leftRef.current -= 1;
-        setLeft(leftRef.current);
-        if (leftRef.current <= 0) return direct({ type: 'close' });
-      }
     },
     [caseId, conclude, name, perform, turnTo],
   );
@@ -351,7 +347,8 @@ export function Gathering({ caseId }: { caseId: string }) {
   const lit = speaking && speaking !== 'conan' ? speaking : spot;
   const litSuspect = c.suspects.find((s) => s.id === lit);
   const ended = !typing && (status === 'closed' || status === 'error') && !over;
-  const others = c.suspects.length - 1;
+  /** With the killer accused, what Conan is asking for: how, then why. */
+  const question = asking(scene);
   const idle = !busy && !speaking && !you && !over && naming === undefined;
   const statusLabel = over
     ? 'The case is closed'
@@ -385,12 +382,20 @@ export function Gathering({ caseId }: { caseId: string }) {
 
       <div className="gathering-stage">
         {/* The case as it stands: what the detective has shown in front of everyone. */}
-        <ul className="docket typed" aria-label="Your case so far">
-          <li className={scene.how ? 'is-made' : ''}><span aria-hidden="true">{scene.how ? '☒' : '☐'}</span> How it was done<span className="sr-only">{scene.how ? ': shown' : ': not yet shown'}</span></li>
-          <li className={scene.why ? 'is-made' : ''}><span aria-hidden="true">{scene.why ? '☒' : '☐'}</span> Why<span className="sr-only">{scene.why ? ': shown' : ': not yet shown'}</span></li>
-          <li className={scene.cleared.length === others ? 'is-made' : ''}><span aria-hidden="true">{scene.cleared.length === others ? '☒' : '☐'}</span> Secrets out: {scene.cleared.length} of {others}</li>
-          <li className={accused ? 'is-made' : ''}><span aria-hidden="true">{accused ? '☒' : '☐'}</span> {accused ? `Accused: ${accused.name}` : 'The killer named'}</li>
-        </ul>
+        <ol className="docket typed" aria-label="Your case">
+          <li className={accused ? 'is-made' : 'is-asked'}>
+            <span aria-hidden="true">{accused ? '☑' : '☐'}</span> {accused ? `The killer: ${accused.name}` : 'Name the killer'}
+          </li>
+          {(['how', 'why'] as const).map((point) => {
+            const state = scene[point] ? 'made' : scene.passed?.includes(point) ? 'missed' : question === point ? 'asked' : 'waiting';
+            return (
+              <li key={point} className={`is-${state}`}>
+                <span aria-hidden="true">{state === 'made' ? '☑' : '☐'}</span> {point === 'how' ? 'How it was done' : 'Why'}
+                <span className="sr-only">{state === 'made' ? ': shown' : state === 'missed' ? ': not shown' : state === 'asked' ? `: ${PARTNER_FIRST} is asking` : ': not yet shown'}</span>
+              </li>
+            );
+          })}
+        </ol>
 
         {/* The five of them, side by side. Tap someone to turn the lamp on them: what you say next is said to their face. */}
         <ul className="parade" aria-label="The suspects">
@@ -465,16 +470,15 @@ export function Gathering({ caseId }: { caseId: string }) {
         {busy && !speaking && !over && <p className="subtitle subtitle-hint" aria-hidden="true">. . .</p>}
         {idle && !spoken && (
           <p className="subtitle subtitle-hint">
-            Lay it out for them. Turn to each one and {typing ? 'type' : 'say'} what they were hiding. Show how it was done, and why. Then name the killer.
+            Name the killer when you are ready: that closes the case. {PARTNER_FIRST} will then ask you how and why. Exposing what the others were hiding first earns extra stars.
           </p>
         )}
         {idle && spoken && !accused && !caption && (
-          <p className="subtitle subtitle-hint">Tap a face to turn to them. When you are ready, name the killer to their face.</p>
+          <p className="subtitle subtitle-hint">Tap a face to turn to them. When you are ready, name the killer: that closes the case.</p>
         )}
         {accused && !over && !busy && !speaking && (
           <p className="subtitle subtitle-hint">
-            {accused.name.split(' ').slice(-1)[0]} admits nothing. Show {!scene.how && !scene.why ? 'how it was done and why' : !scene.how ? 'how it was done' : 'why'}.{' '}
-            <span className="chances" aria-label={`${left} of ${CHANCES} chances left`}>{Array.from({ length: CHANCES }, (_, i) => (i < left ? '●' : '○')).join(' ')}</span>
+            You have your killer. {question ? `${typing ? 'Type' : 'Say'} ${question === 'how' ? 'how it was done' : `why ${accused.name.split(' ').slice(-1)[0]} did it`}${scene.tries ? ': one more try' : ''}, or rest your case.` : ''}
           </p>
         )}
       </div>
