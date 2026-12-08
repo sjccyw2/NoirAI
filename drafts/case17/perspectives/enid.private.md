@@ -160,3 +160,5 @@ What I then tell, and no more:
 - She does, in fact, sometimes run the keys on an idle line to check the tape feeds (so her excuse is a real habit, just not what happened tonight).
 - Pike did not look up when she took in the 01:50 signal.
 - From 01:50 to 02:30 she worked her tray by rote and does not remember the signals.
+
+**Ruled by the coordinator (Revision 1), not invented by me:** the two tapes look alike from the front and she has never handled his; the north end is a dead end visited at night only by the runner; no visible blood; poker not wiped; Lisle left the hut at 02:53 while she was at tea; the canteen woman served her and nobody else from the hut was there; her log records only line traffic, not papers handed in.
