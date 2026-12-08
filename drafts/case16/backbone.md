@@ -77,7 +77,7 @@ Naked, rank disappears. A man in the baths is what he carries and where he walks
 ### Gnaeus Marcius Januarius, 50
 - Felix's freedman and man of business.
 - **Wants:** to keep what he has taken, and more.
-- **Fears:** the true book, which Nicias keeps; and that Felix knew.
+- **Fears:** the true book, which Nicias keeps; and that Felix knew. He does not know that Felix had found the fifty: Felix had not yet asked him, as the note shows. He learns it when the note is put in front of him.
 - **So:** he lay face down on the massage bench from 2:02 to the scream, under the masseur's hands, with the physician on the next bench. He saw Felix pass with a man carrying towels. He saw the feet and the hand on the flask: feet white to the ankle, a white band on the ring finger. He knew at once it was not Nicias, and within a minute he knew who it was: two gold rings came in today, and one was walking in front. He heard the water take a heavy man, then nothing through the door but the furnace.
 - **Public story:** "Felix went through with his slave. The slave came out. Later the slave went in again." He had Nicias seized.
 - **Lie and reason:** he says "his slave" and lets it mean Nicias. If Nicias dies the true book dies with him. If Varro did it, Varro now owes Januarius on paper and can never complain of the terms. Everything falls his way if he says nothing.
@@ -173,7 +173,8 @@ The list is in `briefs/exhibits.md`.
 7. **The towels.** One at his hips, five on the right shoulder, all six rinsed of blood and dropped in the basket outside the warm-room door. The sword-cut lies across the left shoulder blade, clear of the towels.
 8. **The masseur and the physician.** Syrus had his back to the way through and his eyes on his work. Demetrios, on the far bench with the masseur between, saw his patron pass and a man with towels behind him, and did not look. He judged the hour of death by touch, said it aloud before the clerk, and has not thought about the water since; he is not a suspect and is not questioned.
 9. **Nicias came back by the street door** because it was nearer from the Stabian gate. He was dressed and dusty; the man with the towels was not.
-10. **Accepted as invented by the authors:** the twelve names and their order; Felix warned the twelve to be at their doors; Januarius drew up the sale tablet and taught Nicias his letters; Nicias wrote the sale into the book and has not told Ferox; Nicias saw Varro's bond; Felix's habit of calling "Boy!" without looking; Varro heard Felix laugh about the sale; Ferox snapped the tablet over his knee and left the belt-case open in the niche; the two sat silent in the cold plunge from 2:18 to the scream; Felicio is ten.
+10. **Varro's scar.** He offers to show the cut on his left shoulder blade to anyone; it is his pride, and he does not know the gladiator saw his back. The player has to bring the two together.
+11. **Accepted as invented by the authors:** the twelve names and their order; Felix warned the twelve to be at their doors; Januarius drew up the sale tablet and taught Nicias his letters; Nicias wrote the sale into the book and has not told Ferox; Nicias saw Varro's bond; Felix's habit of calling "Boy!" without looking; Varro heard Felix laugh about the sale; Ferox snapped the tablet over his knee and left the belt-case open in the niche; the two sat silent in the cold plunge from 2:18 to the scream; Felicio is ten.
 
 ## Liberties
 
