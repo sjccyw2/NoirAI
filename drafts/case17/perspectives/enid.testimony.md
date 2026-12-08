@@ -101,4 +101,3 @@ The Admiralty's signal alone she turns aside: "I send what I am given."
 - **How closely she followed the quarrel.** She knows it lasted five or six minutes, that it was two gentlemen, and that she stopped typing for the whole of it.
 - **She reads what she sends.** Asked about anything else, she quotes the Admiralty's signal exactly, with its time group ("attacked 0140/5"), long before she admits to reading it.
 - **Dr. Pike's steps at about twenty to three.** She heard him go down the corridor and come back a few minutes later; she volunteers it as an ordinary thing.
-- **She was already on her feet.** Describing the scream, she says she was at the door "before she'd stopped", because she was standing already.

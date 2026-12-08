@@ -47,7 +47,7 @@ All times by the hut clock, unless I say otherwise.
 
 Pike did not type that strip.
 
-1. The machine has never once printed the key that was pressed. Press L and it will print any letter but L. A dying man who struck L, I, S, L, E would get five other letters, not LISLE. To make it spell a word in plain letters a man would reset the wheels and press ten keys, and the counter would show them. Pike could not have done it with a broken head. [INFER, from what I know of the machine]
+1. The machine has never once printed the key that was pressed. Press L and it will print any letter but L. A dying man who struck L, I, S, L, E would get five other letters, not LISLE. To make it spell a word in plain letters a man would press five keys to learn which five to press, set the wheels back, and press those. Ten keys, and the counter would show them. Pike could not have done it with a broken head. [INFER, from what I know of the machine]
 2. The counter goes up by one at every key pressed. It stood at 0212. Pike's last line on the worksheet was 0212, and nothing under it. So nobody pressed a key on that machine after Pike wrote his last line: not Pike dying, not anyone. A man falling across the keys only locks them; the arm takes the weight and nothing registers. [INFER from SAW]
 3. Our tape is plain paper; we read it and throw it away. Pike's own tape was torn off short at the mouth, perhaps so that his real last line would not lie beside the false one. [INFER from SAW]
 4. The teleprinter was silent from a little before ten past three to about 03:26, except for five strokes at 03:21. LISLE is five letters. The teleprinter room is locked whenever the operator is out of it, and she carries the only key. [INFER from HEARD and from what everyone knows]
@@ -104,7 +104,7 @@ Then I admit it plainly: I sat with the naval binder; at ten past three I went f
 - **Did you hear anyone move?** No doors. The registry door was shut, and the stove draws loudly at that end.
 - **What did you see in the corridor at a quarter past three?** The poker on its hook, the stove door shut.
 - **The machine? The strip?** It has never once printed the key that was pressed.
-- **How could it be made to spell a word?** A man would reset the wheels and press ten keys, and the counter would show them.
+- **How could it be made to spell a word?** A man would press five keys to learn which five to press, set the wheels back, and press those. Ten keys, and the counter would show them.
 - **The window?** It counts keys. It stood at 0212 when I looked.
 - **The worksheet?** Pike's last number was 0212, with nothing under it.
 - **The tape?** Ours is plain paper; we read it and throw it away.
@@ -125,7 +125,7 @@ Then I admit it plainly: I sat with the naval binder; at ten past three I went f
 **Knowledge check.** He knows nothing of brothers, convoys, Admiralty signals, the report on the Wren, or what Pike said to Lisle or Carrington. He reads the 02:40 telephone call as "the gate was closed" only by inference from Lisle being stopped. He did not handle the strip and makes no claim about its paper. His naming of Marlowe stays private.
 
 **Things I could not reconcile:**
-- **"Ten keys."** The ruling says a man would reset the wheels and press ten keys to make it spell a word. LISLE is five letters. I used the wording as given; the case author should be sure why it is ten.
+- **"Ten keys."** Ruled: five to learn the letters, the wheels set back, five to print the word.
 - **Gum.** The new brief says the strip stuck where the tea ran, and the gum line is gone. I removed every gum inference. The strip's paper now proves nothing in his reasoning; the counter and the five strokes carry it.
 
 **Open questions a detective may ask that are not answered here:**

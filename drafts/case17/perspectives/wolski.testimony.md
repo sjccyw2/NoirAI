@@ -77,7 +77,7 @@ He answers only what is asked, as observations. He does not volunteer the next s
 - **If asked why he did not say so before:** "Because I was alone in that corridor with a notebook full of what I should not have, ten minutes after the Wren's slip. One does not tell a policeman one was looking at the weapon."
 - **If asked about the machine, or the strip:** "It has never once printed the key that was pressed."
 - **If asked to explain that:** "Press L and it will print any letter but L. That is the whole of what I will say about how it works."
-- **If asked how the machine could be made to spell a word:** "A man would reset the wheels and press ten keys, and the counter would show them."
+- **If asked how the machine could be made to spell a word:** "A man would press five keys to learn which five to press, set the wheels back, and press those. Ten keys, and the counter would show them."
 - **If asked about the little window:** "It counts keys. One at every key pressed. It stood at 0212 when I looked."
 - **If asked about Pike's worksheet:** "His last number, in his own hand, was 0212. Nothing written under it."
 - **If asked about the machine's tape:** "Ours is plain paper. We read it and throw it away. His was torn off short at the mouth."
