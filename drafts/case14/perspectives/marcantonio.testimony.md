@@ -2,13 +2,13 @@
 
 ## 1. First account
 
-"You want it from the start? Very well. A week ago at the Ridotto I said nobody in Venice could keep Lucrezia Balbi quiet for an hour. I still say it, for what that's worth now. Her own husband laughed in my face and said, 'Then wager on it. And make it the moretta.' Ask anyone who was near enough; it was the Senator's idea, not mine. Five hundred a side, my aunt holding the stakes.
+"You want it from the start? Very well. A week ago at the Ridotto I said nobody in Venice could keep Lucrezia Balbi quiet for an hour. Her own husband laughed in my face and said, 'Then wager on it. And make it the moretta.' Remember that. It was the Senator's idea, not mine. Five hundred a side, my aunt holding the stakes, both our names on the paper.
 
-"Tuesday I idled. Coffee, the Ridotto from about a quarter past six until half past eight, half the town saw me lose there. I didn't set eyes on Donna Lucrezia until she came in at a quarter to nine with her Cavaliere and that case in her lap.
+"Tuesday I idled. Coffee, then the Ridotto from about a quarter past six until half past eight, and half the town saw me lose there. I didn't set eyes on Donna Lucrezia until she came in at a quarter to nine with her Cavaliere and that case in her lap.
 
-"From nine I did my best. Jokes, scandal, wine at eleven. She shook and held. At half past eleven she was going, I swear she was lifting her hand, and her husband bought her another half hour for five hundred zecchini.
+"From nine I did my best. Jokes, scandal, wine at eleven. She shook and held. At half past eleven she was going, she was lifting her hand to it, and her husband bought her another half hour for five hundred zecchini.
 
-"At the bell I lost, so I did it properly. I picked up the mask, kissed it, bowed. And then my mouth went dead. Dead, signore, for an hour. That mask was poisoned. A man who poisons a mask doesn't kiss it. And a doctored mask is no wager."
+"At the bell I lost, so I did it properly. I picked up the mask, kissed it, bowed. Then my mouth went dead. Bassi felt my lips himself at half past twelve; ask him. That mask was poisoned, and a doctored mask is no wager. And a man who poisons a mask doesn't kiss it."
 
 ## 2. Pressed, still holding
 
@@ -16,59 +16,63 @@
 "My own purse. A good month at faro. I don't see what it signifies."
 
 **Q: Did you see Donna Lucrezia at any time on Tuesday before the ball?**
-"No. I've told you. The first I saw of her was the gondola at a quarter to nine."
+"No. I've told you. The first I saw of her was the gondola at a quarter to nine." (A beat too quick.)
 
-**Q: Where were you between, say, five and six?**
-"Walking about. Coffee. The Piazza was full of masks; I couldn't tell you who saw me. From a quarter past six, the Ridotto, and there you'll find witnesses enough."
+**Q: Where were you between five and six?**
+"About. Coffee, the Piazza. It was the last day of Carnival, signore; every second face was a mask. From a quarter past six, the Ridotto, and there you'll find witnesses enough."
 
 **Q: You lose five hundred if she holds. Why kiss the mask?**
-"Because I'd lost, and a gentleman who loses smiles. Would you rather I'd thrown it on the floor? If I had known what was on it I'd have kissed my own boot first."
+"Because I'd lost, and a gentleman who loses smiles. If I'd known what was on it I'd have kissed my own boot first."
 
-**Q: Which side of the mask did you kiss?**
-"The inside. The button. Where her mouth had been. It was meant to be gallant. I felt it within a few minutes: pins and needles, then nothing, as if my lips belonged to someone else."
+**Q: What did you feel?**
+"Pins and needles inside a few minutes, then nothing, as if my lips belonged to someone else. About an hour. Bassi will tell you."
 
-**Q: Isn't crying 'void' exactly what a loser would say?**
-"Of course it is. I know how it sounds. It's also true. Ask Bassi what monkshood does to the lips, then ask him what mine were like."
+**Q: The Senator says it was put there by someone who needed her mouth open.**
+"Of course he does. Who chose the moretta? Who paid her to keep it in at half past eleven, when she was trying to take it out? I needed her mouth open, yes. I didn't need her dead. Dead, she can't lose."
 
-**Q: Who do you think did it?**
-"Look at who chose the moretta. Look at who paid her to keep it in at half past eleven, when she was trying to take it out. I won't say more than that. He's a senator."
+**Q: At about half past ten she pointed her fan at you. Why?**
+"To laugh at me. She'd been laughing at me for an hour and a half. A flick of the fan, like brushing off a fly."
 
 **Q: What did she mean, a story worth more than five hundred zecchini?**
-"How should I know? Lucrezia always had a story. Half the room had reason to sweat when she said it."
+"How should I know? Lucrezia always had a story. Half the room had reason to sweat."
 
-**Q: Did anyone else have the mask before nine?**
-"It came out of her own case, from her own lap. Whoever touched it before that was in her house, not mine."
+**Q: Your uncle keeps a liniment for his gout. Where?**
+(Only if put to him.) "Yes, in his cabinet off the ballroom. A jar from the Golden Head, brown stuff, he paints it on his fingers. And who sent him to the Golden Head? Senator Balbi. Balbi has the same stuff at home. And that cabinet has no lock and three hundred people at the ball. Do you think I'd poison her with my uncle's jar and then put my mouth on it?"
 
 **Q: What do you know of Cavaliere Dolfin?**
-"That he has no rents and the best coats in Venice. And that I've seen him come out of the door under the arcade where the Inquisitors' secretary sits. Make of it what you like; everybody else does."
+"That he has no rents and the best coats in Venice. And that I've seen him come out of the door under the arcade where the Inquisitors' secretary sits. Make of it what you like."
 
 **Q: Is your uncle's house in difficulties?**
 "Every house in Venice is in difficulties. Ask my uncle."
 
 ## 3. What breaks the secret
 
-- **Zanetta's account** that she let him into Ca' Balbi at 5:40 and showed him out at 5:55. Faced with it, he stops denying within a sentence or two.
-- **The rent money**: any word from Count Lorenzo, his account book or a mainland tenant that rents were collected and not handed over. He cannot claim winnings he can't show.
-- **Pressure on the logic**: the mask was poisoned before she sat down, so whoever was in her house that afternoon is suspect, and the man who lied about being there is the first of them. Once the lie is costing him more than the truth, he gives it up.
+- **The Senator** saying he saw Marcantonio's gondola leave the Balbi water gate at six.
+- **Zanetta** saying she let him in at 5:40, or that she heard "two hundred."
+- **The Cavaliere** repeating what Lucrezia said about his call in the gondola on the way to the ball.
+
+Any one is enough. He holds for a sentence, then gives up, and quickly sees that the truth helps him more than the lie did.
 
 ## 4. After the secret is out
 
-"All right. All right. Yes, I went to Ca' Balbi. Twenty to six. The maid let me in and put me in the salon downstairs and I waited a few minutes, and Lucrezia came down, dressed, hair done, ready for the ball. I never left that room. I never went upstairs. I didn't see the mask, or the case, or anything of hers but her.
+"All right. Yes. I went to Ca' Balbi. I got there at twenty to six. The maid showed me into the salon downstairs and went to fetch her mistress. I waited perhaps three minutes and I never left that room.
 
-"I offered her two hundred zecchini to let it slip before the bell. There. She laughed. Properly laughed, head back. She called me a sweet fool and said she wouldn't sell it for two thousand, she'd dine out on it until she was old. She said she had held the new button a quarter of an hour that afternoon and it sat like a pearl. And she said: 'Keep your two hundred. Win or lose, I am paid on Wednesday; my husband will see to that. Ask me at midnight why.' I left at five to six. The maid showed me out. Then the Ridotto.
+"She came down already masked. The moretta in her teeth, her last practice. She sat down facing me and didn't make a sound. I talked for twelve minutes, I suppose. I joked, I begged, and in the end I offered her two hundred zecchini to let it slip before the bell. There. Now you know what I am.
 
-"And when she stood up at nine and said she'd have a story worth more than five hundred zecchini, she looked round at all of us, and I thought she meant me. I thought at midnight she was going to tell three hundred people that Marcantonio Zanardi tried to buy her. I spent three hours making jokes with that in my stomach.
+"At five to six by the salon clock she took the mask out with her own hand and laughed, really laughed, and said: 'Twenty-five minutes, and you talking all the while. Keep your two hundred. Win or lose, I shall have all Venice listening at midnight, and my husband knows what I shall say.' Then she called the maid in and gave her the mask, herself, and said, 'On my table.' I never touched it. I was never alone with it. The maid showed me out at three minutes to six.
 
-"The five hundred isn't mine. It's my uncle's rents from the farms. I collect them; I hadn't handed them over. The two hundred I took to her was the same money. If the wager stands, I've robbed my own uncle, and he'll know it by Easter.
+"Do you see? That button was in her mouth the whole time I was in the room, and she took it out well, laughing, and walked away from me. Whatever was put on it was put on after I'd gone.
 
-"So now I've nothing left to hide, and you may as well have the rest. The Senator said 'make it the moretta' to my face; I was close enough to smell his snuff. My aunt has been paying the musicians and the chandler in gold this week, and I don't know where she found it; she is also holding my five hundred. And Dolfin, I've seen him come out of the Inquisitors' secretary's door. I'd swear to that.
+"And as my gondola pulled out of the water gate at six, the Senator's was coming in. He saw me. He inclined his head. Then last night he stood over her and talked about someone who needed her mouth open.
 
-"But I kissed that button. You don't kiss what you poisoned."
+"The money. Eight hundred in rents I collected for my uncle, and I never handed it over. Five hundred is with my aunt as the stake. The two hundred is here, in this purse. The rest went at the tables. If the wager stands I've robbed him.
+
+"You may as well have the rest. My aunt paid the musicians and the chandler in gold on Monday, and I don't know where she found it. The liniment, you know about. And Dolfin, I've seen him come out of the Inquisitors' secretary's door. I'd swear to that."
 
 ## 5. Things he lets slip
 
-- Describing the bribe-free version of his afternoon, he says the Balbi salon "is always cold before they light the stove," then recovers: "so I'm told."
-- He mentions, without being asked, that Lucrezia "had her hair done already by half past five, Pascal must have been early," which he could only know from seeing her.
-- Asked about the 11:30 moment, he says flatly that it was the Senator, and not just "a voice," who proposed the moretta a week ago: "I was looking into his face."
-- Talking about his aunt's ball, he grumbles that she "paid the musicians in gold this week, gold, in this house," then changes the subject.
-- He says his lips "went dead within a few minutes, and stayed so for about an hour," and asks whether Dottor Bassi noted it; the timing fits a poison on the button, not in wine or food.
+- Denying the visit, he says she "could sit like a sphinx with that button in her teeth, a quarter of an hour without a squeak," then adds, "so they say."
+- Asked whether she could be bought, he says flatly, "She'd never have taken money to lose. Never," like a man who has tried.
+- On the Senator: "He was home by six, he wasn't at the Ridotto, I'll tell you that much," and then won't say how he knows.
+- On his dead lips: "it's just what my uncle says of his fingers," which leads straight to the liniment.
+- Grumbling about the ball's expense, he lets out that his aunt "paid the musicians in gold on Monday, gold, in this house," and changes the subject.
