@@ -135,11 +135,7 @@ What I then tell, readily and in full: everything in section 2. The visit at 12:
 
 **Questions a detective might ask that the brief does not answer**
 - Where did Viktor go after a quarter past twelve? (She assumes his cabin; she did not see him go.)
-- Did she see or hear anyone in the corridor at 12:58 or 1:05? (Not given. I have her see no one. Flag if another author places someone there.)
-- Was No. 11's door shut, locked, or open when she left? (Not given; she does not say.)
-- Did she see Dr. Roth or anyone else between a quarter past twelve and one? (Not given.)
-- Which way did Miss Hale come from exactly, which cabin? (Only "the direction of the cabins.")
-- Did Greta change her own watch? (Not given; I avoid her watch altogether and use the lounge clock, a travelling clock in her cabin, and the bar clock.)
+- Resolved by ruling: nobody in the corridor at 12:58 or 1:05; No. 11's door shut, not locked, when she left; she did not see Roth from 12:15 until the bar; Miss Hale came from the cabin corridor, cabin unknown; she wears no watch at night (lounge clock, cabin clock, bar clock only); no gramophone or self-playing instrument aboard.
 
 **Invented facts**
 - Maiden name Novak; she played hotel piano in Chicago before marriage (texture).

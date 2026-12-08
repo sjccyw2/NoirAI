@@ -15,7 +15,7 @@ It is all in the book, sir. Everyone through the door, every drink."
 ## 2. Pressed, still holding
 
 **Did you leave the bar at any time last night?**
-"No, sir. Not for a minute. There's nobody to work the door but me. If I go, they're locked in. Ask any of them."
+"No, sir. Not for a minute. There's nobody to work the door but me. If I go, they're locked in. The washroom's on our side of the door, so nobody needs me for that, and I don't need to go out for it either. Ask any of them."
 
 **Who was in the bar at twenty to two?**
 "Everybody, sir. The Argentine gentlemen, Sir Hugh, Miss Hale, Mrs. Brandt, Dr. Roth, the Captain, and a dozen more come down for the toast. Miss Hale asked me the time; I said twenty to two, and she bought a round for the room. I remember because a round for the room is a good entry."

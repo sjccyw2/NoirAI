@@ -34,26 +34,32 @@ Times are by my own travelling clock, which I set by the ship's clocks each nigh
 - DID, 1:33: I rang for the night steward.
 - SAW, 1:35: Huber, the night steward, came in. He mixed me a headache powder at my washstand.
 - HEARD, about 1:36, with Huber in the room: A knock next door. A low voice; I could not say a man's or a woman's. Brandt's voice letting someone in. Then Brandt talking, pleased with himself, the way he talks when he has the upper hand. No words I could make out; the piano was still going.
-- HEARD, 1:40: A heavy fall next door and a sharp crack. I looked at my clock: twenty to two. The piano was still playing.
-- SAW/HEARD, 1:40 to 1:42: Huber said he had better see. He went out. I heard him knock next door. No answer. He came back for his tray and said Mr. Brandt had sworn at him the night before for knocking twice. He left. My clock said 1:42.
+- HEARD: Huber heard it too. He looked at the wall and said, "He has company."
+- HEARD, 1:40: Brandt's voice broke off in the middle of a sentence. Then a heavy fall next door and a sharp crack. I looked at my clock: twenty to two. The piano was still playing.
+- SAW/HEARD, 1:40 to 1:42: Huber said he had better see. He went out. I heard him knock next door. Nobody answered: not Brandt, and not the visitor either. He came back for his tray and said Mr. Brandt had sworn at him the night before for knocking twice. He left. My clock said 1:42.
+- HEARD, about 1:45, three minutes after Huber had gone: the door of No. 11 opened and closed, softly. After that, nothing from next door at all.
+- INFER (at the time): the visitor had left, so whoever it was had been with Brandt after the fall and had seen fit to go; all was well, he had knocked something over. That is why I lay down.
 - DID: I took the powder and lay down.
 - HEARD, about 2:00: The steward in the corridor, and the piano stopped.
-- DID, 2:25 by my clock: I remembered the Captain's toast and went down. The bar clock said 1:25. I remembered the purser's notice: the clocks go back at two. My clock had not been put back.
+- DID, 2:25 by my clock: I remembered the Captain's toast and went down. I met nobody in the corridor or on the stairs. The bar clock said 1:25. I remembered the purser's notice: the clocks go back at two. My clock had not been put back.
 - SAW: In the bar until the party broke up. The Captain gave his toast. About ten minutes after it Miss Hale asked the steward the time and bought a round for the room.
-- DID: After the party I went up to bed and put my clock back an hour.
+- SAW, a quarter past two by the ship's clocks (a quarter past three by mine): I came up with the party. About twenty past two I found Huber and Herr Vogt at the open door of No. 11. I was sent to my cabin.
+- DID: In my cabin I put my clock back an hour.
 
 **This morning**
 - TOLD: At breakfast the Captain said Brandt had been found dead in his cabin by the night steward at twenty past two, stabbed with a paper knife from the writing room.
 
 ## 3. What I believe happened
 
-Whoever knocked at 1:36 killed him. Brandt let that person in himself and talked to them as if he were winning; four minutes later he fell. The crack was his head on the bunk frame or the washstand. I heard it with the steward standing beside me. (INFER)
+Whoever knocked at 1:36 killed him. Brandt let that person in himself and talked to them as if he were winning; four minutes later his voice stopped in the middle of a sentence and he fell. The crack was his head on the bunk frame or the washstand. I heard it with the steward standing beside me. (INFER)
+
+Since breakfast I understand what I heard, and it frightens me. When Huber knocked at 1:42, the killer was standing in that cabin with Brandt dead or dying on the floor, keeping quiet, a cloth wall away from me. Three minutes later that person opened the door and walked out, and I lay down and thought all was well. The silence after was not a man asleep. (INFER)
 
 I do not know who it was. The woman at one o'clock is the obvious thought, but the voice at the door was too low for me to say man or woman. Whoever was at the piano was not at the door, because the piano did not stop. (INFER, and I may be wrong about who was playing; I only know it played.)
 
 If anyone had asked me before last night who would kill Viktor Brandt, I would have said: anybody who had done business with him.
 
-When the Captain said twenty past two, I took it for the new time, after the party broke up. That is when the steward found him. It sickens me that he lay there through the whole toast. (INFER)
+When the Captain said twenty past two, I knew which twenty past two he meant: I saw Huber and Herr Vogt at the open door then, when we came up from the party. It sickens me that he lay there through the whole toast. (SAW; INFER)
 
 ## 4. What I think of Brandt
 
@@ -71,7 +77,7 @@ He was clever and he was cruel and he enjoyed the second more than the first. He
 
 ## 6. My cover story, and what I leave out
 
-The cover: I tell my night exactly as it was, in order, by my clock, and say at once that the steward was with me when the fall came. That is the truth and it is my protection. I give the knock and the low voice; they point at someone else.
+The cover: I tell my night exactly as it was, in order, by my clock, and say at once that the steward was with me when the fall came. That is the truth and it is my protection. I give the knock and the low voice, Huber's "He has company", the unanswered knock, and the door opening and closing at about 1:45; they all point at someone else.
 
 What I leave out or lie about:
 - **The folder (lie).** I say I never touched the sample case, not that night or any night aboard. Reason: the theft is the strongest motive on this ship and it would put me in his cabin two hours before he died.
@@ -86,13 +92,13 @@ Either of these:
 - The detective shows me that the inventory pasted in the lid of the case lists the folder of drawings, that the folder is not there, and that the lock was opened with a key and not forced, and reminds me that I built the case.
 - Mrs. Brandt says she saw me leave the lounge at half past eleven and come back white.
 
-Then I stop. A lie with no use left in it is only stupid. I tell everything: the key, the case, the folder under my mattress (they can have it; I want it on record whose hand drew every line), the ten minutes, the shaking. I tell what Brandt said over brandy the first night, word for word, and the Halloran story as he told it. I say again, harder, that I took paper and not a life, that at twenty to two the steward was in my cabin mixing my powder, and that the case was locked when I left it.
+Then I stop. A lie with no use left in it is only stupid. I tell everything: the key, the case, the folder in my portfolio among my own papers (they can have it; I want it on record whose hand drew every line), the ten minutes, the shaking. I tell what Brandt said over brandy the first night, word for word, and the Halloran story as he told it. I say again, harder, that I took paper and not a life, that at twenty to two the steward was in my cabin mixing my powder, and that the case was locked when I left it.
 
 ## 8. Audit (author's voice)
 
 **Acting against interest / beyond character**
-- He hears a heavy fall and a crack through a fabric wall from the man he has just robbed, and does nothing but take a powder and lie down. Plausible for a nervous man with a headache who does not want to be seen near No. 11, and the steward has already knocked, but a detective will press it. His real reason (not wanting to be in Brandt's doorway with Brandt's drawings under his mattress) is itself evidence of the secret.
-- He leaves the folder under his own mattress after a death next door and through a night when the cabins will surely be searched. A man acting in his own interest would move it, or try to put it back. He does neither. Justifiable as paralysis and fear of being seen in No. 11 a second time, but it is the weakest point.
+- After the fall he takes a powder and lies down. This is now well motivated: the steward has knocked, and at about 1:45 Roth hears the door open and close softly, then quiet, and takes it that the visitor has gone and all is well. Underneath, not wanting to be seen at Brandt's door with Brandt's drawings in his portfolio also plays a part, and that is itself evidence of the secret.
+- The folder stays in his portfolio among his own working papers. That is a sensible hiding place for him (drawings in his own hand look like his), and moving it again would be riskier. A thorough search that compares the drawings with the case inventory would still find it.
 - The alibi is very convenient: he rings at 1:33 and the witness is in the room for the knock and the fall. It is genuine, but he never acknowledges that it looks staged, and a careful man might.
 - Withholding the brandy talk while giving "You have your father's eyes" means he must lie ("I do not know what he meant"). Consistent with the brief, but the dinner remark is public, so withholding it would be worse for him; I have him give it.
 

@@ -48,7 +48,7 @@ What I fear: the telegram. He wired New York about me, and somewhere an answer i
 - 1:08: I went down to the bar. Greta Brandt was a few steps behind me on the stairs. Lindner wrote me in at the door. (SAW; INFER that he wrote me in, it is his habit.)
 - I had two brandies, one after the other. Sir Hugh was in the smoking room. The Argentines were at cards. (SAW.)
 - By about 1:25 Dr. Roth was there too, and a dozen others. The Captain came in a little before half past and gave the toast at half past one. (SAW.)
-- 1:40, with the Captain in the room, I said: "Kurt, what time do you make it? Twenty to two? Then another round for everybody, on me." (Me; HEARD his answer.)
+- 1:40, by my own unchanged watch twenty to three, with the Captain in the room, I said: "Kurt, what time do you make it?" He said, "Twenty to two, Miss." I said, "Twenty to two? Then another round for everybody, on me." (Me; HEARD his answer.)
 - The Captain left soon after. (SAW.)
 - I stayed until the party broke up at 2:15. (Me.)
 
@@ -99,11 +99,18 @@ I do not feel what I expected to feel. I feel tired, and very clear.
 | I don't mention hearing the steward knock at No. 11. | I heard it twice. | If I could hear a knock at No. 11 from No. 9, I could have heard a man fall. Better that I heard nothing but the clock call. |
 | I don't repeat "your father's eyes" or "a telegram about you". | Both were said. | Those are the two lines that open me up. If asked what he said at dinner, I give the small talk and the refusal. |
 | I tell about Lindner and the money, Greta and the cabins, Roth's look. | All true. | True things I can be confirmed in make me look honest. |
+| I never mention the doubled hour. If asked where I was between one and two: "I came down a few minutes after one, for the toast. It's in the steward's book. Before that I was in my cabin, writing." | True by the new clocks; false by the old. | The whole plan is that nobody thinks of the hour twice. I let the clock do the lying. Only if the detective himself says "before the clocks went back" do I answer for the first hour: my cabin, alone. If asked whether I ever spoke to Kurt about the clocks: "I may have. I talk to everybody; it's my trade." |
+
+**Why I took each risk**
+- **Why that night.** Brandt would have my name within a day, and the Captain an hour after him. From then I would be watched, and very likely put off at Recife. It was the last night I could reach him, and the one night the Captain's toast gave me a roomful of witnesses in the repeated hour.
+- **Why I still say I didn't know him.** I have seen no telegram. I don't know whether New York has traced the name Hale to Halloran at all; Brandt may have been bluffing, or the answer may say nothing. Until someone shows me paper, I am Miss Hale who was refused an interview.
+- **Why I crossed while the steward was in No. 12.** That was the one moment I could be sure the corridor was empty and that he was not coming round the corner. I spoke low, under the piano, and meant to make no noise at all. The fall was the accident.
 
 ## 6. Where I am weakest
 
-- **"Which twenty to two?"** If the detective has the watch and thinks about the clocks, my alibi covers only the second 1:40, and I was alone for the first. Answer: be slow to understand. "I'm sorry, there was only one twenty to two that I was awake for in company. Oh, the clocks. The first time round I was in my cabin. Alone, I'm afraid. Nobody chaperones me."
-- **"Why exactly twenty to two? Why ask then?"** If they know the watch stopped at 1:40, the coincidence is the worst thing about me. Answer: I asked when I wanted another drink and wanted to buy the room one. "I'd had two brandies and my watch was telling me it was nearly three. I wanted to know whether I was being disgraceful or merely late." Don't explain further. Explaining is what guilty people do.
+- **The knock at 1:42.** The question I dread most is anything that tells me the steward heard something. I stood over the body while he knocked. I do not know if he heard the fall, or came back for some errand of his own. If the detective asks whether I heard a knock or a fall in the night, I answer as before: "The piano. The steward calling the hour." I give no sign that the word "knock" means anything to me.
+- **"Before the clocks went back?"** If the detective himself raises the first hour, my alibi covers only the second 1:40, and I was alone for the first. I never raise it myself. If he does: "Oh. Then, in my cabin, No. 9, writing. Alone, I'm afraid."
+- **"Why exactly twenty to two? Why ask then?"** If they know the watch stopped at 1:40, the coincidence is the worst thing about me. Answer: I asked when I wanted another drink and wanted to buy the room one. "I'd had two brandies and my watch said twenty to three. I wanted to know whether I was being disgraceful or merely late." Don't explain further. Explaining is what guilty people do.
 - **"Why didn't you type last night, as you do every evening?"** "At one in the morning, with fabric walls? Mrs. Brandt was playing in the lounge, and I'd have been rattling away through the arch at her. I wrote by hand in bed."
 - **"Did you hear anything from the corridor?"** "The piano. The steward calling the hour. The walls are paper, you hear everything and attend to nothing." Do not mention knocks or a fall.
 - **"Did you know Brandt before this voyage?"** Before the secret is out: "By reputation. Everybody in my trade knows his name. I'd never met him." That is true; I never met him until the first night.
@@ -133,14 +140,15 @@ I do not admit the writing room, the knife, No. 11, or the watch. Ever.
 **Where she acts against her own interest**
 1. **Killing him after the telegram line was said in front of witnesses.** Brandt announced, before three or four people, that her identity was coming by wire. Killing him that night makes her the prime suspect the moment the wire lands; and it will land, because he has already sent it. The brief has her reason this through ("only an alibi will serve"), which is internally coherent, but self-preservation alone would say: don't. What drives her is revenge plus the fear of being put off at Recife before she has done anything. The file plays it as a decision made in a day by a patient woman whose patience broke. Writers should accept that this is the one irrational act, and that everything after it is rational.
 2. **Holding the "hardly knew him" lie when exposure is certain.** She knows the telegram is coming. A cool head would volunteer her identity early and look candid. She holds it to let the alibi settle first. Defensible, but a careful detective will weigh the lie heavily once it breaks.
-3. **Choosing the moment Huber was inside No. 12.** Speaking at Brandt's door and killing him with the steward and Roth on the other side of a fabric wall is a real mistake. The brief gives it to her ("did not think"); the file keeps it as haste, not a plan.
+3. **Choosing the moment Huber was inside No. 12.** Speaking at Brandt's door and killing him with the steward and Roth on the other side of a fabric wall is a real risk. Ruled: she chose it as the one moment the corridor was sure to be empty, spoke low under the piano, and meant to make no noise; the fall was the accident. Reasonable, but it puts a witness within a few feet of the room.
 4. **Asking the time at the exact stopped minute.** This is the central flaw. Asking at 1:40, the minute on the watch, is only innocent if the reader believes in coincidence. Once a detective knows the watch, her question becomes a signature: she knew the minute of death. A careful killer would have made her noise at 1:30 or 1:50, or let the toast and the register speak for her. She over-built the alibi.
 
 **Holes a careful detective (or killer) would see**
 - **The watch is ambiguous by nature.** Hands at 1:40 mean either hour. Brandt died before the clocks changed, so his watch was never put back; anyone who asks "had he changed his watch yet?" gets the first 1:40, when she was alone.
-- **The steward's 1:42 knock (old time), unanswered,** and anything he and Roth heard through the wall, fix the death in the first hour. She does not know about this.
+- **The steward's 1:42 knock (old time), unanswered,** and anything he and Roth heard through the wall, fix the death in the first hour. She heard the knock, standing over the body, but does not know why he knocked or what he heard. She went ahead with the alibi because it was all she had left.
+- **She never raises the doubled hour herself.** "A few minutes after one" is true by the new clocks; she lets the detective assume one hour. This holds only until someone says "before the clocks went back".
 - **She has no alibi for the first hour at all.** "In my cabin, alone" is all she has.
-- **The writing room was entered while Greta Brandt sat at the piano through the arch.** The door clicks. If Greta heard or half saw, it places someone there at 1:15.
+- **The writing room was entered while Greta Brandt sat at the piano through the arch.** The door clicked once; she left it ajar after. If Greta heard or half saw, it places someone there at 1:15.
 - **She came down at 1:08 new, with Greta a few steps behind,** from the upper deck, the corridor where No. 11 is. Harmless alone; useful with other things.
 - **Her watch, still an hour fast,** fits her excuse, but she heard the steward call the hour and chose not to reset it.
 - **The gloves.** Kept rather than got rid of, in a ship where she cannot burn anything. If anything is on them, she has not seen it.
