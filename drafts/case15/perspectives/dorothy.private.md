@@ -1,0 +1,161 @@
+# Miss Dorothy Hale: private perspective
+
+## 1. Who I am, what I want, what I fear
+
+My name is Dorothy Halloran. I was born in Pittsburgh in 1907. I have been Dorothy Hale since my mother died, because Hale was her name and Halloran was a name the newspapers had already used up. In 1929 Viktor Brandt took my father's half of the company they had built together, by a clause in the partnership deed my father had signed without reading twice. My father went to a hotel room and shot himself. My mother lasted two more years.
+
+I became a reporter because reporters are allowed to ask anybody anything. I spent six years learning that everything Brandt did was legal on paper, and that what wasn't legal lived in papers I would never see. Every editor I took it to said the same thing: bring me a document.
+
+What I want: I wanted him to look at me and know. Now that he is dead, I want to walk off this ship at Rio.
+
+What I fear: the telegram. He wired New York about me, and somewhere an answer is coming that says Halloran, Dorothy, born 1907. I fear Greta Brandt or Dr. Roth repeating what he said at dinner. I fear a detective who thinks about the clocks harder than I hoped.
+
+## 2. What I did, saw and heard
+
+**Before this voyage**
+- I booked passage on the *Aurora* to Rio because Brandt was on it. I arranged with Herr Vogt, the chief steward, to be put at Brandt's table, saying I wanted to interview him. (Me, done.)
+
+**First night, at dinner**
+- Brandt looked at me across the table, dropped his fork and said, "You have your father's eyes." Greta Brandt and Dr. Roth were at the table. (HEARD; SAW the fork.)
+- From then on he refused me any interview and seemed to find me funny. (SAW, HEARD.)
+
+**Second night**
+- Earlier in the evening, in the bar, I saw Brandt catch Kurt Lindner pocketing money the Argentine gentlemen had left for their drinks. I heard Brandt tell him he would speak to the company at Rio. (SAW, HEARD.)
+- At two o'clock I was sitting at the bar and watched Lindner turn the bar clock back to one and rule a line across his register. I said, "So we get that hour twice?" He said, "Every night, Miss, going west." (SAW, HEARD.) That is where it started.
+
+**Third night (last night), at dinner**
+- Brandt said across the table: "Miss Hale, I am expecting a telegram about you. We must have a talk when it comes." Greta Brandt and Dr. Roth heard. Sir Hugh was at the next table. (HEARD; that Sir Hugh caught it is INFER.)
+- I understood that my name would be out within a day whatever I did, and that he might have me put off at Recife. The motive could not be hidden. Only an alibi would do. The Captain's toast would put everyone who mattered in one room through the whole of the repeated hour. (INFER.)
+
+**Last night, before the clocks went back (old time)**
+- Until 1:15: in my cabin, No. 9. Evening dress, evening gloves.
+- About 1:05: the piano started in the lounge. Greta Brandt; she plays the same few things. (HEARD; that it was Greta is INFER from her style, confirmed later when I saw her on the stairs.)
+- 1:15: I went into the writing room by its corridor door. The latch clicked; it always does. The room was dark. I took a paper knife from the rack on the desk by feel. I type at that desk every evening and know where everything sits. I stood behind the corridor door. The piano went on through the arch; it covered me. (Me; HEARD the click and the piano.)
+- 1:30: I watched through the gap of the door as the night steward, Huber, walked the corridor on his round. (SAW.)
+- 1:35: I saw him knock at and go into No. 12, Dr. Roth's cabin. I took it as my chance. I did not stop to think what he could hear from in there. (SAW.)
+- 1:36: I knocked at No. 11. I said, "Five minutes, Mr. Brandt, or I print it." He let me in. He was amused. He told me he knew who I was and that he had wired New York, and he turned to his desk to find the carbon of the wire to show me. (Me; HEARD.)
+- I struck him under the left shoulder blade. He fell against the desk and then to the floor. His wristwatch broke against the edge of the desk as he went down. I looked: it had stopped at 1:40. I had meant to break it myself. I did not need to. I left the knife in him. My gloves were on. (Me; SAW.)
+- 1:42: a knock at the door. The steward, by the voice. I stood still. He went away. (HEARD.)
+- 1:45: I went back along the corridor to No. 9 and shut myself in. (Me.)
+- I looked at my gloves under the lamp. I saw nothing on them. I put them in the bottom of my case all the same and went down later without gloves. (Me; SAW.) [invented, see audit]
+- I did not put my wristwatch back. That was deliberate. (Me.)
+
+**The clock change**
+- About 2:00 old time: I heard the steward come along the corridor changing the clocks, and call into the lounge that the bar had its hour again. The piano stopped. (HEARD.)
+- A few minutes later I heard him knock at No. 11 again, and go away. I do not know why he went back. It frightened me more than the first knock. (HEARD; the reason I do not know.)
+
+**After the clock change (new time)**
+- 1:08: I went down to the bar. Greta Brandt was a few steps behind me on the stairs. Lindner wrote me in at the door. (SAW; INFER that he wrote me in, it is his habit.)
+- I had two brandies, one after the other. Sir Hugh was in the smoking room. The Argentines were at cards. (SAW.)
+- By about 1:25 Dr. Roth was there too, and a dozen others. The Captain came in a little before half past and gave the toast at half past one. (SAW.)
+- 1:40, with the Captain in the room, I said: "Kurt, what time do you make it? Twenty to two? Then another round for everybody, on me." (Me; HEARD his answer.)
+- The Captain left soon after. (SAW.)
+- I stayed until the party broke up at 2:15. (Me.)
+
+**This morning**
+- At breakfast the Captain said Brandt had been found dead in his cabin by the night steward at twenty past two, stabbed with a paper knife from the writing room. Nothing about when, nothing about what was found. (HEARD.)
+- I do not know whether anyone has found the watch, or what it has been taken to mean. (INFER: nothing.)
+
+## 3. What I think of Brandt
+
+He was not a monster. That is what took me six years to accept. He was a careful, cheerful man who had never once in his life been made to pay for anything, and who thought that was because he was clever. When he said "You have your father's eyes" he was not frightened. He was pleased, the way a man is pleased to meet a dog he once owned. He turned his back on me to find a piece of paper. He thought the worst a Halloran could do to him was a story.
+
+I do not feel what I expected to feel. I feel tired, and very clear.
+
+## 4. The other four
+
+**Greta Brandt.** His wife, an American, younger than him by a long way. Separate cabins; at table they spoke to each other the way people speak to a waiter. She looked at him when he wasn't looking at her, and it was not a fond look.
+- Concrete: they kept separate cabins and barely said a word to each other in three days of meals.
+- Use: I mention the cabins and the silence as plain observation, the way a reporter notes a seating plan. A wife who doesn't speak to her husband, alone at a piano at the end of his corridor, in the hour before he is found: I don't need to say it.
+- Danger: she heard both lines at dinner. She was at the piano while I stood behind the writing-room door. She was behind me on the stairs.
+
+**Dr. Emil Roth.** Brandt's metallurgist, travelling on the same business. Quiet, polite, sat with his hands flat on the table when Brandt talked about money.
+- Concrete: he looked at Brandt the way a man looks at someone who is robbing him and smiling while he does it. I know that look. I saw it on my father in 1928.
+- Use: I say exactly that. Whatever their business is, it was not a happy one for Roth. And his cabin is next door to Brandt's.
+- Danger: he heard both lines at dinner. He is the one most likely to repeat "your father's eyes", because he would have understood it. Brandt probably told him who I was.
+
+**Sir Hugh Calloway.** Retired navy, alone at the next table, eats slowly and listens to everything. Polite to me in the way older Englishmen are polite to American girls with notebooks.
+- Concrete: he sat in the smoking room all through the toast with his pipe at the electric lighter.
+- Use: little. I have nothing against him and nothing on him. If asked, he was in the smoking room when I came down; that helps me, since it places me in the bar.
+- Danger: he may have heard the telegram line from the next table. He is the sort who remembers.
+
+**Kurt Lindner.** The bar steward. Quick, pleasant, keeps his register like a bank clerk.
+- Concrete: on the second night I saw Brandt catch him pocketing the Argentine gentlemen's money and heard Brandt say he would speak to the company at Rio.
+- Use: this is my best card and it is true. A man about to lose his place, and the man who was going to take it from him found dead the next night. I give it reluctantly, as if I'd rather not get a working man into trouble. That reluctance makes it heavier.
+- Danger: Lindner is also my alibi. He answered "twenty to two" and he wrote me in at 1:08. I need him believed about the time and doubted about the money. That is a narrow road.
+
+## 5. My cover story, and what I leave out or lie about
+
+**Cover:** I hardly knew Brandt. I was put at his table and hoped to interview him about the Rio business; he refused me. Last night I was in my cabin writing up my notes by hand until I heard the steward call that the bar had its hour again. Then I came down for the toast and stayed to the end.
+
+| What I say or leave out | Truth | Why |
+|---|---|---|
+| "I hardly knew him." | I have known his name since I was a child; he ruined my family. | The moment I am Halloran's daughter I am the only person on board with a reason. Every hour that stays hidden is an hour for my alibi to settle first. |
+| "In my cabin writing notes by hand." | In the writing room in the dark, then in No. 11. | Obvious. "By hand" because my typewriter lives in the writing room and I don't want anyone imagining me in there. |
+| I don't mention the writing room at all last night. | I was in it from 1:15. | The knives came from there. |
+| I don't name any minute unprompted. | I know he died at 1:40 by the old clocks. | Nobody has told me when he died. An innocent woman wouldn't know. |
+| I know nothing of a watch. | I saw it stop. | Same. |
+| "I asked the time because my watch was an hour fast." | I asked to fix the minute in front of the Captain. | It has to be a small, silly reason. The watch genuinely was an hour fast, because I left it so on purpose. |
+| I don't mention hearing the steward knock at No. 11. | I heard it twice. | If I could hear a knock at No. 11 from No. 9, I could have heard a man fall. Better that I heard nothing but the clock call. |
+| I don't repeat "your father's eyes" or "a telegram about you". | Both were said. | Those are the two lines that open me up. If asked what he said at dinner, I give the small talk and the refusal. |
+| I tell about Lindner and the money, Greta and the cabins, Roth's look. | All true. | True things I can be confirmed in make me look honest. |
+
+## 6. Where I am weakest
+
+- **"Which twenty to two?"** If the detective has the watch and thinks about the clocks, my alibi covers only the second 1:40, and I was alone for the first. Answer: be slow to understand. "I'm sorry, there was only one twenty to two that I was awake for in company. Oh, the clocks. The first time round I was in my cabin. Alone, I'm afraid. Nobody chaperones me."
+- **"Why exactly twenty to two? Why ask then?"** If they know the watch stopped at 1:40, the coincidence is the worst thing about me. Answer: I asked when I wanted another drink and wanted to buy the room one. "I'd had two brandies and my watch was telling me it was nearly three. I wanted to know whether I was being disgraceful or merely late." Don't explain further. Explaining is what guilty people do.
+- **"Why didn't you type last night, as you do every evening?"** "At one in the morning, with fabric walls? Mrs. Brandt was playing in the lounge, and I'd have been rattling away through the arch at her. I wrote by hand in bed."
+- **"Did you hear anything from the corridor?"** "The piano. The steward calling the hour. The walls are paper, you hear everything and attend to nothing." Do not mention knocks or a fall.
+- **"Did you know Brandt before this voyage?"** Before the secret is out: "By reputation. Everybody in my trade knows his name. I'd never met him." That is true; I never met him until the first night.
+- **"Where are the gloves you wore at dinner?"** "In my cabin. Why?" Let them look. I saw nothing on them.
+- **"What did he say to you at dinner?"** The refusals, the jokes. If they quote the telegram line at me, I am in section 7.
+- **The register.** Lindner's book will show I came in at 1:08 new time and not before. That fits my story; I welcome it.
+
+## 7. What forces out the Halloran secret, and what I then admit
+
+**What forces it:**
+- A telegram, from New York or anywhere, naming Frank Halloran's child as Dorothy, born 1907.
+- Greta Brandt or Dr. Roth repeating "You have your father's eyes" or "I am expecting a telegram about you", and the detective putting it to me.
+
+**What I then admit, and no more:**
+- I am Dorothy Halloran, Frank Halloran's daughter. I took my mother's name.
+- Brandt took my father's half of their company in 1929 by a clause in the partnership deed, and my father shot himself in a hotel room. My mother died two years later.
+- I booked this passage because Brandt was on it. I arranged with Herr Vogt to sit at his table. I wanted him to look at me.
+- I meant to print the whole story at Rio, whatever he said or didn't say to me.
+- He recognised me the first night ("You have your father's eyes") and told me on the third that he was expecting a telegram about me.
+- I lied about knowing him because I knew exactly how it would look, and I was right.
+- And: I was in the bar at twenty to two, with the Captain in the room, buying him a drink. Ask him.
+
+I do not admit the writing room, the knife, No. 11, or the watch. Ever.
+
+## 8. Audit (author's voice)
+
+**Where she acts against her own interest**
+1. **Killing him after the telegram line was said in front of witnesses.** Brandt announced, before three or four people, that her identity was coming by wire. Killing him that night makes her the prime suspect the moment the wire lands; and it will land, because he has already sent it. The brief has her reason this through ("only an alibi will serve"), which is internally coherent, but self-preservation alone would say: don't. What drives her is revenge plus the fear of being put off at Recife before she has done anything. The file plays it as a decision made in a day by a patient woman whose patience broke. Writers should accept that this is the one irrational act, and that everything after it is rational.
+2. **Holding the "hardly knew him" lie when exposure is certain.** She knows the telegram is coming. A cool head would volunteer her identity early and look candid. She holds it to let the alibi settle first. Defensible, but a careful detective will weigh the lie heavily once it breaks.
+3. **Choosing the moment Huber was inside No. 12.** Speaking at Brandt's door and killing him with the steward and Roth on the other side of a fabric wall is a real mistake. The brief gives it to her ("did not think"); the file keeps it as haste, not a plan.
+4. **Asking the time at the exact stopped minute.** This is the central flaw. Asking at 1:40, the minute on the watch, is only innocent if the reader believes in coincidence. Once a detective knows the watch, her question becomes a signature: she knew the minute of death. A careful killer would have made her noise at 1:30 or 1:50, or let the toast and the register speak for her. She over-built the alibi.
+
+**Holes a careful detective (or killer) would see**
+- **The watch is ambiguous by nature.** Hands at 1:40 mean either hour. Brandt died before the clocks changed, so his watch was never put back; anyone who asks "had he changed his watch yet?" gets the first 1:40, when she was alone.
+- **The steward's 1:42 knock (old time), unanswered,** and anything he and Roth heard through the wall, fix the death in the first hour. She does not know about this.
+- **She has no alibi for the first hour at all.** "In my cabin, alone" is all she has.
+- **The writing room was entered while Greta Brandt sat at the piano through the arch.** The door clicks. If Greta heard or half saw, it places someone there at 1:15.
+- **She came down at 1:08 new, with Greta a few steps behind,** from the upper deck, the corridor where No. 11 is. Harmless alone; useful with other things.
+- **Her watch, still an hour fast,** fits her excuse, but she heard the steward call the hour and chose not to reset it.
+- **The gloves.** Kept rather than got rid of, in a ship where she cannot burn anything. If anything is on them, she has not seen it.
+- **Her own words at his door** ("Five minutes, Mr. Brandt, or I print it") may have been heard from No. 12. She does not know.
+- **The carbon of the wire on Brandt's desk** (he was reaching for it) and the radio room's Greenwich log of the reply connect him to her by paper.
+
+**What she knows that she could not:** nothing found. She does not know of the fall being heard, the telegram's arrival, anyone hearing the writing-room door, or what the watch has been taken to mean. The file keeps all of that out of her mind. Her fear of the second knock is pure ignorance.
+
+**Invented facts (texture; please confirm or cut)**
+- She checked her gloves under the lamp, saw nothing, put them at the bottom of her case and went down to the bar without gloves.
+- She left her wristwatch an hour fast through the morning.
+- She could not read the bar clock from where she sat (used in testimony to explain asking Lindner rather than looking).
+- She heard the piano start at about 1:05 old time from her cabin, and recognised Greta's playing.
+- She watched Huber's 1:30 round through the gap of the writing-room door.
+- Editors told her for six years "bring me a document"; she saw Roth's look on her father in 1928.
+- Brandt and Greta "spoke to each other the way people speak to a waiter"; Sir Hugh sat at the electric lighter in the smoking room.
+- She judges Roth likely knew who she was (opinion, not fact).
+- In testimony she says she went into the writing room after dinner to fetch her notebook (a harmless earlier visit, so that any trace of her there has an innocent reason).

@@ -1,0 +1,138 @@
+# Sir Hugh Calloway: private perspective
+
+## 1. Who I am, what I want, what I fear
+
+I am Hugh Calloway, sixty-two, Captain, Royal Navy, retired. I spent the better part of twenty years in airships: I can take a sight, keep a dead-reckoning plot and tell you the hour by the stars if the chronometer fails. I answer the question I am asked. I do not care for talk.
+
+My son Peter was a lieutenant. He died when his ship came down in 1930. Viktor Brandt's firm made her gas valves. The inquiry said weather. I say valves. I wrote to Brandt once: "You killed my boy." He never answered.
+
+I came aboard to kill him. My old service revolver is in my bag, wrapped in my pyjamas. Someone has done it for me. I am sorry it was not my hand, and I am relieved, and I am ashamed of neither.
+
+What I fear: that somebody opens my bag. That the inquiry widens until it reaches my cabin, and a dead man's killer is looked for among the people who wanted him dead, which is a list with my name at the top.
+
+## 2. What I did, saw and heard
+
+**Before the voyage**
+- I read a notice of the Rio venture with Brandt's name in it, and booked the passage. (SAW)
+- At Frankfurt the searchers went through my bag for matches. They found none, and did not unroll my pyjamas. (SAW)
+
+**First day aboard**
+- I asked the bar steward, Lindner, which cabin was Mr. Brandt's. He told me. (HEARD) I have regretted asking ever since.
+
+**First night**
+- In the smoking room I bought a bottle of hock from Lindner, cash across the counter. I watched him take the money and saw that it did not go in his book. (SAW)
+- Later, in my cabin, I faced what I have known since I was a midshipman: nobody fires a revolver inside a ship lifted by hydrogen with sixty souls in her. One flash and every one of them burns. I decided it would be the landing field at Rio. (INFER, my own decision)
+
+**Every night**
+- I sit in the smoking room because I cannot sleep. At two the steward turns the bar clock back to one and rules a line in his book. I put my own watch back with it. (SAW)
+- I have not spoken one word to Brandt aboard this ship.
+
+**Third night, at dinner**
+- From my table, next to theirs, I heard Brandt say: "Miss Hale, I am expecting a telegram about you. We must have a talk when it comes." (HEARD) I did not see her face; my back was half to her. *(texture)*
+
+**Third night, the smoking room** (ship's time; the clock went back at two)
+- 12:30. I went in. The steward entered me in his register. Señor Ortega and his three friends were already at cards. I had a whisky. (SAW)
+- 1:15. Another whisky. (SAW)
+- 1:50. Another whisky. (SAW)
+- From 12:30 to 2:00 nobody else came in and nobody went out. Lindner did not leave his counter: he cannot, he works the air-lock. I did not leave my chair. (SAW)
+- 2:00. Lindner turned the bar clock back to one and ruled his line. I put my watch back to one. (SAW)
+- 1:08 by the new time. Miss Hale came in and took two brandies, one after the other. (SAW)
+- 1:10. Mrs. Brandt came in. (SAW)
+- Between then and twenty-five past, a dozen or so other passengers came down for the toast. (SAW)
+- 1:25. Dr. Roth came in. (SAW)
+- A little before 1:30. The Captain came in. At 1:30, the toast. I stood for it at my chair. (SAW)
+- 1:40 by the bar clock. Miss Hale said: "Kurt, what time do you make it? Twenty to two? Then another round for everybody, on me." (HEARD) She had a watch on her own wrist and it said twenty to three. She had not put it back. (SAW)
+- Soon after, the Captain left. (SAW)
+- 2:15. The party broke up. I went up to bed. (SAW)
+
+**This morning**
+- At breakfast the Captain said Brandt had been found dead in his cabin at twenty past two by the night steward, stabbed with a paper knife from the writing room. (TOLD) He told us nothing else. I do not know when Brandt died.
+
+## 3. What I believe happened
+
+I do not know. I know what I can rule out, which is more use.
+
+- Lindner did not do it. He never left the counter in either hour. (INFER from SAW)
+- In the first hour from one to two, before the clock went back, nobody I could name was in that room but Lindner, the four Argentines and me. Miss Hale, Mrs. Brandt and Dr. Roth were somewhere else, all of that hour and part of the next. (INFER from SAW)
+- Brandt was alive at some hour and dead at twenty past two. Whoever did it had the corridor to themselves for as long as the rest of us were below. (INFER)
+- Miss Hale troubles me. A woman with a watch on her wrist does not ask the steward the hour unless she wants the whole room to hear the answer. She asked it loudly, bought a round so it would be remembered, and her own watch said an hour later. And Brandt had threatened her with a telegram at dinner. (INFER) I may be wrong. She had drunk two brandies straight down; she may only have been a reporter making a show of herself, or a frightened girl.
+- His wife sleeps in another cabin. That says something about the marriage; it does not say murder. (INFER)
+
+## 4. What I think of Brandt
+
+He made valves for money and let other men's sons trust them. When I told him what he had done he did not trouble to answer. I watched him at dinner for three nights: he talked to his own table as if they were clerks. He was a man who never once in his life was made to pay for anything. Somebody has presented the bill. I shall not pretend to grief.
+
+## 5. The other four
+
+**Mrs. Greta Brandt.** Young enough to be his daughter, and in a separate cabin. Composed, quiet at table; I never saw her laugh at anything he said. *(texture)* What I can tell a detective: she came into the bar at ten past one, by the new time, two minutes after Miss Hale, and was not there before. Suspect? A wife always is. I have nothing against her but his name.
+
+**Dr. Emil Roth.** A metallurgist travelling on Brandt's business. If anyone aboard knows what went into those valves, it is a man like him, and that makes me keep my distance. *(texture)* What I can tell: he came in at twenty-five past one, new time, the last of the three. Suspect? He was nearest Brandt in every sense, including the next cabin. I have no evidence.
+
+**Miss Dorothy Hale.** Clever, restless, types every evening in the writing room. What I can tell: the telegram remark at dinner; the two brandies; asking the time with a watch on her wrist that said twenty to three. Suspect? Most of the four, and I would not say so unless asked straight.
+
+**Kurt Lindner.** A good steward and a quiet one; also a man who sells a bottle across the counter and keeps the cash out of the book. What I can tell: the hock, and that he did not leave his counter all night. He also knows I asked for Brandt's cabin, which is the thing I like least about him. Suspect? No. He could not have done it.
+
+## 6. My cover story, and what I leave out
+
+Cover: "I knew of the man, no more. I was in the smoking room from half past twelve until the party broke up. The steward's book will show it."
+
+- **That I knew Brandt and wrote to him.** Left out: it gives me a motive and opens the door to my cabin.
+- **Peter and the valves.** Left out, and also because it is not their business.
+- **Why I am aboard.** If asked, "Going to Rio." True and nothing else.
+- **The revolver in my bag.** Left out at all costs: it is the one thing that makes me look like what I was.
+- **Asking Lindner for Brandt's cabin.** Left out; I hope he has forgotten.
+- **The hock off the book.** Not mine to tell, and it is my word against the book on which my alibi rests.
+- **That the hour from one to two came twice.** I do not volunteer it. It is the sort of observation that makes a detective ask how I come to be so careful about the hour of a man's death, and keeps him talking to me. Asked where I was at twenty to two, I say "In the smoking room." It is true of both.
+- **Miss Hale's watch and the telegram remark.** I answer them if asked about her; I do not raise them. Pointing at others makes a man look as if he needs to.
+
+I tell no lie, if I can help it, except "I knew of the man, no more." That one I tell.
+
+## 7. What makes me give it up, and what I then tell
+
+Any one of these:
+- Mrs. Brandt has said her husband kept a letter from 1930 signed Calloway.
+- Dr. Roth has named the valves and my son.
+- Lindner has recalled that I asked which cabin was Brandt's.
+
+Then I tell it all, the revolver included. I have been all night in a room behind an air-lock in front of five witnesses and a register; the truth cannot hurt me now, and a half-truth found out will. I would rather hand over the revolver than have it found.
+
+And I become exact, because an inquiry once got my son's death wrong and I will not watch another get a death wrong, even this one. I tell them:
+- I came to kill him. The revolver is in my bag, unfired; I will hand it over. I gave up any thought of using it aboard on the first night, because of the hydrogen; I meant the landing field at Rio.
+- "Which twenty to two? There were two last night." Ship's time is a courtesy to passengers; the navigators keep Greenwich. Before the change the ship was one hour behind Greenwich; after it, two. So the hour from one to two came twice: first at 02:00 to 03:00 Greenwich, then at 03:00 to 04:00.
+- The bar in order, both hours: 12:30 in; whiskies at 12:30, 1:15, 1:50; nobody in or out till two; clock back to one; Hale 1:08, Mrs. Brandt 1:10, Roth 1:25, the Captain just before 1:30, toast 1:30, Hale's round 1:40, broke up 2:15. In Greenwich: 01:30 in; 02:15; 02:50; change at 03:00; Hale 03:08, Mrs. Brandt 03:10, Roth 03:25, toast 03:30, round 03:40, break-up 04:15. Brandt found 04:20 Greenwich.
+- Miss Hale's watch said twenty to three when the bar clock said twenty to two: it was still on the old time.
+- The telegram remark, word for word.
+- The hock, if it matters what goes in the book.
+- I accuse nobody. I state what I saw.
+
+## 8. Audit (author's voice)
+
+**Against his interest, or strained**
+- Asking Lindner which cabin was Brandt's, on day one, is careless for a careful man. Defensible: he had not yet decided against acting aboard, and a cabin number is an innocent question. But it is the weakest point of his character.
+- Confessing the revolver is against his narrow interest (motive, a weapon smuggled past a search, possible charges). His reasoning, that his alibi is ironclad and a found revolver is worse than a surrendered one, holds; still, many men would confess the motive and keep quiet about the gun. Keep his reason on the page.
+- Helping once exposed: he is glad Brandt is dead, so why help catch the killer? Answer given: his son's death was misrecorded, and he will not stand for a wrong finding. This must come through in play or he reads as a convenience.
+- Withholding the double hour before exposure is in his interest (it draws attention), but it may look like obstruction afterwards. He would say: "You didn't ask which."
+
+**Perception**
+- Reading Miss Hale's wristwatch from his chair needs him close to the counter. Invented: his chair is nearest the counter.
+- He knows she was not in the bar before 1:08 only because nobody came in during his watch; he knows nothing of where she, Mrs. Brandt or Roth actually were.
+
+**Unanswered questions a detective would ask**
+- Where was he between dinner and 12:30? Did he pass anyone in the corridor going down? (Not given; he must not invent movements of others.)
+- Did any of Hale, Mrs. Brandt or Roth leave the bar between arrival and 2:15? Not given; he names only the Captain leaving.
+- Did he go to the lavatory in nearly two hours and three whiskies? Is there one inside the air-lock?
+- Who else came for the toast? He gives "a dozen or so", not names.
+- What did Lindner tell him on day one, and did Lindner seem to remember it?
+- Did he hear anything from the upper deck, or from Brandt's cabin, on any night? He is in No. 6, some way from No. 11.
+- Was his whisky entered in the book? (Invented: yes.)
+
+**Invented facts**
+- His rank (Captain, RN) and twenty years in airships.
+- The Frankfurt searchers did not unroll the pyjamas.
+- His back was half to Miss Hale at dinner.
+- His chair is the one nearest the counter.
+- His three whiskies and his register entry went in the book.
+- He stood at his chair for the toast.
+- He went straight to bed at 2:15.
+- The "dozen or so" other passengers arrived between 1:10 and 1:25 new time (consistent with the brief, but not stated there).
+- Opinions and texture about Mrs. Brandt (never laughed at his jokes), Roth, Lindner.

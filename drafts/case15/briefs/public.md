@@ -8,10 +8,10 @@ The airship *Aurora*, Frankfurt to Recife and Rio de Janeiro, 1936. This is the 
 
 - **The clocks.** Flying west, the ship's clocks are put back one hour every night at 2:00 AM, which becomes 1:00. The purser's notice is on every dinner table. Stewards change the public clocks; passengers change their own watches when they think of it.
 - **Greenwich.** The navigators and the radio room keep Greenwich time and never change it.
-- **The bar and smoking room** are on the lower deck behind an air-lock door that only the bar steward may work. There is one way in and out, past his counter. He keeps a register of everyone who passes the door and of every drink.
+- **The bar and smoking room** are on the lower deck behind an air-lock door that only the bar steward may work. There is one way in and out, past his counter. He keeps a register of everyone who passes the door and of every drink. A washroom opens off the bar, inside the air-lock.
 - **No flame.** Matches and lighters were taken from passengers at Frankfurt and the bags searched for them. The ship is lifted by hydrogen. The only light for a pipe is the electric lighter chained in the smoking room.
 - **The night steward** has a pantry at the head of the stairs on the upper deck. He walks the deck every half hour and answers bells.
-- **The upper deck.** Cabins along a corridor, windowless, one door each. The walls are fabric over foam and sound carries. Mr. Brandt had No. 11; Dr. Roth has No. 12 next to it; Mrs. Brandt No. 14 opposite; Miss Hale No. 9; Sir Hugh No. 6. The lounge, with its piano, is at the end of the corridor. The writing room opens off the lounge through an arch and also has its own door to the corridor. On its desk are a rack of paper knives with the ship's crest, and Miss Hale's typewriter, which she has used there every evening.
+- **The upper deck.** Cabins along a corridor, windowless, one door each. The walls are fabric over foam and sound carries. Mr. Brandt had No. 11; Dr. Roth has No. 12 next to it; Mrs. Brandt No. 14 opposite; Miss Hale No. 9; Sir Hugh No. 6. The lounge, with its piano, is at the end of the corridor. Nothing aboard plays music by itself; there is no gramophone. The writing room opens off the lounge through an arch and also has its own door to the corridor. On its desk are a rack of paper knives with the ship's crest, and Miss Hale's typewriter, which she has used there every evening.
 - **Crossing the Line.** The Captain asked the passengers to the bar for a toast at half past one, after the clocks had been put back.
 
 ## The people
@@ -28,6 +28,8 @@ Others, not suspects: the Captain; Herr Vogt, the chief steward; Huber, the nigh
 At meals Mr. and Mrs. Brandt, Dr. Roth and Miss Hale shared a table of four. Sir Hugh sat alone at the next.
 
 ## Last night, as all five saw it
+
+After dinner, from eleven until a quarter past twelve, Mr. Brandt held forth in the lounge to most of the company.
 
 All five were in the bar for the Captain's toast. By about twenty-five past one, after the clocks had been put back, Sir Hugh, Miss Hale, Mrs. Brandt and Dr. Roth were all there, with the Argentine gentlemen and a dozen other passengers; Kurt Lindner was behind his counter. The Captain came in a little before half past and gave the toast at half past one. About ten minutes later Miss Hale asked the steward the time and bought a round for the room. The Captain left soon after. The party broke up at a quarter past two.
 

@@ -1,4 +1,4 @@
-# Case 15 (provisional): The Hour Twice
+# Case 15: The Hour Twice
 
 The airship *Aurora*, Frankfurt to Recife and Rio de Janeiro, third night out, 1936. Suggested difficulty: Medium.
 Shape: an impossible crime. At the minute on the dead man's watch, every suspect was in one room, with the Captain.
@@ -71,7 +71,7 @@ That night the ship's clocks went back from 2:00 to 1:00, so the hour from one t
 - **Wants:** his drawings back before they are sold.
 - **Fears:** being left with nothing, and being called a thief.
 - **Temperament:** precise, nervous, a martyr to headaches. He says exactly what he saw and when.
-- **So:** at 11:30, while Brandt held forth in the lounge, he opened the sample case in No. 11 with the key he kept when he built it, and took the folder of drawings. It is under his mattress. At one he heard a woman's raised voice next door and Brandt's laugh. Then the piano began and did not stop, and his head with it. At 1:33 he rang. The steward was in his cabin from 1:35. At about 1:36 someone knocked next door, a low voice, and Brandt let them in. At 1:40 a heavy fall and a crack; Roth looked at his travelling clock: twenty to two. The steward knocked next door, got no answer, and left. Three-quarters of an hour later Roth went down for the toast and found the bar clock an hour behind his own; he put his clock back when he went to bed.
+- **So:** at 11:30, while Brandt held forth in the lounge, he opened the sample case in No. 11 with the key he kept when he built it, and took the folder of drawings. It is in his own portfolio among his working papers, where drawings in his own hand look like his. At one he heard a woman's raised voice next door and Brandt's laugh. Then the piano began and did not stop, and his head with it. At 1:33 he rang. The steward was in his cabin from 1:35. At about 1:36 someone knocked next door, a low voice, and Brandt let them in. At 1:40 a heavy fall and a crack; Roth looked at his travelling clock: twenty to two. The steward knocked next door, got no answer, and left. Three-quarters of an hour later Roth went down for the toast and found the bar clock an hour behind his own; he put his clock back when he went to bed.
 - **Public story:** all of that except the folder. He has a witness and says so at once. He never touched the case.
 - **Lie and reason:** the theft; it gives him the strongest motive aboard.
 - **What breaks it:** the inventory in the sample case; Mrs. Brandt seeing him leave the lounge at half past eleven and come back white.
@@ -151,7 +151,7 @@ The scene is Brandt's cabin. The books and other things have been laid on the bu
 6. From his pocket, the passenger list, with a pencil mark beside one name: Miss D. Hale, New York.
 7. The purser's notice from a dinner table: "Tonight at 2:00 AM ship's clocks will be put back one hour. The bar will remain open for the Captain's toast on crossing the Line at 1:30."
 8. The bar register for the night, in the order written: 11:50 Señor Ortega's party of four in, cards. 12:30 Sir H. Calloway in. 12:32 whisky. 1:15 whisky. 1:50 whisky. A ruled line. 1:08 Miss Hale in; brandy; 1:09 brandy. 1:10 Mrs. Brandt in. 1:25 Dr. Roth in. 1:27 Captain in. 1:30 toast. 1:40 round for the room, Miss Hale. 1:50 Captain out. 2:15 all out. Small ticks in the margin beside some drinks.
-9. The night steward's sheet, in the order written: 12:55 No. 11 mineral water. 1:00 round. 1:30 round: Mrs. B. at piano, writing room dark, No. 11 light and cough. 1:33 bell No. 12. 1:35 to 1:42 No. 12, headache powder; 1:40 heavy noise from No. 11; knocked, no answer. A ruled line. 1:05 radiogram No. 11, no answer, left in door. 1:30 round, No. 11 light. 2:00 round, No. 11 light. 2:20 No. 11 light still on, radiogram still in door; entered; found.
+9. The night steward's sheet, in the order written: 12:55 No. 11 mineral water. 1:00 round. 1:30 round: Mrs. B. at piano, writing room dark, No. 11 light and cough. 1:33 bell No. 12. 1:35 to 1:42 No. 12, headache powder; 1:40 heavy noise from No. 11 (gentleman had a visitor, heard him talking); knocked, no answer. A ruled line. 1:05 radiogram No. 11, no answer, left in door. 1:30 round, No. 11 light. 2:00 round, No. 11 light. 2:20 No. 11 light still on, radiogram still in door; entered; found.
 10. The ship's doctor's note, 2:30: dead not less than half an hour and not more than about two hours. One wound. Little blood; the knife was left in.
 11. The writing room: a rack for six paper knives holding five. Miss Hale's typewriter on the desk under its cover.
 12. The chief steward's summary, as above.
@@ -170,7 +170,7 @@ The scene is Brandt's cabin. The books and other things have been laid on the bu
 
 At the first 1:40:
 - **Sir Hugh:** in the smoking room since 12:30, behind a door only the steward can work; the register, the steward and the Argentines.
-- **Kurt:** at his counter; he cannot leave it without shutting six people in. Sir Hugh and the Argentines.
+- **Kurt:** at his counter; he cannot leave it without shutting the gentlemen in. Sir Hugh and the Argentines.
 - **Greta:** at the piano from 1:05 until the clocks changed; seen by the night steward at 1:30, heard by him and by Roth at the moment of the fall.
 - **Roth:** in No. 12 with the night steward from 1:35 to 1:42; the sheet and his own word.
 - **Dorothy:** alone, by her own account; and somebody was let into No. 11 at 1:36.
@@ -181,6 +181,27 @@ At the first 1:40:
 - The Captain was in the bar only from 1:27 to 1:50, new time. He is a navigator and would see the trick at once if he were asked to think about it; he has left the matter to the chief steward and the detective.
 - The night steward is asleep and is not questioned; his sheet speaks for him. He did not go in at 1:42 because Brandt had sworn at him the night before for knocking twice.
 - Period liberties: the ship, her layout, the air-locked smoking room, the piano, the nightly clock change and the Line-crossing toast follow the real Rio service of 1936. The ship is fictional and her flag is not mentioned. Sir Hugh's son's airship is not named.
+
+## Version 3 rulings (after the five suspect audits)
+
+These override anything above that disagrees.
+
+1. **The fall is the death: three legs.** (a) Roth and the night steward both heard a visitor let in at 1:36, Brandt talking, his voice breaking off in the middle of a sentence, a heavy fall and a sharp crack at 1:40 by the old time. The steward's sheet says "gentleman had a visitor, heard him talking". (b) When the steward knocked at 1:42 nobody answered, though a visitor was in the room. An innocent visitor opens the door. (c) About 1:45, after the steward had gone, Roth heard the door of No. 11 open and close softly, and nothing after. He took it that the visitor had left and all was well, which is why he lay down. The doctor adds that the wound would have dropped him where he stood.
+2. **Nobody says "there were two" before they must.** Asked where they were at twenty to two, Dorothy, Greta and Kurt answer with the bar, because that is the twenty to two that was marked for them by the round. Roth answers by his own clock, and that is the contradiction the detective sees. Sir Hugh says only "in the smoking room". The line "Which twenty to two? There were two last night" belongs to Sir Hugh after his secret is out. Kurt sees it for himself when he reads the page aloud. Dorothy never raises it: her whole plan is that nobody will.
+3. **Dorothy's reasoning at each risk.**
+   - *Why that night:* Brandt's remark told her he would have her name within a day, the Captain would have it an hour after, and she would be watched and put off at Recife. It was the last night she could reach him, and the one night the toast gave her a room full of witnesses in the repeated hour.
+   - *Why she holds the lie about knowing him:* she has not seen the telegram and cannot know whether New York has traced the name Hale. (It has not: "present name and whereabouts not known".) So she denies until it is put in front of her.
+   - *Why with the steward in No. 12:* a steward answering a bell is shut in a cabin and not walking the corridor; it was the one moment she could be sure of crossing unseen. She spoke low, under the piano, and meant to make no noise. The fall was the accident she had not planned for.
+   - *The knock at 1:42:* she heard it standing over the body. She does not know whether he heard the fall or came back for something. The thing was done; the alibi was all she had left, so she went through with it.
+   - *Asking the time:* she timed it by her own wrist, which said twenty to three. She asked "Kurt, what time do you make it?"; he said "Twenty to two, Miss"; she repeated it and bought the round. She could not see the bar clock from her seat. People do not remember where anyone was at a given minute unless the minute is marked for them, and a round for the room goes in the book.
+   - *Gloves:* clean, at the bottom of her case. Not an exhibit.
+4. **Roth** keeps the folder among his own papers, not under the mattress. He went up at 2:15, met the night steward and Herr Vogt at the door of No. 11 about twenty past, and was sent to his cabin.
+5. **Greta** last saw her husband in the lounge at a quarter past twelve (so she says); the lie is only the visit.
+6. **The bar.** A washroom opens off the bar inside the air-lock. Before the clock change the room held five gentlemen: the four Argentines and Sir Hugh. About fourteen other passengers came down between 1:12 and 1:24 new time; the register has their names. The Argentines' drinks are in the book above the line (12:05, 12:50, 1:20 with Kurt's tick, 1:45). Sir Hugh has a fourth whisky below the line at 1:35. Miss Hale was the first through the door after the line.
+7. **Kurt** does not refuse the register; he offers to read it out, and hands it over if pressed. He keeps the champagne for Rio to himself unless asked.
+8. **The lounge.** From eleven to a quarter past twelve Brandt held forth there to most of the company; Sir Hugh sat in a far corner and went down at half past twelve by way of his cabin.
+9. **The chief steward's summary** is honest and hasty. Herr Vogt took the watch, the bar register and the Captain's word. Huber had gone off watch and to bed; Vogt put his sheet with the books without laying it beside the register.
+10. **No machine plays the piano** and there is no gramophone aboard.
 
 ## Open points
 
