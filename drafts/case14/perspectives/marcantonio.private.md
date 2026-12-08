@@ -100,9 +100,10 @@ What I leave out or lie about:
 - **Her words at 5:55.** Left out. Asked what she said when she took the mask out: "She laughed at me. She always did." Reason: every part of what she said leads to the bribe: "keep your two hundred" names it, and "in case you have bought my servants" asks what else I was buying. So I lose her line about her husband, and her line about the lock, both of which would help me, because I cannot quote them without the rest.
 - **Where the five hundred came from.** Lie: "my own money, a good month at faro." Reason: it is my uncle's rents. If that comes out I am a thief in my own family.
 - **The liniment.** Not volunteered. Reason: it puts the poison in my uncle's house, a room away from me. If it is put to me I admit it, angrily, and say that Balbi has the same at home and that anyone at the ball could walk into that cabinet.
+- **That she carried the mask out herself.** Not mentioned. Reason: if I start on how the conversation ended, I am one question from what she said, and what she said names the two hundred.
 - **My aunt's gold.** Held back. Reason: family, and it would lead her to ask where my five hundred came from.
 
-What I tell freely, because it helps me: the visit and its times; that she sat masked and well in front of me and carried the mask away; that I never touched it; the Senator's gondola at six; that the Senator proposed the moretta; the extra five hundred at 11:30; the kiss and my dead lips, and that Bassi examined them; the Ridotto from 6:15 to 8:30; Dolfin and the arcade, if pushed a little.
+What I tell freely, because it helps me: the visit and its times; that she sat masked and well in front of me; that I never touched the mask; the Senator's gondola at six; that the Senator proposed the moretta; the extra five hundred at 11:30; the kiss and my dead lips, and that Bassi examined them; the Ridotto from 6:15 to 8:30; Dolfin and the arcade, if pushed a little.
 
 ## 7. What makes me give it up, and what I then say
 
@@ -116,7 +117,7 @@ Then I tell all of it. That I went to buy her. That I offered two hundred. Her w
 ## 8. Audit (author's voice)
 
 **Acts against interest, or strains belief:**
-1. He no longer denies the visit; that problem is gone. What remains: by hiding all of her 5:55 words he also hides the two lines that help him most, "my husband knows what I shall say" and the lock line. A sharper liar would quote those and drop "keep your two hundred." He doesn't, because the lock line ("bought my servants") invites the question of what he came to buy, and he is not quick enough to cut the speech under questioning. That is in character, but close to the edge.
+1. He no longer denies the visit; that problem is gone. What remains: by hiding all of her 5:55 words he also hides the two lines that help him most, "my husband knows what I shall say" and the lock line. A sharper liar would quote those and drop "keep your two hundred." He doesn't, because the lock line ("bought my servants") invites the question of what he came to buy, and he is not quick enough to cut the speech under questioning. That is in character, but close to the edge. The same goes for not saying she carried the mask out in her own hand, which also helps him.
 2. Crying "doctored" at 12:02 serves the wager but makes everyone ask who had the mask. He said it before she died and before he had thought it through.
 3. He guesses at 12:20 that the liniment is the poison. His grounds are that his lips feel the way his uncle describes his fingers, plus Bassi saying monkshood. He does not know for certain what is in the jar.
 4. "Balbi has the same at home" depends on his uncle having told him so (proposed). Without that, it is a guess.

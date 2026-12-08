@@ -6,7 +6,7 @@ I am Isabella Zanardi, thirty-eight, wife of Count Lorenzo, mistress of Ca' Zana
 
 I want the wager void: the Senator's five hundred handed back to him in coin, my nephew told to wait for his. Then I want Lent to begin and this house to go on standing.
 
-I am afraid of two things now. That the purse is shown against the paper: seven hundred where my own hand wrote a thousand. Then I am a woman who stole money held in trust, and the emeralds come out after it. And, since twenty past twelve, something worse. The poison that killed her stands in a jar in my husband's cabinet, and the only two people in Venice who needed that mask out of her mouth are me and my nephew.
+I am afraid of two things now. That someone breaks my seal and counts the purse against the paper: seven hundred where my own hand wrote a thousand. Then I am a woman who stole money held in trust, and the emeralds come out after it. And, since twenty past twelve, something worse. The poison that killed her stands in a jar in my husband's cabinet, and the only two people in Venice who needed that mask out of her mouth are me and my nephew.
 
 ## 2. What I did, saw and heard
 
@@ -15,20 +15,20 @@ I am afraid of two things now. That the purse is shown against the paper: seven 
 - I wrote what I was told on a paper, and both sides signed it. Five hundred a side. Silence in a moretta from nine to the first bell at my ball. She loses if the mask leaves her mouth. I hold the stakes and the paper, and when it is over I take the mask, "so that it can be seen there was no strap or gum". [HEARD; I wrote it]
 - I did not hear who first proposed the moretta. When I arrived it was already part of it. [HEARD]
 - I was handed 1,000 zecchini in coin: 500 from Marcantonio, and 500 for Lucrezia, which the Senator counted out himself. I wrote the receipt of the thousand on the paper in my own hand. [SAW]
-- I kept the purse in the locked cabinet in my own closet. The key is on my chatelaine. (proposed) [my own act]
+- I sealed the purse with my own seal and kept it in the locked cabinet in my own closet. The key is on my chatelaine. (proposed) [my own act]
 
 **Before the ball**
 - Last winter the Senator sent Lorenzo to the apothecary at the Golden Head for his gout. A jar of the liniment has stood in Lorenzo's cabinet off the ballroom ever since, with its brush. The label says "Tincture of monkshood in spirit. For the joints." [SAW]
 - The Senator uses the same remedy at home; he recommended it. The two of them compare their knuckles like old women. [HEARD, many times]
 - This week the musicians and the chandler would not play or deliver without cash. The Count's word is worth nothing to them now. [HEARD, from them]
-- Monday. I took 300 from the stakes purse and paid the musicians and the chandler in gold, by my own hand. Marcantonio was in the room and saw me pay. [my own act / SAW]
-- Later this week I asked him to say nothing to anyone about seeing me pay. He laughed and promised. His promises are worth what his notes of hand are worth. [my own act / HEARD]
+- Monday. I broke my seal, took 300 from the stakes purse, sealed it again, and paid the musicians and the chandler in gold, by my own hand. (proposed: the resealing) Marcantonio was in the room and saw me pay. [my own act / SAW]
+- I did not ask him to keep quiet. Telling a gambler that the gold mattered would be worse than hoping he had not noticed. [my own act / INFER]
 - I do not know whether he guessed where the gold came from. He did not ask. [INFER]
 - All week I heard that Lucrezia practised with the mask every day. [TOLD]
 
 **Shrove Tuesday, the day of the ball**
 - 3:00 PM. I called at Ca' Balbi. Old Tonio let me in, and I was received in the downstairs salon. [SAW]
-- I asked whether, if she won, she would take three hundred of it in a note of hand until Easter. She said: "Coin, my dear, or I shall wonder aloud what became of the Zanardi emeralds." [HEARD]
+- I put it to her as a convenience: "So much coin is a nuisance. Would our banker's note do for part of it?" She saw through it at once. She said: "Coin, my dear, or I shall wonder aloud what became of the Zanardi emeralds." [HEARD]
 - She mentioned that her mask was out of the house being fitted with a new button; she had bitten the old one through. [TOLD]
 - I supposed it had gone to Grillo, who made it. She did not say so. [INFER]
 - 3:20. I left. I did not go back. [my own act]
@@ -55,8 +55,8 @@ I am afraid of two things now. That the purse is shown against the paper: seven 
 
 **This morning**
 - At dawn the officer went to Ca' Balbi with old Tonio and came back with some things. I do not know what. [SAW]
-- At dawn the purse was counted by the officer in Lorenzo's presence. I was elsewhere, seeing to the Balbi people. Nobody has told me the figure. I know what it is. [TOLD that it was counted / INFER]
-- Lorenzo has said nothing to me about it. I do not know whether he understood what he was looking at, and I have not dared ask. [INFER]
+- The purse has not been counted. It is in my cabinet under my own seal, with the paper and the mask. Lorenzo knows nothing of it. [my own act]
+- My position: the seal stays on until the wager is settled or declared void. That is the stakeholder's duty. If it is declared void first, I give the Senator his five hundred out of the seven hundred, Marcantonio waits for his, and nobody ever counts. [INFER]
 - The Senator is saying the mask was doctored by someone who needed her mouth open, and asking where it was that afternoon. [TOLD]
 
 ## 3. What I believe happened to her
@@ -83,7 +83,7 @@ She was the best company in Venice and the most dangerous. She never forgot a th
 **Marcantonio Zanardi.**
 - Opinion: My husband's nephew. Charming, idle, in debt everywhere. He would bet on two flies on a window.
 - One thing I could tell: he has no income, yet he put five hundred zecchini in coin into my hand at the Ridotto. I have wondered where he got it.
-- Do I suspect him? I do not want to. He kissed the inside of the mask in front of three hundred people, and nobody kisses a mask he has poisoned. But he needed her to lose as much as I did, and he knows the cabinet off the ballroom as well as I do. He also saw me pay the musicians in gold, and I have had to ask him to hold his tongue about it. I protect him because he is family, and because he can ruin me.
+- Do I suspect him? I do not want to. He kissed the inside of the mask in front of three hundred people, and nobody kisses a mask he has poisoned. But he needed her to lose as much as I did, and he knows the cabinet off the ballroom as well as I do. He also saw me pay the musicians in gold. I have not dared ask him to hold his tongue; that would only teach him it mattered. I protect him because he is family, and because he can ruin me.
 
 **Cavaliere Girolamo Dolfin.**
 - Opinion: Handsome, attentive, of a good name and no money. Six years carrying her fan.
@@ -101,8 +101,8 @@ The cover: I held the stakes and the paper, as the terms require, and did nothin
 
 | What | Lie or omission | Why |
 |------|-----------------|-----|
-| The purse holds 700, not 1,000 | Lie, until I am told the figure: "The stakes are as I received them." | It makes me a thief of trust money, and leads straight to why we have no cash. Nobody has told me what the count was, and while nobody tells me, I can hope it was not set against the paper. |
-| The 300 paid on Monday | Omission | Same. Marcantonio saw it; I have asked him to keep quiet, and I do not trust him to. |
+| The purse holds 700, not 1,000 | Stall: "The purse is under my seal, and the seal stays on until the wager is settled or declared void. That is my duty as stakeholder." | It makes me a thief of trust money, and leads straight to why we have no cash. If the wager is voided first, nobody ever needs to count. |
+| The 300 paid on Monday | Omission | Same. Marcantonio saw it. I have not asked him to keep quiet, and I pray he never thought about it. |
 | The reason for my call at three | Lie: I went about the chair and the reading of the terms. (proposed wording) | Tonio saw me, so I cannot deny the call. The real reason shows the stakes were short. |
 | The emeralds | Omission | It exposes the house and gives me a motive. |
 | That I thought the midnight story was mine | Omission. "I supposed some scandal; she always had one." | Motive. |
@@ -114,13 +114,13 @@ The cover: I held the stakes and the paper, as the terms require, and did nothin
 
 ## 7. What makes me give up the secret
 
-- Being told the dawn count: seven hundred, against my own receipt for a thousand on the paper.
+- The detective has my seal broken and the purse counted in front of me: seven hundred, against my own receipt for a thousand on the paper.
 - Or being told that Marcantonio has said he saw me pay the musicians and the chandler in gold on Monday.
 
 Either one, and there is nothing left to protect. Then I tell everything:
 - The house is ruined. The emeralds are paste; the real ones were sold two years ago. Lucrezia knew.
-- On Monday I took 300 from the stakes and paid the musicians and the chandler in gold. Marcantonio saw, and I asked him to say nothing. The purse holds 700.
-- At three I asked her to take 300 of her winnings in a note of hand until Easter. She said: coin, or she would wonder aloud about the emeralds. She told me the mask was out of the house for a new button.
+- On Monday I took 300 from the stakes and paid the musicians and the chandler in gold. Marcantonio saw. The purse holds 700.
+- At three I asked, as if for convenience, whether our banker's note would do for part of her winnings. She saw through it. She said: coin, or she would wonder aloud about the emeralds. She told me the mask was out of the house for a new button.
 - I left at 3:20 and never went back. I was in my house all afternoon with thirty people round me.
 - At nine I thought the midnight story was mine.
 - At 11:30 I hoped she would drop it. The Senator's offer stopped her.
@@ -136,18 +136,15 @@ Either one, and there is nothing left to protect. Then I tell everything:
 ## 8. Audit (author's voice)
 
 **Against her interest or beyond her character**
-1. At three she asks for a note of hand for exactly three hundred. A holder of coin stakes has no reason to ask that unless the coin is short, so she as good as confesses to Lucrezia. It holds only as desperation, on the view that Lucrezia already knows the worst.
-2. She knows the purse was counted at dawn, so "as I received them" can be disproved within the hour. Holding it is human (she has not been told the figure, and hopes) but not shrewd. A sharper woman would get ahead of it with a half-truth ("I borrowed against it; the Count will make it good").
-3. Lorenzo watched the count and has told her nothing. That fits "notices nothing" only if he did not know the purse should hold a thousand. Otherwise it is beyond his character.
-4. Asking Marcantonio to keep quiet is in her interest, but it tells an unreliable gambler that the gold matters.
-5. Making Bassi look at the mouth turns a fit into a poisoning with a poison she keeps in her own house. She did not know the poison at 12:05, so the act stands; the regret at 12:20 carries it.
-6. She protects Marcantonio while privately unsure of him. That is consistent, since he also holds her secret.
+1. The 3:00 request is now framed as a convenience, which is the best cover she could manage. Lucrezia sees through it, and that is still a risk Isabella chose to take. It holds as desperation.
+2. Keeping the seal on is a rational stall: it costs her nothing unless the detective overrides it. Her resealing on Monday (proposed) is what lets the seal look unbroken.
+3. Making Bassi look at the mouth turns a fit into a poisoning with a poison she keeps in her own house. She did not know the poison at 12:05, so the act stands; the regret at 12:20 carries it.
+4. She protects Marcantonio while privately unsure of him. That is consistent, since he also holds her secret.
 
 **Questions a detective would ask that the brief does not answer**
 - Where were the purse, paper and mask kept, and who has a key? (proposed: closet cabinet, key on her chatelaine)
-- Where was she during the dawn count? (proposed: seeing to the Balbi people)
+- When was the purse sealed, and was the seal ever renewed? (proposed: sealed after the Ridotto, resealed Monday)
 - Where did the mask lie between Marcantonio's kiss and 12:05?
-- When exactly did she ask Marcantonio to keep quiet? (proposed: later in the week, after Monday)
 - Is Lorenzo's cabinet off the ballroom locked during a ball? Did anyone go in that night?
 - Was she at the pillar at 11:00? (proposed: no)
 - What story did she give Tonio, or Lucrezia's household, for the call?

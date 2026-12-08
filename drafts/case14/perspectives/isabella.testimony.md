@@ -21,7 +21,10 @@ The mask was poisoned. So there was no fair wager. The stakes go back to those w
 "Where the chair should stand, which pillar, how loud I should read. She teased me about my flowers. Nothing worth your time."
 
 **Q: Where are the stakes?**
-"The officer counted them at dawn with my husband. I was seeing to the Balbi people. The stakes are as I received them."
+"In my cabinet, under my seal, with the paper and the mask. The seal stays on until the wager is settled or declared void. That is what a stakeholder is for."
+
+**Q: Then open it and let us count.**
+"When the wager is decided, Signore, before the Senator and my nephew both. If I open a trust purse in a corner for anyone who asks, what is my seal worth?"
 
 **Q: May I see the wager paper?**
 "You may read it here, in my hand. It stays with me until the wager is settled. Those are the terms; I wrote them."
@@ -52,7 +55,7 @@ The mask was poisoned. So there was no fair wager. The stakes go back to those w
 
 ## 3. What breaks the secret
 
-- She is told the figure from the dawn count: seven hundred zecchini, against her own written receipt for a thousand on the wager paper.
+- The detective has her seal broken and the purse counted in front of her: seven hundred zecchini, against her own written receipt for a thousand on the wager paper.
 - Or she is told that Marcantonio says he saw her pay the musicians and the chandler in gold on Monday.
 
 Either one is enough. She stops defending.
@@ -63,9 +66,9 @@ Either one is enough. She stops defending.
 
 Seven hundred. Yes. On Monday the musicians would not tune a string and the chandler would not bring one candle without gold in his hand. There is no gold in this house, Signore. There has not been for two years. These emeralds are glass. The real ones were sold. Lucrezia knew. Lucrezia knew everything.
 
-So I took three hundred from the stakes and paid them myself. Marcantonio was in the room. I asked him to say nothing. I might as well have asked the canal. I meant to put it back. I did not know how.
+So I took three hundred from the stakes and paid them myself. Marcantonio was in the room. I never asked him to keep quiet. To ask would have told him it mattered. I meant to put it back. I did not know how.
 
-That is why I went to Ca' Balbi at three. I asked her, if she won, to take three hundred of it in a note of hand until Easter. She said, 'Coin, my dear, or I shall wonder aloud what became of the Zanardi emeralds.' She also told me her mask was out of the house being fitted with a new button; she had bitten the old one through. I left at twenty past three and never went back. I was here all afternoon with half the tradesmen in Venice.
+That is why I went to Ca' Balbi at three. I said so much coin was a nuisance; would our banker's note do for part of it? She saw through me before I had finished. She said, 'Coin, my dear, or I shall wonder aloud what became of the Zanardi emeralds.' She also told me her mask was out of the house being fitted with a new button; she had bitten the old one through. I left at twenty past three and never went back. I was here all afternoon with half the tradesmen in Venice.
 
 At nine, when she said she'd have a story at midnight, I thought it was mine.
 
