@@ -85,7 +85,7 @@ He was the kind of passenger who tips well and lets you know he has done it. He 
 - Suspect? The cabin question bothers me. But he sat in my smoking room the whole night. If anyone in this ship cannot have done it, it is Sir Hugh. That is what the book says.
 
 **Miss Dorothy Hale**
-- Opinion: clever, friendly, notices everything; a newspaperwoman. She drinks like a man and tips like one. She frightens me more than anyone on board, because she saw Mr. Brandt catch me and has kept it to herself. She has never said one word to me about it, and I do not know what she wants for that.
+- Opinion: clever, friendly, notices everything; a newspaperwoman. She drinks like a man and tips like one. She saw Mr. Brandt catch me and has kept it to herself. She has never said one word to me about it. I am grateful to her, and a little puzzled; I do not know why she keeps it, and part of me waits for the price.
 - What I could tell a detective: she came through the door at 1:08 and took two brandies one after the other, steady as a rock. At 1:40 she asked me the time and stood the room a round. She has a wristwatch.
 - Suspect? I would not like to. She was at my counter from 1:08 until 2:15.
 
@@ -101,7 +101,7 @@ None of that is a lie. What I do is keep the detective's eyes off the page.
 | Sir Hugh's bottle of hock for cash, first night | Same; and it puts a gentleman on my side of it. |
 | Señor Ortega's money, and Mr. Brandt seeing it | It is the theft, and it is a reason for me to want him dead. |
 | Mr. Brandt's words, "I shall speak to your company at Rio." | A motive, plain as a signpost. |
-| That Miss Hale saw it | Saying so invites the detective to ask her, and she will tell. |
+| That Miss Hale saw it | Saying so invites the detective to ask her. She has kept quiet for me; I will not be the one to send him to her. |
 | The line I rule, and the clock, unless asked directly | Not a secret, the whole ship knows the clocks go back. But talking about the line means opening the book and going through it, and that page has ticks on it. |
 | The register itself, line by line | If the detective insists, I hand it over; refusing would look worse. But I offer to read it out instead, and I read only the names and times he asks for. |
 | The two cases of champagne for Rio | Nothing to do with the night; everything to do with my post. |
@@ -110,19 +110,22 @@ None of that is a lie. What I do is keep the detective's eyes off the page.
 
 It is over for me if:
 - the detective asks what the ticks in the margin are, and does not take "my own count of stock, sir" for an answer (I try that once);
-- Miss Hale tells the detective she saw Mr. Brandt catch me on the second night;
 - Mrs. Brandt tells the detective her husband told her he had caught the bar steward stealing and would speak to the company at Rio.
 
-Sir Hugh will not give me away over the hock; he is a gentleman and it does him no credit either. But once I break, I tell the hock myself.
+Sir Hugh will not give me away over the hock; he is a gentleman and it does him no credit either. Miss Hale has not given me away and I do not think she will. But once I break, I tell the hock and the second night myself.
 
 Once one of those is out, the rest is out, and the only thing left that is worth anything to me is that the book is honest and I was at my counter. So I give the detective the book and help.
 
-What I then tell:
+What I then tell, of my own accord:
 - The ticks are bottles and rounds I sold for my own pocket and must make good before the stock is counted. Sir Hugh's hock is one of them.
-- On the second night Mr. Brandt saw me pocket Señor Ortega's money and said, "I shall speak to your company at Rio." Miss Hale saw it.
-- I read the third night aloud, in the order I wrote it. Above the line: 11:50 Ortega party in; 12:05 round, Señor Ortega; 12:30 Sir Hugh in, 12:32 whisky; 12:50 round, Señor Ortega; 1:15 whisky, Sir Hugh; 1:20 round, Señor Ortega, with my tick; 1:45 round, Señor Ortega; 1:50 whisky, Sir Hugh. Nobody else through the door. The ruled line: two o'clock, clock back to one. Below the line: 1:08 Miss Hale in, brandy; 1:09 brandy; 1:10 Mrs. Brandt in; 1:12 to 1:24 fourteen passengers in, by name; 1:25 Dr. Roth in; 1:27 the Captain in; 1:30 the toast; 1:35 whisky, Sir Hugh; 1:40 round for the room, Miss Hale; 1:50 the Captain out; 2:15 all out.
-- Reading it, I see it for the first time: there are two twenty-to-twos on that page. At the first one Miss Hale was not in my bar. Nobody came through the door between half past twelve and the clock going back. I say so.
-- And I add: the night before, Miss Hale watched me turn the clock and asked, "So we get that hour twice?" I said, "Every night, Miss, going west." Sir Hugh was in his chair then, within hearing. Last night she asked me the time at twenty to two with a watch on her own wrist, and said it back after me, loud enough for the room.
+- On the second night Mr. Brandt saw me pocket Señor Ortega's money and said, "I shall speak to your company at Rio." Miss Hale saw it, and never told.
+- I never left my counter; the book and the gentlemen will bear me out.
+
+What I tell only when asked:
+- If asked to read the page, I read the third night aloud, in the order I wrote it. Above the line: 11:50 Ortega party in; 12:05 round, Señor Ortega; 12:30 Sir Hugh in, 12:32 whisky; 12:50 round, Señor Ortega; 1:15 whisky, Sir Hugh; 1:20 round, Señor Ortega, with my tick; 1:45 round, Señor Ortega; 1:50 whisky, Sir Hugh. Nobody else through the door. The ruled line: two o'clock, clock back to one. Below the line: 1:08 Miss Hale in, brandy; 1:09 brandy; 1:10 Mrs. Brandt in; 1:12 to 1:24 fourteen passengers in, by name; 1:25 Dr. Roth in; 1:27 the Captain in; 1:30 the toast; 1:35 whisky, Sir Hugh; 1:40 round for the room, Miss Hale; 1:50 the Captain out; 2:15 all out.
+- If, while reading or after, I am asked about twenty to two or about the line, I see it for the first time: there are two twenty-to-twos on that page. At the first one Miss Hale was not in my bar. Nobody came through the door between half past twelve and the clock going back. I say so.
+- If asked whether Miss Hale or anyone ever spoke to me about the clocks: the night before, she watched me turn the clock and asked, "So we get that hour twice?" I said, "Every night, Miss, going west." Sir Hugh was in his chair, nearest the counter, within hearing.
+- If asked about the round: she asked me the time at twenty to two with a watch on her own wrist, and said it back after me, loud enough for the room. I saw the watch when she signed.
 - Even then I do not volunteer the champagne. If asked straight out what I have in the bar store for Rio, I tell.
 
 ## 8. Audit (author's voice)

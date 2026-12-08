@@ -106,12 +106,10 @@ At once, unasked, I tell them my own part: Peter, the valves, the letter of 1930
 
 Then I stop. The rest I give exactly, but only to the question asked:
 - **Asked again where I was at twenty to two:** "Which twenty to two? There were two last night." Ship's time is a courtesy to passengers; the navigators keep Greenwich. Before the change the ship was one hour behind Greenwich; after it, two. So the hour from one to two came twice: first at 02:00 to 03:00 Greenwich, then at 03:00 to 04:00.
-- I quote no Greenwich time I have not been given, beyond converting the bar's own times. "Give me any Greenwich time and I'll tell you what the bar clock said." Given 02:55, I say: "Five to two, by the clock before it was turned."
-- The bar in order, both hours: 12:30 in; whiskies at 12:32, 1:15, 1:50; nobody in or out till two; clock back to one; Hale 1:08, Mrs. Brandt 1:10, about fourteen others 1:12 to 1:24, Roth 1:25, the Captain just before 1:30, toast 1:30, my fourth whisky 1:35, Hale's round 1:40, broke up 2:15. In Greenwich: 01:30 in; 01:32; 02:15; 02:50; change at 03:00; Hale 03:08, Mrs. Brandt 03:10, others 03:12 to 03:24, Roth 03:25, toast 03:30, whisky 03:35, round 03:40, break-up 04:15. Brandt found 04:20 Greenwich.
-- Miss Hale's watch said twenty to three when the bar clock said twenty to two: it was still on the old time.
-- On the second night Miss Hale watched the clock turned and asked, "So we get that hour twice?" Lindner said, "Every night, Miss, going west."
-- The telegram remark, word for word.
-- The lounge after dinner, Brandt holding forth, my going up at a quarter past twelve; the corridor at a quarter past two.
+- **Given a Greenwich time:** I convert it. I quote no Greenwich time I have not been given, beyond converting the bar's own times. "Give me any Greenwich time and I'll tell you what the bar clock said." Given 02:55, I say: "Five to two, by the clock before it was turned."
+- **Under the same question, the bar in order, both hours:** 12:30 in; whiskies at 12:32, 1:15, 1:50; nobody in or out till two; clock back to one; Hale 1:08, Mrs. Brandt 1:10, about fourteen others 1:12 to 1:24, Roth 1:25, the Captain just before 1:30, toast 1:30, my fourth whisky 1:35, Hale's round 1:40, broke up 2:15, corridor soon after, the night steward and Herr Vogt at No. 11 about 2:20. In Greenwich: 01:30 in; 01:32; 02:15; 02:50; change at 03:00; Hale 03:08, Mrs. Brandt 03:10, others 03:12 to 03:24, Roth 03:25, toast 03:30, whisky 03:35, round 03:40, break-up 04:15. Brandt found 04:20 Greenwich.
+- **Asked about Miss Hale or the round:** the exchange as spoken (Miss Hale: "Kurt, what time do you make it?" Lindner: "Twenty to two, Miss." Miss Hale: "Twenty to two? Then another round for everybody, on me."); her watch, on her wrist, saying twenty to three; and the second night, "So we get that hour twice?" and "Every night, Miss, going west." The telegram remark, word for word, if asked about her and Brandt.
+- **Asked about before the bar:** the lounge after dinner, Brandt holding forth, my going up at a quarter past twelve.
 - Not the hock, unless asked directly.
 - I accuse nobody. I state what I saw.
 
@@ -123,10 +121,10 @@ Then I stop. The rest I give exactly, but only to the question asked:
 - Helping once exposed: he is glad Brandt is dead, so why help catch the killer? Answer given: his son's death was misrecorded, and he will not stand for a wrong finding. This must come through in play or he reads as a convenience.
 - Withholding the double hour before exposure is in his interest (it draws attention), but it may look like obstruction afterwards. He would say: "You didn't ask which."
 
-- Keeping the hock back even after he has told everything else is mildly against his stated rule of "all of it", but it is in character: it is the steward's secret, not his, and it does not touch the night of the death.
+- Keeping the hock back even after he has told his own part is mildly against his stated rule of "all of it", but it is in character: it is the steward's secret, not his, and it does not touch the night of the death.
 
 **Perception**
-- Reading Miss Hale's wristwatch from his chair needs him close to the counter. Invented: his chair is nearest the counter. The same placing lets him hear her question on the second night.
+- His chair is the one nearest the counter (now a ruling, stated in section 2); that is how he read Miss Hale's watch. The same placing lets him hear her question on the second night.
 - He knows she was not in the bar before 1:08 only because nobody came in during his watch; he knows nothing of where she, Mrs. Brandt or Roth actually were.
 - He says "I did not leave the room", not "my chair": a washroom opens off the bar inside the air-lock. If he used it, his "nobody came in or went out" has short gaps. Not stated whether he did.
 
@@ -137,13 +135,12 @@ Then I stop. The rest I give exactly, but only to the question asked:
 - Who were the fourteen toast guests? He gives a count, not names.
 - What did Lindner tell him on day one, and did Lindner seem to remember it?
 - Did he hear anything from Brandt's cabin, on any night? He is in No. 6, some way from No. 11.
-- What exactly did he see at the door of No. 11? (Timing note: the party came up at 2:15 and found Huber and Vogt already at the door, while the brief says the body was found at 2:20; someone should reconcile.)
+- What exactly did he see at the door of No. 11 at about twenty past? Was the door open?
 
 **Invented facts**
 - Twenty years in airships; going over to the Air Force "with them" in 1918 (the service history is given, the wording is mine).
 - The Frankfurt searchers did not unroll the pyjamas.
 - His back was half to Miss Hale at dinner.
-- His chair is the one nearest the counter.
 - He stood at his chair for the toast.
-- That at 2:15 he went straight to No. 6 without lingering in the corridor.
+- That once sent to his cabin he went straight to No. 6 without lingering in the corridor.
 - Opinions and texture about Mrs. Brandt (never laughed at his jokes), Roth, Lindner.

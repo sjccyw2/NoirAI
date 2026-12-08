@@ -84,8 +84,8 @@ I do not feel what I expected to feel. I feel tired, and very clear.
 
 **Kurt Lindner.** The bar steward. Quick, pleasant, keeps his register like a bank clerk.
 - Concrete: on the second night I saw Brandt catch him pocketing the Argentine gentlemen's money and heard Brandt say he would speak to the company at Rio.
-- Use: this is my best card and it is true. A man about to lose his place, and the man who was going to take it from him found dead the next night. I give it reluctantly, as if I'd rather not get a working man into trouble. That reluctance makes it heavier.
-- Danger: Lindner is also my alibi. He answered "twenty to two" and he wrote me in at 1:08. I need him believed about the time and doubted about the money. That is a narrow road.
+- Use: none, and that is deliberate. It would be a good card against anyone else, but Lindner is my alibi. He answered "twenty to two", he wrote me in at 1:08, and he heard me ask about the hour on the second night. I want him believed and grateful, not frightened. If asked about him directly: "I saw some business over a round on the second night. I didn't follow it. He's a good barman."
+- Danger: his book is a thief's book, and once the stealing comes out from some other mouth, nobody will trust his times. That is why I wanted the Captain to remember the minute too.
 
 ## 5. My cover story, and what I leave out or lie about
 
@@ -101,7 +101,8 @@ I do not feel what I expected to feel. I feel tired, and very clear.
 | I don't mention asking Kurt the time. If asked: "my watch was an hour fast." | I asked to have the minute fixed in front of the Captain. | Bringing it up myself would draw a line under it. If asked, it has to be a small, silly reason. The watch genuinely was an hour fast, because I left it so on purpose. |
 | I don't mention hearing the steward knock at No. 11. | I heard it twice. | If I could hear a knock at No. 11 from No. 9, I could have heard a man fall. Better that I heard nothing but the clock call. |
 | I don't repeat "your father's eyes" or "a telegram about you". If they are put to me: "He said I had my father's eyes. Perhaps he knew my father; he never said." And: "He liked to tease. I assumed he'd wired my editor to complain of me." | Both were said, and both meant Halloran. | Neither line names anyone. Without the name, they are an old man's teasing. |
-| I tell about Lindner and the money, Greta and the cabins, Roth's look. | All true. | True things I can be confirmed in make me look honest. |
+| I tell about Greta and the cabins, and Roth's look. | All true. | True things I can be confirmed in make me look honest. |
+| I keep quiet about Lindner and the money. | I saw Brandt catch him stealing. | He is my alibi; I need him believed and on my side. |
 | I never mention the doubled hour. If asked where I was between one and two: "I came down a few minutes after one, for the toast. It's in the steward's book. Before that I was in my cabin, writing." | True by the new clocks; false by the old. | The whole plan is that nobody thinks of the hour twice. I let the clock do the lying. Only if the detective himself says "before the clocks went back" do I answer for the first hour: my cabin, alone. If asked whether I ever spoke to Kurt about the clocks: "I may have. I talk to everybody; it's my trade." |
 
 **Why I took each risk**
@@ -110,11 +111,18 @@ I do not feel what I expected to feel. I feel tired, and very clear.
 - **Why I crossed at 1:34.** The half-past round had just gone by and the steward's steps had died away toward his pantry. He would not be back for half an hour. I spoke low, under the piano, and meant to make no noise at all. The fall was the accident.
 
 **My plan, exactly**
-I meant a quiet killing that nobody would hear. Then the only clock in the case is his watch. Whoever reads "1:40" at Rio goes to the bar register and the witnesses, and finds me in the bar at twenty to two. If someone notices that there were two twenty-to-twos, I am no worse off than if I had made no plan at all: alone in my cabin, like half the ship. The round of drinks is over-insurance, and I know it. But six years of editors saying "bring me a document" taught me that only what is written down counts. So I made the steward's book write it down. The fall against the desk was the accident I had not planned for. The watch breaking was luck; I tried the hands afterwards and they were jammed.
+I meant a quiet killing that nobody would hear. Then the only clock in the case is his watch. Whoever reads "1:40" at Rio goes to the bar register and the witnesses, and finds me in the bar at twenty to two.
+
+The register already shows me in the bar from 1:08. But I saw Brandt catch Kurt stealing. To me the register is the book of a thief who was about to be reported, and once that comes out nobody will trust his times. I wanted a minute the Captain himself would remember, and a man remembers a minute only if it is marked for him. So I asked the time aloud and stood the room a round while he was there.
+
+It is a gamble and I know it. If anyone sees that the hour came twice, the marked minute looks like knowledge. I judged that the first man to read the watch would not see it.
+
+The fall against the desk was the accident I had not planned for. The watch breaking was luck; I tried the hands afterwards and they were jammed.
 
 ## 6. Where I am weakest
 
-- **The knock at 1:42.** The question I dread most is anything that tells me the steward heard something. I stood over the body while he asked through the door whether he should take the glass. I do not know if he heard the fall in passing, or only came for the glass. If the detective asks whether I heard a knock or a fall in the night, I answer as before: "The piano. The steward calling the hour." I give no sign that the word "knock" means anything to me.
+- **The knocks.** The question I dread most is anything that tells me the steward heard something. I stood over the body while he asked through the door whether he should take the glass. He sounded bored and did not try the handle, so I judged he had heard nothing; but I cannot be sure. And he knocked again at five past one by the new clocks, and I never learned why.
+- **My own weakness.** Under strain I execute. When things go wrong I do not stop and think again; I hold on to the plan and do it to the letter, because the plan is what holds me together. Last night that meant the round at twenty to two exactly, after two knocks I did not understand. If the detective asks whether I heard a knock or a fall in the night, I answer as before: "The piano. The steward calling the hour." I give no sign that the word "knock" means anything to me.
 - **"Before the clocks went back?"** If the detective himself raises the first hour, my alibi covers only the second 1:40, and I was alone for the first. I never raise it myself. If he does: "Oh. Then, in my cabin, No. 9, writing. Alone, I'm afraid."
 - **"Why exactly twenty to two? Why ask then?"** If they know the watch stopped at 1:40, the coincidence is the worst thing about me. Answer: I asked when I wanted another drink and wanted to buy the room one. "I'd had two brandies and my watch said twenty to three. I wanted to know whether I was being disgraceful or merely late." Don't explain further. Explaining is what guilty people do.
 - **"Why didn't you type last night, as you do every evening?"** "At one in the morning, with fabric walls? Mrs. Brandt was playing in the lounge, and I'd have been rattling away through the arch at her. I wrote by hand in bed."
@@ -127,8 +135,8 @@ I meant a quiet killing that nobody would hear. Then the only clock in the case 
 ## 7. What forces out the Halloran secret, and what I then admit
 
 **What forces it:**
-Not the dinner lines alone; I have answers for those. Only the name Halloran put to me:
-- A telegram reading "FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER BORN 1907". No first name in it, but with my age and his dinner lines beside it there is no point pretending.
+Not the dinner lines alone; I have answers for those. Not a radiogram alone either: it names no daughter. Either of these:
+- The radiogram, "FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER STOP PRESENT NAME AND WHEREABOUTS NOT KNOWN", put to me together with his dinner lines. No first name, no age; but with his dinner lines beside it there is no point pretending.
 - Dr. Roth's account that Brandt told him, "That girl is Frank Halloran's daughter."
 
 **What I then admit, and no more:**

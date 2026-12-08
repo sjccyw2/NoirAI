@@ -8,7 +8,7 @@ My husband talked at dinner, and afterwards he talked in the lounge, from eleven
 
 So I went to the lounge at about one and played the piano. I play when I can't stand myself. I played until the night steward came by changing the clocks and called out that they had gone back and the bar was open again for the toast. I went to my cabin for a wrap and went down. I was in the bar with everybody else until it broke up. Viktor didn't come. I didn't miss him.
 
-When the party broke up at a quarter past two we all came up together, and there was Huber and Herr Vogt at the door of No. 11, standing open, right across from mine. Herr Vogt stopped me before I could get near it. He said my husband was dead, and he took me into my own cabin and sat me down. I didn't go in there. I didn't see anything, and nobody has told me anything more.
+The party broke up at a quarter past two and we drifted up in ones and twos. When I got to the corridor, about twenty past, there was Huber and Herr Vogt at the door of No. 11, standing open, right across from mine. Herr Vogt stopped me before I could get near it. He said my husband was dead, and he took me into my own cabin and sat me down. I didn't go in there. I didn't see anything, and nobody has told me anything more.
 
 The last time I spoke to my husband was at dinner. That is all I know. I didn't see anything. I was at the piano, and when I play I don't look round."
 
@@ -35,6 +35,9 @@ The last time I spoke to my husband was at dinner. That is all I know. I didn't 
 **Could it have been a gramophone, or something else playing?**
 "It was me. There's nothing else on this ship that makes a noise like that."
 
+**What did you play?**
+"Chopin. One nocturne, over and over, the whole time. Ask anyone in the corridor; they must have wanted to strangle me."
+
 **Did you see anyone in the corridor when you went to the lounge?**
 "Nobody. The doors were all shut."
 
@@ -48,7 +51,7 @@ The last time I spoke to my husband was at dinner. That is all I know. I didn't 
 "They're always there in their rack. I didn't look at them. I had my back to the room."
 
 **Miss Hale?**
-"I liked her. Viktor didn't let me keep anything I liked. The first night at dinner he looked at her, dropped his fork, and said, 'You have your father's eyes.' He wouldn't tell me what he meant; he laughed. Last night at dinner he said to her, 'Miss Hale, I am expecting a telegram about you. We must have a talk when it comes.' She didn't say a word. When I went down for the toast she was ahead of me on the stairs, coming from the cabin corridor. Which cabin, I couldn't tell you. In the bar she had two brandies, one after the other."
+"I liked her. Viktor didn't let me keep anything I liked. The first night at dinner he looked at her, dropped his fork, and said, 'You have your father's eyes.' He wouldn't tell me what he meant; he laughed. Last night at dinner he said to her, 'Miss Hale, I am expecting a telegram about you. We must have a talk when it comes.' She didn't say a word. When I went down for the toast she was ahead of me on the stairs, coming from the cabin corridor. Which cabin, I couldn't tell you. She went through the air-lock just before me. She was on her second brandy when I came in, and the first glass was empty beside it."
 
 **Dr. Roth?**
 "Viktor owns his alloy. On paper, anyway, and he meant to sell it in Rio. Roth hated him for it; you could see it in his face. Last night in the lounge, at half past eleven, Roth got up and went out. He came back ten minutes later, white as a sheet, and sat down without a word. I don't know where he went."
@@ -66,7 +69,7 @@ The last time I spoke to my husband was at dinner. That is all I know. I didn't 
 "With the piano going? Nothing."
 
 **How did you learn he was dead?**
-"Coming up from the bar, a quarter past two. Huber and Herr Vogt were at his door, and it was open. Herr Vogt put himself between me and it, told me, and walked me into my cabin. I didn't look past him. I don't know what's in there and I don't want to."
+"Coming up from the bar, about twenty past two. Huber and Herr Vogt were at his door, and it was open. Herr Vogt put himself between me and it, told me, and walked me into my cabin. I didn't look past him. I don't know what's in there and I don't want to."
 
 **Do you know when he died?**
 "No. Nobody's told me. Do you?"
@@ -87,9 +90,9 @@ Faced with any of them, she stops, sits still for a moment, and tells it all.
 
 "All right. Yes. I went to him.
 
-At two minutes to one I crossed the corridor to No. 11. I told him I was going to leave him at Rio. He said, 'Then you leave as you came. I am writing to Keller this minute.' Keller is his lawyer in Zurich. He held up the page he had started; I saw Keller's name and didn't need to read the rest. He was cutting me off. I'd be in Rio with a trunk and nothing in it. I shouted at him. He laughed. That's what he did when you shouted.
+At two minutes to one I crossed the corridor to No. 11. I told him I was going to leave him at Rio. He said, 'Then you leave as you came. I am writing to Keller this minute.' Keller is his lawyer in Zurich. He held up the page he had started: Keller's name and one sentence. That was enough. He was cutting me off. I'd be in Rio with a trunk and nothing in it. I shouted at him. He laughed. That's what he did when you shouted.
 
-I walked out at five past one. He was alive. He was sitting at his desk with his pen, writing that letter, as if I'd been a fly. I shut the door behind me; I didn't lock it. There was nobody in the corridor, not when I went in and not when I came out.
+I walked out at five past one. He was alive. He was at his desk. He put the pen down and looked at me as if I'd been a fly. I shut the door behind me; I didn't lock it. There was nobody in the corridor, not when I went in and not when I came out.
 
 I went straight to the lounge and played from five past one until the steward called the hour, and I didn't stop. I didn't stop when the writing-room door clicked at a quarter past, I didn't stop when Huber went by at half past and nodded. I played until he called that the clocks had gone back, at two by the lounge clock. Then I fetched a wrap from my cabin and went down. Miss Hale was a few steps ahead of me on the stairs, coming from the cabin corridor. It was ten past one by the bar clock when I came in. She drank two brandies straight off. At about twenty to two she asked Kurt the time and bought a round.
 

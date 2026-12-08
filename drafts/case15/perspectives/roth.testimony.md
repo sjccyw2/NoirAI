@@ -49,6 +49,9 @@ About 1:45 the door of No. 11 opened and closed, softly. Then nothing. I thought
 **Your clock. Show me.**
 "A travelling clock, in a leather case; I have had it twenty years. It keeps good time. I had not put it back on the third night. The party broke up at a quarter past two by the ship's clocks and we came up over the next few minutes. At about twenty past I reached the corridor and found the night steward and Herr Vogt at Brandt's open door. They sent me to my cabin, and I put my clock back then. The steward saw it at twenty to two; he was standing beside it when I looked."
 
+**Why didn't you tell Herr Vogt last night what you had heard?**
+"He sent me into my cabin before I had my mouth open, sir. And I was frightened; a man who says 'I heard it through the wall' is the man next to the wall. I am telling you now."
+
 **Did you see anyone on your way down to the bar?**
 "Nobody. Not in the corridor, not on the stairs. I was holding the rail; my head."
 

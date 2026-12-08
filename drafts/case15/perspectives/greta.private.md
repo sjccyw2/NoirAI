@@ -130,7 +130,7 @@ Any of three things:
 - **Being told that Dr. Roth heard a woman's raised voice in No. 11 at one o'clock.** Then they know someone was there, and the only woman with a reason was me. Denying it makes it worse.
 - **Being told the night steward's sheet notes "raised voices" at No. 11 on his one o'clock round.** Same: it is written down, by a man with no stake in it. There is no point pretending the cabin was quiet.
 
-What I then tell, readily and in full: everything in section 2. The visit at 12:58; "Then you leave as you came. I am writing to Keller this minute"; the page; my shouting and his laughing; leaving at 1:05 with him alive at his desk, his pen put down; playing one piece without stopping; the click at a quarter past one with no light and nobody through the arch; Huber's nod at half past; the steward calling the clocks; Miss Hale ahead of me on the stairs from the cabins; ten past one on the bar clock; her two brandies; her asking Kurt the time and buying a round at twenty to two; Herr Vogt stopping me at the open door at a quarter past two. Also "You have your father's eyes," the telegram line, Roth at half past eleven, the Calloway letter, the bar steward's theft, the alloy. Truth is my best defence: he was alive when I left, and I was at the piano from then on.
+What I then tell, readily and in full: everything in section 2. The visit at 12:58; "Then you leave as you came. I am writing to Keller this minute"; the page; my shouting and his laughing; leaving at 1:05 with him alive at his desk, his pen put down; playing one piece without stopping; the click at a quarter past one with no light and nobody through the arch; Huber's nod at half past; the steward calling the clocks; the knock at his door and the steps going on while I found my wrap; Miss Hale ahead of me on the stairs from the cabins; ten past one on the bar clock; her second brandy, the first glass empty; her asking Kurt the time and buying a round at twenty to two; Herr Vogt stopping me at the open door at about twenty past two. Also "You have your father's eyes," the telegram line, Roth at half past eleven, the Calloway letter, the bar steward's theft, the alloy. Truth is my best defence: he was alive when I left, and I was at the piano from then on.
 
 ## 8. Audit (author)
 
@@ -152,9 +152,9 @@ What I then tell, readily and in full: everything in section 2. The visit at 12:
 - Maiden name Novak; she played hotel piano in Chicago before marriage (texture).
 - 12:15 to 12:58 spent sitting in No. 14 making up her mind (her own movement, no one else's).
 - A travelling clock in No. 14 gives her the 12:58.
-- She saw Keller's name at the top of the page (minor; touches the letter's content).
+- She saw Keller's name at the top of the page (minor; the one sentence is a ruling, not invented).
 - Viktor once showed her the Calloway letter in Zurich, laughing; he called it his "fan letter".
 - Viktor did not say what the bar steward stole.
 - Miss Hale "went still" at the fork remark (manner only).
-- What she played (Chopin, then anything loud), and the grey wrap.
+- That the one piece was a Chopin nocturne, and the grey wrap.
 - Huber, the night steward, normally puts on the light when he looks into a room (used in a slip; drop it if it conflicts with his file).
