@@ -4,7 +4,7 @@ Working drafts, not yet game data. Case numbers are provisional.
 
 | # | File | Setting | Puzzle shape | The one fact the trick rests on | Killer's tie to victim |
 |---|------|---------|--------------|---------------------------------|------------------------|
-| 14 | `14-venice.md` | Venice, Carnival 1756 | Impossible poisoning | A lady's mask is held by a button in her teeth | Husband |
+| 14 | `../case14/backbone.md` | Venice, Carnival 1756 | Impossible poisoning | A lady's mask is held by a button in her teeth | Husband |
 | 15 | `15-zeppelin.md` | Airship over the Atlantic, 1936 | Impossible crime: everyone has an alibi | Flying west, one hour of the night happens twice | Stranger with an old grievance |
 | 16 | `16-rome.md` | Pompeii bathhouse, AD 79 | The man nobody counted | Naked, a man of rank looks like a slave | Political rival |
 | 17 | `17-hut.md` | Codebreaking station, 1943 | Forged dying message | A cipher machine never prints the key pressed | Junior colleague, private grief |
