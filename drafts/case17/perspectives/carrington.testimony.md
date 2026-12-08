@@ -18,7 +18,7 @@ That's flight, and that's a name. I don't see what more is wanted."
 "In the duty room. Door shut. I don't wander about the hut; my place is by the door."
 
 **Why did you close the gate to this hut at 2:42?**
-"Spot precaution. I've done it twice this autumn. One doesn't announce these things in advance or they're no use."
+"Spot precaution. I do it some nights. One doesn't announce these things in advance or they're no use."
 
 **Who were you telephoning?**
 "A Service matter. Air Ministry business, and nothing to do with Hut 9. You may take it from me it has no bearing."
@@ -40,6 +40,15 @@ That's flight, and that's a name. I don't see what more is wanted."
 
 **Who could have got into the hut?**
 "Nobody from outside. Spring lock. At night it opens from inside or with a key, and there are two keys: mine and the Bombe runner's. The bell never rang all night. So it was somebody already in here. And one of them went out."
+
+**Did you hear anyone leave the hut?**
+"I heard the door go a little before three. Took it for the runner going over to the Bombe room; she's in and out all night. I didn't look out. Why should I?"
+
+**Where is the strip now?**
+"I gave it to the Commander when he came, about a quarter past four. He's had it put back in Pike's office in an envelope, for you."
+
+**Have you questioned Lisle?**
+"No. The Commander told me to leave the man for you. He's been sitting in my duty room since 03:52. He heard my report to the Commander; it was made in there."
 
 **Miss Marlowe?**
 "First-class. Never a minute late, never a complaint. Wish I had ten of her. She lost a brother at sea last week. Navy. Had the telegram on Monday and asked for no leave. I can't recall the ship. Leave her be, if you can."
@@ -68,7 +77,9 @@ His manner turns stiff and exact. He gives times to the minute and says "sir" to
 - **If asked why the gate was closed:** "Because he told me to. I rang the gate at 02:42 while he stood there. That's the truth of it. There was no spot precaution."
 - **If asked what he did about the leak:** "Nothing. I told nobody. I searched nothing. I watched nobody. I sat at my desk and thought about what it would do to me."
 - **If asked about the telephone call:** "Group Captain Fenwick. My wife's uncle. Night duty officer at the Directorate of Postings. Booked at 02:55, through at 03:02, I rang off at 03:36. I asked to be posted before the week was out. I couldn't tell him why. He promised nothing."
-- **If asked what happened at 03:37:** "The telephone went as I put it down. 'Corporal Hobbs, main gate, sir. I've a Mr. Lisle of Hut 9 here wanting out. Been here since two minutes past three.' He said he'd rung me three times and found the line engaged. I said, 'Hold him. I'm coming down.' I was reaching for my cap when the Wren screamed."
+- **If asked what happened at 03:37:** "The telephone went as I put it down. 'Corporal Hobbs, main gate, sir. I've a Mr. Lisle of Hut 9 here wanting out. Been here since two minutes past three.' He said he'd rung me three times and found the line engaged. I said, 'Hold him. I'm coming down.' I sat a moment. I was pleased, God help me. Then I got into my greatcoat and looked for my torch; it's half a mile of drive in the blackout. I was reaching for my cap when the Wren screamed."
+- **If asked whether he had closed the gate before:** "Never. Not once. 'Some nights' was a lie."
+- **If asked about the door he heard before three:** "A little before three. I took it for the runner. I didn't look out. If it was Lisle, I sat there and let him walk out."
 - **If asked what time Lisle reached the gate:** "03:02. By the guard's book and by the corporal's own words."
 - **If asked where the gate book is:** "In my safe. I sent for it after. It shows my order at 02:42, Lisle at the gate at 03:02, and the three calls. I've not shown it to the Commander. You may have it now."
 - **If asked about the Wren's five past three:** "The times don't fit. I know they don't fit. I told myself the girl was wrong."

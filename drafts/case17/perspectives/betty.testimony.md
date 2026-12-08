@@ -25,7 +25,10 @@
 "No, sir. Nothing. I couldn't have."
 
 **What's on his desk, usually? What was on it tonight?**
-"His worksheet, his pencils, the machine. Tonight I only looked at him."
+"His worksheet, his pencils, the machine, the slips. I left 6 and 7 with him. At five past three I only looked at my slip. At the end I only looked at him."
+
+**Was the poker on its hook at five past three?**
+"I didn't notice, sir. You don't, do you? I only noticed at the end because the stove door was open and the hook was bare."
 
 **What's the little window on his machine?**
 "Numbers. They go up as he types, like the mileage on a motor car. He writes the number at the head of every line of his worksheet. Don't ask me why."
@@ -34,7 +37,7 @@
 "German. Only ever German, when the slip was a good one, and rubbish when it wasn't. I've stood at that desk hundreds of times. I've never once seen English come out of it."
 
 **What can be heard through the teleprinter-room wall?**
-"Everything. You can hear him sharpen a pencil. Miss Marlowe always knows he's coming because she hears his chair, she says 'There's his chair' and then his door goes. Except when the teleprinter's going, I suppose. It was going when I came past at the end."
+"Everything. You can hear him sharpen a pencil. Miss Marlowe always knows he's coming because she hears his chair, she says 'There's his chair' and then his door goes. Except when the teleprinter's going, I suppose. It was going when I came past at the end; the door was shut and it was clattering away behind it."
 
 **Miss Marlowe?**
 "She's nice. She's kind to us Wrens. She's not been well lately, she's been very white. She'd never hurt anybody."
@@ -73,7 +76,11 @@ When she breaks: she goes red, then white, unbuttons her tunic and takes out two
 
 **If asked why Miss Marlowe asked:** "She'd had a telegram. Her brother. He was in Pelham, whatever that was; something happened to it, you could see from her face. She wanted to know if we could have stopped it, I think. She wasn't spying, sir. She was grieving."
 
-**If asked what she did in the four minutes:** "I saw my name on the folder on his desk. I opened it. I read it twice. I took the two sheets out and put them in my tunic and left the cover. Then I screamed. It was a real scream, sir. It just came late."
+**If asked what she did in the four minutes:** "I saw my name on the folder on his desk. I opened it. I stood there and read it, twice. Then a chair went next door and I thought someone was coming, and I pushed the sheets in my tunic. There wasn't time for the cover. Then I screamed. It was a real scream, sir. It just came late."
+
+**If asked what made her scream when she did:** "The chair. In the teleprinter room, just through the wall, about a minute before. It scraped, and I thought somebody was coming in, and I couldn't be found just standing there by him not making a sound."
+
+**If asked why she didn't get rid of the paper:** "I never thought of the stove. And I haven't been on my own since, not for a second. The Squadron Leader, the doctor, the Commander, the sergeant, and then they kept us Wrens in the watch room. Nobody searched me."
 
 **If asked to describe the room exactly as she found it:** "Him in his chair, pitched forward, his head and his left arm on the keys. His right hand on the desk at the mouth of the machine with a strip of tape under it, and I could read LISLE on it without touching it. The long tape that always hangs out of the machine was gone, torn off short right at the mouth. A pink Admiralty signal on the desk; I didn't read it. My folder. Outside, the poker gone off its hook, the stove door open, the fire roaring. The teleprinter was clattering when I came past. Nobody else had been in. I didn't touch him."
 

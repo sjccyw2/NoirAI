@@ -45,7 +45,7 @@ All times by the hut clock.
 Pike did not type that strip.
 
 1. The machine has never once printed the key that was pressed. Press L and it will print any letter but L. A dying man who struck L, I, S, L, E would get five other letters, not LISLE. To make it print a word in plain letters you must press exactly the right other letters with the wheels in exactly the right place. Pike could have done it, perhaps, with an hour and a pencil. Not with a broken head. [INFER, from what I know of the machine]
-2. The counter goes up by one at every key pressed. It stood at 0212. Pike's last line on the worksheet was 0212, and nothing under it. So nobody pressed a key on that machine after Pike wrote his last line: not Pike dying, not anyone. [INFER from SAW]
+2. The counter goes up by one at every key pressed. It stood at 0212. Pike's last line on the worksheet was 0212, and nothing under it. So nobody pressed a key on that machine after Pike wrote his last line: not Pike dying, not anyone. A man falling across the keys only locks them; the arm takes the weight and nothing registers. [INFER from SAW]
 3. Our tape is plain paper; we read it and throw it away. The strip stuck to the desk. Gummed tape is the teleprinter room's, for pasting. [INFER from SAW]
 4. The teleprinter was silent from a little before ten past three to 03:27, except for five strokes at about twenty past. LISLE is five letters. [INFER from HEARD]
 
@@ -103,8 +103,8 @@ Then I admit it plainly: I sat with the naval binder; Miss Pym let me; the fault
 ## 8. Audit (author's voice)
 
 **Acting against his interest / weak points.**
-- **The lie rests on a record he knows exists.** He knows Pym keeps a true door book and that the sergeant collected it and took her statement. A man this exact would see the lie is fragile. Mitigation used: he never states a return time and evades on length ("long enough to read an Army file"), so it is mostly a lie of vagueness that he hopes nobody tests. He also hopes the inquiry, being about Lisle, never asks for the registry book. Still the weakest joint; consider whether he should simply refuse to say how long.
-- **Hiding the registry hides his alibi.** The truth puts him with Pym 02:55–03:35, across Hargreaves's 03:05. His cover leaves him alone in the watch room with Lisle gone. He accepts that because he thinks the hunt is for Lisle, not him, and fears the naval charge more than a murder suspicion. Believable for a proud, frightened alien, but a sharp player may point it out to him; he should have an answer ("I am not the one in the duty room").
+- **The lie is now only about what he read.** He gives the true times from the start (02:55 to 03:35, with Miss Pym), because he knows her book is exact and has been collected. That also gives him his alibi across Hargreaves's 03:05, which is in his interest. The lie ("Army files. The light is better there, and Miss Pym has a kettle.") breaks only when the book's file column is put to him: one file, A/17, 02:56 to 02:58. It is still a risk he takes knowingly, since the same book holds both, but he hopes nobody reads past the times. A man who reads a book's times and not its file column is the kind of reader he is counting on.
+- **The wall sidestep.** He does not lie about the teleprinter; he answers narrowly ("I was reading"). That keeps him safe from a perjury he could be caught in later, and it avoids accusing an Englishwoman on an alien's inference while the question "how could you count her keystrokes?" would lead straight to the binder. Self-interested and in character. The cost: he is sitting on the fact that clears Lisle. See the next point.
 - **After the secret is out**, speaking about the machine breaks his strongest rule. Justified: he is already exposed, his alibi now protects him, and refusing while an innocent man is held would look worse to the people who decide his future.
 
 **Is his silence about the strip believable?** Mostly. He tells himself the experts will see it in the morning, but he knows the Commander names a man to London at eight. That is a rationalisation he half knows to be one; the file plays it as shame, not certainty. It holds because the detective's authority explicitly excludes the work.
@@ -115,9 +115,10 @@ Then I admit it plainly: I sat with the naval binder; Miss Pym let me; the fault
 - Did he hear the hut door or the bell between 02:55 and 03:35? (Lisle has no key; matters for any return.)
 - Did he see the poker on its hook when he went to or from the registry at 02:55 and 03:35? (Stove is at the north end, beyond the teleprinter room.)
 - Did he see anyone in the corridor, or Marlowe at her door, at 02:55 or 03:35?
-- Did a body falling forward on the keys press a key? (Counter 0212 = worksheet 0212 implies no; the author should confirm keys need a firm stroke.)
 - What did he and Pym talk about, for her account to match?
 - Was he in the watch room alone 03:36–03:42; did anyone pass the open door?
+
+**Ruled:** when Pike fell, no key registered; the machine locks with an arm across the keys. Counter 0212 and worksheet 0212 agree. (Wolski knows the machine completely, so he knows this too; it is part of why he is sure.)
 
 **Invented facts:**
 - Escape route via Romania and France.

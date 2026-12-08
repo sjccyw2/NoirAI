@@ -2,15 +2,18 @@
 
 ## 1. First account
 
-"You wish to know where I was. I was at my desk in the watch room, at the south end of the hut, where I am every night. About half past two, nothing. At twenty-four minutes to three Mr. Lisle came back into the room. He was white, he was shaking, and he said nothing. I did not ask; one does not ask here. At twenty to three, through the open door, I saw Dr. Pike go into the duty room next door and shut it, and I heard the Duty Officer's telephone. A few minutes later he came out and went back up the corridor. At seven minutes to three Mr. Lisle put on his bicycle clips and went out of the hut with his bicycle. About five to three I went to the registry for a file, read it, and came back to my desk. At eighteen minutes to four the Wren screamed. I went up the corridor. You know the rest; everyone knows the rest. Dr. Pike was dead over his machine, and the Squadron Leader had decided."
+"You wish to know where I was. I was at my desk in the watch room, at the south end of the hut, where I am every night. About half past two, nothing. At twenty-four minutes to three Mr. Lisle came back into the room. He was white, he was shaking, and he said nothing. I did not ask; one does not ask here. At twenty to three, through the open door, I saw Dr. Pike go into the duty room next door and shut it, and I heard the Duty Officer's telephone. A few minutes later he came out and went back up the corridor. At seven minutes to three Mr. Lisle put on his bicycle clips and went out of the hut with his bicycle. At five to three I went to the registry, and I was there with Miss Pym until twenty-five to four; she will have written it in her book. Army files. The light is better there, and Miss Pym has a kettle. At 03:36 I was back at my desk, and Mr. Lisle's chair was empty. At eighteen minutes to four the Wren screamed. I went up the corridor. You know the rest; everyone knows the rest. Dr. Pike was dead over his machine, and the Squadron Leader had decided."
 
 ## 2. Pressed, still holding
 
 **Where were you from half past two to the scream?**
-"At my desk, except for the registry. I have told you."
+"At my desk until five to three. In the registry from five to three until twenty-five to four, with Miss Pym. At my desk again at 03:36. I have told you."
 
 **How long were you in the registry?**
-"Long enough to read an Army file. I am a slow reader of Army files; they are badly written." (If pressed for minutes:) "I did not look at the clock. For once."
+"Forty minutes. Miss Pym's book will say so to the minute."
+
+**What were you doing there?**
+"Army files. The light is better there, and Miss Pym has a kettle." (If pressed:) "I am a slow reader of Army files; they are badly written."
 
 **What did you see of Lisle?**
 "Twenty-four minutes to three, he came in white and said nothing. Seven minutes to three, bicycle clips, bicycle, out of the door. When I came back to my desk his chair was empty. Where he went I do not know. He did not confide in me. He never has."
@@ -18,8 +21,11 @@
 **What did you see of Dr. Pike tonight?**
 "At twenty to three he passed the watch-room door and went into the duty room. The door was shut. The Duty Officer's telephone was used; I heard it. He came out a few minutes later and went back up the corridor. That is the last I saw of him alive."
 
-**Did you hear anything from Pike's office?**
-"Nothing. It is four rooms from my desk. Matchboard carries sound, but not so far, and not over a coke stove and a teleprinter."
+**Did you hear anything?**
+"From Dr. Pike's office, nothing. The teleprinter one hears through that wall all night."
+
+**Did it run the whole time?**
+"I was reading."
 
 **What do you make of the strip?**
 "The Squadron Leader read it to us. You heard what he read." (If pressed:) "I may not discuss that machine with you. Ask the Commander what an alien is permitted to say."
@@ -47,10 +53,7 @@
 
 ## 3. What breaks the secret
 
-Either of these, put to him directly:
-
-- **The registry door book:** in 02:55, out 03:35; one file, A/17, drawn at 02:56 and returned at 02:58.
-- **Miss Marlowe's word** that she heard his voice in the registry through the wall for most of the half hour.
+The file entries in the registry door book, put against his story: in forty minutes he drew one file, A/17, at 02:56, and returned it at 02:58. "Forty minutes, and one Army file for three of them. What were you reading?"
 
 He does not argue with the book. "Miss Pym would write the true time on the Day of Judgment." He admits he sat with the naval binder from two minutes to three until twenty-five to four, with Miss Pym beside him the whole time. "The fault is mine. She thinks the rule is foolish; she is a kind woman and an old one, and she should not lose her place for my vanity. Write that down, please, exactly as I say it."
 

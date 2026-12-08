@@ -123,21 +123,17 @@ I'm not glad he's dead. I've been sick twice. But I'm not sorry the report's gon
 - She infers the tape may have been burnt. That's only a guess from the roaring fire and the torn tape. It's an inference, not knowledge.
 - She knows Pelham is "something bad" only from Marlowe's face, not what it was.
 
+**Settled by ruling:** at 03:05 she didn't look at the rest of the desk and didn't notice the poker; she noticed it at 03:38 (stove door open, hook bare). At 03:37 the teleprinter-room door was shut and the machine clattering. Slips 6 and 7 stayed on his desk; slip 8 is in her pocket, unsigned. Not searched, never alone since 03:42.
+
 **Open questions about her own night**
-- Was the discipline folder or the pink signal on the desk at 03:05? (Written as: she didn't look.)
-- Was the poker on its hook at 03:04 to 03:06, and was the stove door shut then?
-- Was the teleprinter-room door open or shut at 03:37? Did she see Marlowe then?
-- Did she see Lisle, Wolski, Carrington or Pym on either trip through the corridor?
-- Did anything she heard from the office at 03:05 to 03:06 (e.g. typing) carry through the teleprinter-room door?
-- What happened to slip 7 (left on his desk?) and was slip 6 there at 03:38?
-- Has she been searched or left alone at any point since 03:42?
+- Was the stove door shut at 03:05? (She didn't notice.)
+- Did she see Lisle, Wolski, Carrington or Pym on either trip through the corridor? (Written as: no.)
+- Were slips 6 and 7 still on the desk at 03:38? (She didn't notice; she only looked at him and the folder.)
 
 **Invented facts**
 - Runner's key worn on a bootlace round her neck; the Squadron Leader issued it.
 - She has waited inside the teleprinter-room door on wet nights; Marlowe says "There's his chair."
-- Slip 8 is still in her pocket, unsigned.
 - She did not touch Pike's body.
-- She heard nothing over the teleprinter at 03:37; didn't look in.
+- She heard nothing over the teleprinter at 03:37 except the chair at 03:41 (ruled).
 - The tape usually hangs in a long curl; Miss Pym fusses about the coke.
-- She didn't look at the desk at 03:05.
 - Texture: Lisle's "Morning, Wrens"; Wolski's chocolate; Carrington's pencil; Pike's "Ah."
