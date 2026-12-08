@@ -144,30 +144,32 @@ I do not admit the writing room, the knife, No. 11, or the watch. Ever.
 
 **Where she acts against her own interest**
 1. **Killing him after the telegram line was said in front of witnesses.** Brandt announced, before three or four people, that her identity was coming by wire. Killing him that night makes her the prime suspect the moment the wire lands; and it will land, because he has already sent it. The brief has her reason this through ("only an alibi will serve"), which is internally coherent, but self-preservation alone would say: don't. What drives her is revenge plus the fear of being put off at Recife before she has done anything. The file plays it as a decision made in a day by a patient woman whose patience broke. Writers should accept that this is the one irrational act, and that everything after it is rational.
-2. **Holding the "hardly knew him" lie when exposure is certain.** She knows the telegram is coming. A cool head would volunteer her identity early and look candid. She holds it to let the alibi settle first. Defensible, but a careful detective will weigh the lie heavily once it breaks.
-3. **Choosing the moment Huber was inside No. 12.** Speaking at Brandt's door and killing him with the steward and Roth on the other side of a fabric wall is a real risk. Ruled: she chose it as the one moment the corridor was sure to be empty, spoke low under the piano, and meant to make no noise; the fall was the accident. Reasonable, but it puts a witness within a few feet of the room.
-4. **Asking the time at the exact stopped minute.** This is the central flaw. Asking at 1:40, the minute on the watch, is only innocent if the reader believes in coincidence. Once a detective knows the watch, her question becomes a signature: she knew the minute of death. A careful killer would have made her noise at 1:30 or 1:50, or let the toast and the register speak for her. She over-built the alibi.
+2. **Holding the "hardly knew him" lie.** She has seen no telegram and cannot know whether New York has traced Hale to Halloran; the dinner lines name no one. Holding the lie until the name is put to her is in her interest. A careful detective will still weigh it heavily once it breaks.
+3. **Timing of the knock at No. 11.** Resolved: she went at 1:34, just after the half-past round had passed, the safest moment there is. She did not know Roth was awake next door or that the steward would be in No. 12 from 1:35. The risk she ran was one she could not see.
+4. **Asking the time at the exact stopped minute.** Still the sharpest edge. Asking at 1:40, the minute on the watch, looks like a signature once a detective sets the two side by side. Her plan accepts this: if nobody thinks of two twenty-to-twos, the question is her alibi; if someone does, she is no worse off than alone in her cabin. It is over-insurance, in character for a woman taught that only what is written down counts. She never mentions it herself.
 
 **Holes a careful detective (or killer) would see**
 - **The watch is ambiguous by nature.** Hands at 1:40 mean either hour. Brandt died before the clocks changed, so his watch was never put back; anyone who asks "had he changed his watch yet?" gets the first 1:40, when she was alone.
-- **The steward's 1:42 knock (old time), unanswered,** and anything he and Roth heard through the wall, fix the death in the first hour. She heard the knock, standing over the body, but does not know why he knocked or what he heard. She went ahead with the alibi because it was all she had left.
+- **The steward's 1:42 knock (old time), unanswered,** and anything he and Roth heard through the wall, fix the death in the first hour. She heard the knock ("Mr. Brandt? Shall I take the glass, sir?"), standing over the body, but cannot tell whether he heard the fall. She went ahead because the plan still stood.
 - **She never raises the doubled hour herself.** "A few minutes after one" is true by the new clocks; she lets the detective assume one hour. This holds only until someone says "before the clocks went back".
 - **She has no alibi for the first hour at all.** "In my cabin, alone" is all she has.
 - **The writing room was entered while Greta Brandt sat at the piano through the arch.** The door clicked once; she left it ajar after. If Greta heard or half saw, it places someone there at 1:15.
 - **She came down at 1:08 new, with Greta a few steps behind,** from the upper deck, the corridor where No. 11 is. Harmless alone; useful with other things.
 - **Her watch, still an hour fast,** fits her excuse, but she heard the steward call the hour and chose not to reset it.
 - **The gloves.** Kept, clean, at the bottom of her case; she cannot burn anything on this ship. That she went down bare-handed after wearing them at dinner is a small oddity.
-- **Her own words at his door** ("Five minutes, Mr. Brandt, or I print it") may have been heard from No. 12. She does not know.
+- **Her own words at his door** ("Five minutes, Mr. Brandt, or I print it") may have been heard from No. 12, where Dr. Roth was awake. She does not know that.
+- **What she lets slip** in testimony: the latch, the half-hour round, the piano that "never stopped once", her watch an hour fast. Each fits evidence a detective can get (Mrs. Brandt heard the door click at a quarter past one).
 - **The carbon of the wire on Brandt's desk** (he was reaching for it) and the radio room's Greenwich log of the reply connect him to her by paper.
 
-**What she knows that she could not:** nothing found. She does not know of the fall being heard, the telegram's arrival, anyone hearing the writing-room door, or what the watch has been taken to mean. The file keeps all of that out of her mind. Her fear of the second knock is pure ignorance.
+**What she knows that she could not:** nothing found. She does not know of the fall being heard, Dr. Roth's bell at 1:33, the steward being in No. 12, the telegram's arrival, anyone hearing the writing-room door, or what the watch has been taken to mean. The file keeps all of that out of her mind. Her fear of the second knock is pure ignorance.
 
 **Invented facts (texture; please confirm or cut)**
 - (Ruled by coordinator: gloves clean, at the bottom of her case; door left ajar after one click.) Still invented: she went down to the bar without gloves.
 - She left her wristwatch an hour fast through the morning.
 - She could not read the bar clock from where she sat (used in testimony to explain asking Lindner rather than looking).
 - She heard the piano start at about 1:05 old time from her cabin, and recognised Greta's playing.
-- She watched Huber's 1:30 round through the gap of the writing-room door.
+- She watched Huber's 1:30 round through the gap of the writing-room door, and heard his steps die away toward the pantry.
+- The piano "never stopped once" in the hour before the clocks changed (her testimony slip; consistent with the brief, but check against Mrs. Brandt's file).
 - Editors told her for six years "bring me a document"; she saw Roth's look on her father in 1928.
 - Brandt and Greta "spoke to each other the way people speak to a waiter"; Sir Hugh sat at the electric lighter in the smoking room.
 - She judges Roth likely knew who she was (opinion, not fact).
