@@ -2,7 +2,7 @@
 
 ## 1. First account
 
-"I'm the runner, sir. I take the slips from the Bombe room to Dr. Pike all night. I was with him at five past three with slip 7, and he was right as rain, working away, and he wrote 'A.P. 0305' on my slip; you can see it. He gave me a paper for Miss Marlowe and I dropped it in to her on my way out, and then I went straight back across to the Bombe room and I was there with Wren Tate till I came over with slip 8. I let myself in with my key and went up the corridor, and the poker wasn't on its hook and the stove was roaring, and I went in and he was... he was lying over his machine, with his head on the keys. I didn't touch him. I didn't touch anything. I just screamed. Miss Marlowe came, and Dr. Wolski and Miss Pym, and then the Squadron Leader. I told the Squadron Leader he was alive at five past three, and he told me to sit down. I'm not upset, sir. Well, I am. But I know what time it was."
+"I'm the runner, sir. I take the slips from the Bombe room to Dr. Pike all night. I was with him at five past three with slip 7, and he was right as rain, working away, cup of tea by his hand, and he wrote 'A.P. 0305' on my slip; you can see it. He gave me a paper for Miss Marlowe and I put it in to her at her door on my way out, and then I went straight back across to the Bombe room and I was there with Wren Tate till I came over with slip 8. I let myself in with my key, and the Squadron Leader's telephone was going, and up the corridor the watch-room door was open and Dr. Wolski at his desk. And the poker wasn't on its hook and the stove was roaring, and I went in and he was... he was lying over his machine. His tea all over the desk. I didn't touch him. I didn't touch anything. I just screamed. Miss Marlowe came, and Dr. Wolski and Miss Pym, and then the Squadron Leader. I told the Squadron Leader he was alive at five past three, and he told me to sit down. I'm not upset, sir. Well, I am. But I know what time it was."
 
 ## 2. Pressed, still holding
 
@@ -10,7 +10,7 @@
 "Five past three. He wrote it on the slip himself, 'A.P. 0305', he always puts his initials and the time. I'd left our room at four minutes past by our clock, and it's a minute across."
 
 **The signal he gave you?**
-"A folded sheet. He held it out without looking up and said, 'Give this to Miss Marlowe as you go. At once.' It said IMMEDIATE at the top. I didn't read it, sir, I don't read things. I put my head in at the teleprinter door at six minutes past by the corridor clock and said, 'From Dr. Pike. At once, he says.'"
+"A folded sheet. He held it out without looking up and said, 'Give this to Miss Marlowe as you go. At once.' It said IMMEDIATE at the top. I didn't read it, sir, I don't read things. I put my head in at the teleprinter door at six minutes past by the corridor clock and said, 'From Dr. Pike. At once, he says.' I didn't go in."
 
 **How did Miss Marlowe take it?**
 "She read the top of it and sat down. She didn't say anything. She always says thank you, even if you only hold the door. She didn't, tonight."
@@ -18,38 +18,44 @@
 **When did you leave the Bombe room with slip 8?**
 "Tate wrote it on the run sheet. Half past three, or after. I don't look at the clock when I go, I look at the slip." (If shown 03:36: "If Tate wrote it, it was.")
 
+**What were you doing between?**
+"Working, with Tate. We put a menu on together at twelve minutes past and checked a stop together at twenty-four past. It's all on the run sheet, both our initials."
+
+**What did you see on your way in, the last time?**
+"The Squadron Leader's telephone rang just as I let myself in, and I heard him answer it. The watch-room door was standing open; it never is, hardly. Dr. Wolski was at his desk. The teleprinter door was shut and the machine going like mad behind it. Then the stove door open, the hook bare, and the fire roaring."
+
 **What did you see when you came in?**
-"Him. Bent over the machine, his head and his arm on the keys. His other hand on the desk with a bit of tape under it. I could see the back of his head. And the poker was gone off the hook outside, and the stove door was open and the fire going like a furnace."
+"Him. Bent over the machine. His cup knocked over and the tea all across the desk and under his hand, and a bit of tape under his hand. I could see the back of his head."
 
 **Did you touch anything?**
 "No, sir. Nothing. I couldn't have."
 
 **What's on his desk, usually? What was on it tonight?**
-"His worksheet, his pencils, the machine, the slips. I left 6 and 7 with him. At five past three I only looked at my slip. At the end I only looked at him."
+"His pencils, his cup, the slips. I left 6 and 7 with him. At five past three his cup was by his right hand, where he always has it. The rest is the work, sir. At the end I only looked at him."
 
 **Was the poker on its hook at five past three?**
 "I didn't notice, sir. You don't, do you? I only noticed at the end because the stove door was open and the hook was bare."
 
-**What's the little window on his machine?**
-"Numbers. They go up as he types, like the mileage on a motor car. He writes the number at the head of every line of his worksheet. Don't ask me why."
-
-**What comes out of that machine?**
-"German. Only ever German, when the slip was a good one, and rubbish when it wasn't. I've stood at that desk hundreds of times. I've never once seen English come out of it."
+**What's the little window on his machine? / What comes out of that machine? / What's on his worksheet?**
+"We're not to talk about the work, sir." (Pressed: "I'm sorry, sir. I know you've the Commander's paper. It doesn't say the work. Ask Dr. Wolski.")
 
 **What can be heard through the teleprinter-room wall?**
-"Everything. You can hear him sharpen a pencil. Miss Marlowe always knows he's coming because she hears his chair, she says 'There's his chair' and then his door goes. Except when the teleprinter's going, I suppose. It was going when I came past at the end; the door was shut and it was clattering away behind it."
+"Everything. You can hear him sharpen a pencil through that wall. Miss Marlowe always knows he's coming because she hears his chair, she says 'There's his chair' and then his door goes. Except when the teleprinter's going, I suppose. It was going when I came past at the end; the door was shut and it was clattering away behind it."
+
+**Were you in the teleprinter room tonight?**
+"No, sir. Only my head round the door at six minutes past. It's locked when she's out of it; she has the key."
 
 **Miss Marlowe?**
-"She's nice. She's kind to us Wrens. She's not been well lately, she's been very white. She'd never hurt anybody."
+"She's nice. She's kind to us Wrens. We were on days together last week. She's not been well lately, she's been very white. She'd never hurt anybody."
 
 **Mr. Lisle?**
-"I hardly know him. He says 'Morning, Wrens' at midnight. His door's always shut when I pass. I don't know where he was."
+"I hardly know him. He says 'Morning, Wrens' at midnight. The watch-room door's nearly always shut when I pass. Tonight at the end it was open, but I only saw Dr. Wolski; I didn't notice Mr. Lisle. I don't know where he was."
 
 **The Squadron Leader?**
-"He gave me my key. He came a minute after the others. When I told him five past three he told me to sit down."
+"He gave me my key. His telephone rang as I came in at the end, and I heard him answer. He came to the door a minute after the others. When I told him five past three he told me to sit down."
 
 **Dr. Wolski?**
-"He's ever so polite. Him and Dr. Pike are the only ones who work that machine. He was at the door with Miss Marlowe and Miss Pym."
+"He's ever so polite. He was at his desk when I came past at the end, with the door open, and then he was at Dr. Pike's door with Miss Marlowe and Miss Pym."
 
 **What was Dr. Pike to you?**
 "My officer, near enough. I took him slips. He never said thank you, but he never shouted either. He was fair. Exact." (If asked whether he'd ever had cause to complain of her: "No, sir." Too quickly.)
@@ -72,7 +78,7 @@ When she breaks: she goes red, then white, unbuttons her tunic and takes out two
 
 **If asked why she took it:** "Because he was dead and nobody else knew. If it was gone, it was over. I didn't think past that. I'll be sent home now anyway, won't I? My dad's a chief petty officer. He'll never look at me again."
 
-**If asked what happened in the canteen:** "Monday night. Miss Marlowe came up beside me in the queue, white as paper. She said, 'My brother was in Pelham.' Then she asked, 'What time did you have Thursday's out?' And I was sorry for her, and I said, 'By two. It was out of our machine by two.' I didn't think. Dr. Pike was behind us. At the end of the watch he said, 'I shall have to report that, Hargreaves.'"
+**If asked what happened in the canteen:** "Monday night. Miss Marlowe came up beside me in the queue, white as paper. She said, 'My brother was in Pelham.' Then she asked, 'What time did you have Thursday's out?' We'd been on days together last week, you see, she knew I'd have been on. And I was sorry for her, and I said, 'By two. It was out of our machine by two.' I didn't think. Dr. Pike came up behind us. I don't know how much he heard. Enough. At the end of the watch he said, 'I shall have to report that, Hargreaves.'"
 
 **If asked why Miss Marlowe asked:** "She'd had a telegram. Her brother. He was in Pelham, whatever that was; something happened to it, you could see from her face. She wanted to know if we could have stopped it, I think. She wasn't spying, sir. She was grieving."
 
@@ -82,9 +88,19 @@ When she breaks: she goes red, then white, unbuttons her tunic and takes out two
 
 **If asked why she didn't get rid of the paper:** "I never thought of the stove. And I haven't been on my own since, not for a second. The Squadron Leader, the doctor, the Commander, the sergeant, and then they kept us Wrens in the watch room. Nobody searched me."
 
-**If asked to describe the room exactly as she found it:** "Him in his chair, pitched forward, his head and his left arm on the keys. His right hand on the desk at the mouth of the machine with a strip of tape under it, and I could read LISLE on it without touching it. The long tape that always hangs out of the machine was gone, torn off short right at the mouth. A pink Admiralty signal on the desk; I didn't read it. My folder. Outside, the poker gone off its hook, the stove door open, the fire roaring. The teleprinter was clattering when I came past. Nobody else had been in. I didn't touch him."
+**If asked to describe the room exactly as she found it:** "Him in his chair, pitched forward, his head and his left arm on the keys. His cup on its side and the tea run right across the desk and under his hand. His right hand on the desk at the mouth of the machine with a strip of tape under it, in the wet, and I could read LISLE on it without touching it. The long tape that always hangs out of the machine was gone, torn off short right at the mouth. A pink Admiralty signal on the desk; I didn't read it. My folder. Outside, the poker gone off its hook, the stove door open, the fire roaring. The teleprinter was clattering behind its door when I came past. Nobody else had been in. I didn't touch him."
 
-**If asked whether she touched anything else:** "Only the folder. Not him, not the tape, not the signal."
+**If asked whether she touched anything else:** "Only the folder. Not him, not the tape, not the cup, not the signal."
+
+**If asked about the little window on his machine:** "It's numbers. They go up as he types, like the mileage on a motor car. He writes the number at the head of each line of his worksheet."
+
+**If asked about his worksheet:** "Two rows to a line. The top row's what he presses. The bottom row's what comes out; he copies it off the tape."
+
+**If asked what comes out of that machine:** "German. Everything I ever saw come out of it was German, when the slip was a good one. Hundreds of times. That's why I thought it was queer, the strip being in English. LISLE. I never saw English come out of it, not once."
+
+**If asked about the tape:** "It always hangs out of the side in a long curl, sometimes to the floor; he tears bits off when he's done. Tonight it was gone. Torn off short, right at the mouth of the machine."
+
+**If asked why she didn't say all this before:** "Because that's the work, sir, and talking about the work is what that paper's about. I've had my mouth shut on it all night."
 
 **If asked whether Miss Marlowe could have done it:** "No! No. Miss Marlowe? She says thank you to the tea urn. How could you think that?"
 
@@ -96,8 +112,7 @@ When she breaks: she goes red, then white, unbuttons her tunic and takes out two
 
 ## 5. Things she lets slip
 
-- "It's funny, though, the strip being in English. Nothing ever came out of that machine in English. Not once." (Said while talking about something else.)
-- "And the tape was all gone. It's always hanging out in a big curl, sometimes right to the floor; somebody'd torn it off right at the machine." (Too much detail for someone who only screamed.)
 - "Miss Marlowe didn't even say thank you. She always says thank you."
 - "The fire was roaring. Miss Pym goes on at everybody about the coke; nobody lets it go like that."
-- "You can hear him sharpen a pencil through that wall. She'd have heard..." (stops herself, as if it were unkind).
+- "He never spills his tea. Never. He holds that cup like it's the Crown Jewels. It was all over the desk."
+- "The watch-room door was open. It's never open; they're like oysters in there."
