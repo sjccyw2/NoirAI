@@ -15,7 +15,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { asking } from '../../../worker/src/gather';
 import { ApiError, MOCK, api } from '../api';
 import { PARTNER, PARTNER_FIRST, asset, caseById, partnerPortrait } from '../cases';
-import { speakLine, type Spoken } from '../live/line';
+import { prepareLine, speakLine, type Spoken, type Standby } from '../live/line';
 import { LiveSession, type LiveStatus } from '../live/session';
 import type { GatherEvent, GatherLine, GatherResponse, GatherState } from '../shared';
 import { play } from '../sound';
@@ -69,6 +69,8 @@ export function Gathering({ caseId }: { caseId: string }) {
   const mutedRef = useRef(false);
   const listener = useRef<LiveSession | null>(null);
   const line = useRef<Spoken | null>(null);
+  /** The speaker after the one now talking, made ready ahead of their turn. */
+  const standby = useRef<Standby | null>(null);
   const waiting = useRef<string[]>([]);
   const pumping = useRef(false);
   const breath = useRef<ReturnType<typeof setTimeout>>(undefined);
@@ -96,22 +98,30 @@ export function Gathering({ caseId }: { caseId: string }) {
       performing.current = true;
       listener.current?.setMuted(true);
       setYou('');
-      for (const l of lines) {
+      const voiced = (l: GatherLine) => ({ caseId, characterId: l.speaker === 'conan' ? PARTNER : l.speaker, line: l.text });
+      for (const [i, l] of lines.entries()) {
         if (!alive.current) break;
         setSpeaking(l.speaker);
         setCaption(l);
+        const ready = standby.current;
+        standby.current = null;
         if (typingRef.current) {
+          ready?.drop();
           await sleep(900 + l.text.length * 45); // time to read it
         } else {
-          line.current = speakLine(
-            { caseId, characterId: l.speaker === 'conan' ? PARTNER : l.speaker, line: l.text },
-            { onLevel: (level) => stage.current?.style.setProperty('--voice', level.toFixed(3)) },
-          );
+          const on = { onLevel: (level: number) => stage.current?.style.setProperty('--voice', level.toFixed(3)) };
+          line.current = ready ? ready.go(on) : speakLine(voiced(l), on);
+          // Whoever speaks next is made ready while this one talks, so that there is no silence between them
+          // while a voice line is put up.
+          const after = lines[i + 1];
+          if (after) standby.current = prepareLine(voiced(after)) ?? null;
           const heard = await line.current.done;
           line.current = null;
           if (!heard && alive.current) await sleep(900 + l.text.length * 45); // the voice failed; leave the words up long enough to read
         }
       }
+      standby.current?.drop();
+      standby.current = null;
       performing.current = false;
       setSpeaking(null);
       listener.current?.setMuted(mutedRef.current);
@@ -275,6 +285,8 @@ export function Gathering({ caseId }: { caseId: string }) {
       alive.current = false;
       clearTimeout(breath.current);
       line.current?.cancel();
+      standby.current?.drop();
+      standby.current = null;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
