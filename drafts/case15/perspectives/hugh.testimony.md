@@ -10,7 +10,7 @@ After dinner I sat in the lounge. A quarter past twelve, my cabin. Half past, do
 
 The others came down for the Captain's toast after the clocks went back. Toast at half past one. Miss Hale bought a round.
 
-I came up soon after. A few minutes later the night steward and Herr Vogt were at Brandt's door. We were sent to our cabins.
+The party broke up at a quarter past two and I came up with the rest. A few minutes later the night steward and Herr Vogt were at Brandt's door. We were sent to our cabins.
 
 That's the whole of it. If you have a question, ask it."
 

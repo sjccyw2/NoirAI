@@ -62,7 +62,7 @@ Either of these:
 - The detective asks what the ticks are and will not take "my own count of the stock" for an answer: asks what they are counting, why some nights have more, why they are not in the purser's columns.
 - The detective tells him Mrs. Brandt has said her husband told her he had caught the bar steward stealing and would speak to the company at Rio.
 
-(Sir Hugh does not give him away over the hock, and Miss Hale does not give him away over the second night. Kurt tells both himself once he breaks.)
+(Sir Hugh does not volunteer the hock; asked directly whether he ever bought anything that did not go in the book, he admits one bottle and says no more. Miss Hale does not give him away over the second night. Kurt tells both himself once he breaks.)
 
 He goes quiet, then sits down without being asked, which he would never do in front of a passenger.
 
