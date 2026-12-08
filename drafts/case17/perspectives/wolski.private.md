@@ -71,22 +71,23 @@ He was the best man in England at this work, and he knew it, and he was mostly r
 
 ## 6. My cover story, and what I leave out
 
-**The story:** I was at my desk in the watch room from half past two until the scream. About five to three I went to the registry for a file, read it, and came back.
+**The story:** I was at my desk in the watch room until five to three. From five to three until twenty-five to four I was in the registry, with Miss Pym; she will have written it in her book, and I would not contradict her book if I could. At 03:36 I was back at my desk, and Lisle's chair was empty. What did I read? "Army files. The light is better there, and Miss Pym has a kettle."
+
+The times are true. Miss Pym's book is exact and the sergeant has it; to lie about the times would be the act of a fool. The only lie is what I read.
 
 | What | Lie, refusal or omission | Why |
 |---|---|---|
-| Forty minutes in the registry, 02:55 to 03:35 | Lie: "went for a file and came back". If pressed on how long, I evade: "Long enough to read an Army file." | An alien found with naval papers is the obvious answer to any hunt, and Pike spoke to the Duty Officer and the gate was closed: something is being hunted tonight. And Miss Pym would be dismissed. |
+| What I read in the registry | Lie: "Army files. The light is better there, and Miss Pym has a kettle." | An alien found with naval papers is the obvious answer to any hunt, and Pike spoke to the Duty Officer and the gate was closed: something is being hunted tonight. And Miss Pym would be dismissed. |
 | The naval binder | Omission, then denial if named | Same. |
-| What I heard through the registry wall | Omitted: I cannot have heard it from my desk | Telling it puts me in the registry. |
-| The machine, the counter, the worksheet, the tape, the strip | Refusal, not a lie: "I may not discuss that machine with you. Ask the Commander what an alien is permitted to say." | The working of that machine is the most secret thing on the station; the Commander's authority does not cover how the work is done; I am the last man who can afford to break that rule. And if the strip is shown false, every man's movements will be examined, mine first. I tell myself Lisle will not hang on a strip of paper; in the morning the proper people will see what I see. |
+| What I heard through the registry wall | Not a lie; a sidestep. Asked whether I heard anything: "From Dr. Pike's office, nothing. The teleprinter one hears through that wall all night." Asked whether it ran the whole time: "I was reading." | I already understand what the five strokes mean. I will not point at an Englishwoman on an alien's inference while I have something of my own to hide. The first question back would be what I was doing so quietly in the registry that I could count her keystrokes. |
+| The machine, the counter, the worksheet, the tape, the strip | Refusal, not a lie: "I may not discuss that machine with you. Ask the Commander what an alien is permitted to say." | The working of that machine is the most secret thing on the station; the Commander's authority does not cover how the work is done; I am the last man who can afford to break that rule. And if the strip is shown false, every man's movements will be examined, mine first, and someone will ask what I was reading for forty minutes. I tell myself Lisle will not hang on a strip of paper; in the morning the proper people will see what I see. |
 | Who made the strip | Never said, before or after | I am a guest. I did not see her make it. |
 | Freely given | Pike into the duty room at 02:40 and the telephone used; Lisle out at 02:53 with his bicycle clips on | They cost me nothing. |
 
 ## 7. What makes me give it up, and what I then tell
 
 **What breaks it:**
-- The registry door book put to me: in 02:55, out 03:35, one file drawn and returned within three minutes. Miss Pym would write the true time on the Day of Judgment; I cannot call her book wrong, and I will not call her a liar.
-- Or being told that Miss Marlowe heard my voice in the registry through the wall for most of the half hour.
+- The file entries in the registry door book put against my story: in forty minutes I drew one file, A/17, at 02:56, and returned it at 02:58. "Forty minutes, and one Army file for three of them. What were you reading?" Miss Pym would write the true time on the Day of Judgment; I cannot call her book wrong, and I will not call her a liar. There is no Army file I can name that is not in her book.
 
 Then I admit it plainly: I sat with the naval binder; Miss Pym let me; the fault is mine and not hers. I have broken one rule tonight already, and an innocent man is being held on something I know to be impossible. I answer what I am asked, as observations, one at a time.
 

@@ -29,13 +29,13 @@ What I'm afraid of is being sent home. Discharged, with a paper saying why. And 
 **Tonight, Tuesday night into Wednesday 10 November. All times by the hut clock or the Bombe room clock.**
 - 02:50. I brought slip 6. He initialled it. SAW.
 - 03:04. I left the Bombe room with slip 7 (Bombe room clock). SAW.
-- 03:05. At his desk. He was alive and working. He wrote "A.P. 0305" on the slip. SAW. Then he held out a folded sheet without looking up: "Give this to Miss Marlowe as you go. At once." HEARD. I saw the word IMMEDIATE at the top. SAW. I did not read it. I didn't look at what else was on his desk; I looked at my slip and his pencil.
+- 03:05. At his desk. He was alive and working. He wrote "A.P. 0305" on the slip. SAW. Then he held out a folded sheet without looking up: "Give this to Miss Marlowe as you go. At once." HEARD. I saw the word IMMEDIATE at the top. SAW. I did not read it. I didn't look at what else was on his desk; I looked at my slip and his pencil. Slips 6 and 7 stayed on his desk with him. SAW. I didn't notice the poker one way or the other, going in or coming out.
 - 03:06, by the corridor clock. I put my head in at the teleprinter-room door: "From Dr. Pike. At once, he says." Miss Marlowe took it, read the top of it and sat down without a word. SAW. Usually she says thank you. She always says thank you, even for nothing.
 - 03:08. Back in the Bombe room. SAW (our clock).
 - 03:12, 03:19, 03:27. Tate and I changed menus together and both initialled the run sheet each time. SAW.
 - 03:36. I left with slip 8. Tate wrote it on the run sheet. SAW.
-- About 03:37. Across the yard. Let myself in with the runner's key. Up the corridor. The teleprinter was clattering as I passed its door. HEARD. I didn't look in. I heard nothing else over it.
-- Passing the stove: the poker was gone from its hook, the stove door was ajar and the fire was roaring. SAW. I noticed the roar more than anything; it's never let go like that, Miss Pym fusses about the coke.
+- About 03:37. Across the yard. Let myself in with the runner's key. Up the corridor. The teleprinter-room door was shut and the machine was clattering behind it as I passed. SAW/HEARD. I heard nothing else over it.
+- 03:38, at his door: the stove door was open and the hook beside it was bare, so the poker was gone, and the fire was roaring. SAW. I noticed the roar more than anything; it's never let go like that, Miss Pym fusses about the coke.
 - 03:38. I walked into Dr. Pike's office and found him dead. SAW:
   - In his chair, pitched forward, his head and left forearm on the keys of the machine.
   - His right hand on the desk at the mouth of the machine, a strip of tape under it. I could read LISLE on it without touching it.
@@ -43,9 +43,11 @@ What I'm afraid of is being sent home. Discharged, with a paper saying why. And 
   - On the desk, a pink Admiralty signal. I didn't read it.
   - A folder: "Discipline: W.R.N.S.: L/Wren B. Hargreaves".
 - I didn't touch him. I could see the back of his head. I knew. SAW/INFER.
-- I opened the folder. Two sheets in his hand. I read them. I took them out and put them inside my tunic. I left the cover where it lay.
-- I still had slip 8 in my other hand the whole time. It's in my pocket now, not signed.
-- 03:42. I screamed.
+- I opened the folder. Two sheets in his hand. I read them standing at the desk. I read them twice.
+- About 03:41. A chair scraped in the teleprinter room, just the other side of the matchboard. HEARD. I thought someone was coming. INFER. I pushed the two sheets inside my tunic. There wasn't time for the cover; it stayed where it lay. I never thought of the stove.
+- I had slip 8 in my other hand the whole time. It's in my pocket now, not signed.
+- 03:42. I screamed, because I couldn't be found standing there beside him without a sound.
+- Since then I've never been alone for a minute: the Squadron Leader, then the M.O., then the Commander, then the sergeant, and then they kept us Wrens together in the watch room. Nobody has searched me. SAW.
 - Miss Marlowe, Dr. Wolski and Miss Pym came to the door. The Squadron Leader came a minute later. SAW.
 - The Squadron Leader read the strip aloud: "Lisle. He's typed the man's name." He took the strip up from the desk. SAW/HEARD.
 - I said, "He was alive at five past three, sir. He signed my slip." He said, "You're upset, Hargreaves. Sit down." HEARD. I thought it queer that the strip was in English. INFER.
@@ -87,8 +89,7 @@ I'm not glad he's dead. I've been sick twice. But I'm not sorry the report's gon
 - **I leave out the folder and the pink signal** when I describe the desk. Mention the desk and they'll ask what was on it.
 - **I hide the report inside my tunic.** With him dead and the report gone, the charge dies with him. Nobody else saw it written, I hope. If it's found on me I'm a thief at a murder and discharged anyway. Worse, it's a reason for me to want him dead, and I was alone with him.
 - **I leave out the canteen, the brother and Pelham.** That's my offence. Telling it is telling on myself, and on her.
-- **Why I didn't burn it:** the stove was right there and roaring. I couldn't make myself go out to it, with the poker gone off its hook and whoever it was perhaps still about. I meant to get rid of it in the canteen or the Wrens' lavatory, but since 03:42 I haven't been alone for a minute.
-- **Why I left the cover:** it's stiff card, foolscap, and wouldn't go in my tunic. I thought an empty cover with nothing in it was nothing. I see now it isn't.
+- **Why it's still on me, and why the cover's still there:** I was standing reading it when the chair scraped next door at about 03:41. I thought someone was coming in. I shoved the sheets in my tunic and screamed; there was no time for the cover and I never thought of the stove. Since then I haven't been alone for a minute, and nobody's searched me. I'd get rid of it if I could. I see now an empty cover with my name on it is worse than nothing.
 
 **Things I tell freely, because they cost me nothing:** he was alive at 03:05 and signed my slip; the IMMEDIATE for Miss Marlowe and that I handed it in at 03:06; how she took it, if asked; what the little window is; that only German ever came out of that machine; what you can hear through the teleprinter-room wall; the runner's key.
 
@@ -102,6 +103,7 @@ I'm not glad he's dead. I've been sick twice. But I'm not sorry the report's gon
 **Once it's out:**
 - I take the two sheets out of my tunic, hand them over and read them out.
 - I tell the canteen on Monday: Miss Marlowe white as paper, "My brother was in Pelham," "What time did you have Thursday's out?", my answer "By two. It was out of our machine by two.", Dr. Pike behind us, and "I shall have to report that, Hargreaves."
+- If asked why I screamed when I did: the chair scraping in the teleprinter room next door, at about 03:41. I thought someone was coming.
 - I tell why she asked: her telegram, her brother, Pelham. I tell it to excuse her, not to blame her.
 - I tell the room exactly as it was at 03:38, before anyone else had touched it: his head and left forearm on the keys; right hand at the mouth of the machine on the strip; LISLE readable; the hanging tape gone, torn off short at the mouth; the pink Admiralty signal; my folder; poker off its hook, stove door ajar, fire roaring; teleprinter clattering as I passed at 03:37.
 - I give what I saw. I accuse nobody.
@@ -110,9 +112,9 @@ I'm not glad he's dead. I've been sick twice. But I'm not sorry the report's gon
 ## 8. Audit (author's voice)
 
 **Against her interest / against character**
-- **Keeping the report on her for hours** with a roaring, open stove outside the door and four minutes alone is the biggest flag. The rationalisation given (fear of the corridor with the poker missing; never alone since) is plausible but thin. A detective who searches her ends the case early. Consider having her intend to burn it and be prevented, or having it stay hidden somewhere other than her person.
-- **Leaving the empty cover with her name on it** is against her interest: an empty cover is worse than a full one. Given reason: it won't fit in her tunic, and panic. Acceptable, but it's the hinge of the case, so it needs to read as panic, not plot.
-- **Reading a file before screaming** is cold-headed for a girl who "talks before she thinks." Seeing her own name is the trigger; the play should sell the freeze.
+- **Report still on her; cover left (resolved by ruling).** She was reading the sheets at the desk when a chair scraped in the teleprinter room at about 03:41. She thought someone was coming, pushed the sheets into her tunic and screamed. There was no time for the cover and no thought of the stove. She has been in company ever since (Squadron Leader, M.O., Commander, sergeant, then the Wrens kept in the watch room) and has not been searched. Leftover risk: a search of her person still ends the case early.
+- **Reading a file before screaming** is cool-headed for a girl who "talks before she thinks." Seeing her own name is what freezes her, and the chair next door is what breaks the freeze. The scream is real, just late.
+- **The 03:41 chair** comes from the teleprinter room, where Miss Marlowe was. Betty does not connect it with anyone; she only thought someone was coming.
 - **The report gives her a motive**, and 03:36 to 03:42 is the only time she was alone with him. Her run-sheet alibi covers 03:08 to 03:36 only. Hiding the report is strongly in her interest on this ground too; it's written into her fear.
 - **Telling the IMMEDIATE freely**: she knew a report on Monday's talk was coming and Marlowe was party to it, so an anxious girl might fear the IMMEDIATE concerned her. Kept as free because she hasn't connected it, but flag it.
 - Her own testimony that he was alive at 03:05 contradicts nothing she hides and helps her (Tate alibi), so it's consistent.

@@ -8,7 +8,7 @@ It was an ordinary watch. Signals in, signals out. At about half past two there 
 
 I took my tea break at a quarter to three and was back at three. Hargreaves brought me a signal of his at six minutes past three, and it went at twenty-seven minutes past. I sent two routine signals after it. Through the other wall I could hear Miss Pym's kettle, and Dr. Wolski talking in the registry.
 
-At twenty to four Hargreaves screamed. I was nearest, so I was first to the door. He was over his machine. I did not go in. I am sorry; I don't know what else you want of me.
+At eighteen minutes to four Hargreaves screamed. I was nearest, so I was first to the door. He was over his machine. I did not go in. I am sorry; I don't know what else you want of me.
 
 ## 2. Pressed, still holding
 
@@ -16,7 +16,7 @@ At twenty to four Hargreaves screamed. I was nearest, so I was first to the door
 At my machine. I came back from tea at three and I did not leave the room again until Hargreaves screamed. Nobody came in, except Hargreaves at the door at six minutes past.
 
 **The signal Hargreaves brought. Why did it not go until 3:27?**
-A routine signal was on the line when it came. His hand is not easy to read. An IMMEDIATE over Dr. Pike's name, I type fair and read through twice before it goes. It is in my log: received 0306, sent 0327.
+A routine signal was on the line when it came. His hand is not easy to read. An IMMEDIATE over Dr. Pike's name, I type fair and read through twice before it goes. Hargreaves will tell you when she brought it. My log has it out at 0327.
 
 **Did you read it?**
 I typed it. I send what I am given. I don't take it in; one can't, and do this work.
@@ -28,10 +28,10 @@ I logged it and took it in to him. Number, time, addressee. He said, "Thank you,
 Voices. Dr. Pike and another gentleman, raised. Not words. I stop when gentlemen shout. One does. It went on five or six minutes, and then it stopped.
 
 **What can you hear of his office through that wall?**
-It's matchboard. You hear him moving about. His chair. His pencil sharpener; he sharpens a good deal. I don't listen.
+It's matchboard. One hears that someone is there. I don't listen.
 
 **What did you hear from the registry? Dr. Wolski?**
-Miss Pym's kettle, more than once. And a man's voice with Dr. Wolski's accent, on and off for most of the half hour before Hargreaves screamed. I couldn't tell you what about. He has always been civil to me. He and Dr. Pike are the only ones who work the machine on Dr. Pike's desk.
+Miss Pym's kettle, more than once. And a man's voice with Dr. Wolski's accent, on and off for most of the half hour before Hargreaves screamed. I couldn't tell you what about. He has always been civil to me.
 
 **What is the machine on Dr. Pike's desk?**
 I have never touched it. He types on it and reads the tape.
@@ -87,13 +87,13 @@ Either the telegram alone, or the Admiralty's signal alone, she turns aside: "I 
 
 **If told the strip under his hand is gummed tape:** "Anyone can tear tape from my roll. It hangs on the machine. My room stood empty from a quarter to three until three, with the door shut."
 
-**If asked again about the partition and half past two:** "I heard voices. I don't listen." (If pressed hard, with the pencil sharpener put back to her:) "You can hear him move. I don't listen to gentlemen's business."
+**If asked again about the partition and half past two:** "I heard voices. I don't listen." (If pressed hard:) "It's matchboard. One hears that someone is there. I don't listen to gentlemen's business."
 
 **If asked whether Dr. Pike knew about her brother:** "I told him nothing. Dr. Pike was behind us in the canteen queue on Monday. I don't know if he heard."
 
 ## 5. Things she lets slip
 
-- **How much the wall carries.** Unprompted, she mentions hearing his pencil sharpener and his chair through the matchboard; a wall that carries a pencil carries words.
+- **How closely she followed the quarrel.** She knows it lasted five or six minutes, that it was two gentlemen, and that she stopped typing for the whole of it.
 - **She reads what she sends.** Asked about anything else, she quotes the Admiralty's signal exactly, with its time group ("attacked 0140/5"), long before she admits to reading it.
 - **Dr. Pike's steps at about twenty to three.** She heard him go down the corridor and come back a few minutes later; she volunteers it as an ordinary thing.
 - **She thinks of his machine as a typing machine.** "He types on it and reads the tape," said as if it were obvious, like her own.

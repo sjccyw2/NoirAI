@@ -17,11 +17,12 @@ All times by a station clock.
 - **02:42.** [SAW / HEARD] While Pike was still standing there I rang the main gate and gave the order: nobody from Hut 9 passes out before eight.
 - **About 02:44.** [SAW] Pike left. He did not say goodbye. He never did.
 - **02:44 to 02:55.** [INFER, of myself] I did nothing. I told nobody, searched nothing, watched nobody. I sat at the desk and thought about a spy in my hut and what it would do to me. I did not see anyone pass the duty-room door; it was shut. I did not hear the bell, and it did not ring all night.
+- **A little before 03:00.** [HEARD] The hut door went: the spring lock and the door banging to. [INFER] I took it for the runner going across to the Bombe room. I did not look out.
 - **02:55.** I booked a scrambler call to Group Captain Fenwick, my wife's uncle, night duty officer at the Directorate of Postings, Air Ministry.
 - **03:02 to 03:36.** [HEARD] Connected at 03:02. I talked until 03:36. I asked to be posted before the week was out. I could not tell him why. He promised nothing. He asked me twice whether I was "in some sort of bother, Rupert," and I said no, twice.
 - **03:37.** [HEARD] The telephone rang as I put it down. "Corporal Hobbs, main gate, sir. I've a Mr. Lisle of Hut 9 here wanting out. Been here since two minutes past three." [TOLD] He said he had rung me three times and found the line engaged. I said: "Hold him. I'm coming down."
 - **03:37.** [INFER] So Lisle was the man.
-- **03:37 to 03:42.** I sat a moment. Then I stood and buttoned my tunic and was reaching for my cap.
+- **03:38 to 03:42.** I sat a moment, pleased. Then I got into my greatcoat and looked for my torch, for half a mile of drive in the blackout. I was reaching for my cap when the Wren screamed.
 - **03:42.** [HEARD] A woman screamed at the north end. The Wren, as it turned out.
 - **03:43.** [SAW] I reached Pike's office. Miss Marlowe, Dr. Wolski and Miss Pym were at the door already. Pike was in his chair, pitched forward over his machine, head and left forearm on the keys. Back of the head stove in. His right hand on the desk at the mouth of the machine, a strip of tape under it. [SAW] The poker was off its hook and standing in the coals of the corridor stove, stove door ajar.
 - **03:43.** [SAW] I read the strip aloud: "Lisle. He's typed the man's name." I took the strip up. [SAW / felt] It had stuck to the desk under the dead man's hand; I had to peel it off.
@@ -30,7 +31,9 @@ All times by a station clock.
 - **03:52.** [SAW] Lisle arrived under escort. I put him in the duty room. He is held there now.
 - **Afterwards.** I sent for the guard corporal's gate book and locked it in my safe. [SAW] It shows my order at 02:42, Lisle at the gate at 03:02, and the corporal's three calls to me. I have not shown it to the Commander.
 - **04:00.** [SAW] The medical officer came.
-- **About 04:15.** [SAW] The Commander came. I made my report: Pike struck from behind at his machine some time after five past three; dying, he typed his killer's name; the strip under his hand reads LISLE; Lisle taken at the main gate trying to leave the station. I handed the strip to the Commander. I did not give him the minute Lisle reached the gate.
+- **About 04:15.** [SAW] The Commander came. I made my report to him in the duty room, with Lisle sitting there; Lisle heard every word. Pike struck from behind at his machine some time after five past three; dying, he typed his killer's name; the strip under his hand reads LISLE; Lisle taken at the main gate trying to leave the station. I handed the strip to the Commander. I did not give him the minute Lisle reached the gate.
+- **After the report.** [SAW] The Commander had the strip put back in Pike's office in an envelope, for the detective. [TOLD] He told me to leave Lisle for the detective. I have not questioned him. I've no wish to.
+- [INFER] Nobody will pull the switchboard's night sheet before eight. The gate book is the only record that matters, and it is in my safe.
 
 ## 3. What I believe happened, and why
 
@@ -78,7 +81,8 @@ I'm sorry he's dead. I'd be sorrier if I weren't so frightened of what his death
 **What I leave out or lie about, and why.**
 
 - **Pike's warning at 02:40.** Lie by omission; if pressed, a lie outright ("he looked in about the coke ration"). Reason: I was told of a spy, I sat on it, and the man who told me was dead within the hour.
-- **Why I closed the gate.** Lie: "spot precaution". Reason: the true reason is Pike's warning.
+- **Why I closed the gate.** Lie: "spot precaution; I do it some nights." I have never done it before. I give no count, and I hope nobody looks back through the gate books. Reason: the true reason is Pike's warning.
+- **The hut door before three.** Not hidden. If asked whether I heard anyone leave, I say I heard the door go a little before three and took it for the runner; I didn't look out. I don't care to dwell on it: it is one more thing I didn't do.
 - **The telephone call.** Withheld: "a Service matter". Reason: thirty-four minutes asking my wife's uncle for a transfer while a spy was loose in my hut. That finishes me as surely as the spy does.
 - **The minute Lisle reached the gate.** Not a lie. I withhold it. "The guard's book will go to the proper authority." "He was taken at the gate. That's all you need." Reason: with the strip, I'm the officer whose order caught a murderer and a spy within the hour. With 03:02, I'm the officer who was told of a spy and telephoned for a posting, and my murderer was half a mile away at the time.
 - **The gate book in my safe.** Withheld. Same reason.
@@ -106,10 +110,12 @@ What I then tell:
 
 **Where he acts against his own interest, or strains character**
 - Phoning for a posting straight after a spy warning is self-damaging: it is exactly the record that would ruin him. Justified as panic and self-preservation (get out before the scandal lands), and he is not clever. Keep, but play it as panic.
-- Hiding the gate book is a court-martial offence and futile: the public brief says the switchboard logs every call, so the 02:42 call, the 34-minute call and the gate's three calls exist regardless. A career-careful officer would know that. Justification: he hopes nobody pulls the switchboard sheet before eight, and the gate book is the one record he can physically hold. Self-deceiving, but it's a gamble he would lose.
+- Hiding the gate book is a court-martial offence. He assumes nobody pulls the switchboard sheet before eight. He does not know the exchange supervisor sent it straight to the Commander, so the gamble is already lost. Self-deceiving, but within character.
 - Brushing off Hargreaves at 03:43 makes sense: he had just heard 03:02 from Hobbs, so her 03:05 strikes him at once. He chose not to hear it.
-- "Spot precaution; I do it some nights" is checkable against previous gate books. If he has never done it before, the lie is easy to break. See invented facts.
-- 03:37 to 03:42: five minutes to reach for a cap after "I'm coming down" is slow. Covered as sitting stunned and pleased. A detective may push on it.
+- "Spot precaution; I do it some nights" is a lie (he has never done it before). Previous gate books would break it. He gives no count, so as to commit to nothing checkable.
+- 03:38 to 03:42 is now covered: he sat a moment, pleased, then got into his greatcoat and looked for his torch.
+- He made his report with Lisle in the room, so Lisle knows the case against him. The Commander's doing, not against Carrington's interest.
+- He heard the hut door a little before three (Lisle leaving at 02:53, though he doesn't know it) and took it for the runner. He admits it if asked, because it costs him only a little; he does not connect it aloud to Lisle, though the time fits his belief.
 
 **Knowledge checks**
 - He has no idea what the machine does and reads the strip as typed. Consistent.
@@ -117,19 +123,21 @@ What I then tell:
 - He knows Marlowe's bereavement and Hargreaves's report through his welfare and security posts. Consistent.
 
 **Questions a detective would ask that this file doesn't answer**
-- Did he see or hear Lisle leave the hut (Lisle must have passed the duty room some minutes before 03:02)? Not given. He says the door was shut and he noticed nothing.
-- Did he hear the hut door, or Hargreaves come and go, between 02:44 and 03:42? Not given.
-- Has he spoken to Lisle since 03:52, and what did Lisle say? Not given.
-- Where is the strip now? (Invented: handed to the Commander.)
+- Did he hear the hut door at other times (Hargreaves's comings and goings, about 03:05)? Not given; he was on the telephone and noticed nothing.
 - What did the strip stick to (blood, paste)? He doesn't know and shouldn't guess.
 - Does his duty log record anything for tonight? Not given.
 
+**Settled by ruling (Revision 1)**
+- The gate closure was never done before; he says only "some nights".
+- 03:38 to 03:42: sat pleased; greatcoat; torch; cap.
+- Hut door heard a little before three, taken for the runner.
+- Strip given to the Commander about 04:15, then put back in Pike's office in an envelope for the detective.
+- Lisle not questioned, on the Commander's order; Lisle heard the report in the duty room.
+- The switchboard sheet went straight to the Commander; Carrington doesn't know.
+
 **Invented facts**
-- He handed the strip to the Commander at about 04:15.
 - Fenwick asked twice whether he was "in some sort of bother, Rupert."
 - The "coke ration" excuse (supplied by the brief as his deflection; its texture is mine).
-- His claim to have closed the gate "some nights": in testimony he says twice this autumn. Whether that's true is left open. Decide against the gate books.
 - Pike never said goodbye; Lisle lodging in the village worries him; Wolski smokes too much (texture).
-- He sat a moment before standing, 03:37 to 03:42.
-- He has not questioned Lisle since 03:52.
 - Hobbs's "rung three times and found the line engaged" is given as reported speech; I've kept it unquoted.
+- Slip lines in the testimony: the Archbishop remark; the bell "over my door".

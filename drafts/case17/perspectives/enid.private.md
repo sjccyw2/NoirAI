@@ -25,20 +25,20 @@ Tonight, Wednesday 10 November, every time by the hut clock:
 - 02:30 to 02:36. Through the matchboard, every word between Dr. Pike and Mr. Lisle. I stopped typing to listen. HEARD. Pike: "Copy three of three, Julian. It came back from London with your comma in it." "I have told no one. I wanted to hear you say it first." "You have until eight. Then we go to the Commander together." Lisle denied it; by the end they were both shouting. HEARD. I understood that Mr. Lisle has been passing papers to someone, that Dr. Pike has caught him, that nobody else knows, and that he has until eight. INFER.
 - 02:38. I sent a signal. SAW (my log).
 - About 02:40. Dr. Pike's steps went down the corridor and came back a few minutes later. HEARD. I do not know where he went. 
-- 02:45 to 03:00. My tea break in the canteen. My room stood empty, the door shut. SAW (I shut it).
+- 02:45 to 03:00. My tea break in the canteen. My room stood empty, the door shut. SAW (I shut it). The canteen woman served me; nobody else from the hut was there. SAW. I did not hear the hut door go while I was out, nor see Mr. Lisle. (I was across the yard; I could not have.)
 - 03:00. Back at my machine.
 - 03:03. Sent a routine signal and began another. SAW (log).
 - 03:06. Hargreaves put her head in at the door with a folded sheet: "From Dr. Pike. At once, he says." HEARD. It was in his hand, headed IMMEDIATE, timed 0304: "YOUR 0150/10. DELAY DELIBERATE. USE OF THIS MATERIAL WITHOUT COVER WOULD HAVE COST THE SOURCE. ONE ESCORT AND FOUR SHIPS IS A PRICE I SHOULD PAY AGAIN. PIKE." SAW. I read the top of it and sat down.
 - 03:09. The routine signal cleared. SAW (log). Then I sat with his sheet. My machine was silent.
 - 03:17. I went next door with the sheet in my hand. He was at his machine with his back to the door and did not turn; he never looks up when he is counting. SAW. "Dr. Pike. This signal." "It goes as written, Miss Marlowe." "My brother was in Pelham." "Then I am sorry for it. I should do the same tomorrow. It goes as written." HEARD / said.
-- 03:18. I went out. The poker hung on its hook by the stove, a step from his door. I took it, went back, and struck him once at the base of the skull. He pitched forward, head and left forearm on the keys of his machine. His right hand lay on the desk where the tape comes out. SAW.
+- 03:18. I went out. The poker hung on its hook by the stove, a step from his door. I took it, went back, and struck him once at the base of the skull. He pitched forward, head and left forearm on the keys of his machine. His right hand lay on the desk where the tape comes out. SAW. One blow. There was no blood on me that I could see. SAW.
 - I listened. Nothing moved in the hut. HEARD (nothing). The kettle in the registry; the voice with Dr. Wolski's accent, on and off. HEARD.
 - Perhaps a minute of thinking. I am the only person in the next room. I was alone. By morning anyone can learn about the telegram. The inquiry has to stop at somebody else within the hour. One man in this hut has every reason to want Pike dead tonight, and nobody alive knows it but that man and me: Mr. Lisle, two doors down in the watch room. INFER (I believed he was there; I did not see him). I cannot be the one who says so: to repeat what I heard is to tell them how well I hear through that wall, and to make myself the only source. But if the dead man names him, they will look at Lisle, and when they look they will find what he is. Handwriting can be compared; type is nobody's hand. Pike died at a typing machine with his hand at the tape. INFER.
 - His head and arm lay on the keys. I would not move him.
 - 03:20. Back in my room. Line key down, so nothing would be sent. Typed L I S L E, five strokes. Tore off the tape.
 - 03:22. In his office, tore off the tape that hung from his machine, short at the mouth, so mine would look like the last thing printed. Laid my strip under his right hand at the mouth of the machine. SAW.
-- 03:23. Stood the poker in the coals of the stove. Put his tape in the fire. Left the stove door ajar to draw it. SAW.
-- 03:25. Back at my machine.
+- 03:23. Stood the poker in the coals of the stove, its end down in the fire; I did not wipe it. Put his tape in the fire. Left the stove door ajar to draw it. SAW.
+- 03:25. Back at my machine. In all those minutes I met nobody in the corridor. SAW. I did not think about it then. Nobody comes north of the registry door at night except the runner, and Hargreaves had gone back across the yard. INFER (afterwards).
 - 03:27. Line key up. Sent his answer, word for word. Pasted my office copy on the form and stamped it SENT 0327. His own sheet I clipped behind the form, as I do with any signal handed in written. (Clipping: invented.)
 - 03:31 and 03:36. Sent the two routine signals that had waited in my tray. SAW (log).
 - Most of the half hour before the scream: Miss Pym's kettle and, on and off, a man's voice with Dr. Wolski's accent, through the other wall from the registry. HEARD.
@@ -53,7 +53,7 @@ What they think now: Lisle struck him from behind, Pike typed the name dying, Li
 
 What I fear they will find:
 
-- My log. It shows the IMMEDIATE handed to me at 03:06 and sent at 03:27, and nothing on the line from 03:09 to 03:27. Anyone who reads a log can see that.
+- My log. It has his IMMEDIATE out at 0327 and nothing on the line from 03:09 to 03:27. A paper handed in at my door is not logged, but Hargreaves will say she brought it at six minutes past. Put the two together and anyone can count the minutes.
 - The registry is on the other side of my room. If I could hear Miss Pym's kettle and Dr. Wolski's voice, they could hear my machine stop, and start. They may have heard the five strokes. They may have heard my door.
 - The strip. My tape is gummed; I paste the office copy on the form. If anyone looks at the back of that strip, they may say it came from a roll like mine. Anyone can tear tape from my roll, and my room stood empty from a quarter to three until three.
 - The telegram and the Admiralty's signal together. Pelham is named in a signal that came through my hands. The Squadron Leader knows I lost a brother at sea. If those two are laid side by side, I have a reason that is better than Lisle's.
