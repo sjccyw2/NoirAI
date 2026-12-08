@@ -19,7 +19,7 @@ The airship *Aurora*, Frankfurt to Recife and Rio de Janeiro, 1936. This is the 
 - **Viktor Brandt**, 58. The dead man. A Zurich financier travelling to Rio on business. Rich, sharp-tongued, not liked.
 - **Greta Brandt**, 34. His wife, an American. In a separate cabin.
 - **Dr. Emil Roth**, 51. A metallurgist of Zurich, travelling with Brandt on the same business.
-- **Sir Hugh Calloway**, 62. A retired British naval officer, travelling alone.
+- **Sir Hugh Calloway**, 62. A retired British air officer, travelling alone.
 - **Miss Dorothy Hale**, 29. A correspondent covering the flight for a New York newspaper.
 - **Kurt Lindner**, 33. The bar steward.
 
@@ -31,11 +31,12 @@ At meals Mr. and Mrs. Brandt, Dr. Roth and Miss Hale shared a table of four. Sir
 
 After dinner, from eleven until a quarter past twelve, Mr. Brandt held forth in the lounge to most of the company.
 
-All five were in the bar for the Captain's toast. By about twenty-five past one, after the clocks had been put back, Sir Hugh, Miss Hale, Mrs. Brandt and Dr. Roth were all there, with the Argentine gentlemen and a dozen other passengers; Kurt Lindner was behind his counter. The Captain came in a little before half past and gave the toast at half past one. About ten minutes later Miss Hale asked the steward the time and bought a round for the room. The Captain left soon after. The party broke up at a quarter past two.
+All five were in the bar for the Captain's toast. By about twenty-five past one, after the clocks had been put back, Sir Hugh, Miss Hale, Mrs. Brandt and Dr. Roth were all there, with the Argentine gentlemen and a dozen other passengers; Kurt Lindner was behind his counter. The Captain came in a little before half past and gave the toast at half past one. Afterwards Miss Hale bought a round for the room. The Captain left soon after. The party broke up at a quarter past two.
 
 Mr. Brandt did not come down.
 
 ## This morning
 
+- When the party came up to bed at a quarter past two, those with cabins on that corridor found the night steward and Herr Vogt at the door of No. 11 and were asked to go to their cabins. Herr Vogt told Mrs. Brandt there and then that her husband was dead.
 - At breakfast the Captain told the passengers that Mr. Brandt had been found dead in his cabin by the night steward at twenty past two, stabbed with one of the paper knives from the writing room. He said nothing more: not when it happened, nor what was found.
 - He has asked a detective who is among the passengers, travelling with a partner, to look into it before the ship reaches Recife. They will question each of the five.

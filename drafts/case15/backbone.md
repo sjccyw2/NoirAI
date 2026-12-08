@@ -203,6 +203,26 @@ These override anything above that disagrees.
 9. **The chief steward's summary** is honest and hasty. Herr Vogt took the watch, the bar register and the Captain's word. Huber had gone off watch and to bed; Vogt put his sheet with the books without laying it beside the register.
 10. **No machine plays the piano** and there is no gramophone aboard.
 
+## Version 4 rulings (after the first blind solve and hostile review)
+
+These override everything above, including Version 3.
+
+1. **When Dorothy crossed.** She waited in the dark writing room until the half-past round had gone by and the steward's steps had died away toward his pantry. That is the safest moment there is: he will not be back for half an hour. She knocked at No. 11 at 1:34. She does not know that Dr. Roth had rung his bell at 1:33, that the steward came to No. 12 at 1:35, or that anyone was awake next door. Brandt was talking and she heard nothing through the wall.
+2. **What next door heard.** Roth, alone, heard the knock and the low voice at 1:34. Huber came in at 1:35 and heard Brandt talking ("He has company"). At 1:40 by Roth's clock the talking stopped in the middle of a sentence; a heavy fall and a crack. Huber went out, knocked and said, "Mr. Brandt? Shall I take the glass, sir?", a servant's pretext, because Brandt had sworn at him the night before for knocking twice. No answer. He left at 1:42. Roth heard the door of No. 11 open and close softly about 1:45, and at five past two by his clock (1:05 new) a knock again and something pushed into the door.
+3. **What Dorothy made of the knock.** A steward asking for a glass. She could not tell whether he had heard the fall in passing or was only collecting. He went away content. So the plan still stood: at worst the watch can be read two ways and nothing puts her in the cabin; at best she has the Captain for a witness.
+4. **What her plan was, exactly.** She planned a quiet killing that nobody would hear. Then the only clock in the case is the watch, and whoever reads "1:40" at Rio goes to the bar register and finds her there. If someone sees that there were two, she is no worse off than with no plan: the watch then says nothing, and no one saw her. The round is over-insurance, and it is in her character: six years of editors telling her "bring me a document" taught her that only what is written down counts, so she made the book write it down.
+5. **The watch cannot have been set.** Splinters of the glass lie under the body, so it broke as he fell; the hands are jammed. Nothing else in the cabin is overturned or broken, so the one heavy fall and crack that the steward heard was this fall. That fixes the death before the clocks went back without resting on Dr. Roth's word; his clock only supplies the minute, and the watch agrees with it.
+6. **The radiogram** is support only (a knock at 1:05 new, no answer), since a person leaving could wedge it again. Its text has no first name: "LEFT ONE DAUGHTER BORN 1907".
+7. **The steward's sheet** has no ruled line and no minute for the fall. It shows "2:00 round. Clocks." and then begins again at 1:05; it has two half-past-one rounds. It says "Piano still going" at the fall and "raised voices" at No. 11 on the one o'clock round.
+8. **Herr Vogt** wrote his summary at dawn from the watch, the register and the Captain. Huber, ashamed that he had not gone in, reported only the finding, and went off watch; Vogt has not been through his sheet.
+9. **Roth and the two clocks.** To Roth there is no contradiction; he has not been told about the watch. Put to him that the register has him in the bar at twenty to two, he says: "Both are true. I was in my cabin at twenty to two by my clock, and in the bar at twenty to two by the bar clock. I had not put my clock back." He does not draw the conclusion; he does not know one is wanted.
+10. **What breaks Dorothy.** The dinner lines alone do not: "He said I had my father's eyes. Perhaps he knew my father; he never said." She gives way when the name Halloran is put to her: the radiogram, or Dr. Roth's account of what Brandt told him.
+11. **Sir Hugh** is a retired Air Commodore who began in the Navy's airships before the war; his son Peter was a Flight Lieutenant. He was in his chair on the second night and heard Miss Hale ask, "So we get that hour twice?" He converts Greenwich times only when he is given one. He does not volunteer the bottle of hock; he answers truthfully if asked.
+12. **Kurt's secret** can be broken by pressing on the ticks, by Miss Hale's account of the second night, or by Mrs. Brandt repeating that her husband caught the bar steward stealing.
+13. **The night.** The party came up at 2:15; those on the corridor found Huber and Vogt at the door of No. 11 and were sent to their cabins; Vogt told Mrs. Brandt at once.
+14. **The passenger list** has two pencil marks: Sir H. Calloway and Miss D. Hale. Brandt knew the name of the man who wrote to him in 1930.
+15. **The inventory** is typed by Roth and pasted in the lid of the case. Brandt's key is on his ring.
+
 ## Open points
 
 - The statements board sorts by clock time, so it will show the first and second hours interleaved and ring Dr. Roth against the register. I would leave that as it is and count it as part of the puzzle; it needs your agreement.
