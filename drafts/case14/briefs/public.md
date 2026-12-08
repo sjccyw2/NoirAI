@@ -47,7 +47,8 @@ Half of Venice laid side bets. It was the talk of the last week of Carnival. Luc
 | 12:00 AM | The first bell. She lets the mask fall and raises both arms. Marcantonio sweeps up the mask, kisses the inside of it, bows and says, "To the victor." She opens her mouth to speak. No sound comes. She falls. |
 | 12:02 | The Senator and the Cavaliere are at her side. The host sends for Dottor Bassi. Marcantonio cries out that his lips have gone dead, that the mask was doctored, and that there is no wager. |
 | 12:05 | The Contessa takes up the mask in her handkerchief and locks it away with the wager paper. |
-| 12:20 | Lucrezia dies without having spoken. Dottor Bassi finds her lips and tongue swollen and without feeling, finds young Zanardi's lips the same, and says it is monkshood. The Senator says: "Then it was put there by someone who needed her mouth open." |
+| 12:20 | Lucrezia dies without having spoken. Dottor Bassi finds her lips and tongue swollen and without feeling, and says it is monkshood. The Senator says: "Then it was put there by someone who needed her mouth open." |
+| 12:30 | Dottor Bassi examines young Zanardi's lips and finds them without feeling. |
 
 ## What is being said this morning
 

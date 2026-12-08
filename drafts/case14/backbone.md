@@ -131,7 +131,8 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 | 12:00 AM | The first bell. She lets the mask fall and raises her arms. Marcantonio sweeps the mask up, kisses the inside, bows: "To the victor." She opens her mouth to speak, cannot, and falls. | Ballroom | all |
 | 12:02 | Alvise and Girolamo are at her side. The host sends for Dottor Bassi, a guest. Marcantonio cries that his lips are dead, the mask was doctored and there is no wager. | Ballroom | all |
 | 12:05 | Isabella picks up the mask in her handkerchief. Alvise: "Her things come home with her." She refuses: by the terms it stays with the stakeholder. She tells Bassi to look at the mouth. | Ballroom | Isabella, Alvise |
-| 12:20 | Lucrezia dies without speaking. Bassi finds lips and tongue swollen and without feeling, finds the same in Marcantonio's lips, and names monkshood. Alvise: "Then it was put there by someone who needed her mouth open." | Ballroom | all |
+| 12:20 | Lucrezia dies without speaking. Bassi finds lips and tongue swollen and without feeling, and names monkshood. Alvise: "Then it was put there by someone who needed her mouth open." | Ballroom | all |
+| 12:30 | Bassi examines Marcantonio's lips and finds them without feeling. | Ballroom | all |
 
 ## What everyone believes
 
