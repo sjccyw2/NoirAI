@@ -144,6 +144,7 @@ Thorne had just discovered something deep in the ice core samples—something th
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_009-2h704.mp3', cues: [0,9.05,16.32,26.44,35.55,44.94] },
     panels: [
       {
         image: 'finale/2h704-1.png',

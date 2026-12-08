@@ -142,6 +142,7 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_001-x4m9t.mp3', cues: [0,9.82,19.41,25.49,34.98] },
     panels: [
       {
         image: 'finale/x4m9t-1.png',

@@ -143,6 +143,7 @@ The official cause of death is suffocation—the car's climate control system su
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_007-y32az.mp3', cues: [0,10.8,20.14,29.54,39.6,47.43] },
     panels: [
       {
         image: 'finale/y32az-1.png',

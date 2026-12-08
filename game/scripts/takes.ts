@@ -2,9 +2,9 @@
 //   npx tsx scripts/takes.ts <five-liars-takes-….zip, or a folder it was unpacked into> [more of them …] [--tempo=1.2]
 // Needs ffmpeg and, for a zip, unzip.
 //
-// Each take is trimmed of the quiet before and after it. Conan's tour lines are then played faster than he said them,
-// pitch kept: a tenth faster before the case opens, a fifth faster at the stops. --tempo sets one speed for everything,
-// the comics as well, which are otherwise left as recorded. Then:
+// Each take is trimmed of the quiet before and after it, and then played faster than it was said, pitch kept: Conan's
+// tour lines a tenth faster before the case opens and a fifth faster at the stops, the narrator's reading of the comics
+// a tenth faster. --tempo sets one speed for everything. Then:
 //   Conan's tour lines   public/audio/tour/<key>.mp3, and index.json listing every line that has one
 //   a case's opening     public/audio/<case>-opening.mp3 and .json   (picked up by the build)
 //   a case's ending      public/audio/<case>-<token>.mp3, and the `audio` line in the case's `finale`
@@ -35,7 +35,8 @@ interface Take {
 
 const PAUSE = 0.6; // seconds of quiet between a comic's panels
 // How fast the takes are played, against how they were said: the pitch is kept. Conan's tour runs a fifth faster
-// than he said it, which is how it sounded best; the narrator is left as he read. `--tempo=1.1` sets both for a run.
+// than he said it and the narrator a tenth faster than he read, which is how each sounded best. `--tempo=1` sets
+// one speed for a whole run.
 const asked = Number(process.argv.find((a) => a.startsWith('--tempo='))?.split('=')[1]);
 if (process.argv.some((a) => a.startsWith('--tempo=')) && !(asked >= 0.5 && asked <= 2)) {
   console.error('--tempo takes a number from 0.5 to 2, for example --tempo=1.2');
@@ -43,7 +44,7 @@ if (process.argv.some((a) => a.startsWith('--tempo=')) && !(asked >= 0.5 && aske
 }
 // The speed each kind of take is played at. Conan said his lines before the case opens (the setup) about a twelfth
 // faster than the ones he says at the stops, so they are sped up less: heard, the whole tour then runs at one pace.
-const TEMPO = { setup: asked || 1.1, tour: asked || 1.2, comic: asked || 1 };
+const TEMPO = { setup: asked || 1.1, tour: asked || 1.2, comic: asked || 1.1 };
 const strings = (value: unknown): string[] => (typeof value === 'string' ? [value] : Object.values(value as object).flatMap(strings));
 const SETUP = new Set(strings(SETUP_LINES).map(voiceKey));
 const here = dirname(fileURLToPath(import.meta.url));

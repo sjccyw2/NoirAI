@@ -145,6 +145,7 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_006-1g697.mp3', cues: [0,8.84,19.82,26.22,32.34] },
     panels: [
       {
         image: 'finale/1g697-1.png',

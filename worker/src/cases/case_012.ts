@@ -161,6 +161,7 @@ export const CASE_012: Scenario = {
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_012-q98p3.mp3', cues: [0,16.16,27.65,40.01,55.7,65.34] },
     panels: [
       {
         image: 'finale/q98p3-1.png',
