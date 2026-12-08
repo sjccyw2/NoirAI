@@ -351,7 +351,7 @@ export function Room({ caseId, characterId, mode }: Props) {
           )}
           <Key tour="transcript" icon="list" label="Transcript" on={drawer === 'transcript'} onClick={() => setDrawer(drawer === 'transcript' ? null : 'transcript')} />
           <Key icon={typing ? 'mic' : 'keys'} label={typing ? 'Speak' : 'Type'} title={typing ? 'Speak instead' : 'Type instead'} onClick={() => switchInput(typing ? 'voice' : 'text')} />
-          <Key tour="leave" icon="leave" label="Leave" title={leaveLabel} tone="oxblood" onClick={leave} />
+          <Key tour="leave" icon="back" label="Back" title={leaveLabel} onClick={leave} />
         </div>
       </footer>
 

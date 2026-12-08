@@ -14,6 +14,7 @@
 
 import { artPath } from './art';
 import { getCase } from './cases';
+import { POINTS, TRIES, answered, standing } from './gather';
 import { RequestError, buildLiveSession } from './live';
 import {
   GATHERING_SCHEMA,
@@ -303,6 +304,8 @@ async function handleGathering(request: Request, env: Env): Promise<GatherRespon
     accused: ids.includes(body.state?.accused ?? '') ? body.state.accused : null,
     why: body.state?.why === true,
     how: body.state?.how === true,
+    passed: POINTS.filter((p) => Array.isArray(body.state?.passed) && body.state.passed.includes(p)),
+    tries: Math.min(TRIES - 1, Math.max(0, Math.floor(Number(body.state?.tries) || 0))),
   };
   const found = (Array.isArray(body.found) ? body.found : []).filter((id) => ids.includes(id));
   const transcript: GatherLine[] = (Array.isArray(body.transcript) ? body.transcript : [])
@@ -346,17 +349,18 @@ async function handleGathering(request: Request, env: Env): Promise<GatherRespon
     .filter((l) => l.text);
 
   const scored = event.type === 'say';
+  // Only what the detective says can clear someone or establish the case; other events leave the score alone.
+  const shown = { why: before.why || (scored && beat.why === true), how: before.how || (scored && beat.how === true) };
   const state: GatherState = {
-    // Only what the detective says can clear someone or establish the case; other events leave the score alone.
+    // A speech to an accused killer is an answer to Conan's question: it may also use up a try at it (gather.ts).
+    ...(scored && before.accused === killer ? answered(before, shown) : { ...before, ...shown }),
     cleared: scored ? [...new Set([...before.cleared, ...(beat.cleared ?? []).filter((id) => ids.includes(id) && id !== killer)])] : before.cleared,
     accused: event.type === 'accuse' ? event.suspectId : before.accused,
-    why: before.why || (scored && beat.why === true),
-    how: before.how || (scored && beat.how === true),
   };
   let outcome: GatherResponse['outcome'] = 'continue';
   if (event.type === 'close') outcome = 'unproven';
   else if (state.accused && state.accused !== killer) outcome = 'wrong';
-  else if (state.accused === killer && state.why && state.how) outcome = 'broken';
+  else if (state.accused === killer) outcome = standing(state);
 
   // Naming someone starts the accusation; it only counts once the detective confirms it.
   const naming = scored && !before.accused && ids.includes(beat.naming ?? '') ? beat.naming! : null;

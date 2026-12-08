@@ -9,6 +9,7 @@
 // semantically, whether the detective has earned the truth.
 
 import { PARTNER_CAST, PARTNER_OUTFITS, accentFor, languageFor } from './casting';
+import { TRIES, asking } from './gather';
 import type { GatherEvent, GatherLine, GatherState, NarrationScript, Progress, Scenario, SceneWalk, Suspect, Turn } from './types';
 
 export type DirectorMode = 'backend' | 'inline';
@@ -698,11 +699,24 @@ export function commandSchema(scenario: Scenario) {
 // The gathering: everyone in one room, and the detective lays out the case
 // ---------------------------------------------------------------------------
 
+/** Conan's two questions once the killer stands accused, as he puts them. */
+const QUESTION = { how: 'how it was done', why: 'why they did it' } as const;
+/** What an account of each can be missing, for Conan to point at without giving it away. */
+const MISSING = {
+  how: '(what was used, or when it was done and by what opening)',
+  why: '(what the killer stood to gain, to lose or to keep hidden)',
+} as const;
+/** The scene's last beat when the killer is rightly accused but not everything was shown: the case is closed all the same. */
+const ending = (killer: string) =>
+  `The scene ends here. ${killer} first: a parting line, shaken but admitting nothing, in their own manner, at most 22 words. Then Conan, at most 16 words: it is enough to hold them, boss, and the case is closed. Nobody else speaks.`;
+
 /**
  * The stage director of the final scene. One text model, holding the whole
  * truth, writes what the suspects say as the detective goes round the room,
  * and keeps score: who has been cleared, whether the motive and the method
- * have been stated, and when the killer breaks. The lines it writes are then
+ * have been stated, and when the killer breaks. Naming the killer closes the
+ * case; once that is done Conan asks for how and then why (gather.ts), and the
+ * killer confesses only if both are shown. The lines it writes are then
  * spoken by each character's own voice, or shown as text in quiet mode.
  */
 export function gatheringInstructions(scenario: Scenario, found: string[], state: GatherState, transcript: GatherLine[], event: GatherEvent): string {
@@ -732,16 +746,43 @@ Already admitted the secret to the detective in private: ${found.includes(s.id) 
     } else if (state.why && state.how) {
       task = `The detective has formally accused ${accused.name}, the killer, and has already laid out both why and how. ${accused.name} breaks. Write the moment they give in: the start of a confession in their own manner, at most 45 words, admitting the act itself. Nobody else speaks. breaks is true.`;
     } else {
-      task = `The detective has formally accused ${accused.name}, the killer, and has confirmed it, but has not yet laid out ${!state.why && !state.how ? 'why they did it or how it was done' : !state.why ? 'why they did it' : 'how it was done'}. Write ${accused.name}'s defence: composed, contemptuous, standing on the story they have told, and challenging the detective to explain what is missing, without supplying any of it. At most 40 words. One other suspect may react in at most 10 words. breaks is false.`;
+      const first = asking({ ...state, accused: accused.id })!;
+      task = `The detective has formally accused ${accused.name}, and has confirmed it. ${accused.name} is the killer: the detective has the right person, and from here Conan draws the rest of the case out of the detective one question at a time. Write two lines and no more. First ${accused.name}: caught off guard for a moment, then composed and contemptuous, admitting nothing and supplying nothing, at most 22 words. Then Conan, at most 18 words: he is sure they have their killer, boss, and he asks the detective to tell the room ${QUESTION[first]}. breaks is false.`;
     }
   } else if (event.type === 'close') {
-    task = `${killer.name} has been accused, but the detective has not made the case and has nothing more to say. Write ${killer.name}'s parting line: cold and sure that nothing can be proved, in their own manner, at most 30 words, admitting nothing. Then Conan, one line of at most 14 words: they will have to let it stand for now. breaks is false.`;
+    task = `${killer.name} stands accused, and is the killer, but the detective has not shown everything and rests the case there. ${ending(killer.name)} breaks is false.`;
   } else {
     const facing = event.to ? `${nameOf(scenario, event.to)} (${event.to})` : 'the room at large';
-    const accusedNote =
-      state.accused === scenario.killerId
-        ? `\n${killer.name} has already been formally accused. If, counting this latest speech, why and how are now BOTH true, ${killer.name} breaks in this beat: their line is the start of a confession, in their own manner, at most 45 words, and breaks is true. Otherwise ${killer.name} answers what was just said with a denial that concedes nothing and supplies nothing, and breaks is false.`
-        : `\nNobody has been formally accused yet. Whatever has been established, the killer does not confess in this beat. If naming is not null, the only line is Conan's: at most 14 words, asking the boss to confirm that this is the formal accusation, saying the person's name, with no opinion on whether it is right.`;
+    let accusedNote: string;
+    if (state.accused !== scenario.killerId) {
+      accusedNote = `\nNobody has been formally accused yet. Whatever has been established, the killer does not confess in this beat. If naming is not null, the only line is Conan's: at most 14 words, asking the boss to confirm that this is the formal accusation, saying the person's name, with no opinion on whether it is right.`;
+    } else {
+      // Conan's question in hand, and what follows from each way the answer can go. The Worker settles the score by
+      // the same rules (gather.ts), so the lines written here and the outcome it reaches agree.
+      const inHand = asking(state) ?? 'how';
+      const other = inHand === 'how' ? 'why' : 'how';
+      const last = (state.tries ?? 0) + 1 >= TRIES;
+      const otherOpen = !state[other] && !(state.passed ?? []).includes(other);
+      const end = ending(killer.name);
+      const cases = [
+        `(a) how and why are now both true: ${killer.name} breaks. Their line is the start of a confession, in their own manner, at most 45 words, admitting the act itself. Nobody else speaks. breaks is true.`,
+        `(b) ${inHand} is now true and ${other} is not: ${otherOpen ? `Conan only, at most 18 words: the boss has it, said in a word or two, and then he asks ${QUESTION[other]}.` : end}`,
+        ...(state[other]
+          ? []
+          : [`(c) ${inHand} is still not true, but ${other} has become true with this speech: Conan only, at most 20 words: that is ${QUESTION[other]}, boss, and well said; and he asks again ${QUESTION[inHand]}.`]),
+        `(${state[other] ? 'c' : 'd'}) ${inHand} is still not true, and nothing new was shown: ${
+          last
+            ? otherOpen
+              ? `Conan only, at most 22 words: they will leave that one for now, boss, and he asks ${QUESTION[other]}.`
+              : end
+            : `${killer.name} first, at most 14 words: a cold denial that concedes nothing and supplies nothing. Then Conan, at most 30 words: he tells the boss what is still missing from their account of ${QUESTION[inHand]} ${MISSING[inHand]}, naming the kind of thing and never the fact itself, gives credit for any part of it they have right, and asks again.`
+        }`,
+      ];
+      accusedNote = `\n${killer.name} stands formally accused, and is the killer. Conan is drawing the rest of the case out of the detective one question at a time, and the question in hand is ${QUESTION[inHand]}.${last ? " This is the detective's last try at it." : ''}
+Decide first, by the scoring rules, whether how and why are true counting this latest speech. Then write the beat for whichever one of these holds, and only that:
+${cases.join('\n')}
+breaks is true only in (a). In every case Conan gives away no fact of the solution, and nobody but ${killer.name} and Conan speaks.`;
+    }
     task = `The detective, facing ${facing}, has just said:\n"${event.text}"\n\nWrite what is said in reply, following the rules above, and update the score. If the speech calls for no reply (the detective is still mid-thought, or is thinking aloud), return no lines.${accusedNote}`;
   }
 
@@ -780,7 +821,7 @@ ${people}
 # Where the scene stands
 Cleared so far: ${state.cleared.length ? state.cleared.map((id) => nameOf(scenario, id)).join(', ') : 'nobody'}.
 Formally accused: ${state.accused ? nameOf(scenario, state.accused) : 'nobody yet'}.
-Why established: ${state.why ? 'yes' : 'no'}. How established: ${state.how ? 'yes' : 'no'}.
+Why established: ${state.why ? 'yes' : 'no'}. How established: ${state.how ? 'yes' : 'no'}.${state.passed?.length ? ` Conan has moved on from: ${state.passed.map((p) => QUESTION[p]).join(', ')} (it still counts if the detective shows it).` : ''}
 
 # The scene so far
 ${said}

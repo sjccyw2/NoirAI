@@ -1,6 +1,7 @@
 // Client for the Cloudflare Worker. The Worker's address defaults to the
 // deployed one below; VITE_API_BASE replaces it at build time (local
 // development), and ?api=https://… replaces it for one device (testing).
+import { answered, asking, standing } from '../../worker/src/gather';
 import { CASES } from './cases';
 import { LEGACY_KEY_HEADER } from './legacy';
 import type { AccuseResponse, CommandRequest, CommandResponse, GatherRequest, GatherResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
@@ -132,41 +133,54 @@ export const api = {
     // Mock mode: a room that follows simple cues, so the whole scene can be played without a server.
     const suspects = CASES.find((c) => c.id === req.caseId)?.suspects ?? [];
     const killer = 's_003';
-    const state = { ...req.state, cleared: [...req.state.cleared] };
+    let state = { ...req.state, cleared: [...req.state.cleared] };
     const lines: GatherResponse['lines'] = [];
     let spotlight: string | null = null;
     let naming: string | null = null;
     const e = req.event;
+    const QUESTION = { how: 'How did they do it, boss?', why: 'And why, boss?' };
+    const END: GatherResponse['lines'] = [{ speaker: killer, text: 'You can prove none of the rest. Good evening.' }, { speaker: 'conan', text: 'It is enough to hold them, boss. Case closed.' }];
     if (e.type === 'open') {
       lines.push({ speaker: 'conan', text: 'Everyone is here, boss. The floor is yours.' }, { speaker: suspects[0].id, text: 'Must you keep us here with the door shut?' });
     } else if (e.type === 'say') {
       const text = e.text.toLowerCase();
       const named = suspects.find((s) => s.name.toLowerCase().split(/[\s.']+/).some((part) => part.length > 2 && text.includes(part)));
       const who = named?.id ?? e.to;
-      if (/\bhow\b|poison/.test(text)) state.how = true;
-      if (/\bwhy\b|because/.test(text)) state.why = true;
-      if (!state.accused && who && /killed|murder|it was you|did it/.test(text)) {
-        naming = who;
-        lines.push({ speaker: 'conan', text: 'Is that your accusation, boss?' });
-      } else if (who && who !== killer && /secret|lied|hiding/.test(text)) {
-        if (!state.cleared.includes(who)) state.cleared.push(who);
-        lines.push({ speaker: who, text: 'All right. It is true. But I never laid a hand on him.' });
-      } else if (state.accused === killer) {
-        lines.push({ speaker: killer, text: state.why && state.how ? 'Enough. Yes. It was me.' : 'You have proved nothing at all.' });
-      } else if (who) {
-        lines.push({ speaker: who, text: 'I have nothing to add to what I told you.' });
+      const shown = { how: state.how || /\bhow\b|poison/.test(text), why: state.why || /\bwhy\b|because/.test(text) };
+      if (state.accused === killer) {
+        // The killer stands accused: this is an answer to Conan's question (the Worker's own rules, from gather.ts).
+        const before = state;
+        const inHand = asking(before);
+        state = { ...answered(before, shown), cleared: before.cleared };
+        const next = asking(state);
+        if (state.how && state.why) lines.push({ speaker: killer, text: 'Enough. Yes. It was me.' });
+        else if (!next) lines.push(...END);
+        else if (next !== inHand) lines.push({ speaker: 'conan', text: `${inHand && state[inHand] ? 'That is it.' : 'We will leave that one.'} ${QUESTION[next]}` });
+        else if ((state.how && !before.how) || (state.why && !before.why)) lines.push({ speaker: 'conan', text: `Good. ${QUESTION[next]}` });
+        else lines.push({ speaker: killer, text: 'You have proved nothing at all.' }, { speaker: 'conan', text: `Something is still missing, boss. ${QUESTION[next]}` });
+      } else {
+        state = { ...state, ...shown };
+        if (!state.accused && who && /killed|murder|it was you|did it/.test(text)) {
+          naming = who;
+          lines.push({ speaker: 'conan', text: 'Is that your accusation, boss?' });
+        } else if (who && who !== killer && /secret|lied|hiding/.test(text)) {
+          if (!state.cleared.includes(who)) state.cleared.push(who);
+          lines.push({ speaker: who, text: 'All right. It is true. But I never laid a hand on him.' });
+        } else if (who) {
+          lines.push({ speaker: who, text: 'I have nothing to add to what I told you.' });
+        }
       }
       spotlight = naming ?? who ?? null;
     } else if (e.type === 'accuse') {
       state.accused = e.suspectId;
       spotlight = e.suspectId;
       if (e.suspectId !== killer) lines.push({ speaker: e.suspectId, text: 'Me? You are out of your mind. I can prove where I was.' }, { speaker: 'conan', text: 'That is not how it went, boss.' });
-      else lines.push({ speaker: killer, text: state.why && state.how ? 'Enough. Yes. It was me.' : 'A fine story. Now explain how, and why.' });
+      else if (state.why && state.how) lines.push({ speaker: killer, text: 'Enough. Yes. It was me.' });
+      else lines.push({ speaker: killer, text: 'A fine story. You have nothing.' }, { speaker: 'conan', text: `We have our killer, boss. ${QUESTION[asking(state)!]}` });
     } else {
-      lines.push({ speaker: killer, text: 'An accusation is not a case. Good evening.' }, { speaker: 'conan', text: 'We will have to let it stand for now.' });
+      lines.push(...END);
     }
-    const outcome: GatherResponse['outcome'] =
-      e.type === 'close' ? 'unproven' : state.accused && state.accused !== killer ? 'wrong' : state.accused === killer && state.why && state.how ? 'broken' : 'continue';
+    const outcome: GatherResponse['outcome'] = e.type === 'close' ? 'unproven' : state.accused && state.accused !== killer ? 'wrong' : state.accused === killer ? standing(state) : 'continue';
     return new Promise((resolve) => setTimeout(() => resolve({ lines, spotlight, naming, state, outcome }), 250));
   },
   judge: (caseId: string, suspectId: string, exchange: Turn[]): Promise<JudgeResponse> => {

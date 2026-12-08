@@ -1,3 +1,4 @@
+import { gradeOf, starRow } from '../grade';
 import { CASES, asset, caseNumber } from '../cases';
 import { useStore } from '../store';
 import { TOUR_CASE, useTour } from '../tour';
@@ -27,6 +28,8 @@ export function Files() {
       <ul className="dossiers">
         {CASES.map((c, i) => {
           const state = cases[c.id];
+          // A case that went through the gathering carries its marks out of five.
+          const marks = state?.result ? gradeOf(c, state.result, state.summation) : null;
           const status = state?.result ? (state.result.correct ? 'Closed' : 'Wrong suspect') : state?.briefed ? 'Open' : touring && c.id === TOUR_CASE ? 'Start here' : '';
           return (
             <li key={c.id} style={{ '--deal': i } as React.CSSProperties}>
@@ -45,6 +48,7 @@ export function Files() {
                     <span className="typed">{c.era}</span>
                     <span className="dossier-summary">{c.summary}</span>
                     {LANGUAGE[c.language] && <span className="typed dossier-lang">{LANGUAGE[c.language]}</span>}
+                    {marks && <span className="dossier-stars" role="img" aria-label={`${marks.stars} of ${marks.of} stars`}>{starRow(marks.stars, marks.of)}</span>}
                   </span>
                   {status && <span className={`stamp ${status === 'Closed' || status === 'Start here' ? 'stamp-ok' : status === 'Open' ? 'stamp-open' : ''}`}>{status}</span>}
                 </span>

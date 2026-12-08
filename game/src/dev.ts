@@ -9,7 +9,8 @@
 //   Gathering      goes straight to the gathering of the case on screen.
 //   Ending         closes the case on screen as solved and goes to its
 //                  verdict: the stamp, the closing comic, the verdict sheet.
-//   Rec …          records Conan's lines on the tour, or the narrator's
+//   Rec …          records Conan's lines on the tour (or, for now, the one
+//                  line that is to be said again), or the narrator's
 //                  reading of the comics, through the live voice model, and
 //                  downloads the takes as one zip (record.ts). The comics
 //                  are recorded a case at a time, chosen from a list, or
@@ -29,7 +30,9 @@
 import { ApiError, MOCK, api } from './api';
 import { CASES } from './cases';
 import { WIPE } from './fresh';
+import type { Wanted } from './record';
 import { type View, useStore } from './store';
+import { RETAKES } from './tour';
 
 const KEY = 'five-liars.dev';
 const SHUT = 'five-liars.dev.shut';
@@ -98,6 +101,8 @@ const panel = (() => {
   // Recording: his tour lines, the comics of one case chosen from the list, or every case's comics.
   const rec = make('div', 'dev-rec');
   const recTour = make('button', 'dev-rec-tour', 'Rec tour');
+  // THROWAWAY: one line of his said again (RETAKES in tour.tsx). Goes once the take is filed.
+  const recLine = make('button', 'dev-rec-line', 'Rec Back line');
   const pick = make('select', 'dev-rec-pick');
   const recCase = make('button', 'dev-rec-case');
   pick.setAttribute('aria-label', 'The case whose comics are recorded');
@@ -113,14 +118,15 @@ const panel = (() => {
   const recAll = make('button', 'dev-rec-all', 'Rec all comics');
   const stop = make('button', 'dev-stop', 'Stop and save');
   recTour.title = "Record every line Conan says aloud on the tour, in his own voice, and download the takes as a zip. A few minutes.";
+  recLine.title = 'Record again the one line of the tour that now ends "Back does the same", in his own voice, and download the take as a zip. A few seconds.';
   recAll.title = 'Record the narrator reading the opening and closing comic of every case, a panel a take, and download the takes as a zip. About forty minutes: keep this tab in front.';
   stop.title = 'Stop after the take in hand and download what has been recorded so far.';
   pick.disabled = MOCK;
-  for (const key of [recTour, recCase, recAll]) {
+  for (const key of [recTour, recLine, recCase, recAll]) {
     key.disabled = MOCK;
     if (MOCK) key.title = 'Recording needs the real voice: open the game without ?mock.';
   }
-  rec.append(recTour, pick, recCase, recAll, stop);
+  rec.append(recTour, recLine, pick, recCase, recAll, stop);
   bar.append(fold, clear, gathering, ending);
   box.append(bar, rec, note, readout);
 
@@ -211,7 +217,7 @@ const panel = (() => {
   };
 
   /** Runs a recording and hands over the zip. The recorder is fetched when it is first wanted: most visits never record. */
-  const run = async (wanted: 'tour' | { comics: string[] }, name: string) => {
+  const run = async (wanted: Wanted, name: string) => {
     if (box.classList.contains('is-recording')) return;
     box.classList.add('is-recording');
     // Somewhere with no voice line of its own, so that nothing else is said or heard while the takes are made.
@@ -237,6 +243,7 @@ const panel = (() => {
     }
   };
   recTour.onclick = () => void run('tour', 'tour');
+  recLine.onclick = () => void run({ lines: RETAKES }, 'line');
   recCase.onclick = () => void run({ comics: [pick.value] }, `comics-${number(pick.value)}`);
   recAll.onclick = () => void run({ comics: CASES.map((c) => c.id) }, 'comics-all');
 

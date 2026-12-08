@@ -250,7 +250,7 @@ describe('the gathering', () => {
   it('counts what the detective establishes, never clears the killer, and never takes back a point', async () => {
     director({ cleared: ['s_002', 's_003', 'nobody'], how: true, addressed: 's_002', lines: [{ speaker: 's_002', text: '"All right. (sighs) It is true."' }, { speaker: 'detective', text: 'not a suspect' }] });
     const first = await gather(fresh, { type: 'say', text: 'You were in the linen closet.', to: null });
-    expect(first.body.state).toEqual({ cleared: ['s_002'], accused: null, why: false, how: true });
+    expect(first.body.state).toEqual({ cleared: ['s_002'], accused: null, why: false, how: true, passed: [], tries: 0 });
     expect(first.body.lines).toEqual([{ speaker: 's_002', text: 'All right. It is true.' }]); // stage directions and quotation marks removed
     expect(first.body.spotlight).toBe('s_002');
     expect(first.body.outcome).toBe('continue');
@@ -279,6 +279,51 @@ describe('the gathering', () => {
     expect((await gather({ ...fresh, accused: 's_003', why: true }, { type: 'say', text: 'The cyanide went in the brandy at eleven.', to: 's_003' })).body.outcome).toBe('broken');
     director({});
     expect((await gather({ ...fresh, accused: 's_003' }, { type: 'close' })).body.outcome).toBe('unproven');
+  });
+
+  it('has Conan ask for how and then why once the killer is accused, a couple of tries each, and closes the case either way', async () => {
+    const accused = { ...fresh, accused: 's_003' };
+    const say = (state: unknown) => gather(state, { type: 'say', text: 'Something or other.', to: 's_003' });
+    // The questions are put to the director in order, and it is told which try this is.
+    const c = CASES[0];
+    const ask = (state: Record<string, unknown>) => gatheringInstructions(c, [], { ...fresh, ...state } as never, [], { type: 'say', text: 'X', to: 's_003' });
+    expect(gatheringInstructions(c, [], fresh, [], { type: 'accuse', suspectId: 's_003' })).toContain('tell the room how it was done');
+    expect(gatheringInstructions(c, [], { ...fresh, how: true }, [], { type: 'accuse', suspectId: 's_003' })).toContain('tell the room why they did it');
+    expect(ask({ accused: 's_003' })).toContain('the question in hand is how it was done.\n');
+    expect(ask({ accused: 's_003', tries: 1 })).toContain("the question in hand is how it was done. This is the detective's last try at it.");
+    expect(ask({ accused: 's_003', how: true })).toContain('the question in hand is why they did it.');
+    expect(ask({ accused: 's_003', passed: ['how'] })).toContain('the question in hand is why they did it.');
+    expect(ask({ accused: 's_003', passed: ['how'], tries: 1 })).toContain('The scene ends here.'); // nothing left to ask after this
+    expect(ask({ accused: 's_003' })).not.toContain('The scene ends here.');
+
+    // Two misses at how, and he moves on to why; two misses at why, and the scene ends with the case closed.
+    director({});
+    const one = await say(accused);
+    expect(one.body).toMatchObject({ outcome: 'continue', state: { how: false, passed: [], tries: 1 } });
+    const two = await say(one.body.state);
+    expect(two.body).toMatchObject({ outcome: 'continue', state: { passed: ['how'], tries: 0 } });
+    const three = await say(two.body.state);
+    expect(three.body).toMatchObject({ outcome: 'continue', state: { passed: ['how'], tries: 1 } });
+    const four = await say(three.body.state);
+    expect(four.body).toMatchObject({ outcome: 'unproven', state: { accused: 's_003', how: false, why: false, passed: ['how', 'why'] } });
+
+    // A speech that shows something new costs no try, whichever question was in hand.
+    director({ why: true });
+    expect((await say({ ...accused, tries: 1 })).body).toMatchObject({ outcome: 'continue', state: { why: true, how: false, passed: [], tries: 0 } });
+    // How shown, then why missed twice: the case closes with why unshown.
+    director({ how: true });
+    const shown = await say(accused);
+    expect(shown.body).toMatchObject({ outcome: 'continue', state: { how: true, tries: 0 } });
+    director({ how: true });
+    const missed = await say((await say(shown.body.state)).body.state);
+    expect(missed.body).toMatchObject({ outcome: 'unproven', state: { how: true, why: false, passed: ['why'] } });
+    // A point Conan had moved on from still counts if it is shown later, and with both the killer breaks.
+    director({ how: true, why: true });
+    expect((await say({ ...accused, passed: ['how'] })).body).toMatchObject({ outcome: 'broken', state: { how: true, why: true } });
+    // Nothing a browser sends can skip the questions: a made-up state is put right.
+    director({});
+    // ("who" is not a question; 99 tries is one short of the limit, so this miss is the last at how, and why was passed already.)
+    expect((await say({ ...accused, passed: ['who', 'why'], tries: 99 })).body).toMatchObject({ outcome: 'unproven', state: { passed: ['why', 'how'], tries: 0 } });
   });
 
   it('refuses a second accusation, an empty speech, an unknown person, and closing with nobody accused', async () => {

@@ -428,10 +428,11 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       await page.getByRole('heading', { name: 'Case closed' }).waitFor();
       await page.getByRole('heading', { name: 'Your case in front of the room' }).waitFor();
       const section = page.locator('.summation');
-      assert.equal(await section.locator('.summation-points li').count(), 4);
-      assert.equal(await section.locator('.summation-points li.is-made').count(), 3, 'the name, the method and the motive are ticked; the other secrets are not all out');
-      await section.getByText('Sound', { exact: true }).waitFor(); // the killer broke, with secrets still kept
-      await section.getByText(/Brought the others' secrets into the open: 1 of 4/).waitFor();
+      assert.equal(await section.locator('.summation-points li').count(), 5, 'five stars to earn');
+      assert.equal(await section.locator('.summation-points li.is-made').count(), 3, 'the name, the method and the motive are starred; too few of the other secrets came out');
+      await section.getByRole('img', { name: '3 of 5 stars' }).waitFor();
+      await section.getByText('Solid', { exact: true }).waitFor(); // the killer broke, with secrets still kept
+      await section.getByText("Only 1 of the others' secrets came out in front of the room.").waitFor();
       const order = await page.evaluate(() => {
         const top = (sel) => document.querySelector(sel).getBoundingClientRect().top;
         return [top('.verdict-head'), top('.summation'), top('.verdict-killer'), top('.secrets')];
@@ -466,24 +467,32 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
     // ---------- The grades, a wrong accusation, and a case with no closing comic ----------
     {
       const others = c1.suspects.filter((x) => x.id !== 's_003').map((x) => x.id);
-      // Every secret out and a confession; the right name never proved.
-      for (const [summation, word, stamp] of [
-        [room('s_003', others, true, true, 'broken'), 'Airtight', 'Case closed'],
-        [room('s_003', [], true, false, 'unproven'), 'Circumstantial', 'Unproven'],
+      // Every secret out and a confession; the right name with the method but not the motive; the right name alone.
+      // The right name closes the case every time: the stars say how much of it was shown.
+      for (const [summation, word, stars] of [
+        [room('s_003', others, true, true, 'broken'), 'Airtight', 5],
+        [room('s_003', others.slice(0, 2), true, true, 'broken'), 'Sound', 4],
+        [room('s_003', [], true, false, 'unproven'), 'Thin', 2],
+        [room('s_003', [], false, false, 'unproven'), 'On instinct', 1],
       ]) {
         const context = await open({ width: 390, height: 844 }, { cases: { case_001: { ...fileOf(verdict('s_003'), summation), closingSeen: true } } });
         await page.goto(`${BASE}#/case/case_001/verdict`);
-        await page.getByRole('heading', { name: stamp }).waitFor();
+        await page.getByRole('heading', { name: 'Case closed' }).waitFor();
+        assert.ok(await page.locator('.verdict-stamp.is-ok').count(), 'a case closed on the right name is stamped in green');
         await page.locator('.summation-grade').getByText(word, { exact: true }).waitFor();
-        if (word === 'Circumstantial') await page.locator('.summation').scrollIntoViewIfNeeded().then(() => shot('9b-verdict-unproven'));
+        await page.locator('.summation-grade').getByRole('img', { name: `${stars} of 5 stars` }).waitFor();
+        if (word === 'Thin') {
+          await page.getByText('You did not show the room why.').waitFor();
+          await page.locator('.summation').scrollIntoViewIfNeeded().then(() => shot('9b-verdict-unproven'));
+        }
         await context.close();
       }
 
-      // The right name that never stuck still gets its beat and its comic, under the stamp it earned.
+      // The right name with nothing shown still closes the case: its beat and its comic, under the same stamp.
       let context = await open({ width: 390, height: 844 }, { cases: { case_001: fileOf(verdict('s_003'), room('s_003', [], false, false, 'unproven')) } });
       await page.goto(`${BASE}#/case/case_001/verdict`);
-      await page.locator('.verdict-beat').getByRole('heading', { name: 'Unproven' }).waitFor();
-      await page.getByText('You named Dr. Silas Vane, and you were right, but you could not make it stick.').waitFor();
+      await page.locator('.verdict-beat').getByRole('heading', { name: 'Case closed' }).waitFor();
+      await page.getByText('You named Dr. Silas Vane, and you were right. They admitted nothing, but the case is closed.').waitFor();
       await context.close();
 
       // The wrong suspect: a tap moves the beat on, and the sheet says the case collapsed.
@@ -496,6 +505,7 @@ const fileOf = (result, summation) => ({ briefed: true, log: {}, revealed: {}, p
       await comic().waitFor({ timeout: 1000 });
       await page.getByRole('button', { name: 'Skip' }).click();
       await page.locator('.summation-grade').getByText('Collapsed', { exact: true }).waitFor();
+      await page.locator('.summation-grade').getByRole('img', { name: '0 of 5 stars' }).waitFor();
       await page.getByRole('heading', { name: 'Why Lady Eleanor Blackwood is innocent' }).waitFor();
       assert.equal(await page.getByRole('button', { name: 'Hear the confession' }).count(), 0);
       await page.getByRole('button', { name: 'Watch what happened again' }).waitFor();

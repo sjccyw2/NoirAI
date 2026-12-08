@@ -220,13 +220,12 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('list', { name: 'The suspects' }).waitFor();
     await page.getByText('Everyone is here, boss').waitFor();
     await page.getByText('Must you keep us here').waitFor();
-    await page.getByText(/Lay it out for them/).waitFor();
+    await page.getByText(/Name the killer when you are ready/).waitFor();
     assert.equal(await page.locator('.parade li').count(), 5, 'all five suspects are in the room');
     await shot('7-gathering');
     // Stating what an innocent suspect was hiding gets it admitted in front of everyone.
     await address('Mary, you lied to me. You were hiding something.');
     await page.getByText(/It is true. But I never laid a hand on him/).waitFor();
-    await page.getByText('Secrets out: 1 of 4').waitFor();
     assert.match(await page.locator('.parade li.is-cleared').innerText(), /Connell/, 'Mary is marked as having given up her secret');
     // Tapping a face turns the lamp on them: the next thing said is said to them.
     await page.locator('.parade li.is-speaking').waitFor({ state: 'detached' }); // while someone is speaking the lamp stays on them
@@ -262,8 +261,10 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.locator('.comic').waitFor();
     await page.getByRole('button', { name: 'Skip' }).click();
     await page.getByRole('heading', { name: 'Case closed' }).waitFor();
-    await page.getByText('Sound', { exact: true }).waitFor();
-    await page.getByText(/Brought the others' secrets into the open: 1 of 4/).waitFor();
+    // Three stars of five: the name, the method and the motive. One of the other four secrets came out, which is not half.
+    await page.getByRole('img', { name: '3 of 5 stars' }).waitFor();
+    await page.getByText('Solid', { exact: true }).waitFor();
+    await page.getByText("Only 1 of the others' secrets came out in front of the room.").waitFor();
     await shot('8-verdict');
     await page.getByRole('button', { name: 'Hear the confession' }).click();
     await page.getByText(/I did it/).waitFor();
@@ -322,7 +323,7 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('dialog', { name: 'Gather the suspects' }).waitFor();
     await shot('9c-summons-mobile');
     await page.getByRole('button', { name: 'Bring them in' }).click();
-    await page.getByText(/Lay it out for them/).waitFor();
+    await page.getByText(/Name the killer when you are ready/).waitFor();
     await page.getByRole('button', { name: /Mary O'Connell/ }).click();
     await page.waitForTimeout(450); // the frames settle into their new widths
     await shot('9d-gathering-mobile');
@@ -343,7 +344,8 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: 'Skip' }).click();
     await page.getByText('Collapsed', { exact: true }).waitFor();
     await shot('9f-verdict-mobile');
-    // Typed: the right name with nothing behind it. The killer holds out, and after three answers the case rests unproven.
+    // Typed: the right name with nothing behind it. That closes the case; Conan then asks for how and for why, two
+    // tries each, and what was not shown is marked as missed on the verdict.
     await page.getByRole('button', { name: 'Start this case over' }).click();
     await page.getByRole('button', { name: 'Skip' }).click();
     await page.getByRole('button', { name: 'Open the case file' }).first().click();
@@ -354,22 +356,37 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
       await page.getByLabel('What you say to the room').fill(text);
       await page.keyboard.press('Enter');
     };
-    await page.getByText(/Lay it out for them/).waitFor();
+    await page.getByText(/Name the killer when you are ready/).waitFor();
     await tell('Vane, you killed him.');
     await page.getByRole('button', { name: /Yes, I accuse Vane/ }).click();
-    await page.getByText('A fine story. Now explain how, and why.').waitFor();
-    await page.getByLabel('3 of 3 chances left').waitFor();
+    await page.getByText('A fine story. You have nothing.').waitFor();
+    await page.getByText('We have our killer, boss. How did they do it, boss?').waitFor();
+    const step = (state, text) => page.locator(`.docket .is-${state}`, { hasText: text }).waitFor();
+    await step('made', 'The killer: Dr. Silas Vane');
+    await step('asked', 'How it was done');
+    await page.getByText(/You have your killer\. Type how it was done, or rest your case/).waitFor();
+    // A miss: he says something is missing and asks again. A second: he leaves it and asks why.
     await tell('You are a bad man.');
-    await page.getByLabel('2 of 3 chances left').waitFor();
+    await page.getByText('Something is still missing, boss. How did they do it, boss?').waitFor();
+    await page.getByText(/Type how it was done: one more try/).waitFor();
     await shot('9g-defence-mobile');
     await tell('You know you did it.');
-    await page.getByLabel('1 of 3 chances left').waitFor();
-    await tell('Admit it.');
-    await page.getByText('An accusation is not a case. Good evening.').waitFor();
-    await page.getByRole('heading', { name: 'Unproven' }).waitFor();
+    await page.getByText('We will leave that one. And why, boss?').waitFor();
+    await step('missed', 'How it was done');
+    await step('asked', 'Why');
+    // Why is shown. Nothing is left to ask: the killer admits nothing, and the case is closed all the same.
+    await tell('Because he was about to be ruined.');
+    await page.getByText('It is enough to hold them, boss. Case closed.').waitFor();
+    await page.getByRole('heading', { name: 'Case closed' }).waitFor();
     await page.locator('.comic').waitFor();
     await page.getByRole('button', { name: 'Skip' }).click();
-    await page.getByText('Circumstantial', { exact: true }).waitFor();
+    // Two stars of five: the name and the motive. What was missed is set out under each star not earned.
+    await page.getByRole('img', { name: '2 of 5 stars' }).waitFor();
+    await page.getByText('Thin', { exact: true }).waitFor();
+    assert.deepEqual(await page.locator('.summation-points li.is-made').allInnerTexts().then((all) => all.map((t) => t.replace(/\s+/g, ' ').trim())), ['★ Named the killer (earned)', '★ Showed why (earned)']);
+    await page.getByText('You did not show the room how it was done.').waitFor();
+    await page.getByText(/left the room with their secrets intact/).waitFor();
+    await shot('9h-verdict-stars-mobile');
     await page.getByRole('button', { name: 'Start this case over' }).click();
     await page.getByRole('button', { name: 'Skip' }).click();
     await page.getByRole('button', { name: 'Open the case file' }).first().click();

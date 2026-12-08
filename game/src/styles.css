@@ -1102,6 +1102,14 @@ main {
   color: var(--stamp);
 }
 
+/* A closed case's marks out of five. */
+.dossier-stars {
+  font-size: 1.35rem;
+  line-height: 1.1;
+  letter-spacing: 0.08em;
+  color: #a86f08;
+}
+
 /* The status is stamped across the corner of the photograph, clear of the typed label. */
 .dossier .stamp {
   position: absolute;
@@ -2154,6 +2162,20 @@ main {
   color: var(--lamp);
 }
 
+/* The step in hand: the name to give, or the question Conan is asking. */
+.docket .is-asked {
+  color: var(--paper);
+  text-decoration: underline;
+  text-decoration-color: var(--lamp);
+  text-underline-offset: 0.3em;
+}
+
+/* A question he moved on from. */
+.docket .is-missed {
+  opacity: 0.55;
+  text-decoration: line-through;
+}
+
 .parade {
   min-height: 0;
   max-height: 30rem;
@@ -2326,13 +2348,6 @@ main {
   gap: 0.6rem;
 }
 
-.chances {
-  margin-left: 0.35rem;
-  color: var(--lamp);
-  letter-spacing: 0.1em;
-  white-space: nowrap;
-}
-
 /* The lights go down on the room before the verdict. */
 .gathering-curtain {
   position: absolute;
@@ -2358,9 +2373,32 @@ main {
   gap: 0.6rem;
 }
 
+.summation-grade {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.1rem;
+}
+
 .summation-grade .stamp {
   font-size: 1.5rem;
   border-width: 4px;
+}
+
+/* The marks out of five: the stars earned in the lamp's gold, the rest as outlines. */
+.summation-stars {
+  font-size: clamp(2rem, 7vw, 2.9rem);
+  line-height: 1;
+  letter-spacing: 0.08em;
+  color: #c98a12;
+  text-shadow: 0 1px 0 rgb(255 255 255 / 0.5);
+}
+
+/* Under a star not earned: what was missed. */
+.summation-missed {
+  display: block;
+  padding-left: 1.5em;
+  font-size: 0.92em;
 }
 
 .summation-points {
@@ -2370,7 +2408,7 @@ main {
 
 .summation-points li {
   color: var(--type);
-  opacity: 0.6;
+  opacity: 0.72;
 }
 
 .summation-points .is-made {
@@ -2434,9 +2472,7 @@ main {
 
   /* The gathering on a phone: five narrow frames, and the one on the spot widens. */
   .docket {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.15rem 0.75rem;
+    gap: 0.15rem 0.9rem;
     font-size: 0.78rem;
   }
   .parade li.is-lit {
