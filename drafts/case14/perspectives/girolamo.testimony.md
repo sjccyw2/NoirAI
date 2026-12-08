@@ -57,7 +57,7 @@ I know of no quarrel. She always had a story for midnight. That was Lucrezia."
 "I was looking at her, Signore, not at him." (He does not meet the detective's eye.)
 
 **Who else was at Ca' Balbi that evening?**
-(Only if he feels himself suspected:) "She told us in the gondola that young Zanardi called at twenty to six and offered her two hundred to lose. She went down to him with the mask already in her teeth and sat through twenty-five minutes of him without a sound. She was very proud of that. And at her toilette she said the Contessa had called at three, to pay the stakes by note of hand, and that she had told her: coin, my dear, or I shall wonder aloud what became of the Zanardi emeralds. I would rather not say what she meant by that."
+(Only if he feels himself suspected:) "She told us in the gondola that young Zanardi called at twenty to six and offered her two hundred to lose. She went down to him with the mask already in her teeth and kept it in her teeth through the whole of his visit, twenty-five minutes by the time she took it out without a sound. She was very proud of that. And at her toilette she said the Contessa had called at three, to pay the stakes by note of hand, and that she had told her: coin, my dear, or I shall wonder aloud what became of the Zanardi emeralds. I would rather not say what she meant by that."
 
 ---
 
@@ -106,7 +106,7 @@ I do not know what is in that paint. Find out. Ask the girl what she touched. I 
 
 1. **"At the water gate the girl dropped the fan and said her fingers were dead. In mittens, too."** Said early, as a small sad detail of the cold. He does not hear what he has said.
 2. **"She made a little face when she put it in, at nine. A bad taste, I suppose; the thing had been in a box all evening."** Said while describing the start of the wager, as colour.
-3. **"She went down to the boy with the mask in her teeth at twenty to six and sat through twenty-five minutes of him."** Said in her praise. Puts the mask in her mouth, without complaint, after he and Pascal had left.
+3. **"She went down to the boy with the mask in her teeth at twenty to six and kept it in her teeth through the whole of his visit, twenty-five minutes by the time she took it out."** Said in her praise. Puts the mask in her mouth, without complaint, after he and Pascal had left.
 4. **"The fan broke in her hand at a quarter to twelve."** Said as "nerves", before he can think about why.
 5. **"She had even locked her room on the thing, after the boy went. Kept the key in her pocket all evening. 'Let them try.'"** Said fondly, as a sample of her spirit.
 6. **"Her things come home with her, he said. And the Contessa would not."** Said while describing the floor at five past twelve, and then he looks away.

@@ -63,7 +63,7 @@ Any one is enough. He holds for a sentence, then gives up, and quickly sees that
 
 "All right. I didn't go to pay my respects. I went to buy her. I sat in that salon and talked for twelve minutes at a woman with a button in her teeth, and when nothing else worked I offered her two hundred zecchini to let it slip before the bell. There. Now you know what I am.
 
-"At five to six by the salon clock she took the mask out with her own hand and laughed, really laughed, and said, word for word: 'Twenty-five minutes, and you talking all the while. Keep your two hundred. Win or lose, I shall have all Venice listening at midnight, and my husband knows what I shall say. And I shall lock my door on this, in case you have bought my servants too.'
+"At five to six by the salon clock she took the mask out with her own hand and laughed, really laughed, and said, word for word: 'Twenty-five minutes in my teeth, and you talking through half of them. Keep your two hundred. Win or lose, I shall have all Venice listening at midnight, and my husband knows what I shall say. And I shall lock my door on this, in case you have bought my servants too.'
 
 "Do you hear it? She kept the mask in her own hand and carried it out of the room herself. The maid went up with her. Old Tonio showed me out at three minutes to six. She was going to lock her door on that mask because she thought I might have bought her people. I bought nobody. Not her maid, not Tonio, not a boy in her kitchen; I never spoke to one of them, then or since. So whatever was put on that button was put on behind her locked door, after I'd gone. And as I went, her husband came in. Her husband, who knew what she'd say at midnight.
 

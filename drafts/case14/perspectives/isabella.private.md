@@ -18,7 +18,7 @@ I am afraid of two things now. That someone breaks my seal and counts the purse 
 - I sealed the purse with my own seal and kept it in the locked cabinet in my own closet. The key is on my chatelaine. (proposed) [my own act]
 
 **Before the ball**
-- Last winter the Senator sent Lorenzo to the apothecary at the Golden Head for his gout. A jar of the liniment has stood in Lorenzo's cabinet off the ballroom ever since, with its brush. The label says "Tincture of monkshood in spirit. For the joints." [SAW]
+- Last winter the Senator sent Lorenzo to the apothecary at the Golden Head for his gout. A jar of the liniment has stood in Lorenzo's cabinet off the ballroom ever since, with its brush. The label says "Tincture of monkshood in brandy. For the joints." [SAW]
 - The Senator uses the same remedy at home; he recommended it. The two of them compare their knuckles like old women. [HEARD, many times]
 - This week the musicians and the chandler would not play or deliver without cash. The Count's word is worth nothing to them now. [HEARD, from them]
 - Monday. I broke my seal, took 300 from the stakes purse, sealed it again, and paid the musicians and the chandler in gold, by my own hand. (proposed: the resealing) Marcantonio was in the room and saw me pay. [my own act / SAW]

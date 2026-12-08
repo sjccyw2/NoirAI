@@ -66,7 +66,7 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 - **Public story:** he called at Ca' Balbi at twenty to six to pay his respects; she received him masked and silent, and was perfectly well; he never touched the mask. It was doctored, and he owes nothing. (He does not deny the visit: the Senator saw him leave and the maid let him in.)
 - **Lie and reason:** he hides why he went and whose money it was: the two hundred he offered her to lose, and that both it and his stake are his uncle's rents. Either finishes him at the tables and at home. He leaves out everything she said when she took the mask out, because every part of it leads to the bribe.
 - **What breaks it:** the maid's "two hundred" through the door; the Cavaliere repeating what Lucrezia said in the gondola; his aunt asking where he found five hundred.
-- **Once it is out:** her words on taking the mask out, which he had kept back: "Twenty-five minutes, and you talking all the while. Keep your two hundred. Win or lose, I shall have all Venice listening at midnight, and my husband knows what I shall say. And I shall lock my door on this, in case you have bought my servants too." The moretta was the Senator's idea.
+- **Once it is out:** her words on taking the mask out, which he had kept back: "Twenty-five minutes in my teeth, and you talking through half of them. Keep your two hundred. Win or lose, I shall have all Venice listening at midnight, and my husband knows what I shall say. And I shall lock my door on this, in case you have bought my servants too." The moretta was the Senator's idea.
 
 ### Cavaliere Girolamo Dolfin, 41
 - **Wants:** to remain her cavaliere. She is his whole place in the world.
@@ -149,19 +149,18 @@ She was poisoned; the surgeon is certain. But nothing passed her lips from the a
 The scene is the ballroom at Ca' Zanardi the morning after. Things fetched from Ca' Balbi lie on a card table.
 
 1. The body at the foot of the third pillar. Lips and tongue swollen and grey.
-2. The moretta, from the Contessa's cabinet. The horn button is bitten deep. Round its shank, where teeth did not reach, a dull brown film, tacky to the glove, that smells faintly of spirit.
+2. The moretta, from the Contessa's cabinet. The horn button is bitten deep. Round its shank, where teeth did not reach, a dull brown film, tacky to the glove, that smells faintly of brandy.
 3. Her fan, snapped at the guard. It was whole when she arrived.
 4. A glass of malvasia on a tray, untouched.
 5. Dottor Bassi's note: monkshood. It began in the mouth, not the stomach; taken a little at a time from something held in the mouth, it would work over hours. Signor Marcantonio Zanardi's lips were without feeling at half past twelve. The mask, shown to him then by the Contessa, had a tacky brown film round the shank of its button.
 6. The wager paper: the terms, both signatures, the mask to go to the stakeholder; and added at 11:30, in the Senator's words, "Five hundred more from my own purse to my wife, if she holds to the bell."
 7. The stakes purse, under the Contessa's seal. Opened and counted: seven hundred zecchini, where the paper says a thousand.
 8. Found in her pocket: a door key; and a folded list in her hand of what she owed and to whom, nine hundred zecchini in all, "due Ash Wednesday".
-9. In the Count's cabinet off the ballroom: an apothecary's jar from the Golden Head, "Tincture of monkshood in spirit. For the joints," and a small brush.
+9. In the Count's cabinet off the ballroom: an apothecary's jar from the Golden Head, "Tincture of monkshood in brandy. For the joints," and a small brush.
 10. Fetched from Ca' Balbi at dawn: the lace cloth off her dressing table. Clean, no hair powder on it; one small tacky brown spot that smells of brandy. With it, an old mask button bitten clean through.
 11. Grillo's ledger for the week: no work for the house of Balbi.
-12. On the Senator's person, in plain sight: his watch chain, with a ring of house keys.
 
-The Senator's own jar is not an exhibit. The player learns of it from Zanetta, from Isabella, or from the Senator himself when asked what he dresses his hands with. His watch chain, with its ring of keys, is in plain sight on him.
+The Senator's own jar is not an exhibit. The player learns of it from Zanetta, from Isabella, or from the Senator himself when asked what he dresses his hands with. His keys are not an exhibit either: the maid, the Cavaliere and the Senator himself all speak of them.
 
 ## Solution chain
 
