@@ -22,6 +22,8 @@ What I fear: the Senator, who could crush me with a word. The Inquisitors, more.
 
 - **Over six years.** TOLD: Lucrezia tells me everything, as she tells everyone. I pass some of it to the Secretary. I choose what. I have never reported anything that could hang her.
 - **Six years in that house.** SAW / TOLD: The Senator paints his gouty knuckles with a brown liniment that smells of brandy. Lucrezia called it "old man's paint", said he smelt like a boatman, and would not have his painted hands near her. I do not know what is in it.
+- **Six years in that house.** SAW / TOLD: The Senator carries a key to every door in Ca' Balbi on his watch chain. Lucrezia had the only other key to her own rooms. The maid has none; Zanetta knocks and waits like the rest of us.
+- **Some winter past.** TOLD: Lucrezia once tried the Senator's liniment closet, hunting for hidden money, and could not get in. She joked that her husband kept his paint locked up like the Doge's ring.
 - **Some years ago.** TOLD: Lucrezia told me, laughing, that the Contessa Zanardi's famous emeralds are paste. She swore me to secrecy and told three other people the same week.
 - **This winter.** TOLD: She owes 900 zecchini to the faro bankers, due by Ash Wednesday morning. Unpaid, she would be named in every casino and shut out. Her husband refused to pay.
 - **This Carnival.** TOLD / INFER: She let it be known, with a look at me, that a lady should not grow old with the same cavaliere. I understood: after Carnival, someone younger. I did not argue. I never argued with her.
@@ -51,6 +53,8 @@ What I fear: the Senator, who could crush me with a word. The Inquisitors, more.
 - **5:30 to 8:30.** At my rooms at San Pantalon, dressing and waiting. My landlady brushed my coat about seven. I saw nothing of Ca' Balbi in these hours.
 - **8:30.** SAW: I returned. Lucrezia had the mask case in her own lap and would let nobody carry it. TOLD: She was afraid of tricks by the other side.
 - **8:30 to 8:45, the gondola.** HEARD / TOLD: She talked without stopping. Young Zanardi had called at twenty to six. She had gone down to him with the mask already in her teeth and sat through twenty-five minutes of his talk without a sound. He offered her two hundred zecchini to lose. She laughed at him (afterwards, she meant, when she could). INFER: So she had the mask in her mouth from twenty to six until about five past six, and felt nothing worth telling.
+- HEARD / TOLD, laughing: "After that I carried it up myself and locked my room on it, and the key has been in my pocket ever since. Let them try."
+- HEARD / TOLD, laughing: "Zanetta fancies my room smelt of brandy when we went up at eight. I told her, nonsense, it had been locked." Zanetta, sitting opposite, heard all of it and said nothing. INFER at the time: nothing. Lucrezia said nonsense, and I have taken her word on everything for six years.
 - **8:45, the Zanardi water gate.** SAW / HEARD: Zanetta dropped the fan on the step and said, "My fingers are dead." She had her mittens on. I picked the fan up and gave it to Lucrezia. I thought nothing of it: a cold night, a servant's hands.
 - **8:45.** SAW: We went in. The Senator came a few minutes after, as husbands do.
 - **9:00.** SAW / HEARD: By the third pillar the Contessa read the terms. Lucrezia said, "At midnight I shall have a story for you all worth more than five hundred zecchini." INFER: I knew which story. I looked at the Senator. His face did not move. It never does.
@@ -65,11 +69,15 @@ What I fear: the Senator, who could crush me with a word. The Inquisitors, more.
 - **12:00 to 12:02.** SAW: I was at her side, the Senator a moment after. She tried to speak and could not. She had hold of my sleeve.
 - **12:02.** HEARD: The host sent for Dottor Bassi. Young Zanardi cried that his lips had gone dead, that the mask was doctored, that there was no wager.
 - **12:05.** HEARD, kneeling by her: The Senator said to the Contessa, "Her things come home with her." The Contessa refused him the mask, took it up in her handkerchief and locked it away with the paper.
-- **12:20.** SAW: She died without speaking. HEARD: Dottor Bassi said lips and tongue swollen and without feeling, the boy's the same, monkshood. HEARD: The Senator said, "Then it was put there by someone who needed her mouth open."
+- **12:20.** SAW: She died without speaking. HEARD: Dottor Bassi said lips and tongue swollen and without feeling, and that it was monkshood. SAW: The Senator said nothing at all. He stood and looked at her.
+- **12:30.** SAW: Bassi examined young Zanardi's lips and found them without feeling. The Contessa brought out the mask and showed it to him.
+- **1:00.** SAW: An officer of the night watch came. None of us was let go. We spent the night at Ca' Zanardi, all the households.
 
 ### After
 
-- I sat by her until they took her away. I have not gone to the Secretary. I have not slept.
+- I sat in a cold room off the portego all night and did not sleep. I have not been able to get to the Secretary even if I wanted to.
+- HEARD, this morning: at dawn the officer went to Ca' Balbi with old Tonio and brought some things back. I do not know what.
+- HEARD, this morning: the Senator agrees the mask was doctored, says she won all the same, and asks who gained by making her drop it, and where the mask had been that afternoon. INFER: He is pointing them at the boy's visit.
 
 ---
 

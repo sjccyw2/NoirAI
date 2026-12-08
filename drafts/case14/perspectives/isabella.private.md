@@ -22,6 +22,7 @@ I am afraid of two things now. That the purse is shown against the paper: seven 
 - The Senator uses the same remedy at home; he recommended it. The two of them compare their knuckles like old women. [HEARD, many times]
 - This week the musicians and the chandler would not play or deliver without cash. The Count's word is worth nothing to them now. [HEARD, from them]
 - Monday. I took 300 from the stakes purse and paid the musicians and the chandler in gold, by my own hand. Marcantonio was in the room and saw me pay. [my own act / SAW]
+- Later this week I asked him to say nothing to anyone about seeing me pay. He laughed and promised. His promises are worth what his notes of hand are worth. [my own act / HEARD]
 - I do not know whether he guessed where the gold came from. He did not ask. [INFER]
 - All week I heard that Lucrezia practised with the mask every day. [TOLD]
 
@@ -47,11 +48,16 @@ I am afraid of two things now. That the purse is shown against the paper: seven 
 - 12:05. She was still breathing and no one had named any poison. I took up the mask in my handkerchief, over my glove, and locked it away with the wager paper. (proposed: in the same closet cabinet as the purse) [my own act]
 - The Senator said to me, "Her things come home with her." I refused: by the terms it stays with the stakeholder. He did not ask again, then or after. [HEARD]
 - Then I told Dottor Bassi to look at her mouth and not call it a fit. I did it for the wager. [my own act]
-- 12:20. She died without speaking. Bassi found her lips and tongue swollen and without feeling, and Marcantonio's lips the same, and said monkshood. The Senator said, "Then it was put there by someone who needed her mouth open." [SAW / HEARD]
-- I felt sick. I had forced the examination. The poison he named stands in my husband's cabinet, twenty steps from her chair. And who needed her mouth open before the bell? I did. My nephew did. [INFER]
+- 12:20. She died without speaking. Bassi found her lips and tongue swollen and without feeling and said monkshood. The Senator said nothing at all. [SAW / HEARD]
+- I felt sick. I had forced the examination. The poison Bassi named stands in my husband's cabinet, twenty steps from her chair. And who needed that mask out of her mouth before the bell? I did. My nephew did. [INFER]
+- 12:30. Bassi examined Marcantonio's lips and found them without feeling. Then he asked to see the mask. I fetched it from the cabinet and showed it to him in my handkerchief, without letting it go. Round the shank of the button there was a dull brown film, tacky to look at. He wrote it down. I locked the mask away again with the paper. [SAW]
+- 1:00. An officer of the night watch arrived. Nobody of the party was allowed to leave. All six households spent the night under my roof, and I found beds and blankets for people who would gladly see me hanged. [SAW / my own act]
 
 **This morning**
-- The purse was taken and counted by order. I could not refuse. I was not told the figure. I know what it is. (proposed: she was not present at the count) [my own act / INFER]
+- At dawn the officer went to Ca' Balbi with old Tonio and came back with some things. I do not know what. [SAW]
+- At dawn the purse was counted by the officer in Lorenzo's presence. I was elsewhere, seeing to the Balbi people. Nobody has told me the figure. I know what it is. [TOLD that it was counted / INFER]
+- Lorenzo has said nothing to me about it. I do not know whether he understood what he was looking at, and I have not dared ask. [INFER]
+- The Senator is saying the mask was doctored by someone who needed her mouth open, and asking where it was that afternoon. [TOLD]
 
 ## 3. What I believe happened to her
 
@@ -59,9 +65,9 @@ Someone put monkshood on the mask, on the button or on the inside where her lips
 
 It was not done in my house. She brought the mask in her lap, held it up, and set it in her teeth herself. It never left her lap and her mouth until the bell. So it was done before she came. It was done that afternoon, when the mask was out of her house for its new button, or after it came home.
 
-The Senator says it was meant to make her open her mouth and lose. Perhaps. Or it was meant to stop her telling her midnight story. I took the story for mine, but she had one for every family in Venice. Someone else heard her at nine and felt what I felt. The difference is that they had already acted.
+Bassi found the brown film on the shank of the button, which is where her teeth held it. This morning the Senator says it was put there by someone who needed her mouth open, meant to make her drop it and lose. Perhaps. Or it was meant to stop her telling her midnight story. I took the story for mine, but she had one for every family in Venice. Someone else heard her at nine and felt what I felt. The difference is that they had already acted.
 
-What I cannot put out of my mind is half past eleven. She was swaying and reaching for the mask. A minute more and she would have dropped it, lost, and lived. Her husband put five hundred on her keeping it in. He has the same jar at home. He sent my husband to buy it. And at five past twelve, with her still breathing, he wanted the mask home. I do not know what that means. I may be wrong.
+What I cannot put out of my mind is half past eleven. She was swaying and reaching for the mask. A minute more and she would have dropped it, lost, and lived. Her husband put five hundred on her keeping it in. He has the same jar at home. He sent my husband to buy it. At five past twelve, with her still breathing, he wanted the mask home. When Bassi said monkshood, he said nothing. Now he asks where the mask was that afternoon, as if he did not know. I do not know what that means. I may be wrong.
 
 ## 4. What I think of Lucrezia
 
