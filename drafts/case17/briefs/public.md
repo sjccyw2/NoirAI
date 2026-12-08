@@ -34,7 +34,7 @@ Others, not suspects: Miss Muriel Pym, 58, the registry clerk; Wren Doris Tate, 
 - From two o'clock on, the hut bell rang once: at three, Miss Marlowe back from her tea, let in by the Squadron Leader.
 - At 3:42 Hargreaves screamed in Dr. Pike's office. Miss Marlowe, Dr. Wolski and Miss Pym came to the door; the Squadron Leader came a minute later.
 - Dr. Pike was in his chair, pitched forward over the machine, his head and left forearm on the keys, dead of a blow to the back of the head. His cup lay on its side and the tea had run across the desk. His right hand lay on the desk at the mouth of the machine, and under it was a strip of tape. The poker was not on its hook: it was standing in the coals of the corridor stove, and the stove door was ajar. Everybody in the hut uses that poker; the stove wants stoking every hour.
-- The Squadron Leader read the strip aloud: "Lisle. He's typed the man's name." He pulled the strip up from the desk; it had stuck where the tea had dried.
+- The Squadron Leader read the strip aloud: "Lisle. He's typed the man's name." He pulled the strip up from the desk; it had stuck where the tea had run.
 - Hargreaves said: "He was alive at five past three, sir. He signed my slip." The Squadron Leader said: "You're upset, Hargreaves. Sit down."
 - Mr. Lisle was not in the hut. At 3:52 he was brought back from the main gate under escort, and he is held in the duty room.
 - The medical officer came at four, and the Commander a quarter of an hour later. The security sergeant took statements from Miss Pym and Wren Tate and collected the night's books.
