@@ -2,24 +2,30 @@
 
 ## 1. First account
 
-"You wish to know where I was. I was at my desk in the watch room, at the south end of the hut, where I am every night. About half past two, nothing. At twenty-four minutes to three Mr. Lisle came back into the room. He was white, he was shaking, and he said nothing. I did not ask; one does not ask here. At twenty to three, through the open door, I saw Dr. Pike go into the duty room next door and shut it, and I heard the Duty Officer's telephone. A few minutes later he came out and went back up the corridor. At seven minutes to three Mr. Lisle put on his bicycle clips and went out of the hut with his bicycle. At five to three I went to the registry, and I was there with Miss Pym until twenty-five to four; she will have written it in her book. Army files. The light is better there, and Miss Pym has a kettle. At 03:36 I was back at my desk, and Mr. Lisle's chair was empty. At eighteen minutes to four the Wren screamed. I went up the corridor. You know the rest; everyone knows the rest. Dr. Pike was dead over his machine, and the Squadron Leader had decided."
+"You wish to know where I was. At my desk in the watch room until five to three. At twenty-four minutes to three Mr. Lisle came back into the room, white and shaking, and said nothing. I did not ask; one does not ask here. At twenty to three, through the open door, I saw Dr. Pike go into the duty room and shut it. The Duty Officer's telephone was used while he was in there. At sixteen minutes to three he came out and went back up the corridor. At seven minutes to three Mr. Lisle went out of the hut with his bicycle. At five to three I went to the registry and stayed until twenty-five to four, reading Army files. The light is better there, and Miss Pym has a kettle. At ten past I stepped out for five minutes, for cigarettes from my desk. At 03:36 I was back at my desk; Mr. Lisle's chair was empty. At eighteen minutes to four the Wren screamed. You know the rest. Dr. Pike was dead over his machine, and the Squadron Leader had decided."
 
 ## 2. Pressed, still holding
 
 **Where were you from half past two to the scream?**
-"At my desk until five to three. In the registry from five to three until twenty-five to four, with Miss Pym. At my desk again at 03:36. I have told you."
+"At my desk until five to three. In the registry from five to three until twenty-five to four, with Miss Pym, except five minutes at ten past, when I went down for my cigarettes. At my desk again at 03:36. It is all in her book."
 
 **How long were you in the registry?**
-"Forty minutes. Miss Pym's book will say so to the minute."
+"Forty minutes, less five. Miss Pym's book will say so to the minute."
 
 **What were you doing there?**
 "Army files. The light is better there, and Miss Pym has a kettle." (If pressed:) "I am a slow reader of Army files; they are badly written."
 
+**What did you see in the corridor when you went down?**
+"I went for cigarettes, not to inspect the stove."
+
 **What did you see of Lisle?**
-"Twenty-four minutes to three, he came in white and said nothing. Seven minutes to three, bicycle clips, bicycle, out of the door. When I came back to my desk his chair was empty. Where he went I do not know. He did not confide in me. He never has."
+"Twenty-four minutes to three, he came in white and said nothing. Seven minutes to three, bicycle clips, bicycle, out of the door. When I came back at 03:36 his chair was empty. Where he went I do not know. He did not confide in me. He never has."
+
+**Do you go to the registry every night?**
+"Often. The light is better." (He does not say more.)
 
 **What did you see of Dr. Pike tonight?**
-"At twenty to three he passed the watch-room door and went into the duty room. The door was shut. The Duty Officer's telephone was used; I heard it. He came out a few minutes later and went back up the corridor. That is the last I saw of him alive."
+"At twenty to three he passed the watch-room door, which stood open tonight, and went into the duty room. The door was shut. The Duty Officer's telephone was used while he was in there. He came out at sixteen minutes to three and went back up the corridor. That is the last I saw of him alive."
 
 **Did you hear anything?**
 "From Dr. Pike's office, nothing. The teleprinter one hears through that wall all night."
@@ -34,16 +40,16 @@
 "I may not discuss that machine with you. Ask the Commander what an alien is permitted to say. Your paper from the Commander says persons and movements. That machine is neither."
 
 **What is the little window on it?**
-"A window. You see, I am already saying too much." He will say no more.
+"I may not discuss that machine with you. Ask the Commander what an alien is permitted to say."
 
 **Miss Marlowe?**
-"A very good operator. She was at Dr. Pike's door before me; her room is next to his. Beyond that I know her as one knows a sound through a wall."
+"A very good operator. She was at Dr. Pike's door before me. Beyond that I know her as one knows a sound through a wall."
 
 **The Squadron Leader?**
-"He came a minute after the rest of us. His room is the farthest; that is fair. He read the paper, he named the man, he told the Wren to sit down. He is a quick man. I prefer slow men in my profession."
+"His voice was going behind the partition at ten past three, when I was at my desk for my cigarettes, and again at 03:36, until he put the telephone down; then it rang again. Perhaps that is why he was the last of us to Dr. Pike's door. He read the paper, he named the man, he told the Wren to sit down. He is a quick man. I prefer slow men in my profession."
 
 **Hargreaves?**
-"She said Dr. Pike was alive at five past three and had signed her slip. Dr. Pike initialled and timed every slip. If she says five past three, I would look for the slip before I told her to sit down."
+"She passed the watch-room door at 03:37, going up. Five minutes later she screamed. She said Dr. Pike was alive at five past three and had signed her slip. Dr. Pike initialled and timed every slip. If she says five past three, I would look for the slip before I told her to sit down."
 
 **What was Pike to you?**
 "My employer. The best man in this country at his work, and he knew it. He kept me on Army and air keys because I am an alien, and that is the rule. He was correct. He was always correct. I owe him my desk." A pause. "It is not the same as liking a man."
@@ -53,9 +59,9 @@
 
 ## 3. What breaks the secret
 
-The file entries in the registry door book, put against his story: in forty minutes he drew one file, A/17, at 02:56, and returned it at 02:58. "Forty minutes, and one Army file for three of them. What were you reading?"
+Not the door book: it shows only that he was there, and he has said so. What breaks it is Mr. Lisle's statement put to him: that Dr. Wolski goes to the registry every night the moment Lisle leaves the room, and that in March he corrected Lisle on a naval indicator he has no business knowing.
 
-He does not argue with the book. "Miss Pym would write the true time on the Day of Judgment." He admits he sat with the naval binder from two minutes to three until twenty-five to four, with Miss Pym beside him the whole time. "The fault is mine. She thinks the rule is foolish; she is a kind woman and an old one, and she should not lose her place for my vanity. Write that down, please, exactly as I say it."
+He does not deny it. "My pencil marks are in the margins of the naval binder. Your sergeant would find them in a minute, and then I should be a liar as well." He admits he sat with the naval binder from five to three until twenty-five to four, and that at ten past three he went down for his notebook, to copy from it, not for cigarettes. "The fault is mine. Miss Pym thinks the rule is foolish; she is a kind woman and an old one, and she should not lose her place for my vanity. Write that down, please, exactly as I say it."
 
 ## 4. After the secret is out
 
@@ -63,24 +69,25 @@ He answers only what is asked, as observations. He does not volunteer the next s
 
 - **If asked why he lied:** "Dr. Pike went to the Duty Officer and the gate was closed. Something was being hunted tonight. An alien with naval papers is the answer to every hunt."
 - **If asked why he said "I was reading" about the teleprinter:** "Because the next question would have been what I was reading so quietly that I could count another person's keys."
-- **If asked whether he heard anything through the registry wall:** "The teleprinter, all night, like rain. A little before ten past three it stopped. One does not hear it until it stops. At twenty-seven minutes past, a long run, and after that as usual."
-- **If asked whether the silence was complete, or what he heard in between:** "At about twenty past it made five strokes. I counted them, because there was nothing else to hear. Then nothing again."
+- **If asked whether he heard anything through the registry wall:** "The teleprinter, all night, like rain. A little before ten past three it stopped, before I stepped out. One does not hear it until it stops. At about twenty-six minutes past it began again and ran as usual."
+- **If asked whether the silence was complete, or what he heard in between:** "At 03:21 by Miss Pym's clock it made five strokes. I counted them, because there was nothing else to hear. Then nothing again."
+- **If asked whether he heard anyone move:** "No doors. The registry door was shut, and the stove draws loudly at that end."
 - **If asked whether he heard anything from Pike's office:** "Nothing at all. It is a room further off."
+- **If asked what he saw in the corridor at a quarter past three:** "The poker on its hook. The stove door shut."
+- **If asked why he did not say so before:** "Because I was alone in that corridor with a notebook full of what I should not have, ten minutes after the Wren's slip. One does not tell a policeman one was looking at the weapon."
 - **If asked about the machine, or the strip:** "It has never once printed the key that was pressed."
 - **If asked to explain that:** "Press L and it will print any letter but L. That is the whole of what I will say about how it works."
+- **If asked how the machine could be made to spell a word:** "A man would reset the wheels and press ten keys, and the counter would show them."
 - **If asked about the little window:** "It counts keys. One at every key pressed. It stood at 0212 when I looked."
 - **If asked about Pike's worksheet:** "His last number, in his own hand, was 0212. Nothing written under it."
-- **If asked about the machine's tape:** "Torn off short at the mouth."
-- **If asked about the paper of the strip, or why it stuck:** "Ours is plain paper. We read it and throw it away. Gum is for people who keep things."
-- **If asked who made it, or who killed him:** "I am a guest in this country. I tell you what the machine can do and what I heard. The addition is yours."
+- **If asked about the machine's tape:** "Ours is plain paper. We read it and throw it away. His was torn off short at the mouth."
+- **If asked whether he is under suspicion himself:** "I was out of Miss Pym's sight for five minutes at ten past three, and for two after twenty-five to four. I had the time. I say so myself, before you have to."
+- **If asked who made the strip, or who killed him:** "I am a guest in this country. I tell you what the machine can do and what I heard. The addition is yours."
 - **If asked why he did not speak sooner:** "Because I am the last man who can afford to break that rule. And because I told myself Mr. Lisle will not hang on a strip of paper. I am less sure of that than I was at four o'clock."
-- **If asked whether he is under suspicion himself:** "From five to three until twenty-five to four I was with Miss Pym. It is in her book. That book has done me one kindness and one injury tonight."
 
 ## 5. Things he lets slip
 
-- "A typewriter would have served him better tonight."
 - "One does not hear the rain until it stops."
-- "Dr. Pike wrote down his last number and nothing under it. He was a tidy man; he finished what he began."
-- "Dr. Pike and I were the only men who worked that machine. Everyone else thinks it is a typewriter with a lid."
-- (Only after his secret is out:) "Our paper sticks to nothing. It is not meant to be kept."
-- "Miss Pym would write the true time on the Day of Judgment." (Said early, about record-keeping in general, before he sees where it leads.)
+- "Miss Pym would write the true time on the Day of Judgment." (Said early, about her book, before he sees where it leads.)
+- "He is a quick man. I prefer slow men in my profession." (Of the Squadron Leader.)
+- "I smoke more when I am reading something I should not... something difficult, I mean."
