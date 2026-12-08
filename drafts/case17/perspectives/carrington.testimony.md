@@ -4,7 +4,7 @@
 
 "Carrington. Duty and security officer, Hut 9. I'll be brief; the facts are brief.
 
-I was in the duty room the whole watch, from midnight. At 02:42 I rang the main gate and closed it to this hut until eight. Spot precaution. I do it some nights; keeps the guard awake and keeps people honest. From about three I was on the telephone on a Service matter.
+I was in the duty room the whole watch, from midnight. At 02:42 I rang the main gate and closed it to this hut until eight. Spot precaution. I do it some nights; keeps the guard awake and keeps people honest. At three Miss Marlowe rang, back from her tea, and I let her in. From then on I was on the telephone on a Service matter.
 
 At 03:42 one of the Wrens screamed. I was in Pike's office a minute later. He was over his machine, struck from behind, and the poker was in the stove. Under his right hand was a strip of tape. I read it out: 'Lisle. He's typed the man's name.' A dying man, and he used his last strength to tell us who.
 
@@ -15,7 +15,7 @@ That's flight, and that's a name. I don't see what more is wanted."
 ## 2. Pressed, still holding
 
 **Where were you from half past two?**
-"In the duty room. Door shut. I don't wander about the hut; my place is by the door."
+"In the duty room. Door shut. I don't wander about the hut; my place is by the door. I got up once, at three, to let Miss Marlowe in."
 
 **Why did you close the gate to this hut at 2:42?**
 "Spot precaution. I do it some nights. One doesn't announce these things in advance or they're no use."
@@ -33,25 +33,28 @@ That's flight, and that's a name. I don't see what more is wanted."
 "Secure. I sent for it as a matter of course. It will go to the proper authority."
 
 **The Wren says Pike was alive at five past three.**
-"The Wren had just found a man with his head broken in. You heard her; I sat her down. These girls initial a great many slips in a night. I shouldn't hang anything on the minute."
+"The Wren had just found a man with his head broken in. You heard her; I sat her down. Pike scribbled on a great many slips in a night. I shouldn't hang anything on the minute."
 
 **What does that machine do?**
 "Not my department, and not yours either; your paper doesn't run to it. It has a keyboard and it puts out a tape. He typed on it and the tape says LISLE. I don't need to be a professor to read a name."
 
 **Who could have got into the hut?**
-"Nobody from outside. Spring lock. At night it opens from inside or with a key, and there are two keys: mine and the Bombe runner's. The bell never rang all night. So it was somebody already in here. And one of them went out."
+"Nobody from outside. Spring lock. At night it opens from inside or with a key, and there are two keys: mine and the Bombe runner's. Anyone else rings, and I let them in. From two o'clock the bell rang once: Miss Marlowe at three, back from her tea. I'd have heard any other; it's over my door. So it was somebody already in here. And one of them went out."
 
 **Did you hear anyone leave the hut?**
-"I heard the door go a little before three. Took it for the runner going over to the Bombe room; she's in and out all night. I didn't look out. Why should I?"
+"I heard the door go a little before three, before I booked my call. No bell. Took it for the runner going over to the Bombe room; she's in and out all night. I didn't look out. Why should I?"
 
-**Where is the strip now?**
-"I gave it to the Commander when he came, about a quarter past four. He's had it put back in Pike's office in an envelope, for you."
+**Who could get at the teleprinter?**
+"Nobody but Miss Marlowe. The room's locked whenever she's out of it. One key at night, and she carries it. The spare is in the Commander's key press in the main house, not in this hut."
+
+**The strip. Tell me about it.**
+"I read it, and I pulled it up off the desk. It had stuck fast where his tea had run under his hand; a corner tore and stayed on the varnish. I gave it to the Commander when he came, about a quarter past four. He's had it put back in Pike's office in an envelope, for you."
 
 **Have you questioned Lisle?**
 "No. The Commander told me to leave the man for you. He's been sitting in my duty room since 03:52. He heard my report to the Commander; it was made in there."
 
 **Miss Marlowe?**
-"First-class. Never a minute late, never a complaint. Wish I had ten of her. She lost a brother at sea last week. Navy. Had the telegram on Monday and asked for no leave. I can't recall the ship. Leave her be, if you can."
+"First-class. Never a minute late, never a complaint. Wish I had ten of her. I know nothing of her people; she's not one to talk about herself. Leave her be, if you can."
 
 **Leading Wren Hargreaves?**
 "Excitable. And I'll tell you, since you ask, she's on a charge, near enough. Dr. Pike told me on Tuesday she'd been talking shop in the canteen; a written report was to follow. I don't know what she said or to whom. She also holds the other key."
@@ -64,9 +67,9 @@ That's flight, and that's a name. I don't see what more is wanted."
 
 ## 3. What breaks the secret
 
-Either piece alone he brushes off: Dr. Wolski's word that Pike went into the duty room at 02:40 ("about the coke ration"), or the switchboard's record of a long call ("a Service matter").
+Either piece alone he brushes off: Dr. Wolski's statement that Pike went into the duty room at 02:40 ("about the coke ration"), or the switchboard's record of a long call ("a Service matter").
 
-He gives way when the switchboard's night sheet is put to him with Dr. Wolski's statement, together. The sheet shows his call to the gate at 02:42; thirty-four minutes on the line to the Directorate of Postings; and the gate ringing him at 03:04, 03:15 and 03:27 and finding him engaged.
+He gives way when his "spot precaution" is put against both together. Dr. Wolski: Pike went into the duty room at 02:40 and came out at 02:44. The switchboard's night sheet: his order to the gate went at 02:42, while Pike stood there, and then thirty-four minutes on the line to the Directorate of Postings.
 
 ## 4. After the secret is out
 
@@ -75,11 +78,11 @@ His manner turns stiff and exact. He gives times to the minute and says "sir" to
 - **If asked what Pike said at 02:40:** "He came in and shut the door. He said: 'There is a leak in this hut. I shall name him to the Commander at eight. Until then nobody from this hut passes the gate.' I said, 'Who?' He said: 'No. You'd have him in irons and the whole Park talking by four.' He left at about 02:44."
 - **If asked whether Pike gave a name:** "No. He would not. 'Him' is all I had."
 - **If asked why the gate was closed:** "Because he told me to. I rang the gate at 02:42 while he stood there. That's the truth of it. There was no spot precaution."
-- **If asked what he did about the leak:** "Nothing. I told nobody. I searched nothing. I watched nobody. I sat at my desk and thought about what it would do to me."
-- **If asked about the telephone call:** "Group Captain Fenwick. My wife's uncle. Night duty officer at the Directorate of Postings. Booked at 02:55, through at 03:02, I rang off at 03:36. I asked to be posted before the week was out. I couldn't tell him why. He promised nothing."
-- **If asked what happened at 03:37:** "The telephone went as I put it down. 'Corporal Hobbs, main gate, sir. I've a Mr. Lisle of Hut 9 here wanting out. Been here since two minutes past three.' He said he'd rung me three times and found the line engaged. I said, 'Hold him. I'm coming down.' I sat a moment. I was pleased, God help me. Then I got into my greatcoat and looked for my torch; it's half a mile of drive in the blackout. I was reaching for my cap when the Wren screamed."
 - **If asked whether he had closed the gate before:** "Never. Not once. 'Some nights' was a lie."
-- **If asked about the door he heard before three:** "A little before three. I took it for the runner. I didn't look out. If it was Lisle, I sat there and let him walk out."
+- **If asked what he did about the leak:** "Nothing. I told nobody. I searched nothing. I watched nobody. I sat at my desk and thought about what it would do to me."
+- **If asked about the door he heard before three:** "A little before I booked my call. I took it for the runner. I didn't look out. If it was Lisle, I sat there and let him walk out."
+- **If asked about the telephone call:** "Wing Commander Fenwick. My wife's cousin. Night duty officer at the Directorate of Postings. Booked at 02:55. Miss Marlowe rang at three and I let her in. The call came through at 03:02, and I rang off at 03:36. I asked to be posted before the week was out. I couldn't tell him why. He promised nothing."
+- **If asked what happened at 03:37:** "The telephone went as I put it down. 'Corporal Hobbs, main gate, sir. I've a Mr. Lisle of Hut 9 here wanting out. Been here since two minutes past three.' He said he'd rung me three times and found the line engaged. I said, 'Hold him. I'm coming down.' I sat a moment. I was pleased, God help me. Then I got into my greatcoat and looked for my torch; it's half a mile of drive in the blackout. I was reaching for my cap when the Wren screamed."
 - **If asked what time Lisle reached the gate:** "03:02. By the guard's book and by the corporal's own words."
 - **If asked where the gate book is:** "In my safe. I sent for it after. It shows my order at 02:42, Lisle at the gate at 03:02, and the three calls. I've not shown it to the Commander. You may have it now."
 - **If asked about the Wren's five past three:** "The times don't fit. I know they don't fit. I told myself the girl was wrong."
@@ -90,8 +93,8 @@ His manner turns stiff and exact. He gives times to the minute and says "sir" to
 
 ## 5. Things he lets slip
 
-- On the strip: "Had to peel the thing off the desk. Stuck fast under his hand."
-- On the night: "The bell never rang. Not once. I'd have heard it; it's over my door."
+- On the strip: "Had to pull the thing up off the desk. Stuck fast in his tea; a corner tore off and stayed on the varnish."
+- On the night: "The bell rang once after two. Miss Marlowe, at three. I'd have heard any other; it's over my door."
 - On the gate order: "Hobbs is a good man. He'd not have let the Archbishop out after that order." (Said with satisfaction. It tells you the order was firm and that Lisle could not have passed.)
 - On the hour: "Commander's to telephone London at eight. Pike said eight as well, you know." (Said before he has admitted Pike's visit, and quickly covered: "Everyone in this hut lives by eight o'clock.")
 - On his own night: "I was on the telephone the best part of the hour." (A slip; his account has the call as merely "from about three".)
