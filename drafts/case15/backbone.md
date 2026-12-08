@@ -185,6 +185,6 @@ The list is in `briefs/exhibits.md`. The scene is No. 11. In short: (1) the body
 
 ## Open points for the owner
 
-1. **The statements board.** The game sorts statements by clock time, which will interleave the two hours. Left as it is, the board misleads the player in the way the chief steward was misled, which suits the case; labelled "before the clocks went back" and "after", it gives the trick away. Recommendation: leave it unlabelled.
+1. **The statements board.** The game sorts statements by clock time, which will interleave the two hours. Left as it is, the board misleads the player in the way the chief steward was misled, which suits the case; labelled "before the clocks went back" and "after", it gives the trick away. **Decided by the owner: the board stays unlabelled.**
 2. **Difficulty.** A careful reader of the two books can find the doubled hour before questioning anyone. The first test player did, and rated the case Easy; the exhibits have since been made quieter (no ruled line or minute on the steward's sheet, no first name or year of birth in the radiogram). A second blind test has not yet been run.
 3. **Title.** *The Hour Twice* replaces the working title.
