@@ -8,7 +8,7 @@ Last night I was behind my counter from opening until we shut, and I did not lea
 
 Señor Ortega and his three friends came down a little before midnight and sat to cards, same as every night; they were there to the end. Sir Hugh came in at half past twelve and sat in the smoking room with his whisky. He never left his chair. After that it was quiet until the people started coming down for the Captain's toast: Miss Hale, Mrs. Brandt, the doctor, the others, then the Captain himself, and the toast at half past one.
 
-At twenty to two everybody was there, the Captain too. Miss Hale asked me the time herself and stood the room a round. The Captain went a little after, and we broke up at a quarter past two.
+At twenty to two everybody was there, the Captain too, and Miss Hale stood the room a round. The Captain went a little after, and we broke up at a quarter past two.
 
 It is all in the book, sir. Everyone through the door, every drink."
 
@@ -18,7 +18,10 @@ It is all in the book, sir. Everyone through the door, every drink."
 "No, sir. Not for a minute. There's nobody to work the door but me. If I go, they're locked in. The washroom's on our side of the door, so nobody needs me for that, and I don't need to go out for it either. Ask any of them."
 
 **Who was in the bar at twenty to two?**
-"Everybody, sir. The Argentine gentlemen, Sir Hugh, Miss Hale, Mrs. Brandt, Dr. Roth, the Captain, and fourteen more come down for the toast. Miss Hale said, 'Kurt, what time do you make it?' I said, 'Twenty to two, Miss,' and she bought a round for the room. I remember because a round for the room is a good entry."
+"Everybody, sir. The Argentine gentlemen, Sir Hugh, Miss Hale, Mrs. Brandt, Dr. Roth, the Captain, and fourteen more come down for the toast. Miss Hale bought a round for the room just then. I remember because a round for the room is a good entry."
+
+**Tell me about the round.**
+"Miss Hale's, sir. She said, 'Kurt, what time do you make it?' I said, 'Twenty to two, Miss.' And she said, 'Twenty to two? Then another round for everybody, on me.' Signed to her cabin. Very generous."
 
 **When did each of them come in?**
 "The Argentine gentlemen at ten to twelve. Sir Hugh at half past twelve. Miss Hale at eight minutes past one, Mrs. Brandt just after her, at ten past. The other passengers between twelve past and twenty-four past, every one by name. Dr. Roth at twenty-five past, the Captain at twenty-seven past. It's in the book to the minute, sir; I'll read you any name you like."
@@ -57,8 +60,10 @@ It is all in the book, sir. Everyone through the door, every drink."
 
 Any one of these:
 - The detective asks what the ticks are and will not take "my own count of the stock" for an answer: asks what they are counting, why some nights have more, why they are not in the purser's columns.
-- The detective tells him Sir Hugh has said he bought a bottle of hock from him for cash.
-- The detective tells him Miss Hale has said she saw Mr. Brandt catch him with Señor Ortega's money.
+- The detective tells him Miss Hale has said she saw Mr. Brandt catch him with Señor Ortega's money on the second night.
+- The detective tells him Mrs. Brandt has said her husband told her he had caught the bar steward stealing and would speak to the company at Rio.
+
+(Sir Hugh does not give him away over the hock. Kurt tells it himself once he breaks.)
 
 He goes quiet, then sits down without being asked, which he would never do in front of a passenger.
 
@@ -72,17 +77,17 @@ The second night Señor Ortega paid for a round and I put it in my pocket. Mr. B
 
 I didn't touch him, sir. I couldn't have. Look at the book. I'll read it to you, the way I wrote it, top to bottom.
 
-Third night. Eleven-fifty, Señor Ortega and three gentlemen, in; they sat to cards. Twelve-oh-five, a round, Argentine table. Twelve-thirty, Sir Hugh, in. Twelve thirty-two, whisky, Sir Hugh. Twelve-fifty, a round, Argentine table. One-fifteen, whisky, Sir Hugh. One-twenty, a round, Argentine table; that's my tick beside it, sir, Señor Ortega paid cash. One forty-five, a round, Argentine table. One-fifty, whisky, Sir Hugh. Nobody else through the door.
+Third night. Eleven-fifty, Señor Ortega's party, in; they sat to cards. Twelve-oh-five, round, Señor Ortega. Twelve-thirty, Sir Hugh, in; twelve thirty-two, whisky. Twelve-fifty, round, Señor Ortega. One-fifteen, whisky, Sir Hugh. One-twenty, round, Señor Ortega; that's my tick beside it, sir, he paid cash. One forty-five, round, Señor Ortega. One-fifty, whisky, Sir Hugh. Nobody else through the door.
 
 Then the line. That's two o'clock. I put the clock back to one and ruled it.
 
-Under the line. One-oh-eight, Miss Hale, in. First through the door. Brandy, and brandy again. One-ten, Mrs. Brandt, in. One-twelve to one twenty-four, the others coming down for the toast, fourteen of them, there are the names. One twenty-five, Dr. Roth, in. One twenty-seven, the Captain. One-thirty, the toast. One thirty-five, whisky, Sir Hugh. One-forty, Miss Hale, a round for the room, signed. One-fifty, the Captain, out. Nobody else out. Two-fifteen, everybody out.
+Under the line. One-oh-eight, Miss Hale, in; brandy. One-oh-nine, brandy. One-ten, Mrs. Brandt, in. One-twelve to one twenty-four, fourteen passengers in, there are the names. One twenty-five, Dr. Roth, in. One twenty-seven, the Captain, in. One-thirty, the toast. One thirty-five, whisky, Sir Hugh. One-forty, round for the room, Miss Hale. One-fifty, the Captain, out. Two-fifteen, all out.
 
 ...Wait.
 
 There's two twenty-to-twos on this page, sir. There's one up here, above the line, between the Argentines' one-twenty round and their one forty-five, with Sir Hugh in his chair. And at that one there's nobody. Nobody came through my door from half past twelve until I turned the clock. Miss Hale wasn't in my bar at the first twenty to two. She came in at eight minutes past one, after.
 
-And I'll tell you something else. The night before, she sat right there and watched me turn the clock and rule my line, and she said, 'So we get that hour twice?' And I said, 'Every night, Miss, going west.'
+And I'll tell you something else. The night before, she sat right there and watched me turn the clock and rule my line, and she said, 'So we get that hour twice?' And I said, 'Every night, Miss, going west.' The English gentleman, Sir Hugh, was in his chair in there, near enough to hear every word.
 
 Last night she said, 'Kurt, what time do you make it?' I said, 'Twenty to two, Miss.' And she said, 'Twenty to two? Then another round for everybody, on me.' Loud, so the room heard. And she had a watch on her own wrist, sir. I saw it when she signed.
 
@@ -91,7 +96,7 @@ I don't know what that means. I'm only telling you what's on the page."
 ## 5. Things he lets slip
 
 - "She drank them like medicine." (About Miss Hale's two brandies at 1:08, said in passing, before anything is broken. Her hand was steady.)
-- "I said twenty to two. I always give the bar clock; that's the only clock I go by." (Said if asked how he knew the time; he owns no watch.)
+- "I said twenty to two. I always give the bar clock; that's the only clock I go by." (Said if asked about the round and how he knew the time; he owns no watch.)
 - "The Captain wanted the clocks done before the toast, so I put mine back at two like every night." (Said casually when describing the toast, before he is asked about the line.)
 - "Sir Hugh asked me his way to Mr. Brandt's cabin the first day." (Said with a little start, if Sir Hugh is mentioned more than once; he wishes at once he had not.)
 - "Miss Hale's always last to bed in my bar." (Said while praising her as a customer; true of the second night, when she stayed past two.)

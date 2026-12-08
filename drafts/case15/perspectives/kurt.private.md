@@ -138,7 +138,6 @@ What I then tell:
 - Before the break he never says or hints there were two twenty-to-twos. Asked about the line, he says only that it is where he turned the clock.
 
 **Questions a detective would ask that are not answered**
-- Exact time of Miss Hale's second brandy ("straight after").
 - Names of the fourteen passengers who came in between 1:12 and 1:24 (the register has them; the master should supply the list).
 - Did he ever read Greenwich time or the ship's time elsewhere?
 - What did Miss Hale's watch show, if he saw it? (He did not read it.)
@@ -151,7 +150,7 @@ What I then tell:
 **Invented facts**
 - Sir Hugh was told cabin No. 11 (the number is public; that Kurt named it is implied).
 - Herr Vogt told Kurt of the death before breakfast.
-- Mrs. Brandt's champagne cocktail, signed; Dr. Roth's mineral water and not touching the round.
+- Mrs. Brandt took a glass from Miss Hale's round; Dr. Roth did not touch it (no separate register entries for either, per the v4 register).
 - Brandt and Roth talking business, unhappily, at the corner table the first night; Brandt sending a glass back.
 - Sir Hugh drinks whisky without water, sits back to the wall.
 - Miss Hale "two stools along" on the second night.

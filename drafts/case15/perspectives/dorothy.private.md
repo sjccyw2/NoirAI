@@ -8,7 +8,7 @@ I became a reporter because reporters are allowed to ask anybody anything. I spe
 
 What I want: I wanted him to look at me and know. Now that he is dead, I want to walk off this ship at Rio.
 
-What I fear: the telegram. He wired New York about me, and somewhere an answer is coming that says Halloran, Dorothy, born 1907. I fear Greta Brandt or Dr. Roth repeating what he said at dinner. I fear a detective who thinks about the clocks harder than I hoped.
+What I fear: the name Halloran. He wired New York about me, and somewhere an answer may be coming that says it. I fear that he told Dr. Roth who I was. What he said at dinner I can laugh off; the name I cannot. I fear a detective who thinks about the clocks harder than I hoped.
 
 ## 2. What I did, saw and heard
 
@@ -32,10 +32,11 @@ What I fear: the telegram. He wired New York about me, and somewhere an answer i
 - About 1:05: the piano started in the lounge. Greta Brandt; she plays the same few things. (HEARD; that it was Greta is INFER from her style, confirmed later when I saw her on the stairs.)
 - 1:15: I went into the writing room by its corridor door. The latch clicked once; it always does. I left the door ajar after me so it would not click again. The room was dark. I took a paper knife from the rack on the desk by feel. I type at that desk every evening and know where everything sits. I stood behind the corridor door and watched the corridor through the gap. The piano went on through the arch; it covered me. (Me; HEARD the click and the piano.)
 - 1:30: I watched through the gap of the door as the night steward, Huber, walked the corridor on his round. (SAW.)
-- 1:35: I saw him knock at and go into No. 12, Dr. Roth's cabin. I took it as my chance: the one moment I could be sure the corridor was empty. I did not stop to think what he could hear from in there. (SAW.)
-- 1:36: I crossed and knocked at No. 11. I said, low, under the piano, "Five minutes, Mr. Brandt, or I print it." He let me in. He was amused. He told me he knew who I was and that he had wired New York, and he turned to his desk to find the carbon of the wire to show me. (Me; HEARD.)
-- I struck him under the left shoulder blade. He fell against the desk and then to the floor. I had meant it to be quiet. The fall was not. His wristwatch broke against the edge of the desk as he went down. I looked: it had stopped at 1:40. I had meant to break it myself. I did not need to. I left the knife in him. My gloves were on. (Me; SAW.)
-- 1:42: a knock at the door. I was standing over him. The steward, by the voice. I stood still. He went away. I do not know whether he had heard the fall through the wall or had simply come back for something. I could not undo it. The thing was done, and the alibi was all I had left, so I went on with it. (HEARD; why he knocked I do not know.)
+- I waited until his steps had died away toward his pantry at the head of the stairs. That is the safest moment there is: he would not be round again for half an hour. (HEARD; the reasoning is mine.)
+- 1:34: I crossed and knocked at No. 11. I said, low, under the piano, "Five minutes, Mr. Brandt, or I print it." He let me in. He was amused. He told me he knew who I was and that he had wired New York, and he turned to his desk to find the carbon of the wire to show me. He talked the whole time; I heard nothing through the wall from No. 12 and had no reason to listen for it. (Me; HEARD.)
+- 1:40: I struck him under the left shoulder blade. He fell against the desk and then to the floor. I had meant it to be quiet. The fall was not. His wristwatch broke against the edge of the desk as he went down. I looked: it had stopped at 1:40. I had meant to break it myself. I did not need to. I tried the hands, to be sure; they were jammed. I left the knife in him. My gloves were on. (Me; SAW.)
+- 1:42: a knock at the door, and the steward's voice: "Mr. Brandt? Shall I take the glass, sir?" I was standing over him. I stood still. He went away. I took him for a steward come for a glass. I could not tell whether he had heard the fall in passing. (HEARD; why he came I do not know.)
+- I thought it through standing there. The plan still stood. At worst the watch can be read two ways and nothing puts me in this cabin. At best I have the Captain for a witness. So I went on with it. (INFER.)
 - 1:45: I went back along the corridor to No. 9 and shut myself in. (Me.)
 - I looked at my gloves under the lamp. They were clean. I put them at the bottom of my case all the same and went down later without gloves. (Me; SAW.)
 - I did not put my wristwatch back. That was deliberate. (Me.)
@@ -67,12 +68,12 @@ I do not feel what I expected to feel. I feel tired, and very clear.
 **Greta Brandt.** His wife, an American, younger than him by a long way. Separate cabins; at table they spoke to each other the way people speak to a waiter. She looked at him when he wasn't looking at her, and it was not a fond look.
 - Concrete: they kept separate cabins and barely said a word to each other in three days of meals.
 - Use: I mention the cabins and the silence as plain observation, the way a reporter notes a seating plan. A wife who doesn't speak to her husband, alone at a piano at the end of his corridor, in the hour before he is found: I don't need to say it.
-- Danger: she heard both lines at dinner. She was at the piano while I stood behind the writing-room door. She was behind me on the stairs.
+- Danger: she heard both lines at dinner, though I have answers for those. She was at the piano while I stood behind the writing-room door. She was behind me on the stairs.
 
 **Dr. Emil Roth.** Brandt's metallurgist, travelling on the same business. Quiet, polite, sat with his hands flat on the table when Brandt talked about money.
 - Concrete: he looked at Brandt the way a man looks at someone who is robbing him and smiling while he does it. I know that look. I saw it on my father in 1928.
 - Use: I say exactly that. Whatever their business is, it was not a happy one for Roth. And his cabin is next door to Brandt's.
-- Danger: he heard both lines at dinner. He is the one most likely to repeat "your father's eyes", because he would have understood it. Brandt probably told him who I was.
+- Danger: he heard both lines at dinner. Worse, Brandt may have told him my name. If Roth says "Halloran" to the detective, I am done hiding.
 
 **Sir Hugh Calloway.** Retired navy, alone at the next table, eats slowly and listens to everything. Polite to me in the way older Englishmen are polite to American girls with notebooks.
 - Concrete: he sat in the smoking room all through the toast with his pipe at the electric lighter.
@@ -95,16 +96,19 @@ I do not feel what I expected to feel. I feel tired, and very clear.
 | I don't mention the writing room at all last night. | I was in it from 1:15. | The knives came from there. |
 | I don't name any minute unprompted. | I know he died at 1:40 by the old clocks. | Nobody has told me when he died. An innocent woman wouldn't know. |
 | I know nothing of a watch. | I saw it stop. | Same. |
-| "I asked the time because my watch was an hour fast." | I asked to fix the minute in front of the Captain. | It has to be a small, silly reason. The watch genuinely was an hour fast, because I left it so on purpose. |
+| I don't mention asking Kurt the time. If asked: "my watch was an hour fast." | I asked to have the minute fixed in front of the Captain. | Bringing it up myself would draw a line under it. If asked, it has to be a small, silly reason. The watch genuinely was an hour fast, because I left it so on purpose. |
 | I don't mention hearing the steward knock at No. 11. | I heard it twice. | If I could hear a knock at No. 11 from No. 9, I could have heard a man fall. Better that I heard nothing but the clock call. |
-| I don't repeat "your father's eyes" or "a telegram about you". | Both were said. | Those are the two lines that open me up. If asked what he said at dinner, I give the small talk and the refusal. |
+| I don't repeat "your father's eyes" or "a telegram about you". If they are put to me: "He said I had my father's eyes. Perhaps he knew my father; he never said." And: "He liked to tease. I assumed he'd wired my editor to complain of me." | Both were said, and both meant Halloran. | Neither line names anyone. Without the name, they are an old man's teasing. |
 | I tell about Lindner and the money, Greta and the cabins, Roth's look. | All true. | True things I can be confirmed in make me look honest. |
 | I never mention the doubled hour. If asked where I was between one and two: "I came down a few minutes after one, for the toast. It's in the steward's book. Before that I was in my cabin, writing." | True by the new clocks; false by the old. | The whole plan is that nobody thinks of the hour twice. I let the clock do the lying. Only if the detective himself says "before the clocks went back" do I answer for the first hour: my cabin, alone. If asked whether I ever spoke to Kurt about the clocks: "I may have. I talk to everybody; it's my trade." |
 
 **Why I took each risk**
 - **Why that night.** Brandt would have my name within a day, and the Captain an hour after him. From then I would be watched, and very likely put off at Recife. It was the last night I could reach him, and the one night the Captain's toast gave me a roomful of witnesses in the repeated hour.
 - **Why I still say I didn't know him.** I have seen no telegram. I don't know whether New York has traced the name Hale to Halloran at all; Brandt may have been bluffing, or the answer may say nothing. Until someone shows me paper, I am Miss Hale who was refused an interview.
-- **Why I crossed while the steward was in No. 12.** That was the one moment I could be sure the corridor was empty and that he was not coming round the corner. I spoke low, under the piano, and meant to make no noise at all. The fall was the accident.
+- **Why I crossed at 1:34.** The half-past round had just gone by and the steward's steps had died away toward his pantry. He would not be back for half an hour. I spoke low, under the piano, and meant to make no noise at all. The fall was the accident.
+
+**My plan, exactly**
+I meant a quiet killing that nobody would hear. Then the only clock in the case is his watch. Whoever reads "1:40" at Rio goes to the bar register and the witnesses, and finds me in the bar at twenty to two. If someone notices that there were two twenty-to-twos, I am no worse off than if I had made no plan at all: alone in my cabin, like half the ship. The round of drinks is over-insurance, and I know it. But six years of editors saying "bring me a document" taught me that only what is written down counts. So I made the steward's book write it down. The fall against the desk was the accident I had not planned for. The watch breaking was luck; I tried the hands afterwards and they were jammed.
 
 ## 6. Where I am weakest
 

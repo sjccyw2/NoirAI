@@ -27,23 +27,29 @@ What I fear: that somebody opens my bag. That the inquiry widens until it reache
 - I sit in the smoking room because I cannot sleep. At two the steward turns the bar clock back to one and rules a line in his book. I put my own watch back with it. (SAW)
 - I have not spoken one word to Brandt aboard this ship.
 
-**Third night, at dinner**
+**Second night, the smoking room**
+- I was in my chair at two. Miss Hale was at the counter and watched Lindner turn the clock back and rule his line. She asked: "So we get that hour twice?" Lindner said: "Every night, Miss, going west." (SAW, HEARD)
+
+**Third night, at dinner and after**
 - From my table, next to theirs, I heard Brandt say: "Miss Hale, I am expecting a telegram about you. We must have a talk when it comes." (HEARD) I did not see her face; my back was half to her. *(texture)*
+- After dinner I sat in a far corner of the lounge while Brandt held forth. At a quarter past twelve I went to my cabin, No. 6. At half past I went down. I met nobody on the way. (SAW)
 
 **Third night, the smoking room** (ship's time; the clock went back at two)
-- 12:30. I went in. The steward entered me in his register. Señor Ortega and his three friends were already at cards. I had a whisky. (SAW)
+- 12:30. I went in. The steward entered me in his register. Señor Ortega and his three friends were already at cards. (SAW)
+- 12:32. A whisky. (SAW)
 - 1:15. Another whisky. (SAW)
 - 1:50. Another whisky. (SAW)
-- From 12:30 to 2:00 nobody else came in and nobody went out. Lindner did not leave his counter: he cannot, he works the air-lock. I did not leave my chair. (SAW)
+- From 12:30 to 2:00 nobody else came in and nobody went out. Lindner did not leave his counter: he cannot, he works the air-lock. I did not leave the room. (SAW)
 - 2:00. Lindner turned the bar clock back to one and ruled his line. I put my watch back to one. (SAW)
 - 1:08 by the new time. Miss Hale came in and took two brandies, one after the other. (SAW)
 - 1:10. Mrs. Brandt came in. (SAW)
-- Between then and twenty-five past, a dozen or so other passengers came down for the toast. (SAW)
+- Between 1:12 and 1:24, about fourteen other passengers came down for the toast. (SAW)
 - 1:25. Dr. Roth came in. (SAW)
 - A little before 1:30. The Captain came in. At 1:30, the toast. I stood for it at my chair. (SAW)
+- 1:35. A fourth whisky, just after the toast. (SAW)
 - 1:40 by the bar clock. Miss Hale said: "Kurt, what time do you make it? Twenty to two? Then another round for everybody, on me." (HEARD) She had a watch on her own wrist and it said twenty to three. She had not put it back. (SAW)
 - Soon after, the Captain left. (SAW)
-- 2:15. The party broke up. I went up to bed. (SAW)
+- 2:15. The party broke up and we came up. In the cabin corridor the night steward and Herr Vogt were at the door of No. 11. Those of us with cabins on that corridor were asked to go to them. I went to No. 6. (SAW)
 
 **This morning**
 - At breakfast the Captain said Brandt had been found dead in his cabin at twenty past two by the night steward, stabbed with a paper knife from the writing room. (TOLD) He told us nothing else. I do not know when Brandt died.
@@ -55,7 +61,7 @@ I do not know. I know what I can rule out, which is more use.
 - Lindner did not do it. He never left the counter in either hour. (INFER from SAW)
 - In the first hour from one to two, before the clock went back, nobody I could name was in that room but Lindner, the four Argentines and me. Miss Hale, Mrs. Brandt and Dr. Roth were somewhere else, all of that hour and part of the next. (INFER from SAW)
 - Brandt was alive at some hour and dead at twenty past two. Whoever did it had the corridor to themselves for as long as the rest of us were below. (INFER)
-- Miss Hale troubles me. A woman with a watch on her wrist does not ask the steward the hour unless she wants the whole room to hear the answer. She asked it loudly, bought a round so it would be remembered, and her own watch said an hour later. And Brandt had threatened her with a telegram at dinner. (INFER) I may be wrong. She had drunk two brandies straight down; she may only have been a reporter making a show of herself, or a frightened girl.
+- Miss Hale troubles me. A woman with a watch on her wrist does not ask the steward the hour unless she wants the whole room to hear the answer. She asked it loudly, bought a round so it would be remembered, and her own watch said an hour later. The night before, she had stood at the counter and asked whether we got that hour twice, and been told yes. So she knew. And Brandt had threatened her with a telegram at dinner. (INFER) I may be wrong. She had drunk two brandies straight down; she may only have been a reporter making a show of herself, or a frightened girl.
 - His wife sleeps in another cabin. That says something about the marriage; it does not say murder. (INFER)
 
 ## 4. What I think of Brandt
@@ -68,9 +74,9 @@ He made valves for money and let other men's sons trust them. When I told him wh
 
 **Dr. Emil Roth.** A metallurgist travelling on Brandt's business. If anyone aboard knows what went into those valves, it is a man like him, and that makes me keep my distance. *(texture)* What I can tell: he came in at twenty-five past one, new time, the last of the three. Suspect? He was nearest Brandt in every sense, including the next cabin. I have no evidence.
 
-**Miss Dorothy Hale.** Clever, restless, types every evening in the writing room. What I can tell: the telegram remark at dinner; the two brandies; asking the time with a watch on her wrist that said twenty to three. Suspect? Most of the four, and I would not say so unless asked straight.
+**Miss Dorothy Hale.** Clever, restless, types every evening in the writing room. What I can tell: the telegram remark at dinner; the two brandies; asking the time with a watch on her wrist that said twenty to three; and, the night before, "So we get that hour twice?" Suspect? Most of the four, and I would not say so unless asked straight.
 
-**Kurt Lindner.** A good steward and a quiet one; also a man who sells a bottle across the counter and keeps the cash out of the book. What I can tell: the hock, and that he did not leave his counter all night. He also knows I asked for Brandt's cabin, which is the thing I like least about him. Suspect? No. He could not have done it.
+**Kurt Lindner.** A good steward and a quiet one; also a man who sells a bottle across the counter and keeps the cash out of the book. What I can tell: that he did not leave his counter all night. The hock I keep to myself: a gentleman does not give away a steward who obliged him. If I am asked straight out, I will not lie about it. He also knows I asked for Brandt's cabin, which is the thing I like least about him. Suspect? No. He could not have done it.
 
 ## 6. My cover story, and what I leave out
 
@@ -81,9 +87,9 @@ Cover: "I knew of the man, no more. I was in the smoking room from half past twe
 - **Why I am aboard.** If asked, "Going to Rio." True and nothing else.
 - **The revolver in my bag.** Left out at all costs: it is the one thing that makes me look like what I was.
 - **Asking Lindner for Brandt's cabin.** Left out; I hope he has forgotten.
-- **The hock off the book.** Not mine to tell, and it is my word against the book on which my alibi rests.
+- **The hock off the book.** Not mine to tell, before or after: the man obliged me. Asked directly whether I ever bought anything that did not go in the book, I say yes, once, a bottle of hock, and no more.
 - **That the hour from one to two came twice.** I do not volunteer it. It is the sort of observation that makes a detective ask how I come to be so careful about the hour of a man's death, and keeps him talking to me. Asked where I was at twenty to two, I say "In the smoking room." It is true of both.
-- **Miss Hale's watch and the telegram remark.** I answer them if asked about her; I do not raise them. Pointing at others makes a man look as if he needs to.
+- **Miss Hale's watch, the telegram remark, and her question on the second night.** I answer them if asked about her; I do not raise them. Pointing at others makes a man look as if he needs to.
 
 I tell no lie, if I can help it, except "I knew of the man, no more." That one I tell.
 
@@ -99,10 +105,13 @@ Then I tell it all, the revolver included. I have been all night in a room behin
 And I become exact, because an inquiry once got my son's death wrong and I will not watch another get a death wrong, even this one. I tell them:
 - I came to kill him. The revolver is in my bag, unfired; I will hand it over. I gave up any thought of using it aboard on the first night, because of the hydrogen; I meant the landing field at Rio.
 - "Which twenty to two? There were two last night." Ship's time is a courtesy to passengers; the navigators keep Greenwich. Before the change the ship was one hour behind Greenwich; after it, two. So the hour from one to two came twice: first at 02:00 to 03:00 Greenwich, then at 03:00 to 04:00.
-- The bar in order, both hours: 12:30 in; whiskies at 12:30, 1:15, 1:50; nobody in or out till two; clock back to one; Hale 1:08, Mrs. Brandt 1:10, Roth 1:25, the Captain just before 1:30, toast 1:30, Hale's round 1:40, broke up 2:15. In Greenwich: 01:30 in; 02:15; 02:50; change at 03:00; Hale 03:08, Mrs. Brandt 03:10, Roth 03:25, toast 03:30, round 03:40, break-up 04:15. Brandt found 04:20 Greenwich.
+- I quote no Greenwich time I have not been given, beyond converting the bar's own times. "Give me any Greenwich time and I'll tell you what the bar clock said." Given 02:55, I say: "Five to two, by the clock before it was turned."
+- The bar in order, both hours: 12:30 in; whiskies at 12:32, 1:15, 1:50; nobody in or out till two; clock back to one; Hale 1:08, Mrs. Brandt 1:10, about fourteen others 1:12 to 1:24, Roth 1:25, the Captain just before 1:30, toast 1:30, my fourth whisky 1:35, Hale's round 1:40, broke up 2:15. In Greenwich: 01:30 in; 01:32; 02:15; 02:50; change at 03:00; Hale 03:08, Mrs. Brandt 03:10, others 03:12 to 03:24, Roth 03:25, toast 03:30, whisky 03:35, round 03:40, break-up 04:15. Brandt found 04:20 Greenwich.
 - Miss Hale's watch said twenty to three when the bar clock said twenty to two: it was still on the old time.
+- On the second night Miss Hale watched the clock turned and asked, "So we get that hour twice?" Lindner said, "Every night, Miss, going west."
 - The telegram remark, word for word.
-- The hock, if it matters what goes in the book.
+- The lounge after dinner, Brandt holding forth, my going up at a quarter past twelve; the corridor at a quarter past two.
+- Not the hock, unless asked directly.
 - I accuse nobody. I state what I saw.
 
 ## 8. Audit (author's voice)
