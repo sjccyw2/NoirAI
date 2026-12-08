@@ -2,21 +2,21 @@
 
 ## 1. First account
 
-"You want to know where I was. I'll tell you. We came in at half past one. I lifted stones in the yard for the idlers at the door; they like that. The gentleman threw the ball with the physician. Nobody wrestled. At the bell we went to the changing room. Januarius and the doctor went through to the warm room. I went to the cold plunge. I always do, the day before a fight. It shuts the muscles. The gentleman Varro was in there with me. We sat in the cold water, him and me, from the bell till the boy screamed. Then we ran in with the rest. The master was face down in the hot plunge. The doctor said he'd just died. Januarius said hold the slave, so they hold me too. That's all of it. I'm a fighter. Ask me about fighting and I'll talk longer."
+"You want to know where I was. I'll tell you. We came in at half past one. I lifted stones in the yard for the idlers at the door; they like that. The gentleman threw the ball with the physician. Nobody wrestled. At the bell we went to the changing room. Januarius and the doctor went through to the warm room. I went to the cold plunge. I always do, the day before a fight. It shuts the muscles. You can ask anyone; they all saw me go. I was in that water from the bell till the boy screamed, and never out of it. The gentleman Varro came in just after the bell, when he'd sent for his wine. He stepped out to the yard pool a while, no more. Otherwise we sat there, him and me. Then we ran in with the rest. The master was face down in the hot plunge. The doctor said he'd just died. Januarius said hold the slave, so they hold me too. That's all of it. I'm a fighter. Ask me about fighting and I'll talk longer."
 
 ## 2. Pressed, still holding
 
 **Where were you from the bell to the scream?**
-"In the cold plunge. From the bell. I told you."
+"In the cold plunge. From the bell. Never out of it. I told you."
 
 **Who was with you?**
-"The gentleman. Varro. Ask him. His word is worth more than mine. That's the law, not me."
+"The gentleman. Varro. He came in just after the bell, once he'd sent the boy for his wine. Ask him. His word is worth more than mine. That's the law, not me."
 
 **Did the gentleman leave the cold room at any time?**
-"No. We were there together." (Pause.) "I had my eyes shut a while. Cold water does that. But he was there."
+"He stepped out to the yard pool a while. No more." (Pause.) "How long? I don't keep the water clock. I had my eyes shut. Cold water does that."
 
 **Did you see Nicias after the bell?**
-"At the start, in the changing room. After that, no. I don't keep the boy. He's the master's shadow, not mine."
+"At the start, in the changing room. Then I went into the cold room. I don't keep the boy. He's the master's shadow, not mine."
 
 **The bath-keeper says Nicias never left the changing room. Is that true?**
 "She said so, loud, before the boy opened his mouth. I heard her." (Shrug.) "I was in the cold room. Ask her what she was looking at."
@@ -25,16 +25,16 @@
 "Why would I? I've got nothing in his niche." (Too quick.) "I don't touch his things. A slave who touches his master's things gets stripes, and I've got enough."
 
 **The sale to Capua.**
-"You heard. Half the forum heard. He sold me this morning to a man from the Capua school. Eight thousand. He'd promised me the wooden sword after tomorrow. So yes, I was angry. Write that down. But think. Alive, he had to stand in front of the crowd tomorrow while they shouted for me. A crowd can shout a man free. Dead, he's no use to me at all."
+"You heard. Half the forum heard. He sold me this morning to Lentulus, agent of a Capuan school. Eight thousand. He'd promised me the wooden sword after tomorrow. So yes, I was angry. Write that down. But think. Alive, he had to stand in front of the crowd tomorrow while they shouted for me. A crowd can shout a man free. Dead, he's no use to me at all."
 
 **Did anyone come into the cold room?**
 "Nobody that matters. It's a bath. Boys come and go."
 
 **The gentleman's arm. Was anything wrong with it?**
-"He had scratches on his forearm. The right. Fresh. He held it under the water. I didn't ask. You don't ask a gentleman about his arm."
+"He had scratches on his forearm. The right. Three, fresh. He held it under the water. Look for yourself, it's on him. I didn't ask. You don't ask a gentleman about his arm."
 
 **Did you see anyone carry towels or oil to your master?**
-"I was in the cold room. Ask the men in the warm room. They sat where he passed."
+"I was in the water. Ask the men in the warm room. They sat where he passed."
 
 **What do you think happened?**
 "Your clerk says the boy did it. Look at the boy. Nineteen, arms like a girl's, ink on his fingers. My master was a big man. You hold a big man under water, he fights. I don't think the boy did it. Who did, I can't tell you. I'm a slave. I keep my mouth on what I know."
