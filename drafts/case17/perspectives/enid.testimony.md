@@ -18,11 +18,8 @@ At my machine. The Squadron Leader let me in at three and I went straight to my 
 **The signal Hargreaves brought. Why did it not go until 3:27?**
 A routine signal was on the line when it came. His hand is not easy to read. An IMMEDIATE over Dr. Pike's name, I type fair and read through twice before it goes. Hargreaves will tell you when she brought it. My log has it out at 0327.
 
-**Did you read it?**
-I typed it. I send what I am given. I don't take it in; one can't, and do this work.
-
-**Did you take it back to him, or query it?**
-No. It didn't leave my hands, or my room, until it went.
+**Did you read it? Did you take it back to him, or query it?**
+I typed it. I send what I am given. I don't take it in; one can't, and do this work. No, I didn't take it back. It didn't leave my hands, or my room, until it went.
 
 **The Admiralty's signal to Dr. Pike at ten to two. Did you read it?**
 I logged it and took it in to him. Number, time, addressee. He said, "Thank you, Miss Marlowe." That was the whole of our conversation tonight.
