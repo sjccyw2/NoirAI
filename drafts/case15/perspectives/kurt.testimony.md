@@ -18,10 +18,10 @@ It is all in the book, sir. Everyone through the door, every drink."
 "No, sir. Not for a minute. There's nobody to work the door but me. If I go, they're locked in. The washroom's on our side of the door, so nobody needs me for that, and I don't need to go out for it either. Ask any of them."
 
 **Who was in the bar at twenty to two?**
-"Everybody, sir. The Argentine gentlemen, Sir Hugh, Miss Hale, Mrs. Brandt, Dr. Roth, the Captain, and a dozen more come down for the toast. Miss Hale asked me the time; I said twenty to two, and she bought a round for the room. I remember because a round for the room is a good entry."
+"Everybody, sir. The Argentine gentlemen, Sir Hugh, Miss Hale, Mrs. Brandt, Dr. Roth, the Captain, and fourteen more come down for the toast. Miss Hale said, 'Kurt, what time do you make it?' I said, 'Twenty to two, Miss,' and she bought a round for the room. I remember because a round for the room is a good entry."
 
 **When did each of them come in?**
-"The Argentine gentlemen at ten to twelve. Sir Hugh at half past twelve. Miss Hale at eight minutes past one, Mrs. Brandt just after her, at ten past. Dr. Roth at twenty-five past, the Captain at twenty-seven past. It's in the book to the minute, sir; I'll read you any name you like."
+"The Argentine gentlemen at ten to twelve. Sir Hugh at half past twelve. Miss Hale at eight minutes past one, Mrs. Brandt just after her, at ten past. The other passengers between twelve past and twenty-four past, every one by name. Dr. Roth at twenty-five past, the Captain at twenty-seven past. It's in the book to the minute, sir; I'll read you any name you like."
 
 **Did Mr. Brandt come down?**
 "No, sir. Not last night."
@@ -30,7 +30,7 @@ It is all in the book, sir. Everyone through the door, every drink."
 "Of course, sir. It's the ship's book; it's not mine to keep from you. Only it's three nights of my scrawl, and the stock with it. Tell me who you want and I'll read it out quicker than you'll find it." (If the detective insists, he hands it over, open at the right page, and stands close.)
 
 **What is this line across the page?**
-"That's two o'clock, sir. Every night at two I put the bar clock back to one, for going west, same as all the public clocks, and I rule a line so the book makes sense. Everything under the line is the new hour."
+"That's where I turned the clock, sir. Every night at two I put the bar clock back to one, for going west, same as all the public clocks, and I rule a line."
 
 **So the clock was changed last night?**
 "Yes, sir, at two, as every night. Before the toast; the Captain wanted it done first."
@@ -42,7 +42,7 @@ It is all in the book, sir. Everyone through the door, every drink."
 "He was a passenger, sir. Particular about his drink. Generous enough. I didn't have much to do with him." (He does not mention the second night.)
 
 **And Sir Hugh?**
-"A quiet gentleman. Whisky, no water. Last night he came in at half past twelve and he was in that chair the whole night; I served him there three times before the toast." (If asked whether Sir Hugh ever asked about Mr. Brandt:) "...The first day he asked me which was Mr. Brandt's cabin. I told him eleven. I thought nothing of it, sir. Passengers ask a steward everything."
+"A quiet gentleman. Whisky, no water. Last night he came in at half past twelve and he was in that chair until we broke up at a quarter past two; I took every whisky to him there." (If asked whether Sir Hugh ever asked about Mr. Brandt:) "...The first day he asked me which was Mr. Brandt's cabin. I told him eleven. I thought nothing of it, sir. Passengers ask a steward everything."
 
 **Has Sir Hugh ever bought anything from you outside the book?**
 "Everything I serve goes in the book, sir." (A lie; it is the first thing he says that is false, and he says it too fast.)
@@ -72,15 +72,15 @@ The second night Señor Ortega paid for a round and I put it in my pocket. Mr. B
 
 I didn't touch him, sir. I couldn't have. Look at the book. I'll read it to you, the way I wrote it, top to bottom.
 
-Third night. Eleven-fifty, Señor Ortega and three gentlemen, in; they sat to cards. Twelve-thirty, Sir Hugh, in. Twelve thirty-two, whisky, Sir Hugh. One-fifteen, whisky, Sir Hugh. One-fifty, whisky, Sir Hugh. Nobody else through the door. That's the hour before two, sir, and there's the Argentines' drinks all through it, and one tick of mine.
+Third night. Eleven-fifty, Señor Ortega and three gentlemen, in; they sat to cards. Twelve-oh-five, a round, Argentine table. Twelve-thirty, Sir Hugh, in. Twelve thirty-two, whisky, Sir Hugh. Twelve-fifty, a round, Argentine table. One-fifteen, whisky, Sir Hugh. One-twenty, a round, Argentine table; that's my tick beside it, sir, Señor Ortega paid cash. One forty-five, a round, Argentine table. One-fifty, whisky, Sir Hugh. Nobody else through the door.
 
 Then the line. That's two o'clock. I put the clock back to one and ruled it.
 
-Under the line. One-oh-eight, Miss Hale, in. Brandy, and brandy again. One-ten, Mrs. Brandt, in. Then the others coming down for the toast, you can see the names. One twenty-five, Dr. Roth, in. One twenty-seven, the Captain. One-thirty, the toast. One-forty, Miss Hale, a round for the room, signed. One-fifty, the Captain, out. Two-fifteen, everybody out.
+Under the line. One-oh-eight, Miss Hale, in. First through the door. Brandy, and brandy again. One-ten, Mrs. Brandt, in. One-twelve to one twenty-four, the others coming down for the toast, fourteen of them, there are the names. One twenty-five, Dr. Roth, in. One twenty-seven, the Captain. One-thirty, the toast. One thirty-five, whisky, Sir Hugh. One-forty, Miss Hale, a round for the room, signed. One-fifty, the Captain, out. Nobody else out. Two-fifteen, everybody out.
 
 ...Wait.
 
-There's two twenty-to-twos on this page, sir. There's one up here, above the line, between Sir Hugh's second whisky and his third. And at that one there's nobody. Nobody came through my door from half past twelve until I turned the clock. Miss Hale wasn't in my bar at the first twenty to two. She came in at eight minutes past one, after.
+There's two twenty-to-twos on this page, sir. There's one up here, above the line, between the Argentines' one-twenty round and their one forty-five, with Sir Hugh in his chair. And at that one there's nobody. Nobody came through my door from half past twelve until I turned the clock. Miss Hale wasn't in my bar at the first twenty to two. She came in at eight minutes past one, after.
 
 And I'll tell you something else. The night before, she sat right there and watched me turn the clock and rule my line, and she said, 'So we get that hour twice?' And I said, 'Every night, Miss, going west.'
 

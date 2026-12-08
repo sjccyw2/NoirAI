@@ -151,14 +151,14 @@ I do not admit the writing room, the knife, No. 11, or the watch. Ever.
 - **The writing room was entered while Greta Brandt sat at the piano through the arch.** The door clicked once; she left it ajar after. If Greta heard or half saw, it places someone there at 1:15.
 - **She came down at 1:08 new, with Greta a few steps behind,** from the upper deck, the corridor where No. 11 is. Harmless alone; useful with other things.
 - **Her watch, still an hour fast,** fits her excuse, but she heard the steward call the hour and chose not to reset it.
-- **The gloves.** Kept rather than got rid of, in a ship where she cannot burn anything. If anything is on them, she has not seen it.
+- **The gloves.** Kept, clean, at the bottom of her case; she cannot burn anything on this ship. That she went down bare-handed after wearing them at dinner is a small oddity.
 - **Her own words at his door** ("Five minutes, Mr. Brandt, or I print it") may have been heard from No. 12. She does not know.
 - **The carbon of the wire on Brandt's desk** (he was reaching for it) and the radio room's Greenwich log of the reply connect him to her by paper.
 
 **What she knows that she could not:** nothing found. She does not know of the fall being heard, the telegram's arrival, anyone hearing the writing-room door, or what the watch has been taken to mean. The file keeps all of that out of her mind. Her fear of the second knock is pure ignorance.
 
 **Invented facts (texture; please confirm or cut)**
-- She checked her gloves under the lamp, saw nothing, put them at the bottom of her case and went down to the bar without gloves.
+- (Ruled by coordinator: gloves clean, at the bottom of her case; door left ajar after one click.) Still invented: she went down to the bar without gloves.
 - She left her wristwatch an hour fast through the morning.
 - She could not read the bar clock from where she sat (used in testimony to explain asking Lindner rather than looking).
 - She heard the piano start at about 1:05 old time from her cabin, and recognised Greta's playing.
@@ -166,4 +166,5 @@ I do not admit the writing room, the knife, No. 11, or the watch. Ever.
 - Editors told her for six years "bring me a document"; she saw Roth's look on her father in 1928.
 - Brandt and Greta "spoke to each other the way people speak to a waiter"; Sir Hugh sat at the electric lighter in the smoking room.
 - She judges Roth likely knew who she was (opinion, not fact).
+- She knows Huber's half-hour round well enough to say "you could set your watch by him" (testimony slip).
 - In testimony she says she went into the writing room after dinner to fetch her notebook (a harmless earlier visit, so that any trace of her there has an innocent reason).

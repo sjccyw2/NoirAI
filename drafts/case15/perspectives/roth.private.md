@@ -38,7 +38,7 @@ Times are by my own travelling clock, which I set by the ship's clocks each nigh
 - HEARD, 1:40: Brandt's voice broke off in the middle of a sentence. Then a heavy fall next door and a sharp crack. I looked at my clock: twenty to two. The piano was still playing.
 - SAW/HEARD, 1:40 to 1:42: Huber said he had better see. He went out. I heard him knock next door. Nobody answered: not Brandt, and not the visitor either. He came back for his tray and said Mr. Brandt had sworn at him the night before for knocking twice. He left. My clock said 1:42.
 - HEARD, about 1:45, three minutes after Huber had gone: the door of No. 11 opened and closed, softly. After that, nothing from next door at all.
-- INFER (at the time): the visitor had left, so whoever it was had been with Brandt after the fall and had seen fit to go; all was well, he had knocked something over. That is why I lay down.
+- INFER (at the time): the visitor had left; Brandt had knocked something over and would not answer the steward out of temper; all was well. That is why I lay down.
 - DID: I took the powder and lay down.
 - HEARD, about 2:00: The steward in the corridor, and the piano stopped.
 - DID, 2:25 by my clock: I remembered the Captain's toast and went down. I met nobody in the corridor or on the stairs. The bar clock said 1:25. I remembered the purser's notice: the clocks go back at two. My clock had not been put back.
@@ -107,13 +107,10 @@ Then I stop. A lie with no use left in it is only stupid. I tell everything: the
 - That the piano player was not the visitor is his inference, not knowledge.
 
 **Questions about his night that are not answered**
-- Did he hear Brandt return to No. 11 after the lounge ended at 12:15, and anyone with him?
-- Between the fall at 1:40 and the steward's knock, or after it, did he hear No. 11's door open or anyone leave? This matters a great deal and is not given; I have him say only that he cannot say.
-- What was the woman's voice saying, angry or pleading? Not given beyond "raised".
-- Did he meet or see anyone in the corridor or on the stairs at 2:25 by his clock?
-- What happened when he went up to bed after the party: did he see or hear the discovery of the body (the Captain's "twenty past two")? Roth reads it as new time; if it is not, he was in No. 12 at that moment and should have heard something.
-- Did Huber hear the knock and the voice? Roth assumes so but this is Huber's evidence.
-- Who has the other key to the case (Brandt's), and where is it?
+- Resolved by ruling: Brandt came back alone at 12:15 and coughed and moved about until one; the woman at one was angry, no words; nobody seen on the way down; Huber and Herr Vogt at the open door of No. 11 at about 2:20 (new time); Huber remarked "He has company"; door of No. 11 opened and closed about 1:45, then silence.
+- Still open: when Roth was at the open door at 2:20, what did he see of the room or the body before he was sent away?
+- Still open: who has Brandt's key to the case, and where is it now?
+- Still open: in the 1:40 to 1:45 gap, did Roth hear any movement in No. 11 besides the door (a tap running, footsteps)? I have him hear nothing but the door.
 
 **Invented facts**
 - Eleven years on the alloy; its properties (a third the weight of mild steel, not brittle in cold).
@@ -127,3 +124,5 @@ Then I stop. A lie with no use left in it is only stupid. I tell everything: the
 - The second night was uneventful.
 - The case's packing (specimens in green baize, bars in the bottom tray, papers on top), used as a slip in the testimony.
 - His travelling clock is twenty years old, in a leather case.
+- Huber "looked at the wall" when he said "He has company" (texture only).
+- He put his clock back in his cabin after being sent there at about 2:20 (the ruling says "then").
