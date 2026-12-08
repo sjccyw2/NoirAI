@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { MOCK } from '../api';
 import { PARTNER_NAME, PARTNER_ROLE, asset, partnerPortrait } from '../cases';
 import { rouseSound, soundContext } from '../sound';
@@ -22,6 +22,14 @@ const QUIET_MS = 8000;
  */
 const SPEECH = 0.08;
 const SPEECH_READINGS = 10;
+
+/**
+ * A phone that has just given the microphone back takes about a second to hand its speaker over from a call to
+ * music, and what Conan says next is heard that much late. For this long after the microphone is given back, his
+ * words wait for his voice, so the two arrive together; and they never wait longer than HELD_MOST.
+ */
+const SETTLING_MS = 4000;
+const HELD_MOST_MS = 2500;
 
 /** Opens the microphone and reports how loud it is, many times a second, until the function it returns is called. */
 async function listen(onLevel: (level: number) => void): Promise<() => void> {
@@ -74,7 +82,12 @@ export function Setup({ opening, exit }: { opening: boolean; exit: { label: stri
   const stage = useRef<HTMLElement>(null);
   const meter = useRef<HTMLSpanElement>(null);
   const hangUp = useRef<() => void>(undefined);
+  /** When the microphone was last given back. */
+  const released = useRef(-Infinity);
+  /** His words are being held back until his voice is heard. */
+  const [held, setHeld] = useState(false);
   const closeMic = () => {
+    if (hangUp.current) released.current = performance.now();
     hangUp.current?.();
     hangUp.current = undefined;
   };
@@ -83,9 +96,16 @@ export function Setup({ opening, exit }: { opening: boolean; exit: { label: stri
   const line = at === 'hello' ? L.hello : at === 'how' ? L.how : at === 'mic' ? L.mic[mic] : at === 'keys' ? (canFullScreen() ? L.keys : L.keysOne) : opening ? L.roll : L.ready;
   // While the microphone is open he keeps quiet, or it would be him it heard.
   const open = at === 'mic' && (mic === 'asking' || mic === 'listening' || mic === 'quiet');
-  useConanVoice(open ? '' : line, stage);
-  useEffect(() => readyVoice('setup'), []);
   const speaking = sound && input === 'voice';
+  // Just after the microphone has been given back, the words of what he says next wait for his voice.
+  useLayoutEffect(() => {
+    if (!speaking || open || performance.now() - released.current > SETTLING_MS) return setHeld(false);
+    setHeld(true);
+    const t = setTimeout(() => setHeld(false), HELD_MOST_MS);
+    return () => clearTimeout(t);
+  }, [line, speaking, open]);
+  useConanVoice(open ? '' : line, stage, () => setHeld(false));
+  useEffect(() => readyVoice('setup'), []);
 
   const spot = useSpot(at, at === 'keys' ? 'corner' : undefined);
 
@@ -168,7 +188,7 @@ export function Setup({ opening, exit }: { opening: boolean; exit: { label: stri
       </div>
 
       <div className="subtitles" aria-live="polite">
-        <p className="subtitle"><Words text={line} /></p>
+        <p className={`subtitle${held ? ' is-held' : ''}`}><Words text={line} /></p>
         {note && <p className="subtitle subtitle-hint">{note}</p>}
       </div>
 

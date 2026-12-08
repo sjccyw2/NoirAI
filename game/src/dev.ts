@@ -11,14 +11,17 @@
 //                  verdict: the stamp, the closing comic, the verdict sheet.
 //   Rec …          records Conan's lines on the tour, or the narrator's
 //                  reading of the comics, through the live voice model, and
-//                  downloads the takes as one zip (record.ts). For the case
-//                  on screen, or for every case.
+//                  downloads the takes as one zip (record.ts). The comics
+//                  are recorded a case at a time, chosen from a list, or
+//                  for every case at once.
 //   (readout)      the voice check: what the open voice line is doing, for
 //                  telling a silent server from a silent phone on a device
 //                  nobody can attach a debugger to. `?voicecheck` still
 //                  switches the panel on, as it did when this was all there was.
 //
-// With no case on screen, the two skips go to the first case. The panel folds
+// With no case on screen, the two skips go to the first case, and the list
+// of cases to record starts at the first (it follows the case on screen until
+// a case is chosen from it). The panel folds
 // down to a small tab at the left edge (the DEV key), and folds itself when one
 // of its keys is used, so the game is seen as a player sees it. It is plain DOM
 // outside the game's own page, so it is in reach whatever the game is doing,
@@ -50,7 +53,8 @@ const CSS = `
 #dev-stop{color:#ffb0a0;border-color:rgba(255,176,160,.6)}
 #dev button{pointer-events:auto;font:inherit;font-size:12px;color:inherit;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px;padding:5px 8px;min-height:28px;cursor:pointer;touch-action:manipulation}
 #dev button:active{background:#1d3a1d}
-#dev button:disabled{opacity:.5}
+#dev select{pointer-events:auto;font:inherit;font-size:12px;color:inherit;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px;padding:4px 4px;min-height:28px;max-width:11.5em;touch-action:manipulation}
+#dev button:disabled,#dev select:disabled{opacity:.5}
 #dev.is-shut #dev-fold{border-left:0;border-radius:0 5px 5px 0;padding:6px 5px;opacity:.75}
 #dev-note,#voicecheck{margin:0;padding:6px 8px;background:rgba(0,0,0,.82);border-radius:6px;white-space:pre-wrap}
 #dev-note{margin-bottom:4px;color:#ffe9a8}
@@ -91,20 +95,32 @@ const panel = (() => {
   const readout = make('pre', 'voicecheck');
   note.setAttribute('role', 'status');
   clear.title = 'Forget everything this browser has saved of the game and start again at the cover, as a first visit. The server address and access code are kept. The microphone permission is the browser\'s to forget: reset it in the site settings.';
-  // Recording: his tour lines, the comics of the case on screen, or every case's comics.
+  // Recording: his tour lines, the comics of one case chosen from the list, or every case's comics.
   const rec = make('div', 'dev-rec');
   const recTour = make('button', 'dev-rec-tour', 'Rec tour');
+  const pick = make('select', 'dev-rec-pick');
   const recCase = make('button', 'dev-rec-case');
+  pick.setAttribute('aria-label', 'The case whose comics are recorded');
+  pick.title = 'Which case Rec comics records. It follows the case on screen until one is chosen here.';
+  for (const c of CASES) {
+    const option = document.createElement('option');
+    option.value = c.id;
+    option.textContent = `${number(c.id)} ${c.title}`;
+    pick.append(option);
+  }
+  /** True once a case has been chosen from the list: from then on it stays where it was put. */
+  let picked = false;
   const recAll = make('button', 'dev-rec-all', 'Rec all comics');
   const stop = make('button', 'dev-stop', 'Stop and save');
   recTour.title = "Record every line Conan says aloud on the tour, in his own voice, and download the takes as a zip. A few minutes.";
   recAll.title = 'Record the narrator reading the opening and closing comic of every case, a panel a take, and download the takes as a zip. About forty minutes: keep this tab in front.';
   stop.title = 'Stop after the take in hand and download what has been recorded so far.';
+  pick.disabled = MOCK;
   for (const key of [recTour, recCase, recAll]) {
     key.disabled = MOCK;
     if (MOCK) key.title = 'Recording needs the real voice: open the game without ?mock.';
   }
-  rec.append(recTour, recCase, recAll, stop);
+  rec.append(recTour, pick, recCase, recAll, stop);
   bar.append(fold, clear, gathering, ending);
   box.append(bar, rec, note, readout);
 
@@ -122,8 +138,10 @@ const panel = (() => {
     fold.setAttribute('aria-expanded', String(!shut()));
     gathering.textContent = `Gathering ${n}`;
     gathering.title = `Go straight to the gathering of case ${n}. A closed case is opened again; what was gathered is kept.`;
-    recCase.textContent = `Rec comics ${n}`;
-    if (!MOCK) recCase.title = `Record the narrator reading the opening and closing comic of case ${n}, a panel a take, and download the takes as a zip.`;
+    if (!picked) pick.value = target();
+    const chosen = number(pick.value);
+    recCase.textContent = `Rec comics ${chosen}`;
+    if (!MOCK) recCase.title = `Record the narrator reading the opening and closing comic of case ${chosen}, a panel a take, and download the takes as a zip. A few minutes.`;
     ending.textContent = `Ending ${n}`;
     ending.title = `Close case ${n} as solved and go to its verdict: the stamp, the closing comic and the verdict sheet.`;
   };
@@ -138,6 +156,10 @@ const panel = (() => {
     label();
   };
   fold.onclick = () => setShut(!shut());
+  pick.onchange = () => {
+    picked = true;
+    label();
+  };
 
   clear.onclick = () => {
     try {
@@ -215,7 +237,7 @@ const panel = (() => {
     }
   };
   recTour.onclick = () => void run('tour', 'tour');
-  recCase.onclick = () => void run({ comics: [target()] }, `comics-${number(target())}`);
+  recCase.onclick = () => void run({ comics: [pick.value] }, `comics-${number(pick.value)}`);
   recAll.onclick = () => void run({ comics: CASES.map((c) => c.id) }, 'comics-all');
 
   const mount = () => {

@@ -61,18 +61,34 @@ declare global {
   }
 }
 
+/** How far the sound engine's clock must have moved on since a recording was started for it to count as being heard, in seconds. */
+const HEARD = 0.03;
+
 /**
  * Plays a line's recording. Resolves to null, having played nothing, if the line has none: the caller then has it
  * said live. `onLevel` is told how loud the voice is, many times a second, as a live line's is.
+ *
+ * `onStart` is told once, when the sound is really on its way out. That is nearly always at once. But a phone that
+ * has just given the microphone back takes a second to hand its speaker over from a call to music, and until it has
+ * the sound engine's clock stands still and nothing is heard: `onStart` waits for the clock, so that words held back
+ * for it appear with the voice and not a second before. With the engine still asleep (nobody has touched the page)
+ * there is no telling when he will be heard, and it is told at once.
  */
-export async function playRecorded(line: string, on: { onLevel: (level: number) => void }): Promise<Spoken | null> {
+export async function playRecorded(line: string, on: { onLevel: (level: number) => void; onStart?: () => void }): Promise<Spoken | null> {
   const buffer = await sound(line);
   const context = soundContext();
   if (!buffer || !context) return null;
 
   let finished = false;
   let started = false;
+  let told = false;
+  let from = 0; // the engine's clock when he was started
   let frame = 0;
+  const tell = () => {
+    if (told || finished) return;
+    told = true;
+    on.onStart?.();
+  };
   let finish: (ok: boolean) => void = () => undefined;
   const source = context.createBufferSource();
   const analyser = context.createAnalyser();
@@ -104,6 +120,7 @@ export async function playRecorded(line: string, on: { onLevel: (level: number) 
 
   const meter = () => {
     frame = requestAnimationFrame(meter);
+    if (context.currentTime - from > HEARD) tell();
     analyser.getByteTimeDomainData(data);
     let sum = 0;
     for (const v of data) sum += (v - 128) * (v - 128);
@@ -117,12 +134,14 @@ export async function playRecorded(line: string, on: { onLevel: (level: number) 
     started = true;
     window.__recorded = (window.__recorded ?? 0) + 1;
     source.onended = () => finish(true);
+    from = context!.currentTime;
     source.start();
     meter();
   }
   context.addEventListener('statechange', begin);
   rouseSound();
   begin();
+  if (!started) tell();
 
   return { done, cancel: () => finish(started) };
 }

@@ -419,12 +419,16 @@ const EVERYTHING = 1 + SCENE().length + FILE.length + ROOM().length + DESK.lengt
 
     // ---------- The microphone check, outside mock mode: a microphone that hears a voice, one in a silent room, one refused ----------
     {
-      const withMic = async (mic) => {
-        const context = await open(PHONE, { search: '', hash: `#/case/${c1.id}/open`, saved: { sound: false } });
+      const withMic = async (mic, sound = false) => {
+        const context = await open(PHONE, { search: '', hash: `#/case/${c1.id}/open`, saved: { sound } });
         // No game server here: the door is answered by hand, and nothing else is asked of it during the setup.
         await context.route(/\/api\/health$/, (route) => route.fulfill({ json: { ok: true, keyConfigured: true, locked: false } }));
         await context.addInitScript((mic) => {
-          const T = (window.__t = { tracks: [] });
+          const T = (window.__t = { tracks: [], stuck: null });
+          // The sound engine's clock, which the test can stop: a phone's stands still while it hands its speaker
+          // over from a call to music, just after the microphone has been given back.
+          const clock = Object.getOwnPropertyDescriptor(BaseAudioContext.prototype, 'currentTime').get;
+          Object.defineProperty(BaseAudioContext.prototype, 'currentTime', { get() { return T.stuck ?? clock.call(this); } });
           navigator.mediaDevices.getUserMedia = async () => {
             if (mic === 'refused') throw new DOMException('Permission denied', 'NotAllowedError');
             const ctx = (T.ctx ??= new AudioContext());
@@ -440,7 +444,7 @@ const EVERYTHING = 1 + SCENE().length + FILE.length + ROOM().length + DESK.lengt
         }, mic);
         await page.reload();
         await page.locator('.setup').waitFor({ timeout: 15000 });
-        await page.getByText('The sound is off, so he is not saying this aloud').waitFor();
+        await page.getByText(sound ? 'He is saying this aloud' : 'The sound is off, so he is not saying this aloud').waitFor();
         await press('Next');
         await press('By voice');
         await says('may use the microphone');
@@ -487,6 +491,46 @@ const EVERYTHING = 1 + SCENE().length + FILE.length + ROOM().length + DESK.lengt
         assert.equal((await game()).input, 'text');
         await context.close();
       }
+
+    // ---------- Just after the microphone is given back, his words wait for his voice ----------
+    // A phone takes about a second to hand its speaker back from a call, and what he says next is heard that much
+    // late. His words are held until the sound is really on its way, and never for long.
+    {
+      const context = await withMic('heard', true);
+      const words = (text) => page.locator('.setup .subtitle').filter({ hasText: text });
+      const held = (text) => words(text).evaluate((el) => el.classList.contains('is-held') && getComputedStyle(el).visibility === 'hidden');
+      const stick = (on) => page.evaluate((on) => (window.__t.stuck = on ? 1e6 : null), on);
+
+      // The speaker is busy: he has been started, and his words are not up yet.
+      await stick(true);
+      await press('Allow the microphone');
+      await words('Loud and clear').waitFor({ state: 'attached' });
+      await page.waitForFunction(() => window.__recorded === 1, null, { timeout: 3000 });
+      await page.waitForTimeout(400);
+      assert.ok(await held('Loud and clear'), 'his words wait while the speaker is not yet his');
+      // The speaker comes back: the words come with the voice.
+      await stick(false);
+      await says('Loud and clear');
+      assert.ok(!(await held('Loud and clear')));
+
+      // Pressing on at once: the next line waits in the same way, and if the sound never comes it is shown all the same.
+      await stick(true);
+      await press('Next');
+      await words('up here').waitFor({ state: 'attached' });
+      await page.waitForTimeout(900);
+      assert.ok(await held('up here'), 'the line after waits too, while the phone is still settling');
+      await page.waitForFunction(() => !document.querySelector('.setup .subtitle.is-held'), null, { timeout: 2600 }).catch(() => assert.fail('words are not held for more than a couple of seconds'));
+      await stick(false);
+
+      // Later on nothing waits: the words are there at once, as everywhere else.
+      await page.waitForTimeout(3200);
+      await stick(true);
+      await press('Next');
+      await page.waitForTimeout(150);
+      assert.equal(await page.locator('.setup .subtitle.is-held').count(), 0, 'words wait only just after the microphone was given back');
+      await stick(false);
+      await context.close();
+    }
     }
 
     assert.deepEqual(errors, [], `no errors on the page: ${errors.join('\n')}`);

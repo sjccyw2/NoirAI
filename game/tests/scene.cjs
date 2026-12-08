@@ -371,6 +371,41 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
       assert.deepEqual(await page.evaluate(() => [window.scrollX, window.scrollY, document.scrollingElement.scrollHeight - window.innerHeight]), [0, 0, 0], 'the page did not scroll and has nothing to scroll');
       await page.locator('.walk-hint').waitFor({ state: 'detached' });
 
+      // A marker that leaves the view is gone at once, and only once the whole of it is past the edge. It waits out
+      // of view in the middle of the screen, where one still fading out would be seen as a flicker.
+      {
+        await page.evaluate((spots) => {
+          const seen = (window.__seen = { parked: 0, early: 0, frames: 0, on: true });
+          const canvas = document.querySelector('.walk-pano');
+          const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
+          const watch = () => {
+            if (!seen.on) return;
+            requestAnimationFrame(watch);
+            seen.frames++;
+            for (const el of document.querySelectorAll('.mark.is-off')) {
+              if (Number(getComputedStyle(el).opacity) > 0) seen.parked++;
+              // Where it would be if it were shown: any of that inside the picture, and it was taken away too soon.
+              const h = spots.find((s) => String(s.clue) === el.dataset.clue);
+              const at = window.__pano.project(h.yaw, h.pitch);
+              const left = at.x - (el.classList.contains('is-found') ? 0.66 * rem : el.offsetWidth / 2);
+              const top = at.y - el.offsetHeight / 2;
+              if (left + el.offsetWidth > 2 && left < canvas.clientWidth - 2 && top + el.offsetHeight > 2 && top < canvas.clientHeight - 2) seen.early++;
+            }
+          };
+          requestAnimationFrame(watch);
+        }, spots);
+        const from = await view(page);
+        for (const by of [120, 240, 360]) {
+          await page.evaluate(({ yaw, pitch }) => window.__pano.lookAt(yaw, pitch, 700), { yaw: from.yaw + by, pitch: from.pitch });
+          await page.waitForTimeout(800);
+          await settle(page);
+        }
+        const seen = await page.evaluate(() => ((window.__seen.on = false), window.__seen));
+        assert.ok(seen.frames > 30, 'the view was watched all the way round');
+        assert.equal(seen.parked, 0, 'a marker out of view is never to be seen where it waits');
+        assert.equal(seen.early, 0, 'a marker is not taken away while part of it is still in the picture');
+      }
+
       // A drag that happens to begin on a marker still looks around, and does not press it.
       {
         const mark = page.locator('.mark:not(.is-off)').first();

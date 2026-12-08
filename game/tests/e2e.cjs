@@ -388,6 +388,36 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: /Case files/ }).waitFor();
     await shot('11-cover-mobile');
 
+    // The notes give each claim's time in figures, whatever words the note-taker used, and what is not a clock time
+    // is left as written. On a phone the key that gathers the suspects is a lamp shining down, not a stamp.
+    {
+      const c1 = require('../src/generated/cases.json')[0];
+      const who = c1.suspects.map((x) => x.id);
+      const statements = [
+        ['At ten', 1320],
+        ['From half past ten', 1350],
+        ["At eleven o'clock", 1380],
+        ['11:00 to 11:30 PM', 1380],
+        ['A quarter to midnight', 1425],
+        ['Until midnight', 1440],
+        ['all evening', null],
+      ].map(([when, minute], i) => ({ id: `st${i + 1}`, suspectId: who[i % who.length], when, minute, claim: 'Says so.', quote: '' }));
+      const context = await toured(await browser.newContext({ viewport: { width: 390, height: 780 } }));
+      await context.addInitScript(
+        ({ id, statements }) => localStorage.setItem('five-liars', JSON.stringify({ state: { cases: { [id]: { briefed: true, log: {}, revealed: {}, pressure: {}, pins: [], board: { basis: 'x', statements, conflicts: [] } } }, input: 'text', sound: false }, version: 0 })),
+        { id: c1.id, statements },
+      );
+      const phone = await context.newPage();
+      phone.on('pageerror', (e) => errors.push(String(e)));
+      await phone.goto(`http://localhost:${PORT}/?mock#/case/${c1.id}`);
+      await phone.locator('.pad').waitFor();
+      assert.deepEqual(await phone.locator('.pad-when').allTextContents(), ['At 10:00 PM', 'From 10:30 PM', 'At 11:00 PM', '11:00 to 11:30 PM', '11:45 PM', 'Until 12:00 AM', 'all evening']);
+      const gather = phone.getByRole('button', { name: 'Gather the suspects', exact: true }).last();
+      assert.equal(await gather.locator('svg.spot').count(), 1, 'the key that gathers the suspects shows the lamp');
+      if (shots) await phone.screenshot({ path: path.join(shots, '12-notes-mobile.png') });
+      await context.close();
+    }
+
     assert.deepEqual(errors, [], 'no uncaught page errors');
     console.log('E2E passed.');
   } catch (err) {
