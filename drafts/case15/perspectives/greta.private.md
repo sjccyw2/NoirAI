@@ -66,11 +66,15 @@ Now he is dead, and I am afraid of something worse. I was the last person to see
 - SAW: Miss Hale took two brandies, one after the other.
 - SAW/HEARD: The Captain came, gave the toast.
 - SAW/HEARD: At about twenty to two (bar clock) Miss Hale asked the steward the time and bought a round.
-- I stayed until the party broke up.
+- I stayed until the party broke up at a quarter past two (bar clock).
 - Viktor did not come down. I was glad of it.
 
+**A quarter past two, upper deck.**
+- SAW: Coming up from the bar with the others, I found Huber, the night steward, and Herr Vogt at the open door of No. 11, opposite my own.
+- TOLD (Herr Vogt): He stopped me, told me my husband was dead, and took me into No. 14. I did not go into No. 11 and saw nothing in it. He did not tell me when Viktor died or what was found.
+
 **This morning.**
-- TOLD (the Captain, at breakfast): Viktor was found dead in his cabin by the night steward at twenty past two, stabbed with one of the paper knives from the writing room. Nothing more.
+- TOLD (the Captain, at breakfast, to everyone): Viktor was found dead in his cabin by the night steward at twenty past two, stabbed with one of the paper knives from the writing room. Nothing more. This was the first I heard of the knife.
 
 I do not know when he died. I know nothing of what was found in his cabin. I do not know what happened in the corridor while I was playing.
 
@@ -109,17 +113,19 @@ What I leave out or lie about:
 - **That I raised my voice.** Left out. Same reason. I am afraid someone heard it through these cloth walls.
 - **"From about one."** A softening: it was five past. Nobody can prove the five minutes, and "about one" makes the lounge cover the time I was across the corridor.
 - **Twenty to two.** Asked where I was at twenty to two, I say the bar, where Miss Hale had just bought a round. I do not bring up the hour before the clocks went back; if asked about it, I say I was at the piano. Once the secret is out I say plainly I played from five past one until the steward called the hour.
+- **Miss Hale asking the time.** I heard her ask Kurt the time before her round. I mention it only if asked about the round, or once the secret is out. It is not something I think to offer.
 - **The piano.** Nothing aboard plays by itself and there is no gramophone; if asked, it was me.
 - **What I did between a quarter past twelve and one.** I say I was in my cabin, which is true, and I do not say I was sitting there making up my mind.
 - Everything else I tell straight: the piano, the click, the steward's nod, the stairs, the bar, Roth at half past eleven, Miss Hale, the theft, the alloy. Even the Calloway letter, if asked about Sir Hugh. Those things point away from me, and I have no reason to hide them.
 
 ## 7. What makes me give up the secret
 
-Either of two things:
+Any of three things:
 - **Being shown the unfinished letter to Keller from his desk.** Then the motive is in the detective's hand already. The only thing my silence still protects is the visit, and the visit is the one thing that proves he was alive at five past one, after which I was at the piano and the steward saw me there. Hiding it now only makes me look like a liar.
 - **Being told that Dr. Roth heard a woman's raised voice in No. 11 at one o'clock.** Then they know someone was there, and the only woman with a reason was me. Denying it makes it worse.
+- **Being told the night steward's sheet notes "raised voices" at No. 11 on his one o'clock round.** Same: it is written down, by a man with no stake in it. There is no point pretending the cabin was quiet.
 
-What I then tell, readily and in full: everything in section 2. The visit at 12:58; "Then you leave as you came. I am writing to Keller this minute"; the page; my shouting and his laughing; leaving at 1:05 with him alive at his desk, writing; playing without stopping; the click at a quarter past one with no light and nobody through the arch; Huber's nod at half past; the steward calling the clocks; Miss Hale ahead of me on the stairs from the cabins; ten past one on the bar clock; her two brandies; her round at twenty to two. Also "You have your father's eyes," the telegram line, Roth at half past eleven, the Calloway letter, the bar steward's theft, the alloy. Truth is my best defence: he was alive when I left, and I was at the piano from then on.
+What I then tell, readily and in full: everything in section 2. The visit at 12:58; "Then you leave as you came. I am writing to Keller this minute"; the page; my shouting and his laughing; leaving at 1:05 with him alive at his desk, writing; playing without stopping; the click at a quarter past one with no light and nobody through the arch; Huber's nod at half past; the steward calling the clocks; Miss Hale ahead of me on the stairs from the cabins; ten past one on the bar clock; her two brandies; her asking Kurt the time and buying a round at twenty to two; Herr Vogt stopping me at the open door at a quarter past two. Also "You have your father's eyes," the telegram line, Roth at half past eleven, the Calloway letter, the bar steward's theft, the alloy. Truth is my best defence: he was alive when I left, and I was at the piano from then on.
 
 ## 8. Audit (author)
 

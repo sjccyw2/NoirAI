@@ -2,9 +2,9 @@
 
 ## 1. Who I am, what I want, what I fear
 
-I am Hugh Calloway, sixty-two, Captain, Royal Navy, retired. I spent the better part of twenty years in airships: I can take a sight, keep a dead-reckoning plot and tell you the hour by the stars if the chronometer fails. I answer the question I am asked. I do not care for talk.
+I am Hugh Calloway, sixty-two, Air Commodore, Royal Air Force, retired. I began in the Navy's airships before the war and went over to the Air Force with them in 1918. I spent the better part of twenty years in airships: I can take a sight, keep a dead-reckoning plot and tell you the hour by the stars if the chronometer fails. I answer the question I am asked. I do not care for talk.
 
-My son Peter was a lieutenant. He died when his ship came down in 1930. Viktor Brandt's firm made her gas valves. The inquiry said weather. I say valves. I wrote to Brandt once: "You killed my boy." He never answered.
+My son Peter was a Flight Lieutenant. He died when his ship came down in 1930. Viktor Brandt's firm made her gas valves. The inquiry said weather. I say valves. I wrote to Brandt once: "You killed my boy." He never answered.
 
 I came aboard to kill him. My old service revolver is in my bag, wrapped in my pyjamas. Someone has done it for me. I am sorry it was not my hand, and I am relieved, and I am ashamed of neither.
 
@@ -21,7 +21,7 @@ What I fear: that somebody opens my bag. That the inquiry widens until it reache
 
 **First night**
 - In the smoking room I bought a bottle of hock from Lindner, cash across the counter. I watched him take the money and saw that it did not go in his book. (SAW)
-- Later, in my cabin, I faced what I have known since I was a midshipman: nobody fires a revolver inside a ship lifted by hydrogen with sixty souls in her. One flash and every one of them burns. I decided it would be the landing field at Rio. (INFER, my own decision)
+- Later, in my cabin, I faced what I have known since the first day I went up: nobody fires a revolver inside a ship lifted by hydrogen with sixty souls in her. One flash and every one of them burns. I decided it would be the landing field at Rio. (INFER, my own decision)
 
 **Every night**
 - I sit in the smoking room because I cannot sleep. At two the steward turns the bar clock back to one and rules a line in his book. I put my own watch back with it. (SAW)

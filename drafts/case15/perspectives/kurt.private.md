@@ -24,6 +24,7 @@ All times are by the bar clock, which is the only clock I live by. I own no watc
 - Mr. Brandt was at the counter and saw it. He smiled at me and said, "I shall speak to your company at Rio." [SAW / HEARD]
 - Miss Hale was at the bar, two stools along, and saw it too. I watched her eyes go from my hand to his face. [SAW]
 - At two she was still there. She watched me turn the clock back to one and rule my line across the page. She asked, "So we get that hour twice?" I said, "Every night, Miss, going west." [SAW / HEARD]
+- Sir Hugh was in his chair in the smoking room then, within hearing of the counter. [SAW]
 - I did not sleep much. [my own state]
 
 **Third night (the night of the toast)**
@@ -38,7 +39,7 @@ All times are by the bar clock, which is the only clock I live by. I own no watc
 - 1:50: whisky for Sir Hugh. He did not leave his chair. [SAW, entered]
 - Nobody else came through the door. I did not leave my counter. I cannot leave it: the door only opens when I work it, and if I go, the five gentlemen inside are shut in until I come back. The washroom opens off the bar, on our side of the air-lock, so nobody needs me or the door for that. [SAW / my own act]
 - 2:00: I turned the bar clock back to 1:00 and ruled my line across the page, as every night. [my own act]
-- 1:08: Miss Hale came through the door, the first after the line. A brandy, and another straight after. Her hand was steady; she drank them like medicine. [SAW, entered]
+- 1:08: Miss Hale came through the door, the first after the line. A brandy, and at 1:09 another. Her hand was steady; she drank them like medicine. [SAW, entered]
 - 1:10: Mrs. Brandt came through the door. [SAW, entered]
 - 1:12 to 1:24: fourteen other passengers came down for the toast; I wrote each one in by name and time. [SAW, entered]
 - 1:25: Dr. Roth. [SAW, entered]
@@ -70,12 +71,12 @@ He was the kind of passenger who tips well and lets you know he has done it. He 
 
 **Mrs. Greta Brandt**
 - Opinion: polite to me, tired, and lonely in the way of a woman who travels with a husband and sleeps in another cabin. Better liked by the stewards than he was.
-- What I could tell a detective: she came through the door at 1:10, two minutes after Miss Hale, and stayed until the end. She took a champagne cocktail and signed for it.
+- What I could tell a detective: she came through the door at 1:10, two minutes after Miss Hale, and stayed until the end. She took a glass from Miss Hale's round.
 - Suspect? A wife in a separate cabin, of a man like that; people will look at her. But she was in my bar from 1:10. No.
 
 **Dr. Emil Roth**
 - Opinion: a quiet, careful man; pays for exactly what he has; counts his change. He and Mr. Brandt talked business at the corner table the first night and neither looked happy.
-- What I could tell a detective: he came through the door at 1:25 and stayed until the end. He drank mineral water at the toast and did not touch the round.
+- What I could tell a detective: he came through the door at 1:25 and stayed until the end. He did not touch the round.
 - Suspect? He has the cabin next door. But he was in my bar from 1:25. Not really.
 
 **Sir Hugh Calloway**
@@ -90,7 +91,7 @@ He was the kind of passenger who tips well and lets you know he has done it. He 
 
 ## 6. My cover story, and what I leave out
 
-**The cover:** I never left the bar. Sir Hugh was in the smoking room from half past twelve, the Argentine gentlemen at their cards from before midnight. At twenty to two everybody was there, the Captain too, and Miss Hale asked me the time herself. It is all in the book.
+**The cover:** I never left the bar. Sir Hugh was in the smoking room from half past twelve, the Argentine gentlemen at their cards from before midnight. At twenty to two everybody was there, the Captain too, and Miss Hale stood the room a round. It is all in the book. (That she asked me the time first, I say if I am asked about the round.)
 
 None of that is a lie. What I do is keep the detective's eyes off the page.
 
@@ -109,22 +110,25 @@ None of that is a lie. What I do is keep the detective's eyes off the page.
 
 It is over for me if:
 - the detective asks what the ticks in the margin are, and does not take "my own count of stock, sir" for an answer (I try that once);
-- Sir Hugh says he bought a bottle from me for cash;
-- Miss Hale says she saw Mr. Brandt catch me.
+- Miss Hale tells the detective she saw Mr. Brandt catch me on the second night;
+- Mrs. Brandt tells the detective her husband told her he had caught the bar steward stealing and would speak to the company at Rio.
+
+Sir Hugh will not give me away over the hock; he is a gentleman and it does him no credit either. But once I break, I tell the hock myself.
 
 Once one of those is out, the rest is out, and the only thing left that is worth anything to me is that the book is honest and I was at my counter. So I give the detective the book and help.
 
 What I then tell:
 - The ticks are bottles and rounds I sold for my own pocket and must make good before the stock is counted. Sir Hugh's hock is one of them.
 - On the second night Mr. Brandt saw me pocket Señor Ortega's money and said, "I shall speak to your company at Rio." Miss Hale saw it.
-- I read the third night aloud, in the order I wrote it. Above the line: 11:50 the Argentines in; 12:05 their round; 12:30 Sir Hugh in; 12:32 whisky; 12:50 the Argentines' round; 1:15 whisky; 1:20 the Argentines' round, with my tick; 1:45 their round; 1:50 whisky; nobody else through the door. The line: two o'clock, clock back to one. Below the line: 1:08 Miss Hale, first in, two brandies; 1:10 Mrs. Brandt; 1:12 to 1:24 the fourteen others by name; 1:25 Dr. Roth; 1:27 the Captain; 1:30 the toast; 1:35 Sir Hugh's whisky; 1:40 Miss Hale's round; 1:50 the Captain out, the only one out before the end; 2:15 everyone out.
+- I read the third night aloud, in the order I wrote it. Above the line: 11:50 Ortega party in; 12:05 round, Señor Ortega; 12:30 Sir Hugh in, 12:32 whisky; 12:50 round, Señor Ortega; 1:15 whisky, Sir Hugh; 1:20 round, Señor Ortega, with my tick; 1:45 round, Señor Ortega; 1:50 whisky, Sir Hugh. Nobody else through the door. The ruled line: two o'clock, clock back to one. Below the line: 1:08 Miss Hale in, brandy; 1:09 brandy; 1:10 Mrs. Brandt in; 1:12 to 1:24 fourteen passengers in, by name; 1:25 Dr. Roth in; 1:27 the Captain in; 1:30 the toast; 1:35 whisky, Sir Hugh; 1:40 round for the room, Miss Hale; 1:50 the Captain out; 2:15 all out.
 - Reading it, I see it for the first time: there are two twenty-to-twos on that page. At the first one Miss Hale was not in my bar. Nobody came through the door between half past twelve and the clock going back. I say so.
-- And I add: the night before, Miss Hale watched me turn the clock and asked, "So we get that hour twice?" I said, "Every night, Miss, going west." Last night she asked me the time at twenty to two with a watch on her own wrist, and said it back after me, loud enough for the room.
+- And I add: the night before, Miss Hale watched me turn the clock and asked, "So we get that hour twice?" I said, "Every night, Miss, going west." Sir Hugh was in his chair then, within hearing. Last night she asked me the time at twenty to two with a watch on her own wrist, and said it back after me, loud enough for the room.
 - Even then I do not volunteer the champagne. If asked straight out what I have in the bar store for Rio, I tell.
 
 ## 8. Audit (author's voice)
 
 **Against his interest, or beyond him**
+- Breakers (v4): pressing on the ticks; Miss Hale's account of the second night; Mrs. Brandt's account of what her husband told her. Sir Hugh does not volunteer the hock, which is in his own interest too; Kurt confesses it himself once broken, as part of explaining the ticks.
 - Keeping the book shut. Refusing the register outright to a detective the Captain has appointed would draw more attention to it, not less. I have him offer to read it out and hand it over if pressed. The brief's "keeps the book shut when he can" is honoured as reluctance, not refusal.
 - Hiding the threat is in his interest, but the threat makes a motive while the register gives him an alibi. A cold-blooded Kurt might reason the alibi is safe and the motive harmless. He does not reason that way: his fear is the company, not the gallows. Consistent with character.
 - "Once it is out he has nothing left to protect" is not quite true: there is still the champagne, and possible prosecution at Rio. I have him keep the champagne back unless asked. Flag if the solution needs him to volunteer it.

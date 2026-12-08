@@ -32,15 +32,16 @@ Times are by my own travelling clock, which I set by the ship's clocks each nigh
 - HEARD, about one o'clock: Through the wall, a woman's voice raised in No. 11, angry, and Brandt laughing. I could not make out the words. It lasted a few minutes.
 - HEARD, soon after: The piano began in the lounge. It went on and on. It went through my head like a nail.
 - DID, 1:33: I rang for the night steward.
+- HEARD, about 1:34, alone, before the steward came: A knock next door. A low voice; I could not say a man's or a woman's. Brandt's voice letting someone in.
 - SAW, 1:35: Huber, the night steward, came in. He mixed me a headache powder at my washstand.
-- HEARD, about 1:36, with Huber in the room: A knock next door. A low voice; I could not say a man's or a woman's. Brandt's voice letting someone in. Then Brandt talking, pleased with himself, the way he talks when he has the upper hand. No words I could make out; the piano was still going.
-- HEARD: Huber heard it too. He looked at the wall and said, "He has company."
+- HEARD, 1:35 to 1:40: Brandt talking next door, pleased with himself, the way he talks when he has the upper hand. No words I could make out; the piano was still going. Huber heard him too. He looked at the wall and said, "He has company." He did not hear the knock; that was before he came in.
 - HEARD, 1:40: Brandt's voice broke off in the middle of a sentence. Then a heavy fall next door and a sharp crack. I looked at my clock: twenty to two. The piano was still playing.
-- SAW/HEARD, 1:40 to 1:42: Huber said he had better see. He went out. I heard him knock next door. Nobody answered: not Brandt, and not the visitor either. He came back for his tray and said Mr. Brandt had sworn at him the night before for knocking twice. He left. My clock said 1:42.
+- SAW/HEARD, 1:40 to 1:42: Huber said he had better see. He went out. I heard him knock next door and say, "Mr. Brandt? Shall I take the glass, sir?" Nobody answered: not Brandt, and not the visitor either. He came back for his tray and explained: on the night before, the second night, Mr. Brandt had sworn at him for knocking twice, so he would not knock again. He left. My clock said 1:42.
 - HEARD, about 1:45, three minutes after Huber had gone: the door of No. 11 opened and closed, softly. After that, nothing from next door at all.
 - INFER (at the time): the visitor had left; Brandt had knocked something over and would not answer the steward out of temper; all was well. That is why I lay down.
 - DID: I took the powder and lay down.
-- HEARD, about 2:00: The steward in the corridor, and the piano stopped.
+- HEARD, about 2:00: The steward in the corridor, and the piano stopped. From the time it began until then it had not stopped once; lying there, I counted the repeats.
+- HEARD, about 2:05, lying down: a knock at No. 11 again. No answer. Paper pushed into the door, a slither under or against it. Then the steward's steps going on along the corridor. I thought nothing of it then.
 - DID, 2:25 by my clock: I remembered the Captain's toast and went down. I met nobody in the corridor or on the stairs. The bar clock said 1:25. I remembered the purser's notice: the clocks go back at two. My clock had not been put back.
 - SAW: In the bar until the party broke up. The Captain gave his toast. About ten minutes after it Miss Hale asked the steward the time and bought a round for the room.
 - SAW, a quarter past two by the ship's clocks (a quarter past three by mine): I came up with the party. About twenty past two I found Huber and Herr Vogt at the open door of No. 11. I was sent to my cabin.
@@ -51,9 +52,11 @@ Times are by my own travelling clock, which I set by the ship's clocks each nigh
 
 ## 3. What I believe happened
 
-Whoever knocked at 1:36 killed him. Brandt let that person in himself and talked to them as if he were winning; four minutes later his voice stopped in the middle of a sentence and he fell. The crack was his head on the bunk frame or the washstand. I heard it with the steward standing beside me. (INFER)
+Whoever knocked at 1:34 killed him. Brandt let that person in himself and talked to them as if he were winning; six minutes later his voice stopped in the middle of a sentence and he fell. The crack was his head on the bunk frame or the washstand. I heard the fall with the steward standing beside me. (INFER)
 
-Since breakfast I understand what I heard, and it frightens me. When Huber knocked at 1:42, the killer was standing in that cabin with Brandt dead or dying on the floor, keeping quiet, a cloth wall away from me. Three minutes later that person opened the door and walked out, and I lay down and thought all was well. The silence after was not a man asleep. (INFER)
+Since breakfast I understand what I heard, and it frightens me. When Huber knocked at 1:42, the killer was standing in that cabin with Brandt dead or dying on the floor, keeping quiet, a cloth wall away from me. Three minutes later that person opened the door and walked out, and I lay down and thought all was well. The silence after was not a man asleep. When the steward knocked again at five past two and pushed his paper at the door, Brandt was already lying there. (INFER)
+
+I do not think about the clocks. I was in my cabin at twenty to two by my clock and in the bar at twenty to two by the bar clock. I had not put my clock back. That is all it is.
 
 I do not know who it was. The woman at one o'clock is the obvious thought, but the voice at the door was too low for me to say man or woman. Whoever was at the piano was not at the door, because the piano did not stop. (INFER, and I may be wrong about who was playing; I only know it played.)
 
@@ -99,7 +102,10 @@ Then I stop. A lie with no use left in it is only stupid. I tell everything: the
 **Acting against interest / beyond character**
 - After the fall he takes a powder and lies down. This is now well motivated: the steward has knocked, and at about 1:45 Roth hears the door open and close softly, then quiet, and takes it that the visitor has gone and all is well. Underneath, not wanting to be seen at Brandt's door with Brandt's drawings in his portfolio also plays a part, and that is itself evidence of the secret.
 - The folder stays in his portfolio among his own working papers. That is a sensible hiding place for him (drawings in his own hand look like his), and moving it again would be riskier. A thorough search that compares the drawings with the case inventory would still find it.
-- The alibi is very convenient: he rings at 1:33 and the witness is in the room for the knock and the fall. It is genuine, but he never acknowledges that it looks staged, and a careful man might.
+- The alibi is convenient: he rings at 1:33 and the witness is in the room for Brandt's talk and the fall. It is genuine, but he never acknowledges that it looks staged, and a careful man might.
+- The knock at 1:34 and the low voice rest on Roth's word alone; Huber came in a minute later and heard only Brandt talking. Roth gives this freely and does not stress the difference, which is in character (precise, not calculating) but a detective may weigh it.
+- He hears the steward's second knock and the paper at about 2:05 and thinks nothing of it; reasonable at the time, given the door at 1:45.
+- He sees no puzzle in the two clocks and draws no conclusion from them: he has not been told when Brandt died or anything about a watch.
 - Withholding the brandy talk while giving "You have your father's eyes" means he must lie ("I do not know what he meant"). Consistent with the brief, but the dinner remark is public, so withholding it would be worse for him; I have him give it.
 
 **Knowledge he might not have**
@@ -109,7 +115,7 @@ Then I stop. A lie with no use left in it is only stupid. I tell everything: the
 **Questions about his night that are not answered**
 - Resolved by ruling: Brandt came back alone at 12:15 and coughed and moved about until one; the woman at one was angry, no words; nobody seen on the way down; Huber and Herr Vogt at the open door of No. 11 at about 2:20 (new time); Huber remarked "He has company"; door of No. 11 opened and closed about 1:45, then silence.
 - Still open: when Roth was at the open door at 2:20, what did he see of the room or the body before he was sent away?
-- Still open: who has Brandt's key to the case, and where is it now?
+- Resolved: Brandt's key to the case was on Brandt's own ring; the inventory is typed by Roth and pasted inside the lid.
 - Still open: in the 1:40 to 1:45 gap, did Roth hear any movement in No. 11 besides the door (a tap running, footsteps)? I have him hear nothing but the door.
 
 **Invented facts**
@@ -125,4 +131,5 @@ Then I stop. A lie with no use left in it is only stupid. I tell everything: the
 - The case's packing (specimens in green baize, bars in the bottom tray, papers on top), used as a slip in the testimony.
 - His travelling clock is twenty years old, in a leather case.
 - Huber "looked at the wall" when he said "He has company" (texture only).
+- Roth counting the piano's repeats; "a slither" for the paper at the door (texture only).
 - He put his clock back in his cabin after being sent there at about 2:20 (the ruling says "then").

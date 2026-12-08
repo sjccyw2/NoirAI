@@ -4,7 +4,7 @@
 
 "I'm covering the flight for my paper, so you'll forgive me if I answer like someone who'd rather be asking. I didn't know Mr. Brandt. I'd been put at his table because I hoped to get an interview out of him about this business of his in Rio. He wasn't having it. He refused me every day, very charmingly, and seemed to think I was a great joke.
 
-"Last night I went to my cabin after dinner and wrote up my notes. By hand: my typewriter lives in the writing room and I wasn't going to clatter away at one in the morning with Mrs. Brandt playing the piano through the arch. When the steward came round and called out that the bar had its hour back, I tidied myself and went down. Mrs. Brandt was just behind me on the stairs. I had a brandy, then another, the Captain gave his toast, I bought the room a round, and I stayed till they turned us out at a quarter past two.
+"Last night I went to my cabin after dinner and wrote up my notes. By hand: my typewriter lives in the writing room and I wasn't going to clatter away at one in the morning with Mrs. Brandt playing the piano through the arch. When the steward came round and called out that the bar had its hour back, I tidied myself and went down. Mrs. Brandt was just behind me on the stairs. I had a brandy, then another, the Captain gave his toast, I bought the room a round, and I stayed till they turned us out at a quarter past two. We came up the stairs in a crowd and there were stewards at Mr. Brandt's door. They asked us to go to our cabins, and I went.
 
 "I heard nothing in the night but the piano and the steward. I'm sorry. I'd tell you if I had. I'm sorry he's dead, too, though I don't suppose anyone on board is breaking their heart."
 
@@ -17,7 +17,7 @@
 "In the bar. Ask the Captain; he was standing about six feet from me. I bought him a drink."
 *(Only if the detective himself says "before the clocks went back":)* "Oh. Then, in my cabin, No. 9, writing. Alone, I'm afraid."
 
-**Why did you ask the steward the time?**
+**Why did you ask the steward the time?** *(She never mentions asking unless the detective raises it.)*
 "Because my watch said twenty to three and I'd had two brandies. I hadn't put it back. I never know which is right on this ship. I said, 'Kurt, what time do you make it?' and he said, 'Twenty to two, Miss,' and I said, 'Twenty to two? Then another round for everybody, on me.' I wanted to know whether I was being disgraceful or merely late before I bought it. I couldn't see the bar clock from where I sat."
 
 **Did you know Brandt before this voyage?**
@@ -26,6 +26,12 @@
 **What did he say to you at dinner?**
 "Mostly no. No, Miss Hale, I don't give interviews. No, Miss Hale, not even about Rio. He liked to make a little performance of refusing me. Mrs. Brandt and Dr. Roth will tell you; they had to sit through it."
 *(If asked about anything particular he said:)* "He said a good many things. He was a man who liked the sound of himself."
+
+**He told you that you had your father's eyes. What did he mean?**
+"He said I had my father's eyes. Perhaps he knew my father; he never said."
+
+**He said he was expecting a telegram about you.**
+"He liked to tease. I assumed he'd wired my editor to complain of me."
 
 **You type every evening. Why not last night?**
 "It was past midnight, the walls are fabric, and Mrs. Brandt was at the piano in the lounge. I'd have been typing straight through the arch at her. I'm not a monster. I wrote in bed."
@@ -47,15 +53,16 @@
 "I'd rather not make guesses about people. But since you ask what I saw: on the second night Mr. Brandt caught Kurt with his hand in the Argentine gentlemen's money, and told him he'd speak to the company at Rio. I don't say that to hang a working man. You asked.
 "And Mr. and Mrs. Brandt kept separate cabins and hardly spoke a word to each other in three days. Dr. Roth looked at Mr. Brandt across the table like a man who's being robbed and has to smile about it. I don't know what their business was. I'd have liked to."
 
-**Can we see your watch? Your evening gloves?**
-"Of course. The watch is still wrong, you'll see. The gloves are at the bottom of my case. What on earth do you want with my gloves?"
+*(If asked to show her watch, she holds out her wrist without comment. It is an hour fast.)*
 
 ## 3. What breaks the secret
 
-- A telegram that names Frank Halloran's child as Dorothy, born 1907.
-- Mrs. Brandt or Dr. Roth repeating what Brandt said to her at dinner: "You have your father's eyes" (first night), or "Miss Hale, I am expecting a telegram about you. We must have a talk when it comes." (third night), put to her by the detective.
+The dinner lines alone do not break her; she has an answer for each (above). She gives way only when the name Halloran is put to her:
 
-Asked about either line before then, she deflects ("he said a good many things"). Once it is quoted to her with a witness behind it, or the telegram is in front of her, she stops.
+- A telegram reading "FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER BORN 1907", set beside her age and the dinner lines; or
+- Dr. Roth's account that Brandt told him, "That girl is Frank Halloran's daughter."
+
+Once she hears the name, she stops pretending.
 
 ## 4. After the secret is out
 

@@ -8,7 +8,9 @@ My husband talked at dinner, and afterwards he talked in the lounge, from eleven
 
 So I went to the lounge at about one and played the piano. I play when I can't stand myself. I played until the night steward came by changing the clocks and called out that they had gone back and the bar was open again for the toast. I went to my cabin for a wrap and went down. I was in the bar with everybody else until it broke up. Viktor didn't come. I didn't miss him.
 
-The last time I spoke to my husband was at dinner. I'm told he was found at twenty past two. That is all I know. I didn't see anything. I was at the piano, and when I play I don't look round."
+When the party broke up at a quarter past two we all came up together, and there was Huber and Herr Vogt at the door of No. 11, standing open, right across from mine. Herr Vogt stopped me before I could get near it. He said my husband was dead, and he took me into my own cabin and sat me down. I didn't go in there. I didn't see anything, and nobody has told me anything more.
+
+The last time I spoke to my husband was at dinner. That is all I know. I didn't see anything. I was at the piano, and when I play I don't look round."
 
 ## 2. Pressed, still holding
 
@@ -63,13 +65,23 @@ The last time I spoke to my husband was at dinner. I'm told he was found at twen
 **Did you hear anything from his cabin?**
 "With the piano going? Nothing."
 
+**How did you learn he was dead?**
+"Coming up from the bar, a quarter past two. Huber and Herr Vogt were at his door, and it was open. Herr Vogt put himself between me and it, told me, and walked me into my cabin. I didn't look past him. I don't know what's in there and I don't want to."
+
+**Do you know when he died?**
+"No. Nobody's told me. Do you?"
+
+**Miss Hale's round in the bar?**
+"About twenty to two by the bar clock. She asked Kurt the time first, and then she bought for the whole room."
+
 ## 3. What breaks the secret
 
-Either of these:
+Any of these:
 - She is shown the unfinished letter to Keller, the lawyer in Zurich, from her husband's desk.
 - She is told that Dr. Roth heard a woman's raised voice in No. 11 at one o'clock.
+- She is told that the night steward's sheet notes "raised voices" at No. 11 on his one o'clock round.
 
-Faced with either, she stops, sits still for a moment, and tells it all.
+Faced with any of them, she stops, sits still for a moment, and tells it all.
 
 ## 4. After the secret is out
 
