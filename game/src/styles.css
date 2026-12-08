@@ -600,11 +600,30 @@ main {
   filter: drop-shadow(0 2px 2px rgb(0 0 0 / 0.35));
 }
 
+/*
+ * A paper clip on the top edge of a print. A clip grips a sheet between its two loops: the bend that joins them
+ * stands above the edge, the long loop lies on the face of the print, and the short loop is behind it, out of
+ * sight. The picture of the clip is the whole clip, lying the other way up, so it is turned round, and the short
+ * loop is cut out of it from the edge of the print down: a window in the mask, over the middle of the picture,
+ * which starts 22% of the way down the turned clip. `top` puts that line on the print's edge.
+ */
 .prop-clip {
   width: 1.5rem;
-  top: -1.15rem;
+  top: -1rem;
   left: 1.1rem;
-  transform: rotate(4deg);
+  transform: rotate(183deg);
+  /* Turned round with the clip, so thrown upward here to fall downward on the page. */
+  filter: drop-shadow(0 -2px 2px rgb(0 0 0 / 0.4));
+  -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%, 63.6% 60.5%;
+  -webkit-mask-position: 0 0, 50% 43.8%;
+  -webkit-mask-composite: xor;
+  mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  mask-repeat: no-repeat;
+  mask-size: 100% 100%, 63.6% 60.5%;
+  mask-position: 0 0, 50% 43.8%;
+  mask-composite: exclude;
 }
 
 .prop-tape {
