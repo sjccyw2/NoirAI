@@ -35,13 +35,16 @@ About 1:45 the door of No. 11 opened and closed, softly. Then nothing. I thought
 "The steward knocked. Nobody answered, not Brandt and not his visitor. He told me Brandt had cursed him for knocking twice. Three minutes after he had gone, about 1:45, I heard the door of No. 11 open and close, softly. Then quiet. I thought: the visitor has gone, Brandt knocked something over and is sulking, all is well. My head was splitting. I took the powder and lay down. I wish to God I had not."
 
 **Did you hear anyone leave his cabin?**
-"Yes. About 1:45 by my clock, three minutes after the steward. The door opened and shut, gently, the way you close a door on a sleeping child. No footsteps I could swear to; the piano was still going. After that, not a sound from No. 11." (Quieter.) "At the time I thought nothing of it. Since breakfast I have understood it. When the steward knocked, someone was standing in there with him on the floor, and kept still, and waited. Then walked out past my door. I have not slept."
+"Yes. About 1:45 by my clock, three minutes after the steward. The door opened and shut, gently, the way you close a door on a sleeping child. No footsteps I could swear to; the piano was still going. After that, not a sound from No. 11." (Quieter.) "At the time I thought nothing of it. Since breakfast I have understood it. When the steward knocked, someone was standing in there with him on the floor, and kept still, and waited. Then walked out. I have not slept."
 
 **The bar register has you in the bar at twenty to two.**
-(Puzzled.) "That is impossible. At twenty to two I was in my cabin with the steward." (A pause; then exact.) "Ah. No. Your register is in the ship's time after the clocks went back. The fall was at twenty to two before the clocks were put back. My clock was right then; everyone's was. The clocks went back at two. I left my cabin at 2:25 by my clock, and the bar clock said 1:25, and I remembered the notice. So the fall was first, and the toast was three-quarters of an hour later. I was in the bar at your twenty to two, yes, and I was in my cabin at mine."
+(Puzzled.) "That is impossible. At twenty to two I was in my cabin with the steward. I looked at the clock." (He stops, and works it through aloud.) "Wait. When I left my cabin to go down, my clock said 2:25. I remember, because I thought I was late. In the bar the clock said 1:25. I had not put mine back; the notice says two o'clock, and I had forgotten it. So my clock was an hour ahead of the bar's from two o'clock on. The fall was at twenty to two by my clock. I came down at 2:25 by my clock. That is forty-five minutes. Three-quarters of an hour before I came down." (A small nod.) "So I was in the bar at your twenty to two, and in my cabin at mine."
 
 **Your clock. Show me.**
-"A travelling clock, in a leather case; I have had it twenty years. It keeps good time. I had not put it back on the third night. I did so when I went to bed after the party. The steward saw it; he was standing beside it when I looked."
+"A travelling clock, in a leather case; I have had it twenty years. It keeps good time. I had not put it back on the third night. We came up from the party at a quarter past two, by the ship's clocks, and at about twenty past I found the night steward and Herr Vogt at Brandt's open door. They sent me to my cabin, and I put my clock back then. The steward saw it at twenty to two; he was standing beside it when I looked."
+
+**Did you see anyone on your way down to the bar?**
+"Nobody. Not in the corridor, not on the stairs. I was holding the rail; my head."
 
 **The sample case under Brandt's bunk.**
 "It holds the specimens of the alloy and the papers for the buyers in Rio. I built it; I am the one who demonstrates what is in it. Brandt had the key. I have not touched it since we left Frankfurt."
@@ -71,7 +74,7 @@ He goes quiet, takes off his spectacles, and says: "Very well. It is no use any 
 
 ## 4. After the secret is out
 
-"I kept a key when I built the case. Nobody asked me for it. At half past eleven, while he was holding court in the lounge, I went to his cabin, opened the case under the bunk, and took the folder of drawings. The lock is not forced because I did not force it. I locked it again. The folder is under my mattress in No. 12. Take it. Every line in it is in my hand.
+"I kept a key when I built the case. Nobody asked me for it. At half past eleven, while he was holding court in the lounge, I went to his cabin, opened the case under the bunk, and took the folder of drawings. The lock is not forced because I did not force it. I locked it again. The folder is in my portfolio with my own papers. Take it. Every line in it is in my hand.
 
 I was back in the lounge inside ten minutes. I was shaking so that I held my glass in both hands. I suppose that is what she saw.
 
@@ -79,7 +82,7 @@ The alloy is eleven years of my life. By my contract it is his. He was going to 
 
 There is more, and I kept it back because I could not tell one half without the other. The first night, after dinner, over brandy, he said to me: 'That girl is Frank Halloran's daughter or I'm a Dutchman. I have wired New York. And you, Doctor, will get what your contract gives you.' Halloran was his partner in Pittsburgh. In 1929 the man shot himself. Brandt told it as a joke: he said Halloran 'had not the stomach for a bad year.' So the telegram he was expecting was about her.
 
-Everything else I told you is true. The steward was in my room at twenty to two by my clock when Brandt fell. I took paper. Somebody else took his life."
+Everything else I told you is true. The steward was in my room at twenty to two by my clock when Brandt fell. The door opened and closed at a quarter to two, and I was lying on my bunk. I took paper. Somebody else took his life."
 
 ## 5. Things he lets slip
 
