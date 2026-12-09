@@ -268,3 +268,8 @@ before it was earned or held back after, anything invented, and whether the case
 from what was said. Edits only `worker/src/voices.json`.
 
 - A line of the closing comic (a caption or a narration line) must not stand word for word anywhere in what the player is sent before the verdict (a clue, a label, the opening): `gen.ts` refuses to build the whole game if one does. `check-case.ts` now names the line. After assembly, confirm the build printed `Wrote N public cases` with the new case counted.
+- A suspect's `secret` must not open with something that is no secret (where they were, which a book already shows): the referee reads the field and will call a plain alibi the secret coming out. Say first what the hidden thing is, and say in brackets what is not secret.
+- Whatever the chain needs from a first account goes in the playbook as "her first account always ends, in that same answer: ...": otherwise the actor shortens the account and the fact comes only on a direct question.
+- A deflection that could be heard as half an admission ("I don't see what my brother has to do with it") needs its own playbook line with "she neither admits nor denies".
+- Rows that the player must compare letter by letter (a worksheet, a cipher) go on their own lines with labels of equal length, so they sit one above the other in the case file.
+- After the panorama is measured, look at the opening view: the scene's `start` should show the heart of the room (the body and what is beside it), not a wall above it.
