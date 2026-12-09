@@ -315,6 +315,19 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'f', design: 'A woman of thirty-four with a London accent, British-born of Nigerian parents. Clear, warm, mid-pitched voice, tired at the edges. Brisk, practical, professional delivery that speeds up and tightens when she is frightened.', accent: 'Speak present-day British English with a London accent, as a British-Nigerian agency nurse.' },
     },
   },
+  case_022: {
+    language: 'en',
+    accent: 'Speak English as it was spoken in a Havana hotel casino on New Year\'s night 1959: the Cubans in fluent English with a Havana Spanish accent, the Americans in their own.',
+    pool: AMERICAN,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man of forty-four with a Havana Spanish accent in plain, careful English. Quiet, flat, slightly tired mid-low voice. Short, exact, clerk-like delivery that grows quieter and more halting when he is frightened.', accent: 'Speak plain, careful English with a Havana Spanish accent, as a Cuban casino cage supervisor of 1959.' },
+      s_002: { presentation: 'm', design: 'A young man of twenty-seven with a lively Havana Spanish accent in quick, fluent English. Bright, light, confident tenor with a grin in it. Fast, showy, joking delivery that rushes and talks too much when he is cornered.', accent: 'Speak quick, fluent English with a lively Havana Spanish accent, as a young Cuban croupier of 1959.' },
+      s_003: { presentation: 'f', design: 'A woman of thirty-three with a Baltimore American accent, a nightclub singer. Warm, husky, musical alto. Easy, theatrical, affectionate delivery full of "honey", that turns small and frightened underneath when pressed.', accent: 'Speak American English with a Baltimore accent, as a nightclub singer of 1959.' },
+      s_004: { presentation: 'm', design: 'A man of fifty with a Florida Gulf Coast American accent, a businessman from Tampa. Big, loud, beefy baritone, roughened by drink. Blustering, back-slapping delivery that goes suddenly thin and quick when he is scared.', accent: 'Speak American English with a Tampa, Florida accent, as a sugar broker of 1959.' },
+      s_005: { presentation: 'm', design: 'A man of sixty-one with an educated Havana Spanish accent in exact, old-fashioned English. Low, even, cultivated voice, never raised. Courteous, measured, precise delivery like a lawyer reading a brief, cooling rather than rising under pressure.', accent: 'Speak exact, old-fashioned English with an educated Havana Spanish accent, as a Cuban lawyer of an old family in 1959.' },
+    },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -366,6 +379,7 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_019: 'a long blue cotton scholar\'s gown a size too long, a black skullcap with a red knot and an oiled-paper umbrella under one arm',
   case_020: 'a rusty black tailcoat with a paper carnation, a collapsible opera hat that will not stay open and a programme rolled in his pocket',
   case_021: 'a quilted gilet over a cardigan, a visitor\'s lanyard with a blank badge and a pair of tartan carpet slippers he has borrowed from somebody',
+  case_022: 'a loose white linen guayabera, a cream straw Panama hat and a pair of painted maracas sticking out of his breast pocket',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {

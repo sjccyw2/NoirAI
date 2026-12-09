@@ -20,6 +20,7 @@ import { CASE_018 } from './case_018';
 import { CASE_019 } from './case_019';
 import { CASE_020 } from './case_020';
 import { CASE_021 } from './case_021';
+import { CASE_022 } from './case_022';
 
 export const CASES: Scenario[] = [
   CASE_001, CASE_002, CASE_003, CASE_004, CASE_005, CASE_006, CASE_007,
@@ -30,6 +31,7 @@ export const CASES: Scenario[] = [
   CASE_019,
   CASE_020,
   CASE_021,
+  CASE_022,
 ];
 
 export function getCase(id: string): Scenario | undefined {
