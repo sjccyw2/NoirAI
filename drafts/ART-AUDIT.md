@@ -494,5 +494,7 @@ in these drawn rooms; all thirteen are on one sheet in `drafts/scene-photographs
 - Case 1: the dead man sits in his armchair at the desk, slumped onto the plans (no stray leg); the panel
   beside the corridor door is plain panelling, so the carriage has one door; the muddy prints walk in from
   the door (close-up 3 remade to match); the surgeon's note lies beside his hand, as close-up 2 shows.
+- Case 2: the main door is a sealed blast door ringed with locking bolts, as the lockdown panel of the
+  opening comic shows; the command chair stands on a solid pedestal, not office castors.
 
 **Style samples for Cases 14 to 18** are in `drafts/style-samples/`, each beside the present photograph.
