@@ -153,3 +153,141 @@ Hotel Prado Imperial, Old Havana (invented). 3:00–7:30 a.m., 1 January 1959. D
 - **Engine:** Peñalver's secret includes the solution. To keep the player from being handed it, he must give "Corrigan was on my stool" only once broken. He gives the 2:15 threat only when asked who would want *him* dead.
 
 Sources: [Time, "CUBA: End of a War"](https://content.time.com/time/subscriber/article/0,33009,937070-2,00.html); [NYT 2 Jan 1959 via latinamericanstudies.org](https://www.latinamericanstudies.org/cuban-rebels/batista-flees.htm); [Wikipedia, Triumph of the Revolution](https://en.wikipedia.org/wiki/Triumph_of_the_Revolution); [Mob Museum](https://themobmuseum.org/blog/rise-castro-fall-havana-mob/); [Smithsonian](https://www.smithsonianmag.com/history/before-the-revolution-159682020/); [Wikipedia, Cuban peso](https://en.wikipedia.org/wiki/Cuban_peso); [casino.org on catwalks](https://www.casino.org/vitalvegas/take-a-walk-along-a-las-vegas-casino-surveillance-catwalk/).
+
+---
+
+## Round 2
+
+The lead author's rulings stand: B is held in reserve, and C's par fact is dropped. A is rebuilt below on the review's findings. The time lock, the police seal, the timed forged slip, the "look under the table" tell and the regime captain have all gone.
+
+### The opposition: which way round?
+
+I tested both directions.
+
+- **The killer needs Kimbrough thought fled, and the thief makes the death undeniable.** This fails. A thief who has emptied a cage wants exactly what that killer wants: a manager who has run with the money. Their aims coincide, so nothing is overlapping. The only way to make the killer's "flight" story believable is for the killer to take the money too, and then he is the thief.
+- **The killer needs a death known, and the thief needs the man vanished.** This holds. Each act of the thief cancels one of the killer's, and neither man knows the other exists. I built on this direction.
+
+The night supplies both needs. For the thief: a manager who "ran with the bankroll" was the commonest story of 1 January, and nobody ever looked for such a man. For the killer: on the same morning, an American casino boss killed by a rebel is a death nobody will investigate, and his death, unlike his absence, hands the killer the money.
+
+---
+
+### Candidate A2: *Dressed for the Morning* (rebuilt)
+
+Hotel Almirante, Vedado (invented). 1:20–7:30 a.m., 1 January 1959. Difficulty: hard.
+
+**Truth.** Don Fermín Echarte, a lawyer and president of Casino Almirante S.A., struck down the American manager Walter Kimbrough in the count room at about 1:50. Kimbrough had told him that the Miami owners were taking the whole reserve out at 4:30 and cutting him out. Echarte then pressed a rebel armband into the dead man's hand, so that the death would be found quickly, blamed on the Movement, and leave him the only officer who could sign for the reserve.
+
+**Trick.** The body was found at 7:20, folded into a laundry hamper and stripped of the armband, and the count-room money was gone. Everyone reads one criminal who killed, robbed and hid the body. But there were two, working against each other.
+- One hand dressed the corpse to be found as a rebel killing. On the right palm the wet paint of the armband has printed backwards: *7-62-M*.
+- The other hand undressed it and hid it, so that the manager would seem to have run with the money.
+- A man who means a body to vanish does not first dress it for discovery, so the dresser was the killer. The killer is the one man who needed Kimbrough *dead* rather than *gone*.
+
+**How (gathering):** "He struck Kimbrough down with the scale weight in the count room and closed his hand on the croupier's armband, so that the Movement would take the blame and he would be left the only man who could sign for the reserve."
+**Why:** "Miami had cut him out, and only the manager's death, not his flight, made the reserve his to sign for."
+
+**Shape.** Two crimes overlapping, in the elegant version. Because the thief hid the body, the two acts Echarte performed in writing and before witnesses, each premised on a death that would be found at once, were left standing against a hotel that believed the manager alive and then fled.
+
+**The one fact.** Wet paint prints in reverse, like a rubber stamp. The player meets it in the doctor's note, which records reversed red letters on the right palm. They meet the armband in the barman's statement: at 1:20 Kimbrough tore a freshly painted M-26-7 armband off a croupier's sleeve and pocketed it.
+
+**The native rule** *(invented, flagged).* Article 12 of the S.A.'s statutes says: "On the death of the Manager, the President signs alone." Article 13 says: "If the Manager is absent, the Board in Miami names a deputy." A copy of both is in the cage. While Kimbrough lives, or is merely missing, the reserve answers to Miami. Once he is known dead, it answers to Echarte.
+
+**The obvious reading.** The manager was taking the money out. The rebel croupier whose armband he had torn off caught him and killed him, took the cash and hid the body; the paint on the palm says so. A second reading follows once the player learns that the cage supervisor said Kimbrough "went down the back with two satchels at 2:30": Kimbrough ran, and somebody caught him on the way.
+
+**The five.**
+- **Echarte, 61** *(killer; proud, a lawyer; not planned)*. He admits the 1:45 appointment but says he knocked and nobody answered.
+  - His secret (not the crime): at 1:45 Kimbrough showed him Miami's cable, "Fermín out. Bring all. Haas lands four." He was cut out to his face.
+  - Once that is out, he is placed inside the count room in the window. He then says Kimbrough was alive when he left.
+- **Teodoro Pazos, 44, night cage supervisor** *(thief)*. Cuban staff were going to be left unpaid *(sourced)*.
+  - At 2:20 he went into the count room to report the news and Echarte's chit. He found Kimbrough dead, $60,400 strapped on the table, and an armband in the dead hand.
+  - A dead man and missing money means a murder inquiry with the staff searched first; a vanished manager means nobody asks. So he took the money and wheeled the body in a linen cart to the service lift and down to the laundry, which is shut for the holiday, where he buried it under tablecloths. He took the armband because tonight it is a pass through the streets with a bag of money.
+  - At 2:45 he told the floor that Kimbrough had left by the back.
+  - He is caught at dawn with the armband in his pocket; the money is hidden in a second hamper.
+- **Rafael Soto, 27, croupier** *(false trail; real gap)*. It is his armband. Between 1:47 and 1:56 he slipped into the manager's office to take it back from Kimbrough's coat and found no coat there. He lies because he was alone in the corridor at the hour of death with the best motive in the hotel.
+- **Lorna Vail, 33, singer** *(false trail; real gap)*. Kimbrough had promised her a seat on the courier's plane. Between 1:46 and 1:58, between her numbers, she went down the service stairs to the dock to put her trunk in the van. She lies because the trunk holds $20,000 of Kimbrough's own skim, and her visa has lapsed.
+- **Harvey Lusk, 50, a sugar broker from Tampa** *(false trail; no gap)*. He threatened Kimbrough over $22,000 in chips the cage would not pay. His markers came to more than his chips, and the fall of the government has just cancelled the debt. He hides that he was glad.
+
+**Outline.**
+- 1:20 Kimbrough tears off Soto's armband at the bar and pockets it. Echarte, Lusk and a dozen others see it.
+- 1:30 Kimbrough books a call to Miami for 1:55. 1:40 he goes into the count room.
+- 1:45 Echarte knocks and is let in. Kimbrough shows him the cable and asks him to sign the release; he refuses. Kimbrough turns back to the tally.
+- 1:50 the blow. 1:51 Echarte takes the armband from the dead man's pocket and closes his fingers on it. 1:53 he leaves by the corridor and the service stairs, up to the mezzanine.
+- 1:47–1:56 Soto is in the office and hears a door and footsteps going up. 1:50–1:56 Lorna is at the dock and hears a man climbing above her.
+- 1:55 the mezzanine washroom attendant: Don Fermín "came in by the service door and scrubbed his fingers with the nail brush a long time." 1:58 Echarte is at the bar.
+- 1:55 and 2:05 the switchboard rings the count room for Miami and gets no answer; the call is cancelled at 2:10.
+- 2:10 Echarte hands Pazos a chit at the cage window: "Under Art. 12 the reserve is released on my signature alone. Have it ready for 3:30. F.E."
+- 2:15 the news reaches the casino by telephone. 2:18 Pazos shuts the window "by the President's order".
+- 2:20–2:36 Pazos takes the money and the armband and hides the body. 2:45 he tells the "went down the back" story.
+- 4:30 the courier Haas arrives. In front of Pazos and the house detective, Echarte invokes Article 12. Haas: "Article 13, Fermín. He's on a boat with sixty thousand." Stalemate: the reserve stays in the vault.
+- 6:40 Ibarra arrives with four militiamen. 7:20 militia searching the hotel for hidden regime men open the laundry hampers.
+
+**The detective.** Licenciado Tomás Ibarra, 29, a lawyer of the underground, sent at dawn with an armband and a rifle to hold the hotel. His men are on the doors, crowds are wrecking casinos outside, armed civilians hold the airport and the docks *(sourced)*, and nobody leaves without his pass. He has until the column reaches the city, about a day. Because the victim is an American and the casino is the regime's, a quick answer matters to him: the Movement does not want "the rebels did it" written over a murder.
+
+**Proof.**
+1. **Two hands.** The palm carries the armband's reversed print, but there is no armband on the body. The body was folded into a hamper two floors from where the tally lies. Whoever closed the hand on the armband wanted the death found and read as the Movement's; whoever hid the body wanted no death at all. *(Doctor's note; the hamper; the scene.)*
+2. **The thief.** At dawn the armband is in Pazos's pocket, and its smudged letters match the print. The money is in the second hamper. He breaks: he found Kimbrough dead, armband in hand, at 2:20.
+3. **He is not the killer.**
+   - The tally stops in the middle of box 7, with $60,400 strapped and left on the table, and no manager leaves money unattended.
+   - The Miami call, which Kimbrough had booked and was waiting for, went unanswered at 1:55.
+   - So the death is bounded between 1:45 and 1:55, and in that window Pazos was at the window in front of the queue. *(Tally; switchboard tickets; non-suspect gamblers.)*
+4. **The dresser needed a death.**
+   - Soto would have taken his own armband back, which was what he had gone for.
+   - Lorna's seat died with Kimbrough.
+   - Lusk's debt is gone either way.
+   - Pazos needed no body.
+   - Only Echarte gains from death and not from flight. *(Statutes Arts. 12–13; the cable, once his secret is out.)*
+5. **He acted twice on a death no one else knew of.**
+   - At 2:10 he invoked the death clause in writing, while the hotel believed the manager alive in the count room. The chit is on the cage spike.
+   - At 4:30, in front of three people, he invoked it again for a man everyone believed had fled.
+   - Had the body been found at 2:00, as the unanswered call should have made happen, both acts would have been routine. The thief's hiding of the body left them standing.
+   - Physical support: the attendant's nail brush and the red stain on his towel at 1:55 (inside the window), and two hidden witnesses who heard someone go *up* the service stairs, the only route to that washroom.
+   - His own fork: if he never got in, he had no reason to write the chit at 2:10; if he did get in, he was with Kimbrough inside the window.
+
+**Clearing the others.**
+- Pazos, Lusk: at the window or at craps (witnesses).
+- Soto: on his own errand, and he would never have left his armband in the hand; his account of the steps fits only someone going upward.
+- Lorna: at the dock below; she needed him alive.
+- *Outsider:* the dock door was chained from 11 p.m., the corridor is staff-only, and an outsider does not know about the armband.
+- *Accident, suicide:* a blow to the back of the head, and a hand that was dressed.
+
+**Not stock?** The nearest devices are the planted clue that frames someone, and the killer who betrays knowledge. Here the plant is not exposed by the detective but undone by a second criminal for reasons of his own. What convicts the killer is not a slip of the tongue but two deliberate acts, one written, that the thief's move stranded in time.
+
+**What is sourced and what is not.**
+- *Sourced:* Lansky ordered the casinos closed and "all the cash" taken "for safekeeping" (Mob Museum); Havana casinos were Cuban S.A. companies with Cuban partners (Casino de Capri S.A.; the Hilton's casino under its Cuban partners); staff went unpaid; 26th of July armbands, red and black, worn in the streets that day (Magnum captions; Key West museum record); the airport seized; crowds and militia; telephones working; insiders hearing by telephone before dawn.
+- *Borrowed or invented:* Articles 12 and 13; a soft count running all night; the chit spike; booked calls rung through the switchboard; a painted armband still wet; the laundry shut for the holiday; militia searching hotels for regime men (plausible, not sourced).
+
+**Weaknesses.**
+- Echarte can call the chit a lawyer's bluff on behalf of Article 13. The fork and the washroom must carry the case together, and neither is enough alone.
+- Whether the paint was still wet must be established early (Soto's sister painted it that evening; the stain on Soto's own cuff).
+- A seasoned reader will see "two hands" as soon as he reads the palm. I think that is right: seeing two hands is the first step, and "who needed a death" is the payoff.
+
+---
+
+### A second two-crimes design (brief)
+
+***The Cage Was Already Empty.*** Here the thief is first. A dealer empties the unattended cage at 2:10 and wedges the door. At 2:20 the killer strikes down the casino's credit manager in the cage for his marker book, and leaves him lying in the open cage, believing the robbery will be read as the motive. The thief returns for a second load, finds a body in "his" robbery, and drags it out to the slot storeroom, so that his robbery and the killing look separate.
+- The proof that separates them is the marker drawer. Markers are worth nothing to a thief and everything to the man who signed one. It was forced after the cash drawers were emptied: the jemmy marks lie over the thief's wedge scratches.
+- It is weaker than A2. The order of marks is a laboratory reading, and the marker drawer points straight at the debtors.
+
+### Ranking (Round 2)
+
+1. **A2, *Dressed for the Morning*.** Two hands with opposite aims can be read from the scene. The physical clue (a reversed print) is plain. The thief is cleared independently. Two innocents have real gaps, and the killer is reached by his own written act, which the thief's interference left out of time.
+2. *The Cage Was Already Empty* (sketch). B and C stay as set aside.
+
+### Hostile reading of A2
+
+- **The thief as killer.** Pazos is the man alone, with the cart, the money and the armband. What holds:
+  - The death window rests on the tally and the unanswered call, not on his word.
+  - From 1:30 to 2:18 he was at an open window in front of a queue.
+  - *Residual risk:* "unanswered" could mean "stepped out". The answer is the money left on the table: a manager does not leave $60,400 unattended. I would add a second, independent ring: the cage's own buzzer to the count room at 2:00, which went unanswered (a cashier's statement).
+- **Pazos as both dresser and hider** ("he dressed it to blame the rebels, then lost his nerve and hid it"). He would then have to take the armband out of the pocket, close the hand on it, and minutes later prise it out again. Nothing in his aim needs a body found, because the money explains itself only if the man has gone. It is possible but unmotivated, and a backbone must close it. *Change made:* the paint on the palm is the first thing to dry, and by 2:20 the print was set and the armband stuck. Pazos tore it, and a corner of the black cloth remains in the fingers. A man who had just put it there would have found it still wet.
+- **The killer as thief.** Did Echarte take the money? $60,400 is a fraction of the reserve he was waiting to sign for, and a robbery makes a murder inquiry he wanted to avoid. The money is found where Pazos leads them, and the chit shows that Echarte expected to take the reserve lawfully.
+- **The physical walk.**
+  - Echarte: count room, corridor, service stairs up one flight, mezzanine washroom (attendant), bar.
+  - Soto: office, door ajar to the corridor. He hears but does not see.
+  - Lorna: at the dock, one flight below. She hears steps going up.
+  - Pazos: count room, cart from beside the service lift, lift down to the laundry, back up. Nobody was in the corridor between 2:20 and 2:36: Soto was back at his table at 1:57, and Lorna was on stage from 2:00 to 2:30.
+  - The one exposure is the service lift. The backbone must say who could have rung for it (room service ended at 1:00).
+- **Would the frame fool the people in the story?** Only for minutes: by 2:45 there was no body to fool anyone. That is the point.
+- **Would a seasoned reader see two hands at once?** Probably, from the palm. The case is meant to be solved through that sight, not to hide it. The false reading that lasts is "Soto" (the armband, the corridor, the lie), and the "fled" story holds the money motive in place until the player sees that the killer needed a corpse.
+
+Sources (Round 2): [Mob Museum on Lansky's order](https://themobmuseum.org/?p=16861); [Time, "A Game of Casino"](https://content.time.com/time/subscriber/article/0,33009,868177,00.html); [Wikipedia, Hotel Capri](https://en.wikipedia.org/wiki/Hotel_Capri); [Key West Art & Historical Society, 26th of July armband](https://hub.catalogit.app/key-west-art-historical-society/folder/entry/26th-of-july-movement-armband); [Magnum, Burt Glinn, Havana 1 Jan 1959](https://pro.magnumphotos.com/Asset/-2S5RYDZYPFKL.html); [Time, "CUBA: End of a War"](https://content.time.com/time/subscriber/article/0,33009,937070-2,00.html).
