@@ -70,6 +70,10 @@ Export `CASE_0NN: Scenario`. Field by field:
 - `crimeSceneUrl` is `https://sjccyw.github.io/Mystery-Game/CaseNN/Crimescene.png` and a portrait
   is `https://sjccyw.github.io/Mystery-Game/CaseNN/<GivenFamily>.png` (letters only). The files live
   in the repo at `CaseNN/`; the address is only how the build finds them.
+- `timekeeping` (only for a case whose people do not tell the time by the clock): one or two
+  sentences giving the clock time of each thing they tell it by ("The bell that opens the hot
+  room rings at 2:00 PM; 'the half hour' is 2:30 PM"). Public. Only the statements board is
+  given it, to put what a suspect says "at the bell" in its place.
 - `globalTimeline`: what really happened, as events with a `time`, a `description` and `witnesses`
   (suspect ids, or `['all']`). This is a suspect's memory: the director is given exactly the events
   that list them. So: write an event for everything a suspect saw, heard, did or was told that

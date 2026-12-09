@@ -1007,7 +1007,7 @@ ${c.clues.map((clue, i) => `${i + 1}. ${clue}`).join('\n')}
 
 # Suspects
 ${scenario.suspects.map((s) => `${s.id}: ${s.name}, ${s.role}`).join('\n')}
-
+${scenario.timekeeping ? `\n# How time is told in this case\n${scenario.timekeeping}\nThe people of this case speak of the time in those words and not by the clock. In "when", keep the words they used and add the clock time in brackets ("at the bell (2:00 PM)"); work out "minute" from it. Never put a clock time into "claim" or "quote" that the suspect did not say.\n` : ''}
 # Interview transcripts
 ${caseNotes(scenario, { conversations: conversations ?? {}, pins: [], secretsFound: [] }, 40)}
 

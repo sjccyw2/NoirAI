@@ -797,6 +797,17 @@ describe('the verdict', () => {
   });
 });
 
+describe('a case that does not tell the time by the clock', () => {
+  it('tells the keeper of the statements board how its hours run, and nobody else', () => {
+    const timekeeping = "The bell that opens the hot room rings at 2:00 PM; 'the half hour' is 2:30 PM.";
+    const c: Scenario = { ...CASE1, timekeeping };
+    expect(statementsInstructions(c, {})).toContain(timekeeping);
+    expect(statementsInstructions(CASE1, {})).not.toContain('How time is told');
+    expect(partnerActorInstructions(c)).not.toContain(timekeeping);
+    expect(suspectActorInstructions(c, c.suspects[0], { mode: 'inline', revealed: false })).not.toContain(timekeeping);
+  });
+});
+
 describe('a paper the detective reads for themselves', () => {
   const c = CASES.find((x) => x.scene?.hotspots.some((h) => h.unread))!;
 

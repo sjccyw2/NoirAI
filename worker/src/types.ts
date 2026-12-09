@@ -75,6 +75,13 @@ export interface Scenario {
    * he may. He is still given nothing of the solution: he does not know the answer to it, only
    * that it is worth asking. Never sent to the browser.
    */
+  /**
+   * How the people of the case tell the time, where they do not use the clock:
+   * "The bell that opens the hot room rings at 2:00 PM; 'the half hour' is 2:30 PM."
+   * Public, and given only to the keeper of the statements board, so that what a
+   * suspect says "at the bell" can be set down in its place. Never sent to the browser.
+   */
+  timekeeping?: string;
   partnerQuestion?: { /** "a suspect has told the detective about the window or the two rows of the worksheet" */ when: string; ask: string };
   /**
    * Someone in the story who tells the cold open in their own voice, in place
