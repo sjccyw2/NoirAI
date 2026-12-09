@@ -164,7 +164,7 @@ What I then tell, and no more:
 
 **Questions a detective would ask that are not answered above:**
 
-- Did she touch the cup or the desk anywhere but to lay and snatch the sheet? Not given.
+- Did she touch the cup or the desk anywhere but to lay the sheet down and take it up? Not given.
 - Did tea reach her fingers or cuff when she took the sheet up? Not given.
 - Who was in his room at 03:39 and did not cry out, and when did they come? She does not know; her machine was running.
 - Where did Pike go at about 02:40? She does not know.

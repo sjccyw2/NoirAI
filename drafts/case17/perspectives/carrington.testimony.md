@@ -20,6 +20,9 @@ That's flight, and that's a name. I don't see what more is wanted."
 **Why did you close the gate to this hut at 2:42?**
 "Spot precaution. I do it some nights. One doesn't announce these things in advance or they're no use."
 
+**Corporal Hobbs told Mr. Lisle it was the first time he'd had that order in two years on the gate.**
+"The corporal has a short memory."
+
 **Who were you telephoning?**
 "A Service matter. Air Ministry business, and nothing to do with Hut 9. You may take it from me it has no bearing."
 
@@ -34,6 +37,9 @@ That's flight, and that's a name. I don't see what more is wanted."
 
 **The Wren says Pike was alive at five past three.**
 "The Wren had just found a man with his head broken in. You heard her; I sat her down. Pike scribbled on a great many slips in a night. I shouldn't hang anything on the minute."
+
+**Your own report says "some time after five past three". Why did you write it?**
+"The Commander had her slip in his hand and made me put it in. I still say the girl's muddled."
 
 **What does that machine do?**
 "Not my department, and not yours either; your paper doesn't run to it. It has a keyboard and it puts out a tape. He typed on it and the tape says LISLE. I don't need to be a professor to read a name."

@@ -6,7 +6,7 @@ I came on watch at midnight, as I always do. The teleprinter room is next to Dr.
 
 It was an ordinary watch. At about half past two there were raised voices in Dr. Pike's office; gentlemen's voices. I stopped until it was over. One does. A little later I heard his steps go down the corridor and come back.
 
-I took my tea at a quarter to three. I rang at three and the Squadron Leader let me in. Hargreaves brought me a signal of his at six minutes past three; it didn't leave my hands, or my room, until it went. My log has it out at 0327, and two routine signals after it. Through the other wall I could hear Miss Pym's kettle, and Dr. Wolski's voice in the registry, on and off; I couldn't swear to any minute. I never left my room, and nobody came in.
+I took my tea at a quarter to three. I rang at three and the Squadron Leader let me in. Hargreaves brought me a signal of his at six minutes past three; my log has it out at 0327, and two routine signals after it. Through the other wall I could hear Miss Pym's kettle, and Dr. Wolski's voice in the registry, on and off; I couldn't swear to any minute. I never left my room, and nobody came in.
 
 At eighteen minutes to four Hargreaves screamed. I was nearest, so I was first to the door. I am sorry; I don't know what else you want of me.
 
@@ -91,6 +91,8 @@ The Admiralty's signal alone she turns aside: "I send what I am given."
 **If then told the runner saw his cup standing and the sheet clean, or shown the mark on the desk:** "I can't tell you how that came there."
 
 **If asked what she was doing just before the scream, or about her chair:** "I'd finished a signal. I stood up. Then she screamed." (She says nothing of having heard anyone next door.)
+
+**If asked who was in the watch room when she came in at three:** "Nobody. Both desks were empty."
 
 **If asked about her tea:** "I lock the room when I go. That's the rule. I rang at three and the Squadron Leader let me in."
 
