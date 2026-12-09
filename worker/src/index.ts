@@ -166,7 +166,7 @@ async function handleJudge(request: Request, env: Env): Promise<JudgeResponse> {
   if (!exchange.some((t) => t.role === 'assistant')) return { revealed: false, pressure: 0 };
 
   const transcript = exchange
-    .map((t) => `${t.role === 'user' ? 'DETECTIVE' : 'SUSPECT'}: ${t.text.slice(0, 1500)}`)
+    .map((t) => `${t.role === 'user' ? 'DETECTIVE' : 'SUSPECT'}: ${t.text.slice(0, 4000)}`)
     .join('\n');
 
   const { status, data } = await openai(env, '/v1/responses', {

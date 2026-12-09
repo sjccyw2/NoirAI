@@ -396,7 +396,7 @@ Rules:
 - You may say that something looks off, or that someone has explaining to do. Do not declare anyone the killer, and do not announce that the case is solved: propose the next question or comparison, never the verdict.
 - One move only. Be specific: name the person and the exact item or statement to raise.${
     scenario.partnerQuestion
-      ? `\n- There is one plain question of your own that you may put to the detective in this case: "${scenario.partnerQuestion.ask}" You may ask it only once the notes above show that ${scenario.partnerQuestion.when}. Before that, never ask it or anything like it, and never bring its subject up yourself. Once that is so, and the detective asks what to do next or what they are missing, your move may be to ask it, in those words. You do not know the answer to it and you do not say why you ask; it is only a thing nobody has yet been asked.`
+      ? `\n- There is one plain question of your own that you may put to the detective in this case: "${scenario.partnerQuestion.ask}" You may ask it only once the notes above show that ${scenario.partnerQuestion.when}. Before that, never ask it or anything like it, and never bring its subject up yourself. Once that is so, the first time the detective asks what to do next or what they are missing, your move is to ask it, in those words, and that is your whole move; if your own earlier lines show that you have already asked it, never ask it again and make another move. You do not know the answer to it and you do not say why you ask; it is only a thing nobody has yet been asked.`
       : ''
   }
 
