@@ -59,7 +59,8 @@
   },
   "partner": {
     "base": "conan",
-    "common": "The same man as in the reference photograph, with exactly the same friendly face, age, bright amused eyes, warm genuine smile, tousled dark hair greying at the temples and neat short beard. He faces the camera, relaxed and approachable. Waist-up, centred in a landscape frame with his head in the upper middle of the frame and space around him, shallow depth of field. Photorealistic. No text, no lettering, no logos.",
+    "common": "The same man as in the first reference picture, the photograph of him, with exactly the same friendly face, age, bright amused eyes, warm genuine smile, tousled dark hair greying at the temples and neat short beard. He faces the camera, relaxed and approachable. Waist-up, centred in a landscape frame with his head in the upper middle of the frame and space around him, shallow depth of field. No text, no lettering, no logos.",
+    "look": "Photorealistic: a photograph.",
     "outfits": {
       "case_001": {
         "wear": "a tweed Inverness cape and a bowler hat a size too small",
@@ -67,7 +68,12 @@
       },
       "case_002": {
         "wear": "an armoured trench coat with glowing neon piping and a holographic visor pushed up onto his hat",
-        "prompt": "He is dressed for a cyberpunk megacity in 2099: a transparent rain poncho over an armoured trench coat with glowing magenta and cyan piping, a holographic visor pushed up onto his battered fedora, rain on his shoulders, holding a steaming can of synthetic coffee that glows faintly. Full colour, night, neon signs blurred behind him, magenta and cyan rim light. Pose: one hand reaching up to pull the holographic visor down over his eyes, grinning, the glowing can raised in his other hand."
+        "prompt": "He is dressed for a cyberpunk megacity in 2099: a transparent rain poncho over an armoured trench coat with glowing magenta and cyan piping, a holographic visor pushed up onto his battered fedora, rain on his shoulders, holding a steaming can of synthetic coffee that glows faintly. Night, a rainy neon street behind him, softly out of focus, with glowing signs as abstract shapes of light and no readable writing; magenta and cyan rim light. Pose: one hand reaching up to pull the holographic visor down over his eyes, grinning, the glowing can raised in his other hand.",
+        "look": "Not a photograph: a semi-realistic, painterly digital illustration, cinematic cyberpunk concept art, in exactly the look of the other reference pictures, which are portraits from this same case: smooth painted skin and cloth with fine detail, deep navy and indigo shadows, magenta and violet neon, cyan-teal glow, soft bloom on every light, rain in the air. His face stays recognisably his, with the same features, beard, hair and smile, but it is painted, exactly as the people in those pictures are: he must look as if the same artist made him on the same day. Believable anatomy; each hand has four fingers and a thumb.",
+        "refs": [
+          "Case2/Dr.AvaCore.png",
+          "Case2/DirectorSato.png"
+        ]
       },
       "case_003": {
         "wear": "a pinstripe three-piece suit and a boutonniere, like a man trying to pass for a speakeasy regular",
@@ -83,7 +89,12 @@
       },
       "case_006": {
         "wear": "white tie and tails a size too small, an opera cape and a top hat",
-        "prompt": "He is at the Paris Opera in 1890: white tie and tails a size too small, a black opera cape with red lining, a top hat, a monocle on a ribbon, holding a tiny demitasse cup. Warm gaslight, red velvet and gilt blurred behind him, rich colour like an oil painting made into a photograph. Pose: sweeping the opera cape out with one arm in a theatrical flourish, with a slight bow."
+        "prompt": "He is at the Paris Opera in 1890: white tie and tails a size too small, a black opera cape with red lining, a top hat, a monocle on a ribbon, holding a tiny demitasse cup. Warm gaslight, red velvet and gilt blurred behind him, the opera house painted softly behind him. Pose: sweeping the opera cape out with one arm in a theatrical flourish, with a slight bow.",
+        "look": "Not a photograph: a nineteenth-century academic oil painting on canvas, in exactly the look of the other reference pictures, which are painted portraits from this same case: finely modelled face and hands, soft visible brushwork, a faint canvas weave, warm chiaroscuro, deep umber shadows, crimson velvet, old gold and ivory. His face stays recognisably his, with the same features, beard, hair and smile, but it is painted in oils, exactly as the people in those pictures are: he must look as if the same artist made him on the same day. Believable anatomy; each hand has four fingers and a thumb.",
+        "refs": [
+          "Case6/MonsieurAndre.png",
+          "Case6/EliseDaae.png"
+        ]
       },
       "case_007": {
         "wear": "a startup hoodie under his trench coat, a beanie and a conference lanyard",
@@ -91,23 +102,48 @@
       },
       "case_008": {
         "wear": "a dusty duster coat, a battered cowboy hat and a tin star pinned on crooked",
-        "prompt": "He is dressed as a Wild West frontier lawman of 1870: a dusty long duster coat, a battered wide-brimmed cowboy hat, a neckerchief, a tin sheriff's star pinned crookedly, holding a dented tin cup of coffee. Warm sepia-toned studio portrait in the style of the 1870s, mottled backdrop. Pose: one thumb hooked in his belt, the other hand touching the brim of his hat in greeting."
+        "prompt": "He is dressed as a Wild West frontier lawman of 1870: a dusty long duster coat, a battered wide-brimmed cowboy hat, a neckerchief, a tin sheriff's star pinned crookedly, holding a dented tin cup of coffee. Full colour. Behind him the inside of a Deadwood saloon at night, softly out of focus: timber walls, crimson curtains, oil lamps and a brass chandelier. Pose: one thumb hooked in his belt, the other hand touching the brim of his hat in greeting.",
+        "look": "Not a photograph: a richly detailed, semi-realistic digital painting, in exactly the look of the other reference pictures, which are portraits from this same case: smooth painted skin and cloth, warm amber oil-lamp light, deep crimson, dark timber and brass, a soft glow round every flame. His face stays recognisably his, with the same features, beard, hair and smile, but it is painted, exactly as the people in those pictures are: he must look as if the same artist made him on the same day. Believable anatomy; each hand has four fingers and a thumb.",
+        "refs": [
+          "Case8/DeputyClay.png",
+          "Case8/MissKitty.png"
+        ]
       },
       "case_009": {
         "wear": "an enormous orange expedition parka with a fur hood, frost in his beard",
-        "prompt": "He is at an Arctic research station in 2040: an enormous orange expedition parka with a fur-trimmed hood, ski goggles pushed up on his forehead, frost in his beard and eyebrows. Full colour, blue-white snow light, a research hut blurred behind him. Pose: both mittened hands wrapped around the steaming cup held close to his chest, shoulders hunched against the cold, laughing."
+        "prompt": "He is at an Arctic research station in 2040: an enormous orange expedition parka with a fur-trimmed hood, ski goggles pushed up on his forehead, frost in his beard and eyebrows. Blue-white snow light; behind him, drawn simply, the snow and a red research hut. Pose: both mittened hands wrapped around the steaming cup held close to his chest, shoulders hunched against the cold, laughing.",
+        "look": "Not a photograph: a comic-book illustration in exactly the look of the other reference pictures, which are portraits from this same case: clean, confident black ink outlines, inked hatching, cel colouring with soft painted shading, believable proportions; a cold palette of steel blue-grey, snow white and the orange of his parka. No panel border and no white margin: the drawing fills the whole frame. His face stays recognisably his, with the same features, beard, hair and smile, but it is drawn in ink and coloured, exactly as the people in those pictures are: he must look as if the same artist made him on the same day. Believable anatomy; each hand has four fingers and a thumb.",
+        "refs": [
+          "Case9/Boris.png",
+          "Case9/SarahO'Neil.png"
+        ]
       },
       "case_010": {
         "wear": "a plain indigo kimono and haori, with a straw travelling hat pushed back",
-        "prompt": "He is in Kyoto in the year 1600: wearing a plain indigo kimono with a dark haori jacket, a conical straw travelling hat pushed back on his head. Respectful, historically plausible dress. Soft paper-lantern light, a wooden tea house blurred behind him, muted colour. Pose: a small respectful bow of the head, the tea bowl held in both hands in front of him."
+        "prompt": "He is in Kyoto in the year 1600: wearing a plain indigo kimono with a dark haori jacket, a conical straw travelling hat pushed back on his head. Respectful, historically plausible dress. Warm paper-lantern light at dusk, a wooden tea house and cherry blossom painted behind him. Pose: a small respectful bow of the head, the tea bowl held in both hands in front of him.",
+        "look": "Not a photograph: a detailed hand-drawn illustration in the style of a Japanese period anime film, in exactly the look of the other reference pictures, which are portraits from this same case: fine dark ink outlines, soft shading with painterly gradients, a painted background. He is drawn as a grown man with a short beard, in that style, not as a boy. His face stays recognisably his, with the same features, beard, hair and smile, but it is drawn and painted, exactly as the people in those pictures are: he must look as if the same artist made him on the same day. Believable anatomy; each hand has four fingers and a thumb.",
+        "refs": [
+          "Case10/Sato.png",
+          "Case10/Kenjiro.png"
+        ]
       },
       "case_011": {
         "wear": "a brown leather jacket over a loud patterned shirt, with big aviator sunglasses",
-        "prompt": "He is in Hong Kong in 1988, dressed as a plainclothes detective: a brown leather jacket over a loud patterned short-sleeved shirt, big aviator sunglasses pushed up into his hair, a thin gold chain, holding a glass of iced milk tea. Full colour 1980s film photograph, soft out-of-focus magenta and green neon glow behind him at night, as abstract shapes of light with no signs, characters or writing of any kind. Pose: pulling the aviator sunglasses down his nose with one finger to peer over them, grinning."
+        "prompt": "He is in Hong Kong in 1988, dressed as a plainclothes detective: a brown leather jacket over a loud patterned short-sleeved shirt, big aviator sunglasses pushed up into his hair, a thin gold chain, holding a glass of iced milk tea. Night, with a magenta and teal neon glow behind him, as abstract shapes of light with no signs, characters or writing of any kind. Pose: pulling the aviator sunglasses down his nose with one finger to peer over them, grinning.",
+        "look": "Not a photograph: a hand-inked Hong Kong crime comic of the 1980s, in exactly the drawing style of the other reference pictures, which are portraits from this same case: bold black brush-ink outlines, heavy black shadows with hatching and cross-hatching, flat saturated colour with a little paper grain; crimson, deep teal, magenta, violet and cyan against black. His face stays recognisably his, with the same features, beard, hair and smile, but it is drawn in ink, exactly as the people in those pictures are: he must look as if the same artist made him on the same day. Believable anatomy; each hand has four fingers and a thumb.",
+        "refs": [
+          "Case11/AhKeung.jpeg",
+          "Case11/Rose.jpeg"
+        ]
       },
       "case_012": {
         "wear": "a long black down coat, a thick scarf and a fur-lined winter hat with ear flaps",
-        "prompt": "He is in a Beijing courtyard in winter 2024: a long black down coat, a thick knitted scarf, a fur-lined winter hat with the ear flaps down, his breath misting, holding a glass flask of tea with the leaves floating in it. Full colour, grey winter light, a snow-dusted hutong courtyard blurred behind him. Pose: giving a small friendly wave with a gloved hand, the flask of tea in the other, breath misting."
+        "prompt": "He is in a Beijing courtyard in winter 2024: a long black down coat, a thick knitted scarf, a fur-lined winter hat with the ear flaps down, his breath misting, holding a glass flask of tea with the leaves floating in it. Grey winter light and falling snow; a snow-dusted Beijing courtyard with a red door drawn lightly behind him. Pose: giving a small friendly wave with a gloved hand, the flask of tea in the other, breath misting.",
+        "look": "Not a photograph: a hand-drawn illustration in fine black ink line and soft watercolour wash on cream paper, like a Chinese picture book, in exactly the look of the other reference pictures, which are portraits from this same case: muted blue-greys and snow whites, the soft red of lacquered doors, pale paper showing through. No seal, no signature and no writing anywhere. His face stays recognisably his, with the same features, beard, hair and smile, but it is drawn in ink and washed with watercolour, exactly as the people in those pictures are: he must look as if the same artist made him on the same day. Believable anatomy; each hand has four fingers and a thumb.",
+        "refs": [
+          "Case12/ProfessorChen.png",
+          "Case12/AuntieLiu.png"
+        ]
       },
       "case_013": {
         "wear": "a corporate fleece vest over a button-down shirt, with a blank name-tag sticker and a lanyard",
