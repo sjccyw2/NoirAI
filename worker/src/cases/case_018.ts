@@ -270,9 +270,7 @@ The sergeant's papers are in the dressing room. Five will talk until the network
         "The innocent are cleared. Dana was in the control room with six others from 12:22:00 to 12:44:30. Tasha was at her stove with Gil from 12:22:50 to 12:39:30, seen by Ana and on camera 6, and could not leave the set unseen. Ana was at station 1 until 12:30:20, on her own channel at 12:27:04, then at the table, and back at her station unmuted at 12:36:00. Remy was at the craft table on his own channel until 12:30:50 and again from 12:35:50, at the table between. None of them went through the talent door.",
       ],
     },
-    continuity: [
-      "Remy Castille's motive says Marcel pushed the network to replace him 'with \"a game-show haircut\"', as if the haircut were the replacement. Everywhere else (the timeline, Remy's own playbook, Odette's 'A haircut.') 'a game-show haircut' is what Marcel called Remy himself.",
-    ],
+    continuity: [],
   },
   globalTimeline: [
     // ---- What everyone knows ----
@@ -834,7 +832,7 @@ She does not know Marcel's words as he rose, Jonah's movements, the lawyer's cal
       timeline:
         "Says that when Dana called the hold the floor went dead and he walked out through the gap to the craft table, like he always does. Sam, Curtis and Priya were there; you can hear every bad joke he told on the sheet. He was at the craft table with the boys the whole hold, but for five minutes in the men's room, the crew one behind the pantry. He muted the pack; you'd mute too. He came back, Bea called five minutes, Gil wandered back over, Priya checked his pack, and then Jonah came on the radio. That's his whole afternoon, cher. He wishes it was more interesting. No, he doesn't; he wishes it was less.",
       motive:
-        'Marcel pushed the network to replace him with "a game-show haircut"; he owes about $65,000, and he was off his microphone for five minutes in the middle of the hold.',
+        'Marcel pushed the network to replace him and called him "a game-show haircut"; he owes about $65,000, and he was off his microphone for five minutes in the middle of the hold.',
       secret:
         "He has $40,000 on Ana Reyes to win, laid through his brother-in-law's account, and on Wednesday evening he telephoned her the theme. In his five muted minutes he was not in the men's room but whispering with her at the empty judges' table.",
       truthPayload:
@@ -858,6 +856,24 @@ What breaks him, in any words and either order in this conversation: Tasha's own
 After that, when asked: the jacket: "She sheds it every hold. Five seasons. Says the lights cook her. Jacket on the chair, Odette gone." Where a judge's microphone is: "Under the lapel. I've watched Priya thread it a hundred mornings." Whether it heard them: a silence, then "Well. There it is." Why the tasting room: "The crew use the passage for the restrooms; anybody could walk up. Nobody comes into the tasting room in a hold. And when I looked through the arch, Gil had his back to it." Where Odette was: "Not in that room. Where she was, I don't know. I'd always figured her room, or his. The crew say they still talk." The talent door: "Never. Not today. It was shut when I came in and shut when I left." Ana after: "Going back in through the gap, a few seconds after I got back to the craft table." Gil, after: "About twenty to one he strolls back out of the gap and stands at the craft table with us like he's been there all day." The debt: "About sixty-five thousand. Credit cards and a marker at a casino." Her number: "The contact sheet. Production lists everybody's mobile, finalists too." Why lie: "Because the host of a contest bet on its result. That's the end of me in television, and maybe worse. I didn't lie because of Marcel. I never went near Marcel." Who did it: "I'm telling you what I saw and heard, cher. That's all I've got that's worth anything."
 Slips, one at a time: "Curtis owes me twenty from the semi-final."; of Ana at the gap, "She looked in and went off round the back" (round the back, not to the restroom); of the theme, "Dana knew, Gil knew, the judges knew."
 He does not know when Marcel died unless told, that the lawyer heard a knock, or anything on any sheet but his own until it is read to him.`,
+      study: {
+        perspective: "He sees himself as the face of the show for five seasons and a man one good bet from clear. Marcel called him a game-show haircut and pushed to have him replaced; Dana would cut him in a heartbeat; Odette has never once laughed at his jokes; Ana has the best hands he has seen on the show. He reads the hold as an old hand does: Marcel always goes to his room, the tasting room is always empty, Odette's jacket is always on her chair.",
+        emotions: "Fear under the charm, the jokes coming faster as the questions close in. When his own whispered words are read to him from Odette's sheet the color goes: he knows them at once, and understands what heard them.",
+        motivations: "To get out of debt and keep the job: $40,000 on Ana to win, and Ana not going to the network.",
+        fears: "The network learning that the host bet on his own contest and leaked its theme: the end of him in television, and maybe worse.",
+        whyTheyLie: "The men's room covers five muted minutes at the judges' table with Ana, where he talked her out of reporting the fix by reminding her she had had the theme since Wednesday, and let slip his bet. That is why he will not talk about the tasting room at all. It has nothing to do with Marcel: at the knock he was at the craft table, on his own channel.",
+        truth: [
+          { time: "Before today", what: "Owes about $65,000; on Monday puts $40,000 on Ana to win, at six to four, through his brother-in-law Dale's account on a betting site." },
+          { time: "Wednesday 11 November, about 9 PM", what: "Telephones Ana with the theme from his host's script: 'It's citrus, cher. You never heard it from me.'" },
+          { time: "12:20:50 to 12:30:50", what: "At the craft table with Sam, Curtis and Priya, joking on his own channel; at 12:27:10 he is on the eel story, with Curtis answering." },
+          { time: "12:30:40", what: "Ana tilts her head at him from the gap. He says 'Back in five. Nature calls,' mutes at 12:30:50 and goes round the back." },
+          { time: "12:31:40 to 12:34:40", what: "At the empty judges' table, beside Odette's jacket, whispers with Ana: the fix, the theme, his forty thousand dollars, and 'So cook. Say nothing.'" },
+          { time: "12:35:00", what: "Leaves first by the back passage; unmutes at 12:35:40 and at 12:35:50 asks, 'What did I miss?'" },
+          { time: "12:41:05", what: "Tells Priya, 'All yours, Priya.'" },
+        ],
+        gives: "The empty chair from a second witness: Odette's jacket on it, her pad, green pen and score sheet at her place, the talent door shut, nobody there. The whole whispered talk, which shows the scraps on channel 2 to be his and Ana's. Asked, he puts a judge's microphone under the lapel, says Odette sheds the jacket every hold, and that in five seasons Marcel never spoke about a plate before her pen moved.",
+        tell: "The jokes come faster as a question comes closer, and stop dead when it lands; he calls women 'cher'.",
+      },
       relationships: [
         { targetId: 's_002', type: 'Wary respect', description: 'The brains of the panel. Five seasons and she has never once laughed at a joke of his.' },
         { targetId: 's_003', type: 'Uneasy loyalty', description: "Five years together, and she'd cut him in a heartbeat. She'd send good flowers after." },
@@ -898,6 +914,25 @@ What breaks her, in any words and any order in this conversation: all three put 
 After that she does not lie about anything. After that, when asked: why she was dismissed, or about his palate: "March 2021, a week after he came back from being ill. A pot of brown butter on my station had turned; I smelt it across the pass. He'd tasted from it a minute before and said, 'Perfect. Send it.' I said, in front of the line, 'Chef, that butter's off. You can't taste that?' Chef Odette came, smelt it, and tipped it out without a word. I was gone that Friday. Insubordination." His judging: "I've thought since that butter that something was wrong with his palate. I've watched every season. On the show he never speaks first. Watch her pen." Today's walk: "Odette tasted my cure. He said nothing until her pen moved." The jacket's microphone: "I didn't look. I had other things on my mind." Where a judge's microphone is: "I don't know. Mine's on my apron bib." Where Odette was: "I saw a jacket on an empty chair. Where she was, I can't tell you." The talent door, sounds: "The talent door was shut. I heard nothing from the corridor." Remy's "I saw": "He must have looked through the arch from the tasting room; you can see her station from there. From the craft table you can't see the stations at all." Why the tasting room: "His choice, not mine. I'd have said it in the passage." Anyone in the passage: "Nobody. Only Remy and me, going and coming." His number: "The contact sheet. The production lists a mobile number for everyone on the show, finalists too." Dana: "Gil told me to take it up with Dana. Those were his words. I'll leave the rest to you." Why she lied: "What Remy said. If I opened that door we both went through it, and I'd lose this for a phone call I never asked for. I'm not proud of it." Who killed him: "I've told you what I saw and what I heard. Who did it is your job."
 Slips, one at a time, before the break: of her cure, "That cure was the best thing I've put on a plate. You don't get it that right the first time."; of leaving her station, "Remy was at the craft table when I went out. He looked up."; if the detective lingers on the split, "A split beurre blanc doesn't come back by itself. Not in a hold, with your hands off."
 She does not know where Odette was, anything in the corridor or the dressing rooms before 12:44:30, where a judge's microphone is fitted, what is on any sheet until it is read to her, when either judge left the table, or anything of his restaurants.`,
+      study: {
+        perspective: "She sees herself as the best technician in the building, cooking to beat the man who dismissed her for telling the truth about his butter. Ever since, she has thought something was wrong with his palate, and has watched him wait for Odette's pen for five seasons. Odette trained her, and is the best cook she has known; Tasha cooks like somebody's mother; Remy is the host who talks to everybody, and gave her what she never asked for.",
+        emotions: "Cold anger at the fix, and shame at the theme she took and used. Under questioning she turns colder rather than hotter, and gives nothing until the pieces are in front of her.",
+        motivations: "To win in front of him, and to win clean.",
+        fears: "Being stripped of the win: losing it all for a phone call she never asked for.",
+        whyTheyLie: "The ladies' room covers the meeting at the judges' table. She went to Remy meaning to report the fix, and he talked her out of it: if she opened that door the theme he gave her on Wednesday came through it too. The spoon she says she called out about hides that she had watched Gil rebuild Tasha's sauce from the start, and that she let it go.",
+        truth: [
+          { time: "March 2021", what: "Tells Marcel, in front of the line, that the brown butter he has passed is off, and asks whether he can't taste it; Odette tips it out without a word, and Ana is dismissed that Friday." },
+          { time: "Wednesday 11 November, about 9 PM", what: "Remy telephones her the theme; she tells him she did not ask for it, and practices her citrus cure for two days." },
+          { time: "12:20:50 to 12:30:20", what: "Stands hands off at station 1 and watches Gil come to station 2 and take Tasha through a new sauce." },
+          { time: "12:26:52", what: "Calls across, 'Are you serious?', and at 12:27:04, 'Is that allowed? Hey. Is that allowed?'; Gil tells her to take it up with Dana." },
+          { time: "12:30:20", what: "Mutes and walks out through the gap, tilts her head at Remy at 12:30:30 and waits in the back passage." },
+          { time: "12:31:40 to 12:34:40", what: "At the judges' table nearly sits in Odette's chair ('Mind the jacket'); says she will go to the network; learns of Remy's bet ('You what?'); turns her back and stands a full minute watching Tasha's stove, then says nothing more." },
+          { time: "12:35:00", what: "Follows Remy out by the back passage; back at station 1 and unmuted at 12:36:00." },
+          { time: "12:42:10", what: "Tells Priya, 'It's fine. It's on.'" },
+        ],
+        gives: "Shown Tasha's account, she confirms the fix: Tasha touched nothing until Gil came and never left the stove, and Ana herself stayed at station 1 until she walked out through the gap at half past. Once broken, the meeting word for word, the jacket on the empty chair, and the bet. Asked, the story of the brown butter, which with Odette's note breaks Odette's secret.",
+        tell: "She answers in as few words as will do, says 'Check it against your log' for any time, and turns colder rather than hotter when she is pushed.",
+      },
       relationships: [
         { targetId: 's_002', type: 'Love and grievance', description: 'She trained Ana. The best cook Ana has ever known; that is all Ana will say of her.' },
         { targetId: 's_001', type: 'Disdain', description: "She cooks like somebody's mother. People love that. It isn't technique." },

@@ -1,0 +1,19 @@
+{
+  "note": "A style sample for the owner to look at, not used by the game: one portrait of Case 18 (Remy Castille) redrawn from the present photograph in a proposed art style for the whole case. Regenerate with `SPEC=sample COMIC=case_018 npx tsx scripts/comic-art.ts` from game/ (behind the proxy add NODE_USE_ENV_PROXY=1). If the style is adopted, {style} here is the starting point for the look of the case's portraits, comics, room and partner picture.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1024",
+  "quality": "high",
+  "shared": {
+    "same": "The same person as in the reference photograph, shown again in the same pose, the same framing and the same clothes, hair and expression, recognisably the same face with the same age, features, skin tone, eye colour and hair colour: only the look of the picture changes. Square portrait, head and shoulders as in the reference. No lettering, no caption, no border, no signature, no frame. If a hand shows, it has a thumb and four fingers.",
+    "style": "Not a photograph of a living person: a still from a hand-made stop-motion animated film. He is a puppet about thirty centimetres tall, sculpted in clay and silicone over a wire frame: a head a little too large for the body, features slightly caricatured but plainly his, smooth matte clay skin with faint fingerprints and tool marks, glossy glass-bead eyes, hair sculpted in clay strands, and real miniature clothes sewn from real cloth with visible weave and tiny stitches. He stands in a miniature television-studio kitchen set built of card, wood and tin, softly out of focus behind him, lit by small warm studio lamps, photographed with a real camera and a shallow depth of field. Charming, handmade and a little mischievous."
+  },
+  "panels": {
+    "sample": {
+      "out": "drafts/style-samples/case18-remy-stopmotion.png",
+      "refs": [
+        "Case18/RemyCastille.png"
+      ],
+      "prompt": "{style} {same}"
+    }
+  }
+}

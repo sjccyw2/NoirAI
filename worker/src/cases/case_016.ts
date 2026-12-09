@@ -261,9 +261,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset,
         "The innocents: Nicias was out of the house, in the hot room a minute and dry. Januarius was on the bench with a free man beside him. Ferox has brown feet, was in the cold plunge when the boy looked in, and spent his four minutes on the tablet. Hedone was at her counter, and the witnesses saw a man.",
       ],
     },
-    continuity: [
-      "Varro's post-game reveal says that what he said of his debt, once it was out, was true; but that admission includes that Felix had promised him until July and had agreed to wait. Nothing else in the file supports such a promise: Nicias says Felix had the demand drawn for the day after the vote, and the timeline has Varro reckoning at the bell that if he lost, Felix would call the debt.",
-    ],
+    continuity: [],
   },
   timekeeping:
     "The bell that opens the hot room rings at the eighth hour, 2:00 PM; 'half an hour before the bell' is 1:30 PM, 'the quarter' is 2:15 PM, 'the half hour' is 2:30 PM, and the ninth hour, an hour after the bell, is 3:00 PM; 'a little after the bell' is about 2:05 PM, 'before the quarter' is just before 2:15 PM, and 'a little past the quarter' is just after 2:15 PM. Nobody in the case uses a clock time: the only clock is the water clock on the bath-keeper's counter.",
@@ -905,7 +903,7 @@ She does not know where her son went, what the tablet from the drain says, or wh
       isKiller: true,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case16/PubliusCassiusVarro.png',
       postGameReveal:
-        "Publius Cassius Varro is the killer. Felix secretly held the debt that paid for his whole campaign and meant to settle it after the vote. At the bell Varro heard Felix send his slave out by the furnace yard, sent the house boy for wine, took off his ring and followed Felix into the hot room with towels on his shoulder and a house flask in his hand, and nobody looked at the slave's face. He drowned him in the hot plunge, came out red to the chest with his forearm scored, and made the gladiator his alibi. What he said of his debt, once it was out, was true; his afternoon was not.",
+        "Publius Cassius Varro is the killer. Felix secretly held the debt that paid for his whole campaign and meant to settle it after the vote. At the bell Varro heard Felix send his slave out by the furnace yard, sent the house boy for wine, took off his ring and followed Felix into the hot room with towels on his shoulder and a house flask in his hand, and nobody looked at the slave's face. He drowned him in the hot plunge, came out red to the chest with his forearm scored, and made the gladiator his alibi. The debt he owned to, once it was out, was real. That Felix would wait until July was the one thing in it he no longer believed: Felix had the demand drawn for the day after the vote. His afternoon was a lie.",
       secretKeywords: ['debt', 'loan', 'Januarius', 'bond', 'census', 'creditor', 'ruin', 'money'],
       playbook: `He never confesses and never concedes a fact before the thing that forces it has been put to him. He never says a clock time: "at the bell", "a little after the bell", "the half hour". He never says anything that makes the slave who went in with Felix anyone but Felix's slave; never says how a body stays warm in hot water, when Felix died, or that the physician was wrong; never mentions towels, the back door or furnace yard, Nicias's errand or satchel, or the gladiator at the cold-room doorway; never says he heard or saw Nicias sent out, nor that the bath-keeper's cry is false. He does not know the gladiator saw his back or that anyone on the benches saw feet or a hand, and he cannot see the white band his ring left.
 His story, yard pool and all, from the first asking: cold room from a little after the bell till the scream, with the gladiator, but for a turn at the yard pool. His words:

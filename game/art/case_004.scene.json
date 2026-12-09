@@ -20,6 +20,7 @@
     },
     "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: the bay of Airlock 3 on the lower deck of Deep Space Station 12, a lonely space station in the year 2150, in exactly the same look as the reference picture: a semi-realistic, painterly digital concept-art illustration with dark blue-grey steel wall plating, a dark steel floor of large plates with ventilation grilles, cold blue-white strip lights in the ceiling, cyan-teal light from screens, small amber indicator lamps, and the burning orange-red glow of a giant star outside. The camera stands in the middle of the bay at eye height. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the dark ceiling with its strip lights, the bottom edge is the dark steel floor. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the outer wall with the great round airlock hatch, exactly as in the reference: a thick circular steel frame with small amber lamps at its top and bottom, shut tight, with one large round window in it. Through the window: black space, a few stars, and the huge burning orange-red giant star filling most of the window. Against the star, small and far away, the dark silhouette of one man drifting in space, limbs loose, exactly as in the reference: he wears no spacesuit, no helmet and no backpack. Nothing gory.\n- On the floor in front of the hatch, a little right of centre and about 40 degrees below the horizon: long dark scuff marks and drag streaks scraped across the steel floor plates, leading towards the hatch, as in the reference.\n- About 35 degrees left of centre, above the horizon: one translucent cyan holographic panel floating just off the wall, as in the reference, showing rows of tiny unreadable log lines; several rows are broken up, glitching and turned red. Directly beneath it, on the wall at chest height: one small scrap of yellowed paper held to the wall plating by a strip of tape, with one short row of handwritten marks in dark ink, too small to read.\n- About 40 degrees right of centre, at eye height: an emergency rack bolted to the wall: a horizontal steel frame with four clamps side by side, made to hold four upright oxygen tanks. Three of the clamps each hold one tall, slim, pale grey oxygen cylinder with a valve on top. One clamp, the second from the left, hangs open and is plainly empty: a bare gap in the row with nothing in it.\n- Left quarter of the image (about 85 degrees left): against the left side wall, a waist-high console with a slanted top, as in the reference. Its one large screen glows cyan and shows a long list of small rows, like a cargo manifest, with one row picked out in amber.\n- Right quarter of the image (about 85 degrees right): against the right side wall, a matching waist-high console with a slanted top. Its one large screen glows green-teal and shows a diagram of pipes and tanks with a few small amber warning markers on it.\n- About 130 degrees right, on the wall at chest height: a small wall-mounted security terminal, a narrow metal box with a small red-lit screen and a keypad under it, between tall, plain, closed steel equipment lockers.\n- About 135 degrees left: the way into the bay, one heavy rectangular sliding steel door to the corridor, shut, with a thin strip of white light over it.\n- Far left and far right edges (directly behind the camera): plain dark wall plating with one vertical strip light.\n\nStrict rules: nobody is inside the room: no person, no robot, no android, no drone, no figure in any doorway. The only human shape anywhere is the one small far-off silhouette outside the round window. No spacesuit, no helmet and no suit rack anywhere. The three oxygen cylinders in the emergency rack are the only tanks or cylinders anywhere in the room. No weapon, no pistol, no holster, no weapons cabinet. No bottle, flask, cup, mug, jar, canister or glassware. No tools, no wrench, no toolbox. No tablet, no datapad, and no paper other than the one small scrap on the wall. Only one door besides the round airlock hatch. No blood. No legible writing or lettering anywhere: every screen, sign and label shows only tiny abstract glyphs."
   },
+  "photograph": { "yaw": 0, "pitch": -12, "fov": 108 },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",
@@ -80,5 +81,115 @@
         "prompt": "Subject: the small wall-mounted security terminal on the dark steel wall plating, seen close: a narrow scuffed metal box with one small red-lit screen and a keypad under it. The screen shows a short checklist of tiny rows that cannot be read, each with a small green tick, except one row that is highlighted in red with a small red cross and a tiny outline icon of a pistol beside it. No legible words or numbers. No real weapon, no holster, no hands, no people."
       }
     ]
-  }
+  },
+  "repaints": [
+    {
+      "what": "Holo panel left of the hatch had garbled red pseudo-English headline and a diagram; cure: abstract log rows only, some broken and red, as clue-1",
+      "view": {
+        "yaw": -49,
+        "pitch": 16,
+        "fov": 62
+      },
+      "size": "1536x1024",
+      "mask": [
+        [
+          425,
+          110
+        ],
+        [
+          870,
+          265
+        ],
+        [
+          1040,
+          315
+        ],
+        [
+          1070,
+          865
+        ],
+        [
+          385,
+          835
+        ],
+        [
+          400,
+          125
+        ]
+      ],
+      "feather": 14,
+      "references": [
+        "Case4/scene/clue-1.png"
+      ],
+      "prompt": "Edit the first image. Change only what is shown on the translucent cyan holographic panel floating off the wall: remove the red headline lettering, the wave diagram and every letter-like mark. Redraw the panel's content as Mother's damaged system log, like the second image (a close-up of this same panel): on the left two thirds, about ten horizontal rows of tiny abstract cyan dashes and dots, like log lines too small to read; three of those rows are broken up, glitching, smeared sideways and turned red. On the right third keep a circular gauge ring in thin cyan lines as it is now. The thin header strip and the footer of the panel show only tiny abstract dashes and small dots, no letters. No letters, no words, no numbers, no headline, nothing readable anywhere. Keep the panel's shape, glowing frame, size, position, perspective and translucency exactly as they are, and keep everything else exactly as it is: the wall plating, the lights, the hatch, the same painterly concept-art style and colours. Nothing added, nothing moved."
+    },
+    {
+      "what": "Paper scrap under the panel was a square sticky note with three lines of nonsense; cure: torn yellowed scrap with one short row of illegible ink marks, as clue-1",
+      "view": {
+        "yaw": -40.5,
+        "pitch": -3,
+        "fov": 36
+      },
+      "size": "1536x1024",
+      "mask": [
+        [
+          600,
+          345
+        ],
+        [
+          970,
+          345
+        ],
+        [
+          970,
+          770
+        ],
+        [
+          540,
+          770
+        ],
+        [
+          540,
+          600
+        ]
+      ],
+      "feather": 14,
+      "references": [
+        "Case4/scene/clue-1.png"
+      ],
+      "prompt": "Edit the first image. Change only the square yellow sticky note on the wall plating under the holographic panel: replace it with a small scrap of yellowed, slightly dirty paper about the same size in the same place, torn roughly along its bottom edge, held to the wall by the same strip of clear tape at its top, like the scrap in the second image. On the scrap, one short single row of hurried, smudged handwritten ink marks in dark ink, small separate squiggles too small and blurred to read, so that it looks like a scribbled code but no letter or digit can be made out. Only one row; no other lines, no drawing, no box. Keep everything else exactly as it is: the wall plating, the panel above, the hatch frame, the lighting, the same painterly concept-art style and colours. Same framing and perspective. Nothing added, nothing moved, no readable writing."
+    },
+    {
+      "what": "Figure in the hatch window was a pale naked mannequin; cure: dark silhouette of a man in a crew uniform, same place and pose",
+      "view": {
+        "yaw": 2,
+        "pitch": 0,
+        "fov": 40
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          400,
+          300
+        ],
+        [
+          690,
+          300
+        ],
+        [
+          690,
+          750
+        ],
+        [
+          400,
+          750
+        ]
+      ],
+      "feather": 10,
+      "references": [
+        "Case4/open/02-halloway.png"
+      ],
+      "prompt": "Edit the first image. Change only the small human figure drifting in front of the giant red star: it is a dead man floating in space, and he must be a dark silhouette of a man fully clothed in a station commander's uniform, like the man in the second image: a dark navy uniform jacket with a high collar, long trousers and dark boots, with his own short hair and no helmet, no spacesuit, no backpack. Keep exactly the same position, size, pose and angle as the figure now: drifting at a slant, head at top left, arms hanging loose at his sides, legs trailing down to the right. Seen against the bright star he is almost black, only a faint warm rim of red light on his edges; the folds of the jacket and trousers and the boots are readable in outline. No skin showing except a hint of hands and head; not pale, not smooth, not a mannequin. Not gory, no blood. Keep the red star, its surface, the stars and everything else exactly as it is, in the same painterly concept-art style. Nothing added, nothing moved, no writing."
+    }
+  ]
 }

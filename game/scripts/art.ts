@@ -7,6 +7,7 @@ import { mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { allow, charge } from './ledger';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const spec = JSON.parse(readFileSync(resolve(here, '../art/prompts.json'), 'utf8')) as {
@@ -42,17 +43,30 @@ async function generate(name: string): Promise<void> {
 
 // The partner in a different outfit for each case: the same man, redressed
 // from his base portrait with the image edit endpoint so his face stays his.
+// A case that is drawn or painted gives its outfit a `look` (how the picture is
+// made, in place of a photograph) and `refs` (that case's own portraits, as the
+// model for the style), so that he is drawn the way the case is drawn.
 //   npx tsx scripts/art.ts partner [case_001 …]
+//   PARTNER_OUT=/tmp/x   write drafts there instead of over the committed pictures
+type Outfit = { prompt: string; look?: string; refs?: string[] };
 async function outfit(caseId: string): Promise<void> {
-  const partner = (spec as any).partner as { base: string; common: string; outfits: Record<string, { prompt: string }> };
+  const partner = (spec as any).partner as { base: string; common: string; look: string; outfits: Record<string, Outfit> };
+  const wear = partner.outfits[caseId];
+  const repo = resolve(here, '../..');
   const base = await sharp(join(out, `${partner.base}.webp`)).png().toBuffer();
   const form = new FormData();
   form.set('model', process.env.IMAGE_MODEL ?? spec.model);
-  form.set('image[]', new Blob([new Uint8Array(base)], { type: 'image/png' }), 'base.png');
-  form.set('prompt', `${partner.common} ${partner.outfits[caseId].prompt}`);
+  form.append('image[]', new Blob([new Uint8Array(base)], { type: 'image/png' }), 'base.png');
+  for (const [i, ref] of (wear.refs ?? []).entries()) {
+    // References go in at a modest size: they are there for the style, not the detail.
+    const png = await sharp(join(repo, ref)).resize({ width: 1024, height: 1024, fit: 'inside', withoutEnlargement: true }).png().toBuffer();
+    form.append('image[]', new Blob([new Uint8Array(png)], { type: 'image/png' }), `style${i + 1}.png`);
+  }
+  form.set('prompt', `${partner.common} ${wear.prompt} ${wear.look ?? partner.look}`);
   form.set('size', '1536x1024');
-  form.set('quality', 'high');
+  form.set('quality', process.env.IMAGE_QUALITY ?? 'high');
   form.set('output_format', 'png');
+  allow(caseId);
   const res = await fetch('https://api.openai.com/v1/images/edits', {
     method: 'POST',
     headers: { Authorization: `Bearer ${process.env.OPENAI_API_KEY ?? 'proxy-injected'}` },
@@ -60,9 +74,11 @@ async function outfit(caseId: string): Promise<void> {
   });
   const data: any = await res.json().catch(() => ({}));
   if (!res.ok || !data?.data?.[0]?.b64_json) throw new Error(`partner ${caseId}: ${data?.error?.message ?? res.status}`);
-  mkdirSync(join(out, 'partner'), { recursive: true });
-  await sharp(Buffer.from(data.data[0].b64_json, 'base64')).resize({ width: 1600, withoutEnlargement: true }).webp({ quality: 82 }).toFile(join(out, 'partner', `${caseId}.webp`));
-  console.log(`wrote public/art/partner/${caseId}.webp`);
+  charge(caseId, 'partner', '1536x1024', process.env.IMAGE_QUALITY ?? 'high', data.usage, 1 + (wear.refs?.length ?? 0));
+  const dir = process.env.PARTNER_OUT ? resolve(process.env.PARTNER_OUT) : join(out, 'partner');
+  mkdirSync(dir, { recursive: true });
+  await sharp(Buffer.from(data.data[0].b64_json, 'base64')).resize({ width: 1600, withoutEnlargement: true }).webp({ quality: 82 }).toFile(join(dir, `${caseId}.webp`));
+  console.log(`wrote ${process.env.PARTNER_OUT ? join(dir, `${caseId}.webp`) : `public/art/partner/${caseId}.webp`}`);
 }
 
 if (wanted[0] === 'partner') {

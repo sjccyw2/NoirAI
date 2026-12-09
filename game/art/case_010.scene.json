@@ -1,5 +1,5 @@
 {
-  "note": "Source prompts and settings for the Case 10 scene walk: the 360° panorama (Case10/scene/panorama.png) and the eight close-up evidence pictures (clue-1.png … clue-8.png, one per exhibit, in the order of crimeScene.clues). Regenerate with `CASE=case_010 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` (needs an OpenAI key with image access). What was automatic and what was by hand: (1) Panorama: the prompt below was sent to the image edit endpoint with Case10/Crimescene.jpeg as the reference, at 3840x1920, quality high. Five takes were made over three versions of the prompt; the committed image is the first of the two made with this final prompt, picked by eye from the degree grid and the reprojected phone views. All five takes had every exhibit; the earlier ones were set aside because the lintel and ceiling beams bowed in the phone views (takes 1 and 3), the hiding place under the mat was a dark sliver (take 2) or the finger marks in the spilled tea were missing (takes 2 and 3). The sentence about a true spherical projection of a square room, and the distances given for the table, the bowl and the hiding place, were added to fix those. The model placed things further round than the prompt's angles ask: the entrance door is at about yaw -150 with the hairpin on its threshold, the string near -93, the tally slip near 57, the brazier near 89 and the hiding place near 146; nothing overlaps and nothing sits on the join, which falls on a plain wall post. Looking straight down, the tatami borders under the camera still curve. No repaint and no retouch were needed. (2) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each clue). All were accepted on their first generation except clue 2, whose finger marks first came out as upright strokes that could be read as numerals; its prompt was changed to ask for flowing cursive marks, and the second take was kept. (3) Hotspot yaw/pitch in worker/src/cases/case_010.ts were measured by hand on the finished panorama with the degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the clue views and the hotspots have to be measured again. Fair-play rules the prompt enforces: one overturned tea bowl and no other vessel; one whisk; the hiding place empty and no scroll of any kind anywhere; the loose string but no instrument; one hairpin; no weapon; nobody but the dead man; one scrap on the bridge post; no legible writing (the tally slip and the letter carry brush marks that cannot be read, the scrap carries only a crest).",
+  "note": "Source prompts and settings for the Case 10 scene walk: the 360° panorama (Case10/scene/panorama.png) and the eight close-up evidence pictures (clue-1.png … clue-8.png, one per exhibit, in the order of crimeScene.clues). Regenerate with `CASE=case_010 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` (needs an OpenAI key with image access). What was automatic and what was by hand: (1) Panorama: the prompt below was sent to the image edit endpoint with Case10/Crimescene.jpeg as the reference, at 3840x1920, quality high. Five takes were made over three versions of the prompt; the committed image is the first of the two made with this final prompt, picked by eye from the degree grid and the reprojected phone views. All five takes had every exhibit; the earlier ones were set aside because the lintel and ceiling beams bowed in the phone views (takes 1 and 3), the hiding place under the mat was a dark sliver (take 2) or the finger marks in the spilled tea were missing (takes 2 and 3). The sentence about a true spherical projection of a square room, and the distances given for the table, the bowl and the hiding place, were added to fix those. The model placed things further round than the prompt's angles ask: the entrance door is at about yaw -150 with the hairpin on its threshold, the string near -93, the tally slip near 57, the brazier near 89 and the hiding place near 146; nothing overlaps and nothing sits on the join, which falls on a plain wall post. Looking straight down, the tatami borders under the camera still curve. No repaint and no retouch were needed. (2) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each clue). All were accepted on their first generation except clue 2, whose finger marks first came out as upright strokes that could be read as numerals; its prompt was changed to ask for flowing cursive marks, and the second take was kept. Repair after the picture audit: that take read as Latin cursive ('Tuts'), so clue 2 now asks for one downward column of smeared finger-trails, Japanese in direction only and unreadable; clue 1 showed a two-fingered hand, so the dead man's hand is now kept out of the frame; clue 5 showed the tatami bent like cloth (as the panorama has it), so it now asks for the mat lifted whole as a rigid board leaning against the wall. Each was accepted on its first take. (3) Hotspot yaw/pitch in worker/src/cases/case_010.ts were measured by hand on the finished panorama with the degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the clue views and the hotspots have to be measured again. Fair-play rules the prompt enforces: one overturned tea bowl and no other vessel; one whisk; the hiding place empty and no scroll of any kind anywhere; the loose string but no instrument; one hairpin; no weapon; nobody but the dead man; one scrap on the bridge post; no legible writing (the tally slip and the letter carry brush marks that cannot be read, the scrap carries only a crest). Room repair after the picture audit (`repaints`, each laid into the committed panorama in order, one paid take each): (1) the lifted tatami, which bent up like cloth, is now a whole rigid mat leaning against the wall beside the empty compartment, as the remade clue 5 shows; the take was laid in a second time, without a new generation, with the mask raised to take in the top of the mat (the mask given is the one finally used); (2) the tally slip, a full flat sheet, is now a small crumpled slip in the same place, and clue 7 was remade from the repaired room; (3) the finger marks in the matcha, which read as a Latin word, are now one downward column of unreadable trails, as the remade clue 2 shows; (4) the dead man's ear, which had odd marks inside, is now a plain ear, with his face and pose untouched.",
   "model": "gpt-image-2.6-sunburst",
   "folder": "Case10/scene",
   "reference": "Case10/Crimescene.jpeg",
@@ -20,6 +20,7 @@
     },
     "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: Lord Tanaka's small private tea house on a garden island in a lake, Kyoto, Japan, in the year 1600, at sunset, in exactly the same look as the reference picture: a detailed hand-drawn digital illustration in the style of a Japanese period anime film, with fine dark ink outlines, soft shading, and warm sunset light in amber, rose pink and dusky mauve. Straw-gold tatami mats with dark cloth borders, reddish-brown wooden posts and beams, sliding shoji screens of white paper in dark wooden lattice glowing pink. The camera stands in the middle of the small room at eye height. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the wooden ceiling with its dark beams, the bottom edge is the tatami floor. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image. This is a true spherical projection of a small square room with flat walls and a flat floor, not a wide-angle picture and not a round room: the four walls are flat and meet at four square corners, the tatami mats are rectangles with straight borders, and the long straight edges of the room (the lintel over the opening, the ceiling beams, the mat borders, the table edges) bow in the image only as the spherical projection requires, so that they look perfectly straight again when the panorama is viewed in a VR viewer.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the lake side of the tea house. Here the shoji screens are slid wide open onto a narrow wooden veranda with a plain wooden railing. Beyond the railing lies the still lake under a pink and violet sunset sky, with a far wooded shore and low hills, as in the reference. Nobody is outside.\n- In the middle of the room straight ahead, in front of that opening and about two and a half metres from the camera: one low square wooden tea table. The same man as in the reference (about fifty, strongly built, black hair in a topknot, plain dark charcoal-grey kimono) kneels at the table and is slumped forward across it, his head resting on the table top and one arm stretched out along it, the other arm hanging down, dead, exactly as in the reference; no blood, no wound. On the table top near his outstretched hand, a little to the right, lies one small bamboo tea whisk, with a faint dusting of fine dark greenish-brown powder on its tines and a little of the same powder on the tatami just beside the table.\n- On the tatami at the foot of the table, a little left of centre, below his hanging hand and no nearer to the camera than one and a half metres: one overturned ceramic tea bowl lying on its side, and spreading from it a wide flat puddle of bright green matcha tea. In the wet green puddle somebody has traced a short line of writing with a fingertip: a row of five or six clearly visible dark finger-drawn strokes and squiggles, where the fingertip has wiped the green away to the mat; they are smeared and impossible to read.\n- Outside, about 35 degrees left of centre, close to the veranda: the near end of a single arched wooden bridge, which runs from the island away across the lake to the far shore, exactly like the bridge in the reference. Its first big post, built of upright wooden planks with a cap on top, stands close by, just beyond the corner of the veranda. One small pale torn scrap of parchment is caught in the crack between two planks of that post, clearly seen, with a small dark round crest mark on it. The bridge is empty.\n- On the tatami about 55 degrees left, well below the horizon: one long thin pale string, the broken string of a musical instrument, lying in a few loose curls on the mat.\n- Left quarter of the image (90 degrees to the left): the left wall, a row of closed shoji screens glowing pink, with a low dark wooden step-shelf along its foot, as in the reference.\n- Left rear (about 125 degrees left): the doorway into the tea house: one sliding screen door standing open onto a wooden entrance step and a glimpse of garden with a cherry tree in blossom. On the bare wooden boards of the threshold just inside the doorway lies one single lacquered hairpin: a long, slim, black lacquer hairpin with a small red ornamental head, its pointed tip slightly bent.\n- About 30 degrees right of centre, on the tatami at the edge of the veranda opening: one small crumpled slip of cream paper, a tally slip, creased and blotched with damp stains, with a few columns of tiny brush marks that cannot be read.\n- About 65 degrees right, set into the floor: a small square sunken hearth with a wooden frame, holding one round dark iron brazier with glowing red charcoal. In the brazier lies one half-burned sheet of letter paper, its edges charred black and curled, with a thin wisp of smoke rising; a few lines of brush marks on what is left of it cannot be read.\n- Right quarter of the image (90 degrees to the right): the right wall, plain ochre earthen plaster between dark wooden posts, with a small bare alcove holding only one slender bamboo vase with a single flowering cherry twig.\n- About 115 degrees right, on the floor by the foot of the right wall, no nearer to the camera than one and a half metres: one end of a tatami mat has been lifted and folded right back on itself, as in the reference, so that the whole of the secret hiding place beneath it is seen: a shallow rectangular box lined with dark wooden boards, sunk into the floor, about as long as a forearm, open and plainly empty, with nothing in it.\n- Far left and far right edges (directly behind the camera): a plain ochre earthen wall with one dark wooden post, and nothing else.\n\nStrict rules: the overturned tea bowl is the only cup or bowl anywhere; no second bowl, no cup, no teapot, no kettle, no ladle, no tea caddy, no tray, no bottle, no sake flask. Only one whisk. No scroll anywhere: no hanging scroll, no rolled scroll, no document box, no books; the hidden compartment is empty. No musical instrument anywhere, only the one loose string. Only one hairpin, and no comb, fan or other ornament. No sword, no dagger, no weapon, no armour. No people other than the dead man at the table: nobody on the bridge, on the veranda, in the doorway or in the garden. No blood. No lantern, no candle. No legible writing or lettering anywhere: any brush marks on paper are blurred strokes that cannot be read."
   },
+  "photograph": { "yaw": -5, "pitch": -12, "fov": 100 },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",
@@ -32,7 +33,7 @@
           "pitch": -22,
           "fov": 30
         },
-        "prompt": "Subject: the small bamboo tea whisk lying on its side on the low wooden tea table, seen close. Its fine curled bamboo tines are dusted with traces of a fine dark greenish-brown herbal powder, a little of the same powder lies on the table top beside it, and a few more grains are scattered on the straw tatami just beyond the table's edge. At the edge of the frame only the still fingertips of the dead man's hand; not his face. No bowl, no cup, no second whisk, no spoon, no scoop, no jar or packet."
+        "prompt": "Subject: the small bamboo tea whisk lying on its side on the low wooden tea table, seen close. Its fine curled bamboo tines are dusted with traces of a fine dark greenish-brown herbal powder, a little of the same powder lies on the table top beside it, and a few more grains are scattered on the straw tatami just beyond the table's edge. Frame it tight on the whisk and the table top: the dead man's arm and hand lie just outside the frame and are not in the picture at all, so that no hand, no fingers and no arm are seen anywhere; at most the dark charcoal-grey cloth of his sleeve shows, softly out of focus, at the very top edge. Not his face. No bowl, no cup, no second whisk, no spoon, no scoop, no jar or packet."
       },
       {
         "file": "clue-2.png",
@@ -41,7 +42,7 @@
           "pitch": -58,
           "fov": 45
         },
-        "prompt": "Subject: the puddle of bright green matcha tea spilled on the straw tatami, seen from above at an angle, with the overturned ceramic tea bowl lying on its side at its edge, as in the reference. In the wet green somebody has traced a short line of writing with a fingertip, where the green has been wiped away down to the mat: a row of loose, wavy, flowing finger-drawn marks, like a few characters of hurried cursive Japanese brush script, half flooded back in by the tea and smeared. They cannot be read as letters, numerals or characters of any language: not digits, not Latin letters, not straight tally strokes. No hand, no people, no second bowl, no whisk."
+        "prompt": "Subject: the puddle of bright green matcha tea spilled on the straw tatami, seen from above at an angle, with the overturned ceramic tea bowl lying on its side at its edge, as in the reference. In the wet green a dying man has traced a few marks with a fingertip, where the green has been wiped away down to the mat: one single short vertical column of trails running downward from top to bottom through the puddle, the way Japanese is written, in a top-to-bottom column, never across. The trails are shaky, broken and smeared, half flooded back in by the tea: short wavering strokes, dabs and hooks one under another, plainly made by a fingertip, and impossible to read. They must not look like Latin letters, a Western word, cursive handwriting running left to right, numerals or any recognizable character: only blurred finger-trails in a downward column. No hand, no people, no second bowl, no whisk."
       },
       {
         "file": "clue-3.png",
@@ -68,7 +69,7 @@
           "pitch": -41,
           "fov": 45
         },
-        "prompt": "Subject: the secret compartment under the lifted tatami mat, seen from above at an angle, as in the reference: the end of the mat is folded back on itself, and beneath it a shallow rectangular box lined with dark wooden boards is sunk into the floor, open and completely empty: bare boards and a little dust, nothing in it. No scroll, no paper, no box, no cloth, no coins, no object of any kind in or beside it. No hands, no people."
+        "prompt": "Subject: the secret compartment in the floor by the wall, seen from above at an angle: a shallow rectangular box lined with dark wooden boards, sunk into the floor, open and completely empty: bare boards and a little dust, nothing in it. The tatami mat that covered it has been lifted whole and propped up beside it: unlike the soft bent mat in the reference, a tatami is a stiff, rigid board of packed straw about five centimetres thick, so here it stands tilted up in one piece at a steep angle, perfectly flat and straight from end to end, one end resting on the floor at the edge of the opening and the other leaning against the wall, with its thick square edge and dark cloth border clearly seen. It does not bend, curl, fold, arch or sag anywhere: it is a flat rigid slab, not a rug and not cloth. No scroll, no paper, no box, no cloth, no coins, no object of any kind in or beside the compartment. No hands, no people."
       },
       {
         "file": "clue-6.png",
@@ -98,5 +99,178 @@
         "prompt": "Subject: the half-burned letter in the round dark iron brazier, seen close, as in the reference: a sheet of letter paper standing among the glowing red charcoal, half of it burned away, its edges charred black and curling, with a thin wisp of smoke rising; on what is left of it, a few lines of brush writing too blurred and broken to read. The square wooden frame of the sunken hearth surrounds the brazier. No leaping flames, no kettle, no tongs, no hands, no people."
       }
     ]
-  }
+  },
+  "repaints": [
+    {
+      "what": "Lifted tatami bent up into a soft hump like cloth; cure: the mat lifted whole as a stiff flat board, propped against the wall beside the empty compartment, as clue-5 shows.",
+      "view": {
+        "yaw": 146,
+        "pitch": -35,
+        "fov": 60
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          150,
+          340
+        ],
+        [
+          330,
+          240
+        ],
+        [
+          555,
+          148
+        ],
+        [
+          668,
+          148
+        ],
+        [
+          668,
+          240
+        ],
+        [
+          640,
+          470
+        ],
+        [
+          735,
+          545
+        ],
+        [
+          725,
+          700
+        ],
+        [
+          440,
+          805
+        ],
+        [
+          330,
+          770
+        ],
+        [
+          130,
+          590
+        ],
+        [
+          130,
+          450
+        ]
+      ],
+      "feather": 16,
+      "references": [
+        "Case10/scene/clue-5.png"
+      ],
+      "prompt": "Edit the first image, a corner of a tatami floor with a small sunken empty hiding place lined with dark wooden boards. Change only the lifted tatami mat: at present it bends up into a soft arched hump like cloth, which is wrong. Redraw it as the second image shows it: one whole tatami lifted out in one piece and propped up at a steep angle against the plaster wall beside the open compartment, a stiff, rigid, perfectly flat board of packed straw about five centimetres thick, straight from end to end, its lower end resting on the floor at the near edge of the opening and its upper end leaning on the wall, with its thick square edge and dark cloth border clearly seen. It does not bend, curl, fold, arch or sag anywhere. The empty board-lined compartment stays where it is, open, bare and empty, with nothing in it: no scroll, no paper, no object. The floor tatami around it, the wall, the wooden post and the shelf stay as they are. Keep everything else exactly as it is: the same framing, perspective, lighting, colours, materials and hand-drawn Japanese period anime drawing style with fine dark ink outlines and soft shading; nothing added, nothing moved, no writing, no people, no hands."
+    },
+    {
+      "what": "Tally slip is a full flat sheet with columns; cure: a small crumpled slip in the same place.",
+      "view": {
+        "yaw": 57,
+        "pitch": -22,
+        "fov": 40
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          265,
+          415
+        ],
+        [
+          775,
+          415
+        ],
+        [
+          775,
+          685
+        ],
+        [
+          265,
+          685
+        ]
+      ],
+      "feather": 14,
+      "references": [],
+      "prompt": "Edit the first image. Change only the sheet of paper lying on the tatami near the bottom of the shoji wall: at present it is a large flat sheet with neat columns. Replace it, in the same place on the same mat, with one small crumpled slip of cream paper, a gambling tally slip only about the size of a palm, crushed into a loose wad and partly smoothed open again, full of creases and folds, with a few blurred brush tally strokes that cannot be read and pale brownish damp stains of spilled sake. It casts a small soft shadow on the mat. Where the big sheet was, show only the plain straw tatami and its dark border, continuing as they are around it. Keep everything else exactly as it is: the same framing, perspective, lighting, colours, materials and hand-drawn Japanese period anime drawing style with fine dark ink outlines and soft shading; nothing added, nothing moved, no writing, no people, no hands."
+    },
+    {
+      "what": "Finger marks in the matcha read as a Latin cursive word across the puddle; cure: one downward column of smeared unreadable finger-trails, as the remade clue-2 shows.",
+      "view": {
+        "yaw": -15,
+        "pitch": -58,
+        "fov": 45
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          175,
+          450
+        ],
+        [
+          535,
+          425
+        ],
+        [
+          560,
+          525
+        ],
+        [
+          745,
+          555
+        ],
+        [
+          745,
+          765
+        ],
+        [
+          480,
+          810
+        ],
+        [
+          200,
+          790
+        ],
+        [
+          110,
+          700
+        ]
+      ],
+      "feather": 14,
+      "references": [
+        "Case10/scene/clue-2.png"
+      ],
+      "prompt": "Edit the first image. Change only the marks traced by a fingertip in the spilled green matcha puddle on the tatami: at present they run across the puddle from left to right like a word in Western handwriting, which is wrong. Redraw them as the second image shows them: one single short column of finger-trails running down through the green from near the overturned bowl towards the viewer, the way Japanese is written top to bottom; short shaky smeared strokes, dabs and hooks one under another, where the fingertip has wiped the green away to the straw mat, half flooded back in by the tea and impossible to read. They must not look like Latin letters, a word, numerals or any real character. Fill the rest of the puddle with plain wet bright green matcha, keeping the puddle's outline, size and splashes about as they are. The overturned bowl, the hand, the table leg and the tatami stay exactly as they are. Keep everything else exactly as it is: the same framing, perspective, lighting, colours, materials and hand-drawn Japanese period anime drawing style with fine dark ink outlines and soft shading; nothing added, nothing moved, no writing, no people, no hands."
+    },
+    {
+      "what": "Dead man's ear has odd little line marks inside it; cure: a plain ear.",
+      "view": {
+        "yaw": -11,
+        "pitch": -8,
+        "fov": 35
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          495,
+          550
+        ],
+        [
+          630,
+          550
+        ],
+        [
+          630,
+          650
+        ],
+        [
+          495,
+          650
+        ]
+      ],
+      "feather": 10,
+      "prompt": "Edit the first image, a man lying slumped asleep across a low table, his face calm and eyes closed. Change only his ear, just above and behind his cheek below the hairline: at present it has odd little line marks inside it like teeth. Redraw it as a plain, simple human ear in the same place, the same size and angle, with a clean outer rim and one soft curved inner fold, in the same skin colour and shading. His face, eyes, hair, topknot, kimono and pose stay exactly as they are. Keep everything else exactly as it is: the same framing, perspective, lighting, colours, materials and hand-drawn Japanese period anime drawing style with fine dark ink outlines and soft shading; nothing added, nothing moved, no writing, no people, no hands."
+    }
+  ]
 }

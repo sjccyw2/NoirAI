@@ -1,0 +1,18 @@
+{
+  "note": "Source prompt for the one portrait of Case 2 that was redrawn (9 December 2026): Jax Steel. The owner's original showed three hands on the rifle. The redraw is made from the original as the reference picture and changes only the arms and hands. Regenerate with `SPEC=cast COMIC=case_002 npx tsx scripts/comic-art.ts jax` from game/ (behind the proxy add NODE_USE_ENV_PROXY=1; COMIC_OUT=dir writes a draft there instead). The other portraits of this case are the owner's originals and have no recipe. Image generation is not repeatable: look at a rerun before keeping it.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1024",
+  "quality": "high",
+  "shared": {
+    "keep": "Redraw the reference picture as the very same picture: the same person with exactly the same face, age, hair, expression and clothes, the same pose and framing, the same background, the same light and colours, and exactly the same look and finish, so that the new picture could be set in the place of the old one among the other portraits of its set and nobody would notice a change of hand. Square portrait. No lettering added, no caption, no border, no signature."
+  },
+  "panels": {
+    "jax": {
+      "out": "Case2/JaxSteel.png",
+      "refs": [
+        "Case2/JaxSteel.png"
+      ],
+      "prompt": "{keep} Change only this: the man has exactly two arms and exactly two hands, and both are cybernetic: gunmetal mechanical arms with visible joints and pistons from the elbow down, each ending in a mechanical metal hand with a thumb and four metal fingers. His right metal hand grips the rifle at the pistol grip with a finger beside the trigger guard; his left metal hand holds the rifle under the fore-end. No flesh hand and no bare skin fingers anywhere in the picture; no third hand, no third arm, no spare fingers, nothing holding the rifle but those two metal hands. The rifle is one whole weapon with one barrel, held across his body, pointing down and to the right as before. Everything else stays: his scarred face and short dark hair, the black leather jacket over a black shirt, the rain, the neon street behind him in pink and cyan."
+    }
+  }
+}

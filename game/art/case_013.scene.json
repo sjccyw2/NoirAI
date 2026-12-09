@@ -106,6 +106,11 @@
     "feather": 7,
     "prompt": "Edit this photograph, which was taken looking straight down at the end of a polished walnut conference table standing on pale beige carpet. The near end of the table has a deep notch in the middle of its edge: a concave bite with a small point. Remove the notch: fill it with the same polished walnut table top, continuing the wood grain and the soft reflections, so that the end of the table is one smooth, very gently rounded edge running straight across from the lower left corner of the table to the lower right corner of the table, with the same thin bevelled edge and the same soft shadow on the carpet beneath it. Change nothing else: every object on the table (the newspaper clippings and the printed sheet, the two bottles and the cap, the cup and saucer, the notebook and pen, the napkin and snack bar), the wastebasket, the hand and sleeve at the right, the furniture and the carpet stay exactly where they are and exactly as they are. No new objects. No text."
   },
+  "photograph": {
+    "yaw": 42,
+    "pitch": -20,
+    "fov": 112
+  },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",
@@ -193,5 +198,88 @@
         "prompt": "Subject: the grey office laser printer standing on the low walnut cabinet against the walnut-panelled wall, seen from the front at a slight angle, exactly as in the reference: a short stack of plain white sheets lying in its output tray, the top sheet blank. The printer's small control panel is dark. No lettering, model name, logo or readable display anywhere on the printer, and nothing printed on the paper. No people."
       }
     ]
-  }
+  },
+  "repaints": [
+    {
+      "what": "The finished juice bottle still holds a centimetre-deep pool of green juice in its base; empty it to a film and a thin smear, as in clue-3.",
+      "view": {
+        "yaw": 5,
+        "pitch": -48,
+        "fov": 36
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          404,
+          372
+        ],
+        [
+          600,
+          372
+        ],
+        [
+          600,
+          725
+        ],
+        [
+          588,
+          850
+        ],
+        [
+          422,
+          850
+        ],
+        [
+          410,
+          700
+        ]
+      ],
+      "feather": 8,
+      "references": [
+        "Case13/scene/clue-3.png"
+      ],
+      "prompt": "Edit the first image, a photograph looking down at a small glass juice bottle standing on a polished walnut conference table, its metal cap lying beside it. Change only the inside of the bottle: it has been drunk completely empty. Remove the pool of green juice from its base: the base is now clear glass with only a thin smear of dark green dregs on the bottom and a thin streaky film of green juice clinging to the inside of the glass walls, as in the second image. Keep the bottle exactly the same shape, size, position and outline, the same slim body, shoulder, neck and open threaded mouth. Keep everything else exactly as it is: the cap, the table, the reflections, the same framing, perspective, lighting and photographic style. Nothing added, nothing moved, no label, no writing."
+    },
+    {
+      "what": "The dead man's visible eye is open and reads as a pale whitish smear, and the face looks waxy; give him a natural face with the eyes closed, calm.",
+      "view": {
+        "yaw": 111,
+        "pitch": -27,
+        "fov": 36
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          338,
+          392
+        ],
+        [
+          525,
+          392
+        ],
+        [
+          565,
+          448
+        ],
+        [
+          566,
+          545
+        ],
+        [
+          480,
+          566
+        ],
+        [
+          398,
+          566
+        ],
+        [
+          338,
+          470
+        ]
+      ],
+      "feather": 10,
+      "prompt": "Edit the first image, a photograph of a man in a navy suit lying dead on his back on a beige carpet, his head resting on a tan leather seat cushion, seen in profile. Change only his face: give it natural, healthy-looking skin with real texture (not waxy, not plastic), and close his eyes: the visible eye is shut, with a closed eyelid and dark eyelashes along it, no white of the eye showing. His mouth is closed and relaxed. The expression is calm and peaceful, as if asleep. Not gory: no blood, no marks. Keep the same man, the same head position and profile, the same nose, ear, jaw and short dark curly hair, the same size and angle. Keep everything else exactly as it is: the suit, the shirt and tie, the cushion, the carpet, the wall and the window, the same framing, perspective, lighting and photographic style. Nothing added, nothing moved, no writing."
+    }
+  ]
 }

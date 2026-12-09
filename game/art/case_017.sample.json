@@ -1,0 +1,19 @@
+{
+  "note": "A style sample for the owner to look at, not used by the game: one portrait of Case 17 (Betty Hargreaves) redrawn from the present photograph in a proposed art style for the whole case. Regenerate with `SPEC=sample COMIC=case_017 npx tsx scripts/comic-art.ts` from game/ (behind the proxy add NODE_USE_ENV_PROXY=1). If the style is adopted, {style} here is the starting point for the look of the case's portraits, comics, room and partner picture.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1024",
+  "quality": "high",
+  "shared": {
+    "same": "The same person as in the reference photograph, shown again in the same pose, the same framing and the same clothes, hair and expression, recognisably the same face with the same age, features, skin tone, eye colour and hair colour: only the look of the picture changes. Square portrait, head and shoulders as in the reference. No lettering, no caption, no border, no signature, no frame. If a hand shows, it has a thumb and four fingers.",
+    "style": "Not a photograph: a British home-front poster painting of 1943, painted by hand in gouache. Matte opaque poster paint laid in confident flat brushstrokes, the face and uniform simplified into clear planes of light and shade, slightly idealised and resolute; a restrained wartime palette of navy blue, khaki, brick red, cream and grey-green; a plain flat background of pale cream with a soft band of colour behind the head; the slight grain and soft registration of a cheap wartime colour print on rough paper. Plain, brave and cheerful, like the recruiting and careless-talk posters of the time. No words or numbers at all."
+  },
+  "panels": {
+    "sample": {
+      "out": "drafts/style-samples/case17-betty-gouache.png",
+      "refs": [
+        "Case17/BettyHargreaves.png"
+      ],
+      "prompt": "{style} {same}"
+    }
+  }
+}
