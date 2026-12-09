@@ -81,7 +81,7 @@ An undelivered packet brings the east man's complaint to Wei, Wei's questions to
 
 ## What he must never say (only the killer knows it)
 
-The count, in any form: 天、地、玄、黄, the fourth mouth, counting cells. Qin's words 「新建范家那个草包的」. That he went into the 洪 alley, the pail left at the 洪 mouth, the sleeping soldier there, the two lights in the alley, the snoring, the quilt, the rope, the hang, the tug at his sash. That he scrubbed his knees.
+The count, in any form: 天、地、玄、黄, the fourth mouth, counting cells. Qin's insult 「那个草包」, and that 「新建范家」 told him at once it was the young master. That he went into the 洪 alley, the pail left at the 洪 mouth, the sleeping soldier there, the two lights in the alley, the snoring, the quilt, the rope, the hang, the tug at his sash. That he scrubbed his knees.
 
 ## What he does NOT know
 
