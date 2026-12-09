@@ -71,8 +71,8 @@ function stubModel(answer: unknown, status = 200) {
 }
 
 describe('case data', () => {
-  it('has thirteen cases, each with five suspects, one killer and full casting', () => {
-    expect(CASES).toHaveLength(13);
+  it('has fourteen cases, each with five suspects, one killer and full casting', () => {
+    expect(CASES).toHaveLength(14);
     for (const c of CASES) {
       expect(c.suspects).toHaveLength(5);
       expect(c.suspects.filter((s) => s.isKiller).map((s) => s.id)).toEqual([c.killerId]);
@@ -116,8 +116,9 @@ describe('prompts', () => {
   it('fits within the 16,384-token instruction limit with room to spare', () => {
     for (const c of CASES) {
       for (const s of c.suspects) {
-        // Worst case one token per character (Chinese cases).
-        expect(suspectActorInstructions(c, s, { mode: 'inline', revealed: false }).length).toBeLessThan(12000);
+        // Worst case one token per character (the Chinese cases); English runs at about four characters a token.
+        const room = CASTING[c.id].language === 'en' ? 40000 : 12000;
+        expect(suspectActorInstructions(c, s, { mode: 'inline', revealed: false }).length, `${c.id}/${s.id}`).toBeLessThan(room);
       }
     }
   });

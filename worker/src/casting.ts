@@ -210,6 +210,20 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'f', design: 'An adult woman in her fifties with an American accent. Quiet, even, gentle voice. Calm, precise, unassuming delivery.' },
     },
   },
+  case_014: {
+    language: 'en',
+    accent: 'Speak English with a Venetian Italian accent, as a member of Venetian society at Carnival in 1756.',
+    pool: AMERICAN,
+    partner: 'vesper',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man in his mid-fifties with a refined Venetian Italian accent in English. Low, dry, very smooth voice with no warmth in it. Slow, courteous, perfectly even delivery that never hurries.' },
+      s_002: { presentation: 'm', design: 'An adult man in his early forties with a soft, cultivated Venetian Italian accent in English. Gentle, light, slightly husky voice. Quiet, hesitant, careful delivery, as if weighing each word.' },
+      s_003: { presentation: 'f', design: 'An adult woman in her late thirties with an aristocratic Venetian Italian accent in English. Rich, firm, mid-low voice. Crisp, proud, commanding delivery.' },
+      s_004: { presentation: 'm', design: 'A young adult man in his mid-twenties with a lively Venetian Italian accent in English. Bright, quick, slightly reckless tenor voice. Fast, cocky, aggrieved delivery that breaks into laughter.' },
+      s_005: { presentation: 'f', design: 'A young adult woman in her early twenties with a working-class Venetian Italian accent in English. Small, clear, quick voice. Hushed, deferential, frightened delivery.', accent: 'Speak English with a working-class Venetian Italian accent, as a young lady\'s maid from Burano in 1756.' },
+    },
+    host: { presentation: 'm', design: 'An elderly man of about sixty with a warm, old-fashioned Venetian Italian accent in English. Wheezy, kindly, slightly loud voice, as of a man a little deaf. Courteous, rueful delivery that stops now and then for breath.' },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -253,6 +267,7 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_011: 'a brown leather jacket over a loud patterned shirt, with big aviator sunglasses',
   case_012: 'a long black down coat, a thick scarf and a fur-lined winter hat with ear flaps',
   case_013: 'a corporate fleece vest over a button-down shirt, with a blank name-tag sticker and a lanyard',
+  case_014: 'a black tricorn hat, a white bauta mask pushed up on his forehead and a black silk cloak two sizes too grand',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {
