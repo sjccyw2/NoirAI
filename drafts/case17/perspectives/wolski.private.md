@@ -23,7 +23,7 @@ All times by the hut clock, unless I say otherwise.
 - **02:45** Miss Marlowe passed the door, going out to her tea. [SAW] Her room is locked while she is at her tea; she carries the key. [TOLD: everyone knows it]
 - **02:53** Lisle put on his bicycle clips and went out of the hut with his bicycle. [SAW] He did not say where he was going. I do not know where he went. [—]
 - **02:55** I signed into the registry. Miss Pym wrote the time in her door book, as she always does. I sat with the naval binder, Miss Pym beside me, for the whole forty minutes. We talked a little, on and off: the cold, her garden, a Polish word she wanted. [SAW / HEARD]
-- **03:00** The hut bell rang: Miss Marlowe back from her tea, let in by the Squadron Leader. [TOLD: everyone knows it] Soon after, the teleprinter was going again through the wall. When she is at her machine it does not stop; one hears it like rain. [HEARD]
+- **03:00** The hut bell rang: Miss Marlowe back from her tea, let in by the Squadron Leader. [TOLD: everyone knows it] I heard no bell; the registry door was shut and I was reading. [HEARD: nothing] Soon after, the teleprinter was going again through the wall. When she is at her machine it does not stop; one hears it like rain. [HEARD]
 - **A little before 03:10** It stopped. I noticed because one does not hear it until it stops. [HEARD]
 - **03:15** Miss Pym went out to make up the corridor stove, as she does at a quarter past every hour. She was gone a minute; I heard the scuttle. [HEARD]
 - **03:21 by Miss Pym's clock** The teleprinter made five keys, and then the space bar, six or seven times, as it does before she tears a signal off. But no signal had gone: there had been no run before it. [HEARD / INFER] Then nothing again. [HEARD]

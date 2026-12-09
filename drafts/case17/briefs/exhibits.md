@@ -27,9 +27,9 @@ The scene is Dr. Pike's office, with the corridor stove seen through the open do
      Pasted beneath it is the operator's office copy on tape, with the same words, trimmed square with scissors, and a rubber stamp: "SENT 0327 E.M."
    - The operator's log for the watch, a line for each signal with the minute it was finished. From midnight there is one every three to nine minutes. The entries from two o'clock: 0204, 0209, 0215, 0221, 0226, 0229, 0238, 0244, 0303, 0309, 0327, 0333, 0339. Against 0244 she has written "tea".
 
-9. **Three copies of one decrypt,** on the desk, clipped together, each headed "Trans. J.L." and marked "copy 1 of 3: signals", "copy 2 of 3: registry", "copy 3 of 3: translator's file". They are word for word the same, except for one comma. On copies 1 and 2 it has been struck out in pencil. On copy 3 it stands, ringed in the same pencil, with a cross in the margin.
+9. **Three copies of one decrypt,** on the desk to the right of the machine, clipped together, each headed "Trans. J.L." and marked "copy 1 of 3: signals", "copy 2 of 3: registry", "copy 3 of 3: translator's file". They are word for word the same, except for one comma. On copies 1 and 2 it has been struck out in pencil. On copy 3 it stands, ringed in the same pencil, with a cross in the margin.
 
-10. **A folder cover,** on the desk, labelled "Discipline: W.R.N.S.: L/Wren B. Hargreaves". Under the label, in pencil: "2 sheets. To D.O. 0800." It is empty.
+10. **A folder cover,** on the right of the desk under the three copies, labelled "Discipline: W.R.N.S.: L/Wren B. Hargreaves". Under the label, in pencil: "2 sheets. To D.O. 0800." It is empty.
 
 11. **The night's books and statements,** collected by the security sergeant.
     - *The registry door book,* in Miss Pym's hand: "Dr. Wolski in 0255. Out 0335. M.P."

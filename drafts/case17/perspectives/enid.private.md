@@ -21,7 +21,7 @@ Before tonight:
 
 His machine, as I picture it (nobody has ever told me, and I have never asked): he types out the German that the Bombe room finds, to read it over. The wheels under the lid are its works. The words I have seen on his tape, when I bring him signals, were always German, because, I suppose, he types German. It prints what is typed, like mine. SAW (the tape) / INFER (the rest).
 
-How my room works at night: the traffic is nearly all outward; a signal every few minutes, and my log gives the minute each was finished. My trimmings go in my basket, a night's worth together. When I go to my tea I lock the room; there is one key at night and I carry it. Dr. Pike never times his signals; my stamp is the time.
+How my room works at night: the traffic is nearly all outward; a signal every few minutes, and my log gives the minute each was finished. After a plain-language signal my machine stands in letters. My trimmings go in my basket, a night's worth together. When I go to my tea I lock the room; there is one key at night and I carry it. Dr. Pike never times his signals; my stamp is the time.
 
 Tonight, Wednesday 10 November, every time by the hut clock:
 

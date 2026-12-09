@@ -15,7 +15,7 @@ What I fear: the floorboard. And the question "why your name?", because I know t
 All times by station clocks.
 
 - **00:00** Watch begins. I am at my desk in the watch room; Dr. Wolski at his. The watch-room door stands open tonight. [SAW]
-- **02:30** Pike puts his head round the watch-room door and calls me up to his office himself. [SAW, HEARD] He never does that; he sends a slip or calls down the corridor. I go up the corridor to his office at the north end.
+- **02:30** Pike puts his head round the watch-room door and calls me up to his office himself. [SAW, HEARD] He never does that; he sends a slip or calls down the corridor. I go up the corridor to his office at the north end. Why his own office, and not somewhere quieter? The only other private room in the hut is the Squadron Leader's, and I suppose he did not want the Squadron Leader to have my name. [INFER]
 - **02:30** On his desk: three copies of one decrypt, clipped together. The hut types three of each: copy 1 for signals, from which the text goes to the Admiralty by teleprinter; copy 2 for the registry; copy 3 for my own file. There is a German phrase I render with a comma nobody else would put there; it is a habit of mine. Pike strikes it out of 1 and 2 before they are issued, and has done for two years. On this one he had struck it out of copies 1 and 2 in pencil. On copy 3 it was standing, ringed, with a cross in the margin. [SAW] I knew what it meant before he spoke: copy 3 is the only one that kept my comma, and copy 3 is the one I take home.
 - **02:30–02:36** Pike says: "Copy three of three, Julian. It came back from London with your comma in it." [HEARD]
   I say: "You can't prove where a comma went, Ambrose."
