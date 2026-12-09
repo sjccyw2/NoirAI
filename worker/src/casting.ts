@@ -276,6 +276,19 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'f', design: 'A woman of thirty-three with a Texas accent, a Mexican-American from Houston. Cool, level, mid-low voice. Clipped, exact, economical delivery that turns colder when she is pushed.', accent: 'Speak present-day American English with a light Texas accent, as a chef from Houston.' },
     },
   },
+  case_019: {
+    language: 'zh',
+    accent: '只说普通话，是道光年间江西人说的普通话，平实、不紧不慢；士子说话文气些，号军说话直白。Speak only Mandarin Chinese, as Jiangxi people of 1843 would speak it: plain and unhurried, the candidates more bookish, the soldiers plain.',
+    pool: AMERICAN,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man of thirty-one, a native Mandarin speaker from Jiangxi, a poor scholar. Soft, light, slightly breathy voice that drops low when he is frightened. Quiet, apologetic, bookish delivery that breaks off in mid-sentence.' },
+      s_002: { presentation: 'm', design: 'A man of fifty-five, a native Mandarin speaker from Jiangxi, an old soldier. Slow, thick, warm, slightly hoarse voice. Plain, unhurried delivery that repeats itself when he is frightened.' },
+      s_003: { presentation: 'm', design: 'A young man of twenty-four, a native Mandarin speaker from Jiangxi, of a rich family. Smooth, light, slightly petulant tenor. Polite, vain, quick delivery that turns sullen and frightened when pressed.' },
+      s_004: { presentation: 'm', design: 'A man of forty-one, a native Mandarin speaker from Jiangxi, a hired labourer. Low, flat, cold voice. Short, deferential, clipped answers with no colour in them, never volunteering a word.' },
+      s_005: { presentation: 'm', design: 'A man of fifty, a native Mandarin speaker from Jiangxi, an old garrison soldier. Rough, hearty, mid-low voice. Talkative, good-natured, chatty delivery that rushes when he is nervous.' },
+    },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -324,6 +337,7 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_016: 'a toga two sizes too big, a laurel wreath slipping over one ear and wooden bath clogs',
   case_017: 'a Fair Isle pullover under a tweed jacket, a Home Guard tin hat a size too big and a gas-mask box on a string',
   case_018: 'a seersucker suit under a white chef\'s apron, a crew headset pushed back on his head and a blank laminated pass on a lanyard',
+  case_019: 'a long blue cotton scholar\'s gown a size too long, a black skullcap with a red knot and an oiled-paper umbrella under one arm',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {
