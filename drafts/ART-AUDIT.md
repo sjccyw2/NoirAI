@@ -496,5 +496,8 @@ in these drawn rooms; all thirteen are on one sheet in `drafts/scene-photographs
   the door (close-up 3 remade to match); the surgeon's note lies beside his hand, as close-up 2 shows.
 - Case 2: the main door is a sealed blast door ringed with locking bolts, as the lockdown panel of the
   opening comic shows; the command chair stands on a solid pedestal, not office castors.
+- Case 4: the holo panel shows rows of log lines with red broken rows and no garbled lettering; the scrap
+  under it is a torn yellowed scrap with one unreadable line; the figure outside the hatch is a dark
+  silhouette of a man in uniform, not a pale mannequin.
 
 **Style samples for Cases 14 to 18** are in `drafts/style-samples/`, each beside the present photograph.

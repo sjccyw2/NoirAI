@@ -86,90 +86,102 @@
     {
       "what": "Holo panel left of the hatch had garbled red pseudo-English headline and a diagram; cure: abstract log rows only, some broken and red, as clue-1",
       "view": {
-        "yaw": -51,
-        "pitch": 15,
-        "fov": 50
+        "yaw": -49,
+        "pitch": 16,
+        "fov": 62
       },
       "size": "1536x1024",
       "mask": [
         [
-          300,
-          200
+          425,
+          110
         ],
         [
-          1200,
-          200
+          870,
+          265
         ],
         [
-          1200,
-          850
+          1040,
+          315
         ],
         [
-          300,
-          850
+          1070,
+          865
+        ],
+        [
+          385,
+          835
+        ],
+        [
+          400,
+          125
         ]
       ],
       "feather": 14,
       "references": [
         "Case4/scene/clue-1.png"
       ],
-      "prompt": "x"
+      "prompt": "Edit the first image. Change only what is shown on the translucent cyan holographic panel floating off the wall: remove the red headline lettering, the wave diagram and every letter-like mark. Redraw the panel's content as Mother's damaged system log, like the second image (a close-up of this same panel): on the left two thirds, about ten horizontal rows of tiny abstract cyan dashes and dots, like log lines too small to read; three of those rows are broken up, glitching, smeared sideways and turned red. On the right third keep a circular gauge ring in thin cyan lines as it is now. The thin header strip and the footer of the panel show only tiny abstract dashes and small dots, no letters. No letters, no words, no numbers, no headline, nothing readable anywhere. Keep the panel's shape, glowing frame, size, position, perspective and translucency exactly as they are, and keep everything else exactly as it is: the wall plating, the lights, the hatch, the same painterly concept-art style and colours. Nothing added, nothing moved."
     },
     {
       "what": "Paper scrap under the panel was a square sticky note with three lines of nonsense; cure: torn yellowed scrap with one short row of illegible ink marks, as clue-1",
       "view": {
-        "yaw": -42,
-        "pitch": 0,
+        "yaw": -40.5,
+        "pitch": -3,
         "fov": 36
       },
       "size": "1536x1024",
       "mask": [
         [
-          500,
-          300
+          600,
+          345
         ],
         [
-          1000,
-          300
+          970,
+          345
         ],
         [
-          1000,
-          750
+          970,
+          770
         ],
         [
-          500,
-          750
+          540,
+          770
+        ],
+        [
+          540,
+          600
         ]
       ],
-      "feather": 10,
+      "feather": 14,
       "references": [
         "Case4/scene/clue-1.png"
       ],
-      "prompt": "x"
+      "prompt": "Edit the first image. Change only the square yellow sticky note on the wall plating under the holographic panel: replace it with a small scrap of yellowed, slightly dirty paper about the same size in the same place, torn roughly along its bottom edge, held to the wall by the same strip of clear tape at its top, like the scrap in the second image. On the scrap, one short single row of hurried, smudged handwritten ink marks in dark ink, small separate squiggles too small and blurred to read, so that it looks like a scribbled code but no letter or digit can be made out. Only one row; no other lines, no drawing, no box. Keep everything else exactly as it is: the wall plating, the panel above, the hatch frame, the lighting, the same painterly concept-art style and colours. Same framing and perspective. Nothing added, nothing moved, no readable writing."
     },
     {
       "what": "Figure in the hatch window was a pale naked mannequin; cure: dark silhouette of a man in a crew uniform, same place and pose",
       "view": {
         "yaw": 2,
-        "pitch": 2,
+        "pitch": 0,
         "fov": 40
       },
       "size": "1024x1024",
       "mask": [
         [
-          300,
-          250
+          400,
+          300
         ],
         [
-          700,
-          250
+          690,
+          300
         ],
         [
-          700,
+          690,
           750
         ],
         [
-          300,
+          400,
           750
         ]
       ],
@@ -177,7 +189,7 @@
       "references": [
         "Case4/open/02-halloway.png"
       ],
-      "prompt": "x"
+      "prompt": "Edit the first image. Change only the small human figure drifting in front of the giant red star: it is a dead man floating in space, and he must be a dark silhouette of a man fully clothed in a station commander's uniform, like the man in the second image: a dark navy uniform jacket with a high collar, long trousers and dark boots, with his own short hair and no helmet, no spacesuit, no backpack. Keep exactly the same position, size, pose and angle as the figure now: drifting at a slant, head at top left, arms hanging loose at his sides, legs trailing down to the right. Seen against the bright star he is almost black, only a faint warm rim of red light on his edges; the folds of the jacket and trousers and the boots are readable in outline. No skin showing except a hint of hands and head; not pale, not smooth, not a mannequin. Not gory, no blood. Keep the red star, its surface, the stars and everything else exactly as it is, in the same painterly concept-art style. Nothing added, nothing moved, no writing."
     }
   ]
 }
