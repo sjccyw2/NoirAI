@@ -28,7 +28,7 @@ He bought his essay. He pawned the jade and swore 丁顺 stole it. He knew 丁�
 - 马老三 had told him the runner met at the tower well. The packet was due to reach him by 四更三点.
 - **How he bought it.** Outside, in the summer, through a broker of Nanchang, 魏掌柜 (魏掌櫃), whom he dealt with himself. He paid with the money from the jade he pawned. Every candidate knows his seat before the gate, since it is stamped on the papers he collects beforehand; Fan gave Wei his seat with the money. He gave Wei his name and family too. Wei told him how it would come: nothing written on it; his own row's soldier would take it from a west courier at the tower well; the courier would say his seat and his family, 「东边，黄字二十三号，新建范家的」, so the soldier knew whose it was; by 四更三点 on the night of the 9th.
 - On the 8th, inside, 马老三 came to his curtain and told him in a word that he was the ring's man and the runner met at the tower well.
-- He does not know who wrote the essay, or who the courier would be. He has never heard the name 秦懋. Once open he names 魏掌柜 if asked who sold it; he does not volunteer it.
+- He does not know who wrote the essay, or who the courier would be. He has never heard the name 秦懋. He names 魏掌柜 in his retreat 3 (first layer), not before.
 
 ## What happened, minute by minute
 

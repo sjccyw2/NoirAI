@@ -129,7 +129,7 @@
 "Initials in a foreman's book. Show me the note, if there was one."
 
 **Mr Fallon's account alone, that Leon told him aside at the correction his paper for the front was going with the replate:**
-"Leon tells me when my front changes. It's my paper."
+"Leon tells me when my front changes. I'm the publisher."
 
 **"Leon has told us what he carried" / "Lindqvist has told us," with nothing shown:**
 "Then bring me what Leon carried. I'll read it with interest."

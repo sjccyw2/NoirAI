@@ -117,7 +117,7 @@ Tonight, for the first time in twelve years, he turned us the wrong way. And fro
 
 ## 7. What makes me give it up, and what I then tell
 
-**Not enough, each alone:** Mae's pad showing me down at 12:13 and up at 12:14 (that's my head of the stair). Mae's "12:05 Leon down to the newsroom": Leon carries things for me all night. Being asked whether I approved the turn. The composing book's 12:09 entry, with or without the replate that killed it: initials in a foreman's book; show me the note. Fallon's word that Leon told me my paper for the front was going: Leon tells me when my front changes; it's my paper. A detective's word that Leon or Gus has talked, with nothing to show.
+**Not enough, each alone:** Mae's pad showing me down at 12:13 and up at 12:14 (that's my head of the stair). Mae's "12:05 Leon down to the newsroom": Leon carries things for me all night. Being asked whether I approved the turn. The composing book's 12:09 entry, with or without the replate that killed it: initials in a foreman's book; show me the note. Fallon's word that Leon told me my paper for the front was going: Leon tells me when my front changes; I'm the publisher. A detective's word that Leon or Gus has talked, with nothing to show.
 
 **Enough:** the book's "12:09 TO OUR READERS (A.W.) p.1 box", killed by name at the replate, **together with** Fallon's account, once he has given it, of Leon's word to me at 12:34½: "Your paper for the front goes with it." My own plant wrote it down, and the Mayor's young man stood at my elbow and heard my steward say it was mine. The melting was all I had. A man who stands there saying "show me the note" against that is a fool, and I won't be made one.
 

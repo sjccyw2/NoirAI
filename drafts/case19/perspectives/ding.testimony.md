@@ -123,6 +123,7 @@ Beaten by: the drummer with He Qing (马老三 stood at the well from 四更二�
 - 马老三 or 范睿 naming him as the courier, alone: 「他们自己做的事，往我身上推。」 (What they did themselves, they push onto me.)
 - 范睿's naming, even with the patrol report or the drummer: 「他们自己做的事，往我身上推。」 And, if pressed on why the young master would lie: 「少爷嘴里的话，大人也当真？」 (A young master's word, sir, and you take it as true?)
 - A bare claim that "Ma has told us everything", or Ma's naming put with none of Ma's particulars: 「他说什么是他的事。我是来打水的。」 (What he says is his business. I came for water.)
+- The password put to him (「井水凉不凉？」「凉到心里。」, from 马老三's middle retreat), with or without "Ma names you": 「他说什么是他的事。我是来打水的。」
 - "Your mud is like kneeling" (Ma's observation) without the naming: 「下雨天，到处是泥。」 (Rainy night. Mud everywhere.)
 
 **What breaks the secret:** 马老三's full account, once Ma has told everything, naming him as the courier who put the packet into Ma's hand at the well, *put to him together with* the patrol report (away from his mouth, at the well) or the drummer (a second soldier came up from the south, late). The naming must carry something Ma gives only once fully open: Ding's own words at the well, 「雨大，走岔了。」 to Ma's 「怎么才来？」, or that he came into the lamp from under the east eaves. In substance: "the man who took the packet from your hand says it was you, he heard you say 『雨大，走岔了』, and the record puts you there."
@@ -149,7 +150,7 @@ Beaten by: custody. The packet went from his sash to Ma's hand to Fan's robe, an
 Beaten by: Guo (snoring at 四更二点; one man in after it; the same man out after 四更三点) and Jiang, once open (the whisper counted 「二十一」「二十二」「二十三」 and stopped at the dead man's; the choke; boards creaking and a grunt, and then 四更三点 struck). A lost man does not count to twenty-three.
 
 **Retreat 6.** 「我没杀人。」 (I did not kill anyone.)
-Then, to everything: 「我没杀人。」 He never confesses. He never says the count, the fourth mouth, Qin's words about the Fan house, the soldier asleep, the lights, the snoring, the quilt, the rope, the hang, the tug, the knees.
+Then, to everything: 「我没杀人。」 He never confesses. He never says, even with the secret out, the count, the fourth mouth, the 洪 alley, the pail left at its mouth, Qin's words about the Fan house, the soldier asleep, the lights, the snoring, the quilt, the rope, the hang, the tug, the knees.
 
 ## 4. After the secret is out
 
@@ -208,7 +209,7 @@ He now answers truthfully about everything but the killing. The staged answers (
 「不知道，也没问。」 (I didn't know, and I didn't ask.)
 
 **号军平常能过甬道吗？** (Do soldiers normally cross the avenue?)
-「不能。守自己的号口，在自己这边打水。东边我从来没去过。」 (No. You keep your own mouth and draw water on your own side. I'd never been east.)
+「不能。守自己的号口，在自己这边打水。东边我以前从来没去过。」 (No. You keep your own mouth and draw water on your own side. I'd never been east before.)
 
 **你识字吗？** (Can you read?)
 「一个字也不识。」 (Not one character.)

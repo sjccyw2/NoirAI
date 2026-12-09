@@ -174,7 +174,7 @@ The proof does not end on the door. Kolar's visit is known from the start; Fallo
 - **Public story:** Russ turned the paper on his own; Wheelock wrote nothing. Of 12:13: he went to the head of the stair, thought better of it, and came back.
 - **Lie and reason:** the note, which shows the turn was his; and what he heard, which makes him a witness against the re-elected machine's bagman in the city where his paper has to live.
 - **Secret:** the turn and the note, and the bottom of the stair; the case file's wording is under "For the builders".
-- **What breaks it:** the copy cutter's book ("12:09 TO OUR READERS (A.W.) p.1 box", killed by name at 12:36) **together with** Fallon's account, once open, of Leon's word to him at 12:34½ ("Your paper for the front goes with it"). Either alone holds: the book, "Initials in a foreman's book. Show me the note, if there was one." Fallon's account alone: "Leon tells me when my front changes. It's my paper." Mae's "12:05 Leon down to the newsroom": "Leon carries things for me all night."
+- **What breaks it:** the copy cutter's book ("12:09 TO OUR READERS (A.W.) p.1 box", killed by name at 12:36) **together with** Fallon's account, once open, of Leon's word to him at 12:34½ ("Your paper for the front goes with it"). Either alone holds: the book, "Initials in a foreman's book. Show me the note, if there was one." Fallon's account alone: "Leon tells me when my front changes. I'm the publisher." Mae's "12:05 Leon down to the newsroom": "Leon carries things for me all night."
 - **Once open:** in his break answer, the turn, the sale in Brice's words with "it was Ruth Abernathy's story" and that she brought it up his stair in 1962 as a dead galley slugged CONTRACTS (the player's bridge to her 12:06 galley), the note, and "I went to the bottom" of the stair. The rest comes to the questions a player asks next, each when asked, and he gives what he truly met at the stair foot and at the telephone between 12:13 and 12:14 and no more. In full: the sale in Brice's words; that the old paving file was Ruth Abernathy's story of 1962, which she brought to him when it was killed; the note; the bottom of the stair, the voice through the door and "There's no price, Harry"; the lit glass and the key unturned; nobody on the stair; Danaher at the telephone, a man's voice in the earpiece, "Russ?" twice, the ring-back unanswered. Why he kept quiet when Kolar spoke at 1:05: "I am seventy-one, and the machine won."
 
 ### Not suspects (exhibit statements only)
@@ -396,6 +396,8 @@ No holding line admits any of its speaker's secret (round 3 reworded Ruth's gall
 
 ## Repairs made from the stage-1 reviews
 
+*History. Every row in this and the following tables has been applied to the text above; a builder takes facts from the text above and from "For the builders", and an earlier row that differs from them has been superseded.*
+
 | Flaw | What changed |
 |------|--------------|
 | The machine's men would know the call was wrong (D1) | One keyed line on the running total; ward sheets and precinct counts are right; Grady had the Board check and was answered from the tape. |
@@ -543,7 +545,7 @@ A touch-up, not a redesign. These rows override anything above that they contrad
 | # | Fault or direction | What changed | Files touched |
 |---|--------------------|--------------|---------------|
 | 1 | Adversary M1: one Lakeview call, in the gap | Mae's pad gains the Lakeview on 401 at 10:46, 11:16 and 11:46 (each "read over", off two minutes later); the 12:16 call is one of a series | exhibits; backbone |
-| 2 | Adversary M2: three holding lines would trip the referee | Ruth, galley alone: "The city desk sets holds for the morning after every night; my initials are on half of them. Nothing to do with Russ." Danaher, Ruth's card alone: "Brice had a hotel card in his pocket. Half this party has one." Wheelock, Fallon's account alone: "Leon tells me when my front changes. It's my paper." | backbone; for-ruth, for-danaher, for-wheelock; ruth, danaher, wheelock (private, testimony) |
+| 2 | Adversary M2: three holding lines would trip the referee | Ruth, galley alone: "The city desk sets holds for the morning after every night; my initials are on half of them. Nothing to do with Russ." Danaher, Ruth's card alone: "Brice had a hotel card in his pocket. Half this party has one." Wheelock, Fallon's account alone: "Leon tells me when my front changes. I'm the publisher." | backbone; for-ruth, for-danaher, for-wheelock; ruth, danaher, wheelock (private, testimony) |
 | 3 | Adversary M3: secrets not stated as one copyable statement | Each suspect's secret written under "For the builders" and at the head of each brief's secret section; Danaher's covers the bargain, the call and the stair door | backbone; every `for-*.md` but Brice's |
 | 4 | Adversary M4: Kolar after his secret | Playbook override: truthful about the call only; every staged answer and retreat about the room named as standing; never concedes the blow; truthPayload the call alone | backbone; for-kolar; kolar private |
 | 5 | Adversary L1, L2, L3, L4 | Wheelock opens the lower door at 12:13½ in every file; Kolar's early key line is "I know nothing about his key. Ask the man who went in after me." everywhere; Ruth private "Not that I'd swear to."; Danaher private "every call placed on 402" | backbone; for-wheelock; for-kolar; wheelock, kolar, ruth, danaher (private) |
@@ -559,3 +561,22 @@ A touch-up, not a redesign. These rows override anything above that they contrad
 | 15 | Lead: builders' notes in the player's papers | `exhibits.md`: "(the corrected world only)" and the partner's question with its trigger moved here; held facts kept as question and fact. `public.md`: the line on who knows the file and two lines pointing to suspects' files moved here | exhibits; public; backbone |
 | 16 | Lead: audit sections in the private files | Struck from all six; one line says each is settled as of round 3 and that the briefs and testimonies win | all six private files |
 | 17 | Shortcuts, as measured | Kolar after the papers about 45 to 60 per cent, by the owner's decision on the inventory (put to the owner by the lead author; built as approved meanwhile) | backbone |
+
+## Changes after round 4
+
+The closing check: a fresh blind solve (`tests/round4-blind-solve.md`) and a closing adversary (`tests/round4-adversary.md`). The blind solver named Kolar at about 95%, opened the secrets in the order Fallon, Wheelock, Ruth, Danaher, Kolar, and found nothing worse than moderate. The adversary found no second solution, no dead end, no leak, and no time or gate out of step: three low faults, corrected here by the lead author.
+
+| # | Finding | What changed | Files |
+|---|---------|--------------|-------|
+| 1 | Wheelock's holding line "It's my paper." could be heard as owning the note (Leon said "your paper for the front") and trip the referee | The line is now "Leon tells me when my front changes. I'm the publisher." | backbone (twice); for-wheelock; wheelock (private, testimony) |
+| 2 | Old change tables still carry superseded values | A note under "Repairs made from the stage-1 reviews": the text above and "For the builders" are current | backbone |
+| 3 | Ruth's "He did. It's dead. Russ saw to that." half admits that Brice killed her story | Now "Every reporter in this building has had a story spiked by Russ Brice. It's dead. Russ saw to that." | ruth (testimony) |
+| 4 | Blind solver: `public.md` gave "The private stair" and "The fourth floor" twice, and one heading read like a rule | The two pairs are merged; "What carries through Brice's door" is now "Sound at Brice's end" | public |
+
+Left for the test with the real models, not changed here:
+
+- The link that somebody put the receiver back after the blow rests on a fact held for the partner ("rang, no answer"); nothing prompts the player to ask for it before Danaher opens. If players miss it, the fact moves into Danaher's opened account.
+- After Wheelock opens, the player must think to take the held galley to Ruth; Wheelock's bridge ("slugged CONTRACTS") is the prompt. Ruth says the carbon is take 2 only when asked.
+- The case plays as "we know who; prove it": Kolar stands at about 60% on the papers. That follows from the owner's decision to keep the inventory of the safe envelope as an exhibit, and is put to the owner again at the checkpoint.
+
+Stage 3 is closed for this case.

@@ -144,7 +144,7 @@ the fixed lines. "We had words about the lead. We always had words about the lea
 "I sent forty takes down tonight. Which one?"
 
 **The 1962 story named to her, with no source ("He killed your river ward story in '62"):**
-"He did. It's dead. Russ saw to that."
+"Every reporter in this building has had a story spiked by Russ Brice. It's dead. Russ saw to that."
 
 **Councilman Kolar's word that she has "never forgiven Russ for '62", put to her alone, or with the police list's 1962 folder, or with her galley:**
 "Harry would know about '62. Ask him how he knows."

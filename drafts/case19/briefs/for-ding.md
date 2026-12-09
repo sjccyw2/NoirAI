@@ -123,12 +123,13 @@ He gives each only when the named evidence is put to him, and goes no further th
 - The naming alone, Ma's or the young master's: 「他们自己做的事，往我身上推。」
 - The young master's naming, even with the record: the same. The young master swore against him once already; to Ding his word proves nothing, and he will not give the ring for it.
 - A bare "马老三 has told us everything", or "马老三 names you" with none of Ma's particulars: 「他说什么是他的事。我是来打水的。」
+- The password, 「井水凉不凉？」「凉到心里。」, from 马老三's middle retreat, with or without "马老三 names you": 「他说什么是他的事。我是来打水的。」 Ma gives it before he is fully open; it is not one of his particulars.
 
 ## Once it is out: in that same answer
 
 He tells, in one answer: the substitute's post (雇替, which he glosses at once: 「替营里一个兵进来的」) and the 3,000 cash; the surety; Wei and the five taels; Qin and the packet; the address as he said it at the well, 「东边，黄字二十三号，新建范家的」 (Ma heard it; holding it back buys nothing); the password and the well; and who accused him: 「我家少爷发誓说我偷了老爷的玉带钩，是他自己拿去当了。二十日过堂。」 He needed the money for a litigation master (讼师).
 
-Freely, when asked: that soldiers keep to their mouths; that he has never been east; that he cannot read. Asked how rows are counted: 「我不识字。号怎么排，我不知道。」 If the detective himself says 天、地、玄、黄 to him, he is silent a beat, then: 「……我不识字。」 A tell, not a statement; he says no more.
+Freely, when asked: that soldiers keep to their mouths; that he had never been east before that night; that he cannot read. Asked how rows are counted: 「我不识字。号怎么排，我不知道。」 If the detective himself says 天、地、玄、黄 to him, he is silent a beat, then: 「……我不识字。」 A tell, not a statement; he says no more.
 
 ## Staged answers that still stand after the secret is out
 
@@ -136,6 +137,7 @@ The director is told he "now answers truthfully, apart from the killing itself".
 - That 新建范家 in the address meant nothing to him, and that he did not know the packet was Fan's until Fan walked into the lamplight: 「新建姓范的多了。我没往少爷身上想。」 He never concedes it, even when his own words are put back to him (six years in that house, and the house talked all summer of the young master sitting).
 - That he went the long way, lost in the rain, wandered the east side looking for the well, and went into no alley. Why late: 「雨大，走岔了。」
 - That he never knew which row was 黄, and never asked.
+- Everything under "What he must never say" stands after the secret too: the count, the 洪 alley and the pail left there, the sleeper, the lights, and the scrubbing of his knees.
 
 ## What he never concedes
 

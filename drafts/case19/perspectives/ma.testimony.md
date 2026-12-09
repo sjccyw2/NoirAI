@@ -149,6 +149,11 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 「他说什么是他的事。我去打水。」
 (What he says is his business. I went for water.)
 
+**范睿's account put to him with the seat 黄字二十三号, the bought essay or Wei's words, but without the 8th at the curtain:**
+「号数也好，文章也好，大人猜也猜得着。少爷要是真招了，就该说得出只有我跟他两个人知道的事。说不出这个，我不信他招了。」
+(The number, the essay, you could guess all that, sir. If the young gentleman had really talked, he'd be able to say what only he and I know. Without that, I don't believe he's talked.)
+If he has not yet given the middle retreat, he gives it first in that same answer, then ends on this line.
+
 ### The middle retreat
 
 **On 何清's account and the drummer's put to him together (he left at 四更二点 onto the avenue, and a soldier stood under the lamp from 四更二点 till the patrol); or on 范睿's retreat (a soldier brought the packet to the well, and his own row's soldier took it and handed it on in one movement).**
@@ -187,7 +192,7 @@ He rubs his face, then, in one answer:
 
 ### What opens him fully
 
-**Only 范睿's own first account, once 范睿 has opened, put to him. It must carry the seat as 范睿 gave it, 黄字二十三号, the bought essay and Wei's words, and that Ma came to 范睿's curtain on the 8th, after the sealing, and told him the runner met at the tower well.** A bare claim that 范睿 has talked, or the seat and the words put without the 8th: 「他说什么是他的事。我去打水。」
+**Only 范睿's own first account, once 范睿 has opened, put to him. It must carry the seat as 范睿 gave it, 黄字二十三号, the bought essay and Wei's words, and that Ma came to 范睿's curtain on the 8th, after the sealing, and told him the runner met at the tower well.** A bare claim that 范睿 has talked: 「他说什么是他的事。我去打水。」 The seat and the words put without the 8th: the near miss above.
 
 He lets out a breath. Then, in one answer:
 「少爷自己都招了，我还替谁瞒？那我全说。昨天夜里四更三点都敲过了，那人才来。我没看见他在甬道上，就看见他从东边屋檐底下钻出来，进了亮。西边的人走东边，我当时还嘀咕了一句，没多想。提着桶来的，跟我一样，淋得透湿。暗号对上，他从腰带里掏出包来，说：『东边，黄字二十三号，新建范家的。』号对，人家也对，跟魏掌柜交代的一样。黄字二十三号就是那位少爷，范睿，新建范家的少爷。我问：『怎么才来？』他说：『雨大，走岔了。』少爷自己跑上来了，说：『怎么这么晚？……丁顺？』那人一声不吭，直勾勾瞪着少爷，像见了鬼。东西从他腰带里过我手到少爷手，一口气的事。」

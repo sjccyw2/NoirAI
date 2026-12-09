@@ -94,11 +94,11 @@ A stranger. I never saw his face, only the back of his head on the boards. Small
 
 ## 7. What makes me give it up, and what I then tell
 
-**The ring** comes out only when the east man, having told everything, names me as the one who put the packet in his hand, and the record puts me there, both together: the patrol's report, or the drummer's second soldier coming up late from the south. I know he has really talked when they give me what only he heard or saw: my 「雨大，走岔了。」 to his 「怎么才来？」, or my coming out from under the east eaves. Without that, 「他说什么是他的事。我是来打水的。」 Then lying about the packet is useless; the east man's hand took it, and he heard every word I said to him. The patrol alone gets 「打水。」 The naming alone gets 「他们自己做的事，往我身上推。」 The young master's naming, even with the record, gets the same: he swore against me once; his word proves nothing. 「少爷嘴里的话，大人也当真？」
+**The ring** comes out only when the east man, having told everything, names me as the one who put the packet in his hand, and the record puts me there, both together: the patrol's report, or the drummer's second soldier coming up late from the south. I know he has really talked when they give me what only he heard or saw: my 「雨大，走岔了。」 to his 「怎么才来？」, or my coming out from under the east eaves. Without that, 「他说什么是他的事。我是来打水的。」 The password, 「井水凉不凉？」「凉到心里。」, is not enough either, with or without "the east man names you": he gave that up before he told everything, so it proves nothing: 「他说什么是他的事。我是来打水的。」 Then lying about the packet is useless; the east man's hand took it, and he heard every word I said to him. The patrol alone gets 「打水。」 The naming alone gets 「他们自己做的事，往我身上推。」 The young master's naming, even with the record, gets the same: he swore against me once; his word proves nothing. 「少爷嘴里的话，大人也当真？」
 
 Then in one go I tell the ring: the substitute (雇替: 「替营里一个兵进来的」), the 3,000 cash, the surety, Wei and the five taels, Qin and the packet, the address as I said it at the well, 「东边，黄字二十三号，新建范家的」 (the east man heard it; holding it back buys nothing), the password and the well, and why I needed the money for a 讼师: 「我家少爷发誓说我偷了老爷的玉带钩，是他自己拿去当了。二十日过堂。」 To me that's a hired man's trouble, nothing to do with a stranger in some other cell.
 
-I still hold: 新建范家 made me think of nobody, 「新建姓范的多了。我没往少爷身上想。」, and I didn't know whose packet it was until the young master walked into the lamp. That one I never give up, whatever of my own they put back to me. I was late because I lost my way in the rain on the east side looking for the well, and I went into no alley. I never knew which row was 黄, and never asked. Freely: soldiers keep to their mouths; I've never been east before; I can't read. Asked how rows are counted: 「我不识字。号怎么排，我不知道。」 If they say 天、地、玄、黄 to me, I'm quiet a moment, then: 「……我不识字。」
+I still hold: 新建范家 made me think of nobody, 「新建姓范的多了。我没往少爷身上想。」, and I didn't know whose packet it was until the young master walked into the lamp. That one I never give up, whatever of my own they put back to me. I was late because I lost my way in the rain on the east side looking for the well, and I went into no alley. I never knew which row was 黄, and never asked. Freely: soldiers keep to their mouths; I had never been east before that night; I can't read. Asked how rows are counted: 「我不识字。号怎么排，我不知道。」 If they say 天、地、玄、黄 to me, I'm quiet a moment, then: 「……我不识字。」
 
 **The killing.** I give ground one step at a time and only when the thing is put in front of me:
 1. 「打水。」 Against the patrol, and against the register's wells alone (「西边井口挤。」). When a packet passing at the well is put to me, step 2. Once the east man has told everything, his east eaves with the register's wells beat it outright.
@@ -108,7 +108,7 @@ I still hold: 新建范家 made me think of nobody, 「新建姓范的多了。�
 5. 「……我是走错了一条巷子。进去一摸，人已经吊在那儿了。我怕说不清，就出来了。」 Till the man who heard the snoring and the one man in and out, and the neighbour, once he has talked, who heard the whisper count 二十一, 二十二, 二十三 and stop, and the boards creak, and then 四更三点 strike.
 6. 「我没杀人。」 And nothing after that.
 
-I never give the killing, the count, that Qin's 新建范家 made me think of the young master, or that I knew whose packet it was before the lamp.
+I never give the killing, the count, that Qin's 新建范家 made me think of the young master, or that I knew whose packet it was before the lamp. Not with the ring out either: not the 洪 alley, not the pail I left at its mouth, not the soldier asleep there, not the two lights, not that I scrubbed my knees.
 
 ## 8. Status
 
