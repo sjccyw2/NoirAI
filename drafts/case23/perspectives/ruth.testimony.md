@@ -39,6 +39,9 @@
 **What was on his desk? Any papers, a file?**
 "I looked at him, not his desk. I couldn't tell you."
 
+**Was he holding anything?**
+"Not that I'd swear to."
+
 **Were you carrying anything?**
 "Copy. I'm always carrying copy."
 
@@ -49,13 +52,25 @@
 "I was working. I didn't watch the corridor. Ask the copy desk; that's all they do."
 
 **What did you send down the tube tonight?**
-"Forty takes. City copy. And Mr Wheelock's note at 12:09."
+"Forty takes. City copy."
 
-**What note?**
-"Leon brought it down at 12:05 for the City front. 'The *Ledger* congratulates Mayor-elect Sloane and pledges him its fair support.' Signed A.W. It didn't run, I imagine."
+**Did Leon bring you anything?**
+"Leon brings the desk paper all night."
 
 **Did you send anything else down? Anything held?**
 "I sent forty takes down tonight. Which one do you want?"
+
+**The lieutenant showed you something at five past two.**
+"A carbon of Russ's editorial. The one Gus killed. He wanted to know what it was; I told him. He has it."
+
+**Which take was it?**
+"I told him what it was. I was running a paper."
+
+**Did you read it?**
+"Enough to tell him what it was."
+
+**Where had he found it?**
+"He didn't say. I didn't ask."
 
 **When did you learn Brice had gone out?**
 "12:18. Benny told the desk his door said out. Key turned in the lock."
@@ -128,15 +143,21 @@ the fixed lines. "We had words about the lead. We always had words about the lea
 **A bare claim that she sent a story down ("You sent a story down tonight, didn't you?"):**
 "I sent forty takes down tonight. Which one?"
 
-**The 1962 story named to her, without the book or the galley ("He killed your river ward story in '62"):**
-"He did. It's dead. Russ saw to that." (She does not give the subject, the names or the papers.)
+**The 1962 story named to her, with no source ("He killed your river ward story in '62"):**
+"He did. It's dead. Russ saw to that."
+
+**Her galley alone: the copy cutter's book, "12:06 CONTRACTS (R.A.) overset, hold", or Dolan's galley with its first line:**
+"Mine. A hold for the morning after; the city desk sets them every night. Nothing to do with Russ."
+
+**Mr Wheelock's account alone, that the "old paving file" Brice was selling Danaher was her story of 1962:**
+"Then Russ was selling my papers. We had words about the lead."
 
 **"The copy desk saw you go along at 11:59 and come back at 12:01":**
 "Yes. I told you so myself."
 
-**What breaks it: either one, put to her. The copy cutter's book entry, "12:06 CONTRACTS (R.A.) overset, hold"; or Dolan's galley of the story.**
-A breath. Then: "That's mine. CONTRACTS. My initials, my first line. All right. You'll have all of it, now, and no more lies from me."
-And she goes straight on, in the same answer, with what follows.
+**What breaks it: Mr Wheelock's account, once he has opened, that the paving file Brice was selling to Danaher at midnight was her story of 1962, put to her together with her galley (the book's 12:06 CONTRACTS entry, or Dolan's galley).**
+A breath. Then: "That's mine. CONTRACTS. My initials, my first line, my papers. All right. You'll have all of it, now, and no more lies from me."
+And she goes straight on, in the same answer, with the story, the row, the card, the galley and the carbon, as below.
 
 ## 4. After the secret is out
 
@@ -161,6 +182,9 @@ She tells it in one go, unasked, then answers plainly.
 "I said, 'Run it under my name or I take it to Sloane myself.' He said, 'It's going where it belongs, by me. Get back to your desk.'"
 "It was never about the lead."
 
+**The card:**
+"His door was open. Danaher had just walked away from it. As I got there Russ was putting a hotel card into his breast pocket. The Carlton's crest; I've had a dozen from Sloane's press people. Then he turned back to his typewriter."
+
 **If asked what she took him to mean:**
 "That he was carrying my papers to Sloane's people himself, with his name on them. I'd just passed Danaher walking away from his door. What would you have thought?"
 
@@ -171,8 +195,14 @@ She tells it in one go, unasked, then answers plainly.
 **If asked why 12:06:**
 "Leon brought Wheelock's note at 12:05. The publisher was congratulating Sloane. If the paper was turning, my story could run."
 
+**The carbon the lieutenant showed her:**
+"It was the second take. 'TK 2' on the slug. 'This newspaper has not always printed all it knew. Since 1962 it has kept papers it chose not to print.' And at the end, 'They will go tonight where they belong.' My papers. He'd said it to my face at midnight. I told Kerrigan 'Mr Brice's editorial' and nothing else, because the rest was 1962."
+
+**If asked where Kerrigan found it:**
+"He didn't say. I don't know."
+
 **If asked about the note:**
-"Leon brought it at 12:05. I tubed it at 12:09. Three minutes after my own. Yes, I put mine first."
+"Leon brought it at 12:05, for the night desk. Gus was on the composing telephone, so Leon gave it to me. 'To Our Readers. The *Ledger* congratulates Mayor-elect Sloane and pledges him its fair support.' Signed A.W. I tubed it at 12:09. Three minutes after my own. Yes, I put mine first. I kept quiet about it because he gave me the chair, and because it went down the tube beside my galley."
 
 **If asked why the first line still had 8,070 after Bulletin 9:**
 "I wrote it the way it came. I wasn't checking figures. I was three years late."
@@ -181,13 +211,13 @@ She tells it in one go, unasked, then answers plainly.
 "Because a shout in his doorway, a story set behind his back and his chair by one-fifteen is a rope. And because the story's mine. Wheelock hears about that galley, I lose the chair and the story both."
 
 **If asked why she didn't kill the galley after 12:33:**
-"A kill goes in Dolan's book same as a send, with my initials. And I couldn't. Sloane lost; the story didn't stop being true. I told myself I'd fix the first line in the morning."
+"A kill goes in Dolan's book same as a send, with my initials. And I couldn't. Sloane lost; the story didn't stop being true. I told myself I'd fix the first line in the morning. Nobody's ordered it killed."
 
 **If asked whether she went in, or touched anything:**
 "No. The doorway, a minute, and back. I've told you the truth about that all along."
 
 **If asked what she saw in the room:**
-"Russ at his typewriter, half turned. I looked at him, not his desk. I wish to God I'd looked."
+"Russ, the card going into his pocket, then his typewriter. I looked at him, not his desk. I wish to God I'd looked."
 
 **If asked whether Brice took the file out tonight, or where it is:**
 "I don't know. Last I heard, the library safe. Ask Ida Sorensen."
@@ -196,18 +226,18 @@ She tells it in one go, unasked, then answers plainly.
 "Russ was his oldest friend. I don't know what Russ told him."
 
 **If asked whether Danaher was buying it:**
-"I thought so at midnight. I don't know it. I saw him walk away from that end, that's all."
+"I thought so at midnight. I saw him walk away from that door, and a Carlton card go into Russ's pocket. That's what I know."
 
 **If asked whether Wheelock knew about the story in 1962:**
-"I don't know. I'd give a good deal to."
+"He knew it was mine. I went up his stair when Russ spiked it. He said a managing editor runs the news. Whom it named, I never told him; he never asked."
 
 **If asked who killed him:**
 "You want me to say Harry. I've wanted to hang Harry for three years, so don't take it from me. I've told you what I know."
 
 ## 5. Things she lets slip
 
-- **Asked anything about the tubes or composing (before the break):** "Everything that goes down a tube is in the cutter's book. Dolan doesn't miss a slug." (True: she knows her own 12:06 entry is there; bravado tells a careful listener where to look.)
-- **Asked about the replate (before the break):** "Gus killed page one and the editorial page. What's on the overset hook stays till somebody kills it by name." (True, and she is thinking of her own galley.)
-- **Asked about Kolar (before the break):** "He's never once looked me in the eye. Three years." (The "three years" dates it to 1962.)
-- **Asked about Brice (before the break):** "He kept things. Anything you handed him, he kept." (True: her papers.)
-- **Asked about 11:31 to midnight:** "Eight thousand and seventy. I had that figure in my head all night." (True: it is the first line of her galley.)
+- **Asked anything about the tubes or composing (before the break):** "Everything that goes down a tube is in the cutter's book. Dolan doesn't miss a slug."
+- **Asked about the replate (before the break):** "Gus killed page one and the editorial page. What's on the overset hook stays till somebody kills it by name."
+- **Asked about Kolar (before the break):** "He's never once looked me in the eye. Three years."
+- **Asked about Brice (before the break):** "He kept things. Anything you handed him, he kept."
+- **Asked about 11:31 to midnight:** "Eight thousand and seventy. I had that figure in my head all night."
