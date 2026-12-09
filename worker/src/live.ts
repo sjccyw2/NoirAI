@@ -8,6 +8,7 @@ import {
   NO_BACKEND_INSTRUCTIONS,
   confessionActorInstructions,
   lineActorInstructions,
+  LINE_HELD,
   lineOpening,
   narrationText,
   narratorInstructions,
@@ -125,12 +126,17 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     // The gathering: one line, written by the stage director, said in this character's voice.
     if (req.characterId !== 'partner' && !scenario.suspects.some((s) => s.id === req.characterId)) throw new RequestError(404, 'Unknown character.');
     const line = typeof req.line === 'string' ? req.line.replace(/[<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 500) : '';
-    if (!line) throw new RequestError(400, 'There is no line to say.');
+    // An actor made ready ahead of time has no line yet: it is handed over on the session when the turn comes.
+    const held = req.hold === true;
+    if (!line && !held) throw new RequestError(400, 'There is no line to say.');
     // Conan's lines on the tour of the first case are said as to a newcomer, not to a room full of suspects.
-    instructions = lineActorInstructions(scenario, req.characterId, req.setting === 'tour' && req.characterId === 'partner' ? 'tour' : 'gathering');
+    instructions = lineActorInstructions(scenario, req.characterId, req.setting === 'tour' && req.characterId === 'partner' ? 'tour' : 'gathering', held);
     backend = NO_BACKEND_INSTRUCTIONS;
-    input = [developer(lineOpening(line))];
-    wakeOnSpeech = false; // the line is said at once
+    if (held) input = [developer(LINE_HELD)]; // and it waits: nobody speaks to it, so nothing wakes it but the cue
+    else {
+      input = [developer(lineOpening(line))];
+      wakeOnSpeech = false; // the line is said at once
+    }
   } else if (req.mode === 'listen') {
     if (req.characterId !== 'partner') throw new RequestError(400, 'Listening requires characterId "partner".');
     instructions = LISTENER_INSTRUCTIONS;

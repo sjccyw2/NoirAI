@@ -10,8 +10,14 @@ declare global {
     __mockEar?: { say: (text: string) => void };
     /** Mock mode: how many readers (the narrator, a character saying one line) are open, for the tests. */
     __mockReaders?: number;
+    /** Mock mode, for the tests: set to 1 to have held readers stay silent when given their line. Counts up each time one does. */
+    __mockHeldSilent?: number;
+    /** Mock mode: each line said by a reader given one line (the gathering), with when it began and ended. */
+    __mockLines?: { who: string; from: number; to: number }[];
     /** Mock mode: what the narrator reads for a comic. The real narrator gets the script from the Worker. */
     __mockScript?: string;
+    /** For the automated tests: has the comics set their recordings aside, so the live reading can be tried on a case that has one. */
+    __noRecordings?: boolean;
   }
 }
 
@@ -41,6 +47,17 @@ export class MockTransport implements Transport {
   }
 
   private async utter(text: string): Promise<void> {
+    // When each line at the gathering was said, for the tests: one speaker at a time, in order.
+    const said = this.request.mode === 'line' ? { who: this.request.characterId, from: performance.now(), to: 0 } : undefined;
+    if (said) (window.__mockLines ??= []).push(said);
+    try {
+      await this.voice(text);
+    } finally {
+      if (said) said.to = performance.now();
+    }
+  }
+
+  private async voice(text: string): Promise<void> {
     for (const word of text.split(' ')) {
       if (!this.open) return;
       this.emit({ type: 'session.output_transcript.delta', delta: `${word} ` });
@@ -55,7 +72,8 @@ export class MockTransport implements Transport {
   private async begin(): Promise<void> {
     await sleep(150);
     this.handlers.onStatus(this.request.mode === 'interrogation' || this.request.mode === 'listen' ? 'standby' : 'live');
-    if (this.request.mode === 'line') await this.speak(this.request.line ?? '');
+    // A reader that is being held says nothing until it is handed its line (see send).
+    if (this.request.mode === 'line' && !this.request.hold) await this.speak(this.request.line ?? '');
     if (this.request.mode === 'partner' && !this.request.history?.length) await this.speak('Boss. Coffee here is terrible. What do you need?');
     if (this.request.mode === 'narration') {
       const comic = this.request.script && this.request.script !== 'briefing' ? window.__mockScript : undefined;
@@ -85,6 +103,8 @@ export class MockTransport implements Transport {
 
   send(event: Record<string, unknown>): void {
     if (event.type !== 'session.instructions.append') return;
+    // For the tests: a held reader that makes no sound when it is given its line.
+    if (this.request.hold && window.__mockHeldSilent) return void (window.__mockHeldSilent += 1);
     // A line the character was told to say word for word is said; anything else gets the stock reaction.
     const line = /<say>([\s\S]*?)<\/say>/.exec(String(event.content ?? ''))?.[1];
     void this.speak(line ?? 'Where did you get that? That proves nothing.');

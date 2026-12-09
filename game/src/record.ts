@@ -40,12 +40,12 @@ interface Job extends Pick<Take, 'kind' | 'caseId' | 'panel' | 'key' | 'text'> {
   request: Omit<SessionRequest, 'sdp'>;
 }
 
-/** What to record: the tour, these lines of his alone, or the comics of these cases. */
-export type Wanted = 'tour' | { lines: string[] } | { comics: string[] };
+/** What to record: the tour, or the comics of these cases. */
+export type Wanted = 'tour' | { comics: string[] };
 
-function tourJobs(lines: string[] = tourLines()): Job[] {
+function tourJobs(): Job[] {
   // The same line can come up twice (the microphone's two ways of asking); it is recorded once.
-  return [...new Set(lines)].map((text) => {
+  return [...new Set(tourLines())].map((text) => {
     const key = voiceKey(text);
     return { name: `tour/${key}`, kind: 'tour', caseId: TOUR_CASE, key, text, request: { caseId: TOUR_CASE, characterId: PARTNER, mode: 'line', line: text, setting: 'tour' } };
   });
@@ -200,7 +200,7 @@ export function record(wanted: Wanted, report: (text: string) => void): Run {
     const into = container();
     if (!into) throw new Error('This browser cannot record sound. Use a current Chrome, Edge or Firefox on a computer.');
     report('Finding what there is to record…');
-    const jobs = wanted === 'tour' ? tourJobs() : 'lines' in wanted ? tourJobs(wanted.lines) : await comicJobs(wanted.comics);
+    const jobs = wanted === 'tour' ? tourJobs() : await comicJobs(wanted.comics);
     if (!jobs.length) throw new Error('There is nothing to record.');
     const files: { name: string; data: Uint8Array }[] = [];
     const takes: Take[] = [];

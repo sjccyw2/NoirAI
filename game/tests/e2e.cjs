@@ -211,6 +211,11 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByText('Listening').waitFor();
 
     // The gathering, called by voice: Conan brings every suspect into one room.
+    // (A count of how many one-line readers are up at once, for the check below.)
+    await page.evaluate(() => {
+      window.__mostReaders = 0;
+      setInterval(() => (window.__mostReaders = Math.max(window.__mostReaders, window.__mockReaders ?? 0)), 10);
+    });
     await say("Conan, let's bring the suspects in.");
     // In the room the detective speaks once the others have finished: the microphone is closed while they talk.
     const address = async (text) => {
@@ -222,6 +227,13 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByText('Must you keep us here').waitFor();
     await page.getByText(/Name the killer when you are ready/).waitFor();
     assert.equal(await page.locator('.parade li').count(), 5, 'all five suspects are in the room');
+    // While Conan was speaking, the suspect who answers him was already standing by, so there is no wait between
+    // them while a voice line is put up. Standing by, they said nothing: one voice at a time, in order.
+    await page.waitForFunction(() => !window.__mockReaders);
+    const opening = await page.evaluate(() => ({ most: window.__mostReaders, lines: window.__mockLines }));
+    assert.equal(opening.most, 2, 'the next speaker is made ready while the one before is talking');
+    assert.deepEqual(opening.lines.map((l) => l.who === 'partner'), [true, false], 'Conan, then a suspect');
+    assert.ok(opening.lines[0].to > 0 && opening.lines[1].from >= opening.lines[0].to, `the second waits for the first to finish: ${JSON.stringify(opening.lines)}`);
     await shot('7-gathering');
     // Stating what an innocent suspect was hiding gets it admitted in front of everyone.
     await address('Mary, you lied to me. You were hiding something.');
@@ -322,8 +334,14 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: 'Gather the suspects' }).click();
     await page.getByRole('dialog', { name: 'Gather the suspects' }).waitFor();
     await shot('9c-summons-mobile');
+    // Here the speaker who was standing by makes no sound when their turn comes (a voice line that does not take its
+    // cue). The line is then said the old way, by a reader put up for it, and nobody is kept standing by after that.
+    await page.evaluate(() => ((window.__mockHeldSilent = 1), (window.__mockLines = [])));
     await page.getByRole('button', { name: 'Bring them in' }).click();
     await page.getByText(/Name the killer when you are ready/).waitFor();
+    await page.waitForFunction(() => !window.__mockReaders);
+    const fell = await page.evaluate(() => ({ silent: window.__mockHeldSilent - 1, lines: window.__mockLines.map((l) => l.who === 'partner') }));
+    assert.deepEqual(fell, { silent: 1, lines: [true, false] }, 'a speaker who misses their cue is still heard, and it is tried only once');
     await page.getByRole('button', { name: /Mary O'Connell/ }).click();
     await page.waitForTimeout(450); // the frames settle into their new widths
     await shot('9d-gathering-mobile');

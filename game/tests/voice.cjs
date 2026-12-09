@@ -162,6 +162,8 @@ const standIn = () => {
   const open = async (search = '') => {
     const context = await toured(await browser.newContext({ viewport: { width: 390, height: 844 }, permissions: ['microphone'], hasTouch: true, isMobile: true }));
     await context.addInitScript(standIn);
+    // The comics' recordings are set aside: it is the live narrator's line that is watched here.
+    await context.addInitScript(() => (window.__noRecordings = true));
     page = await context.newPage();
     page.on('pageerror', (e) => errors.push(String(e)));
     await page.goto(`${BASE}${search}#/files`);

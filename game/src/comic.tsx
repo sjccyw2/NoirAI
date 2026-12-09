@@ -7,6 +7,10 @@
 // narrator reads the script and the pictures follow his transcript. If he is
 // late, fails, or the player wants no sound, the comic runs on a timer and the
 // subtitles carry the story.
+//
+// Holding the picture down runs the comic at twice its speed until it is let go,
+// the way a video does: a recording is played faster with its pitch kept, and a
+// timer counts faster. A live reading cannot be hurried.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { MOCK } from './api';
 import { asset, caseById } from './cases';
@@ -60,6 +64,12 @@ const DEAL_HOLD_MS = 1000;
 const LAST_WORD_MS = 700;
 /** Length of the dissolve between panels. Matches comic-in in comic.css. */
 const FADE_MS = 900;
+/** How many times its own speed the comic runs at while the picture is held down. */
+const FAST = 2;
+/** A press on the picture that lasts this long is a hold. */
+const HOLD_MS = 450;
+/** A press that has moved this far before then is a drag, not a hold. */
+const HOLD_SLOP_PX = 12;
 
 // ---- The script, as words ----
 
@@ -172,9 +182,11 @@ interface Still {
   /** How many words of the current line have been said. */
   said: number;
   pace: Pace;
+  /** The picture is held down and the comic is running fast for it. */
+  fast: boolean;
 }
 
-const FIRST: Still = { index: 0, shot: 0, paused: false, finished: false, said: 0, pace: 'timer' };
+const FIRST: Still = { index: 0, shot: 0, paused: false, finished: false, said: 0, pace: 'timer', fast: false };
 const clamp01 = (n: number) => Math.min(1, Math.max(0, n));
 /** Index of the last item that passes, or -1. */
 function lastWhere<T>(items: T[], test: (item: T) => boolean): number {
@@ -208,6 +220,8 @@ class Player {
   private frac = 0;
   private pace: Pace = 'timer';
   private sound: boolean;
+  /** How many times its own speed the comic is running at: 1, or more while the picture is held down. */
+  private rate = 1;
 
   // Timer.
   private elapsed = 0;
@@ -354,6 +368,17 @@ class Player {
     this.publish();
   }
 
+  /**
+   * Runs the comic faster, or at its own speed again. A recording is played faster with its pitch kept, and the
+   * pictures follow its clock as before; a timer counts faster. A live reading goes on at the narrator's pace.
+   */
+  setRate(rate: number): void {
+    if (this.dead || rate === this.rate) return;
+    this.rate = rate;
+    if (this.track) this.track.playbackRate = rate;
+    this.publish();
+  }
+
   setSound(on: boolean): void {
     if (this.dead || on === this.sound) return;
     this.sound = on;
@@ -382,7 +407,7 @@ class Player {
       if (this.pace === 'wait') this.awaitVoice(dt);
       else if (this.pace === 'live') this.followVoice(dt, now, gap > 1500);
       else if (this.pace === 'audio') this.followClock(dt);
-      else this.count(dt);
+      else this.count(dt * this.rate);
     }
     this.onFrac(this.index, this.frac);
     this.publish();
@@ -391,9 +416,10 @@ class Player {
   private publish(): void {
     const line = this.o.lines[this.index];
     const said = !line ? 0 : this.finished && this.index === this.end ? line.size : this.pace === 'wait' ? 0 : Math.floor(this.frac * line.size + 1e-6);
+    const fast = this.rate > 1 && !this.paused && !this.finished && (this.pace === 'audio' || this.pace === 'timer');
     const b = this.last;
-    if (b.index === this.index && b.shot === this.shot && b.paused === this.paused && b.finished === this.finished && b.said === said && b.pace === this.pace) return;
-    this.last = { index: this.index, shot: this.shot, paused: this.paused, finished: this.finished, said, pace: this.pace };
+    if (b.index === this.index && b.shot === this.shot && b.paused === this.paused && b.finished === this.finished && b.said === said && b.pace === this.pace && b.fast === fast) return;
+    this.last = { index: this.index, shot: this.shot, paused: this.paused, finished: this.finished, said, pace: this.pace, fast };
     this.onStill(this.last);
   }
 
@@ -732,11 +758,17 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit, 
   /** Where a finger (or the mouse) went down, while it may still turn out to be a swipe; and when the last swipe was. */
   const drag = useRef<{ id: number; x: number; y: number } | null>(null);
   const swipedAt = useRef(-Infinity); // never: a tap in the page's first moments is not the end of a swipe
+  /** A press that may yet turn out to be a hold, and whether the comic is running fast because one did. */
+  const hold = useRef<{ id: number; timer: ReturnType<typeof setTimeout> } | null>(null);
+  const held = useRef(false);
+  const stage = useRef<HTMLElement>(null);
 
   // The player lives as long as this comic is on screen. Leaving, by any road, hangs up on the narrator and stops the recording.
   useEffect(() => {
     const { sound: soundOn, input } = useStore.getState();
-    const p = new Player({ caseId, panels, lines, words, audio, script, quiet: input === 'text', sound: soundOn }, setStill, (i, frac) => {
+    // The automated tests can have the recording set aside, to try the live reading on a case that has one.
+    const recorded = window.__noRecordings ? undefined : audio;
+    const p = new Player({ caseId, panels, lines, words, audio: recorded, script, quiet: input === 'text', sound: soundOn }, setStill, (i, frac) => {
       const bar = pips.current?.children[i]?.firstElementChild as HTMLElement | null | undefined;
       if (bar) bar.style.transform = `scaleX(${frac.toFixed(4)})`;
     });
@@ -750,6 +782,29 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit, 
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => player.current?.setSound(sound), [sound]);
+
+  /** The press is over, or was never a hold. True if the comic had been running fast for it. */
+  const endHold = (): boolean => {
+    if (hold.current) clearTimeout(hold.current.timer);
+    hold.current = null;
+    if (!held.current) return false;
+    held.current = false;
+    player.current?.setRate(1);
+    // Letting go ends in a click on whatever is underneath. That click is the end of the hold, not a tap.
+    swipedAt.current = performance.now();
+    return true;
+  };
+  // A hold also ends when the window is left: no finger or button is seen to come up then.
+  useEffect(() => {
+    const stop = () => void endHold();
+    window.addEventListener('blur', stop);
+    document.addEventListener('visibilitychange', stop);
+    return () => {
+      window.removeEventListener('blur', stop);
+      document.removeEventListener('visibilitychange', stop);
+      if (hold.current) clearTimeout(hold.current.timer);
+    };
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   // A comic that is playing keeps the screen on: it can run for minutes with nobody touching the phone. Paused, or
   // played out and waiting for the player to go on, it lets the phone dim as it normally would.
@@ -852,13 +907,38 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit, 
 
   // A swipe turns the pictures as well, the way it does in a phone's stories: drag left for the next one, right for the one before.
   // It can start anywhere but on a control, and a second finger (a pinch) calls it off.
+  // Kept down without moving, the press is a hold instead, and the comic runs fast until it is let go.
   const onDragStart = (e: React.PointerEvent) => {
     const onControl = Boolean((e.target as Element).closest('button:not(.comic-zone), a'));
     drag.current = e.isPrimary && e.button === 0 && !onControl ? { id: e.pointerId, x: e.clientX, y: e.clientY } : null;
+    endHold();
+    if (!drag.current || still.paused || ready) return;
+    const id = e.pointerId;
+    const timer = setTimeout(() => {
+      hold.current = null;
+      if (drag.current?.id !== id) return;
+      held.current = true;
+      player.current?.setRate(FAST);
+      // The press is followed wherever it goes, so that letting go is seen even off the picture.
+      try {
+        stage.current?.setPointerCapture(id);
+      } catch {
+        /* the pointer has already gone */
+      }
+    }, HOLD_MS);
+    hold.current = { id, timer };
+  };
+  const onDragMove = (e: React.PointerEvent) => {
+    const from = drag.current;
+    if (!hold.current || !from || from.id !== e.pointerId) return;
+    if (Math.hypot(e.clientX - from.x, e.clientY - from.y) < HOLD_SLOP_PX) return;
+    clearTimeout(hold.current.timer);
+    hold.current = null;
   };
   const onDragEnd = (e: React.PointerEvent) => {
     const from = drag.current;
     drag.current = null;
+    if (endHold()) return;
     if (!from || from.id !== e.pointerId) return;
     const dx = e.clientX - from.x;
     const dy = e.clientY - from.y;
@@ -878,14 +958,21 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit, 
 
   return (
     <main
-      className={`comic ${still.paused ? 'is-paused' : ''}`}
+      ref={stage}
+      className={`comic ${still.paused ? 'is-paused' : ''} ${still.fast ? 'is-fast' : ''}`}
       data-panel={still.index + 1}
       data-pace={still.pace}
       style={{ '--words': `${wordsHeight}px` } as React.CSSProperties}
       onPointerDown={onDragStart}
+      onPointerMove={onDragMove}
       onPointerUp={onDragEnd}
-      onPointerCancel={() => void (drag.current = null)}
+      onPointerCancel={() => {
+        drag.current = null;
+        endHold();
+      }}
       onClickCapture={afterSwipe}
+      // A finger kept on the picture is a hold here, not a call for the browser's menu.
+      onContextMenu={(e) => (drag.current || held.current) && e.preventDefault()}
     >
       <div className="comic-stage" aria-hidden="true">
         {layers.map((layer) => {
@@ -942,6 +1029,15 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit, 
             </button>
           )}
         </div>
+        {still.fast && (
+          <p className="comic-fast" role="status">
+            <span aria-hidden="true">{FAST}×</span>
+            <span className="comic-sr">Playing at {FAST} times the speed</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor">
+              <path d="M3 5.5v13l8.5-6.5zM12.5 5.5v13L21 12z" />
+            </svg>
+          </p>
+        )}
       </header>
 
       <div className="comic-words" ref={wordsBox}>

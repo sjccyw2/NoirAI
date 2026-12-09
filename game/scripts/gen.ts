@@ -121,6 +121,11 @@ for (const c of CASES) {
       if (json.includes(JSON.stringify(hidden).slice(1, -1))) throw new Error(`The ending leaked into public data: ${c.id}`);
     }
   }
+  // The character study is for the wiki only, and is nothing but the solution.
+  const study = [c.study?.premise, c.study?.solution.how, c.study?.solution.why, ...c.suspects.map((s) => s.study?.whyTheyLie)];
+  for (const hidden of study) {
+    if (hidden && json.includes(JSON.stringify(hidden).slice(1, -1))) throw new Error(`The character study leaked into public data: ${c.id}`);
+  }
 }
 writeFileSync(join(outData, 'cases.json'), json);
 console.log(`Wrote ${publicCases.length} public cases and their images.`);

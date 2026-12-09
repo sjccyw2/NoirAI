@@ -346,6 +346,16 @@ describe('the gathering', () => {
     // The actor reading a line is given the words and the character's manner, never the secret behind them.
     for (const s of CASES[0].suspects) for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive]) expect(JSON.stringify(line)).not.toContain(JSON.stringify(hidden).slice(1, -1));
     expect(() => buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 's_004', mode: 'line' }, env)).toThrow();
+    // An actor made ready ahead of their turn has no line yet. It waits, silent, and is handed the words on the
+    // session when the turn comes, so nothing in the request is said.
+    const held = buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 's_004', mode: 'line', hold: true }, env) as any;
+    expect(held.wake_policy).toEqual({ type: 'speech' }); // nobody speaks to it, so it does not start by itself
+    expect(JSON.stringify(held.input)).not.toContain('<say>');
+    expect(held.input[0].content[0].text).toContain('Say nothing until');
+    expect(held.instructions).toContain('Say exactly: <say>the words</say>');
+    expect(held.instructions).toContain('Do not add, drop or change a word');
+    expect(held.audio.output.voice).toEqual(line.audio.output.voice);
+    for (const s of CASES[0].suspects) for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive]) expect(JSON.stringify(held)).not.toContain(JSON.stringify(hidden).slice(1, -1));
     const listener = buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 'partner', mode: 'listen' }, env) as any;
     expect(listener.instructions).toContain('Stay silent');
     expect(JSON.stringify(listener)).not.toContain(CASES[0].suspects[2].truthPayload);

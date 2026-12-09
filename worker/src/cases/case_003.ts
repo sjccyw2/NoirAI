@@ -125,6 +125,7 @@ The club is locked down. The patrons are restless. The police are on their way, 
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_003-onrtc.mp3', cues: [0,14.73,21.3,30.11,36.87] },
     panels: [
       {
         image: 'finale/onrtc-1.png',
@@ -153,6 +154,50 @@ The club is locked down. The patrons are restless. The police are on their way, 
       },
     ],
   },
+  // The character study: a reading of this file for the case wiki (see CaseStudy in types.ts).
+  // The game does not use it. If a fact above or below changes, change the prose that leans on it.
+  study: {
+    premise: "Jimmy Moretti took what he liked from everyone at The Blue Velvet, and tonight he was going to take Johnny Keys's song. He had found out that Johnny was selling the boss's secrets to a rival club and used it to demand his name on \"The Traitor's Blues\". Johnny took a silk stocking from Lola's dressing room, slipped past a distracted bouncer at 9:40 PM, and strangled Jimmy five minutes later. The stocking was meant to point at the singer; the torn sheet music points back at the pianist.",
+    victim: {
+      who: "Jimmy \"The Fingers\" Moretti, star saxophone player at The Blue Velvet and the reason the place is full. He has a smile that could charm a snake, owes money to the mob, and breaks hearts for sport. He treats the people around him as things to use: a lover, a bouncer to mock, a pianist to steal from.",
+      perspective: "He thinks he is untouchable because the club cannot do without him. Other people's secrets are leverage to him, and he assumes the quiet man at the piano will hand over the song rather than be exposed.",
+      emotions: "Cocky and careless. He winks at the crowd on his way backstage and laughs when Lola tells him about the baby.",
+      motivations: "To take the bow for a new number tonight under his own name, to keep ahead of his debts, and to keep his options open, including quitting.",
+      fears: "The IOUs hidden in his shoe say the debts weigh on him more than he lets on. He has no fear at all of Johnny, and that is the mistake.",
+      lastHours: "9:00 PM, the first set ends and he goes backstage, winking at the crowd. 9:15 PM, Lola comes to tell him she is pregnant; he laughs, says it is not his, and she leaves in tears. 9:45 PM, Johnny Keys is in the dressing room with him; the sheet music is torn in half and Jimmy is strangled with a silk stocking.",
+      holds: [
+        { over: "s_001", what: "Owed him a lot of money and was threatening to quit, though he was also the only thing keeping the club packed." },
+        { over: "s_002", what: "Was cheating on her with a chorus girl, and denied that the child she is carrying is his." },
+        { over: "s_003", what: "Constantly insulted his intelligence." },
+        { over: "s_004", what: "Had already stolen his music, knew he was selling Vinnie's secrets to the Silver Canary, and threatened to tell Vinnie unless his own name went on \"The Traitor's Blues\"." },
+        { over: "s_005", what: "Knew about O'Malley's gambling ring." },
+      ],
+    },
+    evidence: [
+      { meaning: "A sign of violence in the room. It is not the weapon, which was the stocking.", points: [] },
+      { meaning: "Jimmy's debts. They explain what Vinnie held over him, and why Vinnie had more to lose than to gain from his death.", points: ["s_001"] },
+      { meaning: "The quarrel that killed him. Johnny wrote the song and Jimmy meant to play it tonight as his own, so a dispute over this sheet points at the musician.", points: ["s_004"] },
+      { meaning: "The Silver Canary is the rival club Johnny has been selling Vinnie's tricks and recipes to. It puts him at the dressing room door and leads to his secret.", points: ["s_004"] },
+      { meaning: "The 'new evidence' was planted by O'Malley last week. The clipping is the thread to his secret.", points: ["s_005"] },
+    ],
+    solution: {
+      how: "Johnny Keys took one of Lola's stage stockings from her dressing room, slipped past Tommy at 9:40 PM while the bouncer was letting his pals in at the back door, and strangled Jimmy in his dressing room at 9:45 PM.",
+      why: "Jimmy had found out that Johnny was selling Vinnie's secrets to the Silver Canary and was using it to force his own name onto \"The Traitor's Blues\", a song Johnny wrote. Johnny faced losing the song tonight and his living by tomorrow.",
+      proof: [
+        "Jimmy was alive at 9:15 PM, when Lola left him.",
+        "Johnny says he was tuning the piano on stage, but Lola heard no piano from the ladies' room and nobody else heard a note.",
+        "Tommy saw Johnny slip past towards the dressing rooms at 9:40 PM.",
+        "The torn sheet music is \"The Traitor's Blues\", which Johnny wrote and Jimmy meant to claim.",
+        "The stocking came from Lola's dressing room, where one went missing tonight; it was taken to point at her. The Silver Canary matchbook by the door leads to the club Johnny sells secrets to.",
+        "Vinnie needed his star alive, Tommy was at the back door with his pals, and O'Malley did not reach the bar until 9:50 PM.",
+      ],
+    },
+    continuity: [
+      "Johnny's post-game reveal says he strangled Jimmy 'in a fit of rage during the break'. The timeline, the ground-truth notes and the finale all have him take a stocking from Lola's room beforehand in order to frame her, which is planning, not rage. The frame also falls on the woman his relationship entry says he is secretly in love with.",
+      "O'Malley's secret is that he planted evidence on a rival gang member last week, but his admission never mentions it. What he confesses to is being there for Vinnie's payoff envelope.",
+      "O'Malley's stated motive, that Jimmy knew about his gambling ring, appears nowhere else in the file.",
+    ],
+  },
   globalTimeline: [
     { time: "9:00 PM", description: "First set ends. Jimmy goes backstage, winking at the crowd.", witnesses: ["all"] },
     { time: "9:15 PM", description: "Lola argues with Jimmy about the baby. Leaves crying.", witnesses: ["s_002", "s_003"] },
@@ -176,6 +221,19 @@ The club is locked down. The patrons are restless. The police are on their way, 
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case3/BossVinnie.png',
       postGameReveal: 'Vinnie is innocent. He wouldn\'t kill his star attraction; Jimmy was the only reason people drank the bad booze.',
       secretKeywords: ['poison', 'alcohol', 'wood', 'methanol', 'blind', 'bad stuff'],
+      study: {
+        perspective: "Jimmy is a debtor and a headache, but he is also the till. People come for the sax and then they drink the gin. To Vinnie the murder is bad for business first, and a danger second, because it brings police into a club full of wood alcohol.",
+        emotions: "Loud and threatening, sweating through it. He is far more nervous about the cops looking at his stock than about being suspected of killing a man.",
+        motivations: "To keep the club open and full, and to keep the cheap, poisonous liquor from being found.",
+        fears: "Ruin if the police find the wood alcohol. Losing his star draw has already happened.",
+        whyTheyLie: "Counting the night's take in the office covers a trip to check the bad stock. He will be suspected of murder before he admits what is in the bottles.",
+        truth: [
+          { time: "9:30 PM", what: "Leaves, as he tells it, to count the till, and checks his stock of wood alcohol instead." },
+          { time: "9:50 PM", what: "Detective O'Malley arrives at the bar for his weekly payoff from Vinnie." },
+        ],
+        gives: "A reason he would never have killed Jimmy: the saxophone is what sells the gin. His arrangement with O'Malley also explains why a detective was in the club at all.",
+        tell: "Pushes the house gin hard and gets jumpy whenever the police are mentioned.",
+      },
       relationships: [{targetId: 's_005', type: 'Partner', description: 'Pays O\'Malley to look the other way about the bad booze he serves.'}]
     },
     {
@@ -192,6 +250,19 @@ The club is locked down. The patrons are restless. The police are on their way, 
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case3/LolaLaRue.png',
       postGameReveal: 'Lola is innocent. She went to tell Jimmy about the baby, they argued, and she left to cry.',
       secretKeywords: ['pregnant', 'baby', 'child', 'expecting'],
+      study: {
+        perspective: "She loved Jimmy, knew he was cheating, and went to him anyway because of the baby. Johnny is the friend who comforts her, and she finds him creepy. She does not yet see that her missing stocking was meant to hang the murder on her.",
+        emotions: "Grief and humiliation together. He laughed at her half an hour before he died, and she is still crying about the first when the second lands.",
+        motivations: "To protect the child and herself, and to keep the pregnancy from becoming club gossip.",
+        fears: "Being left alone with a baby and a scandal, and being blamed because the last anyone saw of them together was a quarrel.",
+        whyTheyLie: "She really was in the ladies' room. What the story leaves out is why she was crying there: the argument in Jimmy's dressing room and the pregnancy behind it.",
+        truth: [
+          { time: "9:15 PM", what: "Goes to Jimmy's dressing room to tell him about the baby. He laughs and says it is not his. She leaves crying." },
+          { time: "After 9:15 PM", what: "In the ladies' room. She notices how quiet it is outside: no piano, nothing." },
+        ],
+        gives: "Jimmy was alive when she left at 9:15 PM. She did not hear the piano Johnny says he was tuning, she knows Johnny wrote \"The Traitor's Blues\" and that Jimmy meant to put his own name on it, and one of her stage stockings went missing from her dressing room tonight.",
+        tell: "Keeps pushing away the drinks she is offered, and now and then rests a hand on her stomach.",
+      },
       relationships: [{targetId: 's_004', type: 'Friend', description: 'Johnny comforts her, but she finds him creepy.'}]
     },
     {
@@ -208,6 +279,19 @@ The club is locked down. The patrons are restless. The police are on their way, 
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case3/TommyTheWall.png',
       postGameReveal: 'Tommy is innocent. He was distracted letting his pals in the back door when the killer slipped past.',
       secretKeywords: ['friends', 'free', 'sneak', 'back door'],
+      study: {
+        perspective: "Tommy sees things simply: Vinnie is the boss, the pals in the alley are his pals, and Jimmy was the man who called him stupid. He does not connect what he saw at the back door with what happened in the dressing room until someone makes him.",
+        emotions: "Defensive and scared of Vinnie. He would rather look useless than look like a thief.",
+        motivations: "To keep his job and keep Vinnie from learning that he lets his friends in for free.",
+        fears: "Vinnie finding out about the free entry, which is stealing from the house.",
+        whyTheyLie: "Guarding the back door the whole time covers the fact that he had it open for his pals, with his back to the corridor.",
+        truth: [
+          { time: "9:15 PM", what: "Witnesses Lola's quarrel with Jimmy; she leaves crying." },
+          { time: "9:40 PM", what: "Lets his pals in at the back door and stands talking with them. He is pretty sure he sees Johnny slip past him towards the dressing rooms." },
+        ],
+        gives: "The sighting that breaks the alibi: Johnny heading for the dressing rooms at 9:40 PM, five minutes before Jimmy died, when he claims to have been on stage at the piano.",
+        tell: "Slow to answer, quick to anger, and uneasy whenever the back door or his friends come up.",
+      },
       relationships: [{targetId: 's_001', type: 'Boss', description: 'Terrified of Vinnie finding out about the free entry.'}]
     },
     {
@@ -224,6 +308,20 @@ The club is locked down. The patrons are restless. The police are on their way, 
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case3/JohnnyKeys.png',
       postGameReveal: 'Johnny is the killer. He couldn\'t stand Jimmy stealing another song. He strangled him in a fit of rage during the break.',
       secretKeywords: ['sell', 'music', 'sheet', 'rival', 'business', 'secrets'],
+      study: {
+        perspective: "He believes he is the real talent in the band and that Jimmy has been taking the bow for his work. Selling Vinnie's tricks to the Silver Canary is, to him, fair pay for a man the club undervalues. Tonight Jimmy offered him a choice between losing his song and losing everything, and he decided on a third thing.",
+        emotions: "Jealousy and resentment kept under a quiet surface, with a nervous tic in one eye. He is secretly in love with Lola and hated Jimmy for the way he treated her.",
+        motivations: "To keep \"The Traitor's Blues\" as his own, and to stop Jimmy walking into Vinnie's office after the last set.",
+        fears: "Being out on the street by morning, branded a traitor and a cheat, while Jimmy plays his song to applause.",
+        whyTheyLie: "Tuning the piano on stage puts him in plain view for the whole intermission. It has to cover the walk past Tommy and the five minutes in Jimmy's dressing room.",
+        truth: [
+          { time: "Before 9:40 PM", what: "Takes a silk stocking from Lola's dressing room, one of the pair she only wears on stage." },
+          { time: "9:40 PM", what: "Slips backstage towards the dressing rooms while Tommy is busy letting his pals in at the back door." },
+          { time: "9:45 PM", what: "In Jimmy's dressing room. The sheet music is torn in half, and he strangles Jimmy with the stocking." },
+        ],
+        gives: "Admitting that he sells Vinnie's secrets to the Silver Canary gives the motive: Jimmy knew and was using it to take the song. What catches him is the alibi. Nobody heard the piano, Tommy saw him go backstage at 9:40 PM, the torn song is his, and a Silver Canary matchbook lies by the dressing room door.",
+        tell: "A tic in his eye and the smell of another joint's gin on his clothes.",
+      },
       relationships: [{targetId: 's_002', type: 'Obsession', description: 'Secretly in love with Lola. Hated Jimmy for mistreating her.'}]
     },
     {
@@ -240,6 +338,18 @@ The club is locked down. The patrons are restless. The police are on their way, 
       portraitUrl: "https://sjccyw.github.io/Mystery-Game/Case3/Det.O'Malley.png",
       postGameReveal: 'O\'Malley is innocent of the murder. He was at the bar waiting for his bribe envelope from Vinnie.',
       secretKeywords: ['plant', 'evidence', 'frame', 'setup', 'bribe'],
+      study: {
+        perspective: "He regards the club as a source of income and the law as something he sells by the yard. A dead saxophonist is a nuisance on payoff night, and possibly an opportunity.",
+        emotions: "Cynical and bullying, with whiskey on his breath. He is at ease with the murder and not at all at ease with questions about his own cases.",
+        motivations: "To collect his envelope from Vinnie and leave with his arrangements undisturbed.",
+        fears: "Anyone looking into the evidence he planted on a rival gang member last week, or into the gambling ring Jimmy knew about.",
+        whyTheyLie: "Saying he had only just arrived is close to the truth; what it hides is why he came, which is the weekly payoff, and it keeps the talk away from his own dirty work.",
+        truth: [
+          { time: "9:50 PM", what: "Arrives at the bar for his weekly payoff from Vinnie and waits there. He does not see who went backstage." },
+        ],
+        gives: "He reached the club after Jimmy was already dead, and his business was with Vinnie. The newspaper clipping in Jimmy's wastebasket leads to the evidence he planted.",
+        tell: "Keeps hinting that he can fix evidence for a price. An overstuffed envelope bulges in his inner pocket.",
+      },
       relationships: [{targetId: 's_001', type: 'Payoff', description: 'Vinnie is his cash cow, slipping him envelopes to make trouble disappear.  He hints that he has been helping Vinnie with some alcohol-related issues.'}]
     }
   ]

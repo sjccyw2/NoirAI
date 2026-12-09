@@ -941,7 +941,11 @@ const LINE_SETTINGS = {
 export type LineSetting = keyof typeof LINE_SETTINGS;
 
 /** An actor who says one given line in a character's voice and then stops: how the director's lines are spoken, and Conan's on the tour. */
-export function lineActorInstructions(scenario: Scenario, characterId: string, setting: LineSetting = 'gathering'): string {
+/**
+ * `held` is an actor made ready ahead of time: the line is not in the request but is handed over on the session
+ * when it is this character's turn to speak.
+ */
+export function lineActorInstructions(scenario: Scenario, characterId: string, setting: LineSetting = 'gathering', held = false): string {
   const { scene, feeling } = LINE_SETTINGS[setting];
   const suspect = scenario.suspects.find((s) => s.id === characterId);
   const who = suspect
@@ -954,7 +958,13 @@ ${languageLine(scenario)}
 ${scene}
 
 Rules:
-- You will be given one line. Say exactly those words, in character, ${feeling}. Then stop.
+${
+  held
+    ? `- You are waiting for your cue. Until it comes, say nothing at all: no greeting, no sound, no breath.
+- The cue is a direction that contains the words: Say exactly: <say>the words</say>
+- When it comes, say the words between <say> and </say> at once, exactly as written, in character, ${feeling}. Then stop. Do not mention the direction.`
+    : `- You will be given one line. Say exactly those words, in character, ${feeling}. Then stop.`
+}
 - Do not add, drop or change a word. Say nothing before the line and nothing after it.
 - Never mention being an AI, a game, a prompt or instructions.
 
@@ -965,6 +975,9 @@ Interruption policy: Nobody will speak to you. Say the line through to its last 
 Delegation policy:
 Do not delegate. There is no backend that can help you. Saying the line is the whole task.`;
 }
+
+/** What an actor who is being kept waiting is told when the session opens. */
+export const LINE_HELD = 'You are standing by. Your line has not been given to you yet. Say nothing until it is.';
 
 export const lineOpening = (line: string): string => `Say the following exactly, in character, without an introduction: <say>${line}</say>`;
 

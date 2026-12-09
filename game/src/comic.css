@@ -29,8 +29,8 @@
   -webkit-user-select: none;
   -webkit-touch-callout: none;
   -webkit-tap-highlight-color: transparent;
-  /* A sideways drag is a swipe and belongs to the comic; the browser keeps the pinch. */
-  touch-action: pan-y pinch-zoom;
+  /* A drag is a swipe and a held finger is a hold: both belong to the comic. Nothing here scrolls; the browser keeps the pinch. */
+  touch-action: pinch-zoom;
   overscroll-behavior: none;
 }
 
@@ -388,6 +388,32 @@
 
 .comic-chip:active {
   transform: scale(0.94);
+}
+
+/* Shown while the picture is held down and the comic runs fast. */
+.comic-fast {
+  justify-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0.28rem 0.8rem 0.28rem 0.9rem;
+  border-radius: 999px;
+  background: rgb(11 15 17 / 0.62);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: var(--paper);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  animation: comic-fast-in 140ms ease-out both;
+}
+
+@keyframes comic-fast-in {
+  from {
+    opacity: 0;
+    transform: translateY(-0.25rem);
+  }
 }
 
 /* The way out, back to where the comic was opened from. It names the place, so it is not taken for "the picture before". */

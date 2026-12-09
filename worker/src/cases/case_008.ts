@@ -126,6 +126,7 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_008-2r3xs.mp3', cues: [0,11.05,18.06,27.89,36.92] },
     panels: [
       {
         image: 'finale/2r3xs-1.png',
@@ -154,6 +155,50 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
       },
     ],
   },
+  // The character study: a reading of this file for the case wiki (see CaseStudy in types.ts).
+  // The game does not use it. If a fact above or below changes, change the prose that leans on it.
+  study: {
+    premise: "Sheriff Cody sat down to win back his family ranch with his chair facing the door, as he always did. The danger was not at the door. His own deputy, on the outlaw's payroll and afraid of being found out, stood at his back with a Derringer taken from Miss Kitty's purse, fired once while every eye was on a royal flush, and put the gun back to hang her.",
+    victim: {
+      who: "\"Iron\" Bill Cody, the law in Deadwood, known for two things: terrible luck at cards and a lightning-fast draw. He has made an enemy of nearly everyone at the table: he arrested the gambler, threatened the saloon, ruled against the rancher and killed the outlaw's brother.",
+      perspective: "He trusts one rule: never sit with your back to the door. To him the threat comes through the door or from across the table, and a deputy standing behind his chair is order being kept. He has started to wonder where Clay's extra coin comes from, and his answer is to keep the man close.",
+      emotions: "Intent on the game and for once ahead in it. The table is tense from the first hand, and when Jed accuses him of cheating a fight nearly breaks out.",
+      motivations: "To win back the deed to his family ranch, land rumoured to sit on a rich gold vein.",
+      fears: "Losing the ranch for good. He does not fear the man behind him, and the powder burns on his vest show how close that man was allowed to stand.",
+      lastHours: "9:00 PM, the game begins. 9:45 PM, Old Man Jed accuses him of cheating and a fight nearly breaks out. 9:55 PM, Deputy Clay comes to stand directly behind his chair. 10:00 PM, the final card is dealt, he shows a royal flush, and he is shot once in the back.",
+      holds: [
+        { over: "s_001", what: "Arrested him for fraud in the last town." },
+        { over: "s_002", what: "Threatened to shut down the saloon." },
+        { over: "s_003", what: "Was getting curious about where his deputy's extra coin came from, and kept him on his feet behind the chair for this game." },
+        { over: "s_004", what: "Ruled against him in a land dispute." },
+        { over: "s_005", what: "Killed his brother." },
+      ],
+    },
+    evidence: [
+      { meaning: "The murder weapon. It is Kitty's, but it was taken from her purse by 9:30 PM and pushed back in afterwards; the bent clasp is the hurry.", points: ["s_002", "s_003"] },
+      { meaning: "Ace's cheating. It explains his nerves and has nothing to do with the shooting.", points: ["s_001"] },
+      { meaning: "The whole case. The Sheriff faced the door, so the shot came from behind him at arm's length, and only one man was standing at his back.", points: ["s_003"] },
+      { meaning: "The palmed card: handled, bent and smudged by the gambler who was cheating with it.", points: ["s_001"] },
+      { meaning: "The ruling the Sheriff gave against Jed, signed by a man who can only make the first letter of his name. It leads to Jed's illiteracy, not to murder.", points: ["s_004"] },
+    ],
+    solution: {
+      how: "Clay took Miss Kitty's Derringer from her purse by 9:30 PM and kept it in his boot. At 9:55 PM he took his place directly behind the Sheriff's chair, and at 10:00 PM, with every eye on the royal flush, he shot him in the back at close range. When Black Jack lunged for the pot he put the gun back in Kitty's purse.",
+      why: "He was taking Black Jack's money and Cody was getting curious about it. With the Sheriff dead he would have the badge, the town's protection racket and the gold-rich ranch deed in the pot.",
+      proof: [
+        "The Sheriff sat facing the door and was shot in the back, with powder burns: the shooter stood directly behind him, close.",
+        "Only Deputy Clay was standing behind the chair. The players were seated across from the Sheriff or to the side.",
+        "Kitty was by the door with the tray, and Black Jack, sitting opposite, saw the shot come from behind Cody.",
+        "The Derringer is Kitty's, but it was gone from her purse at 9:30 PM and its clasp was forced.",
+        "Clay says he was by the door. By his own later account he was 'right at his back', and he had the bribes to protect.",
+      ],
+    },
+    continuity: [
+      "The timeline has Miss Kitty slip a note to Ace at 9:30 PM. Nothing else in the file says what the note was; the ground-truth entry for 9:30 PM only has her finding the Derringer gone.",
+      "The Derringer is out of Kitty's purse by 9:30 PM and in Clay's boot, but Clay does not enter the poker room until 9:55 PM and Kitty is 'always clutching' the purse. The file never says when or how he took it.",
+      "Clay's admission says Cody ordered him to stay on his feet and 'stand behind him' for this game; the timeline has Clay walk in at 9:55 PM and announce on his own account that he is 'guarding' him.",
+      "The 9:45 PM quarrel lists only Jed as a witness, although the game began at 9:00 PM with the whole table present.",
+    ],
+  },
   globalTimeline: [
     { time: "9:00 PM", description: "The game begins. Tension is high.", witnesses: ["all"] },
     { time: "9:30 PM", description: "Miss Kitty serves drinks. Slips a note to the Gambler.", witnesses: ["s_002", "s_001"] },
@@ -177,6 +222,21 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case8/AceMaverick.png',
       postGameReveal: 'Ace is innocent. He was cheating at cards, but he didn\'t shoot the Sheriff.',
       secretKeywords: ['cheat', 'ace', 'sleeve', 'card', 'deck'],
+      study: {
+        perspective: "He is a professional and a card game is something to be worked. The Sheriff is an old nuisance who arrested him once already; the plan tonight was the pot, split quietly with Kitty, and nothing more.",
+        emotions: "Easy charm over real nerves. A fifth ace in the deck is a small sin on most nights and a hanging matter in a room with a dead sheriff.",
+        motivations: "To take the pot and get out of town with his winnings.",
+        fears: "Being shown up as a cheat with a lynch mob forming outside, and having a fraud arrest turned into a motive for murder.",
+        whyTheyLie: "\"Shuffling the deck\" keeps his hands innocent. The truth is that he was palming an ace.",
+        truth: [
+          { time: "9:00 PM", what: "At the table when the game begins." },
+          { time: "9:30 PM", what: "Miss Kitty, serving drinks, slips him a note." },
+          { time: "During the game", what: "Palms an extra ace to cheat for the pot." },
+          { time: "10:00 PM", what: "In his seat when the final card is dealt and the shot comes from behind the Sheriff." },
+        ],
+        gives: "Explains the five aces in the deck and the bent, smudged ace of spades, and takes the cheating out of the murder. He was seated at the table, not behind the Sheriff.",
+        tell: "Slick and slippery; there is a card up his sleeve.",
+      },
       relationships: [{targetId: 's_002', type: 'Partner', description: 'Splits winnings with Kitty.'}]
     },
     {
@@ -193,6 +253,19 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case8/MissKitty.png',
       postGameReveal: 'Kitty is innocent. The Deputy stole her gun earlier to frame her.',
       secretKeywords: ['gun', 'pistol', 'stolen', 'purse', 'derringer', 'shoot', 'shot', 'revolver'],
+      study: {
+        perspective: "She knows how the Gem really runs and who is paid by whom; she has watched Clay take envelopes of cash from Black Jack in dark corners. She also knows what a lady's pistol found in a lady's purse will look like to a mob.",
+        emotions: "Tough and flirtatious on the surface, frightened underneath: of the rope, and of the deputy she knows to be corrupt.",
+        motivations: "To keep the saloon open, keep her arrangement with Ace quiet, and not be hanged for a gun that was taken from her.",
+        fears: "That owning the Derringer is all anyone will need to hear. And Clay.",
+        whyTheyLie: "Her account of where she stood is true. What she keeps back is that the gun is hers, because the stolen-pistol story sounds like exactly what a guilty woman would say.",
+        truth: [
+          { time: "9:30 PM", what: "Serves drinks and slips a note to Ace. Looks for the Derringer in her purse and finds it gone." },
+          { time: "10:00 PM", what: "By the door with the tray when the shot goes off behind the Sheriff." },
+        ],
+        gives: "The Derringer was missing from her purse half an hour before the shot, so the weapon was taken in advance. She was by the door, in front of the Sheriff, and she can say Clay has been taking money from Black Jack.",
+        tell: "Always clutching the small beaded purse.",
+      },
       relationships: [
         { targetId: 's_001', type: 'Partner', description: 'Runs small cheating schemes with Ace and quietly splits some of his winnings.' },
         { targetId: 's_003', type: 'Fear', description: 'Knows the Deputy is corrupt.' },
@@ -213,6 +286,21 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case8/DeputyClay.png',
       postGameReveal: 'Deputy Clay is the killer. He shot the Sheriff in the back to take his job and control the gold mine deed.',
       secretKeywords: ['bribe', 'money', 'gang', 'protection', 'racket', 'envelope'],
+      study: {
+        perspective: "The badge is a way to be paid, and Cody is the one man in a position to stop the payments. He does not see himself as a murderer so much as a deputy who took the chance in front of him: a room looking the other way and somebody else's gun.",
+        emotions: "Nervous sweat and a hand that stays on his holster. Fear passed off as authority.",
+        motivations: "To be Sheriff, run the town's protection racket, and get control of the gold-rich deed in the pot.",
+        fears: "Cody following the extra coin back to Black Jack. Being remembered as the man who was standing behind the chair.",
+        whyTheyLie: "\"By the door, guarding the room\" moves him from behind the Sheriff to in front of him. A shot in the back cannot come from the door.",
+        truth: [
+          { time: "By 9:30 PM", what: "Has Miss Kitty's Derringer out of her purse and hidden in his boot." },
+          { time: "9:55 PM", what: "Enters the poker room and stands directly behind the Sheriff's chair, saying he is 'guarding' him." },
+          { time: "10:00 PM", what: "As the final card is dealt and everyone looks at the Sheriff's hand, draws the Derringer and fires once into his back." },
+          { time: "10:05 PM", what: "Uses the chaos of Black Jack lunging for the pot to blend in. The Derringer goes back into Kitty's purse to frame her." },
+        ],
+        gives: "Admitting the bribes gives the motive: Black Jack pays him, and Cody was getting curious. In the same breath he puts himself 'right at his back'. What catches him is position: a close shot from directly behind a man who faced the door, and only one person standing there, with Kitty and Black Jack both placing the shot behind the Sheriff.",
+        tell: "Sweats, keeps a hand on his holster, and carries a coin purse that jingles loudly.",
+      },
       relationships: [{targetId: 's_005', type: 'Ally', description: 'Works with the Outlaw, always seems to find extra "protection money" after Black Jack rides into town.'}]
     },
     {
@@ -229,6 +317,20 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case8/OldManJed.png',
       postGameReveal: 'Jed is innocent. He couldn\'t read the cards, let alone plan a murder.',
       secretKeywords: ['read', 'illiterate', 'letters', 'words', 'dumb'],
+      study: {
+        perspective: "An honest man who believes paper keeps robbing him. A court ruled against him over land, and he lost his cows to Ace after signing papers he could not read; a card table is one more place where other people know what the marks mean.",
+        emotions: "Loud anger, and under it the humiliation of not knowing whether his own hand was good.",
+        motivations: "To get back something of what he has lost, and to keep anyone from finding out he cannot read or count.",
+        fears: "Being exposed as illiterate in front of the men who have already taken his land and his cattle.",
+        whyTheyLie: "\"Staring at his bad hand\" claims a judgment he could not make. He did not know what cards he held.",
+        truth: [
+          { time: "9:00 PM", what: "Sits down to a game he cannot follow, holding his cards and hoping they are good." },
+          { time: "9:45 PM", what: "Accuses the Sheriff of cheating. A fight nearly breaks out." },
+          { time: "10:00 PM", what: "In his seat when the shot comes from behind the Sheriff." },
+        ],
+        gives: "Explains the court ruling signed with a single shaky 'J', and shows his quarrel with the Sheriff was bluster. He was seated when the shot was fired.",
+        tell: "Covers confusion with bluster whenever he is asked to read or count.",
+      },
       relationships: [{targetId: 's_001', type: 'Victim', description: 'Lost his cows to Ace last week after signing some papers.'}]
     },
     {
@@ -245,6 +347,20 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case8/BlackJack.png',
       postGameReveal: 'Black Jack is innocent. He drew his gun to rob the pot, but the Deputy fired first.',
       secretKeywords: ['rob', 'steal', 'money', 'pot', 'thief'],
+      study: {
+        perspective: "Violence is his trade and he does not give it away: 'I don't kill for free.' The Sheriff killed his brother, and everyone knows it, but tonight he came for the money on the table.",
+        emotions: "Cold and quiet. No sorrow for Cody; what shows is contempt for a shot fired from behind.",
+        motivations: "To rob the winner when the last card fell.",
+        fears: "That a dead brother is motive enough for a town that wants someone to hang tonight.",
+        whyTheyLie: "His seat opposite the Sheriff is the truth. What he leaves out is why he was watching the game so closely: he was waiting to rob the pot.",
+        truth: [
+          { time: "9:00 PM", what: "Seated opposite the Sheriff, waiting for the last card." },
+          { time: "10:00 PM", what: "Facing Cody when the shot comes from behind him, not from Black Jack's side of the table." },
+          { time: "10:05 PM", what: "Tries to grab the pot and run." },
+        ],
+        gives: "From the seat opposite he had the clearest view in the room: the shot came from behind the Sheriff. He is also the source of the money Clay has been taking.",
+        tell: "Says very little, and says it menacingly.",
+      },
       relationships: [{targetId: 's_003', type: 'Partner', description: 'Pays the Deputy to stay out of jail.'}]
     }
   ]

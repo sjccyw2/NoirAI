@@ -29,8 +29,38 @@ const NUDGE_MS = 20_000;
 let counter = 0;
 const uid = () => `${Date.now().toString(36)}s${(counter++).toString(36)}`;
 
-/** "Brandy glass" becomes "the brandy glass"; "The surgeon's report" keeps its own article. */
-const named = (label: string) => (/^(the|a|an)\s/i.test(label) ? label[0].toLowerCase() + label.slice(1) : `the ${label[0].toLowerCase()}${label.slice(1)}`);
+/** A label that already says whose or which: "The surgeon's report", "His phone". */
+const DETERMINED = /^(the|a|an|his|her|their|its|this|that|these|those)\s/i;
+/** The first letter in lower case, unless the word is written in capitals ("USB drive"). */
+const lower = (label: string) => (/^[A-Z][^A-Z]/.test(label) ? label[0].toLowerCase() + label.slice(1) : label);
+/** "Brandy glass" becomes "the brandy glass"; "The surgeon's report" and "His phone" keep their own first word. */
+const named = (label: string) => (DETERMINED.test(label) ? lower(label) : `the ${lower(label)}`);
+
+// What Conan says aloud when the detective taps something: its name and a word or two, no more. The exhibit's
+// card carries what he makes of it, to be read; he says all of that aloud only when he is asked about it aloud.
+// Nothing here says more about one exhibit than another, so a remark is never a hint.
+const REMARKS: Record<string, string[]> = {
+  en: [
+    "That's interesting.",
+    'Good eye, boss.',
+    'Hm. Worth a closer look.',
+    'Now that is interesting.',
+    'Ah, I wondered about that.',
+    'Well spotted, boss.',
+    'Ecco. Into the file.',
+    'Allora, have a good look.',
+  ],
+  yue: ['有啲意思。', '好眼力，阿頭。', '嗯，值得留意。', '呢樣嘢幾有趣喎。', '阿頭，睇真啲。', '記低佢先。'],
+  zh: ['有点意思。', '好眼力，头儿。', '嗯，值得留意。', '这个有意思。', '头儿，您仔细看看。', '先记下来。'],
+};
+/** The `n`th remark of a walk about an exhibit: "The brandy glass? That's interesting." */
+function remark(label: string, language: string, n: number): string {
+  const lines = REMARKS[language] ?? REMARKS.en;
+  const line = lines[n % lines.length];
+  if (lines !== REMARKS.en) return `${label}？${line}`;
+  const name = named(label);
+  return `${name[0].toUpperCase()}${name.slice(1)}? ${line}`;
+}
 
 /**
  * Spoken captions are film subtitles: when Conan says several things in a row, only the last few
@@ -93,6 +123,7 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
   const found = useStore((s) => s.cases[caseId]?.found) ?? NONE;
 
   const spots = scene.hotspots;
+  const language = caseById(caseId)?.language ?? 'en';
   const count = spots.filter((h) => found.includes(h.clue)).length;
   const done = count === spots.length;
   /** The place to go on to from here, if another still has something to find. */
@@ -136,6 +167,8 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
   const owed = useRef(false);
   /** The last exhibit he was asked to speak about, and when: tapping the same tag again and again does not make him repeat himself. */
   const lastSaid = useRef({ clue: -1, at: 0 });
+  /** How many exhibits he has remarked on this walk, so that he does not say the same thing twice running. */
+  const remarks = useRef(0);
   const press = useRef<{ x: number; y: number } | null>(null);
   const opener = useRef<HTMLElement | null>(null);
 
@@ -225,11 +258,12 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
       setCalled(null);
       setTouched(true);
       if (by === 'tap') {
-        // Aloud, Conan says what it is. In writing, the card is how he says it.
+        // Aloud, Conan names it and says a word or two; what he makes of it is on the card, to be read. He goes
+        // through an exhibit aloud only when he is asked about it aloud.
         if (speaking.current) {
           const again = lastSaid.current.clue === clue && Date.now() - lastSaid.current.at < 12_000;
           lastSaid.current = { clue, at: Date.now() };
-          if (!again) session.current?.direct(`The detective is looking at ${named(spot.label)}. Say exactly: <say>${spot.line}${complete ? ` ${word}` : ''}</say>`);
+          if (!again) session.current?.direct(`The detective is looking at ${named(spot.label)}. Say exactly: <say>${remark(spot.label, language, remarks.current++)}${complete ? ` ${word}` : ''}</say>`);
         } else if (complete) setCaption(word);
       } else if (complete) {
         // He is already answering the question; the last word waits until he has finished.
@@ -237,7 +271,7 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
         else setCaption(word);
       }
     },
-    [caseId, patchCase, spots, scenes, at],
+    [caseId, patchCase, spots, scenes, at, language],
   );
 
   const shown = open === null ? undefined : spots.find((h) => h.clue === open);
