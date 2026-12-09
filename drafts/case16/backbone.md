@@ -205,4 +205,3 @@ The twelve names and their order; Felix warned the twelve to be at their doors; 
 1. **Difficulty.** The hostile reviewer rated it Easy and the blind solver Medium, leaning easy, both before the last round of gating. My estimate now is Medium. If you would like it harder, the lever is to cut exhibit 11's "a man of ordinary build" or to make Hedone's board need a second source.
 2. The cast is four men and one woman.
 3. Suspects speak of "the bell" and "the half hour"; the testimony files add clock times in brackets for the statements board.
-4. Two cases now use a disguise (Venice and this one). There the killer plays the victim to move the hour; here he plays a nobody to go uncounted.
