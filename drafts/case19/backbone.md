@@ -301,14 +301,17 @@ Give these to the recogniser and the voice.
 ## Shortcuts checked
 
 What a Mandarin player can and cannot see at each stage:
-- **At the start** (briefing and exhibits). A murder in 洪23, two men Lu threatened, a register, three men at the well. They may guess Fan's row (with the 黃 soldier; He Qing's gentleman), but not his number. Nothing gives a count or a reason to think of a miscount. They suspect Jiang and Lei, then Fan.
-- **After Lei opens** (one man). A stranger came in and went out north; Jiang was awake. Still no number but Lu's own.
+- **At the start** (briefing and exhibits). A murder in 洪23, two men Lu threatened, a register, three men at the well. They may guess Fan's row (with the 黃 soldier; He Qing's gentleman), but not his number: the roll is sealed and the rows may not be searched. Nothing gives a count or a reason to think of a miscount. Exhibit 7 says only that a second soldier came up from the south after 四更三點: true of a 竹 soldier walking to the tower by either side. Exhibit 8 records Ma and Ding alike. They suspect Jiang and Lei, then Fan; the soldiers at the well are worth questions, Ding no more than Ma.
+- **The Classic.** A player who knows 「天地玄黃」 can notice from the register that the fourth east row is 洪, where the saying would put 黃, and that the murder is in 洪. With no count, and with Ma's 「天字第一號，說說罷了」 now held behind his full opening, it is a curiosity and proves nothing. The partner's common-knowledge line on the Classic, if given at minute one, adds nothing a reciter does not already have.
+- **Ma, early.** He Qing with the drummer, or Fan's retreat 2, gets only Ma's middle retreat: a ring man and a packet through his hand. Set beside the patrol report, a player may guess the courier was the other soldier at the well. That is suspicion of Ding as a carrier, not proof, no seat, no address, no count and no motive; Ma will not confirm the face, and Ding's secret cannot open on it.
+- **After Lei opens** (one man). A man came out of the alley at 四更三點 with a pail, going north: a soldier, very likely. Still no number but Lu's own.
 - **After Jiang opens** (two men). The count. Now, and not before, the player can work the trick: 天地玄黃 against the register gives 黃23 and a man who never knew the east side, so the west soldier at the well. This is the intended "of course", the player's own, after two forced openings.
-- **After Fan opens.** The trick is confirmed: seat, address, Ding's name. The scrap and Ma close the proof; Ding and Fan give the motive.
+- **After Fan opens** (three). The trick is confirmed: seat, the ring's rule (seat and family), Ding's name, Ding's one line of the Classic, the motive. Ma then opens fully (four), and his account opens Ding (five). The scrap and the placements close the proof.
 - **Could two of the five have counted 天地玄黃?** No. Ma keeps 黃, Lei keeps 洪, Fan and Jiang read. So seeing the count names Ding. That is by design: the count is the road, and the scrap and the placements are the proof. See "Accepted limits".
-- **The scrap to Fan, early.** The match can be made at any time. Before the count, it points at Fan, the man caught holding the packet: the intended second false trail. He Qing's placement and custody close it.
-- **Naming Ding by custody without the count.** Possible once Fan or Ma has opened; but the player then cannot say why an old stranger died, and the gathering needs the wrong row.
-- **The drummer's east eaves** (Exhibit 7). A careful reader who sets it beside He Qing (the 黃 soldier left at 四更二點, so the first man at the well was Ma) and the patrol report (the other was 竹字號, a west row) can ask, from the start, why a west soldier came up the east side. It gives no alley, no count and no motive; Ding's 「打水」 and his staged 「雨大，走岔了」 cover it until Fan or Ma names him. It makes Ding worth a question early, which is fair, and no more.
+- **The scrap to Fan, early.** The match can be made at any time. Before the count, it points at Fan, the man caught holding the packet: the intended second false trail. He Qing's placement and custody close it, and it opens only Fan's retreat 2 and Ma's middle retreat.
+- **Skipping a link.** Fan opens only on the count (so Lei and Jiang first); Ma opens fully only on Fan's account; Ding opens only on Ma's full account. Fan's naming of Ding, even with the record, gets 「他們自己做的事，往我身上推。」 No single opening hands over the case: Fan gives who and why but not custody, the east eaves, the knees or the words at the well; Ma gives those but needs Fan; Ding gives the ring and never the killing.
+- **The east eaves.** Behind Ma's full opening; the drummer confirms it if asked afterwards. If the partner gives the drummer's answer early, a player has a fair reason to ask why a west soldier came up the east side; it gives no alley, count or motive, and Ding's 「下雨天，哪邊有屋簷走哪邊。」 holds against it alone.
+- **How Ding knew the seat was Fan's.** The address carried the family, 新建范家 (Ma, fully open; Ding, once open); Fan gives the broker's rule. Ding denies the thought; the player answers him with his own words. No innocent knows more than he could: Ma heard the words and knows the family from Wei, but not Ding's past with it; Fan knows the rule from Wei and Ding's past, but not what Qin said; neither saw the alley.
 - **Bluffing Ding** gets the staged lines, word for word.
 - **A simpler way for Ding.** Denounce Fan's cheating? That convicts himself as courier and surety-breaker and leaves the jade charge standing; a disgraced master still outranks a servant in court. Kill Fan outside? He is never alone, and the hearing comes first. Kill at the well? He did not know Fan would come, and the well is under the drummer's lamp.
 
@@ -320,8 +323,10 @@ What a Mandarin player can and cannot see at each stage:
 - That a dying man's fist keeps a torn scrap: a grip closing at death is rare and its forensics are disputed, but the backbone fixes it: the scrap is in the fist.
 - Ding felt the tug at his sash and nothing more; in the dark, and at the well, nobody looked at the corner of a wrap.
 - Guo's and Jiang's hearing under rain: both are within three cells. Lei's sighting is thin, and is not needed.
-- Qin is not questioned. Only Ding says what Qin told him; Ma heard the address from Ding.
-- That the papers do not give Fan's seat is the game's convention (above).
+- Qin is not questioned. Only Ding says what Qin told him; Ma heard the address, seat and family, from Ding at the well.
+- Ding keeps one staged answer that no evidence breaks: that 新建范家 did not make him think of the young master. The player answers it with Ding's own words and Fan's, and Ding never concedes it.
+- That the papers do not give Fan's seat rests on the fiction, not only on the game's convention: the roll is sealed till dusk and the rows may not be searched today (ground rules).
+- Exhibit 8 records Ma and Ding alike; the kneecap patches rest on Ma's word alone, once fully open, set against the knee-marks on the boards.
 - The thousands of others in the compound are excluded by the game's convention, and by the scrap.
 
 ## Liberties
