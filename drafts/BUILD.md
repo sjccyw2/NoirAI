@@ -307,3 +307,25 @@ crime gives a detective sparse information that their own imagination has to com
   still warm) moved him from the first suspect the design intends to the killer.
 - If text Conan holds in `backgroundStory` is not on the page, say so there in so many words, or
   he will tell the player it is printed on the exhibit.
+
+## The character study, for the wiki
+
+The case wiki (`wiki/`, built by `game/scripts/wiki.ts`; see "The case wiki" in `README.md`) sets
+out every case in full. Its yellow pages come from the `study` fields of the case file: one
+`CaseStudy` on the case and one `SuspectStudy` on each suspect (`worker/src/types.ts`). The game
+never reads them and they are never public. Write them last, once the case is trimmed and audited,
+so that they describe the case as it stands.
+
+- The study is a reading of the facts and adds none: every time, name and event in it is already
+  in the case file. Where the file is silent, say so.
+- It is where the meaning the page no longer spells out is given: one `evidence` entry per exhibit,
+  in order, and the chain of proof in `solution.proof`.
+- For each person it says why they did each thing they did, and why they lied about what they
+  lied about. If you cannot write that from the case file, the case is missing a reason: fix the
+  case.
+- `premise`, `solution.how`, `solution.why` and each `whyTheyLie` must not repeat a sentence of
+  the public text word for word, or the game's build stops.
+- `cd game && npm run wiki` reports a clock time in a study that is nowhere in its case, a wrong
+  count of exhibits and a suspect without a study. When the report is clean and the study has been
+  read against the case, record that with `npm run wiki -- --stamp case_0NN`. After any later
+  change to the case, read the study against it again and stamp again.
