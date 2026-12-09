@@ -1,5 +1,5 @@
 {
-  "note": "Source prompts and settings for the Case 14 scene walk, scene one: the ballroom at Ca' Zanardi. Draft in progress.",
+  "note": "Source prompts and settings for the Case 14 scene walk, scene one, the ballroom at Ca' Zanardi: the 360° panorama (Case14/scene/panorama.png) and nine close-up evidence photographs, one per hotspot (clue-1.png … clue-9.png; the number is the exhibit's place in crimeScene.clues). Exhibits 10 and 11 belong to the second place (case_014.scene2.json). Regenerate with `CASE=case_014 npx tsx scripts/scene-art.ts panorama | guard | clues [n …] | check | grid` (from game/, with NODE_USE_ENV_PROXY=1 behind the proxy). What was automatic and what was by hand: (1) Panorama: the prompt below was sent to the image edit endpoint with Case14/Crimescene.png as the reference, at 3840x1920, quality high. Three takes were made; the committed one is the third. The first lacked the physician's note on the right-hand console; the second had everything but drew the entrance wall right behind the camera, so that she lay at the first column, not the third; the third prompt says how far the hall runs behind the camera. (2) Guard step, used here not for a guard but to take out one column: the third take drew three columns of the left-hand row behind hers, so the furthest, against the entrance wall, was repainted away (box and mask measured by hand on this panorama; one take), leaving her column the third from the entrance. (3) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each clue); all nine were accepted on their first generation. (4) Hotspot yaw/pitch in worker/src/cases/case_014.ts (the first entry of `scenes`) were measured by hand on the finished panorama with the degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the guard box, the clue views and the hotspots all have to be measured again. Fair-play rules the prompt enforces: exactly one glass (the malvasia on its tray) and no other glass, bottle, decanter or cup; exactly one mask, the moretta, shown only from its front, its button and shank never seen; the purse's seal intact; nobody but the dead woman, her face turned aside and her mouth not shown closely, no wound or blood; the papers and the jar's label unreadable; nothing on the single gilt chair.",
   "model": "gpt-image-2.6-sunburst",
   "folder": "Case14/scene",
   "reference": "Case14/Crimescene.png",
@@ -55,7 +55,89 @@
   "closeups": {
     "size": "1024x1024",
     "quality": "high",
-    "common": "",
-    "clues": []
+    "common": "Photoreal close-up evidence photograph taken at the scene shown in the reference image, which is a detail of the same room: the ballroom of a Venetian palazzo on the Grand Canal in 1756, at first light the morning after a masked ball, cold blue-grey dawn light meeting the last warm amber of candles. Keep exactly the same objects, materials, colours and lighting as the reference: polished pinkish terrazzo, grey-veined white marble, gilt, pale pistachio-green stucco, rose silk. Framed square, close, as a detective would photograph the thing, with shallow depth of field. Photoreal, not a painting or an illustration. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing, letters or numbers anywhere. No living people, no hands.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -64,
+          "pitch": -40,
+          "fov": 45
+        },
+        "prompt": "Subject: the young woman from the reference lying dead on her back on the polished terrazzo floor in her ice-blue silk gown with silver lace and long white kid gloves, one gloved arm at her side, her powdered hair dressed high with pearls and a silver ribbon. Her head is turned aside, away from the camera, so her face is seen only in soft distant profile, pale, eyes closed; the mouth is not shown closely. The square marble base of the column is at the edge of the frame, and a few rose petals lie on the floor. Calm and still: no wound, no blood, no gore."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -81,
+          "pitch": 1,
+          "fov": 28
+        },
+        "prompt": "Subject: one plain black velvet oval mask, a moretta, seen straight from the front, propped upright on a small stand on top of the little black-lacquer and gilt cabinet, exactly as in the reference: a smooth black oval with two almond eye-holes, no straps, no ribbons, no decoration. Only the front of the mask is seen; its back and inside are not visible. The cabinet's open little doors and the gilt mirror on the wall are soft behind it. Nothing else on the cabinet top. No other mask."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 23,
+          "pitch": -46,
+          "fov": 30
+        },
+        "prompt": "Subject: a lady's folding fan of painted silk on ivory sticks lying half open on the polished terrazzo floor, exactly as in the reference, seen from above at an angle. Its outer guard stick is snapped through and bent aside, the broken ends of the ivory clearly visible. A rose petal or two on the floor nearby. Nothing else in frame."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": 56,
+          "pitch": -20,
+          "fov": 26
+        },
+        "prompt": "Subject: one tall wine glass standing on a round silver tray on a small gilt stand, exactly as in the reference, filled to near the brim with golden malvasia wine, untouched: the surface of the wine is still and level, no lip marks, no drops on the rim, nothing spilled on the tray. Nothing else on the tray. No other glass, bottle, decanter or cup anywhere in frame. The hall and columns are softly out of focus behind it."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 129,
+          "pitch": -11,
+          "fov": 26
+        },
+        "prompt": "Subject: one sheet of white paper, folded once and laid on the dark green marble top of a gilt console table, exactly as in the reference, seen from a little above: a few short lines of brown ink handwriting on it, so blurred and small that not one word or letter can be read. Nothing else on the table. The gilt legs of the console and the pistachio wall below the gilt mirror at the edges of the frame."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -126,
+          "pitch": -14,
+          "fov": 28
+        },
+        "prompt": "Subject: one large sheet of cream paper lying open and flat on the marble top of a gilt console table, exactly as in the reference, seen from a little above: several paragraphs of faded brown ink handwriting, a short added line in a different hand below them, and two signatures with flourishes at the bottom, all so blurred and small that not one word, letter or number can be read. Nothing else on the table. The gilt carving of the console at the edge of the frame."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": 91,
+          "pitch": -22,
+          "fov": 25
+        },
+        "prompt": "Subject: one plump purse of dark wine-red silk standing on a plain dark walnut writing table, exactly as in the reference, gathered at the neck with a silk cord; the cord is fastened with one round red wax seal, intact and unbroken, pressed with a plain decorative crest that has no letters. Nothing else on the table. A wooden chair back soft at the edge of the frame."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": -45,
+          "pitch": -66,
+          "fov": 34
+        },
+        "prompt": "Subject: a folded white linen handkerchief laid flat on the polished terrazzo floor, exactly as in the reference, seen from above; on it, side by side, one small old iron door key and one small sheet of paper folded in quarters, its edges a little crumpled from being held in a hand, with faint lines of brown ink showing through, none of it readable. Nothing else in frame."
+      },
+      {
+        "file": "clue-9.png",
+        "view": {
+          "yaw": 101,
+          "pitch": -6,
+          "fov": 30
+        },
+        "prompt": "Subject: seen through the wide-open cream and gilt double door into the Count's small cabinet with green damask walls, exactly as in the reference: on a small round wooden table just inside the doorway stands one white glazed apothecary's jar with a cork stopper and a small paper label whose writing is too blurred to read, and lying beside the jar on the table one small brush with a slim wooden handle and a fine tip. Nothing else on the table. No other bottle or glass. The edge of the open door leaf at the side of the frame. Nobody in the room."
+      }
+    ]
   }
 }
