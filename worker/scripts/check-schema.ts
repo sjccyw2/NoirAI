@@ -7,6 +7,7 @@
 import { readFileSync } from 'node:fs';
 import { CASES } from '../src/cases';
 import { buildLiveSession } from '../src/live';
+import { scenesOf } from '../src/prompts';
 import type { Env, NarrationScript, SessionMode } from '../src/types';
 
 const env: Env = {
@@ -23,7 +24,7 @@ const history = [
 // What varies between the configs of one character: the narrator's script, and
 // for an accusation, whether some of the restored conversation already belongs
 // to it (which puts the line that marks its beginning in the middle).
-type Target = [characterId: string, mode: SessionMode, extra?: { script?: NarrationScript; from?: number; handoff?: string; line?: string; history?: typeof history }];
+type Target = [characterId: string, mode: SessionMode, extra?: { script?: NarrationScript; from?: number; handoff?: string; line?: string; history?: typeof history; scene?: number }];
 
 let failures = 0;
 let checked = 0;
@@ -40,7 +41,8 @@ for (const scenario of CASES) {
     // A comic picked up at a later panel, and the partner called over mid-interrogation with a conversation behind him.
     ...((scenario.opening?.length ?? 0) > 1 ? [['narrator', 'narration', { script: 'opening', from: 1 }] as Target] : []),
     ['partner', 'partner', { handoff: 'Conan, what should I ask next?' }],
-    ...(scenario.scene ? [['partner', 'scene', { history: [] }] as Target, ['partner', 'scene'] as Target] : []),
+    // Every place there is to walk round, as walked into and as come back to.
+    ...scenesOf(scenario).flatMap((_, at): Target[] => [['partner', 'scene', { history: [], scene: at }], ['partner', 'scene', { scene: at }]]),
     // The gathering: a suspect and the partner each saying one written line, and the silent listener.
     [scenario.suspects[0].id, 'line', { line: 'I was in the dining car, as I told the constable.' }],
     ['partner', 'line', { line: 'I was in the dining car, as I told the constable.' }],

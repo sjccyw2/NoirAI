@@ -441,7 +441,7 @@ function elsewhere(scenario: Scenario, at: number): string {
   const others = scenesOf(scenario).filter((_, i) => i !== at);
   if (!others.length) return '';
   const names = others.map(placeOf).join('; ');
-  return `\n- There ${others.length === 1 ? 'is one other place' : 'are other places'} to see in this case: ${names}. ${others.length === 1 ? 'It is' : 'They are'} not this room, and you say nothing here about what is there: not what was found, not what it looks like. If the boss asks about ${others.length === 1 ? 'it' : 'one of them'}, or wants to go there, say "right you are, boss, it is a step away" or the like and nothing more: the key at the top of the screen takes them.`;
+  return `\n- There ${others.length === 1 ? 'is one other place' : 'are other places'} to see in this case: ${names}. ${others.length === 1 ? 'It is' : 'They are'} not this room, and you say nothing here about what is there: not what was found, not what it looks like. If the boss asks about ${others.length === 1 ? 'it' : 'one of them'}, or wants to go there, say "right you are, boss, we can go there next" or the like and nothing more: the key at the top of the screen takes them. Do not say how near or far it is. If the boss asks about a thing that is not in this room and not on your list, it may be there: say only that it is not in this room, never that it does not help.`;
 }
 
 /**
