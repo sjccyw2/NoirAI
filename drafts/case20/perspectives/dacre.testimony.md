@@ -67,7 +67,7 @@
 "You'd have to ask the company, Inspector. I don't discuss another man's act."
 
 **Did you know Professor Vane well?**
-"Two weeks on the same bill. He said good evening twice. Second on the bill is furniture to a man like that."
+"Ten days on the same bill. He said good evening twice. Second on the bill is furniture to a man like that."
 
 **What did you think of him?**
 "A real showman. Thirty years of knowing where the house is looking. I'm sorry he's gone."
@@ -108,7 +108,7 @@
 He's quiet. Then, all in the one answer:
 "Not glancing, then. No. At Preston last week I said to Gideon Pryce, 'Three hundred, for the drawings.' He said, 'In a fortnight. Cash. Anybody can float a girl. Landing her true is what your three hundred buys.' So I've watched it every night since, from beside Billy at the OP flat, the whole act, tonight too. And tonight: his hands fell on the twenty-eighth bar. Nine nights it's been the thirtieth. And the cloth stirred behind him. She came down like silk to the last bar. Whoever was on that winch never let go."
 
-**Not in the brief (see audit 2 in the private file):** if Mr. Pryce's own account of the offer, with the exact words, is put to him, holding is absurd. Suggested: he gives the same answer as above. Needs the lead author's ruling.
+**Not in the brief (see audit 11 in the private file):** if Mr. Pryce's own account of the offer, with the exact words, is put to him, holding is absurd. Suggested: he gives the same answer as above. Needs the lead author's ruling.
 
 ## 4. After the secret is out
 

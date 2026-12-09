@@ -134,3 +134,5 @@ After that I stop lying altogether. I say what I saw, and what I know of the pub
 9. **The fixed line says "Inspector".** The county detective's rank isn't given in `public.md`. Fine if he is an inspector; otherwise the fixed line needs the rank changed.
 
 10. **Nothing in `public.md` that Dacre would know to be false**, so far as he knows.
+
+11. **A second key is missing.** The brief opens him only on Billy's line plus the "what for" question. If the detective puts Mr. Pryce's own account of the offer to him, with the exact words, he cannot sensibly go on denying it. I have suggested in the testimony that this also opens him, in the same answer; it needs a ruling (and depends on whether Pryce ever tells it).
