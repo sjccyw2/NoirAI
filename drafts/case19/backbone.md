@@ -305,7 +305,7 @@ What a Mandarin player can and cannot see at each stage:
 - Qin is not questioned. Only Ding says what Qin told him; Ma heard the address, seat and family, from Ding at the well.
 - Ding keeps one staged answer that no evidence breaks: that 新建范家 did not make him think of the young master. The player answers it with Ding's own words and Fan's, and Ding never concedes it.
 - That the papers do not give Fan's seat rests on the fiction, not only on the game's convention: the roll is sealed till dusk and the rows may not be searched today (ground rules).
-- Exhibit 8 records Ma and Ding alike; the kneecap patches rest on Ma's word alone, once fully open, set against the knee-marks on the boards.
+- Exhibit 8 records Ma and Ding alike, hours after Ding scrubbed his knees and after both had carried the dawn water; the kneecap patches rest on Ma's word alone, once fully open, set against the knee-marks on the boards.
 - The thousands of others in the compound are excluded by the game's convention, and by the scrap.
 - **Who before how.** Ma's middle retreat, on two exhibits, with the scrap and He Qing, shows that Ding brought the packet from 洪23 before any secret opens fully. Accepted for a Hard case: it opens nothing, and how and why still need Jiang, Fan and Ma.
 - **Fan's first layer keeps one lie.** Opened, he still says he did not make out the courier. He has a reason (naming Ding means Ding names the pawnshop), and it falls at his second layer.
@@ -330,12 +330,12 @@ What a Mandarin player can and cannot see at each stage:
 
 Nothing new. The table under "For the builders" goes to the recogniser and the voices. The playbooks of Fan, Ma and Ding must give their refusals of Fan's seat in words. Every gate after Lei's names a source and the content from it that must be put; a guess of the general shape gets the holding line, word for word:
 - **Jiang:** Lei's opened account: the crib Lei sold him and his candle still lit when 四更一點 struck.
-- **Fan, first layer:** Jiang's opened account (the whisper 「二十一」, 「二十二」 at Jiang's own curtain, 「二十三」, stopping at the dead man's) with Fan's tie to 黃. Holding line to the papers: 「洪字號死了人，跟學生有什麼關係？東邊幾十條巷。」
+- **Fan, retreat 3 (first layer; in his playbook, not his secret):** Jiang's opened account (the whisper 「二十一」, 「二十二」 at Jiang's own curtain, 「二十三」, stopping at the dead man's) with Fan's tie to 黃. Holding line to the papers: 「洪字號死了人，跟學生有什麼關係？東邊幾十條巷。」 Near miss to a loose count: 「數數？誰聽見有人數數了？數到幾？……洪字號死了人，跟學生有什麼關係。」
 - **Ma, full:** Fan's first layer, carrying the seat 黃字二十三號 as Fan gave it and the 8th at the curtain. Holding line: 「他說什麼是他的事。我去打水。」
-- **Fan, second layer:** Ma's full account naming 丁順, with Fan's own words at the well, 「怎麼這麼晚？……丁順？」. Holding line: 「西邊來的一個號軍，黑燈瞎火，學生沒看清。」
+- **Fan, secret (second layer):** Ma's full account naming 丁順, with Fan's own words at the well, 「怎麼這麼晚？……丁順？」. Holding line: 「西邊來的一個號軍，黑燈瞎火，學生沒看清。」
 - **Ding:** Ma's full account naming him, carrying Ding's 「雨大，走岔了。」 or the east eaves, with the patrol report or the drummer. Holding line: 「他說什麼是他的事。我是來打水的。」
 - **Ding's retreat 3:** the scrap; or Lei's pail as Lei gave it (empty, not his, not there when he fell asleep, taken up by the man going north round his stool) with Ma's pail. **Retreat 5:** Guo with Jiang's particulars.
-Ma's playbook gives his middle retreat in words, with what he still keeps back. The voices read only the modern reading of Exhibits 1 to 3.
+Ma's playbook gives his middle retreat in words, with what he still keeps back. The voices read only the modern reading of Exhibits 1 to 3. Each suspect's `secret` field is given word for word under "For the builders", "The `secret` fields"; no retreat or early answer may admit what it says.
 
 ## For the builders
 
