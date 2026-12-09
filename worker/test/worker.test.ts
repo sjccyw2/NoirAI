@@ -733,7 +733,7 @@ describe('every case with an opening, a scene or a closing comic', () => {
           for (const hidden of solution(c)) expect(text, `${c.id} scene: ${hidden}`).not.toContain(escaped(hidden));
           expect(text, `${c.id} scene: background story`).not.toContain(escaped(c.crimeScene.backgroundStory));
         }
-        expect(sceneActorInstructions(c).length, `${c.id} scene instructions`).toBeLessThan(12000);
+        expect(sceneActorInstructions(c).length, `${c.id} scene instructions`).toBeLessThan(CASTING[c.id].language === 'en' ? 20000 : 12000);
       }
     }
   });

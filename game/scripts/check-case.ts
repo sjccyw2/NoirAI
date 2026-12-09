@@ -127,7 +127,9 @@ for (const [n, scene] of places.entries()) {
       for (const h of other.hotspots) if (text.includes(escaped(h.line))) bad(`${scn}: Conan's instructions here contain a line from scene ${m + 1} ("${h.label}")`);
     }
   }
-  if (sceneActorInstructions(c, n).length >= 12000) bad(`${scn}: Conan's instructions are ${sceneActorInstructions(c, n).length} characters; shorten the lines or the extras to stay under 12000`);
+  // The instruction limit is in tokens: English runs to about four characters a token, Chinese to about one.
+  const room = cjk ? 12000 : 20000;
+  if (sceneActorInstructions(c, n).length >= room) bad(`${scn}: Conan's instructions are ${sceneActorInstructions(c, n).length} characters; shorten the lines or the extras to stay under ${room}`);
 }
 if (places.length && seen.size < clues.length) note(`scene: ${clues.length - seen.size} of ${clues.length} exhibits have no hotspot (${clues.map((_, i) => i).filter((i) => !seen.has(i)).join(', ')}); the case file lists them as bagged by the constables`);
 
