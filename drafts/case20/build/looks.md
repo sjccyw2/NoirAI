@@ -282,3 +282,12 @@ left wall the winch with the cord hanging from it, the unlit hooded lamp, the fl
 a junction box on the far (prompt) flat beside the shut door with its barrel bolt. The winch's crank
 is drawn on its outer side, not towards the wall: in the panorama put the handle on the wall side,
 as exhibit 4 says. No trap, ring or opening in the floor in either picture; keep it so.
+
+## Rulings by the lead author after the scene walk (these overrule the text above)
+
+- `Case20/Crimescene2.png` as first made put the hole nearer the lap than the dagger, against exhibit 3
+  (dagger a foot from the lap, hole 20 in). It has been replaced by the panorama artist's corrected copy
+  (`Case20/scene2/ref-slot.png`, the same picture with the hole moved), so that the still, the panorama and
+  the exhibit agree. The prompt in `game/art/case_020.cast.json` is that of the first take.
+- Seen from behind the cloth looking towards the house, OP is on the RIGHT (you face the way the actor
+  faces). The lead author's brief to the panorama artist had this backwards; the artist was right.
