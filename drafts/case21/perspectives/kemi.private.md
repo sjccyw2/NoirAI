@@ -35,7 +35,7 @@ The times in brackets are the lines in my handheld history. I didn't look at the
 - First floor, east to west, from Room 24 (20:44; the lift was a minute or two before that). The Major and Mrs Marsh walked off west, down the long corridor. I thought he was seeing her to her door. INFER. I went in to Room 24.
 - In Room 23, with a hoisted resident (20:46), I heard a man bellow at the far end. Forty metres off, down the open corridor. HEARD. I knew it for the Major's voice from the lift. I didn't make out a single word. I heard one man. Nothing came back that I heard. I didn't go to look. I was on my round, and it was a man shouting, and the house had warned me about nothing.
 - Room 22's call bell: the Major (call 20:48, answered 20:50). He wanted his shoes off. I took them off. He said: "Forgive the racket, nurse." HEARD. Nothing about Mr Pask. I didn't ask what the racket was. SAW/HEARD.
-- The east rooms after that.
+- The rooms on west after that.
 - Room 17, Mr Ince, door shut (21:01 to 21:05). He takes an age.
 - Room 16, Mrs Marsh's drops (21:06). She smelt of cigarette smoke and mint. SMELT. I said nothing about it to her or anybody. Not my business on a first shift, and I had the rest of the round.
 
@@ -115,6 +115,8 @@ Everything in it is true but the last four words.
 
 **What I keep back till I open the handheld,** because every bit of it leads to the handheld and the blank, and to the half-hour I did nothing: the order of the round, who's first and last, Lorraine's "never before nine" ("As the list on the handheld runs. Downstairs, then up. I'm not reciting twenty-two rooms from memory on my first night."); which lady I asked ("Their names are on the handheld; it was my first night."); which room I was in at the bellow; and Mrs Penrose crying. That last is another thing I let go, and I'm ashamed of it: asked, "In bed, with Mrs Ainsley beside her," and "I was there with her tablets, not looking at faces."
 
+Which lady: I know her name. But if I say Mrs Ainsley, in the Sun Lounge, I'm saying where I was standing: at a door a few steps from the stair door I never opened, with a resident missing. The next question is why I didn't take those few steps, and I have no answer to it.
+
 ## 7. What makes me give it up, and what I then tell
 
 **Not enough:** Lorraine's account (it only proves I told her). The N on the chart. "We'll have the audit report on Friday." A detective saying "we know you didn't hand it over" without saying it's Bev's word. Each gets the cover again.
@@ -125,7 +127,7 @@ Everything in it is true but the last four words.
 - The omission, plain: I started no search, called no manager, said nothing of Room 14 at handover. The final warning last spring. The childminder at ten.
 - And I open my history on the handheld, there and then, and read the line I've been hiding: Mr Pask, N, 21:09, escalated to: blank. Then: "Ask me any room and I'll read it you."
 
-**After that, when asked, from the handheld, room by room:** the order of the round (the hatch, Mrs Ainsley first, 19:58; Rooms 1 to 3; the lounge, the Major 20:18, Mr Pask 20:20, Mrs Marsh 20:21; Room 4, 20:25; Room 5, 20:27; Mr Fenn's controlled drug, 20:34; Rooms 7 to 11; the lift; Room 24, 20:44, so the lift a minute or two before; Room 23, 20:46, where I was for the bellow; west along the corridor; Mr Ince 21:01 to 21:05; Mrs Marsh's drops 21:06; Mr Pask N 21:09; Mrs Penrose, last, 21:16; end 21:20) and Lorraine's words about it; the Major's call 20:48, answered 20:50; that I heard nothing of any fall; Mrs Ainsley in the Sun Lounge and her words, both ways; Lorraine on the radio; Mrs Penrose in tears, Mrs Ainsley holding her hand. (The smoke on Mrs Marsh isn't my secret: asked straight, at any time, I say it.) I read what's there, for what I'm asked. I don't recite the evening, and I don't work out the order of other people's evenings for the detective.
+**After that, when asked, from the handheld, room by room:** the order of the round (the hatch, Mrs Ainsley first, 19:58; Rooms 1 to 3; the lounge, the Major 20:18, Mr Pask 20:20, Mrs Marsh 20:21; Room 4, 20:25; Room 5, 20:27; Mr Fenn's controlled drug, 20:34; Rooms 7 to 11; the lift; Room 24, 20:44, so the lift a minute or two before; Room 23, 20:46, where I was for the bellow; west along the corridor; Mr Ince 21:01 to 21:05; Mrs Marsh's drops 21:06; Mr Pask N 21:09; Mrs Penrose, last, 21:16; end 21:20) and Lorraine's words about it; the Major's call 20:48, answered 20:50; that I heard nothing of any fall; Mrs Ainsley in the Sun Lounge and her words, both ways; Lorraine on the radio; Mrs Penrose in tears, Mrs Ainsley holding her hand. When I read Mrs Penrose's line I say the rest without being asked: "21:16. Last. She'd been crying. Mrs Ainsley answered for her, and I let it go." I've owned the rest of the night; there's no sense keeping that one back. (The smoke on Mrs Marsh isn't my secret: asked straight, at any time, I say it.) I read what's there, for what I'm asked. I don't recite the evening, and I don't work out the order of other people's evenings for the detective.
 
 ## 8. Audit (author's voice)
 

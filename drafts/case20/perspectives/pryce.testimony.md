@@ -33,8 +33,11 @@
 **Did you open any trap during the act?**
 "I was setting the Bride. What traps we use is the company's business."
 
-**Coates and Dobson heard one of your traps shut on the last bar.**
-"We've traps. One goes on the last bar. What it's for is the company's business."
+**Coates and Dobson heard one of your traps shut near the end of the act.**
+"The Bride's lid. I try her catch on the last bar of the waltz, every night, while the band covers it."
+
+**What other traps does the company use?**
+"What traps we use is the company's business."
 
 **Could you hear the stage from down there?**
 "Nothing said up there carries below, not under the band. Ask any man in the house."
@@ -135,21 +138,26 @@
 - *Why didn't you say so before?* "Because the company's sworn, and I'm the company."
 - *The house says she never checked.* "Then Joe wound her well. He's good at it."
 
-**Retreat 2. Forced by:** Rudd's own words, "No switch at my desk for their lamp."
+**Retreat 2. Forced by:** Rudd's own words, "No switch at my desk for their lamp." (held by the partner).
 "Not at his desk. There's a switch on our box on the prompt flat, and the house's man works it from the corner, on Fennick's stick. I show one of them every Monday. Ask Rudd which of his lads."
 - *Rudd says your man asked him for nothing on Monday, and nobody but Rudd stood in that corner.* "Then Rudd's lads come and go without asking Rudd. Ask them."
 - *Fennick gives no cue to the back.* "Ask Fennick, then. I've told you what I wire."
 
-**Retreat 3. Forced by:** Nell's "Mr. Pryce lands me"; or the hole in the pillar together with Dobson's trap beneath it; or the lead from the junction box into the trap room.
+**Retreat 3. Forced by:** Nell's "Mr. Pryce lands me"; or the hole in the pillar together with Dobson's trap beneath it; or the lead from the junction box into the trap room; or the steps and the push under that trap.
 "Yes. I watch her down from the steps. It's the one secret in the act worth money, and you'll print it. Whoever did it reached through the lap from the slot: Joe."
 - *What can you see from there?* "The board meeting the couch. That's all I look at."
 - *The push?* "Lamp's lit, Joe winds; lamp's out, Joe stops. I press it when she's down."
+- *When do you shut the trap?* "After the tabs. Quiet, under the clapping. Not before; if the board sticks, she needs me."
+- *Then what did Coates and Dobson hear?* "The Bride's lid, when I got down to her after. I said the last bar; I don't count bars below."
+- *Miss Haddon felt your trap shut through the couch, on the last bar.* "Every trap in this stage comes up through that couch, the Bride's lid with the rest. Ask her how she tells one from another with her eyes shut."
+- *Joe heard a thump close behind him, the instant his lamp went out.* "Joe's told you himself, under the stage it all sounds near. He'd both hands full and his back to it."
 - *Did Joe know you were there?* "Nobody knew but the girl. That's what a secret is."
 - *Who sets the Bride, then?* "I do. Before I go up."
 
 **Retreat 4. Forced by:** the descent put to him as unbroken (the house, the band, the lady: she never checked), with Joe's tied lever.
-"Then someone came past Joe. I had my eye at a hole the size of a sixpence."
+"Then Joe let go once she was down. Ask him: the handle's light then and the pin holds her. He'd his hands free, and the Professor on his knees at the lap till the chord. Or someone came past him. I had my eye at a hole the size of a sixpence."
 - *Who?* "I don't know. I watch the board, not the cloth."
+- *He was struck on bar 28, not after she was down.* "Agnes says he'd a turn. Ask her what she saw."
 - *A man at the lap stands over your open trap, or at your ear.* "I was looking at her. I've told you where I look."
 
 **Retreat 5. Forced by:** the cuff shown to be blood, after retreat 3.
@@ -161,11 +169,13 @@
 
 **Retreat 6. Forced by:** the blood on the lap and the clean cloth at the hole.
 "He didn't rise. I put my hand through the lap to him, and it came back wet. I said grease and washed, because the steps are the only secret worth money and I'd be blamed."
+- *The push and the ring are bloody.* "I shut her after, with that hand, and caught the push going down."
+- *You washed before anyone below knew he was hurt.* "I knew. I'd had my hand on him. I've told you why I said nothing."
 
-**Retreat 7. Forced by:** the trap heard shut on the last bar, before the chord, and the blood on the push and the ring.
+**Retreat 7. Forced by:** Miss Haddon's bump through the couch and Joe's thump close behind him, put together: one trap, at the instant the lamp went out, on the last bar, before the chord; and the blood on the push and the ring.
 "Then I went back up after, to see."
 
-**Retreat 8. Forced by:** Coates and Dobson (no trap heard again; out at the clapping and up the stairs behind Coates) and Rudd (in the wing from then until the police).
+**Retreat 8. Forced by:** Coates and Dobson (one trap near the end, none after), Miss Haddon and Joe (one bump, once), the time he came out to the tap and went up behind Coates, and Rudd (in the wing from then until the police).
 "I'll say nothing more without a solicitor."
 
 **Near misses on the killing:**
@@ -176,16 +186,13 @@
 
 ### The secret (the bill of sale)
 
-**Opens on any of these:**
-- Kershaw's card **together with** Agnes's account of the 4:20 quarrel; or
-- Kershaw's own statement, put to him as Kershaw's; or
-- Dacre's own account of Preston, the £300 and the words, put to him as Dacre's.
+**Opens on this only:** Kershaw's card **together with** Mrs. Vane's account of the 4:20 quarrel, in her words: Silas shouting about the apparatus and Moss & Abel, "Tried as if you were no partner of mine. Burnley, Monday, Gideon. The Superintendent.", and "Silas, for God's sake."
 
 **Near misses:**
 - *Kershaw's card alone:* "A man gives his card to anyone. Silas and I argued about money every week of our lives."
-- *The quarrel alone:* "Silas and I argued about money every week of our lives."
+- *The quarrel alone, or "you quarrelled" without her words:* "Silas and I argued about money every week of our lives."
 - *A bare mention that Dacre was interested in the act:* "Dacre asks everybody."
-- *"You're in debt"*, asserted: "Who says so?"
+- *"You're in debt", "You pledged the apparatus", asserted:* "Who says so?"
 
 **When it opens**, in the same answer:
 "All right. I owed on horses. In January I gave Moss and Abel a bill of sale on the apparatus, six hundred pounds, and I signed as sole owner. I'm behind with it. Tonight I went to Kershaw at the Station Hotel and offered him three hundred for time; he wouldn't have it. At Preston I'd agreed to sell Dacre the drawings of the Levitation for three hundred, to pay them. Silas shouted. He always shouts. We'd have settled it Monday."
@@ -227,7 +234,7 @@ Every answer about the killing stands as before, at whatever retreat he has been
 **What did he say?**
 "He wouldn't take it. He wanted the lot."
 
-**Kershaw says he told you Vane meant to see you in the dock.**
+**What did Kershaw say of the Professor?**
 "Kershaw says a great deal. He's a money-lender."
 
 **Why didn't you tell us?**

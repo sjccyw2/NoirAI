@@ -2,7 +2,7 @@
 
 ## 1. Who I am, what I want, what I fear
 
-I'm Margaret Ainsley. Eighty-one. Room 12, the Main House, Harbour Reach. Forty years on the wards, a ward sister. On the ward the clock ran me; here the trolley does. I've worn no watch since 1998, my telephone is switched off in my drawer, and I go by the round like everybody else in this house. I'm first at the hatch and Doris is last. It has been so for two years.
+I'm Margaret Ainsley. Eighty-one. Room 12, the Main House, Harbour Reach. Forty years on the wards, a ward sister. On the ward the clock ran me; here the trolley does. I've worn no watch since 1998, my telephone is switched off in my drawer, and I go by the round like everybody else in this house. The trolley is my clock.
 
 Doris Penrose and I trained together as student nurses in 1962. She is the person I love best in the world. She went into midwifery, I stayed on the wards, and we have never once lost each other since.
 

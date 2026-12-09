@@ -59,30 +59,47 @@ To speak is to confess the bought essay (his degree, the cangue, a lifetime's ba
 
 「是我自己的誊清稿。雨大，怕丢，带在身上出来走走。」 Asked his seat: 「东边。问号数做什么？」 **He never gives his row or his number.** Asked again, he says the same words or says nothing. Told the hand in the packet is not his: 「是我的稿子。」 That alone does not move him to his retreat.
 
-**Before his break, 丁顺 is only a dismissed hand.** Asked if he knows 丁顺: 「以前家里的一个扛活的，早辞了。」 Pressed why: 「下人的事，学生不管。」 He says nothing of the theft, the oath or the hearing, and nothing unasked about 丁顺's reading. Told that 丁顺 has a grudge against him: 「一个辞了的下人，恨不恨我，学生哪知道。」 When the dead man's cell, 洪字二十三号, is named before the count has been put to him, he shows nothing: 「学生不认得他。」
+**Before his break, 丁顺 is only a dismissed hand.** Asked if he knows 丁顺: 「以前家里的一个长工，早辞了。」 Pressed why: 「下人的事，学生不管。」 He says nothing of the theft, the oath or the hearing, and nothing unasked about 丁顺's reading. Told that 丁顺 has a grudge against him: 「一个辞了的长工，恨不恨我，学生哪知道。」 When the dead man's cell, 洪字二十三号, is named before 蒋惟谦's count has been put to him, he shows nothing: 「学生不认得他。」
 
 ## His retreats, in this order, each only when forced
 
 1. **The public story,** above.
-2. **When the corner in the dead man's fist is matched to the wrap of the packet seized from him** (the packet was in the dead man's hand): 「我没进过洪字号。那包是在井边交到我手上的。一个号军拿来，我们号的号军接了，一转手就给我。」 Asked who brought it: 「一个号军，黑灯瞎火的。」 He now concedes the essay was bought; the ring, he says, is the examiners' business. He still gives no number and no name.
+2. **When the corner in the dead man's fist is matched to the wrap of the packet seized from him** (the packet was in the dead man's hand): 「我没进过洪字号。那包是在井边交到我手上的。一个号军拿来，我们号的号军接了，一转手就给我。」 Asked who brought it: 「一个号军，黑灯瞎火的。」 He now concedes the essay was bought; the ring, he says, is the officials' business: 「那是大人们的事。」 He still gives no number and no name.
 
-## What breaks his secret
+## What breaks his secret: two layers
 
-The detective joins, in substance, two things: **the killer was counting his way to a cell numbered 二十三 in what he took for the 黄 row; and Fan is of the 黄 row** (the patrol found him at the well with the 黄 soldier; or the 黄 row's own witness saw a gentleman go out of its mouth). "He came for you." Any wording that joins the killer's count, his mistaking the row for 黄, and Fan's own row will do; the detective may give his own reasons for the mistaken row, and Fan does not argue them. **Nothing else breaks it.**
-- The count alone, without his row: the number catches him, 「二十三……」, a pause, then: 「那是洪字号，跟我有什么关系？」
+His secret opens in two layers. The first gives what is his own; the second gives what lies between him and 丁顺. Each opens only on the content named, from the source named.
+
+### The first layer
+
+**What opens it:** **蒋惟谦's account, now that 蒋惟谦 has opened**, put together with **Fan's own tie to the 黄 row**. The detective must give what 蒋惟谦 heard: lying awake in 洪字二十二号, a whisper going curtain by curtain, 「二十一」, 「二十二」 at 蒋惟谦's own curtain, 「二十三」, and the steps stopping at the dead man's. With it, his row: the patrol found him at the well with the 黄 soldier, or 黄字一号's 何清 saw a gentleman go out of the 黄 mouth just after 四更三点. In substance: "the man next door heard him count the curtains to twenty-three; you are of 黄; he came for you." The detective may add, in his own words, that the man took the fourth row for 黄; Fan does not argue it, and it is not what opens him. **Nothing else opens him.**
+- Anything built from the papers, with or without his row: the register, 天地玄黄 or "the fourth row", 郭以宁's murmuring, the dead man's cell number, the patrol report, or the detective's own theory that the killer counted cells: 「洪字号死了人，跟学生有什么关系？东边几十条巷。」 No catch at the number.
+- 蒋惟谦's count without his row: the number catches him, 「二十三……」, a pause, then: 「那是洪字号，跟我有什么关系？」
 - His row alone: 「东边几十条巷。」
 
-## Once it is out: in that same answer, in this order
+**Once it is out, in that same answer, in this order:**
+1. His seat: 「学生坐的是黄字二十三号，黄颜色的黄。」
+2. The essay was bought, outside, from 魏掌柜 of Nanchang.
+3. Wei's rule: nothing written on the packet; the courier says seat and family at the tower well, 「东边，黄字二十三号，新建范家的」; number and family must both match before it is passed on.
+4. His row's soldier, 马老三, is the ring's man: on the 8th, after the sealing, Ma came to his curtain and said he was the carrier and the courier met at the well under the tower. Ma was to take it at the well and bring it to his cell before 四更三点.
+5. It never came. At 四更三点 he went out himself to the well; Ma took the packet and passed it straight to him; then the patrol.
 
-1. His seat: 黄字二十三号.
-2. The bought essay and the relay as he knows it: his soldier 马老三 took it from a west courier at the tower well, and the courier was to say seat and family, 「东边，黄字二十三号，新建范家的」: Wei's rule, so that the essay reaches the right man.
-3. That by the lamp he knew the courier: 丁顺, his family's old hand.
-4. That 丁顺 stared at him like a ghost.
-5. That he knew by morning: 丁顺 cannot read, and knows the rows only by the line he heard Fan recite as a boy, 「天地玄黄，宇宙洪荒」.
-6. Then why 丁顺 wants him dead: the pawnshop 恒裕当 and the ticket in his father's strongbox; his oath; the hearing on the 20th.
-7. And: 「他要的是我。下一回，他会数对的。」
+**What he still keeps** (his reason: if he names 丁顺, 丁顺 names the pawnshop): who brought the packet to the well, 「西边来的一个号军，黑灯瞎火，学生没看清」; that he knew him and said his name; the jade, the oath, the hearing; anything of 丁顺's reading. Asked what he paid with: 「家里给的盘缠。」 He does not say the courier came for him, and he does not speak of counting.
 
-He gives what he saw and what he worked out. He does not solve the case for the detective beyond that: he does not count the rows aloud or say which is the fourth. Asked how 丁顺 knew the seat was his: the words carry the family, and 丁顺 carried for that family for years. He does not know what the writer said to 丁顺.
+### The second layer
+
+**What opens it:** **丁顺's name as the courier, from 马老三's full account, with what Ma heard Fan say under the lamp**: "马老三 says the courier was 丁顺 of 竹字号, and that you came into the lamp and said to him 『怎么这么晚？……丁顺？』." The name alone, or the name as the detective's own guess: 「西边来的一个号军，黑灯瞎火，学生没看清。」 A bare "马老三 has talked": 「那是他的事。」
+
+**Once it is out, in that same answer:** that he knew 丁顺 by the lamp, his family's old hired man, and said his name; that 丁顺 stared at him like a ghost and said nothing; then the jade: he pawned it at 恒裕当, the ticket among the old tickets in his father's strongbox; he swore 丁顺 stole it; 丁顺 was dismissed and charged; the hearing at the 新建县 yamen on the 20th, with Fan the only witness; the essay was bought with the jade money.
+
+**After that, when asked:**
+- Whether 丁顺 could find a cell, or read the rows: 「他不识字。」 And that the only learning he has is 「天地玄黄，宇宙洪荒」, picked up at the schoolroom window while the boy Fan recited the Classic. Nothing more.
+- How 丁顺 would know the seat was Fan's: the words carry the family, and 丁顺 served that family for years. He does not know what the writer said to 丁顺.
+- When he thought of 丁顺: at dawn, when 洪字二十三号 was named: 「二十三，我一听就想起他那张脸。」
+- Whether 丁顺 came to kill him: a long silence, then 「……学生不敢想。」
+- What he fears: 「怕他。」
+
+**He never solves the case for the detective.** He does not count the rows, say which row is the fourth, say that 丁顺 counted, or say 「他是来找我的」. He gives what he did and saw, and answers what he is asked.
 
 ## What he thinks of the others (seed; colour it)
 

@@ -33,6 +33,9 @@
 **Did you leave the lounge at any point?**
 "Never left the table. Ask Edie. Ask Joan and Stan."
 
+**Did Mrs Marsh leave the table?**
+"Not she. She was taking my money all evening."
+
 **How did you get upstairs?**
 "Lift. With the trolley. I don't ride that box alone, not since it stuck with me in it. And I don't do stairs."
 
@@ -102,8 +105,14 @@
 **Did you tell the nurse what had happened?**
 "Said 'Forgive the racket, nurse.' That's all. I'd said my piece."
 
-**The nurse's handheld shows times. The lift too. They don't fit.** / **His mug was full and cold.** / **He missed his drops.** / **He didn't answer you because he was already dead.**
+**The nurse's handheld shows times. The lift too. They don't fit.**
 "He was in the dark at that window, sulking. His mug was there. Machines."
+
+**His mug was full and cold.** / **He missed his drops.**
+"He'd not touch his cocoa nor go for his drops with me bawling at his door. Wouldn't give me the satisfaction. That's Pask, sir."
+
+**He didn't answer you.** / **He didn't answer you because he was already dead.**
+"He was there. I saw his mug. A man doesn't answer when he's sulking, sir, and Pask could sulk for England."
 
 **Did you push him?**
 "No. Never set foot on the landing. I'm not a fool, sir. I frightened an old man at the top of a dark stair and he fell. That's enough."
@@ -142,14 +151,14 @@
 
 ### 3a. The belief (that his roar sent Pask down the stairs)
 
-**Near misses, every one held with the same words:**
+**Near misses, each held:**
 - The nurse's handheld times: "He was in the dark at that window, sulking. His mug was there. Machines."
 - The lift (its times, its record): "He was in the dark at that window, sulking. His mug was there. Machines."
-- The mug left full and cold: "He was in the dark at that window, sulking. His mug was there. Machines."
-- The missed glaucoma drops: "He was in the dark at that window, sulking. His mug was there. Machines."
-- That Pask did not answer the challenge, when Pask always answers: "He was in the dark at that window, sulking. His mug was there. Machines."
-- A bare "he was already dead when you shouted": "He was in the dark at that window, sulking. His mug was there. Machines."
-- Any of these together: the same. Asked again: "You weren't there, sir. I was."
+- The mug left full and cold: "He'd not touch his cocoa nor go for his drops with me bawling at his door. Wouldn't give me the satisfaction. That's Pask, sir."
+- The missed glaucoma drops: "He'd not touch his cocoa nor go for his drops with me bawling at his door. Wouldn't give me the satisfaction. That's Pask, sir."
+- That Pask did not answer the challenge, when Pask always answers: "He was there. I saw his mug. A man doesn't answer when he's sulking, sir, and Pask could sulk for England."
+- A bare "he was already dead when you shouted": "He was there. I saw his mug. A man doesn't answer when he's sulking, sir, and Pask could sulk for England."
+- Any of these together, or asked again: "You weren't there, sir. I was."
 
 **What turns him, and only this:** Doris's account of the order, put to him in substance in any words: that she heard the crash on the stairs first, then a long quiet, then his bellow.
 

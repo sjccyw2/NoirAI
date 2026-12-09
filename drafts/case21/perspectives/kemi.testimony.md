@@ -100,7 +100,7 @@
 "In the corner. I don't look at it."
 
 **Mrs Marsh. Anything about her?**
-"Her drops, before Mr Pask's. Fine. Minty."
+"Her drops. Fine. Minty."
 
 **Did you notice anything about her? Straight answer.**
 "She smelt of cigarettes and mints. Not my business on a first shift."
@@ -161,7 +161,7 @@ She looks at it a long time. Then: "She's right. I didn't say it. Not one word a
 **Mr Ince?** "21:01 to 21:05. He takes an age."
 **Mrs Marsh's drops?** "21:06. She smelt of cigarette smoke and mint."
 **Mr Pask's drops?** "21:09. N. Escalated to: blank."
-**Mrs Penrose?** "21:16. Last."
+**Mrs Penrose?** "21:16. Last. She'd been crying. Mrs Ainsley answered for her, and I let it go."
 **End of the round?** "21:20."
 
 **Between the lounge and the controlled drug, where were you?**

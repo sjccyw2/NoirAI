@@ -1,18 +1,14 @@
 # Case 21: the briefing and the exhibits
 
-For the blind solver and the builders. **The six authors do not read this file.** None of the suspects has been shown any exhibit. (Edie Marsh knows the mug on the sill because she touched it herself; that is in her own file.)
-
 Title: *The Eight O'Clocks*. Difficulty: Medium. The scene is one place: the top landing of the back stairs.
 
 ## The briefing (as the detective gets it)
 
 Commander Gerald Pask, 79, was found by the night nurse at 22:20 at the foot of the back stairs of the Main House, his neck broken in the fall. Late last night Major Hollins, 82, told the police sergeant: "I roared down those stairs at him at eight o'clock and he went down them. I killed him. I'm eighty-two; let them do their worst." Mrs Penrose, the Commander's fiancée, was in bed along the landing; her old friend Mrs Ainsley says she sat with her "for her eight o'clocks", as she does every night, and Mrs Penrose says so too. A shout is no crime, and the sergeant would close it as an accident. But the agency nurse found the Commander's room empty when she came with his eye drops, nobody looked for him until the night nurse's check, and the sergeant wants the night looked at before the file is closed on an old soldier's word.
 
-**Public time of death (given to every model):** "Not fixed. Alive at his evening tablets in the lounge; found dead at 10:20 PM."
+**Public time of death:** "Not fixed. Alive at his evening tablets in the lounge; found dead at 10:20 PM."
 
 ## The exhibits
-
-No exhibit gives a clock time between 20:00 and 21:30 except the CD register.
 
 1. **The police surgeon's note.** Found face up at the foot of the back stairs, head toward the garden door. Neck broken; injuries consistent with a fall down the flight; dead some hours, "no closer on the night". Eyes closed. Reading glasses folded in the breast pocket, left arm bent, left lens cracked, a chip gone from its edge. Navy blazer, second button missing, threads torn. Pockets: handkerchief, Room 14 key, a £2 coin, a pencil. No papers. No watch, no pendant, no phone.
 
@@ -58,6 +54,6 @@ No exhibit gives a clock time between 20:00 and 21:30 except the CD register.
 - The garden door is solid.
 - There are no cameras indoors.
 
-## The partner's question (decided by the owner)
+## The partner's question
 
 Once a suspect has said they came up "with the trolley", Conan may ask: "In what order did the trolley reach them?"

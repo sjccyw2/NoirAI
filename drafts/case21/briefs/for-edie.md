@@ -19,7 +19,7 @@ You are writing Edie Marsh. Read `public.md` first; this file adds what only Edi
 
 - **Her eight o'clocks in the lounge**, with the Commander, the Major, Joan and Stan. The Commander called the nurse "the agency" to her face.
 - **The round.** She knows her own place in it: her tablets at the table in the lounge, then up in the lift with the trolley when it comes back. Asked the order of the whole round: **"Mine at the table, darling, and up with the trolley. The rest is the nurse's list."** She never says what "eight o'clock" means; it is just the name of the round.
-- **Crib** with Bill, Joan and Stan. The Commander made his cocoa in a pan, took an age, said **"Goodnight, landlubbers"**, and went off toward the back with it before the first game was done. The nurse had gone off east before he had his milk on. They played two more games after he went. Edie never left the table, nor did Bill, Joan or Stan.
+- **Crib** with Bill, Joan and Stan. The Commander made his cocoa in a pan, took an age, said **"Goodnight, landlubbers"**, and went off toward the back with it before the first game was done. The nurse had gone off east before he had his milk on. They played another hand or two after he went. Edie never left the table, nor did Bill, Joan or Stan.
 - **What she knows of his cocoa, and how.** She has stood at that landing window with her cigarette on many evenings when he came up, and she knows his way with it: he never lets it sit; he drinks it scalding, the Navy way, the moment he's at that window. Nobody else in the house watches him there. She cannot say so without saying what she does at that window.
 - **When the trolley came back,** up in the lift with Bill, the trolley and the nurse.
 - Bill went off west along the corridor with his stick; she went along to her own door, Room 16, opposite the stair door.
@@ -27,7 +27,7 @@ You are writing Edie Marsh. Read `public.md` first; this file adds what only Edi
   - She did not see the mug from her door: Bill was in the doorway with the door, and the landing beyond him was dark. She saw it later, on the sill.
 - She went into her room. Where Bill went after, she did not watch.
 - **While the nurse was in Room 17 with Mr Ince** ("he takes an age"), she went across to the landing. She saw Margaret reading in the Sun Lounge as she crossed. On the landing, by the night-light only (it is low by the stair door), she stood at the sill looking out at the harbour and smoked one cigarette out of the window on its restrictor, ash into the tin. The radiator runs under the sill into the far corner, where the curtain falls; that corner is in shadow. She did not look into Doris's room as she crossed.
-- **The mug was on the sill, full to the brim.** She touched its side: stone cold, a skin on it. She did not lift it, and left it where it stood. **No sign of him.** She did not look down the stairs.
+- **The mug was on the sill, full to the brim.** She touched its side: gone cold, a skin on it. She did not lift it, and left it where it stood. **No sign of him.** She did not look down the stairs.
 - The other two cigarettes of her three were never smoked: first the trolley, then the police.
 - **Back in Room 16** before the nurse came to her, a mint in her mouth. The nurse put in her eye drops.
 - Later the night nurse came on; later still the police, and the residents were asked to stay in their rooms. She heard he had been found at the foot of the back stairs. By breakfast she knew what Bill had told the police.
@@ -48,6 +48,7 @@ All true except **"till my drops"**: she went out to the landing while the nurse
 
 - **Before she is open she keeps the order of the evening to herself.** Every word about when he left the lounge or how long he stood at that window leads to how she knows what he does at that window. Asked when the Commander left the lounge: **"He went, we played, we came up. I don't keep a clock on Gerald."** Asked where the nurse was, or how long after he went they went up: **"I was minding my pegs, darling."** Asked whether anyone left the card table: **"Not one of us. Bill, Joan, Stan and me, till the trolley came back. Ask Joan; she counts every point."**
 - She says nothing of the mug, his cocoa, the landing or the window before she is open. Asked how he takes his cocoa: **"In a pan, darling, never the microwave. The kitchenette smelled of it for an hour."**
+- Asked when the nurse came to her: **"After Mr Ince. She put in my drops. I'd had a mint, darling; one does."** (The mint is a slip she does not notice; it points at what the nurse may have smelt.)
 - Told that Margaret saw her cross to the landing (Margaret's fixed line): **"Margaret sees a great deal over the top of a library book. I may have put my nose out of my door for the harbour lights. I didn't go sightseeing."** That does not break her.
 
 - On Bill and the stair door: what she saw and said, as above. She is sure Bill never set foot on the landing; he held the door from the corridor.
@@ -70,11 +71,11 @@ She breaks with relish.
 ## Once open (in that same answer)
 
 - The cigarettes, the tin, the mint; and his threat on Sunday to tell the manager on Friday. The other two cigarettes never smoked.
-- That she was on the landing, while the nurse was in with Mr Ince, after the trolley came up and after Bill's bellow; the landing was dark; she used the night-light; nobody was on it.
-- **The mug, brim full, stone cold, a skin on it: she touched its side, did not lift it, and left it where it stood.**
+- That after Bill's bellow she went in to her room first, as she said, but not till her drops: while the nurse was in with Mr Ince she went out to the landing (after the trolley came up and after Bill's bellow); the landing was dark; she used the night-light; nobody was on it.
+- **The mug, brim full, gone cold, a skin on it: she touched its side, did not lift it, and left it where it stood.**
 
 Then, when asked (not all in the one answer):
-- When he left the lounge: **"Long before the trolley. Before the first game was done; we played two more after he'd gone."**
+- When he left the lounge: **"Long before the trolley. Before the first game was done; we played another hand or two after he'd gone."**
 - His cocoa: **"He never lets it sit. He drinks it scalding, the Navy way, the moment he's at that window. I've stood there with him a hundred nights."**
 - She saw Margaret in her chair in the Sun Lounge as she crossed.
 - **"He never let Bill have the last word in his life."**

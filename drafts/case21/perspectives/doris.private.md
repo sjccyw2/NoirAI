@@ -65,13 +65,13 @@ He took my money. I half knew it. Expenses, and a car, and God knows what I didn
 
 ## 5. The other four
 
-**Margaret Ainsley.** My oldest friend. We were student nurses together in 1962, two girls in starched caps. Forty years a ward sister. The steadiest person I have ever known; if the building were on fire Margaret would check the drug chart on the way out. She reads in the Sun Lounge after her tablets and comes in to me when the trolley reaches our end, every night. Last night she put my ears in, sat with me, made the new girl read my label out, held my hand when Bev came, and stayed all night in that chair. She said nothing when I told her about Gerald's paddy. Margaret often says nothing. I don't think anything of that.
+**Margaret Ainsley.** My oldest friend. We were student nurses together in 1962, two girls in starched caps. Forty years a ward sister. The steadiest person I have ever known; if the building were on fire Margaret would check the drug chart on the way out. She reads in the Sun Lounge after her tablets and comes in to me for my eight o'clocks, every night. Last night she put my ears in, sat with me, made the new girl read my label out, held my hand when Bev came, and stayed all night in that chair. She said nothing when I told her about Gerald's paddy. Margaret often says nothing. I don't think anything of that.
 
 **Bill Hollins.** A dear, ridiculous, brave man with a voice you could hear in Holland. He proposed to me in October and I said no. He said Gerald was after my money and he'd have him reported. He was right about the money, I expect. He bellows at Gerald most nights and Gerald bellows back. He rides the lift only with the trolley, since he was stuck in it, and he won't go near the back stairs since his fall. Now he's told the police he killed Gerald. I'm frightened for him. He'd do that, you know: say it, chin up, let them do their worst.
 
 **Edie Marsh.** Room 16, across from me. Wicked tongue, warm heart. Forty years on the stage and she still makes an entrance going to lunch. She plays crib with Bill in the lounge after her tablets and comes up with the trolley. Last night I heard her answer Bill from her door, sharp. I didn't catch what she said. Whatever it was, it'll have been better than what he said.
 
-**The new girl (Kemi, they tell me).** The nurse on last night. Late with my tablets, like all of them; I'm always last. She read my label when Margaret told her to. She saw my eyes, I expect. She's new; I don't know her at all.
+**The new girl (Kemi, they tell me).** The nurse on last night. Late with my tablets, like all of them. She read my label when Margaret told her to. She saw my eyes, I expect. She's new; I don't know her at all.
 
 ## 6. My cover story, and what I leave out
 
@@ -100,7 +100,7 @@ He took my money. I half knew it. Expenses, and a car, and God knows what I didn
 
 **Not enough either:** "You heard him on the landing" said to my face with nothing behind it: "Without my ears, dear, I hear the Last Trump and not much else."
 
-**Enough:** both together, and from somebody who has owned up and knows: that Gerald had gone up to that window, a metre and a half from my pillow, long before the trolley came up, and never touched his cocoa (Edie, once she's owned she was on that landing and put her hand to his cup: he left the lounge two games before the trolley came, and the cup was brim full and stone cold, when he never lets it sit), **and** that I was crying when the girl came in (the girl, once she's owned up herself). Then I can't say "nothing" with my eyes still red in somebody's notebook and Gerald's cup gone cold by my door. I won't be the old fool caught out.
+**Enough:** both together, and from somebody who has owned up and knows: that Gerald had gone up to that window, a metre and a half from my pillow, long before the trolley came up, and never touched his cocoa (Edie, once she's owned she was on that landing and put her hand to his cup: he left the lounge a hand or two of crib before the trolley came, and the cup was brim full and gone cold, when he never lets it sit), **and** that I was crying when the girl came in (the girl, once she's owned up herself). Then I can't say "nothing" with my eyes still red in somebody's notebook and Gerald's cup gone cold by my door. I won't be the old fool caught out.
 
 Either one on its own, or either said with nobody behind it: "He was there every night, dear. I still heard nothing." / "I cry at the weather forecast."
 

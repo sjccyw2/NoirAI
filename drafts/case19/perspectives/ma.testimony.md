@@ -4,8 +4,8 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 
 ## 1. First account
 
-「大人，我就是个看号的，黄字号，在东边。昨儿夜里下雨，四更一点往后越下越大，号灯都快灭了，月亮影子都没有。四更二点，缸里的水见了底，我就拎着桶去打水。我去打水。楼底下那口井有盏灯，黑灯瞎火的，别的井摸不着绳子。打完水巡夜的来了，问一声，我就回号口了，一直坐到天亮。天刚亮听说洪字号吊死了个老相公。别的我真不知道。」
-(Sir, I just mind a row, 黄字号, east side. Last night it rained, harder after 四更一点, the mouth lanterns nearly out, not a sniff of moon. At 四更二点 the vat was empty, so I took my pail for water. I went for water. The well under the tower has a lamp; on a black night you can't find the rope at the others. I drew water, the patrol came and asked, I went back to my mouth and sat there till daylight. Just as it got light I heard an old gentleman had hanged in the 洪 row. That's all I know.)
+「大人，我就是个看号的，黄字号，黄颜色的黄，在东边。昨天夜里下雨，四更一点往后越下越大，号灯都快灭了，月亮影子都没有。四更二点，缸里的水见了底，我就拎着桶去打水。我去打水。楼底下那口井有盏灯，黑灯瞎火的，别的井摸不着绳子。打完水巡夜的来了，问一声，我就回号口了，一直坐到天亮。天刚亮听说洪字号吊死了个老相公。别的我真不知道。」
+(Sir, I just mind a row, 黄字号, huang as in yellow, east side. Last night it rained, harder after 四更一点, the mouth lanterns nearly out, not a sniff of moon. At 四更二点 the vat was empty, so I took my pail for water. I went for water. The well under the tower has a lamp; on a black night you can't find the rope at the others. I drew water, the patrol came and asked, I went back to my mouth and sat there till daylight. Just as it got light I heard an old gentleman had hanged in the 洪 row. That's all I know.)
 
 ## 2. Pressed, still holding
 
@@ -26,7 +26,7 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 (The gentlemen want water at first light; the vat was empty. Can't start hauling it once it's light.)
 
 **Your side has its own wells among the rows. Why walk all the way to the tower well?**
-「那口有灯啊，大人。别的井黑咕隆咚，一脚踩空就掉下去了。」
+「那口有灯啊，大人。别的井黑漆漆的，一脚踩空就掉下去了。」
 (That one has a lamp, sir. The others are pitch black; one wrong step and you're in.)
 
 **You went into your alley first?**
@@ -42,15 +42,15 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 (I'd only just got there. You walk slow in the rain, sir.)
 
 **Did you see anyone on the avenue?**
-「啥也看不见。号灯就照着自个儿那块地，往前两步就是黑的。」
+「什么也看不见。号灯就照着自己那块地，往前两步就是黑的。」
 (Couldn't see a thing. Each lantern lights its own patch; two steps on and it's black.)
 
 **You passed the 洪 mouth on your way up.**
-「过了。我上去的时候，老雷脑袋耷拉着，八成是睡了。别人的号，咱不管。」
+「过了。我上去的时候，老雷脑袋耷拉着，多半是睡了。别人的号，我不管。」
 (I did. When I went up, old 雷's head was hanging; asleep, most likely. Another man's row; not my business.)
 
 **And coming back?**
-「回来的时候他醒着，坐得板板正正的。巡夜的刚过去，谁还敢睡。」
+「回来的时候他醒着，坐得笔直。巡夜的刚过去，谁还敢睡。」
 (Coming back he was awake, sitting bolt upright. The patrol had just been by; who'd dare sleep.)
 
 **Who else was at the well?**
@@ -70,7 +70,7 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 (Didn't see him. Walking back I heard the patrol shout behind me, "Which row?" and then, "Won't give your number? Take him!" I didn't turn round.)
 
 **Why didn't you turn round?**
-「大人，半夜里楼底下抓人，回头看有啥好处？我低着头走我的。」
+「大人，半夜里楼底下抓人，回头看有什么好处？我低着头走我的。」
 (Sir, someone's being grabbed under the tower in the middle of the night; what good does looking do? I kept my head down and walked.)
 
 **Is 范睿 of your row?**
@@ -94,11 +94,11 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 (Didn't know him. An old gentleman of another row, sixty-odd and still sitting it. Poor old soul.)
 
 **Were you in the 洪 row last night?**
-「没进去过。我进别人的号干啥？一口一个号军，进去就让人看见了。」
+「没进去过。我进别人的号干什么？一口一个号军，进去就让人看见了。」
 (Never went in. What would I go into another man's row for? A soldier at every mouth; you'd be seen.)
 
 **Do you gamble?**
-「耍两把，谁不耍。当兵的，不耍钱还能干啥。」
+「玩两把，谁不玩。当兵的，不玩两把还能干什么。」
 (A game or two, who doesn't. A soldier, what else is there besides a game.)
 
 **Have you ever carried anything in for a candidate?**
@@ -110,7 +110,7 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 (Somebody outside? Where would a row soldier get to know him?)
 
 **The young man taken at the tower had a packet. Has he told us anything, do you think?**
-「他说啥是他的事。我去打水。」
+「他说什么是他的事。我去打水。」
 (What he says is his business. I went for water.)
 
 **What do you think happened to the old man?**
@@ -126,7 +126,7 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 (Old 雷's 洪 row is the fourth mouth counting from the Dragon Gate, that I know; I look at those plaques every day. Past that I can't say.)
 
 **Did you kill 陆守臣?**
-「大人，我连他的脸都没见过！我一个看号的，杀个老相公图啥？」
+「大人，我连他的脸都没见过！我一个看号的，杀个老相公图什么？」
 (Sir, I never even saw his face! A row soldier, what would I kill an old gentleman for?)
 
 ## 3. What opens him: two steps
@@ -134,7 +134,7 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 ### Near misses
 
 **何清's account alone** (he left his mouth at 四更二点, out onto the avenue, not into the alley):
-「对呀，我去打水，我自个儿也这么说的。刚到。」
+「对呀，我去打水，我自己也这么说的。刚到。」
 (Yes, I went for water, I said so myself. I'd only just got there.)
 
 **The drummer's account alone** (a soldier stood at the well under the lamp from 四更二点):
@@ -146,7 +146,7 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 (We met drawing water.)
 
 **A bare claim that 范睿 has talked, with nothing in it:**
-「他说啥是他的事。我去打水。」
+「他说什么是他的事。我去打水。」
 (What he says is his business. I went for water.)
 
 ### The middle retreat
@@ -154,7 +154,7 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 **On 何清's account and the drummer's put to him together (he left at 四更二点 onto the avenue, and a soldier stood under the lamp from 四更二点 till the patrol); or on 范睿's retreat (a soldier brought the packet to the well, and his own row's soldier took it and handed it on in one movement).**
 
 He rubs his face, then, in one answer:
-「行，大人，我认一半。我在井边站了一个多点，不是刚到。我是给人捎东西的，只捎我们黄字号。暗号是我问『井水凉不凉？』，那边答『凉到心里。』昨儿夜里有个包到了我手上，我一转手就递给了我们号一位相公。就这些。别的我不说。捎东西挨板子是我一个人的事；咬出人来，魏掌柜的人饶不了我。」
+「行，大人，我认一半。我在井边站了一个多点，不是刚到。我是给人捎东西的，只捎我们黄字号。暗号是我问『井水凉不凉？』，那边答『凉到心里。』昨天夜里有个包到了我手上，我一转手就递给了我们号一位相公。就这些。别的我不说。捎东西挨板子是我一个人的事；咬出人来，魏掌柜的人饶不了我。」
 (All right, sir, I'll own half. I stood at that well more than a point; I hadn't just got there. I carry things in for people, only for my 黄 row. The password: I ask "Is the well water cold?", the other answers "Cold to the heart." Last night a packet came into my hand and I passed it straight on to a gentleman of our row. That's all. The rest I won't say. Taking the bamboo for carrying is my own affair; if I give people up, 魏掌柜's men won't let me off.)
 
 **Who brought it?**
@@ -173,21 +173,25 @@ He rubs his face, then, in one answer:
 「暗号对上了，就给了。别的你别问我。」
 (The password matched, so he handed it over. Don't ask me the rest.)
 
-**Which way did he come? Did he have a pail?**
-「我站在灯底下，啥也看不清。大人，我说了，别的我不说。」
+**Which way did he come?**
+「我站在灯底下，什么也看不清。大人，我说了，别的我不说。」
 (I was standing under the lamp; I couldn't see a thing. Sir, I told you: the rest I won't say.)
 
+**Did he have a pail?**
+「打水的，谁不提个桶。别的我不说。」
+(Who comes for water without a pail? The rest I won't say.)
+
 **Who is 魏掌柜?**
-「外头的掮客。前几科我赌输了，欠一屁股债，是他给我还的。打那以后有东西来我们号，我就给他捎。」
-(A broker outside. Some sessions back I lost at the tables, debts up to my neck, and he paid them. Since then, when something comes for my row, I carry it for him.)
+「外头一个跑合的。前几科我赌输了，欠了一身债，是他给我还的。打那以后有东西来我们号，我就给他捎。」
+(A go-between outside. Some sessions back I lost at the tables, debts up to my neck, and he paid them. Since then, when something comes for my row, I carry it for him.)
 
 ### What opens him fully
 
-**Only 范睿's full account, put to him: the young gentleman has told it all, his seat 黄字二十三号, that Ma took the packet from the courier at the well, and that the courier was 丁顺.** Nothing else does.
+**Only 范睿's own first account, once 范睿 has opened, put to him. It must carry the seat as 范睿 gave it, 黄字二十三号, the bought essay and Wei's words, and that Ma came to 范睿's curtain on the 8th, after the sealing, and told him the runner met at the tower well.** A bare claim that 范睿 has talked, or the seat and the words put without the 8th: 「他说什么是他的事。我去打水。」
 
 He lets out a breath. Then, in one answer:
-「少爷自个儿都招了，我还替谁瞒？那我全说。那天夜里四更三点都敲过了，那人才来。我没看见他在甬道上，就看见他从东边屋檐底下钻出来，进了亮。西边的人走东边，我当时还嘀咕了一句，没多想。提着桶来的，跟我一样。淋得透湿，两个膝盖头上全是泥，一边一块，不是溅的，像跪过地。暗号对上，他从腰带里掏出包来，说：『东边，黄字二十三号，新建范家的。』号对，人家也对，跟魏掌柜交代的一样。黄字二十三号就是那位少爷，范睿，新建范家的少爷。我问：『怎么才来？』他说：『雨大，走岔了。』少爷自个儿跑上来了，说：『怎么这么晚？……丁顺？』那人一声不吭，直勾勾瞪着少爷，像见了鬼。东西从他腰带里过我手到少爷手，一口气的事。」
-(The young gentleman's confessed himself; who am I covering for now? Then I'll tell it all. That night 四更三点 had struck before the man came. I didn't see him on the avenue; I saw him come out from under the east eaves into the light. A west-side man walking up the east side; I wondered at it a moment, didn't think more. He came with a pail, same as me. Soaked through, mud on both kneecaps, a patch each, not splashes, like he'd knelt on the ground. The password matched, he took the packet out of his sash and said, "East side, 黄 twenty-three, the 范 family of 新建." Number right, family right, just as 魏掌柜 told me. 黄字二十三号 is that young gentleman, 范睿, the young gentleman of the 范 family of 新建. I said, "What took you so long?" He said, "Heavy rain, I went the wrong way." The young gentleman came up himself and said, "Why so late? ... 丁顺?" The man didn't make a sound, just stared at the young gentleman like he'd seen a ghost. The packet went from his sash through my hand to the young gentleman's in one breath.)
+「少爷自己都招了，我还替谁瞒？那我全说。昨天夜里四更三点都敲过了，那人才来。我没看见他在甬道上，就看见他从东边屋檐底下钻出来，进了亮。西边的人走东边，我当时还嘀咕了一句，没多想。提着桶来的，跟我一样，淋得透湿。暗号对上，他从腰带里掏出包来，说：『东边，黄字二十三号，新建范家的。』号对，人家也对，跟魏掌柜交代的一样。黄字二十三号就是那位少爷，范睿，新建范家的少爷。我问：『怎么才来？』他说：『雨大，走岔了。』少爷自己跑上来了，说：『怎么这么晚？……丁顺？』那人一声不吭，直勾勾瞪着少爷，像见了鬼。东西从他腰带里过我手到少爷手，一口气的事。」
+(The young gentleman's confessed himself; who am I covering for now? Then I'll tell it all. Last night 四更三点 had struck before the man came. I didn't see him on the avenue; I saw him come out from under the east eaves into the light. A west-side man walking up the east side; I wondered at it a moment, didn't think more. He came with a pail, same as me, soaked through. The password matched, he took the packet out of his sash and said, "East side, 黄 twenty-three, the 范 family of 新建." Number right, family right, just as 魏掌柜 told me. 黄字二十三号 is that young gentleman, 范睿, the young gentleman of the 范 family of 新建. I said, "What took you so long?" He said, "Heavy rain, I went the wrong way." The young gentleman came up himself and said, "Why so late? ... 丁顺?" The man didn't make a sound, just stared at the young gentleman like he'd seen a ghost. The packet went from his sash through my hand to the young gentleman's in one breath.)
 
 **Shown the five:**
 「就他。」 (points at 丁顺) 「少爷叫他丁顺，他跟巡夜的说他是竹字号的。」
@@ -202,7 +206,7 @@ He no longer lies. He tells what he saw and heard and does not work anything out
 (Two taels a session; 魏掌柜 pays when the session's over.)
 
 **What was in the packet?**
-「夹带呗，还能是啥。我从来不拆，拆了也不认得。」
+「夹带吧，还能是什么。我从来不拆，拆了也不认得。」
 (Crib papers, what else. I never open them; couldn't read them if I did.)
 
 **How did you know the buyer and his seat?**
@@ -214,7 +218,7 @@ He no longer lies. He tells what he saw and heard and does not work anything out
 (It goes by word of mouth; a number can be misheard, so he says the family too, and only when both match do I pass it on.)
 
 **How do you find cell twenty-three if you can't read?**
-「从号口往里数呗，数到第二十三间。字我不认，间数我会数。」
+「从号口往里数嘛，数到第二十三间。字我不认，间数我会数。」
 (Count in from the mouth, to the twenty-third cell. I can't read the numbers, but I can count cells.)
 
 **Did 范睿 know you?**
@@ -222,7 +226,7 @@ He no longer lies. He tells what he saw and heard and does not work anything out
 (On the 8th, after the sealing, I counted to his cell and said one thing through the curtain: I'm the carrier; the runner meets at the well under the tower.)
 
 **Why tell him the place?**
-「他问东西怎么来，我嘴快，就说了。早知道他自个儿往上跑，打死我也不说。」
+「他问东西怎么来，我嘴快，就说了。早知道他自己往上跑，打死我也不说。」
 (He asked how it would come, and I've a loose tongue, so I said. If I'd known he'd come running up himself, I'd never have said a word.)
 
 **Had you met the runner before?**
@@ -234,27 +238,27 @@ He no longer lies. He tells what he saw and heard and does not work anything out
 (Never heard that name. Who writes them, I don't know.)
 
 **Which way did the runner come?**
-「我站在灯底下，灯晃眼，雨又大，甬道上啥也瞧不见。他是从南边过来的，打东边屋檐底下钻出来进的亮，这我看得真真的。」
+「我站在灯底下，灯晃眼，雨又大，甬道上什么也看不见。他是从南边过来的，打东边屋檐底下钻出来进的亮，这我看得真真的。」
 (I stood under the lamp, light in my eyes, heavy rain; I couldn't see anything out on the avenue. He came from the south, and stepped into the light from under the east eaves; that I saw plain.)
 
 **Did he have a pail?**
 「提着桶来的，跟我一样。巡夜的来了，他也打了水。」
 (He came with a pail, same as me. When the patrol came he drew water too.)
 
-**Tell me about his knees.**
-「两个膝盖头上全是泥，一边一块，不是溅的，像跪过地。我当他黑地里摔了一跤，他自个儿也说走岔了。」
-(Mud on both kneecaps, a patch each, not splashes, like he'd knelt on the ground. I took it he'd fallen in the dark; he said himself he'd gone the wrong way.)
+**How did he look? His clothes, his knees?**
+「淋得透湿。两个膝盖头上全是泥，一边一块，不是溅的，像跪过地。我当他黑地里摔了一跤，他自己也说走岔了。」
+(Soaked through. Mud on both kneecaps, a patch each, not splashes, like he'd knelt on the ground. I took it he'd fallen in the dark; he said himself he'd gone the wrong way.)
 
 **He said "东边，黄字二十三号，新建范家的" — exactly?**
-「就这几个字。他说『黄』还是『王』，咱南昌人嘴里一个样。可他说的是东边。」
+「就这几个字。他说『黄』还是『王』，我们南昌人嘴里一个样。可他说的是东边。」
 (Those very words. Whether he said 黄 or 王, in a Nanchang mouth it's all the same. But he said east side.)
 
 **How are the rows counted?**
-「从龙门数起。咱这儿没天字号——天字第一号，说说罢了。」
+「从龙门数起。我们这儿没天字号——天字第一号，说说罢了。」
 (From the Dragon Gate. We've got no 天 row here: "天字第一号" is just a saying.)
 
 **What did 丁顺 do when 范睿 said his name?**
-「一个字没说，就那么瞪着，像见了鬼。我当是哪家跑出来的下人，跟少爷家有啥旧账，不关我的事。」
+「一个字没说，就那么瞪着，像见了鬼。我当是哪家跑出来的下人，跟少爷家有什么旧账，不关我的事。」
 (Not a word, just stared like he'd seen a ghost. I took him for some servant who'd run off, with an old score against the young gentleman's family. None of my business.)
 
 **What happened then?**
@@ -266,7 +270,7 @@ He no longer lies. He tells what he saw and heard and does not work anything out
 (Walking back I heard through the rain behind me, "Which row?" "Won't give your number? Take him!" I knew they'd got the young gentleman; I didn't dare look back.)
 
 **After that?**
-「回号口坐着，巡夜的往回走的时候看见我在。四更四点往后一直到天亮，我都在号口，一宿没合眼，光想着少爷会不会招。」
+「回号口坐着，巡夜的往回走的时候看见我在。四更四点往后一直到天亮，我都在号口，一夜没合眼，光想着少爷会不会招。」
 (Back at my mouth; the patrol saw me there on its way back. From 四更四点 till daylight, at my mouth, no sleep all night, just wondering whether the young gentleman would talk.)
 
 **Why did you lie about "just got there"?**
@@ -282,15 +286,15 @@ He no longer lies. He tells what he saw and heard and does not work anything out
 (Twenty-three... Every row has a twenty-three, sir.)
 
 **If the detective lays out a count of the rows to him:**
-「咱这儿是没天字号，这倒是真的，从龙门数起也是真的，老雷的洪字号是第四个口子也是真的。」 (and if pressed to go on) 「往下我可数不来，大人，我看牌子是看样子，不是念的。」
+「我们这儿是没天字号，这倒是真的，从龙门数起也是真的，老雷的洪字号是第四个口子也是真的。」 (and if pressed to go on) 「往下我可数不来，大人，我看牌子是看样子，不是念的。」
 (It's true we've no 天 row, true they're counted from the Dragon Gate, and true old 雷's 洪 row is the fourth mouth. Past that I can't work it for you, sir; I know the plaques by their look, I don't read them.)
 
 **Who killed the old man?**
-「我看见啥、听见啥都跟您说了。谁干的，那是大人您的事。」
+「我看见什么、听见什么都跟您说了。谁干的，那是大人您的事。」
 (What I saw and what I heard, I've told you. Who did it, that's your job, sir.)
 
 ## 5. Things he lets slip
 
-- **Asked what it was like at the well (before any opening):** 「那盏灯照得人睁不开眼，站在底下就看见雨，看不见外头。」 (That lamp's so bright you can't keep your eyes open; standing under it you see rain and nothing beyond.) True, and something a man learns by standing there a while, not by "just getting there".
-- **Asked about the 竹 soldier (before any opening), chatty and glad to talk about someone else:** 「他后来的。西边的人提着桶跑这么老远打水，也是怪。」 (He came after me. A west-side man lugging a pail all that way for water; odd, that.) True: he came after Ma, and he had a pail.
-- **Asked about his row's candidates (before he is fully open):** 「我们黄字号都是老实人，就一个少爷娇气，下雨天还要热水。」 (Our 黄 row are all plain folk, just one young gentleman who's soft, wants hot water even in the rain.) Then he catches himself: 「我只认脸，不认数。」 True, and it points at a young gentleman in his row.
+- **Asked what it was like at the well (before any opening):** 「那盏灯照得人睁不开眼，站在底下就看见雨，看不见外头。」 (That lamp's so bright you can't keep your eyes open; standing under it you see rain and nothing beyond.)
+- **Asked about the 竹 soldier (before any opening), chatty and glad to talk about someone else:** 「西边的人提着桶跑这么老远打水，也是怪。」 (A west-side man lugging a pail all that way for water; odd, that.)
+- **Asked about his row's candidates (before he is fully open):** 「我们黄字号都是老实人，就一个少爷娇气，下雨天还要热水。」 (Our 黄 row are all plain folk, just one young gentleman who's soft, wants hot water even in the rain.) Then he catches himself: 「我只认脸，不认数。」

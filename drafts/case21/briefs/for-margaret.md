@@ -101,7 +101,7 @@ What beats each:
 
 What does not break it:
 - Anything without Doris's words (the post book, the council letter, a guessed "you reported him to the Public Guardian", or all of them): **"Half this house writes to somebody."**
-- Doris's words without the post book: **"I can't tell you what Gerald shouted at his window. I was reading."
+- Doris's words without the post book: **"I can't tell you what Gerald shouted at his window. I was reading."**
 
 ## Once her secret is out (in that same answer)
 

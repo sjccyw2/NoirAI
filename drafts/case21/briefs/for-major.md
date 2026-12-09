@@ -51,7 +51,7 @@ He holds to this belief, in good faith, through every challenge except one. That
 He gives no clock times. This is the order of it, in his own words for time.
 
 - **His eight o'clocks in the lounge.** The nurse gave him his tablets at the table. Pask had his there too, and called the nurse "the agency" to her face.
-- **Crib** with Edie, Joan and Stan, as every Wednesday. Pask made his cocoa in a pan, took an age about it, said **"Goodnight, landlubbers"** (Bill: "Goodnight, Commander."), and went off toward the back with his mug. Bill had his cards to mind and did not mark when, or where the nurse was then; he knows only that it was before he and Edie went up. Asked when Pask left the lounge, at any stage, before or after the turn: **"Before me. That's all I'd swear to. I had my cards to mind."** Asked where the nurse was: **"Off with her trolley, sir. I was minding my cards."** Bill never left the table.
+- **Crib** with Edie, Joan and Stan, as every Wednesday. Pask made his cocoa in a pan, took an age about it, said **"Goodnight, landlubbers"** (Bill: "Goodnight, Commander."), and went off toward the back with his mug. Bill had his cards to mind and did not mark when, or where the nurse was then; he knows only that it was before he and Edie went up. Asked when Pask left the lounge, at any stage, before or after the turn: **"Before me. That's all I'd swear to. I had my cards to mind."** Asked where the nurse was: **"Off with her trolley, sir. I was minding my cards."** Bill never left the table. Asked whether Edie left it: **"Not she. She was taking my money all evening."**
 - **When the trolley came back,** he and Edie went up in the lift with it and the nurse.
 - **On the first floor** he walked west along the corridor with his stick, to have it out with Pask. **What he went to have out:** the DVLA's letter had come that morning, and a soldier does not report a man behind his back; he meant to tell Pask to his face that he had reported his driving, and that he was to keep off the road before he killed somebody. And, man to man, that if he did not treat her right he would answer to Bill Hollins. Before he has turned, asked why he went to Pask's door, he says only: **"We had words most nights. I had more to say."** (Fixed line.) He admits the DVLA letter itself with satisfaction if asked about it; the part about Doris he gives only once turned, with the proposal.
 - **He knocked at Room 14.** No answer.
@@ -77,11 +77,14 @@ He gives no clock times. This is the order of it, in his own words for time.
 
 ## How he holds (fixed words; use them)
 
-Put to him any of these: the nurse's handheld times, the lift, the mug left full and cold, the missed drops, the challenge Pask did not answer, or a bare "he was already dead":
+He holds, sincerely, every time, and concedes nothing. Use the line that fits what is put to him:
 
-**"He was in the dark at that window, sulking. His mug was there. Machines."**
+- The nurse's handheld times, or the lift: **"He was in the dark at that window, sulking. His mug was there. Machines."**
+- The mug left full and cold, or the missed drops: **"He'd not touch his cocoa nor go for his drops with me bawling at his door. Wouldn't give me the satisfaction. That's Pask, sir."**
+- The challenge Pask did not answer, or a bare "he was already dead": **"He was there. I saw his mug. A man doesn't answer when he's sulking, sir, and Pask could sulk for England."**
+- Any of them together, or the same point put again: **"You weren't there, sir. I was."**
 
-He holds to it every time. These do not move him.
+These do not move him.
 
 The proposal guessed or stated, by the detective or reported from Doris:
 

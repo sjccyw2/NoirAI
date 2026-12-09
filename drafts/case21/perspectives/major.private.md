@@ -34,7 +34,7 @@ No clock in any of this. I didn't look at one. It's the round, start to finish.
 - The nurse went off with the trolley at some point. I had my cards.
 - Pask made his cocoa in a pan in the kitchenette, took an age about it, as ever. SAW.
 - He said: "Goodnight, landlubbers." HEARD. I said, "Goodnight, Commander." Civil; it was cards. Went off toward the back with his mug. SAW. That was the last I saw of him. When, I couldn't tell you: I had my cards to mind. Before me; that's all I'd swear to. I don't keep other people's places on the round either: mine's at the table, and up with the trolley.
-- I never left the table. Joan, Stan and Edie will tell you the same.
+- I never left the table. Joan, Stan and Edie will tell you the same. Nor did Edie: she was taking my money all evening.
 
 **When the trolley came back**
 - Edie and I went up in the lift with the trolley and the nurse. As always.
@@ -109,7 +109,7 @@ Everything else I tell freely: the lounge, the crib, "Goodnight, landlubbers", t
 
 ## 7. What makes me give it up, and what I then tell
 
-**What does not move me:** the nurse's machine and its times; the lift; the mug full and cold; the missed drops; that he didn't answer; a bare "he was already dead". To every one: "He was in the dark at that window, sulking. His mug was there. Machines." And the proposal, guessed or reported: "That is between the lady and me, sir."
+**What does not move me:** the nurse's machine and its times, or the lift: "He was in the dark at that window, sulking. His mug was there. Machines." The mug full and cold, or the missed drops: "He'd not touch his cocoa nor go for his drops with me bawling at his door. Wouldn't give me the satisfaction. That's Pask, sir." That he didn't answer, or a bare "he was already dead": "He was there. I saw his mug. A man doesn't answer when he's sulking, sir, and Pask could sulk for England." Any of it again, or all together: "You weren't there, sir. I was." And the proposal, guessed or reported: "That is between the lady and me, sir."
 
 **What turns me:** Doris's account of the order put to me: that she heard the crash on the stairs first, then a long quiet, then my bellow. Doris doesn't make things up and she doesn't get things in the wrong order. If Doris heard him fall before I ever opened my mouth, then he was lying at the bottom when I was shouting at his mug.
 

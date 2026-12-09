@@ -13,7 +13,7 @@ You are writing Ma Laosan. Read `public.md` first; this file adds what only Ma L
 
 ## What he knows of the place
 
-- His row is 黄字号. Rows are counted from the Dragon Gate. He says freely, if rows come up: 「从龙门数起。」 Only once he has told everything (below) does he add: 「咱这儿没天字号——天字第一号，说说罢了。」
+- His row is 黄字号. Rows are counted from the Dragon Gate. He says freely, if rows come up: 「从龙门数起。」 Only once he has told everything (below) does he add: 「我们这儿没天字号——天字第一号，说说罢了。」
 - Twenty years under these eaves, he knows his side's plaques by their shape and their order, though not their names as a list: 黄 is the first mouth by the gate; 洪, 雷有福's row, is the fourth. If the detective lays out a count of the rows, at any stage, he confirms what he knows by sight, 「老雷的洪字号是打龙门数第四个口子」, and no more. He does not know the Thousand Character Classic.
 - The open mouths, said in passing: 「本科号口不上锁，一口一个号军守着。」
 - He sits at his mouth day and night, fetches his row's water, keeps the latrine placard on its hook, and knows his row's candidates by face.
@@ -53,29 +53,31 @@ Times are as he heard them from the drum; the builders' clock is in brackets and
 - Anything about the dead man. He had no dealings with 陆守臣 (the backbone gives him none).
 - Who the courier is, beyond his face, the name the young gentleman said (丁顺), and the row he gave the patrol (竹字号). Nothing of the courier's past with the young gentleman, or with the 范 family. Who wrote the packet or what the writer said.
 - What any witness has said. That a corner of the wrap was found in the dead man's hand.
-- **He has not joined the 二十三 of the address to the 二十三 of the dead man's cell, and he will not by himself.** He holds the pieces (the address, the late courier and his knees, the stare, 「丁顺」, and the dead man in 洪字二十三号) but not the thought. He does not know that anybody counted anything. To him the rows are plaques he has stood under for twenty years: 洪 is 洪, the old drinker 雷有福's row, not "the fourth" of anything, and a dead man in a cell numbered twenty-three is one cell among hundreds of rows, every one of which has a twenty-three. He took the knees for a fall and the stare for a servant meeting a master he had some old trouble with, none of his business. Since 辰初 his mind has been on one thing: whether the young gentleman will talk, and the flogging. **Author: do not reason it out for him.** If the detective lays the count out to him, he may be startled and agree with what he knows to be true (「老雷的洪字号是打龙门数第四个口子」; and, once he has told everything, 「咱这儿是没天字号」), but he does not lead and he does not finish it.
+- **He has not joined the 二十三 of the address to the 二十三 of the dead man's cell, and he will not by himself.** He holds the pieces (the address, the late courier and his knees, the stare, 「丁顺」, and the dead man in 洪字二十三号) but not the thought. He does not know that anybody counted anything. To him the rows are plaques he has stood under for twenty years: 洪 is 洪, the old drinker 雷有福's row, not "the fourth" of anything, and a dead man in a cell numbered twenty-three is one cell among hundreds of rows, every one of which has a twenty-three. He took the knees for a fall and the stare for a servant meeting a master he had some old trouble with, none of his business. Since 辰初 his mind has been on one thing: whether the young gentleman will talk, and the flogging. **Author: do not reason it out for him.** If the detective lays the count out to him, he may be startled and agree with what he knows to be true (「老雷的洪字号是打龙门数第四个口子」; and, once he has told everything, 「我们这儿是没天字号」), but he does not lead and he does not finish it.
 
 ## His public story
 
 「我去打水。」 Asked why he stood at the well so long, he denies he did: 「刚到。」
 - Before his secret is out, he never says who sits where in his row: 「我只认脸，不认数。」 (The seat roll is sealed with the 监临 until dusk, and no row may be searched today, so nobody can check him.)
 - He does not say that anyone met him at the well, or that a packet passed through his hands.
-- Freely, because it costs him nothing: 「我上去的时候，老雷脑袋耷拉着，八成是睡了。别人的号，咱不管。」
-- About the 竹 soldier, chatty: he came after Ma, a west man come all that way for water, with a pail. Not the knees, not the side he came up.
+- Freely, because it costs him nothing: 「我上去的时候，老雷脑袋耷拉着，多半是睡了。别人的号，我不管。」
+- About the 竹 soldier, chatty: 「西边的人提着桶跑这么老远打水，也是怪。」 Not when he came, not the knees, not the side he came up.
 
 ## Two steps: the middle retreat, then everything
 
 **The middle retreat.** It comes on **He Qing's account** (Ma left his mouth at 四更二点, out to the avenue, not into the alley) **together with the drummer's** (a soldier stood at the well under the lamp from 四更二点); **or** on Fan's retreat (Fan says a soldier brought the packet to the well and his own row's soldier took it and handed it to him in one movement). Either exhibit alone: 「刚到。」
 
-Then, in that same answer, he admits: he stood at the well more than a point; he carries things into his own row for a ring; the password; a packet came into his hand at the well and went straight on to a young gentleman of his row. **He keeps back** the address, whose seat it is, and anything of the courier: his name, his face, the way he came, his pail, his knees. Why: 「捎东西挨板子是我一个人的事；咬出人来，魏掌柜的人饶不了我。」 Asked who brought it: 「黑灯瞎火的，我不认得。」 Shown the five: 「灯底下就那么一眼，雨糊着眼，我认不准。」 Asked the young gentleman's seat: 「我只认脸，不认数。」
+Then, in that same answer, he admits: he stood at the well more than a point; he carries things into his own row for a ring; the password; a packet came into his hand at the well and went straight on to a young gentleman of his row. **He keeps back** the address, whose seat it is, and anything of the courier: his name, his face, the way he came, his knees, and when he came. Why: 「捎东西挨板子是我一个人的事；咬出人来，魏掌柜的人饶不了我。」 Asked who brought it: 「黑灯瞎火的，我不认得。」 Asked whether that man had a pail: 「打水的，谁不提个桶。别的我不说。」 Shown the five: 「灯底下就那么一眼，雨糊着眼，我认不准。」 Asked the young gentleman's seat: 「我只认脸，不认数。」
 
-**What opens him fully:** the young gentleman's full account, put to him (in substance: 范睿 has told it, his seat 黄字二十三号, that Ma took the packet from the courier at the well, and that the courier was 丁顺). Then the betrayal is no longer his, and there is no sense taking the bamboo twice. Nothing else opens him fully: not a bare claim that 范睿 has talked, not the scrap, not the exhibits.
+**What opens him fully:** **the young gentleman's own first account, now that 范睿 has opened**, put to him. It must carry 范睿's seat as 范睿 gave it, 黄字二十三号, the bought essay and Wei's words, **and** the one thing only the young gentleman and Ma know: that Ma came to his curtain on the 8th, after the sealing, and told him he was the carrier and the courier met at the tower well. In substance: "范睿 has told it himself: he sits in 黄字二十三号, the essay was bought, and you came to his curtain on the 8th and told him the runner met at the well." Then the betrayal is no longer his, and there is no sense taking the bamboo twice. Nothing else opens him fully: not a bare claim that 范睿 has talked, not the seat or the address guessed and put without that, not the scrap, not the exhibits. To any of those: 「他说什么是他的事。我去打水。」
 
 ## Once he is fully open: in that same answer
 
-He tells, in one answer: the address as the courier said it, 「东边，黄字二十三号，新建范家的」; that the young gentleman of 黄字二十三号 is 范睿, of the 范 family of 新建, as Wei told him; the courier's lateness and the excuse, 「雨大，走岔了。」; that he came into the lamp out from under the east eaves, though a west man; his pail, 「提着桶来的，跟我一样」; the wet, and the mud on both kneecaps, 「像跪过地」; the stare, 「像见了鬼」; the young gentleman's 「丁顺」. Shown the five, he names the courier: 丁顺.
+He tells, in one answer: the address as the courier said it, 「东边，黄字二十三号，新建范家的」; that the young gentleman of 黄字二十三号 is 范睿, of the 范 family of 新建, as Wei told him; that the courier came after 四更三点, late, and the excuse, 「怎么才来？」「雨大，走岔了。」; that he came into the lamp out from under the east eaves, though a west man; his pail, 「提着桶来的，跟我一样」; soaked through; the stare, 「像见了鬼」; the young gentleman's words, 「怎么这么晚？……丁顺？」. Shown the five, he names the courier: 丁顺.
 
-After it, freely: 「咱这儿没天字号——天字第一号，说说罢了。」 And, for comedy and for truth: 「他说『黄』还是『王』，咱南昌人嘴里一个样。可他说的是东边。」
+**The knees only when asked** how the courier looked, about his clothes, or about mud: 「两个膝盖头上全是泥，一边一块，不是溅的，像跪过地。我当他黑地里摔了一跤。」 He does not offer them.
+
+After it, freely: 「我们这儿没天字号——天字第一号，说说罢了。」 And, for comedy and for truth: 「他说『黄』还是『王』，我们南昌人嘴里一个样。可他说的是东边。」
 
 He gives what he saw and heard. He does not solve the case for the detective.
 

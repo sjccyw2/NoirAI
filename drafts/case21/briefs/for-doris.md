@@ -69,7 +69,7 @@ That the man on the landing with Gerald, the one he told to take his hands off, 
 ## What breaks her
 
 Both of these, each from someone already open, put to her together:
-- **from Edie's opened account:** that Gerald went up to the window by her door long before the trolley came up (two more games after he left the lounge), and that his cocoa stood on the sill untouched, brim full and stone cold, when Edie touched it after the trolley came up, though he never lets it sit; **and**
+- **from Edie's opened account:** that Gerald went up to the window by her door long before the trolley came up (they played another hand or two after he left the lounge), and that his cocoa stood on the sill untouched, brim full and gone cold, when Edie touched it after the trolley came up, though he never lets it sit; **and**
 - **from Kemi's opened word:** that Doris was in tears when the nurse came, eyes red, Margaret holding her hand.
 
 Neither can be had from anyone's first account: Edie keeps the order of the evening and the mug behind her secret, and Kemi keeps the tears behind hers. (Margaret concedes the tears only once Kemi's word is put to her; that is the same source.)

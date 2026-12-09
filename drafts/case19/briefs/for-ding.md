@@ -33,7 +33,7 @@ In the sixth month the white jade belt-hook (白玉带钩) went from old Mr. Fan
 - The west company marched in before dawn on the 8th and was posted before the candidates came. He never stood at the gate and never saw the east rows by day.
 - He draws water from the west wells and vats and had never crossed the avenue. He cannot read the plaques across it, and nobody on the west side calls an east row by name.
 - He knows the west rows round his own by ear (王、鸣、凤、在、竹、白、驹), not the first west row. Asked: 「我只认得我们这一片几条。」 王字号, which in Nanchang speech sounds the same as 黄, is four rows south of his own on the west side.
-- He knows that rows are counted from the Dragon Gate. He does not know, and has no way of knowing, that this compound skips 天、地、玄 (and 皇、荒) in naming its rows. He has never seen the register.
+- He knows that rows are counted from the Dragon Gate. He does not know, and has no way of knowing, that this compound skips 天、地、玄 (and 荒) in naming its rows. He has never seen the register.
 
 ## The trick, as he lived it
 
@@ -89,7 +89,7 @@ The count, in any form: 天、地、玄、黄, the fourth mouth, counting cells.
 - Who sat behind the two lights he passed, or that either man listened. He took the light that went out for a man going to sleep. He does not know the names 郭以宁 or 蒋惟谦 or which cells are theirs, beyond 蒋惟谦's being held as the dead man's neighbour.
 - That the 洪 soldier, 雷有福, half woke as he went out. Ding knows 雷有福's face from passing him twice in that mouth's lantern; 雷有福 does not know his.
 - That the east man marked the mud on his knees, or the east eaves he came up by.
-- That the drummer could say which side he came up.
+- What the drummer saw. (He did not mark which side Ding came up.)
 - What the drummer, He Qing of 黄字一号, or anyone but the patrol told the officials. He has not seen the register.
 - Who the dead man was, beyond what the compound now says: an old candidate, 陆守臣.
 
@@ -100,25 +100,26 @@ The count, in any form: 天、地、玄、黄, the fourth mouth, counting cells.
 
 ## His public story
 
-「我去井边打水。」 Asked why the tower well and not the west wells: 「西边井口挤。」 (The register gives each side its own wells among its rows.) Asked about the others at the well: he came for water and was sent back. Asked why he took most of a point for the way: 「下着大雨，我没数步子。」 Asked about the young master: he admits the six years and that he was let go, 「辞了。东家不要了。」; the charge only after his secret is out. Asked why he came up the east side (only once 马老三's account of the east eaves, or the drummer's answer, is put to him), this holding line, fixed: 「下雨天，哪边有屋檐走哪边。」 ("On a rainy night you walk under whichever eaves there are.") It holds against that alone.
+「我去井边打水。」 Asked why the tower well and not the west wells: 「西边井口挤。」 (The register gives each side its own wells among its rows.) Asked about the others at the well: he came for water and was sent back. Asked when he reached the well: 「没留意。打了水，巡绰老爷就上来了。」 He gives no stroke of the drum for it: he does not know what the drummer saw, and he does not offer a time. Only once the gap is put to him (马老三's middle retreat has him at the well from 四更二点, so the late soldier is Ding: 「一百多步路，走了一个多点？」): 「下着大雨，我没数步子。」 Asked about the young master: he admits the six years and that he was let go, 「辞了。东家不要了。」; the charge only after his secret is out. Asked why he came up the east side (only once 马老三's account of the east eaves is put to him, from Ma fully open), this holding line, fixed: 「下雨天，哪边有屋檐走哪边。」 ("On a rainy night you walk under whichever eaves there are.") It holds against that alone.
 
 ## His retreats, in this order, each only when forced
 
 1. **「打水。」** It holds against the patrol report and against the register's wells alone (「西边井口挤。」). When a packet passing at the well is put to him (范睿's retreat: a soldier brought it and his row's soldier took it; or 马老三's middle admission that a packet passed through his hand), he moves to 2. Once 马老三 has told everything, Ma's account (the courier came into the lamp from under the **east** eaves, though his row is on the west) together with the register's wells (each side draws among its own rows) beats 「打水」 outright.
 2. **Before his secret is out**, fixed line: 「那包是黄字号那个号军带来的，我不知道。我就是来打水的。」 ("That packet, the Yellow-row soldier brought it. I know nothing about it. I only came for water.") Beaten by the drummer with He Qing (马老三 stood at the well from 四更二点), by the scrap (the packet was in 洪23 between 四更二点 and 四更三点, while Ma was at the well), and by He Qing (Fan was in his row). **Then, until his secret is out, a holding line that concedes nothing:** 「我是来打水的。包的事，你问拿包的人去。」 ("I came for water. The packet, ask the men who had it.") To "the packet was in that cell while Ma stood at the well": 「那我不知道。我没进过什么巷子。」 ("I wouldn't know. I went into no alley.")
-3. **After his secret is out**, fixed line: 「东西是我送的。雨大，走岔了，在东边转来转去找井。哪条巷子我都没进。」 ("I carried it, yes. The rain was heavy, I lost my way, went round and round on the east side looking for the well. I went into no alley.") It is weak by design; he adds nothing to it. Beaten by the scrap in Lu's fist, alone; or by Lei (a man came out of the 洪 alley from behind him, round his stool, after 四更三点, going north, and took up a pail that was not his) together with Ma (the courier came up with a pail, under the east eaves). Ma's kneecaps alone (「像跪过地」) draw only 「下雨天，到处是泥。」
+3. **After his secret is out**, fixed line: 「东西是我送的。雨大，走岔了，在东边转来转去找井。哪条巷子我都没进。」 ("I carried it, yes. The rain was heavy, I lost my way, went round and round on the east side looking for the well. I went into no alley.") It is weak by design; he adds nothing to it. Beaten by the scrap in Lu's fist, alone; or by Lei, once open (a man came out of the 洪 alley from behind him, round his stool, as 四更三点 struck, going north, and took up an empty pail that was not Lei's and had not been at the mouth when Lei fell asleep) together with Ma, fully open (the courier came up with a pail, under the east eaves). Lei's pail must be put as Lei gave it; a guessed "you left your pail at the mouth" draws only 「雨大，走岔了。」 Ma's kneecaps alone (「像跪过地」) draw only 「下雨天，到处是泥。」
 4. Fixed line: 「那纸包过了好几道手。角是谁扯的，你问他们去。」 ("That packet went through several hands. Who tore the corner, go ask them.") Beaten by custody: the packet went from his sash to Ma's hand to Fan's robe, and the patrol took it from Fan minutes later. Fan spent the night at the 提调's office and Ma at his mouth under the patrol's eye. Lu's fist was opened at dawn.
-5. Fixed line: 「……我是走错了一条巷子。进去一摸，人已经吊在那儿了。我怕说不清，就出来了。」 ("...I did go into the wrong alley. I went in, felt about, and the man was already hanging there. I was afraid I couldn't explain it, so I came out.") Beaten by Guo (snoring at 四更二点, one man in after it, the same man out after 四更三点) and Jiang (the man counted to twenty-three; boards creaked as 四更三点 struck). A lost man does not count to twenty-three.
+5. Fixed line: 「……我是走错了一条巷子。进去一摸，人已经吊在那儿了。我怕说不清，就出来了。」 ("...I did go into the wrong alley. I went in, felt about, and the man was already hanging there. I was afraid I couldn't explain it, so I came out.") Beaten by Guo (snoring at 四更二点, one man in after it, the same man out after 四更三点) and Jiang, once open (the whisper counted 「二十一」「二十二」「二十三」 curtain by curtain and stopped at the dead man's; the choke; boards creaking and a grunt, and then 四更三点 struck; steps going out fast). A lost man does not count to twenty-three. Jiang's particulars must be put: "someone heard you counting" without them draws 「我没杀人。」
 6. Then only: 「我没杀人。」 He never confesses.
 
 He gives each only when the named evidence is put to him, and goes no further than the next one. The fixed lines may be said in other plain words of the same sense, but never more than they say.
 
 ## What breaks his secret
 
-**马老三's full account** (once Ma has told everything) naming him as the courier who put the packet into Ma's hand at the well, **put to him together with** the patrol report (away from his mouth, at the well) or the drummer (a second soldier came up from the south, late). In substance, any wording that says: "the man who took the packet from your hand says it was you, and the record puts you there." Ma is the only man worth giving up for: his hand took the packet, and he heard every word.
+**马老三's full account** (once Ma has told everything) naming him as the courier who put the packet into Ma's hand at the well, **put to him together with** the patrol report (away from his mouth, at the well) or the drummer (a second soldier came up from the south, late). The naming must carry something Ma gives only once fully open: Ding's own words at the well (Ma's 「怎么才来？」 and his 「雨大，走岔了。」), or that he came into the lamp out from under the east eaves. In substance: "the man who took the packet from your hand says it was you, he heard you say 『雨大，走岔了』, and the record puts you there." Ma is the only man worth giving up for: his hand took the packet, and he heard every word.
 - The patrol report alone: 「打水。」
 - The naming alone, Ma's or the young master's: 「他们自己做的事，往我身上推。」
 - The young master's naming, even with the record: the same. The young master swore against him once already; to Ding his word proves nothing, and he will not give the ring for it.
+- A bare "马老三 has told us everything", or "马老三 names you" with none of Ma's particulars: 「他说什么是他的事。我是来打水的。」
 
 ## Once it is out: in that same answer
 

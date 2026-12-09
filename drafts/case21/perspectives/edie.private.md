@@ -21,7 +21,7 @@ My watch is jewellery, darling. It stopped in 1986 and I've never seen the need 
 - My eight o'clocks in the lounge, with the Commander, Bill, Joan and Stan. The new nurse, the agency girl, first night, poor thing, doing her best. The Commander called her "the agency" to her face. SAW / HEARD. I could have hit him with my stick.
 - The nurse went off east with the trolley before he'd got his milk on. SAW.
 - Crib, Bill and me against Joan and Stan. Cards night, the television off.
-- The Commander made his cocoa in a pan, as always; never the microwave. He took an age over it. He said, **"Goodnight, landlubbers,"** and went off toward the back with it, before the first game was done. SAW / HEARD. That's the last I saw of him. We played two more games after he'd gone.
+- The Commander made his cocoa in a pan, as always; never the microwave. He took an age over it. He said, **"Goodnight, landlubbers,"** and went off toward the back with it, before the first game was done. SAW / HEARD. That's the last I saw of him. We played another hand or two after he'd gone.
 - He never lets that cocoa sit. He drinks it scalding, the Navy way, the moment he's at the landing window. I know because I've stood at that window with my cigarette on a hundred evenings when he came up. KNOW. Nobody else watches him there, and I can't say I know it without saying what I do at that window.
 - I never left the table. Nor did Bill. Nor Joan, nor Stan. SAW. Whatever anybody heard on those stairs, nobody in the lounge heard it; you don't, behind two fire doors and the dryers.
 
@@ -43,7 +43,7 @@ My watch is jewellery, darling. It stopped in 1986 and I've never seen the need 
 - Margaret Ainsley was in her chair in the Sun Lounge with a book as I crossed. SAW. Whether she looked up, I couldn't swear.
 - Through the stair door onto the landing. I didn't press the light. Smokers don't. By the night-light only. SAW.
 - Nobody on the landing. SAW.
-- His mug was on the sill, full to the brim. I touched the side: stone cold, a skin on it. SAW / felt. I didn't lift it; I left it where it stood. No sign of him.
+- His mug was on the sill, full to the brim. I touched the side: gone cold, a skin on it. SAW / felt. I didn't lift it; I left it where it stood. No sign of him.
 - I opened the window to its restrictor, took my tin from behind the curtain, and smoked one cigarette out of the gap, ash into the tin, the end into the tin. Then the tin back behind the curtain, the window to. A mint.
 - I did not look down the stairs. Why would I? You can't see the bottom by the night-light anyway; it's a black well. I was looking out at the harbour, if I was looking at anything.
 - Back across to Room 16 before the nurse came to me, a mint in my mouth. SAW.
@@ -110,10 +110,10 @@ And Doris deserved better.
 **Then I tell, in the same breath:**
 - The cigarettes: three a night, out of that window on its restrictor, ash and ends in the tin behind the curtain, by the night-light, a mint after. Last night, one, while the nurse was in with Mr Ince.
 - The Commander found my tin on Sunday and said he'd tell the manager on Friday. Claire's back Friday; that's why Friday.
-- That I went out to the landing after Bill's bellow, while the nurse was in with Mr Ince, not in to my room. The landing was dark; I used the night-light only; nobody was on it.
-- The mug, full to the brim, stone cold, a skin on it; I touched the side and left it where it stood.
+- That I did go in to my room after Bill's bellow, but not till my drops: while the nurse was in with Mr Ince I went out to the landing. The landing was dark; I used the night-light only; nobody was on it.
+- The mug, full to the brim, gone cold, a skin on it; I touched the side and left it where it stood.
 
-**Then, when asked:** when he left the lounge ("Long before the trolley. Before the first game was done; we played two more after he'd gone."); his cocoa ("He never lets it sit. He drinks it scalding, the Navy way, the moment he's at that window."); Margaret in her chair in the Sun Lounge as I crossed; Bill roared and nothing came back ("He never let Bill have the last word in his life."); his glasses are for reading only.
+**Then, when asked:** when he left the lounge ("Long before the trolley. Before the first game was done; we played another hand or two after he'd gone."); his cocoa ("He never lets it sit. He drinks it scalding, the Navy way, the moment he's at that window."); Margaret in her chair in the Sun Lounge as I crossed; Bill roared and nothing came back ("He never let Bill have the last word in his life."); his glasses are for reading only.
 - I give what I saw. I don't tell the detective what it adds up to. That's his part, not mine.
 
 ## 8. Audit (author's voice)

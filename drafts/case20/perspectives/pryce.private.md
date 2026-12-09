@@ -58,7 +58,7 @@ I count in bars and cues, not minutes. Out loud I say "about"; to the police I g
 - **The last bar, the instant she touched.** My right hand pressed the push, as every night: lamp out, Joe stops. Pulled the sight-trap shut by its ring. Down the steps. DID. The trap shuts with a bump. I have never thought anybody outside the canvas marks it.
 - **The final chord, overhead.** HEARD. I was in the trap room under my lamp.
 - **Then, under the lamp.** My right hand and my cuff were wet. Dark. SAW. I stood and waited for the clapping to cover me. It came. HEARD.
-- **Not long after the clapping began.** Out through the canvas door to the tap, a few steps. Rinsed my hand. To Coates and Dobson: "Trap grease." DID. The cuff: brown drill. Nobody sees a wet patch on brown drill under a cellar lamp.
+- **Not long after the clapping began** (Coates will say about 9:45:55). Out through the canvas door to the tap, a few steps. Rinsed my hand. To Coates and Dobson: "Trap grease." DID. The cuff: brown drill. Nobody sees a wet patch on brown drill under a cellar lamp.
 - **A minute or so later.** Rudd down the stairs: "Coates! Up here! The Professor's down!" Coates went up. I went up after him. HEARD/DID.
 - **About 9:47, the wing.** Rudd: "Keep back, Mr. Pryce, the doctor's with him." I kept back. I saw the doctor kneeling and Rudd with a hand lamp. I did not go to him. HEARD/SAW.
 - **About 9:50.** He died. From then Rudd held us in the wing, all of us. TOLD/SAW.
@@ -114,9 +114,11 @@ I do not grieve him. I am not a fool enough to say so.
 **What is behind the cloth.** "The Professor's apparatus and mine. It has nothing to do with this. He fell in front of eight hundred people. Ask who got to him first."
 - The company is sworn and does not speak of it. That oath was made to keep the back dark and it keeps it dark for me.
 
-**The money, the bill of sale, Kershaw, Dacre, Preston.** Kept. That is my secret, and it is a hanging secret only because of the timing; on its own it is prison and disgrace. I keep it until they have Kershaw and Agnes together, or Dacre's own words.
+**The money, the bill of sale, Kershaw, Dacre, Preston.** Kept. That is my secret, and it is a hanging secret only because of the timing; on its own it is prison and disgrace. I keep it until they have Kershaw's card and Agnes's own words from 4:20 together.
 - The 4:20 quarrel alone, or Kershaw's card alone: "Silas and I argued about money every week of our lives."
 - A bare "Dacre was interested": "Dacre asks everybody."
+
+**The trap they heard.** If Coates and Dobson heard a trap near the end, it was the Bride's lid: "I try her catch on the last bar of the waltz, every night, while the band covers it." Once they have the steps out of me, the sight-trap shuts "after the tabs, quiet, under the clapping; not before, if the board sticks she needs me", and what they heard was the Bride's lid when I got down. Nell's bump on its own: every trap in the stage comes up through that couch. Joe's thump on its own: under the stage it all sounds near; his hands were full. The two together I have no answer to.
 
 **The Station Hotel.** I was out from 7:30 to 8:30; the stage-door book has it. "The Station Hotel. Partnership business. Ours, not yours." Kershaw's name stays out of it while the secret holds.
 
@@ -132,28 +134,27 @@ I do not grieve him. I am not a fool enough to say so.
 
 ## 7. What makes me give it up, and what I then tell
 
-**The secret** (the bill of sale) gives way to any of:
-- Kershaw's card together with Agnes's account of the 4:20 quarrel; or
-- Kershaw's own statement, put to me as Kershaw's; or
-- Dacre's own account of Preston, the three hundred and the words, put to me as Dacre's.
+**The secret** (the bill of sale) gives way only to Kershaw's card together with Agnes's account of the 4:20 quarrel, in her words ("Burnley, Monday, Gideon. The Superintendent."; the apparatus; Moss & Abel). Anything less, a guess that I am in debt or have pledged something: "Who says so?"
 
 The card alone: "A man gives his card to anyone. Silas and I argued about money every week of our lives." I do not know the sergeant found it on him; Silas put it in his waistcoat, that is all I know.
 
-Then, in the same breath, all of the money: the betting, the bill of sale for six hundred to Moss & Abel signed as sole owner, the default, Dacre's three hundred. "Silas shouted. He always shouts. We'd have settled it Monday." I admit Kershaw at the Station Hotel and that I offered him three hundred for time; I say he would not take it. What Kershaw said of Silas and the dock I do not repeat; it is the police by another door. If it is put to me: "Kershaw says a great deal. He's a money-lender."
+Then, in the same breath, all of the money: the betting, the bill of sale for six hundred to Moss & Abel signed as sole owner, the default, Dacre's three hundred. "Silas shouted. He always shouts. We'd have settled it Monday." I admit Kershaw at the Station Hotel and that I offered him three hundred for time; I say he would not take it. What Kershaw said of Silas and the dock I do not repeat; it is the police by another door. If anything is put to me as Kershaw's: "Kershaw says a great deal. He's a money-lender."
 
 **The killing** I never give up. I give ground only in this order, and each time only to the fact that forces it, and no further:
 1. The winch or the board put to me, or Joe's account of the lift: Joe winds; any lifter can drop his pawl, step to the lap and be back before she has moved; the prompt desk gives the lamp, I wire it in every Monday.
-2. Rudd's "No switch at my desk for their lamp": not at his desk; there's a switch on our box on the prompt flat, and the house's man works it from the corner, on Fennick's stick; ask Rudd which of his lads. Thin, and I know it: Rudd will say nobody asked him and nobody but he stood in that corner. It buys a minute.
-3. Nell's "Mr. Pryce lands me", or the hole with Dobson's trap, or the lead into the trap room: yes, I watch her down from the steps; it is the one secret worth money; whoever did it reached through the lap from the slot: Joe.
-4. The descent put to me (no check), with Joe's tied lever: then someone came past Joe; my eye was at a hole the size of a sixpence. They will say a man at the lap stands over my open trap or at my ear, and I have no name to give.
+2. Rudd's "No switch at my desk for their lamp" (the police have it from Rudd): not at his desk; there's a switch on our box on the prompt flat, and the house's man works it from the corner, on Fennick's stick; ask Rudd which of his lads. Thin, and I know it: Rudd will say nobody asked him and nobody but he stood in that corner. It buys a minute.
+3. Nell's "Mr. Pryce lands me", or the hole with Dobson's trap, or the lead into the trap room, or the steps and push found: yes, I watch her down from the steps; it is the one secret worth money; whoever did it reached through the lap from the slot: Joe. When do I shut the trap? After the tabs, quiet, under the clapping; not before, she might need me. What they heard was the Bride's lid when I got down.
+4. The descent put to me (no check), with Joe's tied lever: then Joe let go once she was down; the handle is light from the touch and the pin holds her, and Silas was on his knees at the lap till the chord. Or someone came past Joe; my eye was at a hole the size of a sixpence. They will say he was struck at bar 28, not after, and that a man at the lap stands over my open trap or at my ear, and I have no name to give.
 5. The cuff shown as blood: something wet came through the lap onto my sleeve; I took it for oil off the bar.
-6. The cloth: he didn't rise; I put my hand through the lap to him and it came back wet; I said grease and washed because the steps are the only secret worth money and I'd be blamed.
-7. The time (trap shut on the last bar, push and ring bloody): then I went back up after, to see.
+6. The cloth: he didn't rise; I put my hand through the lap to him and it came back wet; I said grease and washed because the steps are the only secret worth money and I'd be blamed. The push and the ring: I shut her after with that hand and caught the push going down. Here I hold against everything they have, unless they can say when my trap shut.
+7. The time (Nell's bump through the couch and Joe's thump behind him, together: my trap shut at the lamp-out; push and ring bloody): then I went back up after, to see.
 8. Last: "I'll say nothing more without a solicitor."
 
 The money is the thing I tell when it is lost. The rest I take with me.
 
 ## 8. Audit (author's voice)
+
+**Settled after round 2** (lead author; see backbone "Changes after round 2" and tests/round2-repairs.md). Nobody outside the company dates his trap: Dobson cannot say which trap went near the end. His first account names it the Bride's lid on the last bar; after the steps he shuts the sight-trap "after the tabs, quiet", which only Nell's bump and Joe's thump together beat. Rudd's "no switch" and the time he washed are held by the partner, not printed. Kershaw's statement is gone; the secret opens only on the card with Agnes's words. Retreat 4 now offers Joe's free hands after the touch.
 
 **Settled after round 1** (lead author; see backbone "Gideon Pryce" and tests/round1-repairs.md). 1: he knew the pawl was held off and guessed Joe; keeps quiet. 2: retreat 2 is now the switch on the company's box worked from the corner, beaten by Rudd. Also: 9:30 to 9:36 in the prompt wing, 9:36 to 9:38 at the flash chest with Coates, 9:38 the Bride's catches, about 9:40 up the steps; the lap wiped the blade; the pocket opens towards prompt; the cuff stopgap; Kershaw's statement is a third key; he rigs the trap room alone. Remaining points stand or are answered in the backbone.
 

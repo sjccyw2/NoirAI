@@ -104,7 +104,7 @@ Register: a young gentleman of a rich family, schooled but no scholar. Polite to
 (I didn't know him.)
 
 **问：丁顺，你认得吗？** (Do you know Ding Shun?)
-「以前家里的一个扛活的，早辞了。」
+「以前家里的一个长工，早辞了。」
 (A hired hand our family used to have. Let go long ago.)
 
 **问：为什么辞了？** (Why was he let go?)
@@ -133,24 +133,30 @@ Register: a young gentleman of a rich family, schooled but no scholar. Polite to
 
 ## 3. What breaks the secret
 
-### Near misses
+His secret opens in two layers. The first gives what is his own: the seat, the bought essay, 魏掌柜's rule, that his row's soldier was to bring it, and that it never came. The second gives what lies between him and 丁顺.
 
-**The count alone** ("the killer counted his way to a cell numbered 二十三", without his row):
+### Near misses (before the first layer)
+
+**Anything built from the papers** (the register, 天地玄黄 or "the fourth row", 郭以宁's murmuring, the dead man's cell number, the patrol report, or the detective's own theory that the killer counted cells), with or without his row:
+「洪字号死了人，跟学生有什么关系？东边几十条巷。」
+(A man died in the 洪 row; what has it to do with me? There are dozens of rows on the east side.)
+
+**蒋惟谦's count, from 蒋惟谦's own account, without his row** ("the man in 洪字二十二号 heard a whisper count 二十一, 二十二, 二十三 along the curtains and stop at the dead man's"):
 「二十三……」 (a pause) 「那是洪字号，跟我有什么关系？」
 (Twenty-three... That's the 洪 row. What's it to do with me?)
 
-**His row alone** ("you're of the 黄 row", "the patrol found you by the well with the 黄 soldier", "someone saw a gentleman go out of the 黄 mouth", without the count):
+**His row alone** ("you're of the 黄 row", "the patrol found you by the well with the 黄 soldier", "someone saw a gentleman go out of the 黄 mouth"):
 「东边几十条巷。」
 (There are dozens of rows on the east side.)
 
-**"Your number is twenty-three, isn't it?"** (a bare guess, no proof):
+**"Your number is twenty-three, isn't it?"** (a bare guess):
 「东边。问号数做什么？」
 
-**"Ding Shun has a grudge against you"** (motive put without the count and the row):
-「一个辞了的下人，恨不恨我，学生哪知道。」
-(A servant who was let go. Whether he hates me, how would I know.)
+**"丁顺 has a grudge against you":**
+「一个辞了的长工，恨不恨我，学生哪知道。」
+(A hired man who was let go. Whether he hates me, how would I know.)
 
-**"Ma Laosan says a packet passed through his hand to a gentleman of his row"** (Ma's half-admission):
+**"马老三 says a packet passed through his hand to a gentleman of his row"** (Ma's half-admission):
 「那是他的事。」 — or, if the scrap has been matched, his first retreat below.
 
 **"The packet was opened; it's an essay on this session's theme"** (before the corner is matched):
@@ -166,8 +172,8 @@ Register: a young gentleman of a rich family, schooled but no scholar. Polite to
 (A soldier. It was pitch dark.)
 
 **问：那就是买来的文章？** (So it's a bought essay?)
-「是买的。号军怎么传进来的，那是你们考官的事，学生管不着。」
-(Yes, bought. How the soldiers bring it in is you examiners' business; it's nothing I can answer for.)
+「是买的。号军怎么传进来的，那是大人们的事，学生管不着。」
+(Yes, bought. How the soldiers bring it in is for you officials; it's nothing I can answer for.)
 
 **问：你们号是哪一号？你几号？** (Which is your row? What number?)
 「东边。问号数做什么？」 — or silence.
@@ -180,44 +186,46 @@ Register: a young gentleman of a rich family, schooled but no scholar. Polite to
 「接个包，有什么好说的。」
 (Taking a packet; what's there to say?)
 
-### What breaks it
+### What opens the first layer
 
-The detective joins the two: the killer was counting his way to a cell numbered 二十三 in what he took for the 黄 row, and Fan is of the 黄 row (the patrol found him at the well with the 黄 soldier, or the 黄 row's witness saw a gentleman go out of its mouth). "He came for you." Any wording that joins the count, the mistaken row and Fan's own row; the detective may give his own reason for the mistake and Fan does not argue it. Nothing else breaks it.
+**蒋惟谦's account, now that 蒋惟谦 has opened, put together with Fan's own tie to the 黄 row.** The detective must give what 蒋惟谦 heard: lying awake in 洪字二十二号, a whisper going curtain by curtain, 「二十一」, 「二十二」 at 蒋惟谦's own curtain, 「二十三」, and the steps stopping at the dead man's. With it, his row: the patrol found him at the well with the 黄 soldier, or 黄字一号's 何清 saw a gentleman go out of the 黄 mouth just after 四更三点. In substance: "the man next door heard him count the curtains to twenty-three; you are of 黄; he came for you." The detective may add in his own words that the man took the fourth row for 黄; Fan does not argue it, and it is not what opens him. Nothing else opens him.
 
-He goes white. Then, all in one answer, in this order:
+He goes white. Then, all in one answer:
 
-「……黄字二十三号。学生坐的是黄字二十三号。」
-(...Huang twenty-three. My seat is 黄字二十三号.)
+「……黄字二十三号。学生坐的是黄字二十三号，黄颜色的黄。」
+(...Huang twenty-three. My seat is 黄字二十三号, huang as in yellow.)
 
-「文章是买的。我们号的号军马老三是那帮人的人，他在明远楼井边从西边来的人手里接包。送包的人要报一句：『东边，黄字二十三号，新建范家的。』号怕嘴上传错，人家也得报上，两样对上才交，文章才送得到对的人手里。卖文章的跟我说的就是这个规矩。」
-(The essay was bought. Our row's soldier, Ma Laosan, is one of the ring. He takes the packet at the tower well from a man come over from the west side. The man was to say: 'East side, Huang twenty-three, the Fan family of Xinjian.' A number can go wrong by word of mouth, so the family is said too; both must match before it's handed on, so the essay reaches the right man. That's the rule the man who sold it told me.)
+「文章是买的，在外头跟南昌的魏掌柜买的。包上什么字都不写，送包的到明远楼井边，要报一句：『东边，黄字二十三号，新建范家的。』号怕嘴上传错，人家也得报上，号对、人家也对，才往下交。这是魏掌柜的规矩。」
+(The essay was bought, outside, from Wei the broker in Nanchang. Nothing is written on the packet. The courier, at the tower well, has to say: 'East side, Huang twenty-three, the Fan family of Xinjian.' A number can go wrong by mouth, so the family is said too; only when number and family both match is it passed on. That's Wei's rule.)
 
-「敲了四更三点还没送来，我自己出去找。到了井边灯底下，我一看那个送包的，是丁顺。我家的老长工。」
-(四更三点 struck and nothing had come, so I went out myself. Under the lamp at the well I looked at the courier: Ding Shun. Our family's old hand.)
+「我们号的号军马老三是他们的人。初八封了门，他到我帘子跟前说了一句：他是捎东西的，送包的在楼底下井边碰头。东西该由他在井边接了，四更三点以前送到我号里。」
+(Our row's soldier, Ma Laosan, is one of theirs. On the 8th, after the sealing, he came to my curtain and said one thing: he was the carrier, and the courier met at the well under the tower. He was to take it at the well and bring it to my cell before 四更三点.)
 
-「他一句话没说，就那么瞪着我，跟见了鬼一样。」
-(He didn't say a word. He just stared at me, like he'd seen a ghost.)
+「可是没送来。四更三点敲了，还是没来。学生坐不住，自己出去，到了井边，马老三手里接了包，一转手给了我。后来就让巡绰的拿住了。」
+(But it never came. 四更三点 struck and still nothing. I couldn't sit still; I went out myself, to the well. Ma Laosan took the packet and passed it straight to me. Then the patrol caught me.)
 
-「早上听说洪字二十三号吊死了一个老头，我就明白了。送包的要报我家的名号，他在我家干了那么多年，一听就知道是我。他不识字，牌子上写什么他认不得。他肚子里就一句『天地玄黄，宇宙洪荒』，是我小时候在书房念《千字文》，他在窗户外头挑水听会的。他是来找我的，进错了巷子。」
-(In the morning I heard an old man was hanged in 洪字二十三号, and I understood. The courier has to say my family's name; he worked for my family all those years, he'd know at once it was me. He can't read; he can't make out a plaque. All he's got in his head is one line, 'Heaven and earth, dark and yellow; space and time, vast and wild', which he picked up outside the schoolroom window, carrying water, when I was a boy reciting the Thousand Character Classic. He came for me and went into the wrong row.)
+He says nothing of who brought it to the well beyond 「西边来的一个号军，黑灯瞎火，学生没看清」, and nothing of the belt-hook, the 20th, or what the courier can or cannot read.
 
-「他恨我，是有道理的。那只带钩是我自己拿去恒裕当当了的，当票就在我爹的银箱里。我爹问起来，我赌咒说是丁顺偷的。他被赶出去，吃了官司，二十号在县衙过堂，作证的只有我一个。」
-(He has reason to hate me. I pawned that belt-hook myself at the 恒裕当; the ticket is in my father's strongbox. When my father asked, I swore Ding Shun stole it. He was thrown out and charged; the hearing at the county yamen is on the 20th, and I'm the only witness.)
+### What opens the second layer
 
-「他要的是我。下一回，他会数对的。」
-(It's me he wants. Next time he'll count right.)
+**丁顺's name as the courier, from 马老三's full account, with what Ma heard Fan say under the lamp.** In substance: "马老三 says the courier was 丁顺 of 竹字号, and that you came into the lamp and said to him 『怎么这么晚？……丁顺？』." The name alone, or the name as the detective's guess from the patrol report: 「西边来的一个号军，黑灯瞎火，学生没看清。」 A bare "Ma has talked": 「那是他的事。」
+
+He closes his eyes. Then, in one answer:
+
+「……是丁顺。我一到灯底下就认出来了，嘴里就叫了出来。他是我家的老长工。他一句话没说，就那么瞪着我，跟见了鬼一样。」
+(...It was Ding Shun. The moment I was under the lamp I knew him, and his name came out of my mouth. He was our family's old hired man. He didn't say a word; he just stared at me, like he'd seen a ghost.)
+
+「他恨我，是有道理的。六月里我爹书房的白玉带钩，是我自己拿去恒裕当当了，当票夹在我爹银箱里的旧当票里头。我爹问起来，我赌咒说是丁顺偷的。他被赶出去，吃了官司，二十号在新建县衙过堂，作证的只有我一个。文章就是拿当带钩的钱买的。」
+(He has reason to hate me. In the sixth month I took the white jade belt-hook from my father's study and pawned it myself at the 恒裕当; the ticket is slipped among the old tickets in my father's strongbox. When my father asked, I swore Ding Shun stole it. He was thrown out and charged; the hearing at the Xinjian yamen is on the 20th, and I'm the only witness. The essay was bought with the money from the belt-hook.)
 
 ## 4. After the secret is out
 
-He stops lying. He is frightened, and now and then sullen, but he answers.
+He stops lying about what is opened. He is frightened, and now and then sullen, but he answers.
 
-**问：文章从哪儿买的？谁卖给你的？** (Where did you buy it? Who sold it?)
-「南昌的魏掌柜。夏天在外头，我自己跟他谈的。」
-(Wei the broker, in Nanchang. In the summer, outside; I dealt with him myself.)
+### After the first layer
 
-**问：拿什么钱买的？** (With what money?)
-「当带钩的钱。」
-(The money from pawning the belt-hook.)
+**问：文章拿什么钱买的？** (With what money?)
+「家里给的盘缠。」 (Money from home for the journey.) — until the second layer; then: 「当带钩的钱。」 (The money from pawning the belt-hook.)
 
 **问：魏掌柜怎么知道你的号？** (How did Wei know your seat?)
 「号是进场前就领了的，纸上盖着。我交钱的时候，连号带名字、家里，一并告诉了他。」
@@ -227,13 +235,9 @@ He stops lying. He is frightened, and now and then sullen, but he answers.
 「他说包上什么字都不写。由我们号的号军在明远楼井边，从西边送包的人手里接。送包的报我的号和人家，『东边，黄字二十三号，新建范家的』，号军就知道是谁的。四更三点以前送到。」
 (He said nothing would be written on it. Our row's soldier would take it at the tower well from the courier from the west side. The courier would say my seat and family, 'East side, Huang twenty-three, the Fan family of Xinjian', so the soldier would know whose it was. Delivered before 四更三点.)
 
-**问：丁顺怎么知道黄字二十三号就是你？** (How did Ding Shun know Huang twenty-three was you?)
-「新建范家，他还能不知道？他在我家多少年。写文章的跟他说了什么，学生不知道，可规矩是要报人家的。还有他看我那一眼，大人没看见。他以为我已经死了。」
-(The Fan family of Xinjian; how could he not know? All those years in my house. What the writer said to him, I don't know, but the rule is that the family's said. And that look he gave me, you didn't see it, sir. He thought I was already dead.)
-
-**问：马老三什么时候跟你说的？** (When did Ma Laosan tell you?)
-「初八，进场以后。他到我帘子跟前，说他是那边的人，送包的在明远楼井边碰头。就这一句。」
-(On the 8th, after we came in. He came to my curtain and said he was their man and the courier met at the tower well. Just that.)
+**问：送包的是谁？** (Who was the courier?) — until the second layer:
+「西边来的一个号军。黑灯瞎火，学生没看清。」
+(A soldier from the west side. Pitch dark; I didn't make him out.)
 
 **问：文章谁写的？送包的本该是谁？** (Who wrote it? Who was the courier supposed to be?)
 「不知道。我没问，他们也不会说。」
@@ -243,49 +247,75 @@ He stops lying. He is frightened, and now and then sullen, but he answers.
 「没听说过。」
 (Never.)
 
-**问：你到井边的时候，看见什么？** (What did you see when you got to the well?)
-「两个号军站在灯底下。我开口就说：『怎么这么晚？』话没完，我认出他来，『……丁顺？』他瞪着我不出声。包从他腰带里抽出来，递给马老三，马老三一转手就塞给我。我揣进怀里。」
-(Two soldiers standing under the lamp. The first thing out of my mouth was, 'Why so late?' Before I'd finished I knew him: '...Ding Shun?' He stared at me and said nothing. The packet came out of his sash to Ma Laosan, and Ma passed it straight to me. I put it in my robe.)
+**问：你到井边的时候，看见什么？** (What did you see when you got to the well?) — until the second layer:
+「两个号军站在灯底下。我说：『怎么这么晚？』包到了马老三手里，马老三一转手就塞给我。我揣进怀里。」
+(Two soldiers under the lamp. I said, 'Why so late?' The packet went to Ma Laosan, and he passed it straight to me. I put it in my robe.)
 
 **问：马老三说了什么？** (What did Ma Laosan say?)
-「我没听见他说什么。我眼睛只盯着丁顺。」
-(I didn't hear him say anything. My eyes were only on Ding Shun.)
+「我没听见他说什么。」
+(I didn't hear him say anything.)
 
 **问：你来之前，他们俩在井边说了什么？** (Before you came, what did the two of them say?)
 「不知道。我进了灯光才看见他们。」
 (I don't know. I only saw them once I was in the light.)
 
-**问：丁顺身上什么样？衣裳、膝盖，有没有泥？** (How did Ding Shun look? His clothes, his knees, any mud?)
-「我只看他的脸。湿透了，跟哪个号军都一样。底下我没看。」
-(I only looked at his face. Soaked through, like any soldier. I didn't look lower.)
-
 **问：那包的角是不是破了？** (Was a corner of the wrap torn?)
 「我没看。黑，又下雨，我揣进怀里就走了。后来巡绰的就拿去了。」
 (I didn't look. Dark, raining; I put it in my robe and walked off. Then the patrol took it.)
 
-**问：你看见他进洪字号了吗？** (Did you see him go into the 洪 row?)
-「没有。那条巷子里的事，我一样也没看见。我只知道我看见的，和我想明白的。」
-(No. Nothing that happened in that alley did I see. I only know what I saw, and what I worked out.)
-
 **问：号是怎么排的，你知道吗？** (Do you know how the rows are named?)
-「按《千字文》排的。我们黄字号是东边头一个，进场就是从它跟前走的。别的，大人自己去数。」
-(By the Thousand Character Classic. Our 黄 row is the first on the east; we walked in past it. The rest, sir, count it yourself.)
+「按《千字文》排的。我们黄字号是东边头一个，进场就是从它跟前走的。别的学生没留心。」
+(By the Thousand Character Classic. Our 黄 row is the first on the east; we walked in past it. The rest I never noticed.)
+
+**问：为什么报了名字不报号？** (Why give your name and not your number?)
+「坐号册封着，要等收了卷才开。名字报了，今天也查不着我坐哪儿。报了号，就查到马老三，查到那句话了。」
+(The seat roll is sealed until the scripts are in. Give my name and nobody can find my seat today. Give my number and it leads to Ma Laosan and those words.)
+
+**问：你是生员还是监生？** (Are you a licentiate or a student of the Imperial Academy?)
+「监生。捐的。」
+(Academy student. Purchased.)
+
+**问：陆守臣，你怎么想？** (What do you think of Lu Shouchen?)
+「我不认得他。」 (a pause) 「别让我想这个。」
+(I didn't know him. Don't make me think about it.)
+
+**问：马老三怎么样一个人？** (What sort of man is Ma Laosan?)
+「拿钱办事的人，跟当铺里的伙计一样。」
+(A man who does what he's paid for, like a clerk in a pawnshop.)
+
+**问：人是谁杀的？** (Who killed him?)
+「学生没看见。学生只说自己的事。」
+(I didn't see it. I can speak only of my own affairs.)
+
+### After the second layer
+
+**问：丁顺能不能自己找到一个号舍？他认得号吗？** (Could Ding Shun find a cell by himself? Can he read the rows?)
+「他不识字。牌子上写什么，他认不得。他肚子里就一句『天地玄黄，宇宙洪荒』，是我小时候在书房念《千字文》，他在窗户外头挑水听会的。别的，一个字也没有。」
+(He can't read. What's on a plaque, he can't make out. All he has in his head is one line, 'Heaven and earth, dark and yellow; space and time, vast and wild', which he picked up outside the schoolroom window, carrying water, when I was a boy reciting the Thousand Character Classic. Beyond that, not one character.)
+
+**问：丁顺怎么知道黄字二十三号就是你？** (How would Ding Shun know Huang twenty-three was you?)
+「新建范家，他还能不知道？他在我家多少年。写文章的跟他说了什么，学生不知道，可规矩是要报人家的。」
+(The Fan family of Xinjian; how could he not know? All those years in my house. What the writer said to him, I don't know, but the rule is that the family's said.)
+
+**问：丁顺身上什么样？衣裳、膝盖，有没有泥？** (How did Ding Shun look? His clothes, his knees, any mud?)
+「我只看他的脸。湿透了，跟哪个号军都一样。底下我没看。」
+(I only looked at his face. Soaked through, like any soldier. I didn't look lower.)
+
+**问：你看见他进洪字号了吗？** (Did you see him go into the 洪 row?)
+「没有。那条巷子里的事，我一样也没看见。」
+(No. Nothing that happened in that alley did I see.)
 
 **问：他在这里当号军，你知道吗？** (Did you know he was a soldier in here?)
 「不知道。在井边看见他，我自己都吓了一跳。」
 (No. Seeing him at the well, I got a fright myself.)
 
-**问：你什么时候想明白的？** (When did you work it out?)
-「天刚亮，提调处有人说，洪字二十三号吊死了一个老头。二十三，我一听就想起他那张脸。早上说是勒死的，我就全明白了。」
-(Just as it got light someone at the 提调's office said an old man had been found hanged in 洪字二十三号. Twenty-three: I heard it and thought of his face. When they said strangled, later that morning, I understood all of it.)
+**问：你什么时候想到他的？** (When did he come into your mind?)
+「天刚亮，提调处有人说，洪字二十三号吊死了一个老头。二十三，我一听就想起他那张脸。」
+(Just as it got light someone at the 提调's office said an old man had been found hanged in 洪字二十三号. Twenty-three: I heard it and thought of his face.)
 
 **问：那你为什么不早说？** (Then why didn't you say so earlier?)
 「说了，买文章的事就出来了，带钩的事也出来了。功名没了，枷也戴上了，我爹……」 (stops) 「我想，他押着，说不定不用我开口也……」
 (If I spoke, the bought essay would come out, and the belt-hook too. The degree gone, the cangue on my neck, my father... I thought, with him held, maybe without my saying anything he'd...)
-
-**问：为什么报了名字不报号？** (Why give your name and not your number?)
-「坐号册封着，要等收了卷才开。名字报了，今天也查不着我坐哪儿。报了号，就查到马老三，查到那句话了。」
-(The seat roll is sealed until the scripts are in. Give my name and nobody can find my seat today. Give my number and it leads to Ma Laosan and those words.)
 
 **问：你明知丁顺是冤枉的。** (You knew Ding Shun was innocent.)
 「……是。带钩是我当的。他说的是实话。」
@@ -295,29 +325,21 @@ He stops lying. He is frightened, and now and then sullen, but he answers.
 「恒裕当不是我家的铺子。当票我夹在我家铺子收的那一沓旧当票里头，搁在我爹银箱里，旧票没人翻。我爹不知道。大人派人一开箱就看见了。」
 (The 恒裕当 isn't our shop. I slipped the ticket into the bundle of old pledge tickets from our own counter, in my father's strongbox; nobody goes through old tickets. My father doesn't know. Send someone to open the box and you'll see it.)
 
-**问：你是生员还是监生？** (Are you a licentiate or a student of the Imperial Academy?)
-「监生。捐的。」
-(Academy student. Purchased.)
-
-**问：陆守臣，你怎么想？** (What do you think of Lu Shouchen?)
-「我不认得他。他是替我死的。」 (a pause) 「别让我想这个。」
-(I didn't know him. He died in my place. Don't make me think about it.)
-
-**问：马老三怎么样一个人？** (What sort of man is Ma Laosan?)
-「拿钱办事的人，跟当铺里的伙计一样。」
-(A man who does what he's paid for, like a clerk in a pawnshop.)
-
-**问：人是谁杀的？** (Who killed him?)
-「我没看见。我说了我看见的，也说了我想到的。剩下的，是大人的事。」
-(I didn't see it. I've told you what I saw and what I worked out. The rest is your business, sir.)
+**问：他是来杀你的？** (Did he come to kill you?)
+(A long silence.) 「……学生不敢想。」
+(...I dare not think it.)
 
 **问：你现在怕什么？** (What are you afraid of now?)
-「怕他。他要的是我。下一回，他会数对的。」
-(Him. It's me he wants. Next time he'll count right.)
+「怕他。」
+(Him.)
+
+**问：人是谁杀的？** (Who killed him?)
+「我没看见。我说了我看见的。剩下的，是大人的事。」
+(I didn't see it. I've told you what I saw. The rest is your business, sir.)
 
 ## 5. Things he lets slip
 
-- **Only once the count has been put to him, at the number 二十三:** 「二十三……」 and a pause before he goes on. (True: it is his own number.)
-- **Asked about the empty stool, or the walk out:** 「凳子上没人。」 (True: Ma Laosan was away at the well. It tells a careful listener that Fan's own row's soldier was off his post, and the soldiers off their posts were 马老三 and 丁顺.)
-- **Asked why he went out at that hour, if pressed twice:** 「到了那个时辰，还……」 (stops) 「学生坐不住。」 ("At that hour, still..." I couldn't sit still. True: the packet was due by 四更三点.)
-- **Asked whether 丁顺 is held:** 「他也押着？押在哪儿？」 too quickly. (True: he is afraid of him.)
+- **Once 蒋惟谦's count has been put to him, at the number 二十三:** 「二十三……」 and a pause before he goes on.
+- **Asked about the empty stool, or the walk out:** 「凳子上没人。」
+- **Asked why he went out at that hour, if pressed twice:** 「到了那个时辰，还……」 (stops) 「学生坐不住。」 ("At that hour, still..." I couldn't sit still.)
+- **Asked whether 丁顺 is held:** 「他也押着？押在哪儿？」, too quickly.

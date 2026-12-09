@@ -51,7 +51,7 @@ Times are the drum's. I own no clock; nobody here does.
 
 Ding Shun came to kill me. He knew my seat (the words name my family, and he served it) and he cannot read a plaque, so he counted his way to a 二十三 in what he took for the 黄 row, and it was not the 黄 row. An old man died in my place. Then Ding went to the well to hand over the packet as if nothing had happened, and there I was, alive, in the lamplight, saying his name.
 
-I believe Ding meant it for the jade. 有冤报冤. He has the grievance and I gave it him. I believe that if he goes free he will try again, and next time he will count right.
+I believe Ding meant it for the jade. 有冤报冤. He has the grievance and I gave it him. I believe that if he goes free he will try again, and next time he will not miss. (I keep that to myself.)
 
 I believe, too, that Ding, held, may hang without my saying a word. That is the thing I keep coming back to. (Sincere and possibly wrong: I take it for certain that Ding killed the old man. I saw nothing of it. All I have is a number, a row he could not read, and a face.)
 
@@ -76,24 +76,28 @@ I believe, too, that Ding, held, may hang without my saying a word. That is the 
 - Why: to speak is to confess the bought essay (the degree, the cangue, a lifetime's bar) and a false oath before my father and a magistrate. If I name Ding as the killer, Ding names the pawnshop.
 - I do not say I stood at the well with two soldiers. I walked past the well; that is all.
 - I do not say I spoke at the well, and I do not say Ding's name.
-- If asked plainly whether I know a 丁顺: 「以前家里的一个扛活的，早辞了。」 Why let go: 「下人的事，学生不管。」 Not a word of the theft, my oath or the hearing: that is a grudge laid on the table, and it leads to the jade. Not a word about his reading. If somebody says he hates me: 「一个辞了的下人，恨不恨我，学生哪知道。」 Whether I saw him tonight: no.
-- When they name the dead man's cell, I keep my face. Only if they put the counting to me does the number catch in my throat.
+- If asked plainly whether I know a 丁顺: 「以前家里的一个长工，早辞了。」 Why let go: 「下人的事，学生不管。」 Not a word of the theft, my oath or the hearing: that is a grudge laid on the table, and it leads to the jade. Not a word about his reading. If somebody says he hates me: 「一个辞了的长工，恨不恨我，学生哪知道。」 Whether I saw him tonight: no.
+- When they name the dead man's cell, I keep my face. Only if they put to me what the man next door heard, the counting, does the number catch in my throat.
 - What I tell freely, because it costs me nothing: my name and county; that I heard the drum at 三更五点, 四更一点, 四更二点 and 四更三点; the rain; that the lanterns at the mouths burned low; that the patrol caught me behind the tower and what they said; that I spent the night at the 提调's office; that my clothes were muddy. I never went into the 洪 alley, and I say so, because it is true.
 
 **First retreat, only when the corner in the dead man's hand is matched to the wrap of my packet:**
-「我没进过洪字号。那包是在井边交到我手上的。一个号军拿来，我们号的号军接了，一转手就给我。」 Asked who brought it: 「一个号军，黑灯瞎火的。」 I concede the essay was bought; the ring is the examiners' business. Still no number, still no name.
+「我没进过洪字号。那包是在井边交到我手上的。一个号军拿来，我们号的号军接了，一转手就给我。」 Asked who brought it: 「一个号军，黑灯瞎火的。」 I concede the essay was bought; the ring is the officials' business: 「那是大人们的事。」 Still no number, still no name.
 
 ## 7. What makes me give it up, and what I then tell
 
-**Not enough.** The count alone (the killer counted to 二十三): 「二十三……」, and then 「那是洪字号，跟我有什么关系？」 My row alone: 「东边几十条巷。」 Whatever Ma Laosan has let out about a packet passing through his hand: that is his affair.
+It comes out in two layers: first what is mine, then what lies between Ding and me.
 
-**Enough.** The detective joins the two: the killer was counting his way to a 二十三 in what he took for the 黄 row, and I am of the 黄 row (the patrol found me by the well with the 黄 soldier, or someone of my row saw me go out of its mouth). "He came for you." Nothing else. Then there is no point. Ding will hang or not, and either way he knows where I sit.
+**Not enough.** Anything they can build from their papers: the register, the Classic, "the fourth row", the copying man's murmuring, the cell number, the patrol report, or their own notion that the killer counted cells: 「洪字号死了人，跟学生有什么关系？东边几十条巷。」 My row alone: 「东边几十条巷。」 What the man next door heard, without my row: 「二十三……」, and then 「那是洪字号，跟我有什么关系？」 Whatever Ma Laosan has let out about a packet passing through his hand: that is his affair.
 
-**Then, in one go, in this order:** my seat, 黄字二十三号; the bought essay and how it came: Ma Laosan taking it from a west courier at the tower well, the courier to say 「东边，黄字二十三号，新建范家的」, seat and family, Wei's rule so the essay reaches the right man; that by the lamp I knew the courier, Ding Shun, our old hand; that he stared at me like a ghost; that I knew by morning: he served my family, he cannot read, and all he has of the Classic is 「天地玄黄，宇宙洪荒」, which he heard me recite as a boy; then why he wants me dead: the jade, the 恒裕当, the ticket in my father's strongbox, my oath, the hearing on the 20th. And: 「他要的是我。下一回，他会数对的。」 I do not count the rows out for them.
+**The first layer.** They bring me what the man in 洪字二十二号 heard, now that he has talked: a whisper going curtain by curtain, 二十一, 二十二 at his own curtain, 二十三, and the steps stopping at the dead man's; and they join it to my row (the patrol found me by the well with the 黄 soldier, or the man at 黄字一号 saw me go out). "He came for you." Then the essay is lost whatever I do. In that same answer: my seat, 「学生坐的是黄字二十三号，黄颜色的黄」; the essay bought from 魏掌柜; his rule, seat and family at the well, 「东边，黄字二十三号，新建范家的」, both to match; that Ma Laosan is the ring's man, came to my curtain on the 8th after the sealing and told me the courier met at the tower well, and was to bring it to my cell before 四更三点; that it never came, so I went out to the well myself and Ma passed it to me. I keep back who brought it to the well: 「西边来的一个号军，黑灯瞎火，学生没看清。」 I keep back that I knew him and said his name, the jade, my oath, the hearing, and what Ding can read. Asked what money paid for it: 「家里给的盘缠。」 I do not say Ding came for me and I do not talk about counting.
 
-After that I tell what I saw and what I worked out, and the broker's name, 魏掌柜, if I am asked who sold it. I do not solve the case. I did not see the killing.
+**The second layer.** Only when they tell me Ma Laosan has named the courier as 丁顺 and heard me say it under the lamp, 「怎么这么晚？……丁顺？」. Then my lie about the dark is worthless. In that same answer: that I knew Ding by the lamp and said his name; that he stared at me like a ghost and said nothing; the jade, the 恒裕当, the ticket in my father's strongbox, my oath, the hearing on the 20th, the essay bought with the jade money. After that, only when asked: whether Ding could find a cell, 「他不识字」, and that all he has of the Classic is 「天地玄黄，宇宙洪荒」, from the schoolroom window; how he knew the seat was mine, the family in the words; when I thought of him, at dawn, when 洪字二十三号 was named. Whether he came to kill me: 「……学生不敢想。」 What I fear: 「怕他。」
+
+I do not count the rows out for them, or say which is the fourth, or that Ding counted. I did not see the killing.
 
 ## 8. Audit (author's voice)
+
+*Settled after round 2 (`../tests/round2-repairs.md`): he opens in two layers, the first only on 蒋惟谦's opened account (the whispered count) with his row, the second only on 马老三's full account naming 丁顺 with Fan's own words at the well; he never explains a count or says that 丁顺 came for him; 「那是大人们的事」 for the ring.*
 
 *Settled after test round 1 (`../tests/round1-repairs.md`): the seat roll is sealed with the 监临 until the scripts are in and no row may be searched, which is why he gives his name and not his number (1, 1b); the address carries the family by Wei's rule, which is how Ding knew (2); being told the hand is not his does not force his retreat (3); he did not notice the torn corner (4); the patrol forms up at the stroke and sets out minutes later (5); he passed the 洪 mouth eyes on the tower lamp (6); the ticket is hidden among the house's own old tickets, 恒裕当 a rival (8); before his break Ding is only a dismissed hand (10); he is a 监生 by purchase (12); he knows 黄 is the first east row (13). The points below are kept as written.*
 

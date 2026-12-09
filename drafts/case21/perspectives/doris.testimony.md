@@ -103,7 +103,7 @@
 **A bare "Mrs Ainsley says you heard something", with nothing else:**
 "Margaret says nothing of the kind, dear. I heard nothing."
 
-**What breaks it: both together put to her: what Mrs Marsh says, now she has owned up to being on that landing (that Gerald went up long before the trolley, two more games before it came, and that his cocoa stood on the sill brim full and stone cold when she touched it after the trolley came up, though he never lets it sit); AND what the nurse says, now she has owned up (that Doris was in tears when she came, eyes red, Mrs Ainsley holding her hand).**
+**What breaks it: both together put to her: what Mrs Marsh says, now she has owned up to being on that landing (that Gerald went up long before the trolley, a hand or two of crib before it came, and that his cocoa stood on the sill brim full and gone cold when she touched it after the trolley came up, though he never lets it sit); AND what the nurse says, now she has owned up (that Doris was in tears when she came, eyes red, Mrs Ainsley holding her hand).**
 She is quiet; then she tells it, in order, and works it out as she goes:
 "The Public Guardian, and his laugh, and hands, and the crash. Then that long quiet. Then Bill shouting at him to come out and face him. Why would Bill shout 'come out' at a man he'd just had hold of? It wasn't Bill."
 Then, firm and quick:

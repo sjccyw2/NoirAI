@@ -79,7 +79,7 @@
 "I see him every day, dear. It's a care home, not the Riviera." (Looks away.)
 
 **When did the nurse come to you?**
-"After Mr Ince. She put in my drops. A kind girl, run off her feet."
+"After Mr Ince. She put in my drops. I'd had a mint, darling; one does. A kind girl, run off her feet."
 
 **Did you kill him?**
 "With what, darling, my stick? No."
@@ -115,7 +115,7 @@
 
 **What breaks it: the tin of lipsticked cigarette ends from behind the landing curtain, put to her together with the nurse's word that she smelt smoke on her at her drops.**
 She laughs, and gives it all at once:
-"Oh, bravo. Curtain. Yes, they're mine. Three a night, out of that window on its restrictor, by the night-light, ash and ends in the tin, a mint after. Last night one, while the nurse was in with Mr Ince, after Bill had done his bellowing. I didn't go in to my room till my drops; I went out to that landing. Nobody on it. His mug was on the sill, full to the brim. I touched the side: stone cold, a skin on it. I left it where it stood. And since you'll find out: the Commander found my tin on Sunday and said he'd tell the manager on Friday. Claire's back Friday. That's why Friday. No, I didn't forgive him. No, I didn't push him."
+"Oh, bravo. Curtain. Yes, they're mine. Three a night, out of that window on its restrictor, by the night-light, ash and ends in the tin, a mint after. Last night one, while the nurse was in with Mr Ince, after Bill had done his bellowing. I went in to my room, yes, but not till my drops: when the nurse went in to Mr Ince, out I went to that landing. Nobody on it. His mug was on the sill, full to the brim. I touched the side: gone cold, a skin on it. I left it where it stood. And since you'll find out: the Commander found my tin on Sunday and said he'd tell the manager on Friday. Claire's back Friday. That's why Friday. No, I didn't forgive him. No, I didn't push him."
 
 ## 4. After the secret is out
 
@@ -132,10 +132,10 @@ She laughs, and gives it all at once:
 "In her chair in the Sun Lounge as I crossed, with her book."
 
 **When did the Commander leave the lounge? Truly.**
-"Long before the trolley. Before the first game was done; we played two more after he'd gone. The nurse had gone off east before he'd even got his milk on."
+"Long before the trolley. Before the first game was done; we played another hand or two after he'd gone. The nurse had gone off east before he'd even got his milk on."
 
 **The mug. What does it tell you?**
-"I'll tell you what I know. He never lets it sit. He drinks it scalding, the Navy way, the moment he's at that window; I've stood there with him a hundred nights. And last night it was full to the brim and stone cold, with a skin on it."
+"I'll tell you what I know. He never lets it sit. He drinks it scalding, the Navy way, the moment he's at that window; I've stood there with him a hundred nights. And last night it was full to the brim and gone cold, with a skin on it."
 
 **Bill's bellow. Did the Commander answer?**
 "Nothing came back. He never let Bill have the last word in his life."
@@ -150,7 +150,7 @@ She laughs, and gives it all at once:
 "The mug and my tin. If there was anything else, I didn't see it. I didn't look."
 
 **What did you do with the mug?**
-"Touched the side. Full to the brim, stone cold, a skin on it. I didn't lift it; I left it where it stood."
+"Touched the side. Full to the brim, gone cold, a skin on it. I didn't lift it; I left it where it stood."
 
 **Only one cigarette? Where are the other two?**
 "Never smoked. First the trolley, then the police. It's been a very abstemious night."
