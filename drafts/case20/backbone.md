@@ -118,7 +118,7 @@ The proof does not rest on Pryce's slip, on one witness, or on "who was alone in
 - **Public story:** "I'm behind the cloth for the Levitation, minding it. Professor's orders, nobody talks about the back. When I heard the shout I came out the door." Reason: the oath, and nobody looking at the winch.
 - **When the winch or the lap is put to him:** he gives the lift freely: the handle, the weight, the lamp, Mr. Pryce at the spyhole giving every cue, "I can't see her, I never have." Lamp on at the start of the last strain, out "on the last bar, same as always". He still holds the pawl: "Pawl's in order."
 - **What breaks it:** Pryce's lock-and-step theory put to him; or the sash cord on the lever; or the manager's note.
-- **Once open, in that same answer:** the note, the cord at 8:25, Bolton, not telling Pryce; "If I'd let go she'd have come down like a sack. She never." He bolted the door at 9:37 and drew the bolt at the shout. Nobody passed behind him: "In that slot you feel a man go by." He never left the handle. When he went out at the shout, Mr. Pryce was still at the cloth. He did not touch the switch, which is at the spyhole.
+- **Once open, in that same answer:** the note, the cord at 8:25, Bolton, not telling Pryce; "If I'd let go she'd have come down like a sack. She never." At 9:37 he went round the slot with his hand lamp, as ordered: nobody there. He bolted the door and drew the bolt at the shout. Nobody passed behind him: "In that slot you feel a man go by." He never left the handle. When he went out at the shout, Mr. Pryce was still at the cloth. He did not touch the switch, which is at the spyhole.
 
 ### Nell Haddon, "Mademoiselle Céleste", 27
 - The floating lady, and the girl in the Hindu basket. A Salford girl, clever, self-mocking, frightened tonight.
@@ -190,7 +190,7 @@ The descent is the last strain of the waltz, 32 bars, about two seconds a bar: b
 | 9:05 to 9:12 | The Hindu basket; the twelve daggers go back in the basket and below. | Stage, cellar | Nell, Wilf |
 | 9:30 | Agnes leaves the box office for A1. | | Hargreaves |
 | 9:36 | Pryce in the cellar with Wilf; takes a dagger unseen. | Cellar | Pryce |
-| 9:37 | Joe into the slot by the prompt door; bolts it. | Prompt side | Rudd |
+| 9:37 | Joe into the slot by the prompt door with his hand lamp; looks round the slot; bolts the door. | Prompt side | Rudd; Joe |
 | 9:38 | Pryce up the ladder. | Cellar | Coates, Dobson |
 | 9:40 | The Levitation begins. Nell on the couch; the bar engaged under the drapery. | Stage | the house |
 | 9:41:30 to 9:42:05 | The rise, on the lamp. Silent. | Stage | house; Hargreaves, Ethel |
