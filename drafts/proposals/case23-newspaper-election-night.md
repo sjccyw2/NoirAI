@@ -341,3 +341,128 @@ C2 is now airtight and has the better quotable line. Its killer's tell is still 
   - The proof does leave the room in Hollis's hand. It is the smallest possible touch, and I say so plainly.
   - I found no documented rule that a provincial editor took page one into his own hands, so the order rests on this night's quarrel, as you suggested.
   - The count reporter's call to the editor's own extension depends on Penrose having arranged it. It is in the count reporter's statement, and the docket bears it out.
+
+---
+
+## Round 3
+
+I accept both reviews. In A2, the figures that unmask the forger also kill the false reading, and what remains is the last man seen with the victim. In C2, Vera's copied cover is a gratuitous slip. What follows is the lead author's line, "a motive that was true for only one edition", built as hard as I can and then attacked. My verdict, given at the end: **it works**, with two weaknesses I name and could not fully remove.
+
+### D. *A New Day* (the absent motive)
+
+**Bellport** (an invented Great Lakes steel city of 700,000), the *Bellport Morning Ledger*. City election night, Tuesday 2 to Wednesday 3 November 1965, an off-year mayoral race. Both candidates are invented. **Medium-hard.**
+
+**Truth.** At about 12:17 Councilman Harry Kolar, bagman for Mayor Tom Grady's machine, struck Walter Brice, the Ledger's managing editor, with the bronze inkstand on his desk. For that hour the whole city believed Grady had lost. Brice had told Kolar he was going over to the reformer Sloane and taking with him the file that would send Kolar to prison, unless Kolar paid $10,000 by Friday. Twenty-three minutes later the river wards came in and Grady was re-elected.
+
+**Trick.** In the world the detective walks into, Grady won, Brice was Kolar's protector at the paper and his oldest friend, and his death is a disaster for Kolar. So everyone looks for a motive in the world as it turned out, and finds it among the reformers who lost. The motive existed only while the Election Extra was right. The Extra lies on Brice's desk, marked up in his own pencil for a Sloane victory, as the dated record of what he and his killer believed when he died.
+
+*How:* "Kolar struck him with the inkstand at a quarter past twelve, took the River Ward file from his desk, and burned it in the publisher's grate after the river wards had made it worthless to him."
+
+*Why:* "He killed him for a reason that stopped being true at twenty to one: with Grady beaten, Brice was selling him to Sloane."
+
+**Shape:** the absent motive. It is not a wrong victim (Kolar killed the man he meant to kill), not an alibi trick, and not a time-of-death trick. The time of death is honest and nobody disputes it.
+
+**The one fact.** On election night a paper's first editions go to press on early returns and can call a race wrong; the later editions put it right. Everyone knows this. The 1948 *Chicago Tribune* and its "Dewey Defeats Truman" is the famous case (History.com, https://www.history.com/this-day-in-history/november-3/newspaper-mistakenly-declares-dewey-president), and in 2000 the Philadelphia *Inquirer* ran "Bush Edges Gore" in its first edition and changed it in later ones (Poynter, https://www.poynter.org/?p=73034).
+
+The player meets it through two front pages:
+- the **Election Extra** (on the street at 11:15): SLOANE OUSTS GRADY, "73% of precincts";
+- the **City edition** (1:10): GRADY HOLDS ON AS RIVER WARDS REPORT.
+
+The famous image helps fairness: every player already knows a paper can be wrong for an hour. The trick is not the wrong call. It is that a murder's motive lived and died inside that hour. I think that is far enough from Dewey. The photograph is about the paper's embarrassment, and here the paper is only the clock.
+
+**Why the call was wrong** (true in kind; the particulars are my invention, flagged below). The machine-lever precincts on the hill and downtown phoned their counts to the Board of Elections first. The six river wards, Grady's base and the city's largest precincts, kept the polls open past eight for voters still in line, and counted last. At 73% Sloane led by 11,000. The Ledger's political desk called it at 10:55, and so did WBEL-TV at 11:30. The returns board in Ledger Square, outside the building, showed SLOANE in lights. **The whole city believed it**, so the discriminator is not who was cut off from the news but whose motive existed only in that world. The river wards reached the Board at 12:38. The AP bulletin, with its bells, is stamped 12:40 on the wire file. The City edition was replated at 12:58, and the presses shook the building.
+
+**The obvious reading** (what the briefing gives, honestly). Brice was Grady's editor for twelve years, found dead at 12:44, four minutes after the river wards saved Grady. The publisher's party on the executive floor was full of Sloane's people, who had cause to hate the man whose paper had fought them for a decade. Among them were Sloane's campaign manager and a night city editor who shouted at Brice in his doorway at midnight and who now has his job. Kolar is listed as "Brice's oldest friend at City Hall". For ten minutes the player hunts motive among the losers.
+
+What turns them is an exhibit, not a confession: the Election Extra on Brice's desk, marked in his blue pencil for the City edition.
+- "Kill GRADY: FOUR MORE YEARS ed."
+- "Run SLOANE: A NEW DAY (mine, by tube 12:14)."
+- "Sloane cabinet guesses up to 1."
+
+**The machine's editor had turned in that hour.** The question becomes the lead author's: stop asking who gained by his death as things are, and ask what everyone believed at the minute he died.
+
+**The five, and what each did in the false hour.** Each did something sane at 11:30 that is shaming at 1:00. That is each secret, and each, once out, tells the player more about what the building believed and when.
+
+- **Harry Kolar, 56, councilman for the 3rd (river) ward (the killer).** A practical, fast man; the killing was unplanned. In the false hour he lost his protector and his paymaster's protection at once. Brice had been paid to keep the 1962 River Ward paving story out of the paper. Kolar's secret, which is not the crime: at 12:21 he telephoned Sloane's headquarters to turn coat.
+  - His best lie is the truth plus omission: Brice sent for him at 12:03, they talked about the river wards over a drink, and he left him alive at 12:10.
+- **Phil Danaher, Sloane's campaign manager (the obvious suspect).** He is bitter at the loss, and he was in Brice's office at 11:55. His secret: there, in the false hour, he made a deal with Brice. Brice would bring over the Ledger's support and the River Ward file; in return Brice kept his chair and the Ledger got the city's legal-printing contract. Now his candidate has lost and he has bought the machine's editor, a ridiculous position.
+  - **Once out,** this is the key that Brice had turned and that the file existed and was promised.
+- **Ruth Abernathy, night city editor (the second obvious suspect).** She inherits his job. At 12:00 she stood in his doorway and told him she would take the River Ward story to Sloane herself; the copy desk heard raised voices. Her secret: at 11:42 she rang Sloane's headquarters asking for the press secretary's job, and she wrote her resignation. She lies about the doorway because it was about the resignation.
+  - **Once out,** she confirms that the file was the 1962 story Brice killed, and that its subject was the river ward contracts.
+- **Ed Fallon, Mayor Grady's press secretary.** At the party. His secret: at 11:58 he rang Sloane's headquarters offering his services. Now he must face Grady.
+  - **Once out,** he says Kolar and Brice were "brothers" in the true world, and that Kolar looked "like a dead man" when the river wards came in. That is texture, not proof.
+- **Amos Wheelock, 71, publisher.** At 11:45 he rang Grady to say the Ledger could "no longer stand with him", and he cancelled the Ledger's job printing of Grady's victory-dinner programme. Both acts are shameful now. He lies that he never made the call.
+  - **Once out,** he says Brice told him at 11:50 that "the River Ward business is about to change hands": Brice had taken the file from the safe for a reason.
+
+**The night.**
+- **10:55:** The political desk calls it for Sloane. 11:00: the Extra locks. 11:15: it is on the street and up to the party.
+- **11:30:** WBEL-TV calls it, and the square board shows SLOANE.
+- **11:42 to 11:58:** Ruth, Wheelock and Fallon each make their call.
+- **11:50:** Brice has his secretary bring the River Ward file from the library safe (library card: "withdrawn W.B. 11:50").
+- **11:55:** Danaher is in Brice's office and the deal is made.
+- **12:00:** Ruth is in his doorway.
+- **12:03:** Brice rings the publisher's suite and asks for "Harry". The secretary passes it on and Kolar goes.
+- **12:05 to 12:15:** Brice, believing Grady finished, tells Kolar the file goes to Sloane in the morning unless $10,000 is on his desk by Friday. It is one last sale before he changes sides. His reason: in that world Kolar's money is over and the file is worth most to Sloane, so Kolar should pay for the privilege of being sold.
+- **12:14:** Brice tubes his editorial "A New Day" to the composing room. The time stamp on received copy reads 12:14.
+- **About 12:17:** Brice turns to lock the drawer and Kolar strikes. Next door in the wire room, the attendant hears "something heavy go over" just as the UPI bells ring for the Ohio bulletin, which is stamped 12:17.
+- **12:17 to 12:19:** Kolar takes the file, folds it inside his jacket, and leaves by the corridor.
+- **12:19:** He is back in the publisher's anteroom; the secretary says he was flushed.
+- **12:20:** He goes into the publisher's private study "to use the telephone". The anteroom line is busy, because Danaher is on it to his headquarters from 12:12 to 12:28.
+- **12:21:** Sloane's headquarters, on its congratulations call sheet, records:
+  > "12:21. Man from the Ledger, would not give name: 'Whatever Brice offered you, forget it. Brice isn't in a position to deliver. Talk to me. I can bring you the river wards.'"
+
+  In his world this call is urgent and sane: the first man through the winner's door gets the terms. It is the act he cannot undo.
+- **12:38 to 12:40:** The river wards come in, then the AP bells. The newsroom roars and the party floor empties toward the board. The secretary leaves at 12:38.
+- **12:40 to 12:55:** Kolar is alone in the suite. In the true world the file is now only evidence. He burns it in the publisher's grate. He reaches the newsroom board "about five to one" (two reporters).
+- **12:44:** The night editor goes to Brice for the replate (the "A New Day" editorial must come out) and finds him.
+- **1:05:** The secretary returns to the suite and finds a fire burning in a grate she left cold. In the ash is a charred corner of a Ledger library folder, with "…RD — DO NOT FILE" left on the label.
+- **1:10:** The City edition, GRADY HOLDS ON. The police seal the building (lobby guard's book; the one public door).
+
+**The proof.**
+1. **The death is inside the false hour, by honest clocks.** Brice was alive to tube his copy at 12:14 (composing-room stamp). The fall is heard at the 12:17 UPI bells (the wire-room attendant, and the stamped bulletin). The body is found at 12:44.
+2. **At that minute everyone, Brice included, believed Sloane had won.** The Extra, the board, WBEL. The marked Extra shows Brice had turned, and Danaher (once open) and Wheelock (once open) confirm it.
+3. **In that world one person had a motive the true result would reverse.** The 1962 River Ward file, taken from the safe at 11:50 (library card) and promised to Sloane at 11:55 (Danaher), harms only Kolar and the river ward machine (Ruth, once open). Brice summoned Kolar at 12:03 (secretary).
+4. **The killer acted on the false world and could not undo it.**
+   - At 12:21 a man rang Sloane from the Ledger saying Brice "isn't in a position to deliver". That is twenty-three minutes before anyone else knew Brice was dead.
+   - The men in the building that hour: Danaher was on the other line to the same headquarters (both ends confirm it). Fallon was named on the sheet at 11:58 and was at the board at 12:21 (reporters). Wheelock was in the anteroom with his secretary.
+   - Kolar was in the study, and the secretary saw him go in to telephone. Once confronted with the sheet and the secretary, he admits the turncoat call, which is his secret, and says it was a bluff.
+5. **After the truth came in, someone destroyed the file.** The grate was cold at 12:38 and burning at 1:05, and the charred folder label matches the River Ward file, which is missing from Brice's desk. Kolar was in that suite and unseen from 12:40 to 12:55. Everyone else was in the newsroom crowd.
+
+Kolar's best lie ("I left him alive at 12:10; my call was a bluff") is beaten by:
+- 1: the fall at 12:17;
+- 4: his own words at 12:21, naming a disability nobody else knew of;
+- 5: the burning, which serves no one but the man the file harmed, done in the one room where he alone was.
+
+None of these rests on a slip of his. The call was the sanest thing he could do in the world he believed in.
+
+**Clearances.**
+- **Danaher:** on the line from 12:12 to 12:28 (his headquarters' sheet, the switchboard operator and the secretary).
+- **Ruth:** in the slot from 12:03 to 12:44 (the copy desk). Her doorway scene was at 12:00, and Brice was alive at 12:14.
+- **Fallon:** at the board 12:00 to 12:40, then in the crowd (two reporters).
+- **Wheelock:** in the anteroom with the secretary until 12:38, then at the board with Fallon.
+- **An outsider:** the lobby book, one public door, the elevator man.
+- **Accident:** a blow to the back of the head, and the inkstand wiped and set back.
+- **Suicide:** impossible.
+
+**Why it is not stock.** I searched for murders committed on false news later corrected and found no close match. The nearest are inheritance murders for a will that turns out otherwise (Christie, *After the Funeral*, is different: a false claim of murder) and the Enoch Arden return of a man reported dead. "The killer's motive is hidden" is common. What is new here is that the motive was true for an hour and printed. The edition does not date the death; it records the belief the killing was done in.
+
+The nearest batch neighbour is B, barred: there the edition explained a killer's mistake about a face, here it explains a mistake about the world. The killer is not wrong about his victim. He is wrong about the election. This is still a cousin of B, and the lead author should judge whether the batch can carry it beside Case 19.
+
+**Weaknesses.**
+- **"Last man seen with him" lurks.** Kolar was summoned at 12:03. Once the motive turns, he is the last known visitor. I have tried to make the proof rest on the 12:21 call and the burning, not on the door. But a player who sees the motive will reach him by the door, and the reviewer's charge partly stands.
+- **The fall is fixed by one non-suspect ear.** The 12:21 call corroborates it, since the death is before the call. But "something heavy went over" is not much.
+- **How the call reaches the player.** The call sheet must name no one, or it points at Kolar alone. It needs a police officer to have fetched it from Sloane's headquarters by four in the morning. That is plausible, but it is a convenience.
+- **The late river wards.** Polls kept open for voters in line, and the largest precincts counted last: plausible, but my own invention for this city. I found no 1960s mayoral case to cite.
+- **The time stamp on received copy** in a US composing room is plausible but unsourced.
+- **Brice's double-dealing** (selling Kolar the file at 12:05 while promising it to Sloane at 11:55) needs a greedy, cynical victim. Write him so.
+
+### Hostile reading of D
+
+- **"The player sees the marked Extra and the case collapses."** Possibly. Once the player sees that Brice turned, Kolar is the obvious man. Mitigation: the Extra on his desk is one of several papers, and the marks are a managing editor's routine markup. The player must read "A NEW DAY (mine)" and connect it to the 12:14 copy. Danaher's and Wheelock's secrets supply the rest. Without them, a reader could take the marks for an editor bowing to the news rather than changing sides.
+- **"A second solution: Danaher."** He too acted on the false world, and the file was his prize. But he had no reason to kill a man who had just promised it to him, and he was on the telephone from 12:12 to 12:28, confirmed at both ends. Closed.
+- **"Ruth, with a false-world motive: the file is her late colleague's story, and Brice was going to sell it."** She was in the slot from 12:03 (copy desk). Closed by evidence.
+- **"Wheelock burned the file to protect his paper's twelve years of complicity."** He was in the crowd at the board from 12:38 with Fallon and the reporters. He also had a motive to burn it in either world. That is a real temptation for the player, and it is answered by placement.
+- **"A sane killer would not say 'isn't in a position to deliver' twenty-three minutes before the body was found."** In his world Brice's death would be found within the hour anyway. The phrase means only "Brice's offer is void". It is the minimum Sloane's people must hear to deal with him, and it is not a confession. I think it passes as forced by his situation. If the lead author doubts it, soften it to "Forget Brice, deal with me". Then the burning carries proof 4's weight.
+- **"Would the paper's own editor turn in an hour?"** That is the point of the setting: newspapers smell power. Every suspect's secret is the same turn on a smaller scale, so the victim is in good company.
+- **"Isn't this just 'hidden motive'?"** The motive is not hidden. It was public, printed and believed by the city for eighty-five minutes, then cancelled by a later edition. The player is not finding a secret relationship. He is being asked to go back in time.
+- **Verdict.** It works, with the "last visitor" shadow and a single-ear fall as the weak points. If the lead author rejects it, I would build the reviewer's alternative: C rebuilt as guilty knowledge against the dated editions. The killer would say something true about the death at a minute when no edition, fudge or shout had yet carried it, and her cover would force her to say it. The 12:21 call in D is already that device in small, and D could become that case if the absent motive is judged too near B.
