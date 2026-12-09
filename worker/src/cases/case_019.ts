@@ -118,17 +118,18 @@ export const CASE_019: Scenario = {
     },
   ],
   // One place to walk: cell 洪字二十三号, with the 洪 alley and its mouth on the avenue. The body is
-  // still in the cell by the 监临's order. The papers the detective has been given lie on a small
-  // table his clerk has set under the eave at the mouth (a liberty: the draft does not say where
-  // they lie); the packet has been brought there from the 提调's office for the comparison with the
-  // corner. Exhibits 5 to 8 (the three statements and the clothes) have no hotspot. Yaw and pitch
+  // still in the cell by the 监临's order, behind the western part of the curtain, and is never
+  // drawn. The papers the detective has been given lie on a small table his clerk has set against
+  // the alley's south wall, opposite the cell, under an oiled-paper umbrella (a liberty: the draft
+  // does not say where they lie); the packet has been brought there from the 提调's office for the
+  // comparison with the corner. Exhibits 5 to 8 (the three statements and the clothes) have no hotspot. Yaw and pitch
   // are measured on the finished panorama.
   scene: {
     panorama: 'scene/panorama.png',
     hspan: 360,
     vspan: 180,
     start: { yaw: 0, pitch: -8 },
-    greeting: '这就是洪字二十三号，头儿。尸身没人动过；书吏的小桌摆在巷口檐下。您四处看看，或者直接问我。',
+    greeting: '这就是洪字二十三号，头儿。尸身没人动过，在帘子后头；书吏的小桌靠着对面的南墙。您四处看看，或者直接问我。',
     hotspots: [
       {
         clue: 0,
@@ -179,7 +180,7 @@ export const CASE_019: Scenario = {
       { name: '隔壁洪字二十四号', detail: '黑着，空着。别的没什么能帮上忙的。' },
       { name: '洪字号巷子和别的号舍', detail: '一条约一米三宽的窄巷，号舍排在北边，从号口往里数，弄底是茅厕。别的号舍帘子都放着；监临有令，士子作文之际不得擅入搜检，别人的号舍不能进去搜。巷子里的砖地湿，处处是泥。没别的能帮上忙的。' },
       { name: '号口和号军的凳子', detail: '巷口开在甬道上，朝南，口子上挂着洪字號的牌子和一盏小号灯，小檐底下是号军的凳子，摆在口子里头，靠着门柱。凳子上现在没人。没别的能帮上忙的。' },
-      { name: '书吏的小桌', detail: '监试的书吏在巷口檐下摆的一张小桌。上面有清册、禀帖、油纸包，还有今早记下的三份口供：郭以宁的、何清的、更夫老严的。口供都在案卷里，您自己看。' },
+      { name: '书吏的小桌', detail: '监试的书吏摆的一张小桌，靠着巷子的南墙，就在二十三号对面，撑着一把油纸伞挡檐水。上面有清册、禀帖、油纸包，还有今早记下的三份口供：郭以宁的、何清的、更夫老严的。口供都在案卷里，您自己看。' },
       { name: '甬道和明远楼', detail: '巷口外是石铺的甬道。往北远远是明远楼，楼脚下有口井，楼檐下一盏灯。别的没什么能帮上忙的。' },
       { name: '别的号口和它们的牌子', detail: '甬道两边还有别的号口，各有牌子和号灯；从这儿只看得清洪字號这一块。别的号口叫什么字、是第几个，不在这儿，头儿看清册。不要说别的号口是第几个、叫什么字。' },
       { name: '五个人的衣裳', detail: '衣裳是早上查看的，不在这儿；记录在案卷里。' },

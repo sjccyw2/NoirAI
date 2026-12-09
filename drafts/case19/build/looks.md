@@ -220,3 +220,22 @@ stack of wrapped papers and a covered inkstone. The mouth at the far end is draw
 gateway with lattice gate leaves, a hanging horn lantern and a plaque of three blurred, unreadable
 brush shapes (looks.md says one character; keep any later plaque unreadable); the empty stool and one
 pail stand just inside it on the alley's south side. The panorama should keep this look.
+
+## Rulings by the lead author after the case file was written (these overrule the text above)
+
+- **The clerk's table.** The case file puts the detective's papers on a small folding table set by
+  his clerk against the alley's **south wall, directly opposite cell 23**, under a propped
+  oiled-paper umbrella. On it: the register extract (a thin stitched booklet), the patrol officer's
+  report (a folded sheet), the oiled-paper packet seized from 范睿, and a few loose statement sheets
+  under a paperweight. None of it can be read. The table is not in the scene photograph (which shows
+  the alley as found at dawn); it is in the panorama and has three hotspots, so the three things on
+  it must be far enough apart to tap separately (stand the camera close to the table).
+- **The packet may be drawn on that table,** as a small flat bundle in oiled paper. Its missing
+  corner is public (it is the packet's own exhibit) and is shown in the packet's own close-up only;
+  the scrap from the dead man's hand is not drawn.
+- **The dead man's hotspot** sits on the lowered western part of cell 23's curtain, behind which he
+  hangs. Its close-up shows only the oilcloth curtain, let down and still, with the batten above:
+  no body, no shape, no shadow of one, no feet below the hem.
+- **The batten-and-rope hotspot** sits at the knot on the batten above the lifted east corner; its
+  close-up may look in at the lifted corner: the batten, the knot, the empty nail, the boards and
+  the quilt with the two muddy knee-marks. No body in frame.
