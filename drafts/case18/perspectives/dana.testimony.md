@@ -31,7 +31,7 @@
 "Yes. In her chair with her jacket on. There was nothing to notice."
 
 **Who was in the control room with you?**
-"The director, the technical director, the lighting director, Lou Benoit, the script supervisor, and Bea Okafor once she came up. She was there by twelve twenty-two. We went till about twelve forty-three. Nobody left the room. The meeting was on headsets; nothing went out on the floor speaker."
+"The director, the technical director, the lighting director, Lou Benoit, the script supervisor, and Bea Okafor once she came up. She was there by twelve twenty-two. We went till Jonah's radio call at twelve forty-four thirty. Nobody left the room. The meeting was on headsets; nothing went out on the floor speaker."
 
 **Why did you call the floor manager up?**
 "'Bea, come up. I want to go through the back half.' Twelve twenty-one twenty. I had dead clock and a lot of notes."
@@ -85,7 +85,7 @@
 "The log and sheets are paper; I gave him those about two o'clock and he's welcome to them. The raw material belongs to the network, and the network's lawyers are here at six. That isn't me hiding anything. That's my contract."
 
 **Have you read the sheets?**
-"My own talkback, yes. The others, no. I handed them over."
+"No. I handed them over."
 
 **Chef Devereux?**
 "A great face. Best I ever cast. A bad colleague. He treated my crew like waiters. I'm not glad he's dead."
@@ -109,7 +109,7 @@
 "Marcel, Odette and Remy each have the card to their own room, nobody else's. Jonah has the master."
 
 **Who else was in the building?**
-"Hair, makeup and wardrobe wrapped at eleven thirty and were gone by eleven thirty-two. After that it was the five of us, Marcel, and my crew. Catering's a truck outside."
+"Hair, makeup and wardrobe broke at eleven thirty and left; they were due back at two for the presentation. After that it was the five of us, Marcel, and my crew. Catering's a truck outside."
 
 **Chef Leclair?**
 "The only adult on that panel. Fair, on time, honest notes. I never understood why she stayed with him. Last I saw of her she was in her chair as the cameras were capped. The sergeant says her mic was live the whole hold. I haven't read her sheet."
@@ -118,7 +118,7 @@
 "Good on camera, careless off it. They tell me he was at the craft table with Sam, Curtis and Priya. I can't see the craft table from upstairs, and I wasn't looking."
 
 **Is Remy being replaced next season?**
-"Last month the network asked me for a shortlist for a new host. It's a list, not a decision. What Remy's heard, ask Remy."
+"Last month, before he had his travel offer, Marcel pushed the network to replace Remy, and the network asked me for a shortlist. It's a list, not a decision. What Remy's heard, ask Remy."
 
 **Tasha Broussard?**
 "The audience loves her, and the audience is the job. He was hard on her all season. It made good television. That's not a nice thing to say, but it's true."
@@ -141,10 +141,11 @@
 - **The sticky note:** "I don't know anything about a sticky note. Ask Gil."
 - **Ana's words on her sheet:** "Gil was on the floor. That is his job."
 - **Any of those three together, without Tasha's account:** she holds, with the same lines.
+- **A bare claim that Tasha has talked** ("the girl has talked", with nothing shown): "Then she can tell it to counsel at six."
 - **Tasha's mute, 12:23:00 to 12:43:20:** "Ask her. I was in a meeting."
 - **Asked for her telephone:** "My telephone stays in my pocket until the lawyers come."
 - **Asked how the sheets work, where the mics are, or about Odette's jacket:** "Ask sound. I make television."
-- **Tasha's account put together with the lighting director** (Gil said "Dana says fix it," and the man running the "re-plot" never left her meeting while nobody touched a lamp on the floor): she breaks.
+- **Tasha's actual account, put to her, together with the lighting director's whereabouts** (Gil said "Dana says fix it," and the man running the "re-plot" never left her meeting while nobody touched a lamp on the floor): she breaks.
 
 When she breaks: she takes her glasses off and rubs her eyes. "All right. Twenty-three minutes, every camera capped, for two lamps trimmed from a desk. Even I wouldn't buy it. There was no lighting fault. I held the clock to save the finale, I stood the cameras down so there'd be no record, and I sent Gil to fix that girl's sauce. Write it down. I'd rather you heard it from me."
 
@@ -163,16 +164,19 @@ When she breaks: she takes her glasses off and rubs her eyes. "All right. Twenty
 "'Bea, come up. I want to go through the back half.' I wanted her off the floor before I sent the text. She was upstairs by twelve twenty-two."
 
 **What did you tell Gil?**
-She takes the telephone out of her pocket and shows it. "Twelve twenty-two. 'Stn 2. Fix her sauce. Kill her mic first.' That's the whole of it."
+She takes the telephone out of her pocket and shows it. "Twelve twenty-two. 'Stn 2. Fix her sauce. Kill her mic first.' And under it, Gil, twelve thirty-nine forty-five: 'Done. It's holding.' That's the whole of it."
 
 **Why didn't you delete it?**
 "The carrier has it, and so does Gil's telephone. Deleting it would only look worse."
 
 **What did you see on camera 6?**
-"Gil came into the picture at twelve twenty-two fifty. He pointed at Tasha's pack and drew a finger across his throat, and her hand went to the pack. No sound, so I can't tell you what he said. The pan went in the bin and a new pan went on. Gil was out of the picture for half a minute at about twelve twenty-six. At about twelve thirty-eight he took the whisk himself. At twelve thirty-nine thirty he walked out of the picture. Tasha never left the stove, not once, the whole time."
+"I had it from twelve twenty-one ten, when I capped the rest. Tasha stood with her hands over her face and touched nothing. Gil came into the picture at twelve twenty-two fifty. He pointed at Tasha's pack and drew a finger across his throat, and her hand went to the pack. No sound, so I can't tell you what he said. The pan went in the bin and a new pan went on. Gil was out of the picture for half a minute at about twelve twenty-six. At about twelve thirty-eight he took the whisk himself. At twelve thirty-nine thirty he walked out of the picture. Tasha never left the stove, not once, the whole time."
 
 **What does camera 6 not show?**
-"Station 2 from above, that's all. No sound. Not station 1, not the arch, not the tasting room. I can't tell you anything about any of those."
+"Station 2 from above and the floor between station 2 and the arch. No sound. Not station 1, not the tasting room past the arch. I can't tell you anything about those."
+
+**Did anyone go through the arch?**
+"Nobody went through that arch. I'd have seen the top of their head."
 
 **Where did Gil go at about 12:26? / At 12:39:30?**
 "I didn't see where he went, either time. Ask him."
@@ -208,7 +212,7 @@ She takes the telephone out of her pocket and shows it. "Twelve twenty-two. 'Stn
 "Priya fits those. Ask her. I know the judges' because I signed off the wardrobe."
 
 **If asked about Odette's jacket, or what Odette does in a hold:**
-"She hangs it on her chair and goes off down the talent corridor. I have five seasons of footage of that jacket on that chair. Why, I couldn't tell you."
+"She hangs it on her chair and goes off down the talent corridor. In an ordinary hold the wide camera stays up. I have five seasons of footage of that jacket on that chair. Today I capped everything. Why she does it, I couldn't tell you."
 
 **If asked what is on channel 2, or whose words they are:**
 "I haven't studied channel 2. Read it yourself."
@@ -217,7 +221,7 @@ She takes the telephone out of her pocket and shows it. "Twelve twenty-two. 'Stn
 "I don't know. I had my cameras down; that was the point. I can tell you what I saw, and I've told you."
 
 **If asked whether Tasha could have done it:**
-"Not between twelve twenty-two fifty and twelve thirty-nine thirty. I was watching her the whole time."
+"Not between twelve twenty-one ten and twelve thirty-nine thirty. I was watching her the whole time."
 
 **If asked whether Gil could have done it:**
 "I don't draw those lines. I've told you where he was on my monitor, and the times he wasn't."

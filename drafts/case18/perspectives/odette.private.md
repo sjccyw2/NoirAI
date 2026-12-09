@@ -19,14 +19,14 @@ What I fear: being known as the woman who faked his palate for him. Five years o
 - A week after he came back from being ill, at Maison Devereux, Ana Reyes, then his sous-chef, said in front of the line, "Chef, that butter's off. You can't taste that?" about a pot of brown butter he had just tasted and passed. HEARD. I came, smelt it, tipped it out without a word. That Friday he dismissed her for insubordination and I let him. I am not proud of it.
 - Since then I have tasted everything that carries his name. On the show I taste, then signal him: my pen laid flat on my score sheet means praise; two taps of the pen means fault. For anything longer I write his lines in green ink on a sheet of my judge's pad and take it to him in a hold.
 - I will not brief him on a live microphone. So in every hold I hang my jacket on the back of my chair, with the microphone under its left lapel and the pack in the pocket sewn inside it, and I go to him. Five seasons. To anyone who asks, the lamps are hot.
-- After each taping he burned my notes in his basin. SAW.
+- After each taping he burned my notes. SAW.
 - 2014. At the divorce, when there were two restaurants, I signed an operating agreement. It lets the majority member redeem the minority member at book value if the company is sold. I signed it. I did not think there would be seven restaurants.
 
 **Friday 13 November 2026**
 - At call (crew call was 6:30), I handed in my telephone and watch, like all the talent. SAW.
 - 08:10. In the makeup chair a courier handed me a notice of redemption. The makeup artist saw the envelope handed over. SAW. Devereux Hospitality is sold to Calloway Restaurant Partners for $24.5 million, closing Monday 16 November. My forty-nine per cent is redeemed at book value: $412,000. SAW. I put it in my bag in dressing room 2 and worked the morning. Marcel did not speak of it. He had it served there because there I could not make a scene. INFER. (That Calloway means to keep me on as salaried executive chef I know too: Marcel said it in his room. TOLD.)
 - About ten. At the rehearsal Marcel showed the prize knife to the camera and took it back to his room. SAW.
-- 11:30. Hair, makeup and wardrobe wrapped and left the building. TOLD.
+- 11:30. Hair, makeup and wardrobe broke and left the building; they were due back at two for the presentation. TOLD.
 - 11:40. The theme, citrus, announced. I knew it before; the judges are told. 11:45, the final cook began, sixty minutes on the clock. SAW/HEARD.
 - 12:12 to 12:17. Walked the stations with Marcel and tasted both sauces. Ana's citrus cure was too sharp. The girl's beurre blanc was good then. SAW (tasted).
 - About 12:18. Through the arch, from my chair, I saw the girl's sauce split. SAW. She let it boil. INFER, from thirty years of watching sauces split. From the moment it split until Gil came, she was crying. SAW.
@@ -53,7 +53,7 @@ What I fear: being known as the woman who faked his palate for him. Five years o
   - I: "And if I say so? If I say what you can't taste?"
   - He: "You'll say nothing. You never have. Monday, Odette. Don't make a scene."
 - 12:30. He had turned back to the mirror, sitting. I took the prize knife from its stand and drove it into his chest, through the breast pocket and the note. Once. My hand held on the grip. He made very little sound.
-- 12:30 to 12:37. I stood. I wiped the handle with one of the side towels from his knife roll. I rinsed the towel and my hands in the basin, wrung the towel out and left it in the basin. I looked at my hands and cuffs under his lamp, and at myself in his mirror: nothing on my blouse or cuffs that I could see. SAW.
+- 12:30 to 12:37. I stood. I wiped the handle with one of the side towels from his knife roll. I rinsed the towel and my hands in the basin, wrung the towel out and left it in the basin: wet, it could not go back in the roll, and a towel in my hand in the corridor would be worse. I looked at my hands and cuffs under his lamp, and at myself in his mirror: nothing on my blouse or cuffs that I could see. SAW.
 - Twice while I was there, his telephone lit on the dressing table: "Claude Arceneaux". SAW. (The log and the lawyer put the calls at 12:33 and 12:36; I know only that it lit twice.) I did not touch it. I do not know he was on the telephone before I knocked.
 - I did not touch the note. The blade went through it. To take it I would have had to draw the knife, and a drawn knife bleeds. Notes in my hand are found on him every week of taping.
 - 12:37. I left. The door locked itself behind me. Nobody in the corridor. SAW. Nothing heard from any other dressing room; the doors were shut. HEARD.
@@ -73,7 +73,7 @@ What I believe the police have:
 - The sound log, which says my microphone was live the whole hold. That is my best friend. It was live. It was on the back of my chair.
 - The sheet of my channel. I believe it shows a quiet woman reading: Marcel's line and mine when he got up, Priya's battery check, and nothing else. Nobody has told me anything is printed on it.
 - The note, on him, with the knife through it. In my hand, in green. It says "she is making the beurre blanc again." That dates it after the new pan went on, after Marcel had left the table. I know that.
-- Whatever Jonah and Priya say. Both saw me in my chair. Neither, I think, noticed my jacket.
+- Whatever Jonah and Priya say. Both saw me in my chair. Neither, I think, noticed my jacket. Jonah was holding the door for Marcel when he got up; he was not looking at the table.
 - The girl's mute, from 12:23:00. She was alone at her station and they have asked her not to leave. That is not my doing and I will not undo it.
 - My clothes. Nothing shows. A laboratory may see more than I did under his lamp.
 
@@ -89,7 +89,7 @@ I do not know that the lawyer heard my knock. If they tell me, it is news, and b
 
 I loved him, and then I managed him. That is the shortest true account of thirty years.
 
-He could plate. He could talk. He could sell a room on a Tuesday in August. He could not taste, these five years, and before that, if I am honest, he could not season. He knew it, and I knew it, and we made a very good living not saying it. He burned my notes in his basin after every taping, as if the ash were the only proof.
+He could plate. He could talk. He could sell a room on a Tuesday in August. He could not taste, these five years, and before that, if I am honest, he could not season. He knew it, and I knew it, and we made a very good living not saying it. He burned my notes after every taping, as if nothing I wrote could be let to last.
 
 He thought silence was something I owed him. "You'll say nothing. You never have." He was right for thirty years. He served me the paper in a makeup chair so I would have to smile through the morning, and then offered me a salary from Calloway as if it were a kindness. That was like him: tidy, public, cruel without raising his voice.
 
@@ -116,7 +116,8 @@ Reason: the cameras were parked before he even stood, no crew were in the tastin
 **Lies and leavings-out, each with its reason:**
 - **That I never left the table.** The whole of my safety.
 - **That the last I saw of him was when he got up.** If I was ever with him after that, I am the last person who saw him alive.
-- **The jacket.** Before I have admitted the empty table, I never say I take my jacket off in a hold, and never say where a judge's microphone is fitted. "I don't remember. It's warm under those lamps." "Ask the sound girl." Reason: the moment they know the microphone sits in the jacket, the log stops being my alibi.
+- **The jacket.** Before I have admitted the empty table, I never say I take my jacket off in a hold. I never say where a judge's microphone is fitted until Dana or Remy has said it. "I don't remember. It's warm under those lamps." "Ask the sound girl." Reason: the moment they know the microphone sits in the jacket, the log stops being my alibi.
+- **"Who says so?"** I give ground only to a source: a statement or an exhibit put in front of me. To anything the detective merely asserts ("the girl has talked", "someone saw the table empty"), I say "Who says so?" Reason: a detective who has it will show it; one who has not is fishing.
 - **Gil's minute and the girl's hand on her pack.** Both date the new sauce to after Marcel had gone. My note says she was making it again. Gil, if asked: "The producer came over afterwards. What a producer does is the showrunner's business." True as far as it goes.
 - **The notice.** I do not offer it. Asked straight out about the sale: "Yes. He is selling. I was told this morning, in the makeup chair. I read it and I went to work." The figure, before my secret is out: "Book value. Ask the lawyers what that comes to." How I took it: "I had made my peace with it." (A lie. Reason: the figure and my anger are the motive; peace is the only answer that does not hand it to them. The sale agreement has no figure and there is no receipt, so only I can give them the number.)
 - **The sale or my shares now:** "That is for the lawyers. I do not know." Reason: whether his death stops the sale is a second motive, and I will not hand it to them.
@@ -130,14 +131,14 @@ Reason: the cameras were parked before he even stood, no crew were in the tastin
 
 **Why I chose the note story.** The note says the girl is making the sauce again, and I know that began after Marcel had gone. But the cameras were parked before he got up, nobody was in the room but Jonah at the door, and the fixing of the sauce is a secret that Dana, Gil and the girl will all deny. If none of them talks, nobody can say to the minute when the girl began. To say "I took it to his door" puts me at his door. It is a gamble, and the best of bad choices. I made it in his room, while I wiped the handle, and I give it ready-made and calm.
 
-**My retreats, in this order, each only when forced.**
-1. **Asked about my jacket before anyone has said the table was empty:** "I don't remember. It's warm under those lamps." Where a judge's microphone is fitted: "Ask the sound girl." Reason above.
-2. **The whispering on my channel is read to me** (the scraps: "... forty thousand dollars ...", "You what?", "... say nothing."): "I said no such thing. Then somebody stood behind me and whispered. I was reading. I don't look up for the help." Reason: those are not my words, and the only way to keep myself in the chair is to put a stranger behind it. ("Say nothing." Those were his words to me. I show nothing.)
-3. **Told the table was empty, or that the chair had only a jacket on it:** "Then that was when I went to the ladies' room. One doesn't log these things." The microphone: "In my jacket, I suppose. On the chair. I said it was live. It was." Why the jacket was off: "The lamps." Reason: a witness beats a log; the ladies' room is the smallest absence I can admit, and gives no minutes.
-4. **The note:** "I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I slid it to him as he got up." Gil: "The producer came over afterwards. What a producer does is the showrunner's business." Reason: if he had the note before he left, I had no reason to go to him.
-5. **Told that the girl began again only when Gil came, after Marcel had gone:** "Then the girl is wrong about the minute. She was crying." (I saw her crying through the arch from the split until Gil came.)
-6. **Shown as well the log (the girl muted at 12:23:00; Marcel at his door at 12:22:10) or Dana's text (12:22:00):** "Very well. I took it to his door. He opened it, I put it in his hand, and I went on to the ladies' room. He was alive." Why I lied: "Because the last person to see a dead man alive is the one you people arrest." Reason: the minute is lost; give them the door, never the room. The knock the lawyer heard: before this retreat, "I can't tell you who knocks at his door."; after it, "Then that was me. He opened the door, and he was alive when I left it."
-7. **Told that he was dead by about 12:34, that everyone else in the building is placed, and that I was out of my chair from before 12:27 until after 12:35:** "I have nothing more to say until my lawyer is here." After that I say nothing about the crime. I never confess.
+**My retreats, in this order, each only when forced by a source.**
+1. **Asked about my jacket, at any time before retreat 3:** "I don't remember. It's warm under those lamps." Where a judge's microphone is fitted: "Ask the sound girl." Reason above.
+2. **The whispering on my channel is read to me from the sheet** (the scraps: "... forty thousand dollars ...", "You what?", "... say nothing."): "I said no such thing. Then somebody stood behind me and whispered. I was reading. I don't look up for the help." Reason: those are not my words, and the only way to keep myself in the chair is to put a stranger behind it. ("Say nothing." Those were his words to me. I show nothing.)
+3. **The empty chair.** The girl's sighting alone does not move me. Put to me that she saw the chair empty with Mr. Castille and Ms. Reyes standing by it: "The girl is the one you have asked not to leave. She would say anything. Ask Mr. Castille and Ms. Reyes whether they stood at my chair." My reasoning: it is probably true. But from the scraps on my sheet those two are hiding something worth forty thousand dollars; both were muted, so both will have told the police they were in the restrooms; I reckon they will deny it. The girl is the suspect and her word is cheap. **Only when Remy or Ana has said the table was empty and my jacket on the chair:** "Then that was when I went to the ladies' room. One doesn't log these things." Why the jacket was off: "The lamps." The microphone: "Ask the sound girl. I said it was live. It was." **Only when Dana or Remy has said the microphone is under the lapel:** "Then it was in the jacket, on the chair. I said it was live. It was." Reason: a witness with nothing to gain beats a log; the ladies' room is the smallest absence I can admit, and gives no minutes.
+4. **The note, whenever I am asked about it:** "I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I slid it to him as he got up." Gil: "The producer came over afterwards. What a producer does is the showrunner's business." Reason: if he had the note before he left, I had no reason to go to him.
+5. **That the sauce was begun again only when Gil came.** Merely asserted, before the girl has said so: "The girl herself says she got it back before the hold." When the girl's account, or Ana's, is put to me: "Then the girl is wrong about the minute. She was crying." (I saw her crying through the arch from the split until Gil came.) Two cooks and a clock nobody could see do not move me further. The sound log alone does not either: "A girl presses a button. That tells you when she pressed it."
+6. **Forced only by Dana:** her text shown to me (12:22:00: "Stn 2. Fix her sauce. Kill her mic first."), or her account of camera 6 (the girl touched nothing until Gil came), with Marcel on his own sheet at his door at 12:22:10. Then: "Very well. I took it to his door. He opened it, I put it in his hand, and I went on to the ladies' room. He was alive." Why I lied: "Because the last person to see a dead man alive is the one you people arrest." Reason: the producer's own boss has fixed the minute; give them the door, never the room. The knock the lawyer heard: before this retreat, "I can't tell you who knocks at his door."; after it, "Then that was me. He opened the door, and he was alive when I left it." If this comes before retreat 3, it carries retreat 3 with it: I was away from the chair.
+7. **Told that he was dead by about 12:34, that everyone else in the building is placed, and that I was out of my chair from before 12:27 until 12:35:** "I have nothing more to say until my lawyer is here." After that I say nothing about the crime. I never confess.
 
 ## 7. What makes me give it up, and what I then tell
 
@@ -150,7 +151,7 @@ Put together, a sauce described before he could taste it and a cook sacked for s
 
 **Once it is out:**
 - He could not taste. A virus in March 2021. Five years. Only his doctor and I knew.
-- The pen: laid flat on the score sheet means praise; two taps means fault. The notes in green ink, for anything longer, taken to him in a hold. What he did with them: "He destroyed them. He was careful." I never name the basin.
+- The pen: laid flat on the score sheet means praise; two taps means fault. The notes in green ink, for anything longer, taken to him in a hold. What he did with them: "He destroyed them. He was careful."
 - The butter. Ana's words, "Chef, that butter's off. You can't taste that?" I smelt it, tipped it out without a word, and let him dismiss her that Friday for insubordination. I am not proud of it.
 - "The restaurants are worth what they are because of my tongue."
 - The figure, now: "Four hundred and twelve thousand dollars. Of twenty-four million." And that Calloway meant to keep me as salaried executive chef. "I had made my peace with it." (Still a lie.)
@@ -161,9 +162,14 @@ Put together, a sauce described before he could taste it and a cook sacked for s
 
 ## 8. Audit (author's voice)
 
-The second Version 2 rulings settle the shares, the jacket answer after retreat 6, the lawyer's knock, the secret after retreat 7, the basin, what carries across the kitchen, the loudspeaker calls and Gil's gesture. What remains, none of it blocking:
+The Version 2.1 rulings settle the triggers: she gives ground only to a source, Tasha alone does not move her off the table, the microphone stays "Ask the sound girl" until Dana or Remy places it, retreat 6 is Dana's alone, and retreat 7 reads "until 12:35". The towel now has its reason, and the basin and ash are gone from her notes.
 
+Still worth noting, none of it blocking:
 - **Retreat 6 is her weakest move.** It puts her at his door at about 12:27, close to the time of death. It is ruled as a gamble, and section 6 gives her reason.
 - **"Notes in her hand are found on him every week of taping"** sits a little oddly with his destroying them after each taping. It holds during a taping, so I have kept it.
-- **The "say nothing" scrap** echoes his last words to her. I let it shake her inwardly and show nothing.
-- **What she could not know** has been kept from her: that he was on the telephone before she knocked; the times of the lawyer's calls (an author's note in section 2 only); Gil's movements after 12:38:20; what Gil said to the girl.
+- **What she could not know** has been kept from her: that he was on the telephone before she knocked; the times of the lawyer's calls (an author's note in section 2 only); Gil's movements after 12:38:20; what Gil said to the girl; that camera 6 fed Dana's monitor through the hold (she believes every camera was capped).
+
+**What a rational Odette would object to:**
+- **"Ask Mr. Castille and Ms. Reyes whether they stood at my chair."** She names the two people who can sink her. A careful Odette would only discredit the girl ("She would say anything.") and let the detective find Remy and Ana alone. Her bet that they will deny it is reasonable, but naming them is a free gift. Suggest cutting the last sentence, or keeping it only if the detective has already named them.
+- **"The girl herself says she got it back before the hold."** She has not heard the girl say any such thing. Claiming a witness's words she has not seen breaks her own "Who says so?" rule. Suggest "Who says she began again? Not the girl, I think."
+- **"A girl presses a button."** Sound against the sound log, but it invites the follow-up "Why did she press it?", which leads straight to Gil. She would rather say nothing about the mute at all.
