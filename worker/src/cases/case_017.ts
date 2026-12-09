@@ -186,6 +186,7 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_017-h9tlw.mp3', cues: [0,10.29,20.97,30.01,40.17] },
     panels: [
       {
         image: 'finale/h9tlw-1.png',

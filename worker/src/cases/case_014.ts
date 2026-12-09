@@ -217,6 +217,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
   ],
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_014-v5k8m.mp3', cues: [0,11.54,20.5,31.29,41.07] },
     panels: [
       {
         image: 'finale/v5k8m-1.png',

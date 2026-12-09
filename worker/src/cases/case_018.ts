@@ -190,6 +190,7 @@ The sergeant's papers are in the dressing room. Five will talk until the network
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_018-q4vbn.mp3', cues: [0,11.71,22.54,33.85,42.75] },
     panels: [
       {
         image: 'finale/q4vbn-1.png',
