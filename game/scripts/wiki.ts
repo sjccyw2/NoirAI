@@ -1,20 +1,27 @@
 // Builds the case wiki: ../wiki/index.html and one page per case.
 //
-// The wiki is separate from the game and is nothing but spoilers: it sets out
-// everything in the Worker's case files (the killer, every secret, the real
-// timeline, the author's ground-truth notes) beside the public half, plus a
-// written character study of the victim and each suspect.
+// The wiki is separate from the game and is nothing but spoilers. It has no
+// data of its own: every word on it is read here from the game's case files,
+// so a change to a case shows in the wiki the next time this runs.
 //
-//   worker/src/cases/case_00N.ts   the case file the game runs on (canon)
-//   wiki/profiles/case_00N.json    the character study, written by hand from that file
-//   wiki/wiki.css, wiki/wiki.js    hand-written
+//   worker/src/cases/case_00N.ts   the case, its character study (the `study` fields)
+//                                  and the author's ground-truth notes at its foot
+//   worker/src/casting.ts          voices, languages, the partner's outfits
+//   play/                          the pictures (the pages point at them; nothing is copied)
+//   wiki/wiki.css, wiki/wiki.js    hand-written look and behaviour, no case data
 //   wiki/*.html                    generated here; do not edit
 //
-// Pictures are not copied: the pages point at the game's built art in ../play.
+// The study is prose about the facts, so it can fall behind them. Two things
+// catch that. A clock time the study mentions that is nowhere in the case is
+// reported. And worker/src/cases/studies.lock.json keeps a fingerprint of each
+// part of each case as it stood when its study was last read against it; when a
+// part has changed since, the page says so on the study that leans on it.
 //
-//   npm run wiki            write the pages
-//   npm run wiki -- --check fail if the committed pages are out of date
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+//   npm run wiki                       write the pages
+//   npm run wiki -- --stamp            the studies have been re-read: record every case as it now stands
+//   npm run wiki -- --stamp case_003   the same, for one case
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { artPath } from '../../worker/src/art';
@@ -25,86 +32,7 @@ import type { ComicPanel, Scenario, Suspect } from '../../worker/src/types';
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, '../..');
 const out = join(repo, 'wiki');
-const check = process.argv.includes('--check');
-
-// ---- The character study (wiki/profiles/case_00N.json) ----
-
-interface Study {
-  caseId: string;
-  /** What really happened, in a paragraph. */
-  premise: string;
-  victim: {
-    name: string;
-    who: string;
-    perspective: string;
-    emotions: string;
-    motivations: string;
-    fears: string;
-    lastHours: string;
-    /** What the victim had over each suspect, or what stood between them. */
-    holds: { over: string; what: string }[];
-  };
-  suspects: Record<
-    string,
-    {
-      perspective: string;
-      emotions: string;
-      motivations: string;
-      fears: string;
-      whyTheyLie: string;
-      /** What they really did, in order. */
-      truth: { time: string; what: string }[];
-      /** What the detective gets from them once they talk; for the killer, what catches them out. */
-      gives: string;
-      tell: string;
-    }
-  >;
-  /** One entry per exhibit: what it really is, and whom it concerns. */
-  evidence: { clue: number; meaning: string; points: string[] }[];
-  solution: { how: string; why: string; proof: string[] };
-  /** Places where the case file disagrees with itself. */
-  continuity: string[];
-}
-
-function loadStudy(c: Scenario): Study {
-  const file = join(out, 'profiles', `${c.id}.json`);
-  if (!existsSync(file)) throw new Error(`${c.id}: no character study at wiki/profiles/${c.id}.json`);
-  const s = JSON.parse(readFileSync(file, 'utf8')) as Study;
-  const fail = (what: string) => {
-    throw new Error(`wiki/profiles/${c.id}.json: ${what}`);
-  };
-  const text = (v: unknown, where: string) => {
-    if (typeof v !== 'string' || !v.trim()) fail(`${where} is missing`);
-  };
-  const ids = new Set(c.suspects.map((x) => x.id));
-  if (s.caseId !== c.id) fail(`caseId is "${s.caseId}"`);
-  text(s.premise, 'premise');
-  for (const k of ['name', 'who', 'perspective', 'emotions', 'motivations', 'fears', 'lastHours'] as const) text(s.victim?.[k], `victim.${k}`);
-  if (s.victim.name !== c.crimeScene.victimName) fail(`victim.name is "${s.victim.name}", the case file has "${c.crimeScene.victimName}"`);
-  for (const h of s.victim.holds ?? []) {
-    if (!ids.has(h.over)) fail(`victim.holds names "${h.over}", who is not a suspect`);
-    text(h.what, `victim.holds[${h.over}].what`);
-  }
-  for (const id of ids) if (!s.victim.holds?.some((h) => h.over === id)) fail(`victim.holds has nothing for ${id}`);
-  for (const id of ids) {
-    const p = s.suspects?.[id];
-    if (!p) fail(`no study for ${id}`);
-    for (const k of ['perspective', 'emotions', 'motivations', 'fears', 'whyTheyLie', 'gives', 'tell'] as const) text(p[k], `suspects.${id}.${k}`);
-    if (!p.truth?.length) fail(`suspects.${id}.truth is empty`);
-    for (const t of p.truth) (text(t.time, `suspects.${id}.truth.time`), text(t.what, `suspects.${id}.truth.what`));
-  }
-  for (const id of Object.keys(s.suspects)) if (!ids.has(id)) fail(`a study for "${id}", who is not a suspect`);
-  if (s.evidence?.length !== c.crimeScene.clues.length) fail(`evidence has ${s.evidence?.length} entries for ${c.crimeScene.clues.length} exhibits`);
-  s.evidence.forEach((e, i) => {
-    if (e.clue !== i) fail(`evidence[${i}].clue is ${e.clue}`);
-    text(e.meaning, `evidence[${i}].meaning`);
-    for (const id of e.points ?? []) if (!ids.has(id)) fail(`evidence[${i}] points at "${id}", who is not a suspect`);
-  });
-  for (const k of ['how', 'why'] as const) text(s.solution?.[k], `solution.${k}`);
-  if (!s.solution.proof?.length) fail('solution.proof is empty');
-  if (!Array.isArray(s.continuity)) fail('continuity must be a list (empty if there is nothing to note)');
-  return s;
-}
+const lockFile = join(repo, 'worker/src/cases/studies.lock.json');
 
 // ---- Small helpers ----
 
@@ -133,12 +61,12 @@ const LANGUAGE: Record<string, string> = { en: 'English', 'zh-HK': 'Cantonese', 
 /** ` lang="…"` for text quoted from a case file that is not in English. */
 const la = (c: Scenario) => (langOf(c) === 'en' ? '' : ` lang="${langOf(c)}"`);
 
-/** The author's notes at the foot of a case file: the last block comment in it. */
+/** The author's notes at the foot of a case file: the last block comment in it. Empty if the case has none. */
 function groundTruth(c: Scenario): string {
   const src = readFileSync(join(repo, 'worker/src/cases', `${c.id}.ts`), 'utf8');
   const at = src.lastIndexOf('/*');
   const end = src.lastIndexOf('*/');
-  if (at < 0 || end < at || !/GROUND TRUTH|WHAT REALLY HAPPENED/.test(src.slice(at, end))) throw new Error(`${c.id}: no ground-truth notes at the foot of the case file`);
+  if (at < 0 || end < at || !/GROUND TRUTH|WHAT REALLY HAPPENED/.test(src.slice(at, end))) return '';
   return src.slice(at + 2, end).replace(/^\s*\n/, '').trimEnd();
 }
 
@@ -184,6 +112,82 @@ function notesHtml(text: string): string {
   return blocks.join('\n');
 }
 
+// ---- Is the study still true to the case? ----
+
+/** JSON with its keys in a fixed order, so that reordering a case file's fields is not a change. */
+function stable(v: unknown): string {
+  if (Array.isArray(v)) return `[${v.map(stable).join(',')}]`;
+  if (v && typeof v === 'object')
+    return `{${Object.keys(v)
+      .sort()
+      .map((k) => `${JSON.stringify(k)}:${stable((v as Record<string, unknown>)[k])}`)
+      .join(',')}}`;
+  return JSON.stringify(v) ?? 'null';
+}
+/** Every piece of text in a value, as plain text. */
+function words(v: unknown): string {
+  if (typeof v === 'string') return v;
+  if (Array.isArray(v)) return v.map(words).join('\n');
+  if (v && typeof v === 'object') return Object.values(v).map(words).join('\n');
+  return '';
+}
+const print = (v: unknown) => createHash('sha256').update(stable(v)).digest('hex').slice(0, 12);
+
+/** The facts of a case, in the parts a study leans on, without the study itself. */
+function parts(c: Scenario): { key: string; label: string; value: unknown }[] {
+  const facts = ({ study: _s, portraitUrl: _p, secretFound: _f, ...rest }: Suspect) => rest;
+  return [
+    { key: 'facts', label: 'the victim, the briefing or the exhibits', value: [c.crimeScene, c.killerId, c.introText, c.commonKnowledge] },
+    { key: 'timeline', label: 'the timeline', value: c.globalTimeline },
+    { key: 'ending', label: "the closing comic or the author's notes", value: [c.finale?.panels ?? null, groundTruth(c)] },
+    ...c.suspects.map((s) => ({ key: s.id, label: `${s.name}'s entry`, value: facts(s) })),
+  ];
+}
+const fingerprint = (c: Scenario) => Object.fromEntries(parts(c).map((p) => [p.key, print(p.value)]));
+
+type Lock = Record<string, Record<string, string>>;
+const lock: Lock = existsSync(lockFile) ? JSON.parse(readFileSync(lockFile, 'utf8')) : {};
+
+/** What the build found out about a case's study. */
+interface Review {
+  /** Parts of the case that have changed since the study was last read against it (keys from `parts`). */
+  changed: { key: string; label: string }[];
+  /** The study has never been recorded as read against the case. */
+  unread: boolean;
+  /** Things in the study that no longer match the case. */
+  problems: string[];
+}
+
+function review(c: Scenario): Review {
+  const problems: string[] = [];
+  const st = c.study;
+  const ids = new Set(c.suspects.map((s) => s.id));
+  const written = !!st || c.suspects.some((s) => s.study);
+  if (!written) return { changed: [], unread: false, problems };
+
+  if (st) {
+    for (const h of st.victim.holds) if (!ids.has(h.over)) problems.push(`The victim's study names "${h.over}", who is not a suspect in this case.`);
+    if (st.evidence.length !== c.crimeScene.clues.length)
+      problems.push(`The study explains ${st.evidence.length} exhibits and the case has ${c.crimeScene.clues.length}, so explanations may sit against the wrong exhibit.`);
+    for (const [i, e] of st.evidence.entries()) for (const id of e.points) if (!ids.has(id)) problems.push(`The study of exhibit ${i + 1} points at "${id}", who is not a suspect in this case.`);
+  } else problems.push('The suspects have studies but the case as a whole has none.');
+  for (const s of c.suspects) if (!s.study) problems.push(`${s.name} has no study.`);
+
+  // Every clock time the study mentions should be somewhere in the case itself.
+  const clock = (text: string) => new Set([...text.matchAll(/\b\d{1,2}:\d{2}\b/g)].map((m) => m[0].replace(/^0/, '')));
+  const canon = clock(words(parts(c).map((p) => p.value)));
+  const said = clock(words([st ?? null, c.suspects.map((s) => s.study ?? null)]));
+  for (const t of said) if (!canon.has(t)) problems.push(`The study mentions ${t}, a time that is nowhere in the case file.`);
+
+  const was = lock[c.id];
+  const now = fingerprint(c);
+  const all = parts(c);
+  if (!was) return { changed: [], unread: true, problems };
+  const changed = all.filter((p) => was[p.key] !== now[p.key]).map(({ key, label }) => ({ key, label }));
+  for (const key of Object.keys(was)) if (!(key in now)) changed.push({ key, label: `a suspect who has been removed (${key})` });
+  return { changed, unread: false, problems };
+}
+
 // ---- Page furniture ----
 
 const FONTS =
@@ -227,7 +231,7 @@ ${cases}
 <main id="main">
 ${opts.body}
 <footer class="foot">
-<p>Built from the case files in <code>worker/src/cases</code> and the studies in <code>wiki/profiles</code> by <code>npm run wiki</code>. The game does not link here.</p>
+<p>Every word here is read from the game's case files in <code>worker/src/cases</code> by <code>npm run wiki</code>. The game does not link here.</p>
 </footer>
 </main>
 </div>
@@ -260,13 +264,25 @@ const sheet = (rows: ([string, string] | null)[]) =>
 
 // ---- A case ----
 
-function casePage(c: Scenario, st: Study): string {
+/** Said where a study would go and none has been written. */
+const NO_STUDY = '<p class="nostudy">No study has been written for this yet. It goes in the <code>study</code> field of the case file.</p>';
+
+function casePage(c: Scenario, rv: Review): string {
+  const st = c.study;
+  const loose = st?.continuity ?? [];
+  /** The suspect ids a list names, less any who are not in the case. */
+  const known = (list: string[]) => list.filter((id) => c.suspects.some((s) => s.id === id));
+  /** True when the facts a suspect's study leans on have changed since it was read against them. */
+  const behind = (id: string) => rv.unread || rv.changed.some((x) => x.key === id || x.key === 'timeline');
+  const flag = (on: boolean) => (on ? '<p class="behind">The case file has changed since this was last read against it.</p>' : '');
+  const whole = rv.unread || rv.changed.length > 0;
   const killer = c.suspects.find((s) => s.id === c.killerId)!;
   const cast = CASTING[c.id];
   const L = la(c);
   const english = englishTitle(c);
   const cs = c.crimeScene;
   const hotspot = (i: number) => c.scene?.hotspots.find((h) => h.clue === i);
+  const notes = groundTruth(c);
 
   const sections: [string, string][] = [
     ['truth', 'What really happened'],
@@ -278,8 +294,8 @@ function casePage(c: Scenario, st: Study): string {
     ['suspects', 'The five suspects'],
     ['relations', 'Who is what to whom'],
     ['solution', 'The solution'],
-    ['notes', "The author's notes"],
-    ...(st.continuity.length ? ([['continuity', 'Loose ends']] as [string, string][]) : []),
+    ...(notes ? ([['notes', "The author's notes"]] as [string, string][]) : []),
+    ...(loose.length ? ([['continuity', 'Loose ends']] as [string, string][]) : []),
   ];
 
   // The infobox.
@@ -308,22 +324,26 @@ ${sheet([
   ['Time of death', `<span${L}>${esc(cs.timeOfDeath)}</span>`],
   ['Background', `<span${L}>${esc(cs.backgroundStory)}</span>`],
 ])}
-${pad([
-  ['Who they were', esc(st.victim.who)],
-  ['How they saw it', esc(st.victim.perspective)],
-  ['What they felt', esc(st.victim.emotions)],
-  ['What they wanted', esc(st.victim.motivations)],
-  ['What they feared', esc(st.victim.fears)],
-  ['Their last hours', esc(st.victim.lastHours)],
-])}
+${
+  st
+    ? `${flag(whole)}${pad([
+        ['Who they were', esc(st.victim.who)],
+        ['How they saw it', esc(st.victim.perspective)],
+        ['What they felt', esc(st.victim.emotions)],
+        ['What they wanted', esc(st.victim.motivations)],
+        ['What they feared', esc(st.victim.fears)],
+        ['Their last hours', esc(st.victim.lastHours)],
+      ])}
 <h3>What stood between the victim and each suspect</h3>
 <table class="holds pad-table">
 <tbody>
 ${c.suspects
-  .map((s) => `<tr><th scope="row">${chip(c, s.id)}</th><td>${esc(st.victim.holds.find((h) => h.over === s.id)!.what)}</td></tr>`)
+  .map((s) => `<tr><th scope="row">${chip(c, s.id)}</th><td>${esc(st.victim.holds.find((h) => h.over === s.id)?.what ?? 'Nothing written yet.')}</td></tr>`)
   .join('\n')}
 </tbody>
-</table>
+</table>`
+    : NO_STUDY
+}
 </section>`;
 
   // The scene: the panorama as a flat map with a pin for each exhibit, then the exhibits.
@@ -345,7 +365,7 @@ ${c.scene.hotspots
   const exhibits = cs.clues
     .map((clue, i) => {
       const h = hotspot(i);
-      const e = st.evidence[i];
+      const e = st?.evidence[i];
       return `<li class="exhibit" id="exhibit-${i + 1}">
 <div class="exhibit-n">${i + 1}</div>
 ${h ? `<img class="exhibit-photo" src="${img(artPath(c.id, h.photo))}" alt="" loading="lazy">` : '<div class="exhibit-photo none">No close-up: not a marker at the scene</div>'}
@@ -353,7 +373,7 @@ ${h ? `<img class="exhibit-photo" src="${img(artPath(c.id, h.photo))}" alt="" lo
 <h4${L}>${esc(h?.label ?? `Exhibit ${i + 1}`)}</h4>
 <p class="typed"${L}>${esc(clue)}</p>
 ${h ? `<p class="conan"><b>Conan, at the scene:</b> <span${L}>${esc(h.line)}</span></p>` : ''}
-<div class="means"><b>What it really is.</b> ${esc(e.meaning)}${e.points.length ? ` <span class="points">${e.points.map((id) => chip(c, id)).join(' ')}</span>` : ''}</div>
+${e ? `<div class="means"><b>What it really is.</b> ${esc(e.meaning)}${known(e.points).length ? ` <span class="points">${known(e.points).map((id) => chip(c, id)).join(' ')}</span>` : ''}</div>` : ''}
 </div>
 </li>`;
     })
@@ -397,9 +417,9 @@ ${c.globalTimeline
 <tbody>
 ${c.suspects
   .map(
-    (s) => `<tr><th scope="row">${chip(c, s.id)}</th><td class="typed"${L}>${esc(s.timeline)}</td><td class="pad-cell"><ol class="moves">${st.suspects[s.id].truth
-      .map((t) => `<li><b>${esc(t.time)}</b> ${esc(t.what)}</li>`)
-      .join('')}</ol></td></tr>`,
+    (s) => `<tr><th scope="row">${chip(c, s.id)}</th><td class="typed"${L}>${esc(s.timeline)}</td><td class="pad-cell">${
+      s.study ? `${flag(behind(s.id))}<ol class="moves">${s.study.truth.map((t) => `<li><b>${esc(t.time)}</b> ${esc(t.what)}</li>`).join('')}</ol>` : NO_STUDY
+    }</td></tr>`,
   )
   .join('\n')}
 </tbody>
@@ -410,7 +430,7 @@ ${c.suspects
   // The suspects.
   const suspects = c.suspects
     .map((s) => {
-      const p = st.suspects[s.id];
+      const p = s.study;
       const voice = cast?.cast[s.id];
       const rel = s.relationships.length
         ? `<ul class="rel">${s.relationships.map((r) => `<li>${chip(c, r.targetId)} <b${L}>${esc(r.type)}</b> <span${L}>${esc(r.description)}</span></li>`).join('')}</ul>`
@@ -442,16 +462,20 @@ ${sheet([
 </div>
 <div>
 <h4>Character study</h4>
-${pad([
-  ['How they see it', esc(p.perspective)],
-  ['What they feel', esc(p.emotions)],
-  ['What they want', esc(p.motivations)],
-  ['What they fear', esc(p.fears)],
-  ['Why they lie', esc(p.whyTheyLie)],
-  ['What they really did', `<ol class="moves">${p.truth.map((t) => `<li><b>${esc(t.time)}</b> ${esc(t.what)}</li>`).join('')}</ol>`],
-  [s.isKiller ? 'What catches them' : 'What the detective gets from them', esc(p.gives)],
-  ['The tell', esc(p.tell)],
-])}
+${
+  p
+    ? `${flag(behind(s.id))}${pad([
+        ['How they see it', esc(p.perspective)],
+        ['What they feel', esc(p.emotions)],
+        ['What they want', esc(p.motivations)],
+        ['What they fear', esc(p.fears)],
+        ['Why they lie', esc(p.whyTheyLie)],
+        ['What they really did', `<ol class="moves">${p.truth.map((t) => `<li><b>${esc(t.time)}</b> ${esc(t.what)}</li>`).join('')}</ol>`],
+        [s.isKiller ? 'What catches them' : 'What the detective gets from them', esc(p.gives)],
+        ['The tell', esc(p.tell)],
+      ])}`
+    : NO_STUDY
+}
 </div>
 </div>
 </article>`;
@@ -483,6 +507,17 @@ ${c.suspects
 </div>
 </section>`;
 
+  // Said at the head of the page when the study has fallen behind the case, or no longer fits it.
+  const notice =
+    whole || rv.problems.length
+      ? `<div class="notice" role="note">
+${rv.unread ? '<p><b>The yellow pages of this case have not been read against the case file yet.</b> The white sheets are the file as it stands.</p>' : ''}
+${rv.changed.length ? `<p><b>The case file has changed since the yellow pages were last read against it.</b> The white sheets are the file as it stands; the yellow pages may lean on what it used to say. What changed: ${esc(rv.changed.map((x) => x.label).join('; '))}.</p>` : ''}
+${rv.problems.length ? `<ul>${rv.problems.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+<p class="how">Once the study has been re-read and put right: <code>npm run wiki -- --stamp ${c.id}</code></p>
+</div>`
+      : '';
+
   const body = `<article class="file">
 <header class="case-head">
 <p class="case-no">Case ${num(c)}</p>
@@ -493,9 +528,10 @@ ${english ? `<p class="english">${esc(english)}</p>` : ''}
 <div class="spread">
 <div class="spread-main">
 <p class="legend"><span class="key-sheet">White sheets</span> are the case file the game runs on, word for word. <span class="key-pad">Yellow pages</span> are a character study written for this wiki from that file: a reading of it, which the game does not use.</p>
+${notice}
 <section id="truth">
 <h2>What really happened</h2>
-<div class="pad lead">${esc(st.premise)}</div>
+${st ? `<div class="pad lead">${esc(st.premise)}</div>` : NO_STUDY}
 </section>
 <section id="briefing">
 <h2>The briefing</h2>
@@ -536,27 +572,35 @@ ${relations}
 <section id="solution">
 <h2>The solution</h2>
 <p class="verdict">${chip(c, killer.id)} <span${L}>${esc(killer.role)}</span></p>
-${pad([
-  ['How', esc(st.solution.how)],
-  ['Why', esc(st.solution.why)],
-  ['The chain of proof', `<ol class="proof">${st.solution.proof.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>`],
-])}
+${
+  st
+    ? `${flag(whole)}${pad([
+        ['How', esc(st.solution.how)],
+        ['Why', esc(st.solution.why)],
+        ['The chain of proof', `<ol class="proof">${st.solution.proof.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>`],
+      ])}`
+    : ''
+}
 ${sheet([['Read out after the verdict', `<span${L}>${esc(killer.postGameReveal)}</span>`]])}
 ${c.finale ? `<h3>The closing comic</h3>\n<p class="aside">Shown once the verdict is in: what really happened, in pictures.</p>\n${comic(c, c.finale.panels)}` : ''}
 </section>
-<section id="notes">
+${
+  notes
+    ? `<section id="notes">
 <h2>The author's notes</h2>
 <p class="aside">The ground-truth notes kept at the foot of the case file, exactly as written.</p>
 <div class="sheet notes">
-${notesHtml(groundTruth(c))}
+${notesHtml(notes)}
 </div>
-</section>
+</section>`
+    : ''
+}
 ${
-  st.continuity.length
+  loose.length
     ? `<section id="continuity">
 <h2>Loose ends</h2>
 <p class="aside">Places where the case file disagrees with itself, found while writing the study.</p>
-<ul class="pad loose">${st.continuity.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+<ul class="pad loose">${loose.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
 </section>`
     : ''
 }
@@ -571,7 +615,7 @@ ${CASES.indexOf(c) < CASES.length - 1 ? `<a class="next" href="${page(CASES[CASE
 
 // ---- The index ----
 
-function indexPage(studies: Map<string, Study>): string {
+function indexPage(reviews: Map<string, Review>): string {
   const folders = CASES.map((c, i) => {
     const killer = c.suspects.find((s) => s.id === c.killerId)!;
     const english = englishTitle(c);
@@ -601,7 +645,11 @@ ${english ? `<span class="english">${esc(english)}</span>` : ''}
     ),
   ]).join('\n');
 
-  const loose = CASES.reduce((n, c) => n + studies.get(c.id)!.continuity.length, 0);
+  const loose = CASES.reduce((n, c) => n + (c.study?.continuity.length ?? 0), 0);
+  const behind = CASES.filter((c) => {
+    const r = reviews.get(c.id)!;
+    return r.unread || r.changed.length || r.problems.length;
+  });
   const body = `<article class="file">
 <header class="index-head">
 <h1>The closed files</h1>
@@ -629,25 +677,42 @@ ${people}
 <h2>How to read a file</h2>
 <p><span class="key-sheet">White sheets</span> are the case file the game runs on, quoted word for word: the briefing, the exhibits, each suspect's account, motive, secret and admission, the timeline of what actually happened, and the author's own ground-truth notes. Cases 11 and 12 are played in Cantonese and Mandarin, and their files are quoted in the original.</p>
 <p><span class="key-pad">Yellow pages</span> are a character study written for this wiki: how the victim and each suspect saw that night, what they felt, wanted and feared, why each one lies, and what each exhibit really is. It is a reading of the case file and adds no facts to it. The game does not use it.</p>
+<p>Nothing here is kept in the wiki itself. Both papers are read from the game's case files each time the wiki is built, so a change to a case is a change here. Because a study is prose about the facts, a page says so when the facts under it have changed since the study was last read against them.</p>
 <p>Writing the studies turned up ${loose} places where a case file disagrees with itself. Each case lists its own under “Loose ends”.</p>
+${
+  behind.length
+    ? `<div class="notice" role="note"><p><b>The yellow pages of ${behind.length === 1 ? 'one case' : `${behind.length} cases`} need reading again</b>, because the case file has changed under them: ${behind.map((c) => `<a href="${page(c)}">Case ${num(c)}</a>`).join(', ')}.</p></div>`
+    : ''
+}
 </section>
 </article>`;
   return shell({ title: 'Five Liars case wiki', body, cls: 'index' });
 }
 
-// ---- Write, or check ----
+// ---- Stamp, then write ----
 
-const studies = new Map(CASES.map((c) => [c.id, loadStudy(c)]));
-const files = new Map<string, string>([['index.html', indexPage(studies)], ...CASES.map((c) => [page(c), casePage(c, studies.get(c.id)!)] as [string, string])]);
+const at = process.argv.indexOf('--stamp');
+if (at >= 0) {
+  const named = process.argv.slice(at + 1).filter((a) => !a.startsWith('-'));
+  for (const id of named) if (!CASES.some((c) => c.id === id)) throw new Error(`No case "${id}". Cases are named like case_003.`);
+  const which = CASES.filter((c) => !named.length || named.includes(c.id));
+  for (const c of which) lock[c.id] = fingerprint(c);
+  for (const id of Object.keys(lock)) if (!CASES.some((c) => c.id === id)) delete lock[id];
+  writeFileSync(lockFile, `${JSON.stringify(lock, null, 1)}\n`);
+  console.log(`Recorded ${which.length === CASES.length ? 'every case' : which.map((c) => c.id).join(', ')} as it now stands.`);
+}
 
-if (check) {
-  const stale = [...files].filter(([name, html]) => !existsSync(join(out, name)) || readFileSync(join(out, name), 'utf8') !== html).map(([name]) => name);
-  if (stale.length) {
-    console.error(`The wiki is out of date (${stale.join(', ')}). Run "npm run wiki" in game/ and commit the result.`);
-    process.exit(1);
-  }
-  console.log(`The wiki is up to date: ${files.size} pages.`);
-} else {
-  for (const [name, html] of files) writeFileSync(join(out, name), html);
-  console.log(`Wrote ${files.size} wiki pages to wiki/.`);
+const reviews = new Map(CASES.map((c) => [c.id, review(c)]));
+const files = new Map<string, string>([['index.html', indexPage(reviews)], ...CASES.map((c) => [page(c), casePage(c, reviews.get(c.id)!)] as [string, string])]);
+
+// A page for a case that no longer exists is removed.
+for (const name of readdirSync(out)) if (name.endsWith('.html') && !files.has(name)) rmSync(join(out, name));
+for (const [name, html] of files) writeFileSync(join(out, name), html);
+console.log(`Wrote ${files.size} wiki pages to wiki/.`);
+
+for (const c of CASES) {
+  const r = reviews.get(c.id)!;
+  if (r.unread) console.warn(`${c.id}: the study has not been read against the case file yet.`);
+  if (r.changed.length) console.warn(`${c.id}: changed since the study was last read against it: ${r.changed.map((x) => x.label).join('; ')}.`);
+  for (const x of r.problems) console.warn(`${c.id}: ${x}`);
 }

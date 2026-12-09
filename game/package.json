@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test:e2e": "node tests/e2e.cjs",
-    "build:pages": "npm run gen && tsc --noEmit && vite build --outDir ../play --emptyOutDir",
+    "build:pages": "npm run gen && tsc --noEmit && vite build --outDir ../play --emptyOutDir && npm run wiki",
     "wiki": "tsx scripts/wiki.ts"
   },
   "dependencies": {

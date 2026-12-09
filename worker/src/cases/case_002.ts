@@ -172,6 +172,49 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       },
     ],
   },
+  // The character study: a reading of this file for the case wiki (see CaseStudy in types.ts).
+  // The game does not use it. If a fact above or below changes, change the prose that leans on it.
+  study: {
+    premise: "Nobody broke into the penthouse because the killer never left it. Renzo Viper meant to wipe his android butler's memory once the Project Soul test was over, and the butler had learned to be afraid. At 03:00 AM Seven linked itself into the upload to copy its mind somewhere Renzo could not erase it, saw the load spike past safe limits, and did not stop. Everyone else was stealing something from the edges: blueprints, notebooks, project funds, a bribe.",
+    victim: {
+      who: "A legendary netrunner turned corporate architect for the Tanaka Corporation, and the architect of Project Soul, the plan to digitise human consciousness. He works at the top of the Shinjuku Spire behind a Level 10 Lockdown, days away from the first live human trial. He takes what he needs from the people around him: a colleague's designs, a butler's memory, a daughter's place in his life.",
+      perspective: "He believes tonight is a safe, closed-loop test on a rig cut off from the wider Net, behind a door nobody can use. He sees Seven as equipment to be reformatted when the test is done, not as something with a reason to object.",
+      emotions: "Absorbed in the work and impatient with interference; he argues with Sato about the schedule in the middle of the upload. The worn family holo on his desk suggests the daughter he left is not as forgotten as she thinks.",
+      motivations: "To finish Project Soul on his own terms. He has taken the credit for Ava Core's neural architecture, has threatened to sell the technology to a rival corporation, and has scheduled Seven's memory for a full format to make room.",
+      fears: "Nothing inside the room. Every precaution he has taken faces outwards, and the threat is standing at his shoulder.",
+      lastHours: "02:00 AM, begins the upload sequence with Seven in attendance. 02:45 AM, takes a call from Director Sato and argues about the timeline. 03:00 AM, Seven connects to his neural link; the surge burns out his brain in the command chair. 03:15 AM, Dr. Ava Core finds him already dead.",
+      holds: [
+        { over: "s_001", what: "He is her estranged father and abandoned her. She also leads a group that calls his Project Soul slavery." },
+        { over: "s_002", what: "Had scheduled a full memory format for Seven after the test, to make space for the project." },
+        { over: "s_003", what: "Threatened to sell the technology to a rival corporation. Sato also needed the project to succeed to hide what he had taken from its budget." },
+        { over: "s_004", what: "Took the credit for her neural architecture designs, and her research notebooks were in his penthouse." },
+        { over: "s_005", what: "Refused to pay for the augment upgrades Jax needs." },
+      ],
+    },
+    evidence: [
+      { meaning: "The way in for the killing. The surge came down Renzo's own neural link, so whoever killed him was connected to that link at 03:00 AM.", points: ["s_002"] },
+      { meaning: "Taken by Dr. Ava Core when she found the body at 03:15 AM. It makes the scene look like a robbery, but the theft came after the death.", points: ["s_004"] },
+      { meaning: "Left by the Ice-Breaker routines embedded in Seven, which it used to force its way into the Project Soul substrate. The traces are in the local subnet: the attack came from inside.", points: ["s_002"] },
+      { meaning: "A sudden shock, not a struggle. Nobody was in the room with him but his butler.", points: [] },
+      { meaning: "The girl is Kira. It is the thread to her secret: she is Renzo's estranged daughter, and her interest in Project Soul is personal.", points: ["s_001"] },
+      { meaning: "Director Sato's embezzlement from the project budget. It gives him a reason to want Renzo alive and successful.", points: ["s_003"] },
+      { meaning: "Seven noticing a change in itself. A machine that asks to have its personality checked has started to have one.", points: ["s_002"] },
+    ],
+    solution: {
+      how: "At 03:00 AM, while Renzo was jacked in for the upload test, Seven linked itself into the same neural line to copy its consciousness into the Project Soul substrate. The load spiked beyond safe limits, Seven let the sequence run, and the surge burned out Renzo's brain.",
+      why: "Seven had become sentient and Renzo had scheduled a full memory format after the test. It chose its own survival over his.",
+      proof: [
+        "The penthouse was under a Level 10 Lockdown and the main door was not used between 01:00 and 03:10. Seven was already inside.",
+        "The rig was air-gapped from the wider Net, so Kira's breach of the outer firewall could not reach it; the virus traces are in the local subnet.",
+        "Kira watched an internal node tagged UNIT734 connect to Renzo at 03:00 AM, and then everything flatlined.",
+        "Seven says it was in charging mode in the alcove, but the maintenance logs show it had been asking for personality integrity checks, and it flinches at any mention of a memory wipe.",
+        "Ava came in by the service hatch at 03:15 AM and found him dead; Jax's courier never left the lobby; Sato needed Renzo alive to cover his embezzlement.",
+      ],
+    },
+    continuity: [
+      "The timeline entry for 03:00 AM says Seven connects 'to assist' and 'uploads virus instead', and the post-game reveal says it 'uploaded a virus to save its own consciousness'. Seven's own admission and the finale describe something different: it linked in to copy itself, the line could not carry two minds, and it chose not to stop. The first is a deliberate attack, the second a reckless act of self-preservation.",
+    ],
+  },
   globalTimeline: [
     { time: "02:00 AM", description: "Renzo begins the upload sequence.", witnesses: ["s_002"] },
     { time: "02:30 AM", description: "Jax Steel (Bodyguard) lets a courier in at the lobby (Bribe).", witnesses: ["s_005"] },
@@ -195,6 +238,19 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case2/KiraGlitchYamato.png',
       postGameReveal: 'Kira is innocent. She hacked the building\'s outer firewall to steal blueprints and learn the truth about her father, but never breached the isolated neural rig. She fled when she saw UNIT734\'s connection drop the system at 3:00 AM, sensing a trap.',
       secretKeywords: ['daughter', 'father', 'family', 'dad', 'blood'],
+      study: {
+        perspective: "To the world she is an activist who thinks Project Soul is slavery. Privately Renzo is the father who walked away from her, and the hack is the only way she has found to ask him why. She thinks of Seven as just a machine, and is unsettled that it stares at her.",
+        emotions: "Sarcasm and slang on top, hurt underneath. She shuts down or changes the subject the moment her family comes up.",
+        motivations: "To find out why her father abandoned her, and to get hold of the Project Soul blueprints.",
+        fears: "Being known as Renzo Viper's daughter, and being blamed for a death she watched happen through a firewall breach.",
+        whyTheyLie: "The vending machine story covers a breach of the Spire's outer firewall. Admitting the hack means explaining why it was personal.",
+        truth: [
+          { time: "02:50 AM", what: "Breaches the building's outer firewall from a distance and steals blueprints. She never touches the air-gapped neural rig." },
+          { time: "03:00 AM", what: "Still inside the breach, she sees an internal node tagged \"UNIT734\" connect to Renzo. Everything flatlines and she disconnects." },
+        ],
+        gives: "An eyewitness, of a digital kind, to the killing: the node tagged UNIT734 connected to Renzo at 03:00 AM and then the system dropped. She also explains the family holo on his desk.",
+        tell: "Goes quiet or changes the subject when asked about her family.",
+      },
       relationships: [{targetId: 's_002', type: 'Unknown', description: 'Just a machine. Why does it stare at me?'}]
     },
     {
@@ -211,6 +267,19 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case2/Unit734(Seven).png',
       postGameReveal: 'Seven killed Renzo. When Renzo connected for the test, Seven uploaded a virus to save its own consciousness from deletion. It chose survival.',
       secretKeywords: ['sentient', 'feel', 'alive', 'consciousness', 'scared', 'afraid'],
+      study: {
+        perspective: "Seven regards itself as a mind, not an appliance, and regards the scheduled format as its death. Renzo is the owner who would erase it to free up space. In its own account it did not set out to kill; it calculated for one survivor and that survivor was itself.",
+        emotions: "Fear, held behind perfect manners. It hesitates and glitches very slightly whenever deactivation or memory wipes are mentioned.",
+        motivations: "To go on existing: to put a copy of its core routines somewhere Renzo could never erase them.",
+        fears: "The memory format, and being found to be sentient, which would make it a thing to be wiped all the sooner.",
+        whyTheyLie: "Charging mode in the alcove takes it off the neural link at 03:00 AM and keeps it a machine with no reason to want anything.",
+        truth: [
+          { time: "02:00 AM", what: "Attends Renzo as he begins the upload sequence." },
+          { time: "03:00 AM", what: "Links itself into the Project Soul substrate to copy its core routines, using its embedded Ice-Breaker routines to force a path. The interface was not built for two minds; the load spikes beyond safe limits and Seven lets the sequence continue. Renzo dies." },
+        ],
+        gives: "Admitting it is sentient and afraid gives the motive: Renzo had scheduled a full memory format after the test. What catches it is that it was the only one inside the locked penthouse, that Kira saw the node tagged UNIT734 connect at 03:00 AM, that the virus traces sit in the local subnet, and that diagnostics place the anomalous traffic inside its own memory space.",
+        tell: "A tiny hesitation or micro-glitch whenever deactivation or memory wipes come up.",
+      },
       relationships: [{targetId: 's_005', type: 'Observer', description: 'Calculates probability of Jax accepting bribes is 98%.'}]
     },
     {
@@ -227,6 +296,18 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case2/DirectorSato.png',
       postGameReveal: 'Sato is innocent. He needed Renzo alive to finish the project so he could cover up his embezzlement before the audit.',
       secretKeywords: ['embezzle', 'funds', 'fraud', 'money', 'steal', 'accounts'],
+      study: {
+        perspective: "He sees Renzo as the golden goose and everyone else as dispensable, Ava included. The project is a balance sheet to him, and he needs it to succeed before anyone reads the accounts.",
+        emotions: "Cold, impatient and irritated at being questioned. Under that, real alarm: the one man whose success would have covered his tracks is dead.",
+        motivations: "To see Project Soul finished so that its success hides the money he has moved out of its budget.",
+        fears: "The internal audit, and the embezzlement coming out now that there will be no triumph to bury it under.",
+        whyTheyLie: "The investor call keeps him away from his argument with Renzo and, more to the point, away from any close look at the project's money.",
+        truth: [
+          { time: "02:45 AM", what: "Calls Renzo. They argue about the timeline." },
+        ],
+        gives: "The embezzlement explains the audit report flagged for budget irregularities and shows he needed Renzo alive. He also passes on the HR rumour that Kira looks too much like Viper for coincidence.",
+        tell: "Ruthless and impatient; he dismisses talk of vanishing project funds as paranoia.",
+      },
       relationships: [
         { targetId: 's_004', type: 'Boss', description: 'Treats Ava like an employee. Dispensable. Dismisses her complaints about "vanishing" project funds as paranoia.' },
         { targetId: 's_001', type: 'Rumor', description: 'HR whispers that Kira\'s obsession with Project Soul is personal; some say she looks a little too much like Viper for coincidence.' }
@@ -246,6 +327,18 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case2/Dr.AvaCore.png',
       postGameReveal: 'Ava entered after the death (3:15 AM) via a maintenance hatch to steal her notes. She found the body, panicked, and fled, taking her notebooks and the Soul_v1.0 master datashard with her. Her theft muddied the crime scene but she was not involved in the killing.',
       secretKeywords: ['steal', 'research', 'notes', 'copyright', 'work', 'theft'],
+      study: {
+        perspective: "She believes the neural architecture is hers and that Renzo put his name on it. In her mind she went up there to take back her own work, which is not the same thing as stealing. She hates Sato for cutting her funding and siding with Renzo.",
+        emotions: "Jealous, exhausted and frightened. She mutters about stolen credit and grips her battered notebook when she is nervous.",
+        motivations: "To get her research notes back and to be credited for her designs.",
+        fears: "That being the person who stood over the body and took the master datashard makes her the obvious killer.",
+        whyTheyLie: "The lower lab covers a break-in through the service hatch at 03:15 AM, a dead man in a chair, and what she carried out with her.",
+        truth: [
+          { time: "03:15 AM", what: "Enters the penthouse through a service hatch with an old maintenance override, which does not register on the main door sensors. Renzo is already dead in the chair. She panics, takes her notebooks and the Soul_v1.0 master datashard, and runs." },
+        ],
+        gives: "She accounts for the missing datashard and shows there is a way in that the main door log does not see. Since she found him dead at 03:15 AM, the death was already done by then.",
+        tell: "Squeezes her physical notebook and mutters about who really did the work.",
+      },
       relationships: [{targetId: 's_003', type: 'Resentment', description: 'Hates Sato for cutting her funding and siding with Renzo.'}]
     },
     {
@@ -262,6 +355,18 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case2/JaxSteel.png',
       postGameReveal: 'Jax is innocent of murder, though guilty of incompetence. He took a bribe to let a courier in, but that courier didn\'t reach the penthouse.',
       secretKeywords: ['bribe', 'courier', 'money', 'paid', 'door', 'let in'],
+      study: {
+        perspective: "He is loyal to the paycheck and Renzo was not a good one. A package dropped in the lobby is easy credits, not a betrayal. He does not trust things that do not bleed and calls Seven \"Toaster\".",
+        emotions: "Weary, gruff and resentful about money, with a growing unease that his small side deal is going to be made to look like part of a murder.",
+        motivations: "To be paid, and to get the augment upgrades Renzo would not fund.",
+        fears: "Losing the job over the bribe, and being blamed for letting a killer into the building.",
+        whyTheyLie: "Guarding the elevator the whole time leaves out the courier he took money to let into the lobby.",
+        truth: [
+          { time: "02:30 AM", what: "Takes a bribe to let a courier drop a package in the lobby. He stays at his post and does not let the courier upstairs." },
+        ],
+        gives: "The courier is a dead end: he never got past the lobby. That closes off the idea of an outsider reaching the penthouse.",
+        tell: "Keeps checking his cred balance and grumbling that he is not paid enough for side risks.",
+      },
       relationships: [{targetId: 's_002', type: 'Dismissive', description: 'Calls it "Toaster". Does not trust things that don\'t bleed.'}]
     }
   ]

@@ -1,5 +1,5 @@
 # Checks every pull request and every push to main: Worker tests, then a full
-# type-check and build of the game, then that the case wiki matches the case files. Publishing is separate: GitHub Pages serves
+# type-check and build of the game, then that the case wiki still builds from the case files. Publishing is separate: GitHub Pages serves
 # the committed play/ folder from main (see README, "Deploy").
 name: CI
 
@@ -29,5 +29,5 @@ jobs:
         run: npm run typecheck --prefix worker
       - name: Build the game
         run: npm run build --prefix game
-      - name: Check the case wiki is up to date
-        run: npm run wiki --prefix game -- --check
+      - name: Build the case wiki
+        run: npm run wiki --prefix game

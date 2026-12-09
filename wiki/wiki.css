@@ -326,6 +326,42 @@ q.typed {
   border-left: 2px solid var(--pad-margin);
 }
 
+/* Said when a study has fallen behind the case it was written from. */
+.notice {
+  max-width: 46rem;
+  margin: 0 0 1.5rem;
+  padding: 0.9rem 1.1rem 0.6rem;
+  border: 3px solid var(--stamp);
+  background: var(--sheet);
+}
+.notice p,
+.notice ul {
+  margin: 0 0 0.5rem;
+}
+.notice ul {
+  padding-left: 1.2rem;
+}
+.notice .how {
+  color: var(--ink-soft);
+  font-size: 0.925rem;
+}
+.behind {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.2rem 0.6rem 0.1rem;
+  border: 2px solid var(--stamp);
+  color: var(--stamp);
+  background: var(--sheet);
+  font-family: var(--typed);
+  font-size: 0.875rem;
+}
+.nostudy {
+  padding: 0.7rem 0.9rem;
+  border: 1px dashed var(--ink-soft);
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
 /* ---- A suspect's name wherever it appears ---- */
 
 .chip {
