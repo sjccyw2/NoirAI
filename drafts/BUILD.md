@@ -144,3 +144,91 @@ still wrong if it is. `game/.art-budget.json` caps the spending: do not edit it.
 - Everything the detective needs in order to prove the case is reachable: in an exhibit, or in
   what a suspect says in their first account, when pressed, or when their secret is out.
 - No suspect knows what they could not know. No one but the killer lies about the killing.
+
+## The builders, and the order they work in
+
+A case is built by several builders, some at the same time. Each edits only what is listed for
+it, and none commits or pushes.
+
+1. **Case-file writer** and **cast artist**, together. The writer makes
+   `worker/src/cases/case_0NN.ts` and registers the case. The cast artist first writes
+   `drafts/caseNN/build/looks.md` (how each person and each room looks; everyone after works from
+   it), then makes the portraits, the scene photograph(s) and Conan's outfit.
+2. When both are done, together: the **comic artist**, a **panorama artist** for each place, the
+   **verifier** and the **play-tester**.
+
+### Comic artist
+
+Makes the cold open's pictures and the closing comic's: `game/art/case_0NN.comic.json`, then
+`CaseNN/open/*.png` and `CaseNN/finale/*.png`. Works from the `opening` and `finale` blocks of
+the case file (the picture each panel needs is whatever its `caption` and `say` are about),
+`looks.md`, the portraits and the scene photograph(s), which are the references that keep faces
+and rooms the same. `game/art/README.md` ("The cold open", "The closing comic", "Making the comic
+pictures") has the rules; `game/art/case_013.comic.json` is a recent example. In particular:
+the cold open shows no suspect's face except in the line-up (which the game builds from the
+portraits: a `lineup` panel needs no picture), shows the discovery and never the killing, and
+shows nothing that points at or away from anyone; the closing comic shows the killer with the
+portrait's face, and no gore, wound or weapon touching anyone. No lettering in any picture. The
+bottom fifth of each picture stays calm and dark: the words are lettered there. Edits only the
+comic prompt file and the pictures, and may correct an `image` name in the case file's `opening`
+or `finale` if a picture had to be named differently. About ten pictures; at most six remakes.
+
+### Panorama artist (one for each place)
+
+Makes one place's walk: `game/art/case_0NN.scene.json` (or `.scene2.json`), the 360° panorama,
+the hotspot positions and the close-ups. `game/art/README.md` ("The scene walk", "The panorama",
+"Hotspots and close-ups", "More than one place") is the method, and Case 1's and Case 13's scene
+files are the examples. The steps:
+
+1. Write the prompt file. The panorama prompt describes the room by direction, all the way round,
+   from `looks.md` and the scene photograph (its `reference`), and places every hotspot's object
+   somewhere it can be seen and tapped, apart from the others (at least fifteen degrees between
+   any two, none straight up or straight down, the important ones near eye level), exactly as the
+   exhibit describes it: the right number of glasses, the right side of the table. Nothing in the
+   room may contradict an exhibit or an `extra`, and nothing may show the solution. No legible
+   writing anywhere.
+2. `CASE=case_0NN [SCENE=2] npx tsx scripts/scene-art.ts panorama`, then `grid <dir>` and look at
+   the grid pictures and the phone views. Check the room, the join behind the camera
+   (`view-yaw180.jpg`), and that every hotspot's object is there and is what the exhibit says. A
+   panorama that is missing an object or has one wrong is made again with a better prompt: at
+   most three panoramas for a place. A small flaw can be accepted and reported.
+3. Measure each object's yaw and pitch on the grid (`look <yaw> <pitch> [fov]` gives a closer
+   view to check a measurement) and write them into that place's hotspots in the case file, with
+   a `start` that looks at the heart of the room. Edit only those numbers in the case file. Then
+   `check <dir>` and look at `hotspots.jpg` and each `hotspot-N.jpg`: every marker must sit on its
+   object.
+4. Write the close-ups into the prompt file (one for each hotspot, in the order of the place's
+   hotspots, `file` named as the hotspot's `photo`, `view` at the measured position) and make
+   them: `scene-art.ts clues`. Look at each: it must show that exhibit as the exhibit describes
+   it and nothing that contradicts another. At most four remakes.
+5. If the room as drawn has something prominent that the place's `extras` do not cover, or lacks
+   something they mention, say so in the report (the `extras` are the case-file writer's; give
+   the wording you propose).
+
+### Verifier
+
+Reads the finished case file against the draft and reports; edits nothing. Checks, line by line:
+every time, figure and name in `crimeScene`, `globalTimeline`, each suspect and the comics
+against `backbone.md`; that each exhibit string carries all its drafted facts and no more; that
+each `globalTimeline` event lists exactly the people who know it first hand; that each suspect's
+`timeline`, `truthPayload` and `playbook` match their `testimony.md` and never give them
+knowledge their `private.md` denies; that the chain of proof in the backbone can be walked from
+the exhibits plus what the suspects will say under those fields; that every innocent can be
+cleared the way the backbone clears them; and that nothing public (briefing, common knowledge,
+cold open, scene lines and extras, descriptions, background story) contains or implies any part
+of the solution or says anything false. The report lists each fault with the place in the file,
+what the draft says and the exact replacement text.
+
+### Play-tester
+
+Uses the real models. Designs the case's voices (`cd worker && npx tsx scripts/design-voices.ts
+case_0NN`, which writes `src/voices.json`), checks the session formats (`npx tsx
+scripts/check-schema.ts`) and runs the secret-gate check on the case (`npx tsx
+scripts/eval-director.ts case_0NN --verbose`, and again with `--text`). Then questions each
+suspect in writing through the game's own typed endpoint (`/api/talk`, called on the Worker in
+process the way `scripts/eval-director.ts` does it), as a detective who does not know the answer
+would: first accounts, then the pressure the draft's testimony files expect, with the exhibits
+and what the others said, and for the killer every step the backbone stages. Reports, with the
+exchanges quoted: anything a suspect said that contradicts the case file, anything they gave up
+before it was earned or held back after, anything invented, and whether the case could be solved
+from what was said. Edits only `worker/src/voices.json`.
