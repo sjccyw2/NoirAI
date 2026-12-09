@@ -1,0 +1,60 @@
+{
+  "note": "Source prompts and settings for the Case 20 scene walk of the second place, the dark slot behind the painted backcloth of the Lyceum, Hollinbridge, at 11:40 on 17 March 1934 (exhibits 3 and 4): the 360° panorama (Case20/scene2/panorama.png) and two close-ups, one per hotspot of this place, in the order of its hotspots (clue-3.png, the lap with its smear and drag, the hole and the dagger in the bottom pocket, exhibit 3; clue-4.png, the winch with its pawl and the slipped sash cord, exhibit 4). Regenerate with `CASE=case_020 SCENE=2 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` from game/ (behind the proxy add NODE_USE_ENV_PROXY=1). Directions: yaw 0 looks along the slot towards the PROMPT end (stage left), the way Case20/Crimescene2.png looks, at the shut door in the prompt masking flat; the back of the backcloth (downstage) is on the RIGHT (yaw +90), the theatre's back wall (upstage) on the LEFT (yaw -90), and the screwed-down OP flat (stage right) is behind the camera on the join (yaw 180). (Facing the cloth from the slot one faces the house, as the actor does, so OP is on that viewer's right.) The camera stands about 5 ft OP of the lap, halfway between cloth and wall. The reference photograph draws the winch's crank on its side, pointing along the slot; the prompt corrects it to exhibit 4: the crank is placed so that the man winding faces the back wall with his back to the cloth. Fair-play rules the prompts enforce (drafts/case20/build/looks.md): only what exhibits 3 and 4 state; the smear, drag and smudge small, dry and dull brown; the cloth round the hole clean; the dagger nearly clean; the flex drawn only as far as the junction box; plain boards with no trap, hatch, ring, steps, push, opening or wire into the floor; no people; no writing. What was automatic and what was by hand is recorded below once the art is made.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case20/scene2",
+  "reference": "Case20/Crimescene2.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same place: the narrow dark slot behind the painted backcloth of an old English variety theatre in 1934, a long corridor-like space 30 ft long and 8 ft deep between the back of the hanging canvas backcloth and the theatre's brick back wall, rising into darkness. Exactly the same photoreal look, materials and lighting as the reference photograph, as if photographed today with a fine modern digital cinema camera: raw, dirty, much-patched canvas, old brick painted a dirty cream, dark oiled timber and black cast iron, worn dusty stage boards; cool, dusty, dim, slightly desaturated, faint grain; lit like a police photograph by one hard light at the camera that falls off into black towards the far ends and up into the dark. The camera stands at eye height (5 ft) in the slot, halfway between the cloth and the back wall. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is black darkness, the bottom edge is plain stage boards. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Far left and far right edges of the image (directly behind the camera, about 7 ft away): the end of the slot, closed by one plain black-painted flat standing on the boards, its foot fixed to the stage with two small flat iron brace-irons screwed into the boards. Plain and empty, nothing against it, nothing on it, the same on both edges.\n- Left half of the image (from about 160 degrees left round to about 20 degrees left): the theatre's back wall, running the length of the slot: old brick painted a dirty cream, stained, with a few old iron pipes running along it. Directly 40 degrees to the left of centre, at waist height on that wall, close to the camera: a small cast-iron geared hand winch bolted to the wall, with a rope drum wound with hemp rope, a toothed ratchet wheel with an iron pawl dropped down and resting in its teeth, and a crank handle. IMPORTANT, and unlike the reference photograph: the winch's drum axle sticks straight out of the wall, at right angles to it, pointing across the slot at the cloth, and the crank handle is on the near end of that axle, on the face of the winch that looks out from the wall, so the crank turns flat in a plane parallel to the wall like the hand of a clock on a clock face; a man winding it would stand facing the brick wall with his back to the cloth. The crank must NOT stick out sideways along the slot. From the pawl's lever a short length of thin pale sash cord hangs loose and slipped, dangling. Over the winch, on a small iron bracket, one small hooded electric lamp with a dark metal shade, unlit. From the lamp a thin flex runs along the back wall towards the far (centre) end, clipped to the brick at intervals.\n- Centre of the image (straight ahead, at the far end of the slot about 23 ft away, dim but visible): the far end closed by a black-painted masking flat with one plain narrow wooden door in it, shut, with a plain iron barrel bolt on this side of the door. On that flat, just left of the door near the corner with the back wall, a small dark junction box, where the flex from the lamp ends: the flex goes into the box and nothing comes out of it.\n- Right half of the image (from about 20 degrees right round to about 160 degrees right): the back of the painted backcloth, hanging straight, close (4 ft from the camera at its nearest, at 90 degrees right): raw dirty canvas, seams and patches, the paint of the temple showing through only as darker ghostly reversed upright bands where the pillars are; along its very bottom, resting on the boards, the bottom pocket, a long sewn canvas sleeve holding a weight, running the whole length of the cloth.\n- About 40 degrees right of centre, against the cloth: the edge of one of the dark pillar bands, where two edges of canvas overlap in a vertical lap 4 in wide running from 1 ft to 7 ft above the boards. On the inner edge of the lap, at knee height (2 ft 5 in to 2 ft 9 in up), one small dull dry brown smear the size of a hand's breadth, like old rust, and above it a fainter brown drag up the same edge to about 4 ft. Standing 1 ft in front of the cloth directly behind the lap, an upright frame: two tall timber rails shod with iron, braced, with an iron pulley wheel at its head; at the top of the frame an iron carriage, a slide with a socket plate, standing at the head; fixed to the carriage a cranked steel bar whose end points towards the lap but is drawn back and stops short of the cloth, its shank smudged with a little dull brown; in the frame, a wooden box of iron counterweights hanging low. The cranked end of the bar, at the head of the frame, is the only crank on the frame. A hemp rope runs from the carriage over the pulley and then down at a slant across the slot to the winch's drum on the back wall. The lap with its smear is seen just to the LEFT of the frame's left-hand rail, close beside it, not hidden behind it.\n- Just LEFT of the lap in the image, further along the cloth away from the camera, in this order going left: first, a foot from the lap (about 34 degrees right of centre), a basket dagger pushed point first into the bottom pocket, only its dark wooden grip, small brass cross-guard and an inch of bright steel blade showing above the pocket's edge, nearly clean; then, a little further left, 20 in from the lap (about 30 degrees right of centre), in the same dark pillar band, at 2 ft 6 in up, a little above the dagger's hilt, one small round hole the size of a sixpence through the canvas, the cloth around it clean. The lap, the dagger and the hole are close together on the cloth, all three within a few degrees of each other; the dagger is between the lap and the hole, never beyond the hole.\n\nStrict rules: the floor everywhere is plain worn dusty stage boards, unbroken: no trap, hatch, seam outline, ring, opening, steps, push or wire going into the floor. The smear, drag and smudge are small, dry and dull brown, never red, wet, running or pooled; no other stain anywhere. No people, no figures, no hands. No second rope, no second winch, no crank on the frame, no hand lamp lying about, no tools, no props, no ladder, no other dagger. The lamp's flex ends at the junction box and goes nowhere beyond it. Nothing hangs low overhead. No posters, no legible writing, numbers or lettering anywhere."
+  },
+  "guard": {
+    "reference": "Case20/scene2/panorama.png",
+    "box": [
+      2336,
+      967,
+      2912,
+      1543
+    ],
+    "size": "1024x1024",
+    "quality": "high",
+    "mask": [
+      [
+        0,
+        0
+      ],
+      [
+        880,
+        0
+      ],
+      [
+        880,
+        1024
+      ],
+      [
+        0,
+        1024
+      ]
+    ],
+    "feather": 24,
+    "prompt": "The first image is a detail of the back of a theatre backcloth, raw patched canvas, seen in a dark slot; the second image is the whole place, for the look only. Repaint the first image keeping exactly the same canvas, light, colours, perspective, the dark grey upright band of the pillar, the sewn bottom pocket along the foot and the brown-marked overlap at the far right edge, but change two things so that they are in this order from right to left: (1) the basket dagger, the same dagger (dark wooden grip, brass ball pommel, small brass cross-guard, an inch of bright nearly clean blade showing), stands pushed point first into the bottom pocket close to the right-hand overlap, inside the dark pillar band near its right side; (2) the small round hole the size of a sixpence, clean round its edge, is through the canvas inside the dark pillar band near its left side, a little higher than the dagger's pommel, at the height the hole is now. The light canvas to the left of the dark band is plain, with no hole and no dagger in it. Exactly one dagger and exactly one hole. No other change, no stains, no writing, no people, no hands."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken in the place shown in the reference image, which is a detail of the same place: the dark slot behind the painted backcloth of an English variety theatre in 1934, as if photographed today with a fine modern camera. Keep exactly the same objects, materials, colours and lighting as the reference: raw patched canvas, cream-painted brick, oiled timber and black iron, dusty stage boards, cool dim light, one hard light from the camera. Framed square, close, as a detective would photograph the thing, with shallow depth of field. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing anywhere. No people, no hands. The floor is plain boards with no trap, ring, opening or wire. Any brown marks are small, dry and dull, never red or wet.",
+    "clues": []
+  }
+}
