@@ -45,7 +45,7 @@ Times below are the bulletins' and Mae's, as near as I can fix them; I don't sta
 - 12:15 to 12:43: in the board room among my guests. Art Haley was there; Leon was in and out. SAW.
 - About 12:25: Harry Kolar came into the board room. SAW. I did not speak to him. I don't seek Harry out.
 - 12:20: Bulletin 10, Sloane still ahead. HEARD.
-- 12:34½: Leon came in and called it out: the Board's correction; Grady re-elected. HEARD. He bent to me and said aside: "Mr Lindqvist's replating the front, sir. Your paper for the front goes with it, I expect." HEARD (exactly). Fallon, the Mayor's young man, was at my elbow; I didn't think about him.
+- 12:34½: Leon came in and called it out: the Board's correction; Grady re-elected. HEARD. He bent to me and said aside: "Mr Lindqvist's replating the front, sir. Your paper for the front goes with it, I expect." HEARD (exactly). Fallon, the Mayor's young man, was close by when Leon bent to me; I didn't think about him.
   - That was the moment it turned over in me. My note, signed A.W., was in composing, set for the front. A replate of the front page kills what was on it. I took it as killed and melted, gone. INFER (wrongly, as to there being no trace).
   - And Russ knew "Do it". Russ could take that to a re-elected Mayor and buy his own way back with it. That fear started then, at 12:34½, not a minute before.
   - I did not ring down to make sure of the note. To ring down is to show I care. Gus was replating; that was enough.
@@ -146,7 +146,7 @@ Tonight, for the first time in twelve years, he turned us the wrong way. And fro
 10. **Silence at 1:05.** Motivated by his own exposure (the file, the sale) and "the machine won". He has not reasoned it out.
 11. **Kolar's envelope.** Opened at 2:00 before Kolar and Mae only; the patrolman let Wheelock and Danaher go at 1:15. Wheelock did not see it.
 12. **Time.** Mae's and the bulletins'; he says "about". His minutes in the record are Mae's.
-13. **Fallon and Danaher, 12:15 to 12:43.** He did not watch them. Fallon was at his elbow at 12:34½ when Leon spoke.
+13. **Fallon and Danaher, 12:15 to 12:43.** He did not watch them. Fallon was close by at 12:34½ when Leon spoke.
 14. **The note.** Drafted four times, 11:47 to 12:05. Kept.
 15. **Mae's pad.** Has him down at 12:13 and up at 12:14 (left the study 12:12¾; at the bottom 12:13¼; at the top 12:14). Mae named only guests to the patrolman.
 16. **New:** Ruth's 1962 story, and the visit she made him; once open he gives it.
