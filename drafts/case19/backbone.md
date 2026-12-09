@@ -434,6 +434,20 @@ After `tests/round2-blind-solve.md` and `tests/round2-adversary.md`, under the l
 | 17 | The creak and the stroke (adversary 13) | "The boards creaked, and then 四更三點 struck", everywhere. | backbone; for-ding; ding private and testimony |
 | 18 | Stale history tables (adversary 12; ruling 10) | The earlier tables move under "History (superseded)" below; the text above is the one current account. | backbone |
 
+## Changes after round 3
+
+After `tests/round3-blind-solve.md` and `tests/round3-adversary.md`, under the lead author's directions 1 to 7. The text above is corrected in place; every fault and audit point: `tests/round3-repairs.md`. No change to the killer, the count, the corner, the title, a clearing, a time, or a break condition.
+
+| # | Fault | What changed | Files touched |
+|---|---|---|---|
+| 1 | The referee opens a whole secret on a partial admission (adversary 1) | Each `secret` field stated under "For the builders". Ma's secret is the courier; his middle retreat now gives the password as Wei's and says 「谁送来的，我不说」. Fan's secret is his second layer; his first layer is retreat 3, gate unchanged; his courier lie stops when the secret opens. Fan's dawn reasoning is a belief, out of his events. Lei, Jiang, Ding checked: nothing trips. | backbone (Fan, Ma, Ding, engine, builders); for-fan, for-ma, for-ding, for-lei, for-jiang; fan, ma private and testimony |
+| 2 | Nothing said the corner fits the wrap (adversary 2) | **Material (exhibit).** Exhibit 4: the torn edges meet and the fold runs on, with a clerk's slip in period text and modern reading. Proof 2 cites it. | backbone; exhibits |
+| 3 | Low faults (adversary 3 to 8) | Ma's visit after the sealing, Fan asking (fan.private). Fan's slip 「押在哪儿？离学生远不远？」. 恒裕当铺 in speech, with a recogniser row. 您 gone from Ma. Ding's retreats in Chinese here. Ding's pre-break 「不识」 here and in for-ding. Proof 3's clearing of Jiang corrected: Guo shows only that the man from the mouth was not Jiang; custody clears him. | backbone; for-ding; fan private and testimony; ding, ma testimony |
+| 4 | 黄 and 洪 by ear (blind solve) | Every suspect glosses both rows at first naming; Jiang when he gives the order; Ding's retreat 2 adds 「就是跟我一起打水那个」 (**Material: fixed line**); the partner glosses the first row he names. Ma's 黄/王 line cut (it overrides the owner's "Gan line kept" for speech; the likeness stays in Ding's reasoning). Recogniser rows added. | backbone; exhibits; all briefs and testimonies; ding, ma private |
+| 5 | Probable slips (blind solve) | **Material (exhibit).** Exhibit 8: Ma and Ding "had carried their rows' dawn water since the night"; Ma explains he saw the patches under the lamp before. Ding's 雇替 line: 「替营里一个兵进来的……花名册上写的是我自己的名字」. Fan's 五更 now 五更一点. | backbone; exhibits; for-ding, for-ma; ding, ma private and testimony; fan testimony |
+| 6 | The stall at Fan (blind solve) | **Retreat (near miss only).** To a loose count or Guo's murmuring: 「数数？谁听见有人数数了？数到几？……洪字号死了人，跟学生有什么关系。」 No gate moves. | backbone; for-fan; fan private and testimony |
+| 7 | Builders' notes in player files | exhibits.md: "set apart / in this order" and "common knowledge, not a clue" moved here. public.md: builders' clock and authoring notes cut. Audit sections of the six private files struck. | exhibits; public; all private files |
+
 ## History (superseded)
 
 **Do not build from anything below.** These tables record how the backbone reached its present text; every ruling in them that still holds has been applied in place above, and several rows are reversed by later ones (for example the drummer's east eaves, Fan's seat "withheld until Ma opens", "mouth lamps out", "Fan opens on the count", "Ma opens fully on Fan's account with 丁順", and the skip list with 皇).
