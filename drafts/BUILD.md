@@ -273,3 +273,7 @@ from what was said. Edits only `worker/src/voices.json`.
 - A deflection that could be heard as half an admission ("I don't see what my brother has to do with it") needs its own playbook line with "she neither admits nor denies".
 - Rows that the player must compare letter by letter (a worksheet, a cipher) go on their own lines with labels of equal length, so they sit one above the other in the case file.
 - After the panorama is measured, look at the opening view: the scene's `start` should show the heart of the room (the body and what is beside it), not a wall above it.
+- Read the draft's "order of opening" for a question the partner is to ask: if there is one, it goes in `partnerQuestion`, with a `when` that a refusal or a denial cannot meet.
+- An answer that belongs to the secret (why she takes her jacket off: because she will not brief him on a microphone) must be tied to the secret being out, not only to the retreat that makes the question natural: write "only after her secret is out, and then only once...", and give the holding words for the time between.
+- A break condition must not be satisfiable by the suspect's own answer: "her own answer about the lamps never counts by itself; she breaks only when the detective puts that point to her".
+- If the player can ask about the very thing the case turns on while standing at the scene (a jacket, a microphone), give the scene an extra for it that says the room and its photographs do not show it, and that forbids Conan to say it is or is not there.
