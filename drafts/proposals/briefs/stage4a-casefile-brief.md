@@ -67,6 +67,22 @@ killer's suspect number, the language, and anything particular to the case.
   who know it first hand. Check each suspect's events against their `private.md`.
 - Builders' notes never go into player-facing text.
 
+- **Lay the places out so they can be drawn and tapped** (learned on Case 21). The check wants at
+  least four hotspots in the first place, each for a different exhibit, and no exhibit may have two
+  hotspots. Papers must lie on a table inside the place, near enough to stand over (six papers seen
+  through a doorway four metres off cannot be tapped apart). If the physical clues are in one small
+  spot and the papers elsewhere, write `scenes` with two places and put the one with four or more
+  hotspots first. Every prominent thing an artist will have to draw in the room needs an `extra`.
+- **No stage directions in spoken text.** A `truthPayload` or a playbook line is read aloud:
+  "(She takes the letter from her handbag.)" becomes "It's here, in my handbag."
+- **No instruction inside an `extra` or a hotspot line.** "Never say …" belongs in
+  `backgroundStory`, which is direction; an extra's `detail` is words Conan may say.
+- **Each opened suspect ends by sending the detective on, by name**: besides the fact that opens
+  the next, a closing line such as "Ask Doris." Conan does not reliably send the player to the next
+  link, so the suspect must.
+- **A condition the engine cannot check** ("only once she has said it to the detective") is still
+  written, with the holding line the suspect gives to a guess.
+
 ## Write sparse
 
 Follow "How much text: write sparse" in BUILD.md from the start: briefing 200 words at most (or
