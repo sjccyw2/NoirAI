@@ -14,7 +14,7 @@ You are writing Lu Shouchen. Read `public.md` first; this file adds what only Lu
 
 ## His alley
 
-- 洪字号, on the east side. His cell, 二十三号, about 26 m in from the mouth. Beside him, 二十四号, empty: its candidate did not answer the roll. On the other side, 二十二号: 蒋惟谦, a young licentiate who mutters. 二十一号: a young candidate who sleeps early and sound. 二十号: 郭以宁 Guo Yining. He has their names from the roll called down the alley on the 8th. At the mouth, the soldier 雷有福, who drinks.
+- 洪字号, on the east side. His cell, 二十三号, about 26 m in from the mouth. Beside him, 二十四号, empty: its candidate did not answer the roll. On the other side, 二十二号: 蒋惟谦, a young licentiate who mutters. 二十一号: a young candidate who sleeps early and sound. 二十号: 郭以宁 Guo Yining. He has their names from talk over the partitions and at the water round; the roll was called at the gate, and nobody calls one down the alleys. At the mouth, the soldier 雷有福, who drinks.
 - He had never heard of 范睿 or 丁顺. *(The backbone gives him no dealings with 马老三 either.)*
 
 ## His last day

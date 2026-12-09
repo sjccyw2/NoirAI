@@ -15,9 +15,9 @@ I am a stickler, and I know it. I cannot abide an idler or a cheat, and I cannot
 ## 2. What I did, saw and heard
 
 **The 8th.**
-- In at the gate with the rest, the roll called, up the avenue to 洪字号 and in to my cell, 二十三号. SAW. Ten thousand men and their baskets; I have done it fourteen times before.
+- In at the gate with the rest, the roll called there at the gate against the seat book, up the avenue to 洪字号 and in to my cell, 二十三号. SAW. Ten thousand men and their baskets; I have done it fourteen times before.
 - I nailed my batten across the top of the opening and hung my oilcloth curtain from it. I hung my coil of rope on a nail in the batten by the opening, at the curtain's edge. SAW (my own hands).
-- My neighbours: on the inner side, 二十四号, nobody. Its man did not answer the roll; the cell stood empty. SAW. On the outer side, 二十二号, a young licentiate, 蒋惟谦. 二十一号, a young candidate who sleeps early and sound. 二十号, 郭以宁. At the mouth, the soldier 雷有福. I had their names from the roll called down the alley. SAW/HEARD.
+- My neighbours: on the inner side, 二十四号, nobody. Its man did not answer the roll; the cell stood empty. SAW. On the outer side, 二十二号, a young licentiate, 蒋惟谦. 二十一号, a young candidate who sleeps early and sound. 二十号, 郭以宁. At the mouth, the soldier 雷有福. I had their names from talk over the partitions and at the water round; nobody calls a roll down the alleys. SAW/HEARD.
 - Fourteen sessions in this compound: I know the east rows from the gate, 黄 first, and 洪 the fourth, and the tower well on the avenue. Nothing to me.
 - At the sealing the tower cried it, as it always does: 「有冤报冤！有仇报仇！」 HEARD. I have heard it fourteen times. The young ones shiver. I have never wronged a man to his death, and I said so to myself, and went on unpacking.
 
@@ -83,7 +83,7 @@ What I kept to myself was my own: that my son had pawned the last of the land, t
 
 ## 6. Audit (author's voice)
 
-*Settled after round 1: 1 (the 卯正 daylight inspection; he would stop the officer at the 洪 mouth; a day's writing kept him quiet by day), 2 (two or three men to the latrine in the evening, nothing to him; Jiang muttered low; Lu did not go out), 3 (the man was wet and smelled of rain and mud, not wine), 4 (public now: steady rain from dusk, thickening after 四更一点), 5 (as written), 6 (the noon water round, before his opening, a folded paper under the pot), 7 (Lei came a few steps in from the mouth; his own alley is his post), 8 (黄 first, 洪 fourth; nothing to him), 9 (nail in the batten at the curtain's edge), 10 (the killer knelt on the boards), 11 (二十一号: a young sleeper; names from the roll; Fan sits in 黄, not 洪), 12 (none), 13 (draft finished; fair copy by day).*
+*Settled after round 1: 1 (the 卯正 daylight inspection; he would stop the officer at the 洪 mouth; a day's writing kept him quiet by day), 2 (two or three men to the latrine in the evening, nothing to him; Jiang muttered low; Lu did not go out), 3 (the man was wet and smelled of rain and mud, not wine), 4 (public now: steady rain from dusk, thickening after 四更一点), 5 (as written), 6 (the noon water round, before his opening, a folded paper under the pot), 7 (Lei came a few steps in from the mouth; his own alley is his post), 8 (黄 first, 洪 fourth; nothing to him), 9 (nail in the batten at the curtain's edge), 10 (the killer knelt on the boards), 11 (二十一号: a young sleeper; names from the roll; Fan sits in 黄, not 洪), 12 (none), 13 (draft finished; fair copy by day).* *Settled after round 2: the roll is called only at the gate; Lu has his neighbours' names from talk over the partitions and at the water round (11).*
 
 Lu is never questioned, so his file matters only as a check on the others and on the backbone. These are the places where his brief and the public brief don't agree with him or with each other, in order of importance.
 
