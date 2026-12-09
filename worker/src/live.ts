@@ -193,7 +193,8 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
         instructions: backend,
         reasoning: { effort: 'low' },
         text: { verbosity: 'low' },
-        max_output_tokens: 600,
+        // Room for a whole confession (a truthPayload runs to 600 words) and the little thinking before it.
+        max_output_tokens: 1200,
       },
     },
   };

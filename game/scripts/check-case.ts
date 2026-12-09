@@ -50,6 +50,16 @@ const solution = [
 ].filter((text) => text && text.length > 12);
 const env = { OPENAI_API_KEY: 'check' } as Env;
 
+// ---- The suspects ----
+// A confession is delivered whole, in one answer, and the models' replies are capped: one that
+// runs past 600 words is cut off before its end (and is a long time to listen to).
+if (!cjk) {
+  for (const s of c.suspects) {
+    const n = s.truthPayload.trim().split(/\s+/).length;
+    if (n > 600) bad(`${s.name}: truthPayload is ${n} words; keep it to 600 and move what is only wanted when asked into the playbook`);
+  }
+}
+
 // ---- The cold open ----
 if (!c.opening?.length) bad('no opening');
 else {

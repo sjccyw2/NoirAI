@@ -93,6 +93,9 @@ Export `CASE_0NN: Scenario`. Field by field:
   - `truthPayload`: what they say, in the first person and in their own voice, when the secret is
     earned. It must carry every fact the detective needs from them at that point (section 4 of
     `testimony.md`), because the director is told to deliver all of it.
+    At most 600 words, and 400 is better: it is said in one answer, aloud. What the detective
+    needs only if they go on to ask (a list of names, a side matter) goes in the `playbook`
+    under "after that, when asked".
   - `postGameReveal`: two to four sentences in the third person for the end of the game: guilty
     or innocent, what they hid, and what in their story was true.
   - `secretKeywords`: six or so words that make them uneasy.

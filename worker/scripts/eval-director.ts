@@ -55,7 +55,7 @@ async function direct(scenario: Scenario, s: Suspect, detective: string): Promis
       input: `Conversation so far:\nDETECTIVE: ${detective}\n\nWhat should ${s.name} say now?`,
       reasoning: { effort: 'low' },
       text: { verbosity: 'low' },
-      max_output_tokens: 600,
+      max_output_tokens: 1200,
     }),
   });
   const data: any = await res.json();

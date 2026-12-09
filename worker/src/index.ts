@@ -232,7 +232,8 @@ async function handleTalk(request: Request, env: Env): Promise<TalkResponse> {
     input,
     reasoning: { effort: 'low' },
     text: { verbosity: 'low' },
-    max_output_tokens: 700,
+    // Room for a whole confession (a truthPayload runs to 600 words) and the little thinking before it.
+    max_output_tokens: 1200,
   });
   if (status >= 300) throw upstreamError(status, data);
   // A stray mood tag or name label is not part of what the character says.
