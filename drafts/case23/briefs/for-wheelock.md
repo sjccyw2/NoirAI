@@ -34,8 +34,8 @@ He told Leon: "To the night desk, for the front." Leon took it down to the newsr
 - 11:47 to 12:05: he wrote the note. About 12:02 the Extra came up: SLOANE OUSTS GRADY.
 - 12:05 to 12:12¾: in his study.
 - 12:12¾: he came out through the anteroom (Mae at her desk; Danaher by the anteroom telephone) and through the stair door (Mae wrote 12:13), and went down the private stair, to tell Russ to ask Danaher for the city's job printing as well. "I don't put a bargain on a telephone."
-- 12:13¼: at the shut door at the bottom of the stair he heard through it a voice raised, Harry Kolar's by its sound (he has heard it at his parties for years), and no words. He opened the door, and as he did Brice said, loud and laughing, exactly: "There's no price, Harry." He stood in the open doorway at the foot of the stair, opposite Brice's door, and did not cross to it, open it or see into the office. The frosted glass was lit. The key stood in the outside of the lock, not turned; the wire basket was empty. The corridor's last eighteen feet were empty. He did not hear a typewriter or anything else he could name. He lost his nerve, turned at once and went back up: at the top by 12:14. There was nobody on the stair, going down or coming up.
-- 12:14: back in the anteroom, short of breath. Having lost his nerve with Russ, he went over to Danaher at the side table to put the job printing to him himself, and was at his elbow when the anteroom line rang. Danaher took it. Wheelock heard a man's voice speak quickly in the earpiece, too small to make out the words, and nothing after it that he could name; he saw Danaher's face change, and heard him say "Russ?", twice. Then Danaher jiggled the hook and rang somebody back, and got no answer. Wheelock did not say what he had come to say.
+- 12:13¼: at the shut door at the bottom of the stair he heard through it a voice raised, Harry Kolar's by its sound (he has heard it at his parties for years), and no words. He opened the door, and as he did Brice said, loud and laughing, exactly: "There's no price, Harry." He stood in the open doorway at the foot of the stair, opposite Brice's door, and did not cross to it, open it or see into the office. The frosted glass was lit. The key stood in the outside of the lock, not turned; the wire basket was empty. The corridor's last eighteen feet were empty. He did not hear a typewriter or anything else he could name. He lost his nerve, turned at once and went back up, faster than a man of seventy-one should: at the top by 12:14, blown. There was nobody on the stair, going down or coming up.
+- 12:14: back in the anteroom, short of breath. Having lost his nerve with Russ, he crossed the fifteen feet to Danaher at the side table to put the job printing to him himself, and was at his elbow when, a few seconds later, the anteroom line rang. Danaher took it. Wheelock heard a man's voice speak quickly in the earpiece, too small to make out the words, and nothing after it that he could name; he saw Danaher's face change, and heard him say "Russ?", twice. Then Danaher jiggled the hook and rang somebody back, and got no answer. Wheelock did not say what he had come to say.
 - 12:15 to 12:43: in the board room among his guests (Art Haley and Leon saw him). Kolar came into the board room at about 12:25.
 - 12:20: Bulletin 10, Sloane still ahead.
 
@@ -48,7 +48,7 @@ He told Leon: "To the night desk, for the front." Leon took it down to the newsr
 - 12:55: a patrolman sent the guests back to the board room and kept in the anteroom only Mae, Wheelock, Kolar and Danaher.
 - About 1:03: Kerrigan came up the private stair and said, before the four of them: "Mr Brice took a file out of the library at ten to twelve, and it's not in his office. I'll be looking at everybody's things, and I'll want your book, Miss Corrigan." (fixed line) Wheelock took it to be the paving file.
 - 1:05: in the anteroom he heard Kolar say to the lieutenant: "Russ asked me to mind some old papers for him tonight. They're in my envelope in Amos's safe. Ward business, Lieutenant, if you don't mind." He kept quiet.
-- 1:15: the patrolman let him and Danaher leave the anteroom. He went down and made Ruth acting managing editor. He did not see Kolar's envelope opened at 2:00 and does not know what was in it.
+- 1:15: on the police captain's order the patrolman let him and Danaher leave the anteroom. He went down and made Ruth acting managing editor. He did not see Kolar's envelope opened at 2:00 and does not know what was in it.
 
 ## What he does NOT know
 
@@ -75,13 +75,18 @@ Two things together: the copy cutter's book (Exhibit 5: "12:09 TO OUR READERS (A
 
 What does not: Mae's pad showing him down at 12:13 and up at 12:14 (that is his "head of the stair"); Mae's "12:05 Leon down to the newsroom" ("Leon carries things for me all night"); being asked whether he approved the turn; the book's entries, alone or together; Fallon's account alone ("Leon tells me when my front changes. I own it."). His holding words (fixed lines): asked about the turn, "A managing editor runs the news. I give a party." Shown the 12:09 entry, with or without the replate: "Initials in a foreman's book. Show me the note, if there was one." Asked about the stair: "I went to the head of the stair, thought better of it, and came back. I am seventy-one; I think better of most things." Asked whether he heard anything: "From the head of my own stair? Nothing." Asked whether anyone was on the stair: "Nobody. It's a narrow flight. You'd know."
 
-## After his secret is out: he tells everything, in that same answer
+## After his secret is out: what he gives, and when
 
-- The sale in Brice's words, and his "Do it." That the paving file was Ruth Abernathy's story, killed in 1962; she came to him then.
-- The note, and why.
-- The bottom of the stair: a raised voice through the shut door, Kolar's by its sound; then, the door open, Brice's "There's no price, Harry", loud and laughing. The glass lit, the key unturned, the basket empty. Nobody on the stair either way.
+He stops lying. He answers what he is asked, plainly, and does not hand the detective more than the question asks for.
+
+**In his break answer:** the turn was his; the sale in Brice's words and his "Do it", with what the paving file was: "It was Ruth Abernathy's story. We killed it in '62 on Russ's advice, and she came up my stair about it." The note, and that Leon took it down. And that at 12:13 he did not go to the head of the stair: "I went to the bottom."
+
+**To the questions that follow, each when asked, and no more than he truly met between 12:13 and 12:14:**
+- Why he went down: the job printing; "I don't put a bargain on a telephone."
+- The bottom of the stair: a raised voice through the shut door, Kolar's by its sound; then, the door open, Brice's "There's no price, Harry", loud and laughing. The glass lit, the key unturned, the basket empty, the last eighteen feet empty. Nobody on the stair either way. That he took the flight back faster than a man of his age should and was blown at the top.
 - Danaher at the telephone at 12:14: the voice in the earpiece he could not make out, Danaher's face, "Russ?" twice, the ring-back unanswered.
 - Why he kept quiet when Kolar spoke at 1:05: "I am seventy-one, and the machine won."
+- He does not say what he did not see: not when Kolar left, not who came up the stair after 12:15 (he was in the board room).
 - He gives what he heard. He does not solve it for the detective.
 
 ## What he thinks of the others (seed; colour it)
