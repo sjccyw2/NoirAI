@@ -5,13 +5,13 @@ export const CASE_016: Scenario = {
   title: 'A Slave Went In',
   era: 'Pompeii, the day before the elections, March AD 79',
   difficulty: 'Medium',
-  introText: `Pompeii, March, AD 79, the day before the elections. Gnaeus Marcius Felix, rich on fish sauce and loans, was standing for duumvir against Publius Cassius Varro. This morning in the forum he told Varro, "After the vote, Cassius, we settle everything," and asked him to the baths.
+  introText: `Pompeii, March, AD 79, the eve of the elections. Gnaeus Marcius Felix, candidate for duumvir, had hired Marcia Hedone's baths for his party, and brought his rival, Publius Cassius Varro, as his guest. That morning in the forum he had told Varro, "After the vote, Cassius, we settle everything."
 
-Felix had hired the whole of Marcia Hedone's baths for his party. At the bell the hot room opened; he always took it alone for the first half hour. A little after the half hour his secretary, Nicias, went in and screamed: Felix lay drowned in the hot plunge.
+At the bell the hot room opened; Felix always took it alone for the first half hour. A little after the half hour his secretary, Nicias, went in and screamed: Felix lay drowned in the hot plunge.
 
-The duumvir's clerk has his finding: Felix went in with his slave a little after the bell, the slave came out and later went in again, and the physician says Felix had only just died. The bath-keeper cried that the boy never left the changing room; the boy says he was out on his master's business, and will not say where. A slave who kills, writes the clerk, goes out by the back and comes in by the front.
+The duumvir's clerk has his finding: Felix went in with his slave a little after the bell; the slave came out, and later went in again. The bath-keeper cried that the boy never left the changing room; the boy says he was out on his master's business. A slave who kills, writes the clerk, goes out by the back and comes in by the front.
 
-A slave's word counts only under torture. Nicias goes to the question at sunset; the gladiator Ferox is held with him. With the freedman Januarius, that makes five. You have until sunset.`,
+A slave's word counts only under torture. Nicias goes to the question at sunset, the gladiator Ferox held with him. With the freedman Januarius, that makes five. You have until sunset.`,
   commonKnowledge:
     "Gnaeus Marcius Felix, who had hired Marcia Hedone's baths for his party for the first hour after the bell, was found face down in the hot plunge a little after the half hour, when his secretary Nicias screamed; the physician Demetrios felt him and said he had only just died. The duumvir's clerk has found that Felix went into the hot room with his slave a little after the bell, that the slave came out and later went in again; Nicias is to be put to the question at sunset, and Ferox, as the dead man's slave, is held with him.",
   summary:
@@ -23,17 +23,17 @@ A slave's word counts only under torture. Nicias goes to the question at sunset;
     location: 'The hot room of the baths of Marcia Hedone, Pompeii',
     timeOfDeath: 'Not stated. He was found a little after the half hour, and the physician, feeling the body then, said he had only just died.',
     clues: [
-      'The body. Bruises on both shoulders where hands pressed down. Skin under the nails of the right hand. A heavy gold ring on the left.',
+      'The body. Bruises on both shoulders where hands pressed down. Skin under the right-hand nails. A heavy gold ring on the left.',
       'The hot plunge. Hotter than blood: as hot as a man can sit in.',
-      "On the rim of the plunge, a plain clay oil flask with the baths' stamp. Full.",
-      "In the doorway, where Nicias dropped them: Felix's own strigils and his own oil flask, marked with his name. Full and stoppered.",
-      'The towel basket from beside the warm-room door: six towels, every one soaked through.',
-      'Felix\'s clothes from his niche. The seal-thread of his belt-case is broken. Inside, a small tablet in his hand: "Januarius: Varro loan, 250 out, 300 written. Ask him."',
-      'Two halves of a wax tablet, pulled from the cold-room drain by the stoker after the ninth hour: the sale of the gladiator Ferox to Lentulus, agent of a Capuan school, eight thousand. Sealed by Felix today.',
-      "On Nicias: an empty satchel; a wax tablet in Felix's hand, twelve names and sums, a fresh seal beside each name; twenty-four denarii sewn in his hem. Tunic dry. Feet grey with street dust.",
-      'Hedone\'s tally board: who passed the street door, by her water clock.\nHalf an hour before the bell: the party, in.\nJust after the bell: "Felicio out."\nThen: "Felicio in."\nAt the half hour: "Nicias in."',
+      "On the rim of the plunge, a plain clay flask with the baths' stamp. Full.",
+      "Dropped in the doorway by Nicias: Felix's own strigils and oil flask, marked with his name. Full and stoppered.",
+      'The towel basket from beside the warm-room door: six towels, all soaked through.',
+      'Felix\'s clothes from his niche. The belt-case seal-thread broken. Inside, a small tablet in his hand: "Januarius: Varro loan, 250 out, 300 written. Ask him."',
+      'Two halves of a wax tablet, out of the cold-room drain after the ninth hour: the sale of Ferox to a Capuan school, eight thousand. Sealed by Felix today.',
+      "On Nicias: an empty satchel; a tablet in Felix's hand, twelve names and sums, a fresh seal by each; twenty-four denarii sewn in his hem. Tunic dry, feet grey with street dust.",
+      'Hedone\'s tally board: who passed the street door.\nHalf an hour before the bell: the party, in.\nJust after the bell: "Felicio out."\nThen: "Felicio in."\nAt the half hour: "Nicias in."',
       'A cup of honeyed wine in a changing-room niche. Untouched.',
-      'The clerk\'s record.\nJanuarius: "I lay on the bench from just after the bell. Felix went through with his slave. The slave came out. Later the slave went in again, and screamed."\nDemetrios, on the far bench: "Felix passed with a slave carrying towels. I did not look at his face. Which slave? The secretary, I took it. The slave came out. A good while later he went in again, dressed now, with the strigils. The freedman never left his bench. The body was hot as a loaf; he died that moment."\nFree men idling at the street door: "Nobody out this door after the bell but the bath boy, and he came back with a cup. Nobody in the yard after they went in; we were waiting to see the gladiator. About the half hour the dead man\'s secretary ran in from the street, dusty."',
+      'The clerk\'s record.\nJanuarius: "I lay on the bench from just after the bell. Felix went through with his slave. The slave came out. Later the slave went in again, and screamed."\nDemetrios, on the far bench: "Felix passed with a slave carrying towels. I did not look at his face. Which slave? The secretary, I took it. Later he went in again, dressed now, with the strigils. The freedman never left his bench. The body was hot as a loaf; he died that moment."\nFree men idling at the street door: "After the bell nobody out this door but the bath boy, back with a cup. Nobody in the yard after they went in; we were waiting to see the gladiator. About the half hour the dead man\'s secretary ran in from the street."',
     ],
     backgroundStory:
       "Pompeii, the baths of Marcia Hedone, the day before the elections, March AD 79. Nobody here tells the time by a clock: the only clock is the water clock on Hedone's counter, and people speak of 'the bell', 'a little after the bell' and 'the half hour'. The bell that opens the hot room rings at the eighth hour; 'the quarter' is a quarter of an hour after it, 'the half hour' half an hour after it, and the ninth hour an hour after it. Gnaeus Marcius Felix, 52, a freedman's son rich from fish sauce and loans, was standing for duumvir against Publius Cassius Varro; he had no children, and his heir is a brother's son at Puteoli. In the forum this morning he said to Varro, in front of his people, 'After the vote, Cassius, we settle everything,' and asked him to the baths. He hired the whole house for his party for the first hour after the bell; nobody else was admitted, and he always takes the hot room alone for the first half hour after the bell. The house: the street door, where idlers stood to watch the gladiator; Hedone's counter, with the water clock and her tally board, which looks into the yard and at the door of the changing room but not into the room; the yard, with a small open pool. The changing room has clothes niches, pillars and the attendants' shelf of towels and house oil flasks, and four ways out and no more: the door to the yard; the cold room; the warm room; and a back door straight onto the furnace yard and the lane, which the stoker keeps barred on his side and opens only when told. There is no passage. The warm room is dim, with two benches on the right of the way through; the masseur works at the nearer one, standing on its far side, between the benches. The hot room, with its hot plunge, is reached only through the warm room, by a heavy door kept shut for the heat. The towel basket stands in the changing room beside the warm-room door. The routine: on bath days Nicias carries towels and his master's own flask in behind Felix, settles him, leaves the flask on the rim of the plunge, comes out, and goes in again at the half hour with his master's strigils to scrape him. Attendants in the hot rooms wear a towel knotted at the hips and nothing else. The baths stand on the long street that runs down to the Stabian gate, shop after shop. A man of equestrian rank wears the gold ring; a slave wears none. A slave's word is evidence only under torture; when a master is murdered, the slaves who were with him and did not save him are put to the question and may die for it. Today the party came half an hour before the bell: Felix, Januarius, Nicias, Ferox and Demetrios; Varro came on foot with one slave, who waited at the street door. Until the bell they exercised in the yard: Nicias oiled his master, Varro and Demetrios threw the ball in their tunics, the gladiator stripped and lifted stones, Januarius sat with his tablets; nobody wrestled. At the bell they went to the changing room; Ferox went into the cold room, as he does the day before a fight; Januarius and Demetrios went through to the benches in the warm room. A little after the half hour Nicias screamed in the hot room and everyone ran in: Felix lay face down in the hot plunge. Demetrios felt the body and said, 'Hot as a loaf. He died this moment.' Januarius said, 'Hold the slave.' Hedone cried out, before the slave had said a word, 'He never left the changing room. I had him under my eye from the bell.' Nicias, as they took him, said, 'I was out of the house, on my master's business.' The duumvir's clerk took the statements of the two free men who were in the warm room, Januarius and Demetrios, and his man asked the idlers at the street door: nobody out by that door after the bell but the bath boy, nobody in the yard, and the secretary running in from the street at the half hour. His finding, known to all: Felix went into the hot room with his slave a little after the bell; the slave came out; later the slave went in again, and Felix was dead; the physician says he had only just died. Nicias says he was out of the house all that time but will not say where. The bath-keeper says he sat in the changing room the whole time. The clerk has written that the woman is wrong or lying, since the boy was seen to run in from the street, but that nobody can say when he went out, and a slave who kills goes out by the back and comes in by the front. Two free men saw the slave go in, and for him that ends it: he has had everything his men gathered carried into the hot room, Hedone's tally board with it, and read none of it. Nicias is to be put to the question at sunset, and Ferox, as the dead man's slave, is held with him. Others in the house, not suspects: Demetrios, 30, Felix's Greek physician, a free man and a guest, who wears sandals and no ring; Syrus the masseur, Felicio the cloakroom boy, who is ten, and Glaucus the stoker, Hedone's slaves.",
@@ -88,14 +88,14 @@ A slave's word counts only under torture. Nicias goes to the question at sunset;
     hspan: 360,
     vspan: 180,
     start: { yaw: -5, pitch: -15 },
-    greeting: "The hot room, boss, and what a heat. The clerk's had what his men found carried in and set out on his table. Look around, or ask me.",
+    greeting: "The hot room, boss, and what a heat. The clerk's men set out what they found on his table. Look around, or ask me.",
     hotspots: [
       {
         clue: 0,
         yaw: 12,
         pitch: -30,
         label: 'Beside the plunge',
-        line: 'Felix, boss, lifted out of the hot plunge. Bruises on both shoulders, as from hands pressing down from behind. Shreds of skin under the nails of his right hand. A heavy gold ring on his left.',
+        line: 'Felix, boss. Bruises on both shoulders, skin under his right-hand nails, a heavy gold ring on his left.',
         photo: 'scene/clue-1.png',
       },
       {
@@ -103,7 +103,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset;
         yaw: -12,
         pitch: -12,
         label: 'Hot plunge',
-        line: "The hot plunge, boss. The water's hotter than blood: as hot as a man can sit in.",
+        line: "The hot plunge, boss. Hotter than blood: as hot as a man can sit in.",
         photo: 'scene/clue-2.png',
       },
       {
@@ -111,7 +111,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset;
         yaw: -33,
         pitch: -10,
         label: 'Flask on the rim',
-        line: "A plain clay oil flask with the baths' stamp, boss, on the rim of the plunge. Full.",
+        line: "A plain clay flask on the rim, boss, with the baths' stamp. Full.",
         photo: 'scene/clue-3.png',
       },
       {
@@ -119,7 +119,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset;
         yaw: -129,
         pitch: -50,
         label: 'In the doorway',
-        line: "In the doorway, where Nicias dropped them, boss: Felix's own bronze ring of strigils and his own oil flask, marked with his name. The flask is full and stoppered.",
+        line: "Where Nicias dropped them, boss: Felix's own strigils, and his own flask with his name on it. Full and stoppered.",
         photo: 'scene/clue-4.png',
       },
       {
@@ -127,7 +127,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset;
         yaw: -40,
         pitch: -28,
         label: 'Towel basket',
-        line: 'The towel basket, boss, carried in from the changing room, where it stands beside the warm-room door. Six towels in it, soaked through, every one.',
+        line: 'The towel basket from beside the warm-room door, boss. Six towels, every one soaked through.',
         photo: 'scene/clue-5.png',
       },
       {
@@ -135,7 +135,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset;
         yaw: -54,
         pitch: -11,
         label: "Felix's clothes",
-        line: 'Felix\'s clothes from his niche, boss. The seal-thread of his belt-case is broken. Inside, one small tablet in his own hand: "Januarius: Varro loan, 250 out, 300 written. Ask him."',
+        line: 'Felix\'s clothes, boss. The belt-case thread\'s broken. Inside, a note in his hand: "Januarius: Varro loan, 250 out, 300 written. Ask him."',
         photo: 'scene/clue-6.png',
       },
       {
@@ -143,7 +143,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset;
         yaw: -72,
         pitch: -16,
         label: 'Broken wax tablet',
-        line: 'Two halves of a wax tablet, boss, pulled out by the stoker when the cold-room drain backed up after the ninth hour, and brought in from the counter. The sale of Ferox to Lentulus, agent of a Capuan school: eight thousand, sealed by Felix today.',
+        line: 'A wax tablet in two halves, boss, out of the cold-room drain: Ferox sold to a Capuan school, sealed today.',
         photo: 'scene/clue-7.png',
       },
       {
@@ -151,7 +151,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset;
         yaw: -90,
         pitch: -19,
         label: 'Satchel, tablet and coins',
-        line: "Found on Nicias, boss: an empty satchel; a wax tablet in Felix's hand with twelve names and sums, a fresh seal by each name; and twenty-four denarii sewn into his tunic hem. His tunic is dry; his feet are grey with street dust.",
+        line: "Off Nicias, boss: empty satchel, a tablet of twelve names with fresh seals, twenty-four denarii in his hem. Dry tunic, dusty feet.",
         photo: 'scene/clue-8.png',
       },
       {
@@ -159,7 +159,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset;
         yaw: -104,
         pitch: -7,
         label: 'Tally board',
-        line: "Hedone's tally board from her counter, boss: who passed the street door, half hour by half hour. The clerk took it after the ninth hour. It's in the case file to read through.",
+        line: "Hedone's tally board from her counter, boss. It's in the case file to read.",
         photo: 'scene/clue-9.png',
         unread: true,
       },
@@ -710,7 +710,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset;
       name: 'Nicias',
       role: 'The Body Slave',
       description:
-        "Nineteen, Felix's Greek body slave and secretary, born in his house. Slight and quick, with ink on his fingers, in a plain tunic. He writes Greek and Latin and keeps his master's accounts. Held since the scream; he is to be put to the question at sunset.",
+        "Felix's body slave and secretary, nineteen, with ink on his fingers.",
       personality:
         'Clever, proud and frightened, and trying hard not to show it; obedient by long habit. He calls the detective "sir" and answers carefully, as a slave does a free man. Tells: he hesitates before anything about his master\'s papers, speaks bitterly of the freedman, starts sentences about the bath-keeper and does not finish them, and says nothing at all of his own feelings for anyone in the house.',
       timeline:
@@ -755,7 +755,7 @@ He does not know who went in with his master, what Felix whispered to Varro, wha
       name: 'Marcia Hedone',
       role: 'The Bath-Keeper',
       description:
-        "Forty-one, Felix's freedwoman, freed fifteen years ago; she keeps the baths and sits at her counter by the street door with the water clock and her tally board. Sturdy and upright, sharp-eyed and sharp-tongued, in an ochre stola with a blue-green mantle round her shoulders.",
+        "Felix's freedwoman, who keeps the baths from her counter by the street door, missing little.",
       personality:
         'Hard-headed, proud of her house and quick to take offence for it; she counts everything and misses little. She answers fast and gives facts, never conclusions. Tells: her stress falls oddly on "between the bell and the half hour", she looks toward the bare nail where her board used to hang, she will not meet the detective\'s eye when asked who was in the changing room, and she bristles at any remark about what she cannot see.',
       timeline:
@@ -798,7 +798,7 @@ She does not know where her son went, what the tablet from the drain says, or wh
       name: 'Publius Cassius Varro',
       role: 'The Rival Candidate',
       description:
-        "Forty-five, of an old family of the town and a former military tribune who served in Judaea; the other candidate for duumvir, and Felix's guest today. Tall, lean and very straight, with a soldier's bearing and a gentleman's easy manners. He came on foot, with one slave who waits at the street door.",
+        "Felix's rival, of an old family; once a military tribune in Judaea.",
       personality:
         'Easy, well-spoken and sure of himself, with an old family\'s contempt for fish-sauce money and freedmen; a soldier who decides fast and does not look back. To him a slave is furniture. Tells: he turns any question about himself to Judaea or his family, says "I\'m a Cassius" when he means "believe me", sneers at the people whose word is put against his, and goes very smooth when money comes up.',
       timeline:
@@ -848,7 +848,7 @@ Slips, one at a time: "I came on foot with one man behind me. My father never we
       name: 'Gnaeus Marcius Januarius',
       role: 'The Freedman',
       description:
-        "Fifty, Felix's freedman and his man of business for thirty years; he carries his patron's name in front of his own. Short, thin and a little round-shouldered, bald, with a neat pointed grey beard, quick watchful eyes and a careful smile.",
+        "Felix's freedman and man of business for thirty years. Watchful eyes, a careful smile.",
       personality:
         'Patient, smooth and ingratiating; he answers readily and defends every word, and he can add. He would rather ask a question than make a claim. Tells: he answers a question about what he saw with "who else would it be?", calls things "a matter between free men", becomes very much the man of business whenever money comes up, and is careful never to name a man of rank.',
       timeline:
@@ -893,7 +893,7 @@ He does not know where the boy was sent, what was in the satchel, or what else w
       name: 'Ferox',
       role: 'The Gladiator',
       description:
-        "Twenty-six, a gladiator Felix owns; he fights in tomorrow's games. Big and heavily muscled; the brand of the Capuan school is on his right shoulder, and the town knows his back. Held with Nicias since the scream.",
+        "Felix's gladiator, fighting in tomorrow's games; the Capuan brand on his right shoulder.",
       personality:
         'Slow, blunt and plain-spoken: a fighter, not a lawyer, who says little and means it. He knows bodies and blades and nothing of paper. Tells: he answers in short flat sentences, shrugs, says "I\'m a slave" when he wants to stop, answers one question too quickly, and talks longer only about fighting.',
       timeline:

@@ -93,14 +93,14 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
       hspan: 360,
       vspan: 180,
       start: { yaw: -35, pitch: -12 },
-      greeting: "Here we are, boss. Ca' Zanardi's ballroom, the morning after, as the watch kept it. Look around and tap whatever catches your eye, or just ask me.",
+      greeting: "Ca' Zanardi's ballroom, boss, the morning after, as the watch kept it. Tap what catches your eye, or ask me.",
       hotspots: [
         {
           clue: 0,
           yaw: -64,
           pitch: -40,
           label: 'By the third pillar',
-          line: 'Donna Lucrezia, boss, at the foot of the third pillar, where she fell. Look at her mouth: lips and tongue swollen, and grey.',
+          line: 'Donna Lucrezia, boss, where she fell. Look at her mouth: lips and tongue swollen, and grey.',
           photo: 'scene/clue-1.png',
         },
         {
@@ -108,7 +108,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
           yaw: -81,
           pitch: 1,
           label: 'Black mask',
-          line: "The moretta, boss, out of the Contessa's cabinet. The horn button's bitten deep. And round its shank, where the teeth didn't reach, a dull brown film, tacky to the glove. It smells faintly of brandy.",
+          line: "The moretta, boss. Button bitten deep. Round the shank, a dull brown film, tacky. Smells faintly of brandy.",
           photo: 'scene/clue-2.png',
         },
         {
@@ -116,7 +116,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
           yaw: 23,
           pitch: -46,
           label: 'Broken fan',
-          line: 'Her fan, boss. Snapped at the guard. And it was whole when she came in.',
+          line: 'Her fan, boss. Snapped at the guard.',
           photo: 'scene/clue-3.png',
         },
         {
@@ -124,7 +124,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
           yaw: 56,
           pitch: -20,
           label: 'Glass on a tray',
-          line: 'A glass of malvasia on a tray, boss. Untouched.',
+          line: 'Malvasia, boss. Untouched.',
           photo: 'scene/clue-4.png',
         },
         {
@@ -132,7 +132,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
           yaw: 129,
           pitch: -11,
           label: "The doctor's note",
-          line: "Bassi's note, boss. Monkshood, begun in the mouth, not the stomach: a little at a time, from something held there, over hours. Young Zanardi's lips, without feeling at half past twelve. The mask the Contessa showed him: tacky brown film round the button's shank.",
+          line: "Bassi's note, boss. Monkshood, begun in the mouth, over hours. And young Zanardi's lips, dead at half past twelve.",
           photo: 'scene/clue-5.png',
         },
         {
@@ -140,7 +140,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
           yaw: -126,
           pitch: -14,
           label: 'A signed paper',
-          line: "The wager paper, boss. The terms, both signatures, the mask to go to the stakeholder. And added at half past eleven, in the Senator's words: five hundred more from my own purse to my wife, if she holds to the bell.",
+          line: "The wager paper, boss. And what the Senator had added to it at half past eleven.",
           photo: 'scene/clue-6.png',
         },
         {
@@ -148,7 +148,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
           yaw: 91,
           pitch: -22,
           label: 'Sealed purse',
-          line: "The stakes purse, boss, under the Contessa's seal. Broken on your order, it holds seven hundred zecchini. The paper says a thousand.",
+          line: "The stakes purse, boss. Seven hundred inside. The paper says a thousand.",
           photo: 'scene/clue-7.png',
         },
         {
@@ -156,7 +156,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
           yaw: -45,
           pitch: -66,
           label: 'Key and folded list',
-          line: 'In her pocket, boss: a door key. And a folded list in her own hand of what she owed and to whom. Nine hundred zecchini in all, due Ash Wednesday.',
+          line: 'From her pocket, boss: a door key, and a list of her debts. Nine hundred, due Ash Wednesday.',
           photo: 'scene/clue-8.png',
         },
         {
@@ -164,7 +164,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
           yaw: 101,
           pitch: -6,
           label: "The Count's cabinet",
-          line: "In the Count's cabinet off the ballroom, boss: an apothecary's jar from the Golden Head. Tincture of monkshood in brandy, for the joints, says the label. And a small brush.",
+          line: "The Count's cabinet, boss. A jar from the Golden Head, monkshood in brandy. And a small brush.",
           photo: 'scene/clue-9.png',
         },
       ],
@@ -173,7 +173,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
         { name: 'The ballroom itself', detail: 'A long hall of marble columns, a painted ceiling, Murano chandeliers with the candles burnt to stubs, gilt mirrors and chairs along the walls, a few dropped ribbons and petals on the floor. Three hundred people were here last night. Nothing in it that helps.' },
         { name: 'The windows', detail: 'Three tall arched windows at the far end, on the Grand Canal. Grey morning outside. Nothing about them that helps.' },
         { name: 'The way in and out', detail: "The hall runs to the stairs and the water gate on the Grand Canal. The night watch has had the house shut since one o'clock: nobody of the party has left." },
-        { name: "The door to the Count's cabinet", detail: 'A tall cream and gilt panelled double door near the entrance end of the right wall, standing open. The cabinet is a small room of the Count\'s. Apart from the jar and the brush, nothing in it that helps.' },
+        { name: "The door to the Count's cabinet", detail: 'A tall cream and gilt panelled double door near the entrance end of the right wall, standing open. The cabinet is a small room of the Count\'s, where he keeps his gout liniment. Apart from the jar and the brush, nothing in it that helps.' },
         { name: "The Contessa's cabinet", detail: 'A little black-lacquer cabinet on legs by the left wall, its doors open. The Contessa kept the mask, the wager paper and the stakes in it under her seal until the watch had them laid out. Nothing else in it that helps.' },
         { name: 'The small walnut table and chair', detail: 'The watch set them out for the officer. Only the stakes purse on the table. Nothing else that helps.' },
       ],
@@ -186,14 +186,14 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
       hspan: 360,
       vspan: 180,
       start: { yaw: -50, pitch: -12 },
-      greeting: "Donna Lucrezia's dressing room at Ca' Balbi, boss. The watch sealed it at dawn, just as it stood. Look around, or ask me.",
+      greeting: "Her dressing room at Ca' Balbi, boss. Sealed at dawn, just as it stood.",
       hotspots: [
         {
           clue: 9,
           yaw: -86,
           pitch: -33,
           label: 'Lace cloth',
-          line: 'Her dressing table, boss. The lace cloth is clean, not a speck of hair powder. Just one small brown spot, tacky, that smells of brandy. And beside it, an old mask button, bitten clean through.',
+          line: 'Her lace cloth, boss: no powder, one tacky brown spot that smells of brandy. And an old button, bitten through.',
           photo: 'scene2/clue-10.png',
         },
         {
@@ -201,7 +201,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
           yaw: 127,
           pitch: -39,
           label: 'Ledger on the chair',
-          line: "On the chair by the door, boss: Grillo's ledger for the week, sent round from the Frezzeria by the officer of the watch. No work in it for the house of Balbi.",
+          line: "Grillo's ledger, boss, sent round by the watch. No work in it for the house of Balbi.",
           photo: 'scene2/clue-11.png',
         },
       ],
@@ -211,6 +211,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
         { name: 'The dressing table', detail: 'A tall gilt looking-glass, two silver candlesticks with half-burnt candles, a silver powder box, small pots and a scent bottle. Apart from the cloth and the old button, nothing on it that helps.' },
         { name: 'The stool, the wardrobe, the screen and the rug', detail: "A lady's things, tidy and in their places. Nothing that helps us." },
         { name: 'The passage outside', detail: 'It runs on to the rest of the house. The officer sealed only this room.' },
+        { name: 'The chair by the door', detail: "The officer of the watch had Grillo the mask-maker's ledger fetched from his shop on the Frezzeria and left it here. Nothing else on it." },
       ],
     },
   ],
