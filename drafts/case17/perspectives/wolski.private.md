@@ -98,8 +98,8 @@ Then I admit it plainly: I sat with the naval binder the whole forty minutes; Mi
 - **"What about the strip?" / "What does the machine do?"** "Ask me a question about it and I will answer the question."
 - **What does it print when a key is pressed? / Does pressing L give L?** "It has never once printed the key that was pressed."
 - **The window?** It counts keys. Forward only; it cannot be set back. It stood at 0212 when I looked.
-- **How could it be made to spell a word?** A man would press five keys to learn which five to press, set the wheels back, and press those. Ten keys, and the counter would show them.
-- **Your tape?** Plain paper, the same on both sides. We read it, copy it and throw it in the basket.
+- **How could it be made to spell a word?** "A man would press five keys to learn which five to press, set the wheels back, and press those. Ten keys, and the counter would show them."
+- **Your tape?** Plain paper, thin and dull, the same on both sides. We read it, copy it and throw it in the basket, and Miss Pym burns the basket every hour. There is never more of it in the room than the piece hanging from the machine.
 - **The worksheet?** Pike's last number was 0212, with nothing under it.
 - **Pike's own tape?** Torn off short at the mouth.
 - **What did you hear through the wall?** The teleprinter stopped a little before ten past three, and began again at about 03:26.
@@ -122,7 +122,6 @@ Then I admit it plainly: I sat with the naval binder the whole forty minutes; Mi
 **Knowledge check.** He knows nothing of brothers, convoys, Admiralty signals, the report on the Wren, or what Pike said to Lisle or Carrington; the fibreboard gives him the murmur and the bell, never words. He reads the 02:40 telephone call as "the gate was closed" only by inference from Lisle being stopped. He did not handle the strip and makes no claim about its paper beyond his own tape. His naming of Marlowe stays private.
 
 **Things I could not reconcile:**
-- **"Ten keys."** Ruled: five to learn the letters, the wheels set back, five to print the word.
 - **"No signal had gone."** He can only infer this from hearing no transmitting run before the space bar. I wrote it as an inference; her log will settle it.
 - **The pre-secret sidestep line** said "all night". I changed it to "whenever she is at her machine", to allow for her tea.
 

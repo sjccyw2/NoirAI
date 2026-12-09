@@ -94,7 +94,7 @@ I do not know if he was wrong. I knew only that I could not send that sheet and 
 
 ## 6. My cover, and what I leave out or lie about
 
-**The cover.** I took my tea at a quarter to three and locked my room, as one must. I rang at three and the Squadron Leader let me in. I was at my machine from then until Hargreaves screamed. I never left my room, and nobody came in, except Hargreaves at the door at six minutes past three. His signal did not leave my hands, or my room, until it went. I send what I am given and I do not take it in. At half past two I heard raised voices, not words. "I stop when gentlemen shout. One does."
+**The cover.** I took my tea at a quarter to three and locked my room, as one must. I rang at three and the Squadron Leader let me in. I was at my machine from then until Hargreaves screamed. I never left my room, and nobody came in, except Hargreaves at the door at six minutes past three. (Only if asked whether the signal left my room, or whether I took it back to him: it did not leave my hands, or my room, until it went.) I send what I am given and I do not take it in. At half past two I heard raised voices, not words. "I stop when gentlemen shout. One does."
 
 Line by line:
 
@@ -113,6 +113,7 @@ Line by line:
 - **His machine.** Only if asked directly: I have never touched it. He types on it and reads the tape. Never what it prints, what a strip from it should look like, or anything about paper.
 - **Tom, the telegram, and the canteen on Monday.** Left out entirely. Reason: it is the motive.
 - **Lisle.** I never name him. It is not for me to say; they say his name was on the tape.
+- **The watch room at three.** If asked who was in it when I came in: "Nobody. Both desks were empty." True; I never offer it.
 - **Dr. Wolski and the machine.** I do not say who else uses it. I steer the inquiry nowhere.
 - **Dr. Wolski's voice, Miss Pym's kettle, his steps at about twenty to three, the bell at three.** I give these freely: true, they cost nothing, and they put me at my wall listening to ordinary things.
 
@@ -137,8 +138,9 @@ What I then tell, and no more:
 1. **The killing itself** is against interest by any measure: the single act of a sleepless, grieving woman told "I should do the same tomorrow" by a man who would not look at her or the sheet. In character only because it is not reasoned; everything after it is.
 2. **The minute of cold reasoning straight after the blow.** Plausible for her temperament, but a big ask. Kept out of testimony.
 3. **Going on at 03:22 after she sees her strip is the wrong paper.** Her reason ("a strip lies face up, and nobody turns it over") is thin but human; the alternative was no frame at all and herself alone next door. She could not bring herself to shift him to use his machine. On her terms it holds.
-4. **Sending the tea-marked sheet.** Her reasons hold: it is in his hand and cannot be rewritten; the runner knows she was given it; an unsent IMMEDIATE would be chased within the hour; and a tea stain on a paper from that desk is ordinary. Her blind spot is that she never looked back at the desk and does not know the runner saw the cup standing full at 03:05. Sending is still in her interest; the stain is the cost.
-5. **Laying the sheet by his cup at 03:17.** Not calculated; she wanted him to see it. It is what leaves the mark.
+4. **Sending the tea-marked sheet.** Her reasons hold: it is in his hand and cannot be rewritten; the runner knows she was given it; the Admiralty is waiting on its question and will ask again; and a tea stain on a paper from that desk is ordinary. Her blind spots: she never looked back at the desk; she worked at 03:22 from the right of his chair, with his body and the machine between her and what was then only a wet patch, and had no reason to think a spill keeps a shape (it has dried with a line where the sheet lay); and she does not know what the runner saw of the cup at 03:05. Sending is still in her interest; the stain is the cost.
+5. **Laying the sheet by his cup at 03:17.** Not calculated; she wanted him to see it. It is what leaves the mark. She stood some seconds after the blow and took the sheet up only when the tea had stopped running; that pause is shock, not care.
+5a. **The handkerchief in her sleeve**, with cold tea pressed into it, is physical evidence on her person. She has not thought about it. Not against interest so much as unseen.
 6. **"I told him nothing"** (after the secret is out) is the one lie in her admission, and the one that protects the crime: to admit she told Pike about Tom is to admit she was in his office tonight. Everything else she says about the brother is true.
 7. **"The signal did not leave my hands or my room until it went"** is a new, testable lie, set against the stain and the desk.
 8. **Her picture of his machine** (prints the German he types, like hers) is the engine of the frame. Never voiced; only "He types on it and reads the tape" to a direct question.

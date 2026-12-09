@@ -4,7 +4,7 @@
 
 "I'll tell you what I can, and some of it you'll have to take from others, because I wasn't here. At half past two Dr. Pike put his head round the watch-room door and called me up to his office. We had words over a rendering. He was forever striking out a comma of mine; tonight he'd found one he'd missed, and ringed it, and I was tired, and we both raised our voices, which I regret more than I can say now. I left him at his desk at about twenty-five to three. Alive, and cross with me.
 
-I went back to the watch room. My chest was bad; it gets bad when I'm upset. My powders are at my lodgings in the village. At seven or eight minutes to three I put my clips on, took my bicycle from the rack and walked it down the drive; it has no lamp. I reached the main gate at two minutes past three. Corporal Hobbs said, 'Sorry, sir. Duty Officer's order: nobody from Hut 9 passes out before eight,' and, 'First time I've had that order in two years on this gate.' So I asked for the Duty Officer and sat by the brazier in the guard hut while he tried to ring through. I was there until they came for me. Ask the corporal. Ask the Squadron Leader for the gate book."
+I went back to the watch room. My chest was bad; it gets bad when I'm upset. My powders are at my lodgings in the village. At seven or eight minutes to three I put my clips on, took my bicycle from the rack and walked it down the drive; it has no lamp. I reached the main gate at two minutes past three. Corporal Hobbs said: 'Sorry, sir. Duty Officer's order: nobody from Hut 9 passes out before eight.' And: 'First time I've had that order in two years on this gate.' So I asked for the Duty Officer and sat by the brazier in the guard hut while he tried to ring through. I was there until they came for me. Ask the corporal. Ask the Squadron Leader for the gate book."
 
 ## 2. Pressed, still holding
 
@@ -66,13 +66,16 @@ The three copies of the decrypt from Pike's desk (copy 1 for signals, copy 2 for
 ## 4. After the secret is out
 
 **If asked what was really said at half past two:**
-"He had three copies clipped together on his desk. My comma struck out of the signals copy and the registry copy, and left standing on the third, my file copy, ringed, with a cross in the margin. He said: 'Copy three of three, Julian. It came back from London with your comma in it.' I said: 'You can't prove where a comma went, Ambrose.' He said: 'I have told no one. I wanted to hear you say it first.' And: 'You have until eight. Then we go to the Commander together.' He said a spy who confesses can be used, and one who is arrested can only be hanged, and he wanted me at my desk until the watch ended. I denied all of it. We were both shouting by the end."
+"He had three copies clipped together on his desk. My comma struck out of the signals copy and the registry copy, and left standing on the third, my file copy, ringed, with a cross in the margin. He said: 'Copy three of three, Julian. It came back from London with your comma in it.' I said: 'You can't prove where a comma went, Ambrose.' He said: 'I have told no one. I wanted to hear you say it first.' And: 'You have until eight. Then we go to the Commander together.' He said a spy who confesses can be used, and one who is arrested can only be hanged, and he wanted me at my desk until the watch ended. I denied all of it. He began quietly. It was I who began to shout. We were both shouting by the end."
+
+**If asked why Pike saw him in his own office:**
+"I suppose because the only other private room in the hut is the Squadron Leader's, and he didn't want the Squadron Leader to have my name."
 
 **If asked whether anyone could have overheard:**
 "While we talked the teleprinter next door stopped dead, at 'copy three'. It didn't start again while I was in that room. The partition is matchboard."
 
 **If asked whether Pike noticed:**
-"He heard it stop as well as I did. He looked at the wall and went on. I don't think it crossed his mind that the girl at the machine could listen."
+"He heard it stop as well as I did. He glanced at the wall and went on. Why, I can't tell you."
 
 **If asked about 02:40, or what made him leave:**
 "Four minutes after he'd given me until eight, I saw him walk past the open door of the watch room and into the duty room. I heard the telephone bell. That room's lined with fibreboard; you get a murmur, never words. He'd told me he'd told no one. I thought he'd changed his mind and eight o'clock had become now. That settled it. I was gone at seven minutes to three."
@@ -86,11 +89,17 @@ The three copies of the decrypt from Pike's desk (copy 1 for signals, copy 2 for
 **If asked what he did between 02:36 and 02:53:**
 "Sat at my desk and shook. Dr. Wolski was at his and said nothing. Then I saw Pike go by to the duty room, and after that I only sat long enough to decide to go. I wasn't watching the door after that; I couldn't tell you when he went back."
 
-**If asked about the machine, or the strip:**
-"I've stood at his desk with a rendering a hundred times while he or Dr. Wolski worked it. You press one letter and another prints. That's all I ever understood of it. I haven't seen the strip. For all I know Ambrose did make it say my name; he could make it say anything, and he'd named me to himself already. But at five past three I was half a mile away with a corporal watching me. Why would I kill a man and then walk to a guarded gate?"
+**If asked about the strip:**
+"I haven't seen it. I was at the gate. Why would I kill a man and then walk to a guarded gate?"
+
+**Only if asked what happens when Dr. Pike presses a key, or what the machine prints:**
+"One letter is pressed and another prints. I've seen it a hundred times at his desk, standing there with a rendering, and I never understood more than that."
 
 **If asked what Dr. Wolski does at night, or about the registry, or why he suspects him:**
-"Every night, the moment I leave the watch room, he goes to the registry, and stays. I see him turn in at the door as I go up the corridor, and his chair's empty when I come back. And in March he corrected me on a naval indicator in a rendering, as easily as you'd correct a spelling. He has no business knowing it. I notice such things; it's my trade. I'm telling you what I've seen. I'm not telling you what it means."
+"Most nights, as soon as I go out to my tea, he's off to the registry, and he's still there when I come back. I see him go up the corridor as I go out of the door, and his chair's empty when I come in. And in March he corrected me on a naval indicator in a rendering, as easily as you'd correct a spelling. He has no business knowing it. I notice such things; it's my trade. I'm telling you what I've seen. I'm not telling you what it means."
+
+**If asked whether Dr. Wolski went to the registry tonight:**
+"I can't say. I was at the gate."
 
 **If asked who he thinks did it:**
 "This is a guess, and you should weigh it as one. Dr. Wolski. He's the only man left who can work that machine, and Pike had shut him out. He watched me leave at seven minutes to three; he knew I was gone."
