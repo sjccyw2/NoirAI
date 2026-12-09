@@ -55,7 +55,7 @@
 "Two satchels. Leather."
 
 **Why didn't you go back to your window, as he told you?**
-"The window was shut. There were three hundred people at it wanting dollars. I didn't want the crowd."
+"The window was shut. The whole floor was at it wanting dollars. I didn't want the crowd."
 
 **He told you to go back to a window you'd shut two minutes before?**
 "He didn't know I'd shut it. He'd been in there since twenty to two."
@@ -222,5 +222,5 @@ He tells it all in the same answer, then answers plainly. No more lies.
 - **When asked why he went in (before the break):** "Some nights you knock." (He says it as a man who did not expect an answer. A careful listener notes he never says Kimbrough answered the knock.)
 - **When asked about the satchels (before the break):** "New ones. The straps still stiff." (True: what he saw on the office chair at eleven. Too much detail for a glimpse over a counting manager's shoulder; and they are empty in the office now.)
 - **When asked about the count room as he found it, or the Haas scene:** "The stool was standing, as it should be." (True: he set it upright. A clerk noticing a stool is out of place in an account where nothing happened.)
-- **When shown his hands:** the two fingertips of the right hand are scrubbed raw, pinker than the rest. "The nail brush. Coin grime." (True.)
-- **When asked how long he was in the corridor:** "From twenty past to half past." He says the times the way a clerk does, exactly, and has no cigarette end to show for ten minutes of smoking.
+- **When asked about the washing:** "I used the nail brush. Coin grime gets in the fingertips." (True: it was the brush that took the paint off two fingertips.)
+- **When asked how long he was in the corridor:** "From twenty past to half past." He says the times the way a clerk does, exactly; ten minutes is a long cigarette with a run on the cage behind the wall.

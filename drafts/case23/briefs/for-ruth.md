@@ -51,7 +51,7 @@ From 11:35 she retyped the 1962 story from memory at the city desk. Its first li
 ## What she does NOT know
 
 - Anything that happened on the fourth floor, on the private stair, or in Brice's office after 12:00.
-- That Kolar went down to Brice; that Danaher, Fallon or Wheelock went to his door. (She saw only what the copy desk saw of the corridor, if she looked.)
+- That Kolar went down to Brice; that Fallon or Wheelock went to his door, or that Danaher went back at 12:30. (Of Danaher she knows only that she passed him coming from Brice's end at 11:59. After 12:01 she was working, and did not watch the corridor.)
 - That Brice took the file out of the library tonight; that he was selling it; to whom.
 - What Brice wrote for his editorial page tonight.
 - When Brice died, or how he was struck.
