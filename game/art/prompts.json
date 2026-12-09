@@ -112,6 +112,10 @@
       "case_013": {
         "wear": "a corporate fleece vest over a button-down shirt, with a blank name-tag sticker and a lanyard",
         "prompt": "He is at a San Francisco software company's quarterly kickoff in 2025: a zip-up fleece vest over a pale blue button-down shirt, a blank name-tag sticker on his chest, a blank lanyard badge, holding an oat-milk latte in a paper cup with a cardboard sleeve. Full colour, a glass-walled conference room blurred behind him. Pose: pointing at the blank name-tag sticker on his chest with a self-mocking grin, the latte in his other hand."
+      },
+      "case_014": {
+        "wear": "a black tricorn hat, a white bauta mask pushed up on his forehead and a black silk cloak two sizes too grand",
+        "prompt": "He is at a masked ball in a Venetian palazzo on the last night of Carnival, 1756: a black tricorn hat, a plain white bauta mask pushed up on his forehead so his whole face shows, a black silk cloak with a black lace cape over the shoulders, two sizes too grand for him and pooling at his feet, white gloves, holding a tiny porcelain cup of black coffee on its saucer. Full colour, warm Venetian candlelight behind him: a glittering Murano glass chandelier and gilt mirrors blurred in the background. Pose: lifting the tiny cup in a mock toast with his little finger crooked, an amused eyebrow raised at his own costume, the saucer in his other hand."
       }
     }
   }
