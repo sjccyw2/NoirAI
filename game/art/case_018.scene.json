@@ -1,0 +1,145 @@
+{
+  "note": "DRAFT",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case18/scene",
+  "reference": "Case18/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room, seen from a different place: a windowless star's dressing room backstage at a television studio in New Orleans, present day, November 2026, exactly as found after a death, in exactly the same photoreal look as the reference photograph, like a still from a present-day prestige streaming drama shot with a fine modern digital cinema camera on a real location. Walls painted a warm greige (grey-beige), scuffed at chair height; a mid-grey commercial carpet worn in a path, with a rectangular rug of faded dark red and indigo in the middle; a white ceiling with one square flush ceiling light, warm white, lit. The light: warm honey-coloured light from the lit round frosted bulbs round the mirror and the ceiling light; soft shadow with a little teal in it; full natural colour, the faint grain of a modern digital camera. Not a painting, not a render, not black-and-white.\n\nThe room is about four and a half metres by four, the ceiling about two and three-quarter metres high. The camera stands at eye height, about one metre from the LEFT wall (much nearer the left wall than the right), about midway between the door wall and the dressing-table wall, looking straight at the dressing table on the far wall. The left and right edges of the image are the same point directly behind the camera and must join seamlessly: there is only bare greige wall and grey carpet there. The top edge is the plain white ceiling, the bottom edge is the bare grey carpet straight below the camera, with nothing on it. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image (yaw 0 is straight ahead, the centre of the image). Keep to these angles exactly: the room must be spread round the WHOLE width of the image, not crowded into the middle.\n- The left-most sixteenth and the right-most sixteenth of the image (directly behind the camera, 157 to 180 degrees either way): the middle of the back wall, BARE greige wall and bare carpet, nothing against it, nothing crossing the left or right edge of the image.\n- From one sixteenth to one eighth of the image width from the LEFT edge (about 155 to 135 degrees left), in the LEFT wall near the back corner: the ONLY door, a plain grey flat door with a lever handle and a door closer at the top, SHUT.\n- From one eighth to three eighths of the image width from the LEFT edge (about 130 to 50 degrees left), along the LEFT wall, which is close to the camera: the police sergeant's LONG folding table, six feet long, a plain grey plastic top on folding steel legs, standing against the left wall from just beside the door towards the far-left corner, its top about 25 to 30 degrees below the horizon. It does NOT reach the image edge. On it lie exactly THREE separate things, spread out evenly over its WHOLE length, each alone with a long stretch of bare empty grey table top between it and the next; nothing heaped together:\n  - at the door end, about 115 degrees left: a single white printed sheet lying flat, with a small table of rows and columns of faint grey lines on it;\n  - in the middle, about 90 degrees left (the exact middle of the left half of the image): a small sheaf of white printed sheets, clipped together at the corner with a black binder clip, lying flat;\n  - at the far end, about 62 degrees left: a closed blue card folder of statements lying flat, a few papers' edges showing.\n  Nothing else on the folding table: no cup, no pen, no bag, no telephone. No chair at the folding table.\n- On the LEFT wall ABOVE the folding table, at eye level, about 5 to 15 degrees ABOVE the horizon, taped to the bare wall with strips of clear tape at the corners, well apart from each other:\n  - above the door end, about 115 degrees left: TWO colour photographic prints side by side, each the size of a sheet of paper: the left one a steel stove of a television kitchen with a small pan on a burner, the right one a dim still frame of a cook in white at that stove with both hands over her face;\n  - a good arm's length further along, above the far end, about 65 degrees left: ONE colour photographic print the size of a sheet of paper, of a heavy wooden table with two EMPTY high-backed leather chairs side by side behind it, nothing on the chairs, nobody in it.\n  Apart from these three prints the left wall is bare.\n- The middle quarter of the image only (about 40 degrees left to 40 degrees right), ahead: the far wall, and along it, as in the reference, a long built-in dressing table of pale wood-effect laminate on two banks of drawers, about two and a half metres long, its counter about 15 to 20 degrees below the horizon, seen a little from the left. Over it, the full length, a wide plain mirror framed by rows of round frosted bulbs, all lit. The mirror reflects only the glowing bulbs, the greige wall and a dim, empty, out-of-focus room: no camera, no tripod, no person, no face, nobody's front. On and at the dressing table:\n  - in front of the MIDDLE of the dressing table, straight ahead at about 0 to 5 degrees right and 10 degrees below the horizon: the dead man exactly as in the reference: a high-backed black leather swivel chair with its back to the camera, and in it a big broad-shouldered man with thick silver-white hair, in a white chef's jacket, slumped forward as if asleep, his head bowed down onto his folded right forearm on the edge of the counter, his face hidden; seen from behind and from behind his right shoulder, so that only the back of his silver head, his broad white shoulders and his white right sleeve show above and beside the tall black chair back. His chest and front cannot be seen at all; nothing is sticking out of him; no blood, no wound.\n  - at the LEFT end of the counter, about 30 degrees left and 20 degrees below the horizon, well left of the chair, spaced a hand apart: a black smartphone lying face up with its screen dark, a small black microphone pack the size of a deck of cards with its thin black wire lying loose beside it, unplugged, and a plain white key card.\n  - in the middle of the counter, beside his arm: only a box of tissues, a comb, a glass of water and a makeup sponge.\n  - at the RIGHT end of the counter, about 28 degrees right: a long knife roll of waxed brown canvas and leather lying open flat, a row of chef's knife handles in its slots, every slot filled, nothing missing; one folded dry white cotton towel lying on the roll; and just beside the roll a small low block of dark walnut with a single empty cradle for one knife, nothing in it. No loose knife anywhere.\n- About 50 to 55 degrees right, in the far-RIGHT corner, on the right wall just round the corner from the dressing table: a small white porcelain pedestal basin with a single chrome tap, a plain mirror tile and a soap pump with no label above it; lying INSIDE its bowl, one white towel, wet, twisted and wrung out. Only that one towel in the basin.\n- About 75 to 110 degrees right, against the middle of the RIGHT wall: a low two-seat couch of worn caramel leather with a folded grey throw on its far arm, and on its seat a big tan leather holdall, unzipped and open, with the top edge of a thick white stapled document showing at its mouth. Above the couch a framed abstract print in muted greens. Nothing draped over the couch or its back.\n- About 125 degrees right, in the back-right corner: a small white under-counter fridge with a bowl of lemons and a few unlabelled bottles of water on top.\n- About 135 to 155 degrees right, along the back wall: a chrome clothes rail on wheels with a few clothes on hangers: a white chef's jacket in a clear dry-cleaner's bag, a camel overcoat, a navy blazer, a striped blue shirt; a pair of brown leather loafers on the floor beneath it. Clothes only on the rail's hangers.\n\nStrict rules: nobody alive anywhere, no second person, no figure or camera in the mirror. Exactly one door, shut; no window, no other opening. No jacket, coat or garment over the back of any chair or over the couch, anywhere in the room: the only clothes are on the rail's hangers and the dead man's own whites. Exactly ONE towel in the basin and one dry folded towel on the knife roll; no other towel. No loose knife anywhere; the walnut stand is empty. No clock, no television, no screen, no posters, no notices, no call sheets. No blood, wound or gore. No legible writing, lettering or numbers anywhere: papers and photographs show only faint illegible lines and shapes, the telephone screen is dark."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken in the room shown in the reference image, which is a detail of the same room: a star's dressing room backstage at a television studio in New Orleans, present day, as if photographed by a police photographer with a fine modern camera. Keep exactly the same objects, materials, colours and light as the reference: warm greige walls, pale wood-effect laminate, grey plastic table top, black leather, warm honey-coloured light from round mirror bulbs, soft shadow with a little teal in it, full natural colour with the faint grain of a modern digital camera. Framed square, close, as a detective would photograph the thing, with shallow depth of field. Photoreal, not a painting or an illustration. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing, letters or numbers anywhere. No living people and no hands. No blood, no wound, no knife.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -37,
+          "pitch": 3,
+          "fov": 35
+        },
+        "prompt": "Subject: from behind and a little above, over the high back of a black leather swivel chair: the broad shoulders and the back of the head of a big man slumped forward over a dressing-table counter as if asleep, thick silver-white hair swept back, a white double-breasted chef's jacket stretched across his back, his white right sleeve folded under his bowed head on the edge of the pale laminate counter. His face cannot be seen; his chest and front cannot be seen at all; the chair back and his own arm and shoulder hide them. Behind him the dark mirror framed with glowing round bulbs reflects only the bulbs and a dim, empty, blurred room: no face, no person, no camera in it. Nothing else of him. No knife, no wound, no blood anywhere."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": -61,
+          "pitch": -6,
+          "fov": 25
+        },
+        "prompt": "Subject: the left end of a pale wood-effect laminate dressing-table counter, seen from above: a black smartphone lying face up, its screen lit, showing on a dark lock screen two small grey notification bars one above the other, their words far too small and blurred to read; beside it a small black microphone belt pack the size of a deck of cards, switched off, with its thin black wire and tiny clip microphone lying loose beside it, the wire's plug pulled out and lying free; and a plain white key card with nothing printed on it. Nothing else: no knife, no papers."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 41,
+          "pitch": -1,
+          "fov": 30
+        },
+        "prompt": "Subject: a small white porcelain pedestal basin in the corner of the room, seen from above and a little to the side, with a single chrome mixer tap; lying in its bowl ONE white cotton kitchen side towel, wet through, twisted tightly into a rope from wringing and left coiled in the bowl, water beaded on the porcelain round it. Nothing else in the basin: no second towel, no soap, no knife. A soap pump with no label on the small shelf above. No stain of any colour."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": 64,
+          "pitch": -11,
+          "fov": 30
+        },
+        "prompt": "Subject: on the seat of a worn caramel leather couch, a big tan leather holdall, unzipped and open wide; standing up at its mouth a thick white legal agreement, a finger thick, stapled at the top corner, its first page showing only faint grey lines of small print, unreadable. Nothing else visible in the bag but a dark lining."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": -124,
+          "pitch": -21,
+          "fov": 25
+        },
+        "prompt": "Subject: on a grey plastic folding-table top, ONE single printed white sheet lying flat, seen from above: a small printed table of five rows and three columns in a ruled grid near the top, and under it two short printed notes of a line or two each; all the print faint, small and unreadable, only grey lines. Nothing else on the table near it."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": -100,
+          "pitch": -15,
+          "fov": 25
+        },
+        "prompt": "Subject: on a grey plastic folding-table top, a sheaf of white printed sheets clipped together at the top corner with a black binder clip, the top sheet covered with short lines of print, each line starting with a small time in a narrow left column, laid out like a log; all of it too faint and small to read, only grey lines. Nothing else."
+      },
+      {
+        "file": "clue-9.png",
+        "view": {
+          "yaw": -118,
+          "pitch": 18,
+          "fov": 25
+        },
+        "references": [
+          "Case18/TashaBroussard.png"
+        ],
+        "prompt": "Subject: two colour photographic prints, each the size of a sheet of paper, taped side by side with clear tape at their corners to a warm greige wall, seen straight on. The LEFT print: a stainless-steel stove at a television kitchen station, and on a burner a small steel pan of smooth, glossy, pale ivory butter sauce; below the stove the open mouth of a steel bin; to one side, on a steel shelf at eye level, a small square yellow sticky note beside a few recipe cards, their writing tiny and unreadable. The RIGHT print: a dim, slightly grainy still frame taken from a camera high above, looking down at the same stove: a young African-American woman cook, the woman in the second image (black box braids up in a high bun), in a white chef's coat and slate-blue apron, with BOTH hands over her face so that her face is not seen, and on the burner in front of her a small steel pan of curdled, split, separated sauce. No clock face, no numbers, no logo, no legible writing on either print."
+      },
+      {
+        "file": "clue-10.png",
+        "view": {
+          "yaw": -83,
+          "pitch": 17,
+          "fov": 22
+        },
+        "prompt": "Subject: ONE colour photographic print the size of a sheet of paper, taped with clear tape at its corners to a warm greige wall, seen straight on. In the print: a heavy dark wooden judges' table, seen from a little above, with two high-backed oxblood leather chairs side by side behind it, facing the camera and an archway, BOTH CHAIRS COMPLETELY BARE AND EMPTY: no jacket, no coat, no bag, no cloth hanging on or over either chair, nobody sitting, nobody anywhere in the picture. On the table at the left-hand place: a judge's notepad whose top sheet has been torn off, leaving a ragged strip of paper at its binding, a green pen, and a score sheet filled in with lines of small green handwriting; at the right-hand place: a blank white notepad with nothing written on it and a black pen. All writing tiny and unreadable. No lettering, logo or numbers."
+      },
+      {
+        "file": "clue-11.png",
+        "view": {
+          "yaw": -81,
+          "pitch": -9,
+          "fov": 25
+        },
+        "prompt": "Subject: on a grey plastic folding-table top, a blue card folder of statements lying open: inside, a few typed statements on white paper, faint grey lines of type, and on top one sheet written out by hand in pencilled block capitals; all of it unreadable. Nothing else."
+      }
+    ]
+  },
+  "guard": {
+    "reference": "Case18/TashaBroussard.png",
+    "box": [
+      680,
+      650,
+      900,
+      980
+    ],
+    "size": "1024x1536",
+    "quality": "high",
+    "mask": [
+      [
+        215,
+        295
+      ],
+      [
+        785,
+        345
+      ],
+      [
+        785,
+        1235
+      ],
+      [
+        215,
+        1250
+      ]
+    ],
+    "feather": 8,
+    "prompt": "The first image is a detail of a photograph of a dressing-room wall: a colour photographic print taped to a warm greige wall with clear tape at its corners, and the edge of a second print at the left. Keep everything in the first image exactly as it is (the same angle, perspective, size, wall, tape, white print border and the print at the left) and change only the picture INSIDE the white border of the print in the middle. That picture must be a dim, slightly grainy still frame from a television studio camera hanging high above a kitchen set, looking down at a steep angle: a young African-American woman cook, the woman in the second image (medium-brown skin, long slim black box braids gathered up into a high thick bun on the crown of her head), in a white chef's coat with a slate-blue canvas bib apron over it, standing at a stainless-steel stove with BOTH her hands pressed over her face so that her face cannot be seen at all, her head bowed; on the burner in front of her a small steel saucepan of curdled, broken, separated pale sauce. Seen from above, the top of her bun and her shoulders are the clearest thing. No one else in it. No clock face, no lettering, no numbers, no logo anywhere in the picture."
+  }
+}
