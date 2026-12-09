@@ -27,6 +27,21 @@ as models. `worker/src/prompts.ts` shows exactly where each field of a case goes
 - **Conan at the scene** has only that place's hotspots and `extras`, and the headline facts.
 - **The stage director of the gathering** has everything.
 
+Three things the first build taught, which the code makes true:
+
+- No model is ever given `introText`: it is read to the player and that is all. Whatever of the
+  public story Conan needs in order to reason (what was seen by everyone, in what order, and any
+  custom or law of the place that the case turns on) must be in `crimeScene.backgroundStory`, and
+  whatever every suspect would take for granted must be in `commonKnowledge` or in a
+  `globalTimeline` event witnessed by `['all']`.
+- Once a suspect's secret is out, the director is told that they "now answer truthfully from the
+  ground truth", for the killer "apart from the killing itself". The killer's `playbook` must
+  therefore say outright that every staged answer about the killing still stands after the secret
+  is out, and name those answers.
+- A break condition is written as what the detective puts to the suspect, in substance, with the
+  different words a player might use for it. A condition that names one exact phrase, or that
+  needs a third person in the room, will not be met.
+
 ## The case file: `worker/src/cases/case_0NN.ts`
 
 Export `CASE_0NN: Scenario`. Field by field:
