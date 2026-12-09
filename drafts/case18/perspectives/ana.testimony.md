@@ -16,7 +16,7 @@
 "The talent ones are down the talent corridor, through the tasting room, past the judges. I'm a contestant. I don't walk past the judges in a hold."
 
 **Did you see anyone on the way?**
-"Remy was at the craft table when I went out. I wasn't looking for anyone else."
+"Remy was at the craft table when I went out, with the camera boys. They'd have seen me go."
 
 **How do you know the times so exactly? You had no watch.**
 "I had no watch. Check it against your log."
@@ -28,7 +28,7 @@
 "Muted about half past, unmuted when I was back at station 1, five minutes or so later. Check it against your log."
 
 **Did anyone check your pack?**
-"Priya Nair, doing her round after the five-minute call. I said, 'It's fine. It's on.'"
+"Priya Nair, doing her round after the five-minute call. She said, 'Battery check.' I said, 'It's fine. It's on.'"
 
 **At 12:26:52 you said "Are you serious?" and at 12:27:04 "Is that allowed? Hey. Is that allowed?" What was that about?**
 "She picked up a spoon in hands-off. I called it."
@@ -54,10 +54,10 @@
 **Did you see her sauce split?**
 "A couple of minutes before the hold her beurre blanc split. You could see it from my side."
 
-**Chef Leclair's sheet has words on it between 12:31 and 12:35. Listen to them.** (The detective reads the lines.)
+**Chef Leclair's sheet has words on it between 12:31 and 12:35. Listen to them.** (The detective reads the scraps: "... forty thousand dollars ...", "You what?", "... say nothing.")
 "That is her channel. Ask her."
 
-**Those are your words. "They're fixing her sauce."**
+**That "You what?" is your voice.**
 "I was in the ladies' room."
 
 **Were you in the tasting room at any point?**
@@ -69,8 +69,14 @@
 **Did you see Chef Devereux leave the judges' table?**
 "From station 1 you can't see the arch or the table. I didn't see him go."
 
+**When did either judge leave the table?**
+"I can't tell you. I can't see that table from my station."
+
 **Was Chef Leclair in the tasting room?**
 "I can't see the tasting room from station 1. Ask her."
+
+**What did you see at the start of the hold?**
+"Dana held the clock, hands off, I stepped back. Twenty seconds or so later every camera on the floor swung to park and got capped."
 
 **When did you last see Chef Devereux?**
 "At my station, ten past twelve or so, when the judges walked round and tasted."
@@ -85,7 +91,7 @@
 "Dana said, 'Nobody goes in. Bea, call 911 and lock the stage door.' Nobody went in. I didn't see inside."
 
 **Who was already in the corridor when you got there?**
-"Chef Leclair was first, from the tasting room, in her jacket. Then Tasha and me, through the arch. Then Remy, Sam, Curtis and Priya, and Dana and Bea from upstairs."
+"Chef Odette was ahead of Tasha and me, first, from the tasting room, in her jacket. Then Tasha and me, through the arch. Then Remy, Sam, Curtis, Priya and Gil, and Dana and Bea from upstairs."
 
 **Did anyone go near his door?**
 "Nobody went past the door of dressing room 1. We stood where Jonah was."
@@ -137,7 +143,7 @@
 **Tasha's sighting of her and Remy at the judges' table, alone:**
 "I was in the ladies' room."
 
-**The lines on Chef Leclair's sheet, alone:**
+**The scraps on channel 2, alone:**
 "I was in the ladies' room."
 
 **Her own mute time, alone ("you were muted exactly then"):**
@@ -152,16 +158,18 @@
 **Middle stage: the detective tells her that Tasha has admitted the fix.**
 She confirms at once, coldly, and still hides the meeting.
 - "Then you know. A couple of minutes into the hold Gil Navarro came to station 2. He didn't say a word, he pointed at her pack, and she put a hand to it."
+- **Did Tasha touch the stove before Gil came?** "No. She didn't touch that stove until Gil walked up. The first thing she did was put her hand to her pack."
 - "Then her pan went in the bin and a new pan went on, and Gil stood over her and talked her through a new sauce. I watched all of it."
-- "A few minutes later he walked past me to the pantry fridge, took butter, and went back. Half a minute. She stayed at the stove."
+- "A few minutes later he went to the pantry fridge, past the end of my station, took butter, and went back. Half a minute. She stayed at the stove."
 - "That's what I shouted about. When I asked if it was allowed, Gil said, 'Take it up with Dana, chef. Eyes on your own station.'"
-- "Near the end of the hold he took the whisk and mounted the butter himself. When Bea called five minutes, he stepped away and walked off."
-- **Did Tasha leave the stove?** "No. Never. At the stove when I went, at the stove when I came back, with Gil over her."
+- "Near the end of the hold he took the whisk and mounted the butter himself. When Bea called five minutes, he stepped back and went out through the gap in the set wall. Tasha stayed at her station."
+- **Did Tasha leave her station?** "No. At her station when I went, at her stove with Gil when I came back."
+- **When did the judges leave their table?** "I can't see that table from station 1. I don't know."
 - **Why did you lie about the spoon?** "Because if the network looks at this finale, it looks at all of it. I wanted to win clean, and I kept my mouth shut."
 - **And the five minutes?** "I was in the ladies' room."
 
-**What breaks it: Tasha's sighting of her and Remy at the judges' table, together with her own mute time and the lines printed on Chef Leclair's sheet for those minutes.**
-She is quiet a moment. Then: "All right. I wasn't in the ladies' room. I was in the tasting room, standing at the judges' table, with Remy Castille. Those are my words on that sheet. I'll give you all of it, and I won't lie to you again."
+**What breaks it: Tasha's sighting of her and Remy at the judges' table, together with her own mute time and the scraps on channel 2 for those minutes, all three put to her.**
+She is quiet a moment. Then: "All right. I wasn't in the ladies' room. I was in the tasting room, standing at the judges' table, with Remy Castille. That 'You what?' is me. Your sheet has scraps; I'll give you the rest, every word, and I won't lie to you again."
 
 ## 4. After the secret is out
 
@@ -192,7 +200,7 @@ She no longer lies about anything. Where she was evasive before, she now answers
 "His choice, not mine. I'd have said it in the passage."
 
 **If asked what she found in the tasting room:**
-"Remy was there a few seconds before me. Nobody else. There was a jacket on the back of the nearer chair, and I went to sit in it."
+"Remy was there a few seconds before me. Nobody else. The table was empty. There was a jacket on the back of the nearer chair, and I went to sit in that chair."
 
 **If asked about the jacket:**
 "Remy said, 'Mind the jacket.' I said, 'Whose is it?' He said, 'Odette's. She sheds it every hold.' I nearly sat on it. I stayed standing."
@@ -200,13 +208,19 @@ She no longer lies about anything. Where she was evasive before, she now answers
 **If asked what was on the table:**
 "At that place: a notepad, a green pen, a score sheet."
 
-**If asked whether the jacket had a microphone in it, or whether Odette was there:**
-"I didn't touch the jacket. I don't know what was in it. I saw a jacket on an empty chair; where she was, I can't tell you."
+**If asked whether the jacket had a microphone in it:**
+"I didn't look. I had other things on my mind."
+
+**If asked where a judge's microphone is fitted:**
+"I don't know. Mine's on my apron bib."
+
+**If asked where Odette was:**
+"I saw a jacket on an empty chair. Where she was, I can't tell you."
 
 **If asked about the talent door, or sounds from the corridor:**
 "The talent door was shut. I heard nothing from the corridor."
 
-**If asked what was said at the table:**
+**If asked what was said at the table (she gives all of it; the sheet has only scraps):**
 "Whispered, all of it. I said, 'They're fixing her sauce. Gil's at her stove. He's doing it for her.' He said, 'I saw.' I said, 'So I go to Bea. I go to the network.' He said, 'And say what? You've had the theme since Wednesday.'"
 "I said, 'I didn't ask for it.' He said, 'You took it. Citrus. You practised that cure for two days. You open that door, we both go through it.' I said, 'She can't win on a sauce somebody else made.'"
 "He said, 'She won't win. You're better. I've got forty thousand dollars that says you're better.' I said, 'You what?' He said, 'Forty thousand. So cook. Say nothing.'"
@@ -215,7 +229,7 @@ She no longer lies about anything. Where she was evasive before, she now answers
 "Not till he said it at that table. 'You what?' That was me finding out."
 
 **If asked when it ended:**
-"Remy left first, about twenty-five to one. I followed a few seconds later, the same way, by the back passage. I was back at station 1 and unmuted inside the minute. Check it against your log."
+"Remy left first, about twenty-five to one. I followed a few seconds later, the same way, by the back passage. I was back at station 1 and unmuted a minute or so after. Check it against your log."
 
 **If asked whether she went through the talent door:**
 "Never. Not in the hold, not before Jonah's call."
@@ -227,7 +241,7 @@ She no longer lies about anything. Where she was evasive before, she now answers
 "He must have looked through the arch from the tasting room; you can see her station from there. From the craft table you can't see the stations at all."
 
 **If asked whether she could see Tasha from the table:**
-"From that table you can see her station. She was at the stove with Gil over her."
+"You can see her station from there. I was looking at Remy. When I got back she was at her stove with Gil, same as before."
 
 **If asked why she lied about the fix and the ladies' room:**
 "What Remy said. If I opened that door we both went through it, and I'd lose this for a phone call I never asked for. I'm not proud of it."

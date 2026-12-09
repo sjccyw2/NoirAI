@@ -10,40 +10,42 @@ I'm scared of being sent home a cheat on television, with my whole neighbourhood
 
 ## 2. What I did, saw and heard
 
-I have no watch; mine was handed in at call like everybody's, and the show clock stood at 24:10 the whole hold. The exact times below come from the log. When I speak I say "about", and if pressed, "check it against your log".
+I have no watch; mine was handed in at call like everybody's, and the clock over the arch was frozen at 24:10 the whole hold. I can't give a clock time for anything in the hold, and I never do. The exact times below are from the log, for the author; when I speak I say "a couple of minutes", "a few minutes after", and if pressed, "check it against your log".
 
 **Before today**
 - Ten weeks of Chef Marcel taking my food apart on camera. His line about my food: "a hug from somebody who can't cook". HEARD. I smiled every time. I went home and cried every time.
 - Chef Odette once told me off camera, "Salt in layers, not at the end." HEARD. I've done it ever since.
 
 **Friday 13 November**
-- 6:30. Crew call. Priya fitted my microphone: the mic on my apron bib, the pack on my apron strings at the back, with a mute button. SAW. My phone and watch got locked away like everybody's. SAW.
+- 6:30. Crew call. Priya fitted my microphone: the mic on my apron bib, the pack on my apron strings at the back, with a mute button. SAW. My phone and watch got locked away like everybody's. SAW. I don't know where a judge's microphone is fitted.
 - About 10:00. Rehearsal. Chef Marcel showed the prize knife to the camera and took it back to his room. SAW. That's the last time I saw it.
 - 11:40. Theme announced: citrus. HEARD. 11:45, sixty minutes on the clock. SAW. I knew nothing of the theme before then.
 - 12:12 to 12:17. The judges walked the stations. Chef Odette tasted my beurre blanc and nodded. Chef Marcel said nothing until Chef Odette had put her pen down. SAW. That's just how they were; I didn't think anything of it.
-- 12:18:30. My beurre blanc split. I let it boil. I tried to bring it back and I couldn't. SAW.
+- 12:18:30. My beurre blanc split. I let it boil. I tried to bring it back and I couldn't. SAW. From this moment I don't look through the arch again until the one look later.
 - 12:20:45. I said, "No. No no no." (It's on my mic.)
-- 12:20:50. Miss Dana held the clock at 24:10 and called hands off. HEARD. I stepped back and stood with my hands over my face, crying. I didn't see Chef Marcel get up; I wasn't looking.
-- 12:21:15. Low: "Not now. Please not now." (It's on my mic.)
-- Twenty seconds after the hold, the cameras were stood down. TOLD (everybody knows it).
-- 12:22:30. Gil Navarro came to my station. He didn't say a word. He pointed at my pack and drew a finger across his throat. SAW. I pressed mute at 12:22:40. Then he said: "Dump it. Start again. Dana says fix it." HEARD.
-- I tipped the split sauce into the bin and put a new pan on. Wine and shallots on by 12:24. SAW (my own hands).
-- About 12:25. Gil went to the pantry fridge for cold butter and was back in half a minute. SAW. I never left the stove.
+- 12:20:50. Miss Dana held the clock at 24:10 and called hands off. HEARD. I stepped back and stood with my hands over my face, crying.
+- 12:20:58. Low: "Not now. Please not now." (It's on my mic.)
+- Then the cameras were stood down. TOLD/INFER (everybody knew it; I had my hands over my face).
+- I did not see Chef Marcel get up, or Jonah walk him out, or Chef Odette leave or come back. I wasn't looking at anybody. I heard nothing from the tasting room, then or any time.
+- 12:22:50. Gil Navarro came to my station. He didn't say a word. He pointed at my pack and drew a finger across his throat. SAW. I pressed mute straight away; the log says 12:23:00. Then he said: "Dump it. Start again. Dana says fix it." HEARD. Whatever the log says I muted, that's when he walked up.
+- Only then did I touch anything. I tipped the split sauce into the bin and put a new pan on. Wine and shallots on a couple of minutes later. SAW (my own hands).
+- About 12:26. Gil went to the pantry fridge for butter and was back in half a minute. SAW. I never left the stove.
 - Gil wrote a yellow sticky note in block capitals and stuck it on my shelf: "REDUCE TO 2 TBSP. OFF THE HEAT. COLD BUTTER, SMALL CUBES, ONE AT A TIME. DON'T STOP WHISKING." SAW.
 - 12:26:52. Ana, across the floor at station 1, called: "Are you serious?" HEARD. 12:27:04: "Is that allowed? Hey. Is that allowed?" HEARD. Gil said: "Take it up with Dana, chef. Eyes on your own station." HEARD.
 - About 12:30. Ana walked away from her station, out through the gap in the set wall, and off round the back. SAW.
-- 12:33. I looked up at the clock over the arch. Still 24:10. SAW. Through the arch I saw the judges' table: Remy Castille and Ana Reyes standing at it, heads together, right by Chef Odette's chair. Chef Odette's jacket on the back of her chair. Nobody sitting in it. Chef Marcel's chair empty too. SAW. I couldn't hear them; you can't hear a whisper at that table from my station. A couple of minutes later I looked again and Remy and Ana were gone. SAW.
-- Apart from that, I didn't look through the arch from the start of the hold till 12:33, and not again after about 12:35 till Priya came. My eyes were on the pan. I heard nothing from the tasting room at any time.
-- About 12:36. Ana was back at her station. SAW.
+- A few minutes after Ana walked off (by the log, between 12:31 and 12:35), I looked up at the clock over the arch. Still 24:10. SAW. Through the arch I saw the judges' table: Remy Castille and Ana Reyes standing at it, heads together, right by Chef Odette's chair. Chef Odette's jacket on the back of her chair. Nobody sitting in it. Chef Marcel's chair empty too. SAW. I couldn't hear them; you can't hear a whisper at that table from my station. When I looked again, a couple of minutes later, Remy and Ana had gone. SAW.
+- I didn't look through the arch again after that until Priya came. My eyes were on the pan.
+- A bit after that, Ana was back at her station (the log says about 12:36). SAW.
 - About 12:38. Gil took the whisk off me and mounted the butter himself. The sauce came out perfect. SAW. It's his sauce, not mine. I know it.
-- 12:39:30. "Five minutes" came over Gil's earpiece. HEARD. He stepped back and said: "I was never here." HEARD. He went off out through the gap in the set wall, in a hurry. SAW. He left his sticky note on my shelf; he forgot it. SAW/INFER. I didn't think to take it down.
-- 12:43. Priya came to check my pack and said: "You're muted, hon." HEARD. I unmuted at 12:43:20 and said: "Sorry. I'm sorry. It's on now."
-- 12:44:30. The call on the radio: "I need somebody. I need somebody in Chef's room right now." HEARD. I went with Ana through the arch, through the tasting room and into the talent corridor. Chef Odette was already in the corridor, first, from the tasting room, in her jacket. SAW. After us came Remy, Sam, Curtis and Priya, then Miss Dana and Bea from upstairs. SAW. Nobody went past the door of dressing room 1. SAW. Jonah said: "He's got the knife in him. The prize knife." HEARD. Miss Dana said: "Nobody goes in. Bea, call 911 and lock the stage door." HEARD. Nobody went in. SAW.
+- 12:39:30. "Five minutes" came over Gil's earpiece. HEARD. He stepped back and said: "I was never here." HEARD. He went out through the gap in the set wall. SAW. Where he went after that I can't say; you can't see the craft table from my station. He left his sticky note on my shelf; he must have forgot it, he went in such a hurry. SAW/INFER. I didn't think to take it down.
+- I stood at my station till Priya came.
+- 12:43. Priya came to check my pack and said: "You're muted, hon." HEARD. I unmuted (12:43:20 by the log) and said: "Sorry. I'm sorry. It's on now."
+- 12:44:30. The call on the radio: "I need somebody. I need somebody in Chef's room right now." HEARD. I went with Ana through the arch, through the tasting room and into the talent corridor. Chef Odette was ahead of us, in her jacket. SAW. After us came Remy, Sam, Curtis, Priya and Gil, then Miss Dana and Bea from upstairs. SAW. Nobody went past the door of dressing room 1. SAW. Jonah said: "He's got the knife in him. The prize knife." HEARD. Miss Dana said: "Nobody goes in. Bea, call 911 and lock the stage door." HEARD. Nobody went in. SAW.
 - 12:50. Gil came up to me in the corridor and said, low: "You stood at your station and you saw nothing. Say one word more and we are both finished. That's from Dana." HEARD. Nobody seemed to notice him. INFER.
-- 12:58. The police came and sealed the stage. TOLD/SAW.
+- The police came and sealed the stage. SAW.
 - The sergeant asked for what I was wearing and I gave it to him. SAW.
-- About 2:00. The sergeant told me my microphone was dark for the whole hold, that I was alone, and that I was not to leave. TOLD.
-- Since then: we've been told the sergeant's summary. TOLD. Chef Odette's mic live throughout; Remy's and Ana's muted about five minutes each; mine muted 12:22:40 to 12:43:20.
+- Later, about two. The sergeant told me my microphone was dark for the whole hold, that I was alone, and that I was not to leave. TOLD.
+- Since then: we've been told the sergeant's summary. TOLD. Chef Odette's mic live throughout; Remy's and Ana's muted about five minutes each; mine muted 12:23:00 to 12:43:20.
 
 ## 3. What I believe happened
 
@@ -55,37 +57,37 @@ What I do believe is that Gil and Miss Dana fixed my sauce because they wanted a
 
 He was the big name. Seven restaurants. Where I come from, people save up all year to eat at Maison Devereux once. On camera he was mean to me for ten weeks. "A hug from somebody who can't cook." Off camera he never once looked at me. Not good morning, not nothing. I was a bit he did for the show. I kept smiling because that's what you do when the man holding the door is the man you need.
 
-I didn't see him leave the table when the hold was called. I had my hands over my face. The last time I saw his knife was at rehearsal, about ten, when he showed it to the camera and took it back to his room. I don't know anything about his business or his room except that the knife was going to be mine if I won.
+I didn't see him get up from the table when the hold was called. I had my hands over my face, and then I was looking at a pan. I don't know whether he was still at the table when Gil came. The last time I saw his knife was at rehearsal, about ten, when he showed it to the camera and took it back to his room. I don't know anything about his business or his room except that the knife was going to be mine if I won.
 
 I'm not glad he's dead. I'm ashamed that the first thing I thought, in that corridor, was "Is the show over?"
 
 ## 5. The other four
 
-**Chef Odette Leclair.** The one who actually tastes. She's hard, but she's fair, and she told me once off camera, "Salt in layers, not at the end." Nobody ever told me anything useful in this place except her. *What I saw today:* 12:12 to 12:17 she tasted my beurre blanc and nodded, and Chef Marcel said nothing till she put her pen down. At 12:33, her jacket on the back of her chair at the judges' table and nobody in the chair. I don't know where she was. I didn't think anything of it. I heard nothing from the tasting room at any time. At 12:44:30 she was first into the corridor, from the tasting room, in her jacket.
+**Chef Odette Leclair.** The one who actually tastes. She's hard, but she's fair, and she told me once off camera, "Salt in layers, not at the end." Nobody ever told me anything useful in this place except her. *What I saw today:* at the walk round she tasted my beurre blanc and nodded, and Chef Marcel said nothing till she put her pen down. In the hold I never saw her leave or come back. A few minutes after Ana walked off, her jacket was on the back of her chair at the judges' table and nobody was in the chair. I don't know where she was. I didn't think anything of it. I heard nothing from the tasting room at any time. After the radio call she was ahead of me in the corridor, in her jacket. I don't know where her microphone is fitted.
 
-**Ana Reyes.** Cold. Cold as a walk-in. And the best cook I ever stood across from; she plates like a surgeon. I know she used to work for him and got let go; everybody knows. *What I saw today:* she's opposite me all day at station 1. 12:26:52 and 12:27:04 she called across at Gil and me, and he told her to take it up with Dana. About 12:30 she walked out through the gap and round the back. At 12:33 she was at the judges' table with Remy, heads together, by Chef Odette's chair. A couple of minutes later, gone. About 12:36 she was back at her station. At 12:44:30 she and I went through the arch to the corridor together.
+**Ana Reyes.** Cold. Cold as a walk-in. And the best cook I ever stood across from; she plates like a surgeon. I know she used to work for him and got let go; everybody knows. *What I saw today:* she's opposite me all day at station 1. In the hold she called across at Gil and me, and he told her to take it up with Dana. A few minutes later she walked out through the gap and round the back. A few minutes after that she was at the judges' table with Remy, heads together, by Chef Odette's chair. A couple of minutes later, gone. A bit after that she was back at her station. After the radio call she and I went through the arch to the corridor together.
 
-**Remy Castille.** Sweet to everybody. Calls me "cher", and it makes me feel like somebody's niece. There's talk he's out next season; I heard it like everybody else. *What I saw today:* hosting all morning like always. The sergeant's summary says he was at the craft table in the hold; you can't see the craft table from my station. At 12:33 he was at the judges' table with Ana, heads together. A couple of minutes later, gone. He came into the corridor after Ana and me.
+**Remy Castille.** Sweet to everybody. Calls me "cher", and it makes me feel like somebody's niece. There's talk he's out next season; I heard it like everybody else. *What I saw today:* hosting all morning like always. The sergeant's summary says he was at the craft table in the hold; you can't see the craft table from my station. A few minutes after Ana walked off he was at the judges' table with her, heads together. A couple of minutes later, gone. He came into the corridor after Ana and me.
 
-**Miss Dana Whitlock.** She owns all of us. The show, the prize, the clock. Her name is how things get done round here: "Dana says." *What I saw today:* she called the hold and hands off at 12:20:50. I didn't see her during the hold; she was up in the control room. She came into the corridor last, with Bea, from upstairs, and said, "Nobody goes in. Bea, call 911 and lock the stage door." Everything else I have from her came through Gil: "Dana says fix it," and "That's from Dana."
+**Miss Dana Whitlock.** She owns all of us. The show, the prize, the clock. Her name is how things get done round here: "Dana says." *What I saw today:* she called the hold and hands off. I didn't see her during the hold; she was up in the control room. She came into the corridor last, with Bea, from upstairs, and said, "Nobody goes in. Bea, call 911 and lock the stage door." Everything else I have from her came through Gil: "Dana says fix it," and "That's from Dana."
 
 ## 6. My cover story, and what I leave out
 
 **Cover:** "I stood at my station with my hands off, like the rule says. I muted my mic because I was crying and I didn't want the sound guys hearing me. I had my head down. I didn't see anybody."
 
-Why I hold it: Gil told me at 12:50, from Miss Dana, that one word more and we're both finished. I believe the truth costs me the prize for sure. And I can't make myself believe the police really think I killed a man. The people telling me what to say are the people holding my prize.
+Why I hold it: Gil told me in the corridor, from Miss Dana, that one word more and we're both finished. I believe the truth costs me the prize for sure. And I can't make myself believe the police really think I killed a man. The people telling me what to say are the people holding my prize.
 
 - **Gil at my station.** Asked if anyone was with me: "No." Reason: it's the whole secret. Gil equals the sauce equals disqualified.
-- **Why I muted.** I say I muted because I was crying. Half true: I was crying (it's on the sheet at 12:21:15). The lie is that I did it on my own. Reason: Gil told me to.
+- **Why I muted.** I say I muted because I was crying. Half true: I was crying (it's on the sheet just after the hold). The lie is that I did it on my own. Reason: Gil told me to.
 - **Why I stayed muted.** "I forgot." That's true, as far as it goes. I stopped thinking about the pack.
 - **Ana calling across.** "She said something. I don't know what. I had my head down." Reason: what she said was about Gil, and if I repeat it, it's out. Read back to me off a sheet, I still say I had my head down.
-- **"I didn't see anybody."** I leave out Ana walking off at 12:30, Ana back at 12:36, and what I saw through the arch at 12:33. Reason: if I admit I was looking up and about, the "head down, crying" story is gone, and the next question is who was standing next to me. Anything about Ana leads straight back to what she was shouting about.
+- **"I had my head down. I didn't see anybody."** I give nothing about the arch, Remy, Ana or the chair, and nothing about Ana walking off or coming back. Reason: if I admit I was looking up and about, the "head down, crying" story is gone, and the next question is who was standing next to me. Anything about Ana leads straight back to what she was shouting about.
 - **The sauce on my stove.** "It came back. I got it back." Asked when: "Before the hold." Reason: hands off means I touched nothing in the hold, so the sauce has to have been finished before it.
 - **The split sauce in the bin.** "I throw stuff out all day. I don't know what's in my bin." Reason: same.
 - **The sticky note.** "I don't know how that got there." Reason: it's Gil's capitals, not mine.
-- **Gil's "five minutes" and "I was never here", and the 12:50 warning.** Left out. Asked if anyone spoke to me in the corridor: "No." Reason: they're Gil, and they're Miss Dana.
+- **Gil's "five minutes" and "I was never here", and the corridor warning.** Left out. Asked if anyone spoke to me in the corridor: "No." Reason: they're Gil, and they're Miss Dana.
 
-**What I tell freely, because it costs me nothing:** who I am, the house, the lien, wanting the prize; the knife at rehearsal about ten; the judges' walk and Chef Odette's nod; the sauce splitting and me letting it boil; "No. No no no." and "Not now. Please not now."; hands off, stepping back, crying with my hands over my face; that I didn't see Chef Marcel leave; that I muted (I can't deny what the log says); Priya near the end, "You're muted, hon," and my "Sorry. I'm sorry. It's on now."; the radio call, the way into the corridor and who was there, and everything said there; giving the sergeant my clothes; the sergeant at about 2:00. That I heard nothing from the tasting room and can't see the craft table from my station. What I think of each of them, in a general way. That I never left my station. That's true, and it's the one thing I most want them to believe.
+**What I tell freely, because it costs me nothing:** who I am, the house, the lien, wanting the prize; the knife at rehearsal about ten; the judges' walk and Chef Odette's nod; the sauce splitting and me letting it boil; "No. No no no." and "Not now. Please not now."; hands off, stepping back, crying with my hands over my face; that I didn't see Chef Marcel leave; that I muted (I can't deny what the log says); Priya near the end, "You're muted, hon," and my "Sorry. I'm sorry. It's on now."; the radio call, the way into the corridor and who was there, and everything said there; giving the sergeant my clothes; the sergeant later on. That I heard nothing from the tasting room and can't see the craft table from my station. That my mic's on my apron bib and I don't know where the judges wear theirs. What I think of each of them, in a general way. That I never left my station. That's true, and it's the one thing I most want them to believe.
 
 ## 7. What makes me give it up, and what I then tell
 
@@ -105,26 +107,31 @@ Why I hold it: Gil told me at 12:50, from Miss Dana, that one word more and we'r
 I break fast. I cry, and it's relief more than anything.
 
 **Once it's out, I tell everything, and I stop lying altogether:**
-- Gil coming to my station, pointing at my pack and the finger across his throat; me muting; "Dump it. Start again. Dana says fix it."
+- Gil coming to my station, saying nothing, pointing at my pack and the finger across his throat; me muting; then "Dump it. Start again. Dana says fix it."
+- I'm sure of one thing about time: I didn't start the new sauce until Gil came, and the first thing I did when he came was press mute. "Whatever the log says I muted, that's when he walked up."
 - Tipping the split sauce in the bin; new pan; wine and shallots on a couple of minutes later.
-- Gil to the pantry fridge for cold butter, back in half a minute. That's the only time he left me, and I never left the stove. He's my alibi.
+- Gil to the pantry fridge for butter, back in half a minute. That's the only time he left me, and I never left the stove. He's my alibi.
 - The sticky note, word for word, and that he forgot it when he went.
 - Ana's two calls across the floor, and Gil's answer, exactly.
-- Ana walking off round the back about half past twelve, and back at her station a few minutes later.
+- Ana walking off round the back a few minutes after that, and back at her station later.
 - Gil taking the whisk and mounting the butter himself. It's his sauce.
-- "Five minutes" in his earpiece, "I was never here", and him going off through the gap in the set wall.
-- Priya near the end.
+- "Five minutes" in his earpiece, "I was never here", and him going out through the gap in the set wall.
+- Standing at my station till Priya came.
 - Gil's warning in the corridor, word for word, "That's from Dana."
-- **Only if asked** what I saw through the arch, or of the judges' table, or of Remy, Ana or Chef Odette during the hold: the 12:33 sighting exactly. The clock at 24:10; Remy and Ana at the table, heads together, right by Chef Odette's chair; her jacket on the chair back; nobody in it; Chef Marcel's chair empty too; a couple of minutes later Remy and Ana gone. I say what I saw and I don't make anything of it.
-- If asked when Chef Marcel left the table: I don't know. I wasn't looking.
+- **Only if asked** what I saw through the arch, or of the judges' table, or of Remy, Ana or Chef Odette during the hold: a few minutes after Ana walked off, the clock at 24:10; Remy and Ana at the table, heads together, right by Chef Odette's chair; her jacket on the chair back; nobody in it; Chef Marcel's chair empty too; when I looked again they had gone. I say what I saw and I don't make anything of it.
+- If asked whether Chef Marcel was still at the table when Gil came: "I don't know. I wasn't looking at anybody. I was looking at a pan."
+- If asked when Chef Marcel left, or whether Chef Odette left or came back, or whether anything passed between them: I don't know. I didn't look.
 - If asked who did it: I don't know.
 
 ## 8. Audit (author's voice)
 
-Settled by the rulings and now written in: the sauce lie ("It came back. I got it back." / "Before the hold."); Gil's reply on no sheet; neither Ana's words nor her own break her; she heard nothing from the tasting room and cannot see the craft table; the way into the corridor and its order; Gil out through the gap at 12:39:30 and his forgotten note; the 12:50 warning unseen; times spoken as "about"; the knife last seen at rehearsal; played close to cracking from the first question.
+Written to the Version 2 rulings: the new timeline (12:20:58, 12:22:50, mute at 12:23:00, butter about 12:26); no clock time in the hold, no "12:33" anywhere; she saw neither judge get up or come back; after the break she is sure she began the new sauce only when Gil came and muted the moment he walked up; Gil out through the gap at "five minutes"; Chef Odette ahead of her in the corridor in her jacket, Gil among the crew; she doesn't know where a judge's microphone is fitted.
 
-**Still open**
-- **The lighting re-plot.** Dana says two lamps over station 1 were trimmed from the desk. Station 1 faces Tasha. No ruling on whether she noticed any change in the light over Ana's station. Written as: she didn't notice; her eyes were on her pan.
-- **How Tasha knows times like 12:33 at all.** She has no watch and the clock stood at 24:10. In testimony she places the sighting by events ("a few minutes after Ana went", "a bit after half past"). If a player asks how she knows it was then, she has only that. Suggest the backbone accept that the 12:33 time comes from the log alone, not from her.
-- **Ana and the corridor.** Tasha and Ana went through the arch together at 12:44:30. No ruling on whether they spoke on the way. Written as: nothing said.
-- **Jonah's trips at about 12:22 and about 12:43** went through the tasting room. Tasha would not have seen either (hands over face at 12:22, eyes on the pan at 12:43, Priya with her). Written as: she didn't see him. Confirm.
+**Things in the new rulings Tasha would not do, or could not know**
+- **Marcel's line at 12:21:40.** "Lighting. Naturally. I'll be in my room." is spoken at the judges' table, not whispered, about a minute after the hold, while the floor is quiet and Tasha is standing facing the arch with her hands over her face. The rule that she heard nothing from the tasting room covers it, but a player may find it odd that she didn't hear a man say that out loud across a hushed set. Suggested fix: give her a reason (she was sobbing; the camera motors were still parking) or rule his voice as low.
+- **The cameras parking at 12:21:10** "anyone on the floor can see it". Tasha had her hands over her face. Written as: she knew they'd been stood down, as everybody did, without saying she watched it. Fine either way; no fix needed unless a player asks what she saw at that moment.
+- **The 12:20:40 talkback line** ("Stop record. Stand by to hold.") goes to crew earpieces. Written as: she didn't hear it. Confirm finalists don't hear talkback.
+- **"Five minutes" came over Gil's earpiece**, but Bea's call was "Five minutes, everybody. Priya, batteries." If that went out over the floor speakers too, Tasha heard it directly. Doesn't matter much; she quotes only "five minutes".
+- **Lamps over station 1.** Dana says two lamps were trimmed there; the ruling says nothing was wrong and the lighting director was in a meeting. Tasha faces station 1. Written as: she noticed no change; her eyes were on her pan. If a player asks, her "I didn't notice" neither backs nor breaks Dana. Confirm that's intended.
+- **Times outside the hold.** She keeps "about ten" for the rehearsal (ruled common knowledge) and "about two" for the sergeant. With no watch, "about two" is a guess from the light or from being told; harmless.
+- **The "forty thousand dollars" scrap** and the lawyer's calls: she knows nothing of either, and says so if the detective reads them to her.
