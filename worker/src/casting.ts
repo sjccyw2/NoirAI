@@ -237,6 +237,19 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'm', design: 'An adult man in his early thirties with a German accent in good English. Light, pleasant, smooth tenor voice. Polite, quick, eager-to-please delivery that tightens under pressure.', accent: 'Speak good English with a German accent, as a polite German bar steward of 1936.' },
     },
   },
+  case_016: {
+    language: 'en',
+    accent: 'Speak English with a light Italian accent, as a Roman of Pompeii on the Bay of Naples in AD 79.',
+    pool: { f: ['halo', 'gleam', 'pearl', 'delta'], m: ['meridian', 'vesper', 'stone', 'cinder', 'ripple'] },
+    partner: 'vesper',
+    cast: {
+      s_001: { presentation: 'm', design: 'A young man of nineteen with a light Italian accent in English. Soft, light, slightly high voice that trembles. Quick, hushed, respectful delivery that rushes when he is frightened.' },
+      s_002: { presentation: 'f', design: 'A woman of forty-one with a working-class Italian accent in English. Firm, mid-low, slightly hoarse voice. Brisk, sharp, no-nonsense delivery that turns curt when she is pressed.' },
+      s_003: { presentation: 'm', design: 'A man of forty-five with a cultivated Italian accent in English. Smooth, warm, assured baritone. Easy, unhurried, well-spoken delivery with a note of contempt under the courtesy.' },
+      s_004: { presentation: 'm', design: 'A man of fifty with a soft Italian accent in English. Mellow, rounded, slightly breathy voice. Careful, smooth, ingratiating delivery, every word weighed.' },
+      s_005: { presentation: 'm', design: 'A man of twenty-six with a rough Italian accent in English. Very deep, heavy, gravelly voice. Slow, blunt delivery in short, flat sentences.' },
+    },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -282,6 +295,7 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_013: 'a corporate fleece vest over a button-down shirt, with a blank name-tag sticker and a lanyard',
   case_014: 'a black tricorn hat, a white bauta mask pushed up on his forehead and a black silk cloak two sizes too grand',
   case_015: 'a cream linen travelling suit, a navy bow tie and a leather flying helmet with the goggles pushed up, which no passenger needs',
+  case_016: 'a toga two sizes too big, a laurel wreath slipping over one ear and wooden bath clogs',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {
