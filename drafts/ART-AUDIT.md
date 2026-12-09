@@ -490,5 +490,6 @@ in these drawn rooms; all thirteen are on one sheet in `drafts/scene-photographs
   lipstick is a crescent on the rim of the wine glass, not a kiss on the side of the bowl.
 - Case 12: the open door leaf now carries a keeper for the bolt, so the bar can hold the two leaves shut;
   the seal is honey-coloured stone, not bright white; plain fretwork on the lantern's brass band.
+- Case 13: the juice bottle is drunk empty, as the case says; the dead man's face is natural, eyes closed.
 
 **Style samples for Cases 14 to 18** are in `drafts/style-samples/`, each beside the present photograph.

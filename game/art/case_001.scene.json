@@ -67,7 +67,11 @@
       "feather": 5
     }
   ],
-  "photograph": { "yaw": -7, "pitch": -10, "fov": 100 },
+  "photograph": {
+    "yaw": -7,
+    "pitch": -10,
+    "fov": 100
+  },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",
@@ -140,5 +144,36 @@
         "prompt": "Subject: the dark wool overcoat hanging from a brass hook in the panelled cloak alcove, seen close with one lapel fallen open to show the inside breast pocket: a thick unsealed envelope stuffed with banknotes pokes out of the pocket together with some folded papers. The printing on the banknotes and the writing on the papers are too small and blurred to read. No hands, no people, nothing else in the alcove."
       }
     ]
-  }
+  },
+  "repaints": [
+    {
+      "what": "x",
+      "view": {
+        "yaw": 42,
+        "pitch": -36,
+        "fov": 78
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          100,
+          100
+        ],
+        [
+          900,
+          100
+        ],
+        [
+          900,
+          900
+        ],
+        [
+          100,
+          900
+        ]
+      ],
+      "feather": 16,
+      "prompt": "x"
+    }
+  ]
 }
