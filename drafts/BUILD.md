@@ -277,3 +277,33 @@ from what was said. Edits only `worker/src/voices.json`.
 - An answer that belongs to the secret (why she takes her jacket off: because she will not brief him on a microphone) must be tied to the secret being out, not only to the retreat that makes the question natural: write "only after her secret is out, and then only once...", and give the holding words for the time between.
 - A break condition must not be satisfiable by the suspect's own answer: "her own answer about the lamps never counts by itself; she breaks only when the detective puts that point to her".
 - If the player can ask about the very thing the case turns on while standing at the scene (a jacket, a microphone), give the scene an extra for it that says the room and its photographs do not show it, and that forbids Conan to say it is or is not there.
+
+## How much text: write sparse
+
+The owner's rule, after the first builds came out four times longer than the original cases: people
+do not have much patience for reading, the game does not need to spell everything out, and a real
+crime gives a detective sparse information that their own imagination has to complete.
+
+- **What the player reads is the briefing and the exhibits.** Measure them with
+  `cd game && npx tsx scripts/words.ts case_0NN`. The original English cases run 300 to 500 words;
+  a document puzzle may need more, but aim for 400 to 700 and never write an exhibit over about 200.
+  The case file folds any exhibit over 60 words behind its first line, so make that first line a
+  plain heading of what the thing is.
+- **Briefing:** 200 words at most. Where, when, who is dead, who the five are, what you have.
+- **Exhibits:** a detective's note of what was found. Do not explain it, do not draw the inference,
+  do not repeat another exhibit. A witness is one or two clipped sentences. A document keeps the
+  lines the solution uses, exactly, and only enough ordinary lines that the telling one does not
+  stand alone. A fact whose only job is to shut out a far-fetched alternative goes off the page
+  into `crimeScene.backgroundStory` (and the scene's `extras` if it is a thing in the room), where
+  Conan can give it when asked.
+- **A suspect's `description` is never shown to the player.** It is a note of about 35 words for
+  the actor and for Conan: age, who they are to the dead person, how they carry themselves and
+  speak, and any look the case uses as evidence. Character shows in how they talk.
+- **Scene lines:** each hotspot `line` 22 words at most, each `greeting` 25. Conan points.
+- **After any cut, audit it**: every link of the chain and every clearance still has a source; one
+  truth, told one way, in every field; every action has a reason the game can give. Then ask Conan
+  cold, "What should I do next?", several times: a cut can change which suspect he opens on. In
+  Case 18, dropping two small lines (the sound assistant's battery round, and the sauce being
+  still warm) moved him from the first suspect the design intends to the killer.
+- If text Conan holds in `backgroundStory` is not on the page, say so there in so many words, or
+  he will tell the player it is printed on the exhibit.
