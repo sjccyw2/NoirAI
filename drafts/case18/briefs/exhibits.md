@@ -34,7 +34,7 @@ The scene is Chef Devereux's dressing room, dressing room 1. The sergeant has se
    - *The sergeant's covering note:* "Leclair live throughout; speech on her channel 12:31 to 12:35. Castille and Reyes each dark about five minutes. Broussard dark 12:23:00 to 12:43:20."
 
 8. **The channel sheets for the hold.** The sound department's automatic log: one sheet for each channel, speech only, each line timed. The sheets print no speakers' names.
-   - *Lou Benoit's note at the head:* "The logger prints whatever speech a microphone picks up. Whispers are printed only where the software can make out words; where it hears low speech and cannot, it prints [low, unclear]. Talkback and the floor loudspeaker are fed from the desk and are kept out of the logger."
+   - *Lou Benoit's note at the head:* "The logger prints whatever speech a microphone picks up. Whispers are printed only where the software can make out words; where it hears low speech and cannot, it prints [low, unclear]. Talkback is logged on its own sheet. The floor loudspeaker is fed from the desk and is gated out of the microphone channels."
 
    - **Channel 1, Devereux**
      - 12:21:40 "Lighting. Naturally. I'll be in my room."

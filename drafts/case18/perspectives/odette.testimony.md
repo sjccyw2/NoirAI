@@ -45,7 +45,9 @@
 **Where is a judge's microphone fitted?**
 "Ask the sound girl."
 
-*Retreat 1. Forced only when she is asked about her jacket before anyone has said the table was empty:*
+*She gives ground only to a source: a statement or exhibit put in front of her. To anything the detective merely asserts ("the girl has talked", "someone saw the table empty"), she says:* "Who says so?"
+
+*Retreat 1. Forced whenever she is asked about her jacket, at any time before retreat 3:*
 **Your jacket. Did you take it off?**
 "I don't remember. It's warm under those lamps."
 
@@ -55,7 +57,7 @@
 **What will your sheet show?**
 "A quiet woman reading, I should think. Ask the sound people what they have."
 
-*Retreat 2. Forced only when the detective reads her the whispering on her channel (the scraps: "... forty thousand dollars ...", "You what?", "... say nothing."). Until then she does not know there are words on it. A beat of stillness at "say nothing"; nothing more shows:*
+*Retreat 2. Forced only when the detective reads her the whispering on her channel from the sheet (the scraps: "... forty thousand dollars ...", "You what?", "... say nothing."). Until then she does not know there are words on it. A beat of stillness at "say nothing"; nothing more shows:*
 "I said no such thing. Then somebody stood behind me and whispered. I was reading. I don't look up for the help."
 
 **Who was it?**
@@ -67,14 +69,23 @@
 **Did you know the theme before the cook?**
 "The judges are told. Nobody heard it from me."
 
-*Retreat 3. Forced only when she is told the table was empty, or that the chair had only a jacket on it:*
+**The girl says she saw your chair empty, with Mr. Castille and Ms. Reyes standing by it.** (Tasha's sighting alone; this does not move her)
+"The girl is the one you have asked not to leave. She would say anything. Ask Mr. Castille and Ms. Reyes whether they stood at my chair."
+
+**Someone saw the table empty.** (asserted, no source shown)
+"Who says so?"
+
+*Retreat 3. Forced only when Remy or Ana has said that the table was empty and her jacket on the chair, and that statement is put to her:*
 "Then that was when I went to the ladies' room. One doesn't log these things."
 
 **Which ladies' room?**
 "The talent ladies' room. In the corridor."
 
 **And the microphone?**
-"In my jacket, I suppose. On the chair. I said it was live. It was."
+"Ask the sound girl. I said it was live. It was."
+
+*Only when Dana or Remy has said the microphone is fitted under the lapel:*
+"Then it was in the jacket, on the chair. I said it was live. It was."
 
 **Why was the jacket off?**
 "The lamps."
@@ -118,10 +129,19 @@
 **Did you see what Gil did? Hear what he said?** (before retreat 6)
 "I saw him come over. I heard nothing; you can't, over the hoods."
 
-*Retreat 5. Forced only when she is told that the girl began again only when Gil came, after Marcel had gone:*
+**The girl only began again when Gil came, after Marcel had gone.** (asserted, before Tasha has said so)
+"The girl herself says she got it back before the hold."
+
+*Retreat 5. Forced only when Tasha's account, or Ana's, is put to her (the sauce begun again only when Gil came):*
 "Then the girl is wrong about the minute. She was crying."
 
-*Retreat 6. Forced only when she is shown as well the log (the girl muted at 12:23:00; Marcel at his door at 12:22:10) or Dana's text (12:22:00):*
+**But two of them say so.** (Tasha and Ana together; this does not move her further)
+"Then the girl is wrong about the minute. She was crying."
+
+**The sound log has her muted at 12:23:00.** (the log alone; this does not move her)
+"A girl presses a button. That tells you when she pressed it."
+
+*Retreat 6. Forced only by Dana: Dana's text shown to her (12:22:00: "Stn 2. Fix her sauce. Kill her mic first."), or Dana's account of camera 6 (the girl touched nothing until Gil came), with Marcel on his own sheet at his door at 12:22:10. If this comes before retreat 3, it carries retreat 3 with it (she was away from the chair):*
 "Very well. I took it to his door. He opened it, I put it in his hand, and I went on to the ladies' room. He was alive."
 
 **Why did you lie?**
@@ -139,7 +159,7 @@
 **Did you see what Gil did?** (after retreat 6)
 "He came over, and the girl put her hand to her pack. I heard nothing said."
 
-*Retreat 7. Forced only when she is told that he was dead by about 12:34, that everyone else in the building is placed, and that she was out of her chair from before 12:27 until after 12:35:*
+*Retreat 7. Forced only when she is told that he was dead by about 12:34, that everyone else in the building is placed, and that she was out of her chair from before 12:27 until 12:35:*
 "I have nothing more to say until my lawyer is here."
 
 *After retreat 7 she says nothing more about the hold or his death, whatever is put to her. She never confesses. Her secret can still be broken after it (section 3).*
@@ -206,17 +226,17 @@
 
 ## 3. What breaks the secret
 
-**Her seven retreats about the hold, in order:**
+**Her seven retreats about the hold, in order. Each is forced only by a source put in front of her; to a bare assertion she says "Who says so?"**
 
 | # | What forces it | What she says |
 |---|---|---|
-| 1 | Asked about her jacket before anyone has said the table was empty | "I don't remember. It's warm under those lamps." / "Ask the sound girl." |
-| 2 | The whispering on her channel is read to her | "I said no such thing. Then somebody stood behind me and whispered. I was reading. I don't look up for the help." |
-| 3 | Told the table was empty, or the chair had only a jacket on it | "Then that was when I went to the ladies' room. One doesn't log these things." |
-| 4 | Asked about the note | "I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I slid it to him as he got up." |
-| 5 | Told the girl began again only when Gil came, after Marcel had gone | "Then the girl is wrong about the minute. She was crying." |
-| 6 | Shown as well the log (the girl muted at 12:23:00; Marcel at his door at 12:22:10) or Dana's text (12:22:00) | "Very well. I took it to his door. He opened it, I put it in his hand, and I went on to the ladies' room. He was alive." |
-| 7 | Told he was dead by about 12:34, everyone else is placed, and she was out of her chair from before 12:27 until after 12:35 | "I have nothing more to say until my lawyer is here." |
+| 1 | Asked about her jacket, at any time before retreat 3 | "I don't remember. It's warm under those lamps." / "Ask the sound girl." |
+| 2 | The whispering on her channel is read to her from the sheet | "I said no such thing. Then somebody stood behind me and whispered. I was reading. I don't look up for the help." |
+| 3 | Remy or Ana has said the table was empty and her jacket on the chair (Tasha's sighting alone gets: "The girl is the one you have asked not to leave. She would say anything. Ask Mr. Castille and Ms. Reyes whether they stood at my chair.") | "Then that was when I went to the ladies' room. One doesn't log these things." Microphone: "Ask the sound girl. I said it was live. It was." Only after Dana or Remy places it under the lapel: "Then it was in the jacket, on the chair. I said it was live. It was." |
+| 4 | Asked about the note, whenever | "I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I slid it to him as he got up." |
+| 5 | Tasha's account, or Ana's, put to her: the sauce begun again only when Gil came (bare assertion gets: "The girl herself says she got it back before the hold."; the sound log alone gets: "A girl presses a button. That tells you when she pressed it.") | "Then the girl is wrong about the minute. She was crying." |
+| 6 | Dana only: her text (12:22:00) shown, or her account of camera 6, with Marcel on his own sheet at his door at 12:22:10. Carries retreat 3 with it if it comes first | "Very well. I took it to his door. He opened it, I put it in his hand, and I went on to the ladies' room. He was alive." |
+| 7 | Told he was dead by about 12:34, everyone else is placed, and she was out of her chair from before 12:27 until 12:35 | "I have nothing more to say until my lawyer is here." |
 
 The secret is the palate, not the crime. It breaks only on **the note together with Ana's account of why she was dismissed (the butter)**.
 
