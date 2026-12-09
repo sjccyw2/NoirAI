@@ -245,6 +245,58 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
       },
     ],
   },
+  // The character study: a reading of this file for the case wiki (see CaseStudy in types.ts).
+  // The game does not use it. If a fact above or below changes, change the prose that leans on it.
+  study: {
+    premise: "Senator Alvise Balbi had sold the Senate's talk to a Frenchman to cover his card debts, and his wife found the letters. Money would not quiet her, and on Monday night she told him that win or lose she would tell it at midnight to the whole Zanardi ball, as a comedy. So he turned the wager he had shaped into the weapon. At a quarter past six on Shrove Tuesday he left the supper table on the true errand of painting his gouty knuckles, carried the brush to her locked dressing room, opened it with the one key besides hers, and coated the button of the moretta with his monkshood liniment. From nine she held it in her teeth before three hundred people; when she reached to take it out at half past eleven, he bid five hundred to keep it there. She died at 12:20 AM with her story untold.",
+    victim: {
+      who: "Donna Lucrezia Balbi, the Senator's wife and the greatest talker in Venice: quick, laughing, a high player at faro who owed the bankers nine hundred zecchini, due Ash Wednesday. Girolamo Dolfin had been her cavalier servente for six years and Zanetta was her maid. She could not keep a good story to herself. The file does not give her age.",
+      perspective: "She saw Venice as an audience and its secrets as small change. Her husband's French suppers were to her a joke, and proof he had had gold while she was being dunned; he could not tell her the story would hang him, and nothing in the file shows she ever understood it. Young Zanardi was a boy to laugh at, the Contessa a proud woman whose emeralds she could mention when it suited her, Girolamo a cavaliere she meant to replace after Carnival. She guarded the mask against the other side of the wager, not against her own house.",
+      emotions: "Delighted with herself all that last week: she practises daily, teases everyone and laughs at young Zanardi's bribe. At the ball the pleasure turns to strain and then to pain. At 10:30 PM she signs pain to Girolamo with her fan; at 11:30 PM she sways and reaches for the mask; about 11:45 PM the fan snaps in her fist. She holds all the same, out of pride, for the money, and because, as Girolamo read her signs, she thought the other side had put something on the button to make her spit it out.",
+      motivations: "Nine hundred zecchini before her name was read out in every casino; the wager would pay them all. Above that, an audience: the whole room listening at midnight to a story only she could tell.",
+      fears: "Being named in every casino and shut out of the tables on Ash Wednesday, and being cheated by the other side: she locked her door on the mask in case young Zanardi had bought her servants. The file shows no fear of her husband.",
+      lastHours: "At noon on Shrove Tuesday, practising, she bites through the old button, and at 2:00 PM sends Zanetta out with the mask and a silver ducat for Grillo's. From 3:00 PM to 3:20 PM she receives the Contessa and answers her talk of paper with a word about the Zanardi emeralds. At 4:30 PM comes her toilette, chocolate from one pot with Girolamo, Monsieur Pascal and Zanetta; about five she tries the new button and finds it sits well. At 5:30 PM she sets the mask in her teeth and keeps it there through young Zanardi's call from 5:40 PM, takes it out at 5:55 PM to laugh at his two hundred, and at 5:57 PM locks it in her dressing room with the key in her pocket. At supper from 6:00 PM she eats nothing and says the mask is locked in her room. From 7:00 PM she plays patience in the salon. At 8:00 PM she unlocks her door, calls Zanetta's smell of brandy nonsense, and takes the mask case into her lap. At 8:30 PM Girolamo takes her to the ball, and she talks all the way. At 9:00 PM she promises the room a story and sets the mask in her teeth, with a small face as at a taste. At 10:30 PM she signs pain; at 11:00 PM she refuses the malvasia; at 11:30 PM she reaches for the mask and her husband's five hundred makes her keep it; about 11:45 PM her fan snaps. At 12:00 AM she lets the mask fall, opens her mouth and cannot speak. She dies at 12:20 AM.",
+      holds: [
+        { over: "s_001", what: "She had found the French letters and meant to tell Venice where he supped, which for a noble means death or exile. Between them too stood her nine hundred zecchini of debts, which he could not pay." },
+        { over: "s_002", what: "She was his whole place in the world, and she had let him understand she would take someone younger after Carnival. On Monday she had also told him a story he was paid to carry, and he had sat on it." },
+        { over: "s_003", what: "She knew the Zanardi emeralds were paste and the house ruined, and used it: at three that afternoon she answered the Contessa's request with 'Coin, my dear'. A won wager would have had the Contessa pay out a thousand from a purse that held seven hundred." },
+        { over: "s_004", what: "She stood between him and five hundred zecchini of his uncle's rents. She had laughed at his bribe of two hundred and could tell anyone he had tried to buy her." },
+        { over: "s_005", what: "She was Zanetta's mistress and her place. The silver ducat she gave for Grillo's, most of which Zanetta kept, is the small theft the maid lied to cover." },
+      ],
+    },
+    evidence: [
+      { meaning: "Monkshood that began in her mouth. Nothing passed her lips after the chocolate at half past four, and from nine the whole ball watched them, so the poison came from the one thing held there for three hours.", points: [] },
+      { meaning: "The weapon. The film round the shank, where her teeth never reached, is the Senator's liniment as it dries: brown, tacky, smelling of brandy. Held in her mouth, the button gave the poison up slowly over the three hours.", points: ["s_001"] },
+      { meaning: "Pain, not temper. It snapped in her fist about 11:45 PM, after she had signed pain to Girolamo at 10:30 PM; he saw both and called it nerves. It is also the fan Zanetta dropped at the Zanardi water gate at 8:45 PM, when her fingers were already dead.", points: ["s_002", "s_005"] },
+      { meaning: "Young Zanardi's offer at 11:00 PM, refused. It shows she took nothing at the ball, so the poison was in no glass; it is only one more of his tries to make her open her mouth.", points: ["s_004"] },
+      { meaning: "The method: a poison held in the mouth, working over hours. Young Zanardi's dead lips after he kissed the inside of the mask confirm it was the button, and the kiss speaks for him: a man who had painted it would not have put his mouth to it.", points: ["s_004"] },
+      { meaning: "The Senator's offer at 11:30 PM: when the poison made her reach for the mask, he paid her to keep it in. The term that gives the mask to the stakeholder is why the Contessa kept it at 12:05 AM and refused it to him, so that it never went home with her body.", points: ["s_001", "s_003"] },
+      { meaning: "The Contessa's secret, not the murder: three hundred taken on Monday for the musicians and the chandler. It is why she wanted the wager void and seized on a doctored mask; a motive to call it doctored, not proof she doctored it.", points: ["s_003"] },
+      { meaning: "The key shows her door was locked by her and the key on her from 5:57 PM; the only other key to her rooms is on the Senator's watch chain. The debts are why she chose the wager over half her debts paid, and why her husband, who could not pay them, could offer her only a stake.", points: ["s_001"] },
+      { meaning: "The false trail. The same liniment, bought on the Senator's advice last winter, in the house of the two people who needed her mouth open. But Zanetta's fingers were dead before the mask ever entered Ca' Zanardi, so the button was painted at Ca' Balbi, from the Senator's own jar, which stands in his locked closet at home.", points: ["s_003", "s_004", "s_001"] },
+      { meaning: "Where it was done. The cloth was laid fresh at 5:30 PM, after the chocolate, so the brandy spot is not chocolate, whatever the Senator says: it is the drop that fell from his brush when he painted the button. The old button bitten through is the noon accident that sent the mask out for a new one.", points: ["s_001"] },
+      { meaning: "The mask never went to Grillo's: Zanetta had the button fitted at a stall and kept the change. It is her lie, and it empties the Senator's theory that the poison was put on at a mask-maker's shop that afternoon.", points: ["s_005", "s_001"] },
+    ],
+    solution: {
+      how: "His own monkshood liniment, from the closet only he can open, painted on the button of the moretta while it lay behind his wife's locked door. He rose from supper at 6:15 PM saying he must dress his hands, did so, then took the brush along the passage, let himself into her room with the key from his chain, coated the button, and locked up again. By eight the paint had become a dull film that still numbed whatever touched it, and the wager did the rest: three hours in her teeth before the whole ball, with his public bid of five hundred at 11:30 PM to stop her giving up early.",
+      why: "She had found out that he took French gold at San Barnaba, and for a Venetian noble that is death or exile. Money had not quieted her and he had none left; on Monday night she told him she would tell it at midnight anyway, for the fun of it. He could not explain the danger to her without handing her a better story.",
+      proof: [
+        "Nothing passed her lips after half past four, yet the poison began in her mouth (exhibits 1 and 5): it came from the one thing held there, the button (exhibit 2).",
+        "Young Zanardi kissed the inside of the mask and his lips went dead (exhibit 5): the button carried it.",
+        "Zanetta's fingers were dead at the Zanardi water gate at 8:45 PM, before the mask had been inside that house, and Girolamo heard her say so before anyone spoke of poison. So it was done at Ca' Balbi by 8:00 PM, and the Count's jar (exhibit 9) is a false trail.",
+        "From 5:30 PM to 5:55 PM she held the button in her teeth in front of young Zanardi and was well (Marcantonio, once pressed; Zanetta; Girolamo, from what she said in the gondola). It was clean then, so it was not done at any shop, and Grillo's ledger (exhibit 11) shows it never went to one. The spot on a cloth laid fresh at 5:30 PM (exhibit 10) puts the painting in her dressing room.",
+        "At 5:57 PM she locked the mask in, and the key stayed in her pocket (exhibit 8; Zanetta; Girolamo; Marcantonio's account of her words). The only other key hangs on the Senator's watch chain (Zanetta, Girolamo, his own remarks).",
+        "Between 5:57 PM and 8:00 PM one person went upstairs: the Senator, alone, for ten minutes from 6:15 PM, by his own account to paint his hands with the same liniment (his answers; Zanetta). At 8:00 PM the locked room smelt of brandy (Zanetta; Girolamo, repeating Lucrezia). His 'chocolate' fails, because the cloth was laid after the chocolate.",
+        "He made the wager a moretta (Marcantonio), paid her to keep it in at 11:30 PM (exhibit 6), and asked for the mask at 12:05 AM before anyone had said poison.",
+        "The reason comes from Zanetta's 'French gold' and 'San Barnaba' through the study door, Girolamo's account of the Monday story, and the Senator's own admission of the suppers once both words are put to him.",
+        "The others are cleared. The Contessa was at Ca' Balbi only from 3:00 PM to 3:20 PM, with the mask out of the house, and did not touch it before 12:05 AM. Young Zanardi saw it only in her teeth or her hand, it was locked away after he left, and he kissed it. Girolamo left at 5:30 PM, before the clean practice, and came back when the case was in her lap. Zanetta had no key to the room or the closet, was never alone with the mask after it came out of her mistress's mouth, and named the smell of brandy herself.",
+      ],
+    },
+    continuity: [
+      "The author's notes, clearing the Contessa, say she never touched the mask at the ball; the timeline has her take it up in her handkerchief at 12:05 AM and show it to Bassi at 12:30 AM, and her post-game reveal says she never touched it until 12:05. The notes must mean before Lucrezia fell.",
+      "The timeline has the Contessa keep purse and paper in the locked cabinet in her closet, the key on her chatelaine; the ballroom scene shows 'the Contessa's cabinet' by the ballroom's left wall as the one she kept mask, paper and stakes in. The file does not say whether it is the same cabinet, brought out for the ball.",
+    ],
+  },
   globalTimeline: [
     {
       time: 'Two years before',
@@ -691,6 +743,31 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
       postGameReveal:
         "Senator Balbi is the killer. His wife had found that he took French gold at San Barnaba, and on Monday night she told him she would tell it at midnight anyway. At a quarter past six on Shrove Tuesday he left the supper table to paint his gouty hands, let himself into her locked dressing room with the only other key, and painted his monkshood liniment on the button of the mask he had made the wager's weapon. At half past eleven, when she reached to take it out, he paid her to keep it in.",
       secretKeywords: ['French', 'San Barnaba', 'Vauclair', 'ambassador', 'gold', 'Inquisitors', 'letters', 'suppers'],
+      study: {
+        perspective: "He sees himself as a man of the Republic who mended one ruinous season by quiet means, and his wife as a danger that laughed. She could not be frightened, since the truth would only give her a better story, and she could not be bought for long. He sees the night as a plan with a second plan behind it: a lady who dies at a ball after three hours of strain, and if anyone says poison, the Zanardi, their jar and a mask-maker's shop.",
+        emotions: "At the death he shows nothing. When Bassi says monkshood he alone does not cry out or cross himself; he kneels by his wife. Under questioning he is still and courteous, grief worn as stillness, and the calm grows smoother, not rougher, where doors, keys and his hands come up.",
+        motivations: "To stay alive and keep his seat; then to be the husband whose wife won, with the blame on whoever needed her mouth open.",
+        fears: "One sentence from his wife in a crowded room, where anyone might carry it to the Inquisitors. After the death, that someone asks who could open her door, and what lay on her dressing table.",
+        whyTheyLie: "His account puts the poisoning in the afternoon, at a shop on the Frezzeria, and in Zanardi hands: it names the young man leaving his water gate at six and leaves out his own ten minutes upstairs. Every denial after that, the closet not always locked, no key used, her door never tried, the spot only chocolate, is there to keep the locked room from closing on him; and when the French suppers come out, he offers them as a foolish loan, a lesser crime in place of the greater.",
+        truth: [
+          { time: "Two years before", what: "Loses heavily at cards, meets M. de Vauclair at a private casino at San Barnaba, and takes French gold for what is said in the Senate. All of it goes to his creditors." },
+          { time: "Last winter", what: "Sends Count Zanardi to the Golden Head for his gout; a jar of the liniment he uses at home now stands in the Count's cabinet." },
+          { time: "Ten days before", what: "Lucrezia brings him the Frenchman's letters. He burns them, calls it a private loan between gentlemen, and hears her say she will tell Venice where he sups." },
+          { time: "A week before", what: "At the Ridotto turns young Zanardi's boast into a wager and makes it the moretta. Puts up her five hundred, raised on the family silver, and lays three hundred more on her on his word." },
+          { time: "Monday night", what: "At her mirror she tells him she will tell the story anyway. He decides on the liniment and the button, and on an offer before the room if she falters." },
+          { time: "Shrove Tuesday, afternoon until 6:00 PM", what: "At the Broglio among the Senators." },
+          { time: "6:00 PM", what: "Comes home as young Zanardi's gondola leaves, and goes in to supper, where his wife says the mask is locked in her room." },
+          { time: "6:15 PM", what: "Rises to paint his hands. Upstairs he paints his knuckles, carries the brush to her door, lets himself in with his own key, paints the button, leaves the drop that falls on the lace, locks both doors and is back at table by 6:25 PM." },
+          { time: "7:00 PM", what: "Reads in the salon with his wife and Zanetta; nobody goes up." },
+          { time: "8:00 PM", what: "Stays below while they fetch the mask, draws his gloves on over his painted knuckles, and follows in his own gondola at 8:30 PM." },
+          { time: "11:30 PM", what: "When she sways and lifts a hand to the mask, looking at him, calls five hundred more if she holds to the bell." },
+          { time: "12:05 AM", what: "Asks the Contessa once for the mask, before anyone has said poison. Refused, he does not ask again." },
+          { time: "12:20 AM", what: "Says nothing at the word monkshood, and kneels by his wife." },
+          { time: "Ash Wednesday morning", what: "Lays out his account: the mask doctored, his wife the winner, and the question of who needed her to drop it and where the mask was that afternoon." },
+        ],
+        gives: "What catches him out is his own help. Asked, he owns to ten minutes away from the table to dress his hands with the Golden Head liniment, the same as the Count's, and lets fall that Zanetta has no keys, that his chain has not left his waistcoat since Tuesday morning, that nobody was on the stairs between seven and eight, and that at half past eleven she was looking at him. Each denial meets a witness or an exhibit: Zanetta's brandy and the closet with one key, the cloth laid fresh after the chocolate, Grillo's ledger. Only French gold and San Barnaba put together open his secret, and then he gives Vauclair and the suppers as a loan, never the mask.",
+        tell: "He turns his watch on its chain to check the hour, will not discuss his stiff gloved hands, and his voice grows smoother whenever doors, keys or his hands come up.",
+      },
       playbook: `He holds to his first account and its theory, laid out calmly; he lets the detective join "poison" and "Zanardi" himself.
 He never volunteers leaving the supper table, his hands, the liniment, his keys or her locked door. Asked, he gives one step at a time, in these words:
 - Did you leave the table? "Ten minutes, to dress my hands. Ask the maid."
@@ -741,6 +818,31 @@ He does not know what his wife told anyone, who overheard the quarrel, the maid'
       postGameReveal:
         "Cavaliere Dolfin is innocent. He is an informer, paid by the Secretary of the State Inquisitors, and he had known since Monday the story Lucrezia meant to tell, and sat on it. He left Ca' Balbi at half past five, before the mask was locked away, and did not come back until it was in her lap. His times, the water gate, the fan and the gondola were all true.",
       secretKeywords: ['Inquisitors', 'secretary', 'informer', 'velvet', 'tailor', 'report', 'Monday', 'not in company'],
+      study: {
+        perspective: "Lucrezia was his whole place in Venice, and he is a careful man in a trade that depends on not being noticed. He understood her story the moment he heard it, as she never did, and chose to wait rather than report. He read the whole night through that waiting: her signs as fancy, her husband's bid as a husband buying quiet.",
+        emotions: "Grief with guilt beneath it. He signed courage to her while she was signing pain, and at half past eleven he was glad, thinking the Senator had bought her silence. Under questioning he is frightened above all of the word Inquisitors.",
+        motivations: "To remain her cavaliere; with her dead, to keep his paymaster from learning that he sat on a story about a Senator.",
+        fears: "Being replaced after Carnival, as she had hinted; the Inquisitors' secretary learning he knew since Monday and said nothing; being known for what he lives on.",
+        whyTheyLie: "His hours are all true; what he keeps back is what they meant. To say he knew her midnight story would show who pays for his coats, and that he had held it back, which is an offence of its own; so she always had some story, and that night she was merely tired.",
+        truth: [
+          { time: "Six years, and some years before", what: "Becomes her cavalier servente, living on what the Inquisitors' secretary pays for the talk of noble houses; hears from her, laughing, that the Contessa's emeralds are paste." },
+          { time: "This Carnival", what: "She lets him understand that after Carnival she will want someone younger." },
+          { time: "A week before", what: "Away fetching her wrap when the wager is struck; lays a hundred zecchini on her, out of the secretary's money." },
+          { time: "Monday, about 4:00 PM", what: "In her small salon she tells him the story. He goes white: 'For God's sake, not in company.' He asks for the letters, learns they are burnt, reports nothing and waits." },
+          { time: "4:30 PM", what: "Attends her toilette with Monsieur Pascal and Zanetta; chocolate from one pot. About five she tries the new button and is well." },
+          { time: "5:30 PM", what: "Leaves with Pascal for his rooms at San Pantalon, where his landlady brushes his coat about seven." },
+          { time: "8:30 PM", what: "Takes her to the ball; in the gondola hears of young Zanardi's visit, the locked door and the key in her pocket, and Zanetta's brandy, which she calls nonsense." },
+          { time: "8:45 PM", what: "Picks up the fan Zanetta drops at the water gate and hears her say her fingers are dead." },
+          { time: "9:00 PM", what: "Alone notices the small face she makes as she sets the mask in her teeth, and takes it for nerves." },
+          { time: "10:30 PM", what: "Reads her fan: pain, then a cheat, pointed at young Zanardi. Thinks it fancy and signs back courage." },
+          { time: "11:30 PM", what: "Takes the Senator's five hundred for a husband buying her silence, and is glad." },
+          { time: "About 11:45 PM", what: "Sees the fan snap in her fist and calls it temper or nerves." },
+          { time: "12:02 AM", what: "At her side; she has hold of his sleeve and cannot speak." },
+          { time: "12:20 AM", what: "Sees that at the word monkshood the Senator alone says nothing." },
+        ],
+        gives: "Once broken, nearly the whole chain: the Monday story and with it the motive; the face at nine, the fan signs and the snapped fan; Zanetta's dead fingers at the water gate before anyone knew of poison; and Lucrezia's own words in the gondola, that the mask sat in her teeth through the boy's visit, that she locked her room on it and kept the key, and that the maid smelt brandy at eight. He knows of the two keys, the Senator's paint and the closet she once tried for money, and joins it aloud, though he saw nothing done.",
+        tell: "He looks away rather than lie to a face, slides off the subject when money comes up, and goes pale at any mention of the Inquisitors.",
+      },
       playbook: `He holds to his first account. He never lies about the times, the chocolate, the mask on the table, the gondola, the water gate or the ball: his hours are his protection. He hides that he knows her midnight story, who pays him, what she told him in their fan signs, and what he thought the Senator was buying at half past eleven. Before his secret is out he never brings up the Senator's hands, his paint, his closet or his keys.
 His words when pressed:
 - Her midnight story: "I wish I knew. She had a story every evening. This one she was saving, it seems."
@@ -786,6 +888,26 @@ He does not know where the Senator was between six and half past eight, what is 
       postGameReveal:
         "The Contessa is innocent. Her house is ruined and her emeralds are paste; she took three hundred from the stakes to pay the musicians, and wanted the wager void so that nobody would count the purse. Her only visit to Ca' Balbi was at three, while the mask was out of the house, and at the ball she never touched it until 12:05.",
       secretKeywords: ['emeralds', 'paste', 'purse', 'seal', 'musicians', 'chandler', 'note of hand', 'ruined'],
+      study: {
+        perspective: "She sees herself as the one holding things together: the stakes, the paper, the house, and the face of a family with nothing left behind it. Lucrezia was a guest who knew too much and said so. When Lucrezia fell and her nephew cried out, she saw before anyone the use of a doctored mask.",
+        emotions: "Shock turned at once to management, then fear within the half hour, when the poison named stands in her own husband's cabinet. Under questioning she is crisp and procedural, haughtiest where money and her seal come up, and she will not sit until she breaks.",
+        motivations: "That nobody should learn the house of Zanardi is ruined, and that the purse should never be counted: a void wager sends the stakes back and her nephew can wait.",
+        fears: "Having to pay out coin she does not have; the paste emeralds being talked of; the seal broken in front of her.",
+        whyTheyLie: "Her small, written part hides the short purse and the true errand of her call at three, which was to ask Lucrezia to take paper in place of gold. Holding that the mask was poisoned and the wager void keeps the seal on and the missing three hundred unseen.",
+        truth: [
+          { time: "Two years before", what: "Sells the real Zanardi emeralds to pay what cannot wait; those she wears are paste, and Lucrezia knows." },
+          { time: "A week before", what: "Called over at the Ridotto to hold the stakes; writes the terms and a receipt for a thousand, seals the purse and locks it away with the paper." },
+          { time: "Monday", what: "Breaks her seal, takes three hundred for the musicians and the chandler, pays them in gold with her own hand in front of her nephew, and seals it again." },
+          { time: "3:00 PM", what: "Calls at Ca' Balbi and asks whether a banker's note would do for part of the stakes. Is told 'Coin, my dear', with the emeralds behind it, and that the mask is out being fitted with a new button. Leaves at 3:20 PM and does not go back." },
+          { time: "9:00 PM", what: "Reads the terms by the third pillar; Lucrezia sets the mask in her teeth herself." },
+          { time: "11:00 PM", what: "Away from the pillar; hears afterwards of the refused malvasia." },
+          { time: "11:30 PM", what: "Sees Lucrezia reach for the mask and thinks herself saved; then writes the Senator's offer on the paper." },
+          { time: "12:05 AM", what: "Takes up the mask in her handkerchief, refuses it to the Senator under the terms, and tells Bassi to look at the mouth, because a doctored mask means no wager." },
+          { time: "12:30 AM", what: "Shows Bassi the mask, a brown film round the shank, without letting it go, and locks it away again with the paper." },
+        ],
+        gives: "The Senator's single request for the mask before poison was named, and his silence at monkshood; that her husband's liniment came from the Golden Head on the Senator's advice and that the Senator keeps the same at home; that at three the mask was out of the house. She adds what she suspects of the others: her nephew's five hundred in coin with no income, and the Inquisitors' secretary behind the Cavaliere's velvet.",
+        tell: "She turns haughty and procedural when money or her seal comes up, touches the emeralds at her throat, and will not sit down.",
+      },
       playbook: `She holds to her first account: she held the stakes and the paper and did nothing else; the mask was poisoned, so there was no fair wager.
 Her words when pressed:
 - The stakes: "In my cabinet, under my seal, with the paper and the mask. The seal stays on until the wager is settled or declared void. That is what a stakeholder is for."
@@ -831,6 +953,27 @@ She does not know who poisoned the mask, what happened at Ca' Balbi after twenty
       postGameReveal:
         "Marcantonio is innocent. He went to Ca' Balbi to bribe her to lose, with two hundred of his uncle's rents, and staked five hundred more of them. But for every minute he was there the mask was in her teeth or her hand, she was well, and she locked it away after he left. And at midnight he kissed it.",
       secretKeywords: ['bribe', 'two hundred', 'rents', 'uncle', 'buy her', 'stake money', 'respects'],
+      study: {
+        perspective: "He saw the wager as free money and Lucrezia as a woman who could surely be talked or paid out of three hours' silence. He takes himself for the wronged party: a gentleman who lost with a flourish, kissed the mask and got a dead mouth for it, while the Senator who chose the moretta walks free.",
+        emotions: "Aggrieved and loud, frightened underneath: his lips were dead for an hour, and he knows what was on the thing he kissed. He talks fast to fill the silence round his money.",
+        motivations: "To have the wager void and his five hundred back, and to keep his uncle from learning that the stake, and the two hundred he offered her, were rents he never handed over.",
+        fears: "His uncle learning where the money came from; being finished at the tables as a man who tried to buy a lady; being blamed for a mask he only ever saw in her mouth or her hand.",
+        whyTheyLie: "He calls his visit at twenty to six a courtesy because the truth is a bribe paid with stolen rent. For the same reason he keeps back every word she said when she took the mask out, though her promise to lock her door on it is what clears him.",
+        truth: [
+          { time: "A week before", what: "Boasts at the Ridotto that nobody could silence her for an hour; the Senator, laughing, makes it the moretta. Stakes five hundred of his uncle's rents." },
+          { time: "Monday", what: "Sees his aunt pay the musicians and the chandler in gold, and wonders where she found it." },
+          { time: "Afternoon", what: "At home at Ca' Zanardi, then at Florian's, trying to look easy." },
+          { time: "5:40 PM", what: "Calls at Ca' Balbi. She comes down masked and silent; after twelve minutes of talk he offers her two hundred to let it slip." },
+          { time: "5:55 PM", what: "She takes the mask out with her own hand, laughs at him, keeps it, and says she will lock her door on it. He never touches it; Tonio shows him out at 5:57 PM." },
+          { time: "6:00 PM", what: "Passes the Senator's gondola at the water gate. At the Ridotto from about a quarter past six, losing a little of the rent money; back at Ca' Zanardi about 8:40." },
+          { time: "9:00 PM", what: "Does all he can to make her laugh or speak; at 10:30 PM takes her flick of the fan for mockery." },
+          { time: "11:00 PM", what: "Offers her a glass of malvasia; she refuses it." },
+          { time: "12:00 AM", what: "Sweeps up the fallen mask and kisses the inside where the button was. Within minutes his lips go dead; at 12:02 AM he cries that the mask was doctored and there is no wager." },
+          { time: "12:30 AM", what: "Bassi finds his lips without feeling." },
+        ],
+        gives: "Her words at 5:55 PM, as she said them: twenty-five minutes in her teeth, her husband knowing what she would say at midnight, and her door to be locked on the mask. With them, that the mask was clean and in her own hand when he left, and that the Senator came in as he went. He also gives the Senator's 'make it the moretta', his aunt's gold on Monday, his uncle's liniment bought on the Senator's advice, and Dolfin coming out of the Inquisitors' secretary's door.",
+        tell: "He talks fast and too much about his visit, laughs at the wrong moment, and goes suddenly flat when asked where his money came from.",
+      },
       playbook: `He holds to his first account, and gives freely what helps him: the visit and its times; that she sat masked and well in front of him; that he never touched the mask; the Senator's gondola at six; that the Senator proposed the moretta, to his face; the five hundred at half past eleven; the kiss, his dead lips and Bassi; the Ridotto from a quarter past six to half past eight.
 His words when pressed:
 - Why he went: "I've told you. To pay my respects. One doesn't bet five hundred against a lady and then cut her in the street."
@@ -876,6 +1019,29 @@ He knows nothing of what happened at Ca' Balbi after six, what was said in the g
       postGameReveal:
         "Zanetta is innocent. She never went to Grillo's: a stall fitted a horn button for twenty soldi and she kept the rest of the ducat, and then lied for fear the cheap button would be blamed. She had no key to the locked room, never left the supper table, and was the one who smelt the brandy at eight; her dead fingers at the water gate were the poison's first sign.",
       secretKeywords: ['Grillo', 'ducat', 'stall', 'Rialto', 'button', 'soldi', 'stocking'],
+      study: {
+        perspective: "She sees the house from below stairs: closed doors, smells, keys, who waits to be let in. She was devoted to her mistress and is wary of her master, now her only employer. She sees herself as easy to hang: a maid who had the mask alone for two hours and kept the change.",
+        emotions: "Terror more than grief. Since the doctor's word she has been putting together her dead fingers, the brandy in the locked room and the deadness her master curses in his knuckles, and trying not to. Kindness she can hold out against; suspicion breaks her.",
+        motivations: "To keep her place and the coins in her stocking, and above all not to be blamed.",
+        fears: "That the cheap stall button will be blamed for the death and the kept ducat found out; the gallows; and the Senator, against whom a maid does not speak.",
+        whyTheyLie: "The Grillo's story began as cover for a small theft, twenty soldi spent of a silver ducat. Once the doctor spoke of the mouth it became fear that the button she chose would be called the poison. She stays vague about her master because he is a Senator and the only master she has left.",
+        truth: [
+          { time: "Ten days before", what: "Through the study door hears 'French gold', 'San Barnaba' and 'then I shall tell'; afterwards smells burnt paper." },
+          { time: "Monday, about 4:00 PM", what: "In and out with linen, sees the Cavaliere go white and hears 'For God's sake, not in company'." },
+          { time: "Shrove Tuesday, noon", what: "Sees her mistress bite through the old button." },
+          { time: "2:00 PM", what: "Sent to Grillo's with the mask and a ducat; goes instead to a stall under the Rialto arcade, which fits a horn button by half past three for twenty soldi, and keeps the rest. Home at four, she handles the button and feels nothing." },
+          { time: "4:30 PM", what: "Serves at the toilette; at 5:30 PM shakes out the powdered cloth and lays a fresh one." },
+          { time: "5:40 PM", what: "Shows young Zanardi in, and from the hall hears 'two hundred'." },
+          { time: "5:57 PM", what: "Follows her mistress up and watches her lay the mask on the fresh cloth, lock the door and pocket the key." },
+          { time: "6:00 PM", what: "Serves supper without leaving the room; sees the master rise at 6:15 PM to paint his hands and come back about ten minutes later." },
+          { time: "7:00 PM", what: "Sews a ribbon on the Signora's cloak in the salon; nobody goes up." },
+          { time: "8:00 PM", what: "Smells brandy as her mistress unlocks the door, says so, is told it is nonsense, and lifts the mask into its case by the button, bare-handed. Then puts on her mittens." },
+          { time: "8:45 PM", what: "At the Zanardi water gate her fingertips are dead and she drops the fan; she blames the cold. The feeling comes back about eleven." },
+          { time: "12:00 AM to 12:30 AM", what: "Runs up at the cry; hears the doctor say monkshood, and find the young gentleman's lips without feeling." },
+        ],
+        gives: "Once suspicion breaks her: the stall, and the button clean at half past three and at four; then the locked room in order. Her mistress locked it at 5:57 PM, the only other key is on the master's chain, he left the table at 6:15 PM for ten minutes, nobody else went up, and at eight the room smelt of brandy. She adds her dead fingers, the master's closet that only he can open and the deadness he curses in his own fingers, and the words through the study door ten days before. She will not name him.",
+        tell: "She keeps her hands under her apron, turns careful and vague about her master, and breaks faster under suspicion than under kindness.",
+      },
       playbook: `She holds to her first account, the Grillo's lie included. She fears the Senator, now her only master, and fears more being blamed for the cheap button.
 She gives freely, because it is true and helps her: only the Signora touched the mask after the toilette; she carried it up herself, locked her door and put the key in her pocket; Signor Zanardi never touched it, and from the hall Zanetta heard him talking and "two hundred", not two hundred what; Tonio showed him out; nobody came after him, and Tonio sits at the stair-foot by the door all evening ("ask him"); she never left the dining room at supper ("Cook brings the dishes to the door"); from seven all three were in the salon and nobody went up. She also gives the Cavaliere's Monday when asked about him, because it points away from her master: he went white as a sheet and said "For God's sake, not in company"; she does not know what her mistress had said; she was smiling.
 What she keeps back until she breaks, and her words:
