@@ -463,3 +463,23 @@ Thirty-two faulty comic panels and close-ups in Cases 1 to 13 were remade and ch
 
 - **finale-1dwyo-5** (replaced): Shot from the near end straight down the table's length. The table ends about four metres away; Stephanie stands on the carpet a step beyond its far end, facing us, seen from the hips up above the far edge, with only carpet, the windows and the city behind her. Her face matches the portrait (charcoal blazer, cream top, low bun). Her two hands are clasped at her waist below a leather folio held against her. The empty unlabelled glass bottle with green dregs, its cap beside it, stands alone mid-table near us. Chairs are empty, the whiteboard on the side wall has only unreadable scrawl, and the bottom fifth is bare dark table. Still not right: the bottle is the slim, narrow-necked shape used throughout the finale and clue-3, not the short wide jar in the panorama (a known continuity nit the brief left alone). A small ornament stands on the sideboard at the left, which is harmless.
 
+
+## Second round, 9 December 2026
+
+**Scene photographs.** In Cases 1 to 13 the scene photograph in the case file is now a still cut from the
+walk-round room (`CaseN/scene/photograph.png`, 1800x1200, sharper than the originals, which were 1311 to 1408
+pixels wide). The originals (`CaseN/Crimescene.*`) stay in the repository as style references and are no longer
+shown in the game. Recut one with `CASE=case_0NN npx tsx scripts/scene-art.ts photograph` after its room changes.
+
+**Portraits redrawn from the originals** (before and after: `drafts/portraits-redrawn.jpg`):
+
+- Case 2, Jax Steel: exactly two arms, both metal, two metal hands on the rifle.
+- Case 5, Dante Rossi: the boot floating in front of his chest is gone; a small army pin on the lapel.
+- Case 3, Johnny Keys: the sheet music on his piano is whole, so the portrait no longer points at him.
+
+**Walk-round rooms repaired in place** (a small part redrawn and laid back; nothing moved, hotspots unchanged):
+
+- Case 3: one stocking, ending on his lap (no third foot); Jimmy's own lean face of about thirty-five, eyes
+  closed; a rectangular saxophone case on the chair in place of a violin-shaped one.
+
+**Style samples for Cases 14 to 18** are in `drafts/style-samples/`, each beside the present photograph.
