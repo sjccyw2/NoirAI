@@ -78,6 +78,16 @@ It marks each hotspot on the panorama and writes a phone view centred on each on
 
 The close-ups are made from the panorama itself: each entry in `closeups.clues` has a `view` (yaw, pitch and a field of view of 25 to 45 degrees) that is cut out of the panorama and sent as the reference, so the photograph shows the same object in the same place. Name the file `clue-<clue index + 1>.png`. `scene-art.ts clues [n …]` makes them; `n` counts entries in the list.
 
+### More than one place
+
+A case can have more than one place to walk. Give `scenes: [ … ]` in place of `scene`: each entry
+is a scene as above, plus a `name` for its key ("The ballroom"), a `place` as Conan would say it
+("the ballroom of Ca' Zanardi") and, if it has a photograph of its own for the case file, a
+`still`. Every exhibit belongs to one place; exhibit numbers run through the whole case. The
+second place's art goes in `CaseN/scene2/` and its prompts in `art/case_00N.scene2.json`; run
+`scene-art.ts` for it with `SCENE=2`. All places are open from the start, and at each Conan is
+given that place's inventory and nothing from the others.
+
 ## The closing comic
 
 It shows what really happened, in order, as the killer's `postGameReveal` and the `globalTimeline` tell it.

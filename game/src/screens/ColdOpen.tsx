@@ -30,6 +30,7 @@ export function ColdOpen({ caseId }: { caseId: string }) {
       panels={c.opening.panels}
       audio={c.opening.audio}
       script="opening"
+      teller={c.host ? `${c.host.name}, ${c.host.role}` : undefined}
       doneLabel={first && c.scene ? 'Walk the scene' : first ? 'Open the case file' : 'Back to the case file'}
       onDone={done}
       exit={first ? { label: 'Case files', go: () => up({ name: 'files' }) } : { label: 'Case file', go: () => up({ name: 'board', caseId }) }}

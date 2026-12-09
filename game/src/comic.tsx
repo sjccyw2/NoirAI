@@ -32,6 +32,8 @@ export interface ComicProps {
   onDone: () => void;
   /** A way out without going on: where the comic was opened from. Names the place, "Case files". */
   exit?: { label: string; go: () => void };
+  /** Who is telling it, when it is somebody in the story rather than the narrator: "Count Lorenzo Zanardi, the host of the ball". */
+  teller?: string;
 }
 
 // ---- Pace ----
@@ -708,7 +710,7 @@ function Shot(props: { panel: ComicPanel; index: number; ms: number; suspects: P
 const SWIPE_PX = 40;
 const SWIPE_SLOPE = 1.5;
 
-export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit }: ComicProps) {
+export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit, teller }: ComicProps) {
   const sound = useStore((s) => s.sound);
   const setSound = useStore((s) => s.setSound);
   const suspects = useMemo(() => caseById(caseId)?.suspects ?? [], [caseId]);
@@ -946,6 +948,8 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit }
         <p className="comic-caption" aria-hidden="true">
           <Typed key={still.shot} text={panel.caption} />
         </p>
+        {/* A cold open told by somebody in the story says whose words these are. */}
+        {teller && <p className="comic-teller typed" aria-hidden="true">{teller}</p>}
         {/* The narrator's line, so nothing is lost with the sound off. Each word lights as it is said. */}
         <p className="comic-say" aria-hidden="true">
           {line.shown.map((w, k) => (
@@ -953,7 +957,7 @@ export function Comic({ caseId, panels, audio, script, doneLabel, onDone, exit }
           ))}
         </p>
         <p className="comic-sr" role="status">
-          Picture {still.index + 1} of {panels.length}. {panel.caption} {panel.say}
+          Picture {still.index + 1} of {panels.length}. {panel.caption} {teller ? `${teller}: ` : ''}{panel.say}
         </p>
         {last && (
           <div className={`comic-done ${ready ? 'is-ready' : ''}`}>
