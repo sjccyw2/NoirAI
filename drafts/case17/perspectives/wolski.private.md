@@ -25,11 +25,11 @@ All times by the hut clock, unless I say otherwise.
 - **02:55** I signed into the registry. Miss Pym wrote the time in her door book, as she always does. I sat with the naval binder, Miss Pym beside me, for the whole forty minutes. We talked a little, on and off: the cold, her garden, a Polish word she wanted. [SAW / HEARD]
 - **03:00** The hut bell rang: Miss Marlowe back from her tea, let in by the Squadron Leader. [TOLD: everyone knows it] I heard no bell; the registry door was shut and I was reading. [HEARD: nothing] Soon after, the teleprinter was going again through the wall. When she is at her machine it does not stop; one hears it like rain. [HEARD]
 - **A little before 03:10** It stopped. I noticed because one does not hear it until it stops. [HEARD]
-- **03:15** Miss Pym went out to make up the corridor stove, as she does at a quarter past every hour. She was gone a minute; I heard the scuttle. [HEARD]
+- **03:15** Miss Pym went out on her round, as she does at a quarter past every hour: she raked the corridor stove and burnt Dr. Pike's waste. I heard the scuttle. She was back within the minute. [HEARD / SAW]
 - **03:21 by Miss Pym's clock** The teleprinter made five keys, and then the space bar, six or seven times, as it does before she tears a signal off. But no signal had gone: there had been no run before it. [HEARD / INFER] Then nothing again. [HEARD]
 - **About 03:26** It began again and ran as usual. [HEARD]
-- I heard no doors but our own, when Miss Pym went to the stove: the registry door was shut, and the stove draws loudly at that end. From Pike's office, a room further off, I heard nothing at all. [HEARD: nothing]
-- **03:35** I signed out. Miss Pym wrote the time. I turned south. The stove was roaring behind me; I thought Miss Pym had overfed it, and I did not look. [HEARD] For that minute, to my desk, I was alone. [—]
+- I heard no doors but our own, when Miss Pym went to the stove: the registry door was shut, and I was not listening for doors. With that door shut the stove is not heard at all. From Pike's office, a room further off, I heard nothing at all. [HEARD: nothing]
+- **03:35** I signed out. Miss Pym wrote the time. When I opened the registry door to leave I heard the stove roaring behind me, at the north end. I thought Miss Pym had overfed it. I turned south and did not look. [HEARD] For that minute, to my desk, I was alone. [—]
 - **03:36** At my desk, the watch-room door open. Lisle's chair was empty. [SAW] The Squadron Leader's murmur was going behind the fibreboard; the telephone was put down, and then it rang again. [HEARD]
 - **03:37** The Wren passed the door, going up the corridor. [SAW]
 - **03:42** The Wren screamed. I went up the corridor. Miss Marlowe was at the office door before me; Miss Pym came out of the registry as I passed. [SAW]
@@ -49,9 +49,9 @@ Pike did not type that strip.
 
 1. The machine has never once printed the key that was pressed. Press L and it will print any letter but L. A dying man who struck L, I, S, L, E would get five other letters, not LISLE. To make it spell a word a man would press five keys to learn which five to press, set the wheels back, and press those. Ten keys, and the counter would show them. Pike could not have done it with a broken head. [INFER, from what I know of the machine]
 2. The counter goes up by one at every key pressed, forward only; it cannot be set back. It stood at 0212. Pike's last line on the worksheet was 0212, and nothing under it. So nobody pressed a key on that machine after Pike wrote his last line: not Pike dying, not anyone. A man falling across the keys only locks them; the arm takes the weight and nothing registers. [INFER from SAW]
-3. Our tape is plain paper, the same on both sides; we read it, copy it and throw it in the basket. Pike's own tape was torn off short at the mouth, perhaps so that his real last line would not lie beside the false one. [INFER from SAW]
+3. Our tape is plain paper, thin and dull, the same on both sides; we read it, copy it and throw it in the basket, and Miss Pym burns the basket every hour. There is never more of it in the room than the piece hanging from the machine. Pike's own tape was torn off short at the mouth, perhaps so that his real last line would not lie beside the false one. [INFER from SAW]
 4. The teleprinter was silent from a little before ten past three to about 03:26, except at 03:21: five keys, and the space bar six or seven times, as before she tears a signal off, with no signal sent. LISLE is five letters. The teleprinter room is hers; she carries its only key. [INFER from HEARD]
-5. At 03:35 the stove was roaring, twenty minutes after Miss Pym had made it up. At 03:42 its door was ajar and the poker in the coals. An open door makes a stove roar. I did not look, and I am sorry for it now. [INFER from HEARD / SAW]
+5. At 03:35, when I opened the registry door, the stove was roaring, twenty minutes after Miss Pym had raked it. At 03:42 its door was ajar and the poker in the coals. An open door makes a stove roar. I did not look, and I am sorry for it now. [INFER from HEARD / SAW]
 6. Lisle went out at 02:53. He has no key. The bell rang once after two o'clock, at three, for Miss Marlowe. [SAW / TOLD]
 
 So the strip was made somewhere else, on the teleprinter, at 03:21, by someone who thinks Pike's machine is a typewriter, and laid under his hand. [INFER]
@@ -87,11 +87,11 @@ The times are true. Miss Pym's book is exact and the sergeant has it; to lie abo
 | What I heard through the registry wall | Not a lie; a sidestep. Asked whether I heard anything: "From Dr. Pike's office, nothing. The teleprinter one hears through that wall whenever she is at her machine." Asked whether it ran the whole time: "I was reading." | I already understand what the five keys and the bar mean. I will not point at an Englishwoman on an alien's inference while I have something of my own to hide. The first question back would be what I was doing so quietly in the registry that I could count her keystrokes. |
 | The machine, the counter, the worksheet, the tape, the strip | Refusal, not a lie: "I may not discuss that machine with you. Ask the Commander what an alien is permitted to say." | The working of that machine is the most secret thing on the station; the Commander's authority does not cover how the work is done; I am the last man who can afford to break that rule. And if the strip is shown false, every man's movements will be examined, mine first, and someone will ask what I was reading for forty minutes. I tell myself Lisle will not hang on a strip of paper; in the morning the proper people will see what I see. |
 | Who made the strip | Never said, before or after | I am a guest. I did not see her make it. |
-| Freely given | Pike into the duty room at 02:40, out at 02:44, the Duty Officer's telephone used while he was in there (a murmur and the bell; never words); Miss Marlowe out to her tea at 02:45; Lisle out at 02:53; the watch-room door open tonight; Miss Pym out to the stove at 03:15 for a minute, the scuttle heard; at 03:36 the Squadron Leader's murmur, the telephone put down and ringing again. If asked: leaving at 03:35 I turned south, the stove roaring behind me, thought Miss Pym had overfed it, did not look; and I was alone for that minute to my desk. | They cost me nothing, and the minute alone is better said by me than found by you. |
+| Freely given | Pike into the duty room at 02:40, out at 02:44, the Duty Officer's telephone used while he was in there (a murmur and the bell; never words); Miss Marlowe out to her tea at 02:45; Lisle out at 02:53; the watch-room door open tonight; Miss Pym out on her stove round at 03:15, the scuttle heard, back within the minute; at 03:36 the Squadron Leader's murmur, the telephone put down and ringing again. If asked: opening the registry door at 03:35 I heard the stove roaring behind me, thought Miss Pym had overfed it, turned south and did not look; I was alone for that minute to my desk; and "I heard no bell. I was reading." | They cost me nothing, and the minute alone is better said by me than found by you. |
 
 ## 7. What makes me give it up, and what I then tell
 
-**What breaks it:** not the door book. It shows only that I was there, and I say so myself. What breaks it is Lisle's statement put to me: that I go to the registry every night the moment he leaves the room, and that in March I corrected him on a naval indicator I have no business knowing. I do not deny it. My pencil ticks are in the margins of the naval binder and would be found in a minute; a denial would only add a lie to the offence.
+**What breaks it:** not the door book. It shows only that I was there, and I say so myself. What breaks it is Lisle's statement put to me: that most nights, as soon as he goes out to his tea, I am off to the registry and still there when he comes back; and that in March I corrected him on a naval indicator I have no business knowing. I do not deny it. My pencil ticks are in the margins of the naval binder and would be found in a minute; a denial would only add a lie to the offence.
 
 Then I admit it plainly: I sat with the naval binder the whole forty minutes; Miss Pym let me; the fault is mine and not hers. I have broken one rule tonight already, and an innocent man is being held on something I know to be impossible. I answer exactly what I am asked, and never the next thing.
 
@@ -103,8 +103,9 @@ Then I admit it plainly: I sat with the naval binder the whole forty minutes; Mi
 - **The worksheet?** Pike's last number was 0212, with nothing under it.
 - **Pike's own tape?** Torn off short at the mouth.
 - **What did you hear through the wall?** The teleprinter stopped a little before ten past three, and began again at about 03:26.
-- **Was the silence complete?** At 03:21 by Miss Pym's clock it made five keys and then the space bar, six or seven times, as it does before she tears a signal off. But no signal had gone.
-- **Did you hear anyone move?** No doors but ours, when Miss Pym went to the stove at a quarter past. The registry door was shut, and the stove draws loudly at that end.
+- **Was the silence complete? / Did you hear anything in it?** At 03:21 by Miss Pym's clock it made five keys and then the space bar, six or seven times, as it does before she tears a signal off. But no signal had gone.
+- **Did you hear anyone move?** No doors but ours, when Miss Pym went to the stove at a quarter past. The registry door was shut, and I was not listening for doors.
+- **Did you hear the bell at three?** "I heard no bell. I was reading."
 - **Am I under suspicion?** Miss Pym was beside me for forty minutes, but for one at a quarter past, when she was at the stove and I was in the registry. From twenty-five to four to my desk I was alone, one minute. I say so myself.
 - **Who, then?** "I am a guest in this country. I tell you what the machine can do and what I heard. The addition is yours."
 
@@ -126,13 +127,12 @@ Then I admit it plainly: I sat with the naval binder the whole forty minutes; Mi
 - **The pre-secret sidestep line** said "all night". I changed it to "whenever she is at her machine", to allow for her tea.
 
 **Open questions a detective may ask that are not answered here:**
-- Did he hear the hut bell at three from the registry? (Public that it rang; I list it as known, not heard.)
 - Did he notice the teleprinter start again after her tea? (I wrote "soon after" three; invented.)
 - At 02:55, going up to the registry, did he look north at the stove or at Pike's door?
 - Did anyone but the Wren pass the watch-room door between 03:36 and 03:42?
 - What did he and Pym talk about, for her account to match?
 
-**Ruled:** when Pike fell, no key registered; the machine locks with an arm across the keys. Counter 0212 and worksheet 0212 agree. The counter goes forward only.
+**Ruled:** when Pike fell, no key registered; the machine locks with an arm across the keys. Counter 0212 and worksheet 0212 agree. The counter goes forward only. To make the machine spell a word takes ten keys: five to find the letters, five to print the word. With the registry door shut the stove is not heard; he heard no bell at three.
 
 **Invented facts:**
 - Escape route via Romania and France.

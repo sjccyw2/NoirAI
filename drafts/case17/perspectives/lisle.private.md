@@ -22,8 +22,8 @@ All times by station clocks.
   Pike: "I have told no one. I wanted to hear you say it first." [HEARD]
   Pike: "You have until eight. Then we go to the Commander together." [HEARD]
   He says a spy who confesses can be used, and one who is arrested can only be hanged, and that he wants me at my desk until the watch ends. [HEARD]
-  I deny everything. By the end we are both shouting. [HEARD; my own voice too]
-- **During that talk** The teleprinter in the next room, which is seldom quiet for more than a few minutes, stops dead at "copy three". It does not start again while I am in the room. The partition is matchboard. [HEARD] Pike heard it stop as well as I did; he glanced at the wall and went on. [SAW] He never thought of the operator as someone who listens; to him she was part of the machine. [INFER] Someone in that room stopped to listen. [INFER]
+  I deny everything. He begins quietly, and stays quiet longer than I do; it is I who begin to shout. By the end we are both shouting. [HEARD; my own voice too]
+- **During that talk** The teleprinter in the next room, which is seldom quiet for more than a few minutes, stops dead at "copy three". It does not start again while I am in the room. The partition is matchboard. [HEARD] Pike heard it stop as well as I did; he glanced at the wall and went on. [SAW] Why he went on, I do not know. Someone in that room stopped to listen. [INFER]
 - **02:36** I leave Pike alive at his desk and go back to the watch room. I do not look at the stove or the poker. [SAW: Pike alive. The rest I did not notice.] This is the last time I speak to him.
 - **02:36** I sit at my desk and shake. Dr. Wolski is at his desk. He says nothing. [SAW]
 - **02:40** Through the open door I see Pike walk past, south, into the duty room. Four minutes after he gave me until eight. [SAW] I hear the Duty Officer's telephone bell. [HEARD] The duty room is lined with fibreboard: voices come through as a murmur, never words. I hear a murmur. [HEARD] This is the last time I see him alive.
@@ -39,7 +39,7 @@ All times by station clocks.
 - **Afterwards** I am held in the duty room. I learn that Hargreaves said Pike was alive at five past three because he signed her slip, and that the Squadron Leader's report puts the blow after five past three and says Pike typed my name dying. [TOLD: I heard the report made to the Commander in the duty room, see audit]
 
 **Older observations, of Dr. Wolski** [SAW, over many nights]
-- Every night, the moment I leave the watch room, he goes to the registry, and stays. I see him turn in at the registry door as I go up the corridor; when I come back his chair is empty, and he comes back after me. Noticing who goes where is my trade as much as nouns are.
+- Most nights, as soon as I go out to my tea, he is off to the registry, and he is still there when I come back. I see him go up the corridor as I go out of the hut door, and his chair is empty when I come in again. Noticing who goes where is my trade as much as nouns are. Whether he went tonight I cannot say; I was at the gate.
 - In March he corrected me on a naval indicator in a rendering, quite casually. A mathematician on his side of the work has no business knowing it. [SAW, HEARD; what it means is INFER]
 
 **The machine** [SAW] It sits on Pike's desk. I have stood at that desk with a rendering a hundred times while Pike or Wolski worked it: one letter is pressed and another prints. I never understood more than that. I do not work it.
@@ -50,7 +50,7 @@ I did not kill him. Beyond that I know very little, and I am frightened enough t
 
 The strip. I have not seen it. I half believe Ambrose did make that machine say my name. He could make it say anything; I have watched him at it for two years. And he had named me to himself already, at half past two, with a pencil ring round a comma. Whether he typed it before he was struck, as a note, or after, I cannot say. It does not matter to me as much as it should. What matters is that at five past three, when Hargreaves says he signed her slip, I was half a mile away by a brazier with a corporal watching me. That is my whole defence, and it is enough.
 
-Who struck him: I do not know. My guess is Wolski. He is the only man left in the hut who can work that machine; Pike had shut him out of the best work and he resented it; he haunts the registry whenever my back is turned, and he knows things about the naval side he has no reason to know. I do not know what those add up to. And he watched me leave at seven minutes to three; he knew I was gone. It is a guess, and a dislike, as much as a reason. [INFER]
+Who struck him: I do not know. My guess is Wolski. He is the only man left in the hut who can work that machine; Pike had shut him out of the best work and he resented it; he is off to the registry most nights the moment I go to my tea, and he knows things about the naval side he has no reason to know. I do not know what those add up to. And he watched me leave at seven minutes to three; he knew I was gone. It is a guess, and a dislike, as much as a reason. [INFER]
 
 What I keep turning over: the teleprinter stopped at "copy three" and stayed stopped. Someone in that room heard what Pike had on me. I do not know what she did with it. [INFER]
 
@@ -58,7 +58,7 @@ I could be wrong about all of it.
 
 ## 4. Dr. Pike
 
-Ambrose was a great man in his own field and a small one in ours. He read my renderings with a pencil and struck my comma out every time, and he was right more often than I liked. He was not cruel tonight; that is the worst of it. He came down the corridor to fetch me himself. He gave me until eight, and he said he had told no one. Then four minutes later he walked past my door to the telephone, and I have not decided whether that was a betrayal or simply his duty. I shouted at him. I do not think I will forgive myself for the shouting, whatever else happens.
+Ambrose was a great man in his own field and a small one in ours. He read my renderings with a pencil and struck my comma out every time, and he was right more often than I liked. He was not cruel tonight; that is the worst of it. He came down the corridor to fetch me himself. He saw me in his own office so that Carrington should not have my name; he spoke quietly; he gave me until eight, and he said he had told no one. Then four minutes later he walked past my door to the telephone, and I have not decided whether that was a betrayal or simply his duty. I shouted at him. I do not think I will forgive myself for the shouting, whatever else happens.
 
 ## 5. The other four
 
@@ -68,7 +68,7 @@ Ambrose was a great man in his own field and a small one in ours. He read my ren
 
 **Leading Wren Betty Hargreaves**, the runner. A cheerful girl, in and out with slips all night; she says "Evening, Mr. Lisle" at two in the morning as if it were a tea party. *What I can tell a detective:* she says Pike was alive and signed her slip at five past three, and at five past three I was sitting by a brazier at the main gate. She is my best witness and does not know it. *Do I suspect her?* No.
 
-**Dr. Tadeusz Wolski**, mathematician, my neighbour in the watch room. Courteous, bitter, very able. Pike kept him off the best work and Wolski knew it. *What I can tell a detective:* he works the machine on Pike's desk; he goes to the registry whenever I leave the room; in March he knew a naval indicator he had no business knowing; he was at his desk when I came back at 02:36, and saw me leave at 02:53. *Do I suspect him?* Yes. It is a guess.
+**Dr. Tadeusz Wolski**, mathematician, my neighbour in the watch room. Courteous, bitter, very able. Pike kept him off the best work and Wolski knew it. *What I can tell a detective:* he works the machine on Pike's desk; most nights he is off to the registry as soon as I go to my tea, and still there when I come back (tonight I cannot say; I was at the gate); in March he knew a naval indicator he had no business knowing; he was at his desk when I came back at 02:36, and saw me leave at 02:53. *Do I suspect him?* Yes. It is a guess.
 
 ## 6. My cover story
 
@@ -86,6 +86,8 @@ What I leave out or lie about, and why:
 - **Wolski and the registry, and March.** Left out. Pointing at another man's curiosity invites a look at my own.
 - **The strip.** I say I cannot explain it; I have not seen it; I translate, I do not work the machines. If pressed: perhaps Pike was typing a note about our disagreement. I half believe that myself.
 - **What the machine does.** I refuse all talk of it: it is not discussed, and the detective's authority does not cover how the work is done.
+- **Why Pike saw me in his own office.** Not offered. My supposition (he did not want the Squadron Leader to have my name) only makes sense if there was a name to keep.
+- **Who began the shouting.** Not offered. It was I.
 - **The gate.** I give it at once, with the time, and both things the corporal said; they cost me nothing. Ask the corporal; ask the Squadron Leader for the gate book.
 - **Hargreaves at five past three.** I use it. I was at the gate at two minutes past.
 
@@ -98,12 +100,14 @@ Both together: the three copies from Pike's desk, the comma struck out of two an
 
 So I tell:
 - Pike's words, exactly: "Copy three of three, Julian. It came back from London with your comma in it." My answer: "You can't prove where a comma went, Ambrose." Then: "I have told no one. I wanted to hear you say it first." And: "You have until eight. Then we go to the Commander together." And that a spy who confesses can be used, and one who is arrested can only be hanged, and he wanted me at my desk until the watch ended.
-- That I denied it and we both shouted.
-- That the teleprinter next door stopped dead at "copy three" and did not start again while I was there; the partition is matchboard. Pike heard it too and went on. I leave it there.
+- That I denied it, that he began quietly and I began the shouting, and that we were both shouting by the end.
+- If asked why his office: I suppose because the only other private room is the Squadron Leader's, and he did not want the Squadron Leader to have my name.
+- That the teleprinter next door stopped dead at "copy three" and did not start again while I was there; the partition is matchboard. Pike heard it too, glanced at the wall and went on. Why, I do not know. I leave it there.
 - 02:40: I saw Pike walk past the open door into the duty room, four minutes after he gave me until eight, and heard the telephone bell; through fibreboard only a murmur. That settled it. I was gone at 02:53.
 - Why I went for the gate: there were papers at my lodgings I meant to burn before eight. The rest of what I did I will say to the Commander, with London in the room, and not before.
-- Only if asked about the machine: what I have seen at Pike's desk, one letter pressed and another printing, and that I never understood more. I have not seen the strip; for all I know Pike did make it say my name. My argument is the gate. "Why would I kill a man and then walk to a guarded gate?"
-- If asked about Wolski, the registry, or why I suspect him: he goes to the registry every night the moment I leave the room, and stays; in March he corrected me on a naval indicator he has no business knowing. Said as what I have seen, not as an accusation.
+- On the strip, asked in general: I have not seen it; I was at the gate; "Why would I kill a man and then walk to a guarded gate?" Nothing more.
+- Only if asked what happens when Dr. Pike presses a key, or what the machine prints: one letter is pressed and another prints; I have seen it a hundred times at his desk and never understood more.
+- If asked about Wolski, the registry, or why I suspect him: most nights, as soon as I go out to my tea, he is off to the registry, and he is still there when I come back; in March he corrected me on a naval indicator he has no business knowing. Said as what I have seen, not as an accusation. If asked whether he went tonight: I cannot say; I was at the gate.
 - If asked who: Wolski, as a guess, because he is the only man left who can work that machine. I do not add the sums for the detective.
 
 ## 8. Audit (author)
@@ -113,6 +117,7 @@ So I tell:
 - *His alibi is airtight without the secret* (gate from 03:02; Hargreaves puts Pike alive at 03:05). He never needs the secret to clear himself of murder. The break rests on the floorboard being lost anyway once the comma and the leak are joined.
 - *Answering "when did you last see him" with 02:40 before the break.* Telling the truth flatly is in his interest (Wolski faced the same open door); connecting it to his leaving is not, and he does not.
 - *The Wolski guess.* He gives "only man left who can work that machine" as his reason, yet half believes Pike typed the name himself. The reason only bites if the strip was not Pike's own work. Left as a frightened man's illogic; flag if the guess must sound sounder.
+- *Who began the shouting.* After the break he admits he did. That costs him a little (temper) but it is what Wolski and the teleprinter room heard, so a lie would be cheap to break.
 - *Wolski's registry habit and the March indicator* held back before the break: pointing at another man's curiosity invites the same look at himself. Consistent, but a cost.
 - *Silence on the teleprinter* before the break costs him a lead that points away from him. Correct for his interest; a real cost.
 
@@ -120,7 +125,9 @@ So I tell:
 - He knows Hargreaves's 03:05 and the Squadron Leader's report only by being told (he was at the gate at 03:42).
 - At 02:40 he saw Pike enter the duty room and heard the telephone bell, but heard no words (fibreboard). He does not know what Pike said or to whom, until the Squadron Leader's account is put to him.
 - He has not seen the strip.
-- He cannot say what Wolski did between 02:30 and 02:36 or after 02:53; the registry habit is from other nights.
+- He cannot say what Wolski did between 02:30 and 02:36 or after 02:53; the registry habit is from other nights, when Lisle goes to his tea.
+- He knows only that Pike glanced at the wall when the teleprinter stopped and went on; not why.
+- Why Pike chose his own office is Lisle's supposition, not knowledge.
 - He knows nothing of Miss Marlowe's tea break or the 03:00 bell; he was on the drive or at the gate.
 
 **Questions a detective may ask that are not answered**
@@ -131,6 +138,7 @@ So I tell:
 - On leaving at 02:53, was the duty room door open, was Pike or the Squadron Leader visible? (Not answered.)
 - Did he see Miss Marlowe in the yard around 02:53? (Written: met no one he knows of, in the blackout.)
 - What exactly did Wolski say in March? (Only "a naval indicator".)
+- Did Lisle take his tea break tonight, and when? (Not given. If he did, before 02:30, he could say whether Wolski went to the registry then; at present he says only that he cannot say for tonight.)
 
 **Invented facts**
 - He heard the Squadron Leader's report to the Commander made in the duty room where he was held (about 04:15–04:20).
@@ -139,7 +147,7 @@ So I tell:
 - Pike usually summons him by slip or by calling down the corridor.
 - At the teleprinter's stopping, Pike glanced at the wall before going on (texture on the ruling that he heard it).
 - He hears a murmur from the duty room at 02:40.
-- He sees Wolski turn in at the registry as he goes up the corridor (how he knows the habit).
+- He sees Wolski go up the corridor as he himself goes out of the hut door to his tea, and finds the chair empty on his return (how he knows the habit).
 - Texture: Hargreaves's "Evening, Mr. Lisle"; the corporal standing between him and the door after the second call.
 
 **Changed from the given wording**
