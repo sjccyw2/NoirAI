@@ -1416,6 +1416,12 @@ main {
   filter: drop-shadow(0 3px 5px rgb(60 40 10 / 0.35));
 }
 
+/* An exhibit that is a list (a register, a log) keeps its lines. */
+.tag-card .typed,
+.drawer-list .slip {
+  white-space: pre-line;
+}
+
 /* The legal pad: handwriting on ruled yellow paper. */
 .pad {
   --rule: 1.9rem;

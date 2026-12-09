@@ -41,6 +41,13 @@ Three things the first build taught, which the code makes true:
 - A break condition is written as what the detective puts to the suspect, in substance, with the
   different words a player might use for it. A condition that names one exact phrase, or that
   needs a third person in the room, will not be met.
+- Wherever the playbook says a suspect "holds", "laughs it off" or "denies it", give the words:
+  left to itself the model fills the gap with a detail, and the detail is usually half the
+  secret. And where a suspect tells everything once broken, say "in that same answer", and where
+  the telling starts and goes: otherwise the break comes in two turns and the player may leave
+  after the first.
+- A scene's `extras` must cover every piece of furniture the story says an exhibit came from or
+  was kept in, since the artist will draw it.
 
 ## The case file: `worker/src/cases/case_0NN.ts`
 
@@ -55,7 +62,9 @@ Export `CASE_0NN: Scenario`. Field by field:
 - `crimeScene.clues`: the exhibits of `briefs/exhibits.md`, in that order, one string each. Each
   string carries every fact of its exhibit, with every figure and time exactly as drafted, and can
   be read by itself. These strings are the case file's exhibits, what the partner reasons from and
-  what a suspect is shown: no interpretation, no hint, nothing that is not in the draft.
+  what a suspect is shown: no interpretation, no hint, nothing that is not in the draft. An
+  exhibit that is a list (a register, a log) puts each entry on its own line with `\n`: the
+  case file keeps the lines.
   `victimName`, `causeOfDeath`, `location`, `timeOfDeath`: the public wording.
   `backgroundStory`: the public background, a short paragraph.
 - `crimeSceneUrl` is `https://sjccyw.github.io/Mystery-Game/CaseNN/Crimescene.png` and a portrait
