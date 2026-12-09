@@ -25,7 +25,7 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
       'The body. Dr. Pike in his chair, pitched forward over the machine, his head and left forearm on the keys. One blow to the base of the skull. His cup is on its side by his left elbow. What was in it ran across the left side of the desk and has dried to a brown film. Across the film runs a darker line: two straight edges that meet in a square corner, about three inches each way. Nothing else lies on that side of the desk. His right hand lies half-curled on the dry side of the desk, at the mouth of the machine; a pencil is on the floor under it. The medical officer\'s note: "Dead when I saw him at four, and not long dead. One blow. Whether he could have moved a hand after it I cannot say."',
       'The strip. A strip of paper tape, torn at both ends, with five letters: L I S L E. It was found under the fingertips of his right hand, face up. It is now pinned to the head of the Squadron Leader\'s report to the Commander. Beneath it, in his hand: "Found under deceased\'s right hand, 0343. R.C." The back of the strip is glossy.',
       'The machine. A keyboard, wheels under a lid, and a small window with a number in it: 0212. Its paper tape has been torn off short at the mouth, on the right-hand side. The waste basket just inside the door is empty.',
-      'Dr. Pike\'s worksheet, on the desk to the right of the machine, headed "Slip 7". Each line has a number at its head and two rows of letters, one above the other, letter under letter.\n0188. Upper row: Q X A M V K T R B E Z U. Lower row: W E T T E R V O R H E R.\n0200. Upper row: N D R L P O H W S F M K. Lower row: S A G E B I S K A Y A X.\n0212. Nothing is written under it.',
+      'Dr. Pike\'s worksheet, on the desk to the right of the machine, headed "Slip 7". Each line has a number at its head and two rows of letters, one above the other, letter under letter.\n0188.\nUpper row: Q X A M V K T R B E Z U.\nLower row: W E T T E R V O R H E R.\n0200.\nUpper row: N D R L P O H W S F M K.\nLower row: S A G E B I S K A Y A X.\n0212. Nothing is written under it.',
       'Slip 7. A result slip from the Bombe room, lying beside the worksheet. Across the corner, in Dr. Pike\'s hand: "A.P. 0305".',
       'The corridor stove. The poker is standing in the coals; its hook on the wall is empty. In the ash pan is a curl of charred paper tape. The last letters on it can still be read: A Y A X.',
       'A signal from the Admiralty, on pink paper, in the tray at the back of the desk. Marked in the corner "RECD 0150 E.M."\nFROM ADMIRALTY O.I.C. TO STATION K HUT 9. PERSONAL FOR PIKE. CONVOY TX 12 ATTACKED 0140/5 BY GROUP ON PATROL LINE GIVEN IN YOUR SIGNAL OF 4 NOV. HMS PELHAM AND FOUR MERCHANT SHIPS LOST. YOUR SIGNAL BEARS TIME OF DECODE 1405 AND WAS RECEIVED HERE 2115. EXPLAIN DELAY.',
@@ -86,7 +86,7 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
     panorama: 'scene/panorama.png',
     hspan: 360,
     vspan: 180,
-    start: { yaw: 0, pitch: -10 },
+    start: { yaw: 8, pitch: -24 },
     greeting: "Dr. Pike's office, boss, at the north end of Hut 9, with the stove just through the open door. The night's papers are on the side table. Look around, or ask me.",
     hotspots: [
       {
