@@ -263,6 +263,19 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'f', design: 'A woman of twenty-seven with a soft, educated southern English accent. Quiet, even, low voice. Exact, unhurried, very contained delivery that gives nothing away.' },
     },
   },
+  case_018: {
+    language: 'en',
+    accent: 'Speak present-day American English, as people working on a television stage in New Orleans in 2026.',
+    pool: { f: ['delta', 'gleam', 'pearl', 'halo'], m: ['cinder', 'meridian', 'stone', 'ripple', 'beacon'] },
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'f', design: 'A young woman of twenty-nine with a warm New Orleans accent of the Seventh Ward. Round, bright, mid-pitched voice that catches when she is upset. Fast, tumbling delivery that runs on when she is frightened.', accent: 'Speak American English with a warm New Orleans accent, as a young line cook from the Seventh Ward in 2026.' },
+      s_002: { presentation: 'f', design: 'A woman of fifty-four with a light French accent of Lyon in exact, fluent English, after thirty years in New Orleans. Low, dry, very even voice. Short, unhurried, precise sentences, growing stiller under pressure.', accent: 'Speak exact, fluent English with a light French accent, as a French-born chef who has lived thirty years in New Orleans.' },
+      s_003: { presentation: 'f', design: 'A woman of forty-five with a West Coast American accent. Flat, dry, slightly husky voice, tired at the edges. Fast, clipped, businesslike delivery, never surprised.', accent: 'Speak present-day American English with a West Coast accent, as a Los Angeles television producer.' },
+      s_004: { presentation: 'm', design: 'A man of forty-one with a Cajun Louisiana accent. Smooth, warm, easy baritone with a showman\'s polish. Quick, charming, joking delivery that goes flat when he is cornered.', accent: 'Speak American English with a Cajun Louisiana accent, as a television host from Lafayette.' },
+      s_005: { presentation: 'f', design: 'A woman of thirty-three with a Texas accent, a Mexican-American from Houston. Cool, level, mid-low voice. Clipped, exact, economical delivery that turns colder when she is pushed.', accent: 'Speak present-day American English with a light Texas accent, as a chef from Houston.' },
+    },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -310,6 +323,7 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_015: 'a cream linen travelling suit, a navy bow tie and a leather flying helmet with the goggles pushed up, which no passenger needs',
   case_016: 'a toga two sizes too big, a laurel wreath slipping over one ear and wooden bath clogs',
   case_017: 'a Fair Isle pullover under a tweed jacket, a Home Guard tin hat a size too big and a gas-mask box on a string',
+  case_018: 'a seersucker suit under a white chef\'s apron, a crew headset pushed back on his head and a blank laminated pass on a lanyard',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {

@@ -72,8 +72,8 @@ function stubModel(answer: unknown, status = 200) {
 }
 
 describe('case data', () => {
-  it('has seventeen cases, each with five suspects, one killer and full casting', () => {
-    expect(CASES).toHaveLength(17);
+  it('has eighteen cases, each with five suspects, one killer and full casting', () => {
+    expect(CASES).toHaveLength(18);
     for (const c of CASES) {
       expect(c.suspects).toHaveLength(5);
       expect(c.suspects.filter((s) => s.isKiller).map((s) => s.id)).toEqual([c.killerId]);
