@@ -32,6 +32,11 @@ Work on the cases **one at a time, in order**. Finish a case before starting the
 your attention is never spread across two. Within a case, use parallel Opus subagents for the
 work that can be done independently (the brief says where).
 
+*Owner's instruction, 9 December 2026:* the suspects (stage 3: the briefs and the perspectives of
+every suspect and victim) are written for all five cases in parallel by Opus subagents. The
+cases themselves are still built one at a time, in order, from stage 4 on, with the lead as
+orchestrator and gatekeeper.
+
 ## The order of work for each case
 
 Do not skip ahead. Each stage rests on the one before, and a mistake in an early stage is cheap
