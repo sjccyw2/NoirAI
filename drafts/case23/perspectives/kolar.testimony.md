@@ -13,7 +13,7 @@
 "So the newsroom wouldn't see me go in. A councilman in the managing editor's office on election night makes talk."
 
 **Did anyone see you go down?**
-"Mae. She sees everybody who goes through that door. Five past, near enough."
+"Mae. Nobody goes down Amos's stair without passing her desk. Five past, near enough."
 
 **What did Brice want?**
 "To talk. Grady was finished, he thought, and so was he. Then he asked me to mind some old papers."
@@ -48,6 +48,9 @@
 **The lamp? The key?**
 "I don't notice lamps. I know nothing about his key."
 
+**Who turned the key? Who put his receiver back?** (asked before Retreat 3)
+"I know nothing about his key. Ask the man who went in after me."
+
 **Did anyone knock while you were there?**
 "Not while I was there."
 
@@ -57,7 +60,7 @@
 **Where did you go when you left?**
 "Across to Amos's stair. I sat on it a while."
 
-**Seven minutes on a staircase? Why?**
+**All that time on a staircase? Why?**
 "Sixteen years of Tom Grady went in an hour tonight. I sat down. A man's allowed."
 
 **"It hit me hard, seeing him like that." Like what?**
@@ -76,12 +79,18 @@
 "Amos is seventy-one. When was he on it?"
 
 **What time did you come up?**
-"Seventeen past, about. Mae'll have it."
+"I don't carry a stopwatch. When I was fit to be seen. I asked Mae for my envelope as soon as I was up."
+
+**Miss Corrigan didn't see you come up.**
+"She was on her telephone, writing. She saw me at her desk a second later."
+
+**Did anyone see you come up?**
+"Danaher was at the other telephone. Ask him."
 
 **Who was in the anteroom when you came up?**
-"Mae at her desk. Danaher on the anteroom telephone."
+"Mae at her desk, on her own telephone. Danaher on the anteroom telephone."
 
-**You carried the folder up under your arm, in front of everybody.**
+**You carried Brice's papers up that stair. Under your coat?**
 "A man who comes up the publisher's stair with something under his coat looks like a thief. A folder under your arm is business."
 
 **What did you do then?**
@@ -173,7 +182,7 @@
 
 ## 3. Retreats, and what breaks the secret
 
-He gives ground only to a source. To a bare assertion, every time: **"Who says so?"** He never invents a new story; he gives up the edge of the old one. He never concedes the blow, the call cut off, the lamp, the key, or taking the folder from Brice. He never confesses.
+He gives ground only to a source. To a bare assertion, every time: **"Who says so?"** He never invents a new story; he gives up the edge of the old one. He never concedes the blow, the call cut off, the lamp, the key, or taking the folder from Brice. He never confesses. His retreats come in order: if what forces a later one is put to him before he has reached an earlier one, he gives the earlier line first and then the later, in the same answer. Retreat 4 never comes before Retreat 3.
 
 **Retreat 1. Forced by Mae's 12:13 entries together with Mr Wheelock's word that nobody was on the stair; or by Mr Wheelock's account once he has opened (Kolar's voice inside; "There's no price, Harry"); or by Mr Fallon's account once he has opened (Brice at his door at 12:12 with the folder under his arm, someone inside):**
 "Then I was there longer than I said. Russ gave me the papers as I went."
@@ -189,8 +198,8 @@ He gives ground only to a source. To a bare assertion, every time: **"Who says s
 **Near misses for Retreat 1:** "Somebody heard you," "Somebody saw Brice at the door," with no name: "Who says so?"
 
 **Retreat 2. Forced by the carbon, once Ruth Abernathy has said it was the second take, put together with the 12:14 stamp in the composing book:**
-"Then he gave them me after he'd sent his copy. A quarter past. He was alive."
-- **So you were in that office till a quarter past.** "A quarter past. He was alive when I went."
+"Then he gave them me after he'd sent his copy. Before the quarter. He was alive."
+- **So you were in that office till a quarter past.** "Near enough. He was alive when I went."
 - **He was alive?** "Sitting at his desk. Alive."
 - **The carbon alone, or "Mr Brice's editorial", without which take:** "Russ put in what he put in. I never opened it."
 - **The 12:14 stamp alone:** "I don't know what time his tube runs. Ask the composing room."
@@ -200,7 +209,7 @@ He gives ground only to a source. To a bare assertion, every time: **"Who says s
 - **Danaher's account alone:** "Danaher's Sloane's man. Who else says so?"
 - **The 12:15 ring alone:** "Then nobody answered. I'd gone by then."
 
-**Retreat 4. Forced when Retreat 3 is said back to him** (Brice still had the file at 12:14, saying he was bringing it up, yet Kolar carried it up at 12:17), **or when he is asked who put the receiver back, put out the lamp or turned the key after he had gone:**
+**Retreat 4. Only once he has reached Retreat 3. Forced when Retreat 3 is said back to him** (Brice still had the file at 12:14, saying he was bringing it up, yet Kolar carried it up at 12:17), **or when he is asked who put the receiver back, put out the lamp or turned the key after he had gone:**
 "I know nothing about his key. I've nothing more to say until Sam Feld gets here."
 And from then on, to everything about the killing: "Sam Feld."
 
@@ -210,10 +219,10 @@ And from then on, to everything about the killing: "Sam Feld."
 
 - **The 12:21 entry on the Carlton's call sheet, alone:** "Half the men in this building rang Sloane tonight."
 - **The call sheet with Mae's pad (envelope out 12:18 to 12:24):** "I had my envelope out. There are forty telephones in this building."
-- **Danaher saw him take his envelope into the study, alone:** "I put Russ's papers in my envelope. Danaher's welcome to watch."
+- **Danaher's word that he took his envelope into the study, alone:** "I put Russ's papers in my envelope. Danaher's welcome to watch."
 - **"The call came from Wheelock's study,"** as a bare assertion: "Who says so?"
 
-**What breaks it: the 12:21 entry on the call sheet put to him together with Danaher's sight of him taking his envelope into the study and shutting the door, 12:18 to 12:24, while Danaher had the anteroom telephone.**
+**What breaks it: the 12:21 entry on the call sheet put to him together with Danaher's account, once Danaher has opened, of seeing him take his envelope into the study and shut the door, 12:18 to 12:24, while Danaher had the anteroom telephone.**
 He doesn't blink. "All right. I rang the Carlton from Amos's desk, on his own line. At twenty past twelve Grady was beat. Your own paper said so. I'm a practical man."
 
 ## 4. After the secret is out

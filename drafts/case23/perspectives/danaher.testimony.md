@@ -52,13 +52,16 @@
 "Somewhere about. I was on the telephone, not watching the host."
 
 **Who came up the private stair after that?**
-"Councilman Kolar, twelve-seventeen. Asked Mae for his envelope at eighteen past, took it into Wheelock's study and shut the door. Came out at twenty-four past, gave it back and went off to the board room."
+"I was on the telephone to my candidate. Ask Miss Corrigan; she keeps that door."
 
-**Was he carrying anything?**
-"A folder under his arm. Ward business, he'd tell you. He did tell you."
+**Councilman Kolar says you were at the telephone when he came up. Did you see him?**
+"Men came and went. I was on the telephone."
 
-**How did he look?**
-"White. He's not a young man and that's a steep stair."
+**Was he carrying anything? Where did he go?**
+"I wasn't watching Grady's bagman. I was talking to the next mayor."
+
+**Miss Corrigan didn't see him come up.**
+"Then you've one witness short. I was on the telephone."
 
 **Why did you go down at half past?**
 "About half past I went down to ask whether he wanted a word from Mr Sloane for the City edition. His light was out. I knocked and came back up."
@@ -125,6 +128,9 @@
 **Mr Wheelock's account of the sale, alone** (Brice to Wheelock at 11:41: "Danaher wants to buy the old paving file, and you keep the legal advertising"):
 "Brice told his publisher a story. Brice is dead, and I didn't buy a file. Show me I did."
 
+**Mr Wheelock's account of the sale, put together with the card in the inventory** (a Carlton card with terms in ink, in the very folder Brice was selling):
+"A Carlton card in Brice's file. Sloane's people hand those out by the box. Who says it's mine?"
+
 **Mr Wheelock's account of the call, alone** (he stood at Danaher's elbow, heard a man's voice in the earpiece, heard "Russ?"):
 "I'd been with Brice at five to twelve; I thought it might be him. I said 'Russ?'. Twice. There was nobody on it."
 
@@ -132,7 +138,7 @@
 "I left him a card. I leave cards."
 
 **What breaks it: Mr Wheelock's account (of the sale, or of the call at his elbow) put to him together with Miss Abernathy's (the Carlton card going into Brice's pocket as he left, the card that is in the police list with terms in ink).**
-He is quiet. Then, all in the one answer: "All right. It wasn't congratulations. I bought the *Ledger*. Five to twelve, in his office: the paper goes with Sloane and gives me its old 1962 paving file, and the city's legal advertising goes to the *Ledger*, '66 to '69. He wanted it in writing, so I wrote it on a Carlton card. And at twelve-fourteen it wasn't a dead line. It was Brice. 'Phil? Stay there. I'm bringing it up n—' Then a crack, and the receiver falling, and nothing. Then a click. I said 'Russ?' twice. Wheelock was standing beside me. He'd just come up his stair. I rang Russ back at a quarter past; it rang and rang. Half past, I went down to collect. Dark glass, key turned outside. I knocked and came back. That's the lot. I won't lie to you again."
+He is quiet. Then, all in the one answer: "All right. It wasn't congratulations. I bought the *Ledger*. Five to twelve, in his office: the paper goes with Sloane and gives me its old 1962 paving file, and the city's legal advertising goes to the *Ledger*, '66 to '69. He wanted it in writing, so I wrote it on a Carlton card. And at twelve-fourteen it wasn't a dead line. It was Brice. 'Phil? Stay there. I'm bringing it up n—' Then a crack, and the receiver falling, and nothing. Then a click. I said 'Russ?' twice. Wheelock was standing beside me. He'd just come up his stair. I rang Russ back at a quarter past; it rang and rang. And I lied to you about that door. I stood there with the telephone watching it for Russ to come up with the file. He never came. Harry Kolar came, at seventeen past, white, with a manila folder under his arm. Half past, I went down to collect. Dark glass, key turned outside. I knocked and came back. That's the lot. I won't lie to you again."
 
 ## 4. After the secret is out
 
@@ -191,6 +197,15 @@ He stops lying altogether. Still contemptuous; now plain.
 
 **Did he say anything?**
 "Not that I can give you. I was listening to the earpiece."
+
+**Where did Kolar go?**
+"Mae gave him his envelope at eighteen past. He took it into Wheelock's study and shut the door. He came out at twenty-four past, gave it back to her and went off towards the board room."
+
+**Did anyone else come up that stair?**
+"Nobody. Wheelock just before the call, then Kolar, then nobody till I went down it myself at twenty-nine past. There was nobody on it then. I was watching that door for a man who'd said he was coming. I'd have seen a cat."
+
+**Why didn't you tell me before?**
+"Because a man watching a door is waiting for somebody, and you'd have asked me who and why. And a folder coming up that stair three minutes after 'I'm bringing it up' is the file I bought."
 
 **Kolar came up that stair three minutes later with a folder. Didn't you think of it?**
 "For a second. He went to his own envelope, not to me. The card said 'by your hand'. Brice would bring it himself. I let it go."
