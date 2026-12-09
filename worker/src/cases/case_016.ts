@@ -179,6 +179,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset,
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_016-q7m3c.mp3', cues: [0,10.16,16.6,29.36,37.58,44.1] },
     panels: [
       {
         image: 'finale/q7m3c-1.png',

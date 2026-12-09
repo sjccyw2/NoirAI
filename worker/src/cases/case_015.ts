@@ -173,6 +173,7 @@ You and your partner are passengers. Settle it before Recife.`,
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_015-r4kz8.mp3', cues: [0,11.89,19.21,30.3,40.17] },
     panels: [
       {
         image: 'finale/r4kz8-1.png',
