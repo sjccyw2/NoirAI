@@ -151,7 +151,12 @@
       },
       "case_014": {
         "wear": "a black tricorn hat, a white bauta mask pushed up on his forehead and a black silk cloak two sizes too grand",
-        "prompt": "He is at a masked ball in a Venetian palazzo on the last night of Carnival, 1756: a black tricorn hat, a plain white bauta mask pushed up on his forehead so his whole face shows, a black silk cloak with a black lace cape over the shoulders, two sizes too grand for him and pooling at his feet, white gloves, holding a tiny porcelain cup of black coffee on its saucer. Full colour, warm Venetian candlelight behind him: a glittering Murano glass chandelier and gilt mirrors blurred in the background. Pose: lifting the tiny cup in a mock toast with his little finger crooked, an amused eyebrow raised at his own costume, the saucer in his other hand."
+        "prompt": "He is at a masked ball in a Venetian palazzo on the last night of Carnival, 1756: a black tricorn hat, a plain white bauta mask pushed up on his forehead so his whole face shows, a black silk cloak with a black lace cape over the shoulders, two sizes too grand for him and pooling at his feet, white gloves, holding a tiny porcelain cup of black coffee on its saucer. Warm Venetian candlelight behind him: a glittering Murano glass chandelier and gilt mirrors drawn softly in the background. Pose: lifting the tiny cup in a mock toast with his little finger crooked, an amused eyebrow raised at his own costume, the saucer in his other hand.",
+        "look": "Not a photograph: a Venetian rococo pastel picture of the 1750s, drawn by hand in soft pastel chalks on blue-grey laid paper, in exactly the look of the other reference pictures, which are portraits from this same case: powdery, velvety, finely blended surfaces, lace and silk and gilt caught in quick light chalk strokes, soft edges, the grain of the paper showing faintly through. Black stays deep black and white stays white. The picture runs to every edge of the frame: no faded corners, no bare paper border. No signature and no writing anywhere. His face stays recognisably his, with the same features, beard, hair and smile, but it is drawn in pastel chalk exactly as the people in those pictures are: he must look as if the same artist drew him on the same evening. Believable anatomy; each hand has four fingers and a thumb.",
+        "refs": [
+          "Case14/AlviseBalbi.png",
+          "Case14/IsabellaZanardi.png"
+        ]
       },
       "case_015": {
         "wear": "a cream linen travelling suit, a navy bow tie and a leather flying helmet with the goggles pushed up, which no passenger needs",

@@ -14,6 +14,7 @@
 //   npx tsx scripts/scene-art.ts look <yaw> <pitch> [fov] [file]     one phone-sized view of the panorama (default fov 60)
 // CASE=case_001 picks the case. SCENE_OUT=dir writes there instead of over the committed art.
 // SCENE=2 picks the second place of a case that has more than one: its prompts are in art/<case>.scene2.json.
+import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
@@ -48,6 +49,12 @@ const spec = JSON.parse(readFileSync(resolve(here, `../art/${caseId}.scene${scen
    */
   repaints?: { what: string; view: View; size: string; quality?: string; mask?: [number, number][]; feather?: number; references?: string[]; prompt: string }[];
   /** The view the scene photograph is cut from; without it, the case's opening view. */
+  /**
+   * A case redrawn in another look: its room and close-ups are drawn again from themselves as they stood at
+   * commit `from`, so that nothing moves and every hotspot stays on its thing. `panorama` and `closeup` are
+   * the words sent with the old picture.
+   */
+  restyle?: { from: string; panorama: string; closeup: string };
   photograph?: View & { /** 0 to 1 (1 when left out): how far the cut leans from a true perspective view (0), which bends the straight edges of these drawn rooms, towards a plain flat cut of the panorama (1), which keeps them straight. */ flat?: number };
   closeups: { size: string; quality: string; common: string; clues: { file: string; view: View; references?: string[]; prompt: string }[] };
 };
@@ -191,6 +198,35 @@ async function panorama(): Promise<void> {
   await png(healSeam(drawn)).resize({ width: p.width, kernel: 'lanczos3' }).png({ compressionLevel: 9 }).toFile(join(out, p.file));
   console.log(`wrote ${join(out, p.file)}`);
   console.log('This is a different room from the committed one. Look at it (scene-art.ts check), then measure the guard box, the retouch, the clue views and the hotspots again.');
+}
+
+/** A picture of this room as it stood at the restyle's commit. */
+const past = (file: string): Buffer => execFileSync('git', ['show', `${spec.restyle!.from}:${spec.folder}/${file}`], { cwd: repo, maxBuffer: 1 << 29 });
+
+/**
+ * Draws the room again in the case's new look from the room as it was, at the size it was first drawn, so
+ * that everything stays where the hotspots were measured; then the seam is healed as for a new room.
+ */
+async function restyleRoom(): Promise<void> {
+  const r = spec.restyle;
+  if (!r) throw new Error(`${caseId} has no restyle`);
+  const p = spec.panorama;
+  const [width, height] = p.size.split('x').map(Number);
+  const old = await sharp(past(p.file)).resize(width, height, { kernel: 'lanczos3', fit: 'fill' }).png().toBuffer();
+  const drawn = await raw(await sharp(await edit(r.panorama, [old], p.size, p.quality)).resize(width, height, { kernel: 'lanczos3', fit: 'fill' }).toBuffer());
+  await png(healSeam(drawn)).resize({ width: p.width, kernel: 'lanczos3' }).png({ compressionLevel: 9 }).toFile(join(out, p.file));
+  console.log(`wrote ${join(out, p.file)}: the same room in its new look. Run check and see that every hotspot still sits on its thing.`);
+}
+
+/** Draws one close-up again in the case's new look from the close-up as it was. */
+async function restyleCloseup(n: number): Promise<void> {
+  const r = spec.restyle;
+  if (!r) throw new Error(`${caseId} has no restyle`);
+  const clue = spec.closeups.clues[n - 1];
+  if (!clue) throw new Error(`no clue ${n}`);
+  const image = await edit(r.closeup, [await sharp(past(clue.file)).png().toBuffer()], spec.closeups.size, spec.closeups.quality);
+  await sharp(image).removeAlpha().png().toFile(join(out, clue.file));
+  console.log(`wrote ${join(out, clue.file)}`);
 }
 
 /** Repaints the door opening so the guard standing in it is the comic's guard, and pastes only the opening back. */
@@ -417,6 +453,16 @@ try {
     const file = resolve(rest[3] ?? join(tmpdir(), `scene-look-${caseId}.jpg`));
     await png(look(await raw(panoramaPath()), { yaw, pitch, fov: Number.isFinite(fov) ? fov : 60 }, 780, 1688)).jpeg({ quality: 88 }).toFile(file);
     console.log(`wrote ${file}`);
+  } else if (step === 'restyle') {
+    // restyle panorama | restyle clues [n …]: the room, or its close-ups, drawn again in the case's new look.
+    if (rest[0] === 'panorama') await restyleRoom();
+    else if (rest[0] === 'clues') {
+      const wanted = rest.slice(1).map(Number);
+      const all = spec.closeups.clues.map((_, i) => i + 1);
+      // Four at a time: each is one call to the image service.
+      const todo = wanted.length ? wanted : all;
+      for (let i = 0; i < todo.length; i += 4) await Promise.all(todo.slice(i, i + 4).map((n) => restyleCloseup(n)));
+    } else throw new Error('usage: restyle panorama | restyle clues [n …]');
   } else if (step === 'repaint') {
     // One after another: each works on the panorama the one before it left.
     for (const n of rest.length ? rest.map(Number) : (spec.repaints ?? []).map((_, i) => i + 1)) await repaint(n);
@@ -434,7 +480,7 @@ try {
     await png(big).resize(1800, 1200, { kernel: 'lanczos3' }).sharpen({ sigma: 0.8 }).png({ compressionLevel: 9 }).toFile(join(out, 'photograph.png'));
     console.log(`wrote ${join(out, 'photograph.png')} (yaw ${view.yaw}, pitch ${view.pitch}, fov ${view.fov}, flat ${flat})`);
   } else {
-    console.error('usage: scene-art.ts panorama | guard | retouch | repaint [n …] | clues [n …] | photograph [yaw pitch fov flat] | check [dir] | grid [dir] | look <yaw> <pitch> [fov] [file]');
+    console.error('usage: scene-art.ts panorama | guard | retouch | repaint [n …] | restyle panorama | restyle clues [n …] | clues [n …] | photograph [yaw pitch fov flat] | check [dir] | grid [dir] | look <yaw> <pitch> [fov] [file]');
     process.exit(2);
   }
 } catch (e) {

@@ -15,6 +15,7 @@
 //   IMAGE_MODEL=…       try another image model
 // Behind an HTTPS proxy, Node's fetch only uses it with NODE_USE_ENV_PROXY=1.
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { basename, dirname, extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
@@ -68,9 +69,12 @@ async function request(name: string): Promise<Buffer> {
     const form = new FormData();
     form.set('model', model);
     for (const ref of refs) {
-      const file = join(repo, ref);
-      if (!existsSync(file)) throw new Error(`${name}: no reference image at ${ref}`);
-      form.append('image[]', new Blob([new Uint8Array(readFileSync(file))], { type: mime(file) }), basename(file).replace(/[^\w.-]/g, ''));
+      // "<commit>:<path>" is the file as it stood at that commit: how a restyled picture names the picture it was redrawn from.
+      const past = /^[0-9a-f]{7,40}:/.test(ref);
+      const file = join(repo, past ? ref.slice(ref.indexOf(':') + 1) : ref);
+      if (!past && !existsSync(file)) throw new Error(`${name}: no reference image at ${ref}`);
+      const bytes = past ? execFileSync('git', ['show', ref], { cwd: repo, maxBuffer: 1 << 28 }) : readFileSync(file);
+      form.append('image[]', new Blob([new Uint8Array(bytes)], { type: mime(file) }), basename(file).replace(/[^\w.-]/g, ''));
     }
     form.set('prompt', promptFor(name));
     form.set('size', sizeOf(name));
