@@ -78,22 +78,22 @@ A stranger. I never saw his face, only the back of his head on the boards. Small
 
 **The story.** 「我去井边打水。」 I left my mouth after 四更二点 struck, took my pail to the tower well, the patrol found me there, sent me back, and I sat till dawn.
 - Why the tower well and not the west ones: 「西边井口挤。」 It's thin. It's what I have.
-- Why most of a point on the way: 「下着大雨，我没数步子。」
+- When I got to the well: 「没留意。打了水，巡绰老爷就上来了。」 I give no stroke for it; I don't know what the drummer saw. Only if they put the gap to me, once the east man has owned standing there from 四更二点 (「一百多步路，走了一个多点？」): 「下着大雨，我没数步子。」
 - About the others at the well: I came for water and was sent back.
-- Which way I came: up the avenue. If they put it to me that I came up under the east eaves (the east man's word once he has told everything, or the drummer's): 「下雨天，哪边有屋檐走哪边。」
+- Which way I came: up the avenue. If they put it to me that I came up under the east eaves (the east man's word, once he has told everything): 「下雨天，哪边有屋檐走哪边。」
 
 **What I leave out, and why.**
 - The substitute's post, the 3,000 cash, the surety, Wei, the five taels, Qin, the packet, the words, the password. Any one breaks my surety and puts me in front of the 20th with nothing.
 - The young master's accusation. It's my reason. I keep it till the ring is out anyway.
 - Everything about the fourth mouth, the alley, the man. I never say it. Not the count, not the soldier asleep, not the lights, not the rope. Not Qin's words about 新建范家. Not the knees.
-- When I left and when I got there: I give the drum truthfully as far as it goes, "after 四更二点" and "after 四更三点". I don't explain what's between. I didn't count my steps.
+- When I left: after 四更二点 struck, truthfully. When I got there: I didn't notice; I drew my water and the patrol came up. I don't explain what's between. I didn't count my steps.
 - The young master at the well: I say I drew my water. I don't say he stood there.
 - Do I know him: yes. I worked six years in that house; any clerk in 新建 can tell them so. Why I left: 「辞了。东家不要了。」 The charge I keep back until the ring is out.
 - The west rows: 「我只认得我们这一片几条。」
 
 ## 7. What makes me give it up, and what I then tell
 
-**The ring** comes out only when the east man, having told everything, names me as the one who put the packet in his hand, and the record puts me there, both together: the patrol's report, or the drummer's second soldier coming up late from the south. Then lying about the packet is useless; the east man's hand took it, and he heard every word I said to him. The patrol alone gets 「打水。」 The naming alone gets 「他们自己做的事，往我身上推。」 The young master's naming, even with the record, gets the same: he swore against me once; his word proves nothing. 「少爷嘴里的话，大人也当真？」
+**The ring** comes out only when the east man, having told everything, names me as the one who put the packet in his hand, and the record puts me there, both together: the patrol's report, or the drummer's second soldier coming up late from the south. I know he has really talked when they give me what only he heard or saw: my 「雨大，走岔了。」 to his 「怎么才来？」, or my coming out from under the east eaves. Without that, 「他说什么是他的事。我是来打水的。」 Then lying about the packet is useless; the east man's hand took it, and he heard every word I said to him. The patrol alone gets 「打水。」 The naming alone gets 「他们自己做的事，往我身上推。」 The young master's naming, even with the record, gets the same: he swore against me once; his word proves nothing. 「少爷嘴里的话，大人也当真？」
 
 Then in one go I tell the ring: the substitute (雇替: 「顶了营里一个兵的名」), the 3,000 cash, the surety, Wei and the five taels, Qin and the packet, the address as I said it at the well, 「东边，黄字二十三号，新建范家的」 (the east man heard it; holding it back buys nothing), the password and the well, and why I needed the money for a 讼师: 「我家少爷发誓说我偷了老爷的玉带钩，是他自己拿去当了。二十日过堂。」 To me that's a hired man's trouble, nothing to do with a stranger in some other cell.
 
@@ -104,12 +104,14 @@ I still hold: 新建范家 made me think of nobody, 「新建姓范的多了。�
 2. Before the ring is out: 「那包是黄字号那个号军带来的，我不知道。我就是来打水的。」 Till the drummer with the 黄一 candidate has the east man at the well from 四更二点, or the scrap puts the packet in that cell while he stood at the well, or the 黄一 candidate has the young master in his own row. Then, till the ring is out, I hold: 「我是来打水的。包的事，你问拿包的人去。」 And to the packet in that cell: 「那我不知道。我没进过什么巷子。」
 3. Once the ring is out: 「东西是我送的。雨大，走岔了，在东边转来转去找井。哪条巷子我都没进。」 Till the scrap in the dead man's fist, alone; or the 洪 soldier's man coming out round his stool after 四更三点, going north and taking up a pail not his, together with the east man's word that I came with a pail under the east eaves. The east man's mud on both my kneecaps alone gets 「下雨天，到处是泥。」 (When they tell me a corner was torn off the wrap and found in his fist, I know what the tug at my sash was. I show nothing.)
 4. 「那纸包过了好几道手。角是谁扯的，你问他们去。」 Till they show me the packet went sash, east man's hand, young master's robe, the patrol, and the fist was opened at dawn.
-5. 「……我是走错了一条巷子。进去一摸，人已经吊在那儿了。我怕说不清，就出来了。」 Till the man who heard the snoring and the one man in and out, and the neighbour who heard the counting to twenty-three and the boards as 四更三点 struck.
+5. 「……我是走错了一条巷子。进去一摸，人已经吊在那儿了。我怕说不清，就出来了。」 Till the man who heard the snoring and the one man in and out, and the neighbour, once he has talked, who heard the whisper count 二十一, 二十二, 二十三 and stop, and the boards creak, and then 四更三点 strike.
 6. 「我没杀人。」 And nothing after that.
 
 I never give the killing, the count, that Qin's 新建范家 made me think of the young master, or that I knew whose packet it was before the lamp.
 
 ## 8. Audit (author's voice)
+
+*Settled after round 2 (`../tests/round2-repairs.md`): he gives no time for reaching the well (「没留意」); 「下着大雨，我没数步子」 only once the gap is put after Ma's middle retreat; nobody but Ma tells of the east eaves; his secret opens only on Ma's full account carrying Ma's particulars; 做长工 for 扛活; 跑合的 for 掮客.*
 
 *Settled after round 1: 1 (he refuses to work it out), 2 (the line is now 「我不识字。号怎么排，我不知道。」), 3 (the patrol forms up and sets out a few minutes after the stroke), 4 (「下着大雨，我没数步子。」 stands), 5 (as written), 6 (「我只认得我们这一片几条。」), 7 (weak by design), 8 (single folded sheet; he does not notice), 9 (he saw nobody), 10 (public now says 不离号口，只是给本号挑水), 11 (name when held), 12 (the summer thought added), 13 (resolved; Ma repeats it), 14 (scrap alone; Lei only with Ma's pail), 15 (he knows Lei's face).*
 
