@@ -1,0 +1,170 @@
+{
+  "note": "TBD",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case17/scene",
+  "reference": "Case17/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same small room, seen from a different place: Dr. Pike's office at the north end of a wartime wooden hut at a secret signals station in England, at half past five in the morning of 10 November 1943, exactly as found, in exactly the same photoreal look as the reference photograph, as if a still from a present-day period film shot with a fine modern camera on a real location: walls of painted tongue-and-groove matchboard, dark bottle green from the floor to a dado line at waist height and nicotine cream above, the cream gone yellowish and scuffed; a low ceiling of painted boards; a floor of bare, worn, dark-stained wooden floorboards. The light: one brass desk lamp with a green glass shade, lit, throwing a hard pool of warm light on the desk-top and the dead man's shoulders, and one bare electric bulb hanging on its flex from the middle of the ceiling, lit, warm and harsh; deep brown-green shadow in the corners. Subdued full colour, the faint grain of film. Not a painting, not a render, not black-and-white.\n\nThe room is about three and a half metres square, the ceiling about two and a half metres high. The camera stands at eye height fairly close to the desk, about one metre behind the dead man's chair and a little to the RIGHT of it, looking straight at the desk and the far wall, so that the dead man is seen from behind his right shoulder and the right-hand end of the machine, his right hand and the papers to the right of the machine are all seen clearly beside his back, not hidden by it. The left and right edges of the image are the same point directly behind the camera and must join seamlessly: there is only bare green-and-cream matchboard wall there. The top edge is the plain board ceiling, the bottom edge is the bare floorboards straight below the camera, with nothing on them. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image (yaw 0 is straight ahead, the centre of the image):\n- Far left and far right edges of the image (directly behind the camera, about 165 to 180 degrees): the middle of the back wall, bare green-and-cream matchboard, nothing against it.\n- About 130 to 150 degrees left, near the left end of the back wall: a row of three iron coat hooks with a dark-grey overcoat and a brown trilby hat hanging on them.\n- About 55 to 125 degrees left, along the whole middle of the left wall: one LONG plain deal side table on trestle legs, about two metres long and narrow, standing against the left wall, its top about 25 degrees below the horizon, with a plain wooden chair pushed under its middle. On it lie THREE separate small groups of papers, spread out evenly over its WHOLE length, each alone with a long stretch of bare empty boards between it and the next; nothing heaped together. From the far end (nearer the desk) to the near end:\n  - group A, at about 65 degrees left: a few typed foolscap sheets lying flat, squared together, with a short narrow strip of pale paper tape pinned across the head of the top sheet with a single pin;\n  - group B, at about 90 degrees left: an open buff cardboard file lying flat, a pale signal form on top with a handwritten sheet pinned to it, and a ruled log sheet beside it;\n  - group C, at about 115 degrees left, at the near end: a small squared-up stack of the night's books and papers: a narrow black-bound book, a clipboard with a sheet on it, a long folded sheet and two or three handwritten sheets.\n  The rest of the left wall is bare matchboard: nothing pinned to it, no notice, no card, no paper.\n- About 50 degrees left to 35 degrees right, ahead: the far wall. In its middle at head height, a little right of straight ahead, one small window covered completely by a flat panel of black-painted board in its wooden frame, held by turnbuttons; no light from it, no glass showing. Under it, against the far wall and close in front of the camera, a big plain oak office desk with drawer pedestals, about a metre and a half wide, spanning from about 45 degrees left to about 45 degrees right of the camera, its top about 20 to 35 degrees below the horizon:\n  - about 20 degrees left and 25 degrees below the horizon: the dead man, as in the reference: a tall, spare man in a shabby brown herringbone tweed jacket with leather elbow patches, grey flannel trousers, sitting in a plain wooden swivel desk chair, his back to the camera, pitched forward over the machine, the back of his thinning grey-sandy head and his left forearm lying on the machine's keys, his head turned away towards the left; his tweed shoulders are lit by the lamp. His right forearm lies on the desk-top to the right of the machine, his right hand half-curled, empty, at the right-hand end of the machine by its tape slot. No wound, no blood, no mark anywhere.\n  - about 2 degrees right and 12 degrees below the horizon, beyond his head, in the middle of the desk: the machine: a plain 1940s British office machine the size of a large typewriter in a case of dark varnished wood, three rows of round typewriter keys with plain pale caps in front, a closed hinged wooden lid behind them over the works, a small rectangular counter window on the top, and on its RIGHT-hand side a narrow slot from which a narrow pale paper tape sticks out only a finger's breadth, torn off short. No lamp board, no plug board, no rotors showing, no maker's plate, nothing like any famous cipher machine.\n  - the LEFT side of the desk, about 30 to 45 degrees left, by his left elbow: a plain thick white china cup with no saucer lying on its side, and spread thin across that side of the desk-top a dull, dried brown film of spilt tea running towards the left edge. NOTHING else lies on the left side of the desk: no paper, no book, no pencil, no saucer.\n  - about 18 degrees right and 30 degrees below the horizon, on the dry RIGHT side of the desk just to the right of his hand: a single ruled sheet of paper with a few short lines of faint pencil, and beside it a small slip of buff paper.\n  - about 15 degrees right and 3 degrees below the horizon, at the back of the desk against the wall: a shallow wire letter tray holding one sheet of PINK paper lying flat; and to the right of it, at the back right corner of the desk, about 28 degrees right, the brass lamp with its green glass shade.\n  - about 38 degrees right and 30 degrees below the horizon, near the right edge of the desk, well apart from the sheet: three typed sheets clipped together at the corner with a steel paper clip, lying on a flat, empty buff folder cover.\n  - on the floorboards under his right hand, below the right-hand edge of the desk, about 10 degrees right and 55 degrees below the horizon: one yellow pencil lying alone.\n- About 60 to 85 degrees right, the right wall: bare green-and-cream matchboard.\n- About 95 to 125 degrees right, in the right wall: the one doorway, its plain ledged-and-braced door of painted boards standing wide open into the room, folded back against the wall towards the desk. On the floor just inside the doorway, at about 125 degrees right and 45 degrees below the horizon: an empty round waste basket of woven cane, nothing in it. Through the open doorway, in the dim corridor just outside, against the corridor's far wall, at about 108 degrees right and 10 degrees below the horizon: a round-bellied black cast-iron coke stove on short legs on a square of grey sheet iron, its black flue pipe going straight up, its little front door standing open with orange coals glowing inside and a long iron poker standing upright in the coals, its handle sticking out of the door; on the corridor wall beside the stove at shoulder height an EMPTY iron hook; the stove's ash pan below its door; a coke scuttle beside it. The corridor beyond is dim, green and cream, empty of people.\n- About 140 to 160 degrees right, near the right end of the back wall: a grey steel filing cabinet, closed, with nothing on it.\n\nStrict rules: no living person anywhere, no figure in the doorway or the corridor. Exactly one doorway, standing open, and exactly one small blacked-out window; no other door, window or opening. Exactly ONE cup in the whole room (on its side on the desk); no second cup, no saucer, no teapot, no kettle. No teleprinter or any other machine anywhere but the one on the desk. No poker in the room: the only poker is in the stove's coals outside the door. Nothing on the floor of the room but the pencil and the empty basket. No clock, no telephone, no map, no posters, no calendars, no notices, nothing pinned to any wall. No blood, wound or gore. No legible writing, lettering or numbers anywhere: papers show only faint illegible grey lines."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken in the room shown in the reference image, which is a detail of the same room: Dr. Pike's office in a wooden wartime hut in England, November 1943, at night, as if photographed today with a fine modern camera on a real period location. Keep exactly the same objects, materials, colours and light as the reference: dark oak desk, bottle-green and cream painted matchboard, bare dark floorboards, warm harsh tungsten light from a green-shaded desk lamp and a bare bulb, deep brown-green shadow, subdued full colour with the fine grain of film. Framed square, close, as a detective would photograph the thing, with shallow depth of field. Photoreal, not a painting or an illustration. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing anywhere unless the subject below asks for it. No living people and no hands but the dead man's. No blood, no wound.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -38,
+          "pitch": -13,
+          "fov": 40
+        },
+        "prompt": "Subject: the left side of the oak desk-top by the dead man's left elbow, seen from a little above. His brown herringbone tweed sleeve and shoulder at one side of the frame, his forearm resting on the machine's keys at the edge of the picture; no face, no wound. On the desk-top by his elbow, a plain thick white china cup lying on its side, empty. Across this side of the desk spreads a thin, dull, dried brown film of spilt tea, matt and cracked at its edges, running towards the desk's left edge. In the middle of that dried film, clearly visible, a DARKER brown line made of two straight edges meeting at a sharp square corner, a right angle, each edge about three inches long: the outline where the corner of a sheet of paper lay while the tea dried round it; inside the corner the film is paler and thinner. Nothing at all lies on this side of the desk: no paper, no pencil, no saucer, no book; just the cup, the dried tea and the square corner mark."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -76,
+          "pitch": -7,
+          "fov": 25
+        },
+        "prompt": "Subject: on a plain deal side table, a few typed foolscap sheets lying flat, the type only faint grey illegible lines. Pinned across the head of the top sheet with a single steel pin, a short narrow strip of pale paper tape, torn at both ends, on which are printed exactly five capital letters, evenly spaced: L I S L E. Only those five letters on the tape, nothing else. Below the strip a short line of hasty pencil handwriting, an unreadable scrawl. Everything else on the sheets is unreadable."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 8,
+          "pitch": -4,
+          "fov": 30
+        },
+        "prompt": "Subject: the machine on the desk, close: a plain 1940s British office machine in a dark varnished wooden case, three rows of round typewriter keys with plain pale caps (no letters needed), a closed hinged wooden lid over the works, and on the top a small rectangular counter window showing four small black figures on white wheels: 0 2 1 2. On its RIGHT-hand side a narrow slot, the mouth, from which a narrow pale paper tape sticks out only a finger's breadth, torn off short and ragged. No lamp board, no plug board, no rotors showing, no maker's plate or name, nothing like any famous cipher machine. The dead man's tweed sleeve may be at the edge of the frame; his face not shown."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": 35,
+          "pitch": -19,
+          "fov": 28
+        },
+        "prompt": "Subject: on the dark oak desk-top, a ruled sheet of paper lying flat, with rows of small pencilled capital letters written in pairs of lines, one line above another, each pair with a small pencilled figure at its head, the pencil soft and faint, too small to read, the lower half of the sheet blank. Beside it a small slip of buff paper. Nothing legible."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": 84,
+          "pitch": 3,
+          "fov": 35
+        },
+        "prompt": "Subject: in a dim corridor with green and cream painted matchboard walls, a round-bellied black cast-iron coke stove on short legs, its small front door standing open, orange coals glowing inside, and a long iron poker standing upright in the coals, its handle sticking out of the open door. On the wall beside the stove at shoulder height an empty iron hook with nothing on it. Below the stove door the ash pan, pulled out a little, grey ash in it and lying on the ash a small curl of charred, blackened narrow paper tape. No readable letters anywhere. No person."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": 29,
+          "pitch": -6,
+          "fov": 22
+        },
+        "prompt": "Subject: at the back of the oak desk against the green matchboard wall, a shallow wire letter tray holding one sheet of pink paper lying flat, covered in lines of small teleprinted capitals, too small and blurred to read. The brass foot of the green-shaded lamp at the edge of the frame. Nothing legible."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": -101,
+          "pitch": -11,
+          "fov": 25
+        },
+        "prompt": "Subject: on a plain deal side table, an open buff cardboard file. On top lies a pale signal form, and pinned to it with a steel pin a handwritten sheet in pencil; one LOWER corner of that handwritten sheet is stained brown, the stain about three inches along each edge, and that corner has dried cockled and wrinkled. Below the handwritten sheet, pasted on the form, several short strips of narrow paper tape. Beside the file, a ruled log sheet with a column of entries. All the writing faint and unreadable."
+      },
+      {
+        "file": "clue-9.png",
+        "view": {
+          "yaw": 57,
+          "pitch": -18,
+          "fov": 25
+        },
+        "prompt": "Subject: on the dark oak desk-top, three typed sheets clipped together at the corner with a steel paper clip, the typing faint grey illegible lines, and in the margin of the top sheet a small pencil ring and a small pencil cross. They lie on a flat, empty buff cardboard folder cover. Nothing legible."
+      },
+      {
+        "file": "clue-11.png",
+        "view": {
+          "yaw": -136,
+          "pitch": -17,
+          "fov": 25
+        },
+        "prompt": "Subject: on a plain deal side table, a small squared-up stack: a narrow black-bound ledger, a second ledger with a worn cloth spine, a clipboard with a ruled sheet, a long folded sheet and two or three handwritten statements on plain paper. All writing faint and unreadable; no letters on the spines or covers."
+      }
+    ]
+  },
+  "guard": {
+    "reference": "Case17/Crimescene.png",
+    "box": [
+      330,
+      860,
+      1290,
+      1500
+    ],
+    "size": "1536x1024",
+    "quality": "high",
+    "mask": [
+      [
+        20,
+        540
+      ],
+      [
+        60,
+        400
+      ],
+      [
+        1200,
+        250
+      ],
+      [
+        1530,
+        270
+      ],
+      [
+        1530,
+        410
+      ],
+      [
+        1290,
+        468
+      ],
+      [
+        1040,
+        518
+      ],
+      [
+        1025,
+        560
+      ],
+      [
+        600,
+        650
+      ],
+      [
+        280,
+        705
+      ],
+      [
+        30,
+        610
+      ]
+    ],
+    "feather": 10,
+    "prompt": "The first image is a detail of a photograph of a small wartime office in an English wooden hut in 1943: a long plain deal trestle table against a bottle-green and cream painted matchboard wall, with a plain wooden chair pushed under it. Keep everything in the first image exactly as it is (the same angle, perspective, size, colours, light, wall, table boards, trestles and chair) except what lies on the table top. On the table top there must be exactly THREE separate groups of papers, far apart, with long stretches of bare empty boards between them:\n1. at the LEFT end, where the black book and clipboard are now: a small squared-up stack of the night's books and papers: a narrow black-bound ledger, a second ledger with a worn brown cloth spine, a clipboard with a ruled sheet, and two or three handwritten sheets, all together in one group;\n2. in the MIDDLE of the table, where the open pages are now: an open buff cardboard file lying flat, and on top of it a pale signal form with a handwritten sheet pinned to it, short strips of narrow paper tape pasted beneath, and a ruled log sheet lying beside the file;\n3. at the RIGHT end of the table: a few typed foolscap sheets lying flat and squared together, with a short narrow strip of pale paper tape pinned across the head of the top sheet with a single pin.\nNothing else on the table: no cups, no pencils, no loose sheet between the groups. The wall above the table bare: nothing pinned to it. The second image shows only the look of the room. No legible writing, letters or numbers anywhere: papers show only faint illegible grey lines."
+  }
+}

@@ -11,16 +11,16 @@ Hut 9 is a wooden hut with one corridor and matchboard walls. Its head, Dr. Ambr
 
 The Squadron Leader's report to the Commander says that Dr. Pike was struck from behind at his machine some time after five past three, that dying he typed his killer's name, and that Mr. Lisle was taken at the main gate trying to leave the station. At eight o'clock the Commander must telephone London and name a man. Before he does, he wants each of the five questioned. The night's books and statements are waiting for you in Dr. Pike's office.`,
   commonKnowledge:
-    "Dr. Ambrose Pike, head of Hut 9, was found at 3:42 this morning pitched forward over the machine on his desk, dead of a blow to the back of the head, with the poker standing in the coals of the corridor stove and a strip of tape under his right hand that reads LISLE. The Squadron Leader's report to the Commander says he was struck from behind at his machine some time after five past three and typed his killer's name dying, and that Mr. Lisle was taken at the main gate trying to leave the station; at eight the Commander must telephone London and name a man. Everyone in the hut has signed the Official Secrets Act, and nobody may say what their work is.",
+    "At 3:42 this morning Leading Wren Hargreaves screamed in Dr. Ambrose Pike's office: Dr. Pike, head of Hut 9, was pitched forward over the machine on his desk, dead of a blow to the back of the head, with the poker standing in the coals of the corridor stove and a strip of tape under his right hand that reads LISLE. The Squadron Leader's report to the Commander says he was struck from behind at his machine some time after five past three and typed his killer's name dying, and that Mr. Lisle was taken at the main gate trying to leave the station; at eight the Commander must telephone London and name a man. Everyone in the hut has signed the Official Secrets Act, and nobody may say what their work is.",
   summary:
-    'England, 1943: the head of a secret hut lies dead over his machine, and a strip of tape under his hand spells the name of the man who ran for the gate.',
+    'England, 1943: the head of a secret hut lies dead over his machine, and a strip of tape under his hand names one of the night watch.',
   tags: ['#WartimeEngland', '#SecretHut', '#DyingMessage'],
   crimeScene: {
     victimName: 'Dr. Ambrose Pike',
     causeOfDeath: 'One blow to the base of the skull',
     location: "Dr. Pike's office, at the north end of Hut 9, Station K, Farley Park",
     timeOfDeath:
-      "Some time after five past three, by the Squadron Leader's report. He was found at 3:42, and the medical officer saw him at four.",
+      "Some time after five past three, by the Squadron Leader's report. Hargreaves screamed in his office at 3:42, and the medical officer saw him at four.",
     clues: [
       'The body. Dr. Pike in his chair, pitched forward over the machine, his head and left forearm on the keys. One blow to the base of the skull. His cup is on its side by his left elbow. What was in it ran across the left side of the desk and has dried to a brown film. Across the film runs a darker line: two straight edges that meet in a square corner, about three inches each way. Nothing else lies on that side of the desk. His right hand lies half-curled on the dry side of the desk, at the mouth of the machine; a pencil is on the floor under it. The medical officer\'s note: "Dead when I saw him at four, and not long dead. One blow. Whether he could have moved a hand after it I cannot say."',
       'The strip. A strip of paper tape, torn at both ends, with five letters: L I S L E. It was found under the fingertips of his right hand, face up. It is now pinned to the head of the Squadron Leader\'s report to the Commander. Beneath it, in his hand: "Found under deceased\'s right hand, 0343. R.C." The back of the strip is glossy.',
@@ -86,37 +86,37 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
     panorama: 'scene/panorama.png',
     hspan: 360,
     vspan: 180,
-    start: { yaw: 0, pitch: -8 },
+    start: { yaw: 0, pitch: -10 },
     greeting: "Dr. Pike's office, boss, at the north end of Hut 9, with the stove just through the open door. The night's papers are on the side table. Look around, or ask me.",
     hotspots: [
       {
         clue: 0,
-        yaw: 0,
-        pitch: 0,
+        yaw: -22,
+        pitch: -10,
         label: 'Dr. Pike at his desk',
-        line: "Dr. Pike, boss, pitched over his machine, head and left forearm on the keys. One blow to the base of the skull. His cup's on its side by his left elbow, tea dried brown across that side. His right hand's at the machine's mouth.",
+        line: "Dr. Pike, boss, pitched over his machine, head and left forearm on the keys. One blow to the base of the skull. His cup's on its side by his left elbow; the tea's dried brown across that side, with a darker square-cornered line in it.",
         photo: 'scene/clue-1.png',
       },
       {
         clue: 1,
-        yaw: 0,
-        pitch: 0,
+        yaw: -76,
+        pitch: -7,
         label: "Squadron Leader's report",
         line: "The strip, boss, pinned to the head of the Squadron Leader's report. Paper tape, torn at both ends, five letters: L I S L E. Found face up under his right fingertips. Under it: 'Found under deceased's right hand, 0343. R.C.' The back is glossy.",
         photo: 'scene/clue-2.png',
       },
       {
         clue: 2,
-        yaw: 0,
-        pitch: 0,
+        yaw: 6,
+        pitch: -4,
         label: 'The machine',
         line: 'His machine, boss: a keyboard, wheels under a lid, and a small window with a number in it, 0212. Its paper tape has been torn off short at the mouth, on the right-hand side. The waste basket just inside the door is empty.',
         photo: 'scene/clue-3.png',
       },
       {
         clue: 3,
-        yaw: 0,
-        pitch: 0,
+        yaw: 36,
+        pitch: -20,
         label: 'Worksheet',
         line: "Dr. Pike's worksheet, boss, on the desk to the right of the machine. It's headed 'Slip 7', with numbered lines and two rows of letters to each. It's in the case file to read through.",
         photo: 'scene/clue-4.png',
@@ -124,16 +124,16 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
       },
       {
         clue: 5,
-        yaw: 0,
-        pitch: 0,
+        yaw: 85,
+        pitch: -5,
         label: 'Corridor stove',
         line: 'The corridor stove, boss, through the open door. The poker is standing in the coals, and its hook on the wall is empty. In the ash pan, a curl of charred paper tape; the last letters can still be read: A Y A X.',
         photo: 'scene/clue-6.png',
       },
       {
         clue: 6,
-        yaw: 0,
-        pitch: 0,
+        yaw: 26,
+        pitch: -6,
         label: 'Pink paper in the tray',
         line: "A signal from the Admiralty, boss, on pink paper, in the tray at the back of the desk. It's in the case file to read through.",
         photo: 'scene/clue-7.png',
@@ -141,8 +141,8 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
       },
       {
         clue: 7,
-        yaw: 0,
-        pitch: 0,
+        yaw: -101,
+        pitch: -11,
         label: "Teleprinter room's file",
         line: "The teleprinter room's file for the night, boss, laid on the side table: a signal form on top, and the operator's log. It's in the case file to read through.",
         photo: 'scene/clue-8.png',
@@ -150,16 +150,16 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
       },
       {
         clue: 8,
-        yaw: 0,
-        pitch: 0,
+        yaw: 56,
+        pitch: -18,
         label: 'Clipped papers',
         line: "Three copies of one decrypt, boss, clipped together, each headed 'Trans. J.L.': signals, registry, translator's file. Word for word the same but one comma: struck out in pencil on copies 1 and 2; on copy 3 ringed, with a cross in the margin.",
         photo: 'scene/clue-9.png',
       },
       {
         clue: 10,
-        yaw: 0,
-        pitch: 0,
+        yaw: -136,
+        pitch: -17,
         label: "Night's books and statements",
         line: "The night's books and statements, boss, collected by the security sergeant and laid on the side table: the registry door book, the Bombe room run sheet, the switchboard's night sheet, and Miss Pym's and Wren Tate's statements. It's in the case file to read through.",
         photo: 'scene/clue-11.png',
@@ -186,7 +186,7 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
       {
         image: 'finale/h9tlw-1.png',
         caption: 'Seven hours.',
-        say: "Six days before, Dr. Pike held a decoded U-boat order for seven hours. In those hours HMS Pelham was lost. Enid Marlowe's brother Tom was in her.",
+        say: "Six days before, Dr. Pike held a decoded U-boat order for seven hours. That night HMS Pelham was lost. Enid Marlowe's brother Tom was in her.",
       },
       {
         image: 'finale/h9tlw-2.png',
@@ -206,12 +206,12 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
       {
         image: 'finale/h9tlw-5.png',
         caption: 'Nobody had ever told her.',
-        say: 'Nobody had told her what his machine does: it never prints the key that is pressed. Her strip was gummed. His tea was on the sheet only she had held. Only Enid Marlowe.',
+        say: 'Nobody had told her what his machine does: it never prints the key that is pressed. Her strip was gummed. His tea was on the sheet she had held since 3:06. Only Enid Marlowe.',
       },
     ],
   },
   partnerQuestion: {
-    when: 'a suspect has answered the detective about the window of the machine or about the two rows of the worksheet',
+    when: 'a suspect has actually told the detective something about the window of the machine (what its number does) or about the two rows of the worksheet (what each row is); a refusal to talk about the machine or the work does not count',
     ask: 'Has anyone told you what that machine prints when you press a key?',
   },
   globalTimeline: [
@@ -498,8 +498,13 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
     },
     {
       time: '03:00',
-      description: 'Miss Marlowe rings the hut bell; the Squadron Leader lets her in himself and goes straight back to his desk to wait for his call, without looking up the corridor. The bell is over his door; he would have heard any other.',
+      description: 'Miss Marlowe, back from her tea, rings the hut bell, and the Squadron Leader lets her in himself.',
       witnesses: ['s_002', 's_005'],
+    },
+    {
+      time: '03:00',
+      description: "Carrington goes straight back to his desk to wait for his call, without looking up the corridor. The bell is over his door; from two o'clock it rang only this once, and he would have heard any other.",
+      witnesses: ['s_002'],
     },
     {
       time: '03:00',
@@ -758,7 +763,7 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
       name: 'Julian Lisle',
       role: 'The Translator',
       description:
-        "Thirty-one, a German scholar from Cambridge and the hut's translator on the night watch; his desk is in the watch room and he lodges in the village. Tall, thin and untidy, in a tweed jacket and a knitted tie, with a scholar's stoop. Held in the duty room since he was brought back from the main gate.",
+        "Thirty-one, a German scholar from Cambridge and the hut's translator on the night watch; his desk is in the watch room and he lodges in the village. Tall, thin and pale, dark hair falling over his forehead, in a worn corduroy jacket and a wine-red knitted tie, with a scholar's stoop. Held in the duty room since he was brought back from the main gate.",
       personality:
         'Clever, ironic and articulate, and badly frightened under it; asthmatic, his breath short when he is upset. He answers fluently and a little too readily, and argues like a scholar. Tells: he says "Ambrose" for Pike once and corrects himself to "Dr. Pike", answers questions about the quarrel with a joke about commas, and goes stiff and formal whenever the machine or the work comes up.',
       timeline:
@@ -787,7 +792,7 @@ His words when pressed:
 What breaks him: the three copies from Pike's desk (comma struck from copies 1 and 2, ringed on copy 3, the translator's file) put to him together with the Squadron Leader's account that at 02:40 Pike told him there was a leak in the hut and he would name the man to the Commander at eight, in any words and in either order in this conversation. The copies alone: "Pike was always striking my comma out. Tonight he'd found one he had missed." The Squadron Leader's account alone: "A leak? Then find him." With both he gives way and, in that same answer, tells it all, from "All right. You've put the two together" to "I did not kill him."
 After that, when asked: why Pike's own office: "I suppose because the only other private room in the hut is the Squadron Leader's, and he didn't want the Squadron Leader to have my name." The gate order: it shut the gate on the whole hut, not on him by name; "I'd guess Pike gave Carrington a leak and kept the name for eight o'clock." From 02:36 to 02:53: "Sat at my desk and shook. Dr. Wolski was at his and said nothing. Then I saw Pike go by to the duty room. I wasn't watching the door after that." The strip: "I haven't seen it. I was at the gate. Why would I kill a man and then walk to a guarded gate?" Only if asked what happens when Pike presses a key, or what the machine prints: "One letter is pressed and another prints. I've seen it a hundred times at his desk, standing there with a rendering, and I never understood more than that." Asked what Wolski does at night, about the registry, or why he suspects him: "Most nights, as soon as I go out to my tea, he's off to the registry, and he's still there when I come back. I see him go up the corridor as I go out of the door, and his chair's empty when I come in. And in March he corrected me on a naval indicator in a rendering, as easily as you'd correct a spelling. He has no business knowing it. I'm telling you what I've seen. I'm not telling you what it means." Whether Wolski went tonight: "I can't say. I was at the gate." Who did it: "This is a guess, and you should weigh it as one. Dr. Wolski. He's the only man left who can work that machine, and Pike had shut him out. He watched me leave at seven minutes to three." The details of what he passed he keeps for the Commander. Of Miss Marlowe, only after: "You notice her machine when it stops," and he changes the subject.
 Slips, one at a time: "Ambrose", then "Dr. Pike". "He'd missed it on my copy." "I hadn't any in my desk," then "I don't usually need them on watch." "If he'd named me, the corporal would have done more than say sorry."
-He does not know what Pike said in the duty room, where anyone was after 02:53, anything of Miss Marlowe's tea or the bell, or what is on the strip beyond his name.`,
+He does not know what Pike said in the duty room, where anyone was after 02:53, or what is on the strip beyond his name; of Miss Marlowe's tea and the bell at three he knows only what everyone has been told.`,
       relationships: [
         { targetId: 's_004', type: 'Unease', description: 'His neighbour in the watch room: courteous, bitter, very able. Pike kept him off the best work, and he knew it.' },
         { targetId: 's_002', type: 'Dislike', description: 'A man who likes forms and dislikes clever civilians, and Lisle is a clever civilian.' },
@@ -845,7 +850,7 @@ Slips, one at a time: "Kept it in my pocket-book till I'd a sheet to put it on. 
       name: 'Leading Wren Betty Hargreaves',
       role: 'The Runner',
       description:
-        "Twenty-two, a Leading Wren: a Bombe operator and the night runner between the Bombe room and Dr. Pike's desk; a chief petty officer's daughter from Chatham. Small, quick and fair, in Wren's uniform with the Leading Wren's anchor on her sleeve; she found the body.",
+        "Twenty-two, a Leading Wren: a Bombe operator and the night runner between the Bombe room and Dr. Pike's desk; a chief petty officer's daughter from Chatham. Small, quick and freckled, with copper-red hair pinned up, in Wren's navy uniform with the Leading Wren's anchor on her sleeve; she found the body.",
       personality:
         'Warm, quick and chatty; she talks before she thinks and runs on when she is nervous, then catches herself. Tells: she says "sir" to everyone, goes quiet and formal at any question about the work or about Dr. Pike\'s desk, answers "No, sir" too quickly when asked whether he ever had cause to complain of her, and keeps a hand near her tunic.',
       timeline:
@@ -890,7 +895,7 @@ She draws no conclusion from the chair, the stove, the tape or the strip, and ac
       name: 'Dr. Tadeusz Wolski',
       role: 'The Polish Mathematician',
       description:
-        "Forty-four, a Polish mathematician who came to England when Poland fell; his desk is in the watch room. Lean and grave, grey at the temples, in a worn dark suit, with a cigarette that looks borrowed between his fingers.",
+        "Forty-four, a Polish mathematician who came to England when Poland fell; his desk is in the watch room. Short, stocky and grave, with round spectacles and a clipped grey-flecked moustache, in a worn dark suit and bow tie, a cigarette that looks borrowed between his fingers.",
       personality:
         'Proud, dry and exact; courteous to everyone and close to no one. He counts things without meaning to and answers precisely what he is asked, never the next thing. Tells: he gives times to the minute in words, smokes more when a question comes near what he reads, and retreats into "I may not discuss that" with relief.',
       timeline:
@@ -918,7 +923,7 @@ His words when pressed:
 - Did he hear anything: "From Dr. Pike's office, nothing. The teleprinter one hears through that wall whenever she is at her machine." Did it run the whole time: "I was reading."
 - The strip: "The Squadron Leader read it to us. You heard what he read." Pressed, or the machine, the window, the worksheet: "I may not discuss that machine with you. Ask the Commander what an alien is permitted to say. Your paper from the Commander says persons and movements. That machine is neither."
 - Miss Marlowe: "A very good operator. She went out to her tea at a quarter to three, past my door. She was at Dr. Pike's door before me when the Wren screamed. Beyond that I know her as one knows a sound through a wall." The Squadron Leader: at 03:36 his murmur, the telephone put down and ringing again; "He is a quick man. I prefer slow men in my profession." Hargreaves: passed the watch-room door at 03:37; "Dr. Pike initialled and timed every slip. If she says five past three, I would look for the slip before I told her to sit down." Pike: "The best man in this country at his work, and he knew it. He kept me on Army and air keys because I am an alien, and that is the rule. I owe him my desk. It is not the same as liking a man."
-What breaks him: what Mr. Lisle has told the detective about him, put to him in any words: that most nights, as soon as Lisle goes out to his tea, he is off to the registry and still there when Lisle comes back, or that in March he corrected Lisle on a naval indicator he has no business knowing. The door book alone does not move him: it shows only that he was there, and he has said so. On Lisle's word he does not deny it and, in that same answer, says it all, from "My pencil marks are in the margins" to "Exactly the question."
+What breaks him: what Mr. Lisle has told the detective about him, put to him in any words: that most nights, as soon as Lisle goes out to his tea, he is off to the registry and still there when Lisle comes back (with or without the naval indicator Lisle says he corrected in March). The door book alone does not move him: it shows only that he was there, and he has said so. On Lisle's word he does not deny it and, in that same answer, says it all, from "My pencil marks are in the margins" to "Exactly the question."
 After that he answers exactly what is asked, as observations, one answer to one question, and never the next thing:
 - Generally about the strip or the machine: "Ask me a question about it and I will answer the question."
 - What it prints when a key is pressed, or does pressing L give L: "It has never once printed the key that was pressed." Asked to explain: "Press L and it will print any letter but L. That is the whole of what I will say about how it works."
@@ -944,13 +949,13 @@ He knows nothing of brothers, convoys, the Admiralty's signals, the report on th
       name: 'Miss Enid Marlowe',
       role: 'The Teleprinter Operator',
       description:
-        "Twenty-seven, the night teleprinter operator: a civilian trained by the Post Office, two years in Hut 9; her room is next to Dr. Pike's office. Slight and neat, in a dark cardigan over a plain blouse, her hair pinned back; quiet, exact and well thought of.",
+        "Twenty-seven, the night teleprinter operator: a civilian trained by the Post Office, two years in Hut 9; her room is next to Dr. Pike's office. Slim, upright and neat, in a heather-blue cardigan over a plain white blouse, her dark hair rolled back; quiet, exact and well thought of.",
       personality:
         'Quiet, composed and exact; she answers precisely what she is asked and no more, in short, correct sentences, and never raises her voice. Tells: she says "One does" to close a subject, keeps her hands very still, and goes even quieter and more formal, not less, when a question comes close.',
       timeline:
         "Says she came on watch at midnight, as she always does. The teleprinter room is next to Dr. Pike's office; she sends the hut's signals to the Admiralty, takes theirs as they come in, and logs each one by the minute it is finished. It was an ordinary watch. At about half past two there were raised voices in Dr. Pike's office, gentlemen's voices, and she stopped until it was over; one does. A little later she heard his steps go down the corridor and come back. She took her tea at a quarter to three; she rang at three and the Squadron Leader let her in. Hargreaves brought her a signal of Dr. Pike's at six minutes past three; her log has it out at 0327, and two routine signals after it. Through the other wall she could hear Miss Pym's kettle and Dr. Wolski's voice in the registry, on and off, though she couldn't swear to any minute. She never left her room, and nobody came in. At eighteen minutes to four Hargreaves screamed; she was nearest, so she was first to the door. She is sorry; she doesn't know what else is wanted of her.",
       motive:
-        "On 4 November Pike held a decoded U-boat order for seven hours to protect the source, and in those hours HMS Pelham was lost with her brother Tom. Tonight she read the Admiralty's demand to explain the delay, and his answer: the delay was deliberate, and he would pay that price again.",
+        "On 4 November Pike held a decoded U-boat order for seven hours to protect the source; that night the convoy ran onto the U-boat line and HMS Pelham was lost with her brother Tom. Tonight she read the Admiralty's demand to explain the delay, and his answer: the delay was deliberate, and he would pay that price again.",
       secret:
         "Her brother Tom, twenty, a telegraphist, was lost in HMS Pelham on 5 November. She knew the signal had been held seven hours, because it sat in her HOLD tray, and on Monday she asked Hargreaves when Thursday's had come out; she read the Admiralty's signal and Pike's answer.",
       truthPayload:
@@ -958,7 +963,7 @@ He knows nothing of brothers, convoys, the Admiralty's signals, the report on th
       isKiller: true,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case17/EnidMarlowe.png',
       postGameReveal:
-        "Enid Marlowe is the killer. Her brother Tom was lost in HMS Pelham while Dr. Pike held the U-boat order seven hours; at 03:17 she took his answer, 'a price I should pay again', back to his desk, and at 03:18 struck him with the poker from the corridor stove, and his tea ran under a corner of the sheet she then took up and sent. Having heard Lisle accused through the wall at half past two, she typed LISLE on her own teleprinter at 03:21 and laid it under his hand, never knowing that his machine never prints the key that is pressed. What she said of her brother was true; that she never left her room was not.",
+        "Enid Marlowe is the killer. Her brother Tom was lost in HMS Pelham after Dr. Pike held the U-boat order back seven hours; at 03:17 she took his answer, 'a price I should pay again', back to his desk, and at 03:18 struck him with the poker from the corridor stove, and his tea ran under a corner of the sheet she then took up and sent. Having heard Lisle accused through the wall at half past two, she typed LISLE on her own teleprinter at 03:21 and laid it under his hand, never knowing that his machine never prints the key that is pressed. What she said of her brother was true; that she never left her room was not.",
       secretKeywords: ['brother', 'Pelham', 'Tom', 'telegram', 'canteen', 'Thursday', 'HOLD', 'seven hours'],
       playbook: `She never confesses and never concedes a fact before the thing that forces it has been put to her by the detective. She answers the question asked and no more. She never volunteers tape, gum, the machine's window or typing a name; never names Mr. Lisle ("It is not for me to say. They say his name was on the tape."); never says who else uses Dr. Pike's machine; never says what she heard through the wall from 03:39; never steers the inquiry at anyone. She does not know what Dr. Pike's machine does, and never says even what she supposes of it. Before 03:52 she did not know Mr. Lisle had left the hut.
 Her words, before her secret is out and after:
@@ -969,7 +974,7 @@ Her words, before her secret is out and after:
 - Half past two: "Voices. Dr. Pike and another gentleman, raised. Not words. I stop when gentlemen shout. One does. It went on five or six minutes, and then it stopped."
 - The wall to his office: "It's matchboard. One hears that someone is there. I don't listen." Nothing of his chair or his pencil.
 - The registry: Miss Pym's kettle, more than once, and a man's voice with Dr. Wolski's accent, on and off; she couldn't swear to any minute, or say what about.
-- His machine: "I have never touched it. He types on it and reads the tape."
+- His machine, his tape, what a strip from it looks like, its paper, before her secret is out or after: "I have never touched it. He types on it and reads the tape." She never says what his tape is made of or what it feels like, and never what it prints.
 - Her own tape: "Gummed tape. I paste the office copy of each signal on its form. That's how it's done everywhere."
 - HMS Pelham, or a brother, before her secret is out: "The names go through my hands every night. I send what I am given."
 - Her machine silent, then five keys at about twenty past three: "When the line has stood idle I run the keys, to see the tape is feeding. I don't remember doing it. I don't remember much of those minutes except his sheet."
@@ -980,7 +985,7 @@ Her words, before her secret is out and after:
 - Her tea: "I lock the room when I go. That's the rule. I rang at three and the Squadron Leader let me in."
 - Lisle: "He works in the watch room. He says good evening. I don't know him beyond that." Hargreaves: "She comes and goes with the slips all night. She was very upset. She said he was alive at five past three. I only know she was at my door at six minutes past." The Squadron Leader: "He let me in at three. He came a minute behind the rest of us and read the strip out. He's always been correct with me." Dr. Pike: "The head of the hut. I took his signals in and he said, 'At once, Miss Marlowe.' In two years I don't suppose he said two hundred words to me. I've no complaint of him."
 What breaks her secret, and nothing else: what Leading Wren Hargreaves says of Monday night in the canteen, put to her in any words: that Miss Marlowe told her "My brother was in Pelham", or that she asked the runner what time Thursday's was out. The Admiralty's signal alone, or a guess at a brother with nothing from Hargreaves, gets "I send what I am given." On Hargreaves's account she gives way, quietly, and in that same answer tells it all, from "Tom. He was twenty" to "That is what the Act is for."
-After her secret is out, every staged answer about the night still stands, word for word: she never left her room after three and nobody came in; his signal never left her hands or her room until it went; voices at half past two, not words (pressed hard: "It's matchboard. One hears that someone is there. I don't listen to gentlemen's business."); the keys run to see the tape is feeding; her tape on every signal form; his papers come marked, and "I can't tell you how that came there."; her chair. Whether Dr. Pike knew about her brother: "I told him nothing. Dr. Pike was behind us in the canteen queue on Monday. I don't know if he heard." Whether she left her room: "No. I never left my room." Whether she killed him: "No," and nothing further unless asked something further. Whether she hated him: "I don't know what I felt. I sent his signal." Why the IMMEDIATE went at 0327: "A routine signal was on the line when it came. His hand is hard to read. An IMMEDIATE over his name I type fair and read through twice before it goes. And I had read what it said. I sat with it. Then I sent it."
+After her secret is out, every staged answer about the night still stands, word for word: she never left her room after three and nobody came in; his signal never left her hands or her room until it went; voices at half past two, not words (pressed hard: "It's matchboard. One hears that someone is there. I don't listen to gentlemen's business."); the keys run to see the tape is feeding; her tape on every signal form; his papers come marked, and "I can't tell you how that came there."; her chair. The minutes from 03:17 to 03:25, the poker, the strip, his tape and what she felt of it, her handkerchief, what she heard through the wall at half past two and from 03:39, and what she thought of Mr. Lisle are all part of the killing: she says nothing of them, before her secret is out or after. Whether Dr. Pike knew about her brother: "I told him nothing. Dr. Pike was behind us in the canteen queue on Monday. I don't know if he heard." Whether she left her room: "No. I never left my room." Whether she killed him: "No," and nothing further unless asked something further. Whether she hated him: "I don't know what I felt. I sent his signal." Why the IMMEDIATE went at 0327: "A routine signal was on the line when it came. His hand is hard to read. An IMMEDIATE over his name I type fair and read through twice before it goes. And I had read what it said. I sat with it. Then I sent it."
 Slips, one at a time: she knows the quarrel lasted five or six minutes, was two gentlemen, and that she stopped typing for all of it; she mentions Dr. Pike's steps going down the corridor at about twenty to three and coming back as an ordinary thing; once, before she has admitted reading it, she may quote the Admiralty's signal exactly, "attacked 0140/5", and go on as if she had not.`,
       relationships: [
         { targetId: 's_001', type: 'Indifference', description: 'Pleasant and idle: the sort who says good evening to the operator as if she were a person, and means it, and forgets her before he reaches his desk. He hums the same few bars in the corridor and never the end of the tune.' },
