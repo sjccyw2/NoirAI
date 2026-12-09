@@ -30,6 +30,17 @@ killer's suspect number, the language, and anything particular to the case.
   `secret` from the backbone's builders' section word for word (translate nothing, add nothing);
   no retreat, holding line, slip or first account may admit any of it; and the secret's wording
   must be safe for the player to read.
+- **The `secret` field is printed in the player's notes the moment it is revealed.** Copy only
+  the secret itself. Leave out every bracketed builders' note the backbone attaches to it ("Not
+  secret: …", "The killing is not his secret, and he never confesses it"): those go in the
+  `playbook`. A killer's `secret` never mentions the killing in any way. An innocent's `secret`
+  that names another person says only what this suspect saw or did. Open the field with the hidden
+  thing itself, never with where the suspect was. (Case 19's first build printed "the killing is
+  not his secret; he never admits it" in the killer's notes: the verifier caught it.)
+- **Spoken text must carry the glosses.** The briefing, the cold open, the scene greeting and the
+  finale are read aloud: any word the case turns on that can be misheard is glossed there too.
+- **No event gives a witness what they cannot know.** If one sentence of an event is known to
+  only one of its witnesses, split the event.
 - **Every retreat and every holding line is given in words.** Copy the fixed lines from the
   testimony files word for word. Where a suspect refuses, write the refusal. Where a near miss has
   its own line (the right idea from the wrong source, or without the particular it needs), put it
