@@ -388,7 +388,7 @@ Held back for the partner, given when asked: enamel stays wet for hours; Kimbrou
 | Pazos's line in three wordings | One wording, given once under Pazos. |
 | Lorna 1:47/1:48; Soto's return | Lorna in the garage 1:48–1:57 everywhere; Soto back at 1:56 by the pit clock everywhere. |
 | Echarte at the bar and at the window | Bar 1:59–2:09; window 2:09–2:11; bar after. *(After round 1 Héctor's 1:59 is not printed.)* |
-| Echarte and Lorna in the corridor in one minute | He comes down the service stairs and is inside by 1:45; she stops in her dressing room until 1:46. |
+| Echarte and Lorna in the corridor in one minute | He comes down the service stairs and is inside by 1:45; she stops in her dressing room until 1:46. *(After round 2: until about 1:47.)* |
 | Celia hears voices but not the fall | She hears a raised voice only at the back counter (1:47), and was at the window at 1:50; the stool struck the office wall, which is why Soto heard it. |
 | Unplaced minutes | Lorna 2:31–2:40 in her dressing room (Alonso); Reinholt at the casino door from 1:00. |
 | The 2:10 chit names 4:30 | It no longer names a time; he read the order on the spike first (Celia). |

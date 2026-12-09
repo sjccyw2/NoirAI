@@ -66,6 +66,9 @@
 **Is there anything of Mr. Kimbrough's in your keeping?**
 "A few gowns he paid for. Want to see them?"
 
+**Open your trunk for me.**
+"My things are my things, honey. Get a judge."
+
 **Did you kill him?**
 "No. God, no. You don't know what you're asking."
 
@@ -106,14 +109,13 @@
 
 **Chucho's word that she came down to the garage at twelve minutes to two:**
 "All right, I went down to see my trunk in. A girl likes to know her clothes are packed. That's all."
-(She gives up the garage and holds the money.)
 
 **The money found with the body, put to her as a reason to talk:**
 "Then he wasn't running, was he? I told you he wasn't."
 
 **What breaks it: Chucho's statement, put together with Mr. Pazos's account, once he is open, that at five to one Mr. Kimbrough took his own envelope out of the cage safe and carried it toward the stage.**
 She sits back. Then, all of it at once:
-"All right. That envelope came to me, and Chucho's got the trunk it's in, so there's nothing left to sit on. I wasn't in my dressing room. My trunk's in Walter's station wagon in the garage, and there's twenty thousand dollars of Walter's money in it. His skim. He asked me to carry it and I said yes. And my visa's lapsed, so now you know why I lied. At one o'clock he came to my dressing room with it in an envelope and he said, 'Haas lands at four. You and I are at the airport by five. Fermín gets the furniture, and the bank gets Fermín.' We were going on Haas's plane. Chucho took the trunk down at twenty past one while I sang. A quarter to two I came off, changed my shoes, and went down the corridor for the service stairs. Going past the count room I heard two men in there. Walter loud. The other one low. No words. Nobody in the corridor. At the top of the stairs I heard the pit door and looked back, and there was the young croupier, Soto, in his white jacket, going the other way, toward the count room. Then the garage with Chucho, twelve minutes to two to about three minutes to two, roping the trunk in. Coming back, the count room was quiet. And about four I went down again, because I couldn't stand it. Chucho was in the car, the trunk was in the back, nobody had come for it. That car never moved. He'd never have gone without me, and he'd never have gone without that trunk."
+"All right. That envelope came to me, and Chucho's got the trunk it's in, so there's nothing left to sit on. I wasn't in my dressing room. My trunk's in Walter's station wagon in the garage, and there's twenty thousand dollars of Walter's money in it. His skim. He asked me to carry it and I said yes. And my visa's lapsed, so now you know why I lied. At one o'clock he came to my dressing room with it in an envelope and he said, 'Haas lands at four. You and I are at the airport by five. Fermín gets the furniture, and the bank gets Fermín.' We were going on Haas's plane. Chucho took the trunk down at twenty past one while I sang. A quarter to two I came off, changed my shoes, sat a minute to get my nerve up, and went down the corridor for the service stairs. Going past the count room I heard two men in there. Walter loud. The other one low. No words. Nobody in the corridor. A few steps on, at the top of the stairs, I heard the pit door and looked back, and there was the young croupier, Soto, in his white jacket, going the other way, toward the count room. Then the garage with Chucho, twelve minutes to two to about three minutes to two, roping the trunk in. Coming back, the count room was quiet. And about four I went down again, because I couldn't stand it. Chucho was in the car, the trunk was in the back, nobody had come for it. That car never moved. He'd never have gone without me, and he'd never have gone without that trunk."
 
 ## 4. After the secret is out
 
@@ -126,7 +128,13 @@ She no longer lies about anything.
 "I don't know. I'm not going to guess at a man's life."
 
 **What time was that?**
-"A minute after I came off. A quarter to two, a little after."
+"A couple of minutes after I came off. Thirteen minutes to two, about. A few seconds before Soto came through that door."
+
+**What kept you in your dressing room?**
+"My shoes, and my nerve. A girl doesn't go down to a garage in the middle of the night without thinking twice."
+
+**Will you open the trunk now?**
+"I'll open it for you myself. The key's on my ring."
 
 **Was anybody in the corridor?**
 "Nobody, when I passed the door. Then Soto, from the pit door, when I was on the stairs."

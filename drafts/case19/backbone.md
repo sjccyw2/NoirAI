@@ -306,11 +306,13 @@ What a Mandarin player can and cannot see at each stage:
 - That the papers do not give Fan's seat rests on the fiction, not only on the game's convention: the roll is sealed till dusk and the rows may not be searched today (ground rules).
 - Exhibit 8 records Ma and Ding alike; the kneecap patches rest on Ma's word alone, once fully open, set against the knee-marks on the boards.
 - The thousands of others in the compound are excluded by the game's convention, and by the scrap.
+- **Who before how.** Ma's middle retreat, on two exhibits, with the scrap and He Qing, shows that Ding brought the packet from 洪23 before any secret opens fully. Accepted for a Hard case: it opens nothing, and how and why still need Jiang, Fan and Ma.
+- **Fan's first layer keeps one lie.** Opened, he still says he did not make out the courier. He has a reason (naming Ding means Ding names the pawnshop), and it falls at his second layer.
 
 ## Liberties
 
 - **The open mouths.** This is the liberty the whole crime rests on. The late-Qing memoir cited below has the row gates locked at the sealing, with the keys held by an official. In this compound, by the governor's order for this session, the gates stand unlocked with a soldier at each. It is written in the register and said by Lei and Ma.
-- **Row names.** Rows were named in Thousand Character Classic order, with 天、地、玄、皇、軻、荒、吊 skipped at Nanchang, and the compound had over seventeen thousand cells and forty-nine wells in its final form: zh.wikipedia, 江西貢院 (https://zh.wikipedia.org/wiki/江西貢院). General accounts name rows "如天、地、玄、黃之類", which is the folk belief Ding holds. The 1843 skip list is not confirmed by a primary source. I do not skip 王, for which I found no ground; I use its likeness to 黃 in Nanchang speech instead.
+- **Row names.** Rows were named in Thousand Character Classic order, with 天、地、玄、皇、軻、荒、吊 skipped at Nanchang, and the compound had over seventeen thousand cells and forty-nine wells in its final form: zh.wikipedia, 江西貢院 (https://zh.wikipedia.org/wiki/江西貢院). General accounts name rows "如天、地、玄、黃之類", which is the folk belief Ding holds. The 1843 skip list is not confirmed by a primary source. I do not skip 王, for which I found no ground; I use its likeness to 黃 in Nanchang speech instead. This compound's list is 天、地、玄、荒: I leave out 皇, which the source gives, because spoken aloud it cannot be told from 黃 (lead author's ruling after round 2). A 皇字號 therefore stands far up the east side, about the seventy-sixth row; it is never named.
 - **Cells.** Three walls, open to the south, 4 chi deep and 3 wide, ledges and boards for desk or bed, a lamp niche, rows numbered by the Classic, and no going in or out at will: 中研院史語所文物館 週記 191 (https://museum.sinica.edu.tw/en/knowledge-base/file/328/). Height 6 chi: chinanews.com.cn 2020-07-10 (https://www.chinanews.com.cn/sh/2020/07-10/9234355.shtml, popular).
 - **The memoir.** Hammer, nails and rope; the curtain; about fifty cells to an alley with the latrine at the end; candles out to sleep; the tower striking the watches; the cry 「有冤報冤！有仇報仇！」; hangings put down to ghosts; the locked row gates: 一個平民知識份子的清末鄉試親歷 (https://www.secretchina.com/news/b5/2005/01/25/82728.html, popular).
 - **Deaths.** Jiangxi 1879: 「三場中士子死者有十餘人，大半皆縊死者」. In Zhejiang 1902 the dead were lifted out over a low wall, not through the gate. Oilcloth curtains: https://news.qq.com/rain/a/20260714A03WHY00 (popular). Keeping the body in the cell for the inquiry is mine.
@@ -325,7 +327,54 @@ What a Mandarin player can and cannot see at each stage:
 
 ## What the engine needs
 
-Nothing new. The table "Words that speech recognition will get wrong" goes to the recogniser and the voices. The playbooks of Fan, Ma and Ding must give their refusals of Fan's seat in words. Ma's playbook must give his middle retreat in words, with what he still keeps back, and say that only Fan's full account opens him fully. Ding's must say that only Ma's full account, with the record, opens him, and give his holding line. The voices read only the modern reading of Exhibits 1 to 3.
+Nothing new. The table under "For the builders" goes to the recogniser and the voices. The playbooks of Fan, Ma and Ding must give their refusals of Fan's seat in words. Every gate after Lei's names a source and the content from it that must be put; a guess of the general shape gets the holding line, word for word:
+- **Jiang:** Lei's opened account: the crib Lei sold him and his candle still lit when 四更一點 struck.
+- **Fan, first layer:** Jiang's opened account (the whisper 「二十一」, 「二十二」 at Jiang's own curtain, 「二十三」, stopping at the dead man's) with Fan's tie to 黃. Holding line to the papers: 「洪字號死了人，跟學生有什麼關係？東邊幾十條巷。」
+- **Ma, full:** Fan's first layer, carrying the seat 黃字二十三號 as Fan gave it and the 8th at the curtain. Holding line: 「他說什麼是他的事。我去打水。」
+- **Fan, second layer:** Ma's full account naming 丁順, with Fan's own words at the well, 「怎麼這麼晚？……丁順？」. Holding line: 「西邊來的一個號軍，黑燈瞎火，學生沒看清。」
+- **Ding:** Ma's full account naming him, carrying Ding's 「雨大，走岔了。」 or the east eaves, with the patrol report or the drummer. Holding line: 「他說什麼是他的事。我是來打水的。」
+- **Ding's retreat 3:** the scrap; or Lei's pail as Lei gave it (empty, not his, not there when he fell asleep, taken up by the man going north round his stool) with Ma's pail. **Retreat 5:** Guo with Jiang's particulars.
+Ma's playbook gives his middle retreat in words, with what he still keeps back. The voices read only the modern reading of Exhibits 1 to 3.
+
+## For the builders
+
+Moved here from `briefs/exhibits.md`, which now holds only what the player gets.
+
+- **Script.** The written records of 1843 (the ruling with the physician's findings, the register, the patrol report, and the theme on the packet) are given in traditional characters, in their plain documentary style, each with a plain modern Mandarin reading beneath in simplified characters. The three witness statements (Exhibits 5 to 7) were taken down by the detective's clerk this morning and are given as modern simplified text. Everything else the player reads is in simplified characters. Every time in every exhibit is written as the watch and the point (四更二点), never a bare point.
+- **Voices.** Only the modern reading of Exhibits 1 to 3 is ever voiced; the 1843 text is shown and never read aloud. In the register's modern reading the gloss 「荒年的荒」 stands after 荒 so that a listener does not hear 黄; whoever reads it says it.
+- **The watches.** Voices always say the watch and the point: 四更二点, never a bare 二点. A bare 二点 or 两点 from the player means the point of 四更 unless he says otherwise.
+- **黄 in speech.** 黄 (huáng) can be heard as 皇 or 荒. 皇 is no longer in the register's list, and 荒 is glossed. Ma's first account and Fan's first layer say 「黄颜色的黄」 once; Lei's first account says 「洪水的洪」 once. The Gan line on 黄 and 王 is the owner's and stays.
+- **The partner's question** (the owner's decision of 9 December), put only after 蒋惟谦 has given the count, the first time Conan is asked what to do next: 「这座贡院，从龙门数起，东边第四条巷是什么字？」 It is a hint, not a fact, and the case stands without it.
+
+**Words the recogniser will mishear.** In simplified characters, since the recogniser and the voices work in simplified. Give it to the recogniser and to the voices.
+
+| Say | Will be heard as | Rule |
+|---|---|---|
+| 洪字号 hóng | 红字号, 宏字号 | Take any as 洪. |
+| 黄字号 huáng | 皇字号, 皇子, 王字号, 荒字号 | Take 皇/荒 as 黄 (the 皇字号 far up the east side never comes into the case). 王字号 exists (west) and is a different row; ask which side if unclear. |
+| 号军 hàojūn | 好军, 浩军 | Take as 号军. |
+| 号舍, 号口 | 好舍, 好口 | |
+| 出恭 | 出工, 出宫 | |
+| 四更二点 | 四点二点, 2点, 两点 | Voices always say the watch and the point. A bare 二点 or 两点 from the player means the point of 四更, unless they say otherwise. |
+| 宇字号 yǔ | 雨字号 | |
+| 宙字号 zhòu | 皱, 昼 | |
+| 竹字号 zhú | 猪字号, 珠字号 | |
+| 监临, 监试 | 监林, 监视 | |
+| 巡绰官 | 巡查官 | Either is fine. |
+| 帘杆 | 连杆 | |
+| 油纸 | 有纸 | |
+| 范睿 | 饭瑞, 范瑞 | |
+| 陆守臣 | 路守城 | |
+| 蒋惟谦 | 讲/将惟谦 | |
+| 秦懋 | 琴懋, 勤茂 | |
+| 魏掌柜 | 卫掌柜, 位掌柜 | |
+| 巳初 sì chū | 四初, 四处; confused with 四更 | Voices do not say it: they say 「上午」 or 「今天上午」. From the player, take 四初/四处 as 巳初 when he means the morning. |
+| 卯初 mǎo chū | 冒出, 毛出 | Voices say 「天刚亮」 or 「天刚亮的时候」. Take 冒出/毛出 as 卯初 when a time is meant. |
+| 卯正 mǎo zhèng | 冒正 | Voices say 「天大亮」 or 「每天早上」. |
+| 辰初 chén chū | 晨出, 陈初 | Voices say 「早上」 or 「今天早上」. Take as 辰初. |
+| 明远楼 míngyuǎn lóu | 明院楼 | Take as 明远楼. Voices mostly say 「楼」, 「楼底下」, 「楼后头」; never 「塔」. |
+| 何清 hé qīng | 河清; near 秦 said fast | Take 河清 as 何清. Voices say 「黄字一号的何清」 and never put 何清 and 秦懋 in one sentence. |
+| 雇替 gù tì | 固体 | Take as 雇替. Ding glosses it at once: 「顶了营里一个兵的名」. |
 
 ## Repairs made from the stage-1 reviews
 

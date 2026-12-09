@@ -25,7 +25,7 @@ Time-words: I go by the pit clock and the bar clock, and they're the same clock.
 **From midnight.** Gunfire and fireworks in the streets. The floor full, the bar three deep. HEARD/SAW. New Year's in Havana; they shoot at the sky.
 
 **12:55, the cage**
-- I had Teo open the small safe and took out my own envelope, manila, sealed. Twenty thousand. I signed for nothing; it's mine. I carried it across the floor toward the stage. DID.
+- I had Teo open the small safe and took out my own envelope, manila, sealed. Twenty thousand. I signed for nothing; it's mine. Celia was at the window with her back to us. I carried it across the floor toward the stage. DID.
 
 **One o'clock, Lorna's dressing room, off the wings**
 - I told her the plan. These words exactly: "Haas lands at four. You and I are at the airport by five. Fermín gets the furniture, and the bank gets Fermín."
@@ -46,7 +46,7 @@ Time-words: I go by the pit clock and the bar clock, and they're the same clock.
 - Harvey Lusk came across from the cage window. He'd brought twenty-two thousand in chips to cash, and the cage turned him down: on my standing order the cage meets a player's markers first, and his markers stood at thirty-one thousand. (What the cage did, I know from what he said and from my own order; I didn't see the window. TOLD/INFER.)
 - He said to me: "You'll pay me or you'll be sorry, Kimbrough." HEARD.
 - I didn't answer him. A man who owes nine thousand after his chips are in doesn't get an answer.
-- I booked my call with Héctor at the bar, to confirm Haas's landing: "Put my Miami call through to the count room at five to two." I'd counted the table drops till half past one; the vault was shut.
+- I booked my call with Héctor at the bar, to confirm Haas's landing: "Put my Miami call through to the count room at five to two." I'd count the table drops, up to half past one, in the count room once the call was booked; the vault was shut.
 
 **1:32, the cage**
 - I left the cage my order, on the spike, written with my right hand: "Cage: at 4:30 release the reserve entire to Mr. L. Haas against his receipt. W. Kimbrough, Manager. 31.XII.58."
@@ -104,7 +104,7 @@ What I had wrong: Fermín. I had him as a man who goes away.
 
 **Teodoro Pazos.** Teo. Night supervisor at the cage. Twenty years in casinos; a careful clerk. He counts right, he writes small, he does what the paper says. Miami held his wages back in December; I knew it; it wasn't my decision and I didn't lose sleep. He holds the other key to the count room, both doors. He was the man who'd read my order on the spike and, at half past four, hand the reserve to Haas. I never thought he'd do anything else. A clerk doesn't.
 
-**Rafael Soto.** A croupier playing at revolution on my floor. Twenty-seven, white mess jacket, and a rebel band on him with the paint still wet, at twenty past one in my house. I took it off him with a handkerchief and told him what it would bring: "You want the SIM in here tonight?" It was in my left jacket pocket when I went to count. I'd decide in the morning whether the SIM got it, and him with it. I didn't decide. He wasn't worth deciding about tonight.
+**Rafael Soto.** A croupier playing at revolution on my floor. Twenty-seven, the house's white jacket, and a rebel band on him with the paint still wet, at twenty past one in my house. I took it off him with a handkerchief and told him what it would bring: "You want the SIM in here tonight?" It was in my left jacket pocket when I went to count. I'd decide in the morning whether the SIM got it, and him with it. I didn't decide. He wasn't worth deciding about tonight.
 
 **Lorna Vail.** Mine. Going with me. Everyone in the house knows she's my woman and nobody says it to her face, which is how it should be. At one o'clock in her dressing room I told her the plan and she said yes, and she put my twenty thousand in her trunk without counting it. She sang at a quarter past and I could hear her from the bar. She was the one part of tonight I wanted for myself and not for Miami.
 
@@ -120,7 +120,7 @@ What I had wrong: Fermín. I had him as a man who goes away.
 
 ## Audit (author's voice)
 
-*Settled after round 1: every point below is ruled in the backbone (see its "Changes after round 1" and `tests/round1-repairs.md`); the text above follows the rulings.*
+*Settled after rounds 1 and 2: every point below is ruled in the backbone (see its "Changes after round 1" and "Changes after round 2", and `tests/round1-repairs.md`, `tests/round2-repairs.md`); the text above follows the rulings.*
 
 Written as given: the cable, the one o'clock words to Lorna, Soto's band and the left-hand handling, Lusk's threat, the call booked with Héctor, the 1:32 order, "Walter, a word"/"Later, Fermín", the count-room exchange, back to the tally at 1:49, struck at ten to two. What follows is what does not hold, what is missing, and what he could not have missed.
 
