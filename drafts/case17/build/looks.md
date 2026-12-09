@@ -30,8 +30,8 @@ fingers on a keyboard (the dead man's left forearm lying across his keys is the 
   machine.
 - *The teleprinter* (in the teleprinter room): a big 1940s teleprinter, a heavy grey-green or
   black machine on its own steel stand, a typewriter keyboard in front, a roll of paper tape on a
-  reel at the side feeding a narrow tape out through the machine, a hood over the works. Its line
-  key is a small plain lever on the stand. Never show what it prints.
+  reel at the side feeding a narrow tape out through the machine, a hood over the works. Never show what it
+  prints.
 
 ## The people
 
@@ -179,7 +179,8 @@ dead man's chair, so that he is seen from behind his right shoulder.
   A coke scuttle stands by the stove. The corridor beyond is dim, painted the same green and cream,
   lit by a bare bulb further along, empty of people; nothing else of the corridor is needed here. The
   rest of the right wall is bare green-and-cream matchboard.
-- **The left wall: the side table.** Against the middle of the left wall (the hut's outer wall), a
+- **The left wall: the side table.** Against the left wall, at its middle (the scene photograph has it
+  nearer the far corner; for the panorama keep it at the middle, well apart from the desk) (the hut's outer wall), a
   plain deal trestle-legged side table about a metre and a half long, brought in for the detective,
   with a plain wooden chair pushed under it. On it, set well apart from one another, left to right as
   seen from the camera: **(2) a typed report**, one foolscap sheet lying flat, with a short narrow
@@ -217,8 +218,7 @@ with a white face in a dark frame, never readable.
 boards. Against the far wall on its steel stand, **the teleprinter** (see above), with a chair in front
 of it, a hooded lamp over it. Beside it a small deal table holding a pair of long steel scissors, a
 squat white paste pot with a brush, a wooden-handled rubber stamp on an ink pad, a wire tray of signal
-forms and a spike; under the table a small wicker waste basket holding a night's worth of pale tape
-trimmings. A log book open on the table (illegible). Her coat on a hook. The door has a lock and key.
+forms and a spike; under the table a small wicker waste basket. A log book open on the table (illegible). Her coat on a hook. The door has a lock and key.
 
 **The registry.** A room of shelves: grey steel shelving and wooden pigeonholes of buff files and black
 binders, a long counter-topped table, a high desk with the door book open on it, a reading lamp, a

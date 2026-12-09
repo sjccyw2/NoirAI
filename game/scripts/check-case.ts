@@ -161,6 +161,18 @@ else {
   const total = panels.reduce((n, p) => n + size(p.say), 0);
   const [lo, hi] = cjk ? [150, 320] : [90, 150];
   if (total < lo || total > hi) bad(`finale: the narration is ${total} ${cjk ? 'characters' : 'words'}, expected ${lo} to ${hi}`);
+  // gen.ts refuses to build if a line of the ending also stands in what the browser is sent,
+  // in any case: say so here, where the line is named.
+  const sent = JSON.stringify(CASES.map((k) => [
+    k.title, k.summary, k.tags, k.introText, k.crimeScene.victimName, k.crimeScene.causeOfDeath, k.crimeScene.location,
+    k.crimeScene.timeOfDeath, k.crimeScene.clues, k.suspects.map((s) => [s.name, s.role, s.description]),
+    k.opening ?? [], scenesOf(k), k.host ? [k.host.name, k.host.role] : [],
+  ]));
+  for (const [i, p] of panels.entries()) {
+    for (const [what, text] of [['caption', p.caption], ['narration', p.say]] as const) {
+      if (sent.includes(JSON.stringify(text).slice(1, -1))) bad(`finale panel ${i + 1}: the ${what} "${text}" also stands word for word in what the player is shown before the verdict; reword it`);
+    }
+  }
 }
 
 for (const kind of ['comic', 'scene', ...places.slice(1).map((_, n) => `scene${n + 2}`)]) {

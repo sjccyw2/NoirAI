@@ -195,7 +195,7 @@ A little after the half hour his secretary, Nicias, screamed in the hot room. Fe
       },
       {
         image: 'finale/q7m3c-4.png',
-        caption: 'The hot plunge.',
+        caption: 'Held under.',
         say: 'Felix sat in the plunge and held a hand back for the oil. Varro put him under. In that heat the body stayed warm.',
       },
       {

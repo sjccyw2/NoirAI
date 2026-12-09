@@ -266,3 +266,5 @@ and what the others said, and for the killer every step the backbone stages. Rep
 exchanges quoted: anything a suspect said that contradicts the case file, anything they gave up
 before it was earned or held back after, anything invented, and whether the case could be solved
 from what was said. Edits only `worker/src/voices.json`.
+
+- A line of the closing comic (a caption or a narration line) must not stand word for word anywhere in what the player is sent before the verdict (a clue, a label, the opening): `gen.ts` refuses to build the whole game if one does. `check-case.ts` now names the line. After assembly, confirm the build printed `Wrote N public cases` with the new case counted.
