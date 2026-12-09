@@ -34,7 +34,7 @@ Times below are the bulletins' and Mae's, as near as I can fix them; I don't sta
 - 12:05 to 12:13: in my study, alone.
 - 12:13: I came out through the anteroom. Mae at her desk. Danaher standing by the anteroom telephone on the side table. SAW. I went through the private-stair door and down. I was going to tell Russ to ask Danaher for the city's job printing as well as the legal advertising. If they were buying, they could buy properly. I went in person because I don't put a bargain on a telephone.
 - 12:13½: the foot of the stair. I stood in the open doorway at the bottom, opposite Russ's door. I did not cross to it. I did not open it. I did not see into the office. The frosted glass was lit. SAW. The last eighteen feet of the corridor were empty. SAW. Nobody on the stair, going down or coming back up. SAW.
-  - Through the door: Harry Kolar's voice, raised. I knew the voice; I've heard it at my parties for twenty years. The words I did not make out. HEARD.
+  - Through the door: Harry Kolar's voice, raised. I knew the voice; I've heard it at my parties for years. The words I did not make out. HEARD.
   - Then Russ's voice, clear: "There's no price, Harry." HEARD (exactly).
   - No typewriter. Nothing else I could name. HEARD (nothing).
   - I lost my nerve. I did not want Harry Kolar opening that door and finding the publisher on the doorstep, come down to haggle. I turned round and went back up.
@@ -88,7 +88,7 @@ Tonight, for the first time in twelve years, he turned us the wrong way. And fro
 
 ## 5. The other four
 
-**Harry Kolar.** Councilman, 3rd Ward, the machine's bagman. Russ's oldest friend. I've never wanted him in my study, and in twenty years he's never been there. Every election night he lodges his envelope in my safe and watches the count from my party, and I let him because the *Ledger* has supported the Mayor and Harry is the Mayor's. Tonight: his voice raised in Russ's office at a little after a quarter past twelve; in my board room at about 12:25; at 1:05 telling the lieutenant that Russ asked him to mind some old papers, in his envelope in my safe. I kept quiet. I don't know what's in his envelope. Nobody opens them; that's the custom.
+**Harry Kolar.** Councilman, 3rd Ward, the machine's bagman. Russ's oldest friend. I've never wanted him in my study, and he's never been there. Every election night he lodges his envelope in my safe and watches the count from my party, and I let him because the *Ledger* has supported the Mayor and Harry is the Mayor's. Tonight: his voice raised in Russ's office at a little after a quarter past twelve; in my board room at about 12:25; at 1:05 telling the lieutenant that Russ asked him to mind some old papers, in his envelope in my safe. I kept quiet. I don't know what's in his envelope. Nobody opens them; that's the custom.
 
 **Philip Danaher.** Sloane's campaign manager. A buyer, for all his sermons about City Hall contracts. Tonight he was buying my paving file, and I was selling. Tonight: by the anteroom telephone at 12:13 and still there at 12:14; took the call, said "Russ?" twice, jiggled the hook, rang back, no answer. His face changed. Mae says he used my stair at some point; I don't know when. He was kept in the anteroom with us, and asked to stay.
 
