@@ -8,7 +8,7 @@ Election night, Tuesday 2 to Wednesday 3 November 1965. The *Bellport Morning Le
 
 ## Exhibits
 
-1. **The office**, as Gus Lindqvist found it at 12:41 and as the police have kept it. Brice lies between the desk and the window. The telephone stands upright at the left front corner of the desk, the receiver on, the edge of its steel base marked. The lamp was off at its switch when Gus opened the door; he put it on, and it is on now. The key is in the outside of the lock; it was turned when Gus came, and he turned it back to open the door. A wire hangs in the basket on the door. On the desk: the marked Extra, and one typed sheet, unsigned, on City Hall press-office paper. On the side table, the typewriter, with a book of copy paper interleaved with carbons. In the tube basket on the wall, an unopened carrier with the editorial page proof (out of composing at 12:23). Prints from the telephone, the lamp switch and the key have gone to the laboratory; they will not be read before tomorrow.
+1. **The office**, as Gus Lindqvist found it at 12:41 and as the police have kept it. Brice lies between the desk and the window. The telephone stands upright at the left front corner of the desk, the receiver on, the edge of its steel base marked. The lamp was off at its switch when Gus opened the door; he put it on, and it is on now. The key is in the outside of the lock; it was turned when Gus came, and he turned it back to open the door. A wire hangs in the basket on the door. On the desk: the marked Extra, and one typed sheet, unsigned, on City Hall press-office paper. In the wastebasket, a plain envelope, empty, nothing written on it. On the side table, the typewriter, with a book of copy paper interleaved with carbons, and beside it the spike with the night's carbons on it; the spike and its carbons went to the laboratory with the prints, and nobody has read them tonight. In the tube basket on the wall, an unopened carrier with the editorial page proof (out of composing at 12:23). Prints from the telephone, the lamp switch and the key have gone to the laboratory; they will not be read before tomorrow.
    - *The wire in the basket* (AP teleprinter copy, torn off in the wire room; the AP's own time at its head; the machine rings five bells for a bulletin):
 
      > BULLETIN 1213aES
@@ -70,7 +70,7 @@ Election night, Tuesday 2 to Wednesday 3 November 1965. The *Bellport Morning Le
    > 12:13 Mr W. down the back stair. 12:14 up.
    > 12:15 Mr Danaher on 402 to Mr Brice's extension. No answer.
    > 12:16 Mr Danaher on 402, the Carlton. Off 12:28.
-   > 12:17 Councilman K. up the back stair. White. A paper under his arm.
+   > 12:16 The Lakeview on 401 for Mr W.: their count to midnight, ward by ward, read over. Took it down. Off 12:18.
    > 12:18 Councilman K.'s envelope out to him.
    > 12:24 Envelope back in, sealed. Councilman K. to the board room.
    > 12:29 Mr Danaher down the back stair. 12:33 up.
@@ -79,13 +79,18 @@ Election night, Tuesday 2 to Wednesday 3 November 1965. The *Bellport Morning Le
    > 12:42 Mr Lindqvist rang: Mr W. at once, something has happened to Mr Brice. Leon fetched Mr W. 12:43 Mr W. down the back stair.
    > 12:50 Mr W. up.
    > 12:55 Patrolman up the back stair. Guests to the board room, but Mr W., Councilman K., Mr Danaher.
-   > 1:03 Lt. Kerrigan up the back stair. Asked for this book.
+   > 1:03 Lt. Kerrigan up the back stair. Asked for this book; read it and left it with me.
+   > 1:15 The patrolman, on the captain's order: all out of the anteroom but Councilman K.
+   > 2:00 Book to Lt. Kerrigan.
    >
    > SAFE. Councilman Kolar's envelope: in 9:40. Out 12:18. In 12:24. Opened 2:00 by Lt. Kerrigan, before H.K. and M.C.
 
    No other entry for Kolar's envelope.
 
-7. **The switchboard sheet.** Agnes Toll, night operator, on Mr Brice's standing order: every call put through to the managing editor's extension (300), and every outside call from it, with the minute; 11:00 PM to the doors' shutting.
+7. **The switchboard sheet.** Agnes Toll, night operator, on Mr Brice's standing order: every call put through to the managing editor's extension (300), and every outside call from it, with the minute; 11:00 PM to the doors' shutting. Printed at the head of the sheet:
+
+   > CALLS PUT THROUGH TO EXT. 300, AND OUTSIDE CALLS FROM IT, ON MR BRICE'S ORDER. House calls between extensions are dialled direct and do not pass the board.
+
 
    > 11:36 402 to 300.
    > 12:06 300 out, LA 2-4400, 2 min.
@@ -104,12 +109,12 @@ Election night, Tuesday 2 to Wednesday 3 November 1965. The *Bellport Morning Le
 
 9. **Kerrigan's inventory of Kolar's envelope** (opened at 2:00 before Councilman Kolar and Miss Corrigan, and read aloud as listed):
 
-   > $6,400 in thirty-two pay envelopes. One library folder, numbered 62-114, label "DO NOT FILE". In it: a typed statement of four pages signed "E. Calder", dated May 1962; nine photostats of cheques of the Calder Paving Co., 1962, payable to R. & K. Consultants; a Carlton Hotel card with terms in ink; one carbon flimsy, one sheet of typed copy.
+   > $6,400 in thirty-two pay envelopes. One library folder, numbered 62-114, label "DO NOT FILE". In it: a typed statement of four pages signed "E. Calder", dated May 1962; nine photostats of cheques of the Calder Paving Co., 1962, payable to R. & K. Consultants; a Carlton Hotel card with terms in ink; one carbon flimsy: a single sheet of typed copy.
    > 2:05. The carbon, shown by itself to Miss Abernathy, acting managing editor: "Mr Brice's editorial, the one killed at the replate."
    > 2:10. The whole sealed on the captain's order for the county prosecutor, a councilman's property, not to be opened before him. This list only to the sergeant.
 
 10. **Statements.**
-    - *Mae Corrigan:* "My pad is as I wrote it. I never left my desk; on election night I don't. Nobody went down or up the back stair but whom I've written."
+    - *Mae Corrigan:* "My pad is as I wrote it. I never left my desk; on election night I don't. It's Mr Wheelock's own stair, so a guest going down it stops at my desk first, and nobody went down but whom I've written. Coming up, I write whom I see. From sixteen past to eighteen past I had the Lakeview on my own line reading me their count for Mr Wheelock, as they do every half hour, and my head was down over the figures. I didn't see the Councilman come in. The first I knew of him, he was at my desk asking for his envelope, and I gave it him."
     - *Benny Ott, copy boy, with his run sheet:*
 
       > 12:03 Extras (3) + wire to M.E. Lit. "Come!"
@@ -119,12 +124,12 @@ Election night, Tuesday 2 to Wednesday 3 November 1965. The *Bellport Morning Le
     - *Gus Lindqvist, night editor:* "At 12:24 I rang Mr Brice about the editorial proof. No answer; Benny had said he was out, so I passed the page myself. At 12:33 Ruth had Marek on the line. At 12:34 I rang Miss Corrigan for Mr Wheelock: the Board had corrected, Grady was in, I was replating the front. I asked if Mr Brice was up there; he wasn't. At 12:36 I ordered the replate. At 12:41 I went along to kill the editorial with Mr Brice, in case he'd come back in the front way. The glass was dark, the key turned outside. I turned it, put on the lamp, and found him. I touched nothing else. I went back to my desk and rang Miss Corrigan for Mr Wheelock, and the police, and went back along to wait at the door."
     - *Frank Dolan, composing foreman:* "The book's mine; every take is stamped the minute it lands on the hook. Mr Brice read every editorial proof the minute it came and rang me inside two minutes. Not that one. On the overset bank there's a galley slugged CONTRACTS – HOLD, R.A., in at 12:06, first line 'Mayor-elect Sloane, elected tonight by 8,070 votes, inherits...'. I don't read held copy. The replate didn't touch it; it's still standing." And: "A *take* is a sheet of copy sent down as it's written; we stamp it the minute it lands. *Standing type* is set and kept for later. A *page proof* is a print pulled off the locked page, and a *replate order* means remake a page for the next run and melt whatever's killed."
     - *Art Haley, political writer:* "Fallon sat down at the board-room typewriter beside me at about a quarter past twelve and typed till Leon came in with the correction, about twenty-five to one. Mr Wheelock came into the board room about a quarter past and stayed among his guests. Councilman Kolar came in about twenty-five past."
-    - *The copy desk (Ike Feeney in the slot) and Joe Kasza, elevator: the editors' corridor, 11:50 to 12:41.* "Mr Brice along to the library and back, ten to twelve. The mayor's man in the bow tie down the front stairs and into the editorial writers' room, six minutes to. Mr Danaher down in Joe's car at six minutes to, along to the end and back up at twelve. Miss Abernathy along at a minute to twelve, back at one minute past. Benny at three minutes past and eighteen past. The bow tie out of the writers' room and along to the end about eleven past, back to the landing a minute or two later; I didn't time it. Gus along at twelve forty-one. Nobody else."
+    - *The copy desk (Ike Feeney in the slot) and Joe Kasza, elevator: the editors' corridor, 11:50 to 12:41.* "Mr Brice along to the library and back, ten to twelve. The mayor's man in the bow tie down the front stairs and into the editorial writers' room, six minutes to. Mr Danaher down in Joe's car at six minutes to, along to the end and back up at twelve. Miss Abernathy along at a minute to twelve, back at one minute past. Benny at three minutes past and eighteen past. The bow tie out of the writers' room and along to the end about eleven past, back to the landing some minutes later; I didn't time it. Gus along at twelve forty-one. Nobody else."
     - *Sid Marek, City Hall:* "The chief clerk told me at 12:31. At 12:32 I rang Mr Brice's direct line; no answer. At 12:33 I rang the city desk and gave Miss Abernathy Bulletin 11."
     - *Ida Sorensen, night librarian:* her out-card, in the library safe: "62-114 out R.B. 11:50". "When the lieutenant searched the office at one, the folder wasn't there, and I told him."
     - *Otto Fisk, lobby guard:* "No visitor went out by the front after 11:58. The doors were shut at 12:44. For the lieutenant at one I checked the Mill Alley clock and the dock book: no card punched out after 11:30, and nothing off the dock but the mailers' trucks, none away before the doors were shut."
     - *Dr Hamill, police surgeon, 1:00:* "One blow to the left temple from in front, by a heavy object with a straight hard edge; the edge of the desk telephone's base fits it and is marked. Not a fall: he fell away from the desk and nothing at the height of the wound. Dead at least half an hour."
-    - *Lieutenant Kerrigan's note, 1:03 to 1:05,* in the anteroom (present: Miss Corrigan, Mr Danaher, Mr Wheelock, Councilman Kolar): "1:03. Told those present the Brice file, out of the library 11:50, is not in the office; all property to be examined; Miss C.'s book taken. 1:05. Councilman Kolar: 'Russ asked me to mind some old papers for him tonight. They're in my envelope in Amos's safe. Ward business, Lieutenant, if you don't mind.' Asked that the envelope stay sealed. Agreed, pending the captain."
+    - *Lieutenant Kerrigan's note, 1:03 to 1:15,* in the anteroom (present: Miss Corrigan, Mr Danaher, Mr Wheelock, Councilman Kolar): "1:03. Told those present the Brice file, out of the library 11:50, is not in the office; all property to be examined; Miss C.'s book read, left with her till the opening. 1:05. Councilman Kolar: 'Russ asked me to mind some old papers for him tonight. They're in my envelope in Amos's safe. Ward business, Lieutenant, if you don't mind.' Asked that the envelope stay sealed. Agreed, pending the captain. 1:15. Captain by telephone: the envelope to be opened before its owner and Miss C. only. Anteroom cleared but for them."
 
 ## Held back for the partner (Conan), given only when asked
 
