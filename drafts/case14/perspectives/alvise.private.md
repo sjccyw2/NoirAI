@@ -81,7 +81,7 @@ I always have a second plan. This time it is the mask-maker's shop, and a jar in
 - 12:20. Lucrezia died without speaking. Dottor Bassi found her lips and tongue swollen and without feeling, and said: monkshood. (SAW, HEARD) I said nothing. I knelt by her. (my own act)
 - 12:30. Dottor Bassi examined young Zanardi's lips and found them without feeling. The Contessa showed him the mask. (SAW)
 - 1:00. An officer of the night watch came. None of our party was allowed to leave; all the households spent the night at Ca' Zanardi. I have not been home. (SAW)
-- Dawn. The officer went to Ca' Balbi with old Tonio and brought back some things. (TOLD) I do not know what. The drop on the lace is still where it fell, unless he brought the cloth. My jar and brush are in my locked closet, unless Tonio could open it; he cannot. (INFER)
+- Dawn. The officer went to Ca' Balbi with old Tonio and sealed my wife's dressing room as it stands. (TOLD) I do not know what he saw there. The drop on the lace is still where it fell. My jar and brush are in my locked closet, unless Tonio could open it; he cannot. (INFER)
 
 **This morning**
 - I have said that the mask was doctored, that she won all the same, and I have asked who gained by making her drop it and where the mask had been that afternoon. (my own words)

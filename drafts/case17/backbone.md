@@ -325,9 +325,9 @@ Eleven; the list is in `briefs/exhibits.md`. Nothing in them names what the mach
 6. **Betty's** report carries the motive: it records what she told Miss Marlowe.
 7. **After the tests:** the alibi records alone do not close the case; the machine is explained only by people whose own secrets are out; a second proof, the tea on the signal, puts Enid back at the desk and not only at her teleprinter; nothing of Pike's own tape is left in the room to compare, so that link waits for a witness.
 
-## Open points for the owner
+## Decided by the owner
 
-1. **The cold open** has to show the strip, so it names one of the five. A player who goes straight to the gathering and names him loses.
-2. The partner may ask one plain question, and only after a suspect has answered the player about the window or the two rows of the worksheet: "Has anyone told you what that machine prints when you press a key?"
-3. Lisle is a traitor and not the killer. The player decides what to do with that.
-4. Suggested difficulty: Medium.
+1. **The cold open** shows the strip, so it names one of the five. A player who goes straight to the gathering and names him loses. Accepted.
+2. **The partner** may ask one plain question, and only after a suspect has answered the player about the window or the two rows of the worksheet: "Has anyone told you what that machine prints when you press a key?" Accepted.
+3. **Lisle** is a traitor and not the killer. The player decides what to do with that. Accepted.
+4. **Difficulty:** Medium.

@@ -126,7 +126,7 @@ Naked, rank disappears. A man in the baths is what he carries and where he walks
 | 2:02 | Januarius lies down under the masseur's hands. Demetrios takes the far bench. | Warm room | Januarius, Demetrios, Syrus |
 | 2:03 | Varro sends the boy to the cookshop at the corner for honeyed wine: "Set it by my clothes." | Changing room, counter | Varro, Felicio; Ferox hears; Hedone sees the boy go and marks "Felicio out" |
 | 2:05 | Felix, his own slave gone, calls over his shoulder for the house boy, "Boy! Towels and oil," and walks to the warm room. Varro, ring off, a towel at his hips, five on his right shoulder and a house flask in his left hand, follows. | Changing room | Ferox, from the cold-room doorway, sees two backs go |
-| 2:06 | They pass the benches. | Warm room | Januarius sees feet, shins and a hand; Demetrios sees "Felix and a slave", a man of ordinary build |
+| 2:06 | They pass the benches. | Warm room | Januarius sees feet, shins and a hand; Demetrios sees "Felix and a slave" and does not look at him |
 | 2:06 to 2:10 | Ferox breaks the seal-thread of Felix's belt-case, takes the sale tablet, snaps it over his knee, pushes the halves down the cold-room drain and gets back into the cold plunge. | Changing room, cold room | Ferox |
 | 2:07 to 2:11 | Felix lowers himself into the plunge and holds a hand back for the oil. Varro takes him by the shoulders from the rim, puts him under, and goes in after him. | Hot room | Varro; Januarius hears water thrown about |
 | 2:11 to 2:16 | Varro makes sure, rinses the bloodied towels, gets his breath. | Hot room | Varro |
@@ -157,7 +157,7 @@ Eleven; the list is in `briefs/exhibits.md`. In short: (1) the body, with its br
 3. **Nicias was out of the house from the bell to the half hour.** Going: Januarius saw him sent to the back door with the satchel; Hedone heard the shovel stop. Gone: twelve fresh seals, the empty satchel. Coming back: dust on his feet, the mark on the board made before anyone was dead, the idlers. And the routine was broken: Felix's own flask never left the niche, and a house flask stands on the rim; the man the benches saw first wore a towel, and the one they saw at the end was dressed and dusty. *(Exhibits 3, 4, 8, 9, 11; Januarius and Hedone once open.)*
 4. **So the "slave" who went in with Felix was someone else,** with the house's towels and a house flask. Why would anyone play a slave to follow a man into an empty room, except to kill him there? *(Exhibits 3, 5; Hedone's count.)*
 5. **Not a house slave:** the masseur was at the bench, the boy at the cookshop, the stoker at his fire, where Hedone heard his shovel all the hour but for one pause at the bell, when he lifted the bar for Nicias. **Not an outsider:** the idlers at the street door saw nobody pass, and the back door was barred. *(Exhibits 9, 11; Hedone.)*
-6. **Not Ferox:** the physician says the man was of ordinary build; the freedman saw white feet, and says the gladiator's are brown; and while the false slave was in the hot room the boy saw the gladiator in the cold plunge. *(Exhibit 11; Januarius once open; Hedone.)*
+6. **Not Ferox:** the freedman saw white feet, and says the gladiator's are brown; and while the false slave was in the hot room the boy saw the gladiator in the cold plunge. Nothing in the exhibits rules him out: the physician did not look. *(Januarius once open; Hedone once open; exhibit 7 for what he was doing instead.)*
 7. **Not Januarius:** he was under the masseur's hands with the physician beside him. *(Exhibit 11.)*
 8. **A gentleman and a soldier:** a ring's white band, boot-white feet, grey on the shins, a sword-cut on the left shoulder blade and no brand or stripes. *(Januarius once open; Ferox once open, and asked exactly; exhibit 1 for the other ring.)*
 9. **Varro can only have been there.** The changing room has four ways out. He was not in it or in the cold room at 2:12 and 2:13, nor in the yard at any time, and the back door was barred. Only the warm room is left, and nobody passed the benches but Felix and the man with the towels. He came into the cold room at 2:18 red from the heat he says he cannot bear, with a fresh-scored forearm, and Felix has skin under his nails. *(Hedone; exhibit 11; Ferox once open; exhibit 1.)*
@@ -169,13 +169,14 @@ Eleven; the list is in `briefs/exhibits.md`. In short: (1) the body, with its br
 
 - **Nicias:** out of the house; one minute; dry.
 - **Januarius:** on the bench throughout; a free witness beside him.
-- **Ferox:** a bigger man than the one the physician saw; brown feet where the freedman saw white; in the cold plunge at 2:12; the broken tablet shows what he was doing with his four minutes.
+- **Ferox:** brown feet where the freedman saw white; in the cold plunge at 2:12; the broken tablet shows what he was doing with his four minutes.
 - **Hedone:** at her counter; the boy came to her at 2:03 and 2:13; and the witnesses saw a man.
 - **Demetrios:** on the far bench; no ring, sandals. **Syrus:** his hands were on Januarius. **Felicio:** out, then in. **Glaucus:** at his fire; a slave, no ring. **Varro's slave and the idlers:** outside the street door.
 - **Varro:** the only one who can have been the man with the towels.
 
 ## Accepted limits
 
+- Ferox is ruled out only once Januarius and Hedone are open (the white feet; the boy's report), with the broken tablet to show what he was doing. No exhibit clears him at the start. This is by the owner's decision, to make the case harder.
 - That Varro was in neither the changing room nor the cold room at 2:12 rests on the boy's report, made at the time to a free woman and repeated by her, on her own call from the door, and on the gladiator.
 - Single sources: the white band, feet and shins (Januarius, once open); Varro's closed boots and the shovel (Hedone); Varro red to the chest at 2:18 (Ferox; support, not proof); the demand already drawn (Nicias, once open).
 - Nobody can say that Varro heard Nicias sent out; Nicias puts him at the next niche and the player infers it.
@@ -200,8 +201,8 @@ The twelve names and their order; Felix warned the twelve to be at their doors; 
 - The law on a murdered master's slaves follows the decree of AD 10; here it is applied to the slaves attending him in the baths.
 - Clock times stand for Roman hours.
 
-## Open points for the owner
+## Decided by the owner
 
-1. **Difficulty.** The hostile reviewer rated it Easy and the blind solver Medium, leaning easy, both before the last round of gating. My estimate now is Medium. If you would like it harder, the lever is to cut exhibit 11's "a man of ordinary build" or to make Hedone's board need a second source.
-2. The cast is four men and one woman.
+1. **Harder.** The physician's "Not the gladiator: this was a man of ordinary build" is cut from exhibit 11. The gladiator stays a live suspect until Januarius and Hedone are open. Suggested difficulty: Medium, leaning hard. This cut has not been tested by a blind solver.
+2. **The cast** of four men and one woman is accepted.
 3. Suspects speak of "the bell" and "the half hour"; the testimony files add clock times in brackets for the statements board.

@@ -371,11 +371,11 @@ In `briefs/exhibits.md`. Eleven: the body and the knife; the note in the pocket;
 - The first whisper is at 12:31:50, so Remy has time to walk. There is a minute's silence before his last line.
 - Smaller: the ash is gone from the basin; the loudspeaker is kept out of the logger; Jonah was not looking at the table; the public brief reports the hold as the suspects' own accounts; Marcel has a reason for the last permitted day.
 
-## Open points for the owner
+## Decided by the owner
 
-- The title gives a hint to anyone who knows the term. It could be *Hands Off* or *Mind the Jacket*.
-- The scene is Marcel's dressing room. The log, the sheets, the photographs of station 2 and of the judges' table, and the statements are on the sergeant's folding table inside the door.
-- Suggested difficulty: Medium.
-- All three blind solvers suspected Odette from the exhibits alone (the note in her hand, the buy-out clause) and proved it only after every other secret was open. That is the intended shape: an early suspect with a perfect alibi. If it should be later, the buy-out clause could move out of his bag and into the lawyer's mouth.
-- All three also asked for one physical trace that puts her inside the room. None is given: each one tried either solved the case at the start or opened an innocent explanation. The proof is her forced admission that she knocked, the time of death, and everyone else being placed.
+- **The title** is *Room Tone*.
+- **Suspecting Odette early is fine.** The exhibits stay as they are: the note in her hand and the buy-out clause.
+- **No physical trace** is added. The proof is her forced admission that she knocked, the time of death, and everyone else being placed.
+- **The scene** is Marcel's dressing room. The log, the sheets, the photographs of station 2 and of the judges' table, and the statements are on the sergeant's folding table inside the door.
+- **Difficulty:** Medium.
 - Gil Navarro cannot be questioned. If a sixth voice is ever wanted, he is the one.

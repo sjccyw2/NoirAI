@@ -2,7 +2,7 @@
 
 What the detective can see for himself. The suspects have not been shown this list.
 
-The scene is the ballroom at Ca' Zanardi the morning after. Things fetched from Ca' Balbi lie on a card table.
+There are two scenes. **Scene one** is the ballroom at Ca' Zanardi the morning after: exhibits 1 to 9. **Scene two** is Donna Lucrezia's dressing room at Ca' Balbi, sealed by the officer of the watch at dawn and left as it stood: exhibits 10 and 11.
 
 1. The body at the foot of the third pillar. Lips and tongue swollen and grey.
 2. The moretta, from the Contessa's cabinet. The horn button is bitten deep. Round its shank, where teeth did not reach, a dull brown film, tacky to the glove, that smells faintly of brandy.
@@ -13,5 +13,5 @@ The scene is the ballroom at Ca' Zanardi the morning after. Things fetched from 
 7. The stakes purse, under the Contessa's seal. (When the detective has the seal broken: seven hundred zecchini, where the paper says a thousand.)
 8. Found in her pocket: a door key; and a folded list in her hand of what she owed and to whom, nine hundred zecchini in all, "due Ash Wednesday".
 9. In the Count's cabinet off the ballroom: an apothecary's jar from the Golden Head, "Tincture of monkshood in brandy. For the joints," and a small brush.
-10. Fetched from Ca' Balbi at dawn: the lace cloth off her dressing table. Clean, no hair powder on it; one small tacky brown spot that smells of brandy. With it, an old mask button bitten clean through.
-11. Grillo's ledger for the week: no work for the house of Balbi.
+10. In her dressing room at Ca' Balbi (scene two): the lace cloth on her dressing table. Clean, no hair powder on it; one small tacky brown spot that smells of brandy. Beside it, an old mask button bitten clean through.
+11. On the chair by her dressing-room door (scene two), sent round from the Frezzeria by the officer of the watch: Grillo's ledger for the week. No work for the house of Balbi.

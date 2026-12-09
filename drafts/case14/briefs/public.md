@@ -49,7 +49,7 @@ Half of Venice laid side bets. It was the talk of the last week of Carnival. Luc
 | 12:05 | The Contessa takes up the mask in her handkerchief and locks it away with the wager paper. |
 | 12:20 | Lucrezia dies without having spoken. Dottor Bassi finds her lips and tongue swollen and without feeling, and says it is monkshood. |
 | 12:30 | Dottor Bassi examines young Zanardi's lips and finds them without feeling. The Contessa shows him the mask. |
-| 1:00 | An officer of the night watch arrives. Nobody of the party is allowed to leave Ca' Zanardi; all six households' people spend the night there. At dawn the officer goes to Ca' Balbi with old Tonio and brings back some things. |
+| 1:00 | An officer of the night watch arrives. Nobody of the party is allowed to leave Ca' Zanardi; all six households' people spend the night there. At dawn the officer goes to Ca' Balbi with old Tonio and seals Donna Lucrezia's dressing room as it stands. |
 
 ## What is being said this morning
 

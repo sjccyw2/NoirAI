@@ -122,7 +122,7 @@ Then I tell all of it. That I went to buy her. That I offered two hundred. Her w
 3. He guesses at 12:20 that the liniment is the poison. His grounds are that his lips feel the way his uncle describes his fingers, plus Bassi saying monkshood. He does not know for certain what is in the jar.
 4. "Balbi has the same at home" depends on his uncle having told him so. Without that, it is a guess.
 
-**Knowledge check:** he knows nothing of what happened at Ca' Balbi after 6:00, who got through her locked door, what the officer brought back at dawn, or what was said in the gondola.
+**Knowledge check:** he knows nothing of what happened at Ca' Balbi after 6:00, who got through her locked door, what the officer found there at dawn, or what was said in the gondola.
 
 **Questions the brief does not answer:**
 - Where was he before 5:40? (proposed: home, then Florian's)

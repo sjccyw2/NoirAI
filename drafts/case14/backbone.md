@@ -1,4 +1,4 @@
-# Case 14 (provisional): The Silent Wager
+# Case 14: The Silent Wager
 
 Venice, Shrove Tuesday 1756. A masked ball at Ca' Zanardi. Suggested difficulty: Medium.
 Shape: an impossible poisoning. Three hundred people watched her take nothing all night.
@@ -138,7 +138,7 @@ Old Count Zanardi has gout too and uses the same liniment, on the Senator's own 
 | 12:05 | Isabella picks up the mask in her handkerchief. Alvise: "Her things come home with her." She refuses: by the terms it stays with the stakeholder. She tells Bassi to look at the mouth. | Ballroom | Isabella, Alvise |
 | 12:20 | Lucrezia dies without speaking. Bassi finds lips and tongue swollen and without feeling, and names monkshood. Alvise says nothing. | Ballroom | all |
 | 12:30 | Bassi examines Marcantonio's lips and finds them without feeling, and has the Contessa show him the mask: a dull brown film round the shank of the button. | Ballroom | all |
-| 1:00 AM | An officer of the night watch arrives. Nobody of the party is allowed to leave Ca' Zanardi. At dawn he goes to Ca' Balbi with old Tonio and fetches what is on the card table. | | all |
+| 1:00 AM | An officer of the night watch arrives. Nobody of the party is allowed to leave Ca' Zanardi. At dawn he goes to Ca' Balbi with old Tonio, seals Donna Lucrezia's dressing room as it stands, and sends to the Frezzeria for the mask-maker's ledger. | | all |
 
 ## What everyone believes
 
@@ -146,7 +146,7 @@ She was poisoned; the surgeon is certain. But nothing passed her lips from the a
 
 ## Exhibits
 
-The scene is the ballroom at Ca' Zanardi the morning after. Things fetched from Ca' Balbi lie on a card table.
+There are two scenes. **Scene one** is the ballroom at Ca' Zanardi the morning after: exhibits 1 to 9. **Scene two** is Donna Lucrezia's dressing room at Ca' Balbi, sealed by the officer of the watch at dawn and left as it stood: exhibits 10 and 11.
 
 1. The body at the foot of the third pillar. Lips and tongue swollen and grey.
 2. The moretta, from the Contessa's cabinet. The horn button is bitten deep. Round its shank, where teeth did not reach, a dull brown film, tacky to the glove, that smells faintly of brandy.
@@ -157,8 +157,8 @@ The scene is the ballroom at Ca' Zanardi the morning after. Things fetched from 
 7. The stakes purse, under the Contessa's seal. (When the detective has the seal broken: seven hundred zecchini, where the paper says a thousand.)
 8. Found in her pocket: a door key; and a folded list in her hand of what she owed and to whom, nine hundred zecchini in all, "due Ash Wednesday".
 9. In the Count's cabinet off the ballroom: an apothecary's jar from the Golden Head, "Tincture of monkshood in brandy. For the joints," and a small brush.
-10. Fetched from Ca' Balbi at dawn: the lace cloth off her dressing table. Clean, no hair powder on it; one small tacky brown spot that smells of brandy. With it, an old mask button bitten clean through.
-11. Grillo's ledger for the week: no work for the house of Balbi.
+10. In her dressing room at Ca' Balbi (scene two): the lace cloth on her dressing table. Clean, no hair powder on it; one small tacky brown spot that smells of brandy. Beside it, an old mask button bitten clean through.
+11. On the chair by her dressing-room door (scene two), sent round from the Frezzeria by the officer of the watch: Grillo's ledger for the week. No work for the house of Balbi.
 
 The Senator's own jar is not an exhibit. The player learns of it from Zanetta, from Isabella, or from the Senator himself when asked what he dresses his hands with. His keys are not an exhibit either: the maid, the Cavaliere and the Senator himself all speak of them.
 
@@ -193,8 +193,10 @@ The Senator's own jar is not an exhibit. The player learns of it from Zanetta, f
 - Texture proposed by the suspect authors and approved: Isabella broke and renewed her own seal on Monday when she took the three hundred, and keeps purse, paper and mask in a locked cabinet in her closet; her cover reason for the three o'clock call is arranging the chair and the reading of the terms; Marcantonio was at home and then at Florian's before 5:40; Girolamo lodges at San Pantalon, where his landlady brushed his coat about seven.
 - Period liberties: a written wager paper is plausible, a club betting book is not, so it is a paper. A monkshood liniment for gout is a few years early for 1756. The Broglio on Shrove Tuesday afternoon is a convenience.
 
-## Open points
+## Decided by the owner
 
-- This is a fifth poisoning for the game. The delivery is new; the category is not.
-- Exhibits 10 and 11 come from another house. The game has one scene per case, so they are shown as things fetched to the ballroom.
-- The host, Count Zanardi, is not a suspect. He can open the cold open as the man whose ball it is.
+- **A fifth poisoning** for the game is accepted. The delivery is new.
+- **Two scenes.** The ballroom at Ca' Zanardi, and Donna Lucrezia's dressing room at Ca' Balbi. Exhibits 10 and 11 are in the second. Both scenes are open from the start, so nothing is gated by the move. (The game has had one scene per case; this case needs a second.)
+- **The title** is *The Silent Wager*.
+- **The cold open is spoken by the host,** Count Lorenzo Zanardi, who is not a suspect, in a voice of his own. He is sixty, amiable, gouty and a little deaf: an old Venetian nobleman, courteous and rueful, short of breath, who gave a ball and has a dead guest at the foot of his third pillar. He tells only what the public brief holds: the wager, the mask, the three hours, the fall at the first bell, and that three hundred people saw her take nothing. He does not know his own liniment jar matters.
+- **Difficulty:** Medium.

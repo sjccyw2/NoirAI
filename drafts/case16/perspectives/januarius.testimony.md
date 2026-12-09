@@ -23,7 +23,7 @@ I lay on the bench from just after the bell. Felix went through with his slave. 
 "He was with his master in the changing room, as always."
 
 **Are you sure it was Nicias?**
-"I told the clerk what I saw: his slave. I have not changed a word of it. Demetrios said the same in my hearing: "Which slave? The secretary, I took it. Not the gladiator: this was a man of ordinary build." If you want me to swear to a face, I cannot. Nobody can swear to a face from a massage bench."
+"I told the clerk what I saw: his slave. I have not changed a word of it. Demetrios said the same in my hearing: "Which slave? The secretary, I took it." If you want me to swear to a face, I cannot. Nobody can swear to a face from a massage bench."
 
 **Did you leave the bench?**
 "Not once, from just after the bell (about 2:02) to the scream. Ask Syrus; his hands were on me the whole time. Ask Demetrios; he was on the other bench."

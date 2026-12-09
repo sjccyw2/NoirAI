@@ -1,6 +1,8 @@
-# Backbones for five new cases (draft)
+# Backbones for five new cases
 
-Working drafts, not yet game data. Case numbers are provisional.
+Complete and tested, with the owner's decisions recorded at the foot of each backbone. Not yet game data.
+
+Titles: 14 *The Silent Wager*; 15 *The Hour Twice*; 16 *A Slave Went In*; 17 *Five Letters*; 18 *Room Tone*.
 
 | # | File | Setting | Puzzle shape | The one fact the trick rests on | Killer's tie to victim |
 |---|------|---------|--------------|---------------------------------|------------------------|
