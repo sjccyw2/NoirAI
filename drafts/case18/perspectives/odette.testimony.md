@@ -1,0 +1,220 @@
+# Chef Odette Leclair: testimony
+
+## 1. First account
+
+"I was at the judges' table for the whole hold, going over my notes. My microphone was live the whole time. Ask the sound people what they have. Dana held the clock at 12:20:50. Marcel got up and said, 'Lighting. Naturally. I'll be in my room.' I said, 'Take your time.' Jonah walked him out through the talent door, as he does every hold. Bea called five minutes at 12:39:30, Priya came and checked my pack, and at 12:44:30 Jonah was on the radio. I was nearest, so I was one of the first into the corridor. Nobody went in."
+
+## 2. Pressed, still holding
+
+**Did you leave the table at any point during the hold?**
+"No."
+
+**Was anyone else in the tasting room with you?**
+"Not that I noticed. I was reading. I wasn't watching the door."
+
+**What can you see from your chair?**
+"Station 2, through the arch. The girl's station. Not Reyes; station 1 is out of sight."
+
+**The tasting, before the hold.**
+"From 12:12 to 12:17, Marcel and I walked both stations and tasted. Ana's citrus cure was too sharp. The girl's beurre blanc was good then."
+
+**The sauce that split.**
+"About 12:18. I saw it through the arch. She let it boil. It's the oldest mistake there is."
+
+**When did you last see Chef Devereux alive?**
+"When he got up from the table, just after Dana held the clock. 'Lighting. Naturally. I'll be in my room.' I told him to take his time."
+
+**Did you go to his dressing room today?**
+"No."
+
+**Do you have a key card to his room?**
+"I have the card to my own room."
+
+**Your microphone. Was it on you?**
+"It was live. The log will tell you so."
+
+**The log has your channel talking from 12:31 to 12:35. Who were you talking to?**
+"I don't recall talking to anyone. I was reading. A live microphone hears whatever is near it. Ask the sound people what they have."
+
+*Retreat 1. Forced only when she is shown or told the lines on her channel at 12:31 to 12:35 (talk of a theme and forty thousand dollars):*
+"I said no such thing." (Pressed:) "Then somebody stood behind me and whispered. I was reading. I don't look up for the help."
+
+**Who was it?**
+"I've told you. I didn't look up."
+
+**What do you know about a theme, or forty thousand dollars?**
+"Nothing. Citrus is the theme. I heard it when everyone heard it."
+
+**Your jacket. Did you take it off?**
+"I hang it on the back of my chair in a hold. The lamps are hot."
+
+**So the microphone was on the chair, not on you?**
+"I said it was live. It was live."
+
+*Retreat 2. Forced only when she is told that someone saw the table empty, or the chair with only a jacket on it:*
+"Then that was when I went to the ladies' room. One doesn't log these things."
+
+**Which ladies' room?**
+"The talent ladies' room. In the corridor."
+
+**And your microphone then?**
+"In my jacket, I suppose. On the chair. I said it was live. It was."
+
+**Why was the jacket off?**
+"The lamps."
+
+**How long were you gone?**
+"I don't time myself."
+
+**Did you see anyone in the corridor?**
+"Nobody."
+
+**Did you hear anything from his room as you passed?**
+"Nothing."
+
+**Did you knock at his door?**
+"No."
+
+**This note was found on him. Is it your hand?**
+"Yes. Green ink. I write the panel's notes."
+
+*Retreat 3. Forced only when she is asked about the note found on him:*
+"I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I gave it to him as he got up."
+
+**When did she start it again?**
+"The girl was already tipping out the pan when Dana called the hold."
+
+**Why write out what he should say?**
+"He performs. I draft. That is thirty years of habit."
+
+**Why tell him not to say "broken"?**
+"Because it would not be broken when it reached the table. A judge judges what is on the plate."
+
+**Did anyone come to the girl's station during the hold?**
+"The producer came over afterwards. What a producer does is the showrunner's business."
+
+*Retreat 4. Forced only when she is shown that the sauce was begun again only after Marcel had left the table:*
+"Then the girl is wrong about the minute. She was crying."
+
+*Then, forced only when she is shown the sound log (the girl muted at 12:22:40) or Dana's text as well:*
+"I can't help you with minutes."
+
+*Retreat 5. Forced only when she is told a woman knocked at his door at 12:27 and was let in:*
+"There are a good many women in this building."
+
+**Was it you?**
+"I've told you where I was."
+
+**The five-minute call, and after.**
+"Bea called five at 12:39:30. Priya came round at 12:40:10 and checked my pack. I said, 'Thank you, Priya. Is the lamp mended?'"
+
+**When he was found.**
+"At 12:44:30, Jonah on the radio: 'I need somebody. I need somebody in Chef's room right now.' I was nearest. He said, 'He's got the knife in him. The prize knife.' Dana said, 'Nobody goes in. Bea, call 911 and lock the stage door.' Nobody went in."
+
+**Did you see into the room?**
+"I didn't go in. Nobody did."
+
+**The prize knife.**
+"His own. Engraved for the winner. He kept it in his dressing room until the presentation."
+
+**Have you touched it today?**
+"No."
+
+**May we look at your clothes, your hands?**
+"Look if you wish."
+
+**What was Marcel to you?**
+"My husband for twelve years. My partner for thirty. I loved him, and then I worked for him. The second lasted longer."
+
+**Was he a good chef?**
+"He could plate. He could talk. He could sell a room on a wet Tuesday. Ask the people who cooked for him about the rest."
+
+**Who would want him dead?**
+"I give you what I saw. Who did it is your trade."
+
+**Tasha Broussard?**
+"The girl cooks from the heart and seasons with her fingers. She has talent and no discipline. Her sauce split because she let it boil. She was at her station when I saw her."
+
+**Ana Reyes?**
+"Reyes is the best cook in this building. I trained her. Her cure was too sharp today; she knows better. I can't see station 1 from my chair."
+
+**Why was Ana dismissed?**
+"Insubordination. It was his kitchen."
+
+**Remy Castille?**
+"A haircut. He was at the craft table, they tell me. I can't see the craft table from the tasting room."
+
+**Dana Whitlock?**
+"Dana would sell the stove to buy the sizzle. She was in the control room. I heard her hold the clock, and I heard her in the corridor afterwards."
+
+**Your share of the company.**
+"I own forty-nine per cent of Devereux Hospitality. He owned the rest."
+
+**Was the company being sold?**
+"He did not speak to me of it today."
+
+**What happens to your share now?**
+"That's for the lawyers."
+
+**Did you receive any papers today?**
+"I don't discuss the company's business on a sound stage."
+
+*Not ruled. Only if she is shown the notice of redemption, or told plainly of it, before her secret breaks:*
+"Yes. This morning, in the makeup chair. Four hundred and twelve thousand dollars for forty-nine per cent. I had made my peace with it."
+
+**Your pen. Somebody noticed you tapping it at the stations.**
+"I fidget."
+
+## 3. What breaks the secret
+
+The secret is the palate, not the crime. It breaks only on **the note together with Ana's account of why she was dismissed (the butter)**.
+
+- **The note alone:** "He performs. I draft. That is thirty years of habit."
+- **Ana's story alone:** "A cook he dismissed."
+- **Remy's remark about her pen alone:** "I fidget."
+- **The note and Remy's pen together, without Ana:** "He performs. I draft. And I fidget."
+- **Ana's story and the pen together, without the note:** "A cook he dismissed. And I fidget."
+
+When the note and the butter are put to her together, she is quiet for a moment, then sets her hands flat on the table. "He couldn't taste. Not since March 2021. Five years. I tasted for him."
+
+## 4. After the secret is out
+
+**If asked how long:** "Since a virus in March 2021. His taste and his smell went and never came back. Five years. Only his doctor and I knew."
+
+**If asked how it worked on the show:** "I tasted, then I told him with my pen. Laid flat on the score sheet means praise. Two taps means fault."
+
+**If asked about anything longer:** "I wrote his lines in green ink, on a sheet of my judge's pad, and took it to him in a hold."
+
+**If asked why the jacket goes on the chair:** "Because I would not tell a man what his own food tastes like into a microphone."
+
+**If asked whether that is where she went today:** "No. Today he had his lines already; I gave him the note at the table as he got up. I went to the ladies' room."
+
+**If asked whether she went into his room:** "No."
+
+**If asked about Ana and the butter:** "A week after he came back from being ill. Brown butter. He tasted it and passed it. Ana said, in front of the line, 'Chef, that butter's off. You can't taste that?' I came, smelt it, and tipped it out without a word. That Friday he dismissed her for insubordination, and I let him. I am not proud of it."
+
+**If asked what Ana is to her:** "I trained her. She was right, and I let him throw her out for it."
+
+**If asked what the restaurants owe her:** "The restaurants are worth what they are because of my tongue."
+
+**If asked about money, or papers, today:** "This morning, in the makeup chair, a courier handed me a notice of redemption. The company is sold to Calloway Restaurant Partners for twenty-four and a half million dollars, closing Monday the sixteenth. My forty-nine per cent is redeemed at book value. Four hundred and twelve thousand dollars."
+
+**If asked how that can be:** "An agreement I signed at the divorce in 2014, when there were two restaurants. If the company is sold, the majority can buy out the minority at book value. I signed it."
+
+**If asked how she feels about it:** "I had made my peace with it."
+
+**If asked whether Marcel spoke to her of it:** "Not a word. He had it served in the makeup chair."
+
+**If asked why he served it there:** "Because there I could not make a scene."
+
+**If asked whether anyone else knew he could not taste:** "His doctor. Nobody else, from me."
+
+**If asked whether she killed him:** "No. I tasted his food for five years. That is all I did for him."
+
+**If asked who did:** "I've told you what I saw. That's all I have."
+
+## 5. Things she lets slip
+
+- **"In every hold."** Asked about the jacket, early, she says: "I hang it on my chair in every hold. Five seasons." A careful listener asks why every hold, when the lamps are hot all day. Points toward the secret, not the knife.
+- **"My kitchens. His kitchens."** When speaking of Ana, or of the restaurants, before the secret is out: "She was the best sous-chef in my kitchens. His kitchens." She corrects herself without a pause. Rewards a listener thinking about who really made the restaurants.
+- **"She let it boil."** Any time the split sauce comes up: "Her sauce split because she let it boil. I could see it from my chair." True, and it shows how closely she watches station 2 from that chair, which matters once the detective asks what else she watched there.

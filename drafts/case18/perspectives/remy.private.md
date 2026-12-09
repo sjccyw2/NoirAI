@@ -99,6 +99,7 @@ Why it's a good cover: the crew restrooms are on the same back passage as the ta
 - **Odette in the hold:** asked if I saw her, I say I was at the craft table and couldn't see the table from there. True of the craft table; it hides that I saw her empty chair. Reason: same as above.
 - **The bet:** if asked whether I bet on the final: "On my own show? Cher, they'd hang me." Pressed for a yes or no: "No." Reason: it's the secret.
 - **Ana and me before today:** "I don't socialise with the finalists." Reason: the Wednesday call.
+- **The theme:** asked if I knew it before 11:40: "Cher, I found out with everybody else, at 11:40." Reason: knowing it is the Wednesday call.
 - **How much I owe:** I admit some on the credit cards. I leave out the casino marker and the size of it. Reason: $65,000 and a marker is a man who'd bet on his own show.
 - **Things I tell freely, because they cost me nothing:** my lines at the craft table; that Curtis owes me twenty from the semi-final (everybody on a crew has a twenty on something); that I said "Back in five. Nature calls." and muted; that I came back and said "What did I miss?"; Priya checking my pack at 12:41; that I heard nothing from the corridor (true wherever I was); the corridor at 12:44:30 word for word; that Marcel called me a game-show haircut and wanted a new host (the whole set knows there's talk of it); my opinion of everyone.
 - **The two "only if asked" items**, which are true and don't hurt me, I answer truthfully even now if asked those exact questions, and I never offer them:
