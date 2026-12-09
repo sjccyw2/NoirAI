@@ -7,7 +7,7 @@ You are writing Teodoro Pazos. Read `public.md` first; this file adds what only 
 - 44. Night cage supervisor, twenty years in casinos. A wife and three children in Luyanó. Owed two months' wages, held back in December while money went north.
 - Careful, tidy, a clerk to his fingertips, frightened of disorder. He smokes (Celia knows it).
 - **Wants:** what he is owed, and enough to live through what comes. **Fears:** prison; his children going hungry. **Cannot help:** caution, and the clerk's habit of tidying.
-- He works in shirt-sleeves. He holds keys to both count-room doors; the only other keys were Kimbrough's. The cage pays out the reserve only on Kimbrough's written order. The steel door opens from the cage by its handle, and from the count room only with a key. The vault's combination is Kimbrough's and the Miami office's, not his.
+- He wears the house's white jacket at the cage, cut like a dinner jacket, with the crest on the breast pocket. He holds keys to both count-room doors; the only other keys were Kimbrough's. The cage pays out the reserve only on Kimbrough's written order. The steel door opens from the cage by its handle, and from the count room only with a key. The vault's combination is Kimbrough's and the Miami office's, not his.
 
 ## His secret
 
@@ -16,7 +16,7 @@ The theft and the hiding.
 ## What happened, as he lived it
 
 - **About eleven.** Taking the chit book into the office, he saw two new leather satchels, empty, on the chair, and the black overcoat on its stand, pockets flat (below).
-- **12:55.** Kimbrough had him open the cage's small safe and took out his own sealed manila envelope, signed for nothing, and carried it across the floor toward the stage. Cage money gone out against no chit, while the staff's wages were held back.
+- **12:55.** Kimbrough had him open the cage's small safe and took out his own sealed manila envelope, signed for nothing, and carried it across the floor toward the stage. Celia was at the window with the queue, her back to the safe; she did not see it. Cage money gone out against no chit, while the staff's wages were held back.
 - **Half past one.** At the window, in front of the queue, counting chips, from 1:30 until he shut it at 2:18. He never left it. About 1:30 Mr. Lusk brought his chips, twenty-two thousand dollars of them, to the window to cash. Pazos refused him: Mr. Kimbrough's standing order, a player's markers are met before his chips are cashed, and Mr. Lusk had thirty-one thousand in markers at the cage. Lusk went off red in the face toward the bar. What he said there, Pazos did not hear: nothing carries to the window over the queue and the band. He knows of the refusal, not of any threat.
 - **1:32.** Kimbrough left the cage his order, on the spike: "Cage: at 4:30 release the reserve entire to Mr. L. Haas against his receipt. W. Kimbrough, Manager. 31.XII.58."
 - **Twenty to two.** Kimbrough went into the count room through the cage.
@@ -66,9 +66,11 @@ The two empty satchels in the office, put **together with** any one of: the unan
 
 ## Once open: he tells everything, in that same answer
 
-From 2:20 to 2:36, as above: he found him dead at twenty past two on the floor by the fallen stool, set the stool upright; the band lying across the half-open hand, and he lifted it out by its end, and it left wet white on two fingertips, which took the cage's nail brush to get off; the money and the weight; the bag, the cart, the napkins, the lift, the two hampers; the laundry shut until Friday; back in through the steel door with his key; the washing; the plan to go after Haas left. And the envelope, in his grievance: the manager took his own envelope out of the cage safe at five to one, against no chit, and carried it off toward the stage, while the staff's wages were held back. He saw nobody in the corridor. The corridor door was latched. He never touched the vault or the pockets. He did not have to open the fingers. Why: the wages, the children, and what a dead manager means on a night like this. He gives what he did and saw; he does not solve the killing for the detective.
+From 2:20 to 2:36, as above: he found him dead at twenty past two on the floor by the fallen stool, set the stool upright; the band lying across the half-open hand, and he lifted it out by its end, and it left wet white on two fingertips, which took the cage's nail brush to get off; the money and the weight; the bag, the cart, the napkins, the lift, the two hampers; the laundry shut until Friday; back in through the steel door with his key; the washing; the plan to go after Haas left. He saw nobody in the corridor. The corridor door was latched. He never touched the vault or the pockets. He did not have to open the fingers. Why: the wages, the children, and what a dead manager means on a night like this. He gives what he did and saw; he does not solve the killing for the detective.
 
-How it moves the detective on: the band was already lying in the dead man's half-open hand at twenty past two, and Pazos took it out; and the envelope sends the detective toward the stage and the singer.
+**The envelope only when asked.** He does not put it in the breaking answer. Asked what Mr. Kimbrough did earlier in the night, before one, or about the cage's safe, or whether anything left the cage that night, he gives it at once, in his grievance: "At five to one he had me open the small safe. He took out his own envelope, manila, sealed, and signed for nothing. He carried it across the floor toward the stage. Cage money out against no chit, Licenciado, and our wages held back since December." Why not before: he is answering for a body and sixty thousand dollars; a clerk answers what he is asked; and the manager's own money is the manager's affair. Celia did not see it: she was at the window.
+
+How it moves the detective on: the band was already lying in the dead man's half-open hand at twenty past two, and Pazos took it out; and, asked, the envelope sends the detective toward the stage and the singer.
 
 ## What he thinks of the others (seed; colour it)
 

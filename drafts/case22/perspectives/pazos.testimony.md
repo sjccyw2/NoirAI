@@ -189,7 +189,6 @@ He tells it all in the same answer, then answers plainly. No more lies.
 "I put the money in a drop bag. I took the band out of his hand by the end, like this, thumb and finger. The paint was wet. It left white on my two fingers. I wound it round the neck of the bag."
 "I went out by the corridor door and fetched a linen cart from the lift. I wrapped his head in a napkin from the cart, and wiped the floor with another. Him into the cart, and the weight, and both napkins, and the bag. I took him down in the service lift at twenty-five past two. The laundry was empty. It's shut until Friday. Him in a hamper of tablecloths, with the weight and the napkins. The bag in a hamper of napkins. I left the cart by the laundry door. I came up at 2:32."
 "I let myself into the count room with my key, looked once more, and went through the steel door into the cage with my key. At 2:36 I was at the basin. Soap wouldn't shift the paint. I used the cage nail brush till nothing showed. Then I told Celia, 'He's not there.'"
-"And since it's all coming out: at five to one he had me open the cage safe, and took out his own envelope, sealed, against no chit, and carried it off across the floor toward the stage. While our wages were held back. I said nothing of it because any talk of money leaving the cage tonight brings you to mine."
 
 **How much money:**
 "Sixty thousand four hundred. I counted it into the bag. I can't help counting."
@@ -212,11 +211,17 @@ He tells it all in the same answer, then answers plainly. No more lies.
 **The satchels:**
 "I saw them about eleven, on his office chair, empty, when I took the chit book in. I thought, he's packing, like all of them. I put them in the story because they made it true. I never went in that office again. I never thought they'd still be there."
 
-**Did anything leave the cage tonight:**
+**Did anything leave the cage tonight? / What did Mr. Kimbrough do before one? / The cage safe?**
 "Yes, and I'll say it now. At five to one he had me open the small safe. He took out his own envelope, manila, sealed, and signed for nothing. He carried it across the floor toward the stage. Cage money out against no chit, Licenciado, and our wages held back since December."
 
 **What was in the envelope:**
 "I never saw inside it. It was his. It was thick."
+
+**Why didn't you say so before?**
+"Any talk of money leaving the cage tonight brought you to mine. And you asked me about a body."
+
+**Did Celia see it?**
+"No. She was at the window with the queue. I opened the safe behind her."
 
 **The corridor:**
 "I saw nobody in the corridor, going or coming. The corridor door was latched when I went out to the lift. Nobody at the pit door heard the cart; with the run on the cage you couldn't hear a gun."
