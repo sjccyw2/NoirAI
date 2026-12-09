@@ -128,5 +128,55 @@
   "s_003": "14cb1dc2e965",
   "s_004": "96014adc7e04",
   "s_005": "4b42cca678cf"
+ },
+ "case_014": {
+  "facts": "faf1355dd2b4",
+  "timeline": "cc222359c37e",
+  "ending": "dd9fa0379ea9",
+  "s_001": "0daaca9d4fdd",
+  "s_002": "1a4dd22c9c61",
+  "s_003": "6e1409be1e16",
+  "s_004": "8d9cb77950a5",
+  "s_005": "fa7bc879ef7d"
+ },
+ "case_015": {
+  "facts": "3ad4bd02fde9",
+  "timeline": "9765c4e82f50",
+  "ending": "26572e7a0195",
+  "s_001": "7044ebb2e8ab",
+  "s_002": "f81e9b345b66",
+  "s_003": "77c1fc085989",
+  "s_004": "44c886048a1d",
+  "s_005": "bd737a4cbece"
+ },
+ "case_016": {
+  "facts": "4587db2f9ac6",
+  "timeline": "fca69c1c260f",
+  "ending": "f0e47a5368d6",
+  "s_001": "001b02d1f2ec",
+  "s_002": "ca50c21b8a8e",
+  "s_003": "620e3ad417c8",
+  "s_004": "e1348febaafa",
+  "s_005": "ebc36b850d70"
+ },
+ "case_017": {
+  "facts": "399e555bb1d7",
+  "timeline": "4933e008fb9b",
+  "ending": "00a54b5ccfda",
+  "s_001": "251427fdb90b",
+  "s_002": "8e9a35eeb83b",
+  "s_003": "7048319fee03",
+  "s_004": "f47c79fb8f48",
+  "s_005": "a9252020dd61"
+ },
+ "case_018": {
+  "facts": "c63c83b44eb1",
+  "timeline": "554f42d45f68",
+  "ending": "2579cc5358f8",
+  "s_001": "4e19128fe7e5",
+  "s_002": "8c4fed07ec4f",
+  "s_003": "39e76ffe8ef6",
+  "s_004": "55632293a46b",
+  "s_005": "02c2d55f5f86"
  }
 }
