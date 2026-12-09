@@ -43,6 +43,6 @@ You are writing Silas Vane, 61, from the inside: his last day, up to the last mo
 
 ## The last moment
 
-At bar 28, as he settled, a blow in his back, low on the right. He did not see who struck him. It came from behind, where there was only the cloth, and behind the cloth, so far as he knew, only Joe. He jolted; his mouth came open; he groaned. His hands came down on her wrist, two bars early, and he gripped her arm; his weight went onto her. Within a minute or so he could not stand. He stayed on his knees, head bowed, as she came down. That is the last he could have known: he did not rise for the chord, and fell forward across her right shoulder, the downstage side, away from the cloth.
+At bar 28, as he settled, a blow in his back, low on the right. He did not see who struck him. It came from behind, where there was only the cloth, and behind the cloth, so far as he knew, only Joe. He jolted; his mouth came open; he groaned. His hands came down on her wrist, two bars early, and he gripped her arm; his weight went onto her. Within a minute or so he could not stand. He stayed on his knees, head bowed, as she came down. That is the last he could have known: he did not rise for the chord; as it came he fell forward across her right shoulder, the downstage side, away from the cloth.
 
 He did not know who struck him.

@@ -196,3 +196,5 @@ Every point below is ruled as the adversary's table proposed unless marked. Each
   - which side the courier walked;
   - how anyone knew whose seat it was.
 - At this point Ding is worth questioning, but no more than Ma.
+
+*Note after round 2: "Ding no more than Ma" holds for the bare exhibits only. Ma's middle retreat, on He Qing with the drummer, makes Ma the first soldier and so Ding the late one; with the scrap, that shows Ding brought the packet from 洪23. See `round2-repairs.md`.*

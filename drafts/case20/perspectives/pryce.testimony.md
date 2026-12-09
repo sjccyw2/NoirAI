@@ -138,7 +138,7 @@
 - *Why didn't you say so before?* "Because the company's sworn, and I'm the company."
 - *The house says she never checked.* "Then Joe wound her well. He's good at it."
 
-**Retreat 2. Forced by:** Rudd's own words, "No switch at my desk for their lamp." (held by the partner).
+**Retreat 2. Forced by:** Rudd's own words, "No switch at my desk for their lamp."
 "Not at his desk. There's a switch on our box on the prompt flat, and the house's man works it from the corner, on Fennick's stick. I show one of them every Monday. Ask Rudd which of his lads."
 - *Rudd says your man asked him for nothing on Monday, and nobody but Rudd stood in that corner.* "Then Rudd's lads come and go without asking Rudd. Ask them."
 - *Fennick gives no cue to the back.* "Ask Fennick, then. I've told you what I wire."

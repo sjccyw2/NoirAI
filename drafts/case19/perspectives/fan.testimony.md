@@ -99,7 +99,7 @@ Register: a young gentleman of a rich family, schooled but no scholar. Polite to
 「不认得。早上才头一回听见这个名字。」
 (No. This morning was the first I ever heard the name.)
 
-**问：死在洪字二十三号。** (He died in 洪字二十三号.) [before the count has been put to him]
+**问：死在洪字二十三号。** (He died in 洪字二十三号.) [before 蒋惟谦's count has been put to him]
 「学生不认得他。」
 (I didn't know him.)
 
