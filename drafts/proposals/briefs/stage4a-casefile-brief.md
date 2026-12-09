@@ -77,9 +77,14 @@ killer's suspect number, the language, and anything particular to the case.
   "(She takes the letter from her handbag.)" becomes "It's here, in my handbag."
 - **No instruction inside an `extra` or a hotspot line.** "Never say …" belongs in
   `backgroundStory`, which is direction; an extra's `detail` is words Conan may say.
-- **Each opened suspect ends by sending the detective on, by name**: besides the fact that opens
-  the next, a closing line such as "Ask Doris." Conan does not reliably send the player to the next
-  link, so the suspect must.
+- **The fact that opens the next suspect comes in the first 400 characters of the admission**
+  (learned on Case 22). Conan is shown only the first 500 characters of each answer
+  (`caseNotes` in `worker/src/prompts.ts`), and an admission runs to 1,500 or more: a link or a
+  "go and ask …" placed at its end never reaches him, and he sends the player to the wrong
+  person. Open the `truthPayload` with the plain admission in a sentence or two, then at once the
+  fact that opens the next and where to take it, then the rest. Send the detective on by name
+  only where the backbone lets that suspect name the next; where it says a suspect names nobody,
+  give the fact and stop.
 - **A condition the engine cannot check** ("only once she has said it to the detective") is still
   written, with the holding line the suspect gives to a guess.
 
