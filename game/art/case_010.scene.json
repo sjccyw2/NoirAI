@@ -99,5 +99,166 @@
         "prompt": "Subject: the half-burned letter in the round dark iron brazier, seen close, as in the reference: a sheet of letter paper standing among the glowing red charcoal, half of it burned away, its edges charred black and curling, with a thin wisp of smoke rising; on what is left of it, a few lines of brush writing too blurred and broken to read. The square wooden frame of the sunken hearth surrounds the brazier. No leaping flames, no kettle, no tongs, no hands, no people."
       }
     ]
-  }
+  },
+  "repaints": [
+    {
+      "what": "Lifted tatami bent up into a soft hump like cloth; cure: the mat lifted whole as a stiff flat board, propped against the wall beside the empty compartment, as clue-5 shows.",
+      "view": {
+        "yaw": 146,
+        "pitch": -35,
+        "fov": 60
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          170,
+          340
+        ],
+        [
+          300,
+          255
+        ],
+        [
+          598,
+          255
+        ],
+        [
+          598,
+          470
+        ],
+        [
+          735,
+          545
+        ],
+        [
+          725,
+          700
+        ],
+        [
+          440,
+          805
+        ],
+        [
+          330,
+          770
+        ],
+        [
+          170,
+          570
+        ]
+      ],
+      "feather": 16,
+      "references": [
+        "Case10/scene/clue-5.png"
+      ],
+      "prompt": "Edit the first image, a corner of a tatami floor with a small sunken empty hiding place lined with dark wooden boards. Change only the lifted tatami mat: at present it bends up into a soft arched hump like cloth, which is wrong. Redraw it as the second image shows it: one whole tatami lifted out in one piece and propped up at a steep angle against the plaster wall beside the open compartment, a stiff, rigid, perfectly flat board of packed straw about five centimetres thick, straight from end to end, its lower end resting on the floor at the near edge of the opening and its upper end leaning on the wall, with its thick square edge and dark cloth border clearly seen. It does not bend, curl, fold, arch or sag anywhere. The empty board-lined compartment stays where it is, open, bare and empty, with nothing in it: no scroll, no paper, no object. The floor tatami around it, the wall, the wooden post and the shelf stay as they are. Keep everything else exactly as it is: the same framing, perspective, lighting, colours, materials and hand-drawn Japanese period anime drawing style with fine dark ink outlines and soft shading; nothing added, nothing moved, no writing, no people, no hands."
+    },
+    {
+      "what": "Tally slip is a full flat sheet with columns; cure: a small crumpled slip in the same place.",
+      "view": {
+        "yaw": 57,
+        "pitch": -22,
+        "fov": 40
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          265,
+          415
+        ],
+        [
+          775,
+          415
+        ],
+        [
+          775,
+          685
+        ],
+        [
+          265,
+          685
+        ]
+      ],
+      "feather": 14,
+      "references": [],
+      "prompt": "Edit the first image. Change only the sheet of paper lying on the tatami near the bottom of the shoji wall: at present it is a large flat sheet with neat columns. Replace it, in the same place on the same mat, with one small crumpled slip of cream paper, a gambling tally slip only about the size of a palm, crushed into a loose wad and partly smoothed open again, full of creases and folds, with a few blurred brush tally strokes that cannot be read and pale brownish damp stains of spilled sake. It casts a small soft shadow on the mat. Where the big sheet was, show only the plain straw tatami and its dark border, continuing as they are around it. Keep everything else exactly as it is: the same framing, perspective, lighting, colours, materials and hand-drawn Japanese period anime drawing style with fine dark ink outlines and soft shading; nothing added, nothing moved, no writing, no people, no hands."
+    },
+    {
+      "what": "Finger marks in the matcha read as a Latin cursive word across the puddle; cure: one downward column of smeared unreadable finger-trails, as the remade clue-2 shows.",
+      "view": {
+        "yaw": -15,
+        "pitch": -58,
+        "fov": 45
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          175,
+          450
+        ],
+        [
+          535,
+          425
+        ],
+        [
+          560,
+          525
+        ],
+        [
+          745,
+          555
+        ],
+        [
+          745,
+          765
+        ],
+        [
+          480,
+          810
+        ],
+        [
+          200,
+          790
+        ],
+        [
+          110,
+          700
+        ]
+      ],
+      "feather": 14,
+      "references": [
+        "Case10/scene/clue-2.png"
+      ],
+      "prompt": "Edit the first image. Change only the marks traced by a fingertip in the spilled green matcha puddle on the tatami: at present they run across the puddle from left to right like a word in Western handwriting, which is wrong. Redraw them as the second image shows them: one single short column of finger-trails running down through the green from near the overturned bowl towards the viewer, the way Japanese is written top to bottom; short shaky smeared strokes, dabs and hooks one under another, where the fingertip has wiped the green away to the straw mat, half flooded back in by the tea and impossible to read. They must not look like Latin letters, a word, numerals or any real character. Fill the rest of the puddle with plain wet bright green matcha, keeping the puddle's outline, size and splashes about as they are. The overturned bowl, the hand, the table leg and the tatami stay exactly as they are. Keep everything else exactly as it is: the same framing, perspective, lighting, colours, materials and hand-drawn Japanese period anime drawing style with fine dark ink outlines and soft shading; nothing added, nothing moved, no writing, no people, no hands."
+    },
+    {
+      "what": "Dead man's ear has odd little line marks inside it; cure: a plain ear.",
+      "view": {
+        "yaw": -11,
+        "pitch": -8,
+        "fov": 35
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          495,
+          550
+        ],
+        [
+          630,
+          550
+        ],
+        [
+          630,
+          650
+        ],
+        [
+          495,
+          650
+        ]
+      ],
+      "feather": 10,
+      "prompt": "Edit the first image, a man lying slumped asleep across a low table, his face calm and eyes closed. Change only his ear, just above and behind his cheek below the hairline: at present it has odd little line marks inside it like teeth. Redraw it as a plain, simple human ear in the same place, the same size and angle, with a clean outer rim and one soft curved inner fold, in the same skin colour and shading. His face, eyes, hair, topknot, kimono and pose stay exactly as they are. Keep everything else exactly as it is: the same framing, perspective, lighting, colours, materials and hand-drawn Japanese period anime drawing style with fine dark ink outlines and soft shading; nothing added, nothing moved, no writing, no people, no hands."
+    }
+  ]
 }

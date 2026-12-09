@@ -8,7 +8,7 @@
 //   npx tsx scripts/scene-art.ts retouch                             the small clone-stamp repairs listed in the JSON
 //   OPENAI_API_KEY=sk-... npx tsx scripts/scene-art.ts clues [1 …]   the close-ups, each drawn from a detail of the panorama
 //   OPENAI_API_KEY=sk-... npx tsx scripts/scene-art.ts repaint [n …]  the repairs listed under `repaints`: one flat view of the room redrawn and laid back in
-//   npx tsx scripts/scene-art.ts photograph [yaw pitch fov]           the scene photograph for the case file, cut from the panorama (default: the opening view)
+//   npx tsx scripts/scene-art.ts photograph [yaw pitch fov flat]           the scene photograph for the case file, cut from the panorama (default: the opening view)
 //   npx tsx scripts/scene-art.ts check [dir]                         the panorama with the case's hotspots marked, to look at
 //   npx tsx scripts/scene-art.ts grid [dir]                          the panorama with yaw and pitch lines, and phone views all round, for measuring hotspots
 //   npx tsx scripts/scene-art.ts look <yaw> <pitch> [fov] [file]     one phone-sized view of the panorama (default fov 60)
@@ -48,7 +48,7 @@ const spec = JSON.parse(readFileSync(resolve(here, `../art/${caseId}.scene${scen
    */
   repaints?: { what: string; view: View; size: string; quality?: string; mask?: [number, number][]; feather?: number; references?: string[]; prompt: string }[];
   /** The view the scene photograph is cut from; without it, the case's opening view. */
-  photograph?: View;
+  photograph?: View & { /** 0 to 1 (1 when left out): how far the cut leans from a true perspective view (0), which bends the straight edges of these drawn rooms, towards a plain flat cut of the panorama (1), which keeps them straight. */ flat?: number };
   closeups: { size: string; quality: string; common: string; clues: { file: string; view: View; references?: string[]; prompt: string }[] };
 };
 
@@ -141,7 +141,7 @@ function healSeam(img: Raw): Raw {
  * What a camera at the centre of the panorama sees: a flat perspective picture looking towards
  * yaw/pitch (degrees, as in the case file) with the given horizontal field of view.
  */
-function look(pano: Raw, view: View, width: number, height: number): Raw {
+function look(pano: Raw, view: View, width: number, height: number, flat = 0): Raw {
   const { hspan, vspan } = spec.panorama.projection;
   const { data: src, width: W, height: H } = pano;
   const wraps = hspan >= 359.9;
@@ -159,8 +159,15 @@ function look(pano: Raw, view: View, width: number, height: number): Raw {
       const [x, y, z] = [i - width / 2 + 0.5, -(j - height / 2 + 0.5), focal];
       const [y1, z1] = [y * cp + z * sp, -y * sp + z * cp];
       const [x2, z2] = [x * cy + z1 * sy, -x * sy + z1 * cy];
-      const yaw = (Math.atan2(x2, z2) * 180) / Math.PI;
-      const pitch = (Math.asin(y1 / Math.hypot(x2, y1, z2)) * 180) / Math.PI;
+      let yaw = (Math.atan2(x2, z2) * 180) / Math.PI;
+      let pitch = (Math.asin(y1 / Math.hypot(x2, y1, z2)) * 180) / Math.PI;
+      if (flat) {
+        // The drawn panoramas are flatter than a true sphere: where the plain perspective view bends
+        // straight edges, lean towards a plain cut of the panorama (the same angle per pixel both ways).
+        const turn = ((yaw - view.yaw + 540) % 360) - 180;
+        yaw = view.yaw + turn * (1 - flat) + ((x * view.fov) / width) * flat;
+        pitch = pitch * (1 - flat) + (view.pitch + (y * view.fov) / width) * flat;
+      }
       const u = (yaw / hspan + 0.5) * W - 0.5;
       const v = (0.5 - pitch / vspan) * H - 0.5;
       if (!wraps && (u < -0.5 || u > W - 0.5)) continue;
@@ -410,15 +417,16 @@ try {
     // panorama itself so that it can never disagree with the room. With no numbers it is the view kept in the
     // recipe as `photograph`, or else the case's opening view.
     const scene = scenesOf(CASES.find((c) => c.id === caseId)!)[sceneNumber - 1];
-    const [yaw, pitch, fov] = rest.slice(0, 3).map(Number);
+    const [yaw, pitch, fov, flatter] = rest.slice(0, 4).map(Number);
     const kept = spec.photograph;
+    const flat = Number.isFinite(flatter) ? flatter : kept?.flat ?? 1;
     const view = { yaw: Number.isFinite(yaw) ? yaw : kept?.yaw ?? scene.start.yaw, pitch: Number.isFinite(pitch) ? pitch : kept?.pitch ?? scene.start.pitch, fov: Number.isFinite(fov) ? fov : kept?.fov ?? 100 };
     // Cut at twice the size and brought down, so that edges are smooth; then a light sharpening.
-    const big = look(await raw(panoramaPath()), view, 3600, 2400);
+    const big = look(await raw(panoramaPath()), view, 3600, 2400, flat);
     await png(big).resize(1800, 1200, { kernel: 'lanczos3' }).sharpen({ sigma: 0.8 }).png({ compressionLevel: 9 }).toFile(join(out, 'photograph.png'));
-    console.log(`wrote ${join(out, 'photograph.png')} (yaw ${view.yaw}, pitch ${view.pitch}, fov ${view.fov})`);
+    console.log(`wrote ${join(out, 'photograph.png')} (yaw ${view.yaw}, pitch ${view.pitch}, fov ${view.fov}, flat ${flat})`);
   } else {
-    console.error('usage: scene-art.ts panorama | guard | retouch | repaint [n …] | clues [n …] | photograph [yaw pitch fov] | check [dir] | grid [dir] | look <yaw> <pitch> [fov] [file]');
+    console.error('usage: scene-art.ts panorama | guard | retouch | repaint [n …] | clues [n …] | photograph [yaw pitch fov flat] | check [dir] | grid [dir] | look <yaw> <pitch> [fov] [file]');
     process.exit(2);
   }
 } catch (e) {
