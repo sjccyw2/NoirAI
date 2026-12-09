@@ -19,7 +19,7 @@ You are writing Lei Youfu. Read `public.md` first; this file adds what only Lei 
 
 ## His secret
 
-He sells wine and cribs (夹带) to candidates of his row. He sold 蒋惟谦 his crib. On the 9th the old man, 陆守臣, saw him pass something to 蒋惟谦 and smelled wine on him. After 四更 he drank and slept on his stool.
+He sells wine and cribs (夹带) to candidates of his row. He sold 蒋惟谦 his crib. On the 9th the old man, 陆守臣, saw him pass something to 蒋惟谦 and smelled wine on him. From 三更五点 he drank, and he was asleep on his stool soon after 四更一点.
 
 ## The quarrel at dusk on the 9th
 
@@ -35,18 +35,21 @@ The threat frightened him into his gourd.
 Times are as he heard them from the drum; the builders' clock is in brackets and is never spoken.
 
 - **三更三点.** The patrol passed with its lanterns. He was awake at his mouth.
-- **四更** [~01:00]. He drank from his gourd. 蒋惟谦's candle was still lit when he drank. *(Not settled, for the lead author: how he could tell, from the mouth, a candle about 25 m up the alley behind a curtain. Lit candles behind the curtains also matter to what others could see; this has gone to the lead author.)*
-- [by ~01:10] Asleep on his stool, the gourd under it. Asleep, he did not see his mouth lamp gutter out, between 四更一点 and 四更二点, or hear 四更二点, or see anyone go in.
-- **四更三点** [~01:48]. The stroke half woke him. In the dark a man came out of the alley past him, close enough to brush his knee, and went north up the avenue. There was a pail against the wall at his mouth that was not his, and the man took it up as he went. He could not see who it was. He thought it a dream, or the ghost the tower had called in, and slept again.
+- **The lights up his alley.** Since the quarrel he had been watching them, afraid of the old man. A lamp behind a curtain shows from the mouth only as a dull glow at the curtain's edges, thrown on the alley's south wall; he knows his row by heart and can tell whose by where it falls. That night three were lit up his end: the nearer one, 郭以宁's at 二十号 (he copies late); then 蒋惟谦's at 二十二号, shaded, dimmer; and the farthest, the old man's at 二十三号.
+- **三更五点** [~00:36]. The old man's light went out: he had stopped writing and lain down. Lei began to drink from his gourd.
+- **四更一点** [~01:00]. As 四更一点 struck he was still drinking, and 蒋惟谦's glow was still there, just short of where the old man's had gone dark. (郭以宁's was lit too; Lei thinks nothing of it.)
+- [by ~01:10] Asleep on his stool, the gourd under it. Asleep, he did not see his mouth lantern burn low, between 四更一点 and 四更二点, or hear 四更二点, or see anyone go in.
+- **四更三点** [~01:48]. The stroke half woke him. By his low lantern, through drink and sleep, a man came out of the alley past him, close enough to brush his knee, and went north up the avenue. There was a pail against the wall at his mouth that was not his, and the man took it up as he went. He saw a dark back already going out of the light into the rain: no face, nothing to tell a soldier from a candidate. He thought it a dream, or the ghost the tower had called in, and slept again.
 - [~01:53] The patrol lantern turned into his mouth and woke him. He said: 「没睡，没睡！」 *(The patrol wrote him down asleep, his clothes and shoes dry, a wine gourd under his stool.)*
-- *(Not settled: whether he slept or woke between the patrol and dawn. He has nothing to tell of it.)*
-- **卯初.** On his dawn water round he found the old man hanged in 二十三号 and cried out: 「吊死鬼！」 *(Not settled: how he came to look into the cell with its curtain down.)*
+- [~01:53 to dawn] Caught asleep, and frightened of the report, he sat awake on his stool for the rest of the night, the gourd hidden. Nobody went in or out of his mouth. [~02:10] The patrol passed back down the avenue.
+- **卯初.** On his dawn water round he went up the alley calling at each curtain, and each candidate put out his water pot. At 二十三号 no pot came out and the old man, who always answered first and sharpest, did not answer. Lei lifted the corner of the curtain, found the old man hanged, and cried out: 「吊死鬼！」
 - **辰初.** Confined to his mouth under a corporal. His clothes were looked at: wet from the dawn water round. He has one uniform. Held among the five.
 
 ## What he could and could not hear and see
 
-- Awake, before 四更: his mouth, the alley's first few cells, a light in the alley (above). Asleep after.
-- At the 三点 stroke: in the dark and the rain, a man, close enough to touch, and a pail. No face, no dress he could tell, no words.
+- Awake, until soon after 四更一点: his mouth by his lantern, and the glows up the alley (above). Asleep after.
+- At the 四更三点 stroke: by the low lantern, in the rain, a man close enough to touch, his back, and a pail. No face, no dress he could tell, no words.
+- After the patrol: awake; nobody passed.
 
 ## What he does NOT know
 
@@ -68,7 +71,7 @@ The patrol report (asleep on his stool, the gourd under it) **together with** �
 
 ## Once it is out: in that same answer
 
-He tells, in one answer: the wine; the cribs; that he sold 蒋惟谦 his crib; 蒋惟谦's candle still lit when he drank at 四更; and the man going out north after 四更三点. Also that when the 三点 stroke woke him there was a pail against the wall at his mouth that was not his, and the man took it up as he went. And at dawn: 「吊死鬼！」
+He tells, in one answer: the wine; the cribs; that he sold 蒋惟谦 his crib; 蒋惟谦's candle still lit when 四更一点 struck, as he drank; and the man going out north after 四更三点. Also that when the 四更三点 stroke woke him there was a pail against the wall at his mouth that was not his, and the man took it up as he went. And at dawn: 「吊死鬼！」
 
 He gives what he saw. He does not solve the case for the detective.
 

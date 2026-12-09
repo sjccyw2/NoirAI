@@ -138,7 +138,7 @@ Give these to the recogniser and the voice.
 ### Fan Rui 范睿, 24
 - Only son of a gentry family of 新建縣, in 黃字二十三號. Handsome, idle, vain; frightened of his father.
 - **Wants:** the degree, which his father promised would free him from the family's pawnshop business. **Fears:** his father; the cangue; the hearing; and now Ding.
-- **The night:** the packet was due by 三點. At 三點, with nothing come, he went out without the placard and up the avenue to the tower well, where Ma had told him the runner met. He saw the courier and knew him by the lamp. He took the packet, walked off north round the tower, and was caught there by the patrol. He refused his number and was held at the 提調's office for the rest of the night.
+- **The night:** the packet was due by 四更三點. At 四更三點, with nothing come, he went out without the placard and up the avenue to the tower well, where Ma had told him the runner met. He saw the courier and knew him by the lamp. He took the packet, walked off north round the tower, and was caught there by the patrol. He refused his number and was held at the 提調's office for the rest of the night.
 - **What he worked out:** at dawn the talk reached the office: an old man found hanged in 洪字二十三號. Twenty-three is his own number, 洪 is the fourth row, and Ding cannot read. By the time murder was ruled, he had it.
 - **Why silent:** to speak is to confess the bought essay (his degree, the cangue, a lifetime's bar) and a false oath before his father and a magistrate. If he names Ding as the killer, Ding will name the pawnshop, and Ding's story is the true one. Ding, held, may hang without his help.
 - **Retreats:**

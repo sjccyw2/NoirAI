@@ -27,20 +27,23 @@ In 1962 Harry Kolar paid him $5,000 in cash to kill Ruth Abernathy's story of th
 - 11:52: Bulletin 9, Sloane by 6,470.
 - 11:55 to 11:59: Danaher in his office. Danaher promised the *Ledger* the city's legal advertising for 1966 to 1969 for its support and the 1962 file. Brice made him write "no questions about '62" on the card, so that nothing Kolar could say of the $5,000 could touch him. The card: "R.B. – Legal advertising '66–'69, as agreed. No questions about '62, as you asked. Collect 12:30, by your hand, with the page. – P.D." He did not tell Danaher whose file it was: "You'll see Thursday." Delivery was to be by his own hand at 12:30, with the proof of the page that turned the paper.
 - 12:00: Ruth in his doorway: "Run it under my name or I take it to Sloane myself." He: "It's going where it belongs, by me. Get back to your desk." Her shouting told him the story was out of the box either way.
-- 12:01: take 1 of "A New Day" down his tube. It opens: "Bellport has chosen. By a margin of more than six thousand votes the city has turned out a government it kept for sixteen years, and this newspaper, which supported Mayor Grady, accepts the verdict without reserve..." (The rest: not settled.)
+- 12:01: take 1 of "A New Day" down his tube. It opens: "Bellport has chosen. By a margin of more than six thousand votes the city has turned out a government it kept for sixteen years, and this newspaper, which supported Mayor Grady, accepts the verdict without reserve. We supported him because he built. We will judge Mr Sloane by what he builds. A newspaper owes its readers the truth about the men who govern them, and from tomorrow this one means to pay its debts." (fixed text) He had already decided on a second take.
 - 12:03: Benny with the Extras and the wire; Brice called "Come!" After 12:02 he marked the Extra in blue pencil: "City p.12: kill FOUR MORE YEARS (standing). Sub NEW DAY – mine, 2 tks."
 - 12:03: he rang Mae (300 to 401) to send Kolar down to him "the back way", so the newsroom would not see the bagman go in. Why: he wanted Kolar gone before a special prosecutor asked about 1962, and he enjoyed it.
-- 12:04 to 12:14, with Kolar, door shut, lamp on. He told him the file was going to Danaher and the paper to Sloane. The lines, in order:
-  - Brice: "Grady's finished, Harry, and so are you. There's a 7:10 to Chicago."
-  - Kolar: "I'll tell Sloane what you took in '62."
-  - Brice, showing him the card: "No questions about '62. It's in writing."
-  - Kolar: "Twenty thousand. Friday."
-  - Brice: "There's no price, Harry." (Said, in raised voices, at 12:13½. Not settled whether the offer came before 12:12 or after.)
-  - At 12:06 Kolar rang his ward club on Brice's telephone: "Hold the money till I call."
-- 12:12: someone at the door. He took the folder out with him under his arm, pulled the door to behind him, and found Ed Fallon, the Mayor's press secretary, with an envelope. "Not now, Ed. We're all Sloane men now." He took the envelope and came back in, laughing. Inside was Fallon's unsigned memo on City Hall press-office paper: "Tonight's margin, 6,470, is less than what the river wards cost the Mayor this autumn in walking-around money: $86,000, carried by the ward leaders." (The rest: not settled.)
-- 12:12 to 12:13½: he typed into take 2 from Fallon's memo and tore off the sheets, top copy and carbon. Take 2, whole: "This newspaper has not always printed all it knew. Since 1962 it has kept papers it chose not to print. Tonight a member of the Mayor's own staff has told us what the river wards cost. We will not keep those papers longer. They will go tonight where they belong." Not settled: how much of take 2 was typed before 12:12; the backbone says he typed "one more sentence" after the memo, but the memo's sentence is the third of five.
-- He would not wait for 12:30 with Kolar in the room.
-- 12:14: he sent take 2 down the tube. He put the carbon and Danaher's card into the folder with the file. He put the folder under his arm, stood at the left front corner of his desk, where the telephone stands, and rang the anteroom line upstairs (300 to 402), to keep Danaher where he was. Kolar was beside him. Danaher answered.
+- 12:04 to 12:14½, with Kolar, door shut, lamp on. The lines are exact and the minutes fixed. He let Kolar sweat: he answered the first offer with a laugh and no word, and refused only when Kolar made it again.
+  - 12:04, the folder on the desk before him: "Grady's finished, Harry, and so are you. There's a 7:10 to Chicago." The file was going to Danaher and the paper to Sloane.
+  - 12:06 to 12:08: Kolar rang his ward club on Brice's telephone: "Hold the money till I call."
+  - 12:08: Kolar: "I'll tell Sloane what you took in '62."
+  - Brice, taking Danaher's card from his breast pocket and showing it: "No questions about '62. It's in writing." Back in the pocket.
+  - 12:09: Kolar: "Twenty thousand. Friday." Brice laughed, said nothing, and sat down at the typewriter with a fresh book of copy paper and carbon. From about 12:09½ to 12:11 he typed the first two sentences of take 2: "This newspaper has not always printed all it knew. Since 1962 it has kept papers it chose not to print."
+  - 12:11½: a knock. He took the folder under his arm (he would not leave it in the room with Kolar), stepped out, pulled the door to behind him, and found Ed Fallon, the Mayor's press secretary, with an envelope. 12:12: "Not now, Ed. We're all Sloane men now." He took the envelope.
+  - 12:12¼: back in, laughing. He laid the folder on the desk and read Fallon's unsigned memo on City Hall press-office paper: "Tonight's margin, 6,470, is less than what the river wards cost the Mayor this autumn in walking-around money: $86,000, carried by the ward leaders. It went out in cash in the last ten days of October, and the Mayor's office kept no receipts. The river wards came in tonight as they always do. The money bought nothing the Mayor did not already have. Nobody at City Hall will deny the figure, and nobody will put a name to it." It gave him the end of his take.
+  - From about 12:12½ to 12:13¼ he typed the last three sentences of take 2: "Tonight a member of the Mayor's own staff has told us what the river wards cost. We will not keep those papers longer. They will go tonight where they belong."
+  - 12:13¼: Kolar, raised: "Twenty thousand, Russ. Friday."
+  - 12:13½: tearing out the sheets, top copy and carbon: "There's no price, Harry."
+  - He would not wait for 12:30 with Kolar in the room.
+  - 12:13¾: he sent the top copy of take 2 down the tube (stamped 12:14 in composing). He put the carbon and Danaher's card into the folder with the file.
+  - 12:14: he put the folder under his arm, stood at the left front corner of his desk, where the telephone stands, and rang the anteroom line upstairs (300 to 402), to keep Danaher where he was. Kolar had come round beside him. Danaher answered.
 - 12:14½: "Phil? Stay there. I'm bringing it up n—"
 
 That is the last thing he knew.
@@ -48,8 +51,8 @@ That is the last thing he knew.
 ## What he did not know
 
 - That the count was wrong. At 11:28 one line had been keyed wrong at the Board; he never learned it.
-- That Wheelock came down the private stair at 12:13 and stood outside his door.
-- Not settled: whether he knew Ruth had set her story in type at 12:06.
+- That Wheelock came down the private stair at 12:13 and stood at its foot, opposite his door, at 12:13½.
+- That Ruth had set her story in type at 12:06. He knew only, from her shouting at midnight, that she had it out of the box.
 - What Fallon would do with the memo afterwards, or whether he would ever own it.
 
 ## What he thought of the others (seed; colour it)

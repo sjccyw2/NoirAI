@@ -19,7 +19,7 @@ From 11:31 to 12:33 everyone in the building, Kolar included, believed Grady had
 
 ## His secret (this is NOT the crime)
 
-At 12:21, from Mr Wheelock's study, he rang Sloane's headquarters at the Carlton to turn his coat. Not settled: which telephone in the study he used, and whether it goes through the lobby switchboard. The backbone says only that he rang from the study.
+At 12:21, from Mr Wheelock's study, he rang Sloane's headquarters at the Carlton to turn his coat. He used the publisher's own direct outside line on the study desk, which he dialled himself: it does not go through the lobby switchboard, and nothing in the building records it. (The anteroom line was no use: Danaher was on it, and Mae sits beside it.) Only Mrs Pell's sheet at the Carlton holds the call. The study door was shut and the study empty; Wheelock was in the board room.
 
 ## What he did, minute by minute, and what he believed
 
@@ -31,37 +31,39 @@ At 12:21, from Mr Wheelock's study, he rang Sloane's headquarters at the Carlton
 
 **11:31 to 12:33: as Kolar believed, Grady has lost.**
 
-- 11:31: Bulletin 8, Sloane ahead by 8,070. 11:40 the AP called it; 11:45 WBEL projected it. Grady's own check with the Board came back "the tape's the tape", and he believed it like everyone else. Not settled: how and when word of Grady's check reached Kolar.
+- 11:31: Bulletin 8, Sloane ahead by 8,070. 11:40 the AP called it; 11:45 WBEL projected it. Grady's own check with the Board came back "the tape's the tape", and he believed it like everyone else. He had it at about 11:52 from Ed Fallon, who put his head into the board room on his way from the anteroom telephone to the front stairs and told the Grady men at the river-ward table: "The Mayor had the Board re-add it. The tape's the tape. He's drafting both ways; nobody concedes till the last precinct."
 - About 12:02: the Extra came up to the party: SLOANE OUSTS GRADY.
 - 12:03: Leon came for him in the board room: Mr Brice wanted him, and Mae was to send him the back way (so the newsroom would not see the bagman go in). 12:03½: down the private stair, past Mae.
-- 12:04 to 12:14, in Brice's office, the door shut, the lamp on. Brice told him the file was going to Danaher and the paper to Sloane. These lines, exactly, in this order:
-  - Brice: "Grady's finished, Harry, and so are you. There's a 7:10 to Chicago."
-  - Kolar: "I'll tell Sloane what you took in '62." (The backbone gives the line without a speaker; it can only be Kolar's.)
-  - Brice (showing him Danaher's card): "No questions about '62. It's in writing."
-  - Kolar: "Twenty thousand. Friday."
-  - Brice: "There's no price, Harry."
-  - Not settled: the backbone tells Kolar's minutes with the offer and the refusal before 12:12, but fixes "There's no price, Harry" as heard through the door at 12:13½. Until the lead author rules, do not put a minute to the offer; the refusal was certainly said, in raised voices, at 12:13½.
-- 12:06: he rang his ward club from Brice's desk telephone (LA 2-4400, two minutes): "Hold the money till I call." So his prints are on that telephone honestly.
-- The card. Brice showed it to him. Its words, which Kolar must never quote: "R.B. – Legal advertising '66–'69, as agreed. No questions about '62, as you asked. Collect 12:30, by your hand, with the page. – P.D." Brice had made Danaher write "no questions about '62" so that nothing Kolar could say of the $5,000 could touch him.
-- 12:11 to 12:12: someone came to the door. Brice took the folder out with him, under his arm, and pulled the door to behind him. Kolar heard, from inside: "Not now, Ed. We're all Sloane men now." Brice came back with an envelope, laughing, and typed. Kolar does not know who "Ed" was, and gambles that he will never come forward.
-- 12:12 to 12:13½: Brice typed, then tore off his sheets. He sent his copy down the tube at 12:14 and put papers into the folder. Kolar has never looked inside the folder. Not settled: whether he saw what Brice put into it; play it that he did not mark it.
-- 12:14: Brice put the folder under his arm, stood at the left front corner of his desk, where the telephone stands, and rang upstairs. Kolar was beside him. Brice said: "Phil? Stay there. I'm bringing it up n—"
-- 12:14½: Kolar caught up the telephone set by its heavy steel base and struck him once on the left temple, to stop the call. Not planned. Brice fell between the desk and the window and did not move again.
-- 12:15: he set the telephone upright and put the receiver back, to cut the line. He took the folder. The set rang (Danaher ringing back); he let it ring. He put out the lamp, went out, and turned the key that stood in the outside of the lock, so that the door would say "out". He crossed to the door of the private stair, opposite. Not settled: whether he wiped or covered the lamp switch and the key; his prints on those would have no innocent reason.
+- 12:04 to 12:14½, in Brice's office, the door shut, the lamp on. The lines below are exact; the minutes are fixed. The offer was made twice: once at 12:09, which Brice answered with a laugh and no word, and again, louder, at 12:13¼, which he answered with the refusal Wheelock heard. Brice was enjoying himself and let Kolar sweat; Kolar, who cuts his losses at once, could not leave an offer unanswered.
+  - 12:04: Brice, the folder on the desk before him: "Grady's finished, Harry, and so are you. There's a 7:10 to Chicago." The file was going to Danaher and the paper to Sloane.
+  - 12:06 to 12:08: Kolar rang his ward club from Brice's desk telephone (LA 2-4400, two minutes): "Hold the money till I call." So his prints are on that telephone honestly.
+  - 12:08: Kolar: "I'll tell Sloane what you took in '62."
+  - Brice, taking Danaher's card from his breast pocket and showing it: "No questions about '62. It's in writing." He put the card back in his pocket. Its words, which Kolar must never quote: "R.B. – Legal advertising '66–'69, as agreed. No questions about '62, as you asked. Collect 12:30, by your hand, with the page. – P.D." Brice had made Danaher write "no questions about '62" so that nothing Kolar could say of the $5,000 could touch him.
+  - 12:09: Kolar: "Twenty thousand. Friday." Brice laughed, gave no answer, and sat down at the typewriter on the side table with a fresh book of copy paper and carbon. From about 12:09½ to 12:11 he typed (the first two sentences of take 2, though Kolar did not read them). Kolar stood by the desk, near the folder, and waited.
+  - 12:11½: a knock. Brice got up, took the folder from the desk and put it under his arm (he would not leave it in the room with Kolar), stepped out, and pulled the door to behind him. Kolar kept silent. He heard, from outside: "Not now, Ed. We're all Sloane men now." Kolar does not know who "Ed" was, and gambles that he will never come forward.
+  - 12:12¼: Brice came back in with an envelope, laughing, laid the folder on the desk, read a single sheet from the envelope, and sat down again at the typewriter. From about 12:12½ to 12:13¼ he typed (the last three sentences of take 2, though Kolar did not read them).
+  - 12:13¼: Kolar, raised, at the side table: "Twenty thousand, Russ. Friday."
+  - 12:13½: Brice, tearing the sheets out of the machine: "There's no price, Harry." (Wheelock, unseen, heard this at the foot of the stair. Kolar does not know it.)
+  - 12:13¾: Brice rolled his top copy into a carrier and sent it down the tube behind the desk (stamped 12:14 in composing). He slipped papers into the folder: the card from his pocket, and a thin sheet with it. Kolar knew the card; the thin sheet he did not mark. He has never looked inside the folder.
+  - 12:14: Brice put the folder under his arm, stood at the left front corner of his desk, where the telephone stands, lifted the receiver and asked the board for the anteroom line. Kolar had come round beside him. Brice said: "Phil? Stay there. I'm bringing it up n—"
+- 12:14½: Kolar caught up the telephone set by its heavy steel base and struck him once on the left temple, to stop the call. Not planned. Brice fell between the desk and the window and did not move again. The receiver fell on the desk; the folder fell with him.
+- 12:15: he set the telephone upright and put the receiver back, to cut the line. He took the folder from the floor. The set rang (Danaher ringing back); he let it ring. He left the telephone as it was: his prints were on it from 12:06 and he could say so, and wiping it would take off Brice's. Then he took out his handkerchief and, through it, put out the lamp, opened the door, and turned the key that stood in the outside of the lock, so that the door would say "out". He wiped nothing. He crossed to the door of the private stair, opposite. (Gus's hand on the key and the lamp at 12:41 lies over Brice's. The laboratory reads nothing before tomorrow, and no proof in this case rests on prints.)
 - 12:15½ to 12:17: on the stair, until his hands were still.
 - 12:17: into the anteroom, the folder under his arm. Danaher was on the anteroom line. Mae saw him.
 - 12:18: he asked Mae for his envelope and took it into the study.
 - 12:19: the folder went into the envelope with the ward money, unopened, and he resealed it. Why the safe: it is the one place in the building nobody opens, and his envelope is always there; he would collect it at two o'clock as every year, and by morning the file would be ash in his furnace.
-- 12:20: Bulletin 10, Sloane still ahead.
-- 12:21: he rang Sloane's headquarters. His words, as logged: "Tell Mr Sloane he'll want friends who can deliver. He has one. Whatever the Ledger is selling you, I can do better. I'll ring again at one." He gave no name; he called himself "a friend at the Ledger". In his world this was sane: Sloane's men were expecting a file that would never come, and the first ward leader through the winner's door gets the terms.
+- 12:20: Bulletin 10 came out; Kolar, in the study, heard of it only when he reached the board room at 12:25 (Sloane still ahead).
+- 12:21: he rang Sloane's headquarters on the study's direct line. His words, as logged: "Tell Mr Sloane he'll want friends who can deliver. He has one. Whatever the Ledger is selling you, I can do better. I'll ring again at one." He gave no name; he called himself "a friend at the Ledger". In his world this was sane: Sloane's men were expecting a file that would never come, and the first ward leader through the winner's door gets the terms.
 - 12:24: the envelope back to Mae and the safe. 12:25: into the board room (Art Haley saw him).
 
 **From about 12:34: Grady re-elected.**
 
-- Between 12:34 and 12:36 Leon brought the correction to the board room. Not settled: the exact minute Kolar heard it. From that minute the file was worthless as leverage and deadly as evidence. He never rang Sloane at one, because he did not need to.
-- 12:33 to 1:05: he stayed. The anteroom filled with Grady's people, and Fallon was on the anteroom line to Grady from 12:36. To ask Mae to open the safe in that crowd and walk out alone would have put his name alone in Fisk's book minutes before the body was found. In the world now restored, nobody opens a councilman's envelope.
-- 12:41 to 12:44: Brice found; police called; doors shut. Not settled: where Kolar was from 12:41 to 1:05.
-- 1:00: Ida reported file 62-114 missing; Kerrigan said everybody's things would be looked at; Mae's pad showed his envelope out at 12:18. Not settled: how Kolar learned each of these (who was present when Kerrigan spoke).
+- 12:34½: Leon came into the board room and called out the correction (Gus had rung Mae with it at 12:34). That is the minute Kolar heard it. From that minute the file was worthless as leverage and deadly as evidence. He never rang Sloane at one, because he did not need to. Nothing he did before this minute rested on any knowledge of the correction.
+- 12:35 to 12:36: he went along to the anteroom with Fallon and the Grady men, where the Mayor was to ring (he rang Fallon at 12:36). From then until 2:00 Kolar was in the anteroom, a few feet from the safe.
+- 12:33 to 1:05: he stayed. The anteroom filled with Grady's people. To ask Mae to open the safe in that crowd and walk out alone would have put his name alone in Fisk's book minutes before the body was found. In the world now restored, nobody opens a councilman's envelope.
+- 12:42: in the anteroom he heard Mae take Gus's call and send Leon for Wheelock: "something has happened to Mr Brice". 12:43 Wheelock went down the stair; 12:44 the doors were shut; by about 12:45 the anteroom knew Brice was dead. 12:50 Wheelock came back up.
+- 12:55: a patrolman sent the guests back to the board room and kept in the anteroom only Mae, Wheelock, and the two men Mae said had used the private stair: Kolar and Danaher.
+- About 1:03: Kerrigan came up the private stair and said, before the four of them: "Mr Brice took a file out of the library at ten to twelve, and it's not in his office. I'll be looking at everybody's things, and I'll want your book, Miss Corrigan." (fixed line) Kolar needed nobody to tell him that Mae's book had his envelope out at 12:18.
 - 1:05: so he spoke first, to Kerrigan, in the anteroom (Mae, Danaher and Wheelock present): "Russ asked me to mind some old papers for him tonight. They're in my envelope in Amos's safe. Ward business, Lieutenant, if you don't mind." He asked that the envelope stay sealed; Kerrigan agreed until his captain told him otherwise.
 - 1:55 to 2:00: Kerrigan's captain said open it before witnesses. Kerrigan opened it before Kolar and Mae and read out the inventory: "$6,400 in thirty-two pay envelopes. One library folder, numbered 62-114, label 'DO NOT FILE'. In it: a typed statement of four pages signed 'E. Calder', dated May 1962; nine photostats of cheques of the Calder Paving Co., 1962, payable to R. & K. Consultants; a Carlton Hotel card with terms in ink; one carbon flimsy of typed copy, slugged 'EDIT – NEW DAY – TK 2 – RB'." That is the first Kolar knew of the carbon.
 
@@ -78,7 +80,8 @@ Anything said in the office (the lines above); the 7:10 to Chicago; the card's w
 - That Wheelock came down the private stair at 12:13 and stood at the bottom of it at 12:13½, and heard his voice and "There's no price, Harry."
 - Who "Ed" at the door was, or that the copy desk saw a man go along the corridor.
 - The stamps in the composing room, the switchboard sheet, the call sheet, the surgeon's finding, until the detective puts them to him.
-- Not settled: what he reckons on Danaher keeping quiet about the 12:14 call. The backbone names only three gambles (the man at the door, the stair, the folder). The plain reading is that Danaher cannot tell of that call without telling of his own bargain.
+- Danaher. Kolar heard Brice say "Phil?" and saw Danaher at the anteroom telephone at 12:17, so he knows Danaher took the call. He reckons that Danaher cannot tell of that call without telling of his own bargain, and will keep quiet. This is his fourth gamble, beside the man at the door, the stair and the folder.
+- What Danaher heard down the line, or what he makes of it.
 
 ## His public story (stage 1)
 

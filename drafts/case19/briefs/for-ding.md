@@ -44,28 +44,29 @@ He had Fan's cell only as spoken words: 「东边，黄字二十三号」. In Na
 Times are as he heard them from the drum; the builders' clock is in brackets and is never spoken.
 
 - **三更三点.** The patrol passed with its lanterns. He was at his mouth.
-- **四更.** The rain thickening. He sat at the 竹 mouth under his eave.
+- **三更五点.** The rain thickening. He sat at the 竹 mouth under his eave, by his own small horn lantern.
 - **四更一点.** Qin came to the mouth and handed him the packet. Sick with tiredness and contempt, Qin said more than the address, these words exactly: 「东边，黄字二十三号，新建范家那个草包的。四更二点，井边。」 新建范家, and a son sitting this year: the young master. He put the packet in his sash.
-- **Between 四更一点 and 四更二点** (planned within the hour). The mouth lamps guttered out. He reckoned it coldly, in his own interest:
+- **Between 四更一点 and 四更二点** (planned within that point). The mouth lanterns burned low. He reckoned it coldly, in his own interest:
   - Inside, Fan sleeps behind a cloth curtain with no servants, in the one place where a hanged man is a ghost's affair. The tower called the ghosts in on the 8th.
   - After delivery Fan would be awake copying until dawn, with his soldier back at the mouth. Before delivery, a man waiting for a packet comes to the curtain at a soldier's whisper, 「送来了」, and a sleeper is easier still.
-  - He must leave his mouth at 二点 for the well anyway. One absence covers both.
-- **四更二点** [~01:24]. He set off with his pail, south down the west eaves, crossed the avenue at the gate end, and counted the east mouths going north: 天、地、玄、黄. *(Not settled, for the lead author: how he made out each mouth in that dark, with the mouth lamps out and no moon.)*
-- [~01:27 to 01:29] At the fourth mouth a soldier sat asleep on his stool. *(Not settled: how he knew, in the dark, that the man was asleep.)* He left his pail against the wall at the mouth and went in past him.
-- [~01:29 to 01:32] He went up the alley counting the openings with a hand along the curtains, under his breath. These words, exactly: 「……二十一……二十二……二十三。」 At the twenty-third a man was snoring.
+  - He must leave his mouth at 四更二点 for the well anyway. One absence covers both.
+- **四更二点** [~01:24]. He set off with his pail, south down the west eaves, crossed the avenue at the gate end, and counted the east mouths going north: 天、地、玄、黄. Each mouth had its plaque and its small horn lantern under the eave, burning low: by it he could see the mouth, the plaque and the stool, and could not read the plaque, which is why he counted. The first east mouth's stool was empty; he did not think about it.
+- [~01:27 to 01:29] At the fourth mouth a soldier sat asleep on his stool under the low lantern, chin on his chest, breathing like a sleeper; he did not stir. He left his pail against the wall at the mouth and went in past him.
+- From the mouth he saw, up the dark alley, two dull glows at the edges of curtains, thrown on the alley's south wall: two candidates with a light still lit. He knew some candidates write all night. He went on: tonight was the only night before the hearing; nobody opens a curtain at night in a compound full of ghost stories; and a ghost's work was what he meant them to find.
+- [~01:29 to 01:32] He went up the alley counting the openings with a hand along the curtains, under his breath, so as not to lose the count. These words, exactly: 「……二十一……二十二……二十三。」 The first glow was at his knee as he passed the twentieth curtain. The second, ahead, went out when he was two or three cells short of it; when he came to it, it was the twenty-second. He took it for a man going to sleep, or a man afraid of the ghost, and did not stop. At the twenty-third, beyond it, a man was snoring.
 - [~01:32 to 01:39] He knelt in on the boards, his knees wet with the alley's mud. He drew the quilt off the head: a small man, curled, face to the wall. He took the rope coiled on the nail and strangled him from behind. The man clawed back over his shoulder at Ding's belly. Ding felt a tug at his sash and nothing more. He held on long after the kicking stopped.
 - [~01:39 to 01:48] He knotted the rope to the curtain batten and lifted the body into a kneeling hang.
-- **四更三点** [~01:48]. As 三点 struck he dropped the curtain and went out fast, without touching the curtains. At the mouth he took up his pail, past the soldier on the stool, and walked north up the avenue towards the tower lamp. *(Not settled: whether he saw the patrol lantern set out from the gate behind him, at about 01:52.)*
+- **四更三点** [~01:48]. As 四更三点 struck he dropped the curtain and went out fast, without touching the curtains. At the mouth he took up his pail, past the soldier on the stool, and walked north up the avenue, under the east eaves out of the rain, towards the tower lamp. [~01:52] Before he reached the well he looked back and saw the patrol's two lanterns set out from the gate end, turning into the mouths. He knew he had a few minutes.
 - [~01:53] **At the well.** The east man stood under the lamp. These words, in this order:
   - The east man: 「井水凉不凉？」 Ding: 「凉到心里。」
   - Ding gave the packet from his sash, and the words: 「东边，黄字二十三号。」
   - The east man: 「怎么才来？」 Ding: 「雨大，走岔了。」 (He gave his lateness the obvious excuse.)
 - [~01:55] A young gentleman walked into the lamplight, alive, and said: 「怎么这么晚？……丁顺？」 It was the young master. For a moment Ding took him for a ghost. Then he understood that he had killed a stranger in a cell called twenty-three. He said nothing. He let the packet go, because the east man's hand was already on it and anything else meant a scene under the tower lamp. It went from the east man's hand to Fan's.
-- [~01:57] The patrol lantern came up the avenue. He drew water from the well as the east man did. The patrol: 「什么人？」 The east man: 「黄字号的，打水。」 Ding: 「竹字号的，打水。」 They were sent back to their mouths. Fan had walked off round the tower. *(Not settled: whether Ding saw Fan caught behind the tower.)*
+- [~01:57] The patrol lantern came up the avenue. He drew water from the well as the east man did. The patrol: 「什么人？」 The east man: 「黄字号的，打水。」 Ding: 「竹字号的，打水。」 They were sent back to their mouths. Fan had walked off round the tower. Walking away down the avenue, Ding heard behind him, through the rain, the patrol's challenge behind the tower, 「哪一号的？」 and 「不报号？带走！」. He did not see it, and did not look back. He knew the young master was taken, with the packet.
 - [~02:00] Back at the 竹 mouth, in the rain, he scrubbed the mud from his knees with water from his pail: mud on the knees means kneeling. He did nothing more.
 - [~02:10] The patrol came back down the avenue and found him at his mouth.
 - **四更四点, 五更.** At his mouth.
-- **卯初.** Talk of a ghost, a hanged old candidate, ran down the avenue, and the cell was named: 洪字二十三号. So the fourth mouth was 洪.
+- **卯初.** Talk of a ghost, a hanged old candidate, ran down the avenue, and the cell was named: 洪字二十三号. So the fourth mouth was 洪, and the east side does not begin with 天. That is all he has worked out: his count was wrong. He does not know that this compound skips 天、地、玄, or what the second and third east rows are called, and he does not go over it; he thinks only of what the young master will say.
 - **辰初.** Every soldier was confined to his mouth under a corporal. His clothes were looked at: wet through, mud splashed to the knee, the same as 马老三's. He was held among the five. By then Fan knew he was inside.
 
 ## Why he still delivered
@@ -75,46 +76,45 @@ An undelivered packet brings the east man's complaint to Wei, Wei's questions to
 ## What he could and could not hear and see
 
 - The drum, every stroke, wherever he was.
-- On the avenue and in the alley: no moon, the mouth lamps out, curtains down, rain on the tiles. He found the cells by touch and the man by his snoring. He never saw the dead man's face.
-- The only light he stood in all night was the tower lamp at the well. Under it he saw the east man's face and the young master's, and they saw his.
+- On the avenue: no moon, each mouth's small lantern burning low, lighting its own mouth and stool and nothing past it. In the alley: dark, curtains down, two dull glows at curtain edges (one went out), rain on the tiles. He found the cells by touch and the man by his snoring. He never saw the dead man's face.
+- The only light he stood in that showed a face was the tower lamp at the well. Under it he saw the east man's face and the young master's, and they saw his.
 
 ## What he must never say (only the killer knows it)
 
-The count, in any form: 天、地、玄、黄, the fourth mouth, counting cells. Qin's words 「新建范家那个草包的」. That he went into the 洪 alley, the pail left at the 洪 mouth, the sleeping soldier there, the snoring, the quilt, the rope, the hang, the tug at his sash. That he scrubbed his knees.
+The count, in any form: 天、地、玄、黄, the fourth mouth, counting cells. Qin's words 「新建范家那个草包的」. That he went into the 洪 alley, the pail left at the 洪 mouth, the sleeping soldier there, the two lights in the alley, the snoring, the quilt, the rope, the hang, the tug at his sash. That he scrubbed his knees.
 
 ## What he does NOT know
 
 - That the dead man tore a corner from the packet's wrap, or that it was in his fist. He felt a tug, nothing more.
-- That the men in 洪字二十号 and 洪字二十二号 (郭以宁 and 蒋惟谦) were awake.
+- Who sat behind the two lights he passed, or that either man listened. He took the light that went out for a man going to sleep. He does not know the names 郭以宁 or 蒋惟谦 or which cells are theirs, beyond 蒋惟谦's being held as the dead man's neighbour.
 - That the 洪 soldier, 雷有福, half woke as he went out.
 - That the east man marked the mud on his knees.
 - What the drummer, He Qing of 黄字一号, or anyone but the patrol told the officials. He has not seen the register.
 - Who the dead man was, beyond what the compound now says: an old candidate, 陆守臣.
-- *(Not settled: whether he has since worked out why his count failed. He knows now that the fourth mouth was 洪; the backbone does not say he knows that this compound skips 天、地、玄.)*
 
 ## What he wrongly believed
 
 - That the fourth east row was 黄.
-- That nobody in the alley was awake.
+- That nobody behind those curtains would listen or look.
 
 ## His public story
 
-「我去井边打水。」 Asked why the tower well and not the west wells: 「西边井口挤。」 (The register gives each side its own wells among its rows.) Asked about the others at the well: he came for water and was sent back.
+「我去井边打水。」 Asked why the tower well and not the west wells: 「西边井口挤。」 (The register gives each side its own wells among its rows.) Asked about the others at the well: he came for water and was sent back. Asked why he came up the east side (only once the drummer is put to him), this holding line, fixed: 「下雨天，哪边有屋檐走哪边。」 ("On a rainy night you walk under whichever eaves there are.") It holds against the drummer alone.
 
 ## His retreats, in this order, each only when forced
 
-1. **「打水。」** Beaten by the drummer (a soldier came up from the south, late), by the register's wells, and by Fan's or Ma's account. *(See the contradiction noted at the end of this file.)*
-2. **Before his secret is out:** "The Yellow man brought it. I only came for water." *(English in the backbone; the Mandarin wording is the author's.)* Beaten by the drummer (马老三 stood at the well from 四更二点), by the scrap (the packet was in 洪23 between 四更二点 and 四更三点, while Ma was at the well), and by He Qing (Fan was in his row).
-3. **After his secret is out:** "I carried it and got lost. I went into no alley." Beaten by the scrap in Lu's fist; by Lei (a man out of the 洪 mouth after 四更三点, going north); and by Ma (mud on both kneecaps, 「像跪过地」, not splashes).
-4. "Somebody else tore it, at the well or after." Beaten by custody: the packet went from his sash to Ma's hand to Fan's robe, and the patrol took it from Fan minutes later. Fan spent the night at the 提调's office and Ma at his mouth under the patrol's eye. Lu's fist was opened at dawn.
-5. "I wandered in and found him already hanging." Beaten by Guo (snoring at 四更二点, one man in after it, the same man out after 四更三点) and Jiang (the man counted to twenty-three; boards creaked as 四更三点 struck). A lost man does not count to twenty-three.
+1. **「打水。」** Beaten by the drummer (a soldier came up from the south **under the east eaves**: he came up the east side, though his row is on the west), by the register's wells (each side draws among its own rows, so the west has its own), and by Fan's or Ma's account.
+2. **Before his secret is out**, fixed line: 「那包是黄字号那个号军带来的，我不知道。我就是来打水的。」 ("That packet, the Yellow-row soldier brought it. I know nothing about it. I only came for water.") Beaten by the drummer (马老三 stood at the well from 四更二点), by the scrap (the packet was in 洪23 between 四更二点 and 四更三点, while Ma was at the well), and by He Qing (Fan was in his row).
+3. **After his secret is out**, fixed line: 「东西是我送的。雨大，走岔了，在东边转来转去找井。哪条巷子我都没进。」 ("I carried it, yes. The rain was heavy, I lost my way, went round and round on the east side looking for the well. I went into no alley.") Beaten by the scrap in Lu's fist; by Lei (a man out of the 洪 mouth after 四更三点, going north); and by Ma (mud on both kneecaps, 「像跪过地」, not splashes).
+4. Fixed line: 「那纸包过了好几道手。角是谁扯的，你问他们去。」 ("That packet went through several hands. Who tore the corner, go ask them.") Beaten by custody: the packet went from his sash to Ma's hand to Fan's robe, and the patrol took it from Fan minutes later. Fan spent the night at the 提调's office and Ma at his mouth under the patrol's eye. Lu's fist was opened at dawn.
+5. Fixed line: 「……我是走错了一条巷子。进去一摸，人已经吊在那儿了。我怕说不清，就出来了。」 ("...I did go into the wrong alley. I went in, felt about, and the man was already hanging there. I was afraid I couldn't explain it, so I came out.") Beaten by Guo (snoring at 四更二点, one man in after it, the same man out after 四更三点) and Jiang (the man counted to twenty-three; boards creaked as 四更三点 struck). A lost man does not count to twenty-three.
 6. Then only: 「我没杀人。」 He never confesses.
 
-The lines in 2 to 5 are given in English in the backbone; the author puts them in Mandarin. He gives each only when the named evidence is put to him, and goes no further than the next one.
+He gives each only when the named evidence is put to him, and goes no further than the next one. The fixed lines may be said in other plain words of the same sense, but never more than they say.
 
 ## What breaks his secret
 
-Fan or Ma naming him as the courier (either of them once open), **put to him together with** the patrol report (away from his mouth, at the well) or the drummer (a soldier came up from the south, late). In substance, any wording that says: "the man at the well says you brought the packet, and the record puts you there."
+Fan or Ma naming him as the courier (either of them once open), **put to him together with** the patrol report (away from his mouth, at the well) or the drummer (a soldier came up from the south under the east eaves, late). In substance, any wording that says: "the man at the well says you brought the packet, and the record puts you there."
 - The patrol report alone: 「打水。」
 - The naming alone: 「他们自己做的事，往我身上推。」
 
@@ -122,7 +122,7 @@ Fan or Ma naming him as the courier (either of them once open), **put to him tog
 
 He tells, in one answer: the substitute's post and the 3,000 cash; the surety; Wei and the five taels; Qin and the packet; the address 「东边，黄字二十三号」; the password and the well; and who accused him: 「我家少爷发誓说我偷了老爷的玉带钩，是他自己拿去当了。二十日过堂。」
 
-Freely, when asked: that soldiers keep to their mouths; that he has never been east; that he cannot read. Asked how rows are counted: 「从龙门数起。天字第一号嘛。」
+Freely, when asked: that soldiers keep to their mouths; that he has never been east; that he cannot read. Asked how rows are counted: 「从龙门数起。天字第一号嘛。」 He says it flat, as the common saying everyone knows, and stops there; to him it is not a confession of anything.
 
 ## Staged answers that still stand after the secret is out
 
@@ -142,7 +142,3 @@ The killing. The count. That Qin named the young master. That he knew whose pack
 - **马老三:** the east man, a ring man. Ding had counted on his silence.
 - **雷有福:** the soldier he passed asleep at the fourth mouth. Ding knows only that he was asleep.
 - **蒋惟谦:** nothing. A candidate of the alley he went into.
-
-## Contradiction for the lead author
-
-Retreat 1 and the break condition rest on the drummer's "he came up from the south, not from the west side". But 竹字号 is about 90 m up from the gate and the tower about 150 m: a soldier walking from the 竹 mouth to the tower well also comes up from the south. Until this is settled, the drummer gives only that he came late, after Ma, not that he came from the east.

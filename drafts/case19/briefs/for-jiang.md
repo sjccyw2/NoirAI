@@ -25,9 +25,9 @@ He bought a crib (夹带) from 雷有福 and was reading it. On the 9th the old 
 
 Times are as he heard them from the drum; the builders' clock is in brackets and is never spoken.
 
-- **Night of the 9th to the 10th.** Awake in his cell behind his curtain, reading 雷有福's crib under his breath by a shaded candle. The old man next door stopped writing at about 四更 and soon began to snore, as every night. The rain thickened after 四更.
+- **Night of the 9th to the 10th.** Awake in his cell behind his curtain, reading 雷有福's crib under his breath by a shaded candle, so that it showed as little as it could at the curtain's edge. The old man next door stopped writing at 三更五点, and by 四更一点 he was snoring, as every night. The rain thickened after 四更一点.
 - **四更二点** [~01:24]. The old man still snoring.
-- [~01:29 to 01:32] After 四更二点 he heard steps coming up from the mouth, a hand brushing each curtain, and a voice murmuring. He pinched out his candle. As the voice came close he could make out numbers: 「……二十一……二十二……二十三。」 At his own curtain the voice said 「二十二」. Then, at the old man's, 「二十三」, and the steps stopped there. He thought: the next one is me.
+- [~01:29 to 01:32] After 四更二点 he heard steps coming up from the mouth, a hand brushing each curtain, and a voice murmuring. He pinched out his candle at once, before the steps reached his curtain. As the voice came close he could make out numbers: 「……二十一……二十二……二十三。」 At his own curtain the voice said 「二十二」. Then, at the old man's, 「二十三」, and the steps stopped there. He thought: the next one is me.
 - [~01:32 to 01:39] The snoring next door stopped in a choke. He heard heels on boards. Then nothing.
 - [~01:39 to 01:48] Then boards creaking, and a grunt of effort.
 - **四更三点** [~01:48] struck.
@@ -38,7 +38,7 @@ Times are as he heard them from the drum; the builders' clock is in brackets and
 
 ## What he could and could not hear and see
 
-- With his candle out, curtain down, no moon and the mouth lamp out: nothing. He saw nothing at all.
+- With his candle out, curtain down, no moon, and the mouth lantern far down the alley and burning low: nothing. He saw nothing at all, and did not lift his curtain.
 - He heard what was within a cell or two of him: the voice, the numbers, the snoring, the boards. Beyond two or three cells the rain covers footsteps. He did not hear the patrol at the mouth, or anything said there.
 
 ## What he believes
@@ -55,13 +55,13 @@ That it was the ghost the tower called in on the 8th, counting its way to a debt
 
 ## His lie
 
-「四更就睡了，雨大，什么也没听见。」
+「三更五点就吹灯睡了，雨大，什么也没听见。」 ("I put out my light and went to sleep at the fifth point of the third watch; the rain was loud, I heard nothing.")
 - Of the quarrel: 「老先生脾气大，吵两句罢了。」
 - Why he hides it: the crib (his degree, the cangue, his mother's hopes), and because to say what he heard is to say he was awake, and why.
 
 ## What breaks his secret
 
-**雷有福's account once 雷有福 is open:** the crib 雷有福 sold him, and his candle still lit at 四更. In substance, any wording that puts to him that the soldier has admitted selling him the crib and saw his light burning after 四更.
+**雷有福's account once 雷有福 is open:** the crib 雷有福 sold him, and his candle still lit when 四更一点 struck. In substance, any wording that puts to him that the soldier has admitted selling him the crib and saw his light still burning at 四更一点, after the time he says he slept.
 - 郭以宁's statement alone does not break him: 「我睡死了。」
 
 ## Once it is out: in that same answer

@@ -28,11 +28,11 @@ You are writing Lu Shouchen. Read `public.md` first; this file adds what only Lu
   - 雷有福: 「老先生，犯不着，犯不着。」
   He meant it. He would report them both to the patrol officer in the morning.
 - **The night of the 9th to the 10th.** He wrote, sitting up on his boards with the board across his knees, by his lamp, the rain thickening on the tiles.
-- **四更.** He stopped writing. He put his draft and his inkstone, covered, in the niche. His papers are wrapped in whole oiled paper. He lay down curled, face to the wall, and pulled his quilt over his head against the cold.
+- **三更五点.** He stopped writing. He put his draft and his inkstone, covered, in the niche, and put out his lamp. His papers are wrapped in whole oiled paper. He lay down curled, face to the wall, and pulled his quilt over his head against the cold.
 - **By about 四更一点** he was asleep, snoring, as he did every night.
 - **After 四更二点** [~01:32]: the last thing he could have known. He woke, if he woke, to the quilt drawn off his head and a rope round his neck from behind. He clawed back over his shoulder at the man behind him, and his fingers closed on something and tore it. He kicked. That is all.
 
-*(Not settled, for the lead author: whether he woke enough to know anything, and whether he could have known that what he tore was paper. The backbone says only that he clawed back over his shoulder and tore away a corner of something the man carried, and that the corner, oiled paper, stayed in his right fist.)*
+He woke when the quilt came off and the rope bit, and knew only this: dark, a man behind him, a rope. No thought of who, or why, had time to come. His fingers closed on something stiff and smooth at the man's middle, and it crackled and tore; he did not know it was paper. He knew nothing after.
 
 ## What he knew and did not know
 

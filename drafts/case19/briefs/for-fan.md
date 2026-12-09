@@ -9,7 +9,7 @@ You are writing Fan Rui. Read `public.md` first; this file adds what only Fan Ru
 - Only son of a gentry family of 新建县 (新建縣). Handsome, idle, vain; frightened of his father.
 - **Wants:** the degree, which his father promised would free him from the family's pawnshop business.
 - **Fears:** his father; the cangue; the hearing on the 20th; and now 丁顺 (丁順).
-- He sits in **黄字二十三号**. He has told nobody inside his number, and he will not.
+- He sits in **黄字二十三号**. Inside, nobody knows his number but his row's soldier, 马老三, who carries for the ring; Fan has told it to nobody else, and he will not.
 
 ## His tie to 丁顺
 
@@ -24,16 +24,18 @@ He bought his essay. He pawned the jade and swore 丁顺 stole it. He knew 丁�
 
 - The essay was bought, and came in through a ring of soldiers. Nothing may be written on a smuggled packet, so it carries its address by mouth. His own soldier, 马老三 (馬老三) of 黄字号, takes it from a west courier at the tower well; the courier was to say 「东边，黄字二十三号」.
 - 马老三 had told him the runner met at the tower well. The packet was due to reach him by 四更三点.
-- *(Not settled, for the lead author: how Fan arranged the purchase, whether he knows the broker 魏掌柜 or the writer by name, and how he knew the words the courier was to say. Do not invent names; he speaks of "the ring" and of 马老三.)*
+- **How he bought it.** Outside, in the summer, through a broker of Nanchang, 魏掌柜 (魏掌櫃), whom he dealt with himself. He paid with the money from the jade he pawned. Every candidate knows his seat before the gate, since it is stamped on the papers he collects beforehand; Fan gave Wei his seat with the money. Wei told him how it would come: nothing written on it; his own row's soldier would take it from a west courier at the tower well; the courier would say his seat, 「东边，黄字二十三号」, so the soldier knew whose it was; by 四更三点 on the night of the 9th.
+- On the 8th, inside, 马老三 came to his curtain and told him in a word that he was the ring's man and the runner met at the tower well.
+- He does not know who wrote the essay, or who the courier would be. He has never heard the name 秦懋. Once open he names 魏掌柜 if asked who sold it; he does not volunteer it.
 
 ## What happened, minute by minute
 
 Times are as he heard them from the drum; the builders' clock is in brackets and is never spoken.
 
 - **8th.** He came in at the gate with the other candidates, answered the roll and went to 黄字二十三号. In the evening the gate was sealed and the tower cried 「有冤报冤！有仇报仇！」
-- **Night of the 8th, and the 9th.** The themes were handed out. He waited for the packet. *(Not settled what he did with the day.)*
-- **Night of the 9th to the 10th.** In his cell, 黄字二十三号, about 26 m in from the mouth, waiting, curtain down, the rain loud on the tiles. From there he cannot see the mouth, and beyond two or three cells the rain covers footsteps. He heard the drum: 四更, 四更一点, 四更二点. Nothing came.
-- **四更三点** [~01:48]. Nothing had come. A little after the stroke [~01:50] he went out of his cell, down the alley and out of the 黄 mouth, without the latrine placard. The soldier's stool at the mouth was empty: 马老三 had gone. He went up the avenue in the dark and the rain towards the one light, the lamp at the tower well, about 150 m.
+- **Night of the 8th, and the 9th.** The themes were handed out. Through the 9th he sat in his cell and wrote what he could of the other pieces, badly, and waited for the packet; he meant to copy the bought essay into his script through the small hours of the 10th.
+- **Night of the 9th to the 10th.** In his cell, 黄字二十三号, about 26 m in from the mouth, waiting, curtain down, the rain loud on the tiles. From there he cannot see the mouth, and beyond two or three cells the rain covers footsteps. He heard the drum: 三更五点, 四更一点, 四更二点. Nothing came.
+- **四更三点** [~01:48]. Nothing had come. A little after the stroke [~01:50] he went out of his cell, down the alley and out of the 黄 mouth, without the latrine placard. The soldier's stool at the mouth was empty: 马老三 had gone. He went up the avenue under the east eaves, past the low lanterns at the mouths, towards the one real light, the lamp at the tower well, about 150 m.
 - [~01:55] He came into the lamplight. Two soldiers stood at the well. He said: 「怎么这么晚？……丁顺？」 By the lamp he knew the courier: 丁顺, his family's old hand. 丁顺 said nothing. He stared at Fan like a man seeing a ghost. The packet came out of 丁顺's sash into 马老三's hand and Fan's in one breath. He took it into his robe.
 - [~01:57] A patrol lantern came up the avenue. He walked off north, round the tower. The patrol caught him behind it: 「哪一号的？」 He said nothing. 「不报号？带走！」 They took the packet from him and took him to the 提调's office, where he was held for the rest of the night.
 - **四更四点, 五更.** Held at the 提调's office.
@@ -51,7 +53,7 @@ To speak is to confess the bought essay (his degree, the cangue, a lifetime's ba
 - What 丁顺 was told when he was given the packet, or by whom.
 - That a corner of the packet's wrap was found in the dead man's hand. He has been told nothing of the scrap.
 - What any witness has said. Who the dead man was, beyond his name and cell. He had never heard of 陆守臣.
-- Anything of 丁顺's clothes or knees: the backbone gives him nothing of them. *(Not settled whether he noticed.)*
+- Anything of 丁顺's clothes or knees. He looked at 丁顺's face and nothing else; he saw a soldier soaked like any other, and did not look down.
 
 ## His public story
 
