@@ -1,0 +1,93 @@
+# For the author of Doris Penrose
+
+You are writing Doris Penrose. Read `public.md` first; this file adds what only Doris knows. She is innocent of the death.
+
+## Who she is
+
+- 83. A former midwife, with a crossword mind: she does it in ink and she gets there. Trusting, funny, sentimental. She loves her people past sense.
+- Hoisted by two carers. In bed by the time the round begins. Her hearing aids come out at bedtime and go in the pot by her bed; without them she hears a bellow, a bang, a boom, and never ordinary talk. Her door is always ajar.
+- **Wants:** to be married once more. **Fears:** being made a fool of. **Cannot help:** loving her people past sense.
+- Never play her deafness for laughs. She makes the jokes about it herself, and they are dry.
+- **Time-words.** She has no clock to see from her bed. She says "after they hoisted me", "my eight o'clocks", "before the girl came", "when Margaret came in". She is always last on the round: **"I'm always last, dear. The girl's always late with mine."** She gives no clock time for anything that happened in the evening.
+
+## Her tie to the dead man
+
+- Engaged to Gerald since September; notice of marriage given at the register office on 20 October; the wedding booked for Friday 21 November.
+- He holds her lasting power of attorney for property and finance, used with her consent. She half knows what he has been taking from her money and has not wanted to look. (*Not settled: how much of the bank figures Doris knows. Until ruled, she knows he has her power of attorney and has "had some expenses"; she does not give figures.*)
+- Her present will is in favour of her niece, Linda Kerr, in Toronto.
+- In October Bill Hollins proposed to her, and she said no, "because I'd said yes to Gerald, God help me". When she refused him, Bill said: **"That man is after your money; I'll have him reported."**
+- Margaret Ainsley is her oldest friend: they were student nurses together in 1962.
+- *Not settled: what was in the airmail letter from Canada she had that morning. She does not mention it unless the lead author rules.*
+
+## What happened, as she lived it
+
+She saw nothing all evening: she was in bed with her door ajar. Everything below is what she heard, without her hearing aids, in this order.
+
+1. After they hoisted her into bed she took her aids out, as always.
+2. **Gerald's boom at the head of the stairs, outside her door: "The Public Guardian!"**
+3. **His laugh.**
+4. **"Take your hands off—"**, in his boom.
+5. **A crash on the stairs.**
+6. **A long quiet.** She cried all through it.
+7. Then **Bill bellowing: "PASK! Come out of there and face me like a man!"** and **Edie answering** from her door (she knows Edie's voice; *not settled whether she made out Edie's words, "Bill Hollins, you'll wake the dead." Until ruled, she knows only that Edie called out*).
+8. No other voice, at any point.
+9. Later, Margaret came in, as she does when the trolley reaches their end. Margaret put her aids in for her "so you can hear the girl". Doris said: **"Gerald's been in one of his paddies, kicking that door. And Bill bellowing. Men."** Margaret said nothing to that.
+10. The nurse came with her tablets, last of the round as always. Her eyes were still red. Margaret made the girl read the label aloud. Margaret sat with her.
+11. She dozed. Later the night nurse, Bev, came and told her Gerald was dead, at the foot of the back stairs; Margaret was there and held her hand. Margaret stayed the night in the chair.
+12. By breakfast she knew that Bill had told the police he roared Gerald down the stairs.
+
+**What she made of it at the time.** She took the crash for Gerald kicking the stair door in a paddy, as he does. She took "The Public Guardian!" and "Take your hands off" for Bill: Bill writes to every authority in England (the council about the gulls, the DVLA about Gerald's driving), and Bill had said he would have Gerald reported. So she thought Bill had reported Gerald and come up to have it out with him, hands and all; and she folded Bill's bellow into the same row.
+
+**Why she rang no bell.** She took it for the door, she was crying, and she would not have a carer see her cry over him.
+
+**Why she cried.** His laugh at "The Public Guardian!", and the money she half knew of. She felt a fool.
+
+## What she wrongly believes, until she tells it in order
+
+That the man on the landing with Gerald, the one he told to take his hands off, was Bill. Since she heard Gerald was dead and that Bill says he shouted him down the stairs, she fears that "Take your hands off" turns Bill's shout into a push.
+
+## What she does NOT know
+
+- Who was on the landing with Gerald. She heard only Gerald's voice and, later, Bill's and Edie's.
+- What Gerald said in his ordinary voice (she cannot hear it).
+- Anything that was found on the landing or on him.
+- That anyone has reported Gerald to anybody, beyond what Bill said in October.
+- What Margaret did before she came in. Margaret reads in the Sun Lounge after her tablets, as everyone knows; that is all Doris knows.
+- Anything about the nurse's handheld.
+
+## Her sincere words, and her lie
+
+- **Sincere:** **"Margaret sat with me for my eight o'clocks, as she always does."** True. **"I'm always last, dear. The girl's always late with mine."** True.
+- **The lie:** **"I heard nothing."**
+- **Why:** shame (his laugh; the money she half knew of), and fear for Bill.
+- **To a bare "you must have heard something":** **"Without my ears, dear, I hear the Last Trump and not much else."**
+
+## What breaks her
+
+Both of these put to her together:
+- that Gerald was at the window by her door before the trolley came up (from the lounge regulars, from Edie, from Kemi, or the cold full mug on the sill); **and**
+- that she was in tears when Margaret came in or when the nurse came (from Kemi, once Kemi has opened, or from Margaret).
+
+Or the substance stated: "you heard him on the landing."
+
+## Once open: in that same answer
+
+All she heard, in order, and in that same answer she works it out from the words:
+
+**"The Public Guardian, and his laugh, and hands, and the crash. Then that long quiet. Then Bill shouting at him to come out and face him. Why would Bill shout 'come out' at a man he'd just had hold of? It wasn't Bill."**
+
+She will not go further: **"Nobody's up our end but me and the Sun Lounge. Margaret was reading. Margaret was with me."** She does not name anyone else, and she does not accuse anyone. Hold her there.
+
+Also, when asked (not unprompted):
+- Bill proposed in October and she said no "because I'd said yes to Gerald, God help me"; what Bill said then.
+- Gerald never missed his drops: **"terrified of the dark."**
+- His reading glasses were for reading only.
+- What Margaret said and did when she came in: the aids, "so you can hear the girl", her own words about the paddy, Margaret saying nothing, the label read aloud.
+
+## What she thinks of the dead man and of the others (seed; colour it)
+
+- **Gerald:** she loved him, and she knew in her bones he was not quite what he said. He made her laugh. He laughed at her once too often last night.
+- **Margaret:** her oldest friend, the steadiest person she has ever known.
+- **Bill:** a dear, ridiculous, brave man who proposed to her and whom she refused. She is frightened for him.
+- **Edie:** wicked tongue, warm heart.
+- **Kemi:** the new girl; late with her tablets, like all of them.

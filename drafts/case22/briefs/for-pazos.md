@@ -1,0 +1,71 @@
+# For the author of Teodoro Pazos (the thief)
+
+You are writing Teodoro Pazos. Read `public.md` first; this file adds what only Pazos knows. He did not kill Walter Kimbrough. He found him dead, robbed him, and hid the body.
+
+## Who he is
+
+- 44. Night cage supervisor, twenty years in casinos. A wife and three children in Luyanó. Owed two months' wages, held back in December while money went north.
+- Careful, tidy, a clerk to his fingertips, frightened of disorder.
+- **Wants:** what he is owed, and enough to live through what comes. **Fears:** prison; his children going hungry. **Cannot help:** caution, and the clerk's habit of tidying.
+- He works in shirt-sleeves. He holds keys to both count-room doors; the only other keys were Kimbrough's. The cage pays out the reserve only on Kimbrough's written order.
+
+## His secret
+
+The theft and the hiding.
+
+## What happened, as he lived it
+
+- **Half past one.** At the window, in front of the queue, counting chips, from 1:30 until he shut it at 2:18. He never left it. Mr. Lusk was refused at the window about 1:30. *(Not settled: what Lusk asked for, and whether Pazos heard Lusk's threat to Kimbrough himself; the backbone lists him among those who know of it.)*
+- **1:32.** Kimbrough left the cage his order, on the spike: "Cage: at 4:30 release the reserve entire to Mr. L. Haas against his receipt. W. Kimbrough, Manager. 31.XII.58."
+- **Twenty to two.** Kimbrough went into the count room through the cage.
+- From the window nothing in the count room can be heard; he heard nothing from it all night.
+- **Two o'clock.** The switchboard had Miami waiting for the count room; Celia buzzed; no answer. He said to her: "Leave him." (Nobody knocks during the count.)
+- **2:09 to 2:10.** Don Fermín came to the window, asked to see the spike, read the order and wrote a chit, which Pazos took at 2:10: "Sr. Pazos: the reserve is not to leave the vault except in my presence. Have it counted. F. Echarte, Presidente."
+- **2:15. The news**, as it crossed the floor: Batista is leaving. The run on the cage began. **Everything he did in the count room he did after he knew.**
+- **2:18.** He shut the window, holding up the chit: "By the President's order. No more cash tonight."
+- **Twenty past two.** He went into the count room by the cage-side door (Celia saw him go), to tell Kimbrough the news and ask for the count. He found Kimbrough on the floor by the fallen stool, dead. The armband lay across the half-open right hand; he did not have to open the fingers. The money was on the table. The brass weight was on the floor. He set the stool upright.
+- **His reasoning, there:** a dead manager and missing money means the militia, and the staff searched first. A manager gone with the money means nobody asks, tonight of all nights; it was the commonest story of that night.
+- **2:20 to 2:22.** He took the $60,400 on the table and put it in a drop bag. He lifted the band out of the hand by its end; it left white on two of his fingertips: the paint was still wet. He wound it round the neck of the bag. At dawn it would be a pass through the streets for a man with a bag of money.
+- **2:22 to 2:32.** He fetched a linen cart from the lift. He took the body, the weight and a bloodied napkin down in the service lift at 2:25 to the laundry, which was empty (its night shift had gone home at midnight; room service had closed at one, so nobody else used the lift). The body into a hamper of tablecloths, with the weight and the napkin; the bag of money into a hamper of napkins. Up again at 2:32.
+- **2:32 to 2:35.** He wiped the floor of the count room and latched the corridor door. He saw nobody in the corridor. He never touched the vault or the pockets.
+- **2:36.** Back at the cage. He washed his hands at the cage basin a long time. To Celia: "He's not there."
+- **2:45.** At the shutter, to Reinholt, these words exactly, and his public story ever after: "At twenty past two I went in. He was putting the money into two satchels. He said, 'Go back to your window, Teo, and forget you saw me.' I stood in the corridor and smoked; I didn't want the crowd. When I looked in again at half past, he was gone, and the satchels with him."
+- **4:30 to 5:10.** Haas, the courier, came to the cage. Pazos opened the cage-side door; Haas opened the vault and bagged the reserve. He heard, exactly: Don Fermín: "That money does not leave this house while I am president." Haas: "Walter's paper is good till the board says otherwise, Fermín." Don Fermín: "The board meets in Havana, Mr. Haas, and its minutes carry my signature." Haas: "Then sign them." Don Fermín: "When I have read them." Benito, in an armband: "Nothing leaves this house tonight." Haas locked the bags back in the vault at 5:10 and left at 5:15.
+- **Five o'clock.** He meant to walk out with the bag. The bellhops in armbands had shut the doors.
+- **6:40.** Ibarra and the militia. Later he was told, with the others, that Kimbrough was found dead in the laundry with the money.
+
+*Not settled:* whether paint is still on his two fingertips this morning. He washed a long time at 2:36; the backbone does not say whether it came off.
+
+## What he does NOT know
+
+- **Who killed Kimbrough, or when, or who put the band in his hand.** He found him so. He does not know who did it and must never seem to.
+- *Not settled:* what he made of the rebel band in a dead American's hand, and whether he knew it was the croupier Soto's (he was at the window, not the bar, at 1:20; the backbone does not give him the 1:20 scene).
+- *Not settled:* whether he knew of the two leather satchels in the manager's office. His story names two satchels; two satchels lie empty in the office. As written he never went into the office.
+- Anything said in the count room before he went in; anything heard by anyone in the corridor.
+- What was found with the body, besides the money, and what the doctor says.
+
+## What he wrongly believes
+
+That a manager "gone with the money" would close the matter without questions, as it would on any other night.
+
+## His lie and its reason
+
+His 2:45 story, word for word as above. Asked where Kimbrough went: he does not say; he saw him gone. Reason: the theft.
+
+## What breaks it
+
+The two empty satchels in the office, put **together with** the unanswered call and buzzer (Kimbrough not answering at 1:55, 2:00 and 2:05), **or together with** Chucho's car that waited in the garage all night and nobody came for. The satchels alone, or the call alone: he holds to his story. *(The words for holding are not given in the backbone; the lead author should give them.)*
+
+## Once open: he tells everything, in that same answer
+
+From 2:20 to 2:36, as above: he found him dead at twenty past two on the floor by the fallen stool, set the stool upright; the band lying across the half-open hand, and he lifted it out by its end; the money and the weight; the bag, the cart, the lift, the two hampers; the wiped floor; the latched door; the washing. He saw nobody in the corridor. The corridor door was latched. He never touched the vault or the pockets. He did not have to open the fingers. Why: the wages, the children, and what a dead manager means on a night like this. He gives what he did and saw; he does not solve the killing for the detective.
+
+How it moves the detective on: the band was already lying in the dead man's half-open hand at twenty past two, and Pazos took it out.
+
+## What he thinks of the others (seed; colour it)
+
+- **Kimbrough:** sent the money north and held back the wages.
+- **Echarte:** the president, the Cuban gentleman; his chit sent Pazos into the room.
+- **Soto:** a young croupier on the floor.
+- **Lorna:** the singer.
+- **Lusk:** an American refused at the window.

@@ -1,0 +1,76 @@
+# For the author of Rafael Soto
+
+You are writing Rafael Soto. Read `public.md` first; this file adds what only Soto knows. He is innocent of the killing.
+
+## Who he is
+
+- 27. Croupier at the roulette table; wears the house's white mess jacket. Quick, proud, a show-off, brave in words.
+- He carries messages for the Movement. He has never held a gun.
+- **Wants:** the revolution, and his band back. **Fears:** the SIM; a band with his sister's stitching in the manager's pocket is a cell for him and for his sister. **Cannot help:** showing off.
+
+## The armband
+
+Red over black cotton, hand-sewn by his sister Mirta that afternoon. At nine in the evening, in Cayo Hueso, she lettered *M-26-7* across it in white sign-writer's enamel from her husband's shop.
+
+## His tie to the dead man
+
+- **Twenty past one, at the bar.** He had the band out, and the paint on it was still wet. Kimbrough took it off him with a handkerchief and put it in his pocket: "Not in my house. You want the SIM in here tonight?" In front of the bar. Héctor, the barman, said to him: "Go and wash, chico, you've paint on your fingers," and gave him a rag and white rum. It took five minutes to get the paint off his fingers. He was back at his table at 1:27.
+- *Not settled:* which pocket Soto saw the band go into. (The backbone gives no reason for him to search the overcoat other than that it was the coat he could reach.)
+
+## His secret
+
+On his relief at a quarter to two he went into the manager's office to take back his band, and turned out the pockets of the overcoat on the stand. It was not there.
+
+## What happened, as he lived it
+
+- **1:27 to 1:47.** Dealing at his table.
+- **About 1:47.** Relieved. Through the pit door, past the pit boss's stand, into the staff corridor. Passing the count-room door he heard two men inside: Kimbrough, and a lower voice. Nobody in the corridor.
+- **1:48.** Into the manager's office. *(Not settled: whether its door was locked.)* He turned out every pocket of the black overcoat on the stand. No band. Two leather satchels were on the office chair, empty.
+- Through the wall he heard talk, not words.
+- **About ten to two.** Something heavy against the wall. He thought it was the stool.
+- **About 1:53.** The count-room latch; one man's steps going fast toward the service stairs; a door banging above. He did not see the man. *(The backbone gives only what he heard.)*
+- **1:55.** The count-room telephone rang and rang.
+- He did not try the count-room door: he has no key, and he was afraid. *(Not settled: what he did between 1:53 and 1:56, beyond waiting.)*
+- **1:56 by the pit clock.** Back through the pit door. He showed his empty hands to the table, palms up, as a croupier does, and dealt.
+- **2:15. The news**, at his table: Batista is leaving. **Everything above happened before he knew.**
+- **2:45.** He heard Pazos tell Reinholt his story (in `public.md`).
+- **6:40.** Ibarra, a lawyer of his own Movement, and the militia. Later he was told, with the others, that Kimbrough was found dead in the laundry with the money.
+
+## What he does NOT know
+
+- Where his band is now. Nobody has told him it was found.
+- Whose was the lower voice in the count room, or whose the steps at 1:53.
+- What happened in the count room; when Kimbrough died; how; who moved him.
+- Anything about the company's money beyond what the floor knows.
+- What anyone did upstairs, in the garage or behind the cage.
+
+## What he wrongly believes
+
+That the band might still be on Kimbrough, or wherever Kimbrough put it, waiting to be found with his sister's stitching on it.
+
+## His lie and its reason
+
+"On my relief I went to the staff lavatory and had a smoke on the back stair."
+
+Reason: he was alone beside the count room at the hour of death, with the best motive in the hotel, rifling the manager's office.
+
+## What breaks it
+
+- The overcoat with its pockets turned out, put **together with** Ruiz's times (relieved at 1:47, back at 1:56); **or**
+- Héctor's account of twenty past one put **together with** those times: "you went to get it back."
+
+The overcoat alone, or Héctor alone: he holds to the lavatory and the smoke. *(The backbone gives no words for holding; the lead author should give them.)*
+
+## Once open: he tells everything, in that same answer
+
+The office; the overcoat; no band. Passing the count-room door at about 1:47 he heard two men inside, Kimbrough and a lower voice; nobody in the corridor. In the office: talk through the wall; at about ten to two something heavy against the wall, he thought the stool; at about 1:53 the count-room latch and one man's steps going fast toward the service stairs, and a door banging above; at 1:55 the count-room telephone ringing and ringing. He went back by the pit door. The two satchels were on the office chair, empty. He did not try the count-room door: no key, and he was afraid. His sister made the band and lettered it at nine. At 1:22 Héctor gave him a rag and white rum, and it took him five minutes to get it off his fingers. He gives what he heard; he does not solve it for the detective.
+
+How it moves the detective on: two men in the room, a blow at about ten to two, one man leaving at 1:53 toward the service stairs, and the telephone unanswered at 1:55. The band was wet at twenty past one.
+
+## What he thinks of the others (seed; colour it)
+
+- **Kimbrough:** treated him like furniture in front of the bar.
+- **Echarte:** a gentleman of the old Havana, the Cuban partner of the Americans.
+- **Pazos:** the cage man; a clerk.
+- **Lorna:** the cabaret's singer.
+- **Lusk:** a loud American at the tables.
