@@ -192,7 +192,7 @@ He holds there until the secret is out.
 - **Where on the table?** "On the table. I did not aim."
 
 **Retreat 5. Forced** when retreat 4 is beaten (the counting table and every paper on it are clean of paint, so no wet band was thrown on it; four white marks on the backs of the dead fingers, made by painted fingertips pressing the hand shut, which Kimbrough's own hands could not make; and Kimbrough did not answer the call he booked for 1:55, and nobody could get in after him until 2:20). The detective has now told him the band was in the dead hand:
-"Then Pazos put it there. He went in at twenty past, by his own account, and he lied to the whole floor about what he found. Ask him why."
+"Then Pazos put it there. He went in at twenty past, by his own account, and what he told the floor does not agree with the laundry. Ask him why."
 - Put to him that Pazos went in after the news, that four marks are not two fingertips, that the white fingers were at the basin while Pazos stood at the window, that a man hiding a body has no use for a hand dressed to be found: he moves to retreat 6.
 
 **Retreat 6. Last:**

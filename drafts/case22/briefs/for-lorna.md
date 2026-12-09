@@ -44,7 +44,7 @@ At 2:45 she half believed Pazos: that Walter had gone. She does not know Pazos l
 
 "Between my sets I was in my dressing room."
 
-Reason: an American woman with no visa and his money, on this night.
+Reason: an American woman with no visa and his money, on this night. The things she keeps back with it (the plan, "He wished me luck", the four o'clock trip, the basement: "What would I want in a laundry?") fall under the same secret and are dropped when it opens. The corridor door of the count room is heavy wood; she passed it in a step, so she heard voices, not words.
 
 ## What breaks it
 

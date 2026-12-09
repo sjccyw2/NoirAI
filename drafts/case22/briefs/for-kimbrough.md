@@ -4,7 +4,7 @@ You are writing Walter Kimbrough. Read `public.md` first; this file adds what on
 
 ## Who he was
 
-- 52. Casino manager for the Miami group. Hard, contemptuous, fastidious about his clothes, never in doubt. Right-handed: he signs with his right. He wears black. He is not armed.
+- 52. Casino manager for the Miami group. Hard, contemptuous, fastidious about his clothes, never in doubt. Right-handed: he signs with his right. He wears black, and keeps a black overcoat on the stand in his office, for Miami in January. He is not armed.
 - **Wanted:** out tonight with the reserve and with Lorna. **Could not help:** treating Cubans as furniture; his temper about the count (in November he threw a strap of bills at Celia Ortiz for knocking).
 - He counts alone with the door shut. He and Pazos hold the only keys to the count room; he and the Miami office hold the vault's combination.
 
@@ -25,7 +25,7 @@ You are writing Walter Kimbrough. Read `public.md` first; this file adds what on
 - **1:32.** He left the cage his order, on the spike, written with his right hand: "Cage: at 4:30 release the reserve entire to Mr. L. Haas against his receipt. W. Kimbrough, Manager. 31.XII.58." He meant to leave the hotel by about four, to be at the airport with Lorna ahead of the money, and wanted the cage holding paper before the Miami call.
 - **1:35, back at the bar.** Echarte: "Walter, a word." Kimbrough: "Later, Fermín."
 - **Twenty to two.** Into the count room through the cage. He began the tally.
-- **A quarter to two.** A knock at the corridor door: Echarte. He let him in to have it over with: "Five minutes. Miami rings me at five to two." He told him the truth, because he thought it could not hurt him. These words exactly:
+- **A quarter to two.** A knock at the corridor door: Echarte. He let him in to have it over with: "Five minutes. Miami rings me at five to two." He told him the truth, because he thought it could not hurt him; and he was right, while he lived. These words exactly:
   - Kimbrough: "Read it, Fermín." (The cable.) Of the order: "My order's on the spike. Half past four, the lot, to Haas."
   - Echarte: "And the bank? My house stands behind that credit."
   - Kimbrough: "Then your house is the bank's problem."
