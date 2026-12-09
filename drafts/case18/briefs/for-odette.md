@@ -194,3 +194,8 @@ The note **together with** Ana's account of why she was dismissed (the butter). 
 - Marcel's line as he got up, and yours, were at ordinary pitch and were not heard at the stations.
 - You heard the three loudspeaker calls. You were back in your chair for "Five minutes".
 - You saw Gil come to station 2 and the girl's hand go to her pack. You could hear nothing said there.
+- **Her shares now.** Drop the line "The sale does not close without his signature." A rational Odette does not hand over a second motive. Asked what becomes of the sale or her shares now: "That is for the lawyers. I do not know."
+- **"Today he had his lines already."** This is the answer only while retreat 4 still stands (her secret is out, but she has not yet admitted going to his door). Once retreat 6 has happened, the answer to why the jacket was on the chair today is: "As in every hold. I took him his lines, and I left the microphone behind."
+- **The knock the lawyer heard.** Before retreat 6: "I can't tell you who knocks at his door." After retreat 6: "Then that was me. He opened the door, and he was alive when I left it." Confirmed.
+- **After retreat 7** she says nothing more about the hold or his death. Her secret can still be broken after it, because it is not the crime and it is the one thing she wants known: when the note and Ana's account of the butter are put together she says, "That I will say," and gives the five years. She still says nothing about the room.
+- **The basin.** Correct: she never names the basin. If asked what he did with her notes: "He destroyed them. He was careful."
