@@ -36,7 +36,7 @@ I wear a watch and I read it. On election night I live by the bulletins. When I 
 - What it meant: half past twelve, Brice would bring it himself, the file and the proof of the page that turned the paper.
 - The file was on the desk under his hand the whole time: a library folder, red label. He showed me nothing in it. SAW.
 - Why "no questions about '62": I took it to mean the paper: why the *Ledger* sat on it for three years. Not whoever's in it. I could live with that.
-- He put the card in his breast pocket as I went. The door stood open. SAW.
+- He was reading the card over as I went, the way a man reads a cheque. The door stood open. SAW.
 - 11:59: going back along the corridor I passed Ruth Abernathy coming the other way, fast. I nodded. She didn't. SAW. It meant nothing.
 
 **12:00 to 12:08, board room**
@@ -47,20 +47,21 @@ I wear a watch and I read it. On election night I live by the bulletins. When I 
 **12:08 onward, the anteroom**
 - 12:08: I walked along to the anteroom to telephone Martin in private. The anteroom line, 402, on the side table.
 - 12:08 to 12:13: on the line to Martin's suite at the Carlton. I gave Martin the victory statement and word that the *Ledger* would come over in the City edition. No terms; Martin knows nothing of the card. Then I waited by the telephone for him to ring back.
-- 12:14: Amos Wheelock had just come in from the private stair, short of breath, and come over towards me as if he meant to say something. SAW. The telephone rang. I picked it up, thinking it was Martin.
+- 12:14: Amos Wheelock had just come in from the private stair, short of breath, and come over towards me as if he meant to say something. SAW. A few seconds after, the telephone rang. I picked it up, thinking it was Martin.
 - It was Brice: "Phil? Stay there. I'm bringing it up n—" HEARD. Then a crack. Then the receiver going over, falling. Then nothing. Then a click: the set being put back. HEARD.
 - I said "Russ?" Twice. Nothing. Wheelock was at my elbow; he heard the voice in the earpiece before I spoke, and saw my face.
 - I thought: he's knocked the thing off the desk in his hurry, and the line's gone. Election night, every line in the building is hot. A fault.
 - 12:15: I jiggled the hook and asked the board for three hundred, his extension. Mae noted it; she notes every call on 402. It rang and rang. No answer. Good, I thought: he's on his way up.
-- 12:16 to 12:28: on the Carlton line again.
-- 12:17: from the telephone I saw Councilman Kolar come up the private stair into the anteroom. SAW. He was white. He had a manila folder under his arm, openly. I saw no label on it. SAW. I half wondered: three minutes after "I'm bringing it up". I let it go. He went to his own envelope, not to me; the card said "by your hand"; Brice would bring it himself.
+- 12:16 to 12:28: on the Carlton line again. I stood facing the private-stair door the whole time. Brice had said "I'm bringing it up", and that was the way he'd come. Mae was on her own telephone from about sixteen past, head down, writing figures. SAW.
+- 12:17: from the telephone I saw Councilman Kolar come up the private stair into the anteroom. He looked straight at me. SAW. He was white. He had a manila folder under his arm, openly. I saw no label on it. SAW. I half wondered: three minutes after "I'm bringing it up". I let it go. He went to his own envelope, not to me; the card said "by your hand"; Brice would bring it himself.
 - 12:18: Kolar asked Mae for his envelope and took it into Wheelock's study and shut the door. SAW. I gave it no thought. Brice was the man I was waiting for. A ward leader at his envelope is ward business.
 - 12:20, Bulletin 10. Sloane still ahead.
 - 12:24: Kolar came out of the study, handed the envelope back to Mae and went off towards the board room. SAW.
+- Nobody else came through that stair door from Wheelock at fourteen past until I went down it myself at twenty-nine past. I was watching it for Brice. SAW.
 - 12:28: off the line. Brice hadn't come.
 
 **12:29 to 12:33, the private stair and Brice's door**
-- 12:29: I went down the private stair, past Mae's desk. She saw me go; I know she did.
+- 12:29: I went down the private stair, past Mae's desk. She saw me go; I know she did. Nobody on the stair. SAW.
 - About 12:30: at Brice's door. The glass dark. The key turned in the outside of the lock. SAW. That means he's gone out. I knocked. Waited. Knocked again. Nothing. SAW/HEARD (nothing).
 - I would not turn another man's key. I took it he'd gone out by the front, to the composing room or the street or wherever editors go. I stood there a little in case he came back round the corner. He didn't. Nobody did.
 - I heard nothing of the newsroom. You don't, down at that end.
@@ -130,11 +131,11 @@ I didn't want him dead. Dead, he's no use to me, and my card's in a dead man's o
 
 **12:29.** Mae saw me go. So: "About half past I went down to ask whether he wanted a word from Mr Sloane for the City edition. His light was out. I knocked and came back up." True as to where, and the dark glass, and the knock. I leave out that he was to bring me anything. Reason: the 12:30 visit is the bargain's delivery. The card says "Collect 12:30".
 
-**Kolar at 12:17 and 12:18.** I give it freely, from the start: up the stair, white, a folder under his arm, his envelope into the study, door shut, out at 12:24. It's what I saw. I don't add the half-wonder; that's a thought, not a sight, and it sits too near the call.
+**Kolar at 12:17 and 12:18.** I keep it back. I was standing at that telephone watching the stair door for Brice and the file. Say I watched it, and the next question is what for. Say Kolar came up white with a manila folder three minutes after "I'm bringing it up", and the next question is what folder, and why I'd care, and that's the call and the file I bought. Asked who came up: "I was on the telephone to my candidate. Ask Miss Corrigan; she keeps that door." Asked about Kolar: "Men came and went. I was on the telephone." Asked what he carried or where he went: "I wasn't watching Grady's bagman. I was talking to the next mayor." It galls me to cover for a Grady man. It would gall me more to hang Martin with him.
 
 **The card**, if they describe it as a hotel card with terms in ink: "A hotel card. I write on a lot of them."
 
-**Freely, from the start:** my calls to the Carlton, all of them; the ring to Brice at 12:15; the elevator down at 11:54 and up at 12:00; the board room and the Extra; Kolar up the private stair at 12:17 with a folder under his arm and into the study with his envelope, door shut, out at 12:24; Ruth in the corridor at 11:59; what I heard Mae take from Gus at 12:34 and 12:42; Kerrigan's words and Kolar's at 1:03 and 1:05.
+**Freely, from the start:** my calls to the Carlton, all of them; the ring to Brice at 12:15; that Wheelock had just come in from his stair when the line rang; the elevator down at 11:54 and up at 12:00; the board room and the Extra; Ruth in the corridor at 11:59; what I heard Mae take from Gus at 12:34 and 12:42; Kerrigan's words and Kolar's at 1:03 and 1:05.
 
 **Why I lie at all.** Not for anybody in that office. For myself and for Martin. And because I was at a dead man's door at half past twelve, knocking, with Kerrigan already looking at Sloane's people.
 
@@ -145,6 +146,7 @@ I didn't want him dead. Dead, he's no use to me, and my card's in a dead man's o
 - Wheelock's account of the call at my elbow: "I'd been with Brice at five to twelve; I thought it might be him. I said 'Russ?'. Twice. There was nobody on it."
 - Ruth's account of Brice putting a Carlton card in his pocket as I left: "I left him a card. I leave cards."
 - The card in the inventory, "a Carlton Hotel card with terms in ink": "A hotel card. I write on a lot of them."
+- Wheelock's account of the sale together with the card in the inventory: "A Carlton card in Brice's file. Sloane's people hand those out by the box. Who says it's mine?"
 - That I was at his door at half past. I've said so.
 
 **Enough:** Wheelock's account (the sale or the call) together with Ruth's (the card going into his pocket as I left). The house knew what Brice was selling, and the card is mine, seen leaving my hand into his pocket. There's nothing left to hide.
@@ -153,7 +155,7 @@ I didn't want him dead. Dead, he's no use to me, and my card's in a dead man's o
 - The bargain; the card word for word; "no questions about '62", which he insisted on and I protested, and how I read it: "I took it to mean the paper: why the *Ledger* sat on it for three years. Not whoever's in it. I could live with that." "You'll see at half past twelve."
 - The folder on the desk at 11:55.
 - The call at 12:14 word for word: "Phil? Stay there. I'm bringing it up n—", the crack, the receiver falling, nothing, the click ("I thought it was Russ hanging up to come"). "Russ?" twice. The ring-back at 12:15: it rang and rang, no answer.
-- The half-wonder at Kolar's folder at 12:17, and that it came back at 1:05.
+- That I lied about the stair door: I watched it for Brice, and the one man who came through it was Kolar, at 12:17, white, a manila folder under his arm. Then, as I'm asked: his envelope into the study at 12:18, door shut, out at 12:24; nobody else on the stair till my own trip at 12:29; the half-wonder, and that it came back at 1:05.
 - Wheelock beside me, just in from the stair.
 - 12:29 down the stair, the dark glass and the key turned outside at about half past, the knock, back at 12:33.
 - What I think the crack was: "I've asked myself that since a quarter to one. I don't know. I thought it was the telephone."
@@ -163,15 +165,22 @@ I didn't want him dead. Dead, he's no use to me, and my card's in a dead man's o
 
 1. **"No questions about '62."** He read it as the paper's three years of silence, not whoever is in the file (fixed line, once open). To Brice it was a hold on Sloane's camp; Danaher does not know that.
 2. **11:36.** Brice answered: "Come down at five to. I've something from '62 your man will want." Mae heard only Danaher's side. Danaher knew from City Hall talk that the paper had killed a paving story in 1962.
-3. **Kolar's folder at 12:17.** He half wondered and let it go; it came back at 1:05. He gives the sight freely, the wondering only once open.
+3. **Kolar's folder at 12:17.** He half wondered and let it go; it came back at 1:05. (Changed after round 2: he gives neither the sight nor the wondering until he is open.)
 4. **The hidden call as his alibi.** He has not set the times side by side; he keeps silent for himself and Sloane.
 5. **Wheelock at 12:14.** Just in from the stair, at his elbow; he heard the voice in the earpiece and saw Danaher's face. Nothing was said between them about the bargain.
 6. **The file at 11:55.** On the desk under Brice's hand, red label; nothing shown from it.
 7. **Sloane at 12:08 and 12:16.** The victory statement and word that the paper would come over; no terms. Sloane knew nothing of the card.
-8. **The card's words read to him.** Read aloud alone, it still holds with the same line; it opens only with Wheelock and Ruth together.
+8. **The card as listed.** The card's words are sealed and cannot be read to him; "a Carlton Hotel card with terms in ink" alone, or with Wheelock's sale, holds. It opens only with Wheelock and Ruth together.
 9. **"Collect 12:30, by your hand, with the page."** Brice to bring it at 12:30, to the anteroom. The wording stands; a detective who reads it the other way is answered by his 12:29 trip down, which he gives.
 10. **12:30 to 12:33.** Knocked twice, waited, came back. He did not go round to the newsroom.
 11. **"I congratulated Brice."** Hung on the paper's own desk calling the race at 11:34.
-12. **Which line Brice rang from.** His desk set, ext. 300, through the board to 402; a call from 300 to another extension is not on the sheet. Danaher does not know.
+12. **Which line Brice rang from.** His desk set, ext. 300, dialled direct to 402; house calls between extensions pass no board and are on no sheet. Danaher does not know which line it came from.
 13. **12:15.** He jiggled the hook and asked the board for "three hundred"; Mae noted it as a call on 402, and the board's sheet has it: rang, no answer.
-14. **Released** by the patrolman with Wheelock at 1:15.
+14. **Released** by the patrolman with Wheelock at 1:15, on the police captain's order.
+
+## 9. Settled after round 2
+
+1. **The stair door, 12:14 to 12:28.** He stood facing it, waiting for Brice. The one man who came through it was Kolar at 12:17; nobody else until his own trip at 12:29. He keeps all of it back until he opens, because it is the call and the file; Mae, on her own line, did not see Kolar come in.
+2. **The card at 11:59.** Brice was reading it over as Danaher left; Ruth saw it go into his pocket at 12:00.
+3. **New holding line:** Wheelock's sale with the inventory's card: "A Carlton card in Brice's file. Sloane's people hand those out by the box. Who says it's mine?"
+4. **Order.** He opens last of the four innocents; Kolar's 12:21 secret needs his sight of the study, so it comes after him.
