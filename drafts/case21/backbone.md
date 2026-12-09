@@ -53,7 +53,7 @@ No step rests on Margaret's slip or on elimination alone: proof 2 names her by h
 
 - **The Major.** He has confessed. A shout is no crime, and the file could close as an accident.
 - **Kemi, the agency nurse.** A stranger, a nurse, in charge of the shift; someone with training closed his eyes; she found his room empty and started no search.
-- **Edie.** She lives on the landing, she was at that window "at eight", and he was going to report her to the manager on Friday.
+- **Edie.** She lives on the landing, her lipstick is on the ends behind that curtain, she says she never went out to it, and he was going to report her to the manager on Friday.
 - **Margaret's alibi.** Margaret was "with Doris for her eight o'clocks", and everyone, Doris included, says so. On paper it covers the very "eight" of the Major's roar. Her forty years as a ward sister are not on paper: the residents say it.
 - **The niece in Toronto,** heir under the present will; and the Major's letter from the DVLA (he reported the Commander's driving).
 
@@ -338,7 +338,7 @@ Re-run after round 2, against the lead author's rulings. The question for each p
 - The Major's playbook: his secret opens only on Doris's account; the words for every hold, and "That is between the lady and me, sir" for the proposal; his `truthPayload` carries "Then I was shouting at a dead man", the proposal, and his own observations.
 - `timekeeping`: "'The eight o'clocks' is the name of the evening medication round, not a clock time. It reaches each resident at a different time, which only the nurse's own history records. No other words in this case are clock times."
 - `timeOfDeath`: as set above.
-- Margaret's public `description` does not say she was a ward sister or a nurse; the residents' `relationships` and playbooks carry it. The `opening` and `crimeScene.backgroundStory` must not set out the order of the round or date the cocoa.
+- Margaret's public `description` does not say she was a ward sister or a nurse; the residents' `relationships` and playbooks carry it. The `opening` and `crimeScene.backgroundStory` must not set out the order of the round, date the cocoa, or say how he drinks it.
 - `globalTimeline`: every event a resident witnesses is written in their own reckoning ("after your eight o'clocks in the lounge"), never a clock time; the Major's lounge event does not say when Pask left (he did not mark it), and Edie's knowledge of when he left and how he drinks his cocoa sits in her `secret`/`truthPayload`, not in an event she can give before she is open; events shared by staff and residents are split. Kemi's events carry her history's times, marked as read from it. The Major has no event that tells him when the Commander fell.
 - Playbooks with given words for every hold: every resident asked a time ("After the lounge, dear. I don't wear a watch for the trolley."); Doris stops at "Margaret was with me"; Kemi's "It's on the chart" and "As the list on the handheld runs" until open, and room-by-room answers after; every resident gives only their own place in the round; Margaret's six retreats and what forces each, and in her playbook: Doris's words count for her secret only once Doris has said them in this game (only an instruction to the model, but the right one).
 - `partnerQuestion` (open point).
