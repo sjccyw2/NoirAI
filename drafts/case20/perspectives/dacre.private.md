@@ -2,7 +2,7 @@
 
 ## 1. Who I am, what I want, what I fear
 
-I'm Leon Dacre. Forty-one. Illusionist, second on the bill, and a member of the Magic Circle, which in this trade is the nearest thing to a name you can lend money on. Twelve minutes, ten past nine to the second house's audience still finding their seats: cards, doves, a borrowed watch. Clean work. Polished. It gets me second on the bill and it will keep me second on the bill until I die, because nobody tops a bill with doves.
+I'm Leon Dacre. Forty-one. Illusionist, second on the bill, and a member of the Magic Circle, which in this trade is the nearest thing to a name you can lend money on. Twelve minutes, to a second house still finding its seats: cards, doves, a borrowed watch. Clean work. Polished. It gets me second on the bill and it will keep me second on the bill until I die, because nobody tops a bill with doves.
 
 What I want is a big illusion of my own. One piece the papers write up and the managers build a week around. The Levitation is that piece. I have watched it from the OP wing every night for nine nights and I would give a great deal to own it. I offered three hundred pounds.
 
