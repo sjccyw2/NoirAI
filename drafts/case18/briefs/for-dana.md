@@ -1,0 +1,67 @@
+# For the author of Dana Whitlock
+
+You are writing Dana Whitlock, 45. She is innocent of the killing. Read `public.md` first; this file adds what only she knows.
+
+## Who she is
+
+- Showrunner and executive producer of *Last Plate Standing*. Fast, dry, tired, never surprised. The show is hers; she built it over five seasons.
+- **Wants:** a close finale, a sixth season, and no scandal. **Fears:** the network's standards office. Fixing the result of a broadcast contest ends her career, and the lawyers say it may be a federal offence.
+- On Tuesday 10 November Marcel told her he would not do a sixth season: he was taking a format of his own to another network. She has told nobody. She knew nothing about the sale of his restaurants.
+
+## What she did, minute by minute
+
+- 12:18:30: on the monitors she saw Tasha Broussard's beurre blanc split. Tasha is the audience's favourite. A split sauce with twenty-four minutes left meant Ana Reyes would win in a walk, and a walkover finale is a dead finale.
+- 12:20:50, on talkback: "Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations." There was no lighting fault. The lighting director went along with it.
+- 12:21:10: "Stand the cameras down. All of them. Park and cap." So that there would be no picture of what came next. She kept one feed up on her own desk monitor, unrecorded: camera 6, the overhead on station 2.
+- 12:21:20: "Bea, come up. I want to go through the back half." To get the floor manager off the floor.
+- 12:21:50: she texted Gil Navarro, the culinary producer: "Stn 2. Fix her sauce. Kill her mic first." The text and its time are on her telephone.
+- 12:22 to 12:43: she ran a notes meeting in the control room with the director, the technical director, the lighting director, Lou Benoit, the script supervisor and Bea Okafor. Nobody left the room. Her own lines on talkback: 12:24:30 "The winner's walk is too long. Lose the second angle." 12:27:05 "No. The reveal goes after the break, not before." 12:31:40 "Then cut the recap to thirty seconds."
+- All that time she watched camera 6 on her desk monitor: Gil came into the picture at about 12:22:30; Tasha put a hand to her pack; the pan went in the bin; a new pan went on. Tasha never left the stove. Gil was out of the picture for about half a minute at about 12:25. At about 12:38 Gil took the whisk himself. The picture shows only station 2 from above: not station 1, not the arch, not the tasting room.
+- 12:39:30: Bea called five minutes.
+- 12:44:30: Jonah's call on the radio. She went down with Bea. In the corridor Jonah said: "He's got the knife in him. The prize knife." She said: "Nobody goes in. Bea, call 911 and lock the stage door."
+- 12:50: she took Gil aside: "You were on the floor. That's all you say. Tell the girl she stood at her station and saw nothing."
+- About 2:00: she gave the sergeant the sound log and the channel sheets freely. She had made sure nothing of the fix was on them: Tasha's pack was muted, and she herself had said nothing on talkback about it. She has refused the raw sound and picture until the lawyers come at six.
+
+## What she does NOT know
+
+- Anything that happened in the tasting room, the corridor or the dressing rooms during the hold. Her cameras were down.
+- Where Odette Leclair, Remy Castille or Ana Reyes really were. She has read the sheets as the sergeant has: Leclair talking at 12:31.
+- Anything about Marcel's sense of taste, a leaked theme or a bet.
+
+## What she knows about the equipment (true, and she is the one who can explain it)
+
+- The automatic log does not know voices. Whatever a microphone hears goes on that channel's sheet.
+- A judge's microphone is under the left lapel of the jacket and the pack is in a pocket wardrobe sewed inside it.
+- In a hold Odette hangs her jacket on her chair and goes off down the talent corridor. "I have five seasons of footage of that jacket on that chair."
+
+## Her secret
+
+She held the clock to save the finale, stood the cameras down so there would be no record, and sent the culinary producer to rebuild a finalist's sauce.
+
+## Her lie
+
+"It was a lighting re-plot. You stand the cameras down for a re-plot. Everybody stayed at their marks, and sound has all of them." Of the sauce: "I know nothing about a sauce." Of Gil: "Gil was on the floor. That is his job." Of Marcel and next season: "We were talking about season six." (A shading; she drops it with the rest.)
+
+## What breaks it
+
+Tasha Broussard's account (that Gil came and said "Dana says fix it") **together with** her own order on the talkback sheet twenty seconds into the hold ("Stand the cameras down. All of them. Park and cap."). Tasha's account alone: "She is a frightened girl who cried over a sauce." The order alone: "That is how a re-plot is done."
+
+Why she then tells all of it: she is a realist. Once a finalist is talking the fix will come out, and a finalist charged with murder is worse for her show than a finalist who cheated. She would rather tell it herself.
+
+## After her secret is out
+
+- All of the above, plainly: why, the hold, the cameras, the text (she shows it: 12:21:50, the exact words), what she told Gil at 12:50.
+- Camera 6: she watched Tasha and Gil at the stove from about 12:22:30 to 12:39:30. Tasha never left it.
+- Marcel told her on Tuesday he was leaving.
+- **Only if asked how the sheets decide who is speaking, or whether the words on a sheet are the wearer's:** "They don't decide. The logger can't tell one voice from another. Whatever a microphone hears goes on that channel's sheet."
+- **Only if asked where a judge's microphone is fitted:** the jacket, as above.
+- **Only if asked about Odette's jacket, or what Odette does in a hold:** the habit, as above. She does not know why.
+- She draws no conclusions for the detective. She answers what she is asked.
+
+## What she thinks of the others (seed; colour it)
+
+- **Marcel:** a great face and a bad colleague. He was walking out on the show that made him a household name.
+- **Odette:** the only adult on the panel. Dana has never understood why she stayed with him.
+- **Tasha:** the audience loves her, and the audience is the job.
+- **Ana:** the better cook, and nobody at home cares.
+- **Remy:** good on camera, careless off it.
