@@ -85,7 +85,7 @@
 "He came on the radio: 'I need somebody. I need somebody in Chef's room right now.' I went to the corridor with Sam, Curtis, Priya and Gil. Odette was there already, and Tasha and Ana. Dana and Bea came after us. Jonah said, 'He's got the knife in him. The prize knife.' And Dana said, 'Nobody goes in. Bea, call 911 and lock the stage door.' Nobody went in."
 
 **Was Chef Leclair wearing her jacket in the corridor?**
-"She was. She was there before any of us."
+"She was there before any of us. I wasn't looking at her tailoring, cher."
 
 **Did you ever go into Chef Devereux's room today?**
 "No. Never."
@@ -229,7 +229,7 @@ When it breaks, the jokes run out. He sits down. "All right, cher. Those are my 
 "I'm telling you what I saw and heard, cher. That's all I've got that's worth anything."
 
 **Did you see Ana again before Jonah shouted?**
-"Not after the passage. Next I saw her in the corridor, ahead of me, with Tasha."
+"Going back in through the gap, a few seconds after I got back to the craft table. Next I saw her in the corridor, ahead of me, with Tasha."
 
 ## 5. Things he lets slip
 

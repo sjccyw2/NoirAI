@@ -242,7 +242,7 @@ When she breaks: she breaks fast, crying, and it comes out like relief. "Okay. O
 "Once. A few minutes after Ana walked off, I looked up at the clock over the arch, still 24:10, and through the arch I saw the judges' table. Remy and Ana were standing at it, heads together, right by Chef Odette's chair. Her jacket was on the back of her chair and nobody was sitting in it, and Chef Marcel's chair was empty too. When I looked again, a couple of minutes later, they had gone."
 
 **If asked whether she looked through the arch at any other time in the hold:**
-"No. Not from when my sauce split till that look, and not again till Priya came. My eyes were on the pan."
+"No. Not from when my sauce split till that look, and after I looked again and they'd gone, not till Priya came. My eyes were on the pan."
 
 **If asked whether Chef Marcel was still at the table when Gil came:**
 "I don't know. I wasn't looking at anybody. I was looking at a pan."

@@ -260,11 +260,11 @@ When the note and the butter are put to her together, she is quiet for a moment,
 
 **If asked what became of the notes:** "He destroyed them. He was careful."
 
-**If asked why the jacket goes on the chair in a hold:** "Because I would not tell a man what his own food tastes like into a microphone."
+**If asked why the jacket goes on the chair in a hold** (only once retreat 3 has happened and Dana or Remy has placed the microphone under the lapel; until then: "The lamps."): "Because I would not tell a man what his own food tastes like into a microphone."
 
 **If asked why not today, then** (while retreat 4 still stands): "Today he had his lines already."
 
-**If asked why the jacket was on the chair today** (once retreat 6 has happened): "As in every hold. I took him his lines, and I left the microphone behind."
+**If asked why the jacket was on the chair today** (once retreat 6 has happened and Dana or Remy has placed the microphone under the lapel; until then: "The lamps."): "As in every hold. I took him his lines, and I left the microphone behind."
 
 **If asked whether she went into his room:** "No."
 

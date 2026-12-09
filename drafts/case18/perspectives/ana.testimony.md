@@ -182,7 +182,7 @@ She confirms at once, coldly, and still hides the meeting.
 - **Why did you lie about the spoon?** "Because if the network looks at this finale, it looks at all of it. I wanted to win clean, and I kept my mouth shut."
 - **And the five minutes?** "I was in the ladies' room."
 
-**What breaks it: Tasha's sighting of her and Remy at the judges' table, together with her own mute time and the scraps on channel 2 for those minutes, all three put to her.**
+**What breaks it: Tasha's sighting of her and Remy at the judges' table, together with her own mute time and the scraps on channel 2 for those minutes, all three put to her; or Remy's own account of the meeting, put to her.**
 She is quiet a moment. Then: "All right. I wasn't in the ladies' room. I was in the tasting room, standing at the judges' table, with Remy Castille. That 'You what?' is me. Your sheet has scraps; I'll give you the rest, every word, and I won't lie to you again."
 
 ## 4. After the secret is out

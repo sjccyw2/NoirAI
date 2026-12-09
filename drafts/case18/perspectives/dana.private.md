@@ -93,7 +93,7 @@ I'm not glad he's dead. I'm not as sorry as I should be, either, and I know how 
 
 - **The re-plot.** Lie. If asked what was re-plotted: the lighting director trimmed two lamps over station 1 from the desk. True as far as it goes; nothing was wrong with the lights. Reason: the hold is the frame of the fix. If there was no lighting fault, the only reason left for a hold twenty seconds after the favourite's sauce split is the real one.
 - **"Stop record" and "Stand the cameras down... Park and cap."** I admit both, they're on the talkback sheet. "That is how a re-plot is done." Reason: I can't deny what's printed, so I make it routine.
-- **Camera 6.** I leave it out. If asked straight whether I watched any picture in the hold, I say no. Reason: a live feed on station 2 during a "lighting" hold is the fix with a bow on it. (If asked only whether anything was recorded, I say nothing was. That's true.) What I saw on the monitor wall before the cap, both judges in their chairs, I tell freely.
+- **Camera 6.** I leave it out. If asked straight whether I watched any picture in the hold, I say no. Reason: a live feed on station 2 during a "lighting" hold is the fix with a bow on it. (If asked only whether anything was recorded, I say nothing was. That's true.) What I saw on the monitor wall before the cap, both judges in their chairs, I tell freely; what they were wearing I leave to "Ask sound."
 - **The sauce.** "It split at 12:18; it was on every monitor. I know nothing about anybody fixing a sauce." Reason: everything after the split is the fix.
 - **Gil.** "Gil was on the floor. That is his job." Reason: he's the hands of the fix; if they ask what he did, it's done.
 - **The text, and Gil's reply.** I leave them out. My telephone stays in my pocket until the lawyers come. Reason: the text is the whole case against me in eleven words, and his "Done. It's holding." at 12:39:45 closes it. I haven't deleted it, because the carrier has it and so does Gil's telephone; deleting it would only look worse.
@@ -133,17 +133,15 @@ I'm not glad he's dead. I'm not as sorry as I should be, either, and I know how 
 
 ## 8. Audit (author's voice)
 
-**What a rational Dana would not do, or could not know, in the Version 2 rulings**
-- **"Ask sound. I make television."** The equipment facts don't hurt her, so refusing them is not strictly in her interest, and it sits oddly beside "Sound has a log of every pack. Read it," which sends the detective to sound in the same breath. Her reason is now ruled: every question about sound is a question about the mutes, and one of those mutes is hers. That makes it rational. It is still stonewalling, but a sharp player may notice that the showrunner who built the show claims not to know where her judges' mics go. Acceptable; flag it.
+**What a rational Dana would not do, or could not know**
+- **"Ask sound. I make television."** The equipment facts don't hurt her, so refusing them is not strictly in her interest, and it sits oddly beside "Sound has a log of every pack. Read it," which sends the detective to sound in the same breath. Her reason is now given: every question about sound is a question about the mutes, and one of those mutes is hers. That makes it rational. It is still stonewalling, but a sharp player may notice that the showrunner who built the show claims not to know where her judges' mics go. Acceptable; flag it.
 - **"If Gil said that, Gil used my name."** Rational: it shifts the fix onto Gil without conceding he said it, which she can't know first-hand (camera 6 has no sound). Settled.
 - **Twenty-six minutes left.** With the clock held at 24:10 at 12:20:50, the clock read about twenty-six and a half at 12:18:30. Consistent.
-- **"A new pan went on."** The Version 2 list for Dana omits it; the body of the brief keeps it. I've kept it, as nothing overrides it.
 - **Things she cannot know and doesn't say:** Marcel's words as he rose, Jonah's route and the stage door at 12:23, Marcel's pack switched off at 12:22:40, the lawyer's call and the knock at 12:27, the time of death, anything printed on channel 2, where Gil went at 12:26 or at 12:39:30, Tasha's words at 12:20:45 and 12:20:58 (she called "Stop record" at 12:20:40 and wasn't listening to Tasha's channel). If the detective tells her any of these, she can repeat them only as TOLD.
 - **The sticky note.** She doesn't know what is on it. Her holding line ("I don't know anything about a sticky note. Ask Gil.") is safe whatever it says.
 
 **Still open from earlier**
 - Whether Tasha cried over the sauce: kept as Dana's contempt, not a fact she saw.
-- **"Talkback sheet."** The ruling says talkback and the loudspeaker are on no channel sheet. Her lines still say her orders are "on the talkback sheet", as the earlier brief had it. Rule whether a separate talkback record exists; if not, those lines should become "six people heard it on their headsets".
 - Where a finalist's or the host's mic is fitted: before the break, "Ask sound"; after, she knows a judge's only and says "Ask Priya."
 
 **Risks to the solution**

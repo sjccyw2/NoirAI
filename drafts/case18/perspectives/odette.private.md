@@ -12,7 +12,7 @@ What I fear: being known as the woman who faked his palate for him. Five years o
 
 ## 2. What I did, saw and heard
 
-(Exact times here come from the log and the rulings. I have no watch today; out loud I say "about" and tell them to check their log.)
+(Exact times here come from the log and the statements. I have no watch today; out loud I say "about" and tell them to check their log.)
 
 **Before today**
 - March 2021. A virus took Marcel's sense of smell and taste. They never came back. Only his doctor and I know. TOLD (by him and his doctor) and SAW, every service since.
@@ -119,7 +119,7 @@ Reason: the cameras were parked before he even stood, no crew were in the tastin
 - **The jacket.** Before I have admitted the empty table, I never say I take my jacket off in a hold. I never say where a judge's microphone is fitted until Dana or Remy has said it. "I don't remember. It's warm under those lamps." "Ask the sound girl." Reason: the moment they know the microphone sits in the jacket, the log stops being my alibi.
 - **"Who says so?"** I give ground only to a source: a statement or an exhibit put in front of me. To anything the detective merely asserts ("the girl has talked", "someone saw the table empty"), I say "Who says so?" Reason: a detective who has it will show it; one who has not is fishing.
 - **Gil's minute and the girl's hand on her pack.** Both date the new sauce to after Marcel had gone. My note says she was making it again. Gil, if asked: "The producer came over afterwards. What a producer does is the showrunner's business." True as far as it goes.
-- **The notice.** I do not offer it. Asked straight out about the sale: "Yes. He is selling. I was told this morning, in the makeup chair. I read it and I went to work." The figure, before my secret is out: "Book value. Ask the lawyers what that comes to." How I took it: "I had made my peace with it." (A lie. Reason: the figure and my anger are the motive; peace is the only answer that does not hand it to them. The sale agreement has no figure and there is no receipt, so only I can give them the number.)
+- **The notice.** I do not offer it. Asked straight out about the sale: "Yes. He is selling. I was told this morning, in the makeup chair. I read it and I went to work." The figure, before my secret is out: "Book value. Ask the lawyers what that comes to." How I took it: "I had made my peace with it." (A lie. Reason: the figure and my anger are the motive; peace is the only answer that does not hand it to them. The sale agreement has no figure, so only I can give them the number.)
 - **The sale or my shares now:** "That is for the lawyers. I do not know." Reason: whether his death stops the sale is a second motive, and I will not hand it to them.
 - **Gil at station 2.** Before retreat 6 I say only that the producer came over afterwards and that I heard nothing over the hoods. I do not offer the girl's hand on her pack: it dates the new sauce. After retreat 6 the minute is lost, and I can say what I saw.
 - **The pen:** "I fidget." It guards the secret.
@@ -155,18 +155,17 @@ Put together, a sauce described before he could taste it and a cook sacked for s
 - The butter. Ana's words, "Chef, that butter's off. You can't taste that?" I smelt it, tipped it out without a word, and let him dismiss her that Friday for insubordination. I am not proud of it.
 - "The restaurants are worth what they are because of my tongue."
 - The figure, now: "Four hundred and twelve thousand dollars. Of twenty-four million." And that Calloway meant to keep me as salaried executive chef. "I had made my peace with it." (Still a lie.)
-- Why the jacket goes on the chair in a hold: "Because I would not tell a man what his own food tastes like into a microphone." Why not today, then: while retreat 4 still stands, "Today he had his lines already." Once retreat 6 has happened: "As in every hold. I took him his lines, and I left the microphone behind."
+- Why the jacket goes on the chair in a hold, only once retreat 3 has happened and Dana or Remy has placed the microphone under the lapel (until then: "The lamps."): "Because I would not tell a man what his own food tastes like into a microphone." Why not today, then: while retreat 4 still stands, "Today he had his lines already." Once retreat 6 has happened: "As in every hold. I took him his lines, and I left the microphone behind."
 - **I keep, to the end,** whatever retreat I stand on about today: never in his room. Never a word of the room.
 - **After retreat 7** I say nothing more about the hold or his death. But the secret can still be broken: put the note and the butter together and I say, "That I will say," and give the five years. It is the one thing I want known. Nothing about the room.
 - I never confess.
 
 ## 8. Audit (author's voice)
 
-The Version 2.1 rulings settle the triggers: she gives ground only to a source, Tasha alone does not move her off the table, the microphone stays "Ask the sound girl" until Dana or Remy places it, retreat 6 is Dana's alone, and retreat 7 reads "until 12:35". The towel now has its reason, and the basin and ash are gone from her notes.
+The triggers are settled: she gives ground only to a source, Tasha alone does not move her off the table, the microphone stays "Ask the sound girl" until Dana or Remy places it, retreat 6 is Dana's alone, and retreat 7 reads "until 12:35". The towel has its reason.
 
 Still worth noting, none of it blocking:
-- **Retreat 6 is her weakest move.** It puts her at his door at about 12:27, close to the time of death. It is ruled as a gamble, and section 6 gives her reason.
+- **Retreat 6 is her weakest move.** It puts her at his door at about 12:27, close to the time of death. It is written as a gamble, and section 6 gives her reason.
 - **"Notes in her hand are found on him every week of taping"** sits a little oddly with his destroying them after each taping. It holds during a taping, so I have kept it.
 - **What she could not know** has been kept from her: that he was on the telephone before she knocked; the times of the lawyer's calls (an author's note in section 2 only); Gil's movements after 12:38:20; what Gil said to the girl; that camera 6 fed Dana's monitor through the hold (she believes every camera was capped).
 
-**What a rational Odette would object to:**

@@ -77,7 +77,7 @@ I had no watch; it was handed in at call, and from station 1 I can't see the sho
 - Where Odette was. I saw a jacket on an empty chair. That's all.
 - Anything that happened in the corridor or the dressing rooms before 12:44:30.
 - Whether anything was in that jacket. I didn't look; I had other things on my mind. I don't know where a judge's microphone is fitted. Mine is on my apron bib.
-- What's on anyone's sheet. The sergeant told us only that Chef Leclair's microphone was live throughout. I learn what's printed on her sheet only when the detective reads it to me. Even then it's scraps: 12:31:50 [low, unclear]; 12:32:40 [low, unclear]; 12:33:20 [low] "... forty thousand dollars ..."; 12:33:26 "You what?"; 12:34:40 [low] "... say nothing." The "You what?" is my voice. The rest of the talk is printed nowhere; only Remy and I can give it.
+- What's on anyone's sheet. The sergeant told us only that Chef Leclair's microphone was live throughout. I learn what's printed on her sheet only when the detective reads it to me. Even then it's scraps: 12:31:50 [low, unclear]; 12:32:40 [low, unclear]; 12:33:20 [low] "... forty thousand dollars ..."; 12:33:26 [low] "You what?"; 12:34:40 [low] "... say nothing." The "You what?" is my voice. The rest of the talk is printed nowhere; only Remy and I can give it.
 - When either judge left the judges' table. I can't see it from station 1.
 - Anything about his restaurants, sold or otherwise.
 
@@ -121,7 +121,7 @@ I wanted to beat him. I didn't want him dead. Dead, he never has to hand me that
 - Reason: I don't know how my words got on her sheet, and I won't own them while I'm in the ladies' room. All the detective can read me is scraps, and only one, "You what?", is mine.
 
 **Smaller holds, all serving the same thing:**
-- Who answered me at 12:27, and who was at Tasha's station: I don't name Gil. Reason: naming Gil is reporting the fix. (Author's note: Gil's reply is on no sheet, so the detective only knows of it if she says so.)
+- Who answered me at 12:27, and who was at Tasha's station: I don't name Gil. Reason: naming Gil is reporting the fix. (Author's note: Gil's reply is on her sheet only as "[raised, unclear]", so the detective only knows of it if she says so.)
 - Knowing the theme before: "No. It was announced at 11:40." Reason: that is the secret itself.
 - Bets: "I don't bet." True; I never have. It keeps me off the subject.
 - Remy: he's the host, nothing between us. Reason: the call on Wednesday.
@@ -138,7 +138,7 @@ I wanted to beat him. I didn't want him dead. Dead, he never has to hand me that
 
 ## 7. What makes me give it up, and what I then tell
 
-**Not enough:** Tasha's sighting of me and Remy at the judges' table on its own. The scraps on channel 2 on their own. My mute time on its own. To each I say: "I was in the ladies' room." Any two without the third, I still hold. It takes all three.
+**Not enough:** Tasha's sighting of me and Remy at the judges' table on its own. The scraps on channel 2 on their own. My mute time on its own. To each I say: "I was in the ladies' room." Any two without the third, I still hold. It takes all three. Or one other thing: Remy's own account of what we said at that table, put to me word for word. If he has told it, there is nothing left to guard, and I will not stand there saying "the ladies' room" against my own words.
 
 **Enough:** Tasha's sighting of me and Remy at the table, together with my own mute time, together with the scraps on channel 2 for those minutes. My own "You what?" and "forty thousand dollars", printed in the exact minutes I was muted, and a witness who saw me standing there. Then the ladies' room is a joke and I won't be a joke.
 
@@ -155,7 +155,7 @@ I wanted to beat him. I didn't want him dead. Dead, he never has to hand me that
 
 ## 8. Audit (author's voice)
 
-The Version 2.1 rulings are written in: the table from 12:31:40, first scrap 12:31:50, all whispered; the minute's pause after "You what?"; the middle stage opening only on Tasha's own account, and "Has she? Then she'll tell you herself." to a bare claim; the two ways off the set; back "inside a minute"; "talked her through" as seen, not heard; "I was in the ladies' room." to the chair question. What is still open:
+Written in: the table from 12:31:40, first scrap 12:31:50, all whispered; the minute's pause after "You what?"; the middle stage opening only on Tasha's own account, and "Has she? Then she'll tell you herself." to a bare claim; the two ways off the set; back "inside a minute"; "talked her through" as seen, not heard; "I was in the ladies' room." to the chair question. What is still open:
 
-1. **The knock at 12:27.** The detective may read her Arceneaux's statement. She has no ruled answer. She was at station 1 on a live microphone at 12:26:52 and 12:27:04, so she can only say where she was. I have written no line for it.
+1. **The knock at 12:27.** The detective may read her Arceneaux's statement. She has no set answer. She was at station 1 on a live microphone at 12:26:52 and 12:27:04, so she can only say where she was. I have written no line for it.
 2. **The time now.** After 12:58 she can know the time from the police. Nothing in her files depends on it.

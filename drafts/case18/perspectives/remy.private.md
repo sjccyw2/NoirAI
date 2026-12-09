@@ -61,7 +61,7 @@ I have no watch on set; nobody in talent does. The times below are the log's. Ou
   - Ana: "You what?"
   - Then she turned her back on me and stood a full minute looking through the arch at Tasha's stove. I waited and said nothing. SAW.
   - Me: "Forty thousand. So cook. Say nothing."
-- 12:35:00. We left by the back passage, me first. What Ana did after that I don't know.
+- 12:35:00. We left by the back passage, me first. Ana came after me. I saw her go back in through the gap a few seconds after I reached the craft table.
 - 12:35:40. Unmuted. 12:35:50, back at the craft table: "What did I miss?" 12:35:54 Sam: "Curtis found his wallet." HEARD.
 - 12:39:30. Bea called five minutes. HEARD. Priya went off round checking packs.
 - About 12:40, just as Priya went off. Gil Navarro came back out through the gap in the set wall and stood at the craft table with us. SAW. (I'd seen him at Tasha's stove. I keep that to myself.)
@@ -120,8 +120,8 @@ Why it's a good cover: the crew restrooms are on the same back passage as the ta
 - **The theme:** I admit my host's script reached me on Wednesday morning; Dana, Gil and the judges knew too, so it costs me nothing. Asked whether I told anyone: "No." Reason: the Wednesday call.
 - **How much I owe:** I admit some on the credit cards. I leave out the casino marker and the size of it. Reason: $65,000 and a marker is a man who'd bet on his own show.
 - **Times:** I speak in "about" and point them to the log. I have no watch. Only my own sheet, if read to me, do I own to the second.
-- **Things I tell freely, because they cost me nothing:** my lines at the craft table and the boys' replies; that Curtis owes me twenty from the semi-final; that I said "Back in five. Nature calls." and muted; that I came back and said "What did I miss?" and Sam said "Curtis found his wallet."; Priya's battery check; Gil coming out of the gap and standing with us from about twenty to one; Jonah going out by the stage door empty-handed soon after the hold began and coming back with a tray a minute or two before the shout; that I heard nothing from the corridor (true wherever I was); the corridor at 12:44:30 word for word, and who was there before me, Odette in her jacket; the knife at the rehearsal at about ten; the shortlist and "a game-show haircut", both from my agent; my opinion of everyone.
-- **Only if asked about Marcel's tasting or judging,** even now (confirmed): "In five seasons I never once saw him speak before she did something with that pen." True, about tastings on camera, nothing to do with the tasting room in a hold. I never offer it.
+- **Things I tell freely, because they cost me nothing:** my lines at the craft table and the boys' replies; that Curtis owes me twenty from the semi-final; that I said "Back in five. Nature calls." and muted; that I came back and said "What did I miss?" and Sam said "Curtis found his wallet."; Priya's battery check; Gil coming out of the gap and standing with us from about twenty to one; Jonah going out by the stage door empty-handed soon after the hold began and coming back with a tray a minute or two before the shout; that I heard nothing from the corridor (true wherever I was); the corridor at 12:44:30 word for word, and who was there before me; the knife at the rehearsal at about ten; the shortlist and "a game-show haircut", both from my agent; my opinion of everyone.
+- **Only if asked about Marcel's tasting or judging,** even now: "In five seasons I never once saw him speak before she did something with that pen." True, about tastings on camera, nothing to do with the tasting room in a hold. I never offer it.
 
 ## 7. What makes me give it up, and what I then tell
 
@@ -150,11 +150,11 @@ Why it's a good cover: the crew restrooms are on the same back passage as the ta
 
 ## 8. Audit (author's voice)
 
-**Settled by the second rulings:** the lapel (always known, not thought of); the holding line "near Odette"; the time of death (holds until placed at the table); the pen line before the break; "Mind the jacket." told unprompted after the break; "Tasting room. It's empty." said before looking; Ana's number from the contact sheet.
+**Settled:** the lapel (always known, not thought of); the holding line "near Odette"; the time of death (holds until placed at the table); the pen line before the break; "Mind the jacket." told unprompted after the break; "Tasting room. It's empty." said before looking; Ana's number from the contact sheet.
 
 **Still open**
-1. **The loudspeaker calls.** The hold call, the camera order and Bea's five minutes went out on the floor loudspeaker. Not ruled whether the craft table counts as "the floor". Written: he heard the hold and Bea's call, as before; he does not quote the camera order.
-2. **The cameras capped at 12:21:10.** Not ruled whether he saw it from the craft table. Written: he doesn't mention it.
+1. **The loudspeaker calls.** The hold call, the camera order and Bea's five minutes went out on the floor loudspeaker and were heard at the craft table. Written: he quotes the hold and Bea's call; he does not quote the camera order.
+2. **The cameras capped at 12:21:10.** From the craft table he cannot see the cameras on the set. Written: he doesn't mention it.
 3. **Gil.** Before the break Remy tells Gil going in and coming out through the gap, but not what he saw at Tasha's stove, since that puts him in the tasting room. A gossip would itch to say it; the actor can let that show.
 
 **Invented (personal colour only)**

@@ -34,7 +34,7 @@ The scene is Chef Devereux's dressing room, dressing room 1. The sergeant has se
    - *The sergeant's covering note:* "Leclair live throughout; speech on her channel 12:31 to 12:35. Castille and Reyes each dark about five minutes. Broussard dark 12:23:00 to 12:43:20."
 
 8. **The channel sheets for the hold.** The sound department's automatic log: one sheet for each channel, speech only, each line timed. The sheets print no speakers' names.
-   - *Lou Benoit's note at the head:* "The logger prints whatever speech a microphone picks up. Whispers are printed only where the software can make out words; where it hears low speech and cannot, it prints [low, unclear]. Talkback is logged on its own sheet. The floor loudspeaker is fed from the desk and is gated out of the microphone channels."
+   - *Lou Benoit's note at the head:* "The logger prints whatever speech a microphone picks up. Whispers are printed only where the software can make out words; where it hears low speech and cannot, it prints [low, unclear], or [raised, unclear] for a raised voice too far off to make out. Talkback is logged on its own sheet. The floor loudspeaker is fed from the desk and is gated out of the microphone channels."
 
    - **Channel 1, Devereux**
      - 12:21:40 "Lighting. Naturally. I'll be in my room."
@@ -47,7 +47,7 @@ The scene is Chef Devereux's dressing room, dressing room 1. The sergeant has se
      - 12:31:50 [low, unclear]
      - 12:32:40 [low, unclear]
      - 12:33:20 [low] "... forty thousand dollars ..."
-     - 12:33:26 "You what?"
+     - 12:33:26 [low] "You what?"
      - 12:34:40 [low] "... say nothing."
      - 12:40:05 "Battery check, Chef."
      - 12:40:10 "Thank you, Priya. Is the lamp mended?"
@@ -67,6 +67,7 @@ The scene is Chef Devereux's dressing room, dressing room 1. The sergeant has se
    - **Channel 4, Reyes**
      - 12:26:52 "Are you serious?"
      - 12:27:04 "Is that allowed? Hey. Is that allowed?"
+     - 12:27:07 [raised, unclear]
      - 12:42:05 "Battery check."
      - 12:42:10 "It's fine. It's on."
    - **Channel 5, Broussard**
@@ -97,7 +98,7 @@ The scene is Chef Devereux's dressing room, dressing room 1. The sergeant has se
     - *Bea Okafor, floor manager:* "Dana called me up at 12:21:20. I was in the control room by 12:22 with her, the director, the technical director, the lighting director, Lou and the script supervisor, and we went through the back half of the show until Jonah's call at 12:44:30. Nobody left that room. Nobody went down to the floor and nobody touched a lamp on it."
     - *Jonah Pruitt, talent assistant:* "At the hold I walked Chef Devereux from the judges' table to his dressing room, as I do every hold. I was holding the talent door for him and not looking at the table. At his door he told me what he wanted for lunch and to knock when they wanted him. He went in and the door shut. I came back through the tasting room; Chef Leclair was in her chair at the judges' table. I went out by the stage door to the catering truck, and the line was long. I came back in at 12:43 with the tray and went through the tasting room again; Chef Leclair was in her chair. I knocked twice at his door, got no answer, and opened with my master card. He was in the chair with the knife in him. I did not go past the door. My card never left my lanyard."
     - *Priya Nair, sound assistant:* "I fit the packs at call. In the hold I was at the craft table with Sam, Curtis and Remy. Remy stepped away at about half past for five minutes. When Bea called batteries I went round in channel order: Chef Leclair at 12:40, in her chair at the judges' table; Remy at 12:41 at the craft table; Ms. Reyes at 12:42 at station 1; Ms. Broussard at 12:43 at station 2. Hers was muted. I told her and she switched it on."
-    - *Sam Tran and Curtis Hebert, camera operators:* "Remy was with us at the craft table from the start of the hold. Gil Navarro was there too, on his telephone; a couple of minutes in he went into the set through the gap in the set wall. After that nobody came out through the gap until about half past, when the tall finalist, Ms. Reyes, came out through it, looked over at us, and went off towards the restrooms. Not long after, Remy said he was going to the bathroom and went that way too. He was back in about five minutes. Priya was with us until Bea called batteries. Nobody else came out until Gil Navarro, at about twenty to one, and he stood with us until the radio call. We can see the gap from the craft table; it is the only way off the set on our side. From the craft table you can't see the stations or the tasting room."
+    - *Sam Tran and Curtis Hebert, camera operators:* "Remy was with us at the craft table from the start of the hold. Gil Navarro was there too, on his telephone; a couple of minutes in he went into the set through the gap in the set wall. After that nobody came out through the gap until about half past, when the tall finalist, Ms. Reyes, came out through it, looked over at us, and went off towards the restrooms. Not long after, Remy said he was going to the bathroom and went that way too. He was back in about five minutes, and Ms. Reyes went back in through the gap just after. Priya was with us until Bea called batteries. Nobody else came out until Gil Navarro, at about twenty to one, and he stood with us until the radio call. We can see the gap from the craft table; it is the only way off the set on our side. From the craft table you can't see the stations or the tasting room."
     - *Gil Navarro, culinary producer.* He would not be questioned and wrote his statement out himself, in pencil, in block capitals: "I WAS ON THE FLOOR DURING THE HOLD. ON ADVICE I WILL SAY NOTHING MORE UNTIL THE NETWORK'S COUNSEL IS HERE."
     - *Earl Dupree, stage door:* "Hair, makeup and wardrobe, four of them, out 11:32 for lunch, due back at two. From then until the police came at 12:58: J. Pruitt out 12:23, in 12:43. Nobody else, in or out."
     - *The fire panel:* no alarm on the corridor exit today.

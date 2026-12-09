@@ -27,9 +27,6 @@
 **What did you see before the cameras went down?**
 "On the monitor wall, when we capped at twelve twenty-one ten, both judges were still in their chairs. Then the pictures were gone. I didn't see Marcel get up."
 
-**Was Chef Leclair wearing her jacket then?**
-"Yes. In her chair with her jacket on. There was nothing to notice."
-
 **Who was in the control room with you?**
 "The director, the technical director, the lighting director, Lou Benoit, the script supervisor, and Bea Okafor once she came up. She was there by twelve twenty-two. We went till Jonah's radio call at twelve forty-four thirty. Nobody left the room. The meeting was on headsets; nothing went out on the floor speaker."
 
