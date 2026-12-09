@@ -24,7 +24,7 @@ What I fear: being known as the woman who faked his palate for him. Five years o
 
 **Friday 13 November 2026**
 - At call (crew call was 6:30), I handed in my telephone and watch, like all the talent. SAW.
-- 08:10. In the makeup chair a courier handed me a notice of redemption. The makeup artist saw the envelope handed over. SAW. Devereux Hospitality is sold to Calloway Restaurant Partners for $24.5 million, closing Monday 16 November. My forty-nine per cent is redeemed at book value: $412,000. SAW. I put it in my bag in dressing room 2 and worked the morning. Marcel did not speak of it. He had it served there because there I could not make a scene. INFER. Calloway means to keep me on as salaried executive chef. TOLD.
+- 08:10. In the makeup chair a courier handed me a notice of redemption. The makeup artist saw the envelope handed over. SAW. Devereux Hospitality is sold to Calloway Restaurant Partners for $24.5 million, closing Monday 16 November. My forty-nine per cent is redeemed at book value: $412,000. SAW. I put it in my bag in dressing room 2 and worked the morning. Marcel did not speak of it. He had it served there because there I could not make a scene. INFER. (That Calloway means to keep me on as salaried executive chef I know too: Marcel said it in his room. TOLD.)
 - About ten. At the rehearsal Marcel showed the prize knife to the camera and took it back to his room. SAW.
 - 11:30. Hair, makeup and wardrobe wrapped and left the building. TOLD.
 - 11:40. The theme, citrus, announced. I knew it before; the judges are told. 11:45, the final cook began, sixty minutes on the clock. SAW/HEARD.
