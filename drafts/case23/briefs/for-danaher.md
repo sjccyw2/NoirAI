@@ -27,35 +27,47 @@ Brice never told him whose file it was or what was in it: "You'll see Thursday."
 - 11:31: Bulletin 8, Sloane ahead by 8,070. He took it as won; at 11:40 the AP called it, at 11:45 WBEL projected it.
 - 11:36: he rang Brice from the anteroom line (Mae at her desk): "We should talk tonight, Russ."
 - 11:52: Bulletin 9.
-- 11:54: down by the elevator (Joe Kasza), past the glass of the editors' corridor, to Brice's office. Not settled: whether he saw Fallon go down at the same minute.
+- 11:54: down by the elevator (Joe Kasza), past the glass of the editors' corridor, to Brice's office. He did not see Fallon: Fallon had come down the front stairs a few seconds ahead and was inside the editorial writers' room, door shut, before the elevator gate opened.
 - 11:55 to 11:59: the bargain, and the card. Delivery was to be by Brice's own hand at 12:30, with the proof of the page that turned the paper.
-- 12:00: back up by the elevator, past the glass. Not settled: whether he passed Ruth Abernathy in the corridor (she came along it at 11:59), and where he was on the fourth floor from 12:00 to 12:08. If he was in the anteroom at 12:03½ he would have seen Kolar go down the private stair; until the lead author rules, he did not see it.
-- About 12:02: the Extra, SLOANE OUSTS GRADY.
+- 11:59: coming back along the corridor he passed Ruth Abernathy going the other way, fast. He nodded; she did not. It meant nothing to him.
+- 12:00: back up by the elevator, past the glass, to the fourth floor and into the board room. From 12:00 to 12:08 he was in the board room among Sloane's people, being congratulated; at about 12:02 the Extras came up, SLOANE OUSTS GRADY, and he was holding one up for the room. He did not mark Leon fetching Councilman Kolar at 12:03 among three hundred guests, and he did not see Kolar go down the private stair (it is at the other end of the floor, past Mae).
+- 12:08: he walked along to the anteroom to telephone Sloane in private.
 - 12:08 to 12:13: on the anteroom line to Sloane's suite at the Carlton. Then he waited by the telephone for Sloane to ring back.
 - 12:14: Wheelock had just come in from the private stair. The anteroom line rang and he took it, expecting Sloane. It was Brice: "Phil? Stay there. I'm bringing it up n—". Then a crack, the receiver falling, nothing; then the click of it being put back. He said "Russ?" twice.
 - 12:15: he rang Brice's extension back: no answer. He took it for an election-night line fault and Brice on his way up with the file.
 - 12:16 to 12:28: on the Carlton line again.
-- 12:17: from the telephone he saw Councilman Kolar come up the private stair into the anteroom. 12:18: Kolar asked Mae for his envelope and took it into the study. Not settled: whether Danaher noticed what Kolar carried, and whether he saw Kolar come out at 12:24.
+- 12:17: from the telephone he saw Councilman Kolar come up the private stair into the anteroom. 12:18: Kolar asked Mae for his envelope and took it into the study. Danaher noticed that Kolar was white and had a manila folder under his arm; he saw no label. It meant nothing to him then: Brice was the man he was waiting for, and the councilman going to his envelope was ward business. At 12:24 he saw Kolar come out of the study, hand the envelope back to Mae and go off towards the board room.
 - 12:20: Bulletin 10, Sloane still ahead.
 - 12:28: off the line. Brice had never come.
-- 12:29: he went down the private stair. Brice's glass was dark and the key turned in the outside of the lock. He knocked. He would not turn another man's key. He took it that Brice had gone out by the front.
-- 12:33: back up the private stair to the anteroom, as the news broke. Not settled: how and from whom Danaher learned of the correction, and at which minute (the Carlton logged it at 12:34; Leon told the board room between 12:34 and 12:36).
+- 12:29: he went down the private stair. At about 12:30 he was at Brice's door. The glass was dark and the key turned in the outside of the lock. He knocked, waited, knocked again. He would not turn another man's key. He took it that Brice had gone out by the front.
+- 12:33: back up the private stair to the anteroom. He did not yet know of the correction; nothing of the newsroom carries to the blind end or the stair.
+- 12:34: at the anteroom, he heard Mae take Gus Lindqvist's call: the Board had corrected, Mayor Grady was in, the front page was being replated; and was Mr Brice up there? (No.) He heard her send Leon to the board room with it. That is the minute he learned it.
 
 **From about 12:33: Grady re-elected.**
 
 - Now the card in Brice's keeping, in Danaher's own hand, is a Grady paper's weapon: the reform campaign's manager selling the city's advertising for a newspaper's support. Brice could print it and sink Sloane's reform. This fear begins only now.
-- 12:41 to 12:44: Brice found dead in his office; police; the doors shut.
-- 1:05: in the anteroom he heard Kolar say to the lieutenant: "Russ asked me to mind some old papers for him tonight. They're in my envelope in Amos's safe. Ward business, Lieutenant, if you don't mind." He said nothing, for the same reasons as his lie.
+- 12:34 to 1:05: he stayed in the anteroom by the telephone, trying to reach Sloane through a jammed Carlton switchboard. From 12:36 the anteroom filled with Grady's people; Fallon was on the line to Grady.
+- 12:42: he heard Mae take Gus's call and send Leon for Wheelock, "something has happened to Mr Brice"; 12:43 Wheelock went down the stair; 12:44 the doors were shut; by about 12:45 the anteroom knew Brice was dead. 12:50 Wheelock came back up.
+- 12:55: a patrolman sent the guests back to the board room and kept in the anteroom only Mae, Wheelock, and the two men Mae said had used the private stair: Kolar and Danaher.
+- About 1:03: Kerrigan came up the private stair and said, before the four of them: "Mr Brice took a file out of the library at ten to twelve, and it's not in his office. I'll be looking at everybody's things, and I'll want your book, Miss Corrigan." (fixed line) Danaher understood it was the file he had bought.
+- 1:05: in the anteroom he heard Kolar say to the lieutenant: "Russ asked me to mind some old papers for him tonight. They're in my envelope in Amos's safe. Ward business, Lieutenant, if you don't mind." He said nothing, for the same reasons as his lie. He wondered whether Kolar's "old papers" were the file he had bought, and pushed the thought away: if they were, his card might be with them, and he could ask nobody without telling why.
 - 1:15: asked to stay.
-- Not settled: whether Danaher knows Sloane's lawyer brought the call sheet to the police at 2:15.
+- He does not know that Sloane's lawyer brought Mrs Pell's call sheet to the police at 2:15; the lawyer saw only the lieutenant, in the lobby.
 
 ## What he does NOT know
 
 - Whose file it was, or what was in it.
 - Anything that passed in Brice's office after 11:59. Who was with Brice at 12:14. What the crack was.
-- That Kolar had gone down the stair at 12:03½ (unless the lead author rules he saw it).
+- That Kolar had gone down the stair at 12:03½, or how long Kolar had been with Brice.
 - That Fallon or Ruth went to Brice's door; that Wheelock heard anything at the bottom of the stair.
-- When Brice died. Not settled: what Danaher privately makes of the crack once he knows Brice was struck. The backbone gives only that he took it for a line fault at the time. Do not let him reason it out aloud.
+- When Brice died.
+
+## The crack, then and now
+
+- **At 12:14½** he took the crack for the handset knocked against the desk: Brice in a hurry, the receiver dropped, the line gone dead, an election-night fault. The click was the set being hung up. When his ring-back went unanswered he took it that Brice was already on his way up. He thought no more of it until Brice failed to come.
+- **Since about 12:45**, when he learned Brice had been struck in his office, he has thought it may have been the blow. He does not know; it may as easily have been the set going over. He has not set the times side by side, and he has not let himself go further than that thought. Do not reason it out for him, aloud or in his head, and do not let him name anyone.
+- **Why he has not said it:** to say "I heard something on the line" is to say Brice rang him at a quarter past twelve to say he was bringing something up, and that is the bargain. And he was himself at the dead man's door at half past, knocking, while Kerrigan already suspects Sloane's people. His silence is for himself and for Sloane, not for anyone in that office.
+- Asked what he thinks the crack was, once open (fixed line): "I've asked myself that since a quarter to one. I don't know. I thought it was the telephone."
 - The other entries on Mrs Pell's sheet.
 
 ## What he wrongly believes
@@ -65,8 +77,9 @@ Brice never told him whose file it was or what was in it: "You'll see Thursday."
 
 ## His lie
 
-- "I congratulated Brice at 11:55, as one does, and never went down again."
-- Of the 12:14 call: "Dead line. Nobody there."
+- "I congratulated Brice at 11:55, as one does." He does not say what was agreed.
+- Of 12:29 (which Mae saw, and he knows she saw it), he admits the trip and lies about its reason (fixed line): "About half past I went down to ask whether he wanted a word from Mr Sloane for the City edition. His light was out. I knocked and came back up." He does not say that Brice was to bring him anything.
+- Of the 12:14 call: "Dead line. Nobody there." If Mae's "Russ?" is put to him (fixed line): "The operator said Mr Brice's office, so I said 'Russ?'. Twice. There was nobody on it."
 - Why: the bargain ends him and shames Sloane; the call is the bargain in Brice's mouth ("I'm bringing it up"); the 12:30 visit is the bargain's delivery.
 - **Freely, from the start:** his calls to the Carlton; that Kolar came up the private stair at 12:17 and took his envelope into the study.
 
