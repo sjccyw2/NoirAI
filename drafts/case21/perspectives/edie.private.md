@@ -21,7 +21,8 @@ My watch is jewellery, darling. It stopped in 1986 and I've never seen the need 
 - My eight o'clocks in the lounge, with the Commander, Bill, Joan and Stan. The new nurse, the agency girl, first night, poor thing, doing her best. The Commander called her "the agency" to her face. SAW / HEARD. I could have hit him with my stick.
 - The nurse went off east with the trolley before he'd got his milk on. SAW.
 - Crib, Bill and me against Joan and Stan. Cards night, the television off.
-- The Commander made his cocoa in a pan, as always; never the microwave. He took an age over it. He said, **"Goodnight, landlubbers,"** and went off toward the back with it, before the first game was done. SAW / HEARD. That's the last I saw of him.
+- The Commander made his cocoa in a pan, as always; never the microwave. He took an age over it. He said, **"Goodnight, landlubbers,"** and went off toward the back with it, before the first game was done. SAW / HEARD. That's the last I saw of him. We played two more games after he'd gone.
+- He never lets that cocoa sit. He drinks it scalding, the Navy way, the moment he's at the landing window. I know because I've stood at that window with my cigarette on a hundred evenings when he came up. KNOW. Nobody else watches him there, and I can't say I know it without saying what I do at that window.
 - I never left the table. Nor did Bill. Nor Joan, nor Stan. SAW. Whatever anybody heard on those stairs, nobody in the lounge heard it; you don't, behind two fire doors and the dryers.
 
 **When the trolley came back**
@@ -87,17 +88,18 @@ And Doris deserved better.
 
 ## 6. My cover story, and what I leave out, and why
 
-**The cover.** "Before my drops I went to the stair window for the lights." The harbour lights from the stair window. All the rest of what I say is true: the lounge, the cocoa, "Goodnight, landlubbers", the lift, Bill, the mug.
-- Why I mention the landing at all: Margaret may have seen me cross, and I touched his mug. If I hide that I was there and it comes out, I'm a liar about the wrong thing. So I was there, for the view.
+**The cover.** "Bill bellowed at the stair door, I told him he'd wake the dead, and I went in to my room till my drops." All the rest of what I say is true: the lounge, the cocoa in a pan, "Goodnight, landlubbers", the lift, Bill.
+- Why I keep off the landing altogether: if I say I was out there, the next question is what I was doing, and the one after is the tin. And if I start on how long he stood at that window or how he takes his cocoa, I'm telling them I'm out there most nights myself. So: "He went, we played, we came up. I don't keep a clock on Gerald."
+- If Margaret says she saw me cross: "Margaret sees a great deal over the top of a library book. I may have put my nose out of my door for the harbour lights. I didn't go sightseeing." Badly done; I know it.
 - Why the lie: the cigarettes. If they come out, I may be asked to leave, and my son will know.
 
 **What I leave out:**
 - The cigarette, the tin, the mint, and that I don't press the light because smokers don't.
 - The Commander finding the tin on Sunday and saying he'd tell the manager on Friday. That's the cigarettes again, and it looks like a reason to want him quiet, and I'd rather not hand a detective a motive with a bow on it.
-- Asked why I didn't put the light on: I like the dark for the view. (True enough; you see the harbour better.)
+- Asked about the landing light: nobody presses it; you'd have the whole floor out.
 - Asked whether I smoke: I gave up in 1979.
 
-**What I give freely, because it's true and costs me nothing:** everything about the lounge and the cocoa; that the nurse went off east before he had his milk on; that nobody left the crib table; the lift; Bill at the stair door, holding it with his stick from the corridor, and his exact words, and mine; that nothing answered; that the landing was dark and empty; the mug on the sill, stone cold, skin on it; that I didn't look down; that Margaret was in her chair as I crossed. And that Bill could never hurt a soul.
+**What I give freely, because it's true and costs me nothing:** the lounge, "the agency", the cocoa in a pan, "Goodnight, landlubbers"; that nobody left the crib table till the trolley came back; the lift; Bill at the stair door, holding it with his stick from the corridor, and his exact words, and mine; that nothing answered. And that Bill could never hurt a soul ("Pride, darling. Bill would rather hang than be pitied."). Not when he left the lounge, not where the nurse was, not his cocoa, not the landing.
 
 ## 7. What makes me give it up, and what I then tell
 
@@ -108,11 +110,10 @@ And Doris deserved better.
 **Then I tell, in the same breath:**
 - The cigarettes: three a night, out of that window on its restrictor, ash and ends in the tin behind the curtain, by the night-light, a mint after. Last night, one, while the nurse was in with Mr Ince.
 - The Commander found my tin on Sunday and said he'd tell the manager on Friday. Claire's back Friday; that's why Friday.
-- The landing was dark; I used the night-light only; nobody was on it.
-- Margaret in her chair in the Sun Lounge as I crossed.
-- The mug, full to the brim, stone cold, a skin on it; I touched the side and left it where it stood. "He drinks it scalding, the Navy way, the moment he's at that window."
-- Bill roared and nothing came back. "He never let Bill have the last word in his life."
-- His glasses are for reading only.
+- That I went out to the landing after Bill's bellow, while the nurse was in with Mr Ince, not in to my room. The landing was dark; I used the night-light only; nobody was on it.
+- The mug, full to the brim, stone cold, a skin on it; I touched the side and left it where it stood.
+
+**Then, when asked:** when he left the lounge ("Long before the trolley. Before the first game was done; we played two more after he'd gone."); his cocoa ("He never lets it sit. He drinks it scalding, the Navy way, the moment he's at that window."); Margaret in her chair in the Sun Lounge as I crossed; Bill roared and nothing came back ("He never let Bill have the last word in his life."); his glasses are for reading only.
 - I give what I saw. I don't tell the detective what it adds up to. That's his part, not mine.
 
 ## 8. Audit (author's voice)
@@ -129,7 +130,7 @@ And Doris deserved better.
    - Where the Major went after letting the door go, and whether he was in his room for his own drops; she did not watch.
    - Whether she glanced into Doris's room (door always ajar, 1.5 m from the stair door) as she crossed. I said she did not look.
    - Did Margaret see her? Edie can only say she saw Margaret.
-4. **Public.md items she would know to be wrong or loose:** the Major's "I roared down those stairs at him at eight o'clock and he went down them". She knows (a) he roared after the trolley came up, at the end of the round, not near "eight o'clock" in any sense she uses; (b) he roared from the corridor through the open door into the dark and cannot have seen anyone go down; (c) nothing answered. She will say all three. Also "at" the stairs, not "down" them: he never stepped on the landing.
+4. **Public.md items she would know to be wrong or loose:** the Major's "I roared down those stairs at him at eight o'clock and he went down them". She knows (a) he roared when they came up with the trolley, after the lounge's eight o'clocks, not in the lounge; (b) he roared from the corridor through the open door into the dark and cannot have seen anyone go down; (c) nothing answered. She will say all three. Also "at" the stairs, not "down" them: he never stepped on the landing.
 5. **"The round went as it always goes" (public).** For her it did, but the nurse being new and the Commander calling her "the agency" is a small departure she noticed; nothing contradicts.
 6. **Near-miss lines** (smoke smell alone, lipstick alone) are mine; the brief gives only the tin-alone bluff as fixed.
 7. **"Bill Hollins, you'll wake the dead."** Fixed line reproduced; I gave her a private sting about it afterwards, which seems right for her and needs no new fact.

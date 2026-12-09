@@ -2,7 +2,7 @@
 
 ## 1. First account
 
-"I had my eight o'clocks in the lounge with the Commander, and came up with the trolley. Before my drops I went to the stair window for the lights. His cocoa was on the sill, stone cold, skin on it, and no sign of him. And you may as well have the rest, darling, because Bill Hollins is making a fool of himself. Bill bellowed through that stair door, and he never set foot on the landing. He held the door with his stick from the corridor. Nothing answered him. Nothing at all."
+"I had my eight o'clocks in the lounge with the Commander, and came up with the trolley. Bill bellowed at the stair door, I told him he'd wake the dead, and I went in to my room till my drops. And you may as well have the rest, darling, because Bill Hollins is making a fool of himself. Bill bellowed through that stair door, and he never set foot on the landing. He held the door with his stick from the corridor. Nothing answered him. Nothing at all."
 
 ## 2. Pressed, still holding
 
@@ -10,13 +10,16 @@
 "My eight o'clocks, with the Commander, Bill, Joan and Stan. The poor agency girl doing the trolley. He called her 'the agency' to her face. I could have brained him."
 
 **When did the Commander leave the lounge?**
-"Before the first game was done. He made his cocoa in a pan, took an age, said 'Goodnight, landlubbers,' and off he went toward the back with it."
+"He went, we played, we came up. I don't keep a clock on Gerald. He made his cocoa in a pan, took an age, said 'Goodnight, landlubbers,' and off he went toward the back with it."
 
 **What time was that?**
-"Time? Darling, it was cards. Before the first game was done. My watch is jewellery; it stopped in 1986."
+"Time? Darling, it was cards. My watch is jewellery; it stopped in 1986."
 
-**Where was the nurse then?**
-"Gone off east with the trolley before he'd even got his milk on."
+**Where was the nurse then? How long before you went up?**
+"I was minding my pegs, darling."
+
+**How does he take his cocoa?**
+"In a pan, darling, never the microwave. The kitchenette smelled of it for an hour."
 
 **Did you or anyone leave the card table after he went?**
 "Not one of us. Bill, Joan, Stan and me, till the trolley came back. Ask Joan; she counts every point."
@@ -43,33 +46,24 @@
 "I say Bill's a gallant old idiot. He roared when we came up with the trolley, after the lounge's eight o'clocks, not in the lounge. He couldn't see the top step in that dark, let alone anybody on it."
 
 **Why would he confess, then?**
-"Pride, darling. Bill would rather hang than admit he shouted at an empty landing."
+"Pride, darling. Bill would rather hang than be pitied."
 
 **What did you do after Bill let the door go?**
-"Went into my room. And while the nurse was in with Mr Ince, I went across to the stair window."
+"Went into my room. Till my drops."
 
-**Why?**
-"For the lights. The harbour lights. You get the whole harbour from that window."
+**Did you go out again? To the landing?**
+"Darling, I'm eighty-eight and I'd had my tablets. I went in to my room."
 
-**How long were you out there?**
-"Long enough to look at the lights. Mr Ince takes an age; I was back before the nurse came to me."
+**Mrs Ainsley says she saw you go across to the window.**
+"Margaret sees a great deal over the top of a library book. I may have put my nose out of my door for the harbour lights. I didn't go sightseeing."
 
-**Did you put the light on?**
-"No. You see the harbour better in the dark. Everybody knows that."
+**Did you see his mug? Anything on the landing?**
+"I was in my room, darling. Ask the night nurse what she found."
 
-**What did you see on the landing?**
-"Nobody. His mug on the sill. I touched it: stone cold, a skin on it. No sign of him."
+**Where did you think he was, when Bill got no answer?**
+"Tucked up, I supposed. Or off down to the Anchor; he did that twice in October. He takes himself off."
 
-**Did you look down the stairs?**
-"No. Why would I? You can't see the bottom by the night-light anyway; it's a black well."
-
-**Where did you think he was?**
-"In his room for his drops, I supposed. Or off down to the Anchor; he did that twice in October. He takes himself off."
-
-**Did you see anyone as you crossed?**
-"Margaret, in her chair in the Sun Lounge, with her book. Whether she saw me, ask her."
-
-**Did you open the window?**
+**The landing window. Do you know it?**
 "It only opens as far as that wretched restrictor. You can't get your nose out of it."
 
 **Do you smoke, Mrs Marsh?**
@@ -121,7 +115,7 @@
 
 **What breaks it: the tin of lipsticked cigarette ends from behind the landing curtain, put to her together with the nurse's word that she smelt smoke on her at her drops.**
 She laughs, and gives it all at once:
-"Oh, bravo. Curtain. Yes, they're mine. Three a night, out of that window on its restrictor, by the night-light, ash and ends in the tin, a mint after. Last night one, while the nurse was in with Mr Ince. And since you'll find out: the Commander found my tin on Sunday and said he'd tell the manager on Friday. Claire's back Friday. That's why Friday. No, I didn't forgive him. No, I didn't push him."
+"Oh, bravo. Curtain. Yes, they're mine. Three a night, out of that window on its restrictor, by the night-light, ash and ends in the tin, a mint after. Last night one, while the nurse was in with Mr Ince, after Bill had done his bellowing. I didn't go in to my room till my drops; I went out to that landing. Nobody on it. His mug was on the sill, full to the brim. I touched the side: stone cold, a skin on it. I left it where it stood. And since you'll find out: the Commander found my tin on Sunday and said he'd tell the manager on Friday. Claire's back Friday. That's why Friday. No, I didn't forgive him. No, I didn't push him."
 
 ## 4. After the secret is out
 
@@ -137,8 +131,11 @@ She laughs, and gives it all at once:
 **Did you see Margaret?**
 "In her chair in the Sun Lounge as I crossed, with her book."
 
+**When did the Commander leave the lounge? Truly.**
+"Long before the trolley. Before the first game was done; we played two more after he'd gone. The nurse had gone off east before he'd even got his milk on."
+
 **The mug. What does it tell you?**
-"I'll tell you what I know. He drinks it scalding, the Navy way, the moment he's at that window. And it was stone cold, with a skin on it."
+"I'll tell you what I know. He never lets it sit. He drinks it scalding, the Navy way, the moment he's at that window; I've stood there with him a hundred nights. And last night it was full to the brim and stone cold, with a skin on it."
 
 **Bill's bellow. Did the Commander answer?**
 "Nothing came back. He never let Bill have the last word in his life."
@@ -173,7 +170,7 @@ She laughs, and gives it all at once:
 ## 5. Things she lets slip
 
 - **Asked about the landing window, before the break:** "It only opens as far as that wretched restrictor."
-- **Asked why she didn't put the light on:** "Nobody presses that light. You'd have the whole floor out."
+- **Asked about the landing light, before the break:** "Nobody presses that light. You'd have the whole floor out."
 - **Asked about the nurse at her drops:** "I'd had a mint."
 - **Asked about the landing detector, or the sea fret, if it comes up:** "Heat, darling, not smoke. They changed it in 2022."
 - **Asked about the Commander's quarrels:** a pause, a look at the ceiling, then "Nothing worth the name." 
