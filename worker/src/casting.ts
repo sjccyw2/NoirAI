@@ -328,6 +328,19 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'm', design: 'A man of sixty-one with an educated Havana Spanish accent in exact, old-fashioned English. Low, even, cultivated voice, never raised. Courteous, measured, precise delivery like a lawyer reading a brief, cooling rather than rising under pressure.', accent: 'Speak exact, old-fashioned English with an educated Havana Spanish accent, as a Cuban lawyer of an old family in 1959.' },
     },
   },
+  case_023: {
+    language: 'en',
+    accent: 'Speak American English as people of a Great Lakes steel city spoke it in 1965.',
+    pool: AMERICAN,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A young man of thirty-four with a smooth Great Lakes American accent, a mayor\'s press secretary. Bright, light, pleasant tenor with a ready smile in it. Quick, eager, charming delivery that gets faster and more repetitive when he is cornered.', accent: 'Speak American English with a Great Lakes city accent, as a smooth young political press secretary of 1965.' },
+      s_002: { presentation: 'm', design: 'A man of fifty-six with a broad working-class Great Lakes American accent, a ward boss. Heavy, slow, gravelly bass. Unhurried, practical, flat delivery in short sentences, never raised, that only goes slower and quieter under pressure.', accent: 'Speak American English with a broad working-class Great Lakes accent, as a 1965 city ward boss.' },
+      s_003: { presentation: 'm', design: 'A man of seventy-one with an old-money, educated East Coast American accent, a newspaper publisher. Thin, dry, slightly reedy voice, roughened with age. Sparing, clipped, proud delivery in few words, with a dry edge.', accent: 'Speak educated, old-fashioned American English with an old-money accent, as a 1965 newspaper publisher in his seventies.' },
+      s_004: { presentation: 'f', design: 'A woman of thirty-nine with a plain Great Lakes American accent, a night city editor. Low, husky, tired alto. Blunt, fast, no-nonsense delivery that goes hard and clipped when she is angry.', accent: 'Speak American English with a plain Great Lakes city accent, as a hard-working newspaperwoman of 1965.' },
+      s_005: { presentation: 'm', design: 'A man of forty-eight with a crisp, educated Midwestern American accent, a reform campaign manager. Sharp, dry, mid-pitched voice. Clipped, precise, contemptuous delivery that gives times to the minute and goes quiet when he is caught.', accent: 'Speak crisp, educated Midwestern American English, as a 1965 reform campaign manager.' },
+    },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -380,6 +393,7 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_020: 'a rusty black tailcoat with a paper carnation, a collapsible opera hat that will not stay open and a programme rolled in his pocket',
   case_021: 'a quilted gilet over a cardigan, a visitor\'s lanyard with a blank badge and a pair of tartan carpet slippers he has borrowed from somebody',
   case_022: 'a loose white linen guayabera, a cream straw Panama hat and a pair of painted maracas sticking out of his breast pocket',
+  case_023: 'a green celluloid eyeshade, a rumpled white shirt with red sleeve garters, a loosened knitted tie and a stub of pencil behind his ear',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {
