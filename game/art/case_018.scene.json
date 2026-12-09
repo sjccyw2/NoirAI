@@ -107,7 +107,8 @@
           "pitch": -9,
           "fov": 25
         },
-        "prompt": "Subject: on a grey plastic folding-table top, a blue card folder of statements lying open: inside, a few typed statements on white paper, faint grey lines of type, and on top one sheet written out by hand in pencilled block capitals; all of it unreadable. Nothing else."
+        "prompt": "Subject: on a grey plastic folding-table top, a blue card folder of statements lying open: inside, a few typed statements on white paper, faint grey lines of type, and on top one sheet written out by hand in pencilled block capitals; all of it unreadable. Nothing else.",
+        "restyle": "The top sheet in the folder keeps its lines of pencilled handwriting, faint grey and too small to read, covering the page as in the reference; it is not a blank sheet."
       }
     ]
   },

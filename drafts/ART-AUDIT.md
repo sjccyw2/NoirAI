@@ -514,3 +514,26 @@ Each repair is recorded in its case's `game/art/case_0NN.scene.json` under `repa
 and the words used), so it can be read or made again.
 
 **Style samples for Cases 14 to 18** are in `drafts/style-samples/`, each beside the present photograph.
+
+## Cases 14–18 in their own styles, 9 December 2026
+
+Every picture of Cases 14–18 was drawn again from itself, so faces, clothes, rooms, clue details and hotspot positions stayed as they were and only the look changed.
+
+| Case | Look | Sheet |
+|---|---|---|
+| 14 | Venetian rococo pastel | `drafts/case14-pastel.jpg` |
+| 15 | Art Deco travel poster | `drafts/case15-deco.jpg` |
+| 16 | Roman wall painting | `drafts/case16-fresco.jpg` |
+| 17 | British wartime poster gouache | `drafts/case17-gouache.jpg` |
+| 18 | Stop-motion puppet film | `drafts/case18-stopmotion.jpg` |
+
+Redrawn in each case: the five portraits, the room still(s), every comic panel, the walk-round room(s), every close-up and Conan. 141 pictures, $9.66.
+
+How it is recorded: each recipe's reference `5100eee:<path>` is the photographic picture as it stood at that commit; `{same}` / `{sameroom}` in the cast and comic recipes and the `restyle` block in the scene recipes hold the words. `scene-art.ts restyle panorama` and `restyle clues [n …]` redraw a room and its close-ups; a clue's own `restyle` words name what must survive (Case 17's tape strip keeps L I S L E; Case 18's statement keeps its handwriting).
+
+What changed besides the look, and was accepted:
+
+- Hair reads a shade lighter or warmer in several portraits (Dorothy Hale, Marcia Hedone, Julian Lisle, Enid Marlowe).
+- Case 15: the bunk blanket is navy rather than grey-blue, the same in the still, the room, the close-ups and the comics.
+- Case 14: the dressing-room ceiling shows the blue-grey of the pastel paper.
+- Case 18: empty rooms look much as before, since a miniature set photographs like a room; the puppets carry the look. In the walk-round room the dead man's head rests on his hand rather than on his sleeve.
