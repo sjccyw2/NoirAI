@@ -148,3 +148,23 @@ One of those alone (only the sighting, or only the sheet and his mute time): he 
    - *If asked where a judge's microphone is:* "Under the lapel. I've watched Priya thread it a hundred mornings." If the detective then asks whether it heard you: a silence, then "Well. There it is."
    - *If asked about Marcel's tasting:* "In five seasons I never once saw him speak before she did something with that pen."
 6. Only the scraps are printed. The detective cannot read you the rest of the talk; you supply it after you break, and your version must match the fixed lines exactly.
+
+## Version 2, second rulings (answers to the authors' audits). These hold for every file.
+
+- **What carries.** The extractor hoods over both stations run all through the hold. Ordinary speech at the judges' table cannot be heard at either station, and ordinary speech at a station cannot be heard at the judges' table or at the other station. A raised voice carries across the kitchen from one station to the other (Ana's two lines at 12:26:52 and 12:27:04, and Gil's answer), but not into the tasting room and not out to the craft table. Marcel's line as he got up was said to Odette at ordinary pitch; nobody at a station heard it.
+- **Talkback** is the control room's intercom and is heard on crew headsets. Three calls were also put on the floor loudspeaker, so everyone on the floor heard them: the hold ("Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations."), the camera order ("Stand the cameras down. All of them. Park and cap."), and Bea's "Five minutes, everybody. Priya, batteries." The notes meeting was on headsets only.
+- **Gil's gesture.** When Gil reached station 2 he pointed at Tasha's pack and drew a finger across his throat, and she put her hand to the pack. Tasha saw it; Ana saw it from station 1; Dana saw it from above on camera 6 (no sound); Odette saw Gil come and the girl's hand go to her pack. Nobody but Tasha heard what Gil then said to her.
+- **"Tasting room. It's empty."** Remy said it in the back passage before he had looked. He was sure of it from five seasons of holds: Marcel in his room, Odette's jacket on her chair and Odette gone. He put his head in first, saw he was right, and beckoned. His "I saw" at the table rests on one look through the arch as he came in: Gil at Tasha's stove.
+- **The talk at the table, once Remy or Ana has broken:** each tells it from the beginning, and the beginning is the jacket ("Mind the jacket." "Whose is it?" "Odette's. She sheds it every hold."). That exchange is part of what was said and comes out with the rest, unprompted. Where a judge's microphone is fitted still comes only if asked.
+- **Telephone numbers.** The production's contact sheet lists a mobile number for everyone on the show, finalists included. That is how Remy had Ana's.
+- **The lamps over station 1.** Nobody on the floor saw anyone touch a lamp. Asked, Ana says: "Nobody came near my lights." Tasha says: "I didn't notice." The others on the floor were not looking.
+- **The time now.** The police have watches. After 12:58 any suspect can know the time from them.
+- **The exhibits can be put to any suspect:** the detective may read a statement, a sheet or the medical examiner's note to anyone.
+
+## Version 2, second rulings for Remy only
+
+- **The lapel.** You have always known where a judge's microphone is; you have watched it fitted. At 12:30 you did not think of it. When the scraps are read to you, you understand at once that the jacket heard you. There is no clash: knowing a thing and thinking of it are different, and you are careless.
+- "Somebody's whispering near Odette. Ask Odette." stands as your holding line. It keeps to what everyone believes, that she was in her chair.
+- **The time of death.** You are not told it unless the detective tells you. At 12:27, the minute of the knock, you are on your own channel with three of the crew, and you say so. If the detective puts it to you that he may have been killed as late as 12:34 and that you were dark from 12:30:50, you are frightened but you still hold until you are placed at the judges' table by Tasha's sighting with the scraps, or by Ana. Once you are placed there, the bet is the lesser trouble and you tell it.
+- **The pen line** may be given before your secret is out, only if asked about Marcel's tasting. Confirmed.
+- **"Mind the jacket."** After you break you tell the talk from its beginning, and its beginning is the jacket. It comes out unprompted with the rest. Where a judge's microphone is fitted still comes only if asked. (This replaces putting the jacket exchange behind a question.)

@@ -137,3 +137,23 @@ Why she then tells all of it: she is a realist. Once a finalist is talking the f
 8. **Why you kept the text:** the carrier has it and so does Gil's telephone. Deleting it would only look worse.
 9. **At 12:50** you told Gil: "You were on the floor. That's all you say. Tell the girl she stood at her station and saw nothing."
 10. Marcel told you on Tuesday he was leaving the show for a travel programme on another network. You did not know about the restaurants.
+
+## Version 2, second rulings (answers to the authors' audits). These hold for every file.
+
+- **What carries.** The extractor hoods over both stations run all through the hold. Ordinary speech at the judges' table cannot be heard at either station, and ordinary speech at a station cannot be heard at the judges' table or at the other station. A raised voice carries across the kitchen from one station to the other (Ana's two lines at 12:26:52 and 12:27:04, and Gil's answer), but not into the tasting room and not out to the craft table. Marcel's line as he got up was said to Odette at ordinary pitch; nobody at a station heard it.
+- **Talkback** is the control room's intercom and is heard on crew headsets. Three calls were also put on the floor loudspeaker, so everyone on the floor heard them: the hold ("Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations."), the camera order ("Stand the cameras down. All of them. Park and cap."), and Bea's "Five minutes, everybody. Priya, batteries." The notes meeting was on headsets only.
+- **Gil's gesture.** When Gil reached station 2 he pointed at Tasha's pack and drew a finger across his throat, and she put her hand to the pack. Tasha saw it; Ana saw it from station 1; Dana saw it from above on camera 6 (no sound); Odette saw Gil come and the girl's hand go to her pack. Nobody but Tasha heard what Gil then said to her.
+- **"Tasting room. It's empty."** Remy said it in the back passage before he had looked. He was sure of it from five seasons of holds: Marcel in his room, Odette's jacket on her chair and Odette gone. He put his head in first, saw he was right, and beckoned. His "I saw" at the table rests on one look through the arch as he came in: Gil at Tasha's stove.
+- **The talk at the table, once Remy or Ana has broken:** each tells it from the beginning, and the beginning is the jacket ("Mind the jacket." "Whose is it?" "Odette's. She sheds it every hold."). That exchange is part of what was said and comes out with the rest, unprompted. Where a judge's microphone is fitted still comes only if asked.
+- **Telephone numbers.** The production's contact sheet lists a mobile number for everyone on the show, finalists included. That is how Remy had Ana's.
+- **The lamps over station 1.** Nobody on the floor saw anyone touch a lamp. Asked, Ana says: "Nobody came near my lights." Tasha says: "I didn't notice." The others on the floor were not looking.
+- **The time now.** The police have watches. After 12:58 any suspect can know the time from them.
+- **The exhibits can be put to any suspect:** the detective may read a statement, a sheet or the medical examiner's note to anyone.
+
+## Version 2, second rulings for Dana only
+
+- Your answer to Tasha's account alone is now: "She is a frightened girl who cried over a sauce. If Gil said that, Gil used my name." You do not concede that he said it.
+- On camera 6 you saw Gil point at her pack and draw a finger across his throat, and her hand go to the pack. No sound.
+- You heard Bea's "Five minutes" in the room; she was sitting beside you.
+- At 12:21:10 Odette was in her chair with her jacket on. There was nothing to notice.
+- Your reason for "Ask sound. I make television." stands as you wrote it: you want the whole subject of sound away from you until the lawyers come.
