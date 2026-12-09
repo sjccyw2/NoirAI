@@ -155,23 +155,23 @@ What I then tell, and no more:
 - The 03:17 visit and the blow: no reasoning; grief.
 - Tearing and burning his tape: holds for her purpose; destroys whatever he was working on, which Wolski may miss.
 - The gummed strip: the risk she knowingly took. It now sits face up on the Squadron Leader's report.
-- The tea-marked sheet and the clean square on the desk: a risk she did not see.
+- The tea-marked sheet and the line the sheet left in the dried spill: a risk she did not see.
+- The handkerchief: a risk she did not see.
 - The poker in the coals: see flag 12.
 - 18-minute silence on a machine that is seldom quiet: holds only as the lesser evil to not sending.
-- Relying on Lisle being in the hut: he had already gone; she was at tea and did not hear the door. His absence looked like flight. Luck.
-- The corridor and the unlocked door, 03:17 to 03:25: Miss Pym had just been at 03:15 and would not come again till 04:15; the runner had come at 03:05. She knew the hut's habits, though she did not reason it out as a plan.
+- Relying on Lisle being in the hut: he had already gone; she was at tea and did not hear the door, and saw his desk empty at three without thinking of it. His absence looked like flight. Luck.
+- The corridor and the unlocked door, 03:17 to 03:25: after Miss Pym's round at 03:15 nobody was due at that end but the runner, who had come at 03:05. Standing in his doorway after the blow she heard nothing move in the corridor; from his office she cannot hear the registry. She knew the hut's habits, though she did not reason it out as a plan.
 
 **Questions a detective would ask that are not answered above:**
 
 - Did she touch the cup or the desk anywhere but to lay and snatch the sheet? Not given.
-- What did she blot the sheet with, and where is the blotter? Not given (blotter on her desk, presumably).
-- Did tea reach her fingers or cuff when she snatched the sheet? Not given.
-- Who came into his room from 03:39 and did not cry out? She does not know.
+- Did tea reach her fingers or cuff when she took the sheet up? Not given.
+- Who was in his room at 03:39 and did not cry out, and when did they come? She does not know; her machine was running.
 - Where did Pike go at about 02:40? She does not know.
 - Where is the telegram now? I have kept it at her lodgings (invented).
 - Did Pike hear her in the canteen queue on Monday? His "Then I am sorry for it" suggests not; unknown.
 
-**Ruled by the coordinator, not invented by me:** Pelham an escort destroyer; convoy TX 12; day watch last week; meant to tell nobody, told Hargreaves; Squadron Leader does not know; her picture of his machine; the 03:15 stove and registry door; the sheet laid by his cup, swept tea, snatched, blotted at 03:20, pinned; no time on Pike's signals; space bar after LISLE; plain paper seen at 03:22; poker reasoning; unlocked door 03:17 to 03:25; three minutes' listening and stopping at her door; trimmings in the basket; one Admiralty signal tonight; minute-by-minute log times; strip on the dry side and fixed to the report.
+**Ruled by the coordinator, not invented by me:** Pelham an escort destroyer; convoy TX 12; day watch last week; meant to tell nobody, told Hargreaves; Squadron Leader does not know; her picture of his machine; the 03:15 stove round (raked, his waste burnt) and registry door; the cup half full of cold tea with a skin; the sheet laid by his cup, tea run under one corner, taken up after some seconds, pressed in her handkerchief at 03:20 (still in her sleeve), pinned; reasons for sending (runner; Admiralty will ask again); watch-room desks empty at 03:00; Lisle believed somewhere in the hut; working from the right of his chair at 03:22; nothing heard of the registry from his office; someone already in his room at 03:39; machine standing in letters, no shift; nothing in on the line after 01:50; no time on Pike's signals; space bar after LISLE; plain paper seen at 03:22; poker reasoning; unlocked door 03:17 to 03:25; three minutes' listening and stopping at her door; trimmings in the basket; one Admiralty signal tonight; minute-by-minute log times; strip on the dry side and pinned to the report.
 
 **Invented facts:**
 
