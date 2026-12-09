@@ -24,7 +24,7 @@ All my times are clock times. The pit clock is in my eye all night from the wind
 
 **About half past one.** Mr. Lusk brought his chips to the window. Twenty-two thousand dollars. I refused him. Mr. Kimbrough's standing order: a player's markers are met before his chips are cashed, and Mr. Lusk had thirty-one thousand in markers at the cage. He went red in the face and went off toward the bar. What he said there, I did not hear. Nothing carries to the window. SAW. I know he was refused. I know nothing of what he said after.
 
-**1:32.** Mr. Kimbrough's order on the spike: "Cage: at 4:30 release the reserve entire to Mr. L. Haas against his receipt. W. Kimbrough, Manager. 31.XII.58." SAW. (A man ordering the reserve to Haas at half past four. I noted it. I did not think about it.)
+**1:32.** Mr. Kimbrough's order on the spike: "Cage: at 4:30 release the reserve entire to Mr. L. Haas against his receipt. W. Kimbrough, Manager. 31.XII.58." SAW. Asked about the order, I add: "He wrote it at my counter and signed it standing, the way he signs every paper in this cage." (A man ordering the reserve to Haas at half past four. I noted it. I did not think about it.)
 
 **Twenty to two.** Mr. Kimbrough went into the count room through the cage, by the steel door. SAW. From then, nobody went in by the cage side until I did. I would have seen it; the steel door is behind my shoulder. From the cage it opens by its handle; from the count room only with a key.
 

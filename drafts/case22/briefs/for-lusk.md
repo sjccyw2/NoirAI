@@ -6,11 +6,11 @@ You are writing Harvey Lusk. Read `public.md` first; this file adds what only Lu
 
 - 50. A sugar broker from Tampa, a big man in a white dinner jacket. Loud, generous when winning, frightened underneath.
 - **Wants:** to get off the island without paying. **Fears:** his markers, $31,000 against $22,000 in chips, reaching his bank and his wife. **Cannot help:** bluster and drink.
-- A guest: he knows the floor, the bar, the grand stair and the mezzanine. Nothing in the backbone puts him behind the north wall.
+- A guest: he knows the floor, the bar, the grand stair and the mezzanine. He has never been behind the north wall.
 
 ## His secret
 
-At 1:51 he went up to the card room to beg Ralph Dekker, a Tampa friend, for a seat on Dekker's chartered plane at dawn, so as to leave his markers behind.
+He went upstairs to run out on his debts: he begged Ralph Dekker, a Tampa friend, for a seat on Dekker's charter at dawn so as to fly out and leave $31,000 of markers unpaid; and he was not at Dekker's table the whole time: at 1:58 he stood in the card-room doorway, and saw from it who came out of the gentlemen's room. (That he went up at 1:51, sat with Dekker and asked about his plane is his first retreat, not the secret.)
 
 ## What happened, as he lived it
 
@@ -18,7 +18,7 @@ At 1:51 he went up to the card room to beg Ralph Dekker, a Tampa friend, for a s
 - **Twenty past one.** At the bar he saw the croupier Soto had an armband out, and Kimbrough take it off him with a handkerchief and pocket it, and Soto go off down the bar: "Not in my house. You want the SIM in here tonight?"
 - **Half past one.** He took his chips, $22,000 of them, to the cage window to cash. Pazos refused him: Mr. Kimbrough's standing order, markers are met before chips are cashed, and his markers stood at $31,000. Cashing nothing, he would still owe nine thousand. He went straight across to the bar, where Kimbrough was booking a call with Héctor, and said to him there, these words exactly: "You'll pay me or you'll be sorry, Kimbrough." The barman heard it, and anyone at that end of the bar. Kimbrough did not answer him; at 1:32 he left the bar for the cage and was back at 1:35, when Don Fermín asked him for a word and was told "Later, Fermín." Lusk was at the bar until 1:35 and saw that much.
 - **1:35 to 1:49.** At the craps table.
-- **1:49.** He sevened out and left the table. Across the floor and up the grand stair, beside the bar. *(Ruiz has him leave the table at 1:49; Dekker has him sit down at 1:51 and gone by about 2:05, and keeps no minutes between. Nobody but Lusk knows where he was from 1:51 to 2:05.)*
+- **1:49.** He sevened out and left the table. Across the floor and up the grand stair, beside the bar. *(Nobody but Lusk knows where he was from 1:51 to 2:05: Dekker was playing cards.)*
 - **1:51.** He sat down at Dekker's table in the card room and begged a seat on the plane. Dekker said yes: "Be in the lobby at six, Harvey, if anything's flying." From 5:15 the bellhops held the doors; at six Dekker was turned back like everyone, and Lusk was asleep in the lobby.
 - **1:58.** He went to stand in the card-room doorway for air, smoking. **He saw Fermín Echarte come out of the gentlemen's room opposite, head down over his fingers, wiping them on a handkerchief, and go down the grand stair.** He did not need the face: he has drunk with the man a dozen nights and knows him across a room, the grey head, the walk, the way he holds himself. He thought nothing of it then. He did not see him go in, and saw nothing on his fingers but a handkerchief. While he stood in the doorway he saw nobody else come out of the washroom, only the attendant at the door; at Dekker's table he sat with his back to it. He did not use it himself. He did not speak to Echarte again that night; he saw him at the shutter at 2:45.
 - Back in the card room until 2:05; down the stair at 2:06; to craps.

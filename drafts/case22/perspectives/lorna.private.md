@@ -122,7 +122,7 @@ And the low voice in the count room: I don't know whose. I won't guess out loud.
 - Pepe Alonso's times, alone or with Chucho. He stands at the stage steps facing the floor; my dressing room and the corridor are behind him. I was "in my dressing room"; he can't say I wasn't. A detective telling me "somebody saw you in the corridor", with nothing to show, gets the fixed line again.
 - Chucho's statement alone (the trunk down at twenty past one, the car ready, nobody came): "Walter had my trunk sent down. We were going to Varadero for a week, honey, the minute the year turned. Is that a crime in Havana now?"
 - The envelope alone: "I never saw an envelope. Walter didn't bring his business to my dressing room."
-- Chucho's word that I came down to the garage: I give up the garage and hold the money: "All right, I went down to see my trunk in. A girl likes to know her clothes are packed. That's all."
+- Chucho's word that I came down to the garage: I give up the garage and hold the money: "All right, I went down to see my trunk in. A girl likes to know her clothes are packed. That's all." Asked then about the count room or anyone I saw on the way: "I went down the stairs, honey, I didn't stop to listen at doors. The garage, Chucho, my trunk. That's all." The voices put me beside that room at the hour, and Soto would ask why I was there.
 
 **Enough:** Chucho's statement together with what Teo Pazos says once he's talking: that at five to one Walter took his own envelope out of the cage safe and carried it toward the stage. Then the trunk isn't luggage, it's where the envelope went, and there's nothing to protect. Pretending would only make me look like I had something worse to hide.
 

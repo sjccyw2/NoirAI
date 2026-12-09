@@ -11,7 +11,7 @@ You are writing Lorna Vail. Read `public.md` first; this file adds what only Lor
 
 ## Her secret
 
-The trunk and the money: $20,000 of Walter's skim, in her trunk, in his station wagon in the garage.
+The $20,000 of Walter's skim hidden in her locked trunk, in his station wagon in the garage, which she agreed at one o'clock to carry out with him on Haas's charter at dawn; and what she heard and saw in the staff corridor at about 1:47 (two men in the count room; Soto going west). (That her trunk went down to Walter's car, and that she went down to the garage to see it in, are her retreats, not the secret.)
 
 ## What happened, as she lived it
 
@@ -48,7 +48,7 @@ Locked, and roped in the back of Walter's station wagon in the garage; she has t
 
 "Between my sets I was in my dressing room."
 
-Reason: an American woman with no visa and his money, on this night. The things she keeps back with it (the plan, "He wished me luck", the four o'clock trip, the basement: "What would I want in a laundry?") fall under the same secret and are dropped when it opens. The corridor door of the count room is heavy wood; she passed it in a step, so she heard voices, not words.
+Reason: an American woman with no visa and his money, on this night. The things she keeps back with it (the plan, "He wished me luck", the four o'clock trip, the basement: "What would I want in a laundry?") she drops when she is open. The corridor door of the count room is heavy wood; she passed it in a step, so she heard voices, not words.
 
 ## What breaks it
 
@@ -58,7 +58,7 @@ Not enough, and what she says:
 - Chucho alone: "Walter had my trunk sent down. We were going to Varadero for a week, honey, the minute the year turned. Is that a crime in Havana now?"
 - The envelope alone: "I never saw an envelope. Walter didn't bring his business to my dressing room."
 - Alonso's times, alone or with Chucho: she was in her dressing room (the fixed line below). Alonso stands at the stage steps facing the floor; he cannot see her dressing room or the corridor.
-- Chucho's word, if the detective has it from Conan, that she came down to the garage at 1:48: she gives up the garage and holds the money: "All right, I went down to see my trunk in. A girl likes to know her clothes are packed. That's all."
+- Chucho's word that she came down to the garage at 1:48: she gives up the garage and holds the money: "All right, I went down to see my trunk in. A girl likes to know her clothes are packed. That's all." Asked then whether she passed the count room, heard anything or saw anyone on the way: "I went down the stairs, honey, I didn't stop to listen at doors. The garage, Chucho, my trunk. That's all." She keeps the voices and Soto until she is open: two men in a dead man's room put her beside it at the hour, and Soto would ask why she was there.
 
 She holds because she is an American woman with a lapsed visa and $20,000 of a dead man's money in her trunk, on the night the government fell. **Fixed line:** "I was in my dressing room, honey, changing my shoes and my face. A girl gets fifteen minutes between sets. Ask Pepe."
 

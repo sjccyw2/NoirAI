@@ -28,7 +28,7 @@ On his relief at a quarter to two he went into the manager's office to take back
 - **1:48.** Into the manager's office. Its door was not locked: Kimbrough left it open while he counted next door, as he always did; only staff use that corridor. He turned out every pocket of the black overcoat on the stand: gloves, a cigar case, matches, a racing paper. No band. Two leather satchels were on the office chair; he put his hand in both: empty.
 - Through the wall he heard talk, not words.
 - **About ten to two.** Something heavy against the wall. He thought it was the stool.
-- **About 1:53.** The count-room latch; one man's steps going fast toward the service stairs; a door banging above. He did not see the man. *(The backbone gives only what he heard.)*
+- **About 1:53.** The count-room latch; one man's steps going fast toward the service stairs; a door banging above. He did not see the man.
 - **1:55.** The count-room telephone rang and rang.
 - He did not try the count-room door: he has no key, and he was afraid.
 - **1:50 to 1:56.** After the thump he stood still behind the office door: he would not step into the corridor out of the manager's office while the man next door might come out and see him. When the steps had gone and the telephone had stopped, he glanced over the desk top, opened no drawers, found nothing, and went, at 1:56. Why he did not put it together: he was where he must not be, after a band that could hang his sister, and all he wanted was to be back at his table with his hands shown.

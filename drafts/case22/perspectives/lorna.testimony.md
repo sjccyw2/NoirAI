@@ -110,6 +110,9 @@
 **Chucho's word that she came down to the garage at twelve minutes to two:**
 "All right, I went down to see my trunk in. A girl likes to know her clothes are packed. That's all."
 
+**After that, asked whether she passed the count room, heard anything, or saw anyone on the way down:**
+"I went down the stairs, honey, I didn't stop to listen at doors. The garage, Chucho, my trunk. That's all."
+
 **The money found with the body, put to her as a reason to talk:**
 "Then he wasn't running, was he? I told you he wasn't."
 

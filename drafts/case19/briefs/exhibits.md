@@ -28,7 +28,7 @@ What the player has from the start: the briefing, nine exhibits, and the facts t
 
    Modern reading: 监临江西巡抚部院批示：据柴医官验明，洪字二十三号生员陆守臣是被人勒死以后挂到帘杆上的，假装成上吊自尽，并不是鬼怪作祟。他死在三更到四更结束之间。命令把洪字二十二号生员蒋惟谦、洪字号号军雷有福、在明远楼后面抓到的士子范睿、黄字号号军马老三、竹字号号军丁顺这五个人一并看押，听候监试道员审问。各号的号军严守本号，不许擅自离开。士子正在作文的时候，各号都不许擅自进去搜查。尸身暂时留在号舍里，不许移动。道光二十三年八月初十日辰时。
 
-2. **The compound register, extract** (號舍坐落清冊摘抄). An ordinary paper of the 提调's office. Nothing in it is set apart from the rest. In this order:
+2. **The compound register, extract** (號舍坐落清冊摘抄). An ordinary paper of the 提调's office:
 
    > 號舍共一萬零二百一十八間，分列東西文場，號巷二百零四條。
 
@@ -86,7 +86,11 @@ What the player has from the start: the briefing, nine exhibits, and the facts t
 
    Modern reading: 君子疾没世而名不称焉（君子担心的是死后名声不被人称道）。
 
-   The wrap is oiled paper, folded and tied with hemp thread, rain-spotted, with one corner torn away.
+   The wrap is oiled paper, folded and tied with hemp thread, rain-spotted, with one corner torn away. Laid against the corner from the dead man's right fist (Exhibit 1), the torn edges meet and the fold runs on across both. The clerk's slip tied to the wrap:
+
+   > 與死者右手所握油紙一角相比，裂口吻合，摺痕相連。
+
+   Modern reading: 跟死者右手攥着的那一角油纸对在一起，撕口对得上，折痕连得起来。
 
 5. **Guo Yining's statement** (郭以宁), 洪字二十号, as the clerk took it down:
 
@@ -103,7 +107,7 @@ What the player has from the start: the briefing, nine exhibits, and the facts t
 8. **The five men's clothes, looked at at 辰初.**
    - 蒋惟谦: clothes and shoes dry.
    - 雷有福: wet from the dawn water round.
-   - 马老三, 丁顺: wet through, mud splashed to the knee.
+   - 马老三, 丁顺: wet through, mud splashed to the knee; both had carried their rows' dawn water since the night.
    - 范睿: damp, mud dried on the hem of his robe.
 
 9. **Cell 洪字二十三号** (the scene, with the 洪 alley and its mouth on the avenue).
@@ -117,14 +121,14 @@ What the player has from the start: the briefing, nine exhibits, and the facts t
 
 ## Held back for the partner (Conan), to give when asked
 
-Conan gives each of these only when the player asks about it:
+Conan gives each of these only when the player asks about it. The first time he names the 黄 or the 洪 row he marks which he means: 「黄字号，黄颜色的黄」, 「洪字号，洪水的洪」.
 - Most soldiers cannot read.
 - Smuggled packets carry no writing.
 - The mouth lanterns had burned low by 四更二点: each lit only its own mouth. The alleys were dark, and there was no moon.
 - 洪字二十四号 had no candidate: he did not answer the roll.
 - Cells are counted from the mouth of the row inward.
 - The dead man's own papers are wrapped in whole oiled paper.
-- How the rows are named: they take the characters of the 千字文 (Thousand Character Classic) in order, and the Classic begins 「天地玄黄，宇宙洪荒」. He gives this when asked how the rows are named or how the Classic begins. It is common knowledge, not a clue.
+- How the rows are named: they take the characters of the 千字文 (Thousand Character Classic) in order, and the Classic begins 「天地玄黄，宇宙洪荒」. He gives this when asked how the rows are named or how the Classic begins.
 - The seat roll (坐号册), which pairs each candidate's name with his seat, is sealed with the 监临 until the scripts are handed in at dusk; he will not break the seal for one candidate today. The roll was called at the Dragon Gate on the 8th, against that book. Nobody calls a roll down the alleys, and no soldier keeps a written list of his row.
 - No row may be entered or searched while the candidates write: the 监临's order (Exhibit 1). The 洪 alley, where the body lies, is the only row the detective may go into today, so the candidates inside any other row cannot be questioned until the scripts are in. Only a man who sits at a mouth can be spoken to from the avenue.
 - Asked which side of the avenue the drummer's second soldier came up: the drummer did not mark it. He watches the well under his lamp, not the avenue.

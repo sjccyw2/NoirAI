@@ -137,6 +137,7 @@ He is courteous, exact and unhurried. He calls the detective "Licenciado". He ne
 **Near misses:**
 - The cable alone: "Miami's manners."
 - Lusk alone: "Gossip from a gambler."
+- Lusk's word only that he was frightened for the money and said so at midnight, without the words about the house, alone or with the cable: "Every man at that bar was frightened for money last night, Licenciado. It was New Year's in Havana."
 - Miss Vail's account of "Fermín gets the furniture, and the bank gets Fermín", alone or with the cable: "Walter's wit, Licenciado, repeated by his singer. Walter said a great many things about Cubans."
 - A bare claim that the bank has talked, nothing shown: "Then the bank will put it in writing, Licenciado. Banks do."
 

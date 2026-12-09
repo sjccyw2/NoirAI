@@ -23,7 +23,7 @@ The five: Don Fermín Echarte, president of Casino Almirante S.A.; Teodoro Pazos
 
 3. **The count room.** The tally sheet stops halfway down box 7; the pencil on the floor; the table top, the sheet, the pencil and every strap paper clean of paint. The table bare of money. The stool upright by the table. A wiped patch by it, the grout still pink. The coin scale lacks its two-kilo weight. The vault shut (Haas locked the bagged reserve back in at 5:10: Reinholt). The corridor door's spring latch.
 
-4. **The laundry.** Hamper of tablecloths: the body, the brass weight (wiped clean), a napkin wrapped round the head, bloodied, and another napkin pink with wiped blood; on the cloth where the right hand lay, a smear of white paint. Hamper of napkins: a drop bag with $60,400 in house straps, the armband wound round its neck: red over black cotton, hand-sewn, *M-26-7* hand-lettered in white enamel, the letters smeared, dry. In the chute bin, among the mezzanine washroom's towels: one smeared with white enamel, with red and black threads. Ibarra's men also took the staff lavatory's roller towel: clean.
+4. **The laundry.** Hamper of tablecloths: the body, the brass weight (wiped clean), a napkin wrapped round the head, bloodied, and another napkin pink with wiped blood; on the cloth where the right hand lay, a smear of white paint. Hamper of napkins: a drop bag with $60,400 in house straps, the armband wound round its neck: red over black cotton, hand-sewn, *M-26-7* hand-lettered in white enamel, the letters smeared, dry. In the chute bin, among the mezzanine washroom's towels: one smeared with white enamel, with red and black threads. Your men also took the staff lavatory's roller towel: clean.
 
 5. **The manager's office.** Two leather satchels, empty, on the chair. The black overcoat on the stand, every pocket turned out. No bottle, no rag.
 
@@ -52,7 +52,7 @@ The five: Don Fermín Echarte, president of Casino Almirante S.A.; Teodoro Pazos
 
 - White enamel stays wet for hours: dry to the touch only after six to eight hours.
 - *Héctor, asked which hand Mr. Kimbrough writes with, or about his hands at 1:20:* "He signs with his right; I've watched him a thousand times."
-- Miss Vail's trunk is locked and roped in the back of Mr. Kimbrough's station wagon in the garage; she has the only key, and Chucho sits with the wagon. Ibarra holds the hotel under his command's orders of this morning: no foreigner's locked luggage to be opened without a judge's paper (the Movement will not be photographed robbing Americans on its first morning), and no judge sits today. He cannot break it open.
+- Miss Vail's trunk is locked and roped in the back of Mr. Kimbrough's station wagon in the garage; she has the only key, and Chucho sits with the wagon. You hold the hotel under your command's orders of this morning: no foreigner's locked luggage to be opened without a judge's paper (the Movement will not be photographed robbing Americans on its first morning), and no judge sits today. You cannot break it open.
 - The hotel's paint store has been locked since the decorators finished before Christmas; there was no wet paint anywhere in the hotel that night (Héctor, asked).
 - The terrace off the bar was bolted at 1:30, when a stray bullet holed its awning (Héctor, asked).
 - The hotel's clocks all run from one master clock at the switchboard.

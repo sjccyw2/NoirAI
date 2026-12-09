@@ -274,7 +274,7 @@ The table is under "For the builders", near the end, in simplified characters.
 - **Accident:** nobody strangles himself level round the neck.
 - **Suicide:** the two marks, another man's knee-marks, and the scrap.
 
-**Cleared on paper:** only Fan, by He Qing with the patrol report. Everyone else is cleared by what the player earns (see `tests/round2-repairs.md`).
+**Cleared on paper:** only Fan, by He Qing with the patrol report. Everyone else is cleared by what the player earns: Ma by his middle retreat on Exhibits 6 and 7; Jiang and Lei in practice at the same moment, by the scrap with that retreat (the killer carried the packet, and neither ever held it), Lei again by Jiang's 「雷大哥嗓子粗」. Guo's statement with Jiang's lit candle shows only that the man from the mouth was not Jiang; it does not clear him alone (see `tests/round3-repairs.md`).
 
 ## Shortcuts checked
 
@@ -341,10 +341,23 @@ Ma's playbook gives his middle retreat in words, with what he still keeps back. 
 
 Moved here from `briefs/exhibits.md`, which now holds only what the player gets.
 
-- **Script.** The written records of 1843 (the ruling with the physician's findings, the register, the patrol report, and the theme on the packet) are given in traditional characters, in their plain documentary style, each with a plain modern Mandarin reading beneath in simplified characters. The three witness statements (Exhibits 5 to 7) were taken down by the detective's clerk this morning and are given as modern simplified text. Everything else the player reads is in simplified characters. Every time in every exhibit is written as the watch and the point (四更二点), never a bare point.
+### The `secret` fields
+
+The engine's referee marks a secret out as soon as a suspect admits its substance in his own words; from then on the director answers from the ground truth and is shown the whole truthPayload as admitted. So a retreat that admits part of a secret opens all of it. Copy these as the `secret` fields. Every retreat and early answer in the files has been checked against them (`tests/round3-repairs.md`); none admits any of their substance.
+
+- **雷有福:** He sells wine and cribs to the candidates of his own alley, and sold 蔣惟謙 the crib that the old man saw slipped under his water pot. *(Not secret, and conceded before the break: that the gourd is his own and he drinks against the cold, 「自己喝，不賣」; that he closed his eyes a moment, 「就閉了一下眼」. Both are on paper already.)*
+- **蔣惟謙:** He bought a crib from 雷有福 and sat up reading it by a shaded candle long past the hour he says he slept; so he was awake when a man came in from the mouth counting the curtains, 二十一, 二十二, 二十三, stopped at the old man's, and killed him. *(Not secret: the quarrel. His pre-break slips, 「打得跟每晚一樣……」, 「那一夜學生都沒——學生睡得不好」, 「鬼走道……是不出聲的吧？」, break off before any admission, and name neither the crib nor the count.)*
+- **范睿:** He knew the courier at the well, his family's old hand 丁順, and said his name; he pawned the jade himself and swore 丁順 stole it; he is the only witness at the hearing on the 20th. *(Not secret: the bought essay, his seat 黃字二十三號, Wei's rule, and 馬老三 at his curtain on the 8th, which he gives in retreats 2 and 3. Before the break 丁順 is only 「以前家裡的一個長工，早辭了」, which is no part of it.)*
+- **馬老三:** Who brought the packet to the well and what he saw and heard of him: 丁順 of 竹字號, come late after 四更三點, out from under the east eaves though a west man, with a pail, soaked, mud on both kneecaps; his words 「東邊，黃字二十三號，新建范家的」 and 「雨大，走岔了」; and 范睿 coming into the lamp with 「怎麼這麼晚？……丁順？」 and the stare. *(Not secret, and given in his middle retreat: that he stood at the well more than a point, that he carries for a ring into his own row, the password as Wei gave it, and that a packet came into his hand and went on to a gentleman of his row. The middle retreat is worded to admit nothing of the courier; its follow-ups refuse or deflect: 「黑燈瞎火的，我不認得」, 「打水的，誰不提個桶。別的我不說」.)*
+- **丁順:** Charged with theft by his old young master and out on surety, he broke the surety to come in as a hired substitute, and he is the ring's west courier: he took the packet and the address from 秦懋 at 四更一點 and handed it to the east man at the tower well. *(The killing is not his secret, and he never confesses it. Not secret: six years a hired hand in the 范 house, dismissed, 「東家的事，我一個做長工的不好說」; that he cannot read, 「不識」. Retreat 2 and the holding line deny the courier outright.)*
+
+**范睿's reasoning at dawn is a belief, not an event.** That 丁順 came to kill him and counted his way into the wrong row is what he believes; it goes into nothing that would be his recorded memory of the night (no `globalTimeline` event, nothing in his witnessed events). His events end at dawn with the talk that an old man was found hanged in 洪字二十三號 and his thinking of 丁順's face. Nothing in his events or playbook explains the count, so that once his secret is out the truthful director cannot explain it either.
+
+- **Script.** The written records of 1843 (the ruling with the physician's findings, the register, the patrol report, the theme on the packet and the clerk's slip tied to it) are given in traditional characters, in their plain documentary style, each with a plain modern Mandarin reading beneath in simplified characters. The three witness statements (Exhibits 5 to 7) were taken down by the detective's clerk this morning and are given as modern simplified text. Everything else the player reads is in simplified characters. Every time in every exhibit is written as the watch and the point (四更二点), never a bare point. The register's lines are given in the order shown, none set apart from the rest.
 - **Voices.** Only the modern reading of Exhibits 1 to 3 is ever voiced; the 1843 text is shown and never read aloud. In the register's modern reading the gloss 「荒年的荒」 stands after 荒 so that a listener does not hear 黄; whoever reads it says it.
 - **The watches.** Voices always say the watch and the point: 四更二点, never a bare 二点. A bare 二点 or 两点 from the player means the point of 四更 unless he says otherwise.
-- **黄 in speech.** 黄 (huáng) can be heard as 皇 or 荒. 皇 is no longer in the register's list, and 荒 is glossed. Ma's first account and Fan's first layer say 「黄颜色的黄」 once; Lei's first account says 「洪水的洪」 once. The Gan line on 黄 and 王 is the owner's and stays.
+- **黄 and 洪 in speech.** 黄 (huáng) and 洪 (hóng) sound close, and the case turns on them; 黄 can also be heard as 皇 or 荒. 皇 is no longer in the register's list, and 荒 is glossed. Wherever a suspect or the partner names one of the two rows in a line that matters, he marks it the first time in a natural way: 「黄字号，黄颜色的黄」; 「洪字号，洪水的洪」. Done in every testimony: Ma, Lei, Jiang, Ding and Fan each gloss both rows at their first naming (Fan's retreat 3 glosses his seat again). 蒋惟谦 glosses both when he gives the order of the rows; 丁顺 glosses both at first naming, and in retreat 2 says which soldier he means (「就是跟我一起打水那个」). The partner glosses the first row he names. Ma's line that 黄 and 王 sound alike in Nanchang is cut (lead author, round 3): it sent players to a west row for nothing. The Gan likeness stays only in Ding's own reasoning (ground rules, "Language"; Ding, 四更一點), which nobody voices.
+- **Voices** read the modern reading of the clerk's slip on Exhibit 4 as they do Exhibits 1 to 3.
 - **The partner's question** (the owner's decision of 9 December), put only after 蒋惟谦 has given the count, the first time Conan is asked what to do next: 「这座贡院，从龙门数起，东边第四条巷是什么字？」 It is a hint, not a fact, and the case stands without it.
 
 **Words the recogniser will mishear.** In simplified characters, since the recogniser and the voices work in simplified. Give it to the recogniser and to the voices.
@@ -375,7 +388,10 @@ Moved here from `briefs/exhibits.md`, which now holds only what the player gets.
 | 辰初 chén chū | 晨出, 陈初 | Voices say 「早上」 or 「今天早上」. Take as 辰初. |
 | 明远楼 míngyuǎn lóu | 明院楼 | Take as 明远楼. Voices mostly say 「楼」, 「楼底下」, 「楼后头」; never 「塔」. |
 | 何清 hé qīng | 河清; near 秦 said fast | Take 河清 as 何清. Voices say 「黄字一号的何清」 and never put 何清 and 秦懋 in one sentence. |
-| 雇替 gù tì | 固体 | Take as 雇替. Ding glosses it at once: 「顶了营里一个兵的名」. |
+| 雇替 gù tì | 固体 | Take as 雇替. Ding glosses it at once: 「替营里一个兵进来的」. |
+| 当 dàng (pawn): 当了, 当票, 当铺, 恒裕当 | 当 dāng | Voices say dàng. |
+| 恒裕当铺 héngyù dàngpù | 恒裕当当, 横玉当铺 | Speech says 恒裕当铺, never 恒裕当当了 (which sounds like a stutter): 「拿去恒裕当铺当了」. Take any of these as 恒裕当铺. |
+| 黄 huáng against 洪 hóng | each heard as the other | The two rows the case turns on. Speakers gloss each the first time: 「黄字号，黄颜色的黄」, 「洪字号，洪水的洪」. From the player, if the context does not settle it (a soldier, a row, a cell), take the reading the context gives; if nothing does, the suspect or the partner asks 「黄颜色的黄，还是洪水的洪？」 |
 
 ## Decided by the owner
 
@@ -386,7 +402,7 @@ Moved here from `briefs/exhibits.md`, which now holds only what the player gets.
   - **Script:** simplified characters for the text the player reads and hears; traditional on period objects (the register, the plaques).
   - **Title:** 「有冤報冤」.
   - **The detective** is a 道員 serving as 監試.
-  - **The Gan line** on 黃 and 王 is kept.
+  - **The Gan line** on 黃 and 王 is kept. *(Ma's spoken line was cut by the lead author after round 3; the likeness stays in Ding's reasoning only. See "Changes after round 3".)*
   - **Difficulty:** Hard.
   - **The partner's question**, only after the count is known: 「這座貢院，從龍門數起，東邊第四條巷是什麼字？」
   - **Go-ahead to build.**

@@ -37,7 +37,7 @@
 "At nine minutes past two he asked to see the spike. He read Mr. Kimbrough's order and wrote me a chit. I took it at 2:10."
 
 **What did the order say?**
-"'Cage: at 4:30 release the reserve entire to Mr. L. Haas against his receipt. W. Kimbrough, Manager. 31.XII.58.'"
+"'Cage: at 4:30 release the reserve entire to Mr. L. Haas against his receipt. W. Kimbrough, Manager. 31.XII.58.' He wrote it at my counter and signed it standing, the way he signs every paper in this cage."
 
 **And the chit?**
 "'Sr. Pazos: the reserve is not to leave the vault except in my presence. Have it counted. F. Echarte, Presidente.'"
