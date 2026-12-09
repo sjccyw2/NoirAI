@@ -29,7 +29,7 @@ You are writing Commander Gerald Pask's last day from the inside. Read `public.m
 - **His tablets in the lounge,** with Bill, Edie and the regulars at their crib. He called the new nurse "the agency" to her face.
 - The nurse went off east with the trolley. He put milk in a pan in the kitchenette and made his cocoa, and took an age about it.
 - **"Goodnight, landlubbers."** (Bill: "Goodnight, Commander." No bellow.) Off toward the back with his mug, in his right hand, before their first game was done.
-- Through the back lobby; pressed the light at the foot; **up the back stairs whistling "Heart of Oak"**, his cocoa in his hand. Through the Sun Lounge door, as he came to the top, the lamp.
+- Through the back lobby; pressed the light at the foot; **up the back stairs whistling "Heart of Oak"**, his cocoa in his hand.
 - At the top, the stair door opened and Margaret Ainsley stepped out onto the landing and pressed the light (restarting the two minutes). Low: **"Gerald, a word."** He said nothing aloud: winded from sixteen steps and a mug, and curious, he took the letter in silence. His first boom was "The Public Guardian!".
 - He set his cocoa down on the sill, full; he had not had a sip. He took his reading glasses from his breast pocket, put them on, and read the letter she gave him: the Office of the Public Guardian's reply to her complaint about how he was handling Doris's money. It said that it could investigate an attorney only where the donor lacked capacity; Mrs Penrose had capacity; the concern had gone to the council.
   - As she gave it to him she said, low: **"Read that. And then you will call off this wedding."** She said nothing more until he had laughed.

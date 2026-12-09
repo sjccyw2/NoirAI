@@ -53,6 +53,7 @@ She thinks in doors. The times in brackets are the lines in her handheld history
 - The house's habits, except as Lorraine and the lady in the Sun Lounge told her.
 - Anything about the residents' money, letters, engagements or quarrels.
 - What Bev has told the police, until the detective shows her.
+- What Mrs Penrose said to Mrs Ainsley before Kemi came in to Room 15 (she was not in the room).
 
 ## Her first account
 

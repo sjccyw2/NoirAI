@@ -18,7 +18,7 @@ No exhibit gives a clock time between 20:00 and 21:30 except the CD register.
 
 2. **The top landing.** A mug of cocoa on the sill, full to the brim, cold, with a skin. In the corner under the radiator, away from the stairs, a brass blazer button (anchor and crown) with torn thread, and beside it a curved chip of clear glass, a spectacle lens. Behind the curtain a travel-sweet tin, six cigarette ends, lipstick on each. Window on its restrictor. No papers.
 
-3. **The medication chart, evening round, as printed by the night nurse for the sergeant** (chart view; columns "20:00" and "21:00", entries initialled; key: N = not in room).
+3. **The medication chart, evening round, as printed by the night nurse for the sergeant** (chart view, in room order; columns "20:00" and "21:00", entries initialled; key: N = not in room).
    - Rm 6 Fenn KA (CD).
    - Rm 12 Ainsley KA.
    - Rm 14 Pask KA; drops (21:00) N.
