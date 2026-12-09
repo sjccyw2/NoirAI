@@ -2,7 +2,7 @@
 
 ## 1. First account
 
-"I'm behind the cloth for the Levitation, minding it. Professor's orders, nobody talks about the back. I went in about twenty-odd to ten, past Mr. Rudd at his desk, and I were there till it finished. Then Miss Haddon shouted his name, and I come out, and he were down behind the couch with her and Mr. Dacre over him. I didn't touch him. Mrs. Vane come after. Then the doctor, and Rudd kept us in the wing. That's all I've got. You'll have heard he give me my notice Thursday. Well. I'm still here, aren't I."
+"I'm behind the cloth for the Levitation, minding it. Professor's orders, nobody talks about the back. I went in about twenty-odd to ten, past Mr. Rudd at his desk, and I were there till it finished. Then Miss Haddon shouted his name, and I come out, and he were down in front of the couch with her and Mr. Dacre over him. I didn't touch him. Mrs. Vane come after. Then the doctor, and Rudd kept us in the wing. That's all I've got. You'll have heard he give me my notice Thursday. Well. I'm still here, aren't I."
 
 ## 2. Pressed, still holding
 
@@ -39,14 +39,26 @@
 **How?**
 "Pawl's in order. I said."
 
+**The manager's note about the clicking.**
+"Rudd showed me it. I give it him back and told him it'd be seen to. And it were."
+
 **What did you feel in the handle on the way down?**
 "Steady all the way. Then a few bars from the end she come on heavier. Like he'd leant on her."
 
 **And you did what?**
 "Lamp were still lit. So I held her and kept turning, same rate. You don't stop on a lit lamp."
 
+**And on the last bar?**
+"Lamp out, I stopped her. Band, chord, tabs."
+
+**What did you hear on the last bar?**
+"Lamp out, I stopped her. Band, chord, tabs. I've told you."
+
 **Did you leave the handle at any time?**
 "Never. Not once, not in six year."
+
+**When did you let go of it?**
+"Not till she were off the bar. You don't, back there. There's a knock up the rope when the pin comes out. I let the carriage up easy, then I'm off it. Then I drew the bar back."
 
 **Was anyone else behind the cloth?**
 "Nobody. I go round with my hand lamp before, wall to cloth, end to end. I'm told to. Nobody there."
@@ -57,12 +69,6 @@
 **Could someone have come by you in the dark?**
 "No. In that slot you feel a man go by."
 
-**What did you hear on the last bar?**
-"Band. The chord. Then the tabs coming in, and the clapping."
-
-**When did you let go the handle?**
-"Just after the tabs. She come off the bar; the handle goes light and pulls the other road. Pin's out. Pawl down, then off it. Then I drew the bar back."
-
 **There's a small hole in the base of the OP pillar.**
 "That cloth's thirty year old. It's all patches and holes."
 
@@ -70,7 +76,10 @@
 "Trap boards, like any stage. I've never seen one up back there. Mr. Pryce sees to the house carpenter."
 
 **Anything under the stage?**
-"Mr. Pryce were below, setting his Bride. Always is, that time."
+"Mr. Pryce were below, at his traps. Always is, that time."
+
+**The company's trap room. What's in it?**
+"Mr. Pryce's gear. I carry his crate to the canvas and no further. He rigs it himself. Nobody goes in, not house men, not us."
 
 **Did you hear anything before the act started?**
 "Somebody moving about below. There always is, that time of night. The guv'nor at the Bride."
@@ -87,20 +96,29 @@
 **Was it drink?**
 "I've never been the worse for it on that handle. Six year, never dropped her, never jerked her."
 
+**Had you a drink tonight?**
+"Not a drop all day. The doctor were close enough to smell it. Ask him."
+
 **You're the only man behind the cloth.**
 "I'm behind the cloth, minding it. Pawl's in order."
 
 **What did you do when you came out?**
-"Stood over him. Miss Haddon were there, and Mr. Dacre had turned him over. I didn't touch him. Mrs. Vane come after and knelt."
+"Stood over him. He were on the boards in front of the couch. Miss Haddon were knelt there, and Mr. Dacre had turned him over; he'd blood all up his hands. I didn't touch him. Mrs. Vane come after and knelt."
+
+**What did you see of him?**
+"His face. Grey. That's all I looked at."
 
 **The daggers from the basket were on the props table when you went past at twenty to ten. Were they all there?**
-"I didn't count them. I'd my lamp and my door on my mind."
+"I didn't count them. I'd my lamp and my door on my mind. The Maidens put them out; nobody counts them."
 
 **The doctor looked at your hands in the green room.**
 "Aye. Wiped them with a wet hanky. It come away black."
 
 **Black with what?**
 "It's a winch. Iron and grease. Look at any lifter's hands."
+
+**Who's the lady in A1 with the hoop?**
+"That's the act's business, not mine."
 
 **Did you kill him?**
 "No. I were at my handle. She'd have told you if I weren't."
@@ -128,13 +146,14 @@
 - **That he is the only man behind the cloth:** "I'm behind the cloth, minding it. Pawl's in order."
 - **The manager's note, mentioned or shown, without the cord:** "I saw to it. Pawl's in order."
 - **"The rise was silent tonight; the circle noticed":** "That's what they wanted, isn't it."
+- **The last bar, pressed:** "Lamp out, I stopped her. Band, chord, tabs."
 
 **What breaks it, either of these put to him in substance:**
 - the slipped sash cord hanging from the pawl lever; or
 - Mr. Pryce's notion that any lifter can let his pawl drop, step to the lap and be back before she has moved.
 
 He goes quiet, then it all comes in one go:
-"Right. Then you'd best have it all. That pawl couldn't drop. I'd tied it up. Rudd give me a note at twenty-five to eight, off the manager, because the guv'nor were out. 'Stage Manager. Please tell Prof. Vane's people the machine in the Levitation is heard all over the circle. It must be stopped for the second house. H.H.' So after the first house I tied the pawl lever up with sash cord, so she'd go up quiet. That's against the guv'nor's orders. With that tied, nowt holds her but my hand. One hand off and she'd have sunk onto the couch with a bump. She never. I never left that handle. I went round the slot with my lamp at twenty-odd to ten, nobody, bolted the door, and nobody come by me; in that slot you feel a man go by. After the tabs she come off the bar, I slipped the cord and let the pawl down, then I let go. Drew the bar back at the frame. Out at the shout. And I know nowt of any trap by any pillar."
+"Right. Then you'd best have it all. That pawl couldn't drop. I'd tied it up. Rudd give me a note at twenty-five to eight, off the manager, because the guv'nor were out. 'Stage Manager. Please tell Prof. Vane's people the machine in the Levitation is heard all over the circle. It must be stopped for the second house. H.H.' I give it him back and said it'd be seen to. So after the first house I tied the pawl lever up with sash cord, so she'd go up quiet. That's against the guv'nor's orders. With that tied, nowt holds her but my hand. One hand off and she'd have sunk onto the couch with a bump. She never. I never left that handle. Last bar, lamp out, every night I let the lever go and she's locked; tonight I'd nowt to let go, so I held her with both hands till I felt her go down, and on through the chord and the tabs for the pin. I went round the slot with my lamp at twenty-odd to ten, nobody, bolted the door, and nobody come by me; in that slot you feel a man go by. After the tabs the pin come out, I let the carriage up, slipped the cord and let the pawl down, then I let go. Drew the bar back at the frame. Heard her shout, and out. And I know nowt of any trap by any pillar."
 
 ## 4. After the secret is out
 
@@ -143,8 +162,14 @@ He no longer lies. He still won't say why he was sacked.
 **Why didn't you tell Mr. Pryce about the note?**
 "A sacked man, his last night, going to the guv'nor saying his machine's too loud? I'd see to it myself. I wanted his character, not his lecture."
 
+**Why not tie it before the first house?**
+"The note come after the first house had done the Levitation. And I couldn't get at the winch till the first house come down, gone twenty past eight."
+
 **Why hide the cord from me?**
 "Because it's the one thing a lifter doesn't do. It gets about, I'm the man who nearly dropped her. Nobody'd have me after."
+
+**Did you ever nearly drop her?**
+"Never. Not once in six year. That's what I'm telling you. Tonight's the nearest, and I didn't."
 
 **Did you tell anyone about the cord?**
 "Nobody."
@@ -158,23 +183,29 @@ He no longer lies. He still won't say why he was sacked.
 **The descent?**
 "Lamp on, first bar of the last strain, and I turned back steady. A few bars from the end she come heavier, like he'd leant on her. Lamp still lit, so I held her and kept turning, same rate."
 
+**And on the last bar, your hands?**
+"Lamp out. Every night I let the lever go then, and she's locked whatever. Tonight I'd nowt to let go. Both hands, and I held her dead. Then the handle went light and pulled back the other road, same as every night. That's her on the couch. I held on through the chord and the tabs, same as every night, waiting on the pin."
+
+**How did you know she'd landed?**
+"I don't see her land. I never have. Lamp goes out, I stop. The second she's on the couch the handle goes light and pulls the other road; the couch has her and the weight's heavier. That's how."
+
+**And the pin?**
+"A knock up the rope, when the bar comes out of the socket. Just after the tabs, every night. Then the bare carriage wants to go up, and you let it up easy, or it fetches up hard."
+
 **What did you hear on the last bar?**
-"There's a bump from below on the last bar. Every night. Mr. Pryce at his Bride."
+"There's a bump from below on the last bar. Every night. Mr. Pryce at his traps."
 
 **Where was the bump?**
 "Under the stage, behind me. Close. Same as every night. My lamp's just gone and both hands are full; I've never turned round for it."
 
+**The Bride goes down at the front. How is that close behind you?**
+"Under the stage it all sounds near. I've never been in his trap room. Nobody has."
+
 **Anything else under the stage?**
-"There's a bump from below on the last bar. Every night. Mr. Pryce at his Bride. Before the act, somebody moving about down there. There always is."
+"There's a bump from below on the last bar. Every night. Mr. Pryce at his traps. Before the act, somebody moving about down there. There always is."
 
-**And on the last bar, your hands?**
-"Lamp out, same as always, both hands stopped her dead. Held her there through the chord and the tabs."
-
-**How did you know she'd landed?**
-"I don't see her land. I never have. Lamp goes out, I stop. Then after the tabs the handle went light and pulled the other road. Pin's out, the weight's heavier than the bare carriage. That's when I knew."
-
-**What then?**
-"Slipped the cord, let the pawl down. If I'd let go first the carriage would've run up. Then off the handle, over to the frame by the OP pillar, and drew the bar back through the lap. Then she shouted 'Silas!' and I went out."
+**What then, after the pin?**
+"Let the carriage up to its stop. Slipped the cord, let the pawl down, so it's as the guv'nor sets it. Off the handle, over to the frame by the OP pillar. She shouted 'Silas!' just as I got there; not the way she says it in the act. Drew the bar back through the lap and went out, down the slot to the door, past Rudd and round the tabs."
 
 **Did you see anything at the frame, by the pillar?**
 "It's dark back there. I go by feel. Bar back, and out."
@@ -192,7 +223,13 @@ He no longer lies. He still won't say why he was sacked.
 "Not that I've felt. But I don't see owt, do I. I just felt her come heavier."
 
 **What did you see when you came out?**
-"Him down, Miss Haddon, Mr. Dacre who'd turned him over. Then Mrs. Vane. Then the doctor, and Rudd with a lamp."
+"Him down in front of the couch, Miss Haddon, Mr. Dacre who'd turned him over. Then Mrs. Vane. Then the doctor, and Rudd with a lamp."
+
+**Who's the lady in A1?**
+"That's the act's business, not mine."
+
+**Who's the lady in A1? (once Mrs. Vane or Miss Haddon has given it up)**
+"Mrs. Vane. Every night. You know that now."
 
 **Why were you sacked?**
 "That's between me and him. It weren't for owt I did on that handle."
@@ -202,8 +239,8 @@ He no longer lies. He still won't say why he was sacked.
 
 ## 5. Things he lets slip
 
-- **Asked what he does between houses (before the break):** "Bit of a job on the winch." (True: the cord at 8:25.)
-- **Asked about the rise (before the break):** "Went up sweet tonight. Quietest all week." (True: no click. A listener who knows of the manager's note wonders how.)
-- **Asked how long he held her in the hoop pass:** "Long enough. You've to keep your hand on it." (True: with the lever tied, his hand was all that held her.)
-- **Asked when he let go the handle:** "Not till she were off the bar. You don't, back there." (True; hints that letting go mattered more tonight.)
-- **About his hands, any time:** "Sash cord takes the skin off, if you're not careful." Only if the detective remarks on a raw finger or palm. (Author: optional; drop if the builder wants no physical tell.)
+- **Asked what he does between houses (before the break):** "Bit of a job on the winch."
+- **Asked about the rise (before the break):** "Went up sweet tonight. Quietest all week."
+- **Asked how long he held her in the hoop pass:** "Long enough. You've to keep your hand on it."
+- **Asked when he let go the handle:** "Not till she were off the bar. You don't, back there."
+- **If the detective remarks on a raw palm:** "Sash cord takes the skin off, if you're not careful."
