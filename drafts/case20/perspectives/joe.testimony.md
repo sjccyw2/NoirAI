@@ -54,6 +54,9 @@
 **What did you hear on the last bar?**
 "Lamp out, I stopped her. Band, chord, tabs. I've told you."
 
+**Did your lamp come on again after the last bar?**
+"No. Out's out, till the next house."
+
 **Did you leave the handle at any time?**
 "Never. Not once, not in six year."
 
@@ -155,7 +158,7 @@
 - Mr. Pryce's notion, put to him as Mr. Pryce's, that any lifter can let his pawl drop, step to the lap and be back before she has moved.
 
 He goes quiet, then it all comes in one go:
-"Right. Then you'd best have it all. That pawl couldn't drop. I'd tied it up. Rudd give me a note at twenty-five to eight, off the manager, because the guv'nor were out. 'Stage Manager. Please tell Prof. Vane's people the machine in the Levitation is heard all over the circle. It must be stopped for the second house. H.H.' I give it him back and said it'd be seen to. So after the first house I tied the pawl lever up with sash cord, so she'd go up quiet. That's against the guv'nor's orders. With that tied, nowt holds her but my hand. One hand off and she'd have sunk onto the couch with a bump. She never. I never left that handle. Last bar, lamp out, every night I let the lever go and she's locked; tonight I'd nowt to let go, so I held her with both hands till I felt her go down, and on through the chord and the tabs for the pin. I went round the slot with my lamp at twenty-odd to ten, nobody, bolted the door, and nobody come by me; in that slot you feel a man go by. Once she's down, mind, she's going nowhere till the pin; I could have took my hands off then. I didn't. You don't. After the tabs the handle snatched and the pin come out, I let the carriage up, slipped the cord and let the pawl down, then I let go. Over to the frame, right by that lap, and drew the bar back with these hands, in the dark. Heard her shout as I went, and out. And I know nowt of any trap by any pillar."
+"Right. Then you'd best have it all. That pawl couldn't drop. I'd tied it up. Rudd give me a note at twenty-five to eight, off the manager, because the guv'nor were out. 'Stage Manager. Please tell Prof. Vane's people the machine in the Levitation is heard all over the circle. It must be stopped for the second house. H.H.' I give it him back and said it'd be seen to. So after the first house I tied the pawl lever up with sash cord, so she'd go up quiet. That's against the guv'nor's orders. With that tied, nowt holds her but my hand. One hand off and she'd have sunk onto the couch with a bump. She never. I never left that handle. Last bar, lamp out, every night I let the lever go and she's locked; tonight I'd nowt to let go, so I held her with both hands till I felt her go down, and on through the chord and the tabs for the pin. Summat knocked under the stage, close behind me, the instant my lamp went out. Same as every night. I went round the slot with my lamp at twenty-odd to ten, nobody, bolted the door, and nobody come by me; in that slot you feel a man go by. Once she's down, mind, she's going nowhere till the pin; I could have took my hands off then. I didn't. You don't. After the tabs the handle snatched and the pin come out, I let the carriage up, slipped the cord and let the pawl down, then I let go. Over to the frame, right by that lap, and drew the bar back with these hands, in the dark. Heard her shout as I went, and out. And I know nowt of any trap by any pillar."
 
 ## 4. After the secret is out
 
@@ -190,6 +193,9 @@ He no longer lies.
 
 **How did you know she'd landed?**
 "I don't see her land. I never have. Lamp goes out, I stop. The second she's on the couch the handle goes light and pulls the other road; the couch has her and the weight's heavier. That's how."
+
+**Did your lamp come on again after the last bar?**
+"No. Out's out, till the next house."
 
 **Could you have let go once she was down?**
 "Aye. She's on the couch and the pin's in; she's going nowhere. I could have walked off it. I never. You keep your hand on for the pin; that's the drill."

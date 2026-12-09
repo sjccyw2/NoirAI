@@ -133,7 +133,7 @@ She is quiet. Then, all in one answer:
 "Silence. The drum stops and up I go. No click."
 
 **What click?**
-"The pawl. Every night going up you feel it click through the couch, like a clock ticking. Tonight, nothing. Smoothest I've ever gone up."
+"The pawl. Every night, the second the board leaves the couch, you feel it click through the board, up the bar, like a clock ticking. Tonight, nothing. Smoothest I've ever gone up."
 
 **The descent?**
 "The last strain of the waltz. Thirty-two bars. I count them; I always count them. On twenty-eight he jolted, and his hands came on my wrist."

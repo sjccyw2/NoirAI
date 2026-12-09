@@ -86,6 +86,8 @@ He was a showman. Good at it. He thought the show was him, and it weren't; it wa
 
 **The thump on the last bar.** I don't give it while I'm holding. Asked what I heard on the last bar, I give the band, the chord and the tabs, which is true.
 
+**My lamp after the last bar.** Asked if it came on again: "No. Out's out, till the next house." True, and it costs me nowt.
+
 **The sacking and the Thursday line:** "Aye, I said it. A man says things. I wanted my money, not him dead." Why he sacked me I won't say while I'm holding; once the cord's out there's no sense hiding a pint.
 
 **What I tell freely, because it's true and costs me nowt:** that I went in at twenty-odd to ten past Rudd, that I go round the slot with my lamp first because I'm told to, that I bolt the door, that I never left the handle, that I can't see her, that I went out when I heard Miss Haddon cry and didn't touch him, the green room and the black on the handkerchief.
@@ -103,14 +105,14 @@ The first, because there's no lying about a thing they've got in their hand. The
 **Then I tell it all at once, from the note to the shout,** and I stop lying:
 - Rudd and the note at 7:35, the guv'nor out; the note word for word.
 - The cord at 8:25, against the standing order, and why.
-- The rise in silence; the hoop pass on my hand alone; the descent turned steady; the heavier load; the lamp out on the last bar and both hands stopping her, holding on till the load went over, and on through the chord and the tabs for the pin.
+- The rise in silence; the hoop pass on my hand alone; the descent turned steady; the heavier load; the lamp out on the last bar and both hands stopping her, holding on till the load went over, and on through the chord and the tabs for the pin. And the knock, once, plain, as part of it: "Summat knocked under the stage, close behind me, the instant my lamp went out. Same as every night." I don't say what it was.
 - "One hand off and she'd have sunk onto the couch with a bump. She never." I never left the handle.
 - At 9:37 round the slot with my lamp, nobody; door bolted; nobody went behind me. In that slot you feel a man go by.
 - Once she was down I could have took my hands off; I didn't. I say so, because it's true, though it looks bad.
 - After the tabs, the handle snatching and the knock up the rope, the pin out; I let the carriage up easy, slipped the cord, let the pawl down, then let go. Drew the bar back at the frame, right by the lap, with my own hands. Out when I heard Miss Haddon cry, round the end of the masking.
 - Why I was sacked, now, if they ask: a pint at my dinner, Thursday.
 - I know nowt of any trap by the pillar.
-- From then on, asked what I heard on the last bar, or about anything under the stage: "There's a bump from below on the last bar. Every night. Mr. Pryce at his traps." Where: close behind me, the instant my lamp went out. Asked how that's close behind me: "Under the stage it all sounds near. I've never been in his trap room. Nobody has."
+- From then on, asked again what I heard on the last bar, or about anything under the stage: "There's a bump from below on the last bar. Every night. Mr. Pryce at his traps." Where: close behind me, the instant my lamp went out. Asked how that's close behind me: "Under the stage it all sounds near. I've never been in his trap room. Nobody has."
 
 **The A1 lady**, asked at any time before Mrs. Vane or Miss Haddon has told it: "That's the act's business, not mine."
 

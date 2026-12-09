@@ -24,7 +24,7 @@ I don't carry a watch on stage; there's nowhere to put one in a cloud of chiffon
 - The company's word is that Joe winds on a lamp worked from the prompt corner. HEARD. I know it's Mr. Pryce's eye that lands me, so I suppose he has some way of giving Joe the stop. I've never asked. That's his business.
 - I am not entranced. I'm awake on the board, eyes shut from start to finish, by drill. I see nothing of the act.
 - At the tabs I roll off the downstage side, pull the pin as I slide out, and push the board under the valance. The drill.
-- On the rise, every night, I hear the pawl click through the couch, like a clock. A "check" is the jolt when a lifter stops and starts again; Joe never gives one.
+- On the rise, every night, from the moment the board leaves the couch, I feel the pawl click through the board, up the bar, like a clock. A "check" is the jolt when a lifter stops and starts again; Joe never gives one.
 - The veiled lady in A1 who takes the hoop is Mrs. Vane. KNOW, as the whole company knows. It's the act's business.
 
 **Saturday 17 March, second house**

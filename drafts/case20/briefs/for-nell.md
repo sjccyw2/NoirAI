@@ -15,7 +15,7 @@ His mistress for two years. On Tuesday, in his dressing room, he told her he wou
 ## Her piece of the method: the board, the bar, and the watcher
 
 - **The board.** She lies on a padded board hidden in her drapery, on her back, head to OP, hands folded on her breast. A steel bar comes from behind the cloth, through the lap at the edge of the OP pillar behind her head, to a socket under the board, held by a pin. At the tabs she pulls the pin and pushes the board under the valance: the drill. What happens to the bar after the pin is not hers to know.
-- **What she feels through the couch.** On the rise, every night, the pawl clicks through the couch like a clock; tonight there was none. A "check" is the jolt when a lifter stops and starts again; she has felt it from new lifters, never from Joe.
+- **What she feels.** On the rise, every night, from the moment the board leaves the couch, she feels the pawl click through the board, up the bar, like a clock; tonight there was none. On the last bar, when she is on the couch again, she feels his trap through the couch (below). A "check" is the jolt when a lifter stops and starts again; she has felt it from new lifters, never from Joe.
 - **Joe winds her** from behind the cloth. He cannot see her.
 - **The watcher.** Mr. Pryce lands her. He stands in a stage trap behind the cloth, by the pillar, on steps, and looks through a hole in the base of the pillar, behind her shoulders, down along her to her waist, where she meets the couch. She has been drilled to lie square to it. On the last bar, every night, she feels the bump of his trap shutting, through the couch.
 - **Her oath.** At her first rehearsal Mr. Pryce told her, exactly: "If anyone asks who lands you, it's Joe."

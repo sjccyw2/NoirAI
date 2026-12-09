@@ -149,8 +149,8 @@
 - *The push?* "Lamp's lit, Joe winds; lamp's out, Joe stops. I press it when she's down."
 - *When do you shut the trap?* "After the tabs. Quiet, under the clapping. Not before; if the board sticks, she needs me."
 - *Then what did Coates and Dobson hear?* "The Bride's lid, when I got down to her after. I said the last bar; I don't count bars below."
-- *Miss Haddon felt your trap shut through the couch, on the last bar.* "Every trap in this stage comes up through that couch, the Bride's lid with the rest. Ask her how she tells one from another with her eyes shut."
-- *Joe heard a thump close behind him, the instant his lamp went out.* "Joe's told you himself, under the stage it all sounds near. He'd both hands full and his back to it."
+- *Miss Haddon felt your trap shut through the couch, on the last bar.* "Every trap in this stage comes up through that couch, the Bride's lid with the rest. Ask her how she tells one from another with her eyes shut. And she'd a dying man coming down on her. On the last bar or ten seconds after, she'll not swear to that, and I'm telling you when I shut it."
+- *Joe heard a thump close behind him, the instant his lamp went out.* "Joe's told you himself, under the stage it all sounds near. He'd both hands full and his back to it. With his lamp or a few seconds after it, in the dark under a band, he couldn't swear to that either."
 - *Did Joe know you were there?* "Nobody knew but the girl. That's what a secret is."
 - *Who sets the Bride, then?* "I do. Before I go up."
 
@@ -169,13 +169,14 @@
 
 **Retreat 6. Forced by:** the blood on the lap and the clean cloth at the hole.
 "He didn't rise. I put my hand through the lap to him, and it came back wet. I said grease and washed, because the steps are the only secret worth money and I'd be blamed."
-- *The push and the ring are bloody.* "I shut her after, with that hand, and caught the push going down."
+- *He'd gone forward off the cloth at the chord. You couldn't reach him.* "I put my hand through to where he kneels. The cloth was wet."
+- *The push and the ring are bloody.* "I shut her after, with that hand, and had it on the steps' head going down, where the push is. I didn't press it; the lamp was out."
 - *You washed before anyone below knew he was hurt.* "I knew. I'd had my hand on him. I've told you why I said nothing."
 
 **Retreat 7. Forced by:** Miss Haddon's bump through the couch and Joe's thump close behind him, put together: one trap, at the instant the lamp went out, on the last bar, before the chord; and the blood on the push and the ring.
 "Then I went back up after, to see."
 
-**Retreat 8. Forced by:** Coates and Dobson (one trap near the end, none after), Miss Haddon and Joe (one bump, once), the time he came out to the tap and went up behind Coates, and Rudd (in the wing from then until the police).
+**Retreat 8. Forced by:** what could have taken him back up: he came down at the touch, before the chord; nothing on the stage carries below; the first word below was Rudd's shout at 9:46:20. With Miss Haddon and Joe (one bump, once) and Coates and Dobson (one trap, none after).
 "I'll say nothing more without a solicitor."
 
 **Near misses on the killing:**
@@ -248,7 +249,8 @@ Every answer about the killing stands as before, at whatever retreat he has been
 
 ## 5. Things he lets slip
 
-- **Asked about the act, or the lady, at any time:** "Anybody can float a girl. The trick is the landing."
+- **Asked about the act, or the lady, before retreat 3:** "Anybody can float a girl. Doing it twice nightly for eighteen years is the work."
+- **Asked about the act, or the lady, once he has admitted the steps:** "Anybody can float a girl. The trick is the landing."
 - **Asked what he saw of the end of the act:** "Nothing. I was below."
 - **Asked about the rise:** "Quieter than most nights. Ask Joe."
 - **Asked how long the descent takes:** "Thirty-two bars. You count them."

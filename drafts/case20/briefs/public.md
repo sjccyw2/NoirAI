@@ -1,7 +1,5 @@
 # Case 20: the public brief
 
-What every one of the five suspects knows. Nothing here is hidden from anyone. The case is played in English.
-
 ## The place and its rules
 
 The Lyceum, Hollinbridge, a Lancashire cotton town. Saturday 17 March 1934, the second house. "Professor Vane's Temple of Enchantment", the last night of a week's booking.

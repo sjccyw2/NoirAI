@@ -357,6 +357,34 @@ Nothing new. Two places: the stage (the couch, the mark) and the slot behind the
 - The motive: the card alone shows somebody's debt. Who, what, and why it is criminal wait for Agnes (needs Nell), then Pryce's secret (needs Agnes).
 - The owner's approval stands: the blood on the push, the ring and the cuff is held for the partner, not an exhibit.
 
+## For the builders
+
+Moved here after round 3 from `briefs/exhibits.md` and `briefs/public.md`, which are now what a player (and every model) gets and carry no notes. Where this section and those files differ in a fact, this backbone wins; their wording of exhibits and held facts is the wording for the build.
+
+**About the two player files.**
+- `briefs/public.md` is what every one of the five suspects knows; nothing in it is hidden from anyone. The case is played in English.
+- `briefs/exhibits.md` is for the blind solver and the builders. The six authors do not read it. The backbone does not say that the suspects were shown any exhibit.
+- Where the backbone gives an exhibit's words, `exhibits.md` gives them exactly. Where the backbone gives only the facts an exhibit holds, `exhibits.md` sets them down plainly and its wording is the wording for the build; the quoted lines are exact. This is so for exhibit 6 (Hargreaves's and Ethel's statements), exhibit 7 (Fennick: facts fixed, quoted lines exact), exhibit 8 (the sentence on the veiled lady in A1) and exhibit 9 (facts fixed, quoted lines exact).
+- The scene has two places: **the stage** (the couch, the mark) and **the slot behind the cloth** (the lap, the hole, the winch, the frame, the door). The trap room is not a scene. Exhibits 3 and 4 are found in the slot, exhibit 5 on the stage. The sub-point under exhibit 3 (the cloth, the slot, the lap) is the ground fact for that scene, from "Ground rules".
+
+**The held facts: conditions.** Every condition is only an instruction to Conan's model; the case stands if he gives every held fact at the first minute ("What the engine needs"). Where a fact has a "before that" answer, Conan gives that answer, and only that, until the condition is met.
+- **H1:** asked about the traps or the floor behind the cloth. The further answer (which trap, or when) is given when asked which or when.
+- **H2:** only after one of these: Miss Haddon has said "Mr. Pryce lands me"; or Mr. Pryce has admitted that he stands on the steps under that trap; or H4 has been given. Then, asked about that trap or what is under it. *Before that,* asked about the trap: "It lifts from below, into the company's trap room. House men don't go in there, and nobody has been down to look yet." The doctor makes the handkerchief test at the detective's request, after 11:40.
+- **H3:** on the same condition as H2; then, asked about Mr. Pryce's clothes or hands. *Before that:* "He didn't go to the body. His clothes haven't been looked at." The doctor makes this test at the detective's request, after 11:40.
+- **H4:** only after Joe Marsh's secret is out (he has told of the tied pawl), and the detective has asked who puts out the lamp. What Joe said about the lamp before his secret came out does not count. *Before that,* asked where the lamp's lead goes: "It runs to the box on the prompt flat. Past that it's under the boards."
+- **H5, H7, H8, H9, H10:** when asked, at any time.
+- **H6:** at any time. Conan has no statement from Kershaw and no word on the law. Kershaw's dealings and the law on a bill of sale come only from Pryce and Agnes once open.
+- Why H2, H3 and H4 are conditioned: so that the blood and the watcher's post come only after the landing has been reasoned out. None of the held facts dates the watcher's trap; only Nell and Joe, once open, can do that, together.
+
+**The partner question** (owner's decision, 9 December 2026). Once Joe Marsh has said he cannot see her, Conan asks: **"Then who saw her touch the couch?"**
+
+**Notes.**
+- The descent: bar 1 at 9:44:30; bar 28 at 9:45:24; she touches on the last bar at 9:45:33; the final chord from 9:45:34 to 9:45:40.
+- No exhibit says where the lamp's lead goes; the flex is seen only as far as the junction box on the prompt masking flat.
+- No exhibit describes the floor behind the cloth. Dobson (H1) says the house unbolted a trap by the OP pillar; nobody outside the company can say which trap was heard near the end, or put it to a bar. Only Nell and Joe, once open, date the watcher's trap to the touch.
+- No exhibit gives the time Mr. Pryce washed against the time of Rudd's shout (H10), and no exhibit says the prompt desk has no switch (H9). Coates, in the cellar, cannot see Rudd's clock: he times the washing against the shout, and the clock time comes from Rudd.
+- No exhibit says anything of Mr. Pryce's clothes.
+
 ## Repairs made from the stage-1 reviews
 
 | Flaw | What I changed |
