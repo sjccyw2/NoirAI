@@ -55,6 +55,88 @@
     "size": "1024x1024",
     "quality": "high",
     "common": "Photoreal close-up evidence photograph taken in the room shown in the reference image, which is a detail of the same room: cabin No. 11 of the airship Aurora, 1936, at night, as if photographed today with a fine modern camera. Keep exactly the same objects, materials, colours and lighting as the reference: pale oatmeal-cream fabric walls in brushed aluminium strips, pale birch veneer, dark navy-blue carpet, a grey-blue woollen blanket, warm tungsten lamplight with soft deep shadow, full rich colour with the fine grain of colour film. Framed square, close, as a detective would photograph the thing, with shallow depth of field. Photoreal, not a painting or an illustration. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing, letters or numbers anywhere. No living people, no hands but the dead man's.",
-    "clues": []
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -7,
+          "pitch": -33,
+          "fov": 45
+        },
+        "prompt": "Subject: the dead man from the reference lying face down on the dark navy carpet between the birch desk and the bunk, seen from a little above and behind his shoulders: the back of his bald pink head with its close-cropped fringe of grey hair, his face turned down against the carpet and completely hidden, his broad back and heavy shoulders in a black dinner jacket, his left arm flung out sideways towards the desk. Calm and still, lit by the warm lamp. No face shown. No blood, no wound, no knife, no weapon, no gore of any kind. Nothing overturned."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -38,
+          "pitch": -44,
+          "fov": 25
+        },
+        "prompt": "Subject: the dead man's outflung left hand lying palm down on the dark navy carpet, the white shirt cuff and black dinner-jacket sleeve, and on the wrist a gold wristwatch on a brown leather strap, seen close from above. The watch glass is smashed: starred with cracks and partly broken away, a few tiny splinters of glass glinting on the carpet beside it. The plain cream dial has simple baton markers and no numerals and no writing; its two gold hands show twenty minutes to two: the hour hand between the one and the two, the minute hand pointing at the eight. The leg of the navy velvet stool out of focus at the side. No blood, no wound."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": -105,
+          "pitch": 1,
+          "fov": 28
+        },
+        "prompt": "Subject: the edge of the shut pale birch cabin door at the latch, with its aluminium knob, and the brushed aluminium door frame: wedged upright in the narrow gap between the door and the jamb, at chest height, one small folded buff-coloured telegraph form, folded and unopened, its edges crisp. Nothing legible on it: at most a few faint blurred printed marks. The oatmeal fabric wall beside the frame out of focus."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -80,
+          "pitch": -16,
+          "fov": 30
+        },
+        "prompt": "Subject: the top of the pale birch writing desk under the warm lamplight, seen from above at an angle: one sheet of cream notepaper with a few short lines of handwriting in blue-black ink near the top, only a few lines and the rest of the sheet blank, the writing soft and blurred so that not one word can be read; a black fountain pen lying beside the sheet, uncapped, its gold nib towards the paper. At the back, out of focus, the glass carafe and tumbler on the aluminium tray. A few tiny splinters of glass glinting on the front edge of the desk. No other papers."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 47,
+          "pitch": -51,
+          "fov": 40
+        },
+        "prompt": "Subject: the flat brown leather sample case with brass corners lying open on the dark navy carpet by the foot of the bunk, seen from above: its lid standing open, its brass lock intact and undamaged, not forced. In its shallow bottom tray, on green baize, exactly SIX dull silver-grey metal ingots, small rectangular bars, lie side by side in one row of six. Pasted inside the lid, one small typed paper slip with two short lines of typing, blurred and illegible. Nothing else in the case: no folder, no papers, no drawings."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": 2,
+          "pitch": 4,
+          "fov": 28
+        },
+        "prompt": "Subject: the closed aluminium-edged lid of the folding birch washstand on the far wall of the cabin, and lying open on it, alone: one small printed folded card, a passenger list, its inside showing columns of small printed lines, blurred and illegible, and beside one line in the list a small pencil tick in the margin. Nothing legible anywhere. The lower edge of the round aluminium-framed mirror and the oatmeal fabric wall out of focus behind. No other objects on the lid."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": 101,
+          "pitch": -27,
+          "fov": 35
+        },
+        "prompt": "Subject: an open ledger, the bar register, lying flat on the grey-blue woollen blanket of the bunk, seen from above at an angle: a thick account book in a dark cloth binding, both pages ruled in pale blue lines and red margin columns, with rows of entries in ink that are soft and blurred, not one word or figure legible, and partway down the right-hand page one firm straight line ruled right across the page in ink. No other papers on it."
+      },
+      {
+        "file": "clue-9.png",
+        "view": {
+          "yaw": 67,
+          "pitch": -15,
+          "fov": 30
+        },
+        "prompt": "Subject: one single sheet of paper held on a brown wooden clipboard with a metal clip, lying on the grey-blue woollen blanket of the bunk: a duty sheet with a column of short handwritten pencil entries down it, blurred and illegible, not one word or figure readable. Only the one sheet on the clipboard. The white pillow out of focus behind."
+      },
+      {
+        "file": "clue-12.png",
+        "view": {
+          "yaw": 46,
+          "pitch": -8,
+          "fov": 28
+        },
+        "prompt": "Subject: one typed sheet of white paper lying alone on the grey-blue woollen blanket of the bunk just below the white pillow, seen from a little above: a few typed paragraphs, the type soft and blurred so that not one word can be read, and a short signature in ink at the foot, also illegible. Nothing else on the blanket here."
+      }
+    ]
   }
 }

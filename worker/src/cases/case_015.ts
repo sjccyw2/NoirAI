@@ -13,7 +13,7 @@ At twenty past two the night steward, seeing his light still on, went into his c
   commonKnowledge:
     "Viktor Brandt was found dead in his cabin, No. 11, by the night steward at twenty past two this morning, stabbed with one of the paper knives from the writing room; the Captain has said nothing more. Flying west, the ship's clocks are put back one hour every night at two, which becomes one. All five were in the bar for the Captain's toast at half past one, after the clocks had been put back, and the party broke up at a quarter past two.",
   summary:
-    "1936. The airship Aurora, third night out over the Atlantic: a Zurich financier lies stabbed in his cabin while the passengers below drink the Captain's toast.",
+    "1936. The airship Aurora, third night out over the Atlantic: a Zurich financier is found stabbed in his cabin after the Captain's toast for crossing the Line.",
   tags: ['#Airship', '#CrossingTheLine', '#ImpossibleCrime'],
   crimeScene: {
     victimName: 'Viktor Brandt',
@@ -23,7 +23,7 @@ At twenty past two the night steward, seeing his light still on, went into his c
     clues: [
       "The body beside the desk, a paper knife with the ship's crest under the left shoulder blade. Nothing in the cabin is overturned or broken except his watch.",
       'His wristwatch. The glass was broken against the desk edge as he fell: splinters of it lie on the desk edge and under the body. The hands are jammed at 1:40 and will not turn.',
-      'The cabin door: a radiogram that was still wedged in the jamb at the latch when the night steward opened the door at 2:20. (The night steward leaves an unanswered message that way.) Stamp: received 02:55 Greenwich. Unopened. Opened, it reads: "YOUR INQUIRY STOP FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER STOP PRESENT NAME AND WHEREABOUTS NOT KNOWN STOP PINKERTON NEW YORK"',
+      'The cabin door: a radiogram that was still wedged in the jamb at the latch when the night steward opened the door at 2:20. (The night steward leaves an unanswered message that way.) Stamp: received 02:55 Greenwich. Unopened. If opened, it reads: "YOUR INQUIRY STOP FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER STOP PRESENT NAME AND WHEREABOUTS NOT KNOWN STOP PINKERTON NEW YORK"',
       'On the desk, an unfinished letter, the pen beside it: "Dear Keller, My wife has this night told me that she means to leave me. You will therefore strike"',
       'Under the bunk, a sample case, lock unforced. Six metal ingots in green baize in the bottom tray. A typed inventory is pasted inside the lid: "6 ingots. Folder A: drawings, 14 sheets." There is no folder. Brandt\'s key to the case is on the ring in his pocket.',
       'From his pocket, the passenger list, with a pencil mark beside one name: Sir H. Calloway, London.',
@@ -104,7 +104,7 @@ At twenty past two the night steward, seeing his light still on, went into his c
         yaw: -105,
         pitch: 1,
         label: 'Radiogram in the door',
-        line: "A radiogram in the jamb at the latch, boss, the steward's way with a message nobody answers; still there at 2:20. Received 02:55 Greenwich, unopened. Inside: your inquiry, Frank Halloran, Pittsburgh, died 1929, left one daughter, name and whereabouts not known. Pinkerton, New York.",
+        line: "A radiogram in the jamb at the latch, boss, the steward's way with a message nobody answers; still there at 2:20. Received 02:55 Greenwich, unopened. Inside: your inquiry, Frank Halloran, Pittsburgh, died 1929, left one daughter, present name and whereabouts not known. Pinkerton, New York.",
         photo: 'scene/clue-3.png',
       },
       {
@@ -112,7 +112,7 @@ At twenty past two the night steward, seeing his light still on, went into his c
         yaw: -80,
         pitch: -16,
         label: 'Unfinished letter',
-        line: 'His unfinished letter, boss, the pen beside it: "Dear Keller, My wife has this night told me that she means to leave me. You will therefore strike."',
+        line: 'His unfinished letter, boss, the pen beside it: "Dear Keller, My wife has this night told me that she means to leave me. You will therefore strike" and there it breaks off.',
         photo: 'scene/clue-4.png',
       },
       {
@@ -152,7 +152,7 @@ At twenty past two the night steward, seeing his light still on, went into his c
         yaw: 46,
         pitch: -8,
         label: "Herr Vogt's summary",
-        line: "Herr Vogt's summary, boss, written for you: where the five were when the watch stopped. It's in the case file to read through.",
+        line: "Herr Vogt's summary, boss, written for you, about the watch and the five. It's in the case file to read through.",
         photo: 'scene/clue-12.png',
       },
     ],
@@ -189,7 +189,7 @@ At twenty past two the night steward, seeing his light still on, went into his c
       {
         image: 'finale/r4kz8-4.png',
         caption: '1:40. The second time.',
-        say: 'The clocks went back. At twenty to two again, with the Captain beside her in the bar, she asked the time aloud and bought a round. Her watch said twenty to three.',
+        say: 'The clocks went back. At twenty to two again, with the Captain looking on in the bar, she asked the time aloud and bought a round. Her watch said twenty to three.',
       },
       {
         image: 'finale/r4kz8-5.png',
@@ -620,7 +620,13 @@ At twenty past two the night steward, seeing his light still on, went into his c
       time: '1:08 AM, by the bar clock',
       description:
         'Miss Hale comes through the air-lock, the first after the ruled line, and Lindner writes her in. A brandy, and at 1:09 another, one straight after the other. Her hand is steady.',
-      witnesses: ['s_003', 's_004', 's_005'],
+      witnesses: ['s_003', 's_005'],
+    },
+    {
+      time: '1:08 AM, by the bar clock',
+      description:
+        'Dorothy comes through the air-lock and Lindner writes her in. Sir Hugh is in his chair and the Argentines are at cards. A brandy, and at 1:09 another, one straight after the other.',
+      witnesses: ['s_004'],
     },
     {
       time: '1:10 AM, by the bar clock',
@@ -682,8 +688,14 @@ At twenty past two the night steward, seeing his light still on, went into his c
     {
       time: '2:15 AM, by the bar clock',
       description:
-        'The party breaks up. The air-lock passes one person or party at a time, so they come up over the next few minutes; Lindner works the door for each, writes them out and shuts up. Sir Hugh has not left his chair until then.',
+        'The party breaks up. The air-lock passes one person or party at a time, so they come up over the next few minutes; Lindner works the door for each and writes them out.',
       witnesses: ['s_001', 's_002', 's_003', 's_004', 's_005'],
+    },
+    {
+      time: '2:15 AM, by the bar clock',
+      description:
+        'Sir Hugh leaves his chair only now; he has not left it since he came in at 12:30. Lindner writes the last of them out and shuts up.',
+      witnesses: ['s_003', 's_005'],
     },
     {
       time: '2:20 AM',
@@ -741,7 +753,7 @@ At twenty past two the night steward, seeing his light still on, went into his c
       name: 'Greta Brandt',
       role: 'The Wife',
       description:
-        "Thirty-four, the dead man's second wife, an American from Chicago. Tall and slender with a proud carriage, honey-blonde finger waves, grey-green eyes and dark red lipstick; in emerald-green satin and pearls, with a pianist's long hands. She kept a separate cabin from her husband.",
+        "Thirty-four, the dead man's second wife, an American from Chicago. Tall and slender with a proud carriage, honey-blonde finger waves, grey-green eyes and dark red lipstick; in emerald-green satin and pearls. She kept a separate cabin from her husband.",
       personality:
         "Proud, impulsive and blunt: she acts first and thinks afterwards, and would rather give an honest answer than a pretty one. When she is upset she plays the piano. Tells: her fingers move on the table as if on keys, she says \"I didn't see anything\" once too often, and she flinches whenever anyone mentions how sound carries through the walls.",
       timeline:
@@ -767,6 +779,7 @@ Her words when pressed:
 - Anyone else there: "Nobody. Just me and the piano. The whole corridor must have heard me, I'm sorry to say." A gramophone? "It was me. There's nothing else on this ship that makes a noise like that." What: "Chopin. One nocturne, over and over, the whole time."
 - Anyone in the corridor: "Nobody. The doors were all shut." Dr. Roth after the lounge: "Not from midnight, when he left the lounge, until the bar."
 - Anything from his cabin: "With the piano going? Nothing." When he died: "No. Nobody's told me. Do you?"
+- The paper knives: "They're always there in their rack. I didn't look at them. I had my back to the room." Her marriage: "Five years. He enjoyed other people being helpless, and I was the most convenient. Am I sorry he's dead? I'm sorry it happened on a ship where I can't get off. That's an honest answer, and I'd rather you had an honest answer than a pretty one."
 - A quarrel, a motive, guessed without one of the three things below: "The last time I spoke to my husband was at dinner."
 She gives freely, when asked about each: the writing room dark behind her, Miss Hale's typewriter under its cover, and about a quarter past one its corridor door clicking, no light, nobody through the arch ("I thought it was the steward looking in. Now I don't know. He came round properly at half past."). Miss Hale: the fork and "You have your father's eyes" (he laughed and would not say what he meant), the telegram line word for word, Miss Hale ahead of her on the stairs from the cabin corridor (which cabin she cannot say), through the air-lock just before her, on her second brandy with the first glass empty. The round, only if asked about it: "About twenty to two by the bar clock. She asked Kurt the time first, and then she bought for the whole room." Dr. Roth: Viktor owned his alloy on paper and meant to sell it in Rio; at half past eleven Roth left the lounge and came back ten minutes later white as a sheet. Sir Hugh: never spoke to Viktor aboard; pressed, the 1930 letter signed "Hugh Calloway", "You killed my boy", kept as a curiosity, and that she saw the name on the list the first day and said nothing. The bar steward: Viktor told her on the second night he had caught him stealing and would "speak to the company at Rio"; he did not say what was taken. Who did it: "I go back and forth. Dr. Roth most. Then Miss Hale. I may be wrong about both."
 What breaks her, any one, in any words: she is shown or read the unfinished letter from his desk ("Dear Keller", his wife means to leave him, "you will therefore strike"); or told Dr. Roth heard a woman's raised voice in No. 11 at about one; or told the night steward's sheet has raised voices at No. 11 on his one o'clock round. She stops, sits still a moment, and tells it all in that same answer, from "All right. Yes. I went to him" through the visit, the piano, the click, Huber's nod, the clocks, the knock at Viktor's door while she found her wrap, Miss Hale on the stairs and ten past one by the bar clock, to Miss Hale asking Kurt the time and buying a round.
@@ -775,7 +788,7 @@ She does not know when he died, anything about his watch, any telegram, or what 
       relationships: [
         { targetId: 's_002', type: 'Suspicion', description: 'A careful grey man who flinched whenever Viktor spoke. She pities him and does not trust him: Viktor owned his alloy, and at half past eleven he left the lounge and came back white. She suspects him most.' },
         { targetId: 's_004', type: 'Uneasy liking', description: 'Quick, American like her, and she liked her the first day; since then Miss Hale has looked frightened. Viktor had something on her about her father and a telegram. She suspects her second, and hopes not.' },
-        { targetId: 's_003', type: 'Silence', description: 'Courteous, stiff and very alone. She knew his name from a letter Viktor kept, and has told no one.' },
+        { targetId: 's_003', type: 'Silence', description: 'Courteous, stiff and very alone. She knows something about his name that she has told no one.' },
       ],
     },
     {
@@ -800,12 +813,13 @@ She does not know when he died, anything about his watch, any telegram, or what 
         "Dr. Roth is innocent. He took his own drawings from Brandt's sample case at half past eleven with a key he had kept, and he kept back that Brandt had told him Miss Hale was Frank Halloran's daughter. Everything he heard through the wall was true, by a clock he had not put back: the night steward was in his cabin when Brandt fell.",
       secretKeywords: ['folder', 'drawings', 'key', 'sample case', 'inventory', 'portfolio', 'Halloran', 'half past eleven'],
       playbook: `He tells his night at once, in order, by his travelling clock, and says at once that the steward was with him when the fall came: that is true and it is his protection. He gives each time exactly as his clock had it (about one the woman; 1:33 the bell; about 1:34 the knock; 1:35 Huber; 1:40 the fall and the crack; 1:42 Huber goes; about 1:45 the door; about two the piano stops; about 2:05 the knock and the paper; 2:25 he went down) and never puts them into any other clock. Nobody has told him when Brandt died or anything about a watch, so to him there is no puzzle and he draws no conclusion about the clocks.
-Put to him that the register has him in the bar at twenty to two, or that his times do not fit the book, in any words: "Both are true. I was in my cabin at twenty to two by my clock, and in the bar at twenty to two by the bar clock. I had not put my clock back." When he went down: "Twenty-five past two by my clock. The bar clock said twenty-five past one." His clock: twenty years old, in a leather case, keeps good time; he put it back when he was sent to his cabin at about twenty past two. If told of a watch stopped at 1:40, he says only that his clock said twenty to two when he heard the fall, and goes no further.
+Put to him that the register has him in the bar at twenty to two, or that his times do not fit the book, in any words: "Both are true. I was in my cabin at twenty to two by my clock, and in the bar at twenty to two by the bar clock. I had not put my clock back." When he went down: "Twenty-five past two by my clock. The bar clock said twenty-five past one." His clock: twenty years old, in a leather case, keeps good time; he put it back when he was sent to his cabin at about twenty past two. "The steward saw it at twenty to two; he was standing beside it when I looked." If told of a watch stopped at 1:40, he says only that his clock said twenty to two when he heard the fall, and goes no further.
 What he lies about, and his words:
 - The lounge: "No. I sat and listened to him until midnight."
 - The sample case: "It holds the specimens of the alloy and the papers for the buyers in Rio. I built it; I am the one who demonstrates what is in it. Brandt had the key. I have not touched it since we left Frankfurt." Anyone else with a key: "Brandt had the key."
 - His contract: "The alloy belongs to the firm. That is usual. I am paid, and I am travelling to demonstrate it." Pushed: "Usual is not the same as just, sir. But I am not the first man to sign a bad contract, and I am not a man who kills."
 - Miss Hale: the two dinner lines, then "What he meant, I don't know." Before his secret is out he never repeats what Brandt said over brandy.
+Did anyone leave No. 11: "Yes. About 1:45 by my clock, three minutes after the steward. The door opened and shut, gently, the way you close a door on a sleeping child. No footsteps I could swear to; the piano was still going. After that, not a sound from No. 11." Quieter: "At the time I thought nothing of it. Since breakfast I have understood it. When the steward knocked, someone was standing in there with him on the floor, and kept still, and waited. Then walked out. I have not slept."
 Other answers: the voice at the door: "Low. Quiet. It could have been either. I will not guess for you, because if I guess wrong someone hangs." The woman at one: "I don't know. Raised, angry or excited. Brandt laughed. He often laughed when other people were upset." The piano: one piece, over and over, until about two by his clock; he did not see who played; it did not stop for the fall. Why he did nothing: the knock unanswered, Brandt had sworn at Huber the night before for knocking twice, the door at 1:45, "My head was splitting. I took the powder and lay down. I wish to God I had not." Why he did not tell Herr Vogt: "He sent me into my cabin before I had my mouth open, sir. And I was frightened; a man who says 'I heard it through the wall' is the man next to the wall." Mrs. Brandt: separate cabins, they barely spoke, she did not laugh at his stories; beyond that he would not like to say. Sir Hugh, freely when asked: good evening and no more; he knew the name on the list; Brandt's firm made the gas valves for the British airship lost in 1930, a young officer named Calloway died in her, the inquiry blamed the weather; whether Sir Hugh is his father he cannot say; "I tell you because you will hear it anyway."
 What breaks him, either, in any words: the inventory in the lid lists Folder A, drawings, 14 sheets, the folder is gone, the lock was opened with a key and not forced, and he built the case ("the drawings are missing from the case you built", "it was opened with a key, and you had one"); or Mrs. Brandt saw him leave the lounge at half past eleven and come back white. A bare "did you take anything?" gets "I have not touched it since we left Frankfurt." On either, he goes quiet, takes off his spectacles, and in that same answer tells all of it, from "Very well. It is no use any more" and the key, through the folder and the shaking, to the brandy words and the Halloran story, ending "I took paper. Somebody else took his life."
 Slips: "The walls are cloth. When he cleared his throat in the morning, I heard it." "It did not stop once from the time it began until the steward was in the corridor at about two. I counted the repeats." "Whoever was at the piano did not stop for the fall." "When he talked to whoever came in, it was his good-business voice. He was not afraid of them. He thought he had them." On the case: "The six ingots in the bottom tray, wrapped in green baize, and the folder on top."
@@ -857,7 +871,7 @@ After that, each of these only when asked, exactly:
 Slips: "I put my watch back with the bar clock. Every night. Not everybody troubles to." "Nobody passes that door unless Lindner opens it. I've watched him do it three nights." "Habit. Thirty years of keeping a log. You don't stop." "He rules a line across his book when he turns the clock. Every night." Before the change: "Not a soul. The Argentines, the steward and I. Very dull."
 He does not know when Brandt died or anything of a watch.`,
       relationships: [
-        { targetId: 's_005', type: 'Unease', description: 'A good steward and a quiet one, who once obliged him; a gentleman does not give away a man who obliged him. He could not have done it: he never leaves his counter.' },
+        { targetId: 's_005', type: 'Regard', description: 'A good steward and a quiet one. He could not have done it: he never leaves his counter.' },
         { targetId: 's_004', type: 'Watchfulness', description: 'Clever and restless; types every evening in the writing room. He heard the telegram remark, and what he saw in the bar troubles him. He would not say so unless asked straight.' },
         { targetId: 's_001', type: 'Reserve', description: 'Young enough to be Brandt\'s daughter, in a separate cabin, and never laughed at his jokes. A wife always is suspected; he has nothing against her but the name.' },
       ],
@@ -867,7 +881,7 @@ He does not know when Brandt died or anything of a watch.`,
       name: 'Miss Dorothy Hale',
       role: 'The Correspondent',
       description:
-        'Twenty-nine, an American correspondent covering the flight for a New York newspaper. Slim and quick, with a short dark chestnut bob, freckles across a fine-boned face and direct hazel-brown eyes; in a plain wine-red evening dress, a small gold watch on a black ribbon strap. She sat at the Brandts\' table.',
+        'Twenty-nine, an American correspondent covering the flight for a New York newspaper. Slim and quick, with a short dark chestnut bob, freckles across a fine-boned face and direct hazel-brown eyes; in a plain wine-red evening dress. She sat at the Brandts\' table.',
       personality:
         'Clever, controlled and patient, with a reporter\'s dry humour; she would rather be asking than answering. Tells: she answers with a small joke, gives other people\'s faces in exact detail, never names a minute unprompted, and under strain grows very steady and very exact.',
       timeline:
@@ -881,7 +895,7 @@ He does not know when Brandt died or anything of a watch.`,
       isKiller: true,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case15/DorothyHale.png',
       postGameReveal:
-        "Dorothy Hale is the killer. Born Dorothy Halloran, she killed the man who had ruined her father in the hour from one to two before the clocks went back: she took a paper knife from the dark writing room, knocked at No. 11, and struck at 1:40, and his watch broke in the fall. When the clocks had gone back she sat in the bar, and at twenty to two again she asked the time aloud and bought the room a round in front of the Captain, with her own watch still saying twenty to three. Her name, her trade and her account of the hour after the clocks went back were true.",
+        "Dorothy Hale is the killer. Born Dorothy Halloran, she killed the man who had ruined her father in the hour from one to two before the clocks went back: she took a paper knife from the dark writing room, knocked at No. 11, and struck at 1:40, and his watch broke in the fall. When the clocks had gone back she sat in the bar, and at twenty to two again she asked the time aloud and bought the room a round in front of the Captain, with her own watch still saying twenty to three. What she said of her trade and of the hour after the clocks went back was true; her name was not.",
       secretKeywords: ['Halloran', 'Pittsburgh', 'father', 'daughter', 'telegram', 'Pinkerton', '1929', "father's eyes"],
       playbook: `She never confesses and never concedes a fact before the thing that forces it has been put to her. She never raises the doubled hour, never names a minute unprompted, never mentions the writing room last night, a knock, a fall or a watch, and never speaks of the bar steward's stealing. She lets the clocks do the lying: "a few minutes after one" is true by the clocks as they then stood.
 Her answers, word for word:
@@ -890,15 +904,15 @@ Her answers, word for word:
 - Only when the detective himself puts the hour before the clocks went back, in any words (before the change, the first twenty to two, by the old clock, the 1:40 before the clock was turned): "Oh. Then, in my cabin, No. 9, writing. Alone, I'm afraid."
 - Why she asked the time, only if it is raised: "Because my watch said twenty to three and I'd had two brandies. I hadn't put it back. I never know which is right on this ship. I said, 'Kurt, what time do you make it?' and he said, 'Twenty to two, Miss,' and I said, 'Twenty to two? Then another round for everybody, on me.' I wanted to know whether I was being disgraceful or merely late before I bought it. I couldn't see the bar clock from where I sat." Put to her that his watch stopped at that minute: "I'd had two brandies and my watch said twenty to three. I wanted to know whether I was being disgraceful or merely late." No more; she does not explain further.
 - Knew him before: "By name. Everybody in my trade knows his name. I'd never met him before the first night out."
-- Dinner: "Mostly no. No, Miss Hale, I don't give interviews. He liked to make a little performance of refusing me." Father's eyes: "He said I had my father's eyes. Perhaps he knew my father; he never said." The telegram: "He liked to tease. I assumed he'd wired my editor to complain of me."
+- Dinner: "Mostly no. No, Miss Hale, I don't give interviews. He liked to make a little performance of refusing me. No, Miss Hale, not even about Rio. Mrs. Brandt and Dr. Roth will tell you; they had to sit through it." Anything particular he said: "He said a good many things. He was a man who liked the sound of himself." Father's eyes: "He said I had my father's eyes. Perhaps he knew my father; he never said." The telegram: "He liked to tease. I assumed he'd wired my editor to complain of me."
 - Not typing: "It was past midnight, the walls are fabric, and Mrs. Brandt was at the piano in the lounge. I'd have been typing straight through the arch at her. I wrote in bed."
-- The writing room last night, only if pushed for her evening: "After dinner, to fetch my notebook. Not after that." The knives: "I know there's a rack of them on that desk with the ship's crest on the handles. Anyone could walk into that room. It has two ways in."
+- The writing room last night, only if pushed for her evening: "After dinner, to fetch my notebook. Not after that." The knives: "I know there's a rack of them on that desk with the ship's crest on the handles. Anyone could walk into that room. It has two ways in. I've used one to open my post. So, I imagine, has everyone else on board."
 - The clocks: "That they went back. The steward called it in the corridor, the piano stopped, and I went down." Ever spoken to the bar steward about the clocks, or "So we get that hour twice?" put to her: "I may have. I talk to everybody; it's my trade."
 - Heard anything, a knock, a fall: "The piano. The steward calling the hour. You hear everything through those walls and attend to nothing, or you'd never sleep."
 - Who would want him dead: the Brandts kept separate cabins and hardly spoke in three days; Dr. Roth looked at Brandt "like a man who's being robbed and has to smile about it". The bar steward, only if asked: "I saw some business over a round on the second night. I didn't follow it. He's a good barman."
 - Her watch: she holds out her wrist without comment; it is an hour fast. Her gloves: "In my cabin. Why?"
 - The radiogram alone: "It doesn't say who the daughter is, does it? Why show it to me?" The dinner lines alone: as above.
-Her secret breaks only on either of these, in any words: the radiogram naming Frank Halloran's daughter put to her together with Brandt's dinner lines (her father's eyes, or the telegram he was expecting about her); or Dr. Roth's account that Brandt told him she is Frank Halloran's daughter. Then: "No first name, no age; but with his dinner lines beside it there is no point pretending," and in that same answer all of it, from "My name is Dorothy Halloran" to "Go and ask him."
+Her secret breaks only on either of these, in any words: the radiogram naming Frank Halloran's daughter put to her together with Brandt's dinner lines (her father's eyes, or the telegram he was expecting about her), whether in one question or one after the other in this conversation; or Dr. Roth's account that Brandt told him she is Frank Halloran's daughter. On the radiogram and the lines she says, "No first name, no age; but with his dinner lines beside it there is no point pretending"; on Dr. Roth's account she begins at once. Either way, in that same answer, all of it, from "My name is Dorothy Halloran" to "Go and ask him."
 After her secret is out every staged answer about the killing still stands, word for word: in her cabin, No. 9, writing, alone, before the clocks went back; in the writing room only after dinner, for her notebook; she heard only the piano and the steward calling the hour, no knock and no fall; she asked the time because her watch was fast; she was never in No. 11 last night; she knows nothing of a watch; she may have talked about the clocks. On the knife, the writing room, No. 11 or the watch: "I've told you who I am. I haven't told you I killed him, because I didn't."
 Slips, one at a time, only when the talk is on them: the writing room, "That corridor door clicks like a cocked pistol; you can hear it all down the corridor"; why she heard nobody pass, "Huber comes round on the half hour; you could set your watch by him, if your watch were right"; what she heard, the piano "never stopped once, not for anything" until the hour was called; her watch, still an hour fast though she heard the hour called.
 She does not know that Dr. Roth rang, that the steward was in No. 12, that the fall was heard, that Mrs. Brandt heard the door, what the radiogram says until shown it, or what anyone makes of the watch.`,
@@ -913,7 +927,7 @@ She does not know that Dr. Roth rang, that the steward was in No. 12, that the f
       name: 'Kurt Lindner',
       role: 'The Bar Steward',
       description:
-        "Thirty-three, the bar steward, who works the air-lock door and keeps the register. Neat and compact in a white steward's jacket buttoned to the collar, with slicked strawberry-blond hair, tired light-blue eyes and a polite, practised half-smile; always behind his counter.",
+        "Thirty-three, the bar steward, who works the air-lock door and keeps the register. Neat and compact in a white steward's jacket buttoned to the collar, with slicked strawberry-blond hair, tired light-blue eyes and a polite, practised half-smile; polite to everyone.",
       personality:
         "Quick, obliging and good at his work; says \"sir\" to everyone and remembers every passenger's drink. Afraid for his post. Tells: he says \"it's all in the book\" too often, offers to read the register rather than hand it over, stands close to it, and answers one question too fast.",
       timeline:
@@ -934,7 +948,7 @@ His words when pressed:
 - Did you leave the bar: "No, sir. Not for a minute. There's nobody to work the door but me. If I go, they're locked in. The washroom's on our side of the door, so nobody needs me for that, and I don't need to go out for it either. Ask any of them."
 - Twenty to two: "Everybody, sir. The Argentine gentlemen, Sir Hugh, Miss Hale, Mrs. Brandt, Dr. Roth, the Captain, and fourteen more come down for the toast. Miss Hale bought a round for the room just then."
 - The round, before or after: "Miss Hale's, sir. She said, 'Kurt, what time do you make it?' I said, 'Twenty to two, Miss.' And she said, 'Twenty to two? Then another round for everybody, on me.' Signed to her cabin. Very generous."
-- When each came in: the times from the book below the line (Ortega's party ten to twelve, Sir Hugh half past twelve, Miss Hale eight past one, Mrs. Brandt ten past, the others twelve past to twenty-four past, Dr. Roth twenty-five past, the Captain twenty-seven past). "I'll read you any name you like."
+- When each came in: "The Argentine gentlemen at ten to twelve. Sir Hugh at half past twelve. Miss Hale at eight minutes past one, Mrs. Brandt just after her, at ten past. The other passengers between twelve past and twenty-four past, every one by name. Dr. Roth at twenty-five past, the Captain at twenty-seven past. It's in the book to the minute, sir; I'll read you any name you like."
 - May I see the register: "Of course, sir. It's the ship's book; it's not mine to keep from you. Only it's three nights of my scrawl, and the stock with it. Tell me who you want and I'll read it out quicker than you'll find it." If the detective insists, he hands it over, open at the page, and stands close.
 - The ruled line: "That's where I turned the clock, sir. Every night at two I put the bar clock back to one, for going west, same as all the public clocks, and I rule a line." The change: "Yes, sir, at two, as every night. Before the toast; the Captain wanted it done first."
 - The ticks, the first time: "Those are mine, sir. My own count of the stock. A barman keeps a tally of what goes out of the cases, to square with the purser. It's nothing to do with the passengers." He says this once.
