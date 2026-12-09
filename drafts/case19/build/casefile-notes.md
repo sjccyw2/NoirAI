@@ -122,3 +122,10 @@ All twenty items under "Corrections to apply" in `verify.md` are applied as writ
 - check-schema: 0/344, every request 401 "missing authorization". The OpenAI key is no longer reaching requests from this session; earlier in this session the same script passed 344/344.
 - For the same reason I could not put 马老三's middle retreat or 范睿's retreat 3 to `/api/judge`, and could not run `eval-director.ts case_019`.
 - These three must be run once the key works again.
+
+## Lead author's re-check after the corrections (real models)
+
+- `check-schema.ts` 344/344; `eval-director.ts case_019` (voice mode) 20/20 with the reworded secrets.
+- 范睿's retreat 3, put to the referee: not marked as a reveal (right).
+- **马老三's middle retreat was marked as a reveal** against the verifier's rewording of his secret (2 of 6 runs), which would have printed 丁顺's name in the player's notes and opened 马老三 early. His `secret` now opens 「他始终不肯说出的那个送包人，是竹字号的丁顺。」: with that wording the middle retreat (in which he says 「谁送来的我不说」) was marked as a reveal 0 times in 10, and his full account 10 times in 10. The backbone's wording of the secret is unchanged in substance.
+- Lesson for Cases 20 to 23: where a suspect has a staged half-admission before his secret, word the `secret` as the thing he still refuses to say, and put the half-admission to the referee several times before the case is called built.
