@@ -20,7 +20,7 @@ I am fast, I am tired, and I don't get surprised. Twenty years in television cur
 
 **Friday 13 November**
 - 6:30. Crew call. Talent and finalists hand in telephones; crew keep theirs. I keep mine. TOLD/SAW (standing rule).
-- 11:30. Hair, makeup and wardrobe wrapped and left the building. TOLD (it's on the call sheet; I didn't walk them out).
+- 11:30. Hair, makeup and wardrobe wrapped, and were out of the building by 11:32. TOLD (I didn't walk them out).
 - 11:40. Theme announced: citrus. 11:45: the final cook began, sixty minutes on the clock. SAW (control room).
 - 12:12 to 12:17. The judges walked the stations and tasted. SAW (monitors).
 - 12:18:30. On the monitors I saw Tasha Broussard's beurre blanc split. SAW. It was on every monitor. Tasha is the audience's favourite. A split sauce with twenty-six minutes left meant Ana Reyes would win in a walk, and a walkover finale is a dead finale. INFER (my judgment, and I'd stake my job on it; I did).

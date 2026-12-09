@@ -125,7 +125,7 @@ I break fast. I cry, and it's relief more than anything.
 
 ## 8. Audit (author's voice)
 
-Written to the Version 2 rulings: the new timeline (12:20:58, 12:22:50, mute at 12:23:00, butter about 12:26); no clock time in the hold, no "12:33" anywhere; she saw neither judge get up or come back; after the break she is sure she began the new sauce only when Gil came and muted the moment he walked up; Gil out through the gap at "five minutes"; Chef Odette ahead of her in the corridor in her jacket, Gil among the crew; she doesn't know where a judge's microphone is fitted.
+Written to the Version 2 rulings: the new timeline (12:20:58, 12:22:50, mute at 12:23:00, butter about 12:26); no clock time in the hold, and the look through the arch placed only as "a few minutes after Ana walked off"; she saw neither judge get up or come back; after the break she is sure she began the new sauce only when Gil came and muted the moment he walked up; Gil out through the gap at "five minutes"; Chef Odette ahead of her in the corridor in her jacket, Gil among the crew; she doesn't know where a judge's microphone is fitted.
 
 **Things in the new rulings Tasha would not do, or could not know**
 - **Marcel's line at 12:21:40.** "Lighting. Naturally. I'll be in my room." is spoken at the judges' table, not whispered, about a minute after the hold, while the floor is quiet and Tasha is standing facing the arch with her hands over her face. The rule that she heard nothing from the tasting room covers it, but a player may find it odd that she didn't hear a man say that out loud across a hushed set. Suggested fix: give her a reason (she was sobbing; the camera motors were still parking) or rule his voice as low.
