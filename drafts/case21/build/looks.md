@@ -319,3 +319,20 @@ Foreground: the low oak table with the six papers in a row, left to right the gr
 ledger, the fanned typed sheets, the clipped forms, the drawer sheaf (one folded sheet), the open
 post book; writing all grey texture. The arms of two more chairs cut into the bottom corners. No
 clock, cup, spectacles, handbag or person.
+
+## The gatekeeper's rulings on the two places
+
+- **Order and folders.** The Sun Lounge is the FIRST place in the case file (`scenes[0]`: its
+  panorama is `Case21/scene/panorama.png`, its close-ups `Case21/scene/clue-<n>.png`, its prompts
+  `game/art/case_021.scene.json`, its still `Crimescene2.png`). The top landing is the SECOND
+  (`scenes[1]`: `Case21/scene2/panorama.png`, `Case21/scene2/clue-<n>.png`,
+  `game/art/case_021.scene2.json`, made with `SCENE=2`, its still `Crimescene.png`). The check
+  wants four hotspots in the first place, and the landing has two.
+- **The armchair** in the Sun Lounge panorama faces the open doorway and the corridor squarely
+  (the still has it angled toward the corridor wall; the panorama corrects that). From the
+  armchair's side of the room the solid stair door is in plain view through the doorway.
+- **Six papers** lie apart on the low table, in the still's order left to right: the printed
+  chart, the bound register lying open, the typed statement sheets, the clipped stack of handover
+  sheets, the small sheaf from the desk drawer, the ruled post book. Their markers must be at
+  least eight degrees apart, so the panorama stands close to the table.
+- **No clock** in either place; nothing that tells the hour; nobody in either place.
