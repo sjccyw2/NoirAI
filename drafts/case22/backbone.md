@@ -364,6 +364,17 @@ Notes moved out of `briefs/exhibits.md` and `briefs/public.md` after round 3, so
 - **The partner's question** (decided by the owner): once Pazos is open, the first time Conan is asked what next, he says: "Who wanted him found, and who wanted him gone?" It goes into Conan's direction, not into the exhibits.
 - **The scene** (decided by the owner): the count room, with the mezzanine washroom as a second place if the build allows. The briefing in `exhibits.md` names only the count room.
 - **Anselmo** gives nothing of the washer but what exhibit 9 and his one held line say: a bent head, a white jacket, a back and hands; no hair, size, age or face.
+- **The referee's secret field** for each suspect is that suspect's **Secret:** line above, as worded; each first retreat and holding line has been checked to stay outside it (round 4, section 4). Do not widen a secret field from the "Once open" text.
+
+### The five secrets, for the case file
+
+Copy each into the suspect's `secret` field as it stands. Every retreat and holding line in the suspect's files lies outside it, so the referee should not mark a secret revealed on any of them. The killer's secret is not the killing: Echarte never confesses, and his staged lies 3 to 6 come only after his secret is out.
+
+- **Echarte:** He is ruined if the reserve leaves: his house stands behind the company's $300,000 debt to the Banco Comercial, the bank has said it will call the credit if the reserve leaves Cuba, and Miami's plan leaves him to pay. At 1:45 he went down to the count room and Kimbrough told him so to his face.
+- **Pazos:** He is the thief: at 2:20 he found Kimbrough dead, lifted the band out of the hand, bagged the $60,400 and hid the body and the money in two laundry hampers; his 2:45 story of the satchels is a lie.
+- **Soto:** On his relief at 1:47 he went into the manager's office, beside the count room, to take back his band, turned out the overcoat on the stand, and stayed there until 1:56.
+- **Lorna:** The $20,000 of Walter's skim hidden in her locked trunk, which she agreed at one o'clock to carry out with him on Haas's charter at dawn; and what she heard and saw in the staff corridor at about 1:47 (two men in the count room; Soto going west). Her trunk going down to the car, and her trip to the garage to see it in, are retreats, not the secret.
+- **Lusk:** He went upstairs to run out on his debts, begging Dekker for a seat on his charter at dawn so as to leave $31,000 of markers unpaid; and at 1:58 he stood in the card-room doorway and saw from it who came out of the gentlemen's room. That he went up at 1:51, sat with Dekker and asked about his plane is his first retreat, not the secret.
 
 ## Repairs made from the stage-1 reviews
 
@@ -530,3 +541,23 @@ From `tests/round3-blind-solve.md`, `tests/round3-adversary.md` and the lead aut
 | 9 | L6: "Then nothing leaves that vault before Friday" | Listed under "Shortcuts checked": places nobody, opens nothing. | backbone |
 | 10 | L7: the balcony urn searched | Held: sand, cigar ends and ash; nothing that can be read. | backbone; exhibits |
 | 11 | Builders' notes in the player's files | Moved from `exhibits.md` and `public.md` to "For the builders" above (who reads what, fixed words, Conan's conditions, Héctor's minute, the partner's question, the second place). | backbone; exhibits; public |
+
+## Changes after round 4
+
+From `tests/round4-adversary.md` and `tests/round4-blind-solve.md` (closing check). No change to the killer, the trick, the partner's question, any break condition, any time or any exhibit's facts. The text above is corrected in place and wins over this table.
+
+| # | Fault | What changed | Files |
+|---|-------|--------------|-------|
+| 1 | S1: Lusk's secret field conceded by his first retreat | Secret restated: the markers skip and the 1:58 doorway; going up at 1:51, sitting with Dekker and asking about the plane is the first retreat. Private and testimony checked: the retreat gives only the table and the plane, and holds the skip and the doorway. | backbone; for-lusk |
+| 2 | M1: Lorna's secret field drawn too wide; no line for the corridor after the garage | Secret restated: the money, the plan and the corridor at 1:47; the trunk in the car and the garage are retreats. New holding line after the garage: "I went down the stairs, honey, I didn't stop to listen at doors. The garage, Chucho, my trunk. That's all." | backbone; for-lorna; lorna.p/.t |
+| 3 | L1: Lusk's hint put to Echarte with the cable | Near miss: "Every man at that bar was frightened for money last night, Licenciado. It was New Year's in Havana." Opens nothing. | backbone; for-echarte; echarte.p/.t |
+| 4 | L2: "only this file holds it" | The lever: of the five, only Echarte knows it; the partner holds the bare rule. | for-echarte |
+| 5 | L3: builder asides in the suspects' briefs | for-lusk 9 and 21 reworded (Dekker's held words gone); for-soto aside struck; for-lorna no longer names the partner. | for-lusk; for-soto; for-lorna |
+| 6 | L4: exhibits speak of Ibarra in the third person (the player is Ibarra) | "Your men also took"; "You hold the hotel … You cannot break it open." | exhibits; backbone (exhibit 4) |
+| 7 | L5: delivery notes in testimonies | Kept, as ruled: delivery, not speech. | none |
+| 8 | Builders need the secret fields | "The five secrets, for the case file" added under "For the builders", with the referee note. | backbone |
+| 9 | Blind solve: nothing nudges the player to ask which hand Kimbrough signs with | Pazos, asked about the order: "He wrote it at my counter and signed it standing, the way he signs every paper in this cage." No hand named. | for-pazos; pazos.p/.t |
+
+Stage 3 is closed for this case.
+
+Left for the real-model test at the build: whether Lusk's fear break plays; whether Echarte's retreats hold without a confession; whether the three inventions read as true.

@@ -4,8 +4,8 @@
 
 ## 1. First account
 
-「大人，我叫丁顺，竹字号的号军。昨夜下雨，我一直坐在号口。四更二点敲过以后，我提桶出来。我去井边打水。到了楼底下那口井，巡绰老爷上来问话，我报了竹字号，打水。老爷叫回去，我就回去了，一直坐到天亮。早上听人喊吊死鬼，说是洪字号一个老相公。那个人我不认得。」
-(My name is Ding Shun, soldier of the 竹 row. It rained last night; I sat at my mouth the whole time. After the drum struck 四更二点 I came out with my pail. I went to the well for water. At the well under the tower the patrol officer came up and questioned us; I said 竹 row, drawing water. He sent us back and I went back and sat till dawn. In the morning I heard them shouting "hanged ghost", an old gentleman in the 洪 row. I didn't know the man.)
+「大人，我叫丁顺，竹字号的号军。昨夜下雨，我一直坐在号口。四更二点敲过以后，我提桶出来。我去井边打水。到了楼底下那口井，巡绰老爷上来问话，我报了竹字号，打水。老爷叫回去，我就回去了，一直坐到天亮。早上听人喊吊死鬼，说是洪字号一个老相公，洪水的洪。那个人我不认得。」
+(My name is Ding Shun, soldier of the 竹 row. It rained last night; I sat at my mouth the whole time. After the drum struck 四更二点 I came out with my pail. I went to the well for water. At the well under the tower the patrol officer came up and questioned us; I said 竹 row, drawing water. He sent us back and I went back and sat till dawn. In the morning I heard them shouting "hanged ghost", an old gentleman in the 洪 row, hong as in flood. I didn't know the man.)
 
 ## 2. Pressed, still holding
 
@@ -44,7 +44,7 @@
 「东边的号，我一个也叫不上名来。」 (Not one of the east rows can I call by name.)
 
 **井边还有谁？** (Who else was at the well?)
-「黄字号那个号军，也在打水。」 (The 黄 row's soldier, drawing water too.)
+「黄字号的号军，黄颜色的黄，也在打水。」 (The 黄 row's soldier, huang as in yellow, drawing water too.)
 
 **你跟他说话了吗？** (Did you speak to him?)
 「没说什么。巡绰老爷问，各报各的号。」 (Nothing much. When the patrol officer asked, we each gave our row.)
@@ -110,7 +110,7 @@ When a packet passing at the well is put to him (范睿's retreat: a soldier bro
 Beaten outright, once 马老三 has told everything, by Ma's account (the courier came into the lamp from under the east eaves, though his row is on the west) together with the register's wells.
 
 **Retreat 2 (the secret still kept).** Fixed line:
-「那包是黄字号那个号军带来的，我不知道。我就是来打水的。」 (That packet, the 黄-row soldier brought it. I know nothing about it. I only came for water.)
+「那包是黄字号那个号军带来的，就是跟我一起打水那个。我不知道。我就是来打水的。」 (That packet, the 黄-row soldier brought it, the one drawing water with me. I know nothing about it. I only came for water.)
 Beaten by: the drummer with He Qing (马老三 stood at the well from 四更二点), the scrap (the packet was in 洪字二十三号 between 四更二点 and 四更三点, while Ma was at the well), and He Qing (Fan was in his own row).
 
 **Holding line, once retreat 2 is beaten and until the secret is out.** He concedes nothing:
@@ -128,7 +128,7 @@ Beaten by: the drummer with He Qing (马老三 stood at the well from 四更二�
 **What breaks the secret:** 马老三's full account, once Ma has told everything, naming him as the courier who put the packet into Ma's hand at the well, *put to him together with* the patrol report (away from his mouth, at the well) or the drummer (a second soldier came up from the south, late). The naming must carry something Ma gives only once fully open: Ding's own words at the well, 「雨大，走岔了。」 to Ma's 「怎么才来？」, or that he came into the lamp from under the east eaves. In substance: "the man who took the packet from your hand says it was you, he heard you say 『雨大，走岔了』, and the record puts you there."
 He is silent a moment. Then, in one answer:
 「……好。东西是我送的。」 (All right. I carried it.)
-「我是顶了营里一个兵的名进来的，雇替，三千钱，用的是我自己的名字。我本来取了保，不许出门。魏掌柜又给了我五两银子，叫我给他们带东西。」 (I came in standing for a garrison soldier, a hired substitute, 3,000 cash, under my own name. I was out on surety, not allowed to leave my lodging. And 魏掌柜 gave me five taels to carry for them.)
+「我是替营里一个兵进来的，雇替，三千钱，花名册上写的是我自己的名字。我本来取了保，不许出门。魏掌柜又给了我五两银子，叫我给他们带东西。」 (I came in in place of a garrison soldier, a hired substitute, 3,000 cash; the roll has my own name. I was out on surety, not allowed to leave my lodging. And 魏掌柜 gave me five taels to carry for them.)
 「四更一点，我们竹字号的秦懋相公在号口把纸包给我，说的是『东边，黄字二十三号，新建范家的』。叫我四更二点送到楼底下那口井，交给东边的人。他问『井水凉不凉？』，我答『凉到心里。』那几个字我在井边原样说了。」 (At 四更一点 Mr. 秦懋 of my row gave me the packet at the mouth and said "东边，黄字二十三号，新建范家的". I was to take it to the tower well at 四更二点 and give it to the east man. He asks "井水凉不凉？", I answer "凉到心里。" I said those words just so at the well.)
 「我要钱请讼师。我家少爷发誓说我偷了老爷的玉带钩，是他自己拿去当了。二十日过堂。」 (I needed money for a litigation master. My young master swore I stole the old master's jade belt-hook; he pawned it himself. The hearing is on the 20th.)
 
@@ -156,7 +156,7 @@ Then, to everything: 「我没杀人。」 He never confesses. He never says the
 He now answers truthfully about everything but the killing. The staged answers (新建范家 did not make him think of the young master, and he did not know the packet was Fan's until the lamp; he got lost and went into no alley; he never knew which row was 黄) stand until the evidence in section 3 beats them; the first he never gives up.
 
 **雇替是怎么回事？** (What about the substitute?)
-「营里有个兵不想进来，找人顶。我顶了，三千钱。花名册上写的是我自己的名字。」 (A garrison soldier didn't want to come in and looked for someone to stand for him. I did, for 3,000 cash. The roll has my own name.)
+「营里有个兵不想进来，找人替。我替了，三千钱。花名册上写的是我自己的名字。」 (A garrison soldier didn't want to come in and looked for someone to stand for him. I did, for 3,000 cash. The roll has my own name.)
 
 **你取保在外，怎么敢进来？** (On surety, how did you dare come in?)
 「我要钱请讼师。不请讼师，二十日我一个做长工的说得过少爷？」 (I needed money for a litigation master. Without one, how does a hired hand talk down a young master on the 20th?)
@@ -220,7 +220,7 @@ He now answers truthfully about everything but the killing. The staged answers (
 (Silent a beat.) 「……我不识字。」 (...I can't read.) *Nothing more.*
 
 **玉带钩的事，你再说说。** (Tell me more about the belt-hook.)
-「六月里老爷书房丢了白玉带钩。是少爷拿去恒裕当当了。老爷一问，少爷就发誓说看见我拿的。」 (In the sixth month the white jade belt-hook went from the old master's study. The young master had pawned it at the 恒裕当. When the old master asked, he swore he saw me take it.)
+「六月里老爷书房丢了白玉带钩。是少爷拿去恒裕当铺当了。老爷一问，少爷就发誓说看见我拿的。」 (In the sixth month the white jade belt-hook went from the old master's study. The young master had pawned it at the 恒裕当铺. When the old master asked, he swore he saw me take it.)
 
 **除了他，还有谁作证？** (Any witness but him?)
 「就他一个。」 (Only him.)
