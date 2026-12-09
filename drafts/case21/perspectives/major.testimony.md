@@ -19,7 +19,13 @@
 "Had his tablets there with the rest of us. Called the nurse 'the agency' to her face. Not on."
 
 **When did he leave the lounge?**
-"Before the first game was done. Made his cocoa in a pan, took an age about it, said 'Goodnight, landlubbers', and off to the back with his mug. Nurse had gone off east before he'd got his milk on."
+"Before me. That's all I'd swear to. I had my cards to mind. Made his cocoa in a pan, took an age about it, said 'Goodnight, landlubbers', and off to the back with his mug."
+
+**Where was the nurse then?**
+"Off with her trolley, sir. I was minding my cards."
+
+**In what order does the trolley reach you all?**
+"Mine at the table in the lounge, sir, and up with the trolley. The rest is the nurse's business."
 
 **Did anyone answer him, when he said goodnight?**
 "I did. 'Goodnight, Commander.' Civil. It was cards."
@@ -211,7 +217,7 @@ When Doris's account of the order is put to him, he is silent a moment. Then, al
 "No one. I saw a mug."
 
 **When did you last see Pask alive?**
-"In the lounge. 'Goodnight, landlubbers', and off to the back with his mug, before the first game was done."
+"In the lounge. 'Goodnight, landlubbers', and off to the back with his mug. Before me; that's all I'd swear to."
 
 **Who killed him, then?**
 "I don't know, sir. I've told you what I saw and what I did. The rest is your trade, not mine."

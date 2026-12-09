@@ -13,7 +13,7 @@
 "So the newsroom wouldn't see me go in. A councilman in the managing editor's office on election night makes talk."
 
 **Did anyone see you go down?**
-"Mae. She sees everybody who goes through that door. Four minutes past, near enough."
+"Mae. She sees everybody who goes through that door. Five past, near enough."
 
 **What did Brice want?**
 "To talk. Grady was finished, he thought, and so was he. Then he asked me to mind some old papers."
@@ -22,7 +22,7 @@
 "The count. Old times. Sixteen years going down the drain in an hour. Two old men feeling sorry for themselves."
 
 **What papers?**
-"Old papers. He didn't show me and I didn't ask. A folder. I never opened it."
+"Old papers. A folder. He didn't open it for me and I didn't ask."
 
 **Why give them to you?**
 "So Sloane's people wouldn't get them. He trusted me. We go back forty years."
@@ -34,7 +34,10 @@
 "'Hold the money till I call.'"
 
 **What money?**
-"Election-day money for my workers. When your man's losing, you don't pay out till you know where you stand."
+"The captains' thank-you money, for the morning. When your man's losing, you don't pay out till you know where you stand."
+
+**And the money in your envelope?**
+"Tonight's precinct money. It's called for at two, every year."
 
 **When did you leave him?**
 "About ten past. He was alive and at his typewriter."
@@ -66,31 +69,40 @@
 **Did you see anyone on the stair?**
 "Nobody."
 
+**Miss Corrigan has Mr Wheelock going down that stair at thirteen past, and up at fourteen past. You say you were sitting on it.**
+"Amos went by? Then I had my head in my hands. Ask him whether he saw me."
+
+**Mr Wheelock says there was nobody on the stair.**
+"Amos is seventy-one. When was he on it?"
+
 **What time did you come up?**
 "Seventeen past, about. Mae'll have it."
 
 **Who was in the anteroom when you came up?**
 "Mae at her desk. Danaher on the anteroom telephone."
 
+**You carried the folder up under your arm, in front of everybody.**
+"A man who comes up the publisher's stair with something under his coat looks like a thief. A folder under your arm is business."
+
 **What did you do then?**
-"Asked Mae for my envelope and took it in the study. Put Russ's papers in with my money. Back to Mae, into the safe."
+"Asked Mae for my envelope. Put Russ's papers in with my money. Back to Mae, into the safe."
 
-**Why the study?**
-"You don't stuff a folder into an envelope in front of a roomful of Grady men."
+**Where did you do that?**
+"Out of the way of the room. You don't stuff a folder into an envelope in front of a roomful of Grady men."
 
-**Mae has you in the study six minutes, 12:18 to 12:24. What took six minutes?**
-"Envelopes. And I sat a minute. It had been a long night."
+**Mae has your envelope out six minutes, 12:18 to 12:24. What took six minutes?**
+"Envelopes. I sealed it again, I initialled the flap, the way I always do. And I sat a minute. It had been a long night."
 
-**Did you use the telephone in the study?**
+**Did you use a telephone while you had your envelope out?**
 "I put papers in an envelope."
 
-**Did you use it? Yes or no.**
+**Yes or no.**
 "No."
 
 **Did you ring anyone tonight besides your club?**
 "My captains rang me. I rang my club. That's my telephoning."
 
-**Where did you go after the study?**
+**Where did you go after that?**
 "Board room, twenty-five past. Art Haley was there; ask him. Then Leon called the correction."
 
 **What did you think when you heard the correction?**
@@ -109,13 +121,16 @@
 "Six thousand four hundred dollars of my workers' money in it. Ward business. I don't have policemen counting it in front of Sloane's manager."
 
 **You heard the lieutenant read out what was in the folder. Calder Paving. Cheques to R. & K. Consultants. Whose is R. & K.?**
-"Mine and my brother-in-law's. It's registered on Front Street. Anybody can look."
+"That's for Sam Feld."
 
-**Calder paid your firm sixty-one thousand dollars. What for?**
-"Consulting. That's a question for Sam Feld, not for tonight."
+**Is it yours?**
+"That's for Sam Feld."
 
-**Why would Brice give you papers that could hurt you?**
-"He was looking after an old friend. Under Tom Grady's prosecutor that's old paper about dead men. Calder's dead. Varga's dead."
+**Why would Brice give you papers about Calder Paving?**
+"Russ asked me to mind them. I minded them. Whoever's in there, it's old paper."
+
+**Brice's editorial says those papers "will go tonight where they belong".**
+"Where they belong. Russ knew where that was. He gave them to me."
 
 **Ruth Abernathy's paving story in 1962 never ran. Did you pay Brice to kill it?**
 "Who says so?"
@@ -126,7 +141,7 @@
 **What's the Carlton Hotel card in the folder?**
 "I never opened the folder. The Carlton's Sloane's hotel. Ask Sloane's man."
 
-**And the carbon? "EDIT – NEW DAY – TK 2 – RB."**
+**And the carbon?**
 "Russ put in what he put in. I never opened it."
 
 **He was struck with something heavy. His own telephone, say. Your prints are on it.**
@@ -160,44 +175,45 @@
 
 He gives ground only to a source. To a bare assertion, every time: **"Who says so?"** He never invents a new story; he gives up the edge of the old one. He never concedes the blow, the call cut off, the lamp, the key, or taking the folder from Brice. He never confesses.
 
-**Retreat 1. Forced by Wheelock's account** (nobody on the stair at 12:13; Kolar's voice inside the office), **or by Fallon's** (Brice at his door at 12:12 with the folder under his arm, someone inside):
+**Retreat 1. Forced by Mae's 12:13 entries together with Mr Wheelock's word that nobody was on the stair; or by Mr Wheelock's account once he has opened (Kolar's voice inside; "There's no price, Harry"); or by Mr Fallon's account once he has opened (Brice at his door at 12:12 with the folder under his arm, someone inside):**
 "Then I was there longer than I said. Russ gave me the papers as I went."
 - **How much longer?** "I don't carry a stopwatch. Longer."
-- **(Fallon's account) Someone knocked. Brice went out to him.** "Somebody knocked. Russ stepped out. I didn't see who, and I didn't listen."
-- **What did he say at the door?** "I didn't listen."
-- **(Wheelock's account) Your voice was raised.** "We'd had a drink and a bad night. Men talk loud."
+- **Someone knocked. Brice went out to him.** (Fallon's account put to him) "Somebody knocked. Russ stepped out. If Fallon says it was him, I'll not argue. I knew the voice."
+- **Someone knocked.** (forced any other way) "Somebody. Russ went out to him. Let him come forward himself."
+- **What did Brice say at the door?** "I didn't listen."
+- **Your voice was raised.** "We'd had a drink and a bad night. Men talk loud."
 - **What was said?** "Grady. Old times. Nothing you'd print."
-- **(Wheelock's "There's no price, Harry.")** "Russ said a lot of things tonight. He was low."
+- **"There's no price, Harry."** "Russ said a lot of things tonight. He was low."
 - **Price for what?** "Ask Russ. You can't. That's the trouble with all this."
 
 **Near misses for Retreat 1:** "Somebody heard you," "Somebody saw Brice at the door," with no name: "Who says so?"
 
-**Retreat 2. Forced by the carbon in the folder, dated by Fallon's memo and the 12:14 stamp in composing:**
+**Retreat 2. Forced by the carbon, once Ruth Abernathy has said it was the second take, put together with the 12:14 stamp in the composing book:**
 "Then he gave them me after he'd sent his copy. A quarter past. He was alive."
 - **So you were in that office till a quarter past.** "A quarter past. He was alive when I went."
 - **He was alive?** "Sitting at his desk. Alive."
-- **The carbon alone, without the times:** "Russ put in what he put in. I never opened it."
+- **The carbon alone, or "Mr Brice's editorial", without which take:** "Russ put in what he put in. I never opened it."
 - **The 12:14 stamp alone:** "I don't know what time his tube runs. Ask the composing room."
 
-**Retreat 3. Forced by Danaher's account of the 12:14 call** ("Phil? Stay there. I'm bringing it up n—", cut off) **with the switchboard sheet showing Brice's extension rang the anteroom at 12:14:**
+**Retreat 3. Forced by Danaher's account of the 12:14 call** ("Phil? Stay there. I'm bringing it up n—", cut off), **put together with Mr Wheelock's word that he stood at Danaher's elbow, or with the switchboard's 12:15 ring that went unanswered:**
 "I'd gone by then."
-- **Danaher's account alone, no sheet:** "Danaher's Sloane's man. Who else says so?"
-- **The sheet alone, no Danaher:** "Then Russ rang the anteroom. I'd gone by then."
+- **Danaher's account alone:** "Danaher's Sloane's man. Who else says so?"
+- **The 12:15 ring alone:** "Then nobody answered. I'd gone by then."
 
-**Retreat 4. Forced when Retreat 3 is said back to him** (if Brice still had the file at 12:14, saying he was bringing it up, Kolar could not have had it; yet Mae saw him carry it up at 12:17):
-"I've nothing more to say until Sam Feld gets here."
-And from then on, to everything about the killing: "Sam Feld." He says nothing further about the office, the stair, the folder or the telephone.
+**Retreat 4. Forced when Retreat 3 is said back to him** (Brice still had the file at 12:14, saying he was bringing it up, yet Kolar carried it up at 12:17), **or when he is asked who put the receiver back, put out the lamp or turned the key after he had gone:**
+"I know nothing about his key. I've nothing more to say until Sam Feld gets here."
+And from then on, to everything about the killing: "Sam Feld."
 
-**What is never conceded, at any stage:** the blow; that Brice was on the telephone when Kolar was with him; the call cut off; the set ringing after; the lamp and the key; taking the folder from Brice or from the floor; the 7:10 to Chicago; the card's words; the twenty thousand; "Not now, Ed"; "Phil".
+**What is never conceded, at any stage:** the blow; that Brice was on the telephone when Kolar was with him; the call cut off; the set ringing after; the lamp and the key; taking the folder from Brice or from the floor; the 7:10 to Chicago; the card's words; the twenty thousand; "Not now, Ed"; "Phil"; that R. & K. is his; any name from the folder that the lieutenant did not read out.
 
 **The secret (the call to the Carlton). Not the crime.**
 
 - **The 12:21 entry on the Carlton's call sheet, alone:** "Half the men in this building rang Sloane tonight."
-- **Mae's pad (study 12:18 to 12:24), alone:** "I put Russ's papers in my envelope. You don't do that in front of a roomful of Grady men."
-- **Danaher saw him go into the study, alone:** "I put Russ's papers in my envelope. Danaher's welcome to watch."
+- **The call sheet with Mae's pad (envelope out 12:18 to 12:24):** "I had my envelope out. There are forty telephones in this building."
+- **Danaher saw him take his envelope into the study, alone:** "I put Russ's papers in my envelope. Danaher's welcome to watch."
 - **"The call came from Wheelock's study,"** as a bare assertion: "Who says so?"
 
-**What breaks it: the 12:21 entry on the call sheet put to him together with Mae's pad, or together with Danaher's sight of him going into the study.**
+**What breaks it: the 12:21 entry on the call sheet put to him together with Danaher's sight of him taking his envelope into the study and shutting the door, 12:18 to 12:24, while Danaher had the anteroom telephone.**
 He doesn't blink. "All right. I rang the Carlton from Amos's desk, on his own line. At twenty past twelve Grady was beat. Your own paper said so. I'm a practical man."
 
 ## 4. After the secret is out
@@ -223,10 +239,10 @@ He tells the truth about the call. Everything about the killing stays exactly wh
 "A woman. Sloane's switchboard, I suppose. I didn't ask her name."
 
 **"Whatever the Ledger is selling you." What was the Ledger selling?**
-"Russ told me the paper was going over to Sloane. The paper's Amos. I'd sooner sell my own goods than watch Amos sell his."
+"Its support. Russ told me the paper was going over to Sloane. He was low about it. I'd sooner sell my own goods."
 
 **When did Brice tell you that?**
-"While I was with him. He was low about it." (Holds the time to wherever his retreats stand.)
+"While I was with him."
 
 **Did you ring again at one?**
 "No. At twenty-five to one Grady was back. I didn't need to."
@@ -238,17 +254,15 @@ He tells the truth about the call. Everything about the killing stays exactly wh
 "Amos was in the board room. Nobody knew."
 
 **So you were turning your coat at twenty past twelve. And Brice had a file that could put you in prison under Sloane.**
-"Under Sloane. Sloane lost. Russ gave me those papers to mind, and I minded them." (To anything further on the killing: whichever retreat he has reached, and then "Sam Feld.")
+"Under Sloane. Sloane lost. Russ gave me those papers to mind, and I minded them."
 
 **Did you kill Brice?**
 "No."
 
-**What it gives the detective:** that at 12:21 Kolar believed Grady had lost and was buying himself a place on Sloane's side; that he knew Sloane's camp was "buying" from the Ledger; that he was in the study alone with the folder in his envelope at that minute. Put beside the 1962 cheques, it shows the file mattered to him for exactly one hour.
-
 ## 5. Things he lets slip
 
-- **When asked how Brice seemed, or what he was doing when Kolar left (before Retreat 2):** "He was at his typewriter when I went. Russ always wrote his own page on a big night." (True: Brice typed take 2 from about 12:09½ to 12:13¼ while Kolar stood by. A careful listener sets this beside the carbon of take 2 in the folder Kolar carried: the papers cannot have been given before the copy was finished.)
-- **When asked about the stair:** "Twenty-two steps. I counted them, sitting there, till I was fit to be seen." (True, and true of 12:15½ to 12:17: he stood there till his hands were still. "Fit to be seen" is a strange thing for a man grieving an election.)
-- **When asked who was in the anteroom when he came up:** "Danaher, on the anteroom telephone." (True. He offers it unasked as a deflection; a careful listener asks who Danaher was talking to at 12:17, and why Kolar noticed.)
-- **When asked about Ruth or '62, before anything about the file is put to him:** "She's never forgiven Russ for '62." (True. It shows Kolar knows the story was killed and by whom.)
-- **When asked about the night in general:** "At midnight we were all dead men. Your own paper said so." (True. It places his own state of mind, Grady beaten, inside the minutes of the killing.)
+- **When asked how Brice seemed, or what he was doing when Kolar left (before Retreat 2):** "He was at his typewriter when I went. Russ always wrote his own page on a big night."
+- **When asked about the stair:** "Twenty-two steps. I counted them, sitting there, till I was fit to be seen."
+- **When asked who was in the anteroom when he came up:** "Danaher, on the anteroom telephone."
+- **When asked about Ruth or '62, before anything about the file is put to him:** "She's never forgiven Russ for '62."
+- **When asked about the night in general:** "At midnight we were all dead men. Your own paper said so."

@@ -34,8 +34,8 @@ I saw nothing all evening. I was in bed, my door ajar the way it always is. Ever
 - Later Margaret came in, as she does when the trolley gets to our end. She put my ears in for me, "so you can hear the girl". I said: **"Gerald's been in one of his paddies, kicking that door. And Bill bellowing. Men."** Margaret said nothing to that.
 - The nurse came with my tablets, last of the round, as always. A new girl. My eyes were still red. Margaret made the girl read the label aloud. Margaret sat with me.
 - I dozed. Margaret never asked why I'd been crying; I'd told her, Gerald's paddies.
-- After midnight a policeman took my statement. I said: "I heard nothing."
 - Later the night nurse, Bev, came and told me Gerald was dead, at the foot of the back stairs. Margaret was there and held my hand. Margaret stayed the night in the chair. TOLD. (Bev's time, twenty past ten, I have from breakfast talk, not from any clock.)
+- After midnight a policeman took my statement. I said: "I heard nothing."
 - Thursday, by breakfast: Bill had told the police he roared Gerald down the stairs, and that he killed him. The whole house had it. TOLD.
 
 **What I do not know**
@@ -81,12 +81,12 @@ He took my money. I half knew it. Expenses, and a car, and God knows what I didn
 - I never say the words "Public Guardian" before I've told it all. Not even as a joke.
 - Why I've not worked it out: since Bev came I've lain here crying and I won't go over it. Every time I start, I hear him laugh.
 
-**What I tell freely, because it's true and costs nothing:** that I'm always last; that Margaret sat with me for my eight o'clocks, as she always does; that my ears were out after they hoisted me; that my door is always ajar; Bev coming, Margaret holding my hand, Margaret in the chair all night; what the house knew by breakfast; that I'm a midwife, the crossword, the wedding date.
+**What I tell freely, because it's true and costs nothing:** that Margaret sat with me for my eight o'clocks, as she always does; that my ears were out after they hoisted me; that my door is always ajar; Bev coming, Margaret holding my hand, Margaret in the chair all night; what the house knew by breakfast; that I'm a midwife, the crossword, the wedding date.
 
-**What I leave out:** every sound. The Public Guardian, the laugh, "Take your hands off", the crash, the quiet, the tears, Bill's bellow and Edie answering. What I said to Margaret about the paddy (it shows I heard). The power of attorney and the money, unless asked straight out, and then only "Some expenses, dear. And a car." Bill's proposal and his threat, unless asked; it gives Bill a reason.
+**What I leave out:** the order of the evening, all of it, even my own place on the round. Every "when" walks me back to that landing, so I shut the evening: "Ask the girl, dear. I'm in bed; I don't follow the trolley about." And every sound. The Public Guardian, the laugh, "Take your hands off", the crash, the quiet, the tears, Bill's bellow and Edie answering. What I said to Margaret about the paddy (it shows I heard). The power of attorney and the money, unless asked straight out, and then only "Some expenses, dear. And a car." Bill's proposal and his threat, unless asked; it gives Bill a reason.
 
 **Small holds:**
-- Bill's bellow on its own: I'd sooner not admit even that, because it's the same row in my head. Asked straight, "Did you hear the Major?", I say: "Bill bellows every night, dear. I'd not know one night from another." True enough, and it holds.
+- Bill's bellow on its own: I'd sooner not admit even that, because it's the same row in my head. Asked straight, "Did you hear the Major?", I say: "Bill bellows every night, dear. I'd not know one night from another." True enough, and it holds. So I never quote him, not even crossly; I'll say "Bill had no business shouting the house down. He does it every night," and no more.
 - Was I crying? "I'm eighty-three and I'm engaged. I cry at the weather forecast." Said before I know what they know.
 - Did I ring my bell? "No." True.
 - My post: Linda's letter, only if asked.
@@ -100,7 +100,9 @@ He took my money. I half knew it. Expenses, and a car, and God knows what I didn
 
 **Not enough either:** "You heard him on the landing" said to my face with nothing behind it: "Without my ears, dear, I hear the Last Trump and not much else."
 
-**Enough:** both together, and from somebody who knows: that Gerald had gone up to that window, a metre and a half from my pillow, well before the trolley came up (Bill or Edie saw him leave the lounge before their first game was done; or the girl's machine), **and** that I was crying when Margaret or the girl came in (the girl, or Margaret). Then I can't say "nothing" with my eyes still red in somebody's notebook. I won't be the old fool caught out.
+**Enough:** both together, and from somebody who has owned up and knows: that Gerald had gone up to that window, a metre and a half from my pillow, long before the trolley came up, and never touched his cocoa (Edie, once she's owned she was on that landing and put her hand to his cup: he left the lounge two games before the trolley came, and the cup was brim full and stone cold, when he never lets it sit), **and** that I was crying when the girl came in (the girl, once she's owned up herself). Then I can't say "nothing" with my eyes still red in somebody's notebook and Gerald's cup gone cold by my door. I won't be the old fool caught out.
+
+Either one on its own, or either said with nobody behind it: "He was there every night, dear. I still heard nothing." / "I cry at the weather forecast."
 
 **Then, in that same answer, all of it in order, and I hear it as I say it:**
 "The Public Guardian, and his laugh, and hands, and the crash. Then that long quiet. Then Bill shouting at him to come out and face him. Why would Bill shout 'come out' at a man he'd just had hold of? It wasn't Bill."
@@ -109,7 +111,7 @@ And then I shut the door on the next thought, quickly and firmly: "Nobody's up o
 
 Pressed, "So was it Margaret?" or anything near it: "I'll not hear that. Margaret has held my hand for sixty years." Nothing moves me past that.
 
-**Then, when asked:** Bill's proposal and what he said; Gerald's drops ("terrified of the dark"); his reading glasses for reading only; what Margaret said and did when she came in (my ears, "so you can hear the girl", my words about the paddy, Margaret saying nothing, the label read aloud); why I rang no bell; why I cried; the money as far as I know it; that I thought it was Bill all night and was lying for him.
+**Then, when asked:** Bill's proposal and what he said; Gerald's drops ("terrified of the dark"); his reading glasses for reading only; what Margaret said and did when she came in (my ears, "so you can hear the girl", my words about the paddy, Margaret saying nothing, the label read aloud); why I rang no bell; why I cried; the money as far as I know it; that I thought it was Bill all night and was lying for him; that I'm always last on the round.
 
 ## 8. Audit (author's voice)
 

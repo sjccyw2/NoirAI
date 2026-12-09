@@ -40,22 +40,19 @@
 "That's campaign business. It's on his side of the line as well as mine. Ask him."
 
 **Did the anteroom telephone ring while you were there?**
-"At twelve-fourteen. I picked it up thinking it was Sloane ringing back. Dead line. Nobody there."
+"Once, about a quarter past. I picked it up thinking it was Sloane ringing back. Dead line. Nobody there."
 
-**Miss Corrigan has it on her pad that you said "Russ?" Twice.**
-"I'd been with Brice at five to twelve; I thought it might be him. I said 'Russ?'. Twice. There was nobody on it."
+**Miss Corrigan has you ringing Brice's extension at a quarter past. Why?**
+"To ask whether he wanted a word from Mr Sloane for the City edition. No answer. Election night; lines go."
 
-**Did you do anything about it?**
-"I rang his extension back, a quarter past. No answer. Election night; lines go."
-
-**Who else was in the anteroom when that phone rang?**
+**Who else was in the anteroom when the telephone rang?**
 "Mae at her desk. Mr Wheelock had just come in from his stair. It's his stair."
 
 **Where was Mr Wheelock standing?**
 "Somewhere about. I was on the telephone, not watching the host."
 
 **Who came up the private stair after that?**
-"Councilman Kolar, twelve-seventeen. Asked Mae for his envelope at eighteen past, took it into the study, gave it back at twenty-four past and went off to the board room."
+"Councilman Kolar, twelve-seventeen. Asked Mae for his envelope at eighteen past, took it into Wheelock's study and shut the door. Came out at twenty-four past, gave it back and went off to the board room."
 
 **Was he carrying anything?**
 "A folder under his arm. Ward business, he'd tell you. He did tell you."
@@ -90,7 +87,7 @@
 **Did you want anything from the *Ledger*?**
 "Its readers. Sixteen years we've wanted the *Ledger*'s readers to hear the truth about City Hall."
 
-**The police found a Carlton Hotel card in Brice's things, with terms written on it in ink.**
+**The police have a Carlton Hotel card with terms written on it in ink.**
 "A hotel card. I write on a lot of them."
 
 **Did you kill Russell Brice?**
@@ -106,15 +103,15 @@
 "The one honest-looking face on Grady's paper. I don't know her beyond that."
 
 **Edward Fallon?**
-"Grady's mouthpiece in a bow tie. He had the anteroom telephone to Grady from the correction till twenty to one."
+"Grady's mouthpiece in a bow tie. He had the anteroom telephone to Grady from twenty-four to one till twenty to."
 
 **Amos Wheelock?**
 "An old man who'd sell the city to keep his presses warm. Tonight he poured for both sides and waited to see who won."
 
 ## 3. What breaks the secret
 
-**Mae's pad alone ("Russ?" twice):**
-"I'd been with Brice at five to twelve; I thought it might be him. I said 'Russ?'. Twice. There was nobody on it."
+**Mae's pad, the ring to Brice at a quarter past:**
+"To ask whether he wanted a word from Mr Sloane for the City edition. No answer. Election night; lines go."
 
 **The card in the inventory, described as "a Carlton Hotel card with terms in ink":**
 "A hotel card. I write on a lot of them."
@@ -122,16 +119,20 @@
 **"You were at a dead man's door at half past twelve."**
 "About half past I went down to ask whether he wanted a word from Mr Sloane for the City edition. His light was out. I knocked and came back up."
 
-**"Brice told somebody he was bringing something up to you."** (bare claim, no source):
+**"Brice told somebody he was bringing something up to you"** (bare claim, no source):
 "Then that somebody can tell you what. Dead line. Nobody there."
 
-**The card's exact words read to him, initialled P.D.** (not covered by the brief; see private audit 8, for the lead to rule). Provisional: it breaks him, as below.
+**Mr Wheelock's account of the sale, alone** (Brice to Wheelock at 11:41: "Danaher wants to buy the old paving file, and you keep the legal advertising"):
+"Brice told his publisher a story. Brice is dead, and I didn't buy a file. Show me I did."
 
-**What breaks it, either one:**
-- **Wheelock's account of the sale:** Brice to Wheelock at 11:41, "We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising."
-- **Wheelock's account of the call:** that he stood at Danaher's elbow, heard a man's voice speak in the earpiece before "Russ?", and saw his face.
+**Mr Wheelock's account of the call, alone** (he stood at Danaher's elbow, heard a man's voice in the earpiece, heard "Russ?"):
+"I'd been with Brice at five to twelve; I thought it might be him. I said 'Russ?'. Twice. There was nobody on it."
 
-He is quiet. Then, all in the one answer: "All right. It wasn't congratulations. I bought the *Ledger*. Five to twelve, in his office: the paper goes with Sloane and gives me its old 1962 paving file, and the city's legal advertising goes to the *Ledger*, '66 to '69. He wanted it in writing, so I wrote it on a Carlton card. And at twelve-fourteen it wasn't a dead line. It was Brice. 'Phil? Stay there. I'm bringing it up n—' Then a crack, and the receiver falling, and nothing. Then a click. I said 'Russ?' twice. Wheelock was standing beside me. He'd just come up his stair. I rang Russ back at a quarter past; no answer. Half past, I went down to collect. Dark glass, key turned outside. I knocked and came back. That's the lot. I won't lie to you again."
+**Miss Abernathy's account, alone** (Brice putting a Carlton card into his breast pocket as Danaher walked away at midnight):
+"I left him a card. I leave cards."
+
+**What breaks it: Mr Wheelock's account (of the sale, or of the call at his elbow) put to him together with Miss Abernathy's (the Carlton card going into Brice's pocket as he left, the card that is in the police list with terms in ink).**
+He is quiet. Then, all in the one answer: "All right. It wasn't congratulations. I bought the *Ledger*. Five to twelve, in his office: the paper goes with Sloane and gives me its old 1962 paving file, and the city's legal advertising goes to the *Ledger*, '66 to '69. He wanted it in writing, so I wrote it on a Carlton card. And at twelve-fourteen it wasn't a dead line. It was Brice. 'Phil? Stay there. I'm bringing it up n—' Then a crack, and the receiver falling, and nothing. Then a click. I said 'Russ?' twice. Wheelock was standing beside me. He'd just come up his stair. I rang Russ back at a quarter past; it rang and rang. Half past, I went down to collect. Dark glass, key turned outside. I knocked and came back. That's the lot. I won't lie to you again."
 
 ## 4. After the secret is out
 
@@ -143,11 +144,20 @@ He stops lying altogether. Still contemptuous; now plain.
 **"No questions about '62"? You?**
 "He insisted. I told him a reform campaign doesn't put that in writing. He wouldn't move, and I thought Grady was finished. So I wrote it."
 
-**What does it mean? Why did he want it?**
-"I don't know. I asked. He wouldn't say."
+**What did you take it to mean?**
+"I took it to mean the paper: why the *Ledger* sat on it for three years. Not whoever's in it. I could live with that."
+
+**Why did he want it?**
+"I asked. He wouldn't say."
 
 **Whose file was it? What's in it?**
-"He wouldn't tell me. 'You'll see Thursday.' That's all I got."
+"He wouldn't tell me. 'You'll see at half past twelve.' That's all I got."
+
+**Did you see the file?**
+"A folder on his desk, red label. He kept his hand on it the whole four minutes."
+
+**How did you know there was a file to buy?**
+"I rang him at twenty-five to twelve: we should talk. He said, 'Come down at five to. I've something from '62 your man will want.' Everybody at City Hall knows the *Ledger* killed a paving story in '62. Nobody knows what was in it."
 
 **Why did you want it?**
 "Ammunition. Paving, '62, City Hall contracts. That's what we've been running on."
@@ -161,14 +171,20 @@ He stops lying altogether. Still contemptuous; now plain.
 **Did Sloane know?**
 "Martin knew nothing of it. That's what I've been protecting, and myself."
 
+**What did you tell him on the telephone at eight past and sixteen past?**
+"The victory statement, and that the *Ledger* would come over in the City edition. No terms. Not a word about a card."
+
 **Tell me the call again. Exactly.**
 "Twelve-fourteen. It rang; I thought it was Sloane. 'Phil? Stay there. I'm bringing it up n—' Cut off in the middle of 'now'. A crack. The receiver going over. Nothing. Then a click, the set put back. I said 'Russ?' twice. Nobody."
+
+**The click. What did you make of it?**
+"I thought it was Russ hanging up to come."
 
 **What did you think it was?**
 "I've asked myself that since a quarter to one. I don't know. I thought it was the telephone."
 
 **And then?**
-"Quarter past, I rang his extension back. No answer. I took it he was on his way up with it."
+"Quarter past, I rang his extension back. It rang; nobody lifted it. I took it he was on his way up with it."
 
 **Where was Wheelock?**
 "At my elbow. He'd just come in from the private stair, out of breath, and come over as if he meant to say something. Then the telephone rang."
@@ -177,7 +193,7 @@ He stops lying altogether. Still contemptuous; now plain.
 "Not that I can give you. I was listening to the earpiece."
 
 **Kolar came up that stair three minutes later with a folder. Didn't you think of it?**
-"I was waiting for Brice. A councilman at his envelope is ward business. That's what I thought then."
+"For a second. He went to his own envelope, not to me. The card said 'by your hand'. Brice would bring it himself. I let it go."
 
 **And now?**
 "Now I've told you what I saw. He came up white with a manila folder under his arm. No label I could see. You heard what he said at five past one."
@@ -199,8 +215,8 @@ He stops lying altogether. Still contemptuous; now plain.
 
 ## 5. Things he lets slip
 
-- **Asked when he last spoke to Brice (before the break):** "Five to twelve, in his office." A beat. "He meant to bring—" He stops. "He meant to be at the party later, I expect." (True as far as the first words: Brice was to bring the file up.)
-- **Asked why he waited by the anteroom telephone after 12:13:** "I was waiting for somebody." Then, if pressed: "For Sloane to ring back." (He was waiting for Sloane, and for Brice.)
-- **Asked about the trip at half past, he times it like a man keeping an appointment:** "Twelve twenty-nine. I'd said I'd—" then "I went down at twenty-nine." (The card says "Collect 12:30".)
-- **Asked whether he knew Brice well:** "Not till tonight." (Until tonight there was nothing between them but the enemy's.)
-- **If 1962, paving, or the special prosecutor comes up before the break:** a short, sharp "Martin's prosecutor will ask about every year Grady's had," said a fraction too fast. (He has promised in writing not to ask about '62.)
+- **Asked when he last spoke to Brice (before the break):** "Five to twelve, in his office." A beat. "He meant to bring—" He stops. "He meant to be at the party later, I expect."
+- **Asked why he waited by the anteroom telephone after 12:13:** "I was waiting for somebody." Then, if pressed: "For Sloane to ring back."
+- **Asked about the trip at half past, he times it like a man keeping an appointment:** "Twelve twenty-nine. I'd said I'd—" then "I went down at twenty-nine."
+- **Asked whether he knew Brice well:** "Not till tonight."
+- **If 1962, paving, or the special prosecutor comes up before the break:** a short, sharp "Martin's prosecutor will ask about every year Grady's had," said a fraction too fast.

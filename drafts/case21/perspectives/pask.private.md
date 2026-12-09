@@ -62,7 +62,7 @@ What I had wrong: all of it, at the end. I took the Guardian's letter for my vic
 
 ## 4. The five
 
-**Margaret Ainsley.** Doris's friend since they were student nurses, and never mine. Starch, a straight back, and a way of looking at a man as if she were checking his chart. She sits in the Sun Lounge with a book every night and goes in to Doris when the trolley reaches their end. I thought her a nuisance with a library card. I never once thought she would write to anyone, still less put her hands on me. She waited for me on my own landing, in the dark, with a letter, and told me to call off my own wedding. I laughed at her. I did not take her seriously until she had me by the lapels.
+**Margaret Ainsley.** Doris's friend since they were student nurses, and never mine. Starch, a straight back, and a way of looking at a man as if she were checking his chart. She sits in the Sun Lounge with a book every night and goes in to Doris when the trolley reaches their end. I thought her a nuisance with a library card. I never once thought she would write to anyone, still less put her hands on me. She waited for me on my own landing, with the stair light on, with a letter, and told me to call off my own wedding. I laughed at her. I did not take her seriously until she had me by the lapels.
 
 **Doris Penrose.** My fiancée. Eighty-three, a midwife in her day, does the crossword in ink and beats me at it. She makes me laugh, she admires me, and I like being admired; I'm fond of her, in my way. She is hoisted into bed before the round and takes her aids out; she hears nothing after that but the Last Trump. She'll sign what I put in front of her. I love my comfort more than I love her, and I have never said so to anyone, not even in my head, until now.
 

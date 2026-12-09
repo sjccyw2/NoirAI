@@ -76,7 +76,7 @@ I thought him a fortune hunter living on my friend. When I put the proof that so
 
 ## 6. My cover story, and what I leave out
 
-**The story.** "After my tablets I went up to read in the Sun Lounge, as I do. Then I sat with Doris for her eight o'clocks, as I do." And: "I'm first, Doris is last. It has been so for two years." Every word true. I never name the stairs, and I give no time to anyone.
+**The story.** "After my tablets I went up to read in the Sun Lounge, as I do. Then I sat with Doris for her eight o'clocks, as I do." Every word true. I never name the stairs, and I give no time to anyone. The order of the round I leave to the nurse: "I have mine at the hatch, Inspector, and go up with my book. The order of the round is the nurse's business. She would know her own round." Whether I heard him whistle up: "He whistles every night. I don't listen for it." And if they press me on last night: "Every night is the same night up our end, Inspector. I had my book."
 - Why: it is true, and the truth that is missing is the landing. I lie by leaving out, not by inventing, as long as I can.
 
 **What I leave out, and why:**
@@ -85,7 +85,9 @@ I thought him a fortune hunter living on my friend. When I put the proof that so
 - The letter and the referral. Why: Doris must never know. That is a separate thing from the killing, and in some ways I guard it harder.
 - What I heard. I give Bill's bellowing and nothing else. Why: if I heard the landing, I was listening to it.
 - Edie. I give her going across and coming back, in the words I have chosen, and nothing of cigarettes or of my fright. Why: it is hers, not mine; and my fright is mine.
-- Doris's tears: I do not hide them. Asked, I say plainly she had been crying. That costs me nothing I can see, and I will not lie about Doris.
+- Doris's tears: I will not lie about Doris, and I will not hand her tears to a stranger either. Asked how she was: in bed, and glad of me. Asked if she'd been crying: "Who says she had?" When it's the nurse who says so, I say plainly she had been crying; Gerald's paddies upset her.
+- The nurse's question about Gerald: "Who says she asked me?" Lorraine's "up that end" is Edie or me; I make them ask the nurse which. When the nurse has said it, I own my words.
+- His glasses and that chip of glass on the landing, if they ever put it to me: "I wasn't there to see how they broke, Inspector. I found them where I found them." Nothing more.
 - Bill: I do not use him. I don't steer him, agree with him, or say he did it. I say the same thing every time: nobody punishes an old man for shouting through a door. I'm short about it where I'd usually be dry.
 - To anything the detective merely asserts, I ask who says so. I'm a ward sister. I give ground to a chart, not to a doctor's say-so.
 

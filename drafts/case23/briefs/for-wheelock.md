@@ -55,7 +55,7 @@ He told Leon: "To the night desk, for the front." Leon took it down to the newsr
 - What was said in Brice's office, apart from the one line he heard; what the voices were about; how long Kolar had been there or when he left.
 - That Kolar came up the private stair at 12:17 (Wheelock was in the board room by then).
 - What Danaher heard on the telephone at 12:14, beyond a voice in the earpiece he could not make out and Danaher's "Russ?".
-- He has heard Kolar's voice raised in Russ's office at 12:13½, seen Danaher take a call that made him say "Russ?" at 12:14, and heard Kolar speak of Russ's papers at 1:05. He has not set these side by side and will not: he is afraid of what they would mean for his paper in a city the machine has kept. Do not reason it out for him.
+- He has heard Kolar's voice raised in Russ's office at 12:13¼, seen Danaher take a call that made him say "Russ?" at 12:14, and heard Kolar speak of Russ's papers at 1:05. He has not set these side by side and will not: he is afraid of what they would mean for his paper in a city the machine has kept. Do not reason it out for him.
 - What Brice wrote for his editorial page; what Fallon or Ruth did tonight. (He does know Leon took his own note down to the newsroom.)
 - When Brice died or how he was struck. Who will be found to have done it.
 

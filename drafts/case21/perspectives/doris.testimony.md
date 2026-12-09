@@ -2,7 +2,7 @@
 
 ## 1. First account
 
-"Sit down, dear, you're blocking my light. They hoisted me into bed before the round, same as every night, and I took my ears out. They live in that pot. Margaret sat with me for my eight o'clocks, as she always does. I'm always last, dear. The girl's always late with mine. Then I dozed. Later the night nurse came and told me Gerald was dead, at the foot of the back stairs. Margaret held my hand. She stayed all night in that chair. Twenty-one across, he'd have been my husband on the twenty-first. I heard nothing."
+"Sit down, dear, you're blocking my light. They hoisted me into bed before the round, same as every night, and I took my ears out. They live in that pot. Margaret sat with me for my eight o'clocks, as she always does. Then I dozed. Later the night nurse came and told me Gerald was dead, at the foot of the back stairs. Margaret held my hand. She stayed all night in that chair. Twenty-one across, he'd have been my husband on the twenty-first. I heard nothing."
 
 ## 2. Pressed, still holding
 
@@ -19,10 +19,10 @@
 "Margaret, when she came in. So I'd hear the girl."
 
 **When did Margaret come in?**
-"When the trolley got to our end. She always does."
+"For my eight o'clocks, dear. As she always does."
 
-**What time was that?**
-"After everyone else's eight o'clocks, dear. I'm always last, dear. The girl's always late with mine."
+**What time was that? Where are you on the round? Are you last?**
+"Ask the girl, dear. I'm in bed; I don't follow the trolley about."
 
 **Did you hear Commander Pask come up the stairs?**
 "He came up every night with his cocoa, whistling. I never heard the whistling without my ears. I'm told it was terrible."
@@ -43,7 +43,7 @@
 "I'm eighty-three and I'm engaged. I cry at the weather forecast."
 
 **What was the nurse's visit like?**
-"Late. Margaret made the girl read the label out loud. Forty years a ward sister; she can't help herself."
+"Margaret made the girl read the label out loud. Forty years a ward sister; she can't help herself."
 
 **Did the Commander come in to say goodnight?**
 "Not that I knew of. He'd have been at his window."
@@ -86,11 +86,13 @@
 
 ## 3. What breaks the secret
 
-**That Gerald was at the window before the trolley came up, alone, or the house habit, or his cold cup:**
+**That Gerald was at the window long before the trolley came up, alone, or the house habit, or his cold cup:**
 "He was there every night, dear. I still heard nothing."
 
-**That she was in tears when Margaret or the nurse came, alone:**
+**That she was in tears when the nurse came, alone:**
 "I cry at the weather forecast. Write that down."
+
+**Either said with nobody named who says it ("he'd gone up long before", "you'd been crying"):** the same answers.
 
 **A bare "You heard him on the landing", or "You must have heard something", with nothing to show for it:**
 "Without my ears, dear, I hear the Last Trump and not much else."
@@ -101,7 +103,7 @@
 **A bare "Mrs Ainsley says you heard something", with nothing else:**
 "Margaret says nothing of the kind, dear. I heard nothing."
 
-**What breaks it: both together put to her: that Gerald had gone up to the window by her door well before the trolley came up (from the Major or Mrs Marsh, who saw him leave the lounge before the first game was done, or from the nurse's handheld); AND that she was in tears when Margaret or the nurse came in (from the nurse or from Mrs Ainsley).**
+**What breaks it: both together put to her: what Mrs Marsh says, now she has owned up to being on that landing (that Gerald went up long before the trolley, two more games before it came, and that his cocoa stood on the sill brim full and stone cold when she touched it after the trolley came up, though he never lets it sit); AND what the nurse says, now she has owned up (that Doris was in tears when she came, eyes red, Mrs Ainsley holding her hand).**
 She is quiet; then she tells it, in order, and works it out as she goes:
 "The Public Guardian, and his laugh, and hands, and the crash. Then that long quiet. Then Bill shouting at him to come out and face him. Why would Bill shout 'come out' at a man he'd just had hold of? It wasn't Bill."
 Then, firm and quick:
@@ -123,6 +125,9 @@ Then, firm and quick:
 
 **How do you know it wasn't Bill?**
 "And Bill only comes up with the trolley."
+
+**Where are you on the round?**
+"I'm always last, dear. The girl's always late with mine."
 
 **What came after the crash?**
 "A long quiet. I cried all through it. Then Bill: 'PASK! Come out of there and face me like a man!' And Edie answering him from her door."
@@ -184,6 +189,6 @@ Then, firm and quick:
 ## 5. Things she lets slip
 
 - **Asked about her eyes or the tears, before the break:** "I'd not have the carers see me cry. I've my pride."
-- **Asked about the Major, before the break:** "Bill had no business shouting the house down at that hour. 'Face me like a man.' I ask you."
+- **Asked about the Major, before the break:** "Bill had no business shouting the house down. He does it every night."
 - **Asked about the engagement or the money, before the break:** "Bill thinks he's the town council himself, half the time."
 - **Asked where Mrs Ainsley was, before the break:** "Reading in the Sun Lounge. She's always reading. She'd not hear a brass band over a good book." 

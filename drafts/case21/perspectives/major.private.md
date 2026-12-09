@@ -31,9 +31,9 @@ No clock in any of this. I didn't look at one. It's the round, start to finish.
 - My eight o'clocks in the lounge. The nurse, the agency girl, new, gave me my tablets at the table. SAW.
 - Pask had his there too and called her "the agency" to her face. HEARD. Not the way to speak to a nurse. I'd have said so another night.
 - Crib: Edie and me, Joan and Stan. Every Wednesday. Television off; cards night.
-- The nurse went off east with the trolley. SAW.
-- Pask made his cocoa in a pan in the kitchenette, took an age about it, as ever. He'd not got his milk on when the nurse went. SAW.
-- He said: "Goodnight, landlubbers." HEARD. I said, "Goodnight, Commander." Civil; it was cards. Went off toward the back with his mug before the first game was done. SAW. That was the last I saw of him.
+- The nurse went off with the trolley at some point. I had my cards.
+- Pask made his cocoa in a pan in the kitchenette, took an age about it, as ever. SAW.
+- He said: "Goodnight, landlubbers." HEARD. I said, "Goodnight, Commander." Civil; it was cards. Went off toward the back with his mug. SAW. That was the last I saw of him. When, I couldn't tell you: I had my cards to mind. Before me; that's all I'd swear to. I don't keep other people's places on the round either: mine's at the table, and up with the trolley.
 - I never left the table. Joan, Stan and Edie will tell you the same.
 
 **When the trolley came back**
