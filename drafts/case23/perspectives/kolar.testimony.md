@@ -13,7 +13,7 @@
 "So the newsroom wouldn't see me go in. A councilman in the managing editor's office on election night makes talk."
 
 **Did anyone see you go down?**
-"Mae. She sees everybody who goes through that door. Half past three minutes past, about."
+"Mae. She sees everybody who goes through that door. Four minutes past, near enough."
 
 **What did Brice want?**
 "To talk. Grady was finished, he thought, and so was he. Then he asked me to mind some old papers."
@@ -100,7 +100,7 @@
 "In the anteroom, from twenty-five to one. The Mayor rang Fallon there at twenty-four to. I didn't move till two."
 
 **How did you hear Brice was dead?**
-"Gus Lindqvist rang Mae at twenty to one, a minute after. She sent Leon for Amos. 'Something has happened to Mr Brice.' By quarter to, we all knew."
+"Gus Lindqvist rang Mae, eighteen minutes to one. She sent Leon for Amos. 'Something has happened to Mr Brice.' By quarter to, we all knew."
 
 **Why didn't you say at once that you'd been with him?**
 "I did, at five past one. The lieutenant said he'd look in everybody's things and want Mae's book. I told him before he looked."
@@ -252,4 +252,3 @@ He tells the truth about the call. Everything about the killing stays exactly wh
 - **When asked who was in the anteroom when he came up:** "Danaher, on the anteroom telephone." (True. He offers it unasked as a deflection; a careful listener asks who Danaher was talking to at 12:17, and why Kolar noticed.)
 - **When asked about Ruth or '62, before anything about the file is put to him:** "She's never forgiven Russ for '62." (True. It shows Kolar knows the story was killed and by whom.)
 - **When asked about the night in general:** "At midnight we were all dead men. Your own paper said so." (True. It places his own state of mind, Grady beaten, inside the minutes of the killing.)
-- **When asked if he and Brice quarrelled:** "Russ never named a price for anything in his life." (True as Kolar now feels it, and an echo, if the detective has Wheelock's "There's no price, Harry".)
