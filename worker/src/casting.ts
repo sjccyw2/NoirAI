@@ -302,6 +302,19 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'm', design: 'A man of forty-one with a polished, educated southern English accent and a performer\'s ease. Smooth, warm, well-placed baritone. Courteous, fluent, measured delivery that turns a little too smooth when cornered.', accent: 'Speak polished, educated southern British English, as a London variety illusionist of 1934.' },
     },
   },
+  case_021: {
+    language: 'en',
+    accent: 'Speak present-day British English, as people of a care home on the east coast of England speak it in 2025.',
+    pool: BRITISH,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'f', design: 'A woman of eighty-three with a warm East Yorkshire accent, a retired midwife. Bright, clear, slightly reedy voice with plenty of life in it. Quick, dry, affectionate delivery, full of "dear", that goes firm and fast when she will not hear a thing.', accent: 'Speak present-day British English with a warm East Yorkshire accent, as a retired midwife in her eighties.' },
+      s_002: { presentation: 'm', design: 'A man of eighty-two with a clipped, old-fashioned English officer\'s accent. Big, booming, resonant parade-ground voice, a little roughened with age. Loud, gallant, brisk delivery in short barked sentences, gruff with feeling and courteous to a fault.', accent: 'Speak clipped, old-fashioned British English, as a retired Royal Engineers officer in his eighties.' },
+      s_003: { presentation: 'f', design: 'A woman of eighty-one with a precise, educated northern English accent, softened by years in the south. Low, cool, even voice with a dry edge. Exact, unhurried delivery in finished sentences, kind underneath and very contained.', accent: 'Speak precise, educated British English with a faint northern edge, as a reserved woman in her eighties.' },
+      s_004: { presentation: 'f', design: 'A woman of eighty-eight with a rich, plummy English stage accent, a retired repertory actress. Husky, warm, beautifully placed voice. Theatrical, relishing delivery full of "darling", wicked and generous, with a laugh never far off.', accent: 'Speak rich, theatrical British English, as a retired repertory actress in her eighties.' },
+      s_005: { presentation: 'f', design: 'A woman of thirty-four with a London accent, British-born of Nigerian parents. Clear, warm, mid-pitched voice, tired at the edges. Brisk, practical, professional delivery that speeds up and tightens when she is frightened.', accent: 'Speak present-day British English with a London accent, as a British-Nigerian agency nurse.' },
+    },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -352,6 +365,7 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_018: 'a seersucker suit under a white chef\'s apron, a crew headset pushed back on his head and a blank laminated pass on a lanyard',
   case_019: 'a long blue cotton scholar\'s gown a size too long, a black skullcap with a red knot and an oiled-paper umbrella under one arm',
   case_020: 'a rusty black tailcoat with a paper carnation, a collapsible opera hat that will not stay open and a programme rolled in his pocket',
+  case_021: 'a quilted gilet over a cardigan, a visitor\'s lanyard with a blank badge and a pair of tartan carpet slippers he has borrowed from somebody',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {
