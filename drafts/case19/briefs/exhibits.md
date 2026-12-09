@@ -4,6 +4,8 @@ For the blind solver and the builders. **The six authors do not read this file.*
 
 Script: the written records of 1843 (the ruling with the physician's findings, the register, the patrol report, and the theme on the packet) are given in traditional characters, in their plain documentary style, each with a plain modern Mandarin reading beneath in simplified characters. The three witness statements (Exhibits 5 to 7) were taken down by the detective's clerk this morning and are given as modern simplified text: what the witness said. Everything else the player reads is in simplified characters; the descriptions here are in English with the terms in simplified characters, and their Mandarin wording is the build's. Every time in every exhibit is written as the watch and the point (四更二点), never a bare point.
 
+**For the voices: only the modern reading of Exhibits 1 to 3 is ever voiced.** The 1843 text in traditional characters is shown on the page and never read aloud.
+
 ## The briefing, as the detective gets it
 
 - You are a 道员 serving as 监试 (監試) of the outer curtain of the provincial examination compound at Nanchang, 江西贡院 (江西貢院), in the first session of the autumn examination of 道光二十三年 (1843). The 监临 (監臨), the governor of Jiangxi, has sent you.
@@ -26,9 +28,9 @@ Script: the written records of 1843 (the ruling with the physician's findings, t
 
    The ruling, written beneath the findings:
 
-   > 監臨江西巡撫部院批：據醫官柴驗明，洪字二十三號生員陸守臣係被人勒死，移掛簾杆，假作自縊，並非鬼祟。其死當在三更至四更盡之間。著將洪字二十二號生員蔣惟謙、洪字號號軍雷有福、樓後所獲士子范睿、黃字號號軍馬老三、竹字號號軍丁順五名，一併看押，聽候監試道訊問。各號號軍嚴守本號，不得擅離。屍身暫留號舍，毋許移動。道光二十三年八月初十日辰刻。
+   > 監臨江西巡撫部院批：據醫官柴驗明，洪字二十三號生員陸守臣係被人勒死，移掛簾杆，假作自縊，並非鬼祟。其死當在三更至四更盡之間。著將洪字二十二號生員蔣惟謙、洪字號號軍雷有福、樓後所獲士子范睿、黃字號號軍馬老三、竹字號號軍丁順五名，一併看押，聽候監試道訊問。各號號軍嚴守本號，不得擅離。士子作文之際，各號不得擅入搜檢。屍身暫留號舍，毋許移動。道光二十三年八月初十日辰刻。
 
-   Modern reading: 监临江西巡抚部院批示：据柴医官验明，洪字二十三号生员陆守臣是被人勒死以后挂到帘杆上的，假装成上吊自尽，并不是鬼怪作祟。他死在三更到四更结束之间。命令把洪字二十二号生员蒋惟谦、洪字号号军雷有福、在明远楼后面抓到的士子范睿、黄字号号军马老三、竹字号号军丁顺这五个人一并看押，听候监试道员审问。各号的号军严守本号，不许擅自离开。尸身暂时留在号舍里，不许移动。道光二十三年八月初十日辰时。
+   Modern reading: 监临江西巡抚部院批示：据柴医官验明，洪字二十三号生员陆守臣是被人勒死以后挂到帘杆上的，假装成上吊自尽，并不是鬼怪作祟。他死在三更到四更结束之间。命令把洪字二十二号生员蒋惟谦、洪字号号军雷有福、在明远楼后面抓到的士子范睿、黄字号号军马老三、竹字号号军丁顺这五个人一并看押，听候监试道员审问。各号的号军严守本号，不许擅自离开。士子正在作文的时候，各号都不许擅自进去搜查。尸身暂时留在号舍里，不许移动。道光二十三年八月初十日辰时。
 
 2. **The compound register, extract** (號舍坐落清冊摘抄). An ordinary paper of the 提调's office. Nothing in it is set apart from the rest. In this order:
 
@@ -92,15 +94,15 @@ Script: the written records of 1843 (the ruling with the physician's findings, t
 
 5. **Guo Yining's statement** (郭以宁), 洪字二十号, as the clerk took it down:
 
-   > 黄昏时，陆老先生骂二十二号念夹带，又骂号军卖酒卖夹带，说明早一并禀告巡绰官。夜里陆老先生打呼，四更二点时还打着。四更二点过后，有人从巷口进来，一路摸着号帘，嘴里念念有词，听不清。从我帘前过去，不多时打呼停了。四更三点刚过，那脚步又出去了，走得快，不摸帘了。我当是去弄底出恭，可他没走到弄底。那以前，没有人从里头往外走过我帘前。
+   > 黄昏时，陆老先生骂二十二号念夹带，又骂号军卖酒卖夹带，说明早一并禀告巡绰官。夜里陆老先生打呼，四更二点时还打着。四更二点过后，有人从巷口进来，一路摸着号帘，嘴里念念有词。我正抄着，没细听，听不清。从我帘前过去，不多时打呼停了。四更三点刚过，那脚步又出去了，走得快，不摸帘了。我当是拿了牌子去弄底出恭的，可他没走到弄底。四更一点往后，没有人从里头往外走过我帘前。
 
 6. **He Qing's statement** (何清), 黄字一号, as the clerk took it down:
 
-   > 四更二点，咱们号的号军提着桶出了号口，往甬道去了，不是往里走。那以后没人进出。四更三点过了一阵，里头一位相公往外走，没拿出恭牌。
+   > 四更二点，咱们号的号军提着桶出了号口，往甬道去了，不是往里走。那以后没人进出。四更三点刚打过没多久，里头一位相公往外走，没拿出恭牌。
 
 7. **The tower drummer's statement** (老严), as the clerk took it down:
 
-   > 四更二点打过，井边来了个号军，站在灯底下，我每回往下看，他都在。四更四点以前，南边又上来一个号军，是顺着东边屋檐底下上来的，跟着来了个秀才。后来巡夜的灯笼上来了，两个号军就打水，秀才往楼后走了。
+   > 四更二点打过，井边来了个号军，站在灯底下，我每回往下看，他都在。四更三点打过不多会儿，南边又上来一个号军，跟着来了个秀才。后来巡夜的灯笼上来了，两个号军就打水，秀才往楼后走了。
 
 8. **The five men's clothes, looked at at 辰初.**
    - 蒋惟谦: clothes and shoes dry.
@@ -110,7 +112,7 @@ Script: the written records of 1843 (the ruling with the physician's findings, t
 
 9. **Cell 洪字二十三号** (the scene, with the 洪 alley and its mouth on the avenue).
    - The batten (帘杆) nailed across the top of the opening, and the rope, a candidate's own hemp, knotted to it.
-   - The nail where the coil of rope hung, empty.
+   - The nail where the coil of rope hung, in the batten at the curtain's edge, empty.
    - The boards and the quilt, with two muddy knee-marks.
    - In the niche: the dead man's draft, and his inkstone, covered.
    - The oilcloth curtain.
@@ -126,6 +128,10 @@ Conan gives each of these only when the player asks about it:
 - 洪字二十四号 had no candidate: he did not answer the roll.
 - Cells are counted from the mouth of the row inward.
 - The dead man's own papers are wrapped in whole oiled paper.
+- How the rows are named: they take the characters of the 千字文 (Thousand Character Classic) in order, and the Classic begins 「天地玄黄，宇宙洪荒」. He gives this when asked how the rows are named or how the Classic begins. It is common knowledge, not a clue.
+- The seat roll (坐号册), which pairs each candidate's name with his seat, is sealed with the 监临 until the scripts are handed in at dusk; he will not break the seal for one candidate today.
+- No row may be entered or searched while the candidates write: the 监临's order (Exhibit 1).
+- Only once 马老三 has told everything, if asked which side of the avenue the drummer's second soldier came up: the drummer, asked afterwards, says 「顺着东边屋檐底下上来的」.
 
 The partner's question (the owner's decision of 9 December) is in the backbone and is kept out of this file, because the blind solver reads it. It may be put only after 蒋惟谦 has given the count.
 
@@ -155,3 +161,10 @@ Copied from the backbone's table, put into simplified characters, since the reco
 | 蒋惟谦 | 讲/将惟谦 | |
 | 秦懋 | 琴懋, 勤茂 | |
 | 魏掌柜 | 卫掌柜, 位掌柜 | |
+| 巳初 sì chū | 四初, 四处; confused with 四更 | Voices do not say it: they say 「上午」 or 「今儿上午」. From the player, take 四初/四处 as 巳初 when he means the morning. |
+| 卯初 mǎo chū | 冒出, 毛出 | Voices say 「天刚亮」 or 「天刚亮的时候」. Take 冒出/毛出 as 卯初 when a time is meant. |
+| 卯正 mǎo zhèng | 冒正 | Voices say 「天大亮」 or 「每天早上」. |
+| 辰初 chén chū | 晨出, 陈初 | Voices say 「早上」 or 「今儿早上」. Take as 辰初. |
+| 明远楼 míngyuǎn lóu | 明院楼 | Take as 明远楼. Voices mostly say 「楼」, 「楼底下」, 「楼后头」; never 「塔」. |
+| 何清 hé qīng | 河清; near 秦 said fast | Take 河清 as 何清. Voices say 「黄字一号的何清」 and never put 何清 and 秦懋 in one sentence. |
+| 雇替 gù tì | 固体 | Take as 雇替. The voice glosses it at once: 「顶了营里一个兵的名」. |
