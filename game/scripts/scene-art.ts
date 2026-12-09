@@ -56,7 +56,7 @@ const spec = JSON.parse(readFileSync(resolve(here, `../art/${caseId}.scene${scen
    */
   restyle?: { from: string; panorama: string; closeup: string };
   photograph?: View & { /** 0 to 1 (1 when left out): how far the cut leans from a true perspective view (0), which bends the straight edges of these drawn rooms, towards a plain flat cut of the panorama (1), which keeps them straight. */ flat?: number };
-  closeups: { size: string; quality: string; common: string; clues: { file: string; view: View; references?: string[]; prompt: string }[] };
+  closeups: { size: string; quality: string; common: string; clues: { file: string; view: View; references?: string[]; prompt: string; restyle?: string }[] };
 };
 
 const out = process.env.SCENE_OUT ? resolve(process.env.SCENE_OUT) : join(repo, spec.folder);
@@ -224,7 +224,8 @@ async function restyleCloseup(n: number): Promise<void> {
   if (!r) throw new Error(`${caseId} has no restyle`);
   const clue = spec.closeups.clues[n - 1];
   if (!clue) throw new Error(`no clue ${n}`);
-  const image = await edit(r.closeup, [await sharp(past(clue.file)).png().toBuffer()], spec.closeups.size, spec.closeups.quality);
+  // A clue's own `restyle` words name what must survive the redraw, such as lettering the case depends on.
+  const image = await edit(`${r.closeup} ${clue.restyle ?? ''}`.trim(), [await sharp(past(clue.file)).png().toBuffer()], spec.closeups.size, spec.closeups.quality);
   await sharp(image).removeAlpha().png().toFile(join(out, clue.file));
   console.log(`wrote ${join(out, clue.file)}`);
 }

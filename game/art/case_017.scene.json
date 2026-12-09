@@ -41,7 +41,8 @@
           "pitch": -7,
           "fov": 25
         },
-        "prompt": "Subject: on a plain deal side table, a few typed foolscap sheets lying flat, the type only faint grey illegible lines. Pinned across the head of the top sheet with a single steel pin, a short narrow strip of pale paper tape, torn at both ends, on which are printed exactly five capital letters, evenly spaced: L I S L E. Only those five letters on the tape, nothing else. Below the strip a short line of hasty pencil handwriting, an unreadable scrawl. Everything else on the sheets is unreadable."
+        "prompt": "Subject: on a plain deal side table, a few typed foolscap sheets lying flat, the type only faint grey illegible lines. Pinned across the head of the top sheet with a single steel pin, a short narrow strip of pale paper tape, torn at both ends, on which are printed exactly five capital letters, evenly spaced: L I S L E. Only those five letters on the tape, nothing else. Below the strip a short line of hasty pencil handwriting, an unreadable scrawl. Everything else on the sheets is unreadable.",
+        "restyle": "One exception to the rule about lettering: the short strip of pale paper tape pinned across the head of the top sheet keeps its five printed capital letters exactly, evenly spaced and clear to read: L I S L E. Nothing else is readable."
       },
       {
         "file": "clue-3.png",
