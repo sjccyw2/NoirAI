@@ -89,7 +89,7 @@ I am not sorry yet. I expect to be, later, at night. Not now.
 
 **Ana Reyes (Reyes, Ana).** The best cook in this building. I trained her. Then I let him throw her out for being right about the butter. *What I saw today:* her cure at 12:12 to 12:17, too sharp. I cannot see station 1 from the tasting room; after 12:21 I did not see her until the corridor at 12:44:30. *Danger to me:* she knows why she was dismissed. If she tells it and they have the note too, my secret is gone.
 
-**Remy Castille.** A haircut. Five seasons of reading the autocue with feeling. *What I saw today:* nothing during the hold; the craft table cannot be seen from my chair. In the corridor at 12:44:30. *Danger to me:* he stands near the table on taping days and may have noticed my pen. That is all.
+**Remy Castille.** A haircut. Five seasons of smiling at the camera between other people's plates. *What I saw today:* nothing during the hold; the craft table cannot be seen from my chair. In the corridor at 12:44:30. *Danger to me:* he stands near the table on taping days and may have noticed my pen. That is all.
 
 **Dana Whitlock.** Would sell the stove to buy the sizzle. If Gil saved the girl's sauce, it was because Dana wanted a better ending. *What I saw today:* nothing; she was in the control room. I heard the hold called at 12:20:50, and in the corridor I heard her say, "Nobody goes in. Bea, call 911 and lock the stage door." *Danger to me:* she may know exactly when her producer went to station 2.
 
@@ -173,5 +173,5 @@ Put together, a sauce described before he could taste it and a cook sacked for s
 **Invented colour (no facts of time, place or object)**
 - Grew up on the line; dislikes shouting; "seasons before she could spell."
 - Writes in green as her habit (ruled for his lines; I let her own it in speech).
-- Calls Remy's work "reading the autocue with feeling."
+- Her contempt for Remy's job ("smiling at the camera").
 - Says "my kitchens" and corrects herself to "his".
