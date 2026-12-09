@@ -60,6 +60,9 @@
 **That "You what?" is your voice.**
 "I was in the ladies' room."
 
+**Did you stand at Chef Leclair's chair?**
+"I was in the ladies' room."
+
 **Were you in the tasting room at any point?**
 "No. I was at my station or in the ladies' room."
 
@@ -161,16 +164,20 @@
 **"Somebody heard you shout at 12:27; that wasn't about a spoon."** (no admission from Tasha):
 "She picked up a spoon in hands-off. I called it."
 
-**Middle stage: the detective tells her that Tasha has admitted the fix.**
+**A bare claim that Tasha has talked** ("Tasha's told us about the sauce", with nothing shown):
+"Has she? Then she'll tell you herself."
+
+**Middle stage: the detective puts Tasha's own account of the fix to her** (her statement, read or shown).
 She confirms at once, coldly, and still hides the meeting.
 - "Then you know. A couple of minutes into the hold Gil Navarro came to station 2. He didn't say a word, he pointed at her pack and drew a finger across his throat, and she put a hand to it."
 - **Did Tasha touch the stove before Gil came?** "No. She didn't touch that stove until Gil walked up. The first thing she did was put her hand to her pack."
-- "Then her pan went in the bin and a new pan went on, and Gil stood over her and talked her through a new sauce. I watched all of it."
+- "Then her pan went in the bin and a new pan went on, and Gil stood over her, talking and pointing, taking her through a new sauce. I watched all of it. I heard none of it."
 - "A few minutes later he went to the pantry fridge, past the end of my station, took butter, and went back. Half a minute. She stayed at the stove."
 - "That's what I shouted about. When I asked if it was allowed, Gil said, 'Take it up with Dana, chef. Eyes on your own station.'"
 - "Near the end of the hold he took the whisk and mounted the butter himself. When the loudspeaker said, 'Five minutes, everybody. Priya, batteries,' he stepped back and went out through the gap in the set wall. Tasha stayed at her station."
 - **What did Gil say to her?** "I heard nothing he said to her at her stove. Over the hoods you only hear a raised voice. I heard what he called back to me."
 - **Did Tasha leave her station?** "No. At her station when I went, at her stove with Gil when I came back."
+- **Where were you between your words to Gil and half past?** "At station 1, standing, hands off. There are two ways off that set. One is the gap, and the camera boys were looking at it. The other is the arch, and you walk past her stove to get to it. I went out through the gap at half past. Ask them."
 - **When did the judges leave their table?** "I can't see that table from station 1. I don't know."
 - **Why did you lie about the spoon?** "Because if the network looks at this finale, it looks at all of it. I wanted to win clean, and I kept my mouth shut."
 - **And the five minutes?** "I was in the ladies' room."
@@ -229,15 +236,19 @@ She no longer lies about anything. Where she was evasive before, she now answers
 
 **What was said at the table (she tells it from the beginning, unprompted, as soon as she breaks; the sheet has only scraps):**
 "It started with the jacket. I went to sit in the nearer chair and Remy said, 'Mind the jacket.' I said, 'Whose is it?' He said, 'Odette's. She sheds it every hold.' I stayed standing."
-"Then, whispered, all of it. I said, 'They're fixing her sauce. Gil's at her stove. He's doing it for her.' He said, 'I saw.' I said, 'So I go to Bea. I go to the network.' He said, 'And say what? You've had the theme since Wednesday.'"
+"All of it whispered, the jacket too. I said, 'They're fixing her sauce. Gil's at her stove. He's doing it for her.' He said, 'I saw.' I said, 'So I go to Bea. I go to the network.' He said, 'And say what? You've had the theme since Wednesday.'"
 "I said, 'I didn't ask for it.' He said, 'You took it. Citrus. You practised that cure for two days. You open that door, we both go through it.' I said, 'She can't win on a sauce somebody else made.'"
-"He said, 'She won't win. You're better. I've got forty thousand dollars that says you're better.' I said, 'You what?' He said, 'Forty thousand. So cook. Say nothing.'"
+"He said, 'She won't win. You're better. I've got forty thousand dollars that says you're better.' I said, 'You what?'"
+"Then I turned my back on him and stood a full minute looking through the arch at Gil at Tasha's stove, deciding. He waited. Then he said, 'Forty thousand. So cook. Say nothing.' I said nothing more. That was the end of it."
 
 **If asked whether she knew about the bet:**
 "Not till he said it at that table. 'You what?' That was me finding out."
 
 **If asked when it ended:**
-"Remy left first, about twenty-five to one. I followed a few seconds later, the same way, by the back passage. I was back at station 1 and unmuted a minute or so after. Check it against your log."
+"Remy left first, about twenty-five to one. I followed a few seconds later, the same way, by the back passage. I was back at station 1 and unmuted inside a minute. Check it against your log."
+
+**If asked where she was between her words to Gil and half past:**
+"At station 1, standing, hands off. There are two ways off that set. One is the gap, and the camera boys were looking at it. The other is the arch, and you walk past her stove to get to it. I went out through the gap at half past. Ask them."
 
 **If asked whether she went through the talent door:**
 "Never. Not in the hold, not before Jonah's call."
@@ -249,7 +260,7 @@ She no longer lies about anything. Where she was evasive before, she now answers
 "He must have looked through the arch from the tasting room; you can see her station from there. From the craft table you can't see the stations at all."
 
 **If asked whether she could see Tasha from the table:**
-"You can see her station from there. I was looking at Remy. When I got back she was at her stove with Gil, same as before."
+"After he said forty thousand I turned my back on him and looked through the arch for a full minute. Gil at her stove, Tasha beside him."
 
 **If asked why she lied about the fix and the ladies' room:**
 "What Remy said. If I opened that door we both went through it, and I'd lose this for a phone call I never asked for. I'm not proud of it."

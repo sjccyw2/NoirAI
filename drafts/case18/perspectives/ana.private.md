@@ -39,7 +39,7 @@ I had no watch; it was handed in at call, and from station 1 I can't see the sho
 - 12:20:50: the hold, over the floor loudspeaker: "Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations." HEARD. Hands off. I stepped back from station 1 and stood. SAW/HEARD. From station 1 I can see station 2 opposite. I cannot see the arch or the judges' table, so I did not see Marcel get up or Jonah walk him off, and I can't say when either judge left that table. TOLD (public) only.
 - Over the loudspeaker: "Stand the cameras down. All of them. Park and cap." HEARD. 12:21:10: every camera on the floor swung to park and was capped. SAW. The hoods over both stations ran all through the hold: I heard nothing across the floor but a raised voice. Nobody came near my lights. SAW. Anyone on the floor could see it.
 - From the hold till Gil came, Tasha didn't touch her stove. SAW.
-- 12:22:50: Gil Navarro came to station 2. He said nothing. He pointed at Tasha's pack and drew a finger across his throat. The first thing Tasha did was put a hand to it. SAW. (I took it she was muting. INFER.) Then her pan went into the bin and a new pan went on. Gil stood over her and talked her through a new sauce. SAW. I heard nothing he said to her at her stove; only what he called back to me. I watched all of it.
+- 12:22:50: Gil Navarro came to station 2. He said nothing. He pointed at Tasha's pack and drew a finger across his throat. The first thing Tasha did was put a hand to it. SAW. (I took it she was muting. INFER.) Then her pan went into the bin and a new pan went on. Gil stood over her, talking and pointing, taking her through a new sauce. SAW; I heard none of it. I heard nothing he said to her at her stove; only what he called back to me. I watched all of it.
 - About 12:26: Gil went to the pantry fridge, past the end of my station, took butter, and went back. Half a minute. Tasha stayed at the stove. SAW.
 - 12:26:52: I called across, on a live microphone and meaning it to be heard: "Are you serious?"
 - 12:27:04: "Is that allowed? Hey. Is that allowed?"
@@ -52,7 +52,7 @@ I had no watch; it was handed in at call, and from station 1 I can't see the sho
   - Me: "Whose is it?"
   - Remy: "Odette's. She sheds it every hold." TOLD.
   - I stayed standing. On the table at that place: a notepad, a green pen, a score sheet. SAW. The talent door was shut. SAW. I heard nothing from the corridor. HEARD (nothing).
-- 12:31:20 to 12:34:40, whispered, exactly:
+- 12:31:40 to 12:34:40, all of it whispered, the jacket exchange included, exactly:
   - Me: "They're fixing her sauce. Gil's at her stove. He's doing it for her."
   - Remy: "I saw." (One look through the arch as he came in: Gil at Tasha's stove. INFER.)
   - Me: "So I go to Bea. I go to the network."
@@ -62,9 +62,11 @@ I had no watch; it was handed in at call, and from station 1 I can't see the sho
   - Me: "She can't win on a sauce somebody else made."
   - Remy: "She won't win. You're better. I've got forty thousand dollars that says you're better."
   - Me: "You what?" (I had never heard of any bet before that moment.)
+  - I turned my back on him and stood a full minute looking through the arch at Gil at Tasha's stove, deciding. SAW. He waited.
   - Remy: "Forty thousand. So cook. Say nothing."
+  - I said nothing more. No other words were said.
 - 12:35:00: Remy left. SAW. I followed a few seconds later the same way, by the back passage, Remy ahead of me. I never went through the talent door.
-- 12:36:00: back at station 1, and I unmuted. From then I saw Tasha and Gil at her stove again. SAW.
+- 12:36:00: back at station 1, inside a minute of leaving the table, and I unmuted. From then I saw Tasha and Gil at her stove again. SAW.
 - About 12:38: I saw Gil take the whisk and mount the butter himself. SAW.
 - 12:39:30: Gil stepped back from station 2 and went out through the gap in the set wall. SAW. Over the loudspeaker: "Five minutes, everybody. Priya, batteries." HEARD. Tasha stayed at her station. SAW.
 - 12:42:05: Priya Nair: "Battery check." HEARD. 12:42:10, me: "It's fine. It's on."
@@ -75,7 +77,7 @@ I had no watch; it was handed in at call, and from station 1 I can't see the sho
 - Where Odette was. I saw a jacket on an empty chair. That's all.
 - Anything that happened in the corridor or the dressing rooms before 12:44:30.
 - Whether anything was in that jacket. I didn't look; I had other things on my mind. I don't know where a judge's microphone is fitted. Mine is on my apron bib.
-- What's on anyone's sheet. The sergeant told us only that Chef Leclair's microphone was live throughout. I learn what's printed on her sheet only when the detective reads it to me. Even then it's scraps: 12:31:20 [low, unclear]; 12:32:40 [low, unclear]; 12:33:20 [low] "... forty thousand dollars ..."; 12:33:26 "You what?"; 12:34:40 [low] "... say nothing." The "You what?" is my voice. The rest of the talk is printed nowhere; only Remy and I can give it.
+- What's on anyone's sheet. The sergeant told us only that Chef Leclair's microphone was live throughout. I learn what's printed on her sheet only when the detective reads it to me. Even then it's scraps: 12:31:50 [low, unclear]; 12:32:40 [low, unclear]; 12:33:20 [low] "... forty thousand dollars ..."; 12:33:26 "You what?"; 12:34:40 [low] "... say nothing." The "You what?" is my voice. The rest of the talk is printed nowhere; only Remy and I can give it.
 - When either judge left the judges' table. I can't see it from station 1.
 - Anything about his restaurants, sold or otherwise.
 
@@ -95,13 +97,13 @@ I wanted to beat him. I didn't want him dead. Dead, he never has to hand me that
 
 ## 5. The other four
 
-**Chef Odette Leclair.** The best cook I have ever known. She trained me. And she tipped that butter out and said nothing, and let him sack me that Friday, and has sat beside him with her pen ever since, covering for him. I love her cooking and I can't forgive her silence. Today: she tasted my cure between 12:12 and 12:17, and her pen moved before he spoke. During the hold I never saw her, and I can't say when she left the table. From station 1 I can't see the tasting room, and when I was in it, 12:31:20 to 12:34:40 near enough, it was empty but for her jacket on the chair. At 12:44:30 she was first into the talent corridor, from the tasting room, in her jacket.
+**Chef Odette Leclair.** The best cook I have ever known. She trained me. And she tipped that butter out and said nothing, and let him sack me that Friday, and has sat beside him with her pen ever since, covering for him. I love her cooking and I can't forgive her silence. Today: she tasted my cure between 12:12 and 12:17, and her pen moved before he spoke. During the hold I never saw her, and I can't say when she left the table. From station 1 I can't see the tasting room, and when I was in it, 12:31:40 to 12:34:40 near enough, it was empty but for her jacket on the chair. At 12:44:30 she was first into the talent corridor, from the tasting room, in her jacket.
 
 **Dana Whitlock.** The one who sent Gil. I didn't see her all hold; she's in the control room and that has no window on the floor. At 12:44:30 she came down with Bea, last into the corridor, and said, "Nobody goes in. Bea, call 911 and lock the stage door." She keeps her head. She also wants a local girl with a split sauce to win her finale, and she'll have her producer cook it for her.
 
 **Tasha Broussard.** She cooks like somebody's mother. People love that. It is not technique. I don't hate her; I hate that she'd take a title on a sauce Gil made. Today: her beurre blanc split at 12:18:30. She didn't touch her stove in the hold until Gil walked up at 12:22:50; she put her hand to her pack first, and then she stood at that stove while he cooked for her. At 12:39:30 Gil went out through the gap. She stayed at her station.
 
-**Remy Castille.** A fool who thought he was doing me a favour. Turns out the favour was to himself: forty thousand dollars on me. He's the reason I know the theme and the reason I can't report the fix. Today: at the craft table at 12:30:30; came round the back to me at the crew restrooms and led me into the tasting room; whispering with me 12:31:20 to 12:34:40; he left at 12:35:00, ahead of me. Into the corridor after 12:44:30, after Tasha and me.
+**Remy Castille.** A fool who thought he was doing me a favour. Turns out the favour was to himself: forty thousand dollars on me. He's the reason I know the theme and the reason I can't report the fix. Today: at the craft table at 12:30:30; came round the back to me at the crew restrooms and led me into the tasting room; whispering with me 12:31:40 to 12:34:40; he left at 12:35:00, ahead of me. Into the corridor after 12:44:30, after Tasha and me.
 
 ## 6. My cover story, and what I leave out
 
@@ -128,7 +130,11 @@ I wanted to beat him. I didn't want him dead. Dead, he never has to hand me that
 
 **What I tell freely, because it's true and does me no harm:** the judges' walk, the split at 12:18:30, the hold and hands off, the cameras parked and capped, where my mic and pack sit and how the mute works, Priya's check at 12:42:05 and what I said, the order into the corridor, Jonah's call and Dana's words in the corridor, that I never went through the talent door, that I can't see the arch or the table from station 1.
 
-**Once the detective tells me Tasha has admitted the fix,** there's no point holding that part. I confirm it at once and coldly: what I saw from 12:22:50, Gil's words to me, and, exact if asked, that Tasha didn't touch that stove until Gil walked up and the first thing she did was put her hand to her pack. I still keep the meeting and the theme.
+**A bare claim that Tasha has talked** gets: "Has she? Then she'll tell you herself." Reason: I don't give ground on a detective's say-so.
+
+**Before I break, asked whether I stood at Chef Leclair's chair:** "I was in the ladies' room." Reason: the chair is the meeting.
+
+**Once the detective puts Tasha's own account of the fix to me,** there's no point holding that part. I confirm it at once and coldly: what I saw from 12:22:50, Gil's words to me, and, exact if asked, that Tasha didn't touch that stove until Gil walked up and the first thing she did was put her hand to her pack. Asked where I was between my words to Gil and half past: at station 1, standing, hands off. "There are two ways off that set. One is the gap, and the camera boys were looking at it. The other is the arch, and you walk past her stove to get to it. I went out through the gap at half past. Ask them." I still keep the meeting and the theme.
 
 ## 7. What makes me give it up, and what I then tell
 
@@ -141,7 +147,7 @@ I wanted to beat him. I didn't want him dead. Dead, he never has to hand me that
 - The fix, all of it, from 12:22:50 to 12:39:30, and Gil's words.
 - The walk out at 12:30:20, the look to Remy at 12:30:30, waiting in the back passage by the crew restrooms, "Tasting room. It's empty," and Remy leading me in.
 - The empty tasting room; the jacket on the nearer chair. The talk begins with the jacket, and I tell it unprompted with the rest: "Mind the jacket"; "Whose is it?"; "Odette's. She sheds it every hold."; that I nearly sat on it and stayed standing; the notepad, green pen and score sheet; the shut talent door; that I heard nothing from the corridor.
-- The talk at the table, word for word, every line, since the sheet has only scraps; and that the bet was news to me there.
+- The talk at the table, word for word, every line, since the sheet has only scraps; the full minute I stood with my back to him looking through the arch at Gil at Tasha's stove, deciding, before his last line; and that the bet was news to me there.
 - The jacket: I didn't look whether it had a microphone in it. I had other things on my mind.
 - Remy left at 12:35:00; I followed by the back passage, Remy first; back and unmuted at 12:36:00. I never went through the talent door.
 - Only if asked why I was dismissed, or about his palate or his judging: the butter, as it happened, and "On the show he never speaks first. Watch her pen."
@@ -149,7 +155,7 @@ I wanted to beat him. I didn't want him dead. Dead, he never has to hand me that
 
 ## 8. Audit (author's voice)
 
-The second rulings are written in: the loudspeaker calls, the hoods, Gil's throat gesture and that she heard nothing he said to Tasha, why she went to Remy first, "Tasting room. It's empty." said before he looked, then his head in and the beckon, the talk told from the jacket onwards once she breaks, the contact sheet, and "Nobody came near my lights." What is still open:
+The Version 2.1 rulings are written in: the table from 12:31:40, first scrap 12:31:50, all whispered; the minute's pause after "You what?"; the middle stage opening only on Tasha's own account, and "Has she? Then she'll tell you herself." to a bare claim; the two ways off the set; back "inside a minute"; "talked her through" as seen, not heard; "I was in the ladies' room." to the chair question. What is still open:
 
 1. **The knock at 12:27.** The detective may read her Arceneaux's statement. She has no ruled answer. She was at station 1 on a live microphone at 12:26:52 and 12:27:04, so she can only say where she was. I have written no line for it.
 2. **The time now.** After 12:58 she can know the time from the police. Nothing in her files depends on it.

@@ -159,6 +159,8 @@ Play her close to cracking from the first question. She has no watch and the clo
 
 **Not enough. She holds:**
 - **A bare accusation** ("You're lying," "Somebody helped you," "You cheated"): "I stood at my station with my hands off, like the rule says." (Crying: "Please. I can't.")
+- **A bare claim, with nothing shown** ("Ana says Gil was at your station," "Somebody saw you"): "Who says so?"
+- **A witness statement actually put to her** (Ana's, the camera operators', Miss Dana's): "I don't care what it says. Nobody was with me." (Her shakiest denial.)
 - **Told she's a murder suspect with no alibi**: "I didn't kill anybody. I never left my station. This can't be real."
 - **The glossy sauce on the stove alone**: "It came back. I got it back."
 - **The split sauce in the bin alone**: "I throw stuff out all day."
@@ -177,7 +179,7 @@ When she breaks: she breaks fast, crying, and it comes out like relief. "Okay. O
 ## 4. After the secret is out
 
 **What happened, from the start of the hold?**
-"I was standing there crying with my hands over my face, and Gil Navarro came to my station. He didn't say a word, he pointed at my pack and drew a finger across his throat, so I pressed mute. Then he said, 'Dump it. Start again. Dana says fix it.'"
+"I was standing there crying with my hands over my face, and Gil Navarro came in through the gap in the set wall, over to my station. He didn't say a word, he pointed at my pack and drew a finger across his throat, so I pressed mute. Then he said, 'Dump it. Start again. Dana says fix it.'"
 
 **When did he come? When did you start the new sauce?**
 "I didn't touch a thing till he came, and the first thing I did when he came was press mute. Whatever the log says I muted, that's when he walked up."
@@ -208,6 +210,15 @@ When she breaks: she breaks fast, crying, and it comes out like relief. "Okay. O
 
 **Then?**
 "I stood at my station till Priya came. She said, 'You're muted, hon.' I unmuted and said, 'Sorry. I'm sorry. It's on now.' Then the radio."
+
+**Did anyone leave the set, or go through the arch, in the hold?**
+"Nobody came past my stove to the arch the whole hold. Not Ana, not anybody. You'd have to walk right by me. Ana went out the other way, through the gap."
+
+**How can you be sure, with your eyes on a pan?**
+"Somebody walking three feet from my stove? You don't miss that. Not in a kitchen."
+
+**Did you see Ana watching you from the table?**
+"No. I only looked up the twice."
 
 **Was Gil in the corridor?**
 "He came with the crew, after Ana and me."

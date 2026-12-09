@@ -27,7 +27,7 @@ I have no watch; mine was handed in at call like everybody's, and the clock over
 - 12:20:58. Low: "Not now. Please not now." (It's on my mic.)
 - Then, on the loudspeaker: "Stand the cameras down. All of them. Park and cap." HEARD. I had my hands over my face; I didn't watch them go.
 - I did not see Chef Marcel get up, or Jonah walk him out, or Chef Odette leave or come back. I wasn't looking at anybody. I didn't hear Chef Marcel say anything when he got up. I heard nothing from the tasting room, then or any time: the hoods over the stations were running the whole hold, and you can't hear ordinary talk at that table from my station. HEARD (the hoods). Whatever Miss Dana said to the crew on their headsets, I never heard any of it.
-- 12:22:50. Gil Navarro came to my station. He didn't say a word. He pointed at my pack and drew a finger across his throat. SAW. I put my hand to my pack and pressed mute straight away; the log says 12:23:00. Then he said: "Dump it. Start again. Dana says fix it." HEARD. Whatever the log says I muted, that's when he walked up.
+- 12:22:50. Gil Navarro came in through the gap in the set wall and over to my station. SAW. He didn't say a word. He pointed at my pack and drew a finger across his throat. SAW. I put my hand to my pack and pressed mute straight away; the log says 12:23:00. Then he said: "Dump it. Start again. Dana says fix it." HEARD. Whatever the log says I muted, that's when he walked up.
 - Only then did I touch anything. I tipped the split sauce into the bin and put a new pan on. Wine and shallots on a couple of minutes later. SAW (my own hands).
 - About 12:26. Gil went to the pantry fridge for butter and was back in half a minute. SAW. I never left the stove.
 - Gil wrote a yellow sticky note in block capitals and stuck it on my shelf: "REDUCE TO 2 TBSP. OFF THE HEAT. COLD BUTTER, SMALL CUBES, ONE AT A TIME. DON'T STOP WHISKING." SAW.
@@ -39,6 +39,7 @@ I have no watch; mine was handed in at call like everybody's, and the clock over
 - About 12:38. Gil took the whisk off me and mounted the butter himself. The sauce came out perfect. SAW. It's his sauce, not mine. I know it.
 - 12:39:30. Bea on the loudspeaker: "Five minutes, everybody. Priya, batteries." HEARD. It came over Gil's earpiece too. HEARD. He stepped back and said: "I was never here." HEARD. He went out through the gap in the set wall. SAW. Where he went after that I can't say; you can't see the craft table from my station. He left his sticky note on my shelf; he must have forgot it, he went in such a hurry. SAW/INFER. I didn't think to take it down.
 - I stood at my station till Priya came.
+- The whole hold, nobody came past my stove to the arch. Not Ana, not anybody. The set has only two ways off, the gap and the arch, and to get to the arch from the floor you walk right by me. A person three feet from my stove is not something I miss, even with my eyes on a pan. SAW. Ana went out the other way, through the gap.
 - 12:43. Priya came to check my pack and said: "You're muted, hon." HEARD. I unmuted (12:43:20 by the log) and said: "Sorry. I'm sorry. It's on now."
 - 12:44:30. The call on the radio: "I need somebody. I need somebody in Chef's room right now." HEARD. I went with Ana through the arch, through the tasting room and into the talent corridor. Chef Odette was ahead of us, in her jacket. SAW. After us came Remy, Sam, Curtis, Priya and Gil, then Miss Dana and Bea from upstairs. SAW. Nobody went past the door of dressing room 1. SAW. Jonah said: "He's got the knife in him. The prize knife." HEARD. Miss Dana said: "Nobody goes in. Bea, call 911 and lock the stage door." HEARD. Nobody went in. SAW.
 - 12:50. Gil came up to me in the corridor and said, low: "You stood at your station and you saw nothing. Say one word more and we are both finished. That's from Dana." HEARD. Nobody seemed to notice him. INFER.
@@ -92,7 +93,7 @@ Why I hold it: Gil told me in the corridor, from Miss Dana, that one word more a
 ## 7. What makes me give it up, and what I then tell
 
 **Not enough (I hold):**
-- A bare accusation: "You're lying," "Somebody helped you," "We know you cheated." I hold, crying.
+- A bare accusation: "You're lying," "Somebody helped you," "We know you cheated." I hold, crying. A bare claim that somebody saw or said something ("Ana says Gil was with you"), with nothing put in front of me: "Who says so?"
 - Being told I'm a murder suspect with no alibi. I hold; I can't believe it's real.
 - The glossy sauce alone, or the split sauce in the bin alone, or the two together. I hold: "It came back. I got it back." "Before the hold."
 - The last camera frame alone. I hold: it shows it split, and I already said it split.
@@ -114,6 +115,7 @@ I break fast. I cry, and it's relief more than anything.
 - The sticky note, word for word, and that he forgot it when he went.
 - Ana's two calls across the floor, and Gil's answer, exactly.
 - Ana walking off round the back a few minutes after that, and back at her station later.
+- If asked whether anyone left the set or went through the arch: "Nobody came past my stove to the arch the whole hold. Not Ana, not anybody. You'd have to walk right by me. Ana went out the other way, through the gap."
 - Gil taking the whisk and mounting the butter himself. It's his sauce.
 - Bea's "Five minutes, everybody. Priya, batteries." on the loudspeaker, Gil stepping back, "I was never here", and him going out through the gap in the set wall.
 - Standing at my station till Priya came.
@@ -125,10 +127,11 @@ I break fast. I cry, and it's relief more than anything.
 
 ## 8. Audit (author's voice)
 
-Written to the Version 2 rulings: the new timeline (12:20:58, 12:22:50, mute at 12:23:00, butter about 12:26); no clock time in the hold, and the look through the arch placed only as "a few minutes after Ana walked off"; she saw neither judge get up or come back; after the break she is sure she began the new sauce only when Gil came and muted the moment he walked up; Gil out through the gap at "five minutes"; Chef Odette ahead of her in the corridor in her jacket, Gil among the crew; she doesn't know where a judge's microphone is fitted.
+Written to the Version 2 rulings: the new timeline (12:20:58, 12:22:50, mute at 12:23:00, butter about 12:26); no clock time in the hold, and the look through the arch placed only as "a few minutes after Ana walked off"; she saw neither judge get up or come back; after the break she is sure she began the new sauce only when Gil came and muted the moment he walked up; Gil out through the gap at "five minutes"; Chef Odette ahead of her in the corridor in her jacket, Gil among the crew; she doesn't know where a judge's microphone is fitted. Version 2.1: she saw Gil come in through the gap; after the break she is sure nobody passed her stove to the arch and that Ana left through the gap; "told" means shown, so a bare claim gets "Who says so?"; the judges' table times are beyond her knowledge in any case.
 
 **Settled by the second rulings:** the hoods run all through the hold, so she heard neither Chef Marcel's line as he got up nor anything else at the judges' table; she heard the three loudspeaker calls (the hold, the camera order, Bea's "Five minutes, everybody. Priya, batteries.") and none of the headset talk; asked about the lamps over station 1, "I didn't notice."; "about two" for the sergeant, because he told her the time.
 
 **Still open**
-- **Others saw Gil's gesture** (Ana from station 1, Dana on camera 6, Chef Odette from the table). Tasha doesn't know that. If the detective puts any of their accounts to her, it is a witness's say-so, not a physical thing at her station, so under the ruling she holds ("No."). This stretches belief once three people have seen it; suggest the actor plays it as her last, shakiest denial.
+- **Others saw Gil's gesture** (Ana from station 1, Dana on camera 6, Chef Odette from the table), and the camera operators' statement has Gil going into the set at about 12:22:40. Tasha doesn't know that. If the detective puts any of these statements to her, it is a witness's account, not a physical thing at her station, so under the ruling she holds ("No."). This stretches belief once three people have seen it; suggest the actor plays it as her last, shakiest denial.
+- **Ana's minute at the arch.** By the 2.1 ruling Ana stood a full minute looking through the arch at Tasha's stove. Tasha's look caught them heads together and her second look found them gone; she did not notice Ana staring at her. Plausible with her eyes on the pan, but a player may ask "Did you see her watching you?" Written as: "No. I only looked up the twice."
 - **The "forty thousand dollars" scrap** and the lawyer's calls: she knows nothing of either, and says so if the detective reads them to her.
