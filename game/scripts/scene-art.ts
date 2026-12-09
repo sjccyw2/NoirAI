@@ -459,9 +459,9 @@ try {
     else if (rest[0] === 'clues') {
       const wanted = rest.slice(1).map(Number);
       const all = spec.closeups.clues.map((_, i) => i + 1);
-      // Four at a time: each is one call to the image service.
+      // Four at a time: each is one call to the image service. One the service refuses does not stop the rest.
       const todo = wanted.length ? wanted : all;
-      for (let i = 0; i < todo.length; i += 4) await Promise.all(todo.slice(i, i + 4).map((n) => restyleCloseup(n)));
+      for (let i = 0; i < todo.length; i += 4) await Promise.all(todo.slice(i, i + 4).map((n) => restyleCloseup(n).catch((e) => console.log(`clue ${n} NOT DRAWN: ${e.message}`))));
     } else throw new Error('usage: restyle panorama | restyle clues [n …]');
   } else if (step === 'repaint') {
     // One after another: each works on the panorama the one before it left.
