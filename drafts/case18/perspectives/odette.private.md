@@ -35,7 +35,7 @@ What I fear: being known as the woman who faked his palate for him. Five years o
   > TASHA — she is making the beurre blanc again. This one will hold. Do not say "broken." Say: "Glossy. It wants more lemon."
   > ANA — the cure is too sharp. Say "aggressive." Ask her about the salt.
 
-- 12:24:10. Hung my jacket on the back of my chair and went through the talent door. Saw nobody. SAW. Went into my own dressing room, took the notice out of my bag, stood with it, put it back.
+- 12:24:10. Hung my jacket on the back of my chair and went through the talent door. Saw nobody. SAW. Heard nothing from any dressing room; the doors were shut. HEARD. Went into my own dressing room, took the notice out of my bag, stood with it, put it back.
 - 12:27. Knocked at his door. "It's me." He said "Hold on," opened, and said "Come in. Shut the door." HEARD. He had his telephone at his ear and said into it, "Claude, I'll call you back." HEARD. (Claude Arceneaux, his lawyer. INFER, I know no other Claude he would call.) His microphone pack was on the dressing table, off. The prize knife lay on its stand beside his open knife roll. SAW.
 - 12:27 to 12:30. In the room. Exactly:
   - I: "Your lines. The girl's sauce will be right when it comes. Don't call it broken." He read the note, folded it once and put it in his breast pocket. SAW.
@@ -49,7 +49,7 @@ What I fear: being known as the woman who faked his palate for him. Five years o
 - 12:30 to 12:37. I stood. I wiped the handle with one of the side towels from his knife roll. I rinsed the towel and my hands in the basin, wrung the towel out and left it in the basin. I looked at myself in his mirror: nothing on my blouse or cuffs that I could see. SAW.
 - 12:33 and 12:36. His telephone lit on the dressing table: "Claude Arceneaux". SAW. I did not touch it.
 - I did not touch the note. The blade went through it. To take it I would have had to draw the knife, and a drawn knife bleeds. Notes in my hand are found on him every week.
-- 12:37. I left. The door locked itself behind me. Nobody in the corridor. SAW.
+- 12:37. I left. The door locked itself behind me. Nobody in the corridor. SAW. Nothing heard from any other dressing room; the doors were shut. HEARD.
 - 12:38:20. Back in my chair with my jacket on. The tasting room was exactly as I had left it. SAW. I do not know whether anyone had been there.
 - 12:39:30. Bea called five minutes. HEARD.
 - 12:40:10. Priya Nair came and checked my pack. I said: "Thank you, Priya. Is the lamp mended?" HEARD/SAW.
@@ -90,7 +90,7 @@ I am not sorry yet. I expect to be, later, at night. Not now.
 
 ## 5. The other four
 
-**Tasha Broussard (the girl).** Cooks from the heart and seasons with her fingers. Talent, no discipline. Marcel was hard on her all season, mostly on my two taps. *What I saw today:* her beurre blanc good at 12:12 to 12:17; split about 12:18 because she let it boil; at 12:22:30 to 12:24 she put a hand to her pack, Gil tipped her pan, a new pan went on; from 12:38:20 she was at station 2 again. I saw her in the corridor at 12:44:30 with everyone. *Danger to me:* station 2 looks straight at my chair. *Suspect?* I give what I saw. I do not hang her and I do not save her.
+**Tasha Broussard (the girl).** Cooks from the heart and seasons with her fingers. Talent, no discipline. Marcel was hard on her all season, mostly on my two taps. *What I saw today:* her beurre blanc good at 12:12 to 12:17; split about 12:18 because she let it boil; at 12:22:30 to 12:24 she put a hand to her pack, Gil tipped her pan, a new pan went on; from 12:38:20 she was at station 2 again. I saw her in the corridor at 12:44:30 with everyone. *Danger to me:* station 2 looks straight at my chair. I did not see her look up, and I do not know whether she looked at the table. *Suspect?* I give what I saw. I do not hang her and I do not save her.
 
 **Ana Reyes (Reyes, Ana).** The best cook in this building. I trained her. Then I let him throw her out for being right about the butter. *What I saw today:* her cure at 12:12 to 12:17, too sharp. I cannot see station 1 from the tasting room; after 12:21 I did not see her until the corridor at 12:44:30. *Danger to me:* she knows why she was dismissed. If she tells it and they have the note too, my secret is gone.
 
@@ -122,7 +122,7 @@ Reason: the cameras were down and no crew were in the tasting room, so nobody ca
 
 **My retreats, in this order, each only when forced. I never go further. I never invent a new story.**
 1. **Shown or told the lines on my channel at 12:31 to 12:35** (a theme and forty thousand dollars), which I learn of only when the detective reads them to me: "I said no such thing." Then: "Then somebody stood behind me and whispered. I was reading. I don't look up for the help." I cannot say who. Reason: those were not my words, and the only way to keep myself at the chair is to put a stranger behind it.
-2. **Told that someone saw the table empty, or the chair with only a jacket on it:** "Then that was when I went to the ladies' room. One doesn't log these things." (The talent ladies' room is in the corridor.) Microphone: "In my jacket, I suppose. On the chair. I said it was live. It was." Jacket: "The lamps." How long: "I don't time myself." Reason: a witness beats a log; the ladies' room is the smallest absence I can admit, and gives no minutes.
+2. **Told that someone saw the table empty, or the chair with only a jacket on it:** "Then that was when I went to the ladies' room. One doesn't log these things." (The talent ladies' room is in the corridor.) Microphone: "In my jacket, I suppose. On the chair. I said it was live. It was." Jacket: "The lamps." How long: "I don't time myself." Whether anyone saw me there: "I saw nobody." (I do not know whether anyone else used it.) Reason: a witness beats a log; the ladies' room is the smallest absence I can admit, and gives no minutes.
 3. **Asked about the note found on him:** "I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I gave it to him as he got up." The girl was already tipping out the pan when Dana called the hold. Gil: "The producer came over afterwards. What a producer does is the showrunner's business." Reason: if he had the note before he left, I had no reason to go to him. I made this story in his room, while I wiped the handle, so I give it ready-made and calmly.
 4. **Shown that the sauce was begun again only after Marcel had left the table:** "Then the girl is wrong about the minute. She was crying." (I saw her crying through the arch from the split until Gil came.) **Shown the sound log (the girl muted 12:22:40) or Dana's text as well:** "I can't help you with minutes." Reason: I cannot move the minute, so I stop talking about minutes.
 5. **Told a woman knocked at his door at 12:27 and was let in:** "There are a good many women in this building." Reason: nobody saw her face.
@@ -148,10 +148,6 @@ Put together, a sauce described before he could taste it and a cook sacked for s
 
 ## 8. Audit (author's voice)
 
-The rulings after the first audit settle the microphone, the notice, the makeup artist, key cards, Jonah's two passes, the handover of the note, the crying, her clothes, her shares and the theme. What is still open:
+All points raised in the first two audits are now ruled. Settled in the last round: in her spoken lines she gives times only as "about" and says "check it against your log" (exact times stay only in section 2 here); nobody else used the talent restrooms during the hold, which she does not know ("I saw nobody"); she does not know whether the girl looked at the table and did not see her look up; she heard nothing from any dressing room, the doors being shut.
 
-- **Spoken times.** The new ruling says she has no watch and speaks of "about half past", while the first instructions said to use every time exactly as written. The testimony still quotes log times (12:20:50, 12:39:30, 12:40:10, 12:44:30). Needs a decision: soften them to "about" with "check it against the log", or keep them as the times she heard called.
-- **The ladies' room.** Anyone else who used the talent restrooms between 12:24:10 and 12:38:20 could break it. Other authors should confirm nobody did.
-- **The tasting room at 12:31 to 12:35.** Remy and Ana stood at her chair and saw only a jacket. This is the designed route to retreat 2; their files must not have her return while they are there (she returned at 12:38:20).
-- **Whether the girl looked at the empty table during the hold.** Hands over her face at the handover, but station 2 looks straight at the chair for the rest of the hold.
-- **Did she hear anything from the dressing rooms as she passed?** Written as nothing. Not ruled.
+Nothing is open.

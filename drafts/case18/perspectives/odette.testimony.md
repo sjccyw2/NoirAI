@@ -2,7 +2,7 @@
 
 ## 1. First account
 
-"I was at the judges' table for the whole hold, going over my notes. My microphone was live the whole time. Ask the sound people what they have. Dana held the clock at 12:20:50. Marcel got up and said, 'Lighting. Naturally. I'll be in my room.' I said, 'Take your time.' Jonah walked him out through the talent door, as he does every hold. Bea called five minutes at 12:39:30, Priya came and checked my pack, and at 12:44:30 Jonah was on the radio. I was nearest, so I was one of the first into the corridor. Nobody went in."
+"I was at the judges' table for the whole hold, going over my notes. My microphone was live the whole time. Ask the sound people what they have. Dana held the clock at about twenty past; check it against your log. Marcel got up and said, 'Lighting. Naturally. I'll be in my room.' I said, 'Take your time.' Jonah walked him out through the talent door, as he does every hold. Bea called five minutes at about twenty to one, Priya came and checked my pack, and a few minutes after that Jonah was on the radio. I was nearest, so I was one of the first into the corridor. Nobody went in."
 
 ## 2. Pressed, still holding
 
@@ -12,14 +12,17 @@
 **Was anyone else in the tasting room with you?**
 "Jonah came through, about a minute after he took Marcel out, and went out by the back. He came back the same way near the end with a tray. I was in my chair both times; ask him."
 
+**Did the girl look at the table during the hold? Could she have seen you?**
+"I didn't see her look up. Ask her."
+
 **What can you see from your chair?**
 "Station 2, through the arch. The girl's station. Not Reyes; station 1 is out of sight."
 
 **The tasting, before the hold.**
-"From 12:12 to 12:17, Marcel and I walked both stations and tasted. Ana's citrus cure was too sharp. The girl's beurre blanc was good then."
+"From about ten past twelve for five minutes or so, Marcel and I walked both stations and tasted. Check it against your log. Ana's citrus cure was too sharp. The girl's beurre blanc was good then."
 
 **The sauce that split.**
-"About 12:18. I saw it through the arch. She let it boil. It's the oldest mistake there is."
+"About twenty past twelve, a little before the hold. I saw it through the arch. She let it boil. It's the oldest mistake there is."
 
 **When did you last see Chef Devereux alive?**
 "When he got up from the table, just after Dana held the clock. 'Lighting. Naturally. I'll be in my room.' I told him to take his time."
@@ -69,8 +72,11 @@
 **Did you see anyone in the corridor?**
 "Nobody."
 
+**Did anyone see you in the ladies' room?**
+"I saw nobody."
+
 **Did you hear anything from his room as you passed?**
-"Nothing."
+"Nothing. The doors were shut."
 
 **Did you knock at his door?**
 "No."
@@ -106,10 +112,10 @@
 "I've told you where I was."
 
 **The five-minute call, and after.**
-"Bea called five at 12:39:30. Priya came round at 12:40:10 and checked my pack. I said, 'Thank you, Priya. Is the lamp mended?'"
+"Bea called five at about twenty to one. Priya came round a minute or so after and checked my pack. I said, 'Thank you, Priya. Is the lamp mended?'"
 
 **When he was found.**
-"At 12:44:30, Jonah on the radio: 'I need somebody. I need somebody in Chef's room right now.' I was nearest. He said, 'He's got the knife in him. The prize knife.' Dana said, 'Nobody goes in. Bea, call 911 and lock the stage door.' Nobody went in."
+"A few minutes later, about a quarter to one, Jonah on the radio: 'I need somebody. I need somebody in Chef's room right now.' I was nearest. He said, 'He's got the knife in him. The prize knife.' Dana said, 'Nobody goes in. Bea, call 911 and lock the stage door.' Nobody went in."
 
 **Did you see into the room?**
 "I didn't go in. Nobody did."
