@@ -188,3 +188,4 @@ The list is in `briefs/exhibits.md`. The scene is No. 11. In short: (1) the body
 1. **The statements board** stays unlabelled, so the two hours interleave.
 2. **Difficulty:** Medium.
 3. **Title:** *The Hour Twice*.
+4. **The partner's question.** Conan keeps off the doubled hour until a suspect has said that their own clock was not put back (Dr. Roth: "Both are true... I had not put my clock back") or that the hour came round twice; the ship's nightly clock change, said by itself, does not count. Then, the first time he is asked what to do next, he asks: "Which twenty to two is on his watch?"

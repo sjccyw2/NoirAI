@@ -201,6 +201,10 @@ You and your partner are passengers. Settle it before Recife.`,
       },
     ],
   },
+  partnerQuestion: {
+    when: 'a suspect has actually told the detective that their own clock or watch was not put back that night, or that the hour between one and two came round twice; that the ship puts its clocks back, said by itself, does not count, and nor does anything in the exhibits',
+    ask: 'Which twenty to two is on his watch?',
+  },
   globalTimeline: [
     {
       time: '1929 to 1931',
