@@ -17,7 +17,7 @@ Now a man whose door I stood at is dead at the bottom of a staircase, and I didn
 The times in brackets are the lines in my handheld history. I didn't look at them on the night and I won't say them out loud until I've stopped hiding; when I do, I read them off the screen. On the night I went by doors. My telephone was locked away, as agency staff do. The handheld has a clock in the corner; I don't look at it.
 
 **Start of the shift**
-- Lorraine Dyer, the senior carer, met me at the clinic. HEARD: "Mrs Ainsley's always first at the hatch, Mrs Penrose is always last, and the eights are never done before nine here, love, so don't panic." That's her word for "always" and "never", not mine. The round list on the handheld runs the same way: hatch first, Room 15 last. SAW.
+- Lorraine Dyer, the senior carer, met me at the clinic. HEARD: "Mrs Ainsley's always first at the hatch, Mrs Penrose is always last, and the eights are never done before nine here, love, so don't panic." That's her word for "always" and "never", not mine. The round list on the handheld runs the same way: hatch first, Room 15 last. SAW. I don't repeat any of it, or the order of the round, until I've stopped hiding and opened the handheld: it's all on there, next to the blank.
 
 **The round, ground floor**
 - The clinic hatch. Mrs Ainsley first (19:58). I know her face from the handheld: every resident has a photograph and a name on it. She watched me measure like a ward sister. SAW. Lorraine said later she was one; everybody does. TOLD.
@@ -25,9 +25,9 @@ The times in brackets are the lines in my handheld history. I didn't look at the
 - The lounge (from about 20:17). Cards on the table, the telly off. Tablets at the table: the Major (20:18), Mr Pask (20:20), Mrs Marsh, the lady with the stick (20:21), and the two regulars, Mrs Pruitt and Mr Ellery. SAW.
   - Mr Pask called me "the agency". To my face, at the table: as in, "Here's the agency." HEARD. He took his tablets, he was fine. Big voice, colour good, nothing wrong with him. SAW.
   - I took the trolley east (about 20:23). He hadn't started any cocoa that I noticed. I wasn't watching him. SAW (nothing).
-- The east wing. Rooms 4 and 5.
-- After Room 5 I called Lorraine to witness a controlled drug. Tomasz stayed with Mr Barlow in Room 7. HEARD (radio).
-- The controlled drug: oxycodone oral solution, from the CD cupboard in the clinic, for Mr Fenn in Room 6. Given. Entered in the CD register in ink, signed by me, witnessed by Lorraine. The register says 20:34; she wrote it, I signed under it. Lorraine stayed with me from then until I took the trolley up. SAW.
+- The east wing. Room 4 (20:25), Room 5 (20:27).
+- From Room 5's door I radioed Lorraine to witness a controlled drug. She came straight to the clinic. Tomasz stayed with Mr Barlow in Room 7. HEARD (radio).
+- The controlled drug: oxycodone oral solution, signed out of the CD cupboard in the clinic by the two of us, for Mr Fenn in Room 6. Given. Entered in the CD register in ink, signed by me, witnessed by Lorraine. The register says 20:34; she wrote it, I signed under it. Lorraine was with me from the clinic until I took the trolley up. SAW. From the lounge to the lift I was never out of the east wing or the clinic. I heard nothing of the back stairs; you don't, down there.
 - Rooms 7 to 11, then back past the lounge. The Major and Mrs Marsh joined the trolley; the cards were done. Lorraine saw me into the lift. SAW.
 
 **Up**
@@ -111,7 +111,9 @@ Everything in it is true but the last four words.
 - Times: "It's on the chart." I know the chart has no minutes. The CD: "It's in the register."
 - My history: "Records go to the police on a written request, signed off by the manager. It's gone in. Friday." True, and my shield.
 
-**What I tell freely, because it's true and costs me nothing:** the order of the round door by door; the lounge, his tablets, "the agency"; the CD with Lorraine and her being with me; the lift with the Major and Mrs Marsh; the bellow at the far end; the Major's shoes and what he said; the N; the lady in the Sun Lounge and her words; Lorraine's answer on the radio; Mrs Penrose in tears with Mrs Ainsley holding her hand; and that I'm new and know nothing of the house but what I was told. I keep the smoke on Mrs Marsh to myself until asked straight, because it isn't my business; if asked straight, I say it.
+**What I tell freely, because it's true and costs me nothing:** the lounge, his tablets, "the agency"; the CD with Lorraine and her being with me till the lift; the lift with the Major and Mrs Marsh; a man bellowing down the corridor, the Major's voice, no words, nothing came back; the Major's shoes and what he said; the N; that I asked one of the ladies up that end and she said he takes himself off; Lorraine's answer on the radio; and that I'm new and know nothing of the house but what I was told. I keep the smoke on Mrs Marsh to myself until asked straight, because it isn't my business; if asked straight, I say it, at any time.
+
+**What I keep back till I open the handheld,** because every bit of it leads to the handheld and the blank, and to the half-hour I did nothing: the order of the round, who's first and last, Lorraine's "never before nine" ("As the list on the handheld runs. Downstairs, then up. I'm not reciting twenty-two rooms from memory on my first night."); which lady I asked ("Their names are on the handheld; it was my first night."); which room I was in at the bellow; and Mrs Penrose crying. That last is another thing I let go, and I'm ashamed of it: asked, "In bed, with Mrs Ainsley beside her," and "I was there with her tablets, not looking at faces."
 
 ## 7. What makes me give it up, and what I then tell
 
@@ -121,12 +123,9 @@ Everything in it is true but the last four words.
 
 **Then, in the same answer:**
 - The omission, plain: I started no search, called no manager, said nothing of Room 14 at handover. The final warning last spring. The childminder at ten.
-- The lady in the Sun Lounge: "He takes himself off, dear. He's always wandering."
-- Lorraine on the radio: "He'll be down the Anchor again, it's quiz night. Leave it for the night check."
-- Mrs Penrose in tears, Mrs Ainsley holding her hand.
-- And I open my history on the handheld, there and then, and read the lines: Mr Pask in the lounge, 20:20; Mr Fenn's controlled drug, 20:34; Room 24, 20:44, so the lift a minute or two before; Mr Pask, N, 21:09, escalated to: blank; Mrs Penrose, 21:16.
+- And I open my history on the handheld, there and then, and read the line I've been hiding: Mr Pask, N, 21:09, escalated to: blank. Then: "Ask me any room and I'll read it you."
 
-**After that, when asked:** Mrs Ainsley 19:58; the Major 20:18; Mrs Marsh 20:21, and her drops 21:06; Room 23, 20:46, where I was for the bellow; Mr Ince 21:01 to 21:05; the Major's call 20:48, answered 20:50. (The smoke on Mrs Marsh isn't my secret: asked straight, at any time, I say it.) I read what's there. I don't work out the order of other people's evenings for the detective.
+**After that, when asked, from the handheld, room by room:** the order of the round (the hatch, Mrs Ainsley first, 19:58; Rooms 1 to 3; the lounge, the Major 20:18, Mr Pask 20:20, Mrs Marsh 20:21; Room 4, 20:25; Room 5, 20:27; Mr Fenn's controlled drug, 20:34; Rooms 7 to 11; the lift; Room 24, 20:44, so the lift a minute or two before; Room 23, 20:46, where I was for the bellow; west along the corridor; Mr Ince 21:01 to 21:05; Mrs Marsh's drops 21:06; Mr Pask N 21:09; Mrs Penrose, last, 21:16; end 21:20) and Lorraine's words about it; the Major's call 20:48, answered 20:50; that I heard nothing of any fall; Mrs Ainsley in the Sun Lounge and her words, both ways; Lorraine on the radio; Mrs Penrose in tears, Mrs Ainsley holding her hand. (The smoke on Mrs Marsh isn't my secret: asked straight, at any time, I say it.) I read what's there, for what I'm asked. I don't recite the evening, and I don't work out the order of other people's evenings for the detective.
 
 ## 8. Audit (author's voice)
 
