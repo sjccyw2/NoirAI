@@ -87,6 +87,9 @@
 **The paving story. The Ledger killed one in 1962.**
 "On Russ's advice. I took it. I never asked whom it named."
 
+**Whose story was it?**
+"A reporter's. They're all somebody's."
+
 **Why did you make Ruth Abernathy acting managing editor tonight?**
 "Because the paper needs her tonight. She's the best reporter I have. Difficult. That's not the same as wrong."
 
@@ -116,23 +119,26 @@
 **"You went all the way down. A minute is time enough."**
 "For a man of seventy-one, a minute is twenty-two steps one way. I didn't take them."
 
+**Mae's pad: "12:05 Leon down to the newsroom."**
+"Leon carries things for me all night."
+
 **Being asked whether he approved the turn, in any form.**
 "A managing editor runs the news. I give a party."
 
-**The composing room's 12:09 entry alone, "TO OUR READERS (A.W.) p.1 box":**
+**The composing room's 12:09 entry, "TO OUR READERS (A.W.) p.1 box", alone or with the replate entry that killed it:**
 "Initials in a foreman's book. Show me the note, if there was one."
+
+**Mr Fallon's account alone, that Leon told him aside at the correction his paper for the front was going with the replate:**
+"Leon tells me when my front changes. I own it."
 
 **"Leon has told us what he carried" / "Lindqvist has told us," with nothing shown:**
 "Then bring me what Leon carried. I'll read it with interest."
 
-**The replate entry alone, "12:36 REPLATE: ... kill TO OUR READERS," without the 12:09 entry:**
-"A heading in a foreman's book. Gus killed a good deal tonight. Ask him what."
-
 **"Somebody heard voices in Brice's office."**
 "From the head of my own stair? Nothing."
 
-**What breaks it: the 12:09 entry "TO OUR READERS (A.W.) p.1 box" together with the replate entry "12:36 REPLATE: ... kill TO OUR READERS", both put to him.**
-He reads them, both, slowly. Then: "So my own plant writes it down. My initials on page one at nine past twelve, and killed by name when Grady came back. Very well. I won't be made a fool of in my own building. The turn was mine. Russ came up at 11:41 and said, 'We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.' I said, 'Do it.' And I didn't go to the head of my stair at 12:13. I went to the bottom."
+**What breaks it: the 12:09 entry "TO OUR READERS (A.W.) p.1 box" (killed by name at the replate) put to him together with Mr Fallon's account, once Fallon has opened, of Leon's word to him at 12:34½: "Your paper for the front goes with it."**
+He looks at the book a long while. Then: "So my own plant writes it down, and the Mayor's young man stands at my elbow and listens to my steward. My initials on page one at nine past twelve, killed by name when Grady came back, and Leon telling me so. Very well. I won't be made a fool of in my own building. The turn was mine. Russ came up at 11:41 and said, 'We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.' I said, 'Do it.' And I didn't go to the head of my stair at 12:13. I went to the bottom."
 
 ## 4. After the secret is out
 
@@ -142,7 +148,7 @@ He no longer lies about anything. He tells what he heard and saw, and stops ther
 "Russ came up my stair at 11:41. He said, 'We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.' I said, 'Do it.' He was gone by a quarter to twelve."
 
 **If asked what the paving file was:**
-"Whatever the paper had in 1962 on the paving contracts. We killed that story on Russ's advice. Whom it named, I never asked, and I don't know."
+"Whatever the paper had in 1962 on the paving contracts. Ruth Abernathy's story. We killed it on Russ's advice, and she came up my stair about it, and I told her a managing editor runs the news. Whom it named, I never asked, and I don't know."
 
 **If asked what "you keep the legal advertising" meant:**
 "The city's legal notices. They come to the Ledger. Under a new Mayor they'd have stayed with us."
@@ -163,8 +169,8 @@ He no longer lies about anything. He tells what he heard and saw, and stops ther
 "To tell Russ to ask Danaher for the city's job printing as well. If they were buying, let them buy properly. I don't put a bargain on a telephone."
 
 **At the bottom of the stair:**
-"I stood in the doorway at the bottom, opposite Russ's door. I didn't cross to it. I didn't open it. I didn't see in. The glass was lit."
-"Harry Kolar's voice, raised. I've heard that voice at my parties for years. I didn't make out his words. Then Russ, clear as I'm speaking to you: 'There's no price, Harry.'"
+"The door at the bottom was shut. Through it, a voice raised. Harry Kolar's; I've heard that voice at my parties for years. No words, through that door. I opened it, and Russ said, loud, laughing, clear as I'm speaking to you: 'There's no price, Harry.'"
+"I stood in the doorway at the bottom, opposite Russ's door. I didn't cross to it. I didn't open it. I didn't see in. The glass was lit. His key was in the outside of the lock, the way he leaves it; not turned. The basket on the door was empty."
 
 **If asked whether he heard anything else:**
 "No typewriter. Nothing else I could name."
@@ -173,7 +179,7 @@ He no longer lies about anything. He tells what he heard and saw, and stops ther
 "Nobody on the stair, going down or coming up. The end of the corridor was empty."
 
 **If asked why he didn't knock:**
-"I lost my nerve. I didn't want Harry Kolar opening that door on the publisher of the Ledger come down to haggle. I went back up."
+"I lost my nerve. I didn't want Harry Kolar opening that door on the publisher of the Ledger come down to haggle. I turned round and went back up. I was at the top by fourteen past."
 
 **If asked what he made of "There's no price, Harry":**
 "At the time I took it Harry wanted something and Russ wasn't selling it. What, I don't know. I've told you the words. What they mean is yours."
@@ -205,15 +211,21 @@ He no longer lies about anything. He tells what he heard and saw, and stops ther
 "No. I was afraid of him for eight minutes. I was in my board room with Art Haley for every one of them."
 
 **If asked about the note being killed:**
-"Leon told me Gus was replating the front. I took it my box was killed and melted. I didn't ring down. To ring down is to show you care."
+"Leon bent to me and said, 'Mr Lindqvist's replating the front, sir. Your paper for the front goes with it, I expect.' I took it my box was killed and melted. I didn't ring down. To ring down is to show you care."
+
+**If asked what he saw at 12:43:**
+"Gus at the open door, the lamp on, Russ on the floor between the desk and the window, the telephone standing on the desk. I looked at Russ."
+
+**If asked about Kolar's envelope being opened:**
+"I wasn't there. The patrolman let Danaher and me go at a quarter past one; I came down and gave Miss Abernathy the chair."
 
 **If asked who killed Russell Brice:**
 "I've told you what I heard and what I saw. I'll not hang a man on a line through a door. That's your work."
 
 ## 5. Things he lets slip
 
-- **When asked about the Extra or the turn, before the break:** "Bulletin 8 was a fair result to print on. Any publisher in the country would have backed the winner on it." (True to his mind. A careful listener notes he says "backed", not "called"; a publisher who gives parties and leaves the news to his editor is talking about the paper's support.)
-- **When asked about the stair, before the break, if the detective lingers on the minute:** "It's twenty-two steps. I know every one of them." (True. A man who went only to the head and turned back has no call to count the steps that minute.)
-- **When asked about Brice's office, before the break:** "Russ always had his glass lit late. You could see it from the foot of the stair." (True, and he saw it lit at 12:13½. From the head of the stair, with the door at the top, he could see nothing of Brice's door.)
-- **When asked about Kolar, before the break:** "Harry's voice carries. It always has." (True, said with feeling; he heard it through Brice's door.)
-- **When asked about the legal advertising or the paper's business, any time:** "The legal notices are the Ledger's bread and butter. No Mayor takes them off us." (True; a careful listener hears what the paper stood to keep, whoever won.)
+- **When asked about the Extra or the turn, before the break:** "Bulletin 8 was a fair result to print on. Any publisher in the country would have backed the winner on it."
+- **When asked about the stair, before the break, if the detective lingers on the minute:** "It's twenty-two steps. I know every one of them."
+- **When asked about Brice's office, before the break:** "Russ always had his glass lit late. You could see it from the foot of the stair."
+- **When asked about Kolar, before the break:** "Harry's voice carries. It always has."
+- **When asked about the legal advertising or the paper's business, any time:** "The legal notices are the Ledger's bread and butter. No Mayor takes them off us."

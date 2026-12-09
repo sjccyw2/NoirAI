@@ -58,7 +58,7 @@ Brice never told him whose file it was or what was in it: "You'll see at half pa
 
 - Whose file it was, or what was in it.
 - Anything that passed in Brice's office after 11:59. Who was with Brice at 12:14. What the crack was.
-- That Kolar had gone down the stair at 12:03½, or how long Kolar had been with Brice.
+- That Kolar had gone down the stair at 12:04½, or how long Kolar had been with Brice.
 - That Fallon or Ruth went to Brice's door; that Wheelock heard anything at the bottom of the stair.
 - When Brice died.
 
