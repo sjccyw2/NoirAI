@@ -131,7 +131,7 @@ for (const [n, scene] of places.entries()) {
   const room = cjk ? 12000 : 20000;
   if (sceneActorInstructions(c, n).length >= room) bad(`${scn}: Conan's instructions are ${sceneActorInstructions(c, n).length} characters; shorten the lines or the extras to stay under ${room}`);
 }
-if (places.length && seen.size < clues.length) note(`scene: ${clues.length - seen.size} of ${clues.length} exhibits have no hotspot (${clues.map((_, i) => i).filter((i) => !seen.has(i)).join(', ')}); the case file lists them as bagged by the constables`);
+if (places.length && seen.size < clues.length) note(`scene: ${clues.length - seen.size} of ${clues.length} exhibits have no hotspot (${clues.map((_, i) => i).filter((i) => !seen.has(i)).join(', ')}); the case file lists them as logged for the detective`);
 
 // ---- The closing comic ----
 if (!c.finale?.panels.length) bad('no finale');

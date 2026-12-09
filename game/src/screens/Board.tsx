@@ -189,7 +189,7 @@ export function Board({ caseId }: { caseId: string }) {
                   <p className="typed exhibits-note">
                     {found.size === c.crimeScene.clues.length
                       ? 'You found every one of these at the scene yourself.'
-                      : `You found ${found.size} of these ${c.crimeScene.clues.length} at the scene yourself. The constables bagged the rest.`}{' '}
+                      : `You found ${found.size} of these ${c.crimeScene.clues.length} at the scene yourself. The rest were logged for you.`}{' '}
                     {places.length > 1 ? (
                       places.map((place, i) => (
                         <button key={i} className="link exhibits-place" onClick={() => toPlace(i)}>Walk {lower(place.name)}</button>
