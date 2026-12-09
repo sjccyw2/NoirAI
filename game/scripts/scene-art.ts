@@ -7,6 +7,8 @@
 //   OPENAI_API_KEY=sk-... npx tsx scripts/scene-art.ts guard         repaints the guard in the doorway from the comic's guard
 //   npx tsx scripts/scene-art.ts retouch                             the small clone-stamp repairs listed in the JSON
 //   OPENAI_API_KEY=sk-... npx tsx scripts/scene-art.ts clues [1 …]   the close-ups, each drawn from a detail of the panorama
+//   OPENAI_API_KEY=sk-... npx tsx scripts/scene-art.ts repaint [n …]  the repairs listed under `repaints`: one flat view of the room redrawn and laid back in
+//   npx tsx scripts/scene-art.ts photograph [yaw pitch fov]           the scene photograph for the case file, cut from the panorama (default: the opening view)
 //   npx tsx scripts/scene-art.ts check [dir]                         the panorama with the case's hotspots marked, to look at
 //   npx tsx scripts/scene-art.ts grid [dir]                          the panorama with yaw and pitch lines, and phone views all round, for measuring hotspots
 //   npx tsx scripts/scene-art.ts look <yaw> <pitch> [fov] [file]     one phone-sized view of the panorama (default fov 60)
@@ -39,6 +41,14 @@ const spec = JSON.parse(readFileSync(resolve(here, `../art/${caseId}.scene${scen
   };
   guard?: { reference: string; box: [number, number, number, number]; size: string; quality: string; mask: [number, number][]; feather: number; prompt: string };
   retouch?: { what: string; box: [number, number, number, number]; from: [number, number]; feather: number }[];
+  /**
+   * Repairs to parts of the panorama: each looks at the room in one direction, has that flat view
+   * redrawn with the fault put right, and lays the redrawn part back into the panorama through a
+   * feathered mask. Nothing else in the room moves, so the hotspots stay where they were measured.
+   */
+  repaints?: { what: string; view: View; size: string; quality?: string; mask?: [number, number][]; feather?: number; references?: string[]; prompt: string }[];
+  /** The view the scene photograph is cut from; without it, the case's opening view. */
+  photograph?: View;
   closeups: { size: string; quality: string; common: string; clues: { file: string; view: View; references?: string[]; prompt: string }[] };
 };
 
@@ -207,6 +217,68 @@ async function guard(): Promise<void> {
   console.log(`wrote ${join(out, spec.panorama.file)} with the guard repainted`);
 }
 
+/**
+ * One repair from `repaints`: the flat view towards `view` is redrawn by the edit endpoint and laid back
+ * into the panorama where the mask is white. The mask is a polygon in the pixels of the flat view (by
+ * default the whole view, a little in from its edges). The view before and after is written beside the
+ * panorama as repaint-<n>-before.png and repaint-<n>-after.png, to look at. REPAINT_DRY=1 writes only the
+ * before view (with the mask outlined in repaint-<n>-mask.png) and changes nothing.
+ */
+async function repaint(n: number): Promise<void> {
+  const r = spec.repaints?.[n - 1];
+  if (!r) throw new Error(`no repaint ${n}`);
+  const [width, height] = r.size.split('x').map(Number);
+  const pano = await raw(panoramaPath());
+  const before = look(pano, r.view, width, height);
+  await png(before).toFile(join(out, `repaint-${n}-before.png`));
+  const inset = Math.round(Math.min(width, height) * 0.08);
+  const polygon = r.mask ?? [[inset, inset], [width - inset, inset], [width - inset, height - inset], [inset, height - inset]];
+  const points = polygon.map((pt) => pt.join(',')).join(' ');
+  if (process.env.REPAINT_DRY) {
+    const outline = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><polygon points="${points}" fill="none" stroke="#ff2bd6" stroke-width="4"/></svg>`;
+    await png(before).composite([{ input: Buffer.from(outline) }]).toFile(join(out, `repaint-${n}-mask.png`));
+    console.log(`wrote ${join(out, `repaint-${n}-before.png`)} and repaint-${n}-mask.png; nothing changed`);
+    return;
+  }
+  const references = [await png(before).toBuffer()];
+  for (const extra of r.references ?? []) references.push(await sharp(join(repo, extra)).png().toBuffer());
+  // REPAINT_TEST=1 lays the view back unchanged, without the edit endpoint: the panorama should come out as it went in.
+  const painted = process.env.REPAINT_TEST ? before : await raw(await sharp(await edit(r.prompt, references, r.size, r.quality ?? 'high')).resize(width, height, { kernel: 'lanczos3', fit: 'fill' }).toBuffer());
+  await png(painted).toFile(join(out, `repaint-${n}-after.png`));
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><rect width="100%" height="100%" fill="black"/><polygon points="${points}" fill="white"/></svg>`;
+  const mask = await sharp(Buffer.from(svg)).blur(Math.max(0.3, r.feather ?? 12)).greyscale().raw().toBuffer();
+  // Every pixel of the panorama that the flat view covers takes its colour from the redrawn view, as far as the mask lets it.
+  const { hspan, vspan } = spec.panorama.projection;
+  const focal = width / 2 / Math.tan((r.view.fov * Math.PI) / 360);
+  const [sp, cp] = [Math.sin((r.view.pitch * Math.PI) / 180), Math.cos((r.view.pitch * Math.PI) / 180)];
+  const [sy, cy] = [Math.sin((r.view.yaw * Math.PI) / 180), Math.cos((r.view.yaw * Math.PI) / 180)];
+  const at = (img: Raw, i: number, j: number, c: number) => img.data[(Math.min(img.height - 1, Math.max(0, j)) * img.width + Math.min(img.width - 1, Math.max(0, i))) * 3 + c];
+  for (let v = 0; v < pano.height; v++) {
+    const pitch = ((0.5 - (v + 0.5) / pano.height) * vspan * Math.PI) / 180;
+    for (let u = 0; u < pano.width; u++) {
+      const yaw = (((u + 0.5) / pano.width - 0.5) * hspan * Math.PI) / 180;
+      const [X, Y, Z] = [Math.cos(pitch) * Math.sin(yaw), Math.sin(pitch), Math.cos(pitch) * Math.cos(yaw)];
+      const [x, z1] = [X * cy - Z * sy, X * sy + Z * cy];
+      const [y, z] = [Y * cp - z1 * sp, Y * sp + z1 * cp];
+      if (z <= 0) continue;
+      const i = (x / z) * focal + width / 2 - 0.5;
+      const j = height / 2 - 0.5 - (y / z) * focal;
+      if (i < 0 || j < 0 || i > width - 1 || j > height - 1) continue;
+      const [i0, j0] = [Math.floor(i), Math.floor(j)];
+      const [fi, fj] = [i - i0, j - j0];
+      const m = mask[Math.round(j) * width + Math.round(i)] / 255;
+      if (m <= 0) continue;
+      for (let c = 0; c < 3; c++) {
+        const colour = at(painted, i0, j0, c) * (1 - fi) * (1 - fj) + at(painted, i0 + 1, j0, c) * fi * (1 - fj) + at(painted, i0, j0 + 1, c) * (1 - fi) * fj + at(painted, i0 + 1, j0 + 1, c) * fi * fj;
+        const k = (v * pano.width + u) * 3 + c;
+        pano.data[k] = Math.round(colour * m + pano.data[k] * (1 - m));
+      }
+    }
+  }
+  await png(pano).toFile(join(out, spec.panorama.file));
+  console.log(`wrote ${join(out, spec.panorama.file)} with repaint ${n}: ${r.what}`);
+}
+
 /** Clone-stamp repairs: each copies a patch of the panorama from `from` over `box`, feathered at the edges. */
 async function retouch(): Promise<void> {
   const pano = await raw(panoramaPath());
@@ -330,8 +402,23 @@ try {
     const file = resolve(rest[3] ?? join(tmpdir(), `scene-look-${caseId}.jpg`));
     await png(look(await raw(panoramaPath()), { yaw, pitch, fov: Number.isFinite(fov) ? fov : 60 }, 780, 1688)).jpeg({ quality: 88 }).toFile(file);
     console.log(`wrote ${file}`);
+  } else if (step === 'repaint') {
+    // One after another: each works on the panorama the one before it left.
+    for (const n of rest.length ? rest.map(Number) : (spec.repaints ?? []).map((_, i) => i + 1)) await repaint(n);
+  } else if (step === 'photograph') {
+    // The scene photograph shown in the case file: what the detective sees on walking in, cut from the
+    // panorama itself so that it can never disagree with the room. With no numbers it is the view kept in the
+    // recipe as `photograph`, or else the case's opening view.
+    const scene = scenesOf(CASES.find((c) => c.id === caseId)!)[sceneNumber - 1];
+    const [yaw, pitch, fov] = rest.slice(0, 3).map(Number);
+    const kept = spec.photograph;
+    const view = { yaw: Number.isFinite(yaw) ? yaw : kept?.yaw ?? scene.start.yaw, pitch: Number.isFinite(pitch) ? pitch : kept?.pitch ?? scene.start.pitch, fov: Number.isFinite(fov) ? fov : kept?.fov ?? 100 };
+    // Cut at twice the size and brought down, so that edges are smooth; then a light sharpening.
+    const big = look(await raw(panoramaPath()), view, 3600, 2400);
+    await png(big).resize(1800, 1200, { kernel: 'lanczos3' }).sharpen({ sigma: 0.8 }).png({ compressionLevel: 9 }).toFile(join(out, 'photograph.png'));
+    console.log(`wrote ${join(out, 'photograph.png')} (yaw ${view.yaw}, pitch ${view.pitch}, fov ${view.fov})`);
   } else {
-    console.error('usage: scene-art.ts panorama | guard | retouch | clues [n …] | check [dir] | grid [dir] | look <yaw> <pitch> [fov] [file]');
+    console.error('usage: scene-art.ts panorama | guard | retouch | repaint [n …] | clues [n …] | photograph [yaw pitch fov] | check [dir] | grid [dir] | look <yaw> <pitch> [fov] [file]');
     process.exit(2);
   }
 } catch (e) {

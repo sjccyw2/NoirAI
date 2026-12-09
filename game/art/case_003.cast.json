@@ -1,0 +1,18 @@
+{
+  "note": "Source prompt for the one portrait of Case 3 that was redrawn (9 December 2026): Johnny Keys. The owner's original showed the sheet music on his piano torn down the middle, which pointed at him before the game began. The redraw is made from the original as the reference picture and changes only the sheet music. Regenerate with `SPEC=cast COMIC=case_003 npx tsx scripts/comic-art.ts johnny` from game/ (behind the proxy add NODE_USE_ENV_PROXY=1; COMIC_OUT=dir writes a draft there instead). The other portraits of this case are the owner's originals and have no recipe. Image generation is not repeatable: look at a rerun before keeping it.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1024",
+  "quality": "high",
+  "shared": {
+    "keep": "Redraw the reference picture as the very same picture: the same person with exactly the same face, age, hair, expression and clothes, the same pose and framing, the same background, the same light and colours, and exactly the same look and finish, so that the new picture could be set in the place of the old one among the other portraits of its set and nobody would notice a change of hand. Square portrait. No lettering added, no caption, no border, no signature."
+  },
+  "panels": {
+    "johnny": {
+      "out": "Case3/JohnnyKeys.png",
+      "refs": [
+        "Case3/JohnnyKeys.png"
+      ],
+      "prompt": "{keep} Change only this: the sheet music standing on the piano's music rack is one whole, clean, undamaged double page of printed music: not torn, not ripped, not cut, no missing half, no ragged edge, no crease down the middle. It shows only staves and notes too small to read, with no title and no readable words. Everything else stays: the thin young man in the grey suit and dark tie, hair slicked back, looking over his shoulder at the camera, both hands on the keys of the upright piano, each hand with a thumb and four fingers, the dark club behind him, and the warm sepia black-and-white look of a 1920s photograph."
+    }
+  }
+}

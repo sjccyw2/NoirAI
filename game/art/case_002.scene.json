@@ -51,6 +51,7 @@
     "feather": 7,
     "prompt": "Edit the first image, a detail of a painted cyberpunk room: a small glowing holographic picture frame standing on a dark desk in front of a rainy window. Change only the photograph shown inside the glowing teal frame. It now shows a pale, cyan-tinted, monochrome hologram photograph of exactly two people: one man in his thirties, a younger version of the man in the second image (lean face, dark hair combed back, dark shirt), standing beside one small girl of about six with dark hair cut in a short bob, his hand on her shoulder, both smiling at the camera. Only these two people in the photograph: no third person, no baby, no woman. The hologram is a little worn: faint scan lines and a few small scratches and flickers across it. Keep the frame's shape, tilt, teal glowing edge and base exactly where they are, and keep everything else in the first image exactly as it is: the desk, the cable, the box on the right, the window and the city. Same painted look and colours. No text."
   },
+  "photograph": { "yaw": 22, "pitch": -8, "fov": 114 },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",

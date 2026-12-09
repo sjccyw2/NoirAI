@@ -1,0 +1,18 @@
+{
+  "note": "Source prompt for the one portrait of Case 5 that was redrawn (9 December 2026): Dante Rossi. The owner's original showed a riding boot floating in front of his chest, held by nobody. The redraw is made from the original as the reference picture and takes the boot out. Regenerate with `SPEC=cast COMIC=case_005 npx tsx scripts/comic-art.ts dante` from game/ (behind the proxy add NODE_USE_ENV_PROXY=1; COMIC_OUT=dir writes a draft there instead). The other portraits of this case are the owner's originals and have no recipe. Image generation is not repeatable: look at a rerun before keeping it.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1024",
+  "quality": "high",
+  "shared": {
+    "keep": "Redraw the reference picture as the very same picture: the same person with exactly the same face, age, hair, expression and clothes, the same pose and framing, the same background, the same light and colours, and exactly the same look and finish, so that the new picture could be set in the place of the old one among the other portraits of its set and nobody would notice a change of hand. Square portrait. No lettering added, no caption, no border, no signature."
+  },
+  "panels": {
+    "dante": {
+      "out": "Case5/DanteRossi.png",
+      "refs": [
+        "Case5/DanteRossi.png"
+      ],
+      "prompt": "{keep} Change only this: take away the brown leather boot in front of his chest altogether. Nothing floats in front of him and he holds nothing: where the boot was there is only his old dark wool jacket, buttoned waistcoat and cream shirt, whole and natural, with his arms down out of the picture. On the left lapel of the jacket as we look at it sits one small, faded, dull brass army lapel pin, no bigger than a fingernail, with no lettering. Everything else stays: the silver-haired, grey-bearded old man with the lit cigar in the corner of his mouth and its thin smoke, his weathered face and steady look, and the vineyard hills behind him at dusk. No boot, no shoe and no hands anywhere in the picture."
+    }
+  }
+}

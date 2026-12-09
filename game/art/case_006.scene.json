@@ -83,6 +83,7 @@
     "feather": 7,
     "prompt": "Edit the first image, a detail of an oil painting: the top of a vanity mirror in a carved dark wooden frame, with one sheet of letter paper hanging at its upper right. Make two changes only. (1) Remove the silver ornament that is stuck on the upper left corner of the mirror frame: leave only the plain curved wooden frame and the plain grey-green wall behind it there. (2) The letter is now pinned to the frame by one slender silver hairpin, pushed slantwise through the top edge of the sheet: a thin two-pronged silver hairpin, about a third as long as the sheet is wide, whose head is a small spray of three tiny silver lily flowers, bright and easy to see against the paper. Remove the dark hook that held the letter before. It is the only pin in the picture. Keep everything else in the first image exactly as it is: the frame, the mirror glass, the letter in the same place with the same unreadable handwriting, the wall, the colours and the brushwork. The second image is only a reference for the painted look. No text, no signature."
   },
+  "photograph": { "yaw": 0, "pitch": -22, "fov": 100 },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",

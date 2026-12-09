@@ -52,6 +52,7 @@
     "feather": 30,
     "prompt": "Edit the first image, a detail of a painted photoreal poker table: one worn playing card lying face up by itself on green baize, with one corner bent upwards and a grey smudge on that corner. Change only what is printed on the card, so that it is clearly the ace of spades, like the ace of spades lying on the table in the second image: the large pip in the middle of the card is one single black spade, a pointed leaf shape with two rounded lower lobes and a short stem, not a club and not three lobes; the two small corner indices are a letter A with a small spade under it. Keep the card exactly where it is, the same size, shape, angle and perspective, with the same bent corner and the same grey smudge, and keep the green baize, the shadows and everything else in the first image exactly as they are. No other card, no other change."
   },
+  "photograph": { "yaw": -8, "pitch": -12, "fov": 100 },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",

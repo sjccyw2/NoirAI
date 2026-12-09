@@ -20,6 +20,178 @@
     },
     "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: the ancient wine cellar of the Rossi estate, Tuscany, in the evening, in exactly the same photoreal look as the reference photograph: rough honey-brown stone walls, a floor of big worn flagstones, rows of large oak barrels lying on their sides on low wooden cradles, black iron wall lamps throwing warm amber pools of light up the stone, deep brown shadows. The cellar is one long rectangular room with a low stone-vaulted ceiling. The camera stands in the middle of the cellar at eye height. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the stone vault of the ceiling, the bottom edge is the flagstone floor. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): one long side wall of the cellar, with a row of large oak barrels on cradles against it and two iron wall lamps above them. On the open flagstone floor in front of the barrels, a few steps from the camera, lies the same man as in the reference (about seventy, thin grey-white hair, clean-shaven, dark olive-brown tweed three-piece suit, white shirt, dark tie, brown shoes), flat on his back, his head to the left and his feet to the right, eyes closed, one hand resting on his chest and the other arm lying out on the stone, dead. No blood and no wound are to be seen.\n- On the floor a little left of the body (about 20 degrees left of centre): one wine bottle of dark green glass lying shattered on the flagstones, its neck snapped off and several curved shards around it, with an old stained cream paper label, in a small dark puddle of spilled red wine.\n- About 35 degrees right of centre: on the floor in the shadow under the last barrel at the right-hand end of that row, between the two beams of its cradle, one small spent brass pistol cartridge casing glints.\n- Right quarter of the image (90 degrees to the right): the end wall of the cellar, with the garden entrance: one heavy old plank door with iron hinges, standing wide open onto three stone steps that go up into a garden at dusk, with a deep blue evening sky, the dark shapes of a hedge and one cypress tree. From the threshold of this door a clear trail of large muddy boot prints crosses the flagstones towards the body (on the floor between about 55 and 80 degrees right): big, broad prints of a man's heavy boots, sole and heel, in wet brown mud, left and right alternately, in one line coming in from the door.\n- Right rear (about 135 degrees right): in the long wall behind, a stone archway with a flight of worn stone steps going up into the dark towards the villa above, and beside it more big barrels on cradles.\n- Left of centre and further back (about 50 degrees left), near the back of the cellar: a separate short row of five smaller, older, darker oak barrels lying side by side on a low rack against the far end wall, under one iron wall lamp, set apart from the big barrels.\n- Left quarter of the image (between about 70 and 125 degrees left), close to the camera: a long, heavy tasting table of old dark wood, seen from above at an angle, with a brass banker's lamp with a brass shade glowing at one end. Three things lie on the table, well apart from one another along its length: under the lamp at the right-hand end (about 80 degrees left) one single large sheet of cream paper covered with lines of small unreadable handwriting; in the middle of the table (about 100 degrees left) one thick, closed, worn brown leather-bound ledger with one folded sheet of white printed paper lying on top of its cover; at the left-hand end (about 120 degrees left) one small crumpled, creased slip of thin white paper. Behind the table, the end wall and more barrels.\n- Far left and far right edges (directly behind the camera, beyond 150 degrees either way; the outer tenth of the image on each side): nothing but one flat, plain, evenly lit rough stone wall above and bare flagstone floor below, identical at both edges: no barrel, no lamp, no table, no door and no corner of the room at or near the edges. The whole tasting table, with its legs and both of its ends, lies inside the left half of the image and ends well before the left edge, with open floor between its end and the edge, and the barrels on the right end well before the right edge.\n\nStrict rules: the shattered bottle on the floor is the only bottle anywhere in the cellar; no other bottle, no bottle racks, no wine glasses, no jug, no cup, no corkscrew. Nothing on the tasting table except the lamp, the sheet of paper, the ledger with its printed sheet, and the crumpled slip: no pen, no second book, no other papers. Only one cartridge casing. No gun, no pistol, no weapon of any kind anywhere. No people other than the dead man on the floor: nobody in the doorway, on the steps or in the garden. Only one trail of boot prints, and no boots or shoes standing anywhere. No blood. No chairs, no stools, no crates, no hoses, no tools. No legible writing or lettering anywhere."
   },
+  "photograph": { "yaw": -5, "pitch": -22, "fov": 100 },
+  "repaints": [
+    {
+      "what": "The dead man's face had a crooked, contented grin; cure: face slack and calm, mouth closed, eyes closed, no smile.",
+      "view": {
+        "yaw": -30,
+        "pitch": -30,
+        "fov": 40
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          400,
+          430
+        ],
+        [
+          720,
+          430
+        ],
+        [
+          740,
+          560
+        ],
+        [
+          700,
+          700
+        ],
+        [
+          470,
+          710
+        ],
+        [
+          390,
+          620
+        ]
+      ],
+      "feather": 12,
+      "prompt": "Edit the first image, a photograph of a dead old man lying on his back on a cellar floor. Change only his face: it now has a crooked smile with one mouth corner turned up. Redraw the face as the face of a dead man: slack and calm, the mouth closed in a straight, neutral line with both corners level and relaxed, the jaw loose, the eyes fully closed with the lids relaxed, the brow smooth. No smile, no grin, no expression at all. The same man: same age, same thin grey-white hair, same clean-shaven skin, same pose of the head on the stone, same lighting on the face. No blood, no wound on the face. Keep everything else exactly as it is: same framing, perspective, lighting, warm amber palette, materials and photoreal style; nothing added, nothing moved, no writing."
+    },
+    {
+      "what": "Continuity with the repaired opening panel (Case5/open/05-found) and the case (one shot to the chest): the jacket chest had no stain; cure: one small dark stain on the left breast of the jacket.",
+      "view": {
+        "yaw": -16,
+        "pitch": -30,
+        "fov": 40
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          440,
+          520
+        ],
+        [
+          700,
+          500
+        ],
+        [
+          720,
+          700
+        ],
+        [
+          460,
+          720
+        ]
+      ],
+      "feather": 12,
+      "references": [
+        "Case5/open/05-found.png"
+      ],
+      "prompt": "Edit the first image, a photograph of a dead old man lying on his back on a cellar floor in a dark olive-brown tweed suit. Change only one thing: on the breast of his jacket, on the lapel side just below the knot of his tie and beside it, add one small, dark, damp-looking stain about the size of a palm, dark red-brown soaking into the tweed, as on the dead man's jacket in the second image. Small and restrained: no bright red blood, no pool, no hole, no gore, nothing on the floor. His face, hands, tie, shirt and the rest of the suit stay exactly as they are. Keep everything else exactly as it is: same framing, perspective, lighting, warm amber palette, materials and photoreal style; nothing added, nothing moved, no writing."
+    },
+    {
+      "what": "The bottle at the 'Broken bottle' hotspot lay whole with two shards; cure: plainly smashed, as in clue-1, in the same place.",
+      "view": {
+        "yaw": -54,
+        "pitch": -44,
+        "fov": 40
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          300,
+          370
+        ],
+        [
+          790,
+          370
+        ],
+        [
+          820,
+          560
+        ],
+        [
+          800,
+          800
+        ],
+        [
+          300,
+          800
+        ]
+      ],
+      "feather": 14,
+      "references": [
+        "Case5/scene/clue-1.png"
+      ],
+      "prompt": "Edit the first image. Change only the wine bottle lying on the flagstones and the glass around it: the bottle must be plainly smashed, as the same bottle is in the second image. Keep it in the same place, lying on its side with its neck and copper capsule towards the right, the same dark green glass and the same stained old paper label, but the glass of its body is cracked right through and a large piece of its side and base has broken away, leaving jagged open edges, and several curved shards of dark green glass lie scattered beside it. Dark red wine has run out into the small puddle between the stones, as now. It is the only bottle. The floor, the stone joints and the man's head at the right edge stay exactly as they are. Keep everything else exactly as it is: same framing, perspective, lighting, warm amber palette, materials and photoreal style; nothing added, nothing moved, no writing."
+    },
+    {
+      "what": "The boot-print trail had lugged hiking treads with toes towards the garden door (walking out); cure: smooth riding-boot soles walking IN, toes towards the body, right heel worn, as in the repaired clue-3.",
+      "view": {
+        "yaw": 90,
+        "pitch": -30,
+        "fov": 60
+      },
+      "size": "1024x1536",
+      "mask": [
+        [
+          600,
+          462
+        ],
+        [
+          805,
+          462
+        ],
+        [
+          770,
+          600
+        ],
+        [
+          735,
+          720
+        ],
+        [
+          690,
+          880
+        ],
+        [
+          545,
+          1000
+        ],
+        [
+          530,
+          1160
+        ],
+        [
+          300,
+          1160
+        ],
+        [
+          305,
+          940
+        ],
+        [
+          475,
+          820
+        ],
+        [
+          485,
+          700
+        ],
+        [
+          555,
+          580
+        ]
+      ],
+      "feather": 14,
+      "references": [
+        "Case5/scene/clue-3.png"
+      ],
+      "prompt": "Edit the first image. Change only the line of muddy boot prints on the flagstones between the open garden door and the dead man's shoes. Now they are lugged hiking-boot treads pointing the wrong way. Repaint every print in the same places along the same line, at the same sizes (small and far near the door, larger near the camera), as the prints in the second image: a man walked IN from the garden door towards the dead man, so in every print the wide rounded TOE is the end nearest the camera, at the bottom, and the HEEL mark is the end nearest the door, at the top. The prints are wet brown mud smeared on the stone, from narrow, smooth, flat old leather riding-boot soles with no tread, no lugs, no ridges and no pattern of any kind: a rounded toe, a narrow waist, and a separate heel mark. Left and right feet alternate. Every left-foot heel mark is square and crisp; every right-foot heel mark is worn down, only a faint, lopsided, smeared crescent. Nothing else changes: the door, steps, barrels, the brass casing on the left and the dead man's shoes stay exactly as they are. No boots, no feet, no people. Keep everything else exactly as it is: same framing, perspective, lighting, warm amber palette, materials and photoreal style; nothing added, nothing moved, no writing."
+    }
+  ],
   "closeups": {
     "size": "1024x1024",
     "quality": "high",

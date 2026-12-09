@@ -66,7 +66,10 @@ const place = async (c: (typeof CASES)[number], scene: SceneWalk): Promise<Scene
 const publicCases: PublicCase[] = [];
 for (const c of CASES) {
   const scene = `cases/${c.id}/scene.webp`;
-  await convert(sourceFile(c.crimeSceneUrl ?? ''), join(outImages, c.id, 'scene.webp'), 1600);
+  // The scene photograph: where a case has one cut from its own panorama (scene-art.ts photograph), that one,
+  // so that the photograph in the case file can never disagree with the room the player walks round.
+  const cut = join(artFolder(c), 'scene', 'photograph.png');
+  await convert(existsSync(cut) ? cut : sourceFile(c.crimeSceneUrl ?? ''), join(outImages, c.id, 'scene.webp'), 1800);
   const places: SceneWalk[] = [];
   for (const scene of scenesOf(c)) places.push(await place(c, scene));
   const suspects = [];

@@ -131,6 +131,7 @@
     "feather": 9,
     "prompt": "Edit the first image, a detail of a comic-book illustration: a round frosted porthole in a steel airlock door, with a frozen man seen outside in the snow at night. Change only the man himself. He is now the man seen through the porthole in the second image, Dr. Aris Thorne: lean, about fifty-five, a narrow lined face, short-cropped iron-grey hair and a short grey beard, both white with frost, wearing a plain dark navy jumpsuit zipped to the collar and crusted with frost and ice; bare head and bare hands: no hood, no cap, no helmet, no gloves. He is frozen solid: keep him in exactly the same place, the same size and the same rigid mid-stride pose as the man in the first image, arms out from his sides, his eyes wide and his mouth open in terror. No blood, no wound. Keep everything else in the first image exactly as it is: the porthole rim and its bolts, the frost and icicles on the glass, the snow, the dark hills, the night sky and the steel door. Same drawn look, ink lines and cold blue colours. No text."
   },
+  "photograph": { "yaw": 0, "pitch": -14, "fov": 116 },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",

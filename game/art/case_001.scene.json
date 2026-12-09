@@ -67,6 +67,7 @@
       "feather": 5
     }
   ],
+  "photograph": { "yaw": -7, "pitch": -10, "fov": 100 },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",
