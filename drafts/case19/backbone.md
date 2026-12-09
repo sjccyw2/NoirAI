@@ -431,7 +431,7 @@ In simplified characters, since the recogniser and the voices work in simplified
 | 雇替 gù tì | 固体 | Take as 雇替. Ding glosses it at once: 「替营里一个兵进来的」. |
 | 当 dàng (pawn): 当了, 当票, 当铺, 恒裕当 | 当 dāng | Voices say dàng. |
 | 恒裕当铺 héngyù dàngpù | 恒裕当当, 横玉当铺 | Speech says 恒裕当铺, never 恒裕当当了 (which sounds like a stutter): 「拿去恒裕当铺当了」. Take any of these as 恒裕当铺. |
-| 黄 huáng against 洪 hóng | each heard as the other | The two rows the case turns on. Speakers gloss each the first time: 「黄字号，黄颜色的黄」, 「洪字号，洪水的洪」. From the player, if the context does not settle it (a soldier, a row, a cell), take the reading the context gives; if nothing does, the suspect or the partner asks 「黄颜色的黄，还是洪水的洪？」 |
+| 黄 huáng against 洪 hóng | each heard as the other | The two rows the case turns on. Speakers gloss each the first time: 「黄字号，黄颜色的黄」, 「洪字号，洪水的洪」. From the player, if the context does not settle it (a soldier, a row, a cell), take the reading the context gives; if nothing does, the suspect or the partner asks 「黄颜色的黄，还是洪水的洪？」 Test this case above all: the player putting 范睿's 「黄字二十三号」 to 马老三 (heard as 洪字二十三号, the dead man's cell, it garbles the gate). |
 
 ## Decided by the owner
 
@@ -485,6 +485,26 @@ After `tests/round3-blind-solve.md` and `tests/round3-adversary.md`, under the l
 | 5 | Probable slips (blind solve) | **Material (exhibit).** Exhibit 8: Ma and Ding "had carried their rows' dawn water since the night"; Ma explains he saw the patches under the lamp before. Ding's 雇替 line: 「替营里一个兵进来的……花名册上写的是我自己的名字」. Fan's 五更 now 五更一点. | backbone; exhibits; for-ding, for-ma; ding, ma private and testimony; fan testimony |
 | 6 | The stall at Fan (blind solve) | **Retreat (near miss only).** To a loose count or Guo's murmuring: 「数数？谁听见有人数数了？数到几？……洪字号死了人，跟学生有什么关系。」 No gate moves. | backbone; for-fan; fan private and testimony |
 | 7 | Builders' notes in player files | exhibits.md: "set apart / in this order" and "common knowledge, not a clue" moved here. public.md: builders' clock and authoring notes cut. Audit sections of the six private files struck. | exhibits; public; all private files |
+
+## Changes after round 4
+
+After `tests/round4-blind-solve.md` and `tests/round4-adversary.md`, under the lead author's rulings A to E. The text above is corrected in place; every fault and audit point: `tests/round4-repairs.md`. No change to a fact, a clearing, a time, a break condition or the order of the chain.
+
+| # | What | Where | Why |
+|---|---|---|---|
+| 1 | The password 「井水凉不凉？」「凉到心里。」 from Ma's middle retreat named as a near miss for 丁顺 (with or without "Ma names you"): 「他说什么是他的事。我是来打水的。」 Ma's wording unchanged. | backbone (Ding, "What breaks it"; engine; shortcuts; builders §2); for-ding; ding.testimony; ding.private | Adversary 1 (corrections 1 to 3): the password comes free at minute three and is "Ding's own words at the well"; a loose director could open him on it and skip Lei, Jiang, Fan and Ma. |
+| 2 | Ma's 黄/王 line stated as kept (owner's decision) and placed in Ma's section; the stale "is cut" sentence replaced. The line itself untouched in for-ma, ma.private, ma.testimony. | backbone (Ma, "Once it is fully out"; fixed lines; builders §5) | Adversary 2 (corrections 4, 5): the backbone contradicted "Decided by the owner". |
+| 3 | 丁顺 had never been east "before that night": 「东边我以前从来没去过。」 | backbone (Ding); for-ding; ding.testimony; ding.private | Adversary 3 (corrections 6, 7): contradicted his own retreat 3 in the same conversation. |
+| 4 | 魏掌柜: Ma denies him before his middle retreat, which names him; Fan names him in retreat 3, not before. | for-ma; for-fan; ma.private | Adversary 4 (corrections 8, 9): "does not volunteer it" against fixed lines that name Wei unasked. |
+| 5 | What 丁顺 never says, even with his secret out: the count, the 洪 alley, the pail left there, the sleeper, the lights, the scrubbing of his knees. | backbone (Ding; builders §2); for-ding; ding.testimony; ding.private | Adversary 5 (correction 10): the truthful director would otherwise give them. |
+| 6 | 范睿 heard as 犯罪 added to the recogniser table. | backbone (builders §6) | Adversary 6 (correction 11). |
+| 7 | **Ma's near miss** to Fan's account put without the 8th at the curtain: 「号数也好，文章也好，大人猜也猜得着。少爷要是真招了，就该说得出只有我跟他两个人知道的事。说不出这个，我不信他招了。」 Admits nothing of the courier, confirms no seat; the bare claim, the scrap and the exhibits keep the flat refusal. **Material (near-miss line).** | backbone (Ma; fixed lines; engine; shortcuts; builders §1); for-ma; ma.private; ma.testimony | Blind solver: the narrow key drew the same words as a bare claim, so a player could not tell he was close. Lead author's ruling B. |
+| 8 | The gloss 「荒年的荒」 required wherever the register's avoided characters are spoken (the voiced Exhibit 2, Conan, any line). No testimony speaks the list. | backbone (builders §5) | Blind solver: 「天、地、玄、荒」 aloud is 「天地玄黄」. Ruling C. |
+| 9 | Builders' notes moved out of `public.md` (opening line; "Language, script and time-words"; what each knows of the rows; "Soldiers say it in passing"; "The rows that matter today") and `exhibits.md` (how Conan gives his held facts; "The papers do not give any man's seat…"). `public.md` keeps a plain clock gloss and the three rows named in the report; the partner's facts are question and fact only. | public; exhibits; backbone (builders §3, §5) | Blind solver; ruling D. |
+| 10 | One copyable section for the case-file writer: `secret` fields, Ding's standing answers, the partner's question and its trigger, the clock, script and speech rules, the recogniser table. | backbone ("For the builders", "For the case-file writer") | Ruling E. |
+| 11 | Not changed: the partner's question (the owner's decision); the clerk's slip on Exhibit 4 (the intended bait); the custody reasoning at Ding's retreat 4; ding.private's "through the whole of 五更" (narrative, adversary 7). | — | See `tests/round4-repairs.md`. |
+
+Stage 3 is closed for this case.
 
 ## History (superseded)
 
