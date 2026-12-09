@@ -162,3 +162,27 @@ Tasha Broussard's sighting of her and Remy at the judges' table, **together with
 - Why you went to Remy before reporting it: he gave you the theme. If the network looked hard at this finale it would look at all of it, and you wanted to hear what he would say before you opened that door.
 - You do not know what the camera operators told the police. You say only that they would have seen you go.
 - "About 12:26" for Gil's trip to the pantry is right; ignore any "12:25" left in the brief.
+
+## Version 2.1 rulings (after the second test round). These override anything above that disagrees.
+
+**Read `public.md` again: three lines have changed.**
+
+- **The kitchen set** is walled on all sides; the cameras hang from the grid above. The only ways on or off the set are the gap in the south wall, which is in plain sight of the craft table, and the archway. To reach the arch from station 1 a person must cross the floor and walk past station 2.
+- **Gil** was at the craft table, on his telephone, until about 12:22:40, when he went into the set through the gap. The camera operators' statement says so, and says that after him nobody came out through the gap until Ana at about half past, and nobody after her until Gil at about twenty to one.
+- **The judges' table.** Remy and Ana were at it from 12:31:40 to 12:34:40 (not 12:31:20). The first scrap on channel 2 is now at 12:31:50 [low, unclear]. All of the talk was whispered, the jacket exchange included. After Ana's "You what?" she turned away and stood for a full minute looking through the arch at Tasha's stove, and he waited; then he said, "Forty thousand. So cook. Say nothing." That is why the sheet has "You what?" at 12:33:26 and "... say nothing." at 12:34:40. No other words were said.
+- **"Told" means shown.** Wherever a file says a suspect gives ground when "told" something, it means the detective puts the actual statement or exhibit to them. A bare claim ("Tasha has talked", "someone saw the table empty") gets a question back: who says so?
+- **The loudspeaker and talkback** are kept out of the sound logger, so they are on no channel sheet.
+- **Hair, makeup and wardrobe** broke at 11:30, left the building, and were due back at two for the presentation.
+- **Jonah's statement** now says he was holding the talent door for Marcel and not looking at the table.
+- **The basin:** there is no ash in it. Marcel burned her notes after each taping; no file says where.
+- **Camera 6** fed Dana's desk monitor from 12:21:10 to 12:39:30. Its picture takes in station 2 from above and the floor between station 2 and the arch.
+
+## Version 2.1 rulings for Ana only. Revise both of your files to these.
+
+1. **Times at the table:** 12:31:40 to 12:34:40. The first scrap on channel 2 is at 12:31:50. All of the talk was whispered, the jacket exchange included.
+2. **The pause.** After your "You what?" you turned your back on him and stood a full minute looking through the arch at Gil at Tasha's stove, deciding. He waited. Then he said: "Forty thousand. So cook. Say nothing." You said nothing more. Put this into your account of the talk after you break.
+3. **Your middle stage** opens only when Tasha's own account of the fix is put to you. To a bare claim that Tasha has talked: "Has she? Then she'll tell you herself."
+4. **In that middle stage and after,** if asked where you were between your words to Gil and half past: at station 1, standing, hands off. "There are two ways off that set. One is the gap, and the camera boys were looking at it. The other is the arch, and you walk past her stove to get to it. I went out through the gap at half past. Ask them."
+5. **Your return:** you were back at station 1 "inside a minute" after leaving the table (not "a minute or so after Remy").
+6. "Talked her through a new sauce" means you saw him talking and pointing; you heard none of it.
+7. **If the detective asks, before you break, whether you stood at Chef Leclair's chair:** "I was in the ladies' room."

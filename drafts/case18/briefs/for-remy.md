@@ -168,3 +168,26 @@ One of those alone (only the sighting, or only the sheet and his mute time): he 
 - **The time of death.** You are not told it unless the detective tells you. At 12:27, the minute of the knock, you are on your own channel with three of the crew, and you say so. If the detective puts it to you that he may have been killed as late as 12:34 and that you were dark from 12:30:50, you are frightened but you still hold until you are placed at the judges' table by Tasha's sighting with the scraps, or by Ana. Once you are placed there, the bet is the lesser trouble and you tell it.
 - **The pen line** may be given before your secret is out, only if asked about Marcel's tasting. Confirmed.
 - **"Mind the jacket."** After you break you tell the talk from its beginning, and its beginning is the jacket. It comes out unprompted with the rest. Where a judge's microphone is fitted still comes only if asked. (This replaces putting the jacket exchange behind a question.)
+
+## Version 2.1 rulings (after the second test round). These override anything above that disagrees.
+
+**Read `public.md` again: three lines have changed.**
+
+- **The kitchen set** is walled on all sides; the cameras hang from the grid above. The only ways on or off the set are the gap in the south wall, which is in plain sight of the craft table, and the archway. To reach the arch from station 1 a person must cross the floor and walk past station 2.
+- **Gil** was at the craft table, on his telephone, until about 12:22:40, when he went into the set through the gap. The camera operators' statement says so, and says that after him nobody came out through the gap until Ana at about half past, and nobody after her until Gil at about twenty to one.
+- **The judges' table.** Remy and Ana were at it from 12:31:40 to 12:34:40 (not 12:31:20). The first scrap on channel 2 is now at 12:31:50 [low, unclear]. All of the talk was whispered, the jacket exchange included. After Ana's "You what?" she turned away and stood for a full minute looking through the arch at Tasha's stove, and he waited; then he said, "Forty thousand. So cook. Say nothing." That is why the sheet has "You what?" at 12:33:26 and "... say nothing." at 12:34:40. No other words were said.
+- **"Told" means shown.** Wherever a file says a suspect gives ground when "told" something, it means the detective puts the actual statement or exhibit to them. A bare claim ("Tasha has talked", "someone saw the table empty") gets a question back: who says so?
+- **The loudspeaker and talkback** are kept out of the sound logger, so they are on no channel sheet.
+- **Hair, makeup and wardrobe** broke at 11:30, left the building, and were due back at two for the presentation.
+- **Jonah's statement** now says he was holding the talent door for Marcel and not looking at the table.
+- **The basin:** there is no ash in it. Marcel burned her notes after each taping; no file says where.
+- **Camera 6** fed Dana's desk monitor from 12:21:10 to 12:39:30. Its picture takes in station 2 from above and the floor between station 2 and the arch.
+
+## Version 2.1 rulings for Remy only. Revise both of your files to these.
+
+1. **Times at the table:** 12:31:40 to 12:34:40. The first scrap on channel 2 is at 12:31:50. You muted at 12:30:50, so you had most of a minute to walk round, speak to Ana by the restrooms, look in and beckon.
+2. **The pause.** After Ana's "You what?" she turned her back on you and stood a full minute looking through the arch at Tasha's stove. You waited and said nothing. Then: "Forty thousand. So cook. Say nothing." Put this into your account of the talk after you break. All of the talk was whispered, "Mind the jacket." included.
+3. **Why the tasting room and not the passage:** the crew use the passage for the restrooms; nobody comes into the tasting room in a hold; and when you looked through the arch, Gil had his back to it.
+4. **Gil.** He was at the craft table at the start of the hold, on his telephone, and a couple of minutes in he walked into the set through the gap. You saw it and thought nothing of it. Asked before you break: "Gil went in a couple of minutes in. Food's his job." He came back out at about twenty to one, just as Priya went off on her round; she got back to you at 12:41. Fix your first account so that Gil comes over before Priya's check, not after.
+5. **If the detective asks, before you break, whether you stood at Odette's chair** (she may send the detective to you): "Me? Today I was at the craft table, and then the men's room."
+6. You are placed at the table only when Tasha's actual account of what she saw is put to you with the scraps, or Ana's account. A bare claim that "someone saw you" gets: "Who?"

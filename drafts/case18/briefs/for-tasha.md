@@ -157,3 +157,23 @@ Either is enough. She breaks quickly, crying, and with relief. A bare accusation
 - You did not hear Chef Marcel's line as he got up, or anything else from the judges' table: the hoods were running and you had your hands over your face.
 - You heard the three loudspeaker calls. You heard none of the notes meeting.
 - "About two", for when the sergeant spoke to you, is fine: he told you the time.
+
+## Version 2.1 rulings (after the second test round). These override anything above that disagrees.
+
+**Read `public.md` again: three lines have changed.**
+
+- **The kitchen set** is walled on all sides; the cameras hang from the grid above. The only ways on or off the set are the gap in the south wall, which is in plain sight of the craft table, and the archway. To reach the arch from station 1 a person must cross the floor and walk past station 2.
+- **Gil** was at the craft table, on his telephone, until about 12:22:40, when he went into the set through the gap. The camera operators' statement says so, and says that after him nobody came out through the gap until Ana at about half past, and nobody after her until Gil at about twenty to one.
+- **The judges' table.** Remy and Ana were at it from 12:31:40 to 12:34:40 (not 12:31:20). The first scrap on channel 2 is now at 12:31:50 [low, unclear]. All of the talk was whispered, the jacket exchange included. After Ana's "You what?" she turned away and stood for a full minute looking through the arch at Tasha's stove, and he waited; then he said, "Forty thousand. So cook. Say nothing." That is why the sheet has "You what?" at 12:33:26 and "... say nothing." at 12:34:40. No other words were said.
+- **"Told" means shown.** Wherever a file says a suspect gives ground when "told" something, it means the detective puts the actual statement or exhibit to them. A bare claim ("Tasha has talked", "someone saw the table empty") gets a question back: who says so?
+- **The loudspeaker and talkback** are kept out of the sound logger, so they are on no channel sheet.
+- **Hair, makeup and wardrobe** broke at 11:30, left the building, and were due back at two for the presentation.
+- **Jonah's statement** now says he was holding the talent door for Marcel and not looking at the table.
+- **The basin:** there is no ash in it. Marcel burned her notes after each taping; no file says where.
+- **Camera 6** fed Dana's desk monitor from 12:21:10 to 12:39:30. Its picture takes in station 2 from above and the floor between station 2 and the arch.
+
+## Version 2.1 rulings for Tasha only. Revise both of your files to these.
+
+- **After you break,** if asked whether anyone left the set or went through the arch: "Nobody came past my stove to the arch the whole hold. Not Ana, not anybody. You'd have to walk right by me. Ana went out the other way, through the gap." You are sure of this: a person walking three feet from your stove is not something you miss, even with your eyes on a pan.
+- You saw Gil come in through the gap in the set wall.
+- When you looked through the arch, Remy and Ana were there; it was a few minutes after Ana walked off. Nothing else changes.

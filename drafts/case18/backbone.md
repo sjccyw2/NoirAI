@@ -24,18 +24,19 @@ What the player must say at the gathering:
 ## The two proofs
 
 1. **Her microphone was at the table and she was not.**
-   - A judge's microphone lives in the jacket. *(Dana, once open; Remy, once open; Odette's own third retreat.)*
+   - A judge's microphone lives in the jacket. *(Dana, once open; Remy, once open. Odette concedes it only after one of them has said it.)* And had she worn the jacket to his door, "It's me" would be on her sheet.
    - Between 12:31 and 12:35 her channel carries whispering: "forty thousand dollars", "You what?", "say nothing". *(Channel sheet 2.)* The whisperers are Remy and Ana, whose own packs were muted for those minutes. *(Sound log; Remy and Ana, once open: they give the whole talk, and the printed scraps fall inside it.)*
    - They chose the judges' table because it was empty: a jacket on the back of a chair and nobody in it. *(Remy; Ana, who nearly sat on it: "Mind the jacket."; Tasha, once open, who saw them there and saw the chair.)*
    - So the "live" channel proves where the jacket was. It says nothing about her. Her own voice is on it at 12:21:46 and next at 12:40:10.
 2. **She took her note to his door after he had gone to his room, and she lied about it.**
    - In his breast pocket, pinned by the blade, is a tasting note in her hand: "TASHA — she is making the beurre blanc again." *(Exhibit 2; her score sheet for the hand; she admits writing it.)* Her story: she slid it to him at the table as he got up.
-   - Tasha began the sauce again only when Gil Navarro came to her station, and her first act when he came was to mute her pack: 12:23:00. *(Sound log; Tasha, once open; Ana, once open; Dana's text to Gil at 12:22:00 and camera 6, once Dana is open.)*
+   - Tasha began the sauce again only when Gil Navarro came to her station, and her first act when he came was to mute her pack: 12:23:00. *(Sound log; Tasha, once open; Ana, once she is shown Tasha's account; Dana's text to Gil at 12:22:00 and camera 6, once Dana is open.)*
    - Marcel got up from the table at 12:21:40, was at his door at 12:22:10, and switched his pack off inside at 12:22:40. *(His channel sheet; Jonah Pruitt.)*
    - So the note was written after he had gone, and it was carried to him. It was in his pocket when the knife went in.
    - At 12:27 his lawyer, on the telephone, heard a knock, and Marcel said: "Someone's at the door. Claude, I'll call you back." He never did. *(Claude Arceneaux; the missed calls at 12:33 and 12:36.)* He was dead by about 12:34. *(The medical examiner.)*
    - At 12:27 every other person in the building is placed: Dana on talkback with six others; Remy on his own channel with three of the crew; Ana on her own channel at her station; Tasha and Gil at her stove; Jonah outside.
-   - Cornered on the note, Odette admits she went to his door. She says he was alive when she left.
+   - At 12:27 nobody else could have reached that corridor. The only ways off the kitchen set are the gap, in sight of the craft table, and the arch, past station 2. *(Sam Tran and Curtis Hebert; Tasha; Dana's camera 6.)*
+   - Cornered on the note by Dana's text, Odette admits she went to his door. She says he was alive when she left. There was no second visitor: everyone else is placed until he was dead.
 
 ## The false trails
 
@@ -49,10 +50,10 @@ What the player must say at the gathering:
 ## Ground rules
 
 - **The building.** Stage 4 is one building. The stage door, on the south side, is the only way in or out during taping; a guard sits at it and logs everyone. The elephant door is shut. The fire exit at the end of the talent corridor is alarmed, and the panel shows no alarm.
-- **Who was inside.** Hair, makeup and wardrobe wrapped at 11:30 and left by the stage door at 11:32 (guard's log). Catering is a truck outside. Everyone inside the building during the hold is named under "Where the crew were".
+- **Who was inside.** Hair, makeup and wardrobe broke at 11:30 and left by the stage door at 11:32, due back at two for the presentation (guard's log). Catering is a truck outside. Everyone inside the building during the hold is named under "Where the crew were".
 - **The floor.**
   - The **craft table** is just inside the stage door, outside the walls of the set. From it you cannot see the cook stations, the archway or the tasting room.
-  - The **kitchen set** is walled on three sides. Station 1 (Ana) is on the west, station 2 (Tasha) on the east, facing each other. The pantry, with its fridge, is in the north-west corner. There is a gap in the south wall of the set, facing the craft table.
+  - The **kitchen set** is walled on all sides; the robotic cameras hang from the grid above it. Station 1 (Ana) is on the west, station 2 (Tasha) on the east, facing each other. The pantry, with its fridge, is in the north-west corner. **The only ways on or off the set are the gap in the south wall, which faces the craft table and is in plain sight of it, and the archway.** To reach the arch from station 1 a person must walk across the floor and past station 2.
   - An **archway** in the north-east corner leads to the **tasting room**: the judges' table and two chairs, facing the arch. The show clock hangs over the arch on the kitchen side. From station 2 you can see through the arch to the judges' table and both chairs; from the judges' table you can see station 2. From station 1 you can see neither the arch nor the table. Whispers at the table cannot be heard at station 2.
   - A **back passage** runs behind the north wall of the set, from the crew restrooms behind the pantry to a second opening into the tasting room. Someone who walks "round the back" from the gap in the set wall can reach the crew restrooms or the tasting room without crossing the kitchen.
   - The **talent door** leads from the tasting room to the talent corridor: dressing room 1 (Devereux), 2 (Leclair), 3 (Castille), the finalists' room, the talent restrooms, and the fire exit. No camera covers the corridor. With the doors shut, nothing in a dressing room can be heard in the corridor or the tasting room, and a low voice in the corridor cannot be heard inside.
@@ -67,11 +68,11 @@ What the player must say at the gathering:
 - **What carries.** The extractor hoods over both stations run all through the hold. Ordinary speech at the judges' table cannot be heard at either station, nor ordinary speech at a station at the judges' table or at the other station. A raised voice carries across the kitchen from station to station, but not into the tasting room and not out to the craft table.
 - **Talkback** is the control room's intercom, heard on crew headsets. Three calls were also put on the floor loudspeaker and heard by everyone on the floor and at the craft table: the hold, the camera order, and "Five minutes, everybody. Priya, batteries."
 - **The hold.** When the showrunner holds the clock, the rule is "hands off": both finalists step back from their stations and touch nothing until the clock restarts. Recording was stopped at 12:20:40 ("stand by to hold"). The clock was held at 12:20:50, frozen at 24:10, and never restarted.
-- **Cameras.** The cameras are robotic, run from the control room, with two handheld operators on the floor. At 12:21:10 the showrunner had every camera stood down: they swing to park and are capped, and anyone on the floor can see it. Nothing was recorded on camera after 12:20:40. One overhead camera (camera 6, over station 2) was still feeding her own desk monitor, unrecorded.
+- **Cameras.** The cameras are robotic, run from the control room, with two handheld operators on the floor. At 12:21:10 the showrunner had every camera stood down: they swing to park and are capped, and anyone on the floor can see it. Nothing was recorded on camera after 12:20:40. One overhead camera (camera 6) was still feeding her own desk monitor from 12:21:10 to 12:39:30, unrecorded and without sound. Its picture takes in station 2 from above and the strip of floor between station 2 and the arch.
 - **Telephones.** Talent and finalists hand in their telephones and watches at call; they are locked in the dressing rooms. Crew keep theirs. The production's contact sheet lists a mobile number for everyone on the show. Marcel's telephone was in his dressing room.
 - **Where the crew were in the hold.**
   - Control room, together from 12:22:00 to 12:44:30: Dana Whitlock, the director, the technical director, the lighting director, the sound mixer Lou Benoit, the script supervisor, and the floor manager Bea Okafor (called up at 12:21:20; in the room by 12:22:00).
-  - Craft table, together: the two camera operators, Sam Tran and Curtis Hebert, and the sound assistant Priya Nair, with Remy. Gil joined them at about 12:40.
+  - Craft table, together: the two camera operators, Sam Tran and Curtis Hebert, and the sound assistant Priya Nair, with Remy. Gil was there, on his telephone, until he went into the set at about 12:22:40, and joined them again at about 12:40.
   - Station 2: the culinary producer Gil Navarro, from 12:22:50 to 12:39:30, but for half a minute at the pantry fridge at about 12:26.
   - Outside the building: the talent assistant Jonah Pruitt, 12:23 to 12:43, at the catering truck.
 - **The prize.** The winner is given the head judge's own chef's knife, engraved. It lay ready on its stand on his dressing table beside his open knife roll. Everyone last saw it at the rehearsal at about ten.
@@ -83,13 +84,13 @@ What the player must say at the gathering:
 
 - **Who:** head judge, executive producer, and the name over seven restaurants. Vain, quick, cruel on camera, a coward off it.
 - **The fact he hid:** a virus in March 2021 took his sense of smell and taste, and they never came back. Since then he has not tasted a dish. Only Odette and his doctor know.
-- **What he wanted:** out, with the name intact, before somebody noticed. He was selling Devereux Hospitality to Calloway Restaurant Partners for $24.5 million, closing Monday 16 November. He had told Dana on Tuesday that there would be no sixth season with him: he was taking a travel programme, with no judging in it, to another network. He had told the network to replace Remy.
+- **What he wanted:** out, with the name intact, before somebody noticed. He was selling Devereux Hospitality to Calloway Restaurant Partners for $24.5 million, closing Monday 16 November. He had told Dana on Tuesday that there would be no sixth season with him: he was taking a travel programme, with no judging in it, to another network. Last month, before he had the travel offer, he had pushed the network to replace Remy.
 - **Why he could treat Odette so:**
-  - The 2014 operating agreement, signed at the divorce when there were two restaurants, lets the majority member redeem the minority member at book value on a sale, on notice given no later than the last business day before closing. So the notice had to go on Friday.
+  - The 2014 operating agreement, signed at the divorce when there were two restaurants, lets the majority member redeem the minority member at book value on a sale, on notice given no later than the last business day before closing. He had it served on that last day, Friday, so that she would have no business day left to take it to a court before the closing.
   - Calloway keeps her on as salaried executive chef. He believed he kept her tongue and lost only her shares.
   - She cannot expose him without confessing five years of her own fraud on the audience and the network.
   - He had it served in the makeup chair because there she could not make a scene.
-- **In the hold:** he went to his room as he always does, sent the assistant for his lunch, switched his pack off and rang his lawyer about Monday. He burns her notes in his basin after each taping.
+- **In the hold:** he went to his room as he always does, sent the assistant for his lunch, switched his pack off and rang his lawyer about Monday. He burns her notes after each taping.
 
 ### Chef Odette Leclair, 54 (the killer)
 
@@ -107,7 +108,7 @@ What the player must say at the gathering:
   - 12:24:40: she hung her jacket on the back of her chair and went through the talent door. She stood in her own dressing room with the notice in her hand, put it back in her bag, and at 12:27 knocked at his door.
   - 12:27 to 12:30: he opened; she said "It's me"; he said "Come in. Shut the door." She gave him the note. He read it and put it in his breast pocket. She spoke of the notice. (The words are under "Fixed lines".)
   - 12:30: she took the prize knife from its stand and drove it into his chest, through the pocket and the note. He was sitting, half turned to the mirror. Her hand held on the grip.
-  - 12:30 to 12:37: she wiped the handle with a side towel from his knife roll, rinsed the towel and her hands in the basin, looked at her hands and cuffs under his lamp. His telephone lit twice: "Claude Arceneaux". She did not touch it. She left at 12:37; the door locked behind her.
+  - 12:30 to 12:37: she wiped the handle with a side towel from his knife roll, rinsed the towel and her hands in the basin, looked at her hands and cuffs under his lamp. She left the towel wrung out in the basin: wet, it could not go back in the roll, and a towel in her hand in the corridor would be worse. His telephone lit twice: "Claude Arceneaux". She did not touch it. She left at 12:37; the door locked behind her.
   - 12:38:20: back in her chair with her jacket on. The tasting room was as she had left it.
 - **Why she left the note:** the blade went through it. To take it she would have had to draw the knife, and a drawn knife bleeds.
 - **What she knows that she must never say:** that his telephone lit twice with Claude's name; that the note was in his breast pocket; that the towel is in the basin; that his pack was off on the table; anything said in the room.
@@ -115,14 +116,14 @@ What the player must say at the gathering:
 - **Public story:** "I was at the judges' table for the whole hold, going over my notes. My microphone was live the whole time. Ask the sound people what they have." She says "live", never "on me". Asked whether she left the table: "No."
 - **Why that story:** the cameras were parked and nobody was in the tasting room, so nobody can say she was not there, and the log is hard evidence. Any walk down the corridor puts her twenty feet from the body.
 - **Why her story about the note:** the note says the girl is making the sauce again, and she knows that began after Marcel had gone. But the cameras were parked before he got up, nobody was in the room but Jonah at the door, and the fixing of the sauce is a secret that Dana, Gil and the girl will all deny. If none of them talks, nobody can say to the minute when the girl began. To say "I took it to his door" puts her at his door.
-- **Her retreats, in order, each only when forced:**
-  1. *Asked about her jacket before anyone has said the table was empty:* "I don't remember. It's warm under those lamps."
-  2. *The whispering on her channel is read to her:* "I said no such thing. Then somebody stood behind me and whispered. I was reading. I don't look up for the help."
-  3. *Told the table was empty, or the chair had only a jacket on it:* "Then that was when I went to the ladies' room. One doesn't log these things." *And the microphone?* "In my jacket, I suppose. On the chair. I said it was live. It was." *Why was the jacket off?* "The lamps."
-  4. *The note:* "I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I slid it to him as he got up." *Gil?* "The producer came over afterwards. What a producer does is the showrunner's business."
-  5. *Told that the girl began again only when Gil came, after Marcel had gone:* "Then the girl is wrong about the minute. She was crying."
-  6. *Shown as well the log (Tasha muted at 12:23:00, Marcel at his door at 12:22:10) or Dana's text:* "Very well. I took it to his door. He opened it, I put it in his hand, and I went on to the ladies' room. He was alive." *Why did you lie?* "Because the last person to see a dead man alive is the one you people arrest."
-  7. *Told that he was dead by about 12:34, that everyone else in the building is placed, and that she was out of her chair from before 12:27 until after 12:35:* "I have nothing more to say until my lawyer is here."
+- **Her retreats, in order.** She is careful, and she gives ground only to a source. To anything the detective merely asserts she says, "Who says so?" A retreat is forced only when the detective puts to her the actual statement or exhibit named below.
+  1. *Asked about her jacket, at any time before retreat 3:* "I don't remember. It's warm under those lamps." Asked where a judge's microphone is fitted: "Ask the sound girl."
+  2. *The whispering on her channel is read to her from the sheet:* "I said no such thing. Then somebody stood behind me and whispered. I was reading. I don't look up for the help."
+  3. *Tasha's sighting alone* (the chair empty, Remy and Ana standing by it) does not move her: "The girl is the one you have asked not to leave. She would say anything. Ask Mr. Castille and Ms. Reyes whether they stood at my chair." She reckons those two are hiding something worth forty thousand dollars and will deny it. *When Remy or Ana has said the table was empty and her jacket on the chair:* "Then that was when I went to the ladies' room. One doesn't log these things." *Why was the jacket off?* "The lamps." *And the microphone?* "Ask the sound girl. I said it was live. It was." Only when Dana or Remy has said the microphone is under the lapel: "Then it was in the jacket, on the chair. I said it was live. It was."
+  4. *The note, whenever she is asked about it:* "I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I slid it to him as he got up." *Gil?* "The producer came over afterwards. What a producer does is the showrunner's business."
+  5. *The sauce was begun again only when Gil came.* Before Tasha has said so: "The girl herself says she got it back before the hold." When Tasha's account, or Ana's, is put to her: "Then the girl is wrong about the minute. She was crying." Two cooks and a clock nobody could see do not move her further.
+  6. *Dana's text is shown to her (12:22:00: "Stn 2. Fix her sauce. Kill her mic first."), or Dana's account of camera 6, with Marcel on his own sheet at his door at 12:22:10:* "Very well. I took it to his door. He opened it, I put it in his hand, and I went on to the ladies' room. He was alive." *Why did you lie?* "Because the last person to see a dead man alive is the one you people arrest." *The knock the lawyer heard?* "Then that was me. He opened the door, and he was alive when I left it." (If this is forced before retreat 3, it carries retreat 3 with it.)
+  7. *Told, with the medical examiner's note and the others' accounts, that he was dead by about 12:34, that everyone else in the building is placed, and that she was out of her chair from before 12:27 until 12:35:* "I have nothing more to say until my lawyer is here."
 - **The notice** is not her secret. She does not offer it. Asked straight out about the sale: "Yes. He is selling. I was told this morning, in the makeup chair. I read it and I went to work." Asked the figure, before her secret is out: "Book value. Ask the lawyers what that comes to." Asked how she took it: "I had made my peace with it."
 - **What breaks her secret:** the note together with Ana's account of why she was sacked. Not the note alone ("He performs. I draft. That is thirty years of habit."). Not Ana alone ("A cook he dismissed."). Not Remy on her pen ("I fidget.").
 - **After her secret is out:** she admits that he could not taste, the five years, the pen, the notes, the butter and what she let happen to Ana, and that the restaurants are worth what they are because of her tongue. She gives the figure: "Four hundred and twelve thousand dollars. Of twenty-four million." Why the jacket goes on the chair: "Because I would not tell a man what his own food tastes like into a microphone." Why not today, then? "Today he had his lines already." Her lies about the crime stand until each is forced.
@@ -152,14 +153,15 @@ What the player must say at the gathering:
 - **Why she then tells all of it:** once a finalist is talking, the fix will come out, and a finalist charged with murder is worse for her than a finalist who cheated. She is a realist.
 - **After:**
   - The text to Gil, and its time, on her telephone. (She did not delete it: the carrier has it, and so does Gil's telephone.)
-  - Camera 6, the overhead on station 2, was on her own desk monitor from 12:22:50 to 12:39:30, unrecorded. She watched Gil and Tasha at the stove. Tasha never left it. Gil was out of the picture for half a minute.
+  - Camera 6 was on her own desk monitor from 12:21:10 to 12:39:30, unrecorded. From 12:21:10 Tasha stood with her hands over her face and touched nothing. At 12:22:50 Gil came into the picture, pointed at her pack and drew a finger across his throat. Then she watched the two of them at the stove. Tasha never left it. Gil was out of the picture for half a minute at about 12:26. Nobody crossed the floor between station 2 and the arch in all that time.
+  - Gil's reply to her text, on her telephone, at 12:39:45: "Done. It's holding."
   - When she capped the cameras at 12:21:10 both judges were still in their chairs. She saw nothing of the tasting room after that.
   - *Only if asked how the sheets decide who is speaking:* "They don't. The logger can't tell one voice from another. Whatever a microphone hears goes on that channel's sheet."
   - *Only if asked where a judge's microphone is:* in the jacket; wardrobe sewed the pocket.
-  - *Only if asked about Odette's jacket or what she does in a hold:* "She hangs it on her chair and goes off down the talent corridor. I have five seasons of footage of that jacket on that chair."
+  - *Only if asked about Odette's jacket or what she does in a hold:* "She hangs it on her chair and goes off down the talent corridor. In an ordinary hold the wide camera stays up. I have five seasons of footage of that jacket on that chair."
   - Marcel told her on Tuesday he was leaving the show. She did not know about the restaurants.
   - At 12:50 she told Gil what to say, and what to tell Tasha.
-- **Before her secret is out** she gives none of the three "only if asked" answers. Asked, she says: "Ask sound. I make television."
+- **Before her secret is out** she gives none of the three "only if asked" answers. Asked, she says: "Ask sound. I make television." Her reason: every question about sound is a question about the mutes, and one of those mutes is hers.
 
 ### Remy Castille, 41
 
@@ -167,7 +169,7 @@ What the player must say at the gathering:
 - **Wants:** to be out of debt, and to keep the job. **Fears:** the network learning that the host bet on the result.
 - **Secret:** he has forty thousand dollars on Ana to win, laid through his brother-in-law Dale's account, and on Wednesday evening he telephoned her the theme, which he had from his host's script that morning.
 - **Public story:** at the craft table with the camera operators all through the hold, but for five minutes in the crew men's room. "I muted the pack. You'd mute too."
-- **What happened:** Ana came to the gap in the set wall at 12:30:30 and tilted her head. He said "Back in five. Nature calls," muted at 12:30:50 and went round the back. She was waiting by the crew restrooms. He said "Tasting room. It's empty," before he had looked, and led the way: Marcel always goes to his room in a hold, and Odette's jacket is always on the chair and Odette gone. He put his head in first and beckoned. He did not think about what is sewn into a judge's lapel. He told her of the bet to make her believe she would win: he is careless, and he was desperate.
+- **What happened:** Ana came to the gap in the set wall at 12:30:30 and tilted her head. He said "Back in five. Nature calls," muted at 12:30:50 and went round the back. She was waiting by the crew restrooms. He said "Tasting room. It's empty," before he had looked, and led the way: Marcel always goes to his room in a hold, and Odette's jacket is always on the chair and Odette gone. He put his head in first and beckoned. He did not think about what is sewn into a judge's lapel. He chose the room over the passage because the crew use the passage for the restrooms and nobody comes into the tasting room in a hold; and when he looked through the arch, Gil had his back to it. He told her of the bet to make her believe she would win: he is careless, and he was desperate.
 - **Before his secret is out** he will not talk about the tasting room at all, because that is where he was. Asked about Odette's jacket or what she does in a hold: "Today I was at the craft table."
 - **What breaks it:** Tasha's sighting at the judges' table, together with the whispering on channel sheet 2 in the minutes he was muted; or Ana's account. When the lines are read to him he knows his own words and is frightened. He says: "All right, cher. Those are my words. Ask me." He says nothing about the microphone unless asked.
 - **After:** the bet, the call on Wednesday, the whole talk from its beginning, which is the jacket (under "Fixed lines"). The table was empty: jacket on the chair, her pad, her green pen, her score sheet. The talent door was shut. He heard nothing. He looked through the arch and saw Gil at Tasha's stove. He left first, at about 12:35. *If asked about the jacket:* "She sheds it every hold. Five seasons. Says the lights cook her. Jacket on the chair, Odette gone." *If asked where a judge's microphone is:* "Under the lapel. I've watched Priya thread it a hundred mornings." *If asked about Marcel's tasting:* "In five seasons I never once saw him speak before she did something with that pen."
@@ -179,7 +181,7 @@ What the player must say at the gathering:
 - **Secret:** she has known the theme since Wednesday, from Remy. She did not ask for it. She practised the cure for two days.
 - **Public story:** at her station with her hands off, but for five minutes in the crew ladies' room, pack muted. Of her words at 12:27: "She picked up a spoon in hands-off. I called it."
 - **What happened:** she watched Gil rebuild Tasha's sauce, called across at 12:26:52, was told to take it up with Dana, and at 12:30:20 muted and went to fetch Remy. She meant to report it, and went to him first because he had given her the theme: if the network looked at this finale it would look at all of it, and she wanted to know what he would say. He talked her out of it.
-- **Once told that Tasha has admitted the fix,** she confirms it at once: what she saw, Gil's words to her, that Tasha never left the stove. She still hides the meeting.
+- **Once Tasha's own account of the fix is put to her** (not a bare claim that Tasha has talked: to that she says, "Has she? Then she'll tell you herself."), she confirms it at once: what she saw, Gil's words to her, that Tasha never left the stove, and that she herself was at station 1 until she walked out through the gap. She still hides the meeting.
 - **What breaks it:** Tasha's sighting, together with her own mute time and the whispering on channel sheet 2.
 - **After:**
   - The theme; the talk; the bet, which she first heard of at that table.
@@ -209,7 +211,7 @@ Quoted speech must be the same in every file.
   - "And if I say so? If I say what you can't taste?"
   - "You'll say nothing. You never have. Monday, Odette. Don't make a scene."
 - **Remy at the craft table, 12:30:40:** "Back in five. Nature calls." **In the back passage:** "Tasting room. It's empty." **12:35:50:** "What did I miss?"
-- **At the judges' table, 12:31:20 to 12:34:40** (whispered):
+- **At the judges' table, 12:31:40 to 12:34:40** (all of it whispered, the first exchange included):
   - As she went to sit: Remy: "Mind the jacket." Ana: "Whose is it?" Remy: "Odette's. She sheds it every hold."
   - Ana: "They're fixing her sauce. Gil's at her stove. He's doing it for her."
   - Remy: "I saw."
@@ -220,6 +222,7 @@ Quoted speech must be the same in every file.
   - Ana: "She can't win on a sauce somebody else made."
   - Remy: "She won't win. You're better. I've got forty thousand dollars that says you're better."
   - Ana: "You what?"
+  - (She turned away from him and stood for a full minute looking through the arch at Tasha's stove. He waited.)
   - Remy: "Forty thousand. So cook. Say nothing."
 - **The Wednesday call, about nine in the evening:** Remy: "It's citrus, cher. You never heard it from me." Ana: "I didn't ask you for that." He rang off.
 - **Bea on talkback, 12:39:30:** "Five minutes, everybody. Priya, batteries."
@@ -251,6 +254,7 @@ Quoted speech must be the same in every file.
 | 12:22:10 | Marcel at his door, to Jonah. | Corridor | Jonah; channel 1 |
 | about 12:22:30 | Jonah back through the tasting room, alone. Odette is in her chair. He goes out by the back passage. | | Jonah; Odette |
 | 12:22:40 | Marcel's pack off. | Dressing room 1 | sound log |
+| 12:22:40 | Gil leaves the craft table and goes in through the gap. | | Sam, Curtis, Remy |
 | 12:22:50 | Gil reaches station 2. | Station 2 | Tasha, Ana, Odette (through the arch), Dana (camera 6) |
 | 12:23:00 | Tasha mutes. The split sauce goes in the bin; a new pan goes on. | Station 2 | the same; sound log |
 | 12:23 | Jonah out by the stage door. Marcel telephones Claude Arceneaux. | | guard's log; Arceneaux |
@@ -263,9 +267,9 @@ Quoted speech must be the same in every file.
 | 12:27 to 12:30 | The note; the notice; his answer. | Dressing room 1 | Odette |
 | 12:30 | She stabs him once, through the pocket and the note. | Dressing room 1 | Odette |
 | 12:30:20 | Ana mutes and leaves her station. | | Tasha; sound log |
-| 12:30:30 | Ana at the gap in the set wall; then round the back, where she waits. | | Remy, Sam, Curtis, Priya |
+| 12:30:30 | Ana at the gap in the set wall; then round the back, where she waits. | | Remy, Sam, Curtis |
 | 12:30:40, 12:30:50 | Remy excuses himself, mutes, goes round the back. | Craft table | the same; channel 3; sound log |
-| 12:31:20 to 12:34:40 | Remy and Ana at the judges' table. | Tasting room | Remy, Ana; channel 2 |
+| 12:31:40 to 12:34:40 | Remy and Ana at the judges' table. First whisper on channel 2 at 12:31:50. | Tasting room | Remy, Ana; channel 2 |
 | between 12:31 and 12:35 | Tasha looks up at the clock and sees them, and the chair. | | Tasha |
 | 12:33 | Arceneaux rings back: no answer. | | the telephone |
 | 12:35:00 | Remy leaves, then Ana. Remy unmutes at 12:35:40; Ana is back at her station and unmutes at 12:36:00. | | sound log; channel 3 |
@@ -273,7 +277,7 @@ Quoted speech must be the same in every file.
 | 12:30 to 12:37 | Odette wipes the handle, washes, leaves. | Dressing room 1 | Odette |
 | about 12:38 | Gil mounts the butter himself. | Station 2 | Tasha, Ana, Dana |
 | 12:38:20 | Odette is back in her chair with her jacket on. | Tasting room | Odette |
-| 12:39:30 | Bea: "Five minutes." Gil steps back and goes out through the gap to the craft table. | | talkback sheet; Sam and Curtis |
+| 12:39:30 | Bea: "Five minutes." Gil steps back and goes out through the gap to the craft table. At 12:39:45 he texts Dana: "Done. It's holding." | | talkback sheet; Sam and Curtis; Dana's telephone |
 | 12:40:05 | Priya checks Odette's pack at the table. Then Remy 12:41, Ana 12:42, Tasha 12:43 (unmuted 12:43:20). | | Priya's statement; the sheets |
 | 12:43 | Jonah in by the stage door with the tray; through the tasting room at about 12:43:30, where Odette is in her chair. | | guard's log; Jonah |
 | 12:44 | He knocks, gets no answer, opens with his card, finds Marcel. | Dressing room 1 | Jonah |
@@ -307,17 +311,17 @@ In `briefs/exhibits.md`. Eleven: the body and the knife; the note in the pocket;
 8. **Why.** The sale agreement: Monday, $24.5 million, the minority member redeemed at book value. From Odette, once her secret is out, the figure: $412,000. And, from Ana's story and the note, what she had been to him for five years.
 
 **Order of opening**
-- *At the start:* the exhibits; first accounts; only Tasha's secret can be broken. At 12:27 three people are unplaced: Tasha, Gil and Odette. The note could, on the exhibits alone, have been written in the forty seconds before Marcel got up.
-- *First layer:* Tasha. She gives her own and Gil's whereabouts, the moment the sauce was begun again, and Remy and Ana at the judges' table.
-- *Second layer:* Dana (Tasha's account with the lighting director who never left her room); Ana and Remy (Tasha's sighting with the mute times and channel sheet 2). They give the empty chair, the jacket, the whole talk, where a judge's microphone is, the text and its time, camera 6.
-- *Third layer:* Odette's secret (the note with Ana's story of the butter). It gives the figure, the depth of the motive and the reason the jacket was on the chair.
-- Proof 2 has one witness and the log at the first layer and is firm at the second. Proof 1 has one witness at the first layer and is firm at the second. The partner asks his question ("Whose voice does a microphone record: its wearer's, or whoever is standing beside it?") only after Remy or Ana has admitted the talk at the table.
+- *At the start:* the exhibits; first accounts; only Tasha's secret can be broken. At 12:27 three people are unplaced: Tasha, Gil and Odette. The note could, on the exhibits alone, have been written in the forty seconds before Marcel got up. A bluff gets nothing from Odette: she asks who says so.
+- *First layer:* Tasha. She gives her own and Gil's whereabouts, the moment the sauce was begun again, and Remy and Ana at the judges' table by an empty chair. Ana, shown Tasha's account, confirms the fix. Odette holds against both: she sends the detective to Remy and Ana, and says the girl is wrong about the minute.
+- *Second layer:* Dana (Tasha's account with the lighting director who never left her room); Ana and Remy (Tasha's sighting with the mute times and channel sheet 2). They give the empty chair, the jacket, the whole talk, where a judge's microphone is, the text and its time, camera 6. Each is needed: Remy or Ana forces Odette off the table (retreat 3); Dana's text forces her to his door (retreat 6); Dana or Remy supplies the lapel.
+- *Third layer:* Odette's retreats 3 to 7, and her secret (the note with Ana's story of the butter). The secret gives the figure, the depth of the motive and the reason the jacket was on the chair.
+- The partner asks his question ("Whose voice does a microphone record: its wearer's, or whoever is standing beside it?") only after Remy or Ana has admitted the talk at the table.
 
 ## Elimination
 
 - **Dana:** in the control room with six others from 12:22:00 to 12:44:30, on the talkback sheet from 12:20:50 and at 12:27:05.
-- **Tasha:** at her stove with Gil from 12:22:50 to 12:39:30; seen by Ana until 12:30:20 and by Dana on camera 6 for all of it; then at her station in Ana's sight until Priya came. Gil's block capitals are on the sticky note at her station.
-- **Ana:** at her station until 12:30:20 (Tasha; her own words on channel 4 at 12:27:04, at the minute of the knock); at the judges' table from 12:31:20 to 12:34:40 (channel 2); back at her station at 12:36:00.
+- **Tasha:** at her stove with Gil from 12:22:50 to 12:39:30; seen by Ana until 12:30:20 and by Dana on camera 6 for all of it; then at her station in Ana's sight until Priya came. Gil's block capitals are on the sticky note at her station, and his reply to Dana at 12:39:45 says the sauce is done. She could not have left the set unseen: the gap is watched from the craft table (Sam and Curtis) and the arch is on camera 6.
+- **Ana:** at her station until 12:30:20 (her own words on channel 4 at 12:27:04, at the minute of the knock; nobody came out through the gap before her at about half past, say Sam and Curtis; nobody crossed to the arch, say Tasha and Dana's camera 6); at the judges' table from 12:31:40 to 12:34:40 (channel 2); back at her station at 12:36:00.
 - **Remy:** at the craft table with three of the crew until 12:30:50 and from 12:35:50 (channel 3 carries their voices with his); at the judges' table between (channel 2).
 - **Odette:** her channel proves where her jacket was. Three people say she was not in it. Her note reached him in his room.
 - **Gil:** at station 2 with Tasha until 12:39:30, then at the craft table. **Jonah:** outside from 12:23 to 12:43 by the guard's log; Marcel had been dead ten minutes when he opened the door. **The rest of the crew:** in two groups, each in sight of the others.
@@ -328,7 +332,7 @@ In `briefs/exhibits.md`. Eleven: the body and the knife; the note in the pocket;
 - The detective cannot listen to the recording tonight. The sheets are speech only.
 - Tasha's silence about what she saw, before her secret is out, is fear and an instruction, not strict self-interest.
 - Remy chose a table with a microphone hanging on a chair, and told the bet to the person threatening to report. He is careless, and he was desperate.
-- Tasha's alibi rests on three suspects (herself, Dana, Ana), on Gil's handwriting at her station, and on the camera operators seeing Gil come out of the set at about 12:40. Gil himself says nothing tonight.
+- Tasha's alibi rests on three suspects (herself, Dana, Ana), on Gil's handwriting at her station, on Gil's text to Dana at 12:39:45, and on the camera operators, who saw Gil go into the set and come out and nobody else use the gap but Ana. Gil himself says nothing tonight.
 - Odette's story about the note is a gamble on three people keeping the fix secret. It is the best of bad choices.
 
 ## Liberties
@@ -356,6 +360,14 @@ In `briefs/exhibits.md`. Eleven: the body and the knife; the note in the pocket;
 - The medical examiner gives a latest time of death. Makeup and wardrobe are out of the building. Gil is placed after 12:39:30. The locks keep no record.
 - Odette has a reason for the story she chose, a last retreat ("I took it to his door. He was alive."), and a final refusal.
 - Dana is broken by the re-plot that needed nobody on the floor. Marcel has reasons for the day he chose.
+
+## Changes in Version 2.1 (after the second test round)
+
+- Odette gives ground only to a source. Tasha's sighting alone no longer moves her off the table: Remy or Ana must confirm it. Dana's text, not the log, forces her to his door. She no longer says where the microphone is until Dana or Remy has.
+- The kitchen set has two ways out, the gap and the arch, and both are watched. This closes Ana's three unwitnessed minutes and gives Tasha's alibi a source who is not a suspect.
+- Camera 6 runs from 12:21:10 and shows the floor to the arch. Gil's reply to Dana at 12:39:45 is on her telephone.
+- The first whisper is at 12:31:50, so Remy has time to walk. There is a minute's silence before his last line.
+- Smaller: the ash is gone from the basin; the loudspeaker is kept out of the logger; Jonah was not looking at the table; the public brief reports the hold as the suspects' own accounts; Marcel has a reason for the last permitted day.
 
 ## Open points for the owner
 

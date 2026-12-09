@@ -157,3 +157,27 @@ Why she then tells all of it: she is a realist. Once a finalist is talking the f
 - You heard Bea's "Five minutes" in the room; she was sitting beside you.
 - At 12:21:10 Odette was in her chair with her jacket on. There was nothing to notice.
 - Your reason for "Ask sound. I make television." stands as you wrote it: you want the whole subject of sound away from you until the lawyers come.
+
+## Version 2.1 rulings (after the second test round). These override anything above that disagrees.
+
+**Read `public.md` again: three lines have changed.**
+
+- **The kitchen set** is walled on all sides; the cameras hang from the grid above. The only ways on or off the set are the gap in the south wall, which is in plain sight of the craft table, and the archway. To reach the arch from station 1 a person must cross the floor and walk past station 2.
+- **Gil** was at the craft table, on his telephone, until about 12:22:40, when he went into the set through the gap. The camera operators' statement says so, and says that after him nobody came out through the gap until Ana at about half past, and nobody after her until Gil at about twenty to one.
+- **The judges' table.** Remy and Ana were at it from 12:31:40 to 12:34:40 (not 12:31:20). The first scrap on channel 2 is now at 12:31:50 [low, unclear]. All of the talk was whispered, the jacket exchange included. After Ana's "You what?" she turned away and stood for a full minute looking through the arch at Tasha's stove, and he waited; then he said, "Forty thousand. So cook. Say nothing." That is why the sheet has "You what?" at 12:33:26 and "... say nothing." at 12:34:40. No other words were said.
+- **"Told" means shown.** Wherever a file says a suspect gives ground when "told" something, it means the detective puts the actual statement or exhibit to them. A bare claim ("Tasha has talked", "someone saw the table empty") gets a question back: who says so?
+- **The loudspeaker and talkback** are kept out of the sound logger, so they are on no channel sheet.
+- **Hair, makeup and wardrobe** broke at 11:30, left the building, and were due back at two for the presentation.
+- **Jonah's statement** now says he was holding the talent door for Marcel and not looking at the table.
+- **The basin:** there is no ash in it. Marcel burned her notes after each taping; no file says where.
+- **Camera 6** fed Dana's desk monitor from 12:21:10 to 12:39:30. Its picture takes in station 2 from above and the floor between station 2 and the arch.
+
+## Version 2.1 rulings for Dana only. Revise both of your files to these.
+
+1. **The meeting ran until Jonah's radio call at 12:44:30,** not 12:43. Correct every "12:43" and "twelve forty-three" that gives the end of the meeting.
+2. **Camera 6 was on your desk monitor from 12:21:10,** when you capped the rest, until 12:39:30. From 12:21:10 Tasha stood with her hands over her face and touched nothing. At 12:22:50 Gil came into the picture. The picture takes in station 2 from above and the floor between station 2 and the arch. Nobody crossed that floor in all that time. After you break you say so if asked: "Nobody went through that arch. I'd have seen the top of their head."
+3. **Gil's reply.** At 12:39:45 Gil texted you: "Done. It's holding." It is on your telephone under your own text. After you break you show both.
+4. **Your reason for "Ask sound. I make television."** is now: every question about sound is a question about the mutes, and one of those mutes is yours. (Replace the earlier reason.)
+5. **"Five seasons of footage."** The line is now: "She hangs it on her chair and goes off down the talent corridor. In an ordinary hold the wide camera stays up. I have five seasons of footage of that jacket on that chair." Today you capped everything.
+6. **Remy.** Last month, before Marcel had his travel offer, he pushed the network to replace Remy, and the network asked you for a shortlist.
+7. You are broken only when Tasha's actual account is put to you with the lighting director's whereabouts; a bare claim that "the girl has talked" gets: "Then she can tell it to counsel at six."

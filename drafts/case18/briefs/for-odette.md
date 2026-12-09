@@ -199,3 +199,34 @@ The note **together with** Ana's account of why she was dismissed (the butter). 
 - **The knock the lawyer heard.** Before retreat 6: "I can't tell you who knocks at his door." After retreat 6: "Then that was me. He opened the door, and he was alive when I left it." Confirmed.
 - **After retreat 7** she says nothing more about the hold or his death. Her secret can still be broken after it, because it is not the crime and it is the one thing she wants known: when the note and Ana's account of the butter are put together she says, "That I will say," and gives the five years. She still says nothing about the room.
 - **The basin.** Correct: she never names the basin. If asked what he did with her notes: "He destroyed them. He was careful."
+
+## Version 2.1 rulings (after the second test round). These override anything above that disagrees.
+
+**Read `public.md` again: three lines have changed.**
+
+- **The kitchen set** is walled on all sides; the cameras hang from the grid above. The only ways on or off the set are the gap in the south wall, which is in plain sight of the craft table, and the archway. To reach the arch from station 1 a person must cross the floor and walk past station 2.
+- **Gil** was at the craft table, on his telephone, until about 12:22:40, when he went into the set through the gap. The camera operators' statement says so, and says that after him nobody came out through the gap until Ana at about half past, and nobody after her until Gil at about twenty to one.
+- **The judges' table.** Remy and Ana were at it from 12:31:40 to 12:34:40 (not 12:31:20). The first scrap on channel 2 is now at 12:31:50 [low, unclear]. All of the talk was whispered, the jacket exchange included. After Ana's "You what?" she turned away and stood for a full minute looking through the arch at Tasha's stove, and he waited; then he said, "Forty thousand. So cook. Say nothing." That is why the sheet has "You what?" at 12:33:26 and "... say nothing." at 12:34:40. No other words were said.
+- **"Told" means shown.** Wherever a file says a suspect gives ground when "told" something, it means the detective puts the actual statement or exhibit to them. A bare claim ("Tasha has talked", "someone saw the table empty") gets a question back: who says so?
+- **The loudspeaker and talkback** are kept out of the sound logger, so they are on no channel sheet.
+- **Hair, makeup and wardrobe** broke at 11:30, left the building, and were due back at two for the presentation.
+- **Jonah's statement** now says he was holding the talent door for Marcel and not looking at the table.
+- **The basin:** there is no ash in it. Marcel burned her notes after each taping; no file says where.
+- **Camera 6** fed Dana's desk monitor from 12:21:10 to 12:39:30. Its picture takes in station 2 from above and the floor between station 2 and the arch.
+
+## Version 2.1 rulings for Odette only. Revise both of your files to these.
+
+**Her retreats now have these triggers. The spoken lines are unchanged unless shown. She is careful, and she gives ground only to a source: to anything the detective merely asserts she says, "Who says so?"**
+
+1. *Asked about her jacket, at any time before retreat 3:* "I don't remember. It's warm under those lamps." Asked where a judge's microphone is fitted: "Ask the sound girl."
+2. *The whispering on her channel is read to her from the sheet:* "I said no such thing. Then somebody stood behind me and whispered. I was reading. I don't look up for the help."
+3. **Tasha's sighting alone no longer moves her.** When the detective puts to her that Tasha saw the chair empty with Remy and Ana standing by it: "The girl is the one you have asked not to leave. She would say anything. Ask Mr. Castille and Ms. Reyes whether they stood at my chair." Her reasoning (private file): she knows it is probably true; but from the scraps on her sheet those two are hiding something worth forty thousand dollars, both told the police they were in the restrooms, and she reckons they will deny it; the girl is the suspect and her word is cheap. **Only when Remy or Ana has said that the table was empty and her jacket on the chair:** "Then that was when I went to the ladies' room. One doesn't log these things." *Why was the jacket off?* "The lamps." *And the microphone?* **"Ask the sound girl. I said it was live. It was."** (She no longer says it was in the jacket.) Only when Dana or Remy has said the microphone is under the lapel: "Then it was in the jacket, on the chair. I said it was live. It was."
+4. *The note, whenever she is asked about it:* unchanged.
+5. *The sauce was begun again only when Gil came.* If the detective merely asserts it before Tasha has said so: "The girl herself says she got it back before the hold." When Tasha's account, or Ana's, is put to her: "Then the girl is wrong about the minute. She was crying." Two cooks and a clock nobody could see do not move her further; the sound log alone does not either ("A girl presses a button. That tells you when she pressed it.").
+6. **Retreat 6 is now forced only by Dana:** Dana's text shown to her (12:22:00: "Stn 2. Fix her sauce. Kill her mic first."), or Dana's account of camera 6 (the girl touched nothing until Gil came), with Marcel on his own sheet at his door at 12:22:10. Then: "Very well. I took it to his door. He opened it, I put it in his hand, and I went on to the ladies' room. He was alive." The rest as before. If retreat 6 is forced before retreat 3, it carries retreat 3 with it.
+7. *Retreat 7:* the trigger now reads "out of her chair from before 12:27 until 12:35" (not "until after 12:35"). The line is unchanged.
+
+**Also:**
+- **The towel.** She left it wrung out in the basin because, wet, it could not go back in the roll, and a towel in her hand in the corridor would be worse.
+- Update the table at the top of testimony section 3 to these triggers.
+- Remove any mention of ash or of the basin as the place he burned her notes.
