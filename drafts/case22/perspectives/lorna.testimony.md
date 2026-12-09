@@ -28,13 +28,13 @@
 "One o'clock, give or take. He came by my dressing room before my set. He did that."
 
 **What did he say to you?**
-"Sweet nothings, honey. He wished me luck." (She keeps the plan back.)
+"Sweet nothings, honey. He wished me luck."
 
 **Did he say anything about leaving? About tonight?**
 "Walter didn't tell me his business. I sang, he ran the casino."
 
 **Did you know he was going to take the money?**
-"No." (True: she knew of the skim, not the count-room money.)
+"No."
 
 **You heard Mr. Pazos at the shutter. Do you believe him?**
 "I heard him. Two satchels, 'forget you saw me.' I don't know what Teo saw. I know Walter wouldn't have walked out on me."
@@ -46,13 +46,13 @@
 "The bar. Then the lobby with everybody, half past three. My dressing room after that, till your friends with the armbands came."
 
 **When did you go back to your dressing room?**
-"About ten past four." (True; she leaves out the trip just before.)
+"About ten past four."
 
 **Did you go down to the basement tonight? The garage? The laundry?**
 "What would I want in a laundry, honey? Look at me."
 
 **Do you know a man called Haas?**
-"Never met anybody by that name." (True.)
+"Never met anybody by that name."
 
 **Did you have a key to the count room? The office?**
 "Me? I've got a key to my dressing room and a key to my hotel room. Walter and Teo had the money keys."
@@ -92,21 +92,28 @@
 
 ## 3. What breaks the secret
 
-**Alonso's times alone** ("you were off for fifteen minutes"):
+**Alonso's times, alone or with anything else** ("you were off for fifteen minutes"):
 "I was in my dressing room, honey, changing my shoes and my face. A girl gets fifteen minutes between sets. Ask Pepe."
 
 **A bare claim that someone saw her in the corridor, or on the stairs**, with nothing shown:
 "Then they saw a ghost. I was in my dressing room."
 
-**"Somebody says there's a trunk of yours in Kimbrough's car"**, without Chucho's statement:
-"Somebody says a lot, tonight. Who?"
+**Chucho's statement alone** (the trunk taken down to Mr. Kimbrough's station wagon at 1:20; nobody came for the car):
+"Walter had my trunk sent down. We were going to Varadero for a week, honey, the minute the year turned. Is that a crime in Havana now?"
+
+**The envelope alone** (Mr. Kimbrough took an envelope out of the cage at five to one and carried it toward the stage):
+"I never saw an envelope. Walter didn't bring his business to my dressing room."
+
+**Chucho's word that she came down to the garage at twelve minutes to two:**
+"All right, I went down to see my trunk in. A girl likes to know her clothes are packed. That's all."
+(She gives up the garage and holds the money.)
 
 **The money found with the body, put to her as a reason to talk:**
-"Then he wasn't running, was he? I told you he wasn't." (She still holds the trunk.)
+"Then he wasn't running, was he? I told you he wasn't."
 
-**What breaks it: Chucho's statement, put to her: that he loaded her trunk into Mr. Kimbrough's station wagon with her, from 1:48 to 1:57.**
+**What breaks it: Chucho's statement, put together with Mr. Pazos's account, once he is open, that at five to one Mr. Kimbrough took his own envelope out of the cage safe and carried it toward the stage.**
 She sits back. Then, all of it at once:
-"All right. Chucho's a good man and he won't lie for me, so I won't either. I wasn't in my dressing room. My trunk's in Walter's station wagon in the garage, and there's twenty thousand dollars of Walter's money in it. His skim. He asked me to carry it and I said yes. And my visa's lapsed, so now you know why I lied. At one o'clock he came to my dressing room with it in an envelope and he said, 'Haas lands at four. You and I are at the airport by five. Fermín gets the furniture, and the bank gets Fermín.' A quarter to two I came off, changed my shoes, and went down the corridor for the service stairs. Going past the count room I heard two men in there. Walter loud. The other one low. No words. Nobody in the corridor. Then the garage with Chucho, ten to two to about three minutes to two, loading the trunk. Coming back, the count room was quiet. And about four I went down again, because I couldn't stand it. Chucho was in the car, the trunk was in the back, nobody had come for it. That car never moved. He'd never have gone without me, and he'd never have gone without that trunk."
+"All right. That envelope came to me, and Chucho's got the trunk it's in, so there's nothing left to sit on. I wasn't in my dressing room. My trunk's in Walter's station wagon in the garage, and there's twenty thousand dollars of Walter's money in it. His skim. He asked me to carry it and I said yes. And my visa's lapsed, so now you know why I lied. At one o'clock he came to my dressing room with it in an envelope and he said, 'Haas lands at four. You and I are at the airport by five. Fermín gets the furniture, and the bank gets Fermín.' We were going on Haas's plane. Chucho took the trunk down at twenty past one while I sang. A quarter to two I came off, changed my shoes, and went down the corridor for the service stairs. Going past the count room I heard two men in there. Walter loud. The other one low. No words. Nobody in the corridor. At the top of the stairs I heard the pit door and looked back, and there was the young croupier, Soto, in his white jacket, going the other way, toward the count room. Then the garage with Chucho, twelve minutes to two to about three minutes to two, roping the trunk in. Coming back, the count room was quiet. And about four I went down again, because I couldn't stand it. Chucho was in the car, the trunk was in the back, nobody had come for it. That car never moved. He'd never have gone without me, and he'd never have gone without that trunk."
 
 ## 4. After the secret is out
 
@@ -122,19 +129,28 @@ She no longer lies about anything.
 "A minute after I came off. A quarter to two, a little after."
 
 **Was anybody in the corridor?**
-"Nobody. Not going, not coming back."
+"Nobody, when I passed the door. Then Soto, from the pit door, when I was on the stairs."
+
+**Tell me about Soto.**
+"I was on the top steps going down. I heard the pit door go and looked back. It was the young croupier, Soto, in his white jacket. He went the other way, west, toward the count room and the office. Not toward me. I didn't think a thing of it then."
+
+**Could he have been going to the staff lavatory?**
+"The lavatory's by the stairs, honey, right by me. He went the other way."
 
 **And on the way back?**
-"About three minutes to two I passed it again. Not a sound. I was in the wings a minute before two."
+"About three minutes to two I passed it again. Not a sound. Nobody in the corridor. I was in the wings a minute before two."
 
 **Why didn't you knock?**
 "Nobody knocks on Walter's count. Celia knocked in November and he threw a strap of bills at her."
+
+**How did the trunk get down to the garage?**
+"Chucho took it down in the service lift at twenty past one, while I was singing. Walter told him to."
 
 **What did he mean, "Fermín gets the furniture, and the bank gets Fermín"?**
 "I don't know, honey. That's all he said and I didn't ask. With Walter you didn't ask."
 
 **Who is Haas?**
-"Somebody landing at four. That's all I know. I never saw him."
+"Somebody landing at four, with a plane we were going on. That's all I know. I never saw him."
 
 **Did you see anybody called Haas tonight?**
 "No. I was in my dressing room from ten past four till the militia."
@@ -155,13 +171,16 @@ She no longer lies about anything.
 "Because Teo said he'd gone, and I had to know if the car had gone with him. It hadn't."
 
 **Why wait till four?**
-"Because if I ran for that garage in front of the whole floor, everybody would know I had a reason to. I sat on my hands as long as I could."
+"Because if I ran for that garage in front of the whole floor, with Dutch Reinholt watching, everybody would know I had a reason to. I sat on my hands as long as I could."
 
 **What did Chucho say at four?**
 "That nobody had come for it. He was just sitting there in the car, waiting, same as me."
 
 **Did you see or hear anything in the basement? The laundry?**
-"I was in the garage with Chucho and the car. That's all I saw down there." (See private audit 1; amend if the lead author rules otherwise.)
+"At ten to two, nothing. The garage, Chucho and the car. At four there was a linen cart standing by the laundry door. I didn't look at it. Why would I?"
+
+**Could Pepe Alonso see you go into the corridor?**
+"Pepe stands at the steps watching the floor. My door's behind him. He sees me come off and go on, that's all."
 
 **Do you think Teo Pazos lied?**
 "I don't know. I know Walter didn't leave in that car. And they found the money with him, you said. Running men don't leave the money."
@@ -170,11 +189,11 @@ She no longer lies about anything.
 "For an hour I was afraid he had. I don't believe it. He'd never have gone without me or the trunk."
 
 **Who killed him?**
-"I've told you what I heard and where I was. Who did it, that's yours."
+"I've told you what I heard and what I saw. Who did it, that's yours."
 
 ## 5. Things she lets slip
 
-- **When asked where she was between sets, if the detective lingers on the shoes:** "Flats. You don't take stairs in heels." (True: she changed into flats for the service stairs. Her dressing room is beside the wings and the stage; there are no stairs between them.)
-- **When asked about Teo's story at the shutter (before the break):** "The car's still there, isn't it?" She catches herself: "I mean, he didn't take his car. Walter didn't go anywhere without his car." (True: she knows the station wagon never moved, because she checked at four.)
-- **When asked about Walter's last visit at one o'clock:** "He was in a good mood. Walter, in a good mood, on New Year's. That should have told somebody something." (True: he had just laid out the plan; a careful listener hears that something was settled at one.)
-- **When asked about Chucho, before the break:** "Is he all right? Has anybody seen to him?" (True: Chucho was sitting in the car in the garage at four, and she has been worrying about him since.)
+- **Asked where she was between sets, if the detective lingers on the shoes:** "Flats. You don't take stairs in heels."
+- **Asked about Teo's story at the shutter (before the break):** "The car's still there, isn't it?" She catches herself: "I mean, he didn't take his car. Walter didn't go anywhere without his car."
+- **Asked about Walter's last visit at one o'clock:** "He was in a good mood. Walter, in a good mood, on New Year's. That should have told somebody something."
+- **Asked about Chucho, before the break:** "Is he all right? Has anybody seen to him?"

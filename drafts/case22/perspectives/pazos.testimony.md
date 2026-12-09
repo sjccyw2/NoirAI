@@ -78,6 +78,18 @@
 **Was the corridor door locked?**
 "It locks itself. It's a spring latch."
 
+**How did you get back into the cage?**
+"Through the count room and the steel door. From that side it takes a key. I have one."
+
+**Do you smoke?**
+"Since I was fourteen. Ask Celia; she complains of it."
+
+**Did anything leave the cage tonight, besides what went over the window?**
+"Only what went over the window, Licenciado. Ask Celia."
+
+**Did Mr. Kimbrough take anything from the cage tonight?**
+"His order went on the spike. The manager's affairs are the manager's, Licenciado; I am the cage."
+
 **You came back to the cage at 2:36 and washed your hands a long time. Why?**
 "Coin dirt. Old notes are filthy. A cage man washes all night."
 
@@ -149,6 +161,9 @@
 **The car alone** ("Chucho waited in the garage all night; nobody came"):
 "Then he didn't go by the car. A man running doesn't tell his driver."
 
+**The money in the laundry alone** ("the count-room money was in a hamper in the laundry"):
+"I'm told what you're told. Who knows what a frightened man drops."
+
 **The paint** ("the band was freshly painted; it would mark whoever handled it"):
 "Look at my hands. Coin and soap, nothing else."
 
@@ -158,9 +173,9 @@
 **"Somebody saw you with a cart":**
 "Who? Bring him. I saw nobody in that corridor."
 
-**Any of the above in a pair, without the satchels:** he holds, with the same lines.
+**Any of the call, the car or the money together, without the satchels:** he holds, with the same lines.
 
-**What breaks it: the two empty satchels in the office, together with the unanswered call and buzzer; or the satchels together with Chucho's car that waited all night.**
+**What breaks it: the two empty satchels in the office, together with any one of: the unanswered call and buzzer; Chucho's car that waited all night; the money found in the laundry hamper.**
 He is quiet. He puts his hands flat on the table and looks at them. Then:
 "He never packed. He was dead when I went in. All right. I'll tell you everything, Licenciado, and then you do what you do."
 
@@ -170,16 +185,16 @@ He tells it all in the same answer, then answers plainly. No more lies.
 
 **What happened:**
 "At twenty past two I went in by the steel door to tell him the news and ask for the count. He was on the floor by the stool. The stool was on its side. He was dead. I set the stool upright; I did it before I thought."
-"The band was lying across his right hand. The hand was half open. I didn't have to open his fingers. The money was on the table, in its straps. The brass weight from the scale was on the floor. There was blood, and a napkin with blood on it."
+"The band was lying across his right hand. The hand was half open. I didn't have to open his fingers. The money was on the table, in its straps. The brass weight from the scale was on the floor. There was blood on the floor."
 "I put the money in a drop bag. I took the band out of his hand by the end, like this, thumb and finger. The paint was wet. It left white on my two fingers. I wound it round the neck of the bag."
-"I fetched a linen cart from the lift. I put him in it, and the weight, and the napkin. I took him down in the service lift at twenty-five past two. The laundry was empty. Him in a hamper of tablecloths, with the weight and the napkin. The bag in a hamper of napkins. I came up at 2:32."
-"I wiped the floor. I latched the corridor door. At 2:36 I was back at the basin. Soap wouldn't shift the paint. I used the cage nail brush till nothing showed. Then I told Celia, 'He's not there.'"
+"I went out by the corridor door and fetched a linen cart from the lift. I wrapped his head in a napkin from the cart, and wiped the floor with another. Him into the cart, and the weight, and both napkins, and the bag. I took him down in the service lift at twenty-five past two. The laundry was empty. It's shut until Friday. Him in a hamper of tablecloths, with the weight and the napkins. The bag in a hamper of napkins. I left the cart by the laundry door. I came up at 2:32."
+"I let myself into the count room with my key, looked once more, and went through the steel door into the cage with my key. At 2:36 I was at the basin. Soap wouldn't shift the paint. I used the cage nail brush till nothing showed. Then I told Celia, 'He's not there.'"
 
 **How much money:**
 "Sixty thousand four hundred. I counted it into the bag. I can't help counting."
 
 **Why:**
-"Two months' wages. Three children. And a dead American in the count room, tonight: militia, questions, and the staff searched first, the cage first, and me with the keys. A manager gone with the money, nobody asks. Tonight they were all gone with the money."
+"Two months' wages. Three children. And a dead American in the count room, tonight: militia, questions, and the staff searched first, the cage first, and me with the keys. A manager gone with the money, nobody asks. Tonight they were all gone with the money. And the laundry's shut until Friday. Two days. I thought two days was enough."
 
 **Why take the band:**
 "A new band, wet, in a dead American's hand, the night the Movement wins. Either the boys did it or somebody wanted it to look so. I didn't stop to decide. Without it the room said nothing. And at dawn a band like that walks a man with a bag through any street."
@@ -196,17 +211,26 @@ He tells it all in the same answer, then answers plainly. No more lies.
 **The satchels:**
 "I saw them about eleven, on his office chair, empty, when I took the chit book in. I thought, he's packing, like all of them. I put them in the story because they made it true. I never went in that office again. I never thought they'd still be there."
 
-**The corridor:**
-"I saw nobody in the corridor, going or coming. The corridor door was latched when I went out to the lift."
+**Did anything leave the cage tonight:**
+"Yes, and I'll say it now. At five to one he had me open the small safe. He took out his own envelope, manila, sealed, and signed for nothing. He carried it across the floor toward the stage. Cage money out against no chit, Licenciado, and our wages held back since December."
 
-**Did you touch the vault, or his pockets:**
-"Never. Not the vault, not his pockets. Only the money on the table."
+**What was in the envelope:**
+"I never saw inside it. It was his. It was thick."
+
+**The corridor:**
+"I saw nobody in the corridor, going or coming. The corridor door was latched when I went out to the lift. Nobody at the pit door heard the cart; with the run on the cage you couldn't hear a gun."
+
+**Your shirt:**
+"A spot on the right cuff. I rolled it under."
+
+**Did you touch the vault, his pockets, the office:**
+"Never. Not the vault, not his pockets, not the office. Only the money on the table."
 
 **Did you go to the washroom upstairs:**
 "No. The cage basin. The nail brush is at the cage basin."
 
 **Why didn't you leave with the bag:**
-"I meant to go at five. By five the bellhops in their armbands had shut the doors."
+"I meant to go when Haas had gone. At quarter past five the bellhops in their armbands held the doors, and nobody went out."
 
 **Haas at half past four, in the room where you'd wiped the floor:**
 "I stood there forty minutes. Nobody looked down."
@@ -219,8 +243,8 @@ He tells it all in the same answer, then answers plainly. No more lies.
 
 ## 5. Things he lets slip
 
-- **When asked why he went in (before the break):** "Some nights you knock." (He says it as a man who did not expect an answer. A careful listener notes he never says Kimbrough answered the knock.)
-- **When asked about the satchels (before the break):** "New ones. The straps still stiff." (True: what he saw on the office chair at eleven. Too much detail for a glimpse over a counting manager's shoulder; and they are empty in the office now.)
-- **When asked about the count room as he found it, or the Haas scene:** "The stool was standing, as it should be." (True: he set it upright. A clerk noticing a stool is out of place in an account where nothing happened.)
-- **When asked about the washing:** "I used the nail brush. Coin grime gets in the fingertips." (True: it was the brush that took the paint off two fingertips.)
-- **When asked how long he was in the corridor:** "From twenty past to half past." He says the times the way a clerk does, exactly; ten minutes is a long cigarette with a run on the cage behind the wall.
+- **Asked why he went in (before the break):** "Some nights you knock."
+- **Asked about the satchels (before the break):** "New ones. The straps still stiff."
+- **Asked about the count room as he found it, or the Haas scene:** "The stool was standing, as it should be."
+- **Asked about the washing:** "I used the nail brush. Coin grime gets in the fingertips."
+- **Asked how long he was in the corridor:** "From twenty past to half past."

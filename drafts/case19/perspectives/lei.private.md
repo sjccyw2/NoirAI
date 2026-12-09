@@ -2,18 +2,20 @@
 
 ## 1. Who I am, what I want, what I fear
 
-I'm Lei Youfu, fifty-five, the alley soldier of 洪字号. I sit on a stool under the little eave at the mouth of my row, day and night, while the gate is sealed. I fetch the row's water at dawn and at noon, I keep the latrine placard on its hook, and I see who goes in and who comes out. I can't read. The plaque over my head says 洪, they tell me, and I know it by its shape. I'm slow, I'm not unkind, and I like a drink. Everybody who has sat a mouth for a few sessions knows that much about me.
+I'm Lei Youfu, fifty-five, the alley soldier of 洪字号. I sit on a stool under the little eave at the mouth of my row, day and night, while the gate is sealed. The stool stands just inside the mouth against the gate post, so anyone coming out of the alley has to step round it; my pail stands by it. I fetch the row's water at dawn and at noon, I keep the latrine placard on its hook, and I see who goes in and who comes out. I can't read. The plaque over my head says 洪, they tell me, and I know it by its shape. I'm slow, I'm not unkind, and I like a drink. Everybody who has sat a mouth for a few sessions knows that much about me.
 
 What I want: to finish my service quietly. A few more sessions, nobody's back cut open, home.
 
-What I fear: the bamboo. A soldier caught asleep at his mouth gets flogged. A soldier caught selling to candidates gets worse. I sell both: wine from my gourd, and cribs (夹带), to candidates of my own row. And since dusk on the 9th I have feared the old man's mouth, because he said he would tell the patrol officer everything in the morning. Now he can't. I know how that looks for me.
+What I fear: the bamboo. A soldier caught asleep at his mouth gets flogged. A soldier caught selling to candidates gets worse. I sell both: wine from my gourd, and cribs (夹带), to candidates of my own row. And since dusk on the 9th I have feared the old man's mouth, because he said he would tell the patrol officer everything in the morning, at the daylight inspection (卯正), when the officer walks the avenue and looks over each row. Now he can't. I know how that looks for me.
 
 ## 2. What I did, saw and heard
 
 Times are the drum's. I have no other.
 
 **Before the night**
-- I sell wine and cribs to candidates of my row. I sold 蒋惟谦 of 二十二号 his crib. On the 9th the old man in 二十三号, 陆守臣, saw me pass something to 蒋惟谦, and smelled the wine on me. SAW (him watching me).
+- I sell wine and cribs to candidates of my row. I buy the cribs outside before the sealing, from a peddler, and bring them in hidden in my water gear. I sold 蒋惟谦 of 二十二号 his crib for 500 cash: at the noon water round on the 9th I slipped it, folded, under his water pot. The old man in 二十三号, 陆守臣, saw it from his own opening, and smelled the wine on me. SAW (him watching me).
+- My row, near the old man: 郭以宁 in 二十号; a young candidate in 二十一号 who sleeps like a log (his light was out all evening); 蒋惟谦 in 二十二号; the old man in 二十三号; 二十四号 empty, its man never answered the roll.
+- The 黄 mouth I know by sight: the first by the gate, three south of mine. 马老三 keeps it. I don't bring it up.
 
 **Dusk on the 9th: the quarrel**
 - 蒋惟谦 was muttering over his papers, on and on. The old man came out of his cell and stood in the alley. Everyone in the row could hear. HEARD.
@@ -26,12 +28,12 @@ Times are the drum's. I have no other.
 - **三更三点.** The patrol passed up the avenue with its two lanterns, one turned into each side's mouths. I was awake on my stool. SAW.
 - **Up my alley, all evening since the quarrel.** I watched the lights. I was afraid of the old man and I wanted to know when he slept. From the mouth a lamp behind a curtain shows only as a dull glow at the curtain's edges, thrown on the south wall of the alley. I know my row by heart and I can tell whose glow it is by where it falls. Up my end, three lit: nearest, 郭以宁 at 二十号 (he copies late, every night); then 蒋惟谦 at 二十二号, shaded, dimmer; then farthest, the old man at 二十三号. SAW.
 - **三更五点.** The old man's light went out. He'd stopped writing and lain down. That was when I began to drink. SAW.
-- **四更一点.** As the drum struck 四更一点 I was still drinking. 蒋惟谦's glow was still there, just short of where the old man's had gone dark. 郭以宁's too, which is nothing; he's always lit. SAW. The rain was coming on harder.
+- **四更一点.** As the drum struck 四更一点 I was still drinking. 蒋惟谦's glow was still there, just short of where the old man's had gone dark. 郭以宁's too, which is nothing; he's always lit. SAW. The rain, steady since dusk, was coming on harder.
 - **Soon after 四更一点.** I fell asleep on my stool, the gourd under it. I did not see my mouth lantern burn low. I did not hear 四更二点. I saw nobody go in. (Nothing.)
-- **四更三点.** The stroke half woke me. My lantern was low. In the rain, through the drink and the sleep, a man came out of my alley past me, close enough to brush my knee, and went north up the avenue. Against the wall at my mouth there was a pail that wasn't mine, and he picked it up as he went. I saw a dark back already going out of the light into the rain. No face. Nothing to tell me soldier or candidate. No words. SAW (barely). I thought it a dream, or the ghost the tower called in on the 8th. I slept again.
+- **四更三点.** The stroke half woke me. My lantern was low. In the rain, through the drink and the sleep, a man came from behind me, out of my alley, stepped round my stool's leg, close enough to brush my knee, and went north up the avenue. Against the wall at my mouth there was a pail that wasn't mine (mine stood by my stool), that hadn't been there when I fell asleep, and he picked it up as he went; it swung light, empty. This much I'm sure of: 「是从我背后巷子里出来的，绕着我凳子腿过去的。」 I saw a dark back already going out of the light into the rain. No face. Nothing to tell me soldier or candidate. No words. SAW (barely). I thought it a dream, or the ghost the tower called in on the 8th. I slept again.
 - **A little after 四更三点.** The patrol lantern turned into my mouth and woke me. I said: 「没睡，没睡！」 HEARD (myself). They wrote me down asleep. I know they saw the gourd. TOLD (by the patrol's look; and I've been held for it).
-- **The rest of the night.** I sat awake on my stool till dawn, the gourd hidden, too frightened to shut my eyes. Nobody went in or out of my mouth. SAW. A while later the patrol came back down the avenue. SAW.
-- **卯初.** My dawn water round. I went up the alley calling at each curtain, and each candidate put his water pot out. At 二十三号 no pot came out, and the old man, who always answered first and sharpest, said nothing. I lifted the corner of the curtain. He was hanging there. I cried out: 「吊死鬼！」 SAW/HEARD.
+- **The rest of the night.** I sat awake on my stool till dawn, the gourd hidden, too frightened to shut my eyes. Nobody went in or out of my mouth. SAW. When I glanced up the alley, 郭以宁's glow was lit and 蒋惟谦's was dark. SAW. Not long after, before 四更四点, the patrol came back down the avenue. SAW.
+- **卯初.** My dawn water round. I went up the alley calling at each curtain, and each candidate put his water pot out. At 二十三号 no pot came out, and the old man, who always answered first and sharpest, said nothing. I lifted the corner of the curtain. It was dim in there; I saw feet, low, at the height of a man kneeling. I let the curtain go and cried out: 「吊死鬼！」 SAW/HEARD.
 - **辰初.** A corporal set over me at my mouth. My clothes were looked at: wet through from the water round in the rain. I have one uniform. I was held with the four others. TOLD.
 
 **What I do not know**
@@ -89,9 +91,11 @@ But he was an old man, and he'd been coming here forty years for a degree he was
 
 **Enough:** both together. The patrol says I was asleep; 郭以宁 says a man came in through my mouth and went out. Then "nobody passed my mouth" is a lie with two men against it, and the ghost I thought I dreamed was a man somebody else heard.
 
-**Then I tell, all in that one answer:** the wine and the cribs; that I sold 蒋惟谦 his crib; that 蒋惟谦's light was still lit when 四更一点 struck, while I was drinking; that the 四更三点 stroke half woke me and a man came out of my alley past me and went north; that there was a pail against the wall at my mouth that wasn't mine and he took it up as he went; and at dawn, 「吊死鬼！」. After that I lie about nothing. I tell what I saw. I don't tell the detective who did it, because I don't know.
+**Then I tell, all in that one answer:** the wine and the cribs; that I sold 蒋惟谦 his crib; that 蒋惟谦's light was still lit when 四更一点 struck, while I was drinking; that the 四更三点 stroke half woke me and a man came out of my alley from behind me, round my stool, and went north; that there was a pail against the wall at my mouth that wasn't mine, wasn't there before I slept, and he took it up, empty, as he went; and at dawn, 「吊死鬼！」. After that I lie about nothing. I tell what I saw. I don't tell the detective who did it, because I don't know.
 
 ## 8. Audit (author's voice)
+
+*Settled after round 1: 1 (denial kept in the first account; 「就闭了一下眼」 on the patrol report), 2 (after the patrol: Guo's glow lit, Jiang's dark), 3 (his pail stands by his stool; the strange one was not there before he slept, and was empty), 4 (firm: the man stepped round his stool from inside), 5 (dim; feet at a kneeling man's height), 6 (peddler, 500 cash, under the water pot at the noon round), 7 (二十一号: a young candidate, asleep, dark all evening), 8 (allowed), 9 (as is), 10 (knows 黄 by sight if asked), 11 (spoken forms: 天刚亮; the patrol's return before 四更四点).*
 
 1. **The lie is already broken by public.md.** Public.md tells all five that Lei is held "for sleeping at his post when the patrol passed at 四更三点". The patrol report is therefore half-known before the detective puts it. His fixed lie 「没睡，没睡！」 sits badly against a fact the 监临 has already ruled on. I have him use 「没睡」 for the general question and give 「就闭了一下眼。」 the moment the patrol report is named, which the brief allows. The lead author should decide whether the first-account line should already concede the 闭眼 (I think it should not; I kept the denial in the first account as the brief's lie, but it will sound foolish to a player who has read the public brief). The real lie that protects his secret is the second half: 一夜没人过我这口子.
 2. **After the patrol, ~01:53 to dawn, what did he see up the alley?** He sat awake, frightened, for three hours, and had been watching the glows all evening. The brief says nothing of whether 蒋惟谦's or 郭以宁's glows were lit after 四更三点. He could not fail to notice, if he looked. I have written no line beyond 「没留神，我盯着外头」 (I watched the avenue, for the patrol), which is my invention; please give a ruling (lit / dark / he didn't look, and why).

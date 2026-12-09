@@ -13,35 +13,36 @@ What I fear: two things. Being "the girl on a stick", the one who gave the trick
 I don't carry a watch on stage; there's nowhere to put one in a cloud of chiffon. I count bars. I say "about twenty to ten", "a few seconds", "two bars early". Exact seconds are the stage manager's, not mine.
 
 **Earlier this week**
-- Silas told me he would not leave Agnes. HEARD. (Which day and where, I have not been given; see audit.)
+- Tuesday, in his dressing room: Silas told me he would not leave Agnes. HEARD.
 
 **Two years, every night**
 - At my first rehearsal Mr. Pryce told me, exactly: "If anyone asks who lands you, it's Joe." HEARD.
 - I lie on a padded board hidden in my drapery. A steel bar comes from behind the cloth, through the lap at the edge of the OP pillar behind my head, to a socket under the board, held by a pin. FELT, every night.
 - Joe winds me from behind the cloth. He can't see me. KNOW.
-- Mr. Pryce lands me. He stands in a stage trap behind the cloth, by the pillar, on steps, and looks through a hole in the base of the pillar at my waist. I'm drilled to lie square to that hole. KNOW.
+- Mr. Pryce lands me. He stands in a stage trap behind the cloth, by the pillar, on steps, and looks through a hole in the base of the pillar behind my shoulders, down along me to where I meet the couch. I'm drilled to lie square to that hole. KNOW.
 - On the last bar, every night, I feel the bump of his trap shutting, through the couch. FELT.
 - The company's word is that Joe winds on a lamp worked from the prompt corner. HEARD. I know it's Mr. Pryce's eye that lands me, so I suppose he has some way of giving Joe the stop. I've never asked. That's his business.
 - I am not entranced. I'm awake on the board, eyes shut from start to finish, by drill. I see nothing of the act.
-- At the tabs I pull the pin and push the board under the valance. The drill.
+- At the tabs I roll off the downstage side, pull the pin as I slide out, and push the board under the valance. The drill.
+- On the rise, every night, I hear the pawl click through the couch, like a clock. A "check" is the jolt when a lifter stops and starts again; Joe never gives one.
 - The veiled lady in A1 who takes the hoop is Mrs. Vane. KNOW, as the whole company knows. It's the act's business.
 
 **Saturday 17 March, second house**
 - About five past nine to ten past: the Hindu basket. I'm the girl in it. The daggers go back to the props table afterwards, in the prompt wing. KNOW (they always do).
-- Between the basket and the couch: not given to me (see audit).
+- From the basket (about ten past nine) to about twenty-five to ten: upstairs in the dressing room with the Maidens' dresser, changing. I never touched the daggers after the basket. Down to the couch about twenty to ten.
 - About twenty to ten: the Levitation. On the couch, the bar pinned under my drapery, eyes shut.
 - The rise, in silence. No click. FELT/HEARD (nothing).
 - The hoop pass. I feel nothing of it; I lie still.
 - The descent, on the last strain of the waltz. I count the bars, as I always do. HEARD (the band).
-- Bar 28: Silas's hands came down on my wrist, two bars early. Then his weight on me. He groaned, under his breath. FELT/HEARD. I took it he'd been taken badly. A turn. His heart.
-- I came on down. No check. No bump on the couch: I touched soft, on the last bar. FELT.
+- Bar 28: first Silas jolted, as if somebody had shoved him from behind. Then his hands came down on my wrist, two bars early. Then his weight on me. He groaned, under his breath. FELT/HEARD. I took it he'd been taken badly. A turn. His heart.
+- I came on down. No check. No bump on the couch: I touched soft, on the last bar. He leaned, and I kept coming. FELT.
 - The last bar: through the couch, the bump of Mr. Pryce's trap shutting, same as every night. FELT.
-- The final chord. He did not rise. You never move till the tabs. He fell forward across my shoulder, the right one, the upstage side. FELT. I lay there under him with my eyes shut and the house clapping. I don't know how long; it felt a year.
+- The final chord. He did not rise. You never move till the tabs. He fell forward across my shoulder, the right one, the downstage side, away from the cloth. FELT. I lay there under him with my eyes shut. The length of the chord and a breath; it felt a year.
 - The tabs came in (the log says 9:45:42). The house clapped. HEARD.
-- A couple of seconds after: I pulled the pin and pushed the board under the valance, as drilled. My hands did it before my head caught up. Then I knelt to him, on my own, a few seconds. SAW (eyes open now).
+- At the tabs: I rolled off the downstage side, as drilled, and he came down with me onto the stage in front of the couch. As I slid out I pulled the pin with my free hand; my hands did it before my head caught up. I shoved the board under the valance. Then I knelt to him, on my own, a few seconds. SAW (eyes open now).
 - I said: "Silas!"
 - Mr. Dacre came from the OP wing, turned him over, and called: "A doctor!" SAW/HEARD.
-- Joe came out from behind, a couple of seconds after. He stood over him and didn't touch him. SAW.
+- Joe came round the end of the tabs from the prompt side, some seconds after. He stood over him and didn't touch him. SAW.
 - Mrs. Vane came, later, maybe twenty seconds, and knelt. SAW. (From A1, through the pass door. INFER; I know where she sits.)
 - Mr. Rudd shouted down the cellar stairs: "Coates! Up here! The Professor's down!" HEARD. Mr. Pryce came up after the fireman; in the wing Mr. Rudd said: "Keep back, Mr. Pryce, the doctor's with him." HEARD, or as near as I took in; it's in the public account.
 - Dr. Lund, about a quarter to ten, with Mr. Rudd kneeling beside him holding a hand lamp. The doctor found a stab wound in his back. TOLD (said there, and the sergeant's summary). I never saw the wound. He died about ten to ten.
@@ -101,20 +102,24 @@ I didn't want him dead. Dead, he's no use to me at all: no act, no wages, and my
 
 ## 7. What makes me give it up, and what I then tell
 
-**Not enough:** the board alone ("Joe winds me. That's all I know of the back."). The affair ("Everybody knows."). The blood. Being told I'm suspected.
+**Before the board has been put to me** I am entranced and know nothing of the back, whatever else is said.
 
-**Enough, any one of these, put to me in substance:**
-- that Joe can't see me and the prompt desk has no switch, so who lands me?
-- Mr. Dacre's Preston line: "Landing her true is what your three hundred buys."
-- the hole in the pillar.
+**Not enough:** the board alone ("Joe winds me. That's all I know of the back."). Joe's "I can't see her" alone, or Rudd's "no switch" alone, or the hole alone: "That cloth's older than me. Joe winds me. That's all I know of the back." The affair ("Everybody knows."). The blood. Being told I'm suspected.
+
+**Enough, once the board is out, either of these, put to me in substance:**
+- Joe's own word that he can't see me, together with Mr. Rudd's that there's no switch at his desk: so who lands me?
+- the hole in the pillar together with the trap the house unbolted beneath it.
 
 Then the oath is broken by somebody else already, and I'll not be hanged keeping a trick.
 
-**Then, in that same answer:** "Mr. Pryce lands me. Joe can't see me." He stands in the trap behind the pillar and looks through a hole at my waist; I'm drilled to lie square to it. On the last bar, every night, I feel the bump of his trap shutting through the couch. Tonight the same, on the last bar. Before that, Silas's hands came down on my wrist two bars early, then his weight, and he groaned under his breath. No check, no bump on the couch. You never move till the tabs. He fell across my shoulder.
+**Then, in that same answer:** "Mr. Pryce lands me. Joe can't see me." He stands in the trap behind the pillar and looks through a hole behind my shoulders, down along me; I'm drilled to lie square to it. On the last bar, every night, I feel the bump of his trap shutting through the couch. Tonight the same, on the last bar. Before that, Silas jolted, as if somebody had shoved him from behind; then his hands came down on my wrist two bars early, then his weight, and he groaned under his breath. No check, no bump on the couch: he leaned, and I kept coming. You never move till the tabs. He fell across my shoulder.
 
 After that I answer everything I know, plainly: the rise, the oath word for word, the company's word about the lamp and that I never asked, Mrs. Vane and the hoop. Asked who did it: "Somebody behind that cloth. There's two men ever behind it, and I'll not hang either on my say-so. I felt what I felt." I don't reason it out for the detective.
 
 ## 8. Audit (author's voice)
+
+**Settled after round 1** (lead author; see backbone "Nell Haddon" and tests/round1-repairs.md). 1: she does not know who sets the Bride or where his trap leads; her pre-break answers never endorse "he was below". 2: at the tabs she rolls off the downstage side, he comes down in front of the couch, and she pulls the pin as she slides out; Joe draws the bar. 3: no check; the load reverses at the touch, not before ("he leaned, and I kept coming"). 4: the click is the pawl, heard nightly through the couch; a check is a lifter's stop-and-start. 5: she felt him jolt. 6: dressing room with the dresser 9:12 to 9:36; Tuesday, his dressing room. 7: "the length of the chord and a breath". 8: Dacre's Preston line is no longer one of her keys. Points 9 and 10 stand.
+
 
 1. **`public.md` says Mr. Pryce is below in the trap room during the Levitation; Nell knows he is in a stage trap behind the cloth, at the pillar, until the last bar.** This is the one thing in the public brief she knows to be false (or at least not the whole night), and the sergeant's summary ("Mr. Pryce was below the stage in the company's trap room, with the fireman at its door") repeats it. She holds it under the oath. Builders must make sure her pre-break answers never endorse that sentence: she says "I was on the couch; I don't know where anybody was", never "yes, he was below". I have written it that way. Related, and not given: who sets the Bride while Pryce is at the pillar, and where his stage trap leads (down to the cellar? into the trap room?). She would not know and I have not guessed.
 

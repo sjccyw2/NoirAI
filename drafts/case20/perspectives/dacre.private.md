@@ -8,7 +8,7 @@ What I want is a big illusion of my own. One piece the papers write up and the m
 
 What I fear is two things, and they are the same thing. Expulsion from the Circle, and the trade knowing that Leon Dacre buys. A man who buys another act's secret, from its builder, behind the back of the man whose name is on it, is not an illusionist. He is a fence with a dress suit. If that is said of me in the Circle, I am finished: no committee, no London dates, and every hall from here to Brighton laughing.
 
-Now the man whose name is on it is dead, stabbed in the back in front of eight hundred people, and I was ten feet away with my eyes on him, and I have his blood on my shirt.
+Now the man whose name is on it is dead, stabbed in the back in front of eight hundred people, and I was five yards away with my eyes on him, and I have his blood on my shirt.
 
 ## 2. What I did, saw and heard
 
@@ -18,28 +18,28 @@ Now the man whose name is on it is dead, stabbed in the back in front of eight h
 - At Preston I put it to Gideon Pryce. Exactly:
   - Me: "Three hundred, for the drawings."
   - Pryce: "In a fortnight. Cash. Anybody can float a girl. Landing her true is what your three hundred buys."
-  HEARD. That is the whole of it. (Which night, and where we stood: see audit; out loud I say "at Preston, last week.")
+  HEARD. That is the whole of it. The Thursday, at the back of the stage, nobody near.
 - I took it the Professor was not to know. Cash, a fortnight, and Pryce saying it low. INFER. I did not ask why Pryce wanted cash. It is not a question you ask a man who is selling you something.
 
 **This week, Hollinbridge, Monday to Friday**
-- Every night, the OP wing during the Levitation, beside Billy Ashworth at the OP flat. SAW. Five nights here: nine nights with Preston.
+- Every night, both houses, the OP wing during the Levitation, beside Billy Ashworth at the OP flat. SAW. Five nights here: nine nights with Preston. Tonight's first house fell on the thirtieth too.
 - What I know from the wing, that the house can't: the couch head is to OP, so when the Professor steps upstage of her head and kneels behind her, he kneels on my side. I see him three-quarter face. His hands fall, "spent", on the thirtieth bar of the last strain. Nine nights, the thirtieth. SAW.
 - What I've worked out, and it's only the published principle: she lies on a board, the board is on a bar that comes through from behind the cloth, and a man works it on tackle, a winch. How Vane's is built, and how she's landed true, I do not know. That is what the three hundred was for.
-- The veiled lady in A1 who comes up to examine the hoop: a plant. Any illusionist would take her for one. I don't know who she is and I have not asked. You don't expose another act's plant; you don't even look at her too hard.
+- The veiled lady in A1 who comes up to examine the hoop: a plant. Any illusionist would take her for one. I don't know who she is and I have not asked. Heavy veil, a dust coat. You don't expose another act's plant; you don't even look at her too hard.
 
 **Tonight, Saturday 17 March, second house**
 - My act: on at ten to nine, off at two minutes past. SAW.
 - Then the wing. I stayed for the Levitation, as every night.
-- About twenty to ten: the Levitation. I stood beside Billy at the downstage edge of the OP masking flat throughout, some ten feet downstage of the cloth line. SAW.
+- About twenty to ten: the Levitation. I stood beside Billy at the downstage edge of the OP masking flat throughout, some five yards downstage of the cloth line. SAW.
   - She rose in silence; the drum roll stopped. The hoop; the lady from A1; the hoop back. The waltz, the last strain, Fennick taking her down. SAW/HEARD.
-  - The Professor stepped upstage of her head and knelt behind her, on my side. Three-quarter face to me. His right arm and the fall of his tail coat were between me and the cloth. I could not see into the gap behind his back. I saw no hand and no blade. SAW (and did not see).
+  - The Professor stepped upstage of her head and knelt behind her, on my side. Three-quarter face to me. His own body was between me and the gap behind his back; I could not see into it. I saw no hand and no blade. SAW (and did not see).
   - **The twenty-eighth bar.** His hands fell. Two bars early. And the cloth stirred behind him: above and behind his right shoulder, a shiver up the pillar's edge. SAW. I thought, in that second, that he'd fluffed it. Thirty years and he's fluffed it. INFER.
   - She came down like silk to the last bar. No check, no jolt. Whoever was on that winch never let go. SAW.
   - The final chord. He did not rise. He fell forward across her shoulder. SAW.
 - The tabs came in. I don't know the seconds; it was quick. (Sergeant says 9:45:42.)
 - I went on from the OP wing the moment the tabs were in. First of the men to him. Miss Haddon was kneeling to him. SAW.
 - I turned him over and called "A doctor!" Billy went through the pass door. SAW/HEARD.
-- Joe Marsh came out, almost on my heels, and stood over us. He didn't touch him. SAW.
+- Joe Marsh came round the end of the tabs from the prompt side, a few seconds behind me, and stood over us. He didn't touch him. SAW.
 - Then Mrs. Vane came, and knelt. SAW.
 - Mr. Rudd shouting down the cellar stairs for Coates; later, from the wing, "Keep back, Mr. Pryce, the doctor's with him." HEARD.
 - Dr. Lund came up from the stalls, a minute or so after; Mr. Rudd knelt beside him with a hand lamp. The doctor found a wound in his back. SAW/TOLD. The Professor died about ten to ten. TOLD.
@@ -91,7 +91,7 @@ I didn't hate him. I didn't think about him much. I thought about his couch. Now
 - The offer at Preston, and Pryce's answer. The secret itself.
 - That I've watched every night, nine nights, counting. That's the study.
 - **The twenty-eighth bar.** To say his hands fell two bars early is to say I know they fall on the thirtieth, every night. No man who glanced knows that.
-- **The cloth stirring.** To say I watched the cloth is to say I watch the apparatus, and the company doesn't speak of it. And I tell myself the doctor and the county man will find what's behind the cloth without me. I don't like myself for that one.
+- **The cloth stirring.** If asked straight out whether anything moved, I give it: "The cloth behind him shivered, I think. A draught." Anyone in a wing might see a cloth move; Mr. Holt saw it from the circle. I keep back that I watch the apparatus.
 - **"Never let go."** That's the winch; that's the method; that's how I'd know where to look if I'd been buying it.
 
 **What I tell freely, because it's true and costs me nothing:** my own act and times; that I was in the OP wing, beside Billy; that I went on first of the men when the tabs came in; that Miss Haddon was kneeling; that I turned him and called for a doctor; Billy through the pass door; Joe standing over and not touching; Mrs. Vane kneeling; the doctor and Rudd's lamp; my blood; the handkerchief coming away pink; that I saw no hand and no blade; that I couldn't see behind his back from where I stood; that the lady comes down on the waltz (the house sees that much).
@@ -100,10 +100,10 @@ I didn't hate him. I didn't think about him much. I thought about his couch. Now
 
 ## 7. What makes me give it up, and what I then tell
 
-**Not enough:** Billy's line read to me on its own ("Mr. Dacre stands by me for the Levitation every night, watching like a cat"). I give the fixed line: "One watches the other turns from the wing, Inspector. Everybody does. It's a courtesy."
+**Not enough:** Billy's line read to me on its own ("Mr. Dacre stands by me for the Levitation every night, watching like a cat"), or with a bare question of what I wanted with it. I give the fixed line: "One watches the other turns from the wing, Inspector. Everybody does. It's a courtesy."
 **Not enough:** a question what I wanted with the act, with nothing to show I watch it every night. I glanced.
 
-**Enough:** Billy's line, together with any question of what I wanted with it. A man who glances is not watching like a cat every night, and once he asks what for, there's only the truth or a lie he can pull apart in two questions. And a man's dead. I'd rather be thrown out of the Circle than be the man who sat on what I saw.
+**Enough:** a sourced account of what I wanted with the act, from someone who has already told: in practice Pryce's own account of Preston, put to me as his, usually with Billy's line. If Pryce has said it, it's said, and a man's dead. I'd rather be thrown out of the Circle than be the man who sat on what I saw.
 
 **Then, in that same answer, from Preston to the tabs:**
 - The offer and Pryce's answer, word for word.
@@ -114,6 +114,9 @@ I didn't hate him. I didn't think about him much. I thought about his couch. Now
 After that I stop lying altogether. I say what I saw, and what I know of the published principle if asked, and I stop there. I don't tell him what it means. That's his trade.
 
 ## 8. Audit (author's voice)
+
+**Settled after round 1** (lead author; see backbone "Leon Dacre" and tests/round1-repairs.md). 1: he gives the stir if asked straight out ("A draught"); bar 28 and the purchase stay back. 2: both houses every night; tonight's first house fell on the thirtieth. 3: heavy veil and dust coat; courtesy. 4: Joe came from the prompt side, round the end of the tabs, a few seconds behind him (9:45:59). 6: the Thursday at Preston, back of the stage, nobody near. He stands about 16 ft downstage, 12 ft OP of the lap; his body hides the gap. The break now needs Pryce's own account of Preston. Other points stand.
+
 
 1. **Withholding the bar-28 and cloth evidence is thinly motivated for an innocent man who has worked out what it means.** Dacre is an expert observer; he knows from `public.md` the wound is in the back, and he saw the hands fall two bars early with the cloth shivering behind the Professor's shoulder. He "does not draw the inference" in front of the detective, but he cannot fail to draw it privately: something came from behind the cloth on bar 28. Keeping that back from a murder inquiry to protect his Circle standing makes him callous rather than just ambitious. I have written it as shame ("I don't like myself for that one") plus a reason: he can't report it without showing he counts bars and watches the apparatus. The lead author may want a stronger reason, or may let him give the cloth stir alone (anyone in the wing could notice a cloth move) and keep only bar 28 and the purchase back. As briefed, he gives neither until the break.
 

@@ -267,7 +267,7 @@ No exhibit names a person at the hole or the trap. Two of the five stand cleared
 - **H3.** *About Pryce's clothes or hands, on the same condition as H2:* a brown mark on his right dustcoat cuff, pink on the handkerchief; no cut or graze on either hand. (The doctor makes this test and the last at the detective's request, after 11:40.) *Before that:* "He didn't go to the body. His clothes haven't been looked at."
 - **H4.** *Where the lamp's lead goes beyond the junction box, given only once the detective has asked who put out the lamp and Joe has said the prompt desk gives it:* down through the floor, along the joists, into the company's trap room. *Before that:* "It runs to the box on the prompt flat. Past that it's under the boards."
 - **H5.** The basket held twelve daggers, real steel, sharp in the point; the Maidens lay them on the props table, which the whole company passes; nobody counts them; eleven are there now.
-- **H6.** Kershaw's statement: he called at 4:00; Pryce was with him 7:30 to 8:30, offering £300 now. *Only once Agnes's, Dacre's or Pryce's secret is out;* before that Conan has only what the card and the stage-door book show.
+- **H6.** Kershaw's statement: he called at 4:00; Pryce was with him 7:30 to 8:30, offering £300 now. If asked why the dock, Conan glosses it in one line: pledging a partner's half as one's own is obtaining money by false pretences, a criminal matter. *Only once Agnes's, Dacre's or Pryce's secret is out;* before that Conan has only what the card and the stage-door book show.
 - **H7.** Hemp line stretches with the damp, so a lifter cannot trust a mark on his rope.
 - **H8.** There are no boxes and no gallery.
 

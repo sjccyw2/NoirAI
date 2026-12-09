@@ -24,11 +24,12 @@ I count in bars and cues, not minutes. Out loud I say "about"; to the police I g
 - Leon Dacre and I agreed terms for the drawings of the Levitation. Exactly:
   - Dacre: "Three hundred, for the drawings."
   - Me: "In a fortnight. Cash. Anybody can float a girl. Landing her true is what your three hundred buys."
-- No paper passed. Nobody else there. (HEARD; my own words.)
+- The Thursday, at the back of the stage. No paper passed. Nobody else near. (HEARD; my own words.)
 
 **Monday, the get-in here**
 - I wired the lamp's junction box on the prompt-side masking flat, as every Monday. Not to the house prompt desk, which is what the company believe and what I tell them, but by my own lead down through the floor, along the joists, into our trap room, to the brass push on the head of the steps. DID.
 - Wilf Dobson unbolted the sight-trap for us at the company's request, as every house does. He knows a trap is unbolted. He knows nothing of the steps. DID/SAW.
+- I rigged the trap room alone, as every Monday: the canvas, the steps out of my own locked crate, the push. Nobody comes in but me; Joe has never been inside it. DID.
 
 **Saturday 17 March**
 
@@ -44,16 +45,16 @@ I count in bars and cues, not minutes. Out loud I say "about"; to the police I g
 - **About 7:30.** Out by the stage door. It has a book.
 - **7:30 to 8:30, the Station Hotel.** Mr. Kershaw of Moss & Abel. I offered him three hundred now, for time; Dacre's money, when it came. He said Mr. Vane would see me in the dock whatever was paid. So Silas had been to him, or he to Silas. HEARD/INFER. I decided then.
 - **About 8:35.** Back in by the stage door. Decided. Nobody said anything to me about any note from the manager, or clicking, or anything else.
-- **About 9:30.** Passing the props table in the prompt wing. The basket daggers lie there after the basket act, all twelve, as every night. I took one. Point down inside my dustcoat, flat under my left arm, the hilt under the lapel. Nobody looks twice at me by the props table; I am there twenty times a night. DID.
-- **About 9:36.** Down the cellar stairs past Rudd at the prompt desk. SAW him there.
-- **About 9:38.** Into our trap room past Tom Coates and Wilf Dobson, the fireman at his buckets and the carpenter at his winch. Up the steps in the dark at the upstage end. Opened the sight-trap, lifting it quiet under the band. DID. Joe would be in the slot by now: he goes in about a minute before, goes round with his hand lamp, bolts the door, goes to his handle and faces the wall. I heard nothing of him but the winch later. I did not need to. He cannot see the cloth. INFER (from four hundred nights).
+- **About 9:30.** Passing the props table in the prompt wing. The basket daggers lie there after the basket act, where the Maidens lay them; nobody counts them. I took one. Point down inside my dustcoat, flat under my left arm, the hilt under the lapel. Nobody looks twice at me by the props table; I am there twenty times a night. Until 9:36 I was in the prompt wing at the props and my gear. DID.
+- **About 9:36.** Down the cellar stairs past Rudd at the prompt desk. SAW him there. Looked over the finale's flash charge at the chest with Coates.
+- **About 9:38.** Into our trap room past Tom Coates and Wilf Dobson. Set the Bride's catches. **About 9:40,** up the steps in the dark at the upstage end. Opened the sight-trap, lifting it quiet under the band. DID. Joe would be in the slot by now: he goes in about a minute before, goes round with his hand lamp, bolts the door, goes to his handle and faces the wall. I heard nothing of him but the winch later. I did not need to. He cannot see the cloth. INFER (from four hundred nights).
 - **9:40 or so, the act begins.** My working lamp is down at the Bride trap; nothing shows up through the sight-trap or the hole.
 - **The rise.** Drum roll stops; I give the lamp; Joe winds; I watch the board leave the couch; lamp out at the top. SAW.
-  - The rise made no click. I heard the winch but not the pawl. I took it Joe had oiled it. My mind was on bar 28. HEARD.
+  - The rise made no click. I heard the winch but not the pawl. Oil does not silence a pawl; it was held off the ratchet, against my standing order, and Joe had done it. HEARD/INFER. I said nothing to anybody. A lifter who breaks orders and hides it is a better man to look at than I am.
 - **The hoop pass.** I watched the board hold true. SAW.
 - **Bar 1 of the descent.** I lit the lamp. Joe turns back. She comes down. DID/SAW.
-- **Bar 28.** Silas stepped up and settled on his mark; I saw his hip come into the edge of the hole, where it always comes. Then I leaned. Right hand into the lap, to the knuckles. Struck upward. Drew back. My eye was off the hole while I leaned. I saw nothing of him through the cloth. I felt it go in and come out. I heard him, low, through the cloth: a groan. Then back to the hole. I watched the board, as every night. I did not look for him. DID/HEARD.
-- **Bars 29 and 30.** Wiped the blade on the cloth. Slid the dagger into the bottom pocket of the cloth, in front of my chest. Back to the hole. DID. It is there still.
+- **Bar 28.** Silas stepped up and settled on his mark; I saw his coat-tail settle at the edge of what the hole shows, where it always comes. Then I leaned. Right hand into the lap, to the knuckles. Struck upward. Drew back. My eye was off the hole while I leaned. I saw nothing of him through the cloth. I felt it go in and come out; the lap wiped the blade as it came back. My hand was wet from then on. I heard him, low, through the cloth: a groan. Then back to the hole. I watched the board, as every night. I did not look for him. DID/HEARD.
+- **Bars 29 and 30.** Slid the dagger into the bottom pocket of the cloth, in front of my chest, the pocket's open side towards prompt. Back to the hole. DID. It is there still.
 - **The last bar, the instant she touched.** My right hand pressed the push, as every night: lamp out, Joe stops. Pulled the sight-trap shut by its ring. Down the steps. DID. The trap shuts with a bump. I have never thought anybody outside the canvas marks it.
 - **The final chord, overhead.** HEARD. I was in the trap room under my lamp.
 - **Then, under the lamp.** My right hand and my cuff were wet. Dark. SAW. I stood and waited for the clapping to cover me. It came. HEARD.
@@ -71,7 +72,7 @@ I count in bars and cues, not minutes. Out loud I say "about"; to the police I g
 - Whether Rudd will be asked about the lamp.
 - Whether my push and my ring kept anything. I rinsed my hand, not the brass.
 - Whether Nell holds.
-- Why there was no click on the rise, except what I supposed.
+- That Joe could not let his lever go at the lamp-out, being tied; I suppose he held her by hand.
 
 ## 3. What I believe happened
 
@@ -79,7 +80,7 @@ I believe it went as I meant. The house saw a man fall. The cloth is shut and th
 
 I believe the descent was clean; I watched it land soft, the same as always.
 
-I believe Joe is the man they will look at, if they look behind at all. He was sacked in front of all of us; he said "You'll want me before I want you"; he stands alone in the dark at a winch I built so that he can lock her and walk away. I believe that oiled pawl was Joe's doing and nothing more.
+I believe Joe is the man they will look at, if they look behind at all. He was sacked in front of all of us; he said "You'll want me before I want you"; he stands alone in the dark at a winch I built so that he can lock her and walk away. I believe the held-off pawl was Joe's doing, and if it comes out it helps me.
 
 I believe Kershaw went to Silas, or Silas to Kershaw. Somebody showed him that bill. I would like to know who.
 
@@ -101,7 +102,7 @@ I do not grieve him. I am not a fool enough to say so.
 
 **Nell Haddon.** Clever, and sworn. She is the only soul who knows of the steps, because she lands by them: I drilled her to lie square to the hole. At her first rehearsal I told her: "If anyone asks who lands you, it's Joe." She has kept it two years. She was the old man's mistress; everybody knows. Tonight she lay a foot from him when he went over. I don't know what she felt. I hope she holds.
 
-**Agnes Vane.** Exact about money; she keeps the books to the farthing. She checks the kneel from the front every night from A1. She heard the quarrel at 4:20 through the office door. She stood with me at 10:30 to keep the sergeant off the back, for her own reasons, the apparatus being worth what it is. If she ever sees the bill of sale, she will see the signature.
+**Agnes Vane.** Exact about money; she keeps the books to the farthing. She checks the kneel from the front every night from A1; the whole company knows she is the lady with the hoop, and keeps it. Asked about A1: "The company keeps its own business." She heard the quarrel at 4:20 through the office door. She stood with me at 10:30 to keep the sergeant off the back, for her own reasons, the apparatus being worth what it is. If she ever sees the bill of sale, she will see the signature.
 
 **Leon Dacre.** A buyer. A Magic Circle man who cannot afford to be seen buying. He has my word for the drawings at three hundred in a fortnight. He turned Silas over on the stage tonight and called for a doctor. He will keep Preston quiet as long as it costs him nothing; once it costs him, he will sell me to keep his membership.
 
@@ -121,7 +122,7 @@ I do not grieve him. I am not a fool enough to say so.
 
 **The lamp, the steps, the sight-trap, the push.** Not a word until forced. I give the company's version, the one I gave them: the corner gives the lamp; Joe winds. Each step back only when a fact makes me.
 
-**The cuff and the tap.** "Trap grease." Brown drill.
+**The cuff and the tap.** "Trap grease." Brown drill. If the cuff is put to me as blood before the steps: "Who says it's his? I cut myself on the Bride catch this afternoon." There is no cut. Once they say so: "Then your analyst can tell me whose it is. I was setting the Bride."
 
 **The daggers.** "They lie on the props table. Everybody passes it. I pass it twenty times a night."
 
@@ -131,17 +132,20 @@ I do not grieve him. I am not a fool enough to say so.
 
 ## 7. What makes me give it up, and what I then tell
 
-**The secret** (the bill of sale) gives way to either:
+**The secret** (the bill of sale) gives way to any of:
 - Kershaw's card together with Agnes's account of the 4:20 quarrel; or
+- Kershaw's own statement, put to me as Kershaw's; or
 - Dacre's own account of Preston, the three hundred and the words, put to me as Dacre's.
 
-Then, in the same breath, all of the money: the betting, the bill of sale for six hundred to Moss & Abel signed as sole owner, the default, Dacre's three hundred. "Silas shouted. He always shouts. We'd have settled it Monday." I admit Kershaw at the Station Hotel and that I offered him three hundred for time; I say he would not take it. What Kershaw said of Silas and the dock I do not repeat; it is the police by another door.
+The card alone: "A man gives his card to anyone. Silas and I argued about money every week of our lives." I do not know the sergeant found it on him; Silas put it in his waistcoat, that is all I know.
+
+Then, in the same breath, all of the money: the betting, the bill of sale for six hundred to Moss & Abel signed as sole owner, the default, Dacre's three hundred. "Silas shouted. He always shouts. We'd have settled it Monday." I admit Kershaw at the Station Hotel and that I offered him three hundred for time; I say he would not take it. What Kershaw said of Silas and the dock I do not repeat; it is the police by another door. If it is put to me: "Kershaw says a great deal. He's a money-lender."
 
 **The killing** I never give up. I give ground only in this order, and each time only to the fact that forces it, and no further:
 1. The winch or the board put to me, or Joe's account of the lift: Joe winds; any lifter can drop his pawl, step to the lap and be back before she has moved; the prompt desk gives the lamp, I wire it in every Monday.
-2. Rudd's "No switch at my desk for their lamp": I put it out from below when the band stops; I land her by ear.
+2. Rudd's "No switch at my desk for their lamp": not at his desk; there's a switch on our box on the prompt flat, and the house's man works it from the corner, on Fennick's stick; ask Rudd which of his lads. Thin, and I know it: Rudd will say nobody asked him and nobody but he stood in that corner. It buys a minute.
 3. Nell's "Mr. Pryce lands me", or the hole with Dobson's trap, or the lead into the trap room: yes, I watch her down from the steps; it is the one secret worth money; whoever did it reached through the lap from the slot: Joe.
-4. The descent put to me (no check): then someone came past Joe; my eye was at a hole the size of a sixpence.
+4. The descent put to me (no check), with Joe's tied lever: then someone came past Joe; my eye was at a hole the size of a sixpence. They will say a man at the lap stands over my open trap or at my ear, and I have no name to give.
 5. The cuff shown as blood: something wet came through the lap onto my sleeve; I took it for oil off the bar.
 6. The cloth: he didn't rise; I put my hand through the lap to him and it came back wet; I said grease and washed because the steps are the only secret worth money and I'd be blamed.
 7. The time (trap shut on the last bar, push and ring bloody): then I went back up after, to see.
@@ -150,6 +154,9 @@ Then, in the same breath, all of the money: the betting, the bill of sale for si
 The money is the thing I tell when it is lost. The rest I take with me.
 
 ## 8. Audit (author's voice)
+
+**Settled after round 1** (lead author; see backbone "Gideon Pryce" and tests/round1-repairs.md). 1: he knew the pawl was held off and guessed Joe; keeps quiet. 2: retreat 2 is now the switch on the company's box worked from the corner, beaten by Rudd. Also: 9:30 to 9:36 in the prompt wing, 9:36 to 9:38 at the flash chest with Coates, 9:38 the Bride's catches, about 9:40 up the steps; the lap wiped the blade; the pocket opens towards prompt; the cuff stopgap; Kershaw's statement is a third key; he rigs the trap room alone. Remaining points stand or are answered in the backbone.
+
 
 1. **The pawl that did not click (largest).** The brief has him hear a silent rise and suppose Joe "oiled the pawl." Pryce is an instrument-maker who built that ratchet. Oil does not silence a spring pawl riding a ratchet; a silent rise means the pawl is not riding, i.e. held or tied up, against his standing order. He would know that at once, even with bar 28 on his mind. I have kept the brief's belief and the fixed line "Quieter than most nights. Ask Joe.", but the lead author should either (a) let him suspect the pawl was off and keep quiet (which costs his retreat 1 nothing, since he wants Joe blamed, and in fact helps it), or (b) give a reason he could not tell (e.g. band or house noise over the rise; but the rise is in silence, per public.md).
 2. **Retreat 2 is already refuted by public.md, and Pryce knows it.** "I put it out from below, when the band stops. I land her by ear." public.md says Fennick "follows the lady down with his stick and holds the last bar until she has settled". Pryce built the act around that; he would not choose a lie that every member of the company can knock down. Also, "from below" concedes a lead or switch in the trap room, which is one of the triggers for retreat 3. Either make retreat 2 something he might really try, or accept it as a panicked step and have him reach retreat 3 on the same answer.

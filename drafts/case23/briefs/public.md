@@ -18,9 +18,10 @@ The *Bellport Morning Ledger*, Ledger Square, Bellport, a Great Lakes steel city
 - **The switchboard.** A manual cord board in the lobby; the night operator is Agnes Toll. Every call to or from an extension goes through it. Brice's wall line is direct and does not.
 - **The safe.** By custom on election night each ward leader at the party lodges a sealed envelope with Mae, the precinct workers' money, "to be called for". Mae logs each in and out. Nobody opens them.
 - **Trade words** (as the composing foreman, Frank Dolan, would put them): a *take* is a sheet of copy sent down as it is written; *standing type* is set and kept for later; a *page proof* is a print pulled off the locked page; a *replate* means remaking a page for the next run and melting whatever is killed. On election night this plant takes about eighteen minutes from a locked page to papers off the press.
-- **What carries through Brice's door.** A voice raised inside can be heard, and its words made out, in the last eighteen feet and at the foot of the private stair; ordinary talk is a murmur there. Nothing said in the office carries round the blind corner to the alcove, the corridor or the newsroom.
+- **What carries through Brice's door.** A voice raised inside can be heard, and its words made out, in the last eighteen feet and in the open doorway at the foot of the private stair; ordinary talk is a murmur there. Through the shut door at the foot of the stair a raised voice is only a voice: no words. Nothing said in the office carries round the blind corner to the alcove, the corridor or the newsroom.
 - **The private stair** is one straight, narrow flight of twenty-two steps with a door at each end: half a minute for a man taking it steadily.
 - **The fourth floor.** The front stairs and the elevator come up at the west end, by the board room. The anteroom is at the far east end, about a hundred feet along the corridor, half a minute's walk. With its corridor door shut the anteroom is quiet; the party is a murmur.
+- **The bulletins at the party.** The *Ledger*'s City Hall line calls each bulletin up to the board room, where it is chalked on the board within a minute of its issue.
 - **Mr Wheelock's study** has his own direct outside line, dialled, not through the switchboard; nothing records its calls. The anteroom line (402) and Mae's (401) are extensions and go through the switchboard.
 
 ## The people
@@ -54,7 +55,7 @@ And the night:
 - At 12:41 Gus Lindqvist, the night editor, found Russell Brice dead in his office, struck on the head. He came back to the night desk and rang Mae for Mr Wheelock and rang the police. Mr Wheelock went down the private stair at 12:43. The building's doors were shut at 12:44. Nobody has left since. By about a quarter to one it was known on both floors that Brice was dead.
 - Lieutenant Kerrigan arrived at 12:52, and the police surgeon at 1:00. At 12:55 a patrolman sent the guests in the anteroom back to the board room, keeping there only Mae, Mr Wheelock, and the two guests Mae said had used the private stair, Councilman Kolar and Mr Danaher. What was said in the anteroom after that is in the files of those who were there.
 - The *City* edition went to press at 1:06: **GRADY RE-ELECTED**.
-- At 1:15 Mr Wheelock made Ruth Abernathy acting managing editor. Mr Danaher and Miss Abernathy were asked to stay.
+- At 1:15 the patrolman let Mr Wheelock and Mr Danaher leave the anteroom. Mr Wheelock went down and made Ruth Abernathy acting managing editor. Mr Danaher and Miss Abernathy were asked to stay in the building.
 - The detective arrived at 2:30.
 
 ## What has been reported

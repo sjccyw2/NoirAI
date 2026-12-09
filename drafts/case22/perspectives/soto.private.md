@@ -18,18 +18,19 @@ I don't wear a watch at the table. My times are the pit clock's when I say "by t
 
 **Yesterday, Wednesday 31 December**
 - In the afternoon Mirta sewed the band, red over black cotton. TOLD (by her) / SAW (the band).
-- At nine in the evening, in Cayo Hueso, she lettered *M-26-7* on it in white sign-writer's enamel from her husband's shop. TOLD. *(How it came to me between nine and the bar: see audit.)*
+- At nine in the evening, in Cayo Hueso, she lettered *M-26-7* on it in white sign-writer's enamel from her husband's shop. TOLD.
+- At midnight a Movement boy brought it to me in the lobby, in a cigar box. SAW.
 
 **The night**
 - From midnight, guns and fireworks in the street; the floor full, the bar three deep. SAW/HEARD.
-- Twenty past one, at the bar. I had the band out. I shouldn't have. The paint was still wet. Mr. Kimbrough came up behind me, took it out of my hand with his handkerchief, not touching it, and said, in front of the bar: "Not in my house. You want the SIM in here tonight?" HEARD. He folded it into the handkerchief and the handkerchief went toward his jacket. SAW. Which pocket, I didn't see, because Héctor was already leaning over the bar: "Go and wash, chico, you've paint on your fingers." HEARD. He pushed me off down the bar.
-- About twenty-two past one Héctor gave me a rag and white rum. Five minutes rubbing before my fingers were white again. *(Where exactly I washed: see audit.)*
+- My break, a quarter past one, at the bar. Twenty past one: I had the band out to show Héctor. I shouldn't have. The paint was still wet. Mr. Kimbrough came up behind me, took it out of my hand with his handkerchief, not touching it, and said, in front of the bar: "Not in my house. You want the SIM in here tonight?" HEARD. He took it in his handkerchief, and his hand went toward his jacket. SAW. Which pocket, I didn't see, because Héctor was already leaning over the bar: "Go and wash, chico, you've paint on your fingers." HEARD. He pushed me off down the bar.
+- About twenty-two past one Héctor gave me a rag and white rum. At the end of the bar, five minutes rubbing before my fingers were clean again.
 - Twenty-seven past one, back at my table. By the clock.
 - Twenty-seven past one to a quarter to two, dealing. I thought the whole time about where that band was. A man who won't touch wet paint with his own hand doesn't keep it against his good black jacket. He puts it in his overcoat at the first chance, and his overcoat hangs on the stand in his office. INFER. And the jacket was on him, in the count room, where nobody goes. The coat was the only place I could reach.
-- About 1:47, my relief. By the clock. Ruiz relieved me; I went through the pit door, past his stand, into the staff corridor. SAW.
-- Passing the count-room door: two men inside. Mr. Kimbrough's voice, and a lower voice. HEARD. No words. Nobody in the corridor. SAW. He counts alone, always, with the door shut. Two men in there was strange. I noticed it and kept walking.
+- About 1:47, my relief, on schedule. By the clock. Ruiz relieved me; I went through the pit door, past his stand, into the staff corridor. SAW.
+- Passing the count-room door: two men inside. Mr. Kimbrough's voice, and a lower voice. HEARD. No words; through that heavy door I couldn't even tell you the language of the low one. Nobody in the corridor. SAW. I didn't look back toward the stairs. He counts alone, always, with the door shut. Two men in there was strange. I noticed it and kept walking.
 - 1:48. The manager's office. The door wasn't locked; he leaves it open while he counts next door, he always has. Only staff use that corridor. I pushed it to behind me, not shut.
-- His black overcoat on the stand. I turned out every pocket. No band. SAW. *(What was in them: see audit.)*
+- His black overcoat on the stand. I turned out every pocket. Gloves. A cigar case. Matches. A racing paper. Nothing of mine. No band. SAW.
 - Two leather satchels on the office chair, empty. SAW.
 - Through the wall, talk. Not words. HEARD.
 - About ten to two, something heavy against the wall. HEARD. I thought it was the stool. He throws things; he threw a strap of bills at Celia in November. INFER.
@@ -38,9 +39,9 @@ I don't wear a watch at the table. My times are the pit clock's when I say "by t
 - About 1:55, the count-room telephone. It rang and rang. Nobody answered it. HEARD.
 - When the steps had gone and the telephone stopped, I looked on the desk top and in the two satchels. Empty. No band. I didn't open the drawers. I left the coat as it was. I didn't think of the pockets. I thought of my table.
 - I didn't try the count-room door. I've no key, and I was afraid.
-- 1:56 by the pit clock, back through the pit door. I showed my empty hands to the table, palms up, and dealt. SAW (the clock).
+- 1:56 by the pit clock, back through the pit door, after nine minutes, because the tips were at my table. I showed my empty hands to the table, palms up, and dealt. SAW (the clock).
 - **2:15.** The news at my table: Batista is leaving. HEARD. The whole floor at once, and the run on the cage. Everything above happened before I knew.
-- 2:18, the cage window shut. SAW. *(What I did between the news and 2:45: see audit.)*
+- 2:18, the cage window shut. SAW. Play stopped; I was on the floor with everyone, in the crowd at the cage, till the shutter.
 - **2:45**, at the shutter, I heard Pazos tell Reinholt: "At twenty past two I went in. He was putting the money into two satchels. He said, 'Go back to your window, Teo, and forget you saw me.' I stood in the corridor and smoked; I didn't want the crowd. When I looked in again at half past, he was gone, and the satchels with him." HEARD. Two satchels. I'd had my hands in them half an hour before. Empty, then.
 - From half past three, in the lobby, the guests bedding down. Benito's bellhops put on their armbands. I had none to put on. SAW.
 - About half past four, something at the cage. I didn't see it. Afterwards the lobby said Benito had gone in and stopped the Americans taking money out. TOLD. No names, no more.
@@ -73,22 +74,22 @@ I didn't wish him dead. I wished him on the first plane to Miami without his mon
 
 **Don Fermín Echarte.** A gentleman of the old Havana, the Vedado houses, the Spanish manners. The Cuban partner of the Americans: his name on the paper, their hands in the till. He has no money keys and everybody knows what that means. He's polite to the croupiers; I'll give him that. Tonight: I know nothing of where he was.
 
-**Teodoro Pazos.** The cage man. A clerk with twenty years of other men's money through his hands and none of it his. Grey, careful, smokes in corridors. At 2:45 I heard him tell his story at the shutter: twenty past two he went in, two satchels, "forget you saw me." The satchels I believe; I saw them. Whether the voice I heard at a quarter to two was his, I can't say. *(See audit.)* He has a key to that room. So did Kimbrough. Nobody else.
+**Teodoro Pazos.** The cage man. A clerk with twenty years of other men's money through his hands and none of it his. Grey, careful, smokes in corridors. At 2:45 I heard him tell his story at the shutter: twenty past two he went in, two satchels, "forget you saw me." The satchels I believe; I saw them. Whether the voice I heard at a quarter to two was his, I can't say, and I won't say it wasn't. He has a key to that room. So did Kimbrough. Nobody else.
 
-**Lorna Vail.** The cabaret's singer. Kimbrough's woman, everybody knows, nobody says it to her face. Sings well for an American. She was on from a quarter past one to a quarter to two, and again from two. Beyond that, I know nothing.
+**Lorna Vail.** The cabaret's singer. Kimbrough's woman, everybody knows, nobody says it to her face. Sings well for an American. She was on from a quarter past one to a quarter to two, and again from two. Beyond that, I know nothing. I didn't see her in the corridor.
 
 **Harvey Lusk.** A loud American at the tables. Sugar, Tampa, big tips when he wins and big mouth when he loses. Not at my wheel much. I know nothing of him tonight.
 
 ## 6. My cover story, and what I leave out
 
-**The cover.** "On my relief I went to the staff lavatory and had a smoke on the back stair."
+**The cover.** "On my relief I went to the staff lavatory and had a smoke in there."
 - Reason: I was alone beside the count room at the hour he must have died, with the best reason in the hotel to hate him, going through his coat. The Movement won, but I don't know yet whose side this lawyer will take over a dead American. The lavatory and a smoke is what every croupier does on relief; nobody asks twice.
-- The "back stair" is the service stair, at the east end of the corridor. If asked whether anyone passed me, I say nobody did, and I was in the lavatory part of it. *(That is a second lie the first one forces: see audit.)*
+- The staff lavatory is beside the service stairs, at the east end of the corridor, a step from the pit door. My story keeps me off the stair and out of the corridor. If asked whether anyone passed: "Nobody passed. I had the door shut." If asked whether I passed the count room: "I didn't go that way. The lavatory's by the stairs."
 
 **The band.** I don't bring it up. Asked about Kimbrough tonight: he spoke to me at the bar, the way he speaks to staff. If Héctor's account is put to me, I own it: "He took it, yes, in front of the whole bar. So I was angry. A man can be angry and smoke."
 - Reason: the band is my motive. Héctor's account alone doesn't put me in the office.
 
-**The overcoat.** If it's put to me alone: "Somebody turned out his coat. Not me. I was on the back stair with a cigarette, like every relief."
+**The overcoat.** If it's put to me alone: "Somebody turned out his coat. Not me. I was in the lavatory with a cigarette, like every relief."
 
 **The two men, the thump, the steps, the telephone.** I keep them all. I can't have heard them from a lavatory. It costs me; it's the most useful thing I know, and I know it.
 
@@ -102,21 +103,23 @@ I didn't wish him dead. I wished him on the first plane to Miami without his mon
 
 ## 7. What makes me give it up, and what I then tell
 
-**Not enough:** the turned-out coat on its own. Héctor's account on its own. Ruiz's times on their own (nine minutes is a cigarette).
+**Not enough:** the turned-out coat, Héctor's account, Ruiz's times, alone or together (nine minutes is a cigarette, and a coat is anybody's). The singer's word alone that she saw a croupier in the corridor: "The singer saw a white jacket in a corridor. Every croupier in this house wears one."
 
-**Enough:** the coat, put together with Ruiz's times, relieved at 1:47 and back at 1:56. Or Héctor's account, put together with those times: "you went to get it back." Then they have the why and the when in one hand, and the lavatory is a child's story. I'm not a child.
+**Enough:** the singer's word, once she's talking, that from the top of the service stairs she saw me come through the pit door and go west, toward the count room and the office, not to the lavatory; put together with the turned-out coat, or with Héctor's account: "you went to get it back." Then they have me in the corridor going the wrong way and the reason in the same hand, and the lavatory is a child's story. I'm not a child.
 
 **Then I tell everything, in the same breath:**
-- I went to the office for my band. The door was open, as always when he counts. I turned out every pocket of the black overcoat on the stand. No band.
-- Passing the count-room door at about a quarter to two: two men inside, Kimbrough and a lower voice. Nobody in the corridor.
+- I went to the office for my band. The door was open, as always when he counts. I turned out every pocket of the black overcoat on the stand: gloves, a cigar case, matches, a racing paper. No band. I left it turned out.
+- Passing the count-room door at about a quarter to two: two men inside, Kimbrough and a lower voice. I couldn't tell the language through the door, and I won't say whose it was or whose it wasn't. Nobody in the corridor.
 - In the office: talk through the wall, no words. About ten to two, something heavy against the wall; I thought the stool. About 1:53, the latch, one man's steps going fast toward the service stairs, a door banging above. About 1:55, the count-room telephone ringing and ringing.
 - The two leather satchels on the office chair, empty. The desk top, nothing. I didn't open drawers.
 - I didn't try the count-room door. No key, and I was afraid.
-- Back through the pit door at 1:56, hands shown.
+- Back through the pit door at 1:56, hands shown. No bottle, no rag: I never brought one.
 - Mirta made the band yesterday afternoon and lettered it at nine. At twenty past one Kimbrough took it; about twenty-two past Héctor gave me a rag and white rum; five minutes to get the paint off my fingers. The paint was wet.
 - What I heard. Not who. That's the detective's work, and I've done enough damage being clever tonight.
 
 ## 8. Audit (author's voice)
+
+*Settled after round 1: every point below is ruled in the backbone (see its "Changes after round 1" and `tests/round1-repairs.md`); the text above follows the rulings. The cover is now the lavatory alone, off the stair.*
 
 1. **The cover story puts him on the killer's stair.** "A smoke on the back stair" can only mean the service stairs (the staff corridor's only stair; "the service stairs" in public.md). At about 1:53 one man went fast from the count room toward the service stairs and a door banged above. If Soto was smoking on that stair 1:47 to 1:56, the man passed within arm's length. A sharp detective asks "who came up past you?" at once, and Soto must either tell a second lie ("nobody") or admit what he heard, which he cannot do from a lavatory. I have him say nobody passed and hedge that he was in the lavatory part of the time. This is an extra lie the brief does not give him; the lead author should either accept it or move the smoke somewhere else (a lavatory window, the garage, the balcony is upstairs and too far). Also: **where is the staff lavatory?** public.md names no staff lavatory in the corridor. If it is not there, his cover fails on the floor plan.
 

@@ -22,7 +22,7 @@ I wear a wristwatch, but every clock in this hotel tells the same minute, and wh
 
 **Twenty past one, at the bar**
 - Miss Vail singing her second set on the stage across the floor. HEARD.
-- Kimbrough came to the bar end where the croupier Soto was, the kid from roulette. The kid had an armband on. Kimbrough took it off him with a handkerchief, didn't touch it with his fingers, and put it in his pocket. He said: "Not in my house. You want the SIM in here tonight?" SAW/HEARD. In front of everybody. The kid went white and went back to his table.
+- Kimbrough came to the bar end where the croupier Soto was, the kid from roulette. The kid had an armband out. Kimbrough took it off him with a handkerchief, didn't touch it with his fingers, and put it in his pocket. He said: "Not in my house. You want the SIM in here tonight?" SAW/HEARD. In front of everybody. The kid went white and went off down the bar.
 
 **Half past one, at the cage window**
 - I took my chips to the window, twenty-two thousand. Pazos wouldn't cash them. Mr. Kimbrough's standing order: markers are met before chips are cashed. My markers stood at thirty-one. HEARD (Pazos said it). So I cash nothing, and I still owe nine thousand.
@@ -30,7 +30,8 @@ I wear a wristwatch, but every clock in this hotel tells the same minute, and wh
 **Half past one, at the bar**
 - Straight across to the bar. Kimbrough was there, booking a call with Héctor. I didn't catch the number or the name; I wasn't listening to anything but my own blood. SAW.
 - I said to him: "You'll pay me or you'll be sorry, Kimbrough." (My words.) Héctor heard it. Anybody at that end of the bar heard it.
-- He didn't answer. He didn't even look at me properly. SAW.
+- He didn't answer. He didn't even look at me properly. SAW. A couple of minutes later he went off to the cage, and he was back at twenty-five to two.
+- At twenty-five to two Fermín came up to him: "Walter, a word." "Later, Fermín." SAW/HEARD.
 - I stayed at the bar till about twenty-five to two, had a drink to steady myself.
 
 **1:35 to 1:49, the craps table**
@@ -38,7 +39,7 @@ I wear a wristwatch, but every clock in this hotel tells the same minute, and wh
 - 1:49 by the pit clock I sevened out. That was it. I left the table.
 
 **1:49 to 1:51**
-- Across the floor, up the grand stair, along the gallery to the card room. Nobody stopped me and I didn't stop for anybody.
+- Across the floor, up the grand stair by the bar, along the gallery to the card room. Nobody stopped me and I didn't stop for anybody.
 
 **1:51, the card room**
 - Ralph Dekker at his table. Tampa man; I've known him fifteen years. He has a plane chartered out at dawn. I sat down and begged a seat. I told him straight I meant to leave my paper behind.
@@ -49,6 +50,7 @@ I wear a wristwatch, but every clock in this hotel tells the same minute, and wh
 - I went and stood in the doorway for air, smoking. Card-room clock said a couple of minutes to two. SAW.
 - Fermín Echarte came out of the gentlemen's room, across the gallery, wiping his fingers on a handkerchief, and went down the grand stair. SAW.
 - I thought nothing of it. A man dries his hands. I didn't see him go in. I saw nothing on his fingers but the handkerchief. He didn't see me, or didn't let on.
+- Nobody else went in or out of the gentlemen's room while I was up there, only the attendant at the door. I didn't use it myself.
 
 **1:58 to 2:06**
 - Back in the card room with Dekker till five past two. Down the grand stair at six past. Back to craps.
@@ -68,7 +70,7 @@ I wear a wristwatch, but every clock in this hotel tells the same minute, and wh
 - In a lobby armchair with the other guests and a bottle. Chips still in my pockets. Asleep by four. I saw nobody come or go; I was out cold.
 
 **6:40**
-- Woke to the armbands. A Licenciado Ibarra and four militiamen with rifles holding the hotel; nobody leaves without his pass. SAW. Six o'clock had come and gone while I slept. No plane for me.
+- Woke to the armbands. A Licenciado Ibarra and four militiamen with rifles holding the hotel; nobody leaves without his pass. SAW. Six o'clock had come and gone while I slept. The bellhops had held the doors since quarter past five, they told me, and Ralph was turned back at six like everybody. No plane for anybody.
 - Later we were told, all of us together, that Kimbrough had been found dead in the laundry with the money. TOLD.
 
 **What I do not know**
@@ -76,7 +78,7 @@ I wear a wristwatch, but every clock in this hotel tells the same minute, and wh
 - What Fermín was doing in the gentlemen's room, or where he'd been before. I don't guess.
 - Anything behind the north wall. I've never been back there. I'm a guest.
 - Anything of the company's business but Fermín's one line at midnight.
-- Whether Dekker got out, or went to the lobby at six.
+- Anything that happened while I slept but what they told me after.
 
 ## 3. What I believe happened
 
@@ -96,7 +98,7 @@ I'm not sorry he's dead the way you're supposed to be. I'm sorry I said what I s
 
 ## 5. The other four
 
-**Don Fermín Echarte.** A gentleman. Old Havana, real manners, the kind of Cuban who makes Americans feel like hicks without trying. We've drunk together at that bar a dozen nights. At midnight he was frightened, I could hear it: "If that money leaves, Harvey, I lose the house my grandfather built." I felt for him. Today: at the bar at midnight; at a couple of minutes to two, out of the gentlemen's room on the mezzanine, wiping his fingers on a handkerchief, down the grand stair. At the shutter at quarter to three with the rest of us. I suspect nothing of him. A frightened old man with a grandfather's house.
+**Don Fermín Echarte.** A gentleman. Old Havana, real manners, the kind of Cuban who makes Americans feel like hicks without trying. We've drunk together at that bar a dozen nights. At midnight he was frightened, I could hear it: "If that money leaves, Harvey, I lose the house my grandfather built." I felt for him. I don't hand that to a revolutionary's lawyer, the morning the barbudos took the city, about a Cuban gentleman of the old order I drink with. Not unless my own neck needs it. Today: at the bar at midnight; at a couple of minutes to two, out of the gentlemen's room on the mezzanine, wiping his fingers on a handkerchief, down the grand stair. At the shutter at quarter to three with the rest of us. I suspect nothing of him. A frightened old man with a grandfather's house.
 
 **Teodoro Pazos.** The clerk who shut the window on me, twice: once at half past one on Kimbrough's say, once at 2:18 on the President's. Polite, dead-eyed, does what he's told. I believe what he said at the shutter; why wouldn't I? It's the only account there is.
 
@@ -115,31 +117,36 @@ I'm not sorry he's dead the way you're supposed to be. I'm sorry I said what I s
 
 **The threat.** Until somebody puts Héctor's account to me: "I never threatened anybody." Once they do, the fixed line: "I never threatened anybody. I told a man to pay what he owed. Half the room said worse to him tonight." He owed me cash for my chips; that's how I hold it in my own head.
 
-**The craps table.** Pressed: "I was at that craps table from half past one till the roof fell in. Ask anybody who was losing next to me." Reason: I don't want anyone asking Ruiz, and I don't think anyone will.
+**The craps table.** Pressed: "I was at that craps table from half past one till the roof fell in. Ask anybody who was losing next to me." Reason: I don't want anyone asking Ruiz, and I don't think anyone will. Nobody asks a pit boss. And Ralph, skipping out himself, will say nothing.
 
 **Dekker and the plane.** I don't name Dekker. Asked if I went upstairs, I say no. Asked if I know Ralph Dekker: "A Tampa man. Everybody knows Ralph." Reason: Dekker is the plane, and the plane is the markers.
 
 **The markers.** I admit there are markers; the cage knows it, the detective will know it. I don't admit the plan to skip them. Asked how much: the truth, thirty-one. It's on paper in the cage anyway.
 
-**Fermín at midnight and at 1:58.** I don't hide these out of loyalty or anything clever. The 1:58 sighting puts me upstairs, so while I'm holding to the table I can't give it. The midnight line I'd give if asked what Fermín said to me; it costs me nothing.
+**Fermín at midnight and at 1:58.** The 1:58 sighting puts me upstairs, so while I'm holding to the table I can't give it, and after my first retreat I still say I sat at Ralph's table and came down. The midnight line I keep too: I won't hand a revolutionary's lawyer a Cuban gentleman's name for nothing. Asked what Fermín and I talked about: "Sugar, and the weather, and the shooting. What do you talk about at a bar?"
 
-**What I tell freely:** the armband scene at twenty past one, word for word; the refusal at the window and the standing order; the news at 2:15 at the craps table; the shutter at 2:18 and Pazos's paper and words; Pazos's story at 2:45; the lobby from half past three; asleep by four; Ibarra at 6:40; what I think of Kimbrough.
+**What I tell freely:** the armband scene at twenty past one, word for word; "Later, Fermín" at twenty-five to two; the refusal at the window and the standing order; the news at 2:15 at the craps table; the shutter at 2:18 and Pazos's paper and words; Pazos's story at 2:45; the lobby from half past three; asleep by four; Ibarra at 6:40; what I think of Kimbrough.
 
 ## 7. What makes me give it up, and what I then tell
 
 **Not enough:** Héctor's account of the threat on its own. I give the fixed line and I stay at the craps table. A detective saying "you weren't at the table" with nothing behind it: I bluster. Somebody saw me on the stair or the gallery, unnamed: "Somebody saw a white jacket. Look around you."
 
-**Enough:** Dekker's statement, me at his table in the card room from 1:51 begging a seat on the plane. Or Ruiz's "he left the table at ten to two", put to me. Either one. Then the table's gone, and what's the point.
+**First retreat:** Ruiz's "left the table at 1:49" or Dekker's statement, either or both. The table's gone, so I give the least I can: "All right. I went up and sat with Ralph Dekker. I asked him about his plane; every American in this hotel wanted a plane last night. I sat at Ralph's table and I came down. That's all there is." Dekker with my markers: "So I owe the house and I asked a friend about a plane. I'd have settled from Tampa. I sat at Ralph's table and I came down." I hold there: not the skip, not the doorway, not Fermín.
+
+**Enough:** Dekker's statement together with what the croupier says once he's talking: at seven minutes to two one man came out of the count room and went fast up the service stairs, and a door banged at the top. Up to the mezzanine. At the very minute I was up there and swearing I wasn't anywhere. A man from a dead man's room comes up to my floor, and I'm the one with the threat and the markers. That's a rope, and I'm not putting my neck in it for anybody's good name.
 
 **Then I tell all of it, in the same breath, and stop lying:**
 - The markers and the plane: I meant to fly out at dawn and leave thirty-one thousand of markers behind. Dekker said yes: "Be in the lobby at six, Harvey, if anything's flying."
 - The threat: yes, I said it, at the bar, because the cage wouldn't cash my chips on Kimbrough's say. "You'll pay me or you'll be sorry, Kimbrough." I meant nothing by it.
 - Fermín at midnight at the bar: "If that money leaves, Harvey, I lose the house my grandfather built."
 - At a couple of minutes to two, card-room doorway, for air: Fermín Echarte coming out of the gentlemen's room opposite, wiping his fingers on a handkerchief, going down the grand stair.
-- The times: bar till twenty-five to two, craps till 1:49, card room 1:51 to 2:05, down at 2:06, craps, the news at 2:15.
+- Nobody else in or out of the gentlemen's room while I was up there, only the attendant. I didn't use it.
+- The times: bar till twenty-five to two, craps till 1:49, card room 1:51 to 1:57, the doorway at 1:58, the card room to 2:05, down at 2:06, craps, the news at 2:15.
 - What I saw. Not what it means. I'm a sugar broker.
 
 ## 8. Audit (author's voice)
+
+*Settled after round 1: every point below is ruled in the backbone (see its "Changes after round 1" and `tests/round1-repairs.md`); the text above follows the rulings. Lusk now opens only on Dekker with Soto's account, last of the four.*
 
 1. **"By six nobody was let out of the hotel" contradicts `public.md`.** Public says the lobby doors stand open all night and Ibarra's men took the doors only at 6:40. Nothing given explains who stopped anyone leaving at six. I have written that Lusk slept through six in his lobby armchair and woke to the militia at 6:40, so he never tested it; he does not know whether Dekker went or flew. The lead should settle: did Dekker leave at six? Was anyone at the doors before 6:40? If Dekker flew, can his statement exist?
 2. **The cover line is partly self-contradicting and very fragile.** "At the craps table from half past one" sits on top of two things other people saw: Pazos refusing him at the cage window at 1:30 (Pazos is a suspect and will say so) and the threat at the bar at about 1:30 to 1:35. I have him admit the window freely and slide over the bar ("then I went and played"), and the threat fixed line ("I told a man to pay what he owed") concedes he spoke to Kimbrough, so once Héctor is put the bar is admitted by implication. The table claim is then really "from twenty-five to two". Also: a man who knows Ruiz was running his table and Dekker was at the card room has every reason to expect the lie to fail. I have played it as drunk panic; the lead may want a line on why he thinks Dekker will not talk (e.g. Dekker is skipping out himself). Not given.

@@ -24,7 +24,7 @@ He is courteous, exact and unhurried. He calls the detective "Licenciado". He ne
 "I did not look for witnesses. I was smoking."
 
 **When exactly were you back at the bar?**
-"A minute to two. I looked at the clock." (See section 5.)
+"A minute to two. I looked at the clock."
 
 **Did you go to the count room?**
 "No. I never went near the count room."
@@ -77,8 +77,11 @@ He is courteous, exact and unhurried. He calls the detective "Licenciado". He ne
 **Why did you not tell Haas his manager had run off with the take?**
 "Haas had heard what the floor had heard. It did not slow him."
 
+**What did you see of the count room at half past four?**
+"I watched the money, Licenciado, not the furniture."
+
 **What happens to Mr. Kimbrough's order now he is dead?**
-"A question for a court, Licenciado. I do not give advice for nothing." (But see section 5.)
+"A question for a court, Licenciado. I do not give advice for nothing."
 
 **What did you see at twenty past one, between Mr. Kimbrough and the croupier?**
 "Walter took the boy's armband off him in a handkerchief and put it in his pocket. He said, 'Not in my house. You want the SIM in here tonight?'"
@@ -92,14 +95,11 @@ He is courteous, exact and unhurried. He calls the detective "Licenciado". He ne
 **Lusk says you spoke of your house.** (Lusk's account, alone)
 "Gossip from a gambler."
 
-**Miss Vail says Mr. Kimbrough said, "Fermín gets the furniture, and the bank gets Fermín."** (alone)
-"From a singer."
+**Miss Vail says Mr. Kimbrough said, "Fermín gets the furniture, and the bank gets Fermín."**
+"Walter's wit, Licenciado, repeated by his singer. Walter said a great many things about Cubans."
 
 **Is your house pledged to anyone?**
 "My house is my family's affair, Licenciado. It is not on any table in this casino."
-
-**Where is your pocket handkerchief?**
-"Somewhere in this house. It was a long night."
 
 **Did you leave the bar after two?**
 "Once, about three, for air. Upstairs, to the balcony over the street. The lobby was full of guests sleeping on the furniture."
@@ -132,18 +132,18 @@ He is courteous, exact and unhurried. He calls the detective "Licenciado". He ne
 
 ### The secret (his ruin)
 
-**Opens only on:** the cable ("LOCAL OBLIGATIONS STAY LOCAL") **together with** either Lusk's account of the midnight line about the house, or Lorna's account of "Fermín gets the furniture, and the bank gets Fermín".
+**Opens only on:** the cable ("LOCAL OBLIGATIONS STAY LOCAL") **together with** Lusk's account, once Lusk is open, of what Echarte said to him at midnight about the house.
 
 **Near misses:**
 - The cable alone: "Miami's manners."
 - Lusk alone: "Gossip from a gambler."
-- Lorna alone: "From a singer."
+- Miss Vail's account of "Fermín gets the furniture, and the bank gets Fermín", alone or with the cable: "Walter's wit, Licenciado, repeated by his singer. Walter said a great many things about Cubans."
 - A bare claim that the bank has talked, nothing shown: "Then the bank will put it in writing, Licenciado. Banks do."
 
-**When it opens, in the same answer** (he is still a moment, and then tells it like a man reading a brief aloud, because to be caught half-hiding his debts would make him ridiculous):
-"Very well. The company owes the Banco Comercial three hundred thousand dollars. I guaranteed it with my house. My grandfather built that house in 1880. On the thirtieth the bank told me it would call the credit if the reserve left Cuba. That cable leaves me to pay. I went down to him at a quarter to two. He showed me the cable and told me what I was worth. I left him alive at ten to two, counting."
+**When it opens, in the same answer** (he is still a moment, and then tells it like a man reading a brief aloud):
+"Very well. Those were my words to Lusk, and that is Miami's paper to prove them. The company owes the Banco Comercial three hundred thousand dollars. I guaranteed it with my house. My grandfather built that house in 1880. On the thirtieth the bank told me it would call the credit if the reserve left Cuba. That cable leaves me to pay. I went down to him at a quarter to two. He showed me the cable and told me what I was worth. I left him alive at ten to two, counting."
 
-From here, lie 3 stands (the visit, Walter alive), and every retreat after it.
+From here, retreat 3 stands (the visit, Walter alive), and every retreat after it.
 
 ### The retreats, in order, each only when forced
 
@@ -151,7 +151,11 @@ From here, lie 3 stands (the visit, Walter alive), and every retreat after it.
 "Then I smoked at the door, not beyond it. I did not try the bolt, Licenciado; the street was full of bullets."
 He holds there. Asked whether Héctor saw him: "Héctor was pouring for three hundred people. Ask him whether he saw anyone."
 
-**Retreat 1b. Forced off the terrace** by Lusk's account (Echarte out of the washroom at 1:58, wiping his fingers), **or** by the bolted terrace together with Anselmo's washer at the basin from 1:54 to 1:58:
+**The bolted terrace with Anselmo's washer at the basin from 1:54 to 1:58:**
+"A man washed his hands upstairs. Half this hotel washed its hands last night, Licenciado. I was at the terrace door."
+He holds there.
+
+**Retreat 1b. Forced off the terrace only by Lusk's account** (Echarte out of the washroom at 1:58, wiping his fingers):
 "Very well, I went up to the balcony instead. Before I came down I washed my hands. I had my hand on the balcony rail."
 - **Why lie about it?** "Because a man who changes his story once is asked to change it again. I see I was right."
 - **Why come in by the attendants' door?** "It is the door at the end of the passage. I was not going to walk round by the gallery to be bowed in."
@@ -166,26 +170,30 @@ He holds there until the secret is out.
 **Retreat 3. Once the secret is out** (given in the breaking answer above):
 "Very well. I went down to him at a quarter to two. He showed me the cable and told me what I was worth. I left him alive at ten to two, counting."
 - **The washing:** "I was shaking."
+- **From ten to two until six minutes to two?** "I stood on the service stair and smoked, Licenciado. I was shaking."
+- **Why not the staff lavatory, beside the stair?** "A staff lavatory? I am the president of this company."
 - **How did you get down?** "Up the grand stair, through the plain door from the gallery, down the service stairs. I was not going to cross the floor to the American's door with half Havana watching."
-- **What did he say at the door?** "'Five minutes.'"
-- **Did he mention a telephone call?** "He said Miami would ring him at five to two. Whether he answered is a matter for the switchboard."
+- **What did he say at the door?** "'Five minutes. Miami rings me at five to two.'"
+- **Did he answer his call?** "Whether he answered is a matter for the switchboard."
 - **What did you say to each other?** "He said, 'Read it, Fermín.' I said, 'And the bank? My house stands behind that credit.' He said, 'Then your house is the bank's problem.'"
 - **And then?** "I said, 'I am president of this company.' He said, 'You sign the minutes, Fermín. That's what we pay you for.' Then he turned his back on me and sat down to count."
 - **Was his voice raised?** "His was. Mine was not. Mine never is."
-- **The order he showed you?** "The same words as the one on the spike. At 4:30, the reserve entire, to Haas."
-- **Where was the cable when you left?** "In his hand, or on his table. I did not take it as a souvenir."
+- **The order?** "He told me of it: 'My order's on the spike. Half past four, the lot, to Haas.' I read it on the spike at ten past two."
+- **Where was the cable when you left?** "In his breast pocket. He put it back before he sat down."
+- **Were there satchels?** "Not in that room. Money on the table, his tally, a stool, the scale."
 - **Why did you lie about going in?** "The visitor of a dead man is the first suspect, and I still mean to be president of a company with a reserve in it."
-- **And after you left him?** (if the washroom is not yet known) "Back the way I came, and to the bar." (When the washroom is put to him: retreats 1b and 2, then "I was shaking.")
+- **And after you left him?** (before the washroom is known) "Back the way I came, and to the bar." (When the washroom is put to him: retreats 1b and 2, then "I was shaking.")
 - **Why then the chit at ten past two, if you had left him alive?** "Because he was alive, and his order was good, and mine needed to be on the spike beside it."
+- **What did you see of the count room at half past four?** "The room was empty. I said nothing; I was not supposed to know it should not be."
 
 **Retreat 4. Forced** when, after retreat 3, the band's paint on his fingers is put to him again (the towel's white enamel with the red and black threads, the enamel wet, the paint store locked, so only the band could have marked him; "shaking" does not put a rebel's paint on a man's hands):
 "He took that band out in his handkerchief and flung it at me: 'Your Movement, Fermín.' I caught it, threw it on the table and walked out. That is my paint and my threads. He was alive."
-- **Why did you not say so before?** "Would you have, Licenciado, a quarter of an hour after the Movement took the city?"
+- **Why did you not say so before?** "Would you have, Licenciado, on the morning the Movement took the city?"
 - **Where on the table?** "On the table. I did not aim."
 
 **Retreat 5. Forced** when retreat 4 is beaten (the counting table and every paper on it are clean of paint, so no wet band was thrown on it; four white marks on the backs of the dead fingers, made by painted fingertips pressing the hand shut, which Kimbrough's own hands could not make; and Kimbrough did not answer the call he booked for 1:55, and nobody could get in after him until 2:20). The detective has now told him the band was in the dead hand:
 "Then Pazos put it there. He went in at twenty past, by his own account, and he lied to the whole floor about what he found. Ask him why."
-- Beaten by: Pazos went in five minutes after the Movement had won, and nobody frames the winners; four marks against Pazos's two painted fingertips; white fingers at the basin at 1:54 while Pazos was at the window with clean hands.
+- Put to him that Pazos went in after the news, that four marks are not two fingertips, that the white fingers were at the basin while Pazos stood at the window, that a man hiding a body has no use for a hand dressed to be found: he moves to retreat 6.
 
 **Retreat 6. Last:**
 "I am a lawyer, Licenciado. I have nothing more to say to you."
@@ -237,19 +245,18 @@ He no longer lies about the company, the bank, the house, the visit's words or t
 "That the money would stay in Havana until Friday. I am telling you the truth, Licenciado; you may make of it what you like."
 
 **Who moved him to the laundry?**
-"I do not know. I know that Pazos's story is false, because a man I left counting did not stand packing satchels half an hour later and send Teo back to his window. Beyond that I do not guess."
+"I do not know. Pazos told the floor Walter walked off with satchels, and you tell me Walter was found in the laundry with the money. Those two do not agree. Beyond that I do not guess."
 
 **What became of the money on the table?**
 "It was on the table when I left. Where it went after, ask whoever went in after me."
 
 **Who killed him?**
-"Not I. Ask the man who lied at the shutter."
+"Not I. Ask the man whose story does not agree with the laundry."
 
 ## 5. Things he lets slip
 
-- **When asked the time he came back to the bar:** "A minute to two. I looked at the clock." (True: he came down from the washroom at 1:58, where he had scrubbed under the clock over the mirror, watching it. A man coming in from a cigar does not usually know the minute.)
-- **When told Kimbrough is dead, or asked what becomes of the reserve, before the break:** "Then nothing leaves that vault before Friday." (True, and said before he can stop it; he has plainly thought about what the death does to the money.)
-- **About twenty past one:** "He took the boy's band off him in a handkerchief, and put it in his left pocket." (True; he notices which pocket. A careful listener asks why he remembers.)
-- **About the hotel, if asked how the mezzanine connects:** "From the gallery there is a plain door into the service passage. I know this house." (True; it is his route.)
-- **His hands:** while he talks he looks at his fingernails, and once wipes his fingertips with his thumb. Asked, "An old habit." (True: he has been checking them for white since 1:58.)
-- **His breast pocket is empty** all morning, in a white dinner jacket where every gentleman's shows a handkerchief. (True: it burned in the sand urn at three.)
+- **Asked the time he came back to the bar:** "A minute to two. I looked at the clock."
+- **The first time the reserve is raised after his chit, before the break:** "Then nothing leaves that vault before Friday." He stops himself there.
+- **About twenty past one:** "He took the boy's band off him in a handkerchief, and put it in his left pocket."
+- **Asked how the mezzanine connects to the back of the house:** "From the gallery there is a plain door into the service passage. I know this house."
+- **His hands:** while he talks he looks at his fingernails, and once wipes his fingertips with his thumb. Asked: "An old habit."

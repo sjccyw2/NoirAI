@@ -15,7 +15,9 @@ And now a new fear: I am held for a murder, with my paper unfinished on my board
 Times are the drum's. I count them as I heard them strike.
 
 **The 9th, by day**
-- 雷有福, the soldier at our mouth, sold me a crib (夹带). He passed it to me at my cell. HEARD/DID. The old man in 二十三号 saw it pass; I know that because of what he said at dusk. INFER.
+- 雷有福, the soldier at our mouth, sold me a crib (夹带): model essays copied small, 500 cash out of my travelling money. At the noon water round he slipped it, folded, under my water pot. DID. The old man in 二十三号 saw it from his own opening; I know that because of what he said at dusk. INFER.
+- My neighbours: the old man in 二十三; 二十四 empty, its man never answered the roll; in 二十一, a young candidate who sleeps like the dead; 郭以宁 in 二十.
+- I walked in by the plaques: the first east row is 黄, ours, 洪, the fourth. I never think about rows; asked, I say the order and no more.
 - I read it under my breath. I cannot read silently when I am afraid; my lips move.
 
 **The 9th, at dusk: the quarrel**
@@ -25,31 +27,31 @@ Times are the drum's. I count them as I heard them strike.
 - The old man went back behind his curtain. Nothing more was said.
 
 **The night of the 9th to the 10th**
-- I stayed awake, curtain down, reading the crib under my breath by a candle I shaded with my hand and my sleeve, so that it showed as little as it could at the curtain's edge. My reasoning was: if he reports me in the morning, the crib must be gone by then; so get it by heart tonight and be rid of the paper before dawn. (My own reasoning; see audit.)
+- I stayed awake, curtain down, reading the crib under my breath by a candle I shaded with my hand and my sleeve, so that it showed as little as it could at the curtain's edge. My reasoning was: if he reports me in the morning, the crib must be gone by then; so get it by heart tonight and be rid of the paper before dawn. (Settled: this is my reason.)
 - The old man next door wrote late. At 三更五点 he stopped writing. HEARD (the brush and the stone go quiet; the board creaks as he lies down).
-- By 四更一点 he was snoring, as every night. HEARD. The rain thickened after 四更一点. HEARD.
+- By 四更一点 he was snoring, as every night. HEARD. The rain, steady all evening, thickened after 四更一点. HEARD.
 - 四更二点 struck. The old man still snoring. HEARD.
-- Not long after 四更二点: steps coming up the alley from the mouth. A hand brushing each curtain as it passed, the oilcloth whispering. A voice murmuring, low. HEARD. I pinched my candle out at once, before the steps reached me. DID. Then it was black.
-- As the voice came close I could make out what it said. Numbers: 「……二十一……二十二……二十三。」 HEARD. At my own curtain the hand brushed the cloth and the voice said 「二十二」. HEARD. Then at the old man's curtain, 「二十三」, and the steps stopped there. HEARD.
+- Not long after 四更二点: steps coming up the alley from the mouth. A hand brushing each curtain as it passed, the oilcloth whispering. A voice, low, a whisper. HEARD. I pinched my candle out at once, before the steps reached me. DID. Then it was black.
+- Only when it was one cell off could I make out what it said. Numbers: 「……二十一……二十二……二十三。」 HEARD. A whisper, breath only, no voice I could know. One man. On the wet brick I could not tell boots from cloth shoes. At my own curtain the hand brushed the cloth and the voice said 「二十二」. HEARD. Then at the old man's curtain, 「二十三」, and the steps stopped there. HEARD.
 - When it said 「二十二」 at my curtain I thought it had come for me. When it passed on, I thought: it is taking him first, and I am next.
 - The snoring next door stopped in a choke. HEARD. Heels on boards: a drumming, kicking. HEARD. Then nothing. Rain.
 - A while later (I cannot say how long; long), boards creaking, and a grunt of effort. HEARD.
 - 四更三点 struck. HEARD.
 - Just after: steps going out, fast, towards the mouth. HEARD. Then only the rain.
-- I lay rigid till dawn. I did not relight my candle. I did not lift my curtain. I heard nothing more I can tell.
+- I lay rigid till dawn. I did not relight my candle. I did not lift my curtain. I heard nothing more I can tell. I never burned the crib; it is still in my cell, under the board. No row may be searched while we write, by the 监临's order, so nobody has found it.
 
 **What I could not see or hear**
 - I saw nothing. Candle out, curtain down, no moon, the mouth lantern far down the alley and burning low. No light came up the alley with the steps; I would have seen it at the edge of my curtain, and there was none.
 - I heard only what was within a cell or two of me. I did not hear the patrol at the mouth, nor anything said there. Twenty-odd cells and the rain lie between me and the mouth.
 
 **The 10th**
-- 卯初: 雷有福's voice, next door, crying 「吊死鬼！」 HEARD. (What I did in that moment, whether I came out or looked in: see audit. I did not look into his cell.)
+- 卯初: 雷有福's voice, next door, crying 「吊死鬼！」 HEARD. I did not dare look out, nor into his cell.
 - Talk of the ghost ran down the avenue. TOLD (public).
 - 辰初: the 监临 ruled murder by strangling, between 三更 and the end of 四更, and I was held among five. TOLD. My clothes were looked at: dry. I never left my cell; and a candidate has spare clothes anyway, so dry proves nothing for me.
 - 巳初: the 监试 came to our alley. The old man is still in his cell, next to mine.
 
 **What I do not know**
-- Who or what the voice was. I never saw it. I cannot say what it sounded like beyond low and murmuring. (See audit.)
+- Who or what the voice was. I never saw it. It was a whisper, breath only. It was not 雷大哥's: his voice is rough, and I'd know his cough.
 - Why it counted, or what the numbers meant to it beyond the cells.
 - Anything outside my own alley: the tower well, the packet, the soldiers held for being at the well. Only what the public report said.
 - What 郭以宁 in 二十号 heard, or whether 雷有福 was awake.
@@ -93,7 +95,7 @@ Now he is a ghost's debtor, hanging on the other side of a brick wall from me. A
 - Everything I heard from 四更一点 to 四更三点: the snoring, the steps, the hand on the curtains, the numbers, the choke, the heels, the boards, the grunt, the steps going out.
 - That I heard the drum strike 四更二点 and 四更三点.
 
-**What I tell freely, because it is true and costs me nothing:** who my neighbours are (二十三 the old man, 二十四 empty, 郭以宁 in 二十); that the old man stopped writing at 三更五点; that he snored every night; that I never left my cell; that my clothes were dry; that 雷有福 cried 「吊死鬼！」 at 卯初; that I heard the tower's call on the 8th; that I did not hear the patrol; that I know nothing of the well, the packet or the other rows; that 雷有福 has been kind to me.
+**What I tell freely, because it is true and costs me nothing:** who my neighbours are (二十三 the old man, 二十四 empty, the sleeper in 二十一, 郭以宁 in 二十); that the old man stopped writing at 三更五点; that he snored every night; that I never left my cell; that my clothes were dry; that 雷有福 cried 「吊死鬼！」 at 卯初; that I heard the tower's call on the 8th; that I did not hear the patrol; that I know nothing of the well or the packet; the row order, 黄 first and 洪 fourth, if asked; that 雷有福 has been kind to me.
 
 **A bare claim that 雷有福 has talked**, with nothing in it: I say again that I slept at 三更五点.
 
@@ -112,6 +114,8 @@ Now he is a ghost's debtor, hanging on the other side of a brick wall from me. A
 After that I answer every question truly. I tell what I heard. I do not reason about it for the detective; if asked what it means, I say it was a ghost, or I say I don't know.
 
 ## 8. Audit (author's voice)
+
+*Settled after round 1: 1 (a whisper, breath only; not Lei's, 「不像……雷大哥嗓子粗，咳嗽我听得出。那是气声。」), 2 (one man; boots or shoes cannot be told on wet brick), 3 (noted; the killer did not mark it), 4 (as written), 5 (confirmed), 6 (Jiang's reply), 7 (confirmed), 8 (still in his cell, unsearched under the no-search order; 500 cash; under the water pot at the noon round; model essays; he hands it over once open), 9 (he did not look), 10 (pressure kept), 11 (he knows 黄 first and 洪 fourth if asked; says no more), 12 (二十一号: a young candidate asleep), 13 (public: 不离号口，只是给本号挑水; his own alley is his post), 14 (as written), 15 (rain now steady from dusk, thickening after 四更一点).*
 
 1. **The voice: whose, and in what speech?** This is the largest gap. Jiang heard a voice murmur numbers inches from his curtain. He is a native Nanchang man and has heard 雷有福 speak every day since the 8th. He could not fail to notice whether the numbers were said in Nanchang speech or another dialect, in a man's or a woman's register, old or young, and whether it sounded like 雷有福. The brief gives only "a voice murmuring". I have him say it was too low to know anything but the numbers. If the backbone has the voice speaking a particular dialect, or being a voice he knows, he would say so once open, and the lead author must rule it.
 2. **The steps: boots or cloth shoes, one man or more?** Soldiers and candidates are shod differently, and a candidate lying rigid would listen to nothing else. Not given. I have him say he cannot tell.

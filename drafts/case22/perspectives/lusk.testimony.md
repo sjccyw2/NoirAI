@@ -64,7 +64,7 @@
 "I was asleep. I didn't see a thing till the armbands."
 
 **When did you last see Kimbrough?**
-"At the bar, about half past one, booking a call with Héctor. I didn't hear what call."
+"At the bar, about half past one, booking a call with Héctor. I didn't hear what call. He went off to the cage a minute after and came back at twenty-five to two, and Fermín asked him for a word. 'Later, Fermín.' Then I went to the table."
 
 **What did you think of him?**
 "Cold fish. Black suit in a room full of white jackets, counting the house like an undertaker."
@@ -73,7 +73,7 @@
 "No. I've never hit a man in my life. I talk. Ask my wife."
 
 **What happened with the croupier, Soto?**
-"Twenty past one, at the bar. The kid had an armband on. Kimbrough took it off him with a handkerchief, wouldn't touch it, put it in his pocket. Said, 'Not in my house. You want the SIM in here tonight?'"
+"Twenty past one, at the bar. The kid had an armband out. Kimbrough took it off him with a handkerchief, wouldn't touch it, put it in his pocket. Said, 'Not in my house. You want the SIM in here tonight?' The kid went off down the bar."
 
 **What did Pazos say at the window at 2:18?**
 "Held up a paper. 'By the President's order. No more cash tonight.' Then down came the shutter."
@@ -85,10 +85,10 @@
 "Why wouldn't I? It's the only story going."
 
 **Don Fermín Echarte?**
-"A gentleman. We drink together. He was scared tonight, scared for his house."
+"A gentleman. We drink together."
 
-**What did he say to you?**
-"At midnight, at the bar: 'If that money leaves, Harvey, I lose the house my grandfather built.' I didn't ask what money."
+**What did he say to you tonight?**
+"Sugar, and the weather, and the shooting. What do you talk about at a bar?"
 
 **Did you see Echarte between half past one and the news?**
 "I was at the table." (He looks away to say it.)
@@ -117,10 +117,20 @@
 "Thirty-one thousand's a debt, not a motive. You don't collect from a dead man's house any easier."
 
 **"Was anybody else at that table with you, by name?"**
-"Ruiz runs it. Ask Ruiz." (He says it before he thinks; it is the bluster of a man who doesn't expect to be taken up.)
+"Ruiz runs it. Ask Ruiz."
 
-**What breaks it: Dekker's statement (Lusk at his table in the card room from 1:51, begging a seat on the plane), or Ruiz's "he left the table at ten to two", put to him. Either one.**
-He sags; the bluster goes out of him in one breath. "All right. All right. I wasn't at the table. I sevened out at ten to two and went up to the card room to beg Ralph Dekker for a seat on his plane. I was going to fly out at dawn and leave my paper behind. Thirty-one thousand dollars. Ralph said yes. 'Be in the lobby at six, Harvey, if anything's flying.' And yes, I said it to Kimbrough at the bar, 'You'll pay me or you'll be sorry,' because his cage wouldn't cash my chips on his say. I meant nothing by it. And I'll tell you something else, since I'm telling. At a couple of minutes to two I was standing in the card-room door for air, and Fermín Echarte came out of the gentlemen's room opposite, wiping his fingers on a handkerchief, and went down the grand stair. That's what I saw. What it means, I don't know."
+**Ruiz's "left the table at 1:49", or Dekker's statement, either or both: the first retreat.**
+"All right. I went up and sat with Ralph Dekker. I asked him about his plane; every American in this hotel wanted a plane last night. I sat at Ralph's table and I came down. That's all there is."
+Pressed on what he saw upstairs, the doorway, the washroom, or Echarte, he gives the same: "I sat at Ralph's table and I came down."
+
+**Dekker's statement with his markers** (Pazos or Celia):
+"So I owe the house and I asked a friend about a plane. I'd have settled from Tampa. I sat at Ralph's table and I came down."
+
+**Soto's man on the service stairs, without Dekker:**
+"Then go find him. I was at the craps table."
+
+**What breaks it: Dekker's statement, put together with Soto's account, once Soto is open, that at 1:53 one man left the count room and went fast up the service stairs, and a door banged above.**
+The colour goes out of him. "Up. To the mezzanine. While I was up there telling you I wasn't." He sags; the bluster goes out of him in one breath. "All right. All of it, then, because I'm not swinging for anybody. I wasn't at the table after ten to two. I sevened out and went up to the card room to beg Ralph Dekker for a seat on his plane. I was going to fly out at dawn and leave my paper behind. Thirty-one thousand dollars. Ralph said yes. 'Be in the lobby at six, Harvey, if anything's flying.' And yes, I said it to Kimbrough at the bar, 'You'll pay me or you'll be sorry,' because his cage wouldn't cash my chips on his say. I meant nothing by it. At midnight, at the bar, Fermín Echarte said to me, 'If that money leaves, Harvey, I lose the house my grandfather built.' And at a couple of minutes to two I was standing in the card-room door for air, and Fermín came out of the gentlemen's room opposite, wiping his fingers on a handkerchief, and went down the grand stair. Nobody else went in or out of there while I was up, only the attendant. That's what I saw. What it means, I don't know."
 
 ## 4. After the secret is out
 
@@ -142,7 +152,7 @@ He stops lying. He is ashamed, and a little relieved.
 "'Be in the lobby at six, Harvey, if anything's flying.'"
 
 **Did you go to the lobby at six?**
-"I was already in it. Asleep. I slept through six. When I woke up there were rifles on the doors. I don't know if Ralph went."
+"I was already in it. Asleep. I slept through six. The bellhops had the doors from quarter past five, they tell me, and Ralph got turned back at six like everybody. When I woke up there were rifles on the doors."
 
 **"If anything's flying." That was before the news.**
 "You heard the street tonight. Half the town was shooting. I didn't ask him what he meant. I said thank you."
@@ -163,16 +173,19 @@ He stops lying. He is ashamed, and a little relieved.
 "He went down the stairs. I thought nothing of it. I'm not going to tell you I did now."
 
 **Did you see anyone else go in or out of the gentlemen's room?**
-"Not that I noticed. I was looking at my cigarette and thanking God for Ralph Dekker."
+"Nobody but the attendant at the door. I was looking at my cigarette and thanking God for Ralph Dekker, but I'd have seen."
 
 **Did you use the gentlemen's room yourself?**
-"Not while I was up there." (Truthful as far as the author knows; see audit.)
+"Not while I was up there."
 
 **How long were you upstairs?**
-"Card room till five past two. Down the stair at six past. Back to craps. The news came at quarter past, at the table."
+"Ralph's table from 1:51 to about three minutes to two. The doorway a minute or so. Back in till five past two. Down the stair at six past. Back to craps. The news came at quarter past, at the table."
 
 **What did Echarte say to you at midnight, again?**
 "'If that money leaves, Harvey, I lose the house my grandfather built.' That's all he said. I don't know his business. I took it for the rumours."
+
+**Why didn't you tell me that before?**
+"Because it's the morning the barbudos took the city, and you're their lawyer, and he's a Cuban gentleman of the old kind I drink with. I wasn't handing you his name for nothing. Then it was his name or my neck."
 
 **Do you think Echarte killed him?**
 "I think a gentleman came out of the washroom drying his hands. You're the detective."
@@ -187,12 +200,11 @@ He stops lying. He is ashamed, and a little relieved.
 "Héctor, and whoever was at that end. It was three deep. Kimbrough booking his call."
 
 **Did Kimbrough leave the bar before you?**
-(See audit: unanswered in the brief. Until settled: "I turned my back on him and had a drink. I didn't watch him go.")
+"He went off to the cage a couple of minutes after I said it, and he was back at twenty-five to two. Fermín asked him for a word and got 'Later, Fermín.' Then I went to the table, and he was still at the bar."
 
 ## 5. Things he lets slip
 
-- **Asked about the croupier or the bar at twenty past one (any time):** "From the bar you see everything. The stage, the pit, the stair. I could see the whole house from there, and the gallery up top." (True. A careful listener notes he knows the mezzanine view well.)
-- **Asked how he knows a time, before the break:** "Every clock in the joint says the same thing. Pit clock, card-room clock, all of them." (True. Why does a man who never left the floor know the card-room clock?)
-- **Asked about Echarte, before the break:** "Poor Fermín. I saw him coming down the grand stair tonight, looking every one of his sixty years." Pressed when, or from where: "From the floor. Some time. It was a long night." (True that he saw him go down; it was from the card-room door at 1:58, not from the floor. He covers, and gives nothing of the washroom or the handkerchief before the break.)
-- **Asked if he wants to leave Cuba, or about his markers:** "Thirty-one thousand. If I could have got on a plane at dawn, friend, I'd have got on a plane at dawn." (True; it is exactly what he tried.)
-- **Asked about Dekker, before the break:** "Ralph's got more sense than me. He always has a way out." (True: the chartered plane.)
+- **Asked about the croupier or the bar at twenty past one (any time):** "From the bar you see everything. The stage, the pit, the stair. I could see the whole house from there, and the gallery up top."
+- **Asked how he knows a time, before the break:** "Every clock in the joint says the same thing. Pit clock, card-room clock, all of them."
+- **Asked if he wants to leave Cuba, or about his markers:** "Thirty-one thousand. If I could have got on a plane at dawn, friend, I'd have got on a plane at dawn."
+- **Asked about Dekker, before the break:** "Ralph's got more sense than me. He always has a way out."

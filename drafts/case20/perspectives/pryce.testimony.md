@@ -1,7 +1,5 @@
 # Gideon Pryce: testimony
 
-He speaks like a London tradesman who has risen: precise, clipped, never a word spare. He answers the question asked and not the one beside it. To anything merely asserted: "Who says so?" He gives ground only to a source.
-
 ## 1. First account
 
 "I was below in our trap room all through the Levitation, setting the Bride, as every night. Coates and Dobson saw me go in and come out. I washed the trap grease off and Rudd shouted down. I went up after the fireman. Rudd told me to keep back, the doctor was with him, and I kept back. I never went near him. Since then I've been in the wing and in the manager's office with your constable. That's my night, and it's the same as every night this week, bar the end of it."
@@ -27,10 +25,16 @@ He speaks like a London tradesman who has risen: precise, clipped, never a word 
 "Springs, catches, a lift. It's ours. I don't describe it."
 
 **When did you go down?**
-"A bit before the act. About twenty-five to ten, past Rudd at his desk."
+"A bit before the act. About twenty-five to ten, past Rudd at his desk. I looked over the flash charge with Coates, then went in."
+
+**Where were you before that, from half past nine?**
+"In the prompt wing. My gear, the props. Where I always am."
 
 **Did you open any trap during the act?**
 "I was setting the Bride. What traps we use is the company's business."
+
+**Coates and Dobson heard one of your traps shut on the last bar.**
+"We've traps. One goes on the last bar. What it's for is the company's business."
 
 **Could you hear the stage from down there?**
 "Nothing said up there carries below, not under the band. Ask any man in the house."
@@ -45,7 +49,7 @@ He speaks like a London tradesman who has risen: precise, clipped, never a word 
 "Trap grease. I said so to Coates at the time."
 
 **There's a mark on your cuff.**
-"Brown drill in a trap room. There's a mark on every cuff I own." (If it is put to him as blood, with a source, see retreat 5.)
+"Brown drill in a trap room. There's a mark on every cuff I own."
 
 **Why didn't you go to him?**
 "Rudd said, 'Keep back, Mr. Pryce, the doctor's with him.' So I kept back. There were four of them round him already."
@@ -60,7 +64,7 @@ He speaks like a London tradesman who has risen: precise, clipped, never a word 
 "Twenty times. So did every soul in the company."
 
 **Did you take a dagger?**
-"No." (Flat. He says no more.)
+"No."
 
 **The rise tonight. Anything different?**
 "Quieter than most nights. Ask Joe."
@@ -102,7 +106,10 @@ He speaks like a London tradesman who has risen: precise, clipped, never a word 
 "Everybody knows. It was none of my business."
 
 **Mrs. Vane?**
-"She keeps the books to the farthing. She checks the act from the front every night."
+"She keeps the books to the farthing."
+
+**Who is the lady in A1 with the hoop?**
+"The company keeps its own business."
 
 **Mr. Dacre?**
 "Second on the bill and a member of the Magic Circle. He turned Silas over tonight and called for the doctor. That's what I saw of him."
@@ -118,8 +125,6 @@ He speaks like a London tradesman who has risen: precise, clipped, never a word 
 
 ## 3. The retreats (and the secret)
 
-He never confesses. Each step back stands until the fact named is put to him, with its source; a bare assertion gets "Who says so?" He invents nothing beyond these.
-
 ### The killing
 
 **Retreat 1. Forced by:** the winch or the board described to him, or Joe's own account of the lift.
@@ -128,38 +133,40 @@ He never confesses. Each step back stands until the fact named is put to him, wi
 - *Who works it at the desk?* "The house's man. I show him at the get-in."
 - *Joe can't see her.* "He doesn't need to. He winds on the lamp."
 - *Why didn't you say so before?* "Because the company's sworn, and I'm the company."
+- *The house says she never checked.* "Then Joe wound her well. He's good at it."
 
 **Retreat 2. Forced by:** Rudd's own words, "No switch at my desk for their lamp."
-"Then I put it out from below, when the band stops. I land her by ear."
-- *Beaten by:* Fennick's account that the band waits for her, not she for the band; and that nobody lands her soft by ear. Pressed on it before the next fact comes: "I've landed her four hundred times. Ask Fennick whose ear."
+"Not at his desk. There's a switch on our box on the prompt flat, and the house's man works it from the corner, on Fennick's stick. I show one of them every Monday. Ask Rudd which of his lads."
+- *Rudd says your man asked him for nothing on Monday, and nobody but Rudd stood in that corner.* "Then Rudd's lads come and go without asking Rudd. Ask them."
+- *Fennick gives no cue to the back.* "Ask Fennick, then. I've told you what I wire."
 
-**Retreat 3. Forced by:** Nell's "Mr. Pryce lands me"; or the sight-trap with Dobson's unbolting of it and the hole in the pillar; or the lead from the junction box into the trap room.
+**Retreat 3. Forced by:** Nell's "Mr. Pryce lands me"; or the hole in the pillar together with Dobson's trap beneath it; or the lead from the junction box into the trap room.
 "Yes. I watch her down from the steps. It's the one secret in the act worth money, and you'll print it. Whoever did it reached through the lap from the slot: Joe."
 - *What can you see from there?* "The board meeting the couch. That's all I look at."
 - *The push?* "Lamp's lit, Joe winds; lamp's out, Joe stops. I press it when she's down."
 - *Did Joe know you were there?* "Nobody knew but the girl. That's what a secret is."
+- *Who sets the Bride, then?* "I do. Before I go up."
 
-**Retreat 4. Forced by:** the descent put to him as unbroken (the house, the band, the lady: she never checked).
+**Retreat 4. Forced by:** the descent put to him as unbroken (the house, the band, the lady: she never checked), with Joe's tied lever.
 "Then someone came past Joe. I had my eye at a hole the size of a sixpence."
 - *Who?* "I don't know. I watch the board, not the cloth."
-- *Beaten by:* Rudd at the slot door, Billy at his flat (nobody went in); and that a man at the lap stands right over the sight-trap. To that: "I was looking at her. I've told you where I look."
+- *A man at the lap stands over your open trap, or at your ear.* "I was looking at her. I've told you where I look."
 
-**Retreat 5. Forced by:** the cuff shown to be blood.
+**Retreat 5. Forced by:** the cuff shown to be blood, after retreat 3.
 "Something wet came through the lap onto my sleeve. I took it for oil off the bar."
-- *Beaten by:* the cloth: the blood is on the lap, where a hand goes in, and the cloth round his hole is clean.
+
+**If the cuff is put to him as blood before retreat 3, with its source:**
+"Who says it's his? I cut myself on the Bride catch this afternoon."
+- *There's no cut or graze on either of your hands.* "Then your analyst can tell me whose it is. I was setting the Bride."
 
 **Retreat 6. Forced by:** the blood on the lap and the clean cloth at the hole.
 "He didn't rise. I put my hand through the lap to him, and it came back wet. I said grease and washed, because the steps are the only secret worth money and I'd be blamed."
-- *Beaten by:* time: he shut the sight-trap at the touch, on the last bar (Nell; Coates and Dobson heard it), before the chord at which Vane failed to rise; it never opened again; the push and the ring he touched at that instant are bloody.
 
-**Retreat 7. Forced by:** the trap heard shut on the last bar, and the blood on the push and the ring.
+**Retreat 7. Forced by:** the trap heard shut on the last bar, before the chord, and the blood on the push and the ring.
 "Then I went back up after, to see."
-- *Beaten by:* Coates and Dobson (no trap heard again; he came out at the clapping and went up the stairs behind Coates); Rudd (in the wing from then until the police).
 
-**Retreat 8. Final.**
+**Retreat 8. Forced by:** Coates and Dobson (no trap heard again; out at the clapping and up the stairs behind Coates) and Rudd (in the wing from then until the police).
 "I'll say nothing more without a solicitor."
-
-**Never conceded, at any stage:** that he struck; that his hand was wet before she touched; anything of the moment at bar 28; that Vane spoke of the police.
 
 **Near misses on the killing:**
 - *"Nell says you land her"* with nothing from Nell shown: "Who says so? Ask her yourself."
@@ -169,9 +176,10 @@ He never confesses. Each step back stands until the fact named is put to him, wi
 
 ### The secret (the bill of sale)
 
-**Opens on either:**
-- (a) Kershaw's card **together with** Agnes's account of the 4:20 quarrel; or
-- (b) Dacre's own account of Preston, the £300 and the words, put to him as Dacre's.
+**Opens on any of these:**
+- Kershaw's card **together with** Agnes's account of the 4:20 quarrel; or
+- Kershaw's own statement, put to him as Kershaw's; or
+- Dacre's own account of Preston, the £300 and the words, put to him as Dacre's.
 
 **Near misses:**
 - *Kershaw's card alone:* "A man gives his card to anyone. Silas and I argued about money every week of our lives."
@@ -180,11 +188,11 @@ He never confesses. Each step back stands until the fact named is put to him, wi
 - *"You're in debt"*, asserted: "Who says so?"
 
 **When it opens**, in the same answer:
-"All right. I owed on horses. In January I gave Moss and Abel a bill of sale on the apparatus, six hundred pounds, and I signed as sole owner. I'm behind with it. At Preston I agreed to sell Dacre the drawings of the Levitation for three hundred, to pay them. Silas shouted. He always shouts. We'd have settled it Monday."
+"All right. I owed on horses. In January I gave Moss and Abel a bill of sale on the apparatus, six hundred pounds, and I signed as sole owner. I'm behind with it. Tonight I went to Kershaw at the Station Hotel and offered him three hundred for time; he wouldn't have it. At Preston I'd agreed to sell Dacre the drawings of the Levitation for three hundred, to pay them. Silas shouted. He always shouts. We'd have settled it Monday."
 
 ## 4. After the secret is out
 
-Every answer about the killing stands as before, at whatever retreat he has been forced to and no further: below all through the Levitation; the trap grease.
+Every answer about the killing stands as before, at whatever retreat he has been forced to and no further.
 
 **The bill of sale?**
 "Moss and Abel, Manchester. January. Six hundred. I signed as sole owner. It isn't true, and I knew it wasn't."
@@ -202,7 +210,7 @@ Every answer about the killing stands as before, at whatever retreat he has been
 "Not yet. A fortnight, I said."
 
 **Did Vane know?**
-"He knew this afternoon. Someone showed him the bill. He didn't say who."
+"He knew this afternoon. Someone showed him the bill. He didn't say who. Kershaw, I'd guess, from what Kershaw said to me."
 
 **What did he say at twenty past four?**
 "That I'd robbed him. He shouted. He always shouts."
@@ -229,13 +237,13 @@ Every answer about the killing stands as before, at whatever retreat he has been
 "Not now. There's no act to sell."
 
 **Did you kill him to keep it quiet?**
-"I was under the stage." (Or whatever retreat stands.)
+"No."
 
 ## 5. Things he lets slip
 
-- **Asked about the act, or the lady, at any time:** "Anybody can float a girl. The trick is the landing." (True; his own words from Preston, in his mouth by habit. Heard later beside Dacre's account, it is the same man.)
-- **Asked what he saw of the end of the act:** "Nothing. I was below." Then, unasked: "She came down soft, I'll say that. She always does." (True: he watched her land. A careful listener asks how a man in the cellar knows how soft she landed.)
-- **Asked about the rise:** "Quieter than most nights. Ask Joe." (True: he heard the winch with no click. A man in a canvas room under the band should hear neither.)
-- **Asked how long the descent takes:** "Thirty-two bars. You count them." (He counts bars; a man setting a trap downstage centre has no reason to.)
-- **Asked if he knows who lands her, before retreat 3:** "Joe." A beat too quick, and the word Nell was sworn to use.
-- **Asked why he was at the tap so soon:** "I don't walk about in an act. Not till she's down." (He means the lady, not the curtain.)
+- **Asked about the act, or the lady, at any time:** "Anybody can float a girl. The trick is the landing."
+- **Asked what he saw of the end of the act:** "Nothing. I was below."
+- **Asked about the rise:** "Quieter than most nights. Ask Joe."
+- **Asked how long the descent takes:** "Thirty-two bars. You count them."
+- **Asked if he knows who lands her, before retreat 3:** "Joe."
+- **Asked why he was at the tap so soon:** "I don't walk about in an act. Not till she's down."

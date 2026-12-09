@@ -16,8 +16,9 @@ I am a stickler, and I know it. I cannot abide an idler or a cheat, and I cannot
 
 **The 8th.**
 - In at the gate with the rest, the roll called, up the avenue to 洪字号 and in to my cell, 二十三号. SAW. Ten thousand men and their baskets; I have done it fourteen times before.
-- I nailed my batten across the top of the opening and hung my oilcloth curtain from it. I hung my coil of rope on its nail. SAW (my own hands).
-- My neighbours: on the inner side, 二十四号, nobody. Its man did not answer the roll; the cell stood empty. SAW. On the outer side, 二十二号, a young licentiate, 蒋惟谦. 二十号, 郭以宁. At the mouth, the soldier 雷有福. SAW.
+- I nailed my batten across the top of the opening and hung my oilcloth curtain from it. I hung my coil of rope on a nail in the batten by the opening, at the curtain's edge. SAW (my own hands).
+- My neighbours: on the inner side, 二十四号, nobody. Its man did not answer the roll; the cell stood empty. SAW. On the outer side, 二十二号, a young licentiate, 蒋惟谦. 二十一号, a young candidate who sleeps early and sound. 二十号, 郭以宁. At the mouth, the soldier 雷有福. I had their names from the roll called down the alley. SAW/HEARD.
+- Fourteen sessions in this compound: I know the east rows from the gate, 黄 first, and 洪 the fourth, and the tower well on the avenue. Nothing to me.
 - At the sealing the tower cried it, as it always does: 「有冤报冤！有仇报仇！」 HEARD. I have heard it fourteen times. The young ones shiver. I have never wronged a man to his death, and I said so to myself, and went on unpacking.
 
 **Night of the 8th to the 9th.**
@@ -25,7 +26,7 @@ I am a stickler, and I know it. I cannot abide an idler or a cheat, and I cannot
 
 **The 9th, by day.**
 - I wrote. Through the wall, all day, 蒋惟谦 muttered. Not the murmur of a man turning a phrase; the steady drone of a man reading something off. HEARD.
-- I saw 雷有福 pass something to 蒋惟谦. SAW. The soldier smelled of wine. SMELT. A soldier set to guard a row of candidates, smelling of wine by day, handing a candidate something, and that candidate droning like a schoolboy at his lesson. I did not need to be told what it was. INFER, and I was sure of it.
+- At the noon water round, in the alley in front of my own opening, I saw 雷有福 slip a folded paper under 蒋惟谦's water pot. SAW. The soldier smelled of wine. SMELT. A soldier set to guard a row of candidates, smelling of wine by day, slipping a candidate a paper, and that candidate droning like a schoolboy at his lesson. I did not need to be told what it was. INFER, and I was sure of it.
 - I said nothing then. I had a day's writing to do.
 
 **The 9th, at dusk.**
@@ -34,19 +35,20 @@ I am a stickler, and I know it. I cannot abide an idler or a cheat, and I cannot
   - 蒋惟谦: 「你打呼像打雷，我说过一句没有？」 HEARD.
   - 雷有福: 「老先生，犯不着，犯不着。」 HEARD.
 - I went back into my cell. Snoring. As if a man's snoring were a crime to set against a crib. My wife used to say I snored. I never heard it myself.
-- I meant it. In the morning I would tell the patrol officer, and name them both.
+- I meant it. Every day at 卯正 the patrol officer walks the avenue and looks over the rows. I would stop him at the 洪 mouth in the morning and name them both, script day or not.
 
 **The night of the 9th to the 10th.**
-- I sat up on my boards with the board across my knees and wrote by my lamp. HEARD the rain on the tiles, thickening. Curtain down against it.
+- I sat up on my boards with the board across my knees and wrote by my lamp. HEARD the rain on the tiles, a steady cold rain. Curtain down against it.
+- Two or three men went by to the latrine in the evening. HEARD. Nothing to me. 蒋惟谦 muttered under his breath now, not aloud. HEARD. I did not go out myself.
 - The drum went on striking the points. HEARD. I did not count them all; I was writing.
-- **三更五点.** HEARD the drum. I stopped. I put my draft and my inkstone, covered, in the niche. My papers I had wrapped in whole oiled paper against the rain, as every man does; they were whole. I put out my lamp.
+- **三更五点.** HEARD the drum. I stopped. My draft was finished; the fair copy I would make by day. I put my draft and my inkstone, covered, in the niche. My papers I had wrapped in whole oiled paper against the rain, as every man does; they were whole. I put out my lamp.
 - I lay down curled, face to the wall, and pulled my quilt over my head against the cold. FELT. The rain. The dark.
 - I slept. By the opening of the fourth watch I was asleep, and snoring, as I do every night. (I do not remember hearing 四更一点. I could not tell anyone what point it was when I woke.)
 
 **The last.**
 - The quilt was drawn off my head. FELT. Cold.
 - A rope round my neck, from behind, and it bit. FELT.
-- Dark. A man behind me. A rope. Nothing else had time to come into my head: not who, not why.
+- Dark. A man behind me, kneeling on my boards, wet, smelling of rain and mud, not of wine. A rope. Nothing else had time to come into my head: not who, not why. FELT/SMELT.
 - I clawed back over my shoulder at him. My fingers closed on something at his middle, stiff and smooth, and it crackled and tore in my hand. FELT. I did not know what it was.
 - I kicked. FELT.
 - That is all I know.
@@ -80,6 +82,8 @@ Nothing of the night. I hid nothing about the two of them; I said it to the whol
 What I kept to myself was my own: that my son had pawned the last of the land, that this was the fifteenth time, that I was afraid. I told no one in the compound any of it. A proud old man does not tell a row of strangers that he is poor and frightened. If any of them says I told him, he is lying or he guessed.
 
 ## 6. Audit (author's voice)
+
+*Settled after round 1: 1 (the 卯正 daylight inspection; he would stop the officer at the 洪 mouth; a day's writing kept him quiet by day), 2 (two or three men to the latrine in the evening, nothing to him; Jiang muttered low; Lu did not go out), 3 (the man was wet and smelled of rain and mud, not wine), 4 (public now: steady rain from dusk, thickening after 四更一点), 5 (as written), 6 (the noon water round, before his opening, a folded paper under the pot), 7 (Lei came a few steps in from the mouth; his own alley is his post), 8 (黄 first, 洪 fourth; nothing to him), 9 (nail in the batten at the curtain's edge), 10 (the killer knelt on the boards), 11 (二十一号: a young sleeper; names from the roll; Fan sits in 黄, not 洪), 12 (none), 13 (draft finished; fair copy by day).*
 
 Lu is never questioned, so his file matters only as a check on the others and on the backbone. These are the places where his brief and the public brief don't agree with him or with each other, in order of importance.
 

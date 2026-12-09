@@ -28,16 +28,16 @@
 "It's the business of the act. The company doesn't talk about how it's done. Not to anyone."
 
 **How is the lady raised?**
-"I've never been behind that cloth while the act's on. I couldn't tell you."
+"I'm out front. The company doesn't talk about how it's done. I've never been behind that cloth while the act's on."
 
 **What did you do when he fell?**
-"Went round. Down the side, through the pass door, onto the stage."
+"Went round. Down the side, up the steps, through the pass door, onto the stage. Billy Ashworth came out past me, going for the doctor."
 
 **How long did that take you?**
 "I didn't time myself. I ran."
 
 **Who was with him when you got there?**
-"Nell, Mr. Dacre, and Joe standing over us. I knelt by him."
+"Nell, Mr. Dacre, and Joe standing over us. Mr. Dacre had turned him over already. He was lying in front of the couch. I knelt by him."
 
 **The doctor says there was blood on your gloves.**
 "There was. I knelt by my husband. He dabbed them in the green room and it came away pink. Mine, I can speak for. Nobody else's."
@@ -52,7 +52,7 @@
 "Because it's the Professor's apparatus, worth thousands, and nothing to do with it. He fell in front of eight hundred people. The apparatus is what the act's worth, and half of it's mine now."
 
 **Half of it yours how?**
-"By right. I've been in this company thirty years."
+"By right. I've been his wife and this company's manager thirty years. His half comes to me. There's no paper, if that's what you're asking."
 
 **Did your husband have any trouble today? Money? Visitors?**
 "Money's always trouble in this business."
@@ -82,7 +82,7 @@
 "Sacked on Thursday, in front of us all. 'You'll want me before I want you,' he said. He drinks."
 
 **Where was Joe during the act?**
-"I'm out front. I don't know where anyone is backstage."
+"Where Joe is in the act is the company's business. I'm out front."
 
 **Mr. Dacre?**
 "The other act on the bill. Not one of ours. He turned Silas over and called for the doctor; I'll give him that."
@@ -101,6 +101,12 @@
 **The box-office plan alone** ("A1 is booked every night to the company"):
 "The company keeps a seat for guests. I was at the back, as I always am."
 
+**The veiled lady and the plan together, with nothing from the company:**
+"A company seat, and some woman in a veil in it. We give it to guests. I was at the back, as I always am."
+
+**Nell's word alone** ("Miss Haddon says the lady in A1 is you"), with neither the veiled lady nor the plan:
+"Nell lies there with her eyes shut. Ask her how she'd know who's in A1."
+
 **"Mr. Hargreaves saw you go into the stalls" (alone):**
 "Into the stalls, yes. The back's in the stalls."
 
@@ -110,8 +116,8 @@
 **"Who in your company is the lady with the hoop?"** (no evidence shown):
 "A lady near the front. He picks one."
 
-**What breaks it: both together. A veiled lady in A1 who handled the hoop and ran for the stage, and the seat booked to the company.**
-She is silent a moment, then, flat and exact: "All right. That was me. I'm in A1 every night, hat and veil. I take the hoop, I look it over, and I hand it back on the beat. The act's all I've got, and a plant makes it a cheat. That's why. Now you'd better hear what I saw, because from A1 I saw it."
+**What breaks it: Miss Haddon's word that the lady in A1 is Mrs. Vane, put to her as Miss Haddon's, together with the veiled lady who handled the hoop and ran for the stage, or with the seat booked to the company.**
+She is silent a moment, then, flat and exact: "All right. If Nell's said it, that's that. That was me. I'm in A1 every night, hat and veil. I take the hoop, I look it over, and I hand it back on the beat. The act's all I've got, and a plant makes it a cheat. That's why. Now you'd better hear what I saw, because from A1 I saw it."
 
 She goes straight on, in the same answer:
 "I watch the last bars every night. He kneels to cover the bar. It shows in the last four bars, nowhere else."
@@ -168,27 +174,36 @@ She no longer lies. She tells the afternoon unprompted, straight after A1.
 "Nobody came on. Nobody went near him. He was alone with her."
 
 **Did he move after bar 28?**
-"His hands stayed on her arm. Fennick held the last bar, the chord came, and he went over across her shoulder."
+"His hands stayed on her arm. Fennick held the last bar till she'd settled, the chord came, and he went over across her shoulder."
 
 **Was the hoop any different tonight?**
 "No. The hoop's honest. It always was."
 
 **How does the hoop get to you?**
-"He brings it to me. I look it over. I give it back on the beat."
+"He comes down the run-down by the pass door to the rail in front of me. I look it over. I give it back on the beat."
 
 **Why did you say it was the crush?**
 "Because I wanted it to be. It kept you in front of the cloth. I'm not proud of it."
 
 **Who else knows you're the lady in A1?**
-"The company knows what the company knows. Ask them yourself."
+"The whole company. Not Mr. Dacre; not the house."
+
+**Your veil. Nobody saw it on the stage.**
+"I had it off on the side steps, hat and all, and in my coat pocket. You don't run onto a stage in a veil. Nobody looked at my hat with him lying there."
+
+**How is she worked?**
+"Joe winds her. The corner gives the lamp, so we're told. That's all I know of the back."
+
+**Where were you between seeing the card and the quarrel?**
+"Taking the takings to the box office. I came back with the returns."
 
 **The separation:**
 "Mr. Garside, of Bolton. Twice. Nothing put to Silas. He never knew. I'd say the same with or without A1."
 
 ## 5. Things she lets slip
 
-- **On how he looked at the end (before the break):** "He was red as a brick under the paint all week." (True; she sees his colour from A1, three yards off. From the back of the stalls no one sees colour under stage paint.)
-- **On the music (before the break):** "Fennick held that last bar a good while tonight." (True: she counts every bar from the front row. A careful listener asks why a woman at the back counts bars.)
-- **On the hoop (before the break, if asked whether the lady is a plant):** "That hoop's never been anything but honest. I'd stake the act on it." (True, and a sidestep: she answers for the hoop, never for the lady.)
-- **On getting round (before the break):** "I was out of my seat before the chord had died." (True. She says "my seat"; those who watch from the back of the stalls stand.)
-- **On the apparatus (before the break):** "It's worth thousands. If it's worth anything at all now." (True; she knows of the bill of sale, and it shows.)
+- **On how he looked at the end (before the break):** "He was red as a brick under the paint all week."
+- **On the music (before the break):** "Fennick held the last bar till she'd settled, same as every night. I count it."
+- **On the hoop (before the break, if asked whether the lady is a plant):** "That hoop's never been anything but honest. I'd stake the act on it."
+- **On getting round (before the break):** "I was out of my seat before the chord had died."
+- **On the apparatus (before the break):** "It's worth thousands. If it's worth anything at all now."

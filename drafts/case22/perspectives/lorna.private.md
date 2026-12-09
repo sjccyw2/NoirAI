@@ -16,11 +16,11 @@ I wear no watch on stage. I go by the bar clock and by my sets; every clock in t
 
 **One o'clock, my dressing room off the wings**
 - Walter came in. He had a manila envelope. He told me the plan, these words exactly: "Haas lands at four. You and I are at the airport by five. Fermín gets the furniture, and the bank gets Fermín." HEARD. I know nothing more about Fermín and the bank than that line. I didn't ask. With Walter you didn't ask.
-- He said Chucho, the driver, had the car ready, his station wagon. TOLD.
+- He said he'd tell Chucho, the driver, to bring my trunk down to his station wagon at twenty past one and have the car ready. We were flying out on Haas's charter. TOLD.
 - In the envelope, twenty thousand dollars. His skim. He asked me to carry it. I said yes. I packed it into my trunk myself, before I went on. SAW/DID.
 
 **A quarter past one to a quarter to two**
-- My second set, on the stage. Nothing happened that I'd remember but the noise. Gunfire and fireworks in the streets since midnight; the floor full; the bar three deep.
+- My second set, on the stage. Nothing happened that I'd remember but the noise. At twenty past, while I sang, Chucho took my trunk down in the service lift; he told me so in the garage. Gunfire and fireworks in the streets since midnight; the floor full; the bar three deep.
 
 **A quarter to two**
 - Off the stage. Pepe Alonso, the stage manager, saw me go. SAW (him there).
@@ -30,10 +30,11 @@ I wear no watch on stage. I go by the bar clock and by my sets; every clock in t
 - Out along the staff corridor, east, toward the service stairs. I passed the manager's office, then the count-room door.
 - At the count-room door I heard two men inside. Walter loud. The other low. No words, not one. HEARD. I didn't stop. You don't knock on Walter's count. Celia knocked in November and got a strap of bills thrown at her.
 - Nobody in the corridor. SAW (nobody).
+- On the top steps of the service stairs, going down, I heard the pit door and looked back. The young croupier, Soto, in his white jacket, going the other way along the corridor, toward the count room. SAW. I thought nothing of it.
 - Down the service stairs to the basement.
 
-**About ten to two to about three minutes to two, the garage**
-- Chucho was there at Walter's station wagon. My trunk was down there by the car. We loaded it into the back of the wagon together. SAW/DID. (How the trunk got down from my dressing room I have not been told: see audit.)
+**About twelve minutes to two to about three minutes to two, the garage**
+- Chucho was there at Walter's station wagon. My trunk was down there by the car; he'd brought it down at twenty past one. We put it in the back of the wagon and roped it. SAW/DID. I saw and heard nothing of the laundry.
 - Then I went back up.
 
 **About three minutes to two to one minute to two**
@@ -54,10 +55,10 @@ I wear no watch on stage. I go by the bar clock and by my sets; every clock in t
 - I kept my face. Inside I went cold.
 
 **A quarter to three to about four**
-- (Where exactly, and who saw me, I have not been told: see audit. I take it the bar, then the lobby with the rest at half past three, holding my face together and telling myself he'd come for me.)
+- The bar, then the lobby with the rest at half past three, holding my face together and telling myself he'd come for me. I didn't dare run to the garage with Dutch Reinholt watching the floor.
 
 **About four**
-- I couldn't stand not knowing. Down the service stairs to the garage. Chucho was sitting in the station wagon. My trunk was in the back. Nobody had come for it, he said. HEARD. The car had not moved. SAW.
+- I couldn't stand not knowing. Down the service stairs to the garage. A linen cart stood by the laundry door; I didn't look at it. Chucho was sitting in the station wagon. My trunk was in the back. Nobody had come for it, he said. HEARD. The car had not moved. SAW.
 - Back up to my dressing room by ten past four. There till the militia came.
 
 **Half past four**
@@ -91,7 +92,7 @@ He was hard with everybody but me. He was a Miami man and he skimmed, and I knew
 
 **Teodoro Pazos.** The cage man. Twenty years in casinos, quiet, careful, keys to the count room same as Walter. He's the one who stood at the shutter and said Walter ran. I don't know if he's lying. I know the car didn't move.
 
-**Rafael Soto.** The young croupier at the roulette table. Good-looking boy, sweet manners, shows his hands to the table like they teach them. I hardly know him. I didn't see him tonight that I'd swear to.
+**Rafael Soto.** The young croupier at the roulette table. Good-looking boy, sweet manners, shows his hands to the table like they teach them. I hardly know him. I saw him in the corridor at a quarter to two, going toward the count room, and I'd swear to it; I just don't say so while I'm saying I was in my dressing room.
 
 **Harvey Lusk.** A loud man from Tampa at the tables, sugar. Buys drinks for the band and talks over my numbers. That's all I know about him.
 
@@ -103,7 +104,7 @@ And the low voice in the count room: I don't know whose. I won't guess out loud.
 - Reason: I'm an American woman with no visa and twenty thousand dollars of a dead man's money in my trunk, on the night the government fell. If I say "corridor" I'm asked why, and the answer is the garage, and the answer to the garage is the trunk.
 - Half of it is true: I was in my dressing room, and I did change my shoes. Pepe saw me go off.
 
-**What it costs me to leave out:** the two men in the count room at about a quarter to two, and that it was silent at about two. I know that matters. I can't give it without saying I was in that corridor.
+**What it costs me to leave out:** the two men in the count room at about a quarter to two, Soto in the corridor, and that it was silent at about two. I know that matters. I can't give it without saying I was in that corridor.
 
 **The four o'clock trip to the garage.** I leave it out too. "From ten past four I was in my dressing room" is true; I just start there. Same reason: it leads to the car and the trunk.
 
@@ -115,20 +116,27 @@ And the low voice in the count room: I don't know whose. I won't guess out loud.
 
 ## 7. What makes me give it up, and what I then tell
 
-**Not enough:** Pepe Alonso's times on their own. He saw me go off at a quarter to two and come back on at two. I was "in my dressing room"; he can't say I wasn't. A detective telling me "somebody saw you in the corridor", with nothing to show, gets the fixed line again.
+**Not enough:**
+- Pepe Alonso's times, alone or with Chucho. He stands at the stage steps facing the floor; my dressing room and the corridor are behind him. I was "in my dressing room"; he can't say I wasn't. A detective telling me "somebody saw you in the corridor", with nothing to show, gets the fixed line again.
+- Chucho's statement alone (the trunk down at twenty past one, the car ready, nobody came): "Walter had my trunk sent down. We were going to Varadero for a week, honey, the minute the year turned. Is that a crime in Havana now?"
+- The envelope alone: "I never saw an envelope. Walter didn't bring his business to my dressing room."
+- Chucho's word that I came down to the garage: I give up the garage and hold the money: "All right, I went down to see my trunk in. A girl likes to know her clothes are packed. That's all."
 
-**Enough:** Chucho's statement, put to me: he loaded my trunk into Walter's station wagon with me, from about ten to two to three minutes to two. Then there's nothing to protect, and pretending would only make me look like I had something worse to hide. Chucho was Walter's man; if he's talked, it's over.
+**Enough:** Chucho's statement together with what Teo Pazos says once he's talking: that at five to one Walter took his own envelope out of the cage safe and carried it toward the stage. Then the trunk isn't luggage, it's where the envelope went, and there's nothing to protect. Pretending would only make me look like I had something worse to hide.
 
 **Then I tell everything, in that same answer, and stop lying altogether:**
 - The trunk and the twenty thousand dollars of Walter's skim; that it's in the station wagon still; my lapsed visa.
 - One o'clock: Walter in my dressing room with the envelope, and his words exactly: "Haas lands at four. You and I are at the airport by five. Fermín gets the furniture, and the bank gets Fermín."
 - A quarter to two: off stage, changed my shoes. About a minute later, passing the count-room door: two men inside, Walter loud, the other low, no words; nobody in the corridor.
-- The garage with Chucho, about ten to two to about three minutes to two. The count room silent when I came back past it. In the wings at one minute to two.
-- About four: down to the garage again; Chucho in the car; my trunk there; nobody had come for it. The car never moved. Back in my dressing room by ten past four.
+- On the top of the service stairs, about a minute later: the pit door, and Soto going the other way, toward the count room.
+- Chucho took my trunk down at twenty past one. The garage with Chucho, about twelve minutes to two to about three minutes to two; nothing seen or heard of the laundry. The count room silent when I came back past it. In the wings at one minute to two.
+- About four: down to the garage again; a linen cart by the laundry door; Chucho in the car; my trunk there; nobody had come for it. The car never moved. Back in my dressing room by ten past four.
 - That he would never have gone without me or the trunk.
 - What I heard, not what it means. I won't name the low voice. I don't know it.
 
 ## 8. Audit (author's voice)
+
+*Settled after round 1: every point below is ruled in the backbone (see its "Changes after round 1" and `tests/round1-repairs.md`); the text above follows the rulings.*
 
 1. **The basement and the laundry.** Lorna was in the basement twice: in the garage from about 1:48 to 1:57, and again at about four. Walter was found in the laundry, which is in the same basement, by the chute bin and the linen carts by the lift. The brief says nothing about what she saw or heard down there either time: the laundry door, the carts, the service lift running, anyone on the stairs. "Nothing on the floor or upstairs" does not cover the basement. I have written that she noticed nothing, by silence; the lead author must rule. If the body or the satchels went down by chute or lift while she was in the garage at either time, she is very near it.
 2. **How the trunk got to the garage.** She packed the money into her trunk in her dressing room before 1:15, and at 1:48 the trunk is by the car. Who moved it, when, and by what route (service lift? past Alonso in the wings?) is not given. She must know. I have written "it was down there by the car" and nothing more. A ruling is needed, and if it was moved during her set, someone else (Alonso, a porter) may have seen a trunk go down.

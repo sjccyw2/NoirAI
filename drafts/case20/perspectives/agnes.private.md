@@ -16,7 +16,7 @@ I had my watch for the afternoon; in the house I count bars, not minutes. The ex
 
 **Saturday 17 March 1934, the afternoon**
 - About four: a Mr. Kershaw called on Silas. I didn't see him come; the stage-door book has him four o'clock to a quarter past. TOLD (the book).
-- A quarter past four, after he'd gone: his card lying on the office desk. I keep the books; I'm at that desk as much as anybody. "S. Kershaw. Moss & Abel. Bills of Sale. Deansgate, Manchester." SAW. I know Moss & Abel lend on bills of sale. I did not know on what. I didn't touch it and I didn't ask.
+- A quarter past four, after he'd gone: his card lying on the office desk. I keep the books; I'm at that desk as much as anybody. "S. Kershaw. Moss & Abel. Bills of Sale. Deansgate, Manchester." SAW. I know Moss & Abel lend on bills of sale. I did not know on what. I didn't touch it and I didn't ask. I took the takings to the box office and came back with the returns.
 - Twenty past to half past four: I came back to the office door with the week's returns. Silas and Mr. Pryce were inside. Silas was shouting, about the apparatus and about Moss & Abel. That is how I learned what the bill of sale was on. HEARD. The words I can give exactly:
   - Silas: "...tried as if you were no partner of mine. Burnley, Monday, Gideon. The Superintendent."
   - Mr. Pryce: "Silas, for God's sake."
@@ -32,8 +32,9 @@ I had my watch for the afternoon; in the house I count bars, not minutes. The ex
 - Bar 28: his mouth came open, there was a sound like a groan, and his hands came down on her arm two bars early. She was still a hand above the couch, and she came down soft. SAW (and heard, or thought I did; see audit). From A1 the couch, Nell and her drapery hide everything of him below the chest. I saw his face. I did not see his back, or anything behind him but the cloth.
 - At bar 28 I thought: his heart. Sixty-one, and the colour he's been. INFER.
 - Fennick held the last bar till she'd settled, then the final chord. Silas did not rise. He fell forward across her shoulder. SAW.
-- I left A1 and ran for the side steps and the pass door. The tabs came in behind me somewhere; the house clapped. HEARD. (The clock says 9:45:42 for the tabs. TOLD.)
-- About quarter to ten (9:46:14 by someone's reckoning; TOLD): on the stage. Nell was there, and Mr. Dacre, and Joe. I knelt by him beside Nell and Mr. Dacre; Joe stood over us. SAW. (Mr. Dacre turned him over and called for a doctor, and Billy Ashworth ran for one through the pass door; public. Whether that was before I got there or as I came, see audit.)
+- I left A1 at the chord and ran for the side steps and the pass door. The tabs came in behind me somewhere; the house clapped. HEARD. (The clock says 9:45:42 for the tabs. TOLD.)
+- On the side steps Billy Ashworth came out of the pass door past me, for a doctor. SAW. I pulled off my hat and veil as I went up, and pushed them into the pocket of my dust coat. DID.
+- About quarter to ten (9:46:14 by someone's reckoning; TOLD): on the stage, bareheaded. Mr. Dacre had already turned him over. Nell was there, and Mr. Dacre, and Joe. I knelt by him beside Nell and Mr. Dacre; Joe stood over us. SAW. Nobody remarked the hat.
 - Mr. Rudd at the cellar stairs shouting, "Coates! Up here! The Professor's down!" HEARD, or as good as; everybody knows it. Mr. Pryce came up after the fireman. In the wing Mr. Rudd said, "Keep back, Mr. Pryce, the doctor's with him." TOLD (public), and I think I heard it.
 - About 9:47: Dr. Lund came up from the stalls. Mr. Rudd knelt by him with a hand lamp. The doctor found a stab wound in his back. SAW (the doctor at his back; the word "stab" I heard said).
 - Blood on my gloves. SAW.
@@ -47,7 +48,9 @@ I had my watch for the afternoon; in the house I count bars, not minutes. The ex
 **What I know of the method, and what I don't**
 - The lady in A1 is me. Every night. The hoop is honest; the lady is not.
 - He kneels to cover the bar. It shows in the last four bars, nowhere else.
-- A man winds the lady up and down from behind the cloth. The company knows that much. What we've been told: the lifter winds on a lamp, worked from the prompt corner by the house's man, and Mr. Pryce shows the house's man what to do at each Monday's get-in.
+- Joe winds the lady up and down from behind the cloth; I pay him for it. What we've been told: he winds on a lamp, worked from the prompt corner by the house's man, and Mr. Pryce shows the house's man what to do at each Monday's get-in.
+- Silas goes down the run-down to the rail and hands the hoop to me over the footlights.
+- The whole company knows the lady in A1 is me, and keeps it. Mr. Dacre is not company.
 - I have never been behind that cloth during the act. I am in A1. Of a trap, a hole, steps, or who sees her land, I know nothing.
 
 **What I do not know**
@@ -78,7 +81,7 @@ I wanted out, with something to live on. I didn't want him dead. Dead, he's a st
 
 **Nell Haddon.** Mademoiselle Céleste. The mistress, two years. Everybody knows. She's twenty-seven and she floats; I'm fifty-two and I sit in the front row in a veil. I don't hate her. She'll be out of work by Monday same as the rest of us. Tonight she was on the couch when he fell across her, and she was beside me when I knelt.
 
-**Joe Marsh.** Six years our stage hand. Silas gave him his notice on Thursday in front of the company, ending tonight, and Joe said, "You'll want me before I want you." He drinks. Tonight he was on the stage when I got there, standing over us. Where he was during the act I don't know; I'm out front.
+**Joe Marsh.** Six years our stage hand. Silas gave him his notice on Thursday in front of the company, ending tonight, and Joe said, "You'll want me before I want you." He drinks. Tonight he was on the stage when I got there, standing over us. During the act he's behind the cloth at the winch; I pay him for it. What he does there I've never seen; I'm out front.
 
 **Leon Dacre.** The other act on the bill, second, Magic Circle. Not one of ours. He was on the stage when I got there, turned Silas over and called for a doctor. Why he was still in the building at quarter to ten I couldn't say; I don't keep his book.
 
@@ -104,9 +107,9 @@ I wanted out, with something to live on. I didn't want him dead. Dead, he's a st
 
 ## 7. What makes me give it up, and what I then tell
 
-**Not enough:** the veiled lady alone: "Some woman in a veil. I was at the back, as I always am." The box-office plan alone: "The company keeps a seat for guests. I was at the back, as I always am."
+**Not enough:** the veiled lady alone: "Some woman in a veil. I was at the back, as I always am." The box-office plan alone: "The company keeps a seat for guests. I was at the back, as I always am." Both together, with nothing from the company: "A company seat, and some woman in a veil in it. We give it to guests. I was at the back, as I always am." Nell's word alone: "Nell lies there with her eyes shut. Ask her how she'd know who's in A1."
 
-**Enough:** both together. A veiled lady in A1 who handled the hoop and ran for the stage when he fell, and A1 booked to the company in my own office's mark. Then "the back" is nonsense and I won't make myself ridiculous.
+**Enough:** Nell's word that the lady in A1 is me, put to me as Nell's, together with the veiled lady who handled the hoop and ran for the stage, or with the seat booked to the company. If one of the company has said it, it's said, and I won't make myself ridiculous.
 
 **Then, in the same breath, I tell it from A1 through to the quarrel:**
 - I'm the lady in A1, every night, hat and veil. I take the hoop and hand it back on the beat.
@@ -120,6 +123,9 @@ I wanted out, with something to live on. I didn't want him dead. Dead, he's a st
 - I don't name anyone. I don't reason about what's behind the cloth. I don't know.
 
 ## 8. Audit (author's voice)
+
+**Settled after round 1** (lead author; see backbone "Agnes Vane" and tests/round1-repairs.md). 1: hat and veil pulled off on the side steps and pushed into her dust-coat pocket; on the stage bareheaded; nobody remarked it; the sergeant noted her gloves. 2: the whole company knows she is the plant; Dacre does not. 6: she knows Joe winds (she pays him) and believes the house's man gives the lamp. 7: Dacre had turned him over before she came; she passed Billy on the side steps. 8: Silas goes down the run-down to the rail. 9: her belief as wife and thirty years' manager; there is no deed. 12: 4:15 to 4:20, the box office. 14: see 1. The break now needs Nell's word with either exhibit. Other points stand.
+
 
 1. **The veil on the stage.** She ran from A1 straight to the stage in hat and veil, and knelt by the body in front of Nell, Dacre, Joe, Rudd and Dr. Lund, and was looked at alone in the green room at 10:15 by the sergeant. If the veil was still on, five people and the police have already seen "the veiled lady" kneeling, and her lie is dead before Mrs. Lomax is reached. Not given: did she put the veil up or pull it off running, and did the hat stay on? Did anyone in the company remark it? I have written nothing about the veil after A1; the lead must fix it.
 2. **Who in the company knows she is the plant.** Silas must have; Pryce and Nell almost certainly (Nell lies under the hoop every night; Pryce built the act). Not given whether they know, and whether they will cover for her or give her up when asked. Her lie stands or falls on it.

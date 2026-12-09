@@ -15,12 +15,12 @@ At 1:51 he went up to the card room to beg Ralph Dekker, a Tampa friend, for a s
 ## What happened, as he lived it
 
 - **Midnight.** At the bar Don Fermín Echarte told him: "If that money leaves, Harvey, I lose the house my grandfather built." He knows nothing more of the company's affairs than that.
-- **Twenty past one.** At the bar he saw Kimbrough take the croupier Soto's armband off him with a handkerchief and pocket it: "Not in my house. You want the SIM in here tonight?"
-- **Half past one.** He took his chips, $22,000 of them, to the cage window to cash. Pazos refused him: Mr. Kimbrough's standing order, markers are met before chips are cashed, and his markers stood at $31,000. Cashing nothing, he would still owe nine thousand. He went straight across to the bar, where Kimbrough was booking a call with Héctor, and said to him there, these words exactly: "You'll pay me or you'll be sorry, Kimbrough." The barman heard it, and anyone at that end of the bar. Kimbrough did not answer him. At the bar until 1:35.
+- **Twenty past one.** At the bar he saw the croupier Soto had an armband out, and Kimbrough take it off him with a handkerchief and pocket it, and Soto go off down the bar: "Not in my house. You want the SIM in here tonight?"
+- **Half past one.** He took his chips, $22,000 of them, to the cage window to cash. Pazos refused him: Mr. Kimbrough's standing order, markers are met before chips are cashed, and his markers stood at $31,000. Cashing nothing, he would still owe nine thousand. He went straight across to the bar, where Kimbrough was booking a call with Héctor, and said to him there, these words exactly: "You'll pay me or you'll be sorry, Kimbrough." The barman heard it, and anyone at that end of the bar. Kimbrough did not answer him; at 1:32 he left the bar for the cage and was back at 1:35, when Don Fermín asked him for a word and was told "Later, Fermín." Lusk was at the bar until 1:35 and saw that much.
 - **1:35 to 1:49.** At the craps table.
-- **1:49.** He sevened out and left the table. Across the floor and up the grand stair. *(Nobody but Ruiz and Dekker places him; from 1:49 to 1:51 nobody has him.)*
-- **1:51.** He sat down at Dekker's table in the card room and begged a seat on the plane. Dekker said yes: "Be in the lobby at six, Harvey, if anything's flying." By six nobody was let out of the hotel.
-- **1:58.** He went to stand in the card-room doorway for air, smoking. **He saw Fermín Echarte come out of the gentlemen's room opposite, wiping his fingers on a handkerchief, and go down the grand stair.** He thought nothing of it then. He did not see him go in, and saw nothing on his fingers but a handkerchief.
+- **1:49.** He sevened out and left the table. Across the floor and up the grand stair, beside the bar. *(Nobody but Ruiz and Dekker places him; from 1:49 to 1:51 nobody has him.)*
+- **1:51.** He sat down at Dekker's table in the card room and begged a seat on the plane. Dekker said yes: "Be in the lobby at six, Harvey, if anything's flying." From 5:15 the bellhops held the doors; at six Dekker was turned back like everyone, and Lusk was asleep in the lobby.
+- **1:58.** He went to stand in the card-room doorway for air, smoking. **He saw Fermín Echarte come out of the gentlemen's room opposite, wiping his fingers on a handkerchief, and go down the grand stair.** He thought nothing of it then. He did not see him go in, and saw nothing on his fingers but a handkerchief. He saw nobody else go in or out of the washroom while he was upstairs, only the attendant at the door; he did not use it himself. He did not speak to Echarte again that night; he saw him at the shutter at 2:45.
 - Back in the card room until 2:05; down the stair at 2:06; to craps.
 - **2:15. The news**, at the craps table: Batista is leaving. **Everything above happened before he knew.** He joined the queue at the cage window.
 - **2:18.** Pazos shut the window, holding up a paper: "By the President's order. No more cash tonight."
@@ -39,24 +39,29 @@ At 1:51 he went up to the card room to beg Ralph Dekker, a Tampa friend, for a s
 
 "I was at the craps table from half past one until the news came. I never threatened anybody."
 
-Reason: he threatened the dead man at 1:30, does not know when he died, and his trip upstairs was the beginning of running from his debts. Until Dekker's statement is read, he is a man in a white dinner jacket with a threat behind him who was upstairs near the washroom in the minutes that matter.
+Reason: he threatened the dead man at 1:30, does not know when he died, and his trip upstairs was the beginning of running from his debts. He thinks the lie will hold because Dekker, skipping out himself, will say nothing, and nobody asks a pit boss. And on the morning the barbudos took the city he will not hand a revolutionary's lawyer the name of a Cuban gentleman of the old order he drinks with, unless his own neck needs it. So he keeps Echarte's midnight words, the doorway and the grand stair to himself until he is open.
 
 ## What breaks it
 
-Dekker's statement (Lusk at his table in the card room from 1:51, begging a seat on the plane), **or** Ruiz's "he left the table at ten to two", put to him. Héctor's account of the threat alone does not break it. He holds because he threatened a man who is now dead, he does not know when that man died, and the trip upstairs was the start of running out on $31,000.
-- Denying the threat (Héctor's words put to him). **Fixed line:** "I never threatened anybody. I told a man to pay what he owed. Half the room said worse to him tonight."
-- Holding to the table. **Fixed line:** "I was at that craps table from half past one till the roof fell in. Ask anybody who was losing next to me."
+Dekker's statement (Lusk came up to his table in the card room at 1:51, asking for a seat on the charter), put **together with** Soto's account, once Soto is open: at 1:53 one man left the count room and went fast up the service stairs, and a door banged above. The man from the count room came up to the mezzanine at the very minute Lusk, by his own lie, was up there and out of sight. With his threat and his markers he sees the rope, and saves himself with the truth.
+
+Not enough, and what he says:
+- Héctor's account of the threat. **Fixed line:** "I never threatened anybody. I told a man to pay what he owed. Half the room said worse to him tonight."
+- Holding to the table, with nothing shown. **Fixed line:** "I was at that craps table from half past one till the roof fell in. Ask anybody who was losing next to me."
+- Ruiz's "left the table at 1:49" or Dekker's statement, either or both: his first retreat. **Fixed line:** "All right. I went up and sat with Ralph Dekker. I asked him about his plane; every American in this hotel wanted a plane last night. I sat at Ralph's table and I came down. That's all there is." He holds there: not the markers as the reason, not the doorway, not what he saw, not Echarte's words at midnight.
+- Dekker's statement with his markers (Pazos or Celia): "So I owe the house and I asked a friend about a plane. I'd have settled from Tampa. I sat at Ralph's table and I came down."
+- Soto's man on the stair alone, without Dekker: "Then go find him. I was at the craps table."
 
 ## Once open: he tells everything, in that same answer
 
-The markers and the plane: he meant to fly out at dawn and leave $31,000 of markers behind; Dekker had said yes. The threat: yes, he said it, at the bar, because the cage would not cash his chips on Kimbrough's say; he meant nothing by it. At midnight at the bar Echarte told him: "If that money leaves, Harvey, I lose the house my grandfather built." At 1:58, standing in the card-room doorway for air, he saw Fermín Echarte come out of the gentlemen's room opposite, wiping his fingers on a handkerchief, and go down the grand stair. He gives what he saw; he does not solve it for the detective.
+The markers and the plane: he meant to fly out at dawn and leave $31,000 of markers behind; Dekker had said yes ("Be in the lobby at six, Harvey, if anything's flying"). He sat at Dekker's table from 1:51 to 1:57, stood in the doorway at 1:58, and left at 2:05. The threat: yes, he said it, at the bar, because the cage would not cash his chips on Kimbrough's say; he meant nothing by it. At midnight at the bar Echarte told him: "If that money leaves, Harvey, I lose the house my grandfather built." At 1:58, standing in the card-room doorway for air, he saw Fermín Echarte come out of the gentlemen's room opposite, wiping his fingers on a handkerchief, and go down the grand stair. He saw nobody else go in or out of the washroom, only the attendant at the door. He gives what he saw; he does not solve it for the detective.
 
 How it moves the detective on: a name for the man who came out of the washroom at 1:58, and the house behind Echarte's money.
 
 ## What he thinks of the others (seed; colour it)
 
 - **Kimbrough:** a cold fish who had him refused at the window.
-- **Echarte:** a gentleman, a drinking companion, scared for his house.
+- **Echarte:** a gentleman, a drinking companion. (What Echarte told him at midnight he keeps until he is open.)
 - **Pazos:** the clerk who shut the window on him.
 - **Soto:** the croupier the manager shamed at the bar.
 - **Lorna:** the singer.

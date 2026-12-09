@@ -15,17 +15,17 @@ What I fear, though I'd not say it aloud: being made a fool of. Being the last t
 ## 2. What I did, saw and heard
 
 **Thursday 15 March**
-- Before the first house I smelt beer on Joe Marsh. SAW (smelt). Joe winds the lady. A man who winds my lady four foot in the air does it sober or not at all.
+- Before the first house I smelt beer on Joe Marsh. (He has been sober since, so far as I know; tonight I smelt nothing.) SAW (smelt). Joe winds the lady. A man who winds my lady four foot in the air does it sober or not at all.
 - I said so in front of the company: I would not have drink on my winch, and he could take a week's notice, ending Saturday night. My own words, near enough; I didn't choose to do it in private. A lesson's no good if nobody sees it given.
 - Joe said: "You'll want me before I want you." HEARD. I took it for beer talking. He has wound every night since, and I've had no complaint of the winding.
 
-**This week (the day is not mine to say; see the audit)**
+**Tuesday, in my dressing room**
 - I told Nell I would not leave Agnes. My words to her. I don't recall putting it kindly. There was no kind way, and it was true.
 
 **Saturday 17 March, the last night**
 
-- **Four o'clock to a quarter past.** Mr. Kershaw, of Moss & Abel, Manchester, came to see me. He showed me a bill of sale. SAW. Over "the whole of the illusions and apparatus". Six hundred pounds. Signed by Gideon Pryce, as owner. In default. SAW. Owner. Of my Temple. Of the couch and the board and the bar and the basket and the Bride trap, of every piece I've stood in front of for eighteen years.
-- I kept his card. SAW. It reads: "S. Kershaw. Moss & Abel. Bills of Sale. Deansgate, Manchester." On the back I wrote: "Burnley. Mon. Supt." Then I put it in my waistcoat pocket.
+- **Four o'clock to a quarter past, in the company's office.** Mr. Kershaw, of Moss & Abel, Manchester, came to see me. He showed me a bill of sale. SAW. Over "the whole of the illusions and apparatus". Six hundred pounds. Signed by Gideon Pryce, as owner. In default. SAW. Owner. Of my Temple. Of the couch and the board and the bar and the basket and the Bride trap, of every piece I've stood in front of for eighteen years.
+- I kept his card. SAW. It reads: "S. Kershaw. Moss & Abel. Bills of Sale. Deansgate, Manchester." On the back I wrote: "Burnley. Mon. Supt." Then I put it in my waistcoat pocket. When I dressed for the first house I moved it into my stage waistcoat.
 - **Twenty past four to half past, in the office.** I told Gideon. I let him hear all of it, and I took my time. The end of it, exactly:
   - Me: "...tried as if you were no partner of mine. Burnley, Monday, Gideon. The Superintendent."
   - Gideon: "Silas, for God's sake."
@@ -36,19 +36,19 @@ What I fear, though I'd not say it aloud: being made a fool of. Being the last t
 - **The first house, the Levitation [7:16 to 7:24].** As every night. Nell on the couch, entranced. The rise in silence: the drum stops and they hold their breath. The hoop, over her, down to the veiled lady in A1 to examine, and back. The waltz. Down she comes on the last strain. Bar 27 I step upstage of her head; bar 28 I kneel on my mark behind the scroll, my back to the cloth; bar 30, hands fall, spent; the chord, I rise and wake her. Clean. SAW / did.
 - **Between houses, and the opening of the second [8:20 to 9:05].** [Not given; see the audit.]
 - **The second house up [8:40].**
-- **The Hindu basket [9:05 to 9:12].** Nell in the basket. I thrust the twelve daggers through it and drew them out again, as every night. Did. After the act they went back to the props table in the prompt wing. SAW / TOLD (I don't say who carried them; see the audit).
+- **The Hindu basket [9:05 to 9:12].** Nell in the basket. I thrust the twelve daggers through it and drew them out again, as every night. Did. After the act the Maidens laid them on the props table in the prompt wing, as every night. Nobody counts them. SAW.
 - **The Levitation, second house [about 9:40].**
   - Nell on the couch. The rise in silence. SAW / did.
-  - The hoop pass. Down to A1; Agnes, veiled, took it, turned it in her hands for the house, and handed it back. SAW. I passed it and was done with it.
+  - The hoop pass. Down the run-down to the rail, to A1; Agnes, veiled, took it, turned it in her hands for the house, and handed it back. SAW. I passed it and was done with it.
   - **The descent [9:44:30].** The last strain of the waltz. Thirty-two bars. I count them; I've counted them every night for years. Cyril's stick follows her down; I can see it from the stage, a white flicker below the footlights. HEARD / SAW.
   - **Bar 27 [9:45:22].** I stepped upstage of her head. Did.
   - **Bar 28 [9:45:24].** I knelt on my mark behind the scroll, my back to the cloth. Did. The bar's low now and shows where it comes through the lap behind her head; my body is what covers it. That's what the kneel is for.
   - **As I settled.** A blow in my back, low on the right. SAW nothing. Felt. Like a fist, hard, from behind. Behind me there is nothing but the cloth.
   - My mouth came open. I groaned. HEARD (myself). Under the waltz; I don't know who else heard it. She was a foot from my face.
-  - My hands came down on her wrist. Two bars early. I knew it as I did it, and couldn't stop it. I gripped her arm. My weight went onto her. Did.
+  - My hands came down on her wrist, where hers lie folded on her breast. Two bars early. I knew it as I did it, and couldn't stop it. I gripped her arm. My weight went onto her. Did.
   - I stayed down. Head bowed. Knees on the mark. She went on coming down; I felt her go down under my hands. Felt. I did not get up. I couldn't have told you then whether that was because I would not break the picture with the bar showing, or because my legs had already gone. By the end of it, they had.
   - The last bar, held. Cyril holding it, waiting for her to settle. HEARD.
-  - The final chord. HEARD. I did not rise. I meant to. I went forward, across her shoulder.
+  - The final chord. HEARD. I did not rise. I meant to. I went forward, across her shoulder, the right one, the side away from the cloth.
   - That is all.
 
 **What I do not know**
@@ -77,7 +77,7 @@ In the last seconds, on my knees: something hit me from behind, where there's on
 
 **Nell Haddon.** Mademoiselle Céleste. The best floating lady I've had, and for two years more than that. She knew what it was; everybody knew. This week I told her I'd not leave Agnes. She'd started to want it, and I'd never promised it. Tonight she lay in the basket while I put twelve daggers through it, and on the couch under my hands, as every night. When I fell, it was onto her.
 
-**Agnes Vane.** My wife. Business manager. She keeps the books and the bookings and the peace, and every night she sits in A1 in her veil and checks my kneel and passes back my hoop. She knows about Nell; everyone does; she's never made a scene of it, and I took that for an arrangement. I did not know she'd been to a solicitor. I did not know she'd stood at the office door this afternoon. I'd have said Agnes had nowhere to go but where I went.
+**Agnes Vane.** My wife. Business manager. She keeps the books and the bookings and the peace, and every night she sits in A1 in her veil and checks my kneel and passes back my hoop. She knows about Nell; everyone does; she's never made a scene of it, and I took that for an arrangement. I did not know she'd been to a solicitor. I did not know she'd stood at the office door this afternoon. I'd have said Agnes had nowhere to go but where I went. I meant to tell her of Gideon's bill after the settlement tonight. The partnership is half each, his and mine.
 
 **Leon Dacre.** Second on the bill. Magic Circle, and lets you know it. A good pair of hands and no showmanship; he does tricks, I give them a temple. I'd no business with him this week beyond sharing a stage and a wing. I knew of no offer of his to anybody.
 
@@ -90,6 +90,8 @@ In the last seconds, on my knees: something hit me from behind, where there's on
 - **What I didn't know I didn't know.** That a man stood in the floor behind the cloth, an arm's length from my back. Gideon hid that from me. I hid nothing of it, because I never knew it.
 
 ## 6. Audit (author's voice)
+
+**Settled after round 1** (lead author; see backbone "Professor Silas Vane" and tests/round1-repairs.md). The card went from his waistcoat into his stage waistcoat when he dressed, and the sergeant found it there. Tuesday, his dressing room. The Maidens lay the daggers out; nobody counts them. Joe sober tonight. He meant to tell Agnes after the settlement. The partnership is half each. He did not see who struck him.
 
 Ordered by importance. "Brief" means `for-vane.md`.
 

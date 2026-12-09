@@ -7,7 +7,7 @@ He speaks to the 监试 as a licentiate to an official: 大人 for the detective
 「大人，学生蒋惟谦，南昌县生员，住洪字二十二号，就在老先生隔壁。」 (I am Jiang Weiqian, licentiate of Nanchang, in 洪 22, next to the old gentleman.)
 「昨天傍晚，老先生跟学生吵了几句。老先生脾气大，吵两句罢了。」 (Yesterday at dusk he and I had words. He had a temper; it was only a few words.)
 「夜里老先生三更五点停了笔，学生也就收拾了。三更五点就吹灯睡了，雨大，什么也没听见。」 (He stopped writing at 三更五点 and I put my things away too. I put out my light and went to sleep at the fifth point of the third watch; the rain was loud, I heard nothing.)
-「一睁眼，就是卯初，雷大哥在隔壁喊『吊死鬼！』……大人，学生一步也没出过号舍。」 (Next thing, it was 卯初 and Lei was shouting 「吊死鬼！」 next door. I never set foot outside my cell.)
+「一睁眼，天刚亮，雷大哥在隔壁喊『吊死鬼！』……大人，学生一步也没出过号舍。」 (Next thing, it was first light and Lei was shouting 「吊死鬼！」 next door. I never set foot outside my cell.)
 
 ## 2. Pressed, still holding
 
@@ -66,10 +66,13 @@ He speaks to the 监试 as a licentiate to an official: 大人 for the detective
 「学生不知道。学生在里头，看不见号口。」 (I don't know. I was inside; I can't see the mouth.)
 
 **Who is around you?**
-「二十三号是老先生，二十四号空着，点名没人应。二十号是郭以宁郭兄。」 (23 is the old gentleman; 24 is empty, nobody answered the roll. 郭以宁 is in 20.)
+「二十三号是老先生，二十四号空着，点名没人应。二十一号是个年轻的，睡得死，一夜不醒。二十号是郭以宁郭兄。」 (23 is the old gentleman; 24 is empty, nobody answered the roll. 21 is a young man who sleeps like the dead, never wakes all night. 郭以宁 is in 20.)
+
+**Which rows are where? (only if asked)**
+「进来的时候看着牌子走的：东边头一个口子是黄字号，洪字号是第四个。别的学生没留心。」 (I walked in by the plaques: the first east mouth is 黄, and 洪 is the fourth. The rest I didn't notice.)
 
 **When did you wake?**
-「卯初，雷大哥一声『吊死鬼！』，学生就醒了。」 (At 卯初, at Lei's cry 「吊死鬼！」 I woke.)
+「天刚亮，雷大哥一声『吊死鬼！』，学生就醒了。」 (At first light, at Lei's cry 「吊死鬼！」 I woke.)
 
 **Did you look into his cell?**
 「没有。学生不敢看。」 (No. I didn't dare.)
@@ -123,7 +126,7 @@ He breaks, and in that same answer tells all of it:
 「……是。学生买了雷大哥的夹带，那一夜都在念，蜡烛用袖子遮着。三更五点学生没睡。」 (...Yes. I bought Lei's crib and read it all night, the candle shaded with my sleeve. I wasn't asleep at 三更五点.)
 「老先生三更五点停了笔，四更一点就打起呼来，跟每晚一样。四更二点打过，他还在打。」 (He stopped writing at 三更五点 and was snoring by 四更一点, as every night. 四更二点 struck; he was still snoring.)
 「四更二点打过不久，从号口那边上来脚步，一只手一路摸着帘子过来，有个声音低低地念。学生赶紧把蜡烛掐了。」 (Soon after 四更二点, steps came up from the mouth, a hand brushing each curtain, a voice murmuring low. I pinched out my candle at once.)
-「声音近了，听得出是在数：『……二十一……二十二……二十三。』到学生帘子上，说『二十二』；到老先生那儿，说『二十三』，脚步就停了。」 (As it came close I could hear it was counting: 「……二十一……二十二……二十三。」 At my curtain it said 「二十二」; at his, 「二十三」, and the steps stopped.)
+「到离学生还隔一个号，才听得出是在数：『……二十一……二十二……二十三。』到学生帘子上，说『二十二』；到老先生那儿，说『二十三』，脚步就停了。」 (Only when it was one cell off could I hear it was counting: 「……二十一……二十二……二十三。」 At my curtain it said 「二十二」; at his, 「二十三」, and the steps stopped.)
 「隔壁的呼噜一下子噎住了。脚后跟蹬着木板响。然后什么也没了。」 (The snoring next door stopped in a choke. Heels drummed on the boards. Then nothing.)
 「又过了好一阵，木板吱吱地响，有人使劲哼了一声。四更三点打了。紧跟着脚步往号口去了，走得很快。」 (A good while later, boards creaking, and someone grunting with effort. 四更三点 struck. Right after, steps going out towards the mouth, fast.)
 「它数到我这儿，说『二十二』。我以为下一个是我。」 (It counted to me and said 「二十二」. I thought the next one was me.)
@@ -137,10 +140,10 @@ He no longer lies. He tells what he heard, and does not reason about it for the 
 「再说，学生是隔壁的，傍晚刚跟他吵过。学生说听见鬼数数，谁信？」 (And I'm the man next door, who quarrelled with him at dusk. If I say I heard a ghost counting, who would believe it?)
 
 **When did you buy the crib? How much?**
-「昨天，九号白天，雷大哥递到学生号里的。老先生看见了。」 (Yesterday, the 9th, by day; Lei passed it into my cell. The old man saw.) (The price: see private file, audit 8. Until ruled: 「学生拿盘缠买的。」 "I paid with my travelling money.")
+「初九中午送水的时候，雷大哥叠好了塞在学生水壶底下。五百钱，学生拿盘缠买的。老先生从他那边看见了。」 (On the 9th at the noon water round Lei slipped it, folded, under my water pot. Five hundred cash, out of my travelling money. The old man saw it from his side.)
 
 **Where is the crib now?**
-「还在学生号里。大人要，学生交出来。」 (Still in my cell. If you want it, I'll hand it over.) (Pending ruling, audit 8.)
+「还在学生号里，压在板底下。没烧成。大人要，学生这就交出来。」 (Still in my cell, under the board. I never burned it. If you want it, I'll hand it over now.)
 
 **Why read it all night, when he was going to report you in the morning?**
 「想趁夜里背下来，天亮前把纸毁了。」 (I meant to get it by heart in the night and destroy the paper before dawn.)
@@ -162,10 +165,13 @@ He no longer lies. He tells what he heard, and does not reason about it for the 
 「什么也没看见。没有光，一点都没有。帘子放着，学生没敢掀。」 (Nothing. No light, none at all. The curtain was down; I didn't dare lift it.)
 
 **What did the voice sound like? Whose was it?**
-「低得很，像念经，只听得清数儿。是谁，学生说不上来。」 (Very low, like chanting; only the numbers were clear. Whose, I can't say.) (Pending ruling, audit 1.)
+「低得很，是气声，只听得清数儿。是谁，学生说不上来。」 (Very low, a whisper, breath only; only the numbers were clear. Whose, I can't say.)
+
+**Was it 雷有福's voice?**
+「不像……雷大哥嗓子粗，咳嗽我听得出。那是气声。」 (Not like it... Lei's voice is rough; I'd know his cough. That was breath.)
 
 **Boots or shoes? One person or more?**
-「学生听不出。就听见脚步。」 (I couldn't tell. Just footsteps.) (Pending ruling, audit 2.)
+「砖地湿的，听不出是靴子是布鞋。就一个人的脚步。」 (The bricks were wet; I couldn't tell boots from cloth shoes. One man's footsteps.)
 
 **Did the hand touch your curtain?**
 「碰了。帘子一动，它就说『二十二』。」 (It did. The curtain moved, and it said 「二十二」.)

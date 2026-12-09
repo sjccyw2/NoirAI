@@ -15,16 +15,17 @@ The trunk and the money: $20,000 of Walter's skim, in her trunk, in his station 
 
 ## What happened, as she lived it
 
-- **One o'clock.** Walter told her the plan, these words exactly: "Haas lands at four. You and I are at the airport by five. Fermín gets the furniture, and the bank gets Fermín." He had Chucho, the driver, ready the car. *(She knows nothing more of "Fermín" and the bank than that line.)*
-- **1:15 to 1:45.** Her second set, on the stage.
+- **One o'clock.** Walter told her the plan, these words exactly: "Haas lands at four. You and I are at the airport by five. Fermín gets the furniture, and the bank gets Fermín." On his way back he told Chucho, the driver, to bring her trunk down to the station wagon at twenty past one and have the car ready. They were to fly out on Haas's charter. *(She knows nothing more of "Fermín" and the bank than that line.)*
+- **1:15 to 1:45.** Her second set, on the stage. At 1:20, while she sang, Chucho took her trunk down in the service lift (she had it ready; he told her so in the garage).
 - **A quarter to two.** Off the stage (the stage manager, Alonso, saw her go). To her dressing room off the wings; she changed her shoes.
-- **About 1:46.** Along the staff corridor toward the service stairs. Passing the count-room door she heard two men inside: Walter loud, the other low. No words. Nobody in the corridor. Down the service stairs.
-- **1:48 to 1:57.** In the garage with Chucho, loading her trunk into Walter's station wagon.
+- **About 1:46.** Along the staff corridor toward the service stairs. Passing the count-room door she heard two men inside: Walter loud, the other low. No words. Nobody in the corridor.
+- **About 1:47.** On the top steps of the service stairs, going down, she heard the pit door and looked back: the young croupier, Soto, in his white jacket, going the other way along the corridor, toward the count room. She thought nothing of it then. Down the service stairs.
+- **1:48 to 1:57.** In the garage with Chucho, seeing her trunk into Walter's station wagon and roped. She saw and heard nothing of the laundry. Chucho will say she came down at twelve minutes to two and went up at three minutes to two.
 - **1:57 to 1:59.** Up the service stairs and along the corridor to the wings. The count room was silent as she passed. In the wings at 1:59.
 - **Two to half past two.** On the stage. **2:15: the news** crossed the floor while she sang: Batista is leaving. **Everything above happened before she knew.**
 - **2:31 to 2:40.** In her dressing room. At 2:40 out front to the bar.
 - **2:45.** At the shutter she heard Pazos tell Reinholt that Walter had packed the money into two satchels and gone (his words in `public.md`). Since then she has feared that he left her; and she does not believe it: he would never have gone without her or the trunk, and the car never moved.
-- **About four.** Unable to bear not knowing, she went down the service stairs to the garage. Chucho was in the station wagon, her trunk in the back; nobody had come for it, he said. That is how she knows the car never moved. Back to her dressing room by ten past four, and there until the militia came.
+- **About four.** Unable to bear not knowing, she went down the service stairs to the garage. A linen cart stood by the laundry door; she did not look at it. Chucho was in the station wagon, her trunk in the back; nobody had come for it, he said. That is how she knows the car never moved. Back to her dressing room by ten past four, and there until the militia came.
 - **4:30.** In her dressing room. She did not see Haas and does not know he came. She knows his name only from Walter's line, and that he was to land at four.
 - **6:40.** Ibarra and the militia. Later she was told, with the others, that Walter was found dead in the laundry with the money.
 
@@ -47,18 +48,26 @@ Reason: an American woman with no visa and his money, on this night.
 
 ## What breaks it
 
-Chucho's statement (he loaded her trunk into Mr. Kimbrough's station wagon with her from 1:48 to 1:57), put to her. Alonso's times alone do not break it: she was "in her dressing room". She holds because she is an American woman with a lapsed visa and $20,000 of a dead man's money in her trunk, on the night the government fell. **Fixed line:** "I was in my dressing room, honey, changing my shoes and my face. A girl gets fifteen minutes between sets. Ask Pepe."
+Chucho's statement (at one o'clock Mr. Kimbrough told him to ready the station wagon and bring her trunk down; he brought it down at 1:20; nobody came for the car), put **together with** Pazos's account, once Pazos is open, that at five to one Walter took his own envelope out of the cage safe and carried it toward the stage. Then the trunk is not luggage but where the envelope went, and she gives it all up.
+
+Not enough, and what she says:
+- Chucho alone: "Walter had my trunk sent down. We were going to Varadero for a week, honey, the minute the year turned. Is that a crime in Havana now?"
+- The envelope alone: "I never saw an envelope. Walter didn't bring his business to my dressing room."
+- Alonso's times, alone or with Chucho: she was in her dressing room (the fixed line below). Alonso stands at the stage steps facing the floor; he cannot see her dressing room or the corridor.
+- Chucho's word, if the detective has it from Conan, that she came down to the garage at 1:48: she gives up the garage and holds the money: "All right, I went down to see my trunk in. A girl likes to know her clothes are packed. That's all."
+
+She holds because she is an American woman with a lapsed visa and $20,000 of a dead man's money in her trunk, on the night the government fell. **Fixed line:** "I was in my dressing room, honey, changing my shoes and my face. A girl gets fifteen minutes between sets. Ask Pepe."
 
 ## Once open: she tells everything, in that same answer
 
-The trunk and the $20,000; the visa. At one o'clock Walter said: "Haas lands at four. You and I are at the airport by five. Fermín gets the furniture, and the bank gets Fermín." At a quarter to two she changed her shoes in her dressing room, and at about 1:46, passing the count-room door, heard two men inside, Walter loud, the other low; nobody was in the corridor. She was in the garage with Chucho from 1:48 to 1:57. He would never have gone without her or the trunk, and the car never moved. She gives what she heard; she does not solve it for the detective.
+The trunk and the $20,000; the visa. At one o'clock Walter said: "Haas lands at four. You and I are at the airport by five. Fermín gets the furniture, and the bank gets Fermín." Chucho took her trunk down at 1:20 while she sang. At a quarter to two she changed her shoes in her dressing room, and at about 1:46, passing the count-room door, heard two men inside, Walter loud, the other low; nobody was in the corridor. On the top steps of the service stairs she heard the pit door and looked back: Soto, the young croupier, in his white jacket, going the other way along the corridor, toward the count room. She was in the garage with Chucho from 1:48 to 1:57; she saw nothing of the laundry. At about four, down again, a linen cart stood by the laundry door. He would never have gone without her or the trunk, and the car never moved. She gives what she heard; she does not solve it for the detective.
 
-How it moves the detective on: two men in the count room at about 1:46; Walter was not running; and Fermín was to be left with the bank.
+How it moves the detective on: two men in the count room at about 1:46; Soto in the corridor going toward the count room at 1:47, not to the lavatory; Walter was not running; and Fermín was to be left with the bank.
 
 ## What she thinks of the others (seed; colour it)
 
 - **Walter:** hard with everyone but her, and she knew what he was.
 - **Echarte:** the gentleman Walter laughed at.
 - **Pazos:** the cage man, who said Walter ran.
-- **Soto:** the young croupier.
+- **Soto:** the young croupier; she saw him in the corridor at 1:47 and did not think about it until asked.
 - **Lusk:** a loud man from Tampa at the tables.

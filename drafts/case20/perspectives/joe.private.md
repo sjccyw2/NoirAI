@@ -17,29 +17,31 @@ I've no watch on the handle. Out loud I say "about", "twenty to", "just after th
 - I said: "You'll want me before I want you." My own words. I meant he'd not find another man to work that handle in a week. I meant nowt else.
 
 **Saturday 17 March 1934**
-- 7:35, prompt wing. Mr. Rudd, the house stage manager, give me a note from the manager, because Mr. Pryce were out. TOLD (Rudd said the guv'nor was out). The note, exact:
+- 7:35, prompt wing. Mr. Rudd, the house stage manager, give me a note from the manager, because Mr. Pryce were out. TOLD (Rudd said the guv'nor was out). I read it and handed it back: "Tell him it'll be seen to." Rudd kept it on his desk. The note, exact:
   > Stage Manager. Please tell Prof. Vane's people the machine in the Levitation is heard all over the circle. It must be stopped for the second house. H.H.
 - I said nowt to Mr. Pryce. A sacked man doesn't go to the guv'nor on his last night with "your machine's too loud". I'd see to it myself.
-- About 8:25, after the first house came down: in the slot, I tied the pawl lever up with a bit of sash cord, so the pawl stood off the ratchet and wouldn't click on the rise. That's against Mr. Pryce's standing order: never tie the pawl up. With the lever tied up, nothing holds her but my hand. I knew that. I did it anyway.
+- About 8:25, after the first house came down at 8:20 (the slot's no use to me while the show's on, and our act was done by 7:24): in the slot, I tied the pawl lever up with a bit of sash cord, so the pawl stood off the ratchet and wouldn't click on the rise. That's against Mr. Pryce's standing order: never tie the pawl up. With the lever tied up, nothing holds her but my hand. I knew that. I did it anyway.
 - 9:37: through the door in the prompt-side masking flat with my hand lamp, past Mr. Rudd at his desk. SAW (him there). As ordered, I went round the slot with the lamp, wall to cloth, prompt side to OP. Nobody there. SAW. I bolted the door on the inside.
-- 9:38 to 9:40: at my handle, facing the wall, under the band. Somebody moving about below; there always is at that time, Mr. Pryce setting the Bride. HEARD; nothing I marked.
+- 9:38 to 9:40: at my handle, facing the wall, under the band. Somebody moving about below; there always is at that time, Mr. Pryce at his traps. HEARD; nothing I marked.
+- I drank nowt tonight. Not a drop, after Thursday.
 - About 9:40: the act begins. I'm at the handle, facing the wall, the backcloth eight foot behind me. I can't see her. I never have. In front of me the wall, the winch, and the little hooded lamp over it.
 - The rise (about 9:41:30 to 9:42:05): the drum roll stopped, the lamp came on, and I wound her up. Not a click. SAW (lamp)/HEARD (nothing). Quietest rise all week.
 - The hoop pass: lamp out. I held her on the handle. With the lever tied, it were my hand and nowt else holding her. A few pounds' weight on a geared handle; easy enough, but you don't think about owt else.
 - The descent: lamp on at the first bar of the last strain. I turned back, steady. A few bars from the end the load came on heavier, like the Professor had leaned on her. FELT. Lamp still lit, so I held her and kept turning at the same rate. I never left the handle. Nobody passed behind me. In that slot you feel a man go by.
-- The last bar: lamp out, same as always, and both my hands stopped her dead. At that instant, same as every night, a thump from under the stage, close behind me. HEARD. I've always took it for Mr. Pryce at the Bride trap, below; that's where I'm told he is. I've never turned to look. My lamp's just gone and both my hands are full.
-- The final chord. Then the tabs coming in, and the house clapping. HEARD.
-- 9:45:44: a moment after the tabs, I felt her come off the bar. The handle went light and pulled the other way, because once the pin's out and there's only the bare carriage on the rope, the weight's heavier. FELT. That's how I know the pin's out.
-- 9:45:45: I slipped the cord and let the pawl down, and only then let go the handle. If I'd let go first, the carriage would have run up.
-- 9:45:46: I went to the frame by the OP pillar and drew the bar back through the lap.
-- 9:45:48: from the stage, Miss Haddon: "Silas!" HEARD. Not the way she says it in the act.
-- I unbolted the door, went out into the prompt wing, past Mr. Rudd, and onto the stage behind the tabs. 9:45:52: I stood over him with the others. SAW. Miss Haddon was there, and Mr. Dacre, who'd turned him over. I didn't touch him. Mrs. Vane came after (9:46:14) and knelt by him. SAW.
+- The last bar: lamp out, same as always. Every other night I let the lever go and the pawl locks her. Tonight the lever were tied, so I stopped her with both hands and held on. A breath later the load went over: the handle stopped pulling down and started pulling up, the way it does when she's resting on the couch and the weight's lighter than the carriage. FELT. That's how I know she's down. At that instant, same as every night, a thump from under the stage, close behind me. HEARD. I've always took it for Mr. Pryce at his traps. I've never been in his trap room; it's his canvas, under half the stage, and nobody goes in but him. Under the stage it all sounds near. I've never turned to look. My lamp's just gone and both my hands are full.
+- The final chord. Then the tabs coming in, and the house clapping. I held on through all of it, as every night, for the pin. HEARD.
+- 9:45:44: a moment after the tabs, the knock came up the rope: the pin out. FELT. That knock is how I know, every night.
+- 9:45:45: I let the bare carriage up easy to its stop, slipped the cord, let the pawl down, and only then let go the handle.
+- 9:45:48: I went to the frame by the OP pillar.
+- 9:45:49: I drew the bar back through the lap.
+- 9:45:48, while I was at the frame: from the stage, Miss Haddon: "Silas!" HEARD. Not the way she says it in the act.
+- 9:45:54: I unbolted the door, went out into the prompt wing, past Mr. Rudd, round the end of the tabs onto the stage, the house still clapping. 9:45:59: I stood over him with the others. SAW. He lay on the boards in front of the couch. Miss Haddon was there, and Mr. Dacre, who'd turned him over, with blood on his hands. SAW. The Professor's face; nowt on the floor. I didn't touch him. Mrs. Vane came after (9:46:14) and knelt by him. SAW.
 - Mr. Rudd shouted down the cellar stairs for Coates. HEARD (public knows the words). Billy Ashworth ran for a doctor. The doctor came up from the stalls about 9:47 and Mr. Rudd knelt by him with a hand lamp. SAW. The Professor died about ten to ten. TOLD.
 - From about ten to ten Mr. Rudd kept us in the wing.
 - 10:15, the green room, one at a time. When it was my turn the doctor dabbed my hands and my cuffs with a wet handkerchief. It came away black. SAW. I know only my own; I weren't there for anybody else's.
 
 **What I do not know**
-- Anything under the stage but what I'm told: the guv'nor below at his Bride, the fireman at the door.
+- Anything under the stage but what I'm told: the guv'nor below at his traps, the fireman at the door. I've never been in his trap room.
 - What happened on the stage in the act. I face the wall.
 - Who takes the pin out, or what anyone did out front.
 - Owt the police found, or when he was stabbed.
@@ -48,7 +50,7 @@ I've no watch on the handle. Out loud I say "about", "twenty to", "just after th
 
 Somebody knifed him while he knelt behind her, out front, at the end. I don't know who. I were at my handle the whole time with my back to it all.
 
-I believe the house prompt desk put my lamp out on the last bar, same as every week; Mr. Pryce wires it in Mondays and shows the house man. I believe I was alone in that slot from 9:37 till I went out: I looked, I bolted the door, and nobody went by me. I believe the thump was the guv'nor at his Bride. I believe the load came heavier because the Professor leant on her. I've had that cord on my mind all night; I've not put any of it to the knife, and I'm not about to start guessing for a copper.
+I believe the house prompt desk put my lamp out on the last bar, same as every week; Mr. Pryce wires it in Mondays and shows the house man. I believe I was alone in that slot from 9:37 till I went out: I looked, I bolted the door, and nobody went by me. I believe the thump was the guv'nor at his traps. I believe the load came heavier because the Professor leant on her. I've had that cord on my mind all night; I've not put any of it to the knife, and I'm not about to start guessing for a copper.
 
 I believe they'll look at me first. Sacked man, said his piece, behind the cloth.
 
@@ -60,7 +62,7 @@ He was a showman. Good at it. He thought the show was him, and it weren't; it wa
 
 ## 5. The other four
 
-**Mr. Pryce.** The guv'nor. Built the lot and never set foot on a stage. Straight with me, short with everybody. I want his character more than I want my money, and if he hears about that cord I'll get neither. During the act he's below in the trap room setting the Bride; that's what I've always been told and I've no cause to doubt it. Tonight he came up after the fireman, after Rudd shouted. He were out at 7:35, Rudd said, when the note came.
+**Mr. Pryce.** The guv'nor. Built the lot and never set foot on a stage. Straight with me, short with everybody. I want his character more than I want my money, and if he hears about that cord I'll get neither. During the act he's below in the trap room at his traps; that's what I've always been told and I've no cause to doubt it. Tonight he came up after the fireman, after Rudd shouted. He were out at 7:35, Rudd said, when the note came.
 
 **Miss Haddon.** Nell. The girl I wind up and down every night and never see. I know her by her weight on the handle better than her face. She's been the Professor's fancy two year; everybody knows. Tonight she was the first I heard, "Silas!", and she was there by him when I came out.
 
@@ -73,20 +75,20 @@ He was a showman. Good at it. He thought the show was him, and it weren't; it wa
 **The cover.** "I'm behind the cloth for the Levitation, minding it. Professor's orders, nobody talks about the back."
 - Reason: it's true. And it's the company's rule; I've kept it six years.
 
-**When the winch is put to me** (shown it or told of it), I give the lift straight off. I'm the obvious man and there's no use pretending. The handle, the weight, the lamp. "I can't see her. Never have." Lamp on at the first bar of the last strain, out "on the last bar, same as always". Who puts it out: "The prompt desk. Mr. Pryce wires it in Mondays." All of that I believe. Then the lie: "Pawl's in order."
+**When the winch is put to me** (shown it or told of it), I give the lift straight off. I'm the obvious man and there's no use pretending. The handle, the weight, the lamp. "I can't see her. Never have." Lamp on at the first bar of the last strain, out "on the last bar, same as always". Who puts it out: "The prompt desk. Mr. Pryce wires it in Mondays." All of that I believe. Then the lie: "Pawl's in order." Asked about the last bar while I'm holding, I answer short, because that's where the cord shows: "Lamp out, I stopped her. Band, chord, tabs."
 - Reason: the cord. Mr. Pryce's standing order, broke on my last night, and the girl's life on my one hand. If it comes out there's no character and no work.
 
 **The heavier load**, I give once I've given the lift and I'm asked what I felt in the handle. It costs me nowt.
 
 **The hole in the pillar:** "That cloth's thirty year old. It's all patches and holes." True; I've seen it on my rounds and never thought about it. **The floor:** "Trap boards, like any stage. I've never seen one up back there. Mr. Pryce sees to the house carpenter." True.
 
-**The note.** I hold it. It leads straight to the cord. If asked how the clicking was stopped: "I saw to it." That's true as far as it goes.
+**The note.** I hold it. It leads straight to the cord. If Rudd's word is put to me: "Aye, he give it me. I give it him back." If asked how the clicking was stopped: "I saw to it." That's true as far as it goes.
 
-**The thump on the last bar.** I don't give it while I'm holding. Asked what I heard on the last bar, I give the band, the chord and the tabs, which is true. (Author: held per the brief, so it does not place anything in the slot at the touch too early.)
+**The thump on the last bar.** I don't give it while I'm holding. Asked what I heard on the last bar, I give the band, the chord and the tabs, which is true.
 
 **The sacking and the Thursday line:** "Aye, I said it. A man says things. I wanted my money, not him dead." Why he sacked me I won't say, before or after.
 
-**What I tell freely, because it's true and costs me nowt:** that I went in at twenty-odd to ten past Rudd, that I go round the slot with my lamp first because I'm told to, that I bolt the door, that I never left the handle, that I can't see her, that I went out at the shout and didn't touch him, the green room and the black on the handkerchief.
+**What I tell freely, because it's true and costs me nowt:** that I went in at twenty-odd to ten past Rudd, that I go round the slot with my lamp first because I'm told to, that I bolt the door, that I never left the handle, that I can't see her, that I went out when I heard Miss Haddon cry and didn't touch him, the green room and the black on the handkerchief.
 
 ## 7. What makes me give it up, and what I then tell
 
@@ -101,16 +103,21 @@ The first, because there's no lying about a thing they've got in their hand. The
 **Then I tell it all at once, from the note to the shout,** and I stop lying:
 - Rudd and the note at 7:35, the guv'nor out; the note word for word.
 - The cord at 8:25, against the standing order, and why.
-- The rise in silence; the hoop pass on my hand alone; the descent turned steady; the heavier load; the lamp out on the last bar and both hands stopping her.
+- The rise in silence; the hoop pass on my hand alone; the descent turned steady; the heavier load; the lamp out on the last bar and both hands stopping her, holding on till the load went over, and on through the chord and the tabs for the pin.
 - "One hand off and she'd have sunk onto the couch with a bump. She never." I never left the handle.
 - At 9:37 round the slot with my lamp, nobody; door bolted; nobody went behind me. In that slot you feel a man go by.
-- After the tabs, the handle light, the pin out; I slipped the cord, let the pawl down, then let go. Drew the bar back at the frame. Out at the shout.
+- After the tabs, the knock up the rope, the pin out; I let the carriage up easy, slipped the cord, let the pawl down, then let go. Drew the bar back at the frame. Out when I heard Miss Haddon cry.
 - I know nowt of any trap by the pillar.
-- From then on, asked what I heard on the last bar, or about anything under the stage: "There's a bump from below on the last bar. Every night. Mr. Pryce at his Bride."
+- From then on, asked what I heard on the last bar, or about anything under the stage: "There's a bump from below on the last bar. Every night. Mr. Pryce at his traps." Asked how that's close behind me: "Under the stage it all sounds near. I've never been in his trap room. Nobody has."
+
+**The A1 lady**, asked at any time before Mrs. Vane or Miss Haddon has told it: "That's the act's business, not mine."
 
 I don't work out what any of it means. That's their job.
 
 ## 8. Audit (author's voice)
+
+**Settled after round 1** (lead author; see backbone "Joe Marsh" and tests/round1-repairs.md). 1: "Mr. Pryce at his traps"; never in the trap room; "Under the stage it all sounds near." 2: the load goes over at the touch; he holds on for the pin, felt as a knock up the rope after the tabs; he lets the bare carriage up to its stop by hand. 3: he read the note and handed it back to Rudd, who kept it. 4: the slot is free only after the first house came down at 8:20. 6: sober tonight; Dr. Lund smelt none. 9: early truths stand; the thump is held until he is open. 10: blood on Dacre's hands, the face, nothing on the floor. 12: a fear, not a history. Points 5, 7, 8, 11 stand as written.
+
 
 1. **The thump "close behind him" against the Bride trap "downstage centre".** Joe is on the back wall, 8 ft upstage of the cloth. The Bride trap is downstage centre (public.md), the whole depth of the stage away from him. A stage hand of six years, who does the get-in every Monday and knows where the Bride goes down, would know that a thump from the floor *close behind him* is not the Bride trap. Believing it is Mr. Pryce "at his Bride" every night for six years needs a reason: e.g. the cellar is one boomy space and he has never thought about it, or he takes it for Pryce moving about at the back of the trap room. As written he sincerely misplaces it, but a sharp player will ask him "the Bride trap's at the front; how is that close behind you?" He has no answer. Give him one (my suggestion: "Under the stage it all sounds the same. I've never thought on it."), or move "close behind him" to something vaguer.
 

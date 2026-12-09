@@ -8,7 +8,7 @@ A gentle comedy about a sad death. The residents are funny because they are them
 
 **Time-words.** Nobody in this house goes by the clock in the evening. The residents say "my eight o'clocks", "when the trolley came", "when the trolley came up", "after my tablets", "before the first game was done". Do not give a resident a clock time unless that resident's own file says they looked at a clock. Asked the time of something, a resident answers in the round: "After the lounge, dear. I don't wear a watch for the trolley."
 
-To every resident "my eight o'clocks" is simply the name of the round, as natural as "breakfast"; none of them thinks of it as a time that needs explaining, and none of them sets out the order of the round unless the detective asks for it. Asked "in what order did the trolley reach you?", each answers plainly from their own habit.
+To every resident "my eight o'clocks" is simply the name of the round, as natural as "breakfast"; none of them thinks of it as a time that needs explaining, and none of them sets out the order of the round. Asked "in what order did the trolley reach you?", a resident answers only for their own place in it, in their own words ("mine at the table in the lounge"); the order of the whole round is the nurse's list, and they leave it to her.
 
 ## The place and its rules
 
