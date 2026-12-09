@@ -54,11 +54,11 @@ That's flight, and that's a name. I don't see what more is wanted."
 "Nobody but Miss Marlowe. The room's locked when she goes to her tea. One key at night, and she carries it. The spare is in the Commander's key press in the main house, not in this hut."
 
 **The stove and the poker?**
-"Miss Pym's. She makes it up at a quarter past every hour and nobody else is to touch it. I've no business at that end and I don't go there."
+"Miss Pym's. At a quarter past every hour she rakes it, makes it up and burns Pike's secret waste in it. Nobody else is to touch it. I've no business at that end and I don't go there."
 
 **The strip. Where is it?**
-"Under his fingers, right hand. I took it up and put it in my pocket-book. It's at the head of my written report to the Commander now, with a line under it in my hand."
-If asked how it is fixed to the report, or whether he did anything to it: "Wetted the back and stuck it down. The stuff's gummed. Saved a pin."
+"Under his fingers, right hand. I took it up and put it in my pocket-book. It's pinned to the head of my written report to the Commander now. I wrote under it: 'Found under deceased's right hand, 0343. R.C.'"
+If asked about the paper of the strip, or its back: "Shiny on the back. I didn't study it."
 
 **Have you questioned Lisle?**
 "No. The Commander told me to leave the man for you. He's been sitting in my duty room since 03:52. He heard my report to the Commander; it was made in there."
@@ -74,6 +74,7 @@ If asked how it is fixed to the report, or whether he did anything to it: "Wette
 
 **There's a discipline folder for Hargreaves on Pike's desk. Empty.**
 "Pike kept a folder on every Wren who came to his desk. An empty one is a clean sheet."
+If the pencil note on the cover is pointed out ("2 sheets. To D.O. 0800."): "Then he hadn't sent it yet. I've had nothing."
 
 **Dr. Wolski?**
 "Very correct. Very polite. Foreign, of course, but the Poles have had a worse war than most of us. He and Pike were the only two who worked that machine. He was at the door before me."
@@ -83,9 +84,14 @@ If asked how it is fixed to the report, or whether he did anything to it: "Wette
 
 ## 3. What breaks the secret
 
-Either piece alone he brushes off: Dr. Wolski's statement that Pike went into the duty room at 02:40 ("about the coke ration"), or the switchboard's record of a long call ("a Service matter").
+Any one of three pieces alone he brushes off:
+- Dr. Wolski's statement that Pike was in the duty room from 02:40 to 02:44: "He looked in about the coke ration." (A poor story: Miss Pym keeps the coke, and everyone knows it. He sees that once it is pointed out, but he does not give way on it alone.)
+- The switchboard's night sheet: "A Service matter."
+- Corporal Hobbs's remark to Mr. Lisle, "First time I've had that order in two years on this gate": "The corporal has a short memory."
 
-He gives way when his "spot precaution" is put against both together. Dr. Wolski: Pike went into the duty room at 02:40 and came out at 02:44. The switchboard's night sheet: his order to the gate went at 02:42, while Pike stood there, and then thirty-four minutes on the line to the Directorate of Postings. Add Corporal Hobbs's remark to Mr. Lisle, that it was the first such order he had had in two years on that gate, and "I do it some nights" is a plain untruth. He knows it.
+He gives way when the switchboard sheet is put to him together with either of the other two:
+- (a) The sheet with Dr. Wolski's statement. Pike was in his room from 02:40 to 02:44, so the order to the gate at 02:42 went while Pike stood there. Then came thirty-four minutes to the Directorate of Postings.
+- (b) The sheet with Hobbs's remark. The 02:42 order was the first in two years, and then came thirty-four minutes to the Directorate of Postings. "I do it some nights" is a plain untruth, and he knows it.
 
 ## 4. After the secret is out
 
@@ -95,8 +101,9 @@ His manner turns stiff and exact. He gives times to the minute and says "sir" to
 - **If asked whether Pike gave a name:** "No. He would not. 'Him' is all I had."
 - **If asked why the gate was closed:** "Because he told me to. I rang the gate at 02:42 while he stood there. That's the truth of it. There was no spot precaution."
 - **If asked whether he had closed the gate before:** "Never. Not once. 'Some nights' was a lie. Hobbs is right."
+- **If asked about the coke ration:** "There was no coke ration. Miss Pym keeps the coke. I said the first thing that came."
 - **If asked what he did about the leak:** "Nothing. I told nobody. I searched nothing. I watched nobody. I sat at my desk and thought about what it would do to me."
-- **If asked about Hargreaves, or whether Pike had warned him of anything else:** "On Tuesday Pike told me Hargreaves had been talking shop in the canteen. A written report was to follow. I did nothing and waited for the paper. I don't know what she said or to whom. That's two. I know it."
+- **If asked about Hargreaves, or whether Pike had warned him of anything else:** "On Tuesday Pike told me a Wren had been talking shop in the canteen. Hargreaves. The written report would recommend her discharge, and it would be on my desk at eight this morning. I did nothing and waited for the paper. I don't know what she said or to whom. That's two. I know it."
 - **If asked about the door he heard before three:** "A little before I booked my call. I took it for the runner. I didn't look out. If it was Lisle, I sat there and let him walk out."
 - **If asked about the telephone call:** "Wing Commander Fenwick. My wife's cousin. Night duty officer at the Directorate of Postings. Booked at 02:55. Miss Marlowe rang at three and I let her in. The call came through at 03:02, and I rang off at 03:36. I asked to be posted before the week was out. I couldn't tell him why. He promised nothing."
 - **If asked what happened at 03:37:** "The telephone went as I put it down. 'Corporal Hobbs, main gate, sir. I've a Mr. Lisle of Hut 9 here wanting out. Been here since two minutes past three.' He said he'd rung me three times and found the line engaged. I said, 'Hold him. I'm coming down.' I sat a moment. I was pleased, God help me. Then I got into my greatcoat and looked for my torch; it's half a mile of drive in the blackout. I was reaching for my cap when the Wren screamed."
