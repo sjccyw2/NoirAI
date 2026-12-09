@@ -210,27 +210,35 @@
       "size": "1024x1024",
       "mask": [
         [
-          400,
-          300
+          408,
+          375
         ],
         [
-          600,
-          300
+          590,
+          375
         ],
         [
-          600,
+          592,
           700
         ],
         [
-          400,
+          586,
+          848
+        ],
+        [
+          424,
+          848
+        ],
+        [
+          414,
           700
         ]
       ],
-      "feather": 10,
+      "feather": 8,
       "references": [
         "Case13/scene/clue-3.png"
       ],
-      "prompt": "x"
+      "prompt": "Edit the first image, a photograph looking down at a small glass juice bottle standing on a polished walnut conference table, its metal cap lying beside it. Change only the inside of the bottle: it has been drunk completely empty. Remove the pool of green juice from its base: the base is now clear glass with only a thin smear of dark green dregs on the bottom and a thin streaky film of green juice clinging to the inside of the glass walls, as in the second image. Keep the bottle exactly the same shape, size, position and outline, the same slim body, shoulder, neck and open threaded mouth. Keep everything else exactly as it is: the cap, the table, the reflections, the same framing, perspective, lighting and photographic style. Nothing added, nothing moved, no label, no writing."
     },
     {
       "what": "The dead man's visible eye is open and reads as a pale whitish smear, and the face looks waxy; give him a natural face with the eyes closed, calm.",
@@ -242,24 +250,36 @@
       "size": "1024x1024",
       "mask": [
         [
-          400,
-          300
+          338,
+          392
         ],
         [
-          600,
-          300
+          525,
+          392
         ],
         [
-          600,
-          700
+          565,
+          448
         ],
         [
-          400,
-          700
+          566,
+          545
+        ],
+        [
+          480,
+          566
+        ],
+        [
+          398,
+          566
+        ],
+        [
+          338,
+          470
         ]
       ],
       "feather": 10,
-      "prompt": "x"
+      "prompt": "Edit the first image, a photograph of a man in a navy suit lying dead on his back on a beige carpet, his head resting on a tan leather seat cushion, seen in profile. Change only his face: give it natural, healthy-looking skin with real texture (not waxy, not plastic), and close his eyes: the visible eye is shut, with a closed eyelid and dark eyelashes along it, no white of the eye showing. His mouth is closed and relaxed. The expression is calm and peaceful, as if asleep. Not gory: no blood, no marks. Keep the same man, the same head position and profile, the same nose, ear, jaw and short dark curly hair, the same size and angle. Keep everything else exactly as it is: the suit, the shirt and tie, the cushion, the carpet, the wall and the window, the same framing, perspective, lighting and photographic style. Nothing added, nothing moved, no writing."
     }
   ]
 }
