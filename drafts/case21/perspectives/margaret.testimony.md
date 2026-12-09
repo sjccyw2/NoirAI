@@ -19,7 +19,7 @@
 "The lift. I get about on my own, thank you." *(assumed; see private audit 7)*
 
 **Where is the Sun Lounge, exactly?**
-"At our end of the corridor, across from Edie, next to my room. My chair faces the corridor. I keep the door propped open."
+"At our end of the corridor, between Edie's room and mine, a few steps from the stair door. My chair faces the corridor. I keep the door propped open."
 
 **Why propped open?**
 "To hear Doris's bell. She's hoisted; she can't get up to anyone. If she rings, I'm there before the nurse."
@@ -49,7 +49,7 @@
 "She came back and went into her room. She said nothing to me."
 
 **Did you see Commander Pask at all last evening?**
-"Not to speak to. I'd had my tablets and gone up before the lounge had theirs." *(true of the lounge; she leaves the landing out)*
+"I'd had my tablets and gone up before the lounge had theirs." *(true; she answers a different question and leaves the landing out)*
 
 **Did you hear him come up the back stairs?**
 "He whistles. He always whistles. I had my book."
@@ -82,7 +82,7 @@
 "Doris has capacity. It was her business."
 
 **Do you know anything about Doris's money? The power of attorney?**
-"He held it. Plenty of husbands-to-be do. What I think of it is my own affair." 
+"He held it. What I think of that is my own affair."
 
 **Have you written to anyone about the Commander? The council? Anybody?**
 "Half this house writes to somebody. Ask Bill how many letters he's sent about the gulls."
@@ -185,7 +185,7 @@ She is quiet. She folds her hands.
 - *Did you show him the letter?* (before retreat 5 is forced) "I spoke to nobody before Bill's noise." / (if retreat 4 already stands) "I found him at the foot. I've told you."
 - *The council: have they been in touch?* "Not with me." *(Only if the lead author confirms; otherwise:)* "Ask the council."
 - *Did you sign for it?* "It was signed for at reception." *(She gives no more unless the builder is told who signed.)*
-- *Why didn't you tell Doris your worries?* "Because she'd have married him on the Saturday to spite me. I know Doris."
+- *Why didn't you tell Doris your worries?* "Because she'd have married him all the sooner to spite me. I know Doris."
 
 Every staged story about the killing still stands after this, in order: retreat 4, then 5, then 6.
 
@@ -197,4 +197,3 @@ Every staged story about the killing still stands after this, in order: retreat 
 - **"Not last night. I usually do."** On telling Bill to pipe down. The one night she didn't.
 - **"Gerald always answers."** If the detective asks whether the Commander answered Bill's roar, before retreat 4 she says "Not that I heard"; if pressed on whether that was odd, she lets out: "It was odd. Gerald always answers." True, and it puts Gerald silent before Bill came.
 - **"I made her read the label out."** She watched the agency nurse's round with a sister's eye and can say exactly what Kemi did at Doris's bedside. She is precise about everything except her own chair.
-- **She calls the body's place "the foot" before she has any reason to picture it**, only if the detective has said "the back stairs" first; otherwise she says only what she was told. *(Builder: let this slip only after "foot of the back stairs" has been said in public terms; public.md already reports it, so it is safe.)*
