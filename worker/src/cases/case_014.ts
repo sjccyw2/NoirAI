@@ -6,11 +6,13 @@ export const CASE_014: Scenario = {
   title: 'The Silent Wager',
   era: 'Venice, Shrove Tuesday 1756',
   difficulty: 'Medium',
-  introText: `Venice, Shrove Tuesday, 1756: the last night of Carnival. At the first bell of San Marco the masks come off and Lent begins; debts of honour from the faro tables fall due by Ash Wednesday morning. A Venetian noble may have no dealings with a foreign ambassador's household, on pain of death or exile. You are a detective, rowed at first light to Ca' Zanardi, where Count Lorenzo Zanardi gave a masked ball for three hundred gloved guests. One of them still lies by his third pillar.
+  introText: `Venice, Shrove Tuesday 1756: the last night of Carnival. A Venetian noble may have no dealings with a foreign ambassador's household, on pain of death or exile.
 
-Donna Lucrezia Balbi was the greatest talker in Venice and a high player at faro. A week ago at the Ridotto, Marcantonio Zanardi said nobody could silence her for an hour, and it became a signed wager: five hundred zecchini a side that she could not keep silent in a moretta, the strapless mask held by a button in the teeth, from nine until the first bell. The Contessa Zanardi held the stakes. Lucrezia came at a quarter to nine with the mask case in her own lap, promised the room a story at midnight, and set the mask in her teeth herself. At half past eleven she swayed, and her husband, the Senator, called five hundred more if she held. At the first bell she let the mask fall. Marcantonio swept it up and kissed it; she opened her mouth to speak and fell without a sound, and he cried out that his lips had gone dead. By twenty past twelve she was dead, and Dottor Bassi said monkshood.
+At Count Zanardi's ball, Donna Lucrezia Balbi, a famous talker, wagered the Count's nephew five hundred zecchini a side that she could keep silent in a moretta, the strapless mask held by a button in the teeth, from nine until the first bell.
 
-From half past four that afternoon nothing passed her lips, and three hundred people never saw the mask leave them. The watch has kept everyone here since one o'clock; at dawn an officer sealed her dressing room at Ca' Balbi as it stood. The Zanardi say the mask was doctored and the wager is void. The Senator says she won it, dying.`,
+At nine she set the mask in her teeth herself. From half past four that afternoon nothing passed her lips, and three hundred guests watched them. At half past eleven she swayed, and her husband, the Senator, called five hundred more if she held. At the bell she let the mask fall; the nephew swept it up and kissed it. She opened her mouth to speak and fell without a sound. By twenty past twelve she was dead. Monkshood, said the doctor.
+
+The watch has kept her husband, her cavaliere, the Contessa, the nephew and her maid in the house. At dawn an officer sealed her dressing room at Ca' Balbi.`,
   commonKnowledge:
     "Donna Lucrezia Balbi kept a moretta in her teeth from nine until the first bell at the Zanardi ball to win a wager of silence, fell speechless when she let it drop, and died at twenty past twelve; Dottor Bassi named monkshood. From half past four in the afternoon nothing passed her lips, and three hundred guests watched the mask all night.",
   summary:
@@ -22,20 +24,20 @@ From half past four that afternoon nothing passed her lips, and three hundred pe
     location: "The ballroom of Ca' Zanardi on the Grand Canal, at the foot of the third pillar",
     timeOfDeath: '12:20 AM',
     clues: [
-      'The body of Donna Lucrezia Balbi at the foot of the third pillar. Her lips and tongue are swollen and grey.',
-      "The moretta, from the Contessa's cabinet. The horn button is bitten deep. Round its shank, where teeth did not reach, is a dull brown film, tacky to the glove, that smells faintly of brandy.",
-      "Donna Lucrezia's fan, snapped at the guard. It was whole when she arrived.",
+      'The body, by the third pillar. Lips and tongue swollen and grey.',
+      "The moretta. Horn button, bitten deep. Round its shank, where teeth did not reach, a dull brown film, tacky to the glove, smelling faintly of brandy.",
+      'Her fan, snapped at the guard. Whole when she arrived.',
       'A glass of malvasia on a tray, untouched.',
-      "Dottor Bassi's note: monkshood. It began in the mouth, not the stomach; taken a little at a time from something held in the mouth, it would work over hours. Signor Marcantonio Zanardi's lips were without feeling at half past twelve. The mask, shown to the doctor then by the Contessa, had a tacky brown film round the shank of its button.",
-      'The wager paper: the terms, both signatures, and the mask to go to the stakeholder. Added at 11:30, in the Senator\'s words: "Five hundred more from my own purse to my wife, if she holds to the bell."',
-      "The stakes purse, under the Contessa's seal. With the seal broken on the detective's order, it holds seven hundred zecchini, where the wager paper says a thousand.",
-      'Found in her pocket: a door key, and a folded list in her own hand of what she owed and to whom, nine hundred zecchini in all, "due Ash Wednesday".',
-      'In the Count\'s cabinet off the ballroom: an apothecary\'s jar from the Golden Head, labelled "Tincture of monkshood in brandy. For the joints," and a small brush.',
-      "In Donna Lucrezia's dressing room at Ca' Balbi, sealed at dawn by the officer of the watch: the lace cloth on her dressing table. It is clean, with no hair powder on it, and has one small tacky brown spot that smells of brandy. Beside it lies an old mask button, bitten clean through.",
-      "On the chair by her dressing-room door at Ca' Balbi, sent round from the Frezzeria by the officer of the watch: Grillo's ledger for the week. It shows no work for the house of Balbi.",
+      "Dottor Bassi's note: \"Monkshood. Began in the mouth, not the stomach; a little at a time, from something held there, over hours. Young Zanardi's lips without feeling at half past twelve.\"",
+      'The wager paper, signed by both sides; the mask to go to the stakeholder. Added at 11:30, in the Senator\'s words: "Five hundred more from my own purse to my wife, if she holds to the bell."',
+      "The stakes purse, under the Contessa's seal. Opened on the detective's order: seven hundred zecchini, where the paper says a thousand.",
+      'In her pocket: a door key, and a list of her debts in her own hand: nine hundred zecchini, "due Ash Wednesday".',
+      'In the Count\'s cabinet: a jar from the Golden Head: "Tincture of monkshood in brandy. For the joints," and a small brush.',
+      "Her dressing table at Ca' Balbi. The lace cloth: clean, no hair powder; one small tacky brown spot smelling of brandy. Beside it, an old mask button bitten clean through.",
+      "On the chair by the door: Grillo the mask-maker's ledger for the week. No work for the house of Balbi.",
     ],
     backgroundStory:
-      "A week ago at the Ridotto, young Marcantonio Zanardi wagered five hundred zecchini a side that Donna Lucrezia Balbi could not keep silent in a moretta from nine until the first bell at the Zanardi ball; the Contessa Zanardi held the stakes. Lucrezia came with the mask case in her own lap, set the mask in her teeth herself and held it three hours before three hundred gloved guests; at half past eleven her husband, the Senator, called five hundred more if she held. At the bell she let it fall, Marcantonio kissed it and cried that his lips had gone dead, and she died at twenty past twelve without a word. The Zanardi call the mask doctored and the wager void; her husband says she won. In Venice a noble may have no dealings with a foreign ambassador's household, on pain of death or exile.",
+      "A week ago at the Ridotto, young Marcantonio Zanardi wagered five hundred zecchini a side that Donna Lucrezia Balbi could not keep silent in a moretta from nine until the first bell at the Zanardi ball; the Contessa Zanardi held the stakes. Lucrezia came with the mask case in her own lap, set the mask in her teeth herself and held it three hours before three hundred gloved guests; at half past eleven her husband, the Senator, called five hundred more if she held. At the bell she let it fall, Marcantonio kissed it and cried that his lips had gone dead, and she died at twenty past twelve without a word. The Zanardi call the mask doctored and the wager void; her husband says she won. From half past four in the afternoon nothing passed her lips. Dottor Bassi found her lips and tongue swollen and without feeling and named monkshood; at half past twelve he found Marcantonio's lips without feeling too, and the Contessa showed him the mask: a dull, tacky brown film round the shank of the button. The Count's cabinet, where his gout liniment and its brush stand, opens off the ballroom. The watch has kept the whole party at Ca' Zanardi since one o'clock. At dawn the officer of the watch sealed Lucrezia's dressing room at Ca' Balbi as it stood, and sent to the Frezzeria for the week's ledger of Grillo, the mask-maker, which he had left on the chair by her dressing-room door. Carnival ends at the first bell of San Marco, at midnight, when everyone unmasks. Debts of honour from the faro tables fall due by Ash Wednesday morning. In Venice a noble may have no dealings with a foreign ambassador's household, on pain of death or exile.",
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case14/Crimescene.png',
   killerId: 's_001',
@@ -672,7 +674,7 @@ From half past four that afternoon nothing passed her lips, and three hundred pe
       name: 'Senator Alvise Balbi',
       role: 'The Husband',
       description:
-        'Fifty-five, tall, spare and very upright, with a long, grave, clean-shaven face, deep-set grey-hazel eyes and a neat powdered wig. In black velvet with jet buttons: the soberest man in the room. Courteous, still, and gives nothing away.',
+        'Her husband, a Senator of fifty-five: the soberest man in the room. Courteous, still, gives nothing away.',
       personality:
         'Cold, patient and unfailingly courteous; he has never raised his voice in the Senate and does nothing in a hurry. He shows grief as stillness. He lays out his reasoning calmly and lets it sit. Tells: he turns his watch on its chain to check the hour, does not discuss his stiff gloved hands, and his voice grows even smoother when doors, keys or his hands come up.',
       timeline:
@@ -722,7 +724,7 @@ He does not know what his wife told anyone, who overheard the quarrel, the maid'
       name: 'Cavaliere Girolamo Dolfin',
       role: 'The Cavalier Servente',
       description:
-        "Forty-one, slight, with a soft, tired oval face, large mild brown eyes and a thin careful smile. Her escort for six years, of an old family with little money, in a new coat of sky-blue silk velvet.",
+        "Her cavalier servente these six years. An old name, little money, and a new coat of sky-blue velvet.",
       personality:
         'Gentle, observant and timid; a patient man who watches, listens and waits, and is rarely wrong about what he sees. Discretion is his trade. Tells: he looks away rather than lie to a face, slides off the subject when money comes up, and goes pale at any mention of the Inquisitors.',
       timeline:
@@ -767,7 +769,7 @@ He does not know where the Senator was between six and half past eight, what is 
       name: 'Contessa Isabella Zanardi',
       role: 'The Stakeholder',
       description:
-        'Thirty-eight, the hostess: tall and handsome, with strong, proud features, dark level brows and dark eyes, her hair powdered high. In wine-crimson silk, with a collar of large square green stones set in gold at her throat. She held the stakes.',
+        'The hostess, proud and capable. She held the stakes, the paper and the mask. Green stones at her throat.',
       personality:
         'Proud, capable and quick to act; a hostess who likes to be seen holding things: stakes, papers, opinions. Crisp, and stands on her duty as stakeholder. Tells: she turns haughty and procedural whenever money or her seal comes up, touches the emeralds at her throat, and will not sit down.',
       timeline:
@@ -812,7 +814,7 @@ She does not know who poisoned the mask, what happened at Ca' Balbi after twenty
       name: 'Marcantonio Zanardi',
       role: "The Host's Nephew",
       description:
-        "Twenty-four, the host's nephew: slim and restless, with a handsome, flushed, boyish face, quick hazel eyes, a lopsided grin and his own chestnut hair tied back. In saffron silk with his cravat loosened. A gambler; he bet against her.",
+        "The host's nephew, twenty-four. A gambler who bet five hundred against her.",
       personality:
         "Vain and quick-tongued, with a gambler's certainty; he would sooner lose with a flourish than be seen to mind. This morning he is aggrieved and loud, and points at the Senator. Tells: he talks fast and too much about his visit, laughs at the wrong moment, and goes suddenly flat when asked where his money came from.",
       timeline:
@@ -857,7 +859,7 @@ He knows nothing of what happened at Ca' Balbi after six, what was said in the g
       name: 'Zanetta',
       role: 'The Maid',
       description:
-        "Twenty-two, Lucrezia's maid: small and quick, with a round freckled face, sharp watchful dark eyes and a small firm mouth, her hair under a plain linen cap. In brown wool, kerchief and apron. Her eyes are always taking in the room.",
+        "Lucrezia's maid, twenty-two. Quiet and watchful; she keeps her hands under her apron.",
       personality:
         "Sharp-eyed, quiet and frightened. She cannot read, so she watches, and she notices everything in a house. Deferential; says 'sir'. Tells: she hides her hands under her apron, turns careful and vague about her master, and breaks faster under suspicion than under kindness.",
       timeline:
