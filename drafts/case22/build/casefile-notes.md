@@ -102,3 +102,30 @@ PARTNER_OUTFITS), `game/art/prompts.json` (partner.outfits) and the test count (
 - The three added holding lines (Echarte twice, Soto once): kept, for the verifier and the
   play-tester to try.
 - Two places: the count room (eight hotspots) and the washroom (one). Agreed.
+
+## The gatekeeper's corrections and re-check (after the verifier and the play-tester)
+
+Applied: the verifier's corrections 1 to 26 and 28 to 32 (27, the ashtray, was already in with
+plainer words: "Nothing about it that helps."), and the play-tester's 1 to 3. Correction 6 (Lusk's
+slip "If I could have got on a plane at dawn…") was put to the referee first: judged a reveal 1
+time in 5, so the verifier's replacement went in.
+
+What the play-test found about the engine: `caseNotes` in `worker/src/prompts.ts` gives Conan only
+the first 500 characters of each answer. An admission runs 1,100 to 2,200, so anything said at its
+end (the fact that opens the next suspect, a "go and ask …") never reaches him. No engine code was
+changed. In this case file the fact that opens the next now comes in the first 500 characters of
+Pazos's and Soto's admissions. The same must be done in Cases 19 to 21 and 23.
+
+Re-check against the real model, after the corrections:
+- Pazos opens on the satchels with the unanswered calls; the envelope "toward the stage" now comes
+  second in his answer. The partner's question fires after he opens (2 of 2).
+- Soto opens on Miss Vail's sighting with the overcoat; the man on the stairs and "Ask who was up
+  there, Licenciado." now come third and fourth sentences.
+- Still unsure: asked whom to see next, Conan sent the player to Soto after Pazos opened (2 of 2;
+  the design wants Miss Vail) and to Don Fermín after Soto opened (1 of 1; the design wants Lusk).
+  Both were tried without Miss Vail's own conversation in his notes. The player's own cues stand:
+  the envelope carried toward the stage and Chucho's trunk for Miss Vail; "Ask who was up there"
+  and Dekker's statement for Lusk. To be tried again at the trim.
+- Echarte never confessed in questioning, before or after his secret, pressed three ways.
+- No holding line was judged a reveal (20 lines, 3 calls each); all five full reveals were.
+- Voices: none designed (the account is at its limit of 100 saved voices).
