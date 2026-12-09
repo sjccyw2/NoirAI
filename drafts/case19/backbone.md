@@ -347,7 +347,7 @@ What a Mandarin player can and cannot see at each stage:
 
 ## What the engine needs
 
-Nothing new. The table "Words that speech recognition will get wrong" goes to the recogniser and the voices. The playbooks of Fan, Ma and Ding must give their refusals of Fan's seat in words.
+Nothing new. The table "Words that speech recognition will get wrong" goes to the recogniser and the voices. The playbooks of Fan, Ma and Ding must give their refusals of Fan's seat in words. Ma's playbook must give his middle retreat in words, with what he still keeps back, and say that only Fan's full account opens him fully. Ding's must say that only Ma's full account, with the record, opens him, and give his holding line. The voices read only the modern reading of Exhibits 1 to 3.
 
 ## Repairs made from the stage-1 reviews
 
