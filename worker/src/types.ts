@@ -219,6 +219,11 @@ export interface SessionRequest {
   line?: string;
   /** Line mode only, and only for the partner: "tour" when the line is Conan showing a new detective round, rather than a line at the gathering. */
   setting?: 'tour';
+  /**
+   * Line mode: the actor is made ready and kept waiting. The line is handed over later, on the session itself, so
+   * that the next speaker at the gathering can be standing by while the one before is still talking.
+   */
+  hold?: boolean;
 }
 
 export interface SessionResponse {

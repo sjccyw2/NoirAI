@@ -19,6 +19,11 @@ const scene = require('../src/generated/cases.json').find((c) => c.id === CASE).
 const spots = scene.hotspots;
 const total = spots.length;
 const DONE = "That's everything, boss. Let's open the case file.";
+/** "Brandy glass" is spoken of as "the brandy glass"; "The surgeon's report" and "His phone" keep their own first word. */
+const named = (label) => {
+  const lower = /^[A-Z][^A-Z]/.test(label) ? label[0].toLowerCase() + label.slice(1) : label;
+  return /^(the|a|an|his|her|their|its|this|that|these|those)\s/i.test(label) ? lower : `the ${lower}`;
+};
 const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a} is not within ${by} of ${b}`);
 
 (async () => {
@@ -455,14 +460,26 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
       // The card is put down with Escape, with Close, or by tapping the room.
       await page.keyboard.press('Escape');
       await card(first).waitFor({ state: 'detached' });
-      // In voice mode Conan said the line himself (the mock speaks what it is told to say).
-      await page.locator('.walk-line').getByText(firstSpot.line.split(' ').slice(-3).join(' ')).waitFor();
+      // In voice mode Conan says aloud only its name and a word or two (the mock speaks what it is told to say).
+      // What he makes of it is on the card, to be read: he goes through an exhibit aloud only when asked about it aloud.
+      // (His caption keeps the last few things he said, so the remark is the end of it.)
+      const spoken = () => page.locator('.walk-line').innerText().then((t) => t.trim());
+      const remarkOn = (spot) => new RegExp(`(?:^|[.!?] )(${named(spot.label).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\? ([^?]{3,40}[.!]))$`, 'i');
+      /** Waits until he has finished his remark on an exhibit (the mock says it a word at a time). */
+      const saidOf = (spot) => page.waitForFunction((source) => new RegExp(source, 'i').test(document.querySelector('.walk-line').textContent.trim()), remarkOn(spot).source, { timeout: 8000 });
+      await saidOf(firstSpot);
+      const firstRemark = remarkOn(firstSpot).exec(await spoken());
+      assert.ok(firstRemark, `tapped, he names the thing and says a few words: ${await spoken()}`);
+      assert.equal(firstRemark[2], "That's interesting.", 'the first remark of a walk');
+      assert.ok(!(await spoken()).includes(firstSpot.line.split(' ').slice(-3).join(' ')), 'and does not read out what is on the card');
+      const heardSoFar = await spoken();
       await tap(tag);
       await tap(card(first).getByRole('button', { name: 'Close' }));
       await card(first).waitFor({ state: 'detached' });
       await tap(tag);
       await card(first).waitFor();
       await count(1); // looking again does not count twice
+      assert.equal(await spoken(), heardSoFar, 'tapped again straight away, he does not say it again');
       const reopened = await card(first).boundingBox();
       const empty = await clearPoint(page, phone ? { x0: 60, y0: 90, x1: width - 60, y1: reopened.y - 40 } : { x0: 80, y0: 110, x1: reopened.x - 80, y1: height * 0.6 });
       if (phone) await page.touchscreen.tap(empty.x, empty.y);
@@ -482,6 +499,16 @@ const near = (a, b, by, what) => assert.ok(Math.abs(a - b) <= by, `${what}: ${a}
       assert.deepEqual(state.found, [first, aloud.hit.clue].sort((a, b) => a - b), 'found exhibits are kept in order');
       assert.ok(state.sceneLog.some((l) => l.role === 'user' && l.text === aloud.text), 'the question is on the record');
       await shot('3-asked');
+      await page.keyboard.press('Escape');
+      // Tapping another exhibit gets its name and a different few words: he does not say the same thing twice running.
+      await tap(page.getByRole('button', { name: `Exhibit ${aloud.hit.clue + 1}: ${aloud.hit.label}` }));
+      await card(aloud.hit.clue).waitFor();
+      await saidOf(aloud.hit);
+      const secondRemark = remarkOn(aloud.hit).exec(await spoken());
+      assert.ok(secondRemark, `the second exhibit tapped: ${await spoken()}`);
+      assert.notEqual(secondRemark[2], firstRemark[2], 'a different remark from the last');
+      assert.ok(!(await spoken()).includes(aloud.hit.line.split(' ').slice(-3).join(' ')), 'and again not what is on the card');
+      await count(2);
       await page.keyboard.press('Escape');
 
       // Quiet mode: the same, typed. A question about nothing in particular gets an answer and finds nothing.
