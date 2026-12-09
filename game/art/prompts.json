@@ -81,7 +81,7 @@
       },
       "case_004": {
         "wear": "a bulky orange spacesuit, with his old fedora still on",
-        "prompt": "He is aboard a space station in 2150: wearing a bulky orange spacesuit with the helmet tucked under one arm, his battered fedora still on his head, sipping coffee from a zero-gravity squeeze pouch. Full colour, cool blue station lighting, instrument panels blurred behind him. Pose: floating slightly off the floor in zero gravity, giving a cheerful thumbs-up, the helmet drifting beside him."
+        "prompt": "He is aboard a space station in 2150: wearing a bulky orange spacesuit his battered fedora still on his head, sipping coffee from a zero-gravity squeeze pouch. Full colour, cool blue station lighting, instrument panels blurred behind him, and a round window showing black space filled by the burning orange-red disc of a giant red star: no planet, no Earth, no blue. Pose: floating slightly off the floor in zero gravity, giving a cheerful thumbs-up with one hand, the coffee pouch in the other, the helmet drifting free in the air beside him. He has exactly two hands."
       },
       "case_005": {
         "wear": "a crumpled cream linen suit, a loud floral shirt and a straw Panama hat",
@@ -102,7 +102,7 @@
       },
       "case_008": {
         "wear": "a dusty duster coat, a battered cowboy hat and a tin star pinned on crooked",
-        "prompt": "He is dressed as a Wild West frontier lawman of 1870: a dusty long duster coat, a battered wide-brimmed cowboy hat, a neckerchief, a tin sheriff's star pinned crookedly, holding a dented tin cup of coffee. Full colour. Behind him the inside of a Deadwood saloon at night, softly out of focus: timber walls, crimson curtains, oil lamps and a brass chandelier. Pose: one thumb hooked in his belt, the other hand touching the brim of his hat in greeting.",
+        "prompt": "He is dressed as a Wild West frontier lawman of 1870: a dusty long duster coat, a battered wide-brimmed cowboy hat, a neckerchief, a tin sheriff's star pinned crookedly, holding a dented tin cup of coffee. Full colour. Behind him the inside of a Deadwood saloon at night, softly out of focus: timber walls, crimson curtains, oil lamps and a brass chandelier. Pose: his right hand touching the brim of his hat in greeting, the tin cup held in his left hand in front of his chest. He has exactly two hands and both are accounted for: no hand at his belt or in a pocket.",
         "look": "Not a photograph: a richly detailed, semi-realistic digital painting, in exactly the look of the other reference pictures, which are portraits from this same case: smooth painted skin and cloth, warm amber oil-lamp light, deep crimson, dark timber and brass, a soft glow round every flame. His face stays recognisably his, with the same features, beard, hair and smile, but it is painted, exactly as the people in those pictures are: he must look as if the same artist made him on the same day. Believable anatomy; each hand has four fingers and a thumb.",
         "refs": [
           "Case8/DeputyClay.png",
