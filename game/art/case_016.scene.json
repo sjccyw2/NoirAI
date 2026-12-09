@@ -1,0 +1,154 @@
+{
+  "note": "TBD",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case16/scene",
+  "reference": "Case16/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same small room, seen from a different place: the hot room (caldarium) of a small private Roman bathhouse in Pompeii in March AD 79, early afternoon, exactly as found, in exactly the same photoreal look as the reference photograph, as if a still from a present-day historical film shot with a fine modern camera in a real, carefully restored Roman bathhouse: walls plastered and painted to the height of a man's head in large flat panels of deep Pompeian red alternating with ochre-yellow, framed in thin black and cream lines, above a black-painted dado knee-high; above the cornice a barrel vault of plain warm cream plaster, stained and darkened by damp; a floor of small white mosaic tesserae with a plain black border and a simple black geometric band, wet in places. The only light is daylight from one small round opening at the crown of the vault above the far (plunge) end, throwing a visible shaft of pale golden sunlight down through drifting thin white steam onto the water; the corners warm and dim. No lamps, no lamp niches, no other window. Full rich natural colour, the faint grain of film. Not a painting, not a render, not black-and-white.\n\nThe room is about 6.5 metres long and 4 metres wide, the vault about 5 metres high. The camera stands at eye height in the middle of the room's width, a little nearer the door end than the plunge end, looking straight along the room towards the plunge end. The left and right edges of the image are the same point directly behind the camera and must join seamlessly: there is only bare painted wall there. The top edge is the cream vault, the bottom edge is the bare wet mosaic floor straight below the camera, with nothing on it. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image (yaw 0 is straight ahead, the centre of the image):\n- Far left and far right edges of the image (directly behind the camera, about 170 to 180 degrees): the middle of the back wall, bare red and ochre painted panels and black dado, nothing against it.\n- About 145 to 165 degrees left, in the back wall near its left corner: the one doorway, with one heavy, dark, iron-studded wooden door of plain planks standing wide open inward against the left wall, showing the dim brown warm room beyond (the end of a wooden bench in the gloom, no person). On the floor in the doorway, on the threshold, about 155 degrees left and 28 degrees below the horizon, dropped and lying askew: a bronze ring with three curved bronze bath-scrapers (strigils) hanging on it, and beside it ONE small round bronze oil flask with a bronze stopper, lying on its side.\n- About 50 to 130 degrees left, along the whole left wall: one LONG plain wooden trestle table of rough boards on three trestles, about three and a half metres long and narrow, the clerk's table, standing against the left wall. It begins right beside the door frame (about 128 degrees left) and runs all the way along the wall to about 50 degrees left, close to the plunge corner. Its top is about 20 degrees below the horizon. On it lie FOUR separate small groups of things, spread out evenly over its WHOLE length, each group alone with a long stretch of bare empty boards (at least half a metre) between it and the next; nothing is heaped together. From the door end towards the plunge end:\n  - group A, at about 122 degrees left, at the very door end: a flat board of plain wood the size of a small tray, a tally board, leaning upright against the wall, scored with short horizontal rows of notches and scratched lines, a few chalk ticks and small wooden pegs, with no letters and no numbers;\n  - group B, at about 102 degrees left: an empty flat brown leather satchel lying open with its flap thrown back and its strap trailing, one small closed wooden wax tablet beside it, and a small heap of silver coins;\n  - group C, at about 82 degrees left: a wooden wax tablet BROKEN IN TWO: two separate halves, snapped across, lying a hand's width apart, dark wax faces up, showing only faint scratched lines;\n  - group D, at about 62 degrees left, at the plunge end of the table: a man's clothes, folded: a white tunic and a white wool toga folded together in one neat pile, a red leather belt coiled on top with a small leather belt-case on it, its flap open and a loose thread hanging, and one very small wooden writing tablet lying on the pile.\n- About 42 degrees left and 32 degrees below the horizon, on the floor just past the plunge end of the table, in the corner against the left wall: a large round wicker towel basket, waist-high, holding a heap of six sodden off-white linen towels, a puddle seeping from under it.\n- Straight ahead, across the whole far end of the room from wall to wall, its middle about 18 degrees below the horizon: the hot plunge, a rectangular sunken pool lined with pale grey-veined white marble, its near side a broad flat marble kerb about knee-high above the mosaic, two broad marble steps going down into the water inside the near edge; clear still water just below the rim, faintly steaming, lit by the shaft of sunlight. The far wall above it painted in the same red and ochre panels.\n- About 22 degrees left and 14 degrees below the horizon, on the near rim of the plunge towards its LEFT end, standing alone: ONE small plain round-bellied oil flask of unglazed red-brown clay with a short neck and a little loop handle, upright. Nothing else on the rim.\n- About 10 to 45 degrees right, and about 32 degrees below the horizon, on the floor in front of the RIGHT half of the plunge, about a metre in front of the kerb, parallel to it: the dead man, as in the reference: a heavy man lying turned half on his side away from the camera, entirely covered by a plain damp off-white linen sheet drawn up over his shoulders, his arms and hands under the sheet and not visible, only the back of his big grey-black head showing at the right end, towards the right wall; his face never shown. A wet patch on the floor round him. No blood, no wound, no mark.\n- About 50 to 120 degrees right, along the right wall: plain red and ochre panels above a black dado, a narrow built-in bench of marble-capped masonry, knee-high, along the foot of the wall, bare and empty, and a small empty arched niche in the wall at head height near the plunge end.\n- About 140 to 160 degrees right, in the back wall near its right corner: a round, shallow basin of grey-white marble about a metre across on a single fluted pedestal, standing a little out from the wall, a trickle of water in it.\n\nStrict rules: no living person anywhere, no figure in the doorway. Exactly ONE clay flask (on the rim) and exactly ONE small bronze flask (in the doorway); no other jugs, flasks, cups, bottles or vessels anywhere. Only the six towels in the basket and the sheet over the body; no sandals, shoes or other clothing lying about anywhere except the folded clothes on the table; nothing at all on the floor except the body, the basket and the things in the doorway. No gold ring or jewellery visible anywhere. No lamps, no statues. No blood, wound or gore. Nobody naked. No legible writing, lettering, inscriptions or numbers anywhere: the tablets show only faint scratched lines."
+  },
+  "guard": {
+    "reference": "Case16/Crimescene.png",
+    "box": [
+      800,
+      930,
+      1580,
+      1450
+    ],
+    "size": "1536x1024",
+    "quality": "high",
+    "mask": [
+      [
+        290,
+        290
+      ],
+      [
+        1515,
+        270
+      ],
+      [
+        1515,
+        585
+      ],
+      [
+        1310,
+        610
+      ],
+      [
+        1300,
+        760
+      ],
+      [
+        600,
+        900
+      ],
+      [
+        290,
+        900
+      ]
+    ],
+    "feather": 10,
+    "prompt": "The first image is a detail of a photograph of a Roman bathhouse hot room in AD 79: a long rough wooden trestle table against a red, ochre and black painted wall, with a wooden tally board leaning against the wall at the left end and a wicker towel basket on the floor at the right. Keep everything in the first image exactly as it is (the same angle, perspective, size, colours, wall, table boards, trestles, the tally board on the left and the basket on the right) except what lies on the table top. On the table top there must be exactly THREE separate small groups of things, far apart, with long stretches of bare empty boards between them:\n1. on the left, just right of the tally board: an empty flat brown leather satchel lying open, its flap thrown back and its strap trailing, with one small closed wooden wax tablet beside it and a small heap of silver coins next to that, all close together;\n2. in the middle of the table: the two halves of one wooden wax tablet BROKEN IN TWO, snapped across, lying flat a hand's width apart, dark wax faces up, showing only faint scratched lines;\n3. towards the right end, but well to the left of the basket: a man's clothes, folded: a white tunic and a white wool toga folded together in one neat pile, a red leather belt coiled on top with a small leather belt-case on it, its flap open and a loose thread hanging, and one very small wooden writing tablet lying beside the pile.\nNothing else on the table: no sandals, no shoes, no cups, no flasks. The second image shows only the look of the room. No legible writing, letters or numbers anywhere."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken in the room shown in the reference image, which is a detail of the same room: the hot room of a small private Roman bathhouse at Pompeii in AD 79, as if photographed today with a fine modern camera on a historical film set in a real restored Roman bath. Keep exactly the same objects, materials, colours and light as the reference: deep Pompeian red and ochre painted plaster, black dado, white mosaic floor wet in places, grey-veined white marble, rough wooden boards, soft golden daylight through thin drifting steam, deep warm shadow, full rich colour with the fine grain of film. Framed square, close, as a detective would photograph the thing, with shallow depth of field. Photoreal, not a painting or an illustration. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing, letters or numbers anywhere. No living people and no hands but the dead man's.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": 12,
+          "pitch": -30,
+          "fov": 40
+        },
+        "prompt": "Subject: the dead man lying on the wet white mosaic floor beside the marble kerb of the plunge, covered by a plain damp off-white linen sheet, turned away from the camera, only the back of his big head of oiled grey-black hair showing at the end of the sheet; his face never shown. One hand, a heavy fleshy man's hand, lies out from under the edge of the sheet on the wet mosaic, palm down, and on one of its fingers a heavy, plain, broad gold ring, clearly seen. Nothing else of him is visible: no face, no shoulders, no bare body. Calm and still. No blood, no bruise, no wound, no gore."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -8,
+          "pitch": -12,
+          "fov": 45
+        },
+        "prompt": "Subject: the hot plunge seen from its near side: a sunken pool lined with pale grey-veined white marble, the broad flat marble kerb in the foreground and two broad marble steps going down into clear still water, which lies just below the rim and gives off a faint steam, lit by the shaft of golden sunlight from above. Nothing in the water. Nothing on this part of the rim."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": -33,
+          "pitch": -10,
+          "fov": 25
+        },
+        "prompt": "Subject: one small plain round-bellied oil flask of unglazed red-brown clay with a short neck and a little loop handle, standing upright alone on the grey-veined marble rim of the plunge; on its shoulder a small round impressed potter's stamp, a plain mark with no legible letters. It is full: dark golden oil glistens right up in its open neck. The steaming water behind out of focus. Nothing else on the rim."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -129,
+          "pitch": -50,
+          "fov": 35
+        },
+        "prompt": "Subject: on the threshold of the doorway, on the wet mosaic floor in front of the open heavy studded wooden door, dropped and lying askew: a bronze ring with three curved bronze bath-scrapers (strigils) hanging on it, and beside it one small round bronze oil flask with a bronze stopper firmly in, lying on its side, full; on the flask's shoulder a few small scratched marks, a name scratched in, too small and worn to read. Nothing else on the floor."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": -40,
+          "pitch": -28,
+          "fov": 32
+        },
+        "prompt": "Subject: a large round wicker basket standing on the wet mosaic floor against the red-and-black painted wall, holding a heap of six sodden off-white linen towels, all of them soaked through and heavy with water, dripping, a puddle seeping out from under the basket. Only towels in the basket."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -54,
+          "pitch": -11,
+          "fov": 26
+        },
+        "prompt": "Subject: on the rough boards of the wooden trestle table, a man's clothes folded together: a fine white tunic and a white wool toga, a red leather belt coiled on top, and on it a small leather belt-case with its flap open, the thread that tied and sealed it broken, a loose end of thread hanging with a small blob of wax. Beside it one small wooden writing tablet with a few faint scratched lines on its wax, nothing legible. No shoes, no sandals."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": -72,
+          "pitch": -16,
+          "fov": 24
+        },
+        "prompt": "Subject: on the rough boards of the wooden trestle table, the two halves of one wooden wax tablet, snapped across, lying a little apart, the dark wax faces up, damp and a little dirty, showing only faint scratched lines and the impression of a small seal in wax at one edge, nothing legible. Nothing else in the picture but bare boards."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": -90,
+          "pitch": -19,
+          "fov": 26
+        },
+        "prompt": "Subject: on the rough boards of the wooden trestle table: an empty flat brown leather satchel lying open, its flap thrown back and its strap trailing, nothing inside it; beside it one closed wooden wax tablet with several small fresh wax seal impressions along its edge, no legible writing; and a small heap of silver coins, worn denarii, their faces blurred and unreadable. Nothing else."
+      },
+      {
+        "file": "clue-9.png",
+        "view": {
+          "yaw": -104,
+          "pitch": -8,
+          "fov": 28
+        },
+        "prompt": "Subject: a flat board of plain worn wood, the size of a small tray, leaning upright against the red painted wall at the end of the wooden trestle table: a tally board, scored with short horizontal rows of notches and scratched lines, a few chalk ticks and small wooden pegs pushed into holes, with no letters, words or numbers anywhere on it."
+      }
+    ]
+  }
+}
