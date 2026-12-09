@@ -117,7 +117,7 @@ Lieutenant Kerrigan suspects Sloane's people and has asked Mr Danaher and Miss A
       },
       {
         clue: 5,
-        yaw: -106,
+        yaw: -107,
         pitch: -38,
         label: "Mae Corrigan's pad",
         line: "The publisher's secretary's pad and safe log, boss: the back stair, the anteroom line, the safe. In the case file.",
@@ -126,8 +126,8 @@ Lieutenant Kerrigan suspects Sloane's people and has asked Mr Danaher and Miss A
       },
       {
         clue: 6,
-        yaw: -97,
-        pitch: -36,
+        yaw: -96,
+        pitch: -35,
         label: 'The switchboard sheet',
         line: "The night operator's sheet, boss: calls put through to his extension, and outside calls from it. In the case file.",
         photo: 'scene/clue-7.png',
@@ -136,7 +136,7 @@ Lieutenant Kerrigan suspects Sloane's people and has asked Mr Danaher and Miss A
       {
         clue: 7,
         yaw: -86,
-        pitch: -36,
+        pitch: -37,
         label: "The Carlton's call sheet",
         line: "Sloane headquarters' call sheet, boss, from the Carlton Hotel. Sloane's lawyer brought it at 2:15. In the case file.",
         photo: 'scene/clue-8.png',
@@ -145,7 +145,7 @@ Lieutenant Kerrigan suspects Sloane's people and has asked Mr Danaher and Miss A
       {
         clue: 8,
         yaw: -76,
-        pitch: -35,
+        pitch: -34,
         label: "Kerrigan's inventory",
         line: "The lieutenant's list of what was in the Councilman's envelope, boss, opened at 2:00. Only the list is here.",
         photo: 'scene/clue-9.png',
@@ -180,6 +180,10 @@ Lieutenant Kerrigan suspects Sloane's people and has asked Mr Danaher and Miss A
       { name: 'The private stair', detail: "Across the corridor, opposite this door: the door of the publisher's private stair, one straight flight of twenty-two steps up to the anteroom on the fourth floor. It has no other door." },
       { name: 'The prints', detail: "Taken from the telephone, the lamp switch and the key, boss. They won't be read before tomorrow." },
       { name: 'The library file', detail: "Not in this room, boss. The librarian's out-card has it out to Mr Brice at 11:50; the lieutenant's inventory is on the table." },
+      {
+        name: 'The chairs',
+        detail: "His armchair behind the desk, a visitor's chair in front of it, and a plain chair at the sergeant's table. Nothing on any of them.",
+      },
     ],
   },
   // The ending. Never sent to the browser until an accusation has been filed.
