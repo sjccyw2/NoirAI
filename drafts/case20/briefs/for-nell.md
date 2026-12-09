@@ -80,7 +80,6 @@ What does not break it (holding lines):
 - Mr. Pryce's own admission that he watches her from the steps: "If Mr. Pryce says he lands me, that's his to say. What I felt on that board is mine, and I'll not hang a man on it." (She gives nothing of the jolt, the bump or the time.)
 - the affair: "Everybody knows."
 
-
 ## Once open, in that same answer
 
 From "Mr. Pryce lands me" through to his falling across her shoulder:
