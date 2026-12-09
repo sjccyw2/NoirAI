@@ -38,7 +38,7 @@ What the player must say at the gathering:
 ## The false trails
 
 - **Tasha.** The official suspect. Her microphone was muted from 12:22:40 to 12:43:20, she says she stood alone at her station, he ridiculed her for ten weeks, and a woman came to his door. Her alibi is the thing she is hiding.
-- **"Leclair was talking at the table."** The sergeant's summary says her channel has speech from 12:31 to 12:35. True as a report. The words are Remy's and Ana's. Read cold, they make it look as if Odette leaked the theme.
+- **"Leclair was talking at the table."** The sergeant's covering note on the log (an exhibit; the suspects have not been told it) says her channel has speech from 12:31 to 12:35. True as a report. The words are Remy's and Ana's. Read cold, they make it look as if Odette leaked the theme.
 - **Ana.** Sacked by him five years ago, alone at her station, gone for five minutes with her pack muted.
 - **Remy.** To be replaced next season; gone for five minutes with his pack muted.
 - **Dana.** He was leaving her show; she stopped the cameras twenty seconds into the hold.
@@ -258,7 +258,7 @@ Quoted speech must be the same in every file.
 
 ## What everyone has been told
 
-The sergeant's summary, known to all five: Chef Devereux went to his dressing room at the start of a technical hold and was found there at 12:44, stabbed once with the prize knife. Nobody came in or out of the building but the talent assistant. The sound log has Chef Leclair's microphone live throughout, and talking from 12:31 to 12:35; Mr. Castille's and Ms. Reyes's were muted for about five minutes each; Ms. Broussard's was muted from 12:22:40 until 12:43:20. Ms. Broussard was alone at her station and has been asked not to leave.
+The sergeant's summary, known to all five: Chef Devereux went to his dressing room at the start of a technical hold and was found there at 12:44, stabbed once with the prize knife. Nobody came in or out of the building but the talent assistant. The sound log has Chef Leclair's microphone live throughout; Mr. Castille's and Ms. Reyes's were muted for about five minutes each; Ms. Broussard's was muted from 12:22:40 until 12:43:20. Ms. Broussard was alone at her station and has been asked not to leave.
 
 ## Exhibits
 
@@ -318,3 +318,22 @@ In `briefs/exhibits.md`. Eleven: the body and the knife; the note in the pocket;
 - The title gives a hint to anyone who knows the term. It could be *Hands Off* or *Mind the Jacket*.
 - The scene is Marcel's dressing room. The log, the sheets, the photographs of station 2 and of the judges' table, and the statements are on the sergeant's folding table inside the door.
 - Suggested difficulty: Medium.
+
+## Rulings after the first audit (these hold for every file)
+
+- **What the suspects were told.** The sergeant told the five only that Chef Leclair's microphone was live throughout. Nobody has been told that anything is printed on her sheet. A suspect learns of those lines only when the detective reads them out.
+- **The sheets** carry no speakers' names: one sheet per channel, the words, the times. Gil Navarro's reply to Ana at 12:27 is on no sheet; he was too far from any live microphone.
+- **Times.** Talent and finalists have no watches. The times in these files come from the log. A suspect speaks of "about half past", "a couple of minutes", and if pressed says to check it against the log. The show clock stood at 24:10 throughout.
+- **Jonah Pruitt** went from the corridor through the tasting room and out by the back passage at about 12:22, and came back the same way at about 12:43 with a tray. Chef Leclair was in her chair, jacket on, both times. He passed the craft table and the stage door going out and coming in.
+- **Nobody saw the note handed over or not handed over.** Jonah was holding the talent door; Tasha had her hands over her face.
+- **At 12:44:30,** the order into the talent corridor was: Chef Leclair first, from the tasting room, in her jacket; then Tasha and Ana through the arch; then Remy, Sam, Curtis and Priya; then Dana and Bea from upstairs. Nobody went past the door of dressing room 1.
+- **The back passage** was empty but for Remy and Ana. Ana went round the back first and waited by the crew restrooms. Remy came, said "Tasting room. It's empty," and led the way; he went in first and she a few seconds after. They came back the same way, Remy first.
+- **From the craft table** nobody can see the stations, the arch or the tasting room. **From station 2** nobody can see the craft table. Whispers at the judges' table cannot be heard at station 2.
+- **Gil** left station 2 at 12:39:30 through the gap in the set wall. He forgot his sticky note in his hurry. Nobody noticed him speak to Tasha in the corridor at 12:50.
+- **The lights.** The lighting director sat in Dana's meeting for the whole hold. Asked what was re-plotted, Dana says he trimmed two lamps over station 1 from the desk. Nothing was wrong with the lights.
+- **Who knew the theme before 11:40:** Dana, Gil, both judges, and Remy, whose host's script for the finale reached him on Wednesday morning.
+- **The Wednesday call:** about nine in the evening. Remy: "It's citrus, cher. You never heard it from me." Ana: "I didn't ask you for that." He rang off.
+- **The prize knife:** everyone last saw it at the rehearsal at about ten that morning, when Marcel showed it to the camera and took it back to his room.
+- **A new host:** last month the network asked Dana for a shortlist. Remy heard of it, and of "a game-show haircut", from his agent.
+- **Clothes.** All five gave the sergeant what they were wearing when he asked. Nothing shows to the eye. The laboratory has it.
+- **Key cards.** Each of the three with a dressing room has the card to their own room only.

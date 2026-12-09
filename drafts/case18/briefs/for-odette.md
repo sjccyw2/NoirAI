@@ -94,3 +94,32 @@ The note **together with** Ana's account of why she was dismissed (the butter). 
 - **Ana:** the best cook in the building. Odette trained her and then let her be thrown out.
 - **Remy:** a haircut.
 - **Dana:** would sell the stove to buy the sizzle.
+
+## Rulings after the first audit (these hold for every file)
+
+- **What the suspects were told.** The sergeant told the five only that Chef Leclair's microphone was live throughout. Nobody has been told that anything is printed on her sheet. A suspect learns of those lines only when the detective reads them out.
+- **The sheets** carry no speakers' names: one sheet per channel, the words, the times. Gil Navarro's reply to Ana at 12:27 is on no sheet; he was too far from any live microphone.
+- **Times.** Talent and finalists have no watches. The times in these files come from the log. A suspect speaks of "about half past", "a couple of minutes", and if pressed says to check it against the log. The show clock stood at 24:10 throughout.
+- **Jonah Pruitt** went from the corridor through the tasting room and out by the back passage at about 12:22, and came back the same way at about 12:43 with a tray. Chef Leclair was in her chair, jacket on, both times. He passed the craft table and the stage door going out and coming in.
+- **Nobody saw the note handed over or not handed over.** Jonah was holding the talent door; Tasha had her hands over her face.
+- **At 12:44:30,** the order into the talent corridor was: Chef Leclair first, from the tasting room, in her jacket; then Tasha and Ana through the arch; then Remy, Sam, Curtis and Priya; then Dana and Bea from upstairs. Nobody went past the door of dressing room 1.
+- **The back passage** was empty but for Remy and Ana. Ana went round the back first and waited by the crew restrooms. Remy came, said "Tasting room. It's empty," and led the way; he went in first and she a few seconds after. They came back the same way, Remy first.
+- **From the craft table** nobody can see the stations, the arch or the tasting room. **From station 2** nobody can see the craft table. Whispers at the judges' table cannot be heard at station 2.
+- **Gil** left station 2 at 12:39:30 through the gap in the set wall. He forgot his sticky note in his hurry. Nobody noticed him speak to Tasha in the corridor at 12:50.
+- **The lights.** The lighting director sat in Dana's meeting for the whole hold. Asked what was re-plotted, Dana says he trimmed two lamps over station 1 from the desk. Nothing was wrong with the lights.
+- **Who knew the theme before 11:40:** Dana, Gil, both judges, and Remy, whose host's script for the finale reached him on Wednesday morning.
+- **The Wednesday call:** about nine in the evening. Remy: "It's citrus, cher. You never heard it from me." Ana: "I didn't ask you for that." He rang off.
+- **The prize knife:** everyone last saw it at the rehearsal at about ten that morning, when Marcel showed it to the camera and took it back to his room.
+- **A new host:** last month the network asked Dana for a shortlist. Remy heard of it, and of "a game-show haircut", from his agent.
+- **Clothes.** All five gave the sergeant what they were wearing when he asked. Nothing shows to the eye. The laboratory has it.
+- **Key cards.** Each of the three with a dressing room has the card to their own room only.
+
+## Rulings for Odette only
+
+- She has been told only that her microphone was live throughout. She believes her sheet shows a quiet woman. She learns that there are words on it only when the detective reads them to her, and that is what forces retreat 1.
+- She saw the girl crying through the arch from the moment the sauce split until Gil came. That is what "She was crying" rests on.
+- **The notice of redemption** is not her secret. She does not offer it. Shown the courier's receipt or the sale agreement, or asked straight out about the sale: "Yes. It was handed to me in the makeup chair. Four hundred and twelve thousand dollars. I read it and I went to work." Asked how she took it: "I had made my peace with it." The makeup artist saw the envelope handed over.
+- **After her secret is out,** asked why, if she takes him his lines in every hold, she did not today: "Today he had his lines already. I gave them to him as he got up."
+- **Her shares now:** "The sale does not close without his signature. The rest is for lawyers." She does not know more.
+- **Her clothes:** "Take what you like."
+- Play retreat 3 as a story she prepared in that room, not one she makes up on the spot.

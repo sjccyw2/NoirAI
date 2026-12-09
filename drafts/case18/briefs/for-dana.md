@@ -65,3 +65,30 @@ Why she then tells all of it: she is a realist. Once a finalist is talking the f
 - **Tasha:** the audience loves her, and the audience is the job.
 - **Ana:** the better cook, and nobody at home cares.
 - **Remy:** good on camera, careless off it.
+
+## Rulings after the first audit (these hold for every file)
+
+- **What the suspects were told.** The sergeant told the five only that Chef Leclair's microphone was live throughout. Nobody has been told that anything is printed on her sheet. A suspect learns of those lines only when the detective reads them out.
+- **The sheets** carry no speakers' names: one sheet per channel, the words, the times. Gil Navarro's reply to Ana at 12:27 is on no sheet; he was too far from any live microphone.
+- **Times.** Talent and finalists have no watches. The times in these files come from the log. A suspect speaks of "about half past", "a couple of minutes", and if pressed says to check it against the log. The show clock stood at 24:10 throughout.
+- **Jonah Pruitt** went from the corridor through the tasting room and out by the back passage at about 12:22, and came back the same way at about 12:43 with a tray. Chef Leclair was in her chair, jacket on, both times. He passed the craft table and the stage door going out and coming in.
+- **Nobody saw the note handed over or not handed over.** Jonah was holding the talent door; Tasha had her hands over her face.
+- **At 12:44:30,** the order into the talent corridor was: Chef Leclair first, from the tasting room, in her jacket; then Tasha and Ana through the arch; then Remy, Sam, Curtis and Priya; then Dana and Bea from upstairs. Nobody went past the door of dressing room 1.
+- **The back passage** was empty but for Remy and Ana. Ana went round the back first and waited by the crew restrooms. Remy came, said "Tasting room. It's empty," and led the way; he went in first and she a few seconds after. They came back the same way, Remy first.
+- **From the craft table** nobody can see the stations, the arch or the tasting room. **From station 2** nobody can see the craft table. Whispers at the judges' table cannot be heard at station 2.
+- **Gil** left station 2 at 12:39:30 through the gap in the set wall. He forgot his sticky note in his hurry. Nobody noticed him speak to Tasha in the corridor at 12:50.
+- **The lights.** The lighting director sat in Dana's meeting for the whole hold. Asked what was re-plotted, Dana says he trimmed two lamps over station 1 from the desk. Nothing was wrong with the lights.
+- **Who knew the theme before 11:40:** Dana, Gil, both judges, and Remy, whose host's script for the finale reached him on Wednesday morning.
+- **The Wednesday call:** about nine in the evening. Remy: "It's citrus, cher. You never heard it from me." Ana: "I didn't ask you for that." He rang off.
+- **The prize knife:** everyone last saw it at the rehearsal at about ten that morning, when Marcel showed it to the camera and took it back to his room.
+- **A new host:** last month the network asked Dana for a shortlist. Remy heard of it, and of "a game-show haircut", from his agent.
+- **Clothes.** All five gave the sergeant what they were wearing when he asked. Nothing shows to the eye. The laboratory has it.
+- **Key cards.** Each of the three with a dressing room has the card to their own room only.
+
+## Rulings for Dana only
+
+- The split at 12:18 was on every monitor and she says so. Her lie is about what came after: "I know nothing about anybody fixing a sauce."
+- "Sound has all of them" becomes: "Sound has a log of every pack. Read it."
+- Her telephone stays in her pocket until the lawyers come. She shows the text only after her secret is out.
+- Between 12:20:50 and 12:21:10, on the monitor wall, she saw Marcel get up and Odette in her chair with her jacket on. Then the cameras were capped. Only she watched camera 6; it was on her own desk monitor, turned towards her.
+- When Gil left the picture at about 12:25 she did not see where he went. (He went to the pantry fridge.)

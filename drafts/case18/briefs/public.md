@@ -49,6 +49,6 @@ It is known on the set that Chef Devereux was hard on Ms. Broussard's cooking on
 
 The sergeant's summary, which all five have been told:
 
-Chef Devereux went to his dressing room at the start of a technical hold and was found there at 12:44, stabbed once in the chest with the prize knife. Nobody came into or went out of the building during the hold but the talent assistant. The sound log has Chef Leclair's microphone live throughout, and talking from 12:31 to 12:35. Mr. Castille's and Ms. Reyes's microphones were muted for about five minutes each. Ms. Broussard's was muted from 12:22:40 until 12:43:20. Ms. Broussard was alone at her station and has been asked not to leave.
+Chef Devereux went to his dressing room at the start of a technical hold and was found there at 12:44, stabbed once in the chest with the prize knife. Nobody came into or went out of the building during the hold but the talent assistant. The sound log has Chef Leclair's microphone live throughout. Mr. Castille's and Ms. Reyes's microphones were muted for about five minutes each. Ms. Broussard's was muted from 12:22:40 until 12:43:20. Ms. Broussard was alone at her station and has been asked not to leave.
 
 The network's lawyers arrive at six o'clock, and after that nobody will be talking. Until then the five have agreed to answer a detective's questions. The raw sound and picture are sealed until the lawyers come; the detective has the printed log and sheets.
