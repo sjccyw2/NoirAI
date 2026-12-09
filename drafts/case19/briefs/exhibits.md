@@ -11,8 +11,7 @@ What the player has from the start: the briefing, nine exhibits, and the facts t
   - 雷有福, 55, the 号军 (號軍) of 洪字号: found asleep at his post by the patrol at 四更三点, and threatened by the dead man in the same quarrel.
   - 范睿, 24, a candidate: caught behind the tower at 四更三点 with an oiled-paper packet; would not give his number; held at the 提调's office since.
   - 马老三 (馬老三), 50, the 号军 of 黄字号 (黃字號), and 丁顺 (丁順), 41, the 号军 of 竹字号 (竹字號): away from their mouths, at the tower well, when the patrol passed at 四更三点.
-- **The clock, glossed once.** The tower drum strikes the five watches (更) of the night and the five points (点) of each watch. A watch is about two hours; a point is a fifth of a watch, a little under half an hour. The first point is struck as the watch opens. Times are given as 四更二点.
-- The papers do not give any man's seat except where it is why he is held: the cells of the dead man and of 蒋惟谦, and the soldiers' rows.
+- **The clock.** The tower drum strikes the five watches (更) of the night and the five points (点) of each watch. A watch is about two hours; a point is a fifth of a watch, a little under half an hour. The first point is struck as the watch opens. Times are given as 四更二点.
 
 ## The exhibits
 
@@ -121,18 +120,17 @@ What the player has from the start: the briefing, nine exhibits, and the facts t
 
 ## Held back for the partner (Conan), to give when asked
 
-Conan gives each of these only when the player asks about it. The first time he names the 黄 or the 洪 row he marks which he means: 「黄字号，黄颜色的黄」, 「洪字号，洪水的洪」.
-- Most soldiers cannot read.
-- Smuggled packets carry no writing.
-- The mouth lanterns had burned low by 四更二点: each lit only its own mouth. The alleys were dark, and there was no moon.
-- 洪字二十四号 had no candidate: he did not answer the roll.
-- Cells are counted from the mouth of the row inward.
-- The dead man's own papers are wrapped in whole oiled paper.
-- How the rows are named: they take the characters of the 千字文 (Thousand Character Classic) in order, and the Classic begins 「天地玄黄，宇宙洪荒」. He gives this when asked how the rows are named or how the Classic begins.
-- The seat roll (坐号册), which pairs each candidate's name with his seat, is sealed with the 监临 until the scripts are handed in at dusk; he will not break the seal for one candidate today. The roll was called at the Dragon Gate on the 8th, against that book. Nobody calls a roll down the alleys, and no soldier keeps a written list of his row.
-- No row may be entered or searched while the candidates write: the 监临's order (Exhibit 1). The 洪 alley, where the body lies, is the only row the detective may go into today, so the candidates inside any other row cannot be questioned until the scripts are in. Only a man who sits at a mouth can be spoken to from the avenue.
-- Asked which side of the avenue the drummer's second soldier came up: the drummer did not mark it. He watches the well under his lamp, not the avenue.
-- What the old words mean, when asked:
+- *Can the soldiers read?* Most soldiers cannot read.
+- *Is anything written on a smuggled packet?* Smuggled packets carry no writing.
+- *How light was it?* The mouth lanterns had burned low by 四更二点: each lit only its own mouth. The alleys were dark, and there was no moon.
+- *Why is 洪字二十四号 empty?* 洪字二十四号 had no candidate: he did not answer the roll.
+- *How are the cells numbered?* Cells are counted from the mouth of the row inward.
+- *How are the dead man's own papers wrapped?* In whole oiled paper.
+- *How are the rows named? How does the Classic begin?* The rows take the characters of the 千字文 (Thousand Character Classic) in order, and the Classic begins 「天地玄黄，宇宙洪荒」.
+- *Can the seat roll be opened?* The seat roll (坐号册), which pairs each candidate's name with his seat, is sealed with the 监临 until the scripts are handed in at dusk; the 监临 will not break the seal for one candidate today. The roll was called at the Dragon Gate on the 8th, against that book. Nobody calls a roll down the alleys, and no soldier keeps a written list of his row.
+- *Can the other rows be entered, or their candidates questioned?* No row may be entered or searched while the candidates write: the 监临's order (Exhibit 1). The 洪 alley, where the body lies, is the only row the detective may go into today, so the candidates inside any other row cannot be questioned until the scripts are in. Only a man who sits at a mouth can be spoken to from the avenue.
+- *Which side of the avenue did the drummer's second soldier come up?* The drummer did not mark it. He watches the well under his lamp, not the avenue.
+- *What do the old words mean?*
   - **时辰**: a double hour, two of our hours; so 「死已二三时辰」 is four to six hours.
   - **The night clock**: the tower drum strikes five watches (更) a night, each about two hours, and five points (点) to each watch, a point a little under half an hour. 四更二点 is the second point of the fourth watch; the first point is struck as the watch opens.
   - **敬避**: leaving a character out from respect, or because it is ill-omened, so that no row bears it.
