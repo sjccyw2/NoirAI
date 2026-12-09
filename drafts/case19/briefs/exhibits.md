@@ -1,10 +1,6 @@
 # Case 19, 「有冤报冤」: the briefing and the exhibits
 
-For the blind solver and the builders. **The six authors do not read this file.** The suspects have been shown none of it (see `public.md`, "What has been reported to them").
-
-Script: the written records of 1843 (the ruling with the physician's findings, the register, the patrol report, and the theme on the packet) are given in traditional characters, in their plain documentary style, each with a plain modern Mandarin reading beneath in simplified characters. The three witness statements (Exhibits 5 to 7) were taken down by the detective's clerk this morning and are given as modern simplified text: what the witness said. Everything else the player reads is in simplified characters; the descriptions here are in English with the terms in simplified characters, and their Mandarin wording is the build's. Every time in every exhibit is written as the watch and the point (四更二点), never a bare point.
-
-**For the voices: only the modern reading of Exhibits 1 to 3 is ever voiced.** The 1843 text in traditional characters is shown on the page and never read aloud.
+What the player has from the start: the briefing, nine exhibits, and the facts the partner holds and gives when asked.
 
 ## The briefing, as the detective gets it
 
@@ -66,9 +62,9 @@ Script: the written records of 1843 (the ruling with the physician's findings, t
 
    Modern reading: 本科奉巡抚大人的命令：号口的栅门夜里不上锁，每个号口派一名号军坐守，不许擅自离开。
 
-   > 號以千字文為次，東西兩文場皆自龍門起數。天、地、玄、皇、荒諸字敬避不用。
+   > 號以千字文為次，東西兩文場皆自龍門起數。天、地、玄、荒諸字敬避不用。
 
-   Modern reading: 号舍按《千字文》的字序排，东西两边的文场都从龙门起数。天、地、玄、皇、荒这几个字，为了敬避，不用。
+   Modern reading: 号舍按《千字文》的字序排，东西两边的文场都从龙门起数。天、地、玄、荒（荒年的荒）这几个字，为了敬避，不用。
 
    > 東文場：黃、宇、宙、洪、日、月、盈、昃、辰、宿……
 
@@ -80,9 +76,9 @@ Script: the written records of 1843 (the ruling with the physician's findings, t
 
 3. **The patrol officer's report** (巡綽官孫得勝稟):
 
-   > 四更三點巡甬道：黃字號口無人；洪字號號軍雷有福坐睡，衣履俱乾，凳下酒葫蘆一個；竹字號口無人。至明遠樓下，井邊號軍二名汲水，一稱黃字號馬老三，一稱竹字號丁順，飭回本號。樓後獲士子一名，自稱范睿，問號不答，未持出恭牌，懷中油紙包一個，內文一篇，可疑，油紙包缺一角，帶交提調處看管。回巡，黃字、竹字號軍俱在。
+   > 四更三點巡甬道：黃字號口無人；洪字號號軍雷有福坐睡，凳下酒葫蘆一個；竹字號口無人。至明遠樓下，井邊號軍二名汲水，一稱黃字號馬老三，一稱竹字號丁順，飭回本號。樓後獲士子一名，自稱范睿，問號不答，未持出恭牌，懷中油紙包一個，內文一篇，可疑，油紙包缺一角，帶交提調處看管。回巡，黃字、竹字號軍俱在。
 
-   Modern reading: 四更三点巡查甬道：黄字号号口没有人；洪字号的号军雷有福坐着睡着了，衣服鞋子都是干的，凳子底下有一个酒葫芦；竹字号号口没有人。到了明远楼下，井边有两名号军在打水，一个自称黄字号马老三，一个自称竹字号丁顺，命他们各回本号。在楼后抓到一名士子，自称范睿，问他哪一号，不回答，没拿出恭牌，怀里揣着一个油纸包，里面是一篇文章，可疑；油纸包缺了一角。已带交提调处看管。回程再巡，黄字号、竹字号的号军都在。
+   Modern reading: 四更三点巡查甬道：黄字号号口没有人；洪字号的号军雷有福坐着睡着了，凳子底下有一个酒葫芦；竹字号号口没有人。到了明远楼下，井边有两名号军在打水，一个自称黄字号马老三，一个自称竹字号丁顺，命他们各回本号。在楼后抓到一名士子，自称范睿，问他哪一号，不回答，没拿出恭牌，怀里揣着一个油纸包，里面是一篇文章，可疑；油纸包缺了一角。已带交提调处看管。回程再巡，黄字号、竹字号的号军都在。
 
 4. **The packet,** seized from 范睿. A finished essay on the first theme, in a neat hand. The theme, at its head:
 
@@ -94,11 +90,11 @@ Script: the written records of 1843 (the ruling with the physician's findings, t
 
 5. **Guo Yining's statement** (郭以宁), 洪字二十号, as the clerk took it down:
 
-   > 黄昏时，陆老先生骂二十二号念夹带，又骂号军卖酒卖夹带，说明早一并禀告巡绰官。夜里陆老先生打呼，四更二点时还打着。四更二点过后，有人从巷口进来，一路摸着号帘，嘴里念念有词。我正抄着，没细听，听不清。从我帘前过去，不多时打呼停了。四更三点刚过，那脚步又出去了，走得快，不摸帘了。我当是拿了牌子去弄底出恭的，可他没走到弄底。四更一点往后，没有人从里头往外走过我帘前。
+   > 黄昏时，陆老先生骂二十二号念夹带，又骂号军卖酒卖夹带，说明早一并禀告巡绰官。夜里我帘子放着，点着灯抄卷子，外头什么也看不见，下面都是我听见的。陆老先生打呼，四更二点时还打着。四更二点过后，有人从巷口进来，一路摸着号帘，嘴里念念有词。我正抄着，没细听，听不清。从我帘前过去，不多时打呼停了。四更三点刚过，那脚步又出去了，走得快，不摸帘了。我当是拿了牌子去弄底出恭的，可他没走到弄底。除了这个人一进一出，四更一点往后，里头住的人没有一个往外走过我帘前；有人走过，帘子响，脚步响，我听得见。
 
 6. **He Qing's statement** (何清), 黄字一号, as the clerk took it down:
 
-   > 四更二点，咱们号的号军提着桶出了号口，往甬道去了，不是往里走。那以后没人进出。四更三点刚打过没多久，里头一位相公往外走，没拿出恭牌。
+   > 我在一号，挨着号口。四更二点，我们号的号军提着桶出了号口，往甬道去了，不是往里走。那以后没人进出。四更三点刚打过没多久，里头一位相公往外走，没拿出恭牌。天黑，我只看见一个背影，不知道他是哪一号的。
 
 7. **The tower drummer's statement** (老严), as the clerk took it down:
 
@@ -106,7 +102,7 @@ Script: the written records of 1843 (the ruling with the physician's findings, t
 
 8. **The five men's clothes, looked at at 辰初.**
    - 蒋惟谦: clothes and shoes dry.
-   - 雷有福: wet from the dawn water round. (Dry at the patrol: Exhibit 3.)
+   - 雷有福: wet from the dawn water round.
    - 马老三, 丁顺: wet through, mud splashed to the knee.
    - 范睿: damp, mud dried on the hem of his robe.
 
@@ -129,42 +125,10 @@ Conan gives each of these only when the player asks about it:
 - Cells are counted from the mouth of the row inward.
 - The dead man's own papers are wrapped in whole oiled paper.
 - How the rows are named: they take the characters of the 千字文 (Thousand Character Classic) in order, and the Classic begins 「天地玄黄，宇宙洪荒」. He gives this when asked how the rows are named or how the Classic begins. It is common knowledge, not a clue.
-- The seat roll (坐号册), which pairs each candidate's name with his seat, is sealed with the 监临 until the scripts are handed in at dusk; he will not break the seal for one candidate today.
-- No row may be entered or searched while the candidates write: the 监临's order (Exhibit 1).
-- Only once 马老三 has told everything, if asked which side of the avenue the drummer's second soldier came up: the drummer, asked afterwards, says 「顺着东边屋檐底下上来的」.
-
-The partner's question (the owner's decision of 9 December) is in the backbone and is kept out of this file, because the blind solver reads it. It may be put only after 蒋惟谦 has given the count.
-
-## For the builders: saying the watches, and words the recogniser will mishear
-
-**The watches.** Voices always say the watch and the point: 四更二点, never a bare 二点. A bare 二点 or 两点 from the player means the point of 四更 unless he says otherwise.
-
-Copied from the backbone's table, put into simplified characters, since the recogniser and the voices work in simplified. Give it to the recogniser and to the voices.
-
-| Say | Will be heard as | Rule |
-|---|---|---|
-| 洪字号 hóng | 红字号, 宏字号 | Take any as 洪. |
-| 黄字号 huáng | 皇字号, 皇子, 王字号, 荒字号 | Take 皇/荒 as 黄. 王字号 exists (west) and is a different row; ask which side if unclear. |
-| 号军 hàojūn | 好军, 浩军 | Take as 号军. |
-| 号舍, 号口 | 好舍, 好口 | |
-| 出恭 | 出工, 出宫 | |
-| 四更二点 | 四点二点, 2点, 两点 | Voices always say the watch and the point. A bare 二点 or 两点 from the player means the point of 四更, unless they say otherwise. |
-| 宇字号 yǔ | 雨字号 | |
-| 宙字号 zhòu | 皱, 昼 | |
-| 竹字号 zhú | 猪字号, 珠字号 | |
-| 监临, 监试 | 监林, 监视 | |
-| 巡绰官 | 巡查官 | Either is fine. |
-| 帘杆 | 连杆 | |
-| 油纸 | 有纸 | |
-| 范睿 | 饭瑞, 范瑞 | |
-| 陆守臣 | 路守城 | |
-| 蒋惟谦 | 讲/将惟谦 | |
-| 秦懋 | 琴懋, 勤茂 | |
-| 魏掌柜 | 卫掌柜, 位掌柜 | |
-| 巳初 sì chū | 四初, 四处; confused with 四更 | Voices do not say it: they say 「上午」 or 「今儿上午」. From the player, take 四初/四处 as 巳初 when he means the morning. |
-| 卯初 mǎo chū | 冒出, 毛出 | Voices say 「天刚亮」 or 「天刚亮的时候」. Take 冒出/毛出 as 卯初 when a time is meant. |
-| 卯正 mǎo zhèng | 冒正 | Voices say 「天大亮」 or 「每天早上」. |
-| 辰初 chén chū | 晨出, 陈初 | Voices say 「早上」 or 「今儿早上」. Take as 辰初. |
-| 明远楼 míngyuǎn lóu | 明院楼 | Take as 明远楼. Voices mostly say 「楼」, 「楼底下」, 「楼后头」; never 「塔」. |
-| 何清 hé qīng | 河清; near 秦 said fast | Take 河清 as 何清. Voices say 「黄字一号的何清」 and never put 何清 and 秦懋 in one sentence. |
-| 雇替 gù tì | 固体 | Take as 雇替. The voice glosses it at once: 「顶了营里一个兵的名」. |
+- The seat roll (坐号册), which pairs each candidate's name with his seat, is sealed with the 监临 until the scripts are handed in at dusk; he will not break the seal for one candidate today. The roll was called at the Dragon Gate on the 8th, against that book. Nobody calls a roll down the alleys, and no soldier keeps a written list of his row.
+- No row may be entered or searched while the candidates write: the 监临's order (Exhibit 1). The 洪 alley, where the body lies, is the only row the detective may go into today, so the candidates inside any other row cannot be questioned until the scripts are in. Only a man who sits at a mouth can be spoken to from the avenue.
+- Asked which side of the avenue the drummer's second soldier came up: the drummer did not mark it. He watches the well under his lamp, not the avenue.
+- What the old words mean, when asked:
+  - **时辰**: a double hour, two of our hours; so 「死已二三时辰」 is four to six hours.
+  - **The night clock**: the tower drum strikes five watches (更) a night, each about two hours, and five points (点) to each watch, a point a little under half an hour. 四更二点 is the second point of the fourth watch; the first point is struck as the watch opens.
+  - **敬避**: leaving a character out from respect, or because it is ill-omened, so that no row bears it.
