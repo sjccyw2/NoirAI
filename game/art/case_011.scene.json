@@ -284,5 +284,71 @@
       "feather": 7,
       "prompt": "Edit the first image, a detail of a hand-inked comic-book picture of a restaurant room. Remove the dark wooden chair that stands in the middle of the picture, completely, with its shadow. Where it stood, continue what is behind it: the low dark lacquered sideboard with its gold-trimmed doors and brass ring handles, the dark wood wall below the window, the dark red carpet, and the hanging folds of the crimson tablecloth at the left. Nothing takes the chair's place: no chair, no stool, no object, no person. Keep everything else in the first image exactly as it is, line for line: the table and tablecloth, the wine glass, the sideboard, the briefcase and its papers, the window, the carpet, and the same ink outlines, colours and lighting. The second image shows the room this detail comes from, for its drawing style only: copy nothing else from it. No text."
     }
-  }
+  },
+  "repaints": [
+    {
+      "what": "Fuse box through the open door: all eight fuses in place; the exhibit and clue-2 have the upper row pulled out. Cure: the four upper holders empty, as in clue-2.",
+      "view": {
+        "yaw": -118,
+        "pitch": 9,
+        "fov": 36
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          492,
+          300
+        ],
+        [
+          678,
+          300
+        ],
+        [
+          678,
+          495
+        ],
+        [
+          492,
+          495
+        ]
+      ],
+      "feather": 10,
+      "references": [
+        "Case11/scene/clue-2.png"
+      ],
+      "prompt": "Edit the first image, a hand-inked comic-book picture of a grey metal fuse box with its cover hanging open, on the wall of a dim service corridor seen through a doorway. Change only the fuse box's upper row: the four fuses of the upper row have been pulled out, so the four upper porcelain holders stand empty, showing only their bare brass contacts and dark empty slots, exactly as in the second image (a close-up of the same fuse box). The lower row of four fuses stays in place as it is. Keep everything else in the first image exactly as it is: the box, its open cover, the wires and pipes, the wall, the doorway, the same framing, perspective, cold fluorescent lighting, ink outlines, hatching and flat colours. Nothing added, nothing moved, no writing, no labels, no numbers."
+    },
+    {
+      "what": "Wine glass: the lipstick is a cartoon kiss printed on the side of the bowl, below the rim. Cure: a crescent of red lipstick on the rim, bowl clean, as the remade clue-10 shows.",
+      "view": {
+        "yaw": 47,
+        "pitch": -26,
+        "fov": 36
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          300,
+          300
+        ],
+        [
+          700,
+          300
+        ],
+        [
+          700,
+          700
+        ],
+        [
+          300,
+          700
+        ]
+      ],
+      "feather": 10,
+      "references": [
+        "Case11/scene/clue-10.png"
+      ],
+      "prompt": "Edit the first image, a hand-inked comic-book picture of a stemmed wine glass of red wine on a crimson tablecloth. Remove the cartoon kiss-shaped lipstick print from the side of the glass bowl completely: where it was, the bowl is clear glass again, showing what is behind it as the rest of the bowl does. Instead put one small curved crescent smear of bright red lipstick on the rim of the glass, on the edge where a drinker's lips touched, as in the second image (a close-up of the same glass). Keep the glass the same shape, size and place, with the same level of red wine. Keep everything else in the first image exactly as it is: the tablecloth, the dishes, the cups, the chair, the sideboard, the window, the same framing, perspective, lighting, ink outlines, hatching and flat colours. Nothing added, nothing moved, no writing."
+    }
+  ]
 }

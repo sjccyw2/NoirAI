@@ -250,7 +250,15 @@ async function repaint(n: number): Promise<void> {
   const references = [await png(before).toBuffer()];
   for (const extra of r.references ?? []) references.push(await sharp(join(repo, extra)).png().toBuffer());
   // REPAINT_TEST=1 lays the view back unchanged, without the edit endpoint: the panorama should come out as it went in.
-  const painted = process.env.REPAINT_TEST ? before : await raw(await sharp(await edit(r.prompt, references, r.size, r.quality ?? 'high')).resize(width, height, { kernel: 'lanczos3', fit: 'fill' }).toBuffer());
+  // REPAINT_RELAY=1 lays in the redrawn view already in the folder (repaint-<n>-after.png) again, free: for a
+  // changed mask or feather. Put back the panorama from before that repair first.
+  const kept = join(out, `repaint-${n}-after.png`);
+  if (process.env.REPAINT_RELAY && !existsSync(kept)) throw new Error(`REPAINT_RELAY: no ${kept} to lay in`);
+  const painted = process.env.REPAINT_TEST
+    ? before
+    : process.env.REPAINT_RELAY
+      ? await raw(await sharp(kept).resize(width, height, { kernel: 'lanczos3', fit: 'fill' }).toBuffer())
+      : await raw(await sharp(await edit(r.prompt, references, r.size, r.quality ?? 'high')).resize(width, height, { kernel: 'lanczos3', fit: 'fill' }).toBuffer());
   await png(painted).toFile(join(out, `repaint-${n}-after.png`));
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><rect width="100%" height="100%" fill="black"/><polygon points="${points}" fill="white"/></svg>`;
   const mask = await sharp(Buffer.from(svg)).blur(Math.max(0.3, r.feather ?? 12)).greyscale().raw().toBuffer();

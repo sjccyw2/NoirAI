@@ -469,7 +469,8 @@ Thirty-two faulty comic panels and close-ups in Cases 1 to 13 were remade and ch
 **Scene photographs.** In Cases 1 to 13 the scene photograph in the case file is now a still cut from the
 walk-round room (`CaseN/scene/photograph.png`, 1800x1200, sharper than the originals, which were 1311 to 1408
 pixels wide). The originals (`CaseN/Crimescene.*`) stay in the repository as style references and are no longer
-shown in the game. Recut one with `CASE=case_0NN npx tsx scripts/scene-art.ts photograph` after its room changes.
+shown in the game. The still is a flat cut of the room, not a perspective view, which bent straight edges
+in these drawn rooms; all thirteen are on one sheet in `drafts/scene-photographs.jpg`. Recut one with `CASE=case_0NN npx tsx scripts/scene-art.ts photograph` after its room changes.
 
 **Portraits redrawn from the originals** (before and after: `drafts/portraits-redrawn.jpg`):
 
@@ -481,5 +482,9 @@ shown in the game. Recut one with `CASE=case_0NN npx tsx scripts/scene-art.ts ph
 
 - Case 3: one stocking, ending on his lap (no third foot); Jimmy's own lean face of about thirty-five, eyes
   closed; a rectangular saxophone case on the chair in place of a violin-shaped one.
+- Case 5: a calm face in place of the grin; a small stain at the wound, as the opening comic shows; the
+  bottle plainly smashed; smooth-soled boot prints that walk in from the garden door, the right heel worn.
+- Case 10: the lifted tatami is a stiff mat leaning on the wall; the tally slip is a small crumpled slip
+  (close-up 7 remade to match); a plain ear; the finger marks in the spilt tea no longer read as letters.
 
 **Style samples for Cases 14 to 18** are in `drafts/style-samples/`, each beside the present photograph.
