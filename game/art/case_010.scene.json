@@ -32,7 +32,7 @@
           "pitch": -22,
           "fov": 30
         },
-        "prompt": "Subject: the small bamboo tea whisk lying on its side on the low wooden tea table, seen close. Its fine curled bamboo tines are dusted with traces of a fine dark greenish-brown herbal powder, a little of the same powder lies on the table top beside it, and a few more grains are scattered on the straw tatami just beyond the table's edge. At the edge of the frame only the still fingertips of the dead man's hand; not his face. No bowl, no cup, no second whisk, no spoon, no scoop, no jar or packet."
+        "prompt": "Subject: the small bamboo tea whisk lying on its side on the low wooden tea table, seen close. Its fine curled bamboo tines are dusted with traces of a fine dark greenish-brown herbal powder, a little of the same powder lies on the table top beside it, and a few more grains are scattered on the straw tatami just beyond the table's edge. Frame it tight on the whisk and the table top: the dead man's arm and hand lie just outside the frame and are not in the picture at all, so that no hand, no fingers and no arm are seen anywhere; at most the dark charcoal-grey cloth of his sleeve shows, softly out of focus, at the very top edge. Not his face. No bowl, no cup, no second whisk, no spoon, no scoop, no jar or packet."
       },
       {
         "file": "clue-2.png",
@@ -41,7 +41,7 @@
           "pitch": -58,
           "fov": 45
         },
-        "prompt": "Subject: the puddle of bright green matcha tea spilled on the straw tatami, seen from above at an angle, with the overturned ceramic tea bowl lying on its side at its edge, as in the reference. In the wet green somebody has traced a short line of writing with a fingertip, where the green has been wiped away down to the mat: a row of loose, wavy, flowing finger-drawn marks, like a few characters of hurried cursive Japanese brush script, half flooded back in by the tea and smeared. They cannot be read as letters, numerals or characters of any language: not digits, not Latin letters, not straight tally strokes. No hand, no people, no second bowl, no whisk."
+        "prompt": "Subject: the puddle of bright green matcha tea spilled on the straw tatami, seen from above at an angle, with the overturned ceramic tea bowl lying on its side at its edge, as in the reference. In the wet green a dying man has traced a few marks with a fingertip, where the green has been wiped away down to the mat: one single short vertical column of trails running downward from top to bottom through the puddle, the way Japanese is written, in a top-to-bottom column, never across. The trails are shaky, broken and smeared, half flooded back in by the tea: short wavering strokes, dabs and hooks one under another, plainly made by a fingertip, and impossible to read. They must not look like Latin letters, a Western word, cursive handwriting running left to right, numerals or any recognizable character: only blurred finger-trails in a downward column. No hand, no people, no second bowl, no whisk."
       },
       {
         "file": "clue-3.png",
@@ -68,7 +68,7 @@
           "pitch": -41,
           "fov": 45
         },
-        "prompt": "Subject: the secret compartment under the lifted tatami mat, seen from above at an angle, as in the reference: the end of the mat is folded back on itself, and beneath it a shallow rectangular box lined with dark wooden boards is sunk into the floor, open and completely empty: bare boards and a little dust, nothing in it. No scroll, no paper, no box, no cloth, no coins, no object of any kind in or beside it. No hands, no people."
+        "prompt": "Subject: the secret compartment in the floor by the wall, seen from above at an angle: a shallow rectangular box lined with dark wooden boards, sunk into the floor, open and completely empty: bare boards and a little dust, nothing in it. The tatami mat that covered it has been lifted whole and propped up beside it: unlike the soft bent mat in the reference, a tatami is a stiff, rigid board of packed straw about five centimetres thick, so here it stands tilted up in one piece at a steep angle, perfectly flat and straight from end to end, one end resting on the floor at the edge of the opening and the other leaning against the wall, with its thick square edge and dark cloth border clearly seen. It does not bend, curl, fold, arch or sag anywhere: it is a flat rigid slab, not a rug and not cloth. No scroll, no paper, no box, no cloth, no coins, no object of any kind in or beside the compartment. No hands, no people."
       },
       {
         "file": "clue-6.png",

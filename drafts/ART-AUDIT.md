@@ -19,9 +19,9 @@ This is the audit as it was made, before any repairs. Pictures in Cases 1 to 13 
 | Case 5, *The Vineyard Vendetta* | 23 | 10 | 6 | 6 | 1 |
 | Case 6, *The Phantom Aria* | 23 | 11 | 9 | 3 | 0 |
 | Case 7, *The Silicon Silence* | 24 | 13 | 8 | 2 | 1 |
-| Case 8, *The Dead Man\'s Hand* | 21 | 9 | 5 | 6 | 1 |
+| Case 8, *The Dead Man's Hand* | 21 | 9 | 5 | 6 | 1 |
 | Case 9, *Frostbite Protocol* | 24 | 14 | 8 | 2 | 0 |
-| Case 10, *The Shogun\'s Shadow* | 25 | 11 | 8 | 6 | 0 |
+| Case 10, *The Shogun's Shadow* | 25 | 11 | 8 | 6 | 0 |
 | Case 11, *霓虹暗影* | 24 | 13 | 5 | 5 | 1 |
 | Case 12, *京华烟云* | 25 | 5 | 11 | 9 | 0 |
 | Case 13, *Synergy to Die For* | 25 | 17 | 5 | 2 | 1 |
@@ -179,7 +179,7 @@ This is the audit as it was made, before any repairs. Pictures in Cases 1 to 13 
   - The body sits in the rear part of the cabin behind the B-pillar, and the scratched door is the rear-hinged rear door. The comic panels (05-found, y32az-1) show him in the front seat beside the wing mirror.
   - On enlarging, fine crack-like lines run across the door's window, as if the 'bulletproof' glass were cracked.
 
-## Case 8: The Dead Man\'s Hand
+## Case 8: The Dead Man's Hand
 
 - **scene-clue-3** (close-up, broken)
   - We see the Sheriff from behind: his waistcoat back is in the foreground and his head lies away from us, towards the window, with the empty chair standing beyond his head against the window. So he is drawn facing the window with his back to the room and the door, and the 'chair pushed back behind him' stands in front of him. That is the reverse of the exhibit's line ('seated facing the door... chair pushed back behind him') and of the case's central logic.
@@ -215,7 +215,7 @@ This is the audit as it was made, before any repairs. Pictures in Cases 1 to 13 
   - A patch of fine, glittering white powder lies on the floor by the vial. The case puts the glittering mineral dust at the hangar airlock, not here, and the panorama recipe forbids any dust on this floor. A player may read it as the mineral dust.
   - The comms device stands outside the vent, leaning against its closed grille, where anyone would see it. The hotspot line says it was hidden in the vents, and the panorama and clue-4 put it inside an open duct.
 
-## Case 10: The Shogun\'s Shadow
+## Case 10: The Shogun's Shadow
 
 - **s_004** (portrait, flawed)
   - The suspect portrait, which the player sees from the start, shows him clutching a rolled scroll. That points straight at his secret (he stole the hidden land-deed scroll) before the player has questioned him.
