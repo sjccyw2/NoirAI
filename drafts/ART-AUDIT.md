@@ -499,5 +499,18 @@ in these drawn rooms; all thirteen are on one sheet in `drafts/scene-photographs
 - Case 4: the holo panel shows rows of log lines with red broken rows and no garbled lettering; the scrap
   under it is a torn yellowed scrap with one unreadable line; the figure outside the hatch is a dark
   silhouette of a man in uniform, not a pale mannequin.
+- Case 7: the pod's front door now exists, standing open on its hinges at the front of the cabin; the USB
+  drive is thumb-sized in the cup holder (close-up 1 remade to match); a clean face in place of the
+  striped one; the open door's window is whole. Two comic panels (opening 05-found, finale y32az-1) were
+  changed a little so that he sits in the rear seat, as he does in the room.
+
+Left as they are, by choice: Case 10, a thin line of teeth at the dead man's mouth; Case 12, small
+letter-like marks on the window latch and the plaque over the gate (ornament at normal size); Case 4, blocky
+glyph rows on the manifest console, unreadable at normal size; Case 13, a small white dot on the laptop
+lids. The rooms of Cases 6, 8 and 9 had no faults worth a repair. Cases 14 to 18 wait on the art-style
+decision.
+
+Each repair is recorded in its case's `game/art/case_0NN.scene.json` under `repaints` (the view, the mask
+and the words used), so it can be read or made again.
 
 **Style samples for Cases 14 to 18** are in `drafts/style-samples/`, each beside the present photograph.
