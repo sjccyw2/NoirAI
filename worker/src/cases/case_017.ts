@@ -767,7 +767,7 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
       name: 'Julian Lisle',
       role: 'The Translator',
       description:
-        "Thirty-one, a German scholar from Cambridge and the hut's translator on the night watch; his desk is in the watch room and he lodges in the village. Tall, thin and pale, dark hair falling over his forehead, in a worn corduroy jacket and a wine-red knitted tie, with a scholar's stoop. Held in the duty room since he was brought back from the main gate.",
+        "The hut's translator, a German scholar from Cambridge; stopped at the main gate, held since in the duty room.",
       personality:
         'Clever, ironic and articulate, and badly frightened under it; asthmatic, his breath short when he is upset. He answers fluently and a little too readily, and argues like a scholar. Tells: he says "Ambrose" for Pike once and corrects himself to "Dr. Pike", answers questions about the quarrel with a joke about commas, and goes stiff and formal whenever the machine or the work comes up.',
       timeline:
@@ -808,7 +808,7 @@ He does not know what Pike said in the duty room, where anyone was after 02:53, 
       name: 'Squadron Leader Rupert Carrington',
       role: 'The Duty Officer',
       description:
-        "Thirty-eight, a regular officer of the RAF and the hut's duty and security officer, whose room is by the hut door. Upright and well pressed in RAF blue, with a clipped moustache and a pencil he taps against his teeth.",
+        "The hut's RAF duty and security officer, whose room is by the hut door. He read the strip aloud.",
       personality:
         'Brisk, vain and not clever; careful of his career, and he sees what suits him. Quick to decide and fond of a tidy report; he dislikes clever civilians. Tells: he answers in short, clipped sentences and says "That\'s all you need" when he wants a subject closed, grabs the first excuse to hand, and grows stiff and exact when cornered.',
       timeline:
@@ -854,7 +854,7 @@ Slips, one at a time: "Kept it in my pocket-book till I'd a sheet to put it on. 
       name: 'Leading Wren Betty Hargreaves',
       role: 'The Runner',
       description:
-        "Twenty-two, a Leading Wren: a Bombe operator and the night runner between the Bombe room and Dr. Pike's desk; a chief petty officer's daughter from Chatham. Small, quick and freckled, with copper-red hair pinned up, in Wren's navy uniform with the Leading Wren's anchor on her sleeve; she found the body.",
+        "Leading Wren, twenty-two: the night runner between the Bombe room and Dr. Pike's desk. She found him.",
       personality:
         'Warm, quick and chatty; she talks before she thinks and runs on when she is nervous, then catches herself. Tells: she says "sir" to everyone, goes quiet and formal at any question about the work or about Dr. Pike\'s desk, answers "No, sir" too quickly when asked whether he ever had cause to complain of her, and keeps a hand near her tunic.',
       timeline:
@@ -899,7 +899,7 @@ She draws no conclusion from the chair, the stove, the tape or the strip, and ac
       name: 'Dr. Tadeusz Wolski',
       role: 'The Polish Mathematician',
       description:
-        "Forty-four, a Polish mathematician who came to England when Poland fell; his desk is in the watch room. Short, stocky and grave, with round spectacles and a clipped grey-flecked moustache, in a worn dark suit and bow tie, a cigarette that looks borrowed between his fingers.",
+        "A Polish mathematician of the watch room, grave and exact. Only he and Dr. Pike work that machine.",
       personality:
         'Proud, dry and exact; courteous to everyone and close to no one. He counts things without meaning to and answers precisely what he is asked, never the next thing. Tells: he gives times to the minute in words, smokes more when a question comes near what he reads, and retreats into "I may not discuss that" with relief.',
       timeline:
@@ -954,7 +954,7 @@ He knows nothing of brothers, convoys, the Admiralty's signals, the report on th
       name: 'Miss Enid Marlowe',
       role: 'The Teleprinter Operator',
       description:
-        "Twenty-seven, the night teleprinter operator: a civilian trained by the Post Office, two years in Hut 9; her room is next to Dr. Pike's office. Slim, upright and neat, in a heather-blue cardigan over a plain white blouse, her dark hair rolled back; quiet, exact and well thought of.",
+        "The night teleprinter operator, a civilian, two years in Hut 9: quiet, exact and well thought of.",
       personality:
         'Quiet, composed and exact; she answers precisely what she is asked and no more, in short, correct sentences, and never raises her voice. Tells: she says "One does" to close a subject, keeps her hands very still, and goes even quieter and more formal, not less, when a question comes close.',
       timeline:

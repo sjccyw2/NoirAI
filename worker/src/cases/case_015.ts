@@ -7,7 +7,7 @@ export const CASE_015: Scenario = {
   difficulty: 'Medium',
   introText: `The airship Aurora, Frankfurt to Rio de Janeiro, 1936: the third night out.
 
-Last night the Captain asked the passengers down to the bar for a toast on crossing the Line at half past one. All five you will question were there: his wife, his metallurgist, a retired air officer, a correspondent, the bar steward. Viktor Brandt, a Zurich financier, rich and not liked, did not come down. At twenty past two the night steward found him dead in his cabin, No. 11, stabbed with a paper knife from the writing room.
+The Captain asked the passengers down to the bar for a toast on crossing the Line at half past one. All five you will question were there: his wife, his metallurgist, a retired air officer, a correspondent, the bar steward. Viktor Brandt, a Zurich financier, did not come down. At twenty past two the night steward found him dead in his cabin, No. 11, stabbed with a paper knife from the writing room.
 
 You and your partner are passengers. The night's papers are laid out in his cabin. Settle it before Recife.`,
   commonKnowledge:
@@ -23,16 +23,16 @@ You and your partner are passengers. The night's papers are laid out in his cabi
     clues: [
       "The body by the desk, a crested paper knife under the left shoulder blade. Nothing in the cabin overturned or broken but his watch.",
       'His wristwatch: splinters of its glass on the desk edge and under the body. The hands jammed at 1:40.',
-      'In the door jamb at the latch, a radiogram, unopened, stamped 02:55 Greenwich: "YOUR INQUIRY STOP FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER STOP PINKERTON NEW YORK"',
+      'In the door jamb at the latch, a radiogram, unopened, stamped 02:55 Greenwich: "YOUR INQUIRY STOP FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER STOP PRESENT NAME AND WHEREABOUTS NOT KNOWN STOP PINKERTON NEW YORK"',
       'On the desk, by his pen: "Dear Keller, My wife has this night told me that she means to leave me. You will therefore strike"',
       'Under the bunk, his sample case, lock unforced, his key on his ring. Typed in the lid: "6 ingots. Folder A: drawings, 14 sheets." Six ingots; no folder.',
       'His passenger list, from his pocket: a pencil mark by Sir H. Calloway, London.',
-      'The purser\'s notice: "Tonight at 2:00 AM ship\'s clocks will be put back one hour. The Captain\'s toast on crossing the Line, in the bar, at 1:30."',
-      'The bar register, as written:\n11:50 Señor Ortega\'s party of four in, cards.\n12:30 Sir H. Calloway in. 12:32 whisky.\n1:15 whisky, Sir H.\n1:20 round, Sr. Ortega.\n1:45 round, Sr. Ortega.\n1:50 whisky, Sir H.\n(a ruled line across the page)\n1:08 Miss Hale in. Brandy. 1:09 brandy.\n1:10 Mrs. Brandt in.\n1:12 to 1:24 fourteen others in, by name.\n1:25 Dr. Roth in.\n1:27 Captain in. 1:30 toast.\n1:35 whisky, Sir H.\n1:40 round for the room, Miss Hale.\n2:15 all out.\nTicks in the margin by some drinks.',
-      "The night steward's sheet, as written:\n12:55 No. 11, mineral water.\n1:00 round. No. 11, raised voices.\n1:30 round. Mrs. B. at piano. Writing room dark. No. 11 light, cough.\n1:33 bell, No. 12.\n1:35 No. 12, headache powder. No. 11 has company, talking. Talking stopped; a heavy fall, a crack. Piano still going, same piece. Knocked No. 11, no answer.\n2:00 round. Clocks.\n1:05 radiogram No. 11. No answer. Left in door.\n1:30 round. No. 11 light.\n2:20 No. 11 light still on, radiogram still in door. Entered. Found.",
+      'The purser\'s notice: "Tonight at 2:00 AM ship\'s clocks will be put back one hour. The bar will remain open for the Captain\'s toast on crossing the Line at 1:30."',
+      'The bar register, as written:\n11:50 Señor Ortega\'s party of four in, cards.\n12:05 round, Sr. Ortega.\n12:30 Sir H. Calloway in. 12:32 whisky.\n12:50 round, Sr. Ortega.\n1:15 whisky, Sir H.\n1:20 round, Sr. Ortega.\n1:45 round, Sr. Ortega.\n1:50 whisky, Sir H.\n(a ruled line across the page)\n1:08 Miss Hale in. Brandy. 1:09 brandy.\n1:10 Mrs. Brandt in.\n1:12 to 1:24 fourteen others in, by name.\n1:25 Dr. Roth in.\n1:27 Captain in. 1:30 toast.\n1:35 whisky, Sir H.\n1:40 round for the room, Miss Hale.\n1:50 Captain out.\n2:15 all out.\nTicks in the margin by some drinks.',
+      "The night steward's sheet, as written:\n12:55 No. 11, mineral water.\n1:00 round. No. 11, raised voices.\n1:30 round. Mrs. B. at piano. Writing room dark. No. 11 light, cough.\n1:33 bell, No. 12.\n1:35 No. 12, headache powder. No. 11 has company, talking. Talking stopped; a heavy fall, a crack. Piano still going, same piece. Knocked No. 11, no answer.\n2:00 round. Clocks.\n1:05 radiogram No. 11. No answer. Left in door.\n1:30 round. No. 11 light.\n2:00 round. No. 11 light.\n2:20 No. 11 light still on, radiogram still in door. Entered. Found.",
       "Dr. Lang, 2:30: 'Dead half an hour to about two hours. One wound, from behind; it would have dropped him where he stood.'",
       "Writing room: a rack for six paper knives, five in it. Miss Hale's typewriter on the desk, covered.",
-      'Herr Vogt\'s note for you: "His watch broke in his fall and stopped at 1:40. At 1:40, by the register, the Captain and Señor Ortega\'s party, all five were in the bar; Sir Hugh never left his chair, nor Lindner his counter."',
+      'Herr Vogt\'s note: "His watch broke in his fall at 1:40. At 1:40, by the register, the Captain and Señor Ortega\'s party, all five were in the bar; Sir Hugh never left his chair, nor Lindner his counter."',
     ],
     backgroundStory:
       "The airship Aurora, Frankfurt to Recife and Rio de Janeiro, 1936, the morning after the third night out, just south of the Line; about thirty passengers. Flying west, the ship's clocks are put back one hour every night at 2:00 AM, which becomes 1:00; the purser's notice is on every dinner table, stewards change the public clocks, and passengers change their own watches when they think of it. The navigators and the radio room keep Greenwich time and never change it. The bar and smoking room are on the lower deck behind an air-lock door that only the bar steward may work; it passes one person or party at a time, a minute or two apart, there is one way in and out, past his counter, and a washroom opens off the bar inside the air-lock. He keeps a register of everyone who passes the door and of every drink. Matches and lighters were taken from the passengers at Frankfurt and the bags searched; the ship is lifted by hydrogen, and the only light for a pipe is the electric lighter chained in the smoking room. The night steward, Huber, has a pantry at the head of the stairs on the upper deck; he walks the deck every half hour and answers bells, and a message nobody answers he wedges in the door jamb at the latch. On the second night Mr. Brandt complained to Herr Vogt that Huber disturbed him by knocking, and Herr Vogt told Huber to leave No. 11 alone unless rung for. Huber, who found him, reported only the finding and has gone off watch; his sheet is with the night's papers, and Herr Vogt wrote his summary at dawn from the watch, the bar register and the Captain's word without going through it. On the upper deck the cabins are windowless, one door each, with walls of fabric over foam, and sound carries: Mr. Brandt had No. 11, Dr. Roth No. 12 next to it, Mrs. Brandt No. 14 opposite, Miss Hale No. 9, Sir Hugh No. 6. The lounge, with its piano, is at the end of the corridor; nothing aboard plays music by itself and there is no gramophone. The writing room opens off the lounge through an arch and has its own door to the corridor; on its desk are a rack of paper knives with the ship's crest and Miss Hale's typewriter, which she has used there every evening. At meals Mr. and Mrs. Brandt, Dr. Roth and Miss Hale shared a table of four; Sir Hugh sat alone at the next. Last night Mr. Brandt held forth in the lounge from eleven until a quarter past twelve. The Captain asked the passengers to the bar for a toast on crossing the Line at half past one, after the clocks had been put back. By about twenty-five past one Sir Hugh, Miss Hale, Mrs. Brandt and Dr. Roth were all there, with Señor Ortega and his three Argentine friends at their cards and about fourteen other passengers, and Kurt Lindner behind his counter. The Captain came in a little before half past and gave the toast; afterwards Miss Hale bought a round for the room; the Captain left soon after, and the party broke up at a quarter past two. Mr. Brandt did not come down. At twenty past two the night steward, seeing his light still on, went into No. 11, found him and fetched Herr Vogt, the chief steward; those in the corridor were sent to their cabins, and Herr Vogt told Mrs. Brandt there and then. At breakfast the Captain told the passengers only that Mr. Brandt had been found dead by the night steward at twenty past two, stabbed with one of the paper knives from the writing room, and asked the detective to look into it before Recife. Others aboard, not suspects: the Captain; Herr Vogt; Huber; Dr. Lang, the ship's doctor; Señor Ortega and his friends.",
@@ -756,7 +756,7 @@ You and your partner are passengers. The night's papers are laid out in his cabi
       name: 'Greta Brandt',
       role: 'The Wife',
       description:
-        "His second wife, from Chicago. She kept a separate cabin.",
+        "His second wife; she kept a separate cabin.",
       personality:
         "Proud, impulsive and blunt: she acts first and thinks afterwards, and would rather give an honest answer than a pretty one. When she is upset she plays the piano. Tells: her fingers move on the table as if on keys, she says \"I didn't see anything\" once too often, and she flinches whenever anyone mentions how sound carries through the walls.",
       timeline:
@@ -838,7 +838,7 @@ He does not know who the visitor was, who played, when Brandt died, or what any 
       name: 'Sir Hugh Calloway',
       role: 'The Retired Air Officer',
       description:
-        "A retired Air Commodore, travelling alone. He sat by himself at the next table.",
+        "A retired Air Commodore, travelling alone; sat by himself at the next table.",
       personality:
         'Taciturn and exact: he answers the question asked and no more, and states what he saw without opinion. Tells: he knows every time to the minute ("Habit. Thirty years of keeping a log."), goes very still at any mention of family or airships, and says "If you have a question, ask it."',
       timeline:
@@ -884,7 +884,7 @@ He does not know when Brandt died or anything of a watch.`,
       name: 'Miss Dorothy Hale',
       role: 'The Correspondent',
       description:
-        "A New York correspondent covering the flight. She sat at the Brandts' table.",
+        "A New York correspondent; she sat at the Brandts' table.",
       personality:
         'Clever, controlled and patient, with a reporter\'s dry humour; she would rather be asking than answering. Tells: she answers with a small joke, gives other people\'s faces in exact detail, never names a minute unprompted, and under strain grows very steady and very exact.',
       timeline:
@@ -930,7 +930,7 @@ She does not know that Dr. Roth rang, that the steward was in No. 12, that the f
       name: 'Kurt Lindner',
       role: 'The Bar Steward',
       description:
-        "The bar steward. He works the air-lock door and keeps the register.",
+        "The bar steward: works the air-lock door, keeps the register.",
       personality:
         "Quick, obliging and good at his work; says \"sir\" to everyone and remembers every passenger's drink. Afraid for his post. Tells: he says \"it's all in the book\" too often, offers to read the register rather than hand it over, stands close to it, and answers one question too fast.",
       timeline:
