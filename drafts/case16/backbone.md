@@ -203,6 +203,6 @@ The twelve names and their order; Felix warned the twelve to be at their doors; 
 
 ## Decided by the owner
 
-1. **Harder.** The physician's "Not the gladiator: this was a man of ordinary build" is cut from exhibit 11. The gladiator stays a live suspect until Januarius and Hedone are open. Suggested difficulty: Medium, leaning hard. This cut has not been tested by a blind solver.
+1. **Harder.** The physician's "Not the gladiator: this was a man of ordinary build" is cut from exhibit 11. The gladiator stays a live suspect until Januarius and Hedone are open. Tested after the cut by a fresh blind solver (`tests/round4-blind-solve.md`): Varro named with method and motive at 95 per cent, never stuck, the gladiator ruled out by the boy's report and the freedman's account of the feet. Rated Medium.
 2. **The cast** of four men and one woman is accepted.
 3. Suspects speak of "the bell" and "the half hour"; the testimony files add clock times in brackets for the statements board.
