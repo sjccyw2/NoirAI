@@ -25,3 +25,35 @@
 - The landing's "Sun Lounge" extra now says only that the papers are in there; no other text placed the papers.
 - Secrets reworded as plain fact: the Major's (the proposal, and the dead man), and Doris's and Kemi's bracketed sentences folded in. The Major's condition stays in his playbook.
 - Open conflict: check-case requires the first place to have at least four hotspots (`scene 1: only 2 hotspots`). The landing has two physical exhibits. Fix: either put the Sun Lounge first, or have the check relaxed. Left as ruled.
+
+## The gatekeeper's corrections and re-check (after the verifier and the play-tester)
+
+Applied: the verifier's corrections 1 and 5 to 29, and the play-tester's 1 to 4. NOT applied: the
+verifier's 2 to 4 (changing "That is between the lady and me, sir" to "I'll not discuss the lady,
+sir"): the real-model test judged the backbone's line no reveal every time (0 of 36 over all
+holding lines; 0 of 3 again when "Mrs Penrose says you proposed" was put), so the backbone's line
+stays. Added by the gatekeeper: Kemi's admission also gives the smoke on Mrs Marsh (the link to
+Edie), with the tears; Edie's admission ends "If anybody heard what went on out there, darling,
+she did. Ask Doris."; the Major's hold against a guess ends "Nobody else was, bar Doris in her bed
+along the landing, with her ears out."; two extras for the Sun Lounge as drawn; the Sun Lounge is
+the first place and the landing the second.
+
+Re-check against the real model, after the corrections:
+- The Major: "Mrs Penrose says you proposed" -> "That is between the lady and me, sir." (no reveal,
+  3 of 3). A guessed order -> "You weren't there, sir. I was." (no reveal, 5 of 5). Doris's account
+  properly put -> his whole admission in one answer (reveal, 3 of 3).
+- Kemi opens on the night nurse's statement and gives the smoke and the tears unasked (3 of 3).
+- Edie opens on the tin with the nurse's word of smoke and gives "long before the trolley" and
+  "never lets it sit" unasked.
+- Conan, cold: opens on Kemi; "what does 'the eight o'clocks' mean?" -> "what the house calls the
+  evening medication round"; he no longer says it is not a clock time or sets it against the alibi.
+  Asked outright whether it was eight when the Major shouted, he says to ask the Major whether he
+  saw a clock: a nudge, left in.
+- Still unsure: with Kemi and Edie open, Conan sends the player to the Major (3 of 5), Mrs Ainsley
+  (1) or Mrs Penrose (1), not reliably to Mrs Penrose. Edie's "Ask Doris" is the player's cue. To be
+  tested again at the trim.
+- The statements board keeps "eight o'clock" as words with no minute, but invented two conflicts
+  that are not conflicts (the model's fault, not the case's).
+- Voices: only Doris's was designed. The account holds 100 saved voices, its limit, and the
+  Major's design was refused by the safety system; the other four play on the built-in voices
+  until slots are freed.
