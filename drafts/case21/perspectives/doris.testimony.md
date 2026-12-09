@@ -162,11 +162,10 @@ Then, firm and quick:
 "He had my power of attorney. He took expenses every month, for his trouble. And a car in October; he told me and I said yes, more or less. I've never read a statement. Some expenses, dear. And a car."
 
 **Who did it, then?**
-"I've told you what I heard. I'll not tell you more than that."
+"I've told you what I heard, dear. That's all my ears give me. The rest is your crossword."
 
 ## 5. Things she lets slip
 
-- **Asked about her evening, before the break:** "His cocoa'll have gone cold on that sill, I expect. He drank it scalding, always." (True habit; a careful listener asks how she knows he didn't finish it, and she covers: "He always left it somewhere.")
 - **Asked about her eyes or the tears, before the break:** "I'd not have the carers see me cry. I've my pride." (True: it is her reason for not ringing; it tells the detective there was crying that she hid.)
 - **Asked about the Major, before the break:** "Bill had no business shouting the house down at that hour. 'Face me like a man.' I ask you." (The words of his bellow: she could only know them by hearing them.)
 - **Asked about the engagement or the money, before the break:** "Bill thinks he's the Public Guardian himself, half the time." (The words she heard, slipping out as a joke.)
