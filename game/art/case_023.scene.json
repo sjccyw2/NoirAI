@@ -1,0 +1,111 @@
+{
+  "note": "Source prompts and settings for the Case 23 scene walk: Russell Brice's office, third floor of the Bellport Morning Ledger, at 2:30 AM on 3 November 1965, as the police have kept it, with the sergeant's table of papers inside the door: the 360 panorama (Case23/scene/panorama.png) and nine close-ups, one per hotspot in the order of the hotspots (clue-1 telephone, clue-2 marked Extra, clue-4 killed page proof, clue-5 copy cutter's book, clue-6 Mae Corrigan's pad, clue-7 switchboard sheet, clue-8 the Carlton's call sheet, clue-9 Kerrigan's inventory, clue-10 statements). The room follows drafts/case23/build/looks.md. Fair play: no body, no person, no blood, no chalk, no clock, no folder, no spike, no legible writing; the floor between desk and window hidden by the desk. Regenerate with `CASE=case_023 npx tsx scripts/scene-art.ts panorama | grid | check | clues [n]` from game/ (NODE_USE_ENV_PROXY=1). Image generation is not repeatable: a new panorama means measuring hotspots and clue views again.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case23/scene",
+  "reference": "Case23/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room, the one in the reference photograph: the managing editor's office of a big old 1965 American city newspaper, at half past two in the morning, in exactly the same photoreal look as the reference photograph, like a still from a period film shot on fine colour film with a modern cinema camera: warm low lamplight, deep brown shadows, faint film grain. Walls panelled in dark oak to waist height and painted pale green-grey above; a high cream plaster ceiling; a floor of worn brown linoleum. The only light is the green-shaded brass desk lamp, ON, warm and low over the desk, the corners in brown shadow, and a little dim light from the passage through the open doorway. Not a painting, not an illustration, not a render.\n\nThe camera stands at eye height close to the long front edge of the sergeant's table, about half a metre from it, so that this table is seen NEAR, flat and from above on the LEFT side of the image, its top well below the horizon, and Brice's desk is a few steps away on the RIGHT of centre. The left and right edges of the image are the same point directly behind the camera and must join seamlessly: there, only plain bare pale green-grey wall above the dark oak wainscot and brown linoleum floor, nothing crossing the left or right edge of the image. The top edge is the plain cream ceiling; the bottom edge is the linoleum floor straight below the camera, with nothing on it. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image (yaw 0 is the centre of the image; the room must be spread round the WHOLE width of the image, with things exactly where they are said to be):\n- The left-most and right-most twelfth of the image (directly behind the camera): plain bare green-grey wall over the oak wainscot, linoleum floor. Nothing else.\n- From about 150 degrees left to 30 degrees left, NEAR and below the horizon: THE SERGEANT'S TABLE, a long plain light oak library table, its near long edge straight and close to the camera, its bare wooden top about 35 to 60 degrees below the horizon, seen from above. Its plain wooden chair is pushed in under its far left end. On its top, EIGHT separate things laid out in ONE row along the table, WELL APART, with clear bare wood between each, none touching or overlapping, exactly in this order from left to right:\n  (1) at about 140 degrees left, at the far left end: THREE folded newspapers lying together in one small pile, each with a big black headline shape;\n  (2) at about 124 degrees left: ONE large single newspaper page proof, a big pale grey sheet of newsprint lying flat, columns of grey type, and one broad dark pencil stroke running diagonally across it;\n  (3) at about 108 degrees left: a tall narrow BOUND LEDGER BOOK lying OPEN, its two pages of ruled columns showing, a dark cloth cover;\n  (4) at about 94 degrees left: a SMALL spiral-bound stenographer's pad, open flat, much smaller than everything else;\n  (5) at about 80 degrees left: ONE single long white RULED printed sheet with a few lines of entries;\n  (6) at about 66 degrees left: ONE cream sheet of hotel writing paper with a small printed crest at its head;\n  (7) at about 52 degrees left: a brown hardboard CLIPBOARD with one short typed list held under its steel clip;\n  (8) at about 38 degrees left: a THICK sheaf of typed statement sheets, squared, fastened at the corner.\n  All the writing on every paper is only faint grey texture: no letter, word or figure can be read. No folder, no envelope, no card, no money. Nothing else on the sergeant's table.\n- At about 15 degrees left, on the wall at shoulder height: THE WALL TELEPHONE, a black wall-mounted telephone set, receiver on its hook, its coiled cord hanging down.\n- From about 5 degrees right to 55 degrees right, a few steps away: BRICE'S DESK, a big dark oak desk whose front is a SOLID PANEL reaching down to the floor, turned toward the camera; behind it his wooden slat-backed armchair; in front of it one plain wooden visitor's chair. On the desk, and nothing else: at its LEFT FRONT CORNER (at about 15 degrees right), the black upright desk telephone with a heavy steel base, receiver on its cradle; in the middle (at about 30 degrees right), ONE newspaper folded open, with a few long strokes of BLUE pencil across it; beside it on the right, ONE single typed sheet with a small letterhead; and on the right-hand half, the brass banker's lamp with its green glass shade, LIT. The floor behind the desk cannot be seen: the desk hides it completely.\n- At about 30 degrees right, behind the desk, in the far wall: THE WINDOW, tall, sash-hung, its venetian blind raised, black night outside with a few small distant lights and the faint shapes of tall chimneys far off; nothing reflected in the glass but the lamp's glow.\n- At about 50 degrees right, on the wall behind the desk to the right of the window: THE TUBE, a brass pneumatic tube coming down the wall into a small open wire basket in which lies ONE brass-and-leather cylindrical carrier.\n- At about 55 degrees right, on the floor by the desk's front right corner: a round WIRE-MESH WASTEBASKET with ONE plain white envelope lying on top of a few crumpled sheets.\n- From about 65 to 80 degrees right: THE SIDE TABLE, a small dark oak table with a black 1960s office TYPEWRITER on it and beside it a squared stack of white copy paper with dark carbon edges. Nothing else on it.\n- At about 95 degrees right: a grey steel FILING CABINET, four drawers, all shut. Beside it at about 105 degrees right: a wooden hat-and-coat stand, EMPTY.\n- At about 120 degrees right: a TALL dark OAK BOOKCASE, floor to near the ceiling, full of big bound volumes with plain blank spines.\n- At about 138 degrees right: THE DOORWAY, empty, showing the dim short passage outside and directly opposite, across it, a shut plain dark oak door.\n- At about 158 degrees right: THE DOOR of the office, standing WIDE OPEN, swung back flat against the wall, so that its OUTSIDE face is turned to the camera: dark oak with a FROSTED GLASS panel in its upper half (no lettering on the glass), a brass knob, and below the knob a plain steel KEY standing in the keyhole of the lock; hanging on the door at chest height, a small WIRE BASKET holding one torn sheet of yellowish teleprinter paper.\n- Overhead: the plain cream ceiling. Straight down: the linoleum.\n\nStrict rules: nobody anywhere: no person, no body, no figure, no hand, no shoe, no shadow or silhouette of anyone, no reflection of anyone. No blood, no red stain, no chalk outline, no police tape, no evidence markers. No clock or watch of any kind. Only ONE telephone on the desk and the one wall telephone: no third telephone. No manila folder anywhere, no spike, no second envelope, no card, no money, no glass, no bottle. The room is tidy, nothing knocked over. No posters, signs or notices. No legible writing, lettering, letters or numbers anywhere: the newspapers, headlines, papers, book, pad, spines and door glass show only shapes and grey marks that cannot be read."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken at the place shown in the reference image, which is a detail of the same place: the managing editor's office of a 1965 American city newspaper at half past two in the morning, lit low and warm by a green-shaded desk lamp, deep brown shadows. Keep exactly the same objects, materials, colours and light as the reference: warm colour, faint film grain, like a still from a period film shot on fine colour film. Framed square, close, looking down at the thing as a detective would photograph it, shallow depth of field. Photoreal, not a painting or an illustration. No text overlays, captions, labels, evidence markers, rulers or numbers. NO legible writing, letters, words, headlines or numbers anywhere: every printed, typed or written line is only soft grey texture, blurred and too small to read. No people, no hands, no body, no blood, no red stain, no clock, no watch, no folder, no money.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -44,
+          "pitch": -21,
+          "fov": 25
+        },
+        "prompt": "Subject: a black upright 1960s desk telephone with a heavy steel base, receiver resting on its cradle, its cord running back, standing at the front corner of a dark oak desk; on the front edge of the steel base a small dull scuff, nothing red, nothing wet. Only this one telephone."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -19,
+          "pitch": -23,
+          "fov": 28
+        },
+        "prompt": "Subject: a newspaper lying on a dark oak desk, folded open to an inside page of columns of grey type, with a few long strokes and scrawled words in BLUE pencil across the page, and a big black headline shape on the fold; all blurred and unreadable. Nothing else but the desk."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -140,
+          "pitch": -36,
+          "fov": 32
+        },
+        "prompt": "Subject: ONE large newspaper page proof, a big pale grey sheet of newsprint lying on the bare top of a plain light oak table, columns of grey type, and one broad dark pencil stroke slashed diagonally across the whole page, with a few scrawled pencil words beside it. Nothing can be read."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": -122,
+          "pitch": -36,
+          "fov": 20
+        },
+        "prompt": "Subject: a tall narrow bound ledger book lying OPEN lying on the bare top of a plain light oak table, a dark cloth binding, its two pages ruled in columns filled with rows of small stamped and handwritten entries, as soft grey texture. Nothing can be read. Only this one book fills the frame, seen close from above: no other paper, pad or newspaper in the frame."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -106,
+          "pitch": -38,
+          "fov": 24
+        },
+        "prompt": "Subject: a small spiral-bound stenographer's pad lying open flat lying on the bare top of a plain light oak table, its lined page filled with pencil shorthand-like notes and short lines, as soft grey texture. Only the pad. Nothing can be read."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": -97,
+          "pitch": -36,
+          "fov": 24
+        },
+        "prompt": "Subject: ONE long white printed ruled sheet lying on the bare top of a plain light oak table, a printed heading band at the top and a few lines of short pencilled entries in the ruled rows, the rest blank, as soft grey texture. Nothing can be read."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": -86,
+          "pitch": -36,
+          "fov": 24
+        },
+        "prompt": "Subject: ONE cream sheet of hotel writing paper lying on the bare top of a plain light oak table, a small printed crest at its head, a short column of handwritten ink entries down it, as soft blurred blue-grey texture. Nothing can be read."
+      },
+      {
+        "file": "clue-9.png",
+        "view": {
+          "yaw": -76,
+          "pitch": -35,
+          "fov": 24
+        },
+        "prompt": "Subject: a brown hardboard clipboard lying on the bare top of a plain light oak table, one short typed list on a single white sheet held under its steel clip, a dozen typed lines as soft grey texture. Only the one sheet. Nothing can be read."
+      },
+      {
+        "file": "clue-10.png",
+        "view": {
+          "yaw": -64,
+          "pitch": -34,
+          "fov": 20
+        },
+        "prompt": "Subject: a thick squared sheaf of many typed statement sheets lying on the bare top of a plain light oak table, fastened at the top corner, the top sheet showing paragraphs of typewriter lines as even grey texture and a signature line at the foot. Nothing can be read. Only this one sheaf fills the frame, seen close from above: no clipboard, no other paper, no desk, no telephone cord in the frame."
+      }
+    ]
+  }
+}
