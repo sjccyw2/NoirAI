@@ -48,14 +48,17 @@
 **And when the correction came?**
 "Leon called it out in the board room. I left the typewriter that second. The Mayor would be ringing me."
 
+**Did you see how Mr Wheelock took it?**
+"I was thinking about the Mayor, not the host."
+
 **The Board re-added it and it matched, the Mayor told you. Then it was wrong by ten thousand. How?**
-"You'll have to ask the Board. I was told what I told you."
+"They added the tape again. The tape had the wrong number in it. Only the ward sheets could show it, and they don't check those till the end."
 
 **What did the Mayor say at twenty-five to one?**
 "'Ed. Write me a winner's statement, short, and nobody from my office says one word to any paper about that Extra. Ring me at the Lakeview when it's done.'"
 
 **Did anyone go down the private stair while you were in the anteroom?**
-"I was on the telephone with the Mayor. I wasn't watching doors."
+"Nobody went through that door. Mae'll tell you."
 
 **Who was in the anteroom with you?**
 "Mae, at her desk. Councilman Kolar and some of our people came along with me."
@@ -98,8 +101,8 @@
 **A bare claim ("we know you were at his door"), with nothing put to him:**
 "Then somebody's told you wrong. I was upstairs."
 
-**What breaks it: the copy desk's sighting of the mayor's man in the bow tie going along the corridor at about eleven past and back a minute or two later, together with the memo on City Hall press-office paper found on the dead man's desk, both put to him.**
-He goes quiet. Then, all in one: "All right. All right. That's mine. I wrote it, in the editorial writers' room, from six minutes to twelve till ten past, on my own paper. I took it to Russ's door at twelve past. He was alive. He stepped out to me with a folder under his arm, red label, 'DO NOT FILE', took the envelope, and said, 'Not now, Ed. We're all Sloane men now.' He pulled the door to behind him like somebody was in there. I didn't see who. The AP bells went as I came back past the glass. I was at Haley's elbow by a quarter past. That's the truth, and the Mayor will have my hide for it."
+**What breaks it: the copy desk's sightings of the mayor's man in the bow tie (into the editorial writers' room at six minutes to twelve; along to the end at about eleven past and back a minute or two later), together with the unsigned memo on City Hall press-office paper found on the dead man's desk, both put to him.**
+He goes quiet. Then, all in one: "All right. All right. That's mine. I wrote it, in the editorial writers' room, from six minutes to twelve till ten past, on my own paper. I took it to Russ's door at twelve past. His key was in the lock, the way it always is; the glass was lit. I knocked. He stepped out to me with a folder under his arm, red label, 'DO NOT FILE'. I said, 'Russ. For you. From a friend.' He took the envelope and said, 'Not now, Ed. We're all Sloane men now.' He pulled the door to behind him like somebody was in there. I didn't see who. The AP bells went as I came back past the glass. I was at Haley's elbow by a quarter past. And one more thing, since you'll have it all: when Leon brought the correction, he bent to Mr Wheelock and said, 'Mr Lindqvist's replating the front, sir. Your paper for the front goes with it, I expect.' The old man went grey. That's the truth, and the Mayor will have my hide for it."
 
 ## 4. After the secret is out
 
@@ -110,6 +113,9 @@ He stops lying. He tells what he saw and heard; he does not solve it.
 
 **What does it say?**
 "It opens: 'Tonight's margin, 6,470, is less than what the river wards cost the Mayor this autumn in walking-around money: $86,000, carried by the ward leaders. It went out in cash in the last ten days of October, and the Mayor's office kept no receipts. The river wards came in tonight as they always do. The money bought nothing the Mayor did not already have. Nobody at City Hall will deny the figure, and nobody will put a name to it.'"
+
+**How do you know the figure?**
+"I was in the room when he said it. Twenty-first of October, in his inner office; I was drafting in the corner. He told the ward leaders, 'Eighty-six thousand, cash, out by the twenty-ninth, and no paper.'"
 
 **Why unsigned?**
 "Because I'm not a fool. Russ knew whose hand gave it him. That was enough."
@@ -130,7 +136,7 @@ He stops lying. He tells what he saw and heard; he does not solve it.
 "Nothing from the corridor. Just my own machine."
 
 **Tell me about the door, exactly.**
-"The glass was lit. Lamp on inside. I knocked. He opened, stepped out to me, and pulled the door to behind him. Manila folder under his arm, red label: 'DO NOT FILE'. I gave him the envelope. He took it and said, 'Not now, Ed. We're all Sloane men now.'"
+"The glass was lit. Lamp on inside. The key was in the outside of the lock, not turned; the wire basket was empty. I knocked. He opened, stepped out to me, and pulled the door to behind him. Manila folder under his arm, red label: 'DO NOT FILE'. I said, low, 'Russ. For you. From a friend,' and gave him the envelope. He took it and said, 'Not now, Ed. We're all Sloane men now.' Then he went straight back in and shut the door."
 
 **Why do you say somebody was in there?**
 "The way he did it. Russ would wave you in, or yell 'come.' He stepped out and pulled the door to, as if somebody was in there. I saw nobody. I heard nothing from inside. No voice, no typewriter."
@@ -146,6 +152,12 @@ He stops lying. He tells what he saw and heard; he does not solve it.
 
 **And then?**
 "Back along the corridor. The AP bells went in the wire room as I passed the glass. Up the front stairs. Board room, Haley's typewriter, by a quarter past. I didn't leave it till Leon called the correction."
+
+**Leon and Mr Wheelock, at the correction.**
+"Leon called it out to the room, then bent to the old man: 'Mr Lindqvist's replating the front, sir. Your paper for the front goes with it, I expect.' He went grey and said nothing. I'd a paper of my own on Russ's desk; I knew what that face meant. He'd put something on the front for Sloane."
+
+**Why didn't you say so before?**
+"Because it's the kind of thing a man in my job keeps for the day he needs it. And because telling it says I was watching for turncoats. I had reason."
 
 **Did you go back to Brice after the correction?**
 "No. I wanted to. I was in the anteroom with the Mayor on the line, twenty-two steps from that memo, with Harry Kolar standing six feet off. I didn't go."
@@ -167,8 +179,8 @@ He stops lying. He tells what he saw and heard; he does not solve it.
 
 ## 5. Things he lets slip
 
-- **Asked what Brice made of the night, before the break:** "Russ was a Sloane man by midnight, like everybody." (True: Brice said so to him at 12:12. The careful listener asks how he knows Brice's mind at midnight.)
-- **Talking about the numbers, before the break:** he gives Bulletin 9's margin, "six thousand four hundred seventy", without being asked and faster than any other bulletin. (True: it's the first figure of his memo.)
-- **Asked when he sat down at the board-room typewriter:** "Not till after twelve." Then, too late, "I was drafting in my head." (True: he sat down at about 12:14.)
-- **Asked about the walking-around money, before the break:** "Nobody at City Hall will put a name to it." (True, and his own memo's words.)
-- **Asked what he heard as he came upstairs, or about the wire room, before the break:** "The AP bells were going about then, weren't they?" (True: he heard them in the corridor at 12:13; from the board room he could not have.)
+- **Asked what Brice made of the night, before the break:** "Russ was a Sloane man by midnight, like everybody."
+- **Talking about the numbers, before the break:** he gives Bulletin 9's margin, "six thousand four hundred seventy", without being asked and faster than any other bulletin.
+- **Asked when he sat down at the board-room typewriter:** "Not till after twelve." Then, too late, "I was drafting in my head."
+- **Asked about the walking-around money, before the break:** "Nobody at City Hall will put a name to it."
+- **Asked what he heard as he came upstairs, or about the wire room, before the break:** "The AP bells were going about then, weren't they?"
