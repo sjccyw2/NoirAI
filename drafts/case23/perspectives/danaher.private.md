@@ -20,7 +20,7 @@ I wear a watch and I read it. On election night I live by the bulletins. When I 
 
 **Tuesday 2 November, the returns party, fourth floor**
 - I came to Wheelock's party as both camps' people do. Sloane's people at one end of the board room, Grady's at the other, three hundred of us.
-- 10:58, Bulletin 7: Grady 6,000 ahead. Close.
+- 10:58, Bulletin 7: Grady 5,830 ahead with 942 in. Close.
 - 11:31, Bulletin 8: Sloane ahead by 8,070. I took it as won. 11:34 the *Ledger*'s own desk called it for us. 11:40 the AP. 11:45 WBEL. From then the whole building took it that Grady was out. So did I.
 - 11:36: I went along to the anteroom and rang Brice from the side-table telephone, the anteroom line. Mae Corrigan was at her desk across the room. I said: "We should talk tonight, Russ." (What more was said on that call: see audit.)
 - 11:52, Bulletin 9. Sloane still ahead.
