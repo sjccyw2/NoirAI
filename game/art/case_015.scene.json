@@ -1,0 +1,60 @@
+{
+  "note": "TBD",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case15/scene",
+  "reference": "Case15/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same small cabin, seen from a different place: passenger cabin No. 11 on the upper deck of the airship Aurora, 1936, at night, exactly as found, in exactly the same photoreal look as the reference photograph, as if photographed today with a fine modern camera in a real 1936 airship: walls of panels covered in pale oatmeal-cream fabric with a faint woven pattern, framed by slim strips of brushed aluminium; close dark navy-blue carpet; a cream ceiling with one small round frosted ceiling light, which is on; pale birch veneer and brushed aluminium everywhere; warm tungsten light, amber and cream, with soft deep shadow; full rich colour, the faint warmth and fine grain of colour film. Not a painting, not a render, not black-and-white. The cabin is tiny: about 2.2 metres wide and 2.6 metres deep, the ceiling just above head height. There is NO window and NO porthole anywhere.\n\nThe camera stands at eye height just inside the shut door, in the near part of the cabin, a little to the right of the door, about half a metre in from the near wall, looking straight in towards the far wall. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the cream ceiling, the bottom edge is the dark navy carpet straight below the camera, which is bare. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Far left and far right edges of the image (directly behind the camera): the near wall, plain oatmeal fabric panels in aluminium strips, with nothing against it and nothing on it but a small light switch and a bell push.\n- About 120 to 160 degrees left, behind the camera on the left: the one door, a plain flush door of pale birch with an aluminium handle, shut. Its hinges are on its LEFT edge, in the corner where the near wall meets the left wall (the desk wall); its handle and latch are on its RIGHT edge, towards the middle of the near wall. On the jamb on the handle side, at the latch, at about chest height, a small folded buff-coloured telegraph form stands upright, wedged in the gap between the door and the jamb, clearly visible against the pale birch.\n- About 60 to 100 degrees left: the near part of the left wall, bare fabric panels.\n- About 25 to 55 degrees left, against the far half of the left wall: the small writing desk of pale birch fixed to the wall, with the lit wall lamp above it (an aluminium arm and a frosted-glass shade, the brightest light in the cabin), as in the reference. On the desk top, near the front: one sheet of cream notepaper with a few lines of blurred, illegible handwriting, and a black fountain pen lying beside it, uncapped. At the back of the desk: a glass water carafe and one tumbler on a small aluminium tray. A few tiny splinters of glass glint on the front edge of the desk. A small round stool upholstered in navy velvet on dark wooden legs stands upright before the near end of the desk, pushed back a little.\n- About 15 to 25 degrees left, on the far wall: the wardrobe niche closed by a navy-blue curtain on an aluminium rail.\n- Straight ahead (centre of the image), on the far wall, about 20 degrees below the horizon: the narrow folding birch washstand with its aluminium-edged lid closed, and a small round aluminium-framed mirror above it reflecting only the fabric wall. On the closed lid lies one printed folded card, open, alone, pale against the birch, with only blurred illegible lines of print.\n- On the floor ahead and below, between the desk and the bunk, lying along the length of the cabin, its middle about 40 degrees below the horizon: the dead man, as in the reference: a heavy-set bald man with a fringe of grey hair, face down on the carpet, his head towards the washstand and his feet in black patent shoes towards the camera but well ahead of it, not under the camera, his face turned down against the carpet and completely hidden; his broad back in a black dinner jacket, black trousers; his right arm under him. His left arm is flung straight out sideways to the LEFT, well away from his body, so that his left hand lies on the carpet at the foot of the desk, just under its front edge, about 35 degrees left and 45 degrees below the horizon; on that wrist a gold wristwatch on a brown leather strap, its glass visibly smashed and starred. No blood, no wound, no knife or weapon visible, no gore.\n- About 20 to 110 degrees right, along the whole right wall: the single low bunk, at knee height, made up taut with a plain grey-blue woollen blanket, the white pillow at the far end against the far wall, the upper berth folded flat against the wall above it, as in the reference. Lying on the blanket, far apart from one another along the whole length of the bunk: at the head end, just below the pillow, about 25 degrees right and 25 degrees below the horizon: one typed sheet of white paper, alone, its lines blurred and illegible; in the middle of the bunk, about 55 degrees right and 38 degrees below the horizon: one single sheet of paper clipped to a brown clipboard; at the foot end, nearest the door, about 95 degrees right and 45 degrees below the horizon: an open ruled ledger book lying flat, showing only faint ruled lines, nothing legible.\n- About 75 degrees right and 55 degrees below the horizon, on the carpet in front of the foot end of the bunk: a flat, shallow sample case of brown leather with brass corners, the size of a large attache case, drawn half out from under the bunk so that its back half is still under the bunk frame and its front half is out on the carpet, its lid hinged up and standing open; in its shallow bottom tray exactly SIX dull silver-grey metal ingots, small bars, lie side by side in one row of six on green baize; a small blank paper is pasted inside the lid.\n- About 140 to 165 degrees right: the rest of the near wall, with a row of three empty aluminium coat hooks.\n\nStrict rules: everything is neat and in its place; nothing is overturned or broken except the dead man's watch. The stool stands upright. No other people, no figures in the mirror. No window, no porthole, no second door. No other papers, books, letters or cards anywhere except the one sheet on the desk, the one card on the washstand and the three papers on the bunk. No bottle other than the carafe, no second glass, no luggage, no clothes thrown about. No blood, no wound, no knife or weapon anywhere. No matches, lighter, cigarettes or pipe. No legible writing, lettering or numbers anywhere."
+  },
+  "guard": {
+    "reference": "Case15/Crimescene.png",
+    "box": [
+      2300,
+      1300,
+      2940,
+      1940
+    ],
+    "size": "1024x1024",
+    "quality": "high",
+    "mask": [
+      [
+        95,
+        530
+      ],
+      [
+        370,
+        385
+      ],
+      [
+        845,
+        620
+      ],
+      [
+        580,
+        845
+      ]
+    ],
+    "feather": 10,
+    "prompt": "The first image is a detail of a photograph of an airship cabin floor in 1936: an open flat brown leather sample case with brass corners lying on a dark navy carpet beside a bunk. Keep everything in the first image exactly as it is, the same angle, perspective, size, colours and warm lamplight, except the contents of the case's bottom tray: in the green baize tray there must be exactly SIX dull silver-grey metal ingots, small rectangular bars, lying side by side in one neat row of six, each a little narrower than now so that all six fit in the tray with green baize showing round them. Count them: six. The lid, the blank paper pasted inside it, the handle, the brass fittings, the bunk and the carpet stay exactly the same. The second image shows only the look of the room. No writing anywhere."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken in the room shown in the reference image, which is a detail of the same room: cabin No. 11 of the airship Aurora, 1936, at night, as if photographed today with a fine modern camera. Keep exactly the same objects, materials, colours and lighting as the reference: pale oatmeal-cream fabric walls in brushed aluminium strips, pale birch veneer, dark navy-blue carpet, a grey-blue woollen blanket, warm tungsten lamplight with soft deep shadow, full rich colour with the fine grain of colour film. Framed square, close, as a detective would photograph the thing, with shallow depth of field. Photoreal, not a painting or an illustration. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing, letters or numbers anywhere. No living people, no hands but the dead man's.",
+    "clues": []
+  }
+}
