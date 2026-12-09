@@ -215,6 +215,12 @@ The sergeant's summary: nobody came into or went out of the building during the 
       },
     ],
   },
+  // The partner's one question, from the draft's "Order of opening": it comes only after Remy or
+  // Ana has admitted the talk at the judges' table. Conan is given nothing else of the solution.
+  partnerQuestion: {
+    when: "Mr. Castille or Ms. Reyes has actually told the detective that the two of them talked at the judges' table during the hold; a denial or a refusal to talk about it does not count",
+    ask: "Whose voice does a microphone record: its wearer's, or whoever is standing beside it?",
+  },
   globalTimeline: [
     // ---- What everyone knows ----
     {
