@@ -46,7 +46,7 @@ Brice never told him whose file it was or what was in it: "You'll see Thursday."
 **From about 12:33: Grady re-elected.**
 
 - Now the card in Brice's keeping, in Danaher's own hand, is a Grady paper's weapon: the reform campaign's manager selling the city's advertising for a newspaper's support. Brice could print it and sink Sloane's reform. This fear begins only now.
-- 12:34 to 1:05: he stayed in the anteroom by the telephone, trying to reach Sloane through a jammed Carlton switchboard. From 12:36 the anteroom filled with Grady's people; Fallon was on the line to Grady.
+- 12:34 to 1:05: he stayed in the anteroom, waiting for the telephone to ring Sloane. From 12:36 the anteroom filled with Grady's people, and Fallon had the line to Grady until 12:40.
 - 12:42: he heard Mae take Gus's call and send Leon for Wheelock, "something has happened to Mr Brice"; 12:43 Wheelock went down the stair; 12:44 the doors were shut; by about 12:45 the anteroom knew Brice was dead. 12:50 Wheelock came back up.
 - 12:55: a patrolman sent the guests back to the board room and kept in the anteroom only Mae, Wheelock, and the two men Mae said had used the private stair: Kolar and Danaher.
 - About 1:03: Kerrigan came up the private stair and said, before the four of them: "Mr Brice took a file out of the library at ten to twelve, and it's not in his office. I'll be looking at everybody's things, and I'll want your book, Miss Corrigan." (fixed line) Danaher understood it was the file he had bought.
@@ -79,13 +79,13 @@ Brice never told him whose file it was or what was in it: "You'll see Thursday."
 
 - "I congratulated Brice at 11:55, as one does." He does not say what was agreed.
 - Of 12:29 (which Mae saw, and he knows she saw it), he admits the trip and lies about its reason (fixed line): "About half past I went down to ask whether he wanted a word from Mr Sloane for the City edition. His light was out. I knocked and came back up." He does not say that Brice was to bring him anything.
-- Of the 12:14 call: "Dead line. Nobody there." If Mae's "Russ?" is put to him (fixed line): "The operator said Mr Brice's office, so I said 'Russ?'. Twice. There was nobody on it."
+- Of the 12:14 call: "Dead line. Nobody there." If Mae's "Russ?" is put to him (fixed line): "I'd been with Brice at five to twelve; I thought it might be him. I said 'Russ?'. Twice. There was nobody on it."
 - Why: the bargain ends him and shames Sloane; the call is the bargain in Brice's mouth ("I'm bringing it up"); the 12:30 visit is the bargain's delivery.
 - **Freely, from the start:** his calls to the Carlton; that Kolar came up the private stair at 12:17 and took his envelope into the study.
 
 ## What breaks his secret
 
-Wheelock's account of the sale (Brice to Wheelock at 11:41: "We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.") **or** Wheelock's account of the call (that Wheelock stood beside him and heard him say "Russ?"). Either one breaks it.
+Wheelock's account of the sale (Brice to Wheelock at 11:41: "We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.") **or** Wheelock's account of the call (that Wheelock stood at his elbow, heard a man's voice speak in the earpiece before he said "Russ?", and saw his face). Either one breaks it. Mae's pad alone ("Russ?" twice) does not: she was across the room and heard only him.
 
 What does not: the card in the police inventory alone, described as "a Carlton Hotel card with terms in ink": "A hotel card. I write on a lot of them."
 

@@ -49,7 +49,7 @@
 "Not a word. And I didn't ask."
 
 **Mr Pask's room. What did you find?**
-"Nobody. Bed made, nobody in. I coded him N. Not in."
+"Nobody in. I coded him N. Not in."
 
 **And then?**
 "The lady in the Sun Lounge, Mrs Ainsley. I said from the door, 'Sorry, do you know where Mr Pask is? He's not in his room for his drops.' She said, 'He takes himself off, dear. He's always wandering.'"
@@ -163,7 +163,7 @@ She tells the truth from here. She reads minutes off the handheld; she does not 
 "Those aren't on here. I left the lounge after the last of them had their tablets. Handover was when the night staff came on."
 
 **How long between his N and Mrs Penrose?**
-"Read it yourself." *(Turns the screen to the detective.)* "Ten past and quarter past is all I've got. What happened in the corridor between, you know: I asked, I radioed, the lady went in to Mrs Penrose."
+"Read it yourself." *(Turns the screen to the detective.)* "21:09 and 21:16 is all I've got. What happened in the corridor between, you know: I asked, I radioed, the lady went in to Mrs Penrose."
 
 **Did you see Mrs Ainsley before the Sun Lounge, upstairs?**
 "No. The hatch, and then the Sun Lounge. I'd only just come down that end."
