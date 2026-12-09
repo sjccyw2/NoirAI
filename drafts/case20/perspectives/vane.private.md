@@ -89,44 +89,6 @@ In the last seconds, on my knees: something hit me from behind, where there's on
 - **Nell.** From nobody; there was no hiding it. What I told her this week I told only her.
 - **What I didn't know I didn't know.** That a man stood in the floor behind the cloth, an arm's length from my back. Gideon hid that from me. I hid nothing of it, because I never knew it.
 
-## 6. Audit (author's voice)
+## 6. Status
 
-**Settled after round 1** (lead author; see backbone "Professor Silas Vane" and tests/round1-repairs.md). The card went from his waistcoat into his stage waistcoat when he dressed, and the sergeant found it there. Tuesday, his dressing room. The Maidens lay the daggers out; nobody counts them. Joe sober tonight. He meant to tell Agnes after the settlement. The partnership is half each. He did not see who struck him.
-
-Ordered by importance. "Brief" means `for-vane.md`.
-
-**A. Where the brief asks him to do or believe something he would not**
-
-1. **"He did not know where it came from."** He knelt with his back to the cloth, behind the scroll, in the 2 ft between couch and cloth, directly in front of the lap the bar comes through. A blow in the back of a kneeling man can only come from behind him, and behind him is the cloth and the lap. He knows that layout better than anyone on the stage. He cannot fail to know the blow came from the cloth side. He did not see who; he cannot fail to know the direction. I have written it so: "Behind me there is nothing but the cloth." The brief should say "did not see who struck him", not "did not know where it came from".
-2. **He would suspect Joe.** Given only what he believed (nobody behind the cloth but Joe at his winch; Joe sacked in public, threatening him), the only man he could place behind him is Joe. The brief says he did not know who; I have kept that, but written Joe's name as the one that would go through his head. If any lead author's material has Vane gesture, grip, or "look" towards anyone, it must fit this: his suspicion, had he any, points at Joe, not at the true killer, unless that is Joe.
-3. **Silence for ten to eighteen seconds, facing the house.** Struck at bar 28 (9:45:24), chord at about 9:45:34 to 9:45:36, tabs at 9:45:42. Kneeling, he faces downstage: Nell a foot away, Fennick in the pit with his stick, Agnes in A1, 800 people. A stabbed man groans but says nothing to Nell, makes no sign to Fennick, does not call out. Only plausible as shock plus thirty years' instinct to hold the picture and cover the bar. I have written it that way, but the case should rest on it consciously: is "within a minute or so he could not stand" consistent with a man who also never spoke a word in the eight to twelve seconds he still could? A wound low on the right (kidney) can drop a man into shock that fast; the case should say whether the blade reached it.
-4. **Threatening to prosecute his partner "to keep his name clean".** A Burnley trial of Gideon Pryce for fraud over the Temple's apparatus puts the Temple in every Lancashire paper, invites Pryce to talk in the dock (method, money, Nell), and lets Kershaw's firm seize the act in the meantime. A vain man who wants "the act whole and his name clean" would more naturally use the threat to force Pryce to clear the debt and sign away his share quietly. I have written him as half meaning it and wholly enjoying the threat; the lead author should decide whether he truly meant Burnley or meant Pryce to beg. It matters to how desperate Pryce had reason to be.
-5. **Telling Pryce two days early, then kneeling with his back to Pryce's apparatus.** Even believing Pryce below at the Bride, a man who has just told the builder of every piece of his apparatus that he goes to prison on Monday would think, on the last night, of sabotage: a board that drops, a trap that sticks. He would at least watch the rise and descent. The brief makes him notice nothing. Character supports it (he never looks behind the cloth; he thinks Pryce a beaten back-room man), but it is a stretch, and I have only covered it by his contempt.
-6. **Letting a sacked, beer-smelling Joe wind tonight.** "Would not have it on his winch" on Thursday; Joe winds on Saturday's two houses. He would ask whether Joe was sober tonight. The brief is silent. I have written "I let him finish the week because I needed him to"; the case should say whether he smelled beer tonight.
-7. **Not telling Agnes.** She is the business manager; the settlement with the manager tonight is her business; the Temple's assets are her livelihood. The brief gives no reason he kept Kershaw from her. Either he suspected she knew of the debt, or he meant to tell her after the settlement, or he simply likes holding cards. I have left it as "not, so far as the brief shows me".
-
-**B. Facts I needed and was not given**
-
-8. **The waistcoat.** He put Kershaw's card "in his waistcoat" at about 4:15. Was that his stage waistcoat? If he changed into costume, did he move the card? Whether the card is on the body when Dr. Lund and Rudd attend him is very likely load-bearing, and I cannot say.
-9. **The words before "...tried as if you were no partner of mine."** The fixed line begins mid-sentence. I reproduced it exactly and wrote nothing before it. Agnes was at the door: anything she overheard beyond this fragment is unwritten.
-10. **Who owns the apparatus.** Is it Vane's, Pryce's, or the partnership's? "Signed by Gideon Pryce as owner" is only fraud if Pryce is not the sole owner. And what did Kershaw want of Vane: payment, notice of seizure, a date? When can Moss & Abel seize: tonight at get-out? That decides what "the apparatus out of Pryce's hands" means in practice.
-11. **Where Kershaw met him, and which office.** "In the office" at 4:20: the manager's, the company's, the stage door's? Which door was Agnes at?
-12. **Burnley.** I took it as next week's date, Monday the get-in, where his solicitor can reach him. Not stated.
-13. **4:30 to 7:16, 7:24 to 9:05, 9:12 to about 9:40.** Nothing is given. Did he see Pryce again before the second house? Speak to Nell, Agnes, Joe, Dacre? Did he pass the props table on his way on for the Levitation, and see twelve daggers or eleven?
-14. **The daggers.** Are they sharp steel or show blades? Who carries them back to the props table after the basket: Vane, Joe, a Maiden? Does anyone count them? He handles all twelve at 9:05 to 9:12; if one is the weapon, the case should know whether he would have noticed it gone.
-15. **Where Joe's winch stands** relative to the lap and to Vane's mark. Determines whether Vane, believing what he believed, would place Joe within reach of his back.
-16. **When in the week he told Nell, and how she took it.** The brief gives the fact only.
-17. **Nell's arms.** He kneels upstage of her head, yet his hands come down "on her wrist". Where are her wrists at bar 28: crossed on her breast, at her sides? If at her sides, a man kneeling at the OP head cannot reach them without leaning over her.
-18. **Where he comes from, and how he speaks.** No birthplace or idiom is given; I wrote him as a generic old-school showman.
-
-**C. Things he (or someone at his hands) could not have failed to notice**
-
-19. **His weight on the board.** At bar 28 Nell is still descending on the board, the bar low. He gripped her arm and "his weight went onto her". That load goes straight down the bar to the winch. The winding man would feel the board go heavy; the descent might check. Vane felt her keep going down (the brief: "as she came down"), so the winder wound on. Whoever was winding knew something had happened at bar 28.
-20. **Nell knew at bar 28.** His groan a foot from her face, his hands on her wrist two bars early, his grip, his weight. "Entranced" or not, she cannot honestly say she noticed nothing until the chord.
-21. **Fennick and Agnes saw his face.** Kneeling behind the scroll, he faces the house, head above a 3 ft 6 in scroll. Fennick follows the lady with his stick and so is watching exactly that spot; Agnes checks the kneel from A1 every night. Both saw his mouth open at bar 28 and his hands fall two bars early. Any statement from either that the trouble began at the chord is false.
-22. **He could feel the cloth.** In a 2 ft gap, a kneeling man's heels and back are at or touching the cloth. If the blow came through the lap, he may have felt the cloth move or a hand. I have written only "a fist, from behind", since the brief gives nothing of the mechanics.
-
-**D. public.md against what he knew**
-
-23. "Hands it to a lady from the audience to examine": he knows she is Agnes, a plant. True as "as the house sees it", but the detective should learn it from the company, and Agnes cannot sincerely describe herself as a member of the audience.
-24. "During the Levitation he is below, in the company's trap room, setting the Bride": Vane believed this too, sincerely. Nothing in public.md is false to his knowledge; the timings (bar 27 at 9:45:22, bar 28 at 9:45:24, 32 bars at two seconds from 9:44:30, tabs at 9:45:42) agree with his count.
+Settled as of round 3. Where anything here differs from the briefs or the testimonies, the briefs and testimonies win.

@@ -113,31 +113,6 @@ I didn't hate him. I didn't think about him much. I thought about his couch. Now
 
 After that I stop lying altogether. I say what I saw, and what I know of the published principle if asked, and I stop there. I don't tell him what it means. That's his trade.
 
-## 8. Audit (author's voice)
+## 8. Status
 
-**Settled after round 2** (see tests/round2-repairs.md). Joe came round the end of the prompt masking, not the tabs, some seconds after him (9:46:02). He opens only on Pryce's own account of Preston, the three hundred and "Landing her true is what your three hundred buys", put to him as Pryce's.
-
-**Settled after round 1** (lead author; see backbone "Leon Dacre" and tests/round1-repairs.md). 1: he gives the stir if asked straight out ("A draught"); bar 28 and the purchase stay back. 2: both houses every night; tonight's first house fell on the thirtieth. 3: heavy veil and dust coat; courtesy. 4: Joe came from the prompt side, round the end of the tabs, a few seconds behind him (9:45:59). 6: the Thursday at Preston, back of the stage, nobody near. He stands about 16 ft downstage, 12 ft OP of the lap; his body hides the gap. The break now needs Pryce's own account of Preston. Other points stand.
-
-
-1. **Withholding the bar-28 and cloth evidence is thinly motivated for an innocent man who has worked out what it means.** Dacre is an expert observer; he knows from `public.md` the wound is in the back, and he saw the hands fall two bars early with the cloth shivering behind the Professor's shoulder. He "does not draw the inference" in front of the detective, but he cannot fail to draw it privately: something came from behind the cloth on bar 28. Keeping that back from a murder inquiry to protect his Circle standing makes him callous rather than just ambitious. I have written it as shame ("I don't like myself for that one") plus a reason: he can't report it without showing he counts bars and watches the apparatus. The lead author may want a stronger reason, or may let him give the cloth stir alone (anyone in the wing could notice a cloth move) and keep only bar 28 and the purchase back. As briefed, he gives neither until the break.
-
-2. **"Nine nights" ignores twice nightly.** The bill is twice nightly. If he watches every Levitation, by tonight's second house he has seen it at about 19 houses (Preston four nights, here five, plus tonight's first house), not nine. "Nine nights it's been the thirtieth" works as a turn of phrase, but needs answers: (a) does he watch both houses each night? (b) did tonight's first house fall on the thirtieth? (c) was Preston twice nightly, with the same pit-band tempo (the bar count depends on Fennick, who travels with the company, so probably yes)? I have him say "nine nights" and, if pressed, "every house, first and second; tonight's first house too, the thirtieth" — please confirm or rule.
-
-3. **The veiled lady in A1.** He has watched her come up on stage, hand the hoop and go back, every night for nine nights, from ten feet, in stage light. Agnes Vane is the company's business manager, whom he sees daily. A professional whose trade is noticing would very likely know her by figure, walk or hands, veil or not. Also, tonight Mrs. Vane reached the body at 9:46:14, about thirty seconds after the tabs, which is the time `public.md` gives from the front of the stalls to the stage by the pass door: he may have seen which way she came. I have written that he did not see where she came from and does not know the lady; the lead author should decide whether that is credible, or give him a reason (heavy veil and coat, he's never looked hard out of courtesy).
-
-4. **Who works the winch, and where Joe came from.** Dacre's trade says a man works her from behind on a winch; the company's only stage hand is Joe. It is natural (I have made it his sincere, possibly wrong belief) that he takes Joe for the winch man. But Joe "came out" at 9:45:52, two seconds after Dacre: from which side, and through what? If Dacre saw Joe come from the prompt side or the backstage door, it bears directly on who was behind the cloth. I needed this and was not given it. I have him not say.
-
-5. **Is buying actually a Circle offence?** Buying an illusion from its inventor is ordinary trade; exposure is the sin. His fear only makes sense if the purchase is shady: from the builder, behind the principal's back. The brief doesn't say whether Dacre knew Vane wasn't party. I have made it his inference (cash, a fortnight, said low). Confirm. Also: with Vane dead, does Dacre still want the deal, and does he think it still stands? Not given; I left him not knowing and not having asked.
-
-6. **Facts of the offer not given:** which night at Preston; where; who approached whom; whether anyone could have overheard; whether he has the £300 ready. I have him approach Pryce (his line is an offer) and keep the rest to "at Preston, last week".
-
-7. **Time from final chord to tabs.** He stood in the wing and saw it; the detective will ask how long Rudd took. Not given. I have him say "quick; a few seconds" without a number. Also exactly where the pass door is, relative to OP; Billy ran through it.
-
-8. **Wing geometry check.** "Professor steps upstage of her head and kneels behind her" with the couch's upstage edge 2 ft from the cloth: he kneels at the OP end in roughly a 2-ft space against the cloth, facing downstage, so his right side is to OP and Dacre sees him three-quarter face with his right arm and coat-tail screening the cloth behind him. That agrees with the brief. The cloth stir "above and behind his right shoulder" is therefore the only part of the cloth near him Dacre can see. Consistent; noted so the exhibits match.
-
-9. **The fixed line says "Inspector".** The county detective's rank isn't given in `public.md`. Fine if he is an inspector; otherwise the fixed line needs the rank changed.
-
-10. **Nothing in `public.md` that Dacre would know to be false**, so far as he knows.
-
-11. **A second key is missing.** The brief opens him only on Billy's line plus the "what for" question. If the detective puts Mr. Pryce's own account of the offer to him, with the exact words, he cannot sensibly go on denying it. I have suggested in the testimony that this also opens him, in the same answer; it needs a ruling (and depends on whether Pryce ever tells it).
+Settled as of round 3. Where anything here differs from the briefs or the testimonies, the briefs and testimonies win.

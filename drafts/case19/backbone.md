@@ -178,7 +178,8 @@ The table is under "For the builders", near the end, in simplified characters.
 - **Lei to the patrol:** 「沒睡，沒睡！」 **At dawn:** 「吊死鬼！」
 - **The address, wherever it is said:** 東邊，黃字二十三號; with the family, as the ring carries it and as the courier says it at the well: 東邊，黃字二十三號，新建范家的. **The dead man's cell:** 洪字二十三號.
 - **Ma's middle retreat:** 「捎東西挨板子是我一個人的事；咬出人來，魏掌櫃的人饒不了我。」
-- **Ding's holding line, before his secret:** 「我是來打水的。包的事，你問拿包的人去。」 **On counting rows:** 「我不識字。號怎麼排，我不知道。」 **Staged, after his secret:** 「新建姓范的多了。我沒往少爺身上想。」
+- **Ding's holding line, before his secret:** 「我是來打水的。包的事，你問拿包的人去。」 **On counting rows:** 「我不識字。號怎麼排，我不知道。」 **Staged, after his secret:** 「新建姓范的多了。我沒往少爺身上想。」 **His retreats 2 to 5:** in Chinese under Ding, "His best lie at each stage", word for word.
+- **Fan's near miss to a loose count:** 「數數？誰聽見有人數數了？數到幾？……洪字號死了人，跟學生有什麼關係。」
 
 ## Sacred timeline
 
@@ -238,7 +239,7 @@ The table is under "For the builders", near the end, in simplified characters.
    - 「東文場：黃、宇、宙、洪、日、月、盈、昃、辰、宿……」
    - 「西文場：……歸、王、鳴、鳳、在、竹、白、駒……」
 3. **The patrol officer's report** (巡綽官孫得勝稟). 「四更三點巡甬道：黃字號口無人；洪字號號軍雷有福坐睡，凳下酒葫蘆一個；竹字號口無人。至明遠樓下，井邊號軍二名汲水，一稱黃字號馬老三，一稱竹字號丁順，飭回本號。樓後獲士子一名，自稱范睿，問號不答，未持出恭牌，懷中油紙包一個，內文一篇，可疑，油紙包缺一角，帶交提調處看管。回巡，黃字、竹字號軍俱在。」
-4. **The packet.** A finished essay on the first theme, 「君子疾沒世而名不稱焉」, in a neat hand. The wrap is oiled paper, folded and tied with hemp thread, rain-spotted, with one corner torn away.
+4. **The packet.** A finished essay on the first theme, 「君子疾沒世而名不稱焉」, in a neat hand. The wrap is oiled paper, folded and tied with hemp thread, rain-spotted, with one corner torn away. Laid against the corner from the dead man's right fist (Exhibit 1), the torn edges meet and the fold runs on across both. (Period text, on the clerk's slip tied to the wrap: 「與死者右手所握油紙一角相比，裂口吻合，摺痕相連。」 Modern reading: 「跟死者右手攥着的那一角油纸对在一起，撕口对得上，折痕连得起来。」)
 5. **Guo Yining's statement, 洪字二十號.** 「黃昏時，陸老先生罵二十二號唸夾帶，又罵號軍賣酒賣夾帶，說明早一併稟巡綽官。夜裡我簾子放著，點著燈抄卷子，外頭什麼也看不見，下面都是我聽見的。陸老先生打呼，四更二點時還打著。四更二點過後，有人從巷口進來，一路摸著號簾，嘴裡唸唸有詞。我正抄著，沒細聽，聽不清。從我簾前過去，不多時打呼停了。四更三點剛過，那腳步又出去了，走得快，不摸簾了。我當是拿了牌子去弄底出恭的，可他沒走到弄底。除了這個人一進一出，四更一點往後，裡頭住的人沒有一個往外走過我簾前；有人走過，簾子響，腳步響，我聽得見。」
 6. **He Qing's statement, 黃字一號.** 「我在一號，挨著號口。四更二點，我們號的號軍提著桶出了號口，往甬道去了，不是往裡走。那以後沒人進出。四更三點剛打過沒多久，裡頭一位相公往外走，沒拿出恭牌。天黑，我只看見一個背影，不知道他是哪一號的。」
 7. **The tower drummer's statement.** 「四更二點打過，井邊來了個號軍，站在燈底下，我每回往下看他都在。四更三點打過不多會兒，南邊又上來一個號軍，跟著來個秀才。後來巡夜燈籠上來，兩個號軍就打水，秀才往樓後走了。」 (It does not say which side of the avenue the second soldier came up: the drummer did not mark it. Only Ma, fully open, saw the courier come out from under the east eaves.)

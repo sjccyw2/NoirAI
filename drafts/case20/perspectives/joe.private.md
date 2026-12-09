@@ -118,35 +118,6 @@ The first, because there's no lying about a thing they've got in their hand. The
 
 I don't work out what any of it means. That's their job.
 
-## 8. Audit (author's voice)
+## 8. Status
 
-**Settled after round 2** (lead author; see backbone "Changes after round 2" and tests/round2-repairs.md). The load reverses at the touch with the weight the heavier (corrected above). The handle snatches as she rolls off at 9:45:44; the knock at 9:45:45; off the handle at :47; bar back at :49; out of the door at :55; round the end of the masking to the body at 9:46:02. Once open he says what tells against him: his hands could have come off from the touch, and they were on the bar at the lap after. He names the pint once open. The thump "close behind me, the instant my lamp went out" is what opens Nell.
-
-**Settled after round 1** (lead author; see backbone "Joe Marsh" and tests/round1-repairs.md). 1: "Mr. Pryce at his traps"; never in the trap room; "Under the stage it all sounds near." 2: the load goes over at the touch; he holds on for the pin, felt as a knock up the rope after the tabs; he lets the bare carriage up to its stop by hand. 3: he read the note and handed it back to Rudd, who kept it. 4: the slot is free only after the first house came down at 8:20. 6: sober tonight; Dr. Lund smelt none. 9: early truths stand; the thump is held until he is open. 10: blood on Dacre's hands, the face, nothing on the floor. 12: a fear, not a history. Points 5, 7, 8, 11 stand as written.
-
-
-1. **The thump "close behind him" against the Bride trap "downstage centre".** Joe is on the back wall, 8 ft upstage of the cloth. The Bride trap is downstage centre (public.md), the whole depth of the stage away from him. A stage hand of six years, who does the get-in every Monday and knows where the Bride goes down, would know that a thump from the floor *close behind him* is not the Bride trap. Believing it is Mr. Pryce "at his Bride" every night for six years needs a reason: e.g. the cellar is one boomy space and he has never thought about it, or he takes it for Pryce moving about at the back of the trap room. As written he sincerely misplaces it, but a sharp player will ask him "the Bride trap's at the front; how is that close behind you?" He has no answer. Give him one (my suggestion: "Under the stage it all sounds the same. I've never thought on it."), or move "close behind him" to something vaguer.
-
-2. **The pin, and what the handle feels between the last bar and 9:45:44.** Joe says he knows "the pin is out" when the handle goes light after the tabs. Not given: who normally pulls the pin and when, and whether 9:45:44 (after the tabs) is the usual moment or two or three seconds late tonight. If it is normally the Professor during his kneel, before the final chord, Joe would mark tonight's as late, and he is the one man who can feel it. Also not given: why the handle stays loaded from the last bar till the pin comes out if she is already resting on the couch (with the board on the couch, the weight should start to win at the touch, not at the pin). A player who asks "what did the handle feel after the lamp went out?" needs one exact answer. I wrote "both hands holding her dead till it went light after the tabs" and nothing about tonight being late or early.
-
-3. **The note is not his alone to keep.** Rudd handed it to him at 7:35, H.H. wrote it, and the circle heard the second-house rise go silent. A detective who talks to Rudd or Hargreaves will ask Joe "the manager's note: how did you stop the clicking?" The brief gives no pre-break answer. I wrote "I saw to it." (true, evasive). If the lead author wants him to deny receiving the note, that is a second lie the brief does not give him. Related: **where is the note now?** If it was in his pocket at the 10:15 clothes check it has been seen. Not given; I wrote no answer and he does not mention it.
-
-4. **Why tie it at 8:25 and not before the first house's Levitation?** He had the note at 7:35; the first-house Levitation comes second to last, so roughly 7:50 to 8:05. Either there was no time, or he chose to let the first house click. Not given. The brief has Pryce "out" at 7:35; not given when Pryce came back or why Joe did not hand him the note then. My answer for Joe's motive (a sacked man won't go to the guv'nor on his last night with a fault; he fixes it himself) is my colouring.
-
-5. **The lamp in six years.** Joe works every Monday get-in. Not given what he sees of Pryce's wiring beyond the junction box on the prompt-side flat, or whether any house stage manager in six years has ever mentioned "the lifter's cue". He sincerely believes the desk works it; the player will ask "did you ever see the switch?" I wrote "I'm in the slot when it goes. I've never looked."
-
-6. **Drink tonight.** The Professor sacked him for beer before the first house. Not given whether Joe drank tonight, or whether the doctor smelt it at 10:15. I gave him a non-answer ("Never been the worse for it on that handle"). Also: the brief says he "will not name the reason" for the sacking; I keep that refusal even after the break, as a refusal, not a lie. If the lead author wants the drink given once he's open, say so.
-
-7. **The black on the handkerchief.** Brief: "it came away black". Not given whether that is winch grease and iron (my guess for a winch man; he would know his own hands are always black) or blood under the lamp. I let him say "It's a winch. Iron and grease." only if asked what it was. If it is meant to be anything else, cut that line.
-
-8. **The daggers.** The Hindu basket daggers lie on the props table in the prompt wing; Joe walked through the prompt wing at 9:37. Not given whether he sets or strikes the basket (the company's only stage hand surely does), or whether he could say all twelve were there at 9:37. A player will ask. I wrote: "I didn't count them. I'd my lamp and my door on my mind."
-
-9. **Early truths.** The brief lists "went round the slot with the lamp, nobody there; bolted the door; nobody passed behind him" in what he tells *once open*. These cost him nothing and he would say them if asked directly, so I let him answer them plainly before the break (and he tells them again, unprompted, in the break answer). If they must be held, he needs a reason, and I can't see one in his wants. The thump I hold strictly, per the brief.
-
-10. **What he saw at the body.** Not given whether Joe saw the wound, blood, the Professor's face, or anything on the floor by the couch and cloth. I wrote only who was there and that he didn't touch him.
-
-11. **His last week's money.** Not given whether Mrs. Vane has paid him. Matters only for colour.
-
-12. **"The man who nearly dropped her."** Read as a fear of what the cord would make him; not given whether there was ever an actual near-drop in six years. If there was, it is a strong slip and should be in the brief.
-
-13. **public.md.** Nothing Joe would know to be false. He believes "Mr. Pryce was below the stage in the company's trap room, with the fireman at its door." "The rise is done in silence: the drum roll stops" sits fine alongside the clicking; he knows the circle heard the pawl.
+Settled as of round 3. Where anything here differs from the briefs or the testimonies, the briefs and testimonies win.
