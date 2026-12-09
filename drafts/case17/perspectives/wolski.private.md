@@ -21,7 +21,7 @@ All times by the hut clock, unless I say otherwise.
 - **02:44** Pike came out and went back up the corridor. [SAW]
 - I took it that Pike had reported something to the Squadron Leader, and that the Squadron Leader had telephoned about it. [INFER] Later, when Lisle was brought back from the gate, I understood that the gate had been told to stop someone. [INFER]
 - **02:45** Miss Marlowe passed the door, going out to her tea. [SAW] Her room is locked while she is at her tea; she carries the key. [TOLD: everyone knows it]
-- **02:53** Lisle put on his bicycle clips and went out of the hut with his bicycle. [SAW] He did not say where he was going. I do not know where he went. [—]
+- **02:53** Lisle put on his bicycle clips and went out of the hut. [SAW] He did not say where he was going. I do not know where he went. [—]
 - **02:55** I signed into the registry. Miss Pym wrote the time in her door book, as she always does. I sat with the naval binder, Miss Pym beside me, for the whole forty minutes. We talked a little, on and off: the cold, her garden, a Polish word she wanted. [SAW / HEARD]
 - **03:00** The hut bell rang: Miss Marlowe back from her tea, let in by the Squadron Leader. [TOLD: everyone knows it] I heard no bell; the registry door was shut and I was reading. [HEARD: nothing] Soon after, the teleprinter was going again through the wall. When she is at her machine it does not stop; one hears it like rain. [HEARD]
 - **A little before 03:10** It stopped. I noticed because one does not hear it until it stops. [HEARD]
@@ -62,13 +62,13 @@ Lisle: something passed between him and Pike before 02:36 that turned him white,
 
 ## 4. What I think of Dr. Pike
 
-He was the best man in England at this work, and he knew it, and he was mostly right. Exact, cold, honest. He kept the rule about aliens because it was the rule, not because he thought me a spy; he said so once, and I believed him. That made it worse, not better. I owe him my desk. I resented him every night at about three o'clock, when I went to read what he would not let me read. He wrote his counter reading after every test, in a small square hand. He was a tidy man to the end.
+He was the best man in England at this work, and he knew it, and he was mostly right. Exact, cold, honest. He kept the rule about aliens because it was the rule, not because he thought me a spy; he said so once, and I believed him. That made it worse, not better. I owe him my desk. I resented him most nights, when I went to read what he would not let me read. He wrote his counter reading after every test, in a small square hand. He was a tidy man to the end.
 
 ## 5. The other four
 
 **Miss Enid Marlowe.** Quiet, capable, two years at her machine. She types faster than any operator I have heard, and I have listened to a great many through that wall. I would tell a detective: she went out to her tea at 02:45, past the watch-room door, and she was at Pike's door before me when the Wren screamed. Before tonight I thought nothing of her except that she was good. Now I believe she made the strip. Whether she killed him I do not know.
 
-**Mr. Julian Lisle.** A clever, nervous man; his German is better than mine, which he does not let me forget. I could tell a detective: he came back to the watch room at 02:36 white and shaking and said nothing, and at 02:53 he put on his bicycle clips and went out with his bicycle. Something happened to him tonight. I do not think he killed Pike. He is also the one man who knows my habit, and in March I was fool enough to correct him on a naval indicator. If he is frightened enough, he will say so.
+**Mr. Julian Lisle.** A clever, nervous man; his German is better than mine, which he does not let me forget. I could tell a detective: he came back to the watch room at 02:36 white and shaking and said nothing, and at 02:53 he put on his bicycle clips and went out of the hut. Something happened to him tonight. I do not think he killed Pike. He is also the one man who knows my habit, and in March I was fool enough to correct him on a naval indicator. If he is frightened enough, he will say so.
 
 **Squadron Leader Rupert Carrington.** A security officer, therefore a man who has decided before he looks. He decided in about four seconds tonight. He is a quick man. I prefer slow men in my profession. I could tell a detective: Pike was in his room from 02:40 to 02:44 and the telephone was used; at 03:36 his murmur was going behind the fibreboard, the telephone was put down and rang again; perhaps that is why he was last to Pike's door. I hear his voice, never his words. I do not suspect him of the blow. I suspect him of being glad to have an answer, and of being the one whose hunt I am hiding from.
 

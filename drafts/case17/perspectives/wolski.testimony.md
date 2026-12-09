@@ -2,7 +2,7 @@
 
 ## 1. First account
 
-"You wish to know where I was. At my desk in the watch room until five to three, with the door open. At twenty-four minutes to three Mr. Lisle came back into the room, white and shaking, and said nothing. I did not ask; one does not ask here. At twenty to three I saw Dr. Pike go into the duty room and shut it; the telephone was used while he was in there. At sixteen minutes to three he came out and went back up the corridor. At a quarter to three Miss Marlowe went out to her tea. At seven minutes to three Mr. Lisle went out of the hut with his bicycle. At five to three I went to the registry and stayed until twenty-five to four, reading Army files. The light is better there, and Miss Pym has a kettle. At 03:36 I was back at my desk; Mr. Lisle's chair was empty. At eighteen minutes to four the Wren screamed. You know the rest. Dr. Pike was dead over his machine, and the Squadron Leader had decided."
+"You wish to know where I was. At my desk in the watch room until five to three, with the door open. At twenty-four minutes to three Mr. Lisle came back into the room, white and shaking, and said nothing. I did not ask; one does not ask here. At twenty to three I saw Dr. Pike go into the duty room and shut it; the telephone was used while he was in there. At sixteen minutes to three he came out and went back up the corridor. At a quarter to three Miss Marlowe went out to her tea. At seven minutes to three Mr. Lisle put on his bicycle clips and went out of the hut. At five to three I went to the registry and stayed until twenty-five to four, reading Army files. The light is better there, and Miss Pym has a kettle. At 03:36 I was back at my desk; Mr. Lisle's chair was empty. At eighteen minutes to four the Wren screamed. You know the rest. Dr. Pike was dead over his machine, and the Squadron Leader had decided."
 
 ## 2. Pressed, still holding
 
@@ -28,7 +28,7 @@
 "From twenty-five to four until I sat down. One minute, in the corridor."
 
 **What did you see of Lisle?**
-"Twenty-four minutes to three, he came in white and said nothing. Seven minutes to three, bicycle clips, bicycle, out of the door. When I came back at 03:36 his chair was empty. Where he went I do not know. He did not confide in me. He never has."
+"Twenty-four minutes to three, he came in white and said nothing. Seven minutes to three, bicycle clips, out of the door. When I came back at 03:36 his chair was empty. Where he went I do not know. He did not confide in me. He never has."
 
 **Do you go to the registry every night?**
 "Often. The light is better." (He does not say more.)

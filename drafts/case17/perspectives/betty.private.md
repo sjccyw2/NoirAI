@@ -6,7 +6,7 @@ I'm Betty Hargreaves, Leading Wren, twenty-two, from Chatham. My dad's a chief p
 
 I want to stay in the Service. I'm good at it, I've got a hook on my arm, and nobody at home has ever had a daughter do anything that mattered, even if I can't tell them what it is.
 
-What I'm afraid of is being sent home. Discharged, with a paper saying why. And Dad finding out why: that his girl couldn't keep her mouth shut. I'd sooner be dead, nearly. I'm afraid now of something worse as well: I was alone in that room with him, and there was a paper on his desk saying he meant to have me thrown out. I saw it there at five past three, half an hour before he died. So tonight I keep my mouth shut about the work, and about that desk, if it kills me. Careless talk is the very thing they've got me for.
+What I'm afraid of is being sent home. Discharged, with a paper saying why. And Dad finding out why: that his girl couldn't keep her mouth shut. I'd sooner be dead, nearly. I'm afraid now of something worse as well: I was alone in that room with him, and there was a paper on his desk saying he meant to have me thrown out. I saw it there at five past three, not long before he died. So tonight I keep my mouth shut about the work, and about that desk, if it kills me. Careless talk is the very thing they've got me for.
 
 ## 2. What I did, saw and heard
 
@@ -104,7 +104,7 @@ I'm not glad he's dead. I've been sick twice. But I'm not sorry the report's gon
 **Cover:** I brought slip 8, walked in, found him and screamed.
 
 - **I won't talk about his machine at all.** Not the window, not the worksheet, not what comes out, not the tape. "We're not to talk about the work, sir." Careless talk is the very charge in that report. If I start chattering about what I've seen at his desk, I'm proving it, and then they'll want to know what else I chatter about.
-- **I won't describe his desk at five past three.** "I only looked at my slip, sir." If I start on the cup and the clips, I'm one breath from my folder, and from admitting I knew at 03:05 that he was sending me down at eight. That's a reason to kill a man, and I had it half an hour before he died.
+- **I won't describe his desk at five past three.** "I only looked at my slip, sir." If I start on the cup and the clips, I'm one breath from my folder, and from admitting I knew at 03:05 that he was sending me down at eight. That's a reason to kill a man, and I had it before he died.
 - **The sheet for Miss Marlowe:** "It was folded. I didn't look at it, sir. I don't read things." Same reason; I don't want to be the girl who notices things on that desk.
 - **I leave out the four minutes, 03:38 to 03:42.** If I say I stood there four minutes, they'll ask what I did. And I was alone with him in the one stretch of the night I can't account for.
 - **I lie that I touched nothing.** I opened the folder. If I admit touching anything, I'm one question from the folder.
@@ -138,11 +138,11 @@ I'm not glad he's dead. I've been sick twice. But I'm not sorry the report's gon
 ## 8. Audit (author's voice)
 
 **Against her interest / against character**
-- **The folder at 03:05 (ruled v6).** She saw her folder and "2 sheets. To D.O. 0800." at 03:05 and brooded on it for half an hour. This sharpens her motive: she knew before the murder that she'd be put up at eight. It also makes the four minutes look less like shock and more like going straight for a known target. Her run-sheet alibi (03:08 to 03:36 with Tate) is what keeps her clear of the killing; it's in her interest to keep the 03:05 desk to herself, and she does.
+- **The folder at 03:05.** She saw her folder and "2 sheets. To D.O. 0800." at 03:05 and brooded on it for half an hour. This sharpens her motive: she knew before the murder that she'd be put up at eight. It also makes the four minutes look less like shock and more like going straight for a known target. Her run-sheet alibi (03:08 to 03:36 with Tate) is what keeps her clear of the killing; it's in her interest to keep the 03:05 desk to herself, and she does.
 - **Refusing to describe the desk at 03:05** costs the detective the half-full cup, the dry desk and the dry sheet, which may matter to timing. She doesn't know their value, and saying them leads to the folder. In character and in her interest; it costs the truth, not her.
 - **Holding on the cover plus the times** is thin. The cover itself says "2 sheets" and holds none, and she was alone four minutes. Her only defence is to keep saying she doesn't know what he kept in his folders. It works only because nobody else can say the sheets were in it until the Squadron Leader does. Flag it as stonewalling, not a story.
 - **"You'd want a Wren officer for that, sir."** True and in her interest, but if the detective fetches one, the case breaks without the Squadron Leader. Design risk, not character risk.
-- **Silence on the machine (ruled v4).** Before the break she refuses all talk of it: "We're not to talk about the work, sir." Strongly in her interest (careless talk is the charge) and matches the Commander's authority, which doesn't cover the work.
+- **Silence on the machine.** Before the break she refuses all talk of it: "We're not to talk about the work, sir." Strongly in her interest (careless talk is the charge) and matches the Commander's authority, which doesn't cover the work.
 - **Report still on her; cover left (ruled).** She was reading at the desk when a chair scraped in the teleprinter room at about 03:41, pushed the sheets into her tunic and screamed. No time for the cover, no thought of the stove. In company ever since; not searched.
 - **Reading a file before screaming** is cool-headed for a girl who "talks before she thinks." Having brooded on it for half an hour now explains it: she went to it before she could think.
 - **The 03:41 chair** comes from the teleprinter room, where Miss Marlowe was. Betty doesn't connect it with anyone.
@@ -150,7 +150,7 @@ I'm not glad he's dead. I've been sick twice. But I'm not sorry the report's gon
 - **The watch-room door, Wolski, Lisle's empty desk, the telephone**: cost her nothing; she tells them freely and draws no conclusion.
 
 **Knowledge limits**
-- She has dropped any thought that the English strip is queer (ruled v6). She has never seen English or a name come out of the machine, and says so only if asked.
+- She draws nothing from the strip being in English. She has never seen English or a name come out of the machine, and says so only if asked.
 - She doesn't know what the roaring stove or the missing tape means; she only knows Miss Pym's round is at a quarter past.
 - She knows Pelham is "something bad" only from Marlowe's face, not what it was.
 - She doesn't know who rang the Squadron Leader or what was said; she heard the ring only.

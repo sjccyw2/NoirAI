@@ -60,7 +60,7 @@ I went back to the watch room. My chest was bad; it gets bad when I'm upset. My 
 
 The three copies of the decrypt from Pike's desk (copy 1 for signals, copy 2 for the registry, copy 3 for the translator's file), the comma struck out of copies 1 and 2 and ringed on copy 3 with a cross in the margin, put to him **together with** the Squadron Leader's account that at 02:40 Pike told him there was a leak in the hut and that he would name the man to the Commander at eight.
 
-- Copies alone: "Pike was marking my comma. He was a pedant."
+- Copies alone: "Pike was always striking my comma out. Tonight he'd found one he had missed."
 - The Squadron Leader's account alone: "A leak? Then find him."
 
 ## 4. After the secret is out

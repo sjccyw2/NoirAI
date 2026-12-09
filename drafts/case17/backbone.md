@@ -3,7 +3,7 @@
 Station K, Farley Park, England. Hut 9, the night watch, small hours of Wednesday 10 November 1943.
 Shape: a dying message that the dead man did not write.
 
-**This file holds the solution and is the ruling document.** Version 6: rebuilt from each person's wants, fears and limits, corrected against the five suspects' own audits and against three rounds of hostile review and blind solving (`tests/`). The briefs in `briefs/` hold only what is public. Where a suspect file disagrees with this file, this file wins.
+**This file holds the solution and is the ruling document.** Version 6: rebuilt from each person's wants, fears and limits, corrected against the five suspects' own audits and against three rounds of hostile review and blind solving and a final line-by-line check (`tests/`). The briefs in `briefs/` hold only what is public. Where a suspect file disagrees with this file, this file wins.
 
 ## Truth
 
@@ -121,10 +121,10 @@ The case needs both, and neither is enough alone.
   - *The five keys:* when the line has stood idle she runs the keys, to see the tape is feeding.
   - *The stain:* Dr. Pike has his tea at his elbow; his papers often come marked. If the runner's word or the mark on the desk is put to her: "I can't tell you how that came there."
 - **Why "I never left my room, and nobody came in":** it is her first account, given before she knew anybody had listened to her machine or would look at the back of the strip. It keeps her out of the corridor. Once said she cannot unsay it, and it is what leaves her alone with the teleprinter at 03:21 and with the sheet at 03:18.
-- **Discipline:** she never mentions tape, gum, counters or typing a name, and does not steer the inquiry toward anyone. Of the wall she says only, "One hears that someone is there. I don't listen." Asked what his machine is: "I have never touched it. He types on it and reads the tape."
+- **Discipline:** she never volunteers tape, gum, counters or typing a name (asked what tape her own machine uses, she says "Gummed tape"), and does not steer the inquiry toward anyone. Of the wall she says only, "One hears that someone is there. I don't listen." Asked what his machine is: "I have never touched it. He types on it and reads the tape."
 - **Secret (not the crime):** her brother was lost in *Pelham*; she knows the signal was held, and why the ship was lost.
 - **What breaks it:** Betty's account of Monday night in the canteen. Nothing else ties her to *Pelham*; the Admiralty's signal alone she turns aside: "I send what I am given."
-- **Once it is out:** she admits the brother and that she knew. "I sent his answer as he wrote it. Every word. Ask the Admiralty." She still says "I told him nothing": that is a lie, and it protects the crime. She never admits the killing in questioning.
+- **Once it is out:** she admits the brother and that she knew. "I sent his answer as he wrote it. Every word. Ask the Admiralty." She still says "I told him nothing": that is the one new lie in her admission, and it protects the crime. She keeps her first account (she never left her room) and her answers on the keys, the gum and the stain. She never admits the killing in questioning.
 
 ### Julian Lisle, 31
 - A German scholar from Cambridge; the hut's best translator. Since the spring of 1942 he has passed copies of decrypts to a Soviet contact in London, believing an ally is being starved of what it needs.
@@ -179,7 +179,7 @@ The case needs both, and neither is enough alone.
 - **Wants:** to work on the naval key, which he believes he can break faster by his own method.
 - **Fears:** being sent away to the Polish forces in Scotland, where there is no such work; and Miss Pym losing her place for him.
 - **Temperament:** proud, dry, exact. He counts things.
-- **So:** every night, when Lisle is out of the room, he goes to the registry and Miss Pym lets him sit with the naval binder. Tonight he saw Pike go into the duty room at 02:40 and come out at 02:44, and heard the Duty Officer's telephone. At 02:45 he saw Miss Marlowe go out to her tea. At 02:53 he saw Lisle leave with his bicycle clips on. He signed into the registry at 02:55 and sat with the naval binder until 03:35. Miss Pym was beside him, but for the minute at a quarter past three when she made up the stove; he heard the scuttle. Through the wall the teleprinter stopped a little before ten past three. At 03:21 by Miss Pym's clock it made five keys and then the space bar, six or seven times, as it does before she tears a signal off; but no signal had gone. Then nothing, until it began again at about 03:26 and ran as usual. He heard no doors: the registry door was shut, and he was not listening for doors. He signed out at 03:35 and turned south; with the registry door open he heard the stove roaring behind him, thought Miss Pym had overfed it, and did not look. At 03:36 he was at his desk; the Squadron Leader's voice was going behind the fibreboard, the telephone was put down and rang again. At 03:37 the Wren passed the door. At the scream he came to Pike's door and looked, as he always does, at the counter: 0212.
+- **So:** most nights, when Lisle is out of the room, he goes to the registry and Miss Pym lets him sit with the naval binder. Tonight he saw Pike go into the duty room at 02:40 and come out at 02:44, and heard the Duty Officer's telephone. At 02:45 he saw Miss Marlowe go out to her tea. At 02:53 he saw Lisle leave with his bicycle clips on. He signed into the registry at 02:55 and sat with the naval binder until 03:35. Miss Pym was beside him, but for the minute at a quarter past three when she made up the stove; he heard the scuttle. Through the wall the teleprinter stopped a little before ten past three. At 03:21 by Miss Pym's clock it made five keys and then the space bar, six or seven times, as it does before she tears a signal off; but no signal had gone. Then nothing, until it began again at about 03:26 and ran as usual. He heard no doors: the registry door was shut, and he was not listening for doors. He signed out at 03:35 and turned south; with the registry door open he heard the stove roaring behind him, thought Miss Pym had overfed it, and did not look. At 03:36 he was at his desk; the Squadron Leader's voice was going behind the fibreboard, the telephone was put down and rang again. At 03:37 the Wren passed the door. At the scream he came to Pike's door and looked, as he always does, at the counter: 0212.
 - **Public story:** in the registry from five to three until twenty-five to four, reading Army files: "The light is better there, and Miss Pym has a kettle." Back at his desk at 03:36.
 - **Lie and reason:** he does not lie about the time: Miss Pym's book is exact and has been collected. He hides only what he read. On a night when something is being hunted, an alien found with naval papers is the answer to the hunt.
 - **Why he does not say what he sees in the strip:** the working of that machine is the most secret thing on the station, the Commander's authority to the detective does not cover it, and he is the last man who can afford to break that rule.
@@ -239,9 +239,9 @@ The case needs both, and neither is enough alone.
 | 03:42 | Betty screams. Enid, Wolski and Miss Pym come. | Pike's office | all |
 | 03:43 | Carrington comes and reads the strip aloud: "Lisle. He's typed the man's name." He takes it up. "He was alive at five past three, sir. He signed my slip." "You're upset, Hargreaves. Sit down." | Pike's office | all |
 | 03:44 | Carrington telephones the gate. | Duty room | switchboard sheet |
-| 03:52 | Lisle is brought back under escort and held in the duty room. | | all |
+| 03:52 | Lisle is brought back under escort and held in the duty room. The gate book comes with the escort; Carrington locks it in his safe. | Duty room | all; the book, Carrington |
 | 04:00 | The medical officer sees the body. | | |
-| 04:15 to 05:00 | The Commander comes. Carrington writes his report and pins the strip to its head. The security sergeant takes statements from Miss Pym and Wren Tate and collects the night's books. The gate book has come up with the escort; Carrington locks it in his safe. | | |
+| 04:15 to 05:00 | The Commander comes. Carrington writes his report and pins the strip to its head. The security sergeant takes statements from Miss Pym and Wren Tate and collects the night's books. | | |
 | 05:30 | The detective arrives. The Commander must telephone London at 08:00. | | |
 
 ## What everyone has been told
@@ -276,7 +276,7 @@ Eleven; the list is in `briefs/exhibits.md`. Nothing in them names what the mach
    - At 03:05 his cup stood half full at his left elbow and the desk was dry. The cup lies on its side by his left elbow: it went over when he did. *(Betty, once open; exhibit 1.)*
    - His handwritten answer has that tea on one corner, three inches each way, and the dried tea on the desk has a line in it the shape and size of that corner. Nothing else lay on that side of the desk. *(Exhibits 1 and 8.)*
    - That sheet was clean when the runner carried it, was in Miss Marlowe's hands from 03:06, and went from her room at 03:27. So it went back to his desk, lay there when he fell, and was taken up afterwards. She says that neither she nor it left the room. *(Betty, once open; Enid; exhibit 8.)*
-7. **Why that name.** Whoever chose it knew that Lisle had been accused that night. Pike told nobody and would not give the Duty Officer the name. But it was said, and then shouted, on the other side of a matchboard partition, and the teleprinter stopped for as long as it lasted. *(Lisle, once open; Carrington, once open; her log's gap from 0229 to 0238; Betty: from that room you can hear him sharpen a pencil.)*
+7. **Why that name.** Whoever chose it knew that Lisle had been accused that night. Pike told nobody and would not give the Duty Officer the name. But it was said, and then shouted, on the other side of a matchboard partition, and the teleprinter stopped for as long as it lasted. *(Lisle, once open; Carrington, once open; Betty: from that room you can hear him sharpen a pencil. Her log, 0229 then 0238, agrees with it but proves nothing alone.)*
 8. **Why.** The IMMEDIATE was Pike's answer: the delay was deliberate and he would pay that price again. The price was HMS *Pelham*. Her brother was in *Pelham*, and on Monday she asked the runner when Thursday's key came out. *(Exhibits 7 and 8; Betty, once open, and Pike's report, which Betty then gives up; Enid, once open.)*
 
 **The order in which things open.** Nothing is circular, and only one secret can be opened at the start.
@@ -285,7 +285,7 @@ Eleven; the list is in `briefs/exhibits.md`. Nothing in them names what the mach
 - *Second layer:* Lisle (Carrington's account with the three copies) and Betty (Carrington's account with the folder cover). Betty then gives the desk at 03:05, the clean sheet, what she has seen of the machine, and what his tape is.
 - *Third layer:* Enid's secret (Betty's account of the canteen) and Wolski (Lisle on what Wolski reads in the registry).
 - The machine is explained by Betty at the second layer, as what she has seen, and by Wolski at the third, as a law. The count of keys comes only from Wolski. The silence is in Miss Pym's statement and the log from the start, where it means nothing until the strip is doubted.
-- So both proofs close at the second layer, and the motive at the third. A sharp player can suspect Miss Marlowe from the exhibits at the start; they cannot prove it there.
+- So both proofs close at the second layer, and so does the motive: Betty's canteen story with exhibits 7 and 8. Enid confirms it at the third. A sharp player can suspect Miss Marlowe from the exhibits at the start; they cannot prove it there.
 
 ## Elimination
 
@@ -306,7 +306,7 @@ Eleven; the list is in `briefs/exhibits.md`. Nothing in them names what the mach
 - The sheet proves that it lay on his desk when he fell and that the person who sent it took it up afterwards. It does not show whose hand held the poker. See the note under Elimination.
 - The torn ends of the strip could in principle be matched to slivers in her basket. That is laboratory work and is not part of the case.
 - Wolski and Miss Pym share a secret; the door book is in her hand.
-- A player who doubts the strip early can suspect Enid before any secret is open. To prove it they must go two layers down, and three for the motive.
+- A player who doubts the strip early can suspect Enid before any secret is open. To prove it, motive included, they must go two layers down; the third confirms it.
 - Betty's secret breaks on pressure as much as on proof: the cover says two sheets, the sheets are gone, and she is twenty-two.
 
 ## Liberties

@@ -155,7 +155,7 @@ What I then tell:
 - Where is the written report now? Assumed with the Commander; not stated.
 - Did he hear Miss Pym's quarter-past rounds at the stove? Not given; with the duty-room fibreboard he likely did not, and he does not claim to.
 
-**Settled by ruling (Revisions 1, 4, 5 and 6)**
+**Settled by ruling**
 - The gate closure was never done before; he says only "some nights". Hobbs told Lisle: "First time I've had that order in two years on this gate."
 - 03:36: telephone down. 03:37: it rings again, Hobbs.
 - 03:38 to 03:42: sat pleased; greatcoat; torch; cap.

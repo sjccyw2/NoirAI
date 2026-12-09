@@ -50,7 +50,7 @@ I did not kill him. Beyond that I know very little, and I am frightened enough t
 
 The strip. I have not seen it. I half believe Ambrose did make that machine say my name. He could make it say anything; I have watched him at it for two years. And he had named me to himself already, at half past two, with a pencil ring round a comma. Whether he typed it before he was struck, as a note, or after, I cannot say. It does not matter to me as much as it should. What matters is that at five past three, when Hargreaves says he signed her slip, I was half a mile away by a brazier with a corporal watching me. That is my whole defence, and it is enough.
 
-Who struck him: I do not know. My guess is Wolski. He is the only man left in the hut who can work that machine; Pike had shut him out of the best work and he resented it; he is off to the registry most nights the moment I go to my tea, and he knows things about the naval side he has no reason to know. I do not know what those add up to. And he watched me leave at seven minutes to three; he knew I was gone. It is a guess, and a dislike, as much as a reason. [INFER]
+Who struck him: I do not know. My guess is Wolski. He is the only man left in the hut who can work that machine; Pike had shut him out of the best work and he resented it; he is off to the registry most nights as soon as I go out to my tea, and he knows things about the naval side he has no reason to know. I do not know what those add up to. And he watched me leave at seven minutes to three; he knew I was gone. It is a guess, and a dislike, as much as a reason. [INFER]
 
 What I keep turning over: the teleprinter stopped at "copy three" and stayed stopped. Someone in that room heard what Pike had on me. I do not know what she did with it. [INFER]
 
@@ -93,7 +93,7 @@ What I leave out or lie about, and why:
 
 ## 7. What makes me give it up, and what I then tell
 
-Not the three copies alone: "Pike was marking my comma. He was a pedant."
+Not the three copies alone: "Pike was always striking my comma out. Tonight he'd found one he had missed."
 Not the Squadron Leader's account alone: "A leak? Then find him."
 
 Both together: the three copies from Pike's desk, the comma struck out of two and ringed on the third, and the Squadron Leader saying Pike told him at 02:40 there was a leak in the hut and he would name the man to the Commander at eight. Then the comma and the leak are one thing, and no pedantry explains why the one copy that stays in my file is the one he ringed. They will search my lodgings before breakfast; I never got there. The floorboard is lost. What I have left to save is my neck from the murder, and Pike himself told me how a spy stays alive: by being of use.
@@ -117,7 +117,7 @@ So I tell:
 - *His alibi is airtight without the secret* (gate from 03:02; Hargreaves puts Pike alive at 03:05). He never needs the secret to clear himself of murder. The break rests on the floorboard being lost anyway once the comma and the leak are joined.
 - *Answering "when did you last see him" with 02:40 before the break.* Telling the truth flatly is in his interest (Wolski faced the same open door); connecting it to his leaving is not, and he does not.
 - *The Wolski guess.* He gives "only man left who can work that machine" as his reason, yet half believes Pike typed the name himself. The reason only bites if the strip was not Pike's own work. Left as a frightened man's illogic; flag if the guess must sound sounder.
-- *Who began the shouting.* After the break he admits he did. That costs him a little (temper) but it is what Wolski and the teleprinter room heard, so a lie would be cheap to break.
+- *Who began the shouting.* After the break he admits he did. That costs him a little (temper) but it is what the teleprinter room heard, so a lie would be cheap to break.
 - *Wolski's registry habit and the March indicator* held back before the break: pointing at another man's curiosity invites the same look at himself. Consistent, but a cost.
 - *Silence on the teleprinter* before the break costs him a lead that points away from him. Correct for his interest; a real cost.
 
@@ -138,7 +138,7 @@ So I tell:
 - On leaving at 02:53, was the duty room door open, was Pike or the Squadron Leader visible? (Not answered.)
 - Did he see Miss Marlowe in the yard around 02:53? (Written: met no one he knows of, in the blackout.)
 - What exactly did Wolski say in March? (Only "a naval indicator".)
-- Did Lisle take his tea break tonight, and when? (Not given. If he did, before 02:30, he could say whether Wolski went to the registry then; at present he says only that he cannot say for tonight.)
+- Did Lisle take his tea break tonight, and when? (No: nobody but Miss Marlowe went out to tea tonight. He says only that he cannot say for tonight.)
 
 **Invented facts**
 - He heard the Squadron Leader's report to the Commander made in the duty room where he was held (about 04:15–04:20).

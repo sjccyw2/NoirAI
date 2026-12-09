@@ -54,6 +54,20 @@ The head of the hut. I took his signals in and he said, "At once, Miss Marlowe."
 **Do you know HMS Pelham?**
 The names go through my hands every night. I send what I am given.
 
+**If told her machine was silent, then made five strokes at about twenty past three:** "When the line has stood idle I run the keys, to see the tape is feeding. I don't remember doing it. I don't remember much of those minutes except his sheet."
+
+**If told the strip under his hand is gummed tape:** "My tape is on every signal form in this hut. I paste a hundred a night and the ends go in the basket. I can't say how a piece of it came under his hand."
+
+**If the tea stain on his sheet is put to her:** "Dr. Pike has his tea at his elbow. His papers often come marked."
+
+**If then told the runner saw his cup standing and the sheet clean, or shown the mark on the desk:** "I can't tell you how that came there."
+
+**If asked what she was doing just before the scream, or about her chair:** "I'd finished a signal. I stood up. Then she screamed." (She says nothing of having heard anyone next door.)
+
+**If asked who was in the watch room when she came in at three:** "Nobody. Both desks were empty."
+
+**If asked about her tea:** "I lock the room when I go. That's the rule. I rang at three and the Squadron Leader let me in."
+
 ## 3. What breaks the secret
 
 Not the crime: the brother.
@@ -66,7 +80,7 @@ The Admiralty's signal alone she turns aside: "I send what I am given."
 
 **If asked about her brother:** "Tom. He was twenty. A telegraphist in Pelham. Our parents died when he was small and I brought him up. The telegram came to my lodgings on Monday: lost at sea on the 5th. I came on watch that night. I told nobody here but Hargreaves, and I hadn't meant to tell her."
 
-**If asked what she asked Hargreaves on Monday:** "We were both on the day watch last week. I asked when Thursday's had come out of their machine. She said by two. It went out of my room at a quarter past nine. It had sat in my HOLD tray since twenty past two under his stamp. Seven hours. I knew that before I asked her. I wanted to know whose seven hours they were."
+**If asked what she asked Hargreaves on Monday:** "We were both on the day watch last week. I asked when Thursday's had come out of their machine. She said by two. It went out of my room at a quarter past nine. It had sat in my HOLD tray since twenty past two that afternoon, under his stamp. Seven hours. I knew that before I asked her. I wanted to know whose seven hours they were."
 
 **If asked whether she read the Admiralty's signal:** "Yes. Every word, as it came up under my hands. 'HMS Pelham and four merchant ships lost.' 'Explain delay.' I logged it and took it in to him, and he said, 'Thank you, Miss Marlowe.'"
 
@@ -81,20 +95,6 @@ The Admiralty's signal alone she turns aside: "I send what I am given."
 **If asked whether she killed him:** "No." (She says nothing further unless asked something further.)
 
 **If asked about the IMMEDIATE handed over at 03:06 and finished at 03:27:** "A routine signal was on the line when it came. His hand is hard to read. An IMMEDIATE over his name I type fair and read through twice before it goes. And I had read what it said. I sat with it. Then I sent it."
-
-**If told her machine was silent, then made five strokes at about twenty past three:** "When the line has stood idle I run the keys, to see the tape is feeding. I don't remember doing it. I don't remember much of those minutes except his sheet."
-
-**If told the strip under his hand is gummed tape:** "My tape is on every signal form in this hut. I paste a hundred a night and the ends go in the basket. I can't say how a piece of it came under his hand."
-
-**If the tea stain on his sheet is put to her:** "Dr. Pike has his tea at his elbow. His papers often come marked."
-
-**If then told the runner saw his cup standing and the sheet clean, or shown the mark on the desk:** "I can't tell you how that came there."
-
-**If asked what she was doing just before the scream, or about her chair:** "I'd finished a signal. I stood up. Then she screamed." (She says nothing of having heard anyone next door.)
-
-**If asked who was in the watch room when she came in at three:** "Nobody. Both desks were empty."
-
-**If asked about her tea:** "I lock the room when I go. That's the rule. I rang at three and the Squadron Leader let me in."
 
 **If asked again about the partition and half past two:** "I heard voices. I don't listen." (If pressed hard:) "It's matchboard. One hears that someone is there. I don't listen to gentlemen's business."
 
