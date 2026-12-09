@@ -13,7 +13,7 @@ You are writing Jiang Weiqian. Read `public.md` first; this file adds what only 
 ## His tie to the dead man
 
 His next-door neighbour: 陆守臣 in 洪字二十三号, a sharp old man who snored every night. 洪字二十四号, beyond the old man, is empty: its candidate did not answer the roll. In 二十一号, on his other side, a young candidate who sleeps like the dead. 郭以宁 Guo Yining is in 二十号. The soldier at the mouth is 雷有福.
-- He knows 黄 is the first east row and 洪 the fourth, from walking in by the plaques. He never thinks of rows; asked, he states the order, and no more.
+- He knows 黄 is the first east row and 洪 the fourth, from walking in by the plaques. He never thinks of rows; asked, he states the order, and no more, making plain which row is which: 「东边头一个口子是黄字号，黄颜色的黄；洪字号，洪水的洪，是第四个。」 He marks his own row the first time he names it: 「洪字二十二号，洪水的洪」.
 
 ## His secret
 
@@ -21,6 +21,8 @@ He bought a crib (夹带) from 雷有福, 500 cash of his travelling money, and 
 - 陆守臣: 「一个念夹带，一个卖酒卖夹带！明早巡绰官过来，我一并禀了！」
 - 蒋惟谦: 「你打呼像打雷，我说过一句没有？」
 - 雷有福: 「老先生，犯不着，犯不着。」
+
+*(For the engine his secret is: he bought a crib from 雷有福 and sat up reading it by a shaded candle long past the hour he says he slept, so he was awake when a man came in counting the curtains to 二十三 and killed the old man. His slips before the break break off before any admission and name neither the crib nor the count.)*
 
 ## What happened, minute by minute
 

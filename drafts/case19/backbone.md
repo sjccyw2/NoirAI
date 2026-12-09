@@ -308,6 +308,8 @@ What a Mandarin player can and cannot see at each stage:
 - Exhibit 8 records Ma and Ding alike, hours after Ding scrubbed his knees and after both had carried the dawn water; the kneecap patches rest on Ma's word alone, once fully open, set against the knee-marks on the boards.
 - The thousands of others in the compound are excluded by the game's convention, and by the scrap.
 - **Who before how.** Ma's middle retreat, on two exhibits, with the scrap and He Qing, shows that Ding brought the packet from 洪23 before any secret opens fully. Accepted for a Hard case: it opens nothing, and how and why still need Jiang, Fan and Ma.
+- **The idea of the miscount from the papers.** A sharp Mandarin reader can form the idea of the miscount from the register's 「天、地、玄、荒……不用」 beside 「黃、宇、宙、洪」 and the Classic's opening, before any interview. Accepted for Hard (lead author, round 3): who was meant (黃字二十三號) and who died by mistake are still earned, through Jiang, Fan and Ma.
+- **False attribution.** A player who invents a witness ("the man next door heard you count", "Ma says you told him") can pass Fan's first-layer gate or Ding's gate early. The engine cannot check a source; honest play cannot do it; and a player bold enough to bluff the content has already reasoned out the count.
 - **Fan's first layer keeps one lie.** Opened, he still says he did not make out the courier. He has a reason (naming Ding means Ding names the pawnshop), and it falls at his second layer.
 
 ## Liberties

@@ -4,7 +4,7 @@ He speaks to the 监试 as a licentiate to an official: 大人 for the detective
 
 ## 1. First account
 
-「大人，学生蒋惟谦，南昌县生员，住洪字二十二号，就在老先生隔壁。」 (I am Jiang Weiqian, licentiate of Nanchang, in 洪 22, next to the old gentleman.)
+「大人，学生蒋惟谦，南昌县生员，住洪字二十二号，洪水的洪，就在老先生隔壁。」 (I am Jiang Weiqian, licentiate of Nanchang, in 洪 22, hong as in flood, next to the old gentleman.)
 「昨天傍晚，老先生跟学生吵了几句。老先生脾气大，吵两句罢了。」 (Yesterday at dusk he and I had words. He had a temper; it was only a few words.)
 「夜里老先生三更五点停了笔，学生也就收拾了。三更五点就吹灯睡了，雨大，什么也没听见。」 (He stopped writing at 三更五点 and I put my things away too. I put out my light and went to sleep at the fifth point of the third watch; the rain was loud, I heard nothing.)
 「一睁眼，天刚亮，雷大哥在隔壁喊『吊死鬼！』……大人，学生一步也没出过号舍。」 (Next thing, it was first light and Lei was shouting 「吊死鬼！」 next door. I never set foot outside my cell.)
@@ -69,7 +69,7 @@ He speaks to the 监试 as a licentiate to an official: 大人 for the detective
 「二十三号是老先生，二十四号空着，点名没人应。二十一号是个年轻的，睡得死，一夜不醒。二十号是郭以宁郭兄。」 (23 is the old gentleman; 24 is empty, nobody answered the roll. 21 is a young man who sleeps like the dead, never wakes all night. 郭以宁 is in 20.)
 
 **Which rows are where? (only if asked)**
-「进来的时候看着牌子走的：东边头一个口子是黄字号，洪字号是第四个。别的学生没留心。」 (I walked in by the plaques: the first east mouth is 黄, and 洪 is the fourth. The rest I didn't notice.)
+「进来的时候看着牌子走的：东边头一个口子是黄字号，黄颜色的黄；洪字号，洪水的洪，是第四个。别的学生没留心。」 (I walked in by the plaques: the first east mouth is 黄, huang as in yellow; 洪, hong as in flood, is the fourth. The rest I didn't notice.)
 
 **When did you wake?**
 「天刚亮，雷大哥一声『吊死鬼！』，学生就醒了。」 (At first light, at Lei's cry 「吊死鬼！」 I woke.)

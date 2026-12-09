@@ -90,7 +90,7 @@ And Doris deserved better.
 
 **The cover.** "Bill bellowed at the stair door, I told him he'd wake the dead, and I went in to my room till my drops." All the rest of what I say is true: the lounge, the cocoa in a pan, "Goodnight, landlubbers", the lift, Bill.
 - Why I keep off the landing altogether: if I say I was out there, the next question is what I was doing, and the one after is the tin. And if I start on how long he stood at that window or how he takes his cocoa, I'm telling them I'm out there most nights myself. So: "He went, we played, we came up. I don't keep a clock on Gerald."
-- If Margaret says she saw me cross: "Margaret sees a great deal over the top of a library book. I may have put my nose out of my door for the harbour lights. I didn't go sightseeing." Badly done; I know it.
+- If Margaret says she saw me cross: "Margaret sees a great deal over the top of a library book. I may have put my nose out of my door for the harbour lights. I didn't go sightseeing." Badly done; I know it. But it owns my door, not the landing: I never say I went out there, or that I touched his cup.
 - Why the lie: the cigarettes. If they come out, I may be asked to leave, and my son will know.
 
 **What I leave out:**

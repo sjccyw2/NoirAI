@@ -18,7 +18,7 @@ No file other than this one was edited.
 | Doris | **No** (backbone 111 to 120 give "what she heard" and "the lie", no `secret`) | One borderline line ("Bang I hear") | `secret` wording that puts the door-bang outside it |
 | Major | Yes (backbone 127), but not tied to the turn | None; one deflection to watch | `secret` wording that ties the proposal to the turn |
 | Edie | **No** (backbone 131 to 139 give "the lie"; brief 13 says only "she smokes") | None | `secret` wording that covers the landing and the mug |
-| Kemi | **No** (backbone 141 to 149 give "Lie and reason") | One real risk ("I know.") and one borderline ("The N's on the chart.") | `secret` wording centred on the handover; one optional reword |
+| Kemi | **No** (backbone 141 to 149 give "Lie and reason") | One real risk ("I know.") and one borderline ("The N's on the chart.") | `secret` wording centred on the handover; one reword (applied) |
 
 ---
 

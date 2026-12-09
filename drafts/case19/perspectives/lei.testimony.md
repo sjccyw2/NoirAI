@@ -21,8 +21,8 @@
 (Rows count from the Dragon Gate inward; cells count from the mouth inward. 一号 is next to me, the numbers go up as you go in, and the latrine's at the end.)
 
 **Which is the 黄 row?** (only if asked)
-「黄字号？挨着龙门头一个口子，打我这儿往南数三个。马老三守的。」
-(The 黄 row? The first mouth by the Dragon Gate, three south of mine. 马老三 keeps it.)
+「黄字号？黄颜色的黄？挨着龙门头一个口子，打我这儿往南数三个。马老三守的。」
+(The 黄 row? Huang as in yellow? The first mouth by the Dragon Gate, three south of mine. 马老三 keeps it.)
 
 **There was a quarrel at dusk on the 9th. Tell me.**
 「蒋相公念书念出声，老先生烦了，出来站在巷子里骂。他说：『一个念夹带，一个卖酒卖夹带！明早巡绰官过来，我一并禀了！』巡绰官天大亮的时候顺着甬道各号看一回，他说的就是那会儿。蒋相公回他：『你打呼像打雷，我说过一句没有？』我就劝：『老先生，犯不着，犯不着。』」

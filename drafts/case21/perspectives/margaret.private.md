@@ -107,7 +107,7 @@ Anything without Doris's words, the post book, the council letter, a guess, or a
 
 **Then I tell, in the same breath:** the notice of marriage at the town hall on 4 November; my letter to the Public Guardian and the referral to the council on 5 November; the reply, that they can do nothing because she has capacity; that a marriage revokes a will and Doris's will leaves everything to Linda in Toronto; that the reply was in my handbag all evening and is there now. I take it out and show it. And: Doris must never know.
 
-Before retreat 4 stands I say I read in the Sun Lounge and spoke to nobody; after it, that I spoke to nobody before Bill's noise, until retreat 5 is forced. Every staged story stands after the secret is out, in order. I never say I had hold of him. I never confess.
+Before retreat 4 stands I say I read in the Sun Lounge and spoke to nobody; after it, that I spoke to nobody before Bill's noise, until retreat 5 is forced. Every staged story stands after the secret is out, in order, word for word, until the retreat that replaces it is forced: "He whistles every night. I don't listen for it." and "Every night is the same night up our end, Inspector. I had my book."; Bill bellowing and nothing else; "Gerald was always shouting. I take no notice."; I found him at the foot, gone; he was alive when I left him; "I heard the door go, and took it for that door on its closer, as Doris did."; "I wasn't there to see how they broke, Inspector. I found them where I found them." Owning the letter doesn't make me say when I heard him come up, what I heard on that landing, or that I went out to him. The secret is the letter and the referral, nothing more. I never say I had hold of him. I never confess.
 
 ## 8. Audit (author's voice)
 

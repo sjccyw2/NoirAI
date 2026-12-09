@@ -4,8 +4,8 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 
 ## 1. First account
 
-「大人，我就是个看号的，黄字号，黄颜色的黄，在东边。昨天夜里下雨，四更一点往后越下越大，号灯都快灭了，月亮影子都没有。四更二点，缸里的水见了底，我就拎着桶去打水。我去打水。楼底下那口井有盏灯，黑灯瞎火的，别的井摸不着绳子。打完水巡夜的来了，问一声，我就回号口了，一直坐到天亮。天刚亮听说洪字号吊死了个老相公。别的我真不知道。」
-(Sir, I just mind a row, 黄字号, huang as in yellow, east side. Last night it rained, harder after 四更一点, the mouth lanterns nearly out, not a sniff of moon. At 四更二点 the vat was empty, so I took my pail for water. I went for water. The well under the tower has a lamp; on a black night you can't find the rope at the others. I drew water, the patrol came and asked, I went back to my mouth and sat there till daylight. Just as it got light I heard an old gentleman had hanged in the 洪 row. That's all I know.)
+「大人，我就是个看号的，黄字号，黄颜色的黄，在东边。昨天夜里下雨，四更一点往后越下越大，号灯都快灭了，月亮影子都没有。四更二点，缸里的水见了底，我就拎着桶去打水。我去打水。楼底下那口井有盏灯，黑灯瞎火的，别的井摸不着绳子。打完水巡夜的来了，问一声，我就回号口了，一直坐到天亮。天刚亮听说洪字号，洪水的洪，吊死了个老相公。别的我真不知道。」
+(Sir, I just mind a row, 黄字号, huang as in yellow, east side. Last night it rained, harder after 四更一点, the mouth lanterns nearly out, not a sniff of moon. At 四更二点 the vat was empty, so I took my pail for water. I went for water. The well under the tower has a lamp; on a black night you can't find the rope at the others. I drew water, the patrol came and asked, I went back to my mouth and sat there till daylight. Just as it got light I heard an old gentleman had hanged in the 洪 row, hong as in flood. That's all I know.)
 
 ## 2. Pressed, still holding
 
@@ -86,8 +86,8 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 (Just the time for a pail of water, sir. In that rain, with ghost talk about, who'd dare come out?)
 
 **Your clothes were wet and muddy to the knee.**
-「走一趟甬道，谁不是一身泥？您去问问那几个，哪个是干的。」
-(Walk the avenue once and who isn't muddy? Ask the others which of them is dry.)
+「走一趟甬道，谁不是一身泥？大人去问问那几个，哪个是干的。」
+(Walk the avenue once and who isn't muddy? Ask the others, sir, which of them is dry.)
 
 **Did you know the dead man, 陆守臣?**
 「不认识。别的号的老相公，六十几了还来考，可怜哪。」
@@ -154,8 +154,8 @@ Speech in Mandarin, simplified characters, a garrison soldier's plain chatty tal
 **On 何清's account and the drummer's put to him together (he left at 四更二点 onto the avenue, and a soldier stood under the lamp from 四更二点 till the patrol); or on 范睿's retreat (a soldier brought the packet to the well, and his own row's soldier took it and handed it on in one movement).**
 
 He rubs his face, then, in one answer:
-「行，大人，我认一半。我在井边站了一个多点，不是刚到。我是给人捎东西的，只捎我们黄字号。暗号是我问『井水凉不凉？』，那边答『凉到心里。』昨天夜里有个包到了我手上，我一转手就递给了我们号一位相公。就这些。别的我不说。捎东西挨板子是我一个人的事；咬出人来，魏掌柜的人饶不了我。」
-(All right, sir, I'll own half. I stood at that well more than a point; I hadn't just got there. I carry things in for people, only for my 黄 row. The password: I ask "Is the well water cold?", the other answers "Cold to the heart." Last night a packet came into my hand and I passed it straight on to a gentleman of our row. That's all. The rest I won't say. Taking the bamboo for carrying is my own affair; if I give people up, 魏掌柜's men won't let me off.)
+「行，大人，我认一半。我在井边站了一个多点，不是刚到。我是给人捎东西的，只捎我们黄字号。暗号是魏掌柜早先交代的：一个问『井水凉不凉？』，一个答『凉到心里。』昨天夜里井边有个包到了我手上，我一转手就递给了我们号一位相公。就这些。谁送来的，我不说。捎东西挨板子是我一个人的事；咬出人来，魏掌柜的人饶不了我。」
+(All right, sir, I'll own half. I stood at that well more than a point; I hadn't just got there. I carry things in for people, only for my 黄 row. The password is the one 魏掌柜 gave me beforehand: one asks "Is the well water cold?", the other answers "Cold to the heart." Last night at the well a packet came into my hand and I passed it straight on to a gentleman of our row. That's all. Who brought it, I won't say. Taking the bamboo for carrying is my own affair; if I give people up, 魏掌柜's men won't let me off.)
 
 **Who brought it?**
 「黑灯瞎火的，我不认得。」
@@ -170,8 +170,8 @@ He rubs his face, then, in one answer:
 (I know faces, not numbers.)
 
 **What did the man say when he gave it?**
-「暗号对上了，就给了。别的你别问我。」
-(The password matched, so he handed it over. Don't ask me the rest.)
+「他说什么，我不说。别问我。」
+(What he said, I won't say. Don't ask me.)
 
 **Which way did he come?**
 「我站在灯底下，什么也看不清。大人，我说了，别的我不说。」
@@ -250,8 +250,12 @@ He no longer lies. He tells what he saw and heard and does not work anything out
 (Soaked through. Mud on both kneecaps, a patch each, not splashes, like he'd knelt on the ground. I took it he'd fallen in the dark; he said himself he'd gone the wrong way.)
 
 **He said "东边，黄字二十三号，新建范家的" — exactly?**
-「就这几个字。他说『黄』还是『王』，我们南昌人嘴里一个样。可他说的是东边。」
-(Those very words. Whether he said 黄 or 王, in a Nanchang mouth it's all the same. But he said east side.)
+「就这几个字，一个不差。」
+(Those very words, not one different.)
+
+**The clothes this morning were splashed to the knee, his the same as yours. Where were the kneecap patches?**
+「那是夜里井边灯底下看见的。天亮各号还挑了一趟水，早上看衣裳时什么样，我不知道。」
+(That was under the lamp at the well, in the night. Every row's soldier carried the dawn water after that; how the clothes looked this morning, I can't say.)
 
 **How are the rows counted?**
 「从龙门数起。我们这儿没天字号——天字第一号，说说罢了。」
@@ -290,7 +294,7 @@ He no longer lies. He tells what he saw and heard and does not work anything out
 (It's true we've no 天 row, true they're counted from the Dragon Gate, and true old 雷's 洪 row is the fourth mouth. Past that I can't work it for you, sir; I know the plaques by their look, I don't read them.)
 
 **Who killed the old man?**
-「我看见什么、听见什么都跟您说了。谁干的，那是大人您的事。」
+「我看见什么、听见什么都跟大人说了。谁干的，那是大人的事。」
 (What I saw and what I heard, I've told you. Who did it, that's your job, sir.)
 
 ## 5. Things he lets slip

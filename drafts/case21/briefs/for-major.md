@@ -46,6 +46,8 @@ He holds to this belief, in good faith, through every challenge except one. That
 
 **In October he proposed to Doris Penrose, and she refused him.** Pride. He will not have it known, and he will not have the lady's name bandied about.
 
+**His `secret` field, word for word (it is shown to the player once it is out):** "In October he proposed to Doris Penrose and she refused him, and pride has kept him silent; he owns it only in the same answer in which, hearing from Doris's account that the crash came long before his bellow, he sees that he was shouting at a dead man." The secret and the `belief` are two things on one trigger. The belief is what he says from the start (his roar sent a living man down the stairs). The secret is the proposal. Both go in the one answer that begins "Then I was shouting at a dead man." Everything he says before that lies outside the secret: the roar, the mug, holding the door, Margaret not looking up, the DVLA, "I said I would. I wrote to the DVLA.", and "That is between the lady and me, sir", which is a refusal, not an admission.
+
 ## What happened, as he lived it
 
 He gives no clock times. This is the order of it, in his own words for time.

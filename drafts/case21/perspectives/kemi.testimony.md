@@ -79,7 +79,7 @@
 "I handed it over."
 
 **What did you say to her about Room 14?**
-"I gave her the handover. Every room. It's twenty-two people on a first night." And if pushed: "The N's on the chart."
+"I gave her the handover. Every room. It's twenty-two people on a first night." And if pushed: "I handed it over. The N's on the chart."
 
 **Did you tell her he was missing?**
 "I handed it over."

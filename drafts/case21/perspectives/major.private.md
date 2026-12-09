@@ -101,7 +101,7 @@ He was brave, in his way. I'll say that. Wouldn't wear a pendant, wouldn't carry
 There's no cover story. I've told the truth: I roared at him and he went down. I'll tell anyone who asks, and I'll describe it as I see it.
 
 What I keep back:
-- **The proposal, and Doris's no.** Pride, and the lady's name. To anyone who guesses it or says Doris told them: "That is between the lady and me, sir."
+- **The proposal, and Doris's no.** Pride, and the lady's name. To anyone who guesses it or says Doris told them: "That is between the lady and me, sir." That's a refusal, not a yes. It comes out only in the same breath as the other thing, when Doris's account shows me I was shouting at a dead man, and never on its own.
 - **Why I went along the corridor.** I'll own the DVLA with pleasure: "They've written back. They're looking into it." But asked why I went to his door, only: "We had words most nights. I had more to say." The part about Doris, about him treating her right, belongs with the proposal.
 - **Why I never reported him over her money.** "I said I would. I wrote to the DVLA." The why of it gives away the proposal.
 
