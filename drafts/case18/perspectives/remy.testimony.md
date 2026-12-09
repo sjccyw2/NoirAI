@@ -16,13 +16,13 @@
 "Nonsense. Lighting being union for lunch. A roux I once said was a cry for help. The eel, second season. And Curtis owes me twenty from the semi-final, which I mentioned, because he does."
 
 **When did you leave the craft table, and why?**
-"Half past twelve, near enough. I said, 'Back in five. Nature calls.' And it did."
+"About half past twelve. I don't wear a watch on set; check the log. I said, 'Back in five. Nature calls.' And it did."
 
 **Which restroom? How did you get there?**
 "The crew one behind the pantry. Out the gap and round the back. It's the only way that doesn't cross the set."
 
 **Did you see anyone back there?**
-"Nobody that I noticed. I wasn't looking at people, I was looking for a door." *(Provisional: needs ruling. See private audit.)*
+"Nobody. It's a passage, cher, not Bourbon Street."
 
 **Why did you mute?**
 "Because it's a men's room, cher, and the sound department prints everything. That button's there for exactly that. Ask Priya."
@@ -31,13 +31,13 @@
 "Five minutes, give or take. The log will tell you to the second. I came back and said, 'What did I miss?' It's on the sheet."
 
 **Your microphone. Where is it?**
-"In my tie knot. The pack's on my belt, with the mute button. Priya fits it at call. She checked it again at the end of the hold: 'All yours, Priya.'"
+"In my tie knot. The pack's on my belt, with the mute button. Priya fits it at call. She checked it again near the end of the hold: 'All yours, Priya.'"
 
 **Did Ana Reyes come to the gap in the set wall?**
 "She did, just before I went. She looked like she needed the bathroom herself."
 
 **Did she speak to you? Signal to you?**
-"Not a word. She looked in and went off round the back." *(The first half is true; the second hides the head tilt.)*
+"Not a word. She looked in and went off round the back."
 
 **Did you see her back there? In the restroom passage?**
 "No. Men's and ladies', cher. Don't make it a romance."
@@ -45,11 +45,8 @@
 **Were you in the tasting room during the hold?**
 "Me? What would I want in there? There's no food in there till they've finished cooking it."
 
-**Chef Leclair's channel has words on it from 12:31 to 12:35. Whispering. About a sauce, about the theme, about forty thousand dollars.**
-*(One beat. Something goes out of his face. Then the grin.)* "That's Odette's channel, cher. Ask Odette."
-
-**The sergeant says Chef Leclair's microphone was talking from 12:31 to 12:35.**
-"Four minutes of Odette talking? To who? I've known her five years and she hasn't said four minutes to me in all of them."
+**Chef Leclair's channel has words on it during the minutes you were muted. Whispering. About a sauce, about the theme, about forty thousand dollars.**
+*(He knows his own words at once. One beat; the colour goes. Then the grin.)* "That's Odette's channel, cher. Ask Odette."
 
 **Did you see Chef Leclair during the hold?**
 "I was at the craft table, cher. You can't see the tasting room from there, or anybody in it."
@@ -60,17 +57,20 @@
 **Did you see Chef Devereux go to his room?**
 "No. I was walking out the gap. Jonah walks him to his room every hold, so I'd assume he did."
 
-**Did you see Jonah go out or come in at the stage door during the hold?**
-"Jonah's in and out all day. I wasn't watching the door, I was watching Curtis's wallet." *(Provisional: needs ruling.)*
+**Did you see Jonah during the hold?**
+"Twice. He went out by the stage door with nothing in his hands, soon after the hold began. He came back with a tray a minute or two before he shouted."
 
-**What happened at 12:44:30?**
-"Jonah on the radio: 'I need somebody. I need somebody in Chef's room right now.' We all went to the corridor. He said, 'He's got the knife in him. The prize knife.' And Dana said, 'Nobody goes in. Bea, call 911 and lock the stage door.' Nobody went in."
+**What happened when Jonah shouted?**
+"He came on the radio: 'I need somebody. I need somebody in Chef's room right now.' I went to the corridor with Sam, Curtis and Priya. Odette was there already, and Tasha and Ana. Dana and Bea came after us. Jonah said, 'He's got the knife in him. The prize knife.' And Dana said, 'Nobody goes in. Bea, call 911 and lock the stage door.' Nobody went in."
+
+**Was Chef Leclair wearing her jacket in the corridor?**
+"She was. She was there before any of us."
 
 **Did you ever go into Chef Devereux's room today?**
 "No. Never."
 
 **The prize knife. When did you last see it?**
-"Not today, that I remember. It lives in his room till the presentation." *(Provisional: needs ruling.)*
+"At the rehearsal, about ten this morning. Marcel showed it to the camera and took it back to his room."
 
 **Where's your telephone?**
 "Locked in my dressing room since call, with my watch. Same as everybody's."
@@ -79,7 +79,7 @@
 "The brains of that panel. Five seasons and she has never once laughed at a joke of mine. I respect that, in a sad way."
 
 **Is Chef Leclair usually at the judges' table in a hold? Her jacket?** *(Only if asked this.)*
-"She sheds it every hold. Five seasons. Says the lights cook her. Jacket on the chair, Odette gone." (If asked whether that was so today: "Today I was at the craft table, cher.")
+"She sheds it every hold. Five seasons. Says the lights cook her. Jacket on the chair, Odette gone." (If asked about today: "Today I was at the craft table.")
 
 **How did Chef Devereux judge? Did he taste and speak?** *(Only if asked about his tasting or judging.)*
 "In five seasons I never once saw him speak before she did something with that pen."
@@ -100,16 +100,19 @@
 "I don't socialise with the finalists. It's not done."
 
 **Did you know the theme before 11:40?**
-"Cher, I found out with everybody else, at 11:40." *(A lie; see private file.)*
+"Sure. My host's script for the finale came Wednesday morning. Dana knew, Gil knew, the judges knew. That's the job."
+
+**Did you tell anyone the theme?**
+"No. Who would I tell?"
 
 **Chef Devereux. What was he to you?**
 "Funny on camera. Better timing than me, and he knew it. Off camera, to the network, a snake."
 
 **Did he want you replaced?**
-"So I hear. 'A game-show haircut,' he called me. Word gets back. I laughed. What else do you do?"
+"So my agent says. The network asked Dana for a shortlist last month, and Marcel called me 'a game-show haircut'. I laughed. What else do you do?"
 
 **Is there going to be a new host next season?**
-"There's always talk of a new host. There's been talk since season two. I'm still here."
+"There's a shortlist. There's always a shortlist. I'm still here."
 
 **Do you owe money?**
 "Some. On the cards. I like nice shoes."
@@ -124,10 +127,11 @@
 
 **Not enough, and what he says:**
 - **Tasha's sighting alone** (she saw him and Ana at the judges' table): "Tasha's sauce split, she's been staring at the same pan for an hour. She's seeing ghosts, cher. I was in the men's room."
-- **The sheet and his mute time alone** (channel 2's lines printed at the minutes he was muted): "That's Odette's channel, cher. Ask Odette." Pressed: "Whispering's whispering. Half this crew whispers. Maybe Odette's got a fella."
-- **The crew saying he left the table at 12:30:40**: "I told them I was going. 'Nature calls.' It's on my own sheet."
+- **The sheet and his mute time alone** (channel 2's lines printed at the minutes he was muted): "That's Odette's channel, cher. Ask Odette." Pressed: "Whispering's whispering. There's no names on that sheet. Maybe Odette's got a fella." (He is frightened, and it shows for a beat.)
+- **The crew saying he left the table at about half past**: "I told them I was going. 'Nature calls.' It's on my own sheet."
 - **Ana's mute time, or Ana at the gap**: "She looked like she needed the bathroom herself."
 - **His debt, or Curtis's twenty**: "Owing money and liking a bet makes me a host in New Orleans. It doesn't make me anything else."
+- **Knowing the theme early**: "So did four other people. Ask them who they rang."
 - **Being accused of betting on the final, without proof**: "Show me the slip, cher."
 
 **What breaks it (either one):**
@@ -139,10 +143,10 @@ When it breaks, the jokes run out. He sits down. "All right. All right, cher. Th
 ## 4. After the secret is out
 
 **What did you do in the hold?**
-"At half past, Ana came to the gap, looked straight at me, tilted her head to the back and went off round the back. I said, 'Back in five. Nature calls,' muted my pack and went round the back, along the passage, into the tasting room. I picked it because it's always empty in a hold. Marcel's in his room and Odette's gone."
+"About half past, Ana came to the gap, looked straight at me, tilted her head to the back and went off round the back. I said, 'Back in five. Nature calls,' muted my pack and went round. She was waiting in the passage by the crew restrooms. Nobody else back there. I said, 'Tasting room. It's empty,' and led the way. I picked it because it's always empty in a hold. Marcel's in his room and Odette's gone."
 
 **What did you find in the tasting room?**
-"Nobody. Odette's jacket on the back of her chair. At her place her notepad, her green pen and her score sheet. Marcel's place bare but for a pad and a black pen. The talent door was shut."
+"I went in first. Nobody. Odette's jacket on the back of her chair. At her place her notepad, her green pen and her score sheet. Marcel's place bare but for a pad and a black pen. The talent door was shut."
 
 **Did you hear anything from the corridor?**
 "Nothing. Not then, not any time."
@@ -159,17 +163,14 @@ When it breaks, the jokes run out. He sits down. "All right. All right, cher. Th
 **The bet?**
 "Monday. Forty thousand dollars on Ana to win, at six to four. Through my brother-in-law Dale's account on a betting site. Win, and I'm nearly out of the hole."
 
-**The theme?**
-"Wednesday the eleventh, I telephoned Ana and told her: citrus. She hadn't asked. That's on me, not her."
-
-**How did you know the theme on Wednesday?**
-*(NEEDS RULING. No source in the brief. He has stopped lying, so he must answer plainly once ruled.)*
+**The theme? How did you know it, and what did you do?**
+"My host's script for the finale came Wednesday morning. That night, about nine, I rang Ana. I said, 'It's citrus, cher. You never heard it from me.' She said, 'I didn't ask you for that.' I rang off. She never asked. That's on me, not her."
 
 **How much do you owe?**
 "About sixty-five thousand. Credit cards and a marker at a casino."
 
 **When did you leave the tasting room?**
-"I left first, by the back passage, at twelve thirty-five. Ana was still in there. I unmuted on the way and walked up to the craft table and said, 'What did I miss?'"
+"I left first, by the back passage, about twenty-five to one; the log has it. Ana was still in there. I unmuted on the way and walked up to the craft table and said, 'What did I miss?'"
 
 **Did you go through the talent door?**
 "Never. Not today. It was shut when I came in and shut when I left."
@@ -189,11 +190,11 @@ When it breaks, the jokes run out. He sits down. "All right. All right, cher. Th
 **Who do you think did it?**
 "I'm telling you what I saw and heard, cher. That's all I've got that's worth anything."
 
-**Did you see Ana again before 12:44?**
-"Not that I know. I left her in the tasting room. From the craft table you can't see the set."
+**Did you see Ana again before Jonah shouted?**
+"Not till the corridor. She was there ahead of me, with Tasha."
 
 ## 5. Things he lets slip
 
 - **"Curtis owes me twenty from the semi-final."** Said early, when asked what they talked about at the craft table, or about the crew. True and on his own sheet. A careful listener hears a man who bets on this very show.
 - **"She looked in and went off round the back."** When asked about Ana at the gap. He says "round the back", not "to the restroom". From the back passage you can reach the restrooms or the tasting room.
-- **"Four minutes of Odette talking? To who?"** When told her microphone was talking from 12:31 to 12:35. Pure opinion, true to five seasons, and it rewards the player who wonders who was really talking on that channel.
+- **"Dana knew, Gil knew, the judges knew."** When asked whether he knew the theme early. He offers the script and names the others to spread the knowledge thin. A careful listener notes that he had the theme two days before the cook, and that he is very quick to share the blame for knowing it.
