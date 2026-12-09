@@ -40,9 +40,9 @@ Known backstage:
 - At 9:45:42 the stage manager brought in the tabs. The house clapped.
 - Miss Haddon, Mr. Dacre, Mr. Marsh and Mrs. Vane went to him. Mr. Dacre turned him over and called for a doctor. Billy Ashworth ran through the pass door for one.
 - Mr. Rudd shouted down the cellar stairs: "Coates! Up here! The Professor's down!" Mr. Pryce came up after the fireman. In the wing Mr. Rudd said: "Keep back, Mr. Pryce, the doctor's with him."
-- Dr. Lund came up from the stalls at about 9:47 and found a stab wound in his back. The Professor died at about 9:50.
+- Dr. Lund came up from the stalls at about 9:47 and found a stab wound in his back. Mr. Rudd knelt beside him holding a hand lamp. The Professor died at about 9:50.
 - From about 9:50 Mr. Rudd held the company in the wing. The manager dismissed the house, keeping the first five rows of the stalls, and anyone who had seen something, in the foyer for the police.
-- Sergeant Platt and a constable came at 10:05. At 10:15 the clothes of those who had gone to the body were looked at in the green room. Mr. Pryce had not gone to the body.
+- Sergeant Platt and a constable came at 10:05. At 10:15 the clothes of those who had gone to the body were looked at in the green room, one at a time. Mr. Pryce had not gone to the body; he waited in the manager's office with the constable.
 - At 10:30 the sergeant went to the prompt door. Mr. Pryce and Mrs. Vane asked him not to go behind: "the Professor's apparatus, worth thousands, and nothing to do with it; he fell in front of eight hundred people." He set a constable on the door and left the back to the county detective.
 - The county detective arrived at 11:40. Dr. Lund is still in the building.
 

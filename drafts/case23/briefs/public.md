@@ -1,6 +1,6 @@
 # Case 23: the public brief
 
-What every one of the five suspects knows. Nothing here is hidden from anyone. Where the backbone does not settle something every author will need, it is marked "not settled".
+What every one of the five suspects knows. Nothing here is hidden from anyone.
 
 ## The place and its rules
 
@@ -18,7 +18,10 @@ The *Bellport Morning Ledger*, Ledger Square, Bellport, a Great Lakes steel city
 - **The switchboard.** A manual cord board in the lobby; the night operator is Agnes Toll. Every call to or from an extension goes through it. Brice's wall line is direct and does not.
 - **The safe.** By custom on election night each ward leader at the party lodges a sealed envelope with Mae, the precinct workers' money, "to be called for". Mae logs each in and out. Nobody opens them.
 - **Trade words** (as the composing foreman, Frank Dolan, would put them): a *take* is a sheet of copy sent down as it is written; *standing type* is set and kept for later; a *page proof* is a print pulled off the locked page; a *replate* means remaking a page for the next run and melting whatever is killed. On election night this plant takes about eighteen minutes from a locked page to papers off the press.
-- **Not settled:** what can be heard through Brice's door, from the corridor or the stair; how far the anteroom is from the board room; the length of the private stair. Do not state these until the lead author rules.
+- **What carries through Brice's door.** A voice raised inside can be heard, and its words made out, in the last eighteen feet and at the foot of the private stair; ordinary talk is a murmur there. Nothing said in the office carries round the blind corner to the alcove, the corridor or the newsroom.
+- **The private stair** is one straight, narrow flight of twenty-two steps with a door at each end: half a minute for a man taking it steadily.
+- **The fourth floor.** The front stairs and the elevator come up at the west end, by the board room. The anteroom is at the far east end, about a hundred feet along the corridor, half a minute's walk. With its corridor door shut the anteroom is quiet; the party is a murmur.
+- **Mr Wheelock's study** has his own direct outside line, dialled, not through the switchboard; nothing records its calls. The anteroom line (402) and Mae's (401) are extensions and go through the switchboard.
 
 ## The people
 
@@ -47,9 +50,9 @@ And the night:
 - The *State* edition went to press at 9:38: CLOSE RACE.
 - At 11:31 Bulletin 8 put Sloane ahead. At 11:34 the *Ledger*'s desk called the race for Sloane. At 11:40 the AP called it; at 11:45 WBEL projected it. From then on everyone in the building, of both camps, took it that Grady had lost.
 - The *Election Extra* went to press at 11:58, and copies came up to the party and the newsroom at about 12:02: **SLOANE OUSTS GRADY**. It was on the street at 12:05.
-- At 12:33 the Board issued Bulletin 11, the correction. The news reached the newsroom by telephone from City Hall at 12:33, and the board room, by Leon, between 12:34 and 12:36. Grady was re-elected.
-- At 12:41 Gus Lindqvist, the night editor, found Russell Brice dead in his office, struck on the head. The police were called, and the building's doors were shut at 12:44. Nobody has left since.
-- Lieutenant Kerrigan arrived at 12:52, and the police surgeon soon after.
+- At 12:33 the Board issued Bulletin 11, the correction. The news reached the newsroom at 12:33, when Sid Marek rang the city desk from City Hall and Ruth Abernathy called it out. At 12:34 Gus Lindqvist rang Mae Corrigan with it, for Mr Wheelock; Mae sent Leon, and at 12:34½ Leon called it out in the board room. Grady was re-elected.
+- At 12:41 Gus Lindqvist, the night editor, found Russell Brice dead in his office, struck on the head. He came back to the night desk and rang Mae for Mr Wheelock and rang the police. Mr Wheelock went down the private stair at 12:43. The building's doors were shut at 12:44. Nobody has left since. By about a quarter to one it was known on both floors that Brice was dead.
+- Lieutenant Kerrigan arrived at 12:52, and the police surgeon at 1:00. At 12:55 a patrolman sent the guests in the anteroom back to the board room, keeping there only Mae, Mr Wheelock, and the two guests Mae said had used the private stair, Councilman Kolar and Mr Danaher. What was said in the anteroom after that is in the files of those who were there.
 - The *City* edition went to press at 1:06: **GRADY RE-ELECTED**.
 - At 1:15 Mr Wheelock made Ruth Abernathy acting managing editor. Mr Danaher and Miss Abernathy were asked to stay.
 - The detective arrived at 2:30.

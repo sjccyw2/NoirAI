@@ -2,7 +2,7 @@
 
 For the blind solver and the builders. **The six authors do not read this file.** The suspects have been shown none of it (see `public.md`, "What has been reported to them").
 
-Script: period documents are given in traditional characters, as written in 1843, each with a plain modern Mandarin reading beneath in simplified characters. Everything else the player reads is in simplified characters; the descriptions here are in English with the terms in simplified characters, and their Mandarin wording is the build's. Every time in every exhibit is written as the watch and the point (四更二点), never a bare point.
+Script: the written records of 1843 (the ruling with the physician's findings, the register, the patrol report, and the theme on the packet) are given in traditional characters, in their plain documentary style, each with a plain modern Mandarin reading beneath in simplified characters. The three witness statements (Exhibits 5 to 7) were taken down by the detective's clerk this morning and are given as modern simplified text: what the witness said. Everything else the player reads is in simplified characters; the descriptions here are in English with the terms in simplified characters, and their Mandarin wording is the build's. Every time in every exhibit is written as the watch and the point (四更二点), never a bare point.
 
 ## The briefing, as the detective gets it
 
@@ -13,7 +13,7 @@ Script: period documents are given in traditional characters, as written in 1843
   - 雷有福, 55, the 号军 (號軍) of 洪字号: found asleep at his post by the patrol at 四更三点, and threatened by the dead man in the same quarrel.
   - 范睿, 24, a candidate: caught behind the tower at 四更三点 with an oiled-paper packet; would not give his number; held at the 提调's office since.
   - 马老三 (馬老三), 50, the 号军 of 黄字号 (黃字號), and 丁顺 (丁順), 41, the 号军 of 竹字号 (竹字號): away from their mouths, at the tower well, when the patrol passed at 四更三点.
-- **The clock, glossed once.** The tower drum strikes the five watches (更) of the night and the five points (点) of each watch. A watch is about two hours. Times are given as 四更二点. *(Not settled, for the lead author: the backbone's briefing note says "a point about a quarter of one", which would be about thirty minutes; its ground rules make a point about 24 minutes, five to a watch. One must be chosen. Suggested, if the ground rule holds: "a point is a fifth of a watch, a little under half an hour".)*
+- **The clock, glossed once.** The tower drum strikes the five watches (更) of the night and the five points (点) of each watch. A watch is about two hours; a point is a fifth of a watch, a little under half an hour. The first point is struck as the watch opens. Times are given as 四更二点.
 - The papers do not give any man's seat except where it is why he is held: the cells of the dead man and of 蒋惟谦, and the soldiers' rows.
 
 ## The exhibits
@@ -24,13 +24,37 @@ Script: period documents are given in traditional characters, as written in 1843
 
    Modern reading: 验得：脖子下面有一道勒痕，平着绕过脖子，在脑后交叉；另有一道斜着往上，到耳朵后面，跟帘杆上的绳结对得上。是先被勒死，后被吊起来的。已经死了两三个时辰。两只脚后跟有磕碰的痕迹。右手紧紧攥着一角油纸，大约两指宽，两边是撕开的，一边有折痕，想来是死者自己包卷子用的。床板和被子上有两处湿泥膝盖印。
 
-   The ruling: murder; hold the five. *(Not settled: the ruling's own wording. The backbone gives only "Murder; hold the five.")*
+   The ruling, written beneath the findings:
 
-2. **The compound register, extract** (號舍坐落清冊摘抄). An ordinary paper of the 提调's office. Nothing in it is set apart from the rest. The lines the backbone gives in characters:
+   > 監臨江西巡撫部院批：據醫官柴驗明，洪字二十三號生員陸守臣係被人勒死，移掛簾杆，假作自縊，並非鬼祟。其死當在三更至四更盡之間。著將洪字二十二號生員蔣惟謙、洪字號號軍雷有福、樓後所獲士子范睿、黃字號號軍馬老三、竹字號號軍丁順五名，一併看押，聽候監試道訊問。各號號軍嚴守本號，不得擅離。屍身暫留號舍，毋許移動。道光二十三年八月初十日辰刻。
+
+   Modern reading: 监临江西巡抚部院批示：据柴医官验明，洪字二十三号生员陆守臣是被人勒死以后挂到帘杆上的，假装成上吊自尽，并不是鬼怪作祟。他死在三更到四更结束之间。命令把洪字二十二号生员蒋惟谦、洪字号号军雷有福、在明远楼后面抓到的士子范睿、黄字号号军马老三、竹字号号军丁顺这五个人一并看押，听候监试道员审问。各号的号军严守本号，不许擅自离开。尸身暂时留在号舍里，不许移动。道光二十三年八月初十日辰时。
+
+2. **The compound register, extract** (號舍坐落清冊摘抄). An ordinary paper of the 提调's office. Nothing in it is set apart from the rest. In this order:
+
+   > 號舍共一萬零二百一十八間，分列東西文場，號巷二百零四條。
+
+   Modern reading: 号舍一共一万零二百一十八间，分列在东西两边的文场，号巷二百零四条。
 
    > 井四十九口，東西文場各於號巷間汲取，明遠樓下一口在甬道。
 
    Modern reading: 井共四十九口，东西两边的文场各在自己的号巷之间取水；明远楼下有一口，在甬道上。
+
+   > 水缸二百零四口，每號一口。
+
+   Modern reading: 水缸二百零四口，每个号一口。
+
+   > 廁二百零四處，每號弄底一處。
+
+   Modern reading: 茅厕二百零四处，每个号在巷子尽头一处。
+
+   > 號口各懸號燈一盞，黃昏點燈。
+
+   Modern reading: 每个号口挂一盏号灯，黄昏时点上。
+
+   > 號軍每日卯、午兩次挑水入號。
+
+   Modern reading: 号军每天卯时、午时两次挑水进号。
 
    > 出恭牌每號一面，號軍收掌。
 
@@ -52,8 +76,6 @@ Script: period documents are given in traditional characters, as written in 1843
 
    Modern reading: 西文场：……归、王、鸣、凤、在、竹、白、驹……
 
-   The register also lists, among these, the totals of cells, vats and latrines (one latrine at each row's end), that lamps are lit at dusk, and that water rounds are at dawn and noon. *(Not settled: the wording of these lines in characters, and the totals of cells and vats. The backbone gives them in English only, and gives the cells only as "some ten thousand".)*
-
 3. **The patrol officer's report** (巡綽官孫得勝稟):
 
    > 四更三點巡甬道：黃字號口無人；洪字號號軍雷有福坐睡，衣履俱乾，凳下酒葫蘆一個；竹字號口無人。至明遠樓下，井邊號軍二名汲水，一稱黃字號馬老三，一稱竹字號丁順，飭回本號。樓後獲士子一名，自稱范睿，問號不答，未持出恭牌，懷中油紙包一個，內文一篇，可疑，油紙包缺一角，帶交提調處看管。回巡，黃字、竹字號軍俱在。
@@ -68,25 +90,17 @@ Script: period documents are given in traditional characters, as written in 1843
 
    The wrap is oiled paper, folded and tied with hemp thread, rain-spotted, with one corner torn away.
 
-5. **Guo Yining's statement** (郭以宁, 郭以寧), 洪字二十号:
+5. **Guo Yining's statement** (郭以宁), 洪字二十号, as the clerk took it down:
 
-   > 黃昏時，陸老先生罵二十二號唸夾帶，又罵號軍賣酒賣夾帶，說明早一併稟巡綽官。夜裡陸老先生打呼，四更二點時還打著。四更二點過後，有人從巷口進來，一路摸著號簾，嘴裡唸唸有詞，聽不清。從我簾前過去，不多時打呼停了。四更三點剛過，那腳步又出去了，走得快，不摸簾了。我當是去弄底出恭，可他沒走到弄底。那以前，沒有人從裡頭往外走過我簾前。
+   > 黄昏时，陆老先生骂二十二号念夹带，又骂号军卖酒卖夹带，说明早一并禀告巡绰官。夜里陆老先生打呼，四更二点时还打着。四更二点过后，有人从巷口进来，一路摸着号帘，嘴里念念有词，听不清。从我帘前过去，不多时打呼停了。四更三点刚过，那脚步又出去了，走得快，不摸帘了。我当是去弄底出恭，可他没走到弄底。那以前，没有人从里头往外走过我帘前。
 
-   Modern reading: 黄昏时，陆老先生骂二十二号念夹带，又骂号军卖酒卖夹带，说明早一并禀告巡绰官。夜里陆老先生打呼，四更二点时还打着。四更二点过后，有人从巷口进来，一路摸着号帘，嘴里念念有词，听不清。从我帘前过去，不多时打呼停了。四更三点刚过，那脚步又出去了，走得快，不摸帘了。我当是去弄底出恭，可他没走到弄底。那以前，没有人从里头往外走过我帘前。
+6. **He Qing's statement** (何清), 黄字一号, as the clerk took it down:
 
-6. **He Qing's statement** (何清), 黄字一号:
+   > 四更二点，咱们号的号军提着桶出了号口，往甬道去了，不是往里走。那以后没人进出。四更三点过了一阵，里头一位相公往外走，没拿出恭牌。
 
-   > 四更二點，咱號的號軍提著桶出口往甬道去了，不是往裡走。那以後沒人進出。四更三點過了一陣，裡頭一位相公往外走，沒拿出恭牌。
+7. **The tower drummer's statement** (老严), as the clerk took it down:
 
-   Modern reading: 四更二点，咱们号的号军提着桶出了号口，往甬道去了，不是往里走。那以后没人进出。四更三点过了一阵，里头一位相公往外走，没拿出恭牌。
-
-7. **The tower drummer's statement** (老严, 老嚴):
-
-   > 四更二點打過，井邊來了個號軍，站在燈底下，我每回往下看他都在。四更四點以前，南邊又上來一個號軍，跟著來個秀才。後來巡夜燈籠上來，兩個號軍就打水，秀才往樓後走了。
-
-   Modern reading: 四更二点打过，井边来了个号军，站在灯底下，我每回往下看，他都在。四更四点以前，南边又上来一个号军，跟着来了个秀才。后来巡夜的灯笼上来了，两个号军就打水，秀才往楼后走了。
-
-   *(Not settled for 5 to 7: whether the three statements are shown as the clerk's written records of 1843, in traditional characters, or only in modern simplified text. Both are given.)*
+   > 四更二点打过，井边来了个号军，站在灯底下，我每回往下看，他都在。四更四点以前，南边又上来一个号军，是顺着东边屋檐底下上来的，跟着来了个秀才。后来巡夜的灯笼上来了，两个号军就打水，秀才往楼后走了。
 
 8. **The five men's clothes, looked at at 辰初.**
    - 蒋惟谦: clothes and shoes dry.
@@ -108,7 +122,7 @@ Script: period documents are given in traditional characters, as written in 1843
 Conan gives each of these only when the player asks about it:
 - Most soldiers cannot read.
 - Smuggled packets carry no writing.
-- The mouth lamps were out from before 四更二点, and there was no moon.
+- The mouth lanterns had burned low by 四更二点: each lit only its own mouth. The alleys were dark, and there was no moon.
 - 洪字二十四号 had no candidate: he did not answer the roll.
 - Cells are counted from the mouth of the row inward.
 - The dead man's own papers are wrapped in whole oiled paper.

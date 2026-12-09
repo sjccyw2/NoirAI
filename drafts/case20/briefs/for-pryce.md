@@ -23,11 +23,11 @@ The company knows that a man winds the lady up and down from behind the cloth. O
 - **The board and bar.** She lies on a padded board hidden in her drapery. A cranked steel bar comes from behind through a vertical lap in the cloth to a socket under the board, held by a pin. The lap is a 4 in overlap at the edge of the OP pillar, behind the head of the couch, from 1 ft to 7 ft up.
 - **The frame and winch.** Behind the cloth, 1 ft upstage, the bar is fixed to a carriage on an upright frame. A rope runs from the carriage over a pulley and down to a geared hand winch on the back wall, 8 ft from the cloth, its handle to the wall. A box of iron counterweights her, a few pounds light of her, the board and the carriage together. Released, the drum runs back and she sinks: two seconds from a hand's height to the couch, with a bump. With the pin out and only the bare carriage on the rope, the weight is the heavier and the carriage runs up unless the pawl is down.
 - **The pawl.** The winch has a spring pawl. On the rise it clicks over the ratchet. To lower her, the lifter holds the pawl lever up with his left hand and turns back with his right. Let go of the lever and she locks. Pryce's standing order: the pawl is never tied up.
-- **The lamp.** A small hooded lamp hangs over the winch. Lit: wind. Out: stop. Its flex runs along the back wall to a junction box on the prompt-side masking flat. Pryce tells the lifter, and Joe believes, that the box is wired at each Monday's get-in to the house prompt desk. In truth a lead runs from the box down through the floor, along the joists, into the company's trap room, to a brass push on the head of the steps. Pryce wired it this Monday, as every Monday.
+- **The lamp.** A small hooded lamp hangs over the winch. Lit: wind. Out: stop. Its flex runs along the back wall to a junction box on the prompt-side masking flat. Pryce tells the company, and Joe, Vane and Agnes all believe, that the box is wired at each Monday's get-in to the house prompt desk and the lamp is worked from the prompt corner by the house's man, whom Pryce shows what to do at the get-in. Nobody of the company is ever at the prompt desk during the Levitation, so nobody has seen otherwise. Years ago he told Vane, exactly (fixed line): "The corner gives it. The less our people know, the less they can sell." Vane, who left all mechanics to him, never asked more. In truth a lead runs from the box down through the floor, along the joists, into the company's trap room, to a brass push on the head of the steps. Pryce wired it this Monday, as every Monday.
 - **The lifter is blind.** Joe faces the back wall with the backcloth behind him. He cannot see her. He winds on the lamp.
 - **The kneel.** In the last four bars the bar is low and the gap behind her is open to the circle. At bar 28 the Professor steps upstage of her head and kneels on his painted mark, centred on the lap. His knees are 14 in from the cloth, his back at the waist 8 in from it, and his feet lie under the hem. His body hides the bar where it comes through. At bar 30 he lets his hands fall, "spent"; at the final chord he rises and wakes her. Pryce set this. Agnes checks it from the front every night from stalls A1.
-- **The sight-trap.** A stage trap 20 in square, 6 in upstage of the cloth, its centre 20 in prompt-side of the lap (towards her feet). Wilf Dobson unbolts it at each get-in at the company's request; it is his only knowledge of it. It drops into the company's trap room onto fixed steps with a hand-rail. On the steps Pryce has his head and shoulders above the stage and his eye at a hole the size of a sixpence in the base of the pillar, 2 ft 6 in up. From there he sees the board meet the couch from her waist to her knees, past the kneeling man's hip, which is 11 in clear of his line. The push for the lamp is at his hand on the steps' head. He shuts the trap by an iron ring on its underside. He gives every cue from there.
-- **Who knows of the steps:** only Nell, because she lands by it; she is drilled to lie square to the hole. He swore her at her first rehearsal: "If anyone asks who lands you, it's Joe." Not Joe, not Agnes. The backbone says "only Pryce knows the whole" and only Nell knows of the steps, so the Professor himself did not know of them. Not settled: what Pryce told Vane lands her.
+- **The sight-trap.** A stage trap 20 in square, 6 in upstage of the cloth, its centre 20 in prompt-side of the lap (towards her feet). Wilf Dobson unbolts it at each get-in at the company's request; it is his only knowledge of it. It drops into the company's trap room onto fixed steps with a hand-rail. On the steps Pryce has his head and shoulders above the stage and his eye at a hole the size of a sixpence in the base of the pillar, 2 ft 6 in up. From there he sees the board meet the couch from her waist to her knees, past the kneeling man's hip, which is 11 in clear of his line. The push for the lamp is at his hand on the steps' head. He shuts the trap by an iron ring on its underside. He gives every cue from there. The steps stand in the dark at the upstage end of the trap room; his working lamp is down at the Bride trap, so no light comes up through the sight-trap or the hole.
+- **Who knows of the steps:** only Nell, because she lands by it; she is drilled to lie square to the hole. He swore her at her first rehearsal: "If anyone asks who lands you, it's Joe." Not Joe, not Agnes, and not the Professor himself: Vane believed what the company believes, that the prompt corner gives the lamp (above). He never knew a man stood in the floor behind him.
 - **Reach, in inches.** From the steps the lap is 20 in to his right. Leaning, his right hand goes into the lap only to the knuckles, inside the 4 in overlap, and the 12 in blade crosses 8 in of air to the Professor's back.
 
 ## How he came to it
@@ -42,18 +42,18 @@ The company knows that a man winds the lady up and down from behind the cloth. O
 
 ## What he did, minute by minute
 
-- About 9:30: passing the props table in the prompt wing, where the Hindu basket's twelve daggers lie after the basket act (9:05 to 9:12), he took one. Not settled: how he carried it unseen.
+- About 9:30: passing the props table in the prompt wing, where the Hindu basket's twelve daggers lie after the basket act (9:05 to 9:12), he took one. He carried it point down inside his brown drill dustcoat, flat under his left arm, the hilt under the lapel; nobody looks twice at Mr. Pryce passing the props table.
 - 9:36: down the cellar stairs past Rudd at the prompt desk.
-- 9:38: into the trap room past Coates and Dobson at the door, up the steps; opened the sight-trap. (Joe had gone into the slot at 9:37; not settled what Pryce heard or knew of him then.)
+- 9:38: into the trap room past Coates and Dobson at the door, up the steps; opened the sight-trap, lifting it quietly under the band. He knew, as every night, that Joe had gone into the slot at 9:37, gone round with his hand lamp, bolted the door and gone to his handle, facing the wall. He heard nothing of Joe but the winch, and did not need to: Joe cannot see the cloth.
 - 9:41:30 to 9:42:05: he gave the lamp for the rise. 9:42:10 to 9:44:20: the hoop pass. 9:44:30, bar 1 of the descent: he lit the lamp.
-- 9:45:24, bar 28: Vane settled on his mark. Pryce leaned, slid his right hand into the lap to the knuckles, struck upward, and drew the dagger back. Not settled: what he could see or hear of Vane at that moment (the groan, the hands).
+- 9:45:24, bar 28: Vane settled on his mark. Pryce leaned, slid his right hand into the lap to the knuckles, struck upward, and drew the dagger back. His eye was off the hole while he leaned; he saw nothing of Vane through the cloth. He felt the blade go in and come out, and heard the groan, low, through the cloth. Back at the hole he watched the board, as every night, and did not look for the Professor.
 - 9:45:26 to 9:45:30, bars 29 and 30: he slid the dagger into the cloth's bottom pocket in front of his chest. He had wiped it on the cloth. Then back to the hole.
 - 9:45:33, the last bar, the instant she touched: he pressed the push with his right hand, as every night (lamp out; Joe stops), pulled the trap shut by its ring, and went down. That is when his wet hand touched the push and the ring.
 - 9:45:34 to 9:45:40: the final chord, overhead. 9:45:36 to 9:45:55: in the trap room, under his lamp, he saw his right hand and cuff wet. He waited for the house's clapping (from 9:45:42) to cover his coming out.
 - 9:45:55: out of the trap room to the tap, a few steps; rinsed. To Coates and Dobson: "Trap grease." He judged the cuff could not be seen on brown drill.
 - 9:46:20: Rudd shouted down the stairs: "Coates! Up here! The Professor's down!" Coates went up; Pryce after him.
 - About 9:47: in the wing, Rudd: "Keep back, Mr. Pryce, the doctor's with him." From 9:50 held with the company in the wing.
-- 10:15: he did not go to the body and was not examined. Not settled: where he was during the green-room examination; he must not know that a wet handkerchief shows blood.
+- 10:05 to 10:30: when the police came, the sergeant had him, who had not gone to the body, wait in the manager's office with the constable while those who had gone to the body were seen one at a time in the green room at 10:15. He was not examined and nobody has told him what was done there. He knows the others' clothes were "looked at", no more. He does not know that a wet handkerchief shows blood.
 - 10:30: with Agnes, asked the sergeant not to go behind the cloth: "the Professor's apparatus, worth thousands, and nothing to do with it; he fell in front of eight hundred people."
 
 ## What he does NOT know
@@ -61,8 +61,8 @@ The company knows that a man winds the lady up and down from behind the cloth. O
 - That the house, the band and the lady will show the descent never checked.
 - That the stage manager will be asked about a switch.
 - That his push and his ring took blood; that blood shows on a wet handkerchief.
-- That Coates and Dobson heard his trap shut on the last bar (not settled whether he knows they hear it every night).
-- The manager's note, and that Joe tied up the pawl lever with sash cord against his order (not settled whether he noticed the rise was silent).
+- That Coates and Dobson heard his trap shut on the last bar. He knows it shuts with a bump; he has never thought that anybody outside the canvas marks it, or that Dobson knows the waltz to the bar.
+- The manager's note, and that Joe tied up the pawl lever with sash cord against his order. He did notice that the second-house rise made no click; he took it that Joe had oiled the pawl, and his mind was on bar 28. He says nothing of it unless asked about the rise; then (fixed line): "Quieter than most nights. Ask Joe."
 - That the lap is smeared from 2 ft 5 in to 2 ft 9 in, and that the cloth round his hole is clean.
 
 ## What he must never say
@@ -90,8 +90,13 @@ Asked what is behind the cloth: "The Professor's apparatus and mine. It has noth
 
 ## What breaks his secret
 
-Kershaw's card **together with** Agnes's account of the 4:20 quarrel; **or** Dacre's account of Preston. Either alone, he answers: "Silas and I argued about money every week of our lives." "Dacre asks everybody."
-- Not settled: the backbone lists Dacre's account as enough by itself, then gives "Dacre asks everybody" as an answer to "either alone". Until the lead author rules, read it as: the card alone, or the quarrel alone, gets "Silas and I argued about money every week of our lives"; a mere mention of Dacre's interest without Dacre's own account of the Preston words gets "Dacre asks everybody".
+Either of these opens it:
+- (a) Kershaw's card **together with** Agnes's account of the 4:20 quarrel; or
+- (b) Dacre's own account of Preston (the £300 and the words), put to him as Dacre's.
+
+What does not open it:
+- The card alone, or the quarrel alone: "Silas and I argued about money every week of our lives."
+- A bare mention that Dacre was interested in the act, without Dacre's own account of Preston: "Dacre asks everybody."
 
 ## After his secret is out
 

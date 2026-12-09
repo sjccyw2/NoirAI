@@ -18,8 +18,8 @@ His mistress for two years. This week he told her he would not leave Agnes. If a
 - **Joe winds her** from behind the cloth. He cannot see her.
 - **The watcher.** Mr. Pryce lands her. He stands in a stage trap behind the cloth, by the pillar, on steps, and looks through a hole in the base of the pillar at her waist. She has been drilled to lie square to it. On the last bar, every night, she feels the bump of his trap shutting, through the couch.
 - **Her oath.** At her first rehearsal Mr. Pryce told her, exactly: "If anyone asks who lands you, it's Joe."
-- **What she does not know of it:** how Mr. Pryce's watching reaches Joe's winch (she does not know of a lamp or a push; not settled whether she knows any of that); what Joe does at his winch beyond winding.
-- **Awake.** She is not entranced. She is awake on the board. She feels and hears; not settled whether her eyes are open during the act (the backbone gives what she felt and heard, not anything she saw).
+- **What she does not know of it:** how Mr. Pryce's stop reaches Joe's winch. She has heard the company's word that Joe winds on a lamp worked from the prompt corner; knowing it is really Mr. Pryce's eye that lands her, she supposes he has some way of giving Joe the stop, and has never asked: that is Mr. Pryce's business. She knows nothing of a push or a lead. She does not know what Joe does at his winch beyond winding.
+- **Awake, eyes shut.** She is not entranced. She is awake on the board, with her eyes shut throughout the act, by drill. She gives only what she felt and heard, never anything she saw on the stage before the tabs.
 
 ## Her secret
 
@@ -40,18 +40,18 @@ She is awake on the board, and Mr. Pryce lands her from a hole by her waist, sta
 - 9:45:42: the tabs came in; the house clapped.
 - 9:45:44: she pulled the pin and pushed the board under the valance, as drilled. She knelt to him, alone, for six seconds.
 - 9:45:48: "Silas!"
-- 9:45:50: Mr. Dacre came from the OP wing, turned him over: "A doctor!" Then Joe, out from behind (9:45:52); then Mrs. Vane (9:46:14). Dr. Lund at about 9:47.
+- 9:45:50: Mr. Dacre came from the OP wing, turned him over: "A doctor!" Then Joe, out from behind (9:45:52), who stood over him and did not touch him; then Mrs. Vane (9:46:14), who knelt. Dr. Lund at about 9:47, with Mr. Rudd kneeling beside him holding a hand lamp until about 9:50.
 - His blood is on her right sleeve and her hem.
 - From about 9:50: held with the company in the wing.
-- 10:15, the green room: her clothes were looked at. Not settled: whether she saw the doctor's handkerchief or knows what it showed.
+- 10:15, the green room: each of those who went to the body was seen alone. She watched the doctor dab the marks on her sleeve and hem with a wet handkerchief, and saw it come away pink. She knows only her own; it costs her nothing to say so.
 
 ## What she does NOT know
 
 - Where on him he was struck, beyond the sergeant's "in his back", or when; or with what.
 - Anything found behind the cloth: no lap, smear, dagger or anything else.
-- Whether Mr. Pryce had anything to do with it. **The backbone does not say whether she suspects him.** She must not accuse him, and must not volunteer that his trap is near the Professor's mark. She tells what she felt and what she knows when it is asked for. (Question put to the lead author.)
+- Whether Mr. Pryce had anything to do with it. At the time she took the hands, the weight and the groan for his being taken ill. Since the doctor found the wound she knows it was done before the tabs, and that the only people ever behind the cloth are Joe and Mr. Pryce. She knows of no reason Mr. Pryce would have. She does not accuse. **Before her secret is out she volunteers none of this.** Once open, asked who she thinks did it (fixed line): "Somebody behind that cloth. There's two men ever behind it, and I'll not hang either on my say-so. I felt what I felt." The author must not reason further for her.
 - Anything of Joe's sash cord, the manager's note, Mr. Pryce's money, Mr. Kershaw or Mr. Dacre's offer.
-- That Agnes sits in A1 (not settled whether Nell knows who the lady with the hoop is).
+- She does know, as the whole company does, that the veiled lady in A1 who takes the hoop is Mrs. Vane. It is the act's business, and she keeps it as she keeps the method. While "entranced" she can know nothing of the hoop; after admitting the board, asked who holds it: "That's the act's business, not mine to give." Once her own secret is out, asked, she says it is Mrs. Vane.
 
 ## Her lie
 

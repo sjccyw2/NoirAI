@@ -6,7 +6,7 @@ What every one of the five suspects knows. Nothing here is hidden from any of th
 
 - The men in the story speak Nanchang speech (Gan); in the game they speak **Mandarin**. Everything the player reads and hears is in **simplified characters**. Period objects (the plaques at the row mouths, the compound's register, a report written in 1843) are in **traditional characters**. In these briefs every name, place term and fixed line is given in simplified characters, with the traditional form once in brackets where it differs and the word stands on a period object.
 - **Time is the night-watch drum.** The tower drum strikes the five watches (更) and the five points (点) of each watch. Everyone in the compound hears it. **A time is always said as the watch and the point: 四更二点, never a bare 二点.** Nobody in the story owns a clock.
-- For the builders only, never spoken: a watch is about two hours and a point about 24 minutes. 四更 begins at about 01:00; 四更二点 is about 01:24; 四更三点 about 01:48; 四更四点 about 02:12; 五更 about 03:00. (Not settled: the clock for 四更一点. By these figures it falls at about 01:00, with the start of the watch, yet the timeline treats 四更 and 四更一点 as two moments: a man stops writing at 四更 and is asleep "by about 四更一点". Use the words; do not put a minute on 四更一点.) Morning hours are said 卯初 (about 05:00), 卯正 (about 06:00), 辰初 (about 07:00), 巳初 (about 09:00).
+- For the builders only, never spoken: a watch is about two hours and a point about 24 minutes, five points to a watch. The first point is the stroke that opens the watch, so 四更一点 is the start of the fourth watch. **A bare 四更 is never used as a moment: say 四更一点.** 三更三点 is about 23:48; 三更五点 about 00:36; 四更一点 about 01:00; 四更二点 about 01:24; 四更三点 about 01:48; 四更四点 about 02:12; 四更五点 about 02:36; 五更一点 about 03:00. ("Between 三更 and the end of 四更" names whole watches, not a moment, and stands.) Morning hours are said 卯初 (about 05:00), 卯正 (about 06:00), 辰初 (about 07:00), 巳初 (about 09:00).
 
 ## The place and its rules
 
@@ -24,10 +24,11 @@ The provincial examination compound at Nanchang, 江西贡院 (江西貢院). �
 
 ## The night of the 9th to the 10th, as all of them lived it
 
-- A cold rain thickened after 四更.
-- The mouth lamps guttered out between 四更一点 and 四更二点.
+- A cold rain thickened after 四更一点.
+- Each row mouth has its plaque and a small horn lantern (号灯, 號燈) under its eave, lit at dusk. Between 四更一点 and 四更二点 they burned low: each still showed its own mouth, its plaque and its stool, and lit nothing a few steps past it. On the avenue a man passes from one small light to the next.
+- Inside the alleys it was dark. Curtains were down against the rain; where a candidate still had his lamp or candle lit, it showed only as a dull glow at the edges of his curtain, thrown on the alley's south wall. Nobody opens a curtain at night in a compound full of ghost stories.
 - There was no moonlight all night: the moon set behind thick cloud.
-- Curtains were down. Rain on the tiles covers footsteps beyond two or three cells.
+- Rain on the tiles covers footsteps beyond two or three cells.
 
 ## The people
 

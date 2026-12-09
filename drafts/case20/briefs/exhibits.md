@@ -34,8 +34,7 @@ The scene has two places: **the stage** (the couch, the mark) and **the slot beh
 
    With his and Ethel Brierley's statements (wording for the build): a circle patron complained of a "clicking machine" in the silent rise at the first house; Saturday's circle is full and quiet, weeknights it is not. Ethel: clicking in the rise at the first house; none at the second.
 
-7. **Cyril Fennick's statement** (facts fixed; wording for the build, keeping the quoted line exact). His hands fell at bar 28, not bar 30 where they fall every night. No check, no bump. She touched on the last bar. He never rose for the final chord. "I follow her down with the stick. I give no cue to the back."
-   - The backbone also gives him, in "Not suspects": "I follow her down with the stick and hold the last bar till she's settled. I give no cue to the back." Not settled which of the two wordings is the exhibit's; they say the same.
+7. **Cyril Fennick's statement** (facts fixed; wording for the build, keeping the quoted line exact). His hands fell at bar 28, not bar 30 where they fall every night. No check, no bump. She touched on the last bar. He never rose for the final chord. "I follow her down with the stick and hold the last bar till she's settled. I give no cue to the back." (The fuller of the backbone's two wordings is the exhibit's; the backbone's exhibit 7 now quotes it.)
 
 8. **From the house.**
    - Mr. Ainsworth, A7: "He gave a sort of groan. We thought it was the strain of holding her; it's meant to take it out of him."
@@ -59,15 +58,15 @@ These are not exhibits. Conan gives each only when its condition is met, and not
 | # | Condition (what the detective must ask or have done) | What Conan gives |
 |---|---|---|
 | H1 | The detective asks about the traps, or the floor behind the cloth. | Dobson's line, exactly: "The company had the upstage trap by the OP pillar unbolted on Monday. Their business." |
-| H2 | **Only once the trap by the pillar has been raised** (the detective asks about that trap after H1). | It opens into the company's trap room, onto fixed steps with a hand-rail. A brass push on the steps' head and the iron ring on the underside of the trap carry a brown smear. **Dr. Lund's wet handkerchief comes away pink from both.** (The doctor makes this test at the detective's request, after 11:40.) |
-| H3 | The detective asks about Pryce's clothes or hands. | A brown mark on his right dustcoat cuff; **Dr. Lund's wet handkerchief comes away pink from it.** No cut on either hand. (The doctor makes this test at the detective's request, after 11:40.) |
+| H2 | **Only once the trap by the pillar has been raised** (the detective asks about that trap after H1). | Wording: "It lifts from below. Under it, fixed wooden steps with a hand-rail go down into the company's trap room. A man on those steps has his head and shoulders above the stage, and his eye comes level with that hole in the pillar. There's a brass push on the head of the steps, at the right hand, and an iron ring on the underside of the trap to pull it shut. Both have a brown smear on them. Dr. Lund wet his handkerchief and tried each: pink, both." (The doctor makes this test at the detective's request, after 11:40.) |
+| H3 | The detective asks about Pryce's clothes or hands. | Wording: "Mr. Pryce's dustcoat is brown drill. There's a darker mark on the right cuff, on the inside. Dr. Lund's wet handkerchief came away pink from it. No cut or graze on either of his hands." (The doctor makes this test at the detective's request, after 11:40.) |
 | H4 | **Only after the detective has asked who put out the lamp.** | Where the lamp's lead goes beyond the junction box: down through the floor, along the joists, into the company's trap room. |
-| H5 | Asked about the dagger or the basket. | The basket held twelve daggers; the props table is passed by the whole company. |
-| H6 | Asked about Kershaw. | Kershaw's statement: he called on Vane at 4:00; Pryce was with him at the Station Hotel from 7:30 to 8:30, offering £300 now. |
-| H7 | Asked about marks on the rope, or whether a lifter could go by a mark. | Hemp line stretches with the damp, so a lifter cannot trust a mark on his rope. |
-| H8 | Asked about the house. | There are no boxes and no gallery. |
+| H5 | Asked about the dagger, the Hindu basket, or the props table. | The basket held twelve daggers; the props table is passed by the whole company. |
+| H6 | Asked about Kershaw (or his card, or the 4:00 caller in the stage-door book) **only once Agnes's, Dacre's or Pryce's secret is out.** Asked before that, Conan has only what the card and the book show: "A bills-of-sale man from Manchester. He called on the Professor at four and left at a quarter past. That's all we have of him." | Wording: "Mr. Kershaw, of Moss & Abel. He called on the Professor at four and showed him a bill of sale over the whole of the illusions and apparatus, six hundred pounds, signed by Mr. Pryce as owner, and in default. Mr. Pryce came to him at the Station Hotel from half past seven to half past eight and offered three hundred now for time. Kershaw refused him. He says he told Mr. Pryce the Professor would see him in the dock whatever was paid." |
+| H7 | Asked about marks on the rope, or whether a lifter could land her by a mark. | Hemp line stretches with the damp, so a lifter cannot trust a mark on his rope. |
+| H8 | Asked about the house: boxes, a gallery, or where else the stage can be seen from. | There are no boxes and no gallery. |
 
-Not settled: the condition for H5 to H8 (the backbone says only "given when asked"); the wording of H2, H3 and H6 for the build.
+H6 is conditioned so that the partner's money troubles stay unseen until Agnes or Dacre opens (backbone, "Shortcuts checked").
 
 ## The partner question (owner's decision, 9 December 2026)
 
