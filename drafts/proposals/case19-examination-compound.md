@@ -149,3 +149,133 @@ A provincial compound, 1870s, first session, night of the 9th. Difficulty: mediu
 - Thorn walls: zh.wikipedia 江南貢院
 - Themes handed out by soldiers at midnight: secretchina.com memoir of a late-Qing provincial examination (popular)
 - Latrine stamp: chinanews.com.cn 2020-07-10 (popular)
+
+---
+
+## Round 2
+
+The review (`reviews/case19-1.md`) is accepted. The one fact stays: the rows are named in Thousand Character Classic (千字文) order, but Heaven, Earth and Dark (天, 地, 玄) are never used, so the first row is Yellow (黃). Everything around that fact is rebuilt below.
+
+**New web checks.**
+- **What a candidate brings.** A late-Qing memoir says candidates brought a hammer, nails and rope to rig their own cells, and a curtain (考帘) for the open front. The same memoir says alleys hold "fifty-odd cells" with a latrine at the far end (弄底是廁所), and candidates put out their candles to sleep (熄燭睡覺). Source: secretchina.com 2005/01/25, 一個平民知識分子的清末鄉試親歷.
+- **Ghosts and hangings.** In the same memoir, a man on the Mingyuan Tower (明遠樓) cried "有冤報冤！有仇報仇！" at the opening, and the deaths that followed (candidates hanging or poisoning themselves) were put down to vengeful ghosts. At the Jiangxi examination of 1879, "三場中士子死者有十餘人，大半皆縊死者": more than ten candidates died over the three sessions, most of them hanged (news.qq.com 20260714A03WHY00).
+- **Cell size.** Three walls, open to the south, three chi wide and four deep (chinanews.com.cn 2020-07-10).
+- **Hanged or strangled.** In hanging, the rope mark rides above the larynx and rises to the knot. In strangling, it runs level around the neck. Source: Fayixue Zazhi 2020, 73 cases. The Qing coroner's manual 洗冤錄 makes the same distinction (from memory, not checked).
+- **Precedents.**
+  - 《深宮女捕快》's cell murder is a stabbing with a vanished weapon in a "double locked room" (thepaper.cn 20347793): a different trick.
+  - The only examination-hall game I found is the murder-mystery role-play game 《科舉》, which is about factions.
+  - The nearest Western precedent is Christie's "The Third-Floor Flat", where a man counts floors and enters the wrong flat. Ours differs in that the count is right and the naming has holes.
+
+---
+
+### The Fourth Alley, version 2
+
+Nanchang compound, autumn 1843. First session, the small hours of the 10th day of the eighth month: the night before scripts are due. Difficulty: medium-hard.
+
+**Truth.** Ding Shun 丁順, an alley soldier (號軍) on the west side, strangled Lu Shouchen 陸守臣, aged 64, in Vast-23 (洪字二十三號) and hung him from his own curtain batten. He meant to kill Fan Rui 范睿 of Yellow-23 (黃字二十三號), his former young master. Two months ago Fan pawned a jade belt-plaque of his family's to pay a ghost-writer and swore he saw Ding steal it. The county hearing is set for the 20th, and Fan is the only witness.
+
+**Trick.** Ding had Fan's cell only as a spoken address, "黃字二十三號". Like everyone, he thought of the Classic's order as "天字第一號", so in the dark he counted four rows from the gate: Heaven, Earth, Dark, Yellow. But this compound never uses Heaven, Earth or Dark, so its first row is Yellow and its fourth is Vast.
+- *How:* "Ding counted four rows up from the gate for Yellow, but this compound has no Heaven, Earth or Dark row, so the fourth row is Vast. He counted twenty-three curtains, strangled the man asleep behind the twenty-third, and hung him from his batten so that it would read as a ghost's work."
+- *Why:* "Fan had pawned the family jade to buy his essays and sworn Ding stole it, and Fan was the only witness at a hearing that would flog and exile him."
+
+**Shape.** Wrong victim, opening as a ghost death.
+
+**The one fact.**
+- The skip rule: zh.wikipedia 江西貢院 lists 天, 地, 玄, 皇, 軻, 荒 and 吊 as never used.
+- On the plan (an exhibit), the east rows run north from the Dragon Gate court (龍門): 黃, 宇, 宙, 洪, 日, 月… The legend says: "天、地、玄等字敬避不用" ("Heaven, Earth, Dark and the like are reverently not used").
+- The briefing does not quote 天地玄黃. A Chinese-speaking player does the arithmetic at once, but only once something has made them ask why a man looking for Yellow came to Vast.
+
+**The killer.** He meets the lead author's four conditions.
+- *(a) He has the address only as spoken words.* On the 9th the ghost-writer Xu Zhi 徐志, who sits in Ding's own west alley, gave him the night's packet with the words "黃字二十三號", the drop at the well below the tower at the fifth watch.
+- *(b) He counts the Classic from one.* He learned it by ear as a boy, as servants did. To him "天字第一號" means simply "the first".
+- *(c) He never had a chance to learn which row is Yellow.* His company marched in by lantern before dawn on the 7th, straight up the avenue to the west side. Soldiers do not leave their mouths. The courier relay meets at the central well precisely so that no west soldier goes east. He cannot read the plaques, and on this night they were dark anyway.
+- *(d) He is not Case 15.* He is under his own name. His grievance is present and his own: he is accused, not avenging anyone.
+- *How he learned it was Fan.* On the night of the 9th, at the second watch, Fan came to the well himself with the latrine placard to see that his essay was coming. Ding saw his young master's face by the well lantern, and Fan saw his. Fan said: "One word, and I add this to the jade."
+- *Why not ask which row is Yellow?* He would be a west soldier off his post, asking for the address of a man found dead at dawn. And he thought he knew.
+- *Why not wait?* Outside, Fan is never without servants. The hearing follows his return. Inside, Fan sleeps alone behind a cloth curtain, in the one place where a man found hanged is a ghost's affair. Ding heard the cry from the tower at the opening.
+- *Planned:* yes, within the hour after he saw Fan's face. He is cold under fear: a servant who has been obedient all his life, ruined by one lie.
+
+**The hour, the light, the weather.**
+- Between the fourth drum and the fifth from the tower. A cold rain; the lamp at each mouth guttered out; every curtain down; candles out for sleep. On the night before scripts go in, men write until the fourth watch and then sleep like the dead.
+- Lu sleeps on boards laid as a bed, his quilt over his head against the cold.
+- The rain on the tiles covers the steps. The face cannot be seen, and nobody sees the man.
+- Illiteracy is the explanation given at the gathering, not a link in the proof. Even a reader could not have read the plaque that night.
+
+**The method and the cover.** Ding came empty-handed. Every cell has the candidate's own rope and nails. Kneeling on the boards, Ding strangled the sleeping man with a turn of that rope, and is old and small, so it was quick. He knotted the rope to the batten where the curtain is nailed, a kneeling hanging of the kind the compound sees every session, and let the curtain fall.
+- *First reading (the compound's):* an old man who failed again, his draft half done, taken by a ghost.
+- *The plain sign of murder:* the compound physician's note. A level mark runs right round the neck and crosses at the nape. A second, rising mark runs to the knot. He was strangled first and hung afterwards.
+
+**The obvious reading, layer by layer.**
+1. A ghost or despair.
+2. Murder, so a neighbour or the soldier. Shen of Vast-22 quarrelled with Lu at dusk. The Vast soldier says nobody passed his mouth.
+3. "Who would kill this harmless old man?"
+4. The crack: the visitor was counting curtains.
+
+**The five.** The examining official is Censor Yu 余, who serves as outer supervisor (監試), sealed in with authority over the outer curtain. His deadline: at dusk on the 10th the gates open and four thousand men walk out. He holds the five with visible cause, from the physician's note and the patrol officer's report (both exhibits, non-suspects).
+- **Shen Ke 沈恪** (Vast-22). Held as the neighbour who quarrelled with Lu. He lies that he slept. In truth he was lying awake with a crib bought from his soldier, and he kept silent while a man died a foot away. Once his secret is out: someone came in from the mouth, touching each curtain and murmuring numbers. He heard "二十二" said at his own curtain, then "二十三", then a creak of boards. He was too afraid to call out.
+- **Gou Er 苟二**, the Vast alley soldier. Held because the patrol found him asleep at the fifth drum. He lies that he was awake and nobody passed. Once that is out: he slept from the fourth drum on and knows nothing.
+- **Fan Rui** (Yellow-23). Held because the patrol caught him loose on the avenue after the fifth drum, with a finished essay in another man's hand, spotted with rain, inside his robe. He claims it is his own fair copy. See "What Fan does" below.
+- **Ma Laosan 馬老三**, the Yellow alley soldier. Held because his mouth stood empty at the fifth drum. He says he was at the latrine; in fact he was at the well waiting for the packet. Once that is out: he gives the chain, Xu, then Ding, then himself, then Yellow-23. Ding was late, came from the east side of the avenue soaked to the knees, saw the young master standing by the lantern, and "looked at him like a man who sees a ghost."
+- **Ding Shun** (killer). Held because his west mouth also stood empty at the fifth drum, and he says he was at the latrine. Secret (not the crime): he took this post while under an accusation of theft, which a man under accusation may not do, and he is the ring's west courier. Once that is out: there is a tie to Fan, but no motive until Fan speaks.
+
+Three soldiers and two candidates, each held for a visible reason, so the line-up gives nothing away.
+
+**The night.**
+- 7th: soldiers march in by lantern. Ding is posted to a west alley.
+- 9th, midnight: the themes are handed out. Xu writes his own essay and Fan's.
+- 9th, second watch: Fan goes to the well, sees Ding, and threatens him.
+- 9th, dusk: Lu and Shen quarrel over Shen's muttering.
+- 10th, fourth drum: Xu hands Ding the packet. The rain thickens and the lamps die.
+- Just after the fourth drum: Ding walks down the avenue to the gate end, counts four mouths on the east, enters Vast, counts twenty-three curtains, kills, and hangs the body.
+- Ma waits at the well and Fan waits in his cell. At the fifth drum Fan's candle is still burning (Yellow-22, an exhibit). Fan goes out to look for his essay.
+- Ding reaches the well with the packet, sees Fan alive, hands it over and walks off. The patrol's lantern scatters them, and it catches Fan on the avenue.
+- Dawn: Gou's water round finds Lu hanging. The tower calls it a ghost; the physician says otherwise.
+- Ding does nothing more. By the third drum after dawn the censor has every soldier confined to his mouth under a corporal, and Fan sits with a candle lit and his soldier beside him.
+
+**What Fan does.** By mid-morning he knows that Vast-23 was "visited by a man counting", that the dead man was an old stranger, and that Ding came late and wet from the east. He works it out first, and stays silent for three reasons:
+1. To speak is to confess the ghost-writing. That means losing his degree, the cangue, and a lifetime bar from the examinations.
+2. It also means admitting a false oath against Ding.
+3. Ding, confined, may yet hang without him.
+
+He breaks when the player puts together three things he cannot answer: Ma's chain, which ends at "黃字二十三號"; Shen's count to 23; and the question "Where is Yellow, on this plan, and where is the fourth row?" Then he gives Ding's name, the jade, the pawnshop and the hearing. The hinge is his. His fear is that the next twenty-three will be counted right.
+
+**The proof.**
+1. *Murder.* The physician's note: the level mark and the rising mark.
+2. *The killer wanted a number, not this man.* Shen, once his secret is out, heard the counting. Vast-20 (an exhibit) heard someone pass from the mouth inward, touching curtains. Nobody who belongs in this alley counts to his own neighbour's cell.
+3. *Who was loose on the avenue between the fourth and fifth drums.* The patrol report names Fan, Ma's mouth and Ding's mouth.
+   - Fan's candle burned in his cell until the fifth drum (Yellow-22).
+   - Ma was at the well (Fan, once open, places him; and the rain-spotted essay shows that the handover happened in the rain at the fifth watch).
+   - Ding has no account. Ma saw him come from the east side, wet, and late.
+4. *There is a man in "23" whom a man inside wanted dead.* The chain ends at Yellow-23, and Fan names the motive.
+5. *Why Vast.* The plan's legend and the gate end of the plan; "天字第一號" is a proverb. Explanation: dark plaques, and a man who has never stood at an east mouth.
+
+**Clearances.**
+- *Shen:* the visitor came in from the mouth past Vast-20, and Shen belongs in the alley.
+- *Gou:* knows his own alley and would not count. He has no motive, and the patrol found him asleep at the fifth drum.
+- *Fan:* in his cell, candle lit, until the fifth drum. The counting was before it.
+- *Ma:* at the well. He also knows the plan, since he carries water east, and he would have counted to Yellow.
+- *An outsider:* the gates are sealed and the walls topped with thorns.
+- *Accident:* nobody strangles himself level around the neck.
+- *Suicide:* the two marks.
+
+**Weaknesses.**
+- Two links depend on sound: Shen's hearing of the count under rain, and the drum as the clock. Shen's account is corroborated by Vast-20, but only in part.
+- The patrol report is close to a record, though it reports men seen, not an entry in a log.
+- Ding's ignorance of the east side rests on soldiers staying at their mouths and on the relay meeting at the well. That is plausible, but my invention.
+- A kneeling hanging from a curtain batten in a cell three chi wide is plausible but unverified for cell height.
+- The ghost-writing ring is attested in general (the review cites a Shaanxi case of 道光五年), but the well relay is mine.
+- The 洗冤錄 distinction is from memory.
+
+---
+
+### Hostile reading of version 2
+
+- **Ding could simply have waited until the fifth drum and gone to the well to kill Fan there.** He could not: there were Ma and a lantern. A cell asleep in the rain is the only place.
+- **Fan, who knew Ding was inside, would have stayed awake.** He did; his candle was lit. Had Ding counted right, he would have found Fan awake. The mistake saved Fan only from a struggle. Not closed: this makes Ding's plan riskier than he knew. It is still not a step no sane man would take, since he expected a sleeper in the small hours, as every other cell held.
+- **A second solution: Ma.** Ma knows the east side and would have gone to Yellow, so the wrong alley clears him. This holds if the player accepts the count.
+- **A second solution: Gou.** His clearance is the thinnest: no motive and no need to count, both negative. I would add the physician's estimate that the death came shortly before the patrol found Gou asleep and not long dead. That is still soft.
+- **Shen is a sincere witness who could be wrong about the count.** He is not mistaken. He heard "二十二" at his own curtain and is lying only to hide the crib; once that is out, he is right.
+- **The coincidence of the meeting at the well.** It is causal now: Ding came late because of his detour, and Fan came out because the essay was late. The remaining luck is only that the patrol came after their meeting.
+- **Players with no Chinese.** They need the plan legend to be readable in translation ("Heaven, Earth, Dark... not used") and the proverb "天字第一號" given somewhere in passing, for instance by Ma: "Every child knows Heaven is number one."
+
+**My verdict.** The wrong-alley mechanism now follows from Ding's place in the compound and is not luck. What does not fully close is Gou's clearance and the weight on sound. I would keep this case. If you think the remaining softness is too much, the case I would rebuild instead is "The Old Man's Confession", not "Two Black Brushes", whose associate examiner would know the two chiefs' hands.

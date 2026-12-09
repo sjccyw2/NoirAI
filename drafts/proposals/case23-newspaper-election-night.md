@@ -205,3 +205,139 @@ The player meets all of it plainly:
 - **"Why would people in the story not see a wrong victim?"** Only Voss and Garrity know the affidavit exists, and Garrity hides it for his own reason, the $300.
 - **"Isn't a vote-fraud killing the stock motive?"** It is a familiar motive, but it is pointed at the wrong man, and that is the novelty.
 - **What I could not close.** The caption error is chance, though it is chance working against the killer. And a player who already suspects a wrong victim will reach it fast. The trim must keep the two page 3s apart.
+
+---
+
+## Round 2
+
+B is set aside as a reserve. A and C are reworked below.
+
+### A2. *Page One, OK* (the person who found the body)
+
+Calderbridge, the *Clarion*, 15–16 October 1964.
+
+**Truth.** At about 1:07 Desmond Vane, the political editor, struck the editor, Arthur Penrose, with the bronze paperweight. Penrose had just told him that Vane's six-month exposé (the ring-road contracts, and the Tory candidate for Calderbridge East) would not run.
+
+**Trick.** At 1:27 page one went to the foundry with Vane's story leading it and "OK A.P." at the foot of the proof. So everyone believes the dead man's last act was to stand by the story, and that changes every motive in the building. Vane, the man the editor had just betrayed, looks like the one man who got everything he wanted. The proprietor's granddaughter and the candidate's agent, who wanted the story stopped, look like the people Penrose defied. In fact the page was passed by the night editor, Tom Hollis. He found Penrose dead, took him to have died of his heart, and got the page away before he told anyone. He did not know that Penrose had decided to drop the story.
+
+*How:* "Vane killed him when told the story was dead; Hollis, finding him, passed the page with the story in it, so the dead man seemed to have given his murderer everything."
+
+*Why:* "Six months' work, a source who had already resigned for it, and Penrose spiking it on the proprietor's order."
+
+**No time of death is ever stated.** The surgeon gives only "within the hour". The false belief is about what Penrose *did*, not when he died. The player's question is "who really passed page one, and why would anyone pass a page the editor had forbidden?" The window of time follows from the answer.
+
+**The rule, made true for this night.** On a provincial morning paper the night editor (or the chief sub) normally passes pages for press; the editor steps in when he chooses. A 1960s Daily Mirror subs' account describes pages "cleared by the chief sub and the editors" (gentlemenranters.com, "Subs bench and the Rest of the World", https://www.gentlemenranters.com/?p=95). I could not find a written rule beyond that, so none is invented. This night supplies the reason things went differently:
+- At 12:30 the proprietor, old Mrs Ackroyd, telephoned through her granddaughter Kitty: hold the ring-road story.
+- At 12:52 Penrose rang the stone directly. Barraclough was to set a replacement lead ("Lead B"), and page one would go "on my OK and nobody else's tonight".
+- So Hollis could not pass page one in his own name without saying where the editor was, and saying "dead" stops the building. The overseer, the backbench and Kitty all heard the order.
+
+**What the player sees and can check.**
+1. **The OK'd proof of page one**, from Barraclough's hook. Its corrections are neat margin marks in black copy pencil (caret, delete, "stet"). The East figures are written into the Latest panel, and "OK A.P." is at the foot.
+2. **The First edition's OK proof**, from the same hook. Penrose wrote all over the type in blue pencil, with "OK — A.P." looping across the head. The two hands differ in pencil, in method and in where the OK sits, and nobody has to describe handwriting.
+3. **The overseer's sheet.** "12:52 LEAD B set, ed's order, hold for ed's OK. 1:19 P.1 proof up (ed.). 1:27 P.1 OK recd. 1:30 foundry. 2:05 mail." Lead B's galley is still standing at four in the morning. Nobody cancelled it.
+4. **The count reporter's statement.** The Returning Officer showed the agents the East figures at 1:14, and they were declared at 1:41. As Penrose had told him to, he rang the editor's extension at 1:15 and again at 1:17. There was no answer, so at 1:22 he rang the backbench and Hollis took the figures.
+5. **The switchboard docket.**
+   - The count reporter's calls: 1:15 and 1:17, no reply; 1:22 through to the backbench.
+   - Barraclough's call to the editor at 1:21: no reply.
+   - An outside call from the library extension at **1:12** to a Manchester number, and another at **1:40**.
+
+**The false reading's suspects, created by the false OK.**
+- **Kitty Ackroyd.** She carried the order to hold the story and was defied. She was alone on the roof stair from 1:25 to 1:40.
+- **Ronald Pickles**, the candidate's agent, waiting in reception to hear whether the story would run. At 1:32 he left to look for Penrose. His secret: he had brought an offer.
+
+Both of them used the side corridor that leads to the editor's side door.
+
+**Hollis, the finder.**
+- At 1:24 he carries the figures in and finds Penrose slumped, cold-handed, with the angina pills on the desk. Hollis takes it for his heart.
+- The 1:19 proof is in the tube basket. Hollis takes it out of the carrier and touches nothing else. He walks back to the backbench, marks it as he has marked pages for thirty years, adds the figures and writes "OK A.P.". At 1:27 he sends it down from the backbench tube station.
+- At 1:34 he "finds" him.
+- He lies by saying he never went into the room before 1:34. That is the natural first lie of a man who cannot bear to have been in there.
+- He is broken by the figures. Only the backbench had them by 1:27, and the editor's line went unanswered every time it rang. Barraclough corroborates once he is open: the OK came down the *backbench* tube in a hand that was not Penrose's. Barraclough sent it to the foundry because the mail train would not wait. That is his own secret.
+- Nothing in the scene is arranged. The one thing to leave the room is the page, which was due to leave it anyway. The false picture lives in the edition and on the overseer's hook, not in the room.
+
+**Why Hollis is not the killer** (closed by evidence, not by character). He was at the backbench, in view of two subs and the copy boys, from 12:45 until he walked to the editor's door at 1:24. He took the 1:22 call at his desk. Penrose had ordered the East figures rung to him, yet he was silent from 1:15 onward. Three calls went unanswered at 1:15, 1:17 and 1:21, from two callers who are not suspects. The editor stopped answering while Hollis was in full view.
+
+**Vane and what fortune gave him.**
+- Vane went in by the newsroom door at 1:00 (seen by Kitty and the backbench). He came out at 1:08, unhurried.
+- At 1:12 he rang the Manchester night desk of a national paper from the library: "It's spiked here. It's yours for Saturday." That is his secret, and a sacking matter.
+- At 1:31 the backbench cries "Page one's away, the old man passed your story!" Vane knows at that moment that Penrose did not pass it, and that someone has been in the room and is lying.
+- He weighs it. Exposing the OK would expose the spiking, and the spiking is his motive. So he becomes the forger's silent protector. He says loudly "I knew he'd come round", and at 1:40 he rings Manchester to cancel the deal.
+- His cover forces one claim on him every time he is asked: *at 1:05 Penrose agreed to run it.* That claim is contradicted by:
+  - Lead B, ordered at 12:52 and never cancelled;
+  - Kitty: "Then it doesn't run. Tell Grandmother," said at 12:40;
+  - his own 1:12 call, which only a man who believed the story dead would make.
+- He is also the one man in the building who is not surprised to learn the OK was forged. That is texture for the player, not proof.
+
+**The proof.**
+1. The page as OK'd is against the editor's known will: the "my OK only" order, Lead B standing uncancelled, and Kitty.
+2. The OK was not his. The hand and pencil differ from his OK on the First edition proof, and the panel carries the East figures that only the backbench held while his line went unanswered. Hollis breaks, and Barraclough confirms the backbench tube.
+3. So Penrose's last order stands. He spiked the story, and he was silent from 1:15.
+4. Between 1:00 and 1:15 only Vane was in the room. The newsroom door was watched by the backbench. Through the side corridor:
+   - Kitty was on the telephone to her grandmother from 1:02 to 1:16 (the docket, and the operator);
+   - Pickles was in reception with the commissionaire;
+   - Barraclough was at the stone with thirty men.
+5. Vane's "he agreed" is false. The 1:12 call, once his secret is out, shows that at 1:12 he believed the story dead.
+
+Other doors are closed as in A: one street door, a fracture at the back of the head, the bronze wiped.
+
+### C2. *He Confessed to the Stop Press* (the false confession)
+
+Saltmouth, the *Mercury*, 31 March to 1 April 1966. Vera Lomax kills Maurice Gale as before.
+
+**Three dated accounts of the death, all exhibits.**
+- **Late edition, first fudge (on sale from 2:25):** "found dead at his typewriter". The night sub Kettle turned the copy boy's shout ("He's dead — by his desk!") into a cliché.
+- **Second fudge (2:45),** changed after the police objected: "found dead in his room".
+- **Final edition (3:30), front-page story:** "found on the floor of his room, struck on the head".
+
+The room itself:
+- The typewriter has been under its cover since 1:15. The copy boy who took Gale's finished piece at 1:29 says so, and Dennis found it the same way at 1:36.
+- There is no paper in the machine.
+- Gale lies by the window, struck from in front (surgeon).
+
+**The division the case turns on.** Everyone's picture of the death has a source and a date: the shout (about 1:48), the first fudge (2:25), the second fudge (2:45), the Final (3:30), or the room. Only three people saw the room: the copy boy, Dennis, and the killer.
+
+**Two people describe a room they never saw.**
+- **Royle confesses to the first fudge,** which he set in type himself.
+- **Vera does the same, for a different reason.** She cannot deny her visit: the canteen woman sold her two teas at 1:28, and two cups stand on Gale's desk. So her cover has to be that she left him alive. She shapes the living man to fit what she believes the police believe, and the only thing she knows they know is what she read on the stop press at 2:30. Her statement to the constable at 2:35 (an exhibit) reads: "He was at his typewriter, typing, his back to the door; he hardly looked up." It suggests a stranger coming in from behind, which is exactly what she needs. But the machine had been covered since 1:15, there was no sheet in it, and no copy came from Gale after 1:29. **The confessor and the killer both copied the paper: one to take the blame, one to throw it.**
+- Her version is her fixed cover, not a slip, and the copy boy, Dennis and the scene corroborate it independently.
+
+**The window.**
+- At 1:34 Gale's wife rang his extension and got no reply (switchboard docket, and her statement). Gale never let his phone ring.
+- So the window runs from 1:29 to 1:34.
+- Royle was at the stone. Dennis was in the foundry casting the City plates until 1:35 (the foundry hands). Kettle and Bowker were at the subs' table and the backbench.
+- Vera is the one person who admits being in the room in those minutes.
+
+**What breaks Royle.** His secret is that the confession is false. Three things fail to move him:
+- the covered typewriter;
+- the body by the window;
+- the blow from in front.
+
+He will say he misremembers. What breaks him is proof that Dennis is clear: the foundry hands, plus the 1:34 call. With nothing left to protect, he tells it: he saw Dennis, white, at the foot of the back stair at 1:39, and confessed for him. Dennis then opens. He found Gale dead at 1:36, and as he reached the landing he saw the lift indicator falling from 4.
+
+**Why** comes from Vera's secret, the affair, and from Bowker's: Gale told him at midnight that he was going to Fleet Street, and going with his wife.
+
+### Ranking: A2 against C2
+
+**I recommend A2**, and I now rate it above C2. The reversal is moral as well as factual: the false OK does not only move a time, it turns every motive in the building inside out. The player can check every link on paper:
+- two proofs, side by side;
+- the overseer's sheet;
+- the switchboard docket;
+- the count reporter's statement.
+
+The killer's cover is a claim his own 1:12 call refutes, and nothing in the room is arranged.
+
+C2 is now airtight and has the better quotable line. Its killer's tell is still "her description of the scene is wrong", a tell the genre knows well, and its first move (a false confession betrayed by details taken from the press) has known precedents (below).
+
+### Hostile reading of A2
+
+- **Precedents.** For a subordinate completing a dead superior's routine act, I know of none in Christie, Sayers, Carr or Queen. The familiar cousins are *killer*-made signs of life: a letter posted after death, a dictaphone (*Roger Ackroyd*), a telephone call. Case 18 is the in-house cousin. In A2 the act is innocent, and it falsifies a decision, not a time. I could not check the plot of C. St John Sprigg's *Fatality in Fleet Street* (1933, a newspaper chief stabbed in his office). It should be read before stage 2.
+- **For C2's precedent, should it be chosen:** police "holdback" practice exposes false confessors who repeat the papers; dozens confessed to the Black Dahlia murder that way. *The Murder at the Vicarage* has two false confessions undone by their details. Sayers' *Murder Must Advertise* uses newspaper advertisements as signals, not confessions. So C2's novelty is only that the misprint was set by the confessor's own hands.
+- **"Why not just call it a heart attack and pass the page openly?"** Penrose's order made his OK the only one the stone would take that night. Saying "dead" stops the building, and the mail train goes at 2:05. Hollis bought eight minutes. To a man who thinks it was the heart, that costs no one anything.
+- **"Barraclough would never accept a forged OK."** He didn't. He saw the hand and the station and sent it anyway, for the train. That is the secret he guards.
+- **"Penrose could have been silent from 1:15 because he was out of the room."** He was found in his chair. He had ordered the calls, and he was waiting for the one thing he wanted that night. Three calls from two independent callers each went unanswered.
+- **Second solution.** Could someone have come in by the side door between 1:08 and 1:15? Everyone who could reach that corridor is placed: Kitty by the docket and the operator, Pickles by the commissionaire, the printers by each other. Could the forger be the killer? Hollis was in view until 1:24 while the line was already dead. Could Vane have left Penrose alive at 1:08? Then the 1:12 call is a man giving away a story he believes was saved at 1:05, and no one does that.
+- **"Vane would deny the 1:12 call."** The docket gives the extension and the number, the Manchester desk can confirm it, and the call is useless to anyone else in the building.
+- **What I could not close.**
+  - The proof does leave the room in Hollis's hand. It is the smallest possible touch, and I say so plainly.
+  - I found no documented rule that a provincial editor took page one into his own hands, so the order rests on this night's quarrel, as you suggested.
+  - The count reporter's call to the editor's own extension depends on Penrose having arranged it. It is in the count reporter's statement, and the docket bears it out.

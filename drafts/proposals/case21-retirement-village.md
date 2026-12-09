@@ -348,3 +348,271 @@ Harbour Reach, Main House, Thursday 13 November 2025, bingo night. Difficulty: h
    - The night carer used the back door at handover, so the body lay unseen until then. Plausible, but stage 2 must draw the stairwell so the foot is out of sight.
 6. **"Would she wait fifteen minutes on a landing?"** Yes: the Commander comes up within a few minutes of the bar shutting, every night. That is the one habit she banked on, and everyone knows it.
 7. **Not closed:** the player may solve it on "laid out by a nurse" alone, skipping the re-timing. The answer is to make the laying-out modest (eyes closed, glasses folded in his breast pocket) and to make Kemi's gap a real pull, so the re-timing stays the key that opens it.
+
+---
+
+## Round 2
+
+This round answers the review in `reviews/case21-A.md`. Everything above this heading stands as the Round 1 record.
+
+### Facts corrected
+
+- **The Main House is a care home registered with the CQC (Care Quality Commission), with nursing, on the village site.** Only a registered care home has a nurse doing eMAR rounds and a controlled-drugs register; the village's independent flats do not.
+- **The Perth call is gone.** Doris's niece lives in Toronto. She is Doris's heir under the present will, and therefore a false trail on paper only.
+- **Nobody is expected to search for a missing resident until the night nurse's first check.**
+- **The Commander will wear neither a pendant alarm nor a smartwatch** ("I'm not wearing a cowbell"). So no fall-detection alert goes off.
+- **The back stairs have no camera and no fob reader.** The garden door at their foot is coded, and is alarmed from 21:00. A camera covers its outside, and shows nobody coming or going all evening.
+
+---
+
+### A2. The Eight O'Clocks
+
+The Main House, Harbour Reach, Wednesday 12 November 2025.
+
+**Truth.** Margaret Ainsley, 81, a retired ward sister, shoved Commander Gerald Pask down the back stairs.
+
+- She had stepped out onto the landing to have it out with him about her oldest friend Doris. He held Doris's lasting power of attorney, had been drawing on her money, and had given notice of their marriage, which would revoke her will.
+- He laughed and said Doris would sign anything.
+- She shoved him once. Then forty years of habit took over her hands.
+
+**The one fact (kept).** "My eight o'clocks" names the round, not the hour. Every resident and every member of staff says "eight o'clock" for anything that happened around their own tablets. The round takes from 19:55 to 21:20.
+
+**The "of course".** Stop asking what time things happened, and ask in what order the trolley reached each person.
+
+#### The house
+
+- **Ground floor:**
+  - The clinic room is at the west end, beside the lobby at the foot of the back stairs. A fire door separates that lobby from the corridor; it is kept shut, and the lobby light works on a sensor.
+  - The lounge and the residents' kitchenette are in the middle.
+  - The lift and main stairs are at the east end, by reception.
+- **First floor:**
+  - The lift arrives at the east end.
+  - At the west end is the top of the back stairs, inside a fire-door enclosure with a window on the harbour.
+  - Off that landing are Room 14 (the Commander), Room 15 (Doris), Room 16 (Edie) and the Sun Lounge.
+  - Bill is in Room 22, toward the east.
+- **The round:**
+  - Kemi, the agency nurse, starts at the clinic and works east along the ground floor, giving the lounge residents their tablets in the lounge.
+  - She takes the lift up and works west along the first floor.
+  - Doris is always last.
+- **Staff, named and placed:**
+  - **Kemi Adeyemi, agency nurse:** on the round. The eMAR places her room by room.
+  - **Lorraine Dyer (senior carer) and Tomasz Nowak (carer):** they did Doris's hoist transfer to bed at 19:30, then the hoisted bedtimes on the ground floor, east wing, from 20:00 to 21:30. Their care notes and each other place them. They go up at 21:30.
+  - **Bev Price (night nurse) and one night carer:** arrive at 21:45 by the front door.
+  - **The registered manager:** off site.
+
+#### What each of the five says, as they say it (naive reading: everything "at eight")
+
+1. **Kemi:** "The Navy gentleman had his eight o'clocks in the lounge, cheerful, and went off to make his cocoa." And: "On my eight o'clock round his room was empty." The eMAR has him down for bedtime eye drops, given in his room.
+2. **Bill Hollins, 82, "the Major."** Fully mobile. The Commander's rival on the committee, and sweet on Doris.
+   - "When I came up with the trolley I went and knocked on Pask's door to have it out with him. Not a sound. I opened the stair door and roared down the stairs at him. Nothing."
+   - He rides up in the lift with the trolley every night.
+3. **Edie Marsh, 88.** Mobile with a stick. Lives off the landing.
+   - "I had my eight o'clocks in the lounge with the Commander, and came up with the trolley."
+   - And: "After my eye drops I went to the stair window for the lights. His cocoa was on the sill, stone cold, skin on it, and no sign of him."
+4. **Doris Penrose, 83.** In bed since 19:30 with her hearing aids out; she needs two carers and a hoist to move. Her door was ajar.
+   - First account: "I heard nothing. Margaret sat with me for my eight o'clocks, as she always does."
+5. **Margaret:**
+   - "After my tablets I went up to read in the Sun Lounge, as I do. Then I sat with Doris for her eight o'clocks, as I do."
+   - Everyone confirms it: "Margaret always sits with Doris for her eight o'clocks." It is true of every night, and of tonight.
+   - She never says which stairs she took. She never gives a clock time.
+
+**Read naively, the accounts cannot all be true.** At eight the Commander is:
+
+- in the lounge taking his tablets and leaving with a hot cocoa;
+- not in his room;
+- not answering on the stairs;
+- gone, leaving that cocoa stone cold on the landing sill.
+
+And at eight Margaret is beside Doris. The dead man is in two places, alive and silent at once.
+
+**Put in the order the trolley reached people, the same accounts form one sequence:**
+
+| Order | Real time (eMAR) | What happens |
+|-------|------------------|--------------|
+| [1] | 19:57 | Margaret's tablets. She goes up the back stairs, from beside the clinic, to the Sun Lounge. |
+| [8]–[10] | 20:22–20:25 | Bill, the Commander and Edie have their tablets in the lounge. The Commander makes his cocoa and goes up the back stairs, as every night: "He scorns the lift." |
+| — | ~20:31 | Margaret hears the stair door and steps out: "Gerald, a word." He sets the cocoa on the sill, reads the Public Guardian's reply that she hands him, and laughs. |
+| — | ~20:33 | He booms, "Doris will sign whatever I put in front of her!" Then, "Don't you—". He goes over backwards. |
+| — | ~20:34–20:40 | She goes down, finds him dead, closes his eyes, folds his reading glasses into his breast pocket, takes back her letter, and goes back up to the Sun Lounge. |
+| [13]→ | ~20:40 | The trolley comes up in the lift, with Bill and Edie riding with it. |
+| — | 20:42 | Bill knocks at 14 and roars down the dark stairs. |
+| [24] | 21:05 | Edie's eye drops. At the stair window she finds the cold cocoa, and sees "something pale at the bottom, a laundry bag". |
+| [25] | 21:09 | Room 14, eye drops: "not in room." Kemi asks the lady reading in the Sun Lounge. |
+| — | — | Margaret answers: "He takes himself off, dear. He's always wandering." This is true as a habit, and it stops a search. |
+| [27] | 21:16 | Doris's tablets. Margaret is beside her "to check what the agency gives her", having gone in when the trolley reached Edie's door, as every night. |
+| — | 22:05 | Bev's first check: bed empty, eye drops not given. |
+| — | 22:20 | He is found in the lobby. The police surgeon can say only "within the last few hours". No clock fixes the death. |
+
+#### Why nobody has put the record beside the statements
+
+- The eMAR is a clinical record on the home's tablet computers.
+- Uniformed police took statements in the lounge after midnight. They treated it as a fall, with a guilty party who came forward (see A3 below) or, failing that, the stranger.
+- Edie told them she saw "that agency girl coming out of his room, bold as brass" (at [25]). Kemi is suspected for that, and for not reporting a missing resident, not for anything in the eMAR.
+- The detective asks the registered manager for "tonight's round", and is the first to read it against the statements.
+
+#### Accident closed by plain facts
+
+- **The mug.** A man who trips going up falls forward onto the steps, and his mug smashes on them. This man is face up at the foot, and his mug stands upright and full on the top sill. So he reached the top, put it down, and went over backwards.
+- **His last words, before the fall.** Doris's secret, once open: through her open door, without her aids, she heard his boom about her, his laugh at her, and then "Don't you—", cut off.
+  - She hid it because it humiliated her.
+  - It puts a second person face to face with him at the top before the fall, and makes the quarrel about Doris.
+- **Who that second person could be, by the order alone:**
+  - Bill and Edie were still in the lounge. They had had their tablets with him, and came up with the trolley afterwards.
+  - Kemi was on the ground floor, east wing ([10] to [13]).
+  - Lorraine and Tomasz were on the ground floor with the hoist.
+  - Doris could not leave her bed.
+  - The other first-floor residents are hoisted or bedbound (handover sheet).
+  - Margaret was in the Sun Lounge, fifteen feet away, by her own account.
+
+#### Margaret's best lie
+
+Her best lie is: "I found him later, laid him out, and could not face telling."
+
+- **What breaks it.** Doris heard the boom through a door, without her hearing aids. Margaret, fifteen feet away with good ears and the Sun Lounge door open, cannot have heard nothing. If she heard it, she knew he had fallen, and an hour later she told the nurse "he's always wandering". No ward sister finds a fallen man and fails to raise the alarm.
+- **Where it ends up.** Her story shrinks to: "We spoke, and he stepped back."
+- **What is left open.** Against that, the only evidence is "Don't you—" and the mug. **I cannot close shove against stepped-back-in-a-temper beyond this.** It rests on inference from his last words, not proof.
+
+#### The five suspects
+
+- **Margaret, killer. Unplanned; humane.**
+  - **Secret (not the crime):** her letter to the Office of the Public Guardian, the copy of the notice of marriage, and her safeguarding referral to the council, still unanswered.
+- **Doris.**
+  - **Secret:** what she overheard. It breaks when the order is put to her: "He came up past your door before the trolley came up."
+- **Bill.**
+  - **Secret:** he proposed to Doris in October and was refused. That is why he went to "have it out".
+  - **Pull:** he was on the landing at "eight", angry.
+  - **Cleared only by the order:** he came up with the trolley.
+- **Edie.**
+  - **Secret:** the stair window is where she smokes. The "lights" are her cover.
+  - **Pull:** she lives off the landing, and was there at "eight".
+  - **Cleared only by the order.**
+- **Kemi.**
+  - **Secret:** she did not report a missing resident, because she was told he wanders. Once out, it gives up Margaret's sentence.
+  - **Pull:** a stranger seen leaving his room.
+  - **Cleared only by the order.**
+
+**How:** "She went up after her own tablets, met him at the top of the back stairs, and shoved him when he laughed at Doris; she laid him out, sat in the Sun Lounge, and went to Doris when the trolley came, as every night."
+
+**Why:** "He was marrying her friend for her money and laughed at her for it."
+
+**Distance from Cases 15 and 18.**
+
+- **Case 15** had one time-word naming two moments. Here five moments are re-ordered, and each speaker's "eight" is a different time.
+- **Case 18** turned on an exhibit that was "true as a report". Here no exhibit carries the false alibi. It lives only in how people speak, and the record dissolves it.
+
+---
+
+### A3. The Major Owns Up: the false confession folded into the same mechanism
+
+This is A2 with one change, and I think it beats both A2 and B2.
+
+**The change.** Bill sincerely confesses. He roared down the dark stairs "at eight", and the Commander was found at the foot of those stairs. He believes his shout startled the old fool into falling. "I killed him. I'm eighty-two; let them do their worst."
+
+**Why it works:**
+
+- Everyone accepts it because it is convenient. The home gets a sad accident with a contrite cause. Kemi is off the hook. The police close the file. Doris's niece keeps her inheritance without anyone asking questions.
+- His confession is true in every detail except its place in the order. He shouted after the trolley came up, and by then the Commander was already lying at the foot: Doris's "Don't you—" came before the lift.
+- His own account even holds the physical proof: "his blasted mug was on the sill". The man was not on the stairs at all; he had reached the top.
+- So the false confession and the false alibi are undone by the same act: putting the five "eights" in the order the trolley reached them.
+- Bill, shown the order, says: "Then I was shouting at a dead man." It is comic and kind together.
+
+**Engine.** Every innocent's mistake is in speech, and the record corrects it: option (a) throughout. The one new prompt line for Bill, Edie and Doris:
+
+> "You say 'eight o'clock' for the round. You do not know the clock time. Shown the record or the order, you work it out aloud and accept it."
+
+---
+
+### B2. Winifred Owns Up, carried through
+
+**The change: one fact does both jobs.** Winifred's post-cataract drops ended on Tuesday night (eMAR: "course complete"). That fact both clears the confessor and breaks the killer's alibi.
+
+**Truth (as before).** Sheila Brayford shoved Lionel Crane down the main stairs on Wednesday at about 22:15. It was unplanned: he had told her that evening he was leaving for Alicante with her £30,000.
+
+**The calendar the house runs on:**
+
+- Until Tuesday, Sheila sat with Winifred, her neighbour, every night for her ten o'clock drop, then went to bed. The night carers know it.
+- On Monday she was there when Winifred went out to the landing at 22:09 and swiped Lionel with her handbag. The door sensor alerted, and the carer found "her friend with her".
+- On Wednesday there was no drop, so Sheila had nowhere to be at ten. She was restless and still dressed, and stepped onto the landing just as Lionel came back up from seeing his daughter out (front-door camera, 22:05).
+
+**Two sincere mistakes from one sickroom.** Winifred, two days in bed with a cold, trays and the television, loses a day. On Thursday she says, sincerely:
+
+1. "After my night drop I pushed Lionel at the top of the stairs."
+2. "Sheila sat with me for my drop, as she does every night."
+
+**How Sheila profits.** She is handed an alibi, and she accepts it more by agreeing than by speaking: "I sit with Winnie for her drops every night." She never says "Wednesday". That is the same habit-sentence as Margaret's, used passively.
+
+- **Can it be forgiven?** She tells herself that no one will prosecute an 86-year-old.
+- **Who else wants Winifred believed.** Nearly everyone:
+  - the manager, ahead of the sale;
+  - Lionel's daughter, who inherits, and who would see his borrowing from the widows exposed by a murder trial;
+  - the widows he owed, Sheila among them, who lent cash without paper and out of pride. A sincere confession buries the debts.
+
+**The chain, with no note and no initial:**
+
+1. **No drops on Wednesday,** so Winifred's shove was Monday or Tuesday.
+   - Corroboration: the yellowing bruise on his hip (police surgeon); Stanley saw it at Tuesday bridge; the door sensor alerted on Monday at 22:09.
+2. **No drops on Wednesday,** so "Sheila sat with me for my drop" was Tuesday's.
+   - Wednesday's door-sensor log shows no opening of Winifred's door after the trays at 21:30.
+   - Sheila was not there.
+3. **Sheila's ten-o'clock routine had ended,** and the record shows what she did instead.
+   - At 22:41 she rang her bell for paracetamol. The carer's PRN note: "headache, tearful, said she'd had words with someone. Still dressed: unusual, normally in bed after Mrs Hale's drops."
+4. **Motive:** her secret, the £30,000 and the Alicante plan (Lionel's papers).
+5. **Others cleared:**
+   - Lionel's daughter: front-door camera, out at 22:05.
+   - June: night checks in the care wing.
+   - Stanley: at his daughter's.
+   - The manager: camera.
+
+**Accident is closed the same way as A2:** face up at the foot of the stairs, his glasses case set down on the newel post at the top.
+
+**Left open:** Sheila's "we argued; he turned too fast" cannot be fully closed either.
+
+---
+
+### Which is better now
+
+- **B2 is the tighter puzzle.** One fact, the end of a course of drops, clears the confessor and dissolves the killer's alibi. There are fewer moving parts.
+- **But B2 has two re-dated memories, not five.** The owner's "five sincere, contradictory memories" is really A2's.
+- **A3 (A2 with the Major's confession) keeps both strengths:**
+  - five memories re-ordered by the trolley;
+  - a false confession and a false alibi undone by the same reading;
+  - the killer never tells a lie about time.
+- **Its cost** is a building that stage 2 must draw exactly.
+
+**Recommendation: A3.** Keep B2 in reserve as a cleaner, smaller case.
+
+### Hostile reading of A3
+
+1. **"Edie or Kemi was the woman on the landing."**
+   - Edie and Kemi were downstairs in the order: Edie in the lounge, then riding up with the trolley; Kemi in the ground-floor east rooms ([10] to [13]).
+   - Kemi's placement rests on her own eMAR entries, but each is a dose given to a named resident in a named room, and those residents can be asked.
+   - Holds.
+2. **"Doris has the order wrong."**
+   - The lift's ping and the rattle of the trolley are Doris's nightly event. She heard the boom, then silence, then the ping.
+   - Bill's and Edie's accounts confirm it independently: they rode up after the Commander left the lounge.
+   - Holds.
+3. **"A first-floor resident who isn't a suspect."**
+   - The handover sheet gives each one's mobility: hoisted, bedbound, or away.
+   - This is elimination, but only of non-suspects; the two mobile suspects with motive are cleared by the order alone.
+   - Acceptable.
+4. **"Margaret heard nothing; she was dozing."**
+   - Doris heard it through a door, with no hearing aids.
+   - And Margaret went down: the laying-out was done by someone with nursing hands, and was done before the search, so the Commander was already laid out when Bev found him.
+   - She cannot both have heard nothing and laid him out before anyone else knew he was there.
+   - Holds.
+5. **"Bill could have gone up the back stairs early and come down to ride the lift."**
+   - He sat in the lounge from his tablets at [8] until the trolley went up; the lounge regulars' statement says so, without a clock.
+   - He cannot manage the back stairs: they are "those stairs" to him because of his knee, which is in his care plan.
+   - Holds.
+6. **"The player solves it on 'laid out' alone."**
+   - The laying-out is now only closed eyes and folded glasses. Lay staff would barely see it as laying-out.
+   - Kemi is also a nurse, and Bill's confession sits on top.
+   - The order is still needed to clear Kemi and Bill.
+   - Mostly holds.
+7. **"No sane woman tells the nurse 'he's always wandering' over a body she has laid out."**
+   - In shock, she says the habit-sentence, because it is true and is not a lie. This is her character: she will not lie on a chart.
+   - Holds, but stage 2's perspective writer must earn it.
+8. **Not closed: shove against stepped-back.**
+   - "Don't you—" and the mug make the shove the only reading that fits every exhibit.
+   - It is not a proof. A determined sceptic can still call it manslaughter in a quarrel.
+   - I recommend the gathering's "how" accept "shoved him in the quarrel".
