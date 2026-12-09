@@ -84,3 +84,41 @@ what turned a note into a speaking sentence. Side by side:
   a voice, especially Ma's verbatim 「他说『黄』还是『王』……」 line, could muddle the clue.
 - **Fan's second-layer gate** needs Ma's full account *with* Fan's own words at the well. A player who only
   guesses the name gets the holding line. That is correct, but it could stall a player.
+
+## Corrections after the verifier and the play-tester
+
+All twenty items under "Corrections to apply" in `verify.md` are applied as written, matched on the text:
+
+- **Secrets (1–5).** 丁顺's value no longer mentions the killing. The other four lost their 「（不算秘密……）」 brackets, and 马老三's was reworded as given. Everything those brackets told the director is already in each playbook, checked one by one:
+  - 蒋惟谦: the quarrel answers.
+  - 雷有福: 「自己喝，不卖」 and 「就闭了一下眼」.
+  - 范睿: the seat, the essay, Wei's rule, the 8th, and 「以前家里的一个长工，早辞了」.
+  - 丁顺: 「他是凶手，永不认杀人」, 「东家的事，我一个做长工的不好说」 and 「不识」.
+  - 马老三: the middle retreat (more than a point, the ring, the password, the packet passed on).
+  So no playbook line needed adding.
+- **Events (6, 13).** The clothes event is split into one for 马老三 and one for 丁顺, and only 丁顺's event mentions the scrubbed knees. The noon event no longer gives 陆守臣's sight or smell to the other two.
+- **Glosses (7–10, 19).** The introText paragraph 2, opening panels 4 and 5, the greeting and finale panel 3 now gloss 洪/黄. The greeting was edited as it now stands; the coordinator's 「在帘子后头；书吏的小桌靠着对面的南墙」 is kept.
+- **Wording (11, 12, 14–18, 20).**
+  - 「包皮」 became 「外面包的是油纸」.
+  - 「新建县人」 was cut from 丁顺's description.
+  - The steering extra is replaced.
+  - The bare point was fixed to 「四更二点到四更三点之间」.
+  - 范睿's pawn and essay event is dated 「六月到进场以前」.
+  - The backgroundStory got its preface.
+  - The tags are now #贡院 #乡试 #雨夜.
+  - Exhibit 8 reads 「又挑过本号天亮那一趟水」.
+- **Play-tester (a).** 蒋惟谦's timeline now adds 「四更的鼓一声也没听见」. Checked against `perspectives/jiang.testimony.md`: his first account answers the drum question with 「睡着了，大人，没听见。」 and admits nothing, so the draft agrees.
+- **Play-tester (b).** 丁顺's password line now has two answers. With 马老三's words put to him: 「他说什么是他的事。我是来打水的。」 On the bare password with nobody named: 「什么凉不凉的。我是来打水的。」
+- **Untouched:** the hotspot numbers, the image and photo names, and the two extras the coordinator corrected.
+- **Choice 1 above is stale** (verifier L9). The papers lie on the clerk's small table against the south wall opposite 洪23, not under the eave at the mouth.
+
+**Checks after the edits:**
+- tsc passes.
+- `npm test`: 57 passed.
+- check-case case_019: all checks passed.
+- words: briefing 314, exhibits 2186 (longest 594), file 2500, opening 318, spoken 253.
+
+**Not done:**
+- check-schema: 0/344, every request 401 "missing authorization". The OpenAI key is no longer reaching requests from this session; earlier in this session the same script passed 344/344.
+- For the same reason I could not put 马老三's middle retreat or 范睿's retreat 3 to `/api/judge`, and could not run `eval-director.ts case_019`.
+- These three must be run once the key works again.
