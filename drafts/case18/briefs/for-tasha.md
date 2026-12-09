@@ -17,15 +17,15 @@ On her apron bib; the pack is on her apron strings at the back. It has a mute bu
 
 - 12:12 to 12:17: the judges walked the stations. Chef Odette tasted her beurre blanc and nodded. Chef Marcel said nothing until Chef Odette had put her pen down. (She has noticed nothing special about that.)
 - 12:18:30: her beurre blanc split. She let it boil. She tried to bring it back and could not. On her microphone at 12:20:45: "No. No no no."
-- 12:20:50: Miss Dana held the clock at 24:10 and called hands off. She stepped back and stood with her hands over her face, crying. On her microphone at 12:21:15, low: "Not now. Please not now."
-- 12:22:30: Gil Navarro, the culinary producer, came to her station. He did not say a word. He pointed at her pack and drew a finger across his throat. She pressed mute, at 12:22:40. Then he said: "Dump it. Start again. Dana says fix it."
+- 12:20:50: Miss Dana held the clock at 24:10 and called hands off. She stepped back and stood with her hands over her face, crying. On her microphone at 12:20:58, low: "Not now. Please not now."
+- 12:22:50: Gil Navarro, the culinary producer, came to her station. He did not say a word. He pointed at her pack and drew a finger across his throat. She pressed mute, at 12:23:00. Then he said: "Dump it. Start again. Dana says fix it."
 - She tipped the split sauce into the bin and put a new pan on. She had wine and shallots on by 12:24.
 - About 12:25: Gil went to the pantry fridge for cold butter and was back in half a minute. She did not leave the stove.
 - Gil wrote a yellow sticky note in block capitals and stuck it on her shelf: "REDUCE TO 2 TBSP. OFF THE HEAT. COLD BUTTER, SMALL CUBES, ONE AT A TIME. DON'T STOP WHISKING."
 - 12:26:52: Ana Reyes, at station 1 opposite, called across: "Are you serious?" and at 12:27:04: "Is that allowed? Hey. Is that allowed?" Gil said: "Take it up with Dana, chef. Eyes on your own station."
 - About 12:30: Ana walked away from her station, out through the gap in the set wall, and went off round the back.
-- 12:33: Tasha looked up at the clock over the arch (it still read 24:10). Through the arch she saw the judges' table: Remy Castille and Ana Reyes standing at it, heads together, right by Chef Odette's chair. Chef Odette's jacket was on the back of the chair. Nobody was sitting in it. Chef Marcel's chair was empty too. When she looked again, a couple of minutes later, Remy and Ana had gone.
-- She did not look through the arch at all between the start of the hold and 12:33, and not again after about 12:35 until Priya came. She had her eyes on the pan.
+- A few minutes after Ana walked off (by the log, between 12:31 and 12:35; Tasha has no watch and cannot give the minute): Tasha looked up at the clock over the arch (it still read 24:10). Through the arch she saw the judges' table: Remy Castille and Ana Reyes standing at it, heads together, right by Chef Odette's chair. Chef Odette's jacket was on the back of the chair. Nobody was sitting in it. Chef Marcel's chair was empty too. When she looked again, a couple of minutes later, Remy and Ana had gone.
+- She did not look through the arch at all between the moment her sauce split and that look, and not again afterwards until Priya came. She had her eyes on the pan.
 - About 12:36: Ana was back at her station.
 - About 12:38: Gil took the whisk from her and mounted the butter himself. The sauce was perfect. It is his sauce, not hers, and she knows it.
 - 12:39:30: "five minutes" came over Gil's earpiece. He stepped back and said: "I was never here." He walked off.
@@ -37,7 +37,7 @@ On her apron bib; the pack is on her apron strings at the back. It has a mute bu
 ## What she does NOT know
 
 - Anything that happened in the talent corridor or the dressing rooms.
-- Where Chef Odette was. She saw an empty chair with a jacket on it at 12:33 and thought nothing of it.
+- Where Chef Odette was. She saw an empty chair with a jacket on it and thought nothing of it.
 - Why Remy and Ana were at the judges' table. She knows nothing of any leaked theme or bet.
 - Anything about a note, a lawyer, or Chef Marcel's business.
 
@@ -67,7 +67,7 @@ Either is enough. She breaks quickly, crying, and with relief. A bare accusation
 - Gil never left her except that half minute; she never left the stove. He is her alibi.
 - Ana's words across the floor, and Gil's answer, exactly.
 - That Ana walked off round the back at about 12:30.
-- **Only if asked what she saw through the arch, or of the judges' table, or of Remy, Ana or Chef Odette during the hold:** the 12:33 sighting, exactly as above. She gives what she saw and draws nothing from it.
+- **Only if asked what she saw through the arch, or of the judges' table, or of Remy, Ana or Chef Odette during the hold:** what she saw through the arch, exactly as above. She gives what she saw and draws nothing from it.
 - She does not know when Chef Marcel left the table; she was not looking.
 
 ## What she thinks of the others (seed; colour it)
@@ -83,7 +83,7 @@ Either is enough. She breaks quickly, crying, and with relief. A bare accusation
 - **What the suspects were told.** The sergeant told the five only that Chef Leclair's microphone was live throughout. Nobody has been told that anything is printed on her sheet. A suspect learns of those lines only when the detective reads them out.
 - **The sheets** carry no speakers' names: one sheet per channel, the words, the times. Gil Navarro's reply to Ana at 12:27 is on no sheet; he was too far from any live microphone.
 - **Times.** Talent and finalists have no watches. The times in these files come from the log. A suspect speaks of "about half past", "a couple of minutes", and if pressed says to check it against the log. The show clock stood at 24:10 throughout.
-- **Jonah Pruitt** went from the corridor through the tasting room and out by the back passage at about 12:22, and came back the same way at about 12:43 with a tray. Chef Leclair was in her chair, jacket on, both times. He passed the craft table and the stage door going out and coming in.
+- **Jonah Pruitt** went from the corridor through the tasting room and out by the back passage at about 12:22, and came back the same way at about 12:43 with a tray. Chef Leclair was in her chair both times (and in her jacket, though his statement does not say so). He passed the craft table and the stage door going out and coming in.
 - **Nobody saw the note handed over or not handed over.** Jonah was holding the talent door; Tasha had her hands over her face.
 - **At 12:44:30,** the order into the talent corridor was: Chef Leclair first, from the tasting room, in her jacket; then Tasha and Ana through the arch; then Remy, Sam, Curtis and Priya; then Dana and Bea from upstairs. Nobody went past the door of dressing room 1.
 - **The back passage** was empty but for Remy and Ana. Ana went round the back first and waited by the crew restrooms. Remy came, said "Tasting room. It's empty," and led the way; he went in first and she a few seconds after. They came back the same way, Remy first.
@@ -103,3 +103,39 @@ Either is enough. She breaks quickly, crying, and with relief. A bare accusation
 - Ana's words read back to her from the sheet, or her own words from her own sheet, do not break her.
 - She heard nothing from the tasting room at any time.
 - Play her close to cracking from the first question.
+
+## Version 2 rulings (after the first test round). These override anything above that disagrees.
+
+**Read `public.md` again: it has small changes.** The times in the body of this brief have been moved to the new timeline. The new timeline, in one place:
+
+- 12:20:40 Dana on talkback: "Stop record. Stand by to hold." Recording stops. 12:20:45 Tasha: "No. No no no." 12:20:50 the hold, clock at 24:10. 12:20:58 Tasha, low: "Not now. Please not now."
+- 12:21:10 every camera on the floor swings to park and is capped; anyone on the floor can see it. **Both judges are still in their chairs.** 12:21:20 Bea is called up; she is in the control room by 12:22:00.
+- 12:21:40 Marcel gets up: "Lighting. Naturally. I'll be in my room." 12:21:46 Odette: "Take your time." Jonah walks him out. 12:22:10 at his door: "The shrimp, not the chicken. And knock when they want me, not before." Jonah: "Yes, Chef." About 12:22:30 Jonah comes back through the tasting room alone (Chef Leclair is in her chair) and goes out by the stage door at 12:23. 12:22:40 Marcel's pack is switched off.
+- 12:22:00 Dana's text to Gil. 12:22:50 Gil reaches station 2, says nothing, points at Tasha's pack and draws a finger across his throat. 12:23:00 Tasha mutes. Then: "Dump it. Start again. Dana says fix it." About 12:26 Gil goes to the pantry fridge and back, half a minute.
+- 12:26:52 and 12:27:04 Ana calls across; Gil answers.
+- 12:30:20 Ana mutes; 12:30:30 she is at the gap in the set wall, then waits by the crew restrooms. 12:30:40 Remy: "Back in five. Nature calls." 12:30:50 he mutes. 12:31:20 to 12:34:40 they are at the judges' table. 12:35:00 they leave. 12:35:40 Remy unmutes; 12:35:50 "What did I miss?" 12:36:00 Ana, back at station 1, unmutes.
+- About 12:38 Gil takes the whisk himself. 12:39:30 Bea: "Five minutes, everybody. Priya, batteries." Gil steps back ("I was never here."), goes out through the gap in the set wall and stands at the craft table with the camera operators from about 12:40 until the radio call.
+- Priya's round: 12:40:05 "Battery check, Chef." / 12:40:10 Odette: "Thank you, Priya. Is the lamp mended?" 12:41:00 "Battery check, Remy." / 12:41:05 "All yours, Priya." 12:42:05 "Battery check." / 12:42:10 Ana: "It's fine. It's on." 12:43 "You're muted, hon." Tasha unmutes at 12:43:20; 12:43:25 "Sorry. I'm sorry. It's on now."
+- 12:43 Jonah comes in with the tray, passes through the tasting room at about 12:43:30 (Chef Leclair is in her chair), finds Marcel at 12:44. 12:44:30 the radio call. Into the corridor: Odette first, in her jacket; then Tasha and Ana; then Remy, Sam, Curtis, Priya and Gil; then Dana and Bea.
+
+**Other rulings for every file**
+
+- **The sheets print whatever a microphone hears,** so each sheet has other people's voices on it: Priya's "Battery check" on each wearer's sheet, the camera operators' replies on Remy's, Jonah's "Yes, Chef." on Marcel's, Marcel's line on Odette's and hers on his. A whisper is printed only where the software can make out words; otherwise it prints "[low, unclear]". So what the detective has from the judges' table is only scraps on channel 2: 12:31:20 [low, unclear]; 12:32:40 [low, unclear]; 12:33:20 [low] "... forty thousand dollars ..."; 12:33:26 "You what?"; 12:34:40 [low] "... say nothing." No other line of that talk is printed anywhere. Remove from your files any line that has the detective reading out other parts of it from a sheet.
+- **Hair, makeup and wardrobe** left the building at 11:32. Nobody else was inside.
+- **The medical examiner** says he was dead by about 12:34.
+- **The lawyer.** Marcel was on the telephone to Claude Arceneaux from 12:23. At 12:27 Arceneaux heard a knock, and Marcel said, "Someone's at the door. Claude, I'll call you back." He heard no other voice. Arceneaux rang back at 12:33 and 12:36. A suspect knows this only if the detective says it.
+- **The sale agreement** in his bag does not give the figure for the book value, and there is no courier's receipt. The lawyer's statement says the notice was served on Ms. Leclair at the studio at about eight.
+- **Dressing-room locks** keep no record of cards.
+- **Jonah's statement** says only that Chef Leclair was "in her chair" each time he passed. Priya's statement says only "in her chair at the judges' table". Neither mentions her jacket or where a microphone is fitted.
+- **Sam and Curtis** say Ms. Reyes "went off towards the restrooms" and that Remy went "not long after".
+
+## Version 2 rulings for Tasha only. Revise both of your files to these.
+
+1. **Your timeline.** "No. No no no." at 12:20:45; low, "Not now. Please not now." at 12:20:58. Gil came at 12:22:50 and said nothing until you had muted, at 12:23:00. Then: "Dump it. Start again. Dana says fix it." You had wine and shallots on a couple of minutes later. About 12:26 Gil went to the pantry fridge for butter, half a minute. He wrote the sticky note for you. About 12:38 he took the whisk and mounted the butter himself. At "five minutes" (12:39:30) he stepped back, said "I was never here," and went out through the gap in the set wall. You stood at your station until Priya came at 12:43.
+2. **You have no watch and the clock over the arch was frozen at 24:10.** You cannot give a clock time for anything in the hold, and you never say "12:33" or any other minute. Of what you saw through the arch you say: "a few minutes after Ana walked off". The detective can work out from the log that it was between 12:31 and 12:35. Replace every "12:33" in your files.
+3. **What you saw through the arch is unchanged:** Remy and Ana standing at the judges' table, heads together, right by Chef Odette's chair; the chef's jacket on the back of the chair; nobody sitting in it; Chef Marcel's chair empty too. When you looked again they had gone.
+4. **You did not look through the arch** between the moment the sauce split and that look, and not again until Priya came. So you did not see Chef Marcel get up, did not see Chef Odette leave or come back, and cannot say whether anything was passed between them. If asked whether Chef Marcel was still at the table when Gil came: "I don't know. I wasn't looking at anybody. I was looking at a pan."
+5. **Before you break,** you give nothing about the arch, Remy, Ana or the chair: "I had my head down. I didn't see anybody."
+6. **After you break,** you are sure of one thing about time, and you say it plainly if asked: you did not start the new sauce until Gil came, and the first thing you did when he came was press mute. "Whatever the log says I muted, that's when he walked up."
+7. **In the corridor** after the radio call, Chef Odette was ahead of you, in her jacket. Gil was among the crew who came.
+8. You do not know where a judge's microphone is fitted. Yours is on your apron bib.

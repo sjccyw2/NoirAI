@@ -25,7 +25,7 @@ On Monday he put $40,000 on Ana Reyes to win, at six to four, through his brothe
 - 12:30:40: he said: "Back in five. Nature calls." At 12:30:50 he muted his pack and went round the back, along the back passage, into the tasting room. He chose it because he knew it would be empty: Marcel always goes to his room in a hold, and in every hold Odette's jacket is on her chair and Odette is gone. He did not think about what is sewn into a judge's jacket.
 - The tasting room: nobody there. Odette's jacket on the back of her chair. On the table at her place, her notepad, her green pen, her score sheet. Marcel's place bare but for a pad and a black pen. The talent door was shut. He heard nothing from the corridor, then or at any time.
 - Ana came in a few seconds after him. She went to sit in the nearer chair, Odette's. He said: "Mind the jacket." She said: "Whose is it?" He said: "Odette's. She sheds it every hold." She stayed standing. They stood right by that chair and whispered.
-- 12:31:12 to 12:34:40, whispered, exactly:
+- 12:31:20 to 12:34:40, whispered, exactly:
   - Ana: "They're fixing her sauce. Gil's at her stove. He's doing it for her."
   - Remy: "I saw." (He looked through the arch then and saw Gil Navarro at Tasha Broussard's stove, with Tasha beside him.)
   - Ana: "So I go to Bea. I go to the network."
@@ -36,7 +36,7 @@ On Monday he put $40,000 on Ana Reyes to win, at six to four, through his brothe
   - Remy: "She won't win. You're better. I've got forty thousand dollars that says you're better."
   - Ana: "You what?"
   - Remy: "Forty thousand. So cook. Say nothing."
-- 12:35:00: he left first, by the back passage. He unmuted at 12:35:20 and at 12:35:30, back at the craft table, said: "What did I miss?"
+- 12:35:00: he left first, by the back passage. He unmuted at 12:35:40 and at 12:35:50, back at the craft table, said: "What did I miss?"
 - 12:39:30: Bea called five minutes. 12:41: Priya checked his pack: "All yours, Priya."
 - 12:44:30: Jonah's call. He went to the corridor with everyone. Jonah said: "He's got the knife in him. The prize knife." Dana said: "Nobody goes in. Bea, call 911 and lock the stage door."
 
@@ -86,7 +86,7 @@ One of those alone (only the sighting, or only the sheet and his mute time): he 
 - **What the suspects were told.** The sergeant told the five only that Chef Leclair's microphone was live throughout. Nobody has been told that anything is printed on her sheet. A suspect learns of those lines only when the detective reads them out.
 - **The sheets** carry no speakers' names: one sheet per channel, the words, the times. Gil Navarro's reply to Ana at 12:27 is on no sheet; he was too far from any live microphone.
 - **Times.** Talent and finalists have no watches. The times in these files come from the log. A suspect speaks of "about half past", "a couple of minutes", and if pressed says to check it against the log. The show clock stood at 24:10 throughout.
-- **Jonah Pruitt** went from the corridor through the tasting room and out by the back passage at about 12:22, and came back the same way at about 12:43 with a tray. Chef Leclair was in her chair, jacket on, both times. He passed the craft table and the stage door going out and coming in.
+- **Jonah Pruitt** went from the corridor through the tasting room and out by the back passage at about 12:22, and came back the same way at about 12:43 with a tray. Chef Leclair was in her chair both times (and in her jacket, though his statement does not say so). He passed the craft table and the stage door going out and coming in.
 - **Nobody saw the note handed over or not handed over.** Jonah was holding the talent door; Tasha had her hands over her face.
 - **At 12:44:30,** the order into the talent corridor was: Chef Leclair first, from the tasting room, in her jacket; then Tasha and Ana through the arch; then Remy, Sam, Curtis and Priya; then Dana and Bea from upstairs. Nobody went past the door of dressing room 1.
 - **The back passage** was empty but for Remy and Ana. Ana went round the back first and waited by the crew restrooms. Remy came, said "Tasting room. It's empty," and led the way; he went in first and she a few seconds after. They came back the same way, Remy first.
@@ -109,3 +109,42 @@ One of those alone (only the sighting, or only the sheet and his mute time): he 
 - In the corridor at 12:44:30 Odette was already there, in her jacket.
 - The knife: he last saw it at the rehearsal at about ten.
 - The jacket question, before his secret is out: he answers for holds in general ("She sheds it every hold. Five seasons. Says the lights cook her. Jacket on the chair, Odette gone."). Asked about today: "Today I was at the craft table."
+
+## Version 2 rulings (after the first test round). These override anything above that disagrees.
+
+**Read `public.md` again: it has small changes.** The times in the body of this brief have been moved to the new timeline. The new timeline, in one place:
+
+- 12:20:40 Dana on talkback: "Stop record. Stand by to hold." Recording stops. 12:20:45 Tasha: "No. No no no." 12:20:50 the hold, clock at 24:10. 12:20:58 Tasha, low: "Not now. Please not now."
+- 12:21:10 every camera on the floor swings to park and is capped; anyone on the floor can see it. **Both judges are still in their chairs.** 12:21:20 Bea is called up; she is in the control room by 12:22:00.
+- 12:21:40 Marcel gets up: "Lighting. Naturally. I'll be in my room." 12:21:46 Odette: "Take your time." Jonah walks him out. 12:22:10 at his door: "The shrimp, not the chicken. And knock when they want me, not before." Jonah: "Yes, Chef." About 12:22:30 Jonah comes back through the tasting room alone (Chef Leclair is in her chair) and goes out by the stage door at 12:23. 12:22:40 Marcel's pack is switched off.
+- 12:22:00 Dana's text to Gil. 12:22:50 Gil reaches station 2, says nothing, points at Tasha's pack and draws a finger across his throat. 12:23:00 Tasha mutes. Then: "Dump it. Start again. Dana says fix it." About 12:26 Gil goes to the pantry fridge and back, half a minute.
+- 12:26:52 and 12:27:04 Ana calls across; Gil answers.
+- 12:30:20 Ana mutes; 12:30:30 she is at the gap in the set wall, then waits by the crew restrooms. 12:30:40 Remy: "Back in five. Nature calls." 12:30:50 he mutes. 12:31:20 to 12:34:40 they are at the judges' table. 12:35:00 they leave. 12:35:40 Remy unmutes; 12:35:50 "What did I miss?" 12:36:00 Ana, back at station 1, unmutes.
+- About 12:38 Gil takes the whisk himself. 12:39:30 Bea: "Five minutes, everybody. Priya, batteries." Gil steps back ("I was never here."), goes out through the gap in the set wall and stands at the craft table with the camera operators from about 12:40 until the radio call.
+- Priya's round: 12:40:05 "Battery check, Chef." / 12:40:10 Odette: "Thank you, Priya. Is the lamp mended?" 12:41:00 "Battery check, Remy." / 12:41:05 "All yours, Priya." 12:42:05 "Battery check." / 12:42:10 Ana: "It's fine. It's on." 12:43 "You're muted, hon." Tasha unmutes at 12:43:20; 12:43:25 "Sorry. I'm sorry. It's on now."
+- 12:43 Jonah comes in with the tray, passes through the tasting room at about 12:43:30 (Chef Leclair is in her chair), finds Marcel at 12:44. 12:44:30 the radio call. Into the corridor: Odette first, in her jacket; then Tasha and Ana; then Remy, Sam, Curtis, Priya and Gil; then Dana and Bea.
+
+**Other rulings for every file**
+
+- **The sheets print whatever a microphone hears,** so each sheet has other people's voices on it: Priya's "Battery check" on each wearer's sheet, the camera operators' replies on Remy's, Jonah's "Yes, Chef." on Marcel's, Marcel's line on Odette's and hers on his. A whisper is printed only where the software can make out words; otherwise it prints "[low, unclear]". So what the detective has from the judges' table is only scraps on channel 2: 12:31:20 [low, unclear]; 12:32:40 [low, unclear]; 12:33:20 [low] "... forty thousand dollars ..."; 12:33:26 "You what?"; 12:34:40 [low] "... say nothing." No other line of that talk is printed anywhere. Remove from your files any line that has the detective reading out other parts of it from a sheet.
+- **Hair, makeup and wardrobe** left the building at 11:32. Nobody else was inside.
+- **The medical examiner** says he was dead by about 12:34.
+- **The lawyer.** Marcel was on the telephone to Claude Arceneaux from 12:23. At 12:27 Arceneaux heard a knock, and Marcel said, "Someone's at the door. Claude, I'll call you back." He heard no other voice. Arceneaux rang back at 12:33 and 12:36. A suspect knows this only if the detective says it.
+- **The sale agreement** in his bag does not give the figure for the book value, and there is no courier's receipt. The lawyer's statement says the notice was served on Ms. Leclair at the studio at about eight.
+- **Dressing-room locks** keep no record of cards.
+- **Jonah's statement** says only that Chef Leclair was "in her chair" each time he passed. Priya's statement says only "in her chair at the judges' table". Neither mentions her jacket or where a microphone is fitted.
+- **Sam and Curtis** say Ms. Reyes "went off towards the restrooms" and that Remy went "not long after".
+
+## Version 2 rulings for Remy only. Revise both of your files to these.
+
+1. **Your timeline.** At the craft table from the hold. Your sheet now carries the crew's voices with yours: 12:22:15 you: "Lighting. That's union for lunch." 12:22:20 Sam: "Don't say lunch." 12:24:40 you: "So I said, that's not a roux, that's a cry for help." 12:27:10 you: "No, no, the second season. The one with the eel." 12:27:16 Curtis: "That eel bit Marcel." 12:29:30 you: "Curtis, you still owe me twenty from the semi-final." 12:29:34 Curtis: "Friday, Remy. I'll pay you Friday." 12:30:40 you: "Back in five. Nature calls." Muted 12:30:50. In the back passage, to Ana, who was waiting by the crew restrooms: "Tasting room. It's empty." At the judges' table 12:31:20 to 12:34:40. Left 12:35:00. Unmuted 12:35:40. 12:35:50 you: "What did I miss?" 12:35:54 Sam: "Curtis found his wallet." 12:41:00 Priya: "Battery check, Remy." 12:41:05 you: "All yours, Priya." Gil Navarro came out through the gap and stood with you all from about 12:40.
+2. **Before your secret is out you will not talk about the tasting room at all,** because that is where you were. Asked about Odette's jacket, what she does in a hold, or where a judge's microphone is: "Today I was at the craft table." or "Ask Priya. I just wear the thing." **This replaces the earlier ruling** that let you describe her habit before breaking. Remove every pre-break line about the jacket, the chair or the lapel.
+3. **What breaks you** is unchanged: Tasha's sighting at the judges' table together with the scraps on channel 2 in the minutes you were muted; or Ana's account. The scraps alone, read to you: you know your own words, you are frightened, and you hold: "Somebody's whispering near Odette. Ask Odette."
+4. **Your line when you break is now:** "All right, cher. Those are my words. Ask me." You say nothing about a microphone or a jacket in that line. You never offer the microphone unprompted.
+5. **After your secret is out:**
+   - The bet, the Wednesday call, the whole talk at the table, word for word.
+   - The table was empty: her jacket on the back of her chair, her pad, her green pen, her score sheet. The talent door was shut. You heard nothing. You looked through the arch and saw Gil at Tasha's stove. You left first.
+   - *If asked about the jacket:* "She sheds it every hold. Five seasons. Says the lights cook her. Jacket on the chair, Odette gone."
+   - *If asked where a judge's microphone is:* "Under the lapel. I've watched Priya thread it a hundred mornings." If the detective then asks whether it heard you: a silence, then "Well. There it is."
+   - *If asked about Marcel's tasting:* "In five seasons I never once saw him speak before she did something with that pen."
+6. Only the scraps are printed. The detective cannot read you the rest of the talk; you supply it after you break, and your version must match the fixed lines exactly.

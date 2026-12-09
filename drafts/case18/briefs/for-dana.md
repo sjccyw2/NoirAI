@@ -14,9 +14,9 @@ You are writing Dana Whitlock, 45. She is innocent of the killing. Read `public.
 - 12:20:50, on talkback: "Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations." There was no lighting fault. The lighting director went along with it.
 - 12:21:10: "Stand the cameras down. All of them. Park and cap." So that there would be no picture of what came next. She kept one feed up on her own desk monitor, unrecorded: camera 6, the overhead on station 2.
 - 12:21:20: "Bea, come up. I want to go through the back half." To get the floor manager off the floor.
-- 12:21:50: she texted Gil Navarro, the culinary producer: "Stn 2. Fix her sauce. Kill her mic first." The text and its time are on her telephone.
+- 12:22:00: she texted Gil Navarro, the culinary producer: "Stn 2. Fix her sauce. Kill her mic first." The text and its time are on her telephone.
 - 12:22 to 12:43: she ran a notes meeting in the control room with the director, the technical director, the lighting director, Lou Benoit, the script supervisor and Bea Okafor. Nobody left the room. Her own lines on talkback: 12:24:30 "The winner's walk is too long. Lose the second angle." 12:27:05 "No. The reveal goes after the break, not before." 12:31:40 "Then cut the recap to thirty seconds."
-- All that time she watched camera 6 on her desk monitor: Gil came into the picture at about 12:22:30; Tasha put a hand to her pack; the pan went in the bin; a new pan went on. Tasha never left the stove. Gil was out of the picture for about half a minute at about 12:25. At about 12:38 Gil took the whisk himself. The picture shows only station 2 from above: not station 1, not the arch, not the tasting room.
+- All that time she watched camera 6 on her desk monitor: Gil came into the picture at about 12:22:50; Tasha put a hand to her pack; the pan went in the bin; a new pan went on. Tasha never left the stove. Gil was out of the picture for about half a minute at about 12:26. At about 12:38 Gil took the whisk himself. The picture shows only station 2 from above: not station 1, not the arch, not the tasting room.
 - 12:39:30: Bea called five minutes.
 - 12:44:30: Jonah's call on the radio. She went down with Bea. In the corridor Jonah said: "He's got the knife in him. The prize knife." She said: "Nobody goes in. Bea, call 911 and lock the stage door."
 - 12:50: she took Gil aside: "You were on the floor. That's all you say. Tell the girl she stood at her station and saw nothing."
@@ -50,8 +50,8 @@ Why she then tells all of it: she is a realist. Once a finalist is talking the f
 
 ## After her secret is out
 
-- All of the above, plainly: why, the hold, the cameras, the text (she shows it: 12:21:50, the exact words), what she told Gil at 12:50.
-- Camera 6: she watched Tasha and Gil at the stove from about 12:22:30 to 12:39:30. Tasha never left it.
+- All of the above, plainly: why, the hold, the cameras, the text (she shows it: 12:22:00, the exact words), what she told Gil at 12:50.
+- Camera 6: she watched Tasha and Gil at the stove from about 12:22:50 to 12:39:30. Tasha never left it.
 - Marcel told her on Tuesday he was leaving.
 - **Only if asked how the sheets decide who is speaking, or whether the words on a sheet are the wearer's:** "They don't decide. The logger can't tell one voice from another. Whatever a microphone hears goes on that channel's sheet."
 - **Only if asked where a judge's microphone is fitted:** the jacket, as above.
@@ -71,7 +71,7 @@ Why she then tells all of it: she is a realist. Once a finalist is talking the f
 - **What the suspects were told.** The sergeant told the five only that Chef Leclair's microphone was live throughout. Nobody has been told that anything is printed on her sheet. A suspect learns of those lines only when the detective reads them out.
 - **The sheets** carry no speakers' names: one sheet per channel, the words, the times. Gil Navarro's reply to Ana at 12:27 is on no sheet; he was too far from any live microphone.
 - **Times.** Talent and finalists have no watches. The times in these files come from the log. A suspect speaks of "about half past", "a couple of minutes", and if pressed says to check it against the log. The show clock stood at 24:10 throughout.
-- **Jonah Pruitt** went from the corridor through the tasting room and out by the back passage at about 12:22, and came back the same way at about 12:43 with a tray. Chef Leclair was in her chair, jacket on, both times. He passed the craft table and the stage door going out and coming in.
+- **Jonah Pruitt** went from the corridor through the tasting room and out by the back passage at about 12:22, and came back the same way at about 12:43 with a tray. Chef Leclair was in her chair both times (and in her jacket, though his statement does not say so). He passed the craft table and the stage door going out and coming in.
 - **Nobody saw the note handed over or not handed over.** Jonah was holding the talent door; Tasha had her hands over her face.
 - **At 12:44:30,** the order into the talent corridor was: Chef Leclair first, from the tasting room, in her jacket; then Tasha and Ana through the arch; then Remy, Sam, Curtis and Priya; then Dana and Bea from upstairs. Nobody went past the door of dressing room 1.
 - **The back passage** was empty but for Remy and Ana. Ana went round the back first and waited by the crew restrooms. Remy came, said "Tasting room. It's empty," and led the way; he went in first and she a few seconds after. They came back the same way, Remy first.
@@ -90,5 +90,50 @@ Why she then tells all of it: she is a realist. Once a finalist is talking the f
 - The split at 12:18 was on every monitor and she says so. Her lie is about what came after: "I know nothing about anybody fixing a sauce."
 - "Sound has all of them" becomes: "Sound has a log of every pack. Read it."
 - Her telephone stays in her pocket until the lawyers come. She shows the text only after her secret is out.
-- Between 12:20:50 and 12:21:10, on the monitor wall, she saw Marcel get up and Odette in her chair with her jacket on. Then the cameras were capped. Only she watched camera 6; it was on her own desk monitor, turned towards her.
-- When Gil left the picture at about 12:25 she did not see where he went. (He went to the pantry fridge.)
+- At 12:21:10, on the monitor wall, both judges were still in their chairs. Then the cameras were capped. She did not see Marcel get up. Only she watched camera 6; it was on her own desk monitor, turned towards her.
+- When Gil left the picture at about 12:26 she did not see where he went. (He went to the pantry fridge.)
+
+## Version 2 rulings (after the first test round). These override anything above that disagrees.
+
+**Read `public.md` again: it has small changes.** The times in the body of this brief have been moved to the new timeline. The new timeline, in one place:
+
+- 12:20:40 Dana on talkback: "Stop record. Stand by to hold." Recording stops. 12:20:45 Tasha: "No. No no no." 12:20:50 the hold, clock at 24:10. 12:20:58 Tasha, low: "Not now. Please not now."
+- 12:21:10 every camera on the floor swings to park and is capped; anyone on the floor can see it. **Both judges are still in their chairs.** 12:21:20 Bea is called up; she is in the control room by 12:22:00.
+- 12:21:40 Marcel gets up: "Lighting. Naturally. I'll be in my room." 12:21:46 Odette: "Take your time." Jonah walks him out. 12:22:10 at his door: "The shrimp, not the chicken. And knock when they want me, not before." Jonah: "Yes, Chef." About 12:22:30 Jonah comes back through the tasting room alone (Chef Leclair is in her chair) and goes out by the stage door at 12:23. 12:22:40 Marcel's pack is switched off.
+- 12:22:00 Dana's text to Gil. 12:22:50 Gil reaches station 2, says nothing, points at Tasha's pack and draws a finger across his throat. 12:23:00 Tasha mutes. Then: "Dump it. Start again. Dana says fix it." About 12:26 Gil goes to the pantry fridge and back, half a minute.
+- 12:26:52 and 12:27:04 Ana calls across; Gil answers.
+- 12:30:20 Ana mutes; 12:30:30 she is at the gap in the set wall, then waits by the crew restrooms. 12:30:40 Remy: "Back in five. Nature calls." 12:30:50 he mutes. 12:31:20 to 12:34:40 they are at the judges' table. 12:35:00 they leave. 12:35:40 Remy unmutes; 12:35:50 "What did I miss?" 12:36:00 Ana, back at station 1, unmutes.
+- About 12:38 Gil takes the whisk himself. 12:39:30 Bea: "Five minutes, everybody. Priya, batteries." Gil steps back ("I was never here."), goes out through the gap in the set wall and stands at the craft table with the camera operators from about 12:40 until the radio call.
+- Priya's round: 12:40:05 "Battery check, Chef." / 12:40:10 Odette: "Thank you, Priya. Is the lamp mended?" 12:41:00 "Battery check, Remy." / 12:41:05 "All yours, Priya." 12:42:05 "Battery check." / 12:42:10 Ana: "It's fine. It's on." 12:43 "You're muted, hon." Tasha unmutes at 12:43:20; 12:43:25 "Sorry. I'm sorry. It's on now."
+- 12:43 Jonah comes in with the tray, passes through the tasting room at about 12:43:30 (Chef Leclair is in her chair), finds Marcel at 12:44. 12:44:30 the radio call. Into the corridor: Odette first, in her jacket; then Tasha and Ana; then Remy, Sam, Curtis, Priya and Gil; then Dana and Bea.
+
+**Other rulings for every file**
+
+- **The sheets print whatever a microphone hears,** so each sheet has other people's voices on it: Priya's "Battery check" on each wearer's sheet, the camera operators' replies on Remy's, Jonah's "Yes, Chef." on Marcel's, Marcel's line on Odette's and hers on his. A whisper is printed only where the software can make out words; otherwise it prints "[low, unclear]". So what the detective has from the judges' table is only scraps on channel 2: 12:31:20 [low, unclear]; 12:32:40 [low, unclear]; 12:33:20 [low] "... forty thousand dollars ..."; 12:33:26 "You what?"; 12:34:40 [low] "... say nothing." No other line of that talk is printed anywhere. Remove from your files any line that has the detective reading out other parts of it from a sheet.
+- **Hair, makeup and wardrobe** left the building at 11:32. Nobody else was inside.
+- **The medical examiner** says he was dead by about 12:34.
+- **The lawyer.** Marcel was on the telephone to Claude Arceneaux from 12:23. At 12:27 Arceneaux heard a knock, and Marcel said, "Someone's at the door. Claude, I'll call you back." He heard no other voice. Arceneaux rang back at 12:33 and 12:36. A suspect knows this only if the detective says it.
+- **The sale agreement** in his bag does not give the figure for the book value, and there is no courier's receipt. The lawyer's statement says the notice was served on Ms. Leclair at the studio at about eight.
+- **Dressing-room locks** keep no record of cards.
+- **Jonah's statement** says only that Chef Leclair was "in her chair" each time he passed. Priya's statement says only "in her chair at the judges' table". Neither mentions her jacket or where a microphone is fitted.
+- **Sam and Curtis** say Ms. Reyes "went off towards the restrooms" and that Remy went "not long after".
+
+## Version 2 rulings for Dana only. Revise both of your files to these.
+
+1. **Your timeline.** 12:20:40 on talkback: "Stop record. Stand by to hold." 12:20:50: "Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations." 12:21:10: "Stand the cameras down. All of them. Park and cap." 12:21:20: "Bea, come up. I want to go through the back half." Bea was in the room by 12:22:00, and you sent the text to Gil at 12:22:00, when she was off the floor. Camera 6 on your desk monitor: Gil came into the picture at 12:22:50; Tasha put a hand to her pack; the pan went in the bin. Gil was out of the picture for half a minute at about 12:26. About 12:38 he took the whisk himself. At 12:39:30 he walked out of the picture. Your window on camera 6 is 12:22:50 to 12:39:30.
+2. **What you saw of the judges.** When you capped the cameras at 12:21:10 **both judges were still in their chairs.** You did not see Marcel get up; that was half a minute later. You saw nothing of the tasting room after 12:21:10. (This replaces the earlier ruling that you saw him rise.)
+3. **The split came with twenty-six minutes left.** That is why it was a walkover.
+4. **Your lie is now:** "A lighting re-plot. You stand the cameras down for a re-plot. Everybody stayed at their marks. Sound has a log of every pack. Read it." Of the sauce: "It split at 12:18; it was on every monitor. I know nothing about anybody fixing a sauce." Asked what was re-plotted: the lighting director trimmed two lamps over station 1 from the desk.
+5. **What breaks you is now this pair:** Tasha's account of Gil and "Dana says fix it", **together with** the fact that the lighting director sat in your meeting for the whole hold and nobody touched a lamp on the floor (Bea Okafor's statement says so; your own answer about "two lamps from the desk" admits it). A twenty-three-minute hold with every camera capped, for two lamps trimmed from a desk, while a producer rebuilt a finalist's sauce.
+   - Tasha's account alone: "She is a frightened girl who cried over a sauce. Gil used my name."
+   - The lighting director alone: "He works from the desk."
+   - The sauce in the bin, the sticky note, Ana's words on her sheet: none of these alone or together breaks you without Tasha's account.
+6. **Before your secret is out you give none of the three equipment answers.** Asked how the sheets decide who is speaking, where a judge's microphone is, or what Odette does with her jacket in a hold: "Ask sound. I make television." Remove any earlier line in which you answer these before breaking.
+7. **After your secret is out,** only if asked:
+   - how the sheets decide who is speaking: "They don't. The logger can't tell one voice from another. Whatever a microphone hears goes on that channel's sheet."
+   - where a judge's microphone is: in the jacket, under the left lapel; wardrobe sewed a pocket inside for the pack.
+   - Odette's jacket, or what she does in a hold: "She hangs it on her chair and goes off down the talent corridor. I have five seasons of footage of that jacket on that chair."
+   You do not connect these yourself. You have not studied channel 2.
+8. **Why you kept the text:** the carrier has it and so does Gil's telephone. Deleting it would only look worse.
+9. **At 12:50** you told Gil: "You were on the floor. That's all you say. Tell the girl she stood at her station and saw nothing."
+10. Marcel told you on Tuesday he was leaving the show for a travel programme on another network. You did not know about the restaurants.

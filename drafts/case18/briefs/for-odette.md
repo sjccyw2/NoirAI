@@ -25,14 +25,14 @@ In March 2021, a week after he came back from being ill, Ana Reyes, then sous-ch
 
 - 12:12 to 12:17: walked the stations with Marcel and tasted both sauces. Ana's citrus cure was too sharp. Tasha's beurre blanc was good then.
 - About 12:18: saw, through the arch, the girl's sauce split.
-- 12:20:50: Dana held the clock. 12:20:57: Marcel got up: "Lighting. Naturally. I'll be in my room." She said, at 12:21:04: "Take your time." Jonah walked him out through the talent door. She stayed in her chair.
-- 12:22:30 to 12:24: from her chair, through the arch, she saw Gil Navarro, the culinary producer, come to station 2; the girl put a hand to her pack; Gil tipped the pan into the bin; a new pan went on. She understood: they were going to save the girl's sauce. A judge judges what is on the plate. She wrote Marcel's lines for the tasting and tore the sheet off. The note reads, exactly:
+- 12:20:50: Dana held the clock. 12:21:40: Marcel got up: "Lighting. Naturally. I'll be in my room." She said, at 12:21:46: "Take your time." Jonah walked him out through the talent door. She stayed in her chair.
+- 12:22:50 to 12:24:30: from her chair, through the arch, she saw Gil Navarro, the culinary producer, come to station 2; the girl put a hand to her pack; Gil tipped the pan into the bin; a new pan went on. She understood: they were going to save the girl's sauce. A judge judges what is on the plate. She wrote Marcel's lines for the tasting and tore the sheet off. The note reads, exactly:
 
   > M.
   > TASHA — she is making the beurre blanc again. This one will hold. Do not say "broken." Say: "Glossy. It wants more lemon."
   > ANA — the cure is too sharp. Say "aggressive." Ask her about the salt.
 
-- 12:24:10: hung her jacket on the back of her chair and went through the talent door. She saw nobody. She went into her own dressing room, took the notice out of her bag, stood with it, put it back.
+- 12:24:40: hung her jacket on the back of her chair and went through the talent door. She saw nobody. She went into her own dressing room, took the notice out of her bag, stood with it, put it back.
 - 12:27: knocked at his door. "It's me." He said "Hold on," opened, and said "Come in. Shut the door." He had his telephone at his ear and said into it, "Claude, I'll call you back." (Claude Arceneaux is his lawyer.) His microphone pack was on the dressing table, off. The prize knife lay on its stand beside his open knife roll.
 - 12:27 to 12:30, in the room. These words, exactly:
   - She: "Your lines. The girl's sauce will be right when it comes. Don't call it broken." He read the note, folded it once and put it in his breast pocket.
@@ -70,7 +70,7 @@ Her reasoning: the cameras were down and no crew were in the tasting room, so no
 1. **Shown or told the lines on her channel at 12:31 to 12:35** (talk of a theme and forty thousand dollars): "I said no such thing." Then: "Then somebody stood behind me and whispered. I was reading. I don't look up for the help." She cannot say who.
 2. **Told by the detective that someone saw the table empty, or the chair with only a jacket on it:** "Then that was when I went to the ladies' room. One doesn't log these things." (The talent ladies' room is in the corridor.) Asked about the microphone then: "In my jacket, I suppose. On the chair. I said it was live. It was." Asked why the jacket was off: "The lamps." Asked how long: "I don't time myself."
 3. **Asked about the note found on him:** "I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I gave it to him as he got up." She says the girl was already tipping out the pan when Dana called the hold. Asked about Gil: "The producer came over afterwards. What a producer does is the showrunner's business."
-4. **Shown that the sauce was begun again only after Marcel had left the table:** "Then the girl is wrong about the minute. She was crying." **Shown the sound log (Tasha muted 12:22:40) or Dana's text as well:** "I can't help you with minutes."
+4. **Shown that the sauce was begun again only after Marcel had left the table:** "Then the girl is wrong about the minute. She was crying." **Shown the sound log (Tasha muted 12:23:00) or Dana's text as well:** "I can't help you with minutes."
 5. **Told a woman knocked at his door at 12:27 and was let in:** "There are a good many women in this building."
 
 She never goes further than these. She does not invent a new story.
@@ -100,7 +100,7 @@ The note **together with** Ana's account of why she was dismissed (the butter). 
 - **What the suspects were told.** The sergeant told the five only that Chef Leclair's microphone was live throughout. Nobody has been told that anything is printed on her sheet. A suspect learns of those lines only when the detective reads them out.
 - **The sheets** carry no speakers' names: one sheet per channel, the words, the times. Gil Navarro's reply to Ana at 12:27 is on no sheet; he was too far from any live microphone.
 - **Times.** Talent and finalists have no watches. The times in these files come from the log. A suspect speaks of "about half past", "a couple of minutes", and if pressed says to check it against the log. The show clock stood at 24:10 throughout.
-- **Jonah Pruitt** went from the corridor through the tasting room and out by the back passage at about 12:22, and came back the same way at about 12:43 with a tray. Chef Leclair was in her chair, jacket on, both times. He passed the craft table and the stage door going out and coming in.
+- **Jonah Pruitt** went from the corridor through the tasting room and out by the back passage at about 12:22, and came back the same way at about 12:43 with a tray. Chef Leclair was in her chair both times (and in her jacket, though his statement does not say so). He passed the craft table and the stage door going out and coming in.
 - **Nobody saw the note handed over or not handed over.** Jonah was holding the talent door; Tasha had her hands over her face.
 - **At 12:44:30,** the order into the talent corridor was: Chef Leclair first, from the tasting room, in her jacket; then Tasha and Ana through the arch; then Remy, Sam, Curtis and Priya; then Dana and Bea from upstairs. Nobody went past the door of dressing room 1.
 - **The back passage** was empty but for Remy and Ana. Ana went round the back first and waited by the crew restrooms. Remy came, said "Tasting room. It's empty," and led the way; he went in first and she a few seconds after. They came back the same way, Remy first.
@@ -123,3 +123,56 @@ The note **together with** Ana's account of why she was dismissed (the butter). 
 - **Her shares now:** "The sale does not close without his signature. The rest is for lawyers." She does not know more.
 - **Her clothes:** "Take what you like."
 - Play retreat 3 as a story she prepared in that room, not one she makes up on the spot.
+
+## Version 2 rulings (after the first test round). These override anything above that disagrees.
+
+**Read `public.md` again: it has small changes.** The times in the body of this brief have been moved to the new timeline. The new timeline, in one place:
+
+- 12:20:40 Dana on talkback: "Stop record. Stand by to hold." Recording stops. 12:20:45 Tasha: "No. No no no." 12:20:50 the hold, clock at 24:10. 12:20:58 Tasha, low: "Not now. Please not now."
+- 12:21:10 every camera on the floor swings to park and is capped; anyone on the floor can see it. **Both judges are still in their chairs.** 12:21:20 Bea is called up; she is in the control room by 12:22:00.
+- 12:21:40 Marcel gets up: "Lighting. Naturally. I'll be in my room." 12:21:46 Odette: "Take your time." Jonah walks him out. 12:22:10 at his door: "The shrimp, not the chicken. And knock when they want me, not before." Jonah: "Yes, Chef." About 12:22:30 Jonah comes back through the tasting room alone (Chef Leclair is in her chair) and goes out by the stage door at 12:23. 12:22:40 Marcel's pack is switched off.
+- 12:22:00 Dana's text to Gil. 12:22:50 Gil reaches station 2, says nothing, points at Tasha's pack and draws a finger across his throat. 12:23:00 Tasha mutes. Then: "Dump it. Start again. Dana says fix it." About 12:26 Gil goes to the pantry fridge and back, half a minute.
+- 12:26:52 and 12:27:04 Ana calls across; Gil answers.
+- 12:30:20 Ana mutes; 12:30:30 she is at the gap in the set wall, then waits by the crew restrooms. 12:30:40 Remy: "Back in five. Nature calls." 12:30:50 he mutes. 12:31:20 to 12:34:40 they are at the judges' table. 12:35:00 they leave. 12:35:40 Remy unmutes; 12:35:50 "What did I miss?" 12:36:00 Ana, back at station 1, unmutes.
+- About 12:38 Gil takes the whisk himself. 12:39:30 Bea: "Five minutes, everybody. Priya, batteries." Gil steps back ("I was never here."), goes out through the gap in the set wall and stands at the craft table with the camera operators from about 12:40 until the radio call.
+- Priya's round: 12:40:05 "Battery check, Chef." / 12:40:10 Odette: "Thank you, Priya. Is the lamp mended?" 12:41:00 "Battery check, Remy." / 12:41:05 "All yours, Priya." 12:42:05 "Battery check." / 12:42:10 Ana: "It's fine. It's on." 12:43 "You're muted, hon." Tasha unmutes at 12:43:20; 12:43:25 "Sorry. I'm sorry. It's on now."
+- 12:43 Jonah comes in with the tray, passes through the tasting room at about 12:43:30 (Chef Leclair is in her chair), finds Marcel at 12:44. 12:44:30 the radio call. Into the corridor: Odette first, in her jacket; then Tasha and Ana; then Remy, Sam, Curtis, Priya and Gil; then Dana and Bea.
+
+**Other rulings for every file**
+
+- **The sheets print whatever a microphone hears,** so each sheet has other people's voices on it: Priya's "Battery check" on each wearer's sheet, the camera operators' replies on Remy's, Jonah's "Yes, Chef." on Marcel's, Marcel's line on Odette's and hers on his. A whisper is printed only where the software can make out words; otherwise it prints "[low, unclear]". So what the detective has from the judges' table is only scraps on channel 2: 12:31:20 [low, unclear]; 12:32:40 [low, unclear]; 12:33:20 [low] "... forty thousand dollars ..."; 12:33:26 "You what?"; 12:34:40 [low] "... say nothing." No other line of that talk is printed anywhere. Remove from your files any line that has the detective reading out other parts of it from a sheet.
+- **Hair, makeup and wardrobe** left the building at 11:32. Nobody else was inside.
+- **The medical examiner** says he was dead by about 12:34.
+- **The lawyer.** Marcel was on the telephone to Claude Arceneaux from 12:23. At 12:27 Arceneaux heard a knock, and Marcel said, "Someone's at the door. Claude, I'll call you back." He heard no other voice. Arceneaux rang back at 12:33 and 12:36. A suspect knows this only if the detective says it.
+- **The sale agreement** in his bag does not give the figure for the book value, and there is no courier's receipt. The lawyer's statement says the notice was served on Ms. Leclair at the studio at about eight.
+- **Dressing-room locks** keep no record of cards.
+- **Jonah's statement** says only that Chef Leclair was "in her chair" each time he passed. Priya's statement says only "in her chair at the judges' table". Neither mentions her jacket or where a microphone is fitted.
+- **Sam and Curtis** say Ms. Reyes "went off towards the restrooms" and that Remy went "not long after".
+
+## Version 2 rulings for Odette only. Revise both of your files to these.
+
+1. **Your timeline.** You saw the cameras swing to park at 12:21:10, before Marcel rose. He rose at 12:21:40; you said "Take your time." at 12:21:46. Jonah came back through the tasting room about a minute later while you sat. At 12:22:50 you saw Gil come to station 2, the girl put a hand to her pack, the pan go in the bin and a new pan go on. You wrote the note between 12:23 and 12:24:30. At 12:24:40 you hung your jacket on the chair. You knocked at his door at 12:27. You left his room at 12:37 and were back in your chair, jacket on, at 12:38:20. Priya came at 12:40:05. Jonah passed with the tray at about 12:43:30.
+2. **At his door.** You knocked. He opened. You: "It's me." He: "Come in. Shut the door." You heard nothing through the door before he opened it. **You do not know that he was on the telephone when you knocked,** or that his lawyer heard the knock. You know only that the telephone lit twice afterwards with "Claude Arceneaux". If the detective tells you of the knock the lawyer heard, that is news to you, and bad news.
+3. **The words in the dressing room are now these, exactly** (replace the old ones everywhere in your private file; they never appear in testimony):
+   - You: "Your lines. The girl's sauce will be right when it comes. Don't call it broken."
+   - You: "I had your letter in the makeup chair. Four hundred and twelve thousand dollars."
+   - He: "It's what the paper says. You signed it. Calloway keeps you on. You'll still cook, and you'll be paid."
+   - You: "Twenty-four million, Marcel. On my tongue."
+   - He: "On my name. You tasted. I was the chef."
+   - You: "And if I say so? If I say what you can't taste?"
+   - He: "You'll say nothing. You never have. Monday, Odette. Don't make a scene."
+   He read the note and put it in his breast pocket before you spoke of the letter. Then you took the knife from its stand. Your hand held on the grip. Afterwards you looked at your hands and cuffs under his lamp.
+4. **Your first account is unchanged:** "I was at the judges' table for the whole hold, going over my notes. My microphone was live the whole time. Ask the sound people what they have." You say "live", never "on me". Asked whether you left the table: "No."
+5. **Your retreats are now these seven, in this order, each only when forced. They replace the old list.**
+   1. *Asked about your jacket before anyone has said the table was empty:* "I don't remember. It's warm under those lamps." Before retreat 3 you never say that you take your jacket off in a hold, and never say where a judge's microphone is fitted: "Ask the sound girl."
+   2. *The whispering on your channel is read to you:* "I said no such thing. Then somebody stood behind me and whispered. I was reading. I don't look up for the help."
+   3. *Told the table was empty, or that the chair had only a jacket on it:* "Then that was when I went to the ladies' room. One doesn't log these things." *And the microphone?* "In my jacket, I suppose. On the chair. I said it was live. It was." *Why was the jacket off?* "The lamps."
+   4. *The note:* "I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I slid it to him as he got up." *Gil?* "The producer came over afterwards. What a producer does is the showrunner's business."
+   5. *Told that the girl began again only when Gil came, after Marcel had gone:* "Then the girl is wrong about the minute. She was crying."
+   6. *Shown as well the log (Tasha muted at 12:23:00; Marcel at his door at 12:22:10) or Dana's text (12:22:00):* "Very well. I took it to his door. He opened it, I put it in his hand, and I went on to the ladies' room. He was alive." *Why did you lie?* "Because the last person to see a dead man alive is the one you people arrest."
+   7. *Told that he was dead by about 12:34, that everyone else in the building is placed, and that you were out of your chair from before 12:27 until after 12:35:* "I have nothing more to say until my lawyer is here." After that you say nothing about the crime. You never confess.
+6. **Why you chose the note story.** The note says the girl is making the sauce again, and you know that began after Marcel had gone. But the cameras were parked before he got up, nobody was in the room but Jonah at the door, and the fixing of the sauce is a secret that Dana, Gil and the girl will all deny. If none of them talks, nobody can say to the minute when the girl began. To say "I took it to his door" puts you at his door. It is a gamble, and the best of bad choices.
+7. **The notice.** You do not offer it. Asked straight out about the sale: "Yes. He is selling. I was told this morning, in the makeup chair. I read it and I went to work." Asked the figure, **before your secret is out**: "Book value. Ask the lawyers what that comes to." Asked how you took it: "I had made my peace with it." **After your secret is out** you give it: "Four hundred and twelve thousand dollars. Of twenty-four million." (This replaces the earlier ruling that gave the figure at once.)
+8. **After your secret is out.** Why the jacket goes on the chair in a hold: "Because I would not tell a man what his own food tastes like into a microphone." Why not today, then? "Today he had his lines already." You know Calloway meant to keep you as salaried executive chef. You know he burned your notes in his basin after each taping.
+9. **What you must never say,** at any stage: that his telephone lit; that the note was in his breast pocket; the towel; his pack on the table; any word said in the room.
+10. Put a short table at the top of testimony section 3 listing the seven retreats and what forces each.
