@@ -3,7 +3,7 @@
 The Hotel Almirante, Vedado, Havana (invented). The small hours of Thursday 1 January 1959, the night the government falls.
 Shape: two crimes overlapping. A thief robbing the count room found the body first and moved it.
 
-**This file holds the solution and is the ruling document.** Second version: built from candidate A2 and its two hostile reviews (`proposals/reviews/case22-A.md`, `case22-A2.md`), then revised against the first backbone review (`tests/backbone-review-1.md`) and the lead author's rulings. Where any later file disagrees with this one, this one wins.
+**This file holds the solution and is the ruling document.** Third version: built from candidate A2 and its two hostile reviews (`proposals/reviews/case22-A.md`, `case22-A2.md`), then revised against the first and second backbone reviews (`tests/backbone-review-1.md`, `tests/backbone-review-2.md`) and the lead author's rulings. Where any later file disagrees with this one, this one wins.
 
 ## Truth
 
@@ -25,13 +25,13 @@ The armband is never a message from the victim. Someone else's white fingertips 
 
 ## The proofs, and which link gives what
 
-**The hand gives the "how" and the "who". The lock and the single visitor are support only.**
+**The hand gives the "how". The paint on the dresser's fingers gives the "who", and a suspect who must be opened puts the name to it. Against the killer's best lie, the spring latch and the unanswered 1:55 call are part of the proof (link 4).**
 
 1. **The hand was dressed by someone else, after death (the how).**
    - The band's letters were painted in white enamel at nine that evening; such paint is dry to the touch only after six to eight hours. *(The band; Soto once open; Conan, asked.)* No other wet paint was in the hotel that night. *(Héctor, asked; Conan.)*
    - At 1:20 Kimbrough took the band off the croupier with a handkerchief in his left hand and dropped it into his left jacket pocket. He signs with his right. *(Héctor.)* The handkerchief, white on one corner, is in his left trouser pocket; the left pocket lining is smeared white; the left hand is clean. *(What was on him; doctor.)*
    - His right hand was clean at 1:32, when he wrote the cage order, and while he wrote the tally until he was struck: order, tally sheet, pencil and strap papers carry no paint. *(The spike; the count room.)*
-   - Right palm and inner fingers: white paint with red and black threads in it. **On the backs of the right index, middle and ring fingers, over the middle joints, four small white marks bearing the ridges of finger-ends.** The fingers were not clenched; rigor has fixed the hand half open. *(Doctor.)* A hand cannot print the backs of its own fingers, and his other hand never touched paint. Somebody with paint on his fingertips pressed this hand shut over the band.
+   - Right palm and inner fingers: white paint with red and black threads in it. **On the backs of the right index, middle and ring fingers, over the middle joints, four small smudged white marks, two still showing the ridges of finger-ends.** The fingers were not clenched; rigor has fixed the hand half open. *(Doctor.)* A hand cannot print the backs of its own fingers, and his other hand never touched paint. Somebody with paint on his fingertips pressed this hand shut over the band and held it. The tablecloth where the hand lay in the hamper is smeared white: the paint was still wet at 2:25. *(The laundry.)*
    - Struck from behind, seated; such a blow ordinarily drops a man senseless at once *(doctor, as support)*.
    - The band was not with the body. It was wound round the neck of the money bag in the second hamper. *(The hampers.)* One man put it in the hand; another took it out.
 2. **The undresser is the thief, and he did not kill.**
@@ -41,9 +41,9 @@ The armband is never a message from the victim. Someone else's white fingertips 
    - He is not the dresser. At 2:20 the news had been in the hotel five minutes and he had shut the window in the run that followed it *(all; Celia)*: nobody frames the Movement once it has won. And the dresser's fingers were already painted before two (link 3).
 3. **The dresser had wet paint on his fingers just before two, and he was Echarte (the who).**
    - At 1:54 by the clock over the mirror a gentleman in a white jacket came into the mezzanine washroom by the attendants' door from the service passage, kept his back turned, and scrubbed his fingers with the nail brush until 1:58. He left by the front door to the gallery. *(Anselmo.)* The towel he used went down the chute at two: white enamel, with red and black threads. *(The chute bin.)* Only the band could have put those on a man's fingers.
-   - At 1:58 Don Fermín came down the grand stair from the mezzanine to the bar *(Héctor)*. Once open, Lusk saw him come out of that washroom, wiping his fingers on a handkerchief.
-   - The other white jackets: **Soto** came back through the pit door at 1:56 by the pit clock and showed clean hands to the table, palms up, as a croupier does when he takes over, while the washer was still at the basin *(Ruiz; Anselmo)*; enamel does not come off in the staff lavatory, and its roller towel is clean *(the hampers exhibit)*. **Lusk** was on the grand stair at 1:50 *(Héctor)*, sat at Ralph Dekker's table in the mezzanine card room from 1:51 to 1:57, and was at its door at 1:58 *(Dekker)*. **Pazos** was at the window. **Lorna** was in the garage with Chucho.
-4. **Support: one visitor, let in alive.** The corridor door locks itself; only Kimbrough and Pazos have keys; the cage-side door is in view of the queue. Two men's voices at 1:46 *(Lorna once open)* and at 1:47 *(Soto once open)*; one man leaving at 1:53 and a door banging above *(Soto once open)*.
+   - As the washer went out, a big man was standing in the card-room doorway opposite, smoking *(Anselmo)*. That was Lusk *(Dekker)*, and **once open, Lusk names the washer: Fermín Echarte, wiping his fingers on a handkerchief and going down the grand stair**. Echarte, confronted with that, admits he went up and washed (lie 2). Nothing in the opening exhibits names the washer.
+   - The other white jackets: **Soto** came back through the pit door at 1:56 by the pit clock and showed clean hands to the table, palms up, as a croupier does when he takes over, while the washer was still at the basin *(Ruiz; Anselmo)*; enamel does not come off in the staff lavatory, and its roller towel is clean *(the hampers exhibit)*. **Lusk** sat at Ralph Dekker's table in the mezzanine card room from 1:51 to 1:57 and was in its doorway at 1:58, while the washer came out *(Dekker; Anselmo)*. **Pazos** was at the window. **Lorna** was in the garage with Chucho.
+4. **One visitor, let in alive, and nobody after him.** The corridor door locks itself; only Kimbrough and Pazos have keys; the cage-side door is in view of the queue. Two men's voices at 1:46 *(Lorna once open)* and at 1:47 *(Soto once open)*; one man leaving at 1:53 and a door banging above *(Soto once open)*. The call at 1:55 rang unanswered *(tickets)*. So whoever left at 1:53 left a dead man, and nobody could come in to dress him before Pazos at 2:20. This is what finishes Echarte's best lie (lie 5).
 5. **Why a death (second, after the two hands).** The 1:32 order on the spike gives the reserve to Haas; the cable says "LOCAL OBLIGATIONS STAY LOCAL"; Echarte's house stands behind the bank debt *(Lusk or Lorna once open; Echarte once open)*. At 4:30 Haas says the order is good "till the board says otherwise", and Echarte answers that the board's minutes carry his signature *(Reinholt)*. Conan, asked, or Echarte, once open, gives the rule: a power of attorney dies with its holder, and so does an order nobody has carried out.
 
 ## The false trails
@@ -59,9 +59,12 @@ The armband is never a message from the victim. Someone else's white fingertips 
 - **Ground floor.** The casino floor: the cage window on the north wall, the bar on the east beside the foot of the grand stair, the craps and roulette pit before the cage, the cabaret stage on the west. Behind the north wall runs the **staff corridor**, east to west: the service stairs and service lift; the **pit door** to the floor, beside the pit boss's stand; the back wall of the cage; the **count room**'s corridor door; the **manager's office**, which shares a wall with the count room; the stage wings, with the singer's dressing room off them.
 - **The count room.** A table with the tally sheet and the drop boxes; a stool against the office wall; the coin scale and its brass weights; the vault in the wall, whose combination Kimbrough and the Miami office hold. The **cage-side door** opens only from inside the cage, whose half-door is in full view of the queue; it is steel. The **corridor door** shuts and locks itself on a spring latch; from inside it opens by its knob. Only Kimbrough and Pazos have keys to either door. Echarte, the Cuban partner, holds no money keys.
 - **What carries.** At the back counter of the cage, beside the steel door, a raised voice in the count room is heard but not its words; at the window, over the queue, the band and the tables, nothing is. In the office, voices next door are heard but not words, and anything that strikes the shared wall is plain; so is the count-room telephone.
+- **Clocks.** Every clock in the hotel (the pit clock, the clock over the washroom mirror, the card-room clock, the bar clock, the switchboard) is an electric slave of one master clock at the switchboard, so all show the same minute.
+- **Every way in.** The mezzanine is reached from the floor only by the grand stair (the guest lifts do not stop there); the service stairs run only from the basement to the mezzanine. The casino has one door from the lobby, held from 1:00 by Reinholt and the doorman. So every way into the staff corridor passes a named watcher: Reinholt at the casino door, Ruiz at the pit door, Alonso in the wings, Chucho in the garage; and the grand stair rises beside the bar.
 - **Walks.** Pit door to count room: 10 seconds. Count room to the foot of the service stairs: 15. One flight up to the mezzanine service passage: 30. Passage to the washroom's attendants' door: 10. Washroom, gallery, grand stair, bar: 1 minute. Wings to the garage by the service stairs: 1 minute.
 - **Mezzanine.** The gallery overlooks the floor. Off it: the gentlemen's washroom (front door on the gallery, attendants' door on the service passage, a clock over the mirror, nail brushes) and the card room opposite. The service passage is reached from the service stairs and by a plain door from the gallery. Used towels go down the laundry chute at each change.
-- **Basement.** The hotel garage, its street gate chained since 11 p.m.; the laundry, whose night shift was sent home at midnight; the chute bin; linen carts by the lift. Room service closed at 1:00, so nobody else used the service lift. The hotel's lobby doors stand open all night, as a hotel's do.
+- **Basement.** The hotel garage, its street gate chained since 11 p.m.; the laundry, whose night shift was sent home at midnight; the chute bin; linen carts by the lift. Room service closed at 1:00, so nobody else used the service lift. The hotel's lobby doors stand open all night, as a hotel's do; the casino door from the lobby is watched (above).
+- **The terrace** off the bar was bolted at 1:30, when a stray bullet holed its awning (Héctor, asked).
 - **The count.** Kimbrough counts alone with the door shut and is not to be knocked for; in November he threw a strap of bills at Celia for it. A booked call is rung through to the extension named; unanswered, it is tried once more, then cancelled.
 - **The cage.** Pazos (supervisor) and Celia Ortiz (cashier). A spike for orders and chits; a buzzer to the count room; a basin.
 - **Dress.** Most gentlemen wear white dinner jackets; croupiers wear the house's white mess jackets; the cage works in shirt-sleeves; Kimbrough wears black. A croupier taking over a table shows his empty hands to it, palms up.
@@ -84,29 +87,29 @@ The armband is never a message from the victim. Someone else's white fingertips 
 - **What he did:**
   - At 1:35 he asked for a word and was told "Later, Fermín." Too proud to be seen going to the American's door from the floor, he went up the grand stair at 1:42, through the gallery door into the service passage, and down the service stairs. At 1:45 he knocked and was let in: "Five minutes. Miami rings me at five to two."
   - Kimbrough showed him the cable and the order, said the minutes line, and turned back to his tally. At 1:50 Echarte took the two-kilo weight off the scale and struck once. The stool went over against the office wall.
-  - From 1:50 to 1:53: he saw the band's edge at the pocket and the brief at once. He pulled the band out with his fingers, in haste, and laid it in the right palm. The fingers fell open. He pressed them shut over it with his own fingers on their backs, again and again; each time he let go they eased half open. He left the hand so. Only then did he see his fingertips were white. He wiped the weight and his fingers on his handkerchief and laid the weight on the floor. He left the money, since a political killing does not rob and a robbery means an inquiry, and the cable, since it gives every Cuban in the house a motive.
-  - 1:53: out by the corridor door. With paint on his fingers he would not walk through the pit door under the pit boss's eye, so he went back the way he had come, up the service stairs. From 1:54 to 1:58 he scrubbed at the basin. At 1:58 he came down the grand stair to the bar.
-  - 2:09 to 2:11 at the cage window; then the bar until 4:30. At about three he burned his handkerchief in the sand urn on the mezzanine balcony.
+  - From 1:50 to 1:53: he saw the band's edge at the pocket and the brief at once. He pulled the band out with his fingers, in haste, and laid it in the right palm. The fingers fell open. He pressed them shut over it with four fingers on their backs and held them a slow count; when he let go they eased half open. He left the hand so. Only then did he see his fingertips were white. He wiped the weight and his fingers on his handkerchief and laid the weight on the floor. He left the money, since a political killing does not rob and a robbery means an inquiry, and the cable, since it gives every Cuban in the house a motive.
+  - 1:53: out by the corridor door. With paint on his fingers he would not walk through the pit door under the pit boss's eye, so he went back the way he had come, up the service stairs. From 1:54 to 1:58 he scrubbed at the basin. At 1:58 he came out to the gallery and down the grand stair, and was at the bar at 1:59.
+  - Bar 1:59 to 2:09; 2:09 to 2:11 at the cage window; then the bar until 4:30. At about three he burned his handkerchief in the sand urn on the mezzanine balcony.
 - **What he knew, minute by minute:**
 
 | Time | What he knew and wanted |
 |------|-------------------------|
 | 1:51 | The government stands; the army holds Havana. A dead American holding a rebel's band goes to the SIM, the croupier is taken, and nobody asks. The death must be known before Haas comes at 4:30, and he must not be the finder. The Miami call at 1:55 will find it. |
-| 1:58–2:05 | At the bar, in view. The call rings twice; nothing happens. |
+| 1:59–2:05 | At the bar, in view. The call rings twice; nothing happens. |
 | 2:09 | He cannot get in (no key) and will not be the finder. At the window he asks to see the spike, reads the 1:32 order, and writes a chit telling the cage to have the reserve counted, which only the man with the combination can do: it sends Pazos to Kimbrough. The chit is lawful whether the manager is alive, dead or gone, and puts the president's claim on paper. |
 | 2:15 | The news. Under the Movement the frame is a rope: their men will look hard at a dead American and a rebel's band. He still needs the death known, but no longer like that. He can change nothing without going into the room. |
 | 2:36–2:45 | Pazos comes back saying "He's not there", and then tells his story. Echarte knows it is a lie and that the body has gone somewhere. He cannot say so. He does not press for a search: a search would find the band, the hand and the man who had asked for a word at 1:35. |
 | 4:30 | He opposes Haas as president, on the minutes, because he cannot say "dead". |
 | 7:20 | The body is found without the band. Relief: the frame is gone and the death is known. He has not thought about the backs of the fingers. |
 
-- **Public story:** "Walter put me off at the bar. At twenty to two I went up to the balcony to smoke and watch the street; there was shooting. Before I came down I washed my hands. I was at the bar before two. I never went near the count room."
+- **Public story:** "Walter put me off at the bar. I took a cigar out on the terrace and watched the street; there was shooting. I was back at the bar before two. I never went near the count room." Nothing in it is a thread: the terrace is on the ground floor, and he says nothing of the stair, the mezzanine or washing.
 - **Lie and reason:** that he never went in. The visitor of a dead man is the first suspect, and he still means to be president of a company with a reserve in it.
 - **His best lie at each stage, and what beats it:**
-  1. *Never went in.* Beaten by the washer (Anselmo, the towel with red and black threads) tied to him by Héctor's grand stair at 1:58, with Soto and Lusk placed elsewhere. He answers: "I washed my hands. I had my hand on the balcony rail."
+  1. *The terrace; never went upstairs or in.* Beaten by the terrace bolted at 1:30 (Héctor, asked), and above all by Lusk's account once open (Echarte out of the washroom at 1:58, wiping his fingers), with Anselmo's washer. He answers: "Very well, I went up to the balcony instead. Before I came down I washed my hands. I had my hand on the balcony rail."
   2. *The rail.* Beaten by the threads in the towel, and the locked paint store: no rail in the hotel is wet. He answers: "Then somebody else used the basin before me." Anselmo: one man in those minutes.
   3. *Once his secret is out:* "Very well. I went down to him at a quarter to two. He showed me the cable and told me what I was worth. I left him alive at ten to two, counting." The washing: "I was shaking." Beaten as below.
-  4. *His best: "He took that band out in his handkerchief and flung it at me: 'Your Movement, Fermín.' I caught it, threw it on the table and walked out. That is my paint and my threads. He was alive."* This explains the white corner of the handkerchief, the clean tally and his fingers. It is beaten by the dead hand: four white finger-end marks on the backs of the fingers, which Kimbrough's own hands could not have made (his left was clean, and a hand cannot print the backs of its own fingers). They were made by somebody whose fingertips were already white, pressing that hand shut. By his own story, his were the white fingertips in that room before two. And the handkerchief: Kimbrough's is folded in his trouser pocket with the paint on its inside corner, as folded at 1:20, not in his hand or on the floor.
-  5. *"Then Pazos put it there."* Beaten by the news: Pazos went in five minutes after the Movement had won, and nobody frames the winners. And by the washer: the marks were made by fingers already white, and at 1:54 the white fingers were at the basin while Pazos stood at the window with clean hands, counting chips.
+  4. *His best: "He took that band out in his handkerchief and flung it at me: 'Your Movement, Fermín.' I caught it, threw it on the table and walked out. That is my paint and my threads. He was alive."* This explains the white corner of the handkerchief, the clean tally and his fingers. It is beaten by things in the exhibits. The counting table and every paper on it are clean of paint, so no wet band was thrown onto that table. The four white marks on the backs of the dead fingers were made by four painted fingertips pressing the hand shut, which Kimbrough's own hands could not have made (his left was clean, and a hand cannot print the backs of its own fingers); Pazos, the only other man who touched the band, had paint on two fingertips. And the latch and the unanswered call finish it: by his own account he left at ten to two; the man who left at 1:53 left Kimbrough not answering a call he had booked at 1:55, and nobody could get in after him until 2:20.
+  5. *"Then Pazos put it there."* Beaten by the news: Pazos went in five minutes after the Movement had won, and nobody frames the winners. By the four marks against his two painted fingertips. And by the washer: at 1:54 the white fingers were at the basin while Pazos stood at the window with clean hands, counting chips.
   6. *Last:* "I am a lawyer, Licenciado. I have nothing more to say to you." He never confesses.
 - **What breaks the secret:** the cable ("LOCAL OBLIGATIONS STAY LOCAL") together with either Lusk's account of the house or Lorna's of Kimbrough's line "Fermín gets the furniture, and the bank gets Fermín". The cable alone: "Miami's manners." Lusk or Lorna alone: "Gossip from a gambler." / "From a singer."
 - **Once it is out:** the guarantee, the bank's warning, the house; the cable and the order; "You sign the minutes, Fermín"; the power of attorney he drafted. Asked what happens to the order if the manager dies, he answers like a lecturer, because pride will not let him pretend not to know: "It dies with him. Every first-year student knows it. And nothing replaces it without minutes, and the minutes need me." Every staged answer about the killing stands after this: lies 3 to 6.
@@ -115,7 +118,7 @@ The armband is never a message from the victim. Someone else's white fingertips 
 - Night cage supervisor, twenty years in casinos; a wife and three children in Luyanó; owed two months' wages, held back in December while money went north. Careful, tidy, a clerk to his fingertips, frightened of disorder.
 - **Wants:** what he is owed, and enough to live through what comes. **Fears:** prison; his children going hungry. **Cannot help:** caution, and the clerk's habit of tidying.
 - **Secret:** the theft and the hiding.
-- **What he did:** at the window from 1:30 to 2:18. At 2:00 he told Celia to leave the count room be. At 2:10 he took the chit. At 2:15 the news, and the run; at 2:18 he shut the window, holding up the chit. At 2:20 he went in by the cage-side door to tell Kimbrough the news and ask for the count. He found him on the floor by the fallen stool, the band lying across the half-open right hand, the money on the table, the weight on the floor. His reasoning: a dead manager and missing money means militia and the staff searched first; a manager gone with the money means nobody asks, tonight of all nights. He lifted the band out by its end (white on two fingertips) and wound it round the neck of a drop bag with the money in it. He fetched a linen cart from the lift; took body, weight and a bloodied napkin down at 2:25 to the empty laundry; a hamper of tablecloths for the body, one of napkins for the money; up at 2:32; wiped the floor; at the cage at 2:36, where he washed his hands a long time. At five, when he meant to walk out with the bag, the bellhops in armbands had shut the doors.
+- **What he did:** at the window from 1:30 to 2:18. At 2:00 he told Celia to leave the count room be. At 2:10 he took the chit. At 2:15 the news, and the run; at 2:18 he shut the window, holding up the chit. At 2:20 he went in by the cage-side door to tell Kimbrough the news and ask for the count. He found him on the floor by the fallen stool (he set it upright), the band lying across the half-open right hand, the money on the table, the weight on the floor. His reasoning: a dead manager and missing money means militia and the staff searched first; a manager gone with the money means nobody asks, tonight of all nights. He lifted the band out by its end (white on two fingertips) and wound it round the neck of a drop bag with the money in it. He fetched a linen cart from the lift; took body, weight and a bloodied napkin down at 2:25 to the empty laundry; a hamper of tablecloths for the body, one of napkins for the money; up at 2:32; wiped the floor; at the cage at 2:36, where he washed his hands a long time. At five, when he meant to walk out with the bag, the bellhops in armbands had shut the doors.
 - **Fixed line, to Celia at 2:36:** "He's not there." **To Reinholt at 2:45, and his public story ever after, in these words:** "At twenty past two I went in. He was putting the money into two satchels. He said, 'Go back to your window, Teo, and forget you saw me.' I stood in the corridor and smoked; I didn't want the crowd. When I looked in again at half past, he was gone, and the satchels with him."
 - **Lie and reason:** the theft.
 - **What breaks it:** the two empty satchels in the office, put with the unanswered call and buzzer, or with Chucho's car that nobody came for.
@@ -128,7 +131,7 @@ The armband is never a message from the victim. Someone else's white fingertips 
 - **Public story:** "On my relief I went to the staff lavatory and had a smoke on the back stair."
 - **Lie and reason:** alone beside the count room at the hour of death, with the best motive in the hotel, rifling the manager's office.
 - **What breaks it:** the overcoat with its pockets turned out, with Ruiz's times; or Héctor's account of 1:20 with those times ("you went to get it back").
-- **Once open, in that same answer:** passing the count-room door at about 1:47 he heard two men inside, Kimbrough and a lower voice; nobody in the corridor. In the office: talk through the wall, then at about 1:50 something heavy against the wall; he thought the stool. At about 1:53 the count-room latch and one man's steps going fast toward the service stairs, and a door banging above. At 1:55 the count-room telephone rang and rang. He went back by the pit door. The two satchels were on the office chair, empty. He did not try the count-room door: no key, and he was afraid. His sister made the band and lettered it at nine; at 1:25 Héctor gave him a rag and white rum and he got it off his fingers.
+- **Once open, in that same answer:** passing the count-room door at about 1:47 he heard two men inside, Kimbrough and a lower voice; nobody in the corridor. In the office: talk through the wall, then at about 1:50 something heavy against the wall; he thought the stool. At about 1:53 the count-room latch and one man's steps going fast toward the service stairs, and a door banging above. At 1:55 the count-room telephone rang and rang. He went back by the pit door. The two satchels were on the office chair, empty. He did not try the count-room door: no key, and he was afraid. His sister made the band and lettered it at nine; at 1:22 Héctor gave him a rag and white rum, and it took him five minutes to get it off his fingers. There is no bottle or rag in the office.
 
 ### Lorna Vail, 33
 - The cabaret's singer, from Baltimore; Kimbrough's lover. Warm, theatrical, more loyal than she lets on.
@@ -147,19 +150,19 @@ The armband is never a message from the victim. Someone else's white fingertips 
 - **Lie and reason:** he threatened the dead man at 1:30, does not know when he died, and his trip upstairs was the beginning of running from his debts.
 - **His minutes:** from 1:49 to 1:51, between the craps table and the card room, nobody has him. Until Dekker's statement is read, he is a man in a white dinner jacket with a threat behind him who was upstairs near the washroom in the minutes that matter.
 - **What breaks it:** Dekker's statement, or Ruiz's "he left the table at ten to two", put to him.
-- **Once open:** the markers, the plane. At midnight at the bar Echarte told him: "If that money leaves, Harvey, I lose the house my grandfather built." At 1:58, standing at the card-room door for air, he saw Fermín Echarte come out of the gentlemen's room wiping his fingers on a handkerchief and go down the grand stair.
+- **Once open:** the markers, the plane. At midnight at the bar Echarte told him: "If that money leaves, Harvey, I lose the house my grandfather built." At 1:58, standing in the card-room doorway for air, he saw Fermín Echarte come out of the gentlemen's room opposite, wiping his fingers on a handkerchief, and go down the grand stair.
 
 ### Not suspects (exhibit statements only)
 - **Celia Ortiz, cashier:** Kimbrough went into the count room through the cage at 1:40. At about 1:47, at the back counter, she heard his voice raised through the steel door, no words: "I thought he was shouting at Miami." Pazos at the window, with the queue, until 2:18. At 2:00 she buzzed (the switchboard had Miami waiting); no answer; Pazos: "Leave him." At 2:09 Don Fermín asked to see the spike, read the manager's order, and wrote his chit. The shutter at 2:18; Pazos in by the cage-side door at 2:20; back at 2:36: "He's not there." He washed his hands a long time. *When asked:* Lusk's markers.
 - **Ted Brandon, of Cleveland:** in the queue from 1:45 until the shutter; the cage man never left the window and counted my chips himself.
 - **Manolo Ruiz, pit boss:** Mr. Lusk at craps from 1:35 until he sevened out at 1:49, when he left the table. Soto relieved at 1:47; back through the pit door at 1:56 by the pit clock, showed his hands and dealt.
-- **Héctor Gil, barman:** the 1:20 armband: Mr. Kimbrough took it in his handkerchief, left hand ("he signs with his right; I've watched him a thousand times"): "Not in my house. You want the SIM in here tonight?" To Soto: "Go and wash, chico, you've paint on your fingers"; the rag and the rum; Soto back at his table at 1:27. Lusk's threat at 1:30. The booking at 1:30. Don Fermín at 1:35: "Walter, a word." "Later, Fermín." Don Fermín up the grand stair a little after 1:40, and down it at 1:58 to the bar. Mr. Lusk up it at 1:50, down at 2:06. *When asked:* there is no paint anywhere in the hotel; the store has been locked since Christmas.
-- **Anselmo Pérez, washroom attendant:** at 1:54 by the clock over the mirror a gentleman in a white jacket came in by the attendants' door from the service passage, kept his back to him and scrubbed his fingers with the nail brush until 1:58; then out by the front door to the gallery. Nobody else used the basins in those minutes. At two Anselmo changed the towels and sent them down the chute.
-- **Ralph Dekker, of Tampa:** Harvey Lusk sat down at his table in the card room at nine minutes to two by the card-room clock, begging a seat on his plane, until he went to stand in the doorway a minute before two; he left at five past.
+- **Héctor Gil, barman:** the 1:20 armband: Mr. Kimbrough took it in his handkerchief, left hand ("he signs with his right; I've watched him a thousand times"): "Not in my house. You want the SIM in here tonight?" To Soto: "Go and wash, chico, you've paint on your fingers"; the rag and the rum, five minutes of it; Soto back at his table at 1:27. Lusk's threat at 1:30. The booking at 1:30. Don Fermín at 1:35: "Walter, a word." "Later, Fermín." Don Fermín about the bar on and off all night; at the bar from 1:59. (New Year's crowd three deep: he did not watch who went where.) *When asked:* there is no paint anywhere in the hotel; the store has been locked since Christmas. The terrace door was bolted at 1:30, when a stray bullet holed the awning.
+- **Anselmo Pérez, washroom attendant:** at 1:54 by the clock over the mirror a gentleman in a white jacket came in by the attendants' door from the service passage, kept his back to him and scrubbed his fingers with the nail brush until 1:58; then out by the front door to the gallery. As Anselmo held the door, a big man was standing in the card-room doorway opposite, smoking. Nobody else used the basins in those minutes. At two Anselmo changed the towels and sent them down the chute.
+- **Ralph Dekker, of Tampa:** Harvey Lusk sat down at his table in the card room at nine minutes to two by the card-room clock, begging a seat on his plane, until he went to stand in the doorway at 1:58; he left at five past.
 - **Chucho Fonseca, driver:** loaded Miss Vail's trunk into Mr. Kimbrough's station wagon in the garage from 1:48 to 1:57, with her; waited in the car all night; nobody came for it.
 - **Pepe Alonso, stage manager:** Miss Vail off at 1:45; in the wings at 1:59; on from 2:00 to 2:30; in her dressing room from 2:31 until she went out front to the bar at 2:40.
 - **Rosa Llanes, switchboard:** the tickets.
-- **Dutch Reinholt, house detective (Miami's man):** at the casino door with the doorman from 1:00 until the news; at the shutter from 2:15; heard Pazos at 2:45; saw the standoff at 4:30.
+- **Dutch Reinholt, house detective (Miami's man):** at the casino door with the doorman from 1:00 until the news; after half past one nobody came in from the lobby but two couples of guests he knew, who went straight to the tables, and nobody went behind; every way into the back passes somebody: his door, the pit, the wings, the garage; at the shutter from 2:15; heard Pazos at 2:45; saw the standoff at 4:30.
 - **Benito Ramos, bell captain:** took the 2:15 call; at 4:30, in an armband, stopped the money.
 - **Dr. Ramiro Leiva,** a surgeon among the stranded guests, examined the body at 7:45.
 - **Leonard Haas,** the courier, came at 4:30 and left at 5:15.
@@ -191,33 +194,34 @@ Each line below has this one wording in every file.
 | 1:00 | Kimbrough tells Lorna the plan. Room service closes. Reinholt at the casino door. | | Lorna |
 | 1:15–1:45 | Lorna's second set. | Stage | all |
 | 1:20 | Kimbrough takes the band in his handkerchief and pockets it. | Bar | Héctor, Echarte, Lusk, guests |
-| 1:25–1:27 | Soto cleans his fingers; back at his table. | Bar | Héctor |
+| 1:22–1:27 | Soto cleans his fingers with Héctor's rag and rum; back at his table. | Bar | Héctor |
 | 1:30 | Lusk refused at the window; his threat. The call booked. | Cage, bar | Pazos, Celia, Héctor |
 | 1:32 | The order on the spike. | Cage | Pazos, Celia |
 | 1:35 | "Later, Fermín." Lusk to craps. | Bar | Héctor |
 | 1:40 | Kimbrough into the count room through the cage. | | Pazos, Celia, queue |
-| 1:42–1:44 | Echarte up the grand stair, through the service passage, down the service stairs. | | Héctor (the stair) |
+| 1:42–1:44 | Echarte up the grand stair, through the service passage, down the service stairs. | | nobody marks it |
 | 1:45 | He knocks; let in. Lorna off stage, to her dressing room. | | Alonso |
 | 1:46 | Lorna passes the count-room door: two men; corridor empty. Down the service stairs. | | Lorna |
 | 1:47 | Kimbrough's raised voice. Soto relieved; through the pit door; passes the door: two men; into the office. | | Celia; Ruiz; Soto |
 | 1:48–1:57 | Lorna and Chucho load the trunk. | Garage | Chucho |
 | 1:49 | Lusk sevens out and leaves the table. Kimbrough turns back to his tally. | | Ruiz; Echarte |
-| 1:50 | The blow. The stool against the office wall. Lusk up the grand stair. | | Soto hears; Héctor |
-| 1:50–1:53 | The band into the hand; the fingers pressed shut; weight and fingers wiped. | Count room | Echarte |
+| 1:50 | The blow. The stool against the office wall. Lusk up the grand stair. | | Soto hears |
+| 1:50–1:53 | The band into the hand; the fingers pressed shut and held; weight and fingers wiped. | Count room | Echarte |
 | 1:51 | Lusk sits down with Dekker. | Card room | Dekker |
 | 1:53 | Latch; steps to the stairs; the passage door bangs above. | | Soto |
 | 1:54–1:58 | The washer at the basin. | Washroom | Anselmo |
 | 1:55 | Miami rings: no reply. | | Rosa; Soto hears |
 | 1:56 | Soto through the pit door; shows his hands; deals. | | Ruiz |
 | 1:57–1:59 | Lorna up the service stairs and along the corridor to the wings. | | Alonso (1:59) |
-| 1:58 | Washer out to the gallery; Echarte down the grand stair to the bar. Lusk at the card-room door. | | Anselmo; Héctor; Lusk, Dekker |
+| 1:58 | Washer out to the gallery and down the grand stair. Lusk in the card-room doorway sees him. | | Anselmo; Lusk; Dekker |
+| 1:59 | Echarte at the bar. | | Héctor |
 | 2:00 | Switchboard to the cage; Celia buzzes: no answer. "Leave him." Towels down the chute. Lorna on stage until 2:30. | | Celia, Pazos; Anselmo |
-| 2:05 | Second ring: no reply. Lusk leaves the card room; down the stair at 2:06; to craps. | | Rosa; Dekker; Héctor |
+| 2:05 | Second ring: no reply. Lusk leaves the card room; down the stair at 2:06; to craps. | | Rosa; Dekker |
 | 2:09–2:11 | Echarte at the window: reads the spike, writes the chit, back to the bar. | Cage | Pazos, Celia |
 | 2:10 | Call cancelled. | | Rosa |
 | 2:15 | Benito's call: Batista is leaving. The news crosses the floor; the run on the cage. | | all |
 | 2:18 | Pazos shuts the window. | | all at the window |
-| 2:20–2:22 | Pazos finds the body; lifts out the band; bags the money. | Count room | Pazos; Celia sees him go in |
+| 2:20–2:22 | Pazos finds the body; sets the stool upright; lifts out the band; bags the money. | Count room | Pazos; Celia sees him go in |
 | 2:22–2:32 | Cart; down at 2:25; two hampers; up at 2:32. | Lift, laundry | Pazos |
 | 2:32–2:35 | Floor wiped; corridor door latched. | | Pazos |
 | 2:31–2:40 | Lorna in her dressing room, then out front to the bar. | | Alonso |
@@ -233,7 +237,7 @@ Each line below has this one wording in every file.
 | 8:30 | Ibarra begins. | Count room | |
 
 ### Ledger of the five, 1:40 to 2:45
-- **Echarte:** bar to 1:42; stair, passage, service stairs 1:42–1:45; count room 1:45–1:53; service stairs 1:53; washroom 1:54–1:58; bar 1:58–2:09; window 2:09–2:11; bar 2:11–2:45 and on.
+- **Echarte:** bar to 1:42; stair, passage, service stairs 1:42–1:45; count room 1:45–1:53; service stairs 1:53; washroom 1:54–1:58; gallery and stair 1:58; bar 1:59–2:09; window 2:09–2:11; bar 2:11–2:45 and on.
 - **Pazos:** window 1:30–2:18 (shutter 2:18); count room 2:20–2:22; corridor, lift, laundry 2:22–2:32; count room and corridor 2:32–2:35; cage 2:36 on.
 - **Soto:** table 1:27–1:47; corridor 1:47; office 1:48–1:56; table from 1:56.
 - **Lorna:** stage 1:15–1:45; dressing room 1:45–1:46; corridor and stairs 1:46–1:47; garage 1:48–1:57; stairs and corridor 1:57–1:59; wings 1:59; stage 2:00–2:30; dressing room 2:31–2:40; bar from 2:40.
@@ -249,53 +253,56 @@ The suspects are told only that Mr. Kimbrough has been found dead in the laundry
 
 ## Exhibits
 
-1. **Dr. Leiva's note.** One blow to the back of the head with a heavy edged object, struck from behind while seated; such a blow ordinarily drops a man senseless at once. Dead some five to seven hours. Rigor well established; the right hand fixed half open, the fingers not clenched. White paint, like enamel, smeared over the right palm and the inner surfaces of the fingers, with red and black threads in it. On the backs of the right index, middle and ring fingers, over the middle joints, four small white marks bearing the ridges of finger-ends. The left hand clean. The body was moved after death.
+1. **Dr. Leiva's note.** One blow to the back of the head with a heavy edged object, struck from behind while seated; such a blow ordinarily drops a man senseless at once. Dead some five to seven hours. Rigor well established; the right hand fixed half open, the fingers not clenched. White paint, like enamel, smeared over the right palm and the inner surfaces of the fingers, with red and black threads in it. On the backs of the right index, middle and ring fingers, over the middle joints, four small smudged white marks, two still showing the ridges of finger-ends. The left hand clean. The body was moved after death.
 2. **What was on him.** Black dinner jacket: the left side pocket's lining smeared white. Left trouser pocket: a handkerchief, folded, one inner corner white. Keys on his chain. Wallet, $300, untouched. Breast pocket: the cable.
-3. **The count room.** The tally sheet stops halfway down box 7; the pencil on the floor; sheet, pencil and strap papers clean. The table bare. The stool on its side against the office wall. A damp, wiped patch by it. The coin scale lacks its two-kilo weight. The vault shut; inside, the reserve in bags with Haas's count slip of 5:05. The corridor door's spring latch.
-4. **The laundry.** Hamper of tablecloths: the body, the brass weight (wiped clean), a bloodied napkin. Hamper of napkins: a drop bag with $60,400 in house straps, the armband wound round its neck: red over black cotton, hand-sewn, *M-26-7* hand-lettered in white enamel, the letters smeared, dry. In the chute bin, among the mezzanine washroom's towels: one smeared with white enamel, with red and black threads. Ibarra's men also took the staff lavatory's roller towel: clean.
-5. **The manager's office.** Two leather satchels, empty, on the chair. The black overcoat on the stand, every pocket turned out.
+3. **The count room.** The tally sheet stops halfway down box 7; the pencil on the floor; the table top, the sheet, the pencil and every strap paper clean of paint. The table bare of money. The stool upright by the table. A damp, wiped patch by it. The coin scale lacks its two-kilo weight. The vault shut (Haas locked the bagged reserve back in at 5:10: Reinholt). The corridor door's spring latch.
+4. **The laundry.** Hamper of tablecloths: the body, the brass weight (wiped clean), a bloodied napkin; on the cloth where the right hand lay, a smear of white paint. Hamper of napkins: a drop bag with $60,400 in house straps, the armband wound round its neck: red over black cotton, hand-sewn, *M-26-7* hand-lettered in white enamel, the letters smeared, dry. In the chute bin, among the mezzanine washroom's towels: one smeared with white enamel, with red and black threads. Ibarra's men also took the staff lavatory's roller towel: clean.
+5. **The manager's office.** Two leather satchels, empty, on the chair. The black overcoat on the stand, every pocket turned out. No bottle, no rag.
 6. **The cage spike.** The 1:32 order. The 2:10 chit.
 7. **The switchboard tickets.** Booked 1:30, Miami, count room ext. 14, at 1:55. 1:55 no reply. 2:05 no reply. 2:10 cancelled, lines jammed.
 8. **Statements from the floor.** Héctor, Ruiz, Celia, Brandon.
 9. **Statements from upstairs and below.** Anselmo, Dekker, Chucho, Alonso.
-10. **Reinholt's statement.** Pazos at 2:45; the exchange at 4:30.
+10. **Reinholt's statement.** The casino door from 1:00; Pazos at 2:45; the exchange at 4:30; Haas locking the bags back in the vault at 5:10.
 
-Held back for the partner, given when asked: enamel stays wet for hours; the hotel's paint store has been locked since Christmas; only Kimbrough and Pazos hold count-room keys; the spring latch; the laundry night shift went home at midnight; room service closed at 1:00; nobody knocks during the count; a croupier shows his hands when he takes a table; dead fingers go slack, and stiffen only after some hours; **a power of attorney ends with the death of the man who holds it, and so does an order under it that nobody has carried out; a new power, or approval of that order, needs board minutes, and the president signs the minutes.**
+Held back for the partner, given when asked: enamel stays wet for hours; the hotel's paint store has been locked since Christmas; the terrace was bolted at 1:30; the hotel's clocks run from one master; only Kimbrough and Pazos hold count-room keys; the spring latch; the laundry night shift went home at midnight; room service closed at 1:00; nobody knocks during the count; a croupier shows his hands when he takes a table; dead fingers go slack, and stiffen only after some hours; **a power of attorney ends with the death of the man who holds it, and so does an order under it that nobody has carried out; a new power, or approval of that order, needs board minutes, and the president signs the minutes.**
 
 ## Solution chain
 
 1. **The official story.** A rebel's band round the money; the croupier whose band it is; a cage man who lied. One criminal.
 2. **Pazos lied, and did not kill.** The satchels are empty in the office; the car never moved. Dead by about 1:55 (Celia at 1:47; the call; the buzzer); Pazos at the window until 2:18 (Celia, Brandon). He opens: the band lay in the half-open hand at 2:20, and he lifted it out.
 3. **The hand was dressed by someone else.** White finger-end marks on the backs of the fingers; his left hand clean; his right clean until the blow (order, tally). Someone with paint on his fingertips pressed the dead hand shut on the band. **Here the player turns:** two hands, with opposite aims, one wanting a body found, the other wanting none.
-4. **The dresser had paint on his fingers at the death.** Only the band could put it there. The man who scrubbed white paint and red and black threads off his fingers at 1:54–1:58 (Anselmo; the towel) came down the grand stair at 1:58 (Héctor): Echarte. Soto was dealing with clean hands at 1:56 (Ruiz). Lusk was with Dekker. Pazos was at the window. Lorna was with Chucho.
-5. **Not the thief, twice.** Pazos went in after the news; and the dresser's fingers were white before two.
-6. **Who needed him found dead.** The order on the spike; the cable; the 4:30 exchange; the house (Lusk or Lorna; then Echarte); the rule from Conan or Echarte. Dead, the order dies and the money stays in Havana under the president's signature. Gone, the order stands. Echarte's chit at 2:10 sent the cage in to find him.
+4. **The dresser had paint on his fingers at the death.** Only the band could put it there. A man in a white jacket scrubbed white paint and red and black threads off his fingers at 1:54–1:58 (Anselmo; the towel). Soto was dealing with clean hands at 1:56 (Ruiz). Lusk was in the card-room doorway as the washer came out (Dekker; Anselmo). Pazos was at the window. Lorna was with Chucho. The exhibits stop here: they do not name the washer.
+5. **The name.** Lusk, once open: Fermín Echarte came out of that washroom at 1:58, wiping his fingers. Echarte's terrace was bolted (Héctor, asked); confronted, he admits he went up and washed.
+6. **Not the thief.** Pazos went in after the news; he had paint on two fingertips, the marks are four; and the dresser's fingers were white before two.
+7. **Who needed him found dead.** The order on the spike; the cable; the 4:30 exchange; the house (Lusk or Lorna; then Echarte); the rule from Conan or Echarte. Dead, the order dies and the money stays in Havana under the president's signature. Gone, the order stands. Echarte's chit at 2:10 sent the cage in to find him.
 
-**Order of opening.** At the start: Pazos (satchels, Chucho), Lorna (Chucho), Lusk (Dekker, Ruiz) and Soto (overcoat, Ruiz) can each be broken. Pazos gives the half-open hand. Lusk gives the man at the washroom door and the house; Lorna gives the house and the voices; Soto the voices and the one departure. The house with the cable opens Echarte's secret.
+**Order of opening.** At the start: Pazos (satchels, Chucho), Lorna (Chucho), Lusk (Dekker, Ruiz) and Soto (overcoat, Ruiz) can each be broken. Pazos gives the half-open hand. Lusk gives the name of the man at the washroom door, and the house; Lorna gives the house and the voices; Soto the voices and the one departure. The house with the cable opens Echarte's secret.
 
 ## Elimination
 
-- **Pazos:** at the window, in front of the queue, from 1:30 to 2:18 (Celia, Brandon); Kimbrough dead by about 1:55. He undressed the hand; at 2:20 he had the news, and the dresser's fingers were white before two.
-- **Soto:** back at the table at 1:56 with clean hands, while the washer was at the basin until 1:58 (Ruiz; Anselmo); the staff roller towel is clean. Also: the dresser left Soto's own band in the hand, the one thing that would hang him.
-- **Lusk:** at craps until 1:49 (Ruiz), on the grand stair at 1:50, the minute of the blow (Héctor); with Dekker from 1:51 to 1:57 and at the card-room door at 1:58, while the washer scrubbed (Dekker; Anselmo).
+- **Pazos:** at the window, in front of the queue, from 1:30 to 2:18 (Celia, Brandon); Kimbrough dead by about 1:55. He undressed the hand; at 2:20 he had the news, his paint was on two fingertips against the four marks, and the dresser's fingers were white before two.
+- **Soto:** back at the table at 1:56 with clean hands, while the washer was at the basin until 1:58 (Ruiz; Anselmo); the staff roller towel is clean, and the office has no bottle or rag. Also: the dresser left Soto's own band in the hand, the one thing that would hang him.
+- **Lusk:** at craps until 1:49 (Ruiz), while two men were already talking in the count room (Lorna, Soto); with Dekker from 1:51 to 1:57 and in the card-room doorway at 1:58 as the washer came out (Dekker; Anselmo). Not the washer, so not the dresser.
 - **Lorna:** in the garage with Chucho from 1:48 to 1:57; on stage before and after (Alonso). Not the man at the basin.
-- **An outsider:** the lobby is open, so the game's convention carries part of this. But the killer was let in by Kimbrough during his count; he left $60,400 on the table and dressed the hand to be read as the Movement's, which only a man who needed a death would do; and the washer is Echarte.
+- **An outsider:** every way into the staff corridor passes a named watcher (Reinholt, Ruiz, Alonso, Chucho), and after 1:30 only two couples of known guests came into the casino (Reinholt). The game's convention carries the rest. And the killer was let in by Kimbrough during his count; he left $60,400 on the table and dressed the hand to be read as the Movement's, which only a man who needed a death would do; and the washer is Echarte.
 - **Accident and suicide:** a blow from behind, and a hand closed by somebody else.
 
 ## Shortcuts checked
 
 - *Motive alone:* "Later, Fermín", Celia's wordless shouting and Haas's "till the board says otherwise" no longer place Echarte in the room or give the death rule. A player can suspect the president of wanting the money; Miami's men and every unpaid Cuban want it too.
-- *The washroom alone:* a white jacket, no face, and three white jackets upstairs or off the floor (Echarte, Lusk, Soto). Héctor's stair settles it only when put with Anselmo's clock, Dekker and Ruiz, and it means something only once the player knows the dresser's fingers were painted, which is the trick.
-- *Who was alone at 1:50:* Echarte, Soto and Lusk (the stair) and Lorna are all off the floor around then. Not decisive.
+- *The washroom alone:* a white jacket, no face. The exhibits clear Soto, Lusk, Pazos and Lorna of being the washer, but nothing in them puts Echarte upstairs: Héctor has him "about the bar", and his own story is the terrace. The washer could be any guest until Lusk is opened. The exhibits give two hands, not which of the five.
+- *Who was alone at 1:50:* Echarte, Soto, Lusk and Lorna are all off the floor around then, and Héctor did not watch Echarte. Not decisive.
 - *The dying message:* closed by the marks on the backs of the fingers and the clean left hand.
 - *Pazos as killer:* the obvious answer, closed by the window.
 
 ## Accepted limits
 
 - **Difficulty: medium.** Once the player sees two hands, the president follows in two steps. The second step now runs through the painted fingers, not through the visitor.
-- **The thief as dresser** is closed by the news and by the paint at the basin before two, not by anything in the hand itself. Nobody can compare the marks with anyone's fingers tonight; they are photographed for the Identification Bureau.
+- **The thief as dresser** is closed by the news, by four marks against his two painted fingertips, and by the paint at the basin before two.
+- **The marks cannot be matched to a man by eye**: smudged partial marks on curved skin, on a night with no bureau working. The case does not need it; the marks prove a second hand, and the washer and Lusk give the name.
+- The name of the washer rests on one suspect once open (Lusk), confirmed by Anselmo's man in the doorway, Echarte's bolted terrace and his own retreat to the washroom.
 - The times of the voices (1:46, 1:47) are "about"; they support only.
-- The outsider is closed partly by the game's convention: the lobby doors are open all night.
+- The outsider is closed partly by the game's convention: known guests were in the casino.
 - Whether an unexecuted order really dies with its giver is Echarte's reading and the cage's, and a court might argue it later. What matters is that nobody could move the money before Friday.
 - Nothing is on Echarte's hands or jacket by morning.
 
@@ -355,6 +362,20 @@ Held back for the partner, given when asked: enamel stays wet for hours; the hot
 | The simpler course: a handkerchief, or leave it in the pocket | He pulled the band out in haste and only saw his fingers afterwards; in the pocket it would be found only by a search, in the hand it is read at a glance. |
 | Lusk thin | He now has a gap (1:49–1:51), a white jacket upstairs at the minute that matters, a lie with its reason, a secret (running from his markers), and once open he gives the man at the washroom door and the house. |
 | History | Bellhops' armbands at 3:30 and the militia at 6:40 listed as liberties; the 1 a.m. blog dropped. |
+
+## Changes after the second backbone review
+
+| Flaw | What changed |
+|------|--------------|
+| The marks would not survive the hamper; "again and again" gives smudges | One press, held. Four smudged marks, two still showing ridges. A white smear on the tablecloth where the hand lay (wet at 2:25). The marks cannot be matched by eye, and the case does not need it (Accepted limits). |
+| Best lie beaten circularly | Beaten by exhibits: the counting table and its papers clean of paint; four marks against the thief's two painted fingertips. The latch and the unanswered 1:55 call finish it, and the proofs now say they are proof here, not support. The handkerchief "as folded" claim is gone. |
+| His first account volunteered the washing | Public story: a cigar on the ground-floor terrace (not the mezzanine balcony, which would put him beside the washroom in his first sentence). The washing comes out only when Lusk's account, or the bolted terrace with Anselmo, is put to him. |
+| The exhibits alone named him | Héctor no longer sees him on the stair; the name of the washer comes only from Lusk once open. The exhibits give two hands and a washer in a white jacket, not which of the five. |
+| Three clocks to the minute | One master clock drives every clock in the hotel. Héctor has Echarte at the bar at 1:59; Dekker has Lusk in the doorway at 1:58. |
+| The outsider | Ground rules and Reinholt's statement: every way into the corridor passes a named watcher; only known guests came in after 1:30. |
+| Soto's solvent | It took five minutes with Héctor's rag and rum at 1:22; the office has no bottle or rag. |
+| The stool | Pazos set it upright; Soto's bump stands. |
+| The vault seen from outside | Exhibit 3 shows it shut; Reinholt says Haas locked the bags back in at 5:10. |
 
 ## Open points for the owner
 
