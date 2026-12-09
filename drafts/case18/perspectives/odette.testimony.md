@@ -10,7 +10,7 @@
 "No."
 
 **Was anyone else in the tasting room with you?**
-"Not that I noticed. I was reading. I wasn't watching the door."
+"Jonah came through, about a minute after he took Marcel out, and went out by the back. He came back the same way near the end with a tray. I was in my chair both times; ask him."
 
 **What can you see from your chair?**
 "Station 2, through the arch. The girl's station. Not Reyes; station 1 is out of sight."
@@ -33,17 +33,17 @@
 **Your microphone. Was it on you?**
 "It was live. The log will tell you so."
 
-**The log has your channel talking from 12:31 to 12:35. Who were you talking to?**
-"I don't recall talking to anyone. I was reading. A live microphone hears whatever is near it. Ask the sound people what they have."
+**What will your sheet show?**
+"A quiet woman reading, I should think. Ask the sound people what they have."
 
-*Retreat 1. Forced only when she is shown or told the lines on her channel at 12:31 to 12:35 (talk of a theme and forty thousand dollars):*
+*Retreat 1. Forced only when the detective reads her the lines on her channel at 12:31 to 12:35 (talk of a theme and forty thousand dollars). Until then she does not know there are words on it:*
 "I said no such thing." (Pressed:) "Then somebody stood behind me and whispered. I was reading. I don't look up for the help."
 
 **Who was it?**
 "I've told you. I didn't look up."
 
 **What do you know about a theme, or forty thousand dollars?**
-"Nothing. Citrus is the theme. I heard it when everyone heard it."
+"The judges knew the theme was citrus before the cook began; nobody heard it from me. I know nothing about any money."
 
 **Your jacket. Did you take it off?**
 "I hang it on the back of my chair in a hold. The lamps are hot."
@@ -78,7 +78,7 @@
 **This note was found on him. Is it your hand?**
 "Yes. Green ink. I write the panel's notes."
 
-*Retreat 3. Forced only when she is asked about the note found on him:*
+*Retreat 3. Forced only when she is asked about the note found on him. She gives it calmly and ready-made, a story she prepared in that room:*
 "I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I gave it to him as he got up."
 
 **When did she start it again?**
@@ -120,8 +120,8 @@
 **Have you touched it today?**
 "No."
 
-**May we look at your clothes, your hands?**
-"Look if you wish."
+**May we look at your clothes?**
+"Take what you like."
 
 **What was Marcel to you?**
 "My husband for twelve years. My partner for thirty. I loved him, and then I worked for him. The second lasted longer."
@@ -150,17 +150,17 @@
 **Your share of the company.**
 "I own forty-nine per cent of Devereux Hospitality. He owned the rest."
 
-**Was the company being sold?**
-"He did not speak to me of it today."
+**Was the company being sold?** (or shown the courier's receipt or the sale agreement)
+"Yes. It was handed to me in the makeup chair. Four hundred and twelve thousand dollars. I read it and I went to work."
+
+**How did you take it?**
+"I had made my peace with it."
 
 **What happens to your share now?**
-"That's for the lawyers."
+"The sale does not close without his signature. The rest is for lawyers."
 
 **Did you receive any papers today?**
 "I don't discuss the company's business on a sound stage."
-
-*Not ruled. Only if she is shown the notice of redemption, or told plainly of it, before her secret breaks:*
-"Yes. This morning, in the makeup chair. Four hundred and twelve thousand dollars for forty-nine per cent. I had made my peace with it."
 
 **Your pen. Somebody noticed you tapping it at the stations.**
 "I fidget."
@@ -187,7 +187,9 @@ When the note and the butter are put to her together, she is quiet for a moment,
 
 **If asked why the jacket goes on the chair:** "Because I would not tell a man what his own food tastes like into a microphone."
 
-**If asked whether that is where she went today:** "No. Today he had his lines already; I gave him the note at the table as he got up. I went to the ladies' room."
+**If asked why, if she takes him his lines in every hold, she did not today:** "Today he had his lines already. I gave them to him as he got up."
+
+**If asked where she went, then:** "The ladies' room."
 
 **If asked whether she went into his room:** "No."
 
