@@ -39,6 +39,8 @@ On the last bar, at the lamp-out, he could not let the lever go and lock her as 
 
 That is why he wants the back kept dark. It proves nothing about the killing.
 
+*The secret as the case file states it* (shown to the player once it is out): "At 8:25, against Mr. Pryce's standing order, Joe tied the winch's pawl lever up with sash cord so the rise would be silent. So all the way down nothing held her but his hand. On the last bar he stopped her with both hands, and after the pin he slipped the cord and let the pawl down." The note is not part of it: it is exhibit 6, and he owns to Rudd's handing it him before the break.
+
 ## What happened, minute by minute, as he lived it
 
 - Thursday: sacked in front of the company.

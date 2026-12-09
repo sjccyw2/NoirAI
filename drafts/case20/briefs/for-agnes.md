@@ -21,6 +21,8 @@ You are writing Agnes Vane, 52. She is innocent of the killing. Read `public.md`
 
 The plant in the hoop pass: she is the lady in A1. A plant makes the act a cheat, and the act is her inheritance.
 
+*The secret as the case file states it* (shown to the player once it is out): "Agnes is the veiled 'lady from the audience' in stalls A1 who takes and examines the hoop every night, a plant; she was there tonight, not at the back of the stalls." The quarrel, Kershaw and "false pretences" are not part of it; she gives them unasked in her opened answer.
+
 ## What happened, minute by minute, as she lived it
 
 - 4:00: a Mr. Kershaw called on Silas in the company's office off the stage-door passage (the stage-door book has him 4.0 to 4.15). At 4:15, after he had gone, she saw his card lying on the office desk (she keeps the books): "S. Kershaw. Moss & Abel. Bills of Sale. Deansgate, Manchester." She knows the firm lends on bills of sale. She did not know on what. From 4:15 to 4:20 she took the takings to the box office and came back with the returns.

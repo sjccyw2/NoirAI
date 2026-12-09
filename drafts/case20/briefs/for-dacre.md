@@ -26,6 +26,8 @@ It was at Preston on the Thursday, at the back of the stage after the second hou
 
 All this week he has stood in the OP wing studying the act, beside Billy Ashworth at the downstage end of the OP masking. He does not know why Mr. Pryce needs the money.
 
+*The secret as the case file states it* (shown to the player once it is out): "At Preston last week Dacre offered Gideon Pryce £300 for the drawings of the Levitation, and Pryce agreed: 'In a fortnight. Cash. Anybody can float a girl. Landing her true is what your three hundred buys.'" His watching every night is not part of it (Billy has it already); it, bar 28, the stir and "never let go" are in his opened answer.
+
 He joined the Temple of Enchantment's bill at Preston on the Wednesday of last week: four nights there and five here before tonight make the "nine nights" he has watched the Levitation from the wing. He watches both houses every night; "nine nights" is his phrase. Every house, the hands have fallen on the thirtieth bar, tonight's first house too.
 
 ## What happened, minute by minute, as he lived it
