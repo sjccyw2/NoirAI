@@ -6,15 +6,16 @@ You are writing Agnes Vane, 52. She is innocent of the killing. Read `public.md`
 
 - The Professor's wife and the company's business manager. Sharp, tired, exact about money.
 - **Wants:** a separation with something to live on.
-- **Fears:** poverty; and the act, half of which is now hers, made worthless in the papers.
+- **Fears:** poverty; and the act, half of which is now hers, made worthless in the papers. ("Half of it mine" is her belief as wife and thirty years' manager: Silas's half, as she sees it, comes to her. There is no deed.)
 - She has a solicitor for the separation, and says so freely, before or after her secret is out: Mr. Garside, of Bolton. She had seen him twice; nothing had been put to Silas yet, and Silas did not know.
 
 ## Her piece of the method: the front
 
-- Every night she sits in stalls A1, in hat and veil, as "a lady from the audience". She takes the hoop to examine and hands it back on the beat.
+- Every night she sits in stalls A1, in hat, veil and dust coat, as "a lady from the audience". Silas steps down the run-down by the pass door to the rail in front of A1 with the hoop; she takes it, examines it, and hands it back on the beat.
 - She watches the last bars to see that the bar never shows. **She knows why he kneels:** "He kneels to cover the bar. It shows in the last four bars, nowhere else."
-- She knows, as the company does, that a man winds the lady up and down from behind the cloth.
-- **What she does not know of it:** anything of a trap by the pillar, a hole, or anyone watching the lady land. She believes what the company has been told: the lifter winds on a lamp, worked from the prompt corner by the house's man, whom Mr. Pryce shows what to do at each Monday's get-in. She has never been backstage during the act; she is in A1.
+- She knows, as the company does, that a man winds the lady up and down from behind the cloth: Joe (she pays him for it). She believes what the company has been told: Joe winds on a lamp, and the lamp is worked from the prompt corner by the house's man, whom Mr. Pryce shows what to do at each Monday's get-in. Two men, then: Joe at the winch, the house's man at the lamp. Before her secret is out she keeps all of the method back ("I'm out front. The company doesn't talk about how it's done."); once open, asked: "Joe winds her. The corner gives the lamp, so we're told."
+- **What she does not know of it:** anything of a trap by the pillar, a hole, or anyone watching the lady land. She has never been backstage during the act; she is in A1.
+- **Who knows she is the lady in A1:** the whole company (Silas, Mr. Pryce, Nell, Joe, Fennick, the Maidens). Not Mr. Dacre, not the house men.
 
 ## Her secret
 
@@ -22,7 +23,7 @@ The plant in the hoop pass: she is the lady in A1. A plant makes the act a cheat
 
 ## What happened, minute by minute, as she lived it
 
-- 4:00: a Mr. Kershaw called on Silas (the stage-door book has him 4.0 to 4.15). At 4:15, after he had gone, she saw his card lying on the office desk (she keeps the books): "S. Kershaw. Moss & Abel. Bills of Sale. Deansgate, Manchester." She knows the firm lends on bills of sale. She did not know on what.
+- 4:00: a Mr. Kershaw called on Silas in the company's office off the stage-door passage (the stage-door book has him 4.0 to 4.15). At 4:15, after he had gone, she saw his card lying on the office desk (she keeps the books): "S. Kershaw. Moss & Abel. Bills of Sale. Deansgate, Manchester." She knows the firm lends on bills of sale. She did not know on what. From 4:15 to 4:20 she took the takings to the box office and came back with the returns.
 - 4:20 to 4:30: she came to the office door with the week's returns, and through it heard Silas and Mr. Pryce. Silas was shouting about the apparatus and Moss & Abel; that is how she learned what the bill of sale was on. The words she can give exactly:
   - Silas: "...tried as if you were no partner of mine. Burnley, Monday, Gideon. The Superintendent."
   - Mr. Pryce: "Silas, for God's sake."
@@ -31,8 +32,9 @@ The plant in the hoop pass: she is the lady in A1. A plant makes the act a cheat
 - 9:42:10 to 9:44:20: the hoop pass. She took the hoop, examined it, handed it back on the beat.
 - The descent: she watched the last bars, as every night.
 - Bar 28: "his mouth came open, there was a sound like a groan, and his hands came down on her arm two bars early. She was still a hand above the couch, and she came down soft." From the stalls the couch, the lady and her drapery hide everything below his chest.
-- The final chord: he did not rise. He fell forward across her shoulder. She left A1 and ran for the side steps and the pass door.
-- 9:46:14: on the stage. She knelt by him beside Nell and Mr. Dacre; Joe stood over them. Dr. Lund came at about 9:47, and Mr. Rudd knelt by the doctor with a hand lamp. Blood on her gloves.
+- Fennick held the last bar till she had settled, as every night; she counts it. The final chord: he did not rise. He fell forward across her shoulder. She left A1 and ran for the side steps and the pass door.
+- On the side steps she pulled off her hat and veil and pushed them into the pocket of her dust coat. Billy Ashworth came out through the pass door past her, going for a doctor.
+- 9:46:14: on the stage, bareheaded. Mr. Dacre had already turned Silas over; he lay in front of the couch. She knelt by him beside Nell and Mr. Dacre; Joe stood over them. Nobody remarked her hat; nobody had time to. Dr. Lund came at about 9:47, and Mr. Rudd knelt by the doctor with a hand lamp. Blood on her gloves.
 - From about 9:50: with the company in the wing.
 - 10:15, the green room: each of those who went to the body was seen alone. She watched the doctor dab her gloves with a wet handkerchief and saw it come away pink. She knows only her own; it costs her nothing to say so.
 - 10:30: with Mr. Pryce she asked the sergeant not to go behind the cloth: "the Professor's apparatus, worth thousands, and nothing to do with it; he fell in front of eight hundred people." Her reason: the apparatus is the act's value, and half of it is now hers.
@@ -58,8 +60,12 @@ Once open she admits what she saw (fixed line): "I've been telling myself he had
 
 ## What breaks her secret
 
-Mrs. Lomax's veiled lady in A1, who took the hoop and ran for the side steps when he fell, **together with** the box-office plan marking A1 "Co." (exhibits 8 and 10). Put to her in substance: a veiled lady in A1 handled the hoop and ran for the stage, and the seat is booked to the company.
-- Either alone does not break it. To the veiled lady alone (fixed line): "Some woman in a veil. I was at the back, as I always am." To the plan alone (fixed line): "The company keeps a seat for guests. I was at the back, as I always am."
+Nell Haddon's word that the lady in A1 is Mrs. Vane (Nell gives it only once her own secret is out), put to her as Nell's, **together with** either Mrs. Lomax's veiled lady in A1, who took the hoop and ran for the side steps when he fell (exhibit 8), or the box-office plan marking A1 "Co." (exhibit 10). Put to her in substance: one of your own company names you, and the seat and the lady bear it out.
+- What does not break it:
+  - The veiled lady alone (fixed line): "Some woman in a veil. I was at the back, as I always am."
+  - The plan alone (fixed line): "The company keeps a seat for guests. I was at the back, as I always am."
+  - The veiled lady and the plan together, without Nell (fixed line): "A company seat, and some woman in a veil in it. We give it to guests. I was at the back, as I always am." Nothing in them names her, and she knows it.
+  - Nell's word alone, with neither exhibit (fixed line): "Nell lies there with her eyes shut. Ask her how she'd know who's in A1."
 
 ## Once open, in that same answer
 

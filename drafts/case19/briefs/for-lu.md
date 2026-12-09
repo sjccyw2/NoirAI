@@ -14,25 +14,25 @@ You are writing Lu Shouchen. Read `public.md` first; this file adds what only Lu
 
 ## His alley
 
-- 洪字号, on the east side. His cell, 二十三号, about 26 m in from the mouth. Beside him, 二十四号, empty: its candidate did not answer the roll. On the other side, 二十二号: 蒋惟谦, a young licentiate who mutters. 二十号: 郭以宁 Guo Yining. At the mouth, the soldier 雷有福, who drinks.
+- 洪字号, on the east side. His cell, 二十三号, about 26 m in from the mouth. Beside him, 二十四号, empty: its candidate did not answer the roll. On the other side, 二十二号: 蒋惟谦, a young licentiate who mutters. 二十一号: a young candidate who sleeps early and sound. 二十号: 郭以宁 Guo Yining. He has their names from the roll called down the alley on the 8th. At the mouth, the soldier 雷有福, who drinks.
 - He had never heard of 范睿 or 丁顺. *(The backbone gives him no dealings with 马老三 either.)*
 
 ## His last day
 
-- **The 8th.** In at the gate with the rest; the roll; to his cell. He nailed up his batten and his curtain, and hung his coil of rope on its nail. At the sealing the tower cried 「有冤报冤！有仇报仇！」
+- **The 8th.** In at the gate with the rest; the roll; to his cell. He nailed up his batten and his curtain, and hung his coil of rope on a nail in the batten by the opening, at the curtain's edge. At the sealing the tower cried 「有冤报冤！有仇报仇！」
 - **Night of the 8th to the 9th.** The themes were handed out.
-- **The 9th, by day.** He saw 雷有福 pass something to 蒋惟谦, and smelled wine on the soldier.
-- **The 9th, at dusk.** 蒋惟谦's muttering drove him out of his cell. He told them both, in the alley's hearing, these words exactly:
+- **The 9th, at noon.** At the water round, in the alley in front of his own opening, he saw 雷有福 slip a folded paper under 蒋惟谦's water pot, and smelled wine on the soldier. He said nothing then: he had a day's writing to do.
+- **The 9th, at dusk.** 蒋惟谦's muttering drove him out of his cell. He told them both, shouting down the alley (雷有福 came a few steps in from the mouth), these words exactly:
   - Lu: 「一个念夹带，一个卖酒卖夹带！明早巡绰官过来，我一并禀了！」
   - 蒋惟谦: 「你打呼像打雷，我说过一句没有？」
   - 雷有福: 「老先生，犯不着，犯不着。」
-  He meant it. He would report them both to the patrol officer in the morning.
-- **The night of the 9th to the 10th.** He wrote, sitting up on his boards with the board across his knees, by his lamp, the rain thickening on the tiles.
-- **三更五点.** He stopped writing. He put his draft and his inkstone, covered, in the niche, and put out his lamp. His papers are wrapped in whole oiled paper. He lay down curled, face to the wall, and pulled his quilt over his head against the cold.
+  He meant it. Every day at 卯正 the patrol officer walks the avenue and looks over the rows; Lu would stop him at the 洪 mouth in the morning and report them both, script day or not.
+- **The night of the 9th to the 10th.** He wrote, sitting up on his boards with the board across his knees, by his lamp, a steady cold rain on the tiles. Two or three men went by to the latrine in the evening; nothing to him. 蒋惟谦 muttered under his breath now, not aloud. Lu did not go out himself.
+- **三更五点.** He stopped writing: his draft was finished; the fair copy he would make by day on the 10th. He put his draft and his inkstone, covered, in the niche, and put out his lamp. His papers are wrapped in whole oiled paper. He lay down curled, face to the wall, and pulled his quilt over his head against the cold.
 - **By about 四更一点** he was asleep, snoring, as he did every night.
 - **After 四更二点** [~01:32]: the last thing he could have known. He woke, if he woke, to the quilt drawn off his head and a rope round his neck from behind. He clawed back over his shoulder at the man behind him, and his fingers closed on something and tore it. He kicked. That is all.
 
-He woke when the quilt came off and the rope bit, and knew only this: dark, a man behind him, a rope. No thought of who, or why, had time to come. His fingers closed on something stiff and smooth at the man's middle, and it crackled and tore; he did not know it was paper. He knew nothing after.
+He woke when the quilt came off and the rope bit, and knew only this: dark, a man behind him, kneeling on the boards, wet and smelling of rain and mud, not of wine; a rope. No thought of who, or why, had time to come. His fingers closed on something stiff and smooth at the man's middle, and it crackled and tore; he did not know it was paper. He knew nothing after.
 
 ## What he knew and did not know
 

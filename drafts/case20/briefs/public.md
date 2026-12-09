@@ -7,11 +7,11 @@ What every one of the five suspects knows. Nothing here is hidden from anyone. T
 The Lyceum, Hollinbridge, a Lancashire cotton town. Saturday 17 March 1934, the second house. "Professor Vane's Temple of Enchantment", the last night of a week's booking.
 
 - **The house.** 800 seats: 480 in the stalls, 320 in one circle. No gallery, no boxes. The circle front is 18 ft above the stage.
-- **The bill.** Twice nightly: first house 6:20 to 8:20, second house 8:40 to 10:10. Leon Dacre's act is second on the bill. The Levitation is second to last. The finale, *The Vanishing Bride*, goes down a trap downstage centre. The Hindu basket, with its twelve daggers, comes earlier; after it the daggers lie on the props table in the prompt wing, which the whole company passes.
+- **The bill.** Twice nightly: first house 6:20 to 8:20, second house 8:40 to 10:10. Leon Dacre's act is second on the bill. The Levitation is second to last. The finale, *The Vanishing Bride*, goes down a trap downstage centre. The Hindu basket, with its twelve daggers, comes earlier; after it the two Temple Maidens lay the daggers on the props table in the prompt wing, which the whole company passes.
 - **The music.** The Lyceum's pit band, led by the company's musical director, Cyril Fennick. The rise is done in silence: the drum roll stops. The descent is the last strain of the waltz, 32 bars at about two seconds a bar. Fennick follows the lady down with his stick and holds the last bar until she has settled; then the final chord.
 - **Stage directions** are the actor's, facing the house. The prompt side, where the Lyceum's stage manager has his desk, is stage left; OP is stage right.
 - **The set, as the house sees it.** A painted backcloth, an Egyptian temple with three pillars, across the back of the stage. In front of it, centre, a couch parallel to the cloth, its upstage edge 2 ft from it, its head to OP. The couch top is at 2 ft; the head has a carved scroll 3 ft 6 in high; the valance reaches the stage.
-- **The Levitation, as the house sees it.** The lady lies on the couch, entranced. She rises in silence. The Professor passes a hoop over her and hands it to a lady from the audience to examine, who hands it back. She comes down on the last strain of the waltz. In the last bars the Professor steps upstage of her head and kneels behind her; his hands fall, "spent"; at the final chord he rises and wakes her.
+- **The Levitation, as the house sees it.** The lady lies on the couch, entranced. She rises in silence. The Professor passes a hoop over her, steps down to the front row and hands it to a lady from the audience to examine, who hands it back. She comes down on the last strain of the waltz. In the last bars the Professor steps upstage of her head and kneels behind her; his hands fall, "spent"; at the final chord he rises and wakes her.
 - **Behind the backcloth** is the company's apparatus. Nobody outside the company is allowed to see it, and the company does not speak of it. Behind the cloth is a dark space across the stage; the door into it is in the prompt-side masking flat, 6 ft from the prompt desk. Nothing flies during the act.
 - **Below.** The cellar stairs come up into the prompt wing beside the stage manager's desk; from the stairs to the prompt wing is about 30 seconds. Under the stage is the company's trap room, a canvas enclosure with one canvas door, which holds the Bride trap. House men do not go inside it: Mr. Pryce's rule. Beside its door are the fire buckets with their tap and the flash-powder chest for the finale, where the licence keeps the fireman while the stage works. The house carpenter sits beside him at the house's stage-lift winch. From the trap-room door to the tap is a few steps.
 - **What carries.** Nothing said on the stage can be heard in the cellar under the band and the house.
@@ -37,14 +37,14 @@ Known backstage:
 
 - At about 9:40 the Levitation began.
 - At the final chord the Professor, kneeling behind the lady as the house had seen him do all week, did not rise. He fell forward across her shoulder.
-- At 9:45:42 the stage manager brought in the tabs. The house clapped.
+- At 9:45:42 the stage manager brought in the tabs. The house clapped. When the company reached him he was lying on the stage in front of the couch.
 - Miss Haddon, Mr. Dacre, Mr. Marsh and Mrs. Vane went to him. Mr. Dacre turned him over and called for a doctor. Billy Ashworth ran through the pass door for one.
 - Mr. Rudd shouted down the cellar stairs: "Coates! Up here! The Professor's down!" Mr. Pryce came up after the fireman. In the wing Mr. Rudd said: "Keep back, Mr. Pryce, the doctor's with him."
 - Dr. Lund came up from the stalls at about 9:47 and found a stab wound in his back. Mr. Rudd knelt beside him holding a hand lamp. The Professor died at about 9:50.
 - From about 9:50 Mr. Rudd held the company in the wing. The manager dismissed the house, keeping the first five rows of the stalls, and anyone who had seen something, in the foyer for the police.
 - Sergeant Platt and a constable came at 10:05. At 10:15 the clothes of those who had gone to the body were looked at in the green room, one at a time. Mr. Pryce had not gone to the body; he waited in the manager's office with the constable.
 - At 10:30 the sergeant went to the prompt door. Mr. Pryce and Mrs. Vane asked him not to go behind: "the Professor's apparatus, worth thousands, and nothing to do with it; he fell in front of eight hundred people." He set a constable on the door and left the back to the county detective.
-- The county detective arrived at 11:40. Dr. Lund is still in the building.
+- The county detective, an inspector, arrived at 11:40. Dr. Lund is still in the building.
 
 ## What has been reported
 
