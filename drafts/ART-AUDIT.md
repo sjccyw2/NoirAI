@@ -529,7 +529,7 @@ Every picture of Cases 14–18 was drawn again from itself, so faces, clothes, r
 
 Redrawn in each case: the five portraits, the room still(s), every comic panel, the walk-round room(s), every close-up and Conan. 141 pictures, $9.66.
 
-How it is recorded: each recipe's reference `5100eee:<path>` is the photographic picture as it stood at that commit; `{same}` / `{sameroom}` in the cast and comic recipes and the `restyle` block in the scene recipes hold the words. `scene-art.ts restyle panorama` and `restyle clues [n …]` redraw a room and its close-ups; a clue's own `restyle` words name what must survive (Case 17's tape strip keeps L I S L E; Case 18's statement keeps its handwriting).
+How it is recorded: each recipe's reference `5cbdbf9:<path>` is the photographic picture as it stood at that commit; `{same}` / `{sameroom}` in the cast and comic recipes and the `restyle` block in the scene recipes hold the words. `scene-art.ts restyle panorama` and `restyle clues [n …]` redraw a room and its close-ups; a clue's own `restyle` words name what must survive (Case 17's tape strip keeps L I S L E; Case 18's statement keeps its handwriting).
 
 What changed besides the look, and was accepted:
 
