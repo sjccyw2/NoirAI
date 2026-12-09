@@ -30,6 +30,8 @@ export interface CaseCasting {
   /** Built-in voice for the player's partner and the narrator, where there are no designed voices (the Chinese-language cases). */
   partner: string;
   cast: Record<string, Cast>;
+  /** The voice of whoever tells this case's cold open, when the case has a host of its own (Scenario.host). */
+  host?: Cast;
 }
 
 const BRITISH = { f: ['halo', 'willow', 'pearl', 'gleam'], m: ['vesper', 'stone', 'ripple', 'meridian', 'beacon'] };
@@ -208,6 +210,72 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'f', design: 'An adult woman in her fifties with an American accent. Quiet, even, gentle voice. Calm, precise, unassuming delivery.' },
     },
   },
+  case_014: {
+    language: 'en',
+    accent: 'Speak English with a Venetian Italian accent, as a member of Venetian society at Carnival in 1756.',
+    pool: AMERICAN,
+    partner: 'vesper',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man in his mid-fifties with a refined Venetian Italian accent in English. Low, dry, very smooth voice with no warmth in it. Slow, courteous, perfectly even delivery that never hurries.' },
+      s_002: { presentation: 'm', design: 'An adult man in his early forties with a soft, cultivated Venetian Italian accent in English. Gentle, light, slightly husky voice. Quiet, hesitant, careful delivery, as if weighing each word.' },
+      s_003: { presentation: 'f', design: 'An adult woman in her late thirties with an aristocratic Venetian Italian accent in English. Rich, firm, mid-low voice. Crisp, proud, commanding delivery.' },
+      s_004: { presentation: 'm', design: 'A young adult man in his mid-twenties with a lively Venetian Italian accent in English. Bright, quick, slightly reckless tenor voice. Fast, cocky, aggrieved delivery that breaks into laughter.' },
+      s_005: { presentation: 'f', design: 'A young adult woman in her early twenties with a working-class Venetian Italian accent in English. Small, clear, quick voice. Hushed, deferential, frightened delivery.', accent: 'Speak English with a working-class Venetian Italian accent, as a young lady\'s maid from Burano in 1756.' },
+    },
+    host: { presentation: 'm', design: 'An elderly man of about sixty with a warm, old-fashioned Venetian Italian accent in English. Wheezy, kindly, slightly loud voice, as of a man a little deaf. Courteous, rueful delivery that stops now and then for breath.' },
+  },
+  case_015: {
+    language: 'en',
+    accent: 'Speak English as a passenger or crewman of a German airship in 1936, in your own accent.',
+    pool: { f: ['gleam', 'delta', 'halo', 'pearl'], m: ['meridian', 'vesper', 'stone', 'ripple', 'beacon'] },
+    partner: 'vesper',
+    cast: {
+      s_001: { presentation: 'f', design: 'An adult woman in her mid-thirties with a Chicago American accent of the 1930s. Low, warm, slightly husky voice with a proud edge. Blunt, quick delivery that turns sharp when she is hurt.', accent: 'Speak American English with a Chicago accent of the 1930s.' },
+      s_002: { presentation: 'm', design: 'A man in his early fifties with a Swiss German accent in fluent English. Thin, dry, mid-pitched voice with a strained edge. Precise, careful, nervous delivery that gives the facts in order.', accent: 'Speak fluent, formal English with a Swiss German accent, as a scientist of Zurich in 1936.' },
+      s_003: { presentation: 'm', design: 'A man in his early sixties with a clipped upper-class English accent. Deep, dry, weathered voice. Terse, exact, unhurried delivery with long pauses.', accent: 'Speak British English with the clipped upper-class accent of a retired senior air officer of the 1930s.' },
+      s_004: { presentation: 'f', design: 'A young adult woman of about thirty with an East Coast American accent. Clear, bright, mid-pitched voice. Quick, dry, controlled delivery with a light, wry humour.', accent: 'Speak American English with the quick, dry manner of a New York newspaperwoman of the 1930s.' },
+      s_005: { presentation: 'm', design: 'An adult man in his early thirties with a German accent in good English. Light, pleasant, smooth tenor voice. Polite, quick, eager-to-please delivery that tightens under pressure.', accent: 'Speak good English with a German accent, as a polite German bar steward of 1936.' },
+    },
+  },
+  case_016: {
+    language: 'en',
+    accent: 'Speak English with a light Italian accent, as a Roman of Pompeii on the Bay of Naples in AD 79.',
+    pool: { f: ['halo', 'gleam', 'pearl', 'delta'], m: ['meridian', 'vesper', 'stone', 'cinder', 'ripple'] },
+    partner: 'vesper',
+    cast: {
+      s_001: { presentation: 'm', design: 'A young man of nineteen with a light Italian accent in English. Soft, light, slightly high voice that trembles. Quick, hushed, respectful delivery that rushes when he is frightened.' },
+      s_002: { presentation: 'f', design: 'A woman of forty-one with a working-class Italian accent in English. Firm, mid-low, slightly hoarse voice. Brisk, sharp, no-nonsense delivery that turns curt when she is pressed.' },
+      s_003: { presentation: 'm', design: 'A man of forty-five with a cultivated Italian accent in English. Smooth, warm, assured baritone. Easy, unhurried, well-spoken delivery with a note of contempt under the courtesy.' },
+      s_004: { presentation: 'm', design: 'A man of fifty with a soft Italian accent in English. Mellow, rounded, slightly breathy voice. Careful, smooth, ingratiating delivery, every word weighed.' },
+      s_005: { presentation: 'm', design: 'A man of twenty-six with a rough Italian accent in English. Very deep, heavy, gravelly voice. Slow, blunt delivery in short, flat sentences.' },
+    },
+  },
+  case_017: {
+    language: 'en',
+    accent: 'Speak British English as spoken in England in 1943.',
+    pool: BRITISH,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man of thirty-one with a refined Oxbridge English accent. Light, cultivated tenor with a slightly breathless edge. Quick, ironic, articulate delivery that frays when he is frightened.' },
+      s_002: { presentation: 'm', design: 'A man of thirty-eight with a clipped upper-middle-class English accent. Firm, mid-low, brisk voice. Short, clipped, impatient delivery, stiff and exact under pressure.', accent: 'Speak clipped British English, as a regular RAF officer of 1943.' },
+      s_003: { presentation: 'f', design: 'A young woman of twenty-two with a working-class Kent accent. Bright, warm, quick voice. Fast, eager delivery that runs on, then catches.', accent: 'Speak English with a working-class Kentish accent of Chatham, as a young Wren of 1943.' },
+      s_004: { presentation: 'm', design: 'A man of forty-four with a Polish accent in precise, formal English. Dry, low, slightly smoky baritone. Slow, exact, courteous delivery with a dry irony.', accent: 'Speak precise, formal English with a Polish accent, as a Polish mathematician in England in 1943.' },
+      s_005: { presentation: 'f', design: 'A woman of twenty-seven with a soft, educated southern English accent. Quiet, even, low voice. Exact, unhurried, very contained delivery that gives nothing away.' },
+    },
+  },
+  case_018: {
+    language: 'en',
+    accent: 'Speak present-day American English, as people working on a television stage in New Orleans in 2026.',
+    pool: { f: ['delta', 'gleam', 'pearl', 'halo'], m: ['cinder', 'meridian', 'stone', 'ripple', 'beacon'] },
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'f', design: 'A young woman of twenty-nine with a warm New Orleans accent of the Seventh Ward. Round, bright, mid-pitched voice that catches when she is upset. Fast, tumbling delivery that runs on when she is frightened.', accent: 'Speak American English with a warm New Orleans accent, as a young line cook from the Seventh Ward in 2026.' },
+      s_002: { presentation: 'f', design: 'A woman of fifty-four with a light French accent of Lyon in exact, fluent English, after thirty years in New Orleans. Low, dry, very even voice. Short, unhurried, precise sentences, growing stiller under pressure.', accent: 'Speak exact, fluent English with a light French accent, as a French-born chef who has lived thirty years in New Orleans.' },
+      s_003: { presentation: 'f', design: 'A woman of forty-five with a West Coast American accent. Flat, dry, slightly husky voice, tired at the edges. Fast, clipped, businesslike delivery, never surprised.', accent: 'Speak present-day American English with a West Coast accent, as a Los Angeles television producer.' },
+      s_004: { presentation: 'm', design: 'A man of forty-one with a Cajun Louisiana accent. Smooth, warm, easy baritone with a showman\'s polish. Quick, charming, joking delivery that goes flat when he is cornered.', accent: 'Speak American English with a Cajun Louisiana accent, as a television host from Lafayette.' },
+      s_005: { presentation: 'f', design: 'A woman of thirty-three with a Texas accent, a Mexican-American from Houston. Cool, level, mid-low voice. Clipped, exact, economical delivery that turns colder when she is pushed.', accent: 'Speak present-day American English with a light Texas accent, as a chef from Houston.' },
+    },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -251,6 +319,11 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_011: 'a brown leather jacket over a loud patterned shirt, with big aviator sunglasses',
   case_012: 'a long black down coat, a thick scarf and a fur-lined winter hat with ear flaps',
   case_013: 'a corporate fleece vest over a button-down shirt, with a blank name-tag sticker and a lanyard',
+  case_014: 'a black tricorn hat, a white bauta mask pushed up on his forehead and a black silk cloak two sizes too grand',
+  case_015: 'a cream linen travelling suit, a navy bow tie and a leather flying helmet with the goggles pushed up, which no passenger needs',
+  case_016: 'a toga two sizes too big, a laurel wreath slipping over one ear and wooden bath clogs',
+  case_017: 'a Fair Isle pullover under a tweed jacket, a Home Guard tin hat a size too big and a gas-mask box on a string',
+  case_018: 'a seersucker suit under a white chef\'s apron, a crew headset pushed back on his head and a blank laminated pass on a lanyard',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {
@@ -268,6 +341,15 @@ function builtInVoice(caseId: string, suspectId: string): string {
 export function voiceFor(caseId: string, characterId: string): VoiceRef {
   const casting = CASTING[caseId];
   if (!casting) return 'marin';
+  if (characterId === 'host') {
+    // The teller of the cold open: his designed voice, else a built-in one that no suspect of the case is using.
+    const custom = designed[caseId]?.host;
+    if (custom) return { id: custom };
+    if (!casting.host) return voiceFor(caseId, 'narrator');
+    const pool = casting.pool[casting.host.presentation];
+    const taken = Object.values(casting.cast).filter((c) => c.presentation === casting.host!.presentation).length;
+    return pool[taken % pool.length];
+  }
   if (characterId === 'partner' || characterId === 'narrator') {
     // Designed voices are English-only, so the Chinese-language cases keep a built-in voice (one for both).
     const custom = (designed as unknown as Record<string, string | undefined>)[characterId];
@@ -283,6 +365,7 @@ export function accentFor(caseId: string, characterId: string): string {
   if (!casting) return '';
   if (characterId === 'partner') return casting.language === 'en' ? PARTNER_CAST.accent : '';
   if (characterId === 'narrator') return casting.language === 'en' ? NARRATOR_CAST.accent : '';
+  if (characterId === 'host') return casting.host?.accent ?? casting.accent;
   return casting.cast[characterId]?.accent ?? casting.accent;
 }
 

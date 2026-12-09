@@ -11,20 +11,24 @@
 //   npx tsx scripts/scene-art.ts grid [dir]                          the panorama with yaw and pitch lines, and phone views all round, for measuring hotspots
 //   npx tsx scripts/scene-art.ts look <yaw> <pitch> [fov] [file]     one phone-sized view of the panorama (default fov 60)
 // CASE=case_001 picks the case. SCENE_OUT=dir writes there instead of over the committed art.
+// SCENE=2 picks the second place of a case that has more than one: its prompts are in art/<case>.scene2.json.
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { CASES } from '../../worker/src/cases';
+import { scenesOf } from '../../worker/src/prompts';
 import { allow, charge } from './ledger';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, '../..');
 const caseId = process.env.CASE ?? 'case_001';
+/** Which place of the case, counted from 1. Most cases have one. */
+const sceneNumber = Math.max(1, Number(process.env.SCENE ?? '1') || 1);
 
 interface View { yaw: number; pitch: number; fov: number }
-const spec = JSON.parse(readFileSync(resolve(here, `../art/${caseId}.scene.json`), 'utf8')) as {
+const spec = JSON.parse(readFileSync(resolve(here, `../art/${caseId}.scene${sceneNumber > 1 ? sceneNumber : ''}.json`), 'utf8')) as {
   model: string;
   folder: string;
   reference: string;
@@ -240,8 +244,9 @@ async function closeup(n: number, pano: Raw): Promise<void> {
 
 /** Marks the case's hotspots on the panorama, flat and as a phone would show each one, so they can be checked by eye. */
 async function check(dir: string): Promise<void> {
-  const scene = CASES.find((c) => c.id === caseId)?.scene;
-  if (!scene) throw new Error(`${caseId} has no scene`);
+  const found = CASES.find((c) => c.id === caseId);
+  const scene = found ? scenesOf(found)[sceneNumber - 1] : undefined;
+  if (!scene) throw new Error(`${caseId} has no scene${sceneNumber > 1 ? ` ${sceneNumber}` : ''}`);
   mkdirSync(dir, { recursive: true });
   const source = await sharp(panoramaPath()).metadata();
   const [W, H] = [source.width ?? 0, source.height ?? 0];
@@ -317,8 +322,8 @@ try {
       for (let n = queue.shift(); n; n = queue.shift()) await closeup(n, pano).catch((e) => { failed = true; console.error(`clue ${n}: ${String(e)}`); });
     }));
     if (failed) process.exit(1);
-  } else if (step === 'check') await check(rest[0] ? resolve(rest[0]) : join(tmpdir(), `scene-check-${caseId}`));
-  else if (step === 'grid') await grid(rest[0] ? resolve(rest[0]) : join(tmpdir(), `scene-grid-${caseId}`));
+  } else if (step === 'check') await check(rest[0] ? resolve(rest[0]) : join(tmpdir(), `scene-check-${caseId}${sceneNumber > 1 ? `-${sceneNumber}` : ''}`));
+  else if (step === 'grid') await grid(rest[0] ? resolve(rest[0]) : join(tmpdir(), `scene-grid-${caseId}${sceneNumber > 1 ? `-${sceneNumber}` : ''}`));
   else if (step === 'look') {
     const [yaw, pitch, fov] = rest.slice(0, 3).map(Number);
     if (!Number.isFinite(yaw) || !Number.isFinite(pitch)) throw new Error('usage: look <yaw> <pitch> [fov] [file]');

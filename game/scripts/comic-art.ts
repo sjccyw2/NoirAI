@@ -8,6 +8,8 @@
 // and the corridor are taken from 03-door, the room from 02-blackwood), so those
 // are made first when both are asked for.
 //   COMIC=case_001      which art/<case>.comic.json to read (default case_001)
+//   SPEC=cast           read art/<case>.cast.json instead: the same kind of file for a case's portraits and its
+//                       scene photograph (Case14/AlviseBalbi.png, Case14/Crimescene.png), each with a `size` of its own
 //   COMIC_OUT=/tmp/x    write drafts there instead of over the committed panels
 //   IMAGE_QUALITY=low   quick drafts (default: the file's quality, 'high')
 //   IMAGE_MODEL=…       try another image model
@@ -18,7 +20,7 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { allow, charge } from './ledger';
 
-type Panel = { out: string; refs?: string[]; prompt: string };
+type Panel = { out: string; refs?: string[]; prompt: string; /** Where it differs from the file's size. */ size?: string };
 type Spec = {
   model: string;
   size: string;
@@ -31,12 +33,12 @@ type Spec = {
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, '../..');
 const caseId = process.env.COMIC ?? 'case_001';
-const spec = JSON.parse(readFileSync(resolve(here, `../art/${caseId}.comic.json`), 'utf8')) as Spec;
+const spec = JSON.parse(readFileSync(resolve(here, `../art/${caseId}.${process.env.SPEC ?? 'comic'}.json`), 'utf8')) as Spec;
 const model = process.env.IMAGE_MODEL ?? spec.model;
 const quality = process.env.IMAGE_QUALITY ?? spec.quality;
 const draftDir = process.env.COMIC_OUT;
 const auth = { Authorization: `Bearer ${process.env.OPENAI_API_KEY ?? 'proxy-injected'}` };
-const [width, height] = spec.size.split('x').map(Number);
+const sizeOf = (name: string) => spec.panels[name].size ?? spec.size;
 
 const wanted = process.argv.slice(2);
 const unknown = wanted.filter((n) => !spec.panels[n]);
@@ -71,7 +73,7 @@ async function request(name: string): Promise<Buffer> {
       form.append('image[]', new Blob([new Uint8Array(readFileSync(file))], { type: mime(file) }), basename(file).replace(/[^\w.-]/g, ''));
     }
     form.set('prompt', promptFor(name));
-    form.set('size', spec.size);
+    form.set('size', sizeOf(name));
     form.set('quality', quality);
     form.set('output_format', 'png');
     res = await fetch('https://api.openai.com/v1/images/edits', { method: 'POST', headers: auth, body: form });
@@ -79,7 +81,7 @@ async function request(name: string): Promise<Buffer> {
     res = await fetch('https://api.openai.com/v1/images/generations', {
       method: 'POST',
       headers: { ...auth, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model, prompt: promptFor(name), size: spec.size, quality, output_format: 'png', background: 'opaque' }),
+      body: JSON.stringify({ model, prompt: promptFor(name), size: sizeOf(name), quality, output_format: 'png', background: 'opaque' }),
     });
   }
   const data: any = await res.json().catch(() => ({}));
@@ -88,7 +90,7 @@ async function request(name: string): Promise<Buffer> {
     error.retry = res.status === 429 || res.status >= 500;
     throw error;
   }
-  charge(caseId, name, spec.size, quality, data.usage, refs.length);
+  charge(caseId, name, sizeOf(name), quality, data.usage, refs.length);
   return Buffer.from(data.data[0].b64_json, 'base64');
 }
 
@@ -105,6 +107,7 @@ async function generate(name: string): Promise<void> {
   const dest = draftDir ? join(resolve(draftDir), `${name}.png`) : join(repo, spec.panels[name].out);
   mkdirSync(dirname(dest), { recursive: true });
   // The player expects every panel at exactly the same upright size.
+  const [width, height] = sizeOf(name).split('x').map(Number);
   await sharp(png).resize(width, height, { fit: 'cover' }).png({ compressionLevel: 9 }).toFile(dest);
   console.log(`wrote ${draftDir ? dest : spec.panels[name].out}`);
 }

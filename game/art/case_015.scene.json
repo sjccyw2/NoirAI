@@ -1,0 +1,142 @@
+{
+  "note": "Source prompts and settings for the Case 15 scene walk, cabin No. 11 of the airship Aurora as found: the 360° panorama (Case15/scene/panorama.png) and nine close-up evidence photographs, one per hotspot, in the order of the case file's hotspots (clue-1 the body, clue-2 the watch, clue-3 the radiogram in the door, clue-4 the unfinished letter, clue-5 the sample case, clue-6 the passenger list, clue-8 the bar register, clue-9 the night steward's sheet, clue-12 the chief steward's summary; the number is the exhibit's place in crimeScene.clues counted from 1). Regenerate with `CASE=case_015 npx tsx scripts/scene-art.ts panorama | guard | clues [n …] | check | grid` from game/ (behind the proxy add NODE_USE_ENV_PROXY=1). What was automatic and what was by hand: (1) Panorama: two takes, each the prompt below sent to the image edit endpoint with Case15/Crimescene.png as the reference, at 3840x1920, quality high, seam healed, resized to 4096x2048. The first take (an earlier wording of this prompt) put five ingots in a tall box-like case standing beside the bunk; the prompt was then sharpened (a flat case, six ingots, the door's hinges by the left wall, the feet well ahead of the camera) and the second take was kept. In it the model still drew five ingots, and still hung the door the other way round (handle and radiogram at the edge next to the desk wall, hinges towards the middle of the near wall); the door was accepted as it is, since no exhibit depends on its hand. The sample case lies open on the carpet in front of the foot of the bunk rather than half under it. (2) The `guard` block (used here for the sample case, not a guard) repainted the case's tray once from a crop of the second take so that it holds exactly six ingots; it is pasted back through the feathered mask. Running `guard` again on a fresh panorama needs the box and mask measured again. (3) Hotspot yaw/pitch in worker/src/cases/case_015.ts were measured by hand on the degree grid and checked with `scene-art.ts check`: body -7/-33 (the middle of his back), watch -38/-44 (outflung left wrist by the stool), radiogram -105/1 (in the jamb above the knob), letter -80/-16, sample case 47/-51, passenger list 2/4 (on the washstand lid, straight ahead), bar register 101/-27 (foot of the bunk), night steward's sheet 67/-15 (clipboard, middle), summary 46/-8 (below the pillow); start 0/-15. (4) Close-ups: each is an edit of a detail reprojected from the finished panorama (its `view`). Eight were accepted at the first generation; the body (clue-1) was made twice, because the first showed the watch on a gold bracelet and unbroken: the second keeps his wrist out of the frame. The watch close-up shows the hands at about twenty to two, which agrees with exhibit 2. Fair-play rules the prompts enforce: the body face down, face hidden, no blood, wound or knife visible; nothing overturned or broken but the watch (splinters on the desk edge); one door, shut, no window or porthole; the lamp and ceiling light on; exactly the papers of the exhibits (one letter on the desk, the passenger list on the washstand, three papers well apart on the bunk) and no others; six ingots and no folder in the case; no matches, lighter or pipe; no people; no legible writing anywhere.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case15/scene",
+  "reference": "Case15/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same small cabin, seen from a different place: passenger cabin No. 11 on the upper deck of the airship Aurora, 1936, at night, exactly as found, in exactly the same photoreal look as the reference photograph, as if photographed today with a fine modern camera in a real 1936 airship: walls of panels covered in pale oatmeal-cream fabric with a faint woven pattern, framed by slim strips of brushed aluminium; close dark navy-blue carpet; a cream ceiling with one small round frosted ceiling light, which is on; pale birch veneer and brushed aluminium everywhere; warm tungsten light, amber and cream, with soft deep shadow; full rich colour, the faint warmth and fine grain of colour film. Not a painting, not a render, not black-and-white. The cabin is tiny: about 2.2 metres wide and 2.6 metres deep, the ceiling just above head height. There is NO window and NO porthole anywhere.\n\nThe camera stands at eye height just inside the shut door, in the near part of the cabin, a little to the right of the door, about half a metre in from the near wall, looking straight in towards the far wall. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the cream ceiling, the bottom edge is the dark navy carpet straight below the camera, which is bare. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Far left and far right edges of the image (directly behind the camera): the near wall, plain oatmeal fabric panels in aluminium strips, with nothing against it and nothing on it but a small light switch and a bell push.\n- About 120 to 160 degrees left, behind the camera on the left: the one door, a plain flush door of pale birch with an aluminium handle, shut. Its hinges are on its LEFT edge, in the corner where the near wall meets the left wall (the desk wall); its handle and latch are on its RIGHT edge, towards the middle of the near wall. On the jamb on the handle side, at the latch, at about chest height, a small folded buff-coloured telegraph form stands upright, wedged in the gap between the door and the jamb, clearly visible against the pale birch.\n- About 60 to 100 degrees left: the near part of the left wall, bare fabric panels.\n- About 25 to 55 degrees left, against the far half of the left wall: the small writing desk of pale birch fixed to the wall, with the lit wall lamp above it (an aluminium arm and a frosted-glass shade, the brightest light in the cabin), as in the reference. On the desk top, near the front: one sheet of cream notepaper with a few lines of blurred, illegible handwriting, and a black fountain pen lying beside it, uncapped. At the back of the desk: a glass water carafe and one tumbler on a small aluminium tray. A few tiny splinters of glass glint on the front edge of the desk. A small round stool upholstered in navy velvet on dark wooden legs stands upright before the near end of the desk, pushed back a little.\n- About 15 to 25 degrees left, on the far wall: the wardrobe niche closed by a navy-blue curtain on an aluminium rail.\n- Straight ahead (centre of the image), on the far wall, about 20 degrees below the horizon: the narrow folding birch washstand with its aluminium-edged lid closed, and a small round aluminium-framed mirror above it reflecting only the fabric wall. On the closed lid lies one printed folded card, open, alone, pale against the birch, with only blurred illegible lines of print.\n- On the floor ahead and below, between the desk and the bunk, lying along the length of the cabin, its middle about 40 degrees below the horizon: the dead man, as in the reference: a heavy-set bald man with a fringe of grey hair, face down on the carpet, his head towards the washstand and his feet in black patent shoes towards the camera but well ahead of it, not under the camera, his face turned down against the carpet and completely hidden; his broad back in a black dinner jacket, black trousers; his right arm under him. His left arm is flung straight out sideways to the LEFT, well away from his body, so that his left hand lies on the carpet at the foot of the desk, just under its front edge, about 35 degrees left and 45 degrees below the horizon; on that wrist a gold wristwatch on a brown leather strap, its glass visibly smashed and starred. No blood, no wound, no knife or weapon visible, no gore.\n- About 20 to 110 degrees right, along the whole right wall: the single low bunk, at knee height, made up taut with a plain grey-blue woollen blanket, the white pillow at the far end against the far wall, the upper berth folded flat against the wall above it, as in the reference. Lying on the blanket, far apart from one another along the whole length of the bunk: at the head end, just below the pillow, about 25 degrees right and 25 degrees below the horizon: one typed sheet of white paper, alone, its lines blurred and illegible; in the middle of the bunk, about 55 degrees right and 38 degrees below the horizon: one single sheet of paper clipped to a brown clipboard; at the foot end, nearest the door, about 95 degrees right and 45 degrees below the horizon: an open ruled ledger book lying flat, showing only faint ruled lines, nothing legible.\n- About 75 degrees right and 55 degrees below the horizon, on the carpet in front of the foot end of the bunk: a flat, shallow sample case of brown leather with brass corners, the size of a large attache case, drawn half out from under the bunk so that its back half is still under the bunk frame and its front half is out on the carpet, its lid hinged up and standing open; in its shallow bottom tray exactly SIX dull silver-grey metal ingots, small bars, lie side by side in one row of six on green baize; a small blank paper is pasted inside the lid.\n- About 140 to 165 degrees right: the rest of the near wall, with a row of three empty aluminium coat hooks.\n\nStrict rules: everything is neat and in its place; nothing is overturned or broken except the dead man's watch. The stool stands upright. No other people, no figures in the mirror. No window, no porthole, no second door. No other papers, books, letters or cards anywhere except the one sheet on the desk, the one card on the washstand and the three papers on the bunk. No bottle other than the carafe, no second glass, no luggage, no clothes thrown about. No blood, no wound, no knife or weapon anywhere. No matches, lighter, cigarettes or pipe. No legible writing, lettering or numbers anywhere."
+  },
+  "guard": {
+    "reference": "Case15/Crimescene.png",
+    "box": [
+      2300,
+      1300,
+      2940,
+      1940
+    ],
+    "size": "1024x1024",
+    "quality": "high",
+    "mask": [
+      [
+        95,
+        530
+      ],
+      [
+        370,
+        385
+      ],
+      [
+        845,
+        620
+      ],
+      [
+        580,
+        845
+      ]
+    ],
+    "feather": 10,
+    "prompt": "The first image is a detail of a photograph of an airship cabin floor in 1936: an open flat brown leather sample case with brass corners lying on a dark navy carpet beside a bunk. Keep everything in the first image exactly as it is, the same angle, perspective, size, colours and warm lamplight, except the contents of the case's bottom tray: in the green baize tray there must be exactly SIX dull silver-grey metal ingots, small rectangular bars, lying side by side in one neat row of six, each a little narrower than now so that all six fit in the tray with green baize showing round them. Count them: six. The lid, the blank paper pasted inside it, the handle, the brass fittings, the bunk and the carpet stay exactly the same. The second image shows only the look of the room. No writing anywhere."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken in the room shown in the reference image, which is a detail of the same room: cabin No. 11 of the airship Aurora, 1936, at night, as if photographed today with a fine modern camera. Keep exactly the same objects, materials, colours and lighting as the reference: pale oatmeal-cream fabric walls in brushed aluminium strips, pale birch veneer, dark navy-blue carpet, a grey-blue woollen blanket, warm tungsten lamplight with soft deep shadow, full rich colour with the fine grain of colour film. Framed square, close, as a detective would photograph the thing, with shallow depth of field. Photoreal, not a painting or an illustration. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing, letters or numbers anywhere. No living people, no hands but the dead man's.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -7,
+          "pitch": -33,
+          "fov": 45
+        },
+        "prompt": "Subject: the dead man from the reference lying face down on the dark navy carpet between the birch desk and the bunk, seen from a little above and behind his shoulders: the back of his bald pink head with its close-cropped fringe of grey hair, his face turned down against the carpet and completely hidden, his broad back and heavy shoulders in a black dinner jacket, the sleeve of his left arm flung out sideways towards the desk and running out of the frame at the left edge: his left wrist, his hand and his watch are NOT in the picture. Calm and still, lit by the warm lamp. No face shown. No blood, no wound, no knife, no weapon, no gore of any kind. Nothing overturned."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -38,
+          "pitch": -44,
+          "fov": 25
+        },
+        "prompt": "Subject: the dead man's outflung left hand lying palm down on the dark navy carpet, the white shirt cuff and black dinner-jacket sleeve, and on the wrist a gold wristwatch on a brown leather strap, seen close from above. The watch glass is smashed: starred with cracks and partly broken away, a few tiny splinters of glass glinting on the carpet beside it. The plain cream dial has simple baton markers and no numerals and no writing; its two gold hands show twenty minutes to two: the hour hand between the one and the two, the minute hand pointing at the eight. The leg of the navy velvet stool out of focus at the side. No blood, no wound."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": -105,
+          "pitch": 1,
+          "fov": 28
+        },
+        "prompt": "Subject: the edge of the shut pale birch cabin door at the latch, with its aluminium knob, and the brushed aluminium door frame: wedged upright in the narrow gap between the door and the jamb, at chest height, one small folded buff-coloured telegraph form, folded and unopened, its edges crisp. Nothing legible on it: at most a few faint blurred printed marks. The oatmeal fabric wall beside the frame out of focus."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -80,
+          "pitch": -16,
+          "fov": 30
+        },
+        "prompt": "Subject: the top of the pale birch writing desk under the warm lamplight, seen from above at an angle: one sheet of cream notepaper with a few short lines of handwriting in blue-black ink near the top, only a few lines and the rest of the sheet blank, the writing soft and blurred so that not one word can be read; a black fountain pen lying beside the sheet, uncapped, its gold nib towards the paper. At the back, out of focus, the glass carafe and tumbler on the aluminium tray. A few tiny splinters of glass glinting on the front edge of the desk. No other papers."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 47,
+          "pitch": -51,
+          "fov": 40
+        },
+        "prompt": "Subject: the flat brown leather sample case with brass corners lying open on the dark navy carpet by the foot of the bunk, seen from above: its lid standing open, its brass lock intact and undamaged, not forced. In its shallow bottom tray, on green baize, exactly SIX dull silver-grey metal ingots, small rectangular bars, lie side by side in one row of six. Pasted inside the lid, one small typed paper slip with two short lines of typing, blurred and illegible. Nothing else in the case: no folder, no papers, no drawings."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": 2,
+          "pitch": 4,
+          "fov": 28
+        },
+        "prompt": "Subject: the closed aluminium-edged lid of the folding birch washstand on the far wall of the cabin, and lying open on it, alone: one small printed folded card, a passenger list, its inside showing columns of small printed lines, blurred and illegible, and beside one line in the list a small pencil tick in the margin. Nothing legible anywhere. The lower edge of the round aluminium-framed mirror and the oatmeal fabric wall out of focus behind. No other objects on the lid."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": 101,
+          "pitch": -27,
+          "fov": 35
+        },
+        "prompt": "Subject: an open ledger, the bar register, lying flat on the grey-blue woollen blanket of the bunk, seen from above at an angle: a thick account book in a dark cloth binding, both pages ruled in pale blue lines and red margin columns, with rows of entries in ink that are soft and blurred, not one word or figure legible, and partway down the right-hand page one firm straight line ruled right across the page in ink. No other papers on it."
+      },
+      {
+        "file": "clue-9.png",
+        "view": {
+          "yaw": 67,
+          "pitch": -15,
+          "fov": 30
+        },
+        "prompt": "Subject: one single sheet of paper held on a brown wooden clipboard with a metal clip, lying on the grey-blue woollen blanket of the bunk: a duty sheet with a column of short handwritten pencil entries down it, blurred and illegible, not one word or figure readable. Only the one sheet on the clipboard. The white pillow out of focus behind."
+      },
+      {
+        "file": "clue-12.png",
+        "view": {
+          "yaw": 46,
+          "pitch": -8,
+          "fov": 28
+        },
+        "prompt": "Subject: one typed sheet of white paper lying alone on the grey-blue woollen blanket of the bunk just below the white pillow, seen from a little above: a few typed paragraphs, the type soft and blurred so that not one word can be read, and a short signature in ink at the foot, also illegible. Nothing else on the blanket here."
+      }
+    ]
+  }
+}

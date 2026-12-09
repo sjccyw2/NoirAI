@@ -480,6 +480,15 @@
   background: var(--lamp);
 }
 
+/* Whose words they are, when the cold open is told by somebody in the story. */
+.comic-teller {
+  margin-bottom: -0.25rem;
+  font-size: 0.8125rem;
+  letter-spacing: 0.02em;
+  color: var(--lamp);
+  text-shadow: 0 1px 2px #000, 0 0 12px rgb(0 0 0 / 0.8);
+}
+
 /* The narrator's line. Each word lights as he says it. */
 .comic-say {
   max-width: 34rem;

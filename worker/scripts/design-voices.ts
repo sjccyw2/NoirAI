@@ -62,6 +62,15 @@ for (const caseId of wanted) {
     console.error(`Unknown case ${caseId}.`);
     continue;
   }
+  // A case with a host of its own for the cold open has a voice for him too.
+  if (casting.host && !voices[caseId]?.host) {
+    const id = await create(`Five Liars ${caseId} host`, casting.host.design);
+    if (id) {
+      voices[caseId] = { ...voices[caseId], host: id };
+      writeFileSync(file, `${JSON.stringify(voices, null, 2)}\n`);
+      console.log(`${caseId}/host (${scenario.host?.name ?? 'the host'}) -> ${id}`);
+    }
+  }
   for (const suspect of scenario.suspects) {
     if (voices[caseId]?.[suspect.id]) {
       console.log(`${caseId}/${suspect.id} already has ${voices[caseId][suspect.id]}`);

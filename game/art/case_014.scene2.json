@@ -1,0 +1,48 @@
+{
+  "note": "Source prompts and settings for the Case 14 scene walk of the second place, Donna Lucrezia's dressing room at Ca' Balbi as sealed at dawn: the 360° panorama (Case14/scene2/panorama.png) and two close-up evidence photographs, one per hotspot of this place, in the order of its hotspots (clue-10.png, the lace cloth with the spot and the bitten button, exhibit 10; clue-11.png, the mask-maker's ledger on the chair, exhibit 11; the number is the exhibit's place in crimeScene.clues counted from 1). Regenerate with `CASE=case_014 SCENE=2 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` from game/ (behind the proxy add NODE_USE_ENV_PROXY=1). What was automatic and what was by hand: (1) Panorama: the prompt below was sent to the image edit endpoint with Case14/Dressingroom.png as the reference, at 3840x1920, quality high; the seam step evened the join, and the result was resized to 4096x2048. One take, accepted. The model put the room a quarter-turn further left than asked: the window is at about yaw -125, the dressing table at about -90 (against the left wall, below and right of the window), the wardrobe straight ahead, the screen at about +45, the door at about +80 and the gilt chair with the ledger at about +127; behind the camera is bare damask over the dado, and the join at 180 is clean. (2) Hotspot yaw/pitch in worker/src/cases/case_014.ts (second entry of `scenes`) were measured by hand on the degree grid and checked with `scene-art.ts check`: the spot and button at yaw -86, pitch -33 on the near part of the cloth; the ledger at yaw 127, pitch -39; start at yaw -50, pitch -12, looking at the dressing table. (3) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each entry); both were accepted on their first generation. Image generation is not repeatable: running `panorama` again gives a different room, after which the clue views and the hotspots have to be measured again. Fair-play rules the prompts enforce: the lace cloth clean and white with no hair powder, one small brown spot on its near part and beside it one small dark horn button bitten clean through; one closed, worn ledger on the gilt chair by the door, with nothing written on it; the ordinary things of a dressing table (looking-glass, two candlesticks, powder box, small pots, one scent bottle) and nothing else that could suggest how the thing was done: no mask, no jar, no brush, no medicine, no other bottle, glass or cup, no keys, no papers; no people and no reflections of people; one door, one window; no legible writing anywhere.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case14/scene2",
+  "reference": "Case14/Dressingroom.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: Donna Lucrezia's dressing room on the third floor of Ca' Balbi, a Venetian palazzo, in the grey early morning of Ash Wednesday 1756, sealed and left exactly as it stood, tidy and empty, in exactly the same photoreal look as the reference photograph, as if photographed today in a real palazzo with a fine modern camera: walls hung with faded rose silk damask above a dado of cream-painted panels picked out in gold, a cream and gilt cornice, a pale ceiling, a floor of dark speckled terrazzo with a worn red Turkish rug in the middle, and soft cool grey daylight from one tall window falling on the rose walls and the gilt. The camera stands at eye height in the middle of the small room, on the rug. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the pale ceiling, the bottom edge is the rug. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Far left and far right edges of the image (directly behind the camera): plain rose damask wall above the cream and gilt dado, with nothing against it and nothing on it.\n- Left quarter of the image (about 70 to 90 degrees left): the left wall with the one tall window, its inner wooden shutters folded back, looking out on a green canal and the old palazzi opposite in grey morning light.\n- Left of centre (about 30 to 55 degrees left), against the left wall just beside the window and close to the camera: the dressing table, as in the reference: a gilt-legged table covered with a long white lace cloth that falls to the floor, with a tall tilting looking-glass in a carved gilt frame standing at its back reflecting only the rose wall, two silver candlesticks with burnt-down candles, a small round silver powder box, two small porcelain pots and one cut-glass scent bottle, all standing at the back of the table near the glass. The near half of the white lace cloth, the part nearest the camera, is bare and clearly visible from above, and on it, in plain view about 35 degrees below the horizon: one small round brown spot, the size of a fingertip, on the clean white lace, and right beside the spot one small dark brown horn button, a little round knob with a short shank, bitten clean through so that it is split, lying on the lace. The lace is otherwise clean and white, with no hair powder on it. A low stool upholstered in rose silk stands before the table, pushed in under it so it does not hide the top.\n- Centre of the image (straight ahead): the far wall with the tall wardrobe painted sage green with gold flowers and gilt edges, its doors closed.\n- Right of centre (about 35 to 50 degrees right), in the far right corner: the folding screen of three panels painted with birds and flowers on cream, standing open.\n- Right quarter of the image (about 70 to 80 degrees right): the right wall with the one panelled door, painted cream and picked out in gold, closed.\n- Further right (about 100 degrees right), against the right wall just inside the door and near the camera: one gilt armchair upholstered in rose silk damask, and lying on its seat, in plain view, one worn, closed account book, a mask-maker's ledger bound in scuffed brown leather with dog-eared pages and a frayed spine, nothing written on the cover.\n\nStrict rules: everything is tidy and in its place. No people anywhere: no figure in the mirror, at the window or at the door, and no reflections of people. No mask of any kind, no jar, no pot of ointment open, no brush, no bottle other than the one closed scent bottle, no glass or cup, no medicine, no keys, no papers, letters or books anywhere except the one closed ledger on the chair. No clothes, gowns or wigs thrown about. No blood, no weapon. Only one door and one window. No legible writing or lettering anywhere."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken in the room shown in the reference image, which is a detail of the same room: Donna Lucrezia's dressing room at Ca' Balbi, Venice, in the grey early morning of Ash Wednesday 1756, as if photographed today with a fine modern camera. Keep exactly the same objects, materials, colours and lighting as the reference: faded rose silk damask, cream and gilt panelling, white lace, gilt wood, soft cool grey daylight from the window. Framed square, close, as a detective would photograph the thing, with shallow depth of field. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing anywhere. No people, no hands.",
+    "clues": [
+      {
+        "file": "clue-10.png",
+        "view": {
+          "yaw": -86,
+          "pitch": -33,
+          "fov": 28
+        },
+        "prompt": "Subject: the near part of the long white lace cloth on the dressing table, seen from a little above, close: clean white lace with not a grain of hair powder on it. In the middle of the frame, in plain view on the lace, one small round brown spot the size of a fingertip, slightly glossy and tacky-looking, soaked into the threads, exactly where it is in the reference; and right beside it one small old mask button of dark brown horn, a little round knob on a short shank, worn with age, bitten clean through: it is split right across by a deep bite, the two halves still lying together, tooth marks on the cut edges. Behind, out of focus, the foot of a silver candlestick and the side of the round silver powder box. Nothing else on the lace: no powder, no mask, no jar, no brush, no bottle, no other button or stain."
+      },
+      {
+        "file": "clue-11.png",
+        "view": {
+          "yaw": 127,
+          "pitch": -39,
+          "fov": 35
+        },
+        "prompt": "Subject: one worn account book lying closed on the seat of the gilt armchair upholstered in rose silk damask, exactly as in the reference: a mask-maker's ledger, thick, bound in scuffed and stained brown calf leather, the corners rubbed through, a frayed spine with raised bands, the edges of its many pages dog-eared and yellowed. Nothing written, stamped or tooled on the cover or spine. The cream and gilt dado panels and the rose damask wall out of focus behind. No other book, paper, mask or object on the chair."
+      }
+    ]
+  }
+}

@@ -17,7 +17,9 @@ import {
   partnerDirectorInstructions,
   sceneActorInstructions,
   sceneExhibits,
+  sceneIndex,
   sceneOpening,
+  scenesOf,
   suspectActorInstructions,
   suspectDirectorInstructions,
   trimHistory,
@@ -88,6 +90,8 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
   let backend: string;
   let input: InputItem[] = [];
   let wakeOnSpeech = true;
+  // Whose voice it is. A case's cold open may be told by someone of its own.
+  let voice = req.characterId;
 
   if (req.mode === 'narration') {
     if (req.characterId !== 'narrator') throw new RequestError(400, 'Narration requires characterId "narrator".');
@@ -98,21 +102,24 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     // One panel by itself: a take for a recording.
     const only = script !== 'briefing' && req.only === true;
     if (!narrationText(scenario, script, from, only)) throw new RequestError(400, from ? 'There is nothing left to read from there.' : 'This case has no such script.');
-    instructions = narratorInstructions(scenario);
+    instructions = narratorInstructions(scenario, script);
+    if (script === 'opening' && scenario.host) voice = 'host';
     backend = NO_BACKEND_INSTRUCTIONS;
     input = [developer(narratorOpening(scenario, script, from, only))];
     wakeOnSpeech = false; // the narrator starts reading at once
   } else if (req.mode === 'scene') {
     if (req.characterId !== 'partner') throw new RequestError(400, 'Scene mode requires characterId "partner".');
-    if (!scenario.scene || !sceneExhibits(scenario).length) throw new RequestError(404, 'This case has no scene to walk.');
+    // A case may have more than one place to walk; a place that is not there is the first.
+    const at = sceneIndex(scenario, req.scene);
+    if (!scenesOf(scenario).length || !sceneExhibits(scenario, at).length) throw new RequestError(404, 'This case has no scene to walk.');
     // Conan holds the scene's whole inventory himself. It is short and public, so there is no director to consult.
-    instructions = sceneActorInstructions(scenario);
+    instructions = sceneActorInstructions(scenario, at);
     backend = NO_BACKEND_INSTRUCTIONS;
     if (history.length) {
       input = historyItems(history);
       input.push(developer('The boss is still looking round the scene with you. Wait for them to speak.'));
     } else {
-      input = [developer(sceneOpening(scenario))];
+      input = [developer(sceneOpening(scenario, at))];
       wakeOnSpeech = false; // Conan speaks first
     }
   } else if (req.mode === 'line') {
@@ -182,7 +189,7 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     model: env.LIVE_MODEL || 'gpt-live-1.1',
     instructions,
     // The narrator has a reading voice of his own; Conan's is a different, livelier one.
-    audio: { output: { voice: voiceFor(scenario.id, req.characterId) } },
+    audio: { output: { voice: voiceFor(scenario.id, voice) } },
     delegation: {
       type: 'responses',
       // Give the director a moment before the voice model fills the silence itself.
@@ -192,7 +199,8 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
         instructions: backend,
         reasoning: { effort: 'low' },
         text: { verbosity: 'low' },
-        max_output_tokens: 600,
+        // Room for a whole confession (a truthPayload runs to 600 words) and the little thinking before it.
+        max_output_tokens: 1200,
       },
     },
   };

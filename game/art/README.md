@@ -37,7 +37,8 @@ The player stands in the middle of the crime scene, looks around, and taps marke
 - One hotspot per exhibit, at most nine. `clue` is the index into `crimeScene.clues`. Each needs something to tap on in the room.
   - A physical exhibit is itself.
   - A report, a log or a witness's account needs a carrier that belongs in the room: a sheet of paper on the desk, a screen, a constable or guard at the door who tells Conan. Case 1 does this for the surgeon's report and the corridor guard.
-  - If a case has more than nine exhibits, or one has no sensible carrier, leave it without a hotspot. The case file lists it as bagged by the constables.
+  - A long paper the detective must read for themselves (a register, a log) gets `unread: true` on its hotspot: Conan says what it is and sends the detective to the case file, and its text is kept out of his instructions at the scene.
+  - If a case has more than nine exhibits, or one has no sensible carrier, leave it without a hotspot. The case file lists it as logged for the detective.
 - `line` is what Conan says, word for word. It carries that exhibit's facts, all of them, and nothing else: no theory, no hint at who. He is warm and quick and calls the detective "boss" (use the form of address the case's own language would). At most 45 words (110 Chinese characters).
 - `label` is the marker's name: at most 32 characters (14 in Chinese). It must not give away more than a glance would ("Crumpled paper", not "IOU from the gaming club").
 - `extras` is everything else in the room Conan may talk about, and all he may say about it. Cover whatever is prominent in the panorama: the body, the way in and out, windows, furniture. The scene is a closed list: anything not in the hotspots or extras is "nothing that helps us".
@@ -77,6 +78,16 @@ CASE=case_00N npx tsx scripts/scene-art.ts check <folder>
 It marks each hotspot on the panorama and writes a phone view centred on each one. Every circle should sit on its object. Adjust and repeat.
 
 The close-ups are made from the panorama itself: each entry in `closeups.clues` has a `view` (yaw, pitch and a field of view of 25 to 45 degrees) that is cut out of the panorama and sent as the reference, so the photograph shows the same object in the same place. Name the file `clue-<clue index + 1>.png`. `scene-art.ts clues [n …]` makes them; `n` counts entries in the list.
+
+### More than one place
+
+A case can have more than one place to walk. Give `scenes: [ … ]` in place of `scene`: each entry
+is a scene as above, plus a `name` for its key ("The ballroom"), a `place` as Conan would say it
+("the ballroom of Ca' Zanardi") and, if it has a photograph of its own for the case file, a
+`still`. Every exhibit belongs to one place; exhibit numbers run through the whole case. The
+second place's art goes in `CaseN/scene2/` and its prompts in `art/case_00N.scene2.json`; run
+`scene-art.ts` for it with `SCENE=2`. All places are open from the start, and at each Conan is
+given that place's inventory and nothing from the others.
 
 ## The closing comic
 

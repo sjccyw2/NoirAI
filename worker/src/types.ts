@@ -25,7 +25,13 @@ export interface Suspect {
   portraitUrl: string;
   postGameReveal: string;
   secretFound?: boolean;
-  secretKeywords?: string[]; // Now used only as "sensitive topics", never as triggers
+  secretKeywords?: string[];
+  /**
+   * Private direction for the model that decides what this character says: what they know that matters and
+   * how they handle the questions that matter (what they hold to, what forces each step back, what they let
+   * slip). Plain sentences, read only by the director. Part of the solution: never public.
+   */
+  playbook?: string; // Now used only as "sensitive topics", never as triggers
   relationships: Relationship[];
   /** A reading of this suspect, shown in the case wiki. The game does not use it. */
   study?: SuspectStudy;
@@ -59,6 +65,32 @@ export interface Scenario {
   opening?: ComicPanel[];
   /** The crime scene the player walks with the partner. Public. */
   scene?: SceneWalk;
+  /**
+   * A case with more than one place to walk lists them all here, in the order
+   * they are visited, and leaves `scene` out. Every place is open from the
+   * start, each has a `name`, and each exhibit belongs to exactly one of them.
+   * Public.
+   */
+  scenes?: SceneWalk[];
+  /**
+   * One plain question the partner may put to the detective in this case, and the point at which
+   * he may. He is still given nothing of the solution: he does not know the answer to it, only
+   * that it is worth asking. Never sent to the browser.
+   */
+  /**
+   * How the people of the case tell the time, where they do not use the clock:
+   * "The bell that opens the hot room rings at 2:00 PM; 'the half hour' is 2:30 PM."
+   * Public, and given only to the keeper of the statements board, so that what a
+   * suspect says "at the bell" can be set down in its place. Never sent to the browser.
+   */
+  timekeeping?: string;
+  partnerQuestion?: { /** "a suspect has told the detective about the window or the two rows of the worksheet" */ when: string; ask: string };
+  /**
+   * Someone in the story who tells the cold open in their own voice, in place
+   * of the narrator. They are not a suspect and they know only what is public.
+   * The briefing and the closing comic are still read by the narrator. Public.
+   */
+  host?: Host;
   /** The ending: how the case must be argued, and the comic of what really happened. Never public. */
   finale?: Finale;
   /** A reading of the case as a whole, shown in the case wiki. The game does not use it. Never public. */
@@ -143,9 +175,34 @@ export interface Hotspot {
   line: string;
   /** Close-up photograph, below the case's art folder. */
   photo: string;
+  /**
+   * The exhibit is a long paper (a register, a log) that the detective reads for
+   * themselves in the case file. At the scene the partner is told what it is and
+   * no more: he is not given its text, so he cannot read out or single out an entry.
+   */
+  unread?: boolean;
+}
+
+/** A person of the story who tells the cold open (see Scenario.host). */
+export interface Host {
+  /** "Count Lorenzo Zanardi". */
+  name: string;
+  /** Who he is to the story, in a phrase: "the host of the ball". */
+  role: string;
+  /** How he tells it: his age, his manner and what the night has done to him. One or two sentences for the voice. */
+  manner: string;
 }
 
 export interface SceneWalk {
+  /**
+   * What the place is called on the game's keys and in the case file: "The ballroom".
+   * Needed when a case has more than one place to walk (Scenario.scenes).
+   */
+  name?: string;
+  /** Where it is, as the partner would say it in a sentence: "the ballroom of Ca' Zanardi, where she fell". Cases with more than one place. */
+  place?: string;
+  /** A flat photograph of the place for the case file, below the case's art folder. Without one the case's scene photograph is used. */
+  still?: string;
   /** Panorama image below the case's art folder, in equirectangular projection (linear in yaw and pitch). */
   panorama: string;
   /** Degrees of yaw the image covers: 360 wraps all the way round; less stops at the edges. */
@@ -178,7 +235,6 @@ export interface PublicSuspect {
   id: string;
   name: string;
   role: string;
-  description: string;
   portrait: string; // site-relative path, e.g. "cases/Case1/ArthurPendelton.webp"
 }
 
@@ -204,8 +260,12 @@ export interface PublicCase {
   suspects: PublicSuspect[];
   /** The cold open, when the case has one. Images are site-relative paths. */
   opening?: PublicComic;
-  /** The scene walk, when the case has one. Images are site-relative paths. */
+  /** The scene walk, when the case has one: the first place, or the only one. Images are site-relative paths. */
   scene?: SceneWalk;
+  /** Every place to walk, in order, when the case has more than one. `scene` is then the first of them. */
+  scenes?: SceneWalk[];
+  /** Who tells the cold open, when it is not the narrator. */
+  host?: { name: string; role: string };
   /** True when the verdict is followed by a comic of what really happened. */
   finale?: boolean;
 }
@@ -267,6 +327,8 @@ export interface SessionRequest {
   from?: number;
   /** Narration of a comic only: read the panel at `from` and stop there. Each panel of a recording is a take of its own. */
   only?: boolean;
+  /** Scene mode only: which place, counted from 0, in a case with more than one. Defaults to the first. */
+  scene?: number;
   /** Line mode only: the words to say. */
   line?: string;
   /** Line mode only, and only for the partner: "tour" when the line is Conan showing a new detective round, rather than a line at the gathering. */
@@ -434,6 +496,8 @@ export interface JudgeResponse {
 /** The detective asks the partner about something at the scene, in their own words. */
 export interface SceneRequest {
   caseId: string;
+  /** Which place, counted from 0, in a case with more than one. Defaults to the first. */
+  scene?: number;
   question: string;
   /** Exhibits already found (indices into crimeScene.clues). */
   found: number[];

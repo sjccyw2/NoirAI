@@ -13,6 +13,7 @@ import {
   lineActorInstructions,
   narrationText,
   partnerActorInstructions,
+  partnerDirectorInstructions,
   partnerTextInstructions,
   sceneActorInstructions,
   sceneSchema,
@@ -37,10 +38,10 @@ const MARY = CASE1.suspects.find((x) => x.id === 's_004')!;
 /** Every string that is part of a case's solution. None of it may reach the partner, the scene or the browser early. */
 function solution(c: Scenario): string[] {
   return [
-    ...c.suspects.flatMap((x) => [x.secret, x.truthPayload, x.motive, x.postGameReveal, x.timeline]),
+    ...c.suspects.flatMap((x) => [x.secret, x.truthPayload, x.motive, x.postGameReveal, x.timeline, x.playbook ?? '']),
     ...c.globalTimeline.map((e) => e.description),
     ...(c.finale?.panels ?? []).map((p) => p.say),
-  ];
+  ].filter(Boolean);
 }
 const escaped = (text: string) => JSON.stringify(text).slice(1, -1);
 
@@ -71,8 +72,8 @@ function stubModel(answer: unknown, status = 200) {
 }
 
 describe('case data', () => {
-  it('has thirteen cases, each with five suspects, one killer and full casting', () => {
-    expect(CASES).toHaveLength(13);
+  it('has eighteen cases, each with five suspects, one killer and full casting', () => {
+    expect(CASES).toHaveLength(18);
     for (const c of CASES) {
       expect(c.suspects).toHaveLength(5);
       expect(c.suspects.filter((s) => s.isKiller).map((s) => s.id)).toEqual([c.killerId]);
@@ -116,8 +117,9 @@ describe('prompts', () => {
   it('fits within the 16,384-token instruction limit with room to spare', () => {
     for (const c of CASES) {
       for (const s of c.suspects) {
-        // Worst case one token per character (Chinese cases).
-        expect(suspectActorInstructions(c, s, { mode: 'inline', revealed: false }).length).toBeLessThan(12000);
+        // Worst case one token per character (the Chinese cases); English runs at about four characters a token.
+        const room = CASTING[c.id].language === 'en' ? 40000 : 12000;
+        expect(suspectActorInstructions(c, s, { mode: 'inline', revealed: false }).length, `${c.id}/${s.id}`).toBeLessThan(room);
       }
     }
   });
@@ -741,7 +743,7 @@ describe('every case with an opening, a scene or a closing comic', () => {
           for (const hidden of solution(c)) expect(text, `${c.id} scene: ${hidden}`).not.toContain(escaped(hidden));
           expect(text, `${c.id} scene: background story`).not.toContain(escaped(c.crimeScene.backgroundStory));
         }
-        expect(sceneActorInstructions(c).length, `${c.id} scene instructions`).toBeLessThan(12000);
+        expect(sceneActorInstructions(c).length, `${c.id} scene instructions`).toBeLessThan(CASTING[c.id].language === 'en' ? 20000 : 12000);
       }
     }
   });
@@ -802,5 +804,170 @@ describe('the verdict', () => {
       expect(out.body.correct).toBe(true);
       expect(Object.keys(out.body).sort()).toEqual(['accused', 'correct', 'killer', 'suspects']);
     });
+  });
+});
+
+describe('a case that does not tell the time by the clock', () => {
+  it('tells the keeper of the statements board how its hours run, and nobody else', () => {
+    const timekeeping = "The bell that opens the hot room rings at 2:00 PM; 'the half hour' is 2:30 PM.";
+    const c: Scenario = { ...CASE1, timekeeping };
+    expect(statementsInstructions(c, {})).toContain(timekeeping);
+    expect(statementsInstructions(CASE1, {})).not.toContain('How time is told');
+    expect(partnerActorInstructions(c)).not.toContain(timekeeping);
+    expect(suspectActorInstructions(c, c.suspects[0], { mode: 'inline', revealed: false })).not.toContain(timekeeping);
+  });
+});
+
+describe('a paper the detective reads for themselves', () => {
+  const c = CASES.find((x) => x.scene?.hotspots.some((h) => h.unread))!;
+
+  it('is named at the scene but its text is kept from Conan there', () => {
+    expect(c).toBeDefined();
+    const unread = c.scene!.hotspots.filter((h) => h.unread);
+    for (const text of [sceneActorInstructions(c), sceneTextInstructions(c, [])]) {
+      for (const h of unread) {
+        expect(text).toContain(h.label);
+        expect(text).toContain(h.line);
+        expect(text).not.toContain(c.crimeScene.clues[h.clue]);
+      }
+      // An exhibit that is not marked is still given in full.
+      const read = c.scene!.hotspots.find((h) => !h.unread)!;
+      expect(text).toContain(c.crimeScene.clues[read.clue]);
+    }
+  });
+});
+
+describe('a case with two places to walk and a host for its cold open', () => {
+  afterEach(() => vi.unstubAllGlobals());
+  const one = CASE1.scene!;
+  const second = {
+    ...one,
+    name: 'The cloak room',
+    place: 'the cloak compartment down the corridor',
+    greeting: 'And this is where the coats hang, boss.',
+    panorama: 'scene2/panorama.png',
+    hotspots: one.hotspots.slice(5),
+    extras: [{ name: 'The coat rail', detail: 'Brass, with a dozen coats on it.' }],
+  };
+  const first = { ...one, name: 'The carriage', place: "Lord Blackwood's private carriage", hotspots: one.hotspots.slice(0, 5) };
+
+  /** Case 1 with its exhibits split over two rooms and somebody of its own to tell the opening, for as long as `run` takes. */
+  async function withTwoPlaces<T>(run: (c: Scenario) => T | Promise<T>): Promise<T> {
+    const two: Scenario = {
+      ...CASE1,
+      id: 'case_two',
+      scene: undefined,
+      scenes: [first, second],
+      host: { name: 'Inspector Lestrade', role: 'the inspector who sent for the detective', manner: 'Fifty, brisk and thoroughly put out.' },
+    };
+    CASES.push(two);
+    try {
+      return await run(two);
+    } finally {
+      CASES.splice(CASES.indexOf(two), 1);
+    }
+  }
+
+  it('gives each place its own greeting and its own inventory, and says nothing in one of what is in the other', async () => {
+    await withTwoPlaces((two) => {
+      const base = { caseId: two.id, sdp: 'v=0', characterId: 'partner', mode: 'scene' as const };
+      const here = buildLiveSession(base, env) as any;
+      const there = buildLiveSession({ ...base, scene: 1 }, env) as any;
+      expect(here.input[0].content[0].text).toContain(`<say>${first.greeting}</say>`);
+      expect(there.input[0].content[0].text).toContain(`<say>${second.greeting}</say>`);
+      expect(here.instructions).toContain("standing in Lord Blackwood's private carriage");
+      expect(there.instructions).toContain('standing in the cloak compartment down the corridor');
+      expect(there.instructions).toContain('Brass, with a dozen coats on it.');
+      // Each knows that the other place is there, and nothing of what is in it.
+      expect(here.instructions).toContain('There is one other place to see in this case: the cloak compartment down the corridor.');
+      expect(there.instructions).toContain("There is one other place to see in this case: Lord Blackwood's private carriage.");
+      for (const [text, mine, theirs] of [
+        [JSON.stringify(here), first, second],
+        [JSON.stringify(there), second, first],
+        [escaped(sceneTextInstructions(two, [], 0)), first, second],
+        [escaped(sceneTextInstructions(two, [], 1)), second, first],
+      ] as const) {
+        for (const h of mine.hotspots) expect(text).toContain(escaped(h.line));
+        for (const h of theirs.hotspots) expect(text, h.label).not.toContain(escaped(h.line));
+        for (const hidden of solution(two)) expect(text, hidden).not.toContain(escaped(hidden));
+      }
+      // A place the case does not have is its first.
+      for (const scene of [2, -1, 1.5, '1' as unknown as number]) {
+        expect((buildLiveSession({ ...base, scene }, env) as any).input[0].content[0].text).toContain(first.greeting);
+      }
+    });
+  });
+
+  it('answers a typed question from the place it was asked in, and only ever names an exhibit that is there', async () => {
+    await withTwoPlaces(async (two) => {
+      const { calls } = stubModel({ reply: 'A fat envelope, boss.', clue: 6 });
+      const asked = await post('/api/scene', { caseId: two.id, scene: 1, question: 'What is in the coat?', found: [0, 5] }, headers);
+      expect(await asked.json()).toEqual({ reply: 'A fat envelope, boss.', clue: 6 });
+      expect(calls[0].text.format.schema.properties.clue.anyOf[0].enum).toEqual([5, 6]);
+      expect(calls[0].instructions).toContain('[5] (found)');
+      expect(calls[0].instructions).not.toContain('[0] (');
+      expect(calls[0].instructions).toContain('is one thing still to find');
+      // The same answer in the first room is about nothing that is there.
+      const wrong = await post('/api/scene', { caseId: two.id, question: 'What is in the coat?', found: [] }, headers);
+      expect(await wrong.json()).toEqual({ reply: 'A fat envelope, boss.', clue: null });
+      expect(calls[1].text.format.schema.properties.clue.anyOf[0].enum).toEqual([0, 1, 2, 3, 4]);
+      expect(sceneSchema(two, 1).properties.clue.anyOf[0]).toEqual({ type: 'integer', enum: [5, 6] });
+    });
+  });
+
+  it('has the host tell the opening as himself, and leaves the briefing and the ending to the narrator', async () => {
+    await withTwoPlaces((two) => {
+      const base = { caseId: two.id, sdp: 'v=0', characterId: 'narrator', mode: 'narration' as const };
+      const opening = buildLiveSession({ ...base, script: 'opening' }, env) as any;
+      expect(opening.instructions).toContain('You are Inspector Lestrade, the inspector who sent for the detective');
+      expect(opening.instructions).toContain('Fifty, brisk and thoroughly put out.');
+      expect(opening.instructions).toContain('exactly as written');
+      expect(opening.instructions).not.toContain('film-noir narrator');
+      expect(opening.input[0].content[0].text).toContain(two.opening![0].say);
+      for (const script of ['briefing', 'closing'] as const) {
+        const read = buildLiveSession({ ...base, script }, env) as any;
+        expect(read.instructions).toContain('film-noir narrator');
+        expect(read.instructions).not.toContain('Lestrade');
+      }
+      for (const hidden of solution(two)) expect(JSON.stringify(opening), hidden).not.toContain(escaped(hidden));
+    });
+    // A case without a host is read by the narrator from first to last.
+    const plain = buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 'narrator', mode: 'narration', script: 'opening' }, env) as any;
+    expect(plain.instructions).toContain('film-noir narrator');
+  });
+});
+
+describe('a suspect with a playbook', () => {
+  it('gives the direction to the model that decides what they say, typed or spoken, and to nobody else', () => {
+    const note = 'If the detective says the guard saw him leave at a quarter past, he agrees at once and adds that he nodded to the maid.';
+    const vane = { ...KILLER, playbook: note };
+    const c: Scenario = { ...CASE1, suspects: CASE1.suspects.map((x) => (x.id === vane.id ? vane : x)) };
+    const opts = { mode: 'backend' as const, revealed: false };
+    expect(suspectDirectorInstructions(c, vane, opts)).toContain(note);
+    expect(suspectDirectorInstructions(c, vane, opts).indexOf(note)).toBeLessThan(suspectDirectorInstructions(c, vane, opts).indexOf('## Rules of the game'));
+    expect(suspectTextInstructions(c, vane, false)).toContain(note);
+    expect(suspectActorInstructions(c, vane, { mode: 'inline', revealed: false })).toContain(note);
+    // The voice has the manner and the cover story, never the direction; nor has anyone else in the case.
+    expect(suspectActorInstructions(c, vane, opts)).not.toContain(note);
+    expect(suspectDirectorInstructions(c, MARY, opts)).not.toContain(note);
+    expect(partnerActorInstructions(c)).not.toContain(note);
+    expect(sceneActorInstructions(c)).not.toContain(note);
+    // A suspect without one is directed exactly as before.
+    expect(suspectDirectorInstructions(CASE1, KILLER, opts)).not.toContain('handles the questions that matter');
+  });
+});
+
+describe("the partner's one question", () => {
+  it('is given to his thinking, typed or spoken, with its condition, and only in a case that has one', () => {
+    const question = { when: 'a suspect has told the detective that the carriage window was open', ask: 'Has anyone told you who opened that window?' };
+    const c: Scenario = { ...CASE1, partnerQuestion: question };
+    for (const text of [partnerDirectorInstructions(c, undefined), partnerTextInstructions(c, undefined)]) {
+      expect(text).toContain(question.ask);
+      expect(text).toContain(`only once the notes above show that ${question.when}`);
+      for (const hidden of solution(c)) expect(text, hidden).not.toContain(hidden);
+    }
+    // The voice does not have it: the question comes from his thinking, when it is time.
+    expect(partnerActorInstructions(c)).not.toContain(question.ask);
+    expect(partnerDirectorInstructions(CASE1, undefined)).not.toContain('one plain question of your own');
   });
 });

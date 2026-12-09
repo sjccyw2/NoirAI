@@ -28,6 +28,8 @@ export interface CaseState {
   found?: number[];
   /** Questions put to the partner at the scene, and his answers. */
   sceneLog?: LogLine[];
+  /** The same for the further places of a case that has more than one, by the place's number (1 is the second). */
+  sceneLogs?: Record<number, LogLine[]>;
   /** The closing comic has been watched. */
   closingSeen?: boolean;
   log: Record<string, LogLine[]>;
@@ -47,8 +49,8 @@ export type View =
   | { name: 'files' }
   /** The cold open: a short motion comic before the case (cases that have one). */
   | { name: 'open'; caseId: string }
-  /** The crime scene, walked with the partner (cases that have one). */
-  | { name: 'scene'; caseId: string }
+  /** The crime scene, walked with the partner (cases that have one). `at` is the place, counted from 0, in a case with more than one. */
+  | { name: 'scene'; caseId: string; at?: number }
   | { name: 'brief'; caseId: string }
   | { name: 'board'; caseId: string }
   | { name: 'room'; caseId: string; characterId: string; mode: RoomMode }
@@ -62,7 +64,7 @@ export function pathOf(view: View): string {
     case 'open':
       return `#/case/${view.caseId}/open`;
     case 'scene':
-      return `#/case/${view.caseId}/scene`;
+      return `#/case/${view.caseId}/scene${view.at ? `/${view.at + 1}` : ''}`;
     case 'brief':
       return `#/case/${view.caseId}/brief`;
     case 'board':
@@ -89,7 +91,11 @@ export function viewOf(hash: string, isCase: (id: string) => boolean): View {
   if (!page) return { name: 'board', caseId };
   if (page === 'brief') return { name: 'brief', caseId };
   if (page === 'open') return { name: 'open', caseId };
-  if (page === 'scene') return { name: 'scene', caseId };
+  if (page === 'scene') {
+    // The second place of a case is /scene/2; the first, or anything else, is /scene.
+    const at = /^[1-9]\d?$/.test(characterId ?? '') ? Number(characterId) - 1 : 0;
+    return at ? { name: 'scene', caseId, at } : { name: 'scene', caseId };
+  }
   if (page === 'verdict') return { name: 'verdict', caseId };
   if (page === 'gathering') return { name: 'gathering', caseId };
   if (page === 'partner') return { name: 'room', caseId, characterId: 'partner', mode: 'partner' };

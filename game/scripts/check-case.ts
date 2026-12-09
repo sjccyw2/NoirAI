@@ -10,7 +10,7 @@ import sharp from 'sharp';
 import { CASES } from '../../worker/src/cases';
 import { languageFor } from '../../worker/src/casting';
 import { buildLiveSession } from '../../worker/src/live';
-import { sceneActorInstructions, sceneTextInstructions } from '../../worker/src/prompts';
+import { sceneActorInstructions, sceneTextInstructions, scenesOf } from '../../worker/src/prompts';
 import type { Env } from '../../worker/src/types';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -44,11 +44,21 @@ async function picture(image: string, what: string, ratio: number, minWidth: num
 
 /** Everything that is part of the solution. None of it may be in the opening or at the scene. */
 const solution = [
-  ...c.suspects.flatMap((s) => [s.secret, s.truthPayload, s.motive, s.postGameReveal, s.timeline]),
+  ...c.suspects.flatMap((s) => [s.secret, s.truthPayload, s.motive, s.postGameReveal, s.timeline, s.playbook ?? '']),
   ...c.globalTimeline.map((e) => e.description),
   ...(c.finale?.panels ?? []).map((p) => p.say),
 ].filter((text) => text && text.length > 12);
 const env = { OPENAI_API_KEY: 'check' } as Env;
+
+// ---- The suspects ----
+// A confession is delivered whole, in one answer, and the models' replies are capped: one that
+// runs past 600 words is cut off before its end (and is a long time to listen to).
+if (!cjk) {
+  for (const s of c.suspects) {
+    const n = s.truthPayload.trim().split(/\s+/).length;
+    if (n > 600) bad(`${s.name}: truthPayload is ${n} words; keep it to 600 and move what is only wanted when asked into the playbook`);
+  }
+}
 
 // ---- The cold open ----
 if (!c.opening?.length) bad('no opening');
@@ -75,21 +85,33 @@ else {
   }
 }
 
-// ---- The scene walk ----
-if (!c.scene) bad('no scene');
-else {
-  const scene = c.scene;
-  await picture(scene.panorama, 'panorama', 2, 4096);
-  if (scene.hspan !== 360 || scene.vspan !== 180) bad('scene: hspan and vspan must be 360 and 180 (a full equirectangular panorama)');
-  if (!scene.greeting.trim()) bad('scene: no greeting');
-  if (size(scene.greeting) > (cjk ? 70 : 32)) bad('scene: the greeting is too long; one or two short sentences');
-  if (scene.extras.length < 3) bad('scene: list at least three extras (the body, the way in, the furniture …) so Conan has an answer for the obvious questions');
-  const clues = c.crimeScene.clues;
-  const seen = new Set<number>();
-  if (scene.hotspots.length < Math.min(4, clues.length)) bad(`scene: only ${scene.hotspots.length} hotspots`);
-  if (scene.hotspots.length > 9) bad(`scene: ${scene.hotspots.length} hotspots is too many to find on a phone; keep the nine most physical exhibits`);
+// ---- The scene walk: one place for most cases, more for a few ----
+const places = scenesOf(c);
+if (c.scene && c.scenes?.length) bad('scene: give either `scene` (one place) or `scenes` (more than one), not both');
+if (c.scenes?.length === 1) bad('scene: `scenes` is for a case with more than one place; a single place goes in `scene`');
+if (!places.length) bad('no scene');
+const clues = c.crimeScene.clues;
+const seen = new Set<number>();
+for (const [n, scene] of places.entries()) {
+  const many = places.length > 1;
+  const scn = many ? `scene ${n + 1}` : 'scene';
+  await picture(scene.panorama, many ? `panorama ${n + 1}` : 'panorama', 2, 4096);
+  if (many) {
+    if (!scene.name?.trim()) bad(`${scn}: a case with more than one place needs a \`name\` for each ("The ballroom")`);
+    else if (scene.name.length > (cjk ? 10 : 22)) bad(`${scn}: the name "${scene.name}" is too long for its key`);
+    if (!scene.place?.trim()) bad(`${scn}: a case with more than one place needs a \`place\` for each, as Conan would say it ("the ballroom of Ca' Zanardi")`);
+    if (scene.still && !existsSync(join(folder, scene.still))) bad(`${scn}: no still at ${join(folder, scene.still)}`);
+    if (places.some((o, m) => m < n && o.panorama === scene.panorama)) bad(`${scn}: uses the same panorama as an earlier place`);
+  }
+  if (scene.hspan !== 360 || scene.vspan !== 180) bad(`${scn}: hspan and vspan must be 360 and 180 (a full equirectangular panorama)`);
+  if (!scene.greeting.trim()) bad(`${scn}: no greeting`);
+  if (size(scene.greeting) > (cjk ? 70 : 32)) bad(`${scn}: the greeting is too long; one or two short sentences`);
+  if (scene.extras.length < 3) bad(`${scn}: list at least three extras (the body, the way in, the furniture …) so Conan has an answer for the obvious questions`);
+  // A further place may hold only an exhibit or two; the first carries the walk.
+  if (scene.hotspots.length < (n ? 1 : Math.min(4, clues.length))) bad(`${scn}: only ${scene.hotspots.length} hotspots`);
+  if (scene.hotspots.length > 9) bad(`${scn}: ${scene.hotspots.length} hotspots is too many to find on a phone; keep the nine most physical exhibits`);
   for (const [i, h] of scene.hotspots.entries()) {
-    const at = `hotspot ${i + 1} (${h.label})`;
+    const at = `${many ? `${scn}, ` : ''}hotspot ${i + 1} (${h.label})`;
     if (!Number.isInteger(h.clue) || h.clue < 0 || h.clue >= clues.length) bad(`${at}: clue ${h.clue} is not an index into crimeScene.clues (0 to ${clues.length - 1})`);
     if (seen.has(h.clue)) bad(`${at}: clue ${h.clue} already has a hotspot`);
     seen.add(h.clue);
@@ -105,14 +127,21 @@ else {
       if (apart < 8) bad(`${at} and hotspot ${j + 1} (${o.label}) are only ${apart.toFixed(1)} degrees apart; their markers would overlap`);
     }
   }
-  if (seen.size < clues.length) note(`scene: ${clues.length - seen.size} of ${clues.length} exhibits have no hotspot (${clues.map((_, i) => i).filter((i) => !seen.has(i)).join(', ')}); the case file lists them as bagged by the constables`);
-  const texts = [JSON.stringify(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'scene' }, env)), escaped(sceneTextInstructions(c, []))];
+  const texts = [JSON.stringify(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'scene', scene: n }, env)), escaped(sceneTextInstructions(c, [], n))];
   for (const text of texts) {
-    for (const hidden of solution) if (text.includes(escaped(hidden))) bad(`scene: contains solution text: "${hidden.slice(0, 60)}…"`);
-    if (text.includes(escaped(c.crimeScene.backgroundStory))) bad('scene: contains the background story');
+    for (const hidden of solution) if (text.includes(escaped(hidden))) bad(`${scn}: contains solution text: "${hidden.slice(0, 60)}…"`);
+    if (text.includes(escaped(c.crimeScene.backgroundStory))) bad(`${scn}: contains the background story`);
+    // What is in one place is not spoken of in another.
+    for (const [m, other] of places.entries()) {
+      if (m === n) continue;
+      for (const h of other.hotspots) if (text.includes(escaped(h.line))) bad(`${scn}: Conan's instructions here contain a line from scene ${m + 1} ("${h.label}")`);
+    }
   }
-  if (sceneActorInstructions(c).length >= 12000) bad(`scene: Conan's instructions are ${sceneActorInstructions(c).length} characters; shorten the lines or the extras to stay under 12000`);
+  // The instruction limit is in tokens: English runs to about four characters a token, Chinese to about one.
+  const room = cjk ? 12000 : 20000;
+  if (sceneActorInstructions(c, n).length >= room) bad(`${scn}: Conan's instructions are ${sceneActorInstructions(c, n).length} characters; shorten the lines or the extras to stay under ${room}`);
 }
+if (places.length && seen.size < clues.length) note(`scene: ${clues.length - seen.size} of ${clues.length} exhibits have no hotspot (${clues.map((_, i) => i).filter((i) => !seen.has(i)).join(', ')}); the case file lists them as logged for the detective`);
 
 // ---- The closing comic ----
 if (!c.finale?.panels.length) bad('no finale');
@@ -132,9 +161,21 @@ else {
   const total = panels.reduce((n, p) => n + size(p.say), 0);
   const [lo, hi] = cjk ? [150, 320] : [90, 150];
   if (total < lo || total > hi) bad(`finale: the narration is ${total} ${cjk ? 'characters' : 'words'}, expected ${lo} to ${hi}`);
+  // gen.ts refuses to build if a line of the ending also stands in what the browser is sent,
+  // in any case: say so here, where the line is named.
+  const sent = JSON.stringify(CASES.map((k) => [
+    k.title, k.summary, k.tags, k.introText, k.crimeScene.victimName, k.crimeScene.causeOfDeath, k.crimeScene.location,
+    k.crimeScene.timeOfDeath, k.crimeScene.clues, k.suspects.map((s) => [s.name, s.role]),
+    k.opening ?? [], scenesOf(k), k.host ? [k.host.name, k.host.role] : [],
+  ]));
+  for (const [i, p] of panels.entries()) {
+    for (const [what, text] of [['caption', p.caption], ['narration', p.say]] as const) {
+      if (sent.includes(JSON.stringify(text).slice(1, -1))) bad(`finale panel ${i + 1}: the ${what} "${text}" also stands word for word in what the player is shown before the verdict; reword it`);
+    }
+  }
 }
 
-for (const kind of ['comic', 'scene']) {
+for (const kind of ['comic', 'scene', ...places.slice(1).map((_, n) => `scene${n + 2}`)]) {
   if (!existsSync(resolve(here, `../art/${c.id}.${kind}.json`))) bad(`no game/art/${c.id}.${kind}.json: the prompts the art was made from must be committed with it`);
 }
 

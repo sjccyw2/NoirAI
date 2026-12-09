@@ -1,0 +1,143 @@
+{
+  "note": "Source prompts and settings for the Case 14 scene walk, scene one, the ballroom at Ca' Zanardi: the 360° panorama (Case14/scene/panorama.png) and nine close-up evidence photographs, one per hotspot (clue-1.png … clue-9.png; the number is the exhibit's place in crimeScene.clues). Exhibits 10 and 11 belong to the second place (case_014.scene2.json). Regenerate with `CASE=case_014 npx tsx scripts/scene-art.ts panorama | guard | clues [n …] | check | grid` (from game/, with NODE_USE_ENV_PROXY=1 behind the proxy). What was automatic and what was by hand: (1) Panorama: the prompt below was sent to the image edit endpoint with Case14/Crimescene.png as the reference, at 3840x1920, quality high. Three takes were made; the committed one is the third. The first lacked the physician's note on the right-hand console; the second had everything but drew the entrance wall right behind the camera, so that she lay at the first column, not the third; the third prompt says how far the hall runs behind the camera. (2) Guard step, used here not for a guard but to take out one column: the third take drew three columns of the left-hand row behind hers, so the furthest, against the entrance wall, was repainted away (box and mask measured by hand on this panorama; one take), leaving her column the third from the entrance. (3) Close-ups: each is an edit of a detail reprojected from the finished panorama (the `view` of each clue); all nine were accepted on their first generation. (4) Hotspot yaw/pitch in worker/src/cases/case_014.ts (the first entry of `scenes`) were measured by hand on the finished panorama with the degree grid and checked with `scene-art.ts check`. Image generation is not repeatable: running `panorama` again gives a different room, after which the guard box, the clue views and the hotspots all have to be measured again. Fair-play rules the prompt enforces: exactly one glass (the malvasia on its tray) and no other glass, bottle, decanter or cup; exactly one mask, the moretta, shown only from its front, its button and shank never seen; the purse's seal intact; nobody but the dead woman, her face turned aside and her mouth not shown closely, no wound or blood; the papers and the jar's label unreadable; nothing on the single gilt chair.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case14/scene",
+  "reference": "Case14/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: the ballroom (portego) of Ca' Zanardi, a palazzo on the Grand Canal in Venice, in 1756, at first light on Ash Wednesday morning after a masked ball, in exactly the same photoreal look as the reference photograph: a long, high hall; rows of grey-veined white marble columns with gilt Corinthian capitals down each side, about four paces apart; polished pinkish terrazzo floor; pale pistachio-green stucco walls with white and gilt rococo scrollwork; a ceiling painted as a sky of clouds in a gilt frame; three great Murano glass chandeliers of clear and pale pink glass flowers hanging down the middle of the hall with their candles burnt to stubs; tall gilt candle-stands with guttering candles between the columns; gilt mirrors, gilt console tables and gilt chairs covered in rose silk along the walls. The light is cold blue-grey dawn from the windows meeting the last warm amber of the candles. A few dropped silver ribbons and red rose petals on the floor. Photoreal, as if photographed today with a fine modern camera; not a painting, not a render.\n\nThe camera stands at eye height on the floor of the hall, about two paces in from the left-hand row of columns, beside the third column of the left-hand row counted from the entrance end, looking straight down the length of the hall towards the windows at the far end. The hall is long in both directions: behind the camera it runs on for about twelve paces, past the second and first columns of each row, to the entrance end wall, so that two more columns of the left-hand row stand behind the camera on the left and the entrance wall is well away, not close. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the painted ceiling, the bottom edge is the terrazzo floor. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Far left and far right edges of the image (directly behind the camera): looking back down the hall, about twelve paces of bare shining terrazzo floor, then the entrance end wall far off: a plain stretch of pistachio-green stucco wall with gilt scrollwork with nothing in front of it.\n- About 165 degrees left, far off in the entrance end wall: a tall round-arched doorway standing open onto a dim stone landing at the head of the stairs, with no one in it.\n- About 120 to 160 degrees left: the second column and, further back, the first column of the left-hand row, each with its square base, with the pistachio wall, a gilt mirror and rose silk chairs behind them.\n- About 120 to 160 degrees right: the second and first columns of the right-hand row, further off, receding towards the entrance end.\n- About 105 degrees left, at eye level: against the left wall between the second and third columns, a gilt console table under a gilt mirror. On it lies one single large sheet of cream paper, open and flat, covered in lines of faded brown ink handwriting with two signatures at the bottom, all too small and blurred to read. Nothing else on that table.\n- About 80 degrees left: one single gilt chair covered in rose silk, set out on its own on the floor right beside the third column, next to where the woman lies, facing into the hall, empty, with nothing on its seat.\n- About 60 degrees left, close to the camera: the third column of the left-hand row, rising from its square marble base, with the fourth, fifth and further columns of that row receding ahead of it towards the windows.\n- About 30 to 60 degrees left, on the floor at the foot of the third column, close to the camera and below eye level: the same young woman as in the reference photograph, Donna Lucrezia, lying on her back on the terrazzo in her ice-blue silk gown with silver lace and long white kid gloves, her powdered hair dressed high with pearls and a silver ribbon, her head towards the column, her face turned aside away from the camera, eyes closed, pale, still; dead; no wound, no blood.\n- About 40 degrees left, further away, at eye level: against the left wall between the third and fourth columns, a small cabinet of black lacquer and gilt on tall slender legs, the Contessa's cabinet, its two little doors standing open and its shelves empty. Lying on its top, face up so that we see its front: one plain black velvet oval mask, a moretta, with two eye-holes and no straps and no ribbons, propped upright on a little stand so that its front faces the camera; nothing else on it.\n- About 20 degrees left, on the floor close in front of the camera, well below eye level: one folded white linen handkerchief laid flat on the terrazzo, and on it one small iron door key and one small folded sheet of paper, side by side.\n- Centre of the image (straight ahead): the long hall runs away to the far end wall: three tall round-arched windows glazed with small round panes of old Venetian glass in lead, the middle one a glazed door onto a stone-balustraded balcony, looking out on the Grand Canal, the palazzi opposite and the grey dawn sky. The rows of columns recede on both sides, the chandeliers hang down the middle, the terrazzo floor shines.\n- About 5 degrees right, on the floor a few paces ahead of the camera, below eye level: one lady's folding fan of painted silk and ivory sticks lying half open on the terrazzo, snapped at its outer guard so the guard stick is broken and bent aside.\n- About 25 degrees right, a few paces from the camera: one small round gilt stand at waist height, and on it one silver tray, and on the tray one single tall wine glass, full to near the brim with golden malvasia wine, untouched. Nothing else on the tray.\n- About 60 degrees right, a few paces from the camera: one small plain dark walnut writing table set out by the officers of the watch, with one wooden chair pushed in. On the table lies one plump purse of dark wine-red silk, tied at the neck with a cord, the cord fastened with one large round red wax seal that is clearly visible. Nothing else on the table.\n- About 90 degrees right, at eye level, in plain view between two columns of the right-hand row: against the right wall a gilt console table with a dark green marble top under a gilt mirror. On the marble top, clearly visible from across the room, lies one single sheet of bright white paper, folded once and laid flat, with a few lines of handwriting too small and blurred to read: the physician's note. Nothing else on that table.\n- About 115 degrees right, in plain view in a wide gap between two columns of the right-hand row: in the right wall, near the entrance end, a tall panelled double door painted cream and gilt, the door to the Count's cabinet, both leaves standing wide open onto a small room beyond with green damask walls. Just inside the doorway, clearly visible through the opening, a small round table with one small white glazed apothecary's jar with a cork stopper and a paper label too small to read, and beside the jar one small paintbrush lying on the table. Nobody in the doorway or in the cabinet.\n- About 140 to 165 degrees right: the right wall near the entrance end, pistachio stucco with gilt scrollwork, a gilt mirror and two rose silk chairs against it, then the entrance end wall.\n\nStrict rules: exactly one drinking glass in the whole room, the glass of malvasia on the silver tray; no other glass, goblet, bottle, decanter, carafe, jug, cup or second tray anywhere. Exactly one mask in the whole room, the black moretta on the little cabinet; no other masks anywhere, not on the floor, the chairs or the walls. Exactly one fan, one purse, one key. No people other than the dead woman on the floor: nobody in the doorways, nobody at the windows, no reflections of people in the mirrors, no statues of people. No food. No weapon, no blood, no wound. No legible writing, lettering or numbers anywhere: the papers and the jar's label are unreadable blur."
+  },
+  "guard": {
+    "what": "Repaints one detail, not a guard: the furthest column of the left-hand row behind the camera, against the entrance end wall, is taken out so that the column she lies by is the third from the entrance.",
+    "reference": "Case14/Crimescene.png",
+    "box": [
+      190,
+      790,
+      510,
+      1270
+    ],
+    "size": "1024x1536",
+    "quality": "high",
+    "mask": [
+      [
+        333,
+        166
+      ],
+      [
+        538,
+        166
+      ],
+      [
+        538,
+        1344
+      ],
+      [
+        333,
+        1344
+      ]
+    ],
+    "feather": 6,
+    "prompt": "Edit the first image, a detail of a photograph of a Venetian palazzo ballroom: pale pistachio-green stucco wall with white and gilt rococo panel mouldings, a polished pinkish terrazzo floor, rose silk gilt chairs against the wall, grey-veined white marble columns with gilt Corinthian capitals, and a tall gilt candle-stand. Remove the thinner, more distant marble column standing just left of the big column in the middle of the picture, together with its gilt capital and its base: where it stood, show only the pistachio-green stucco wall behind it, continuing the white and gilt panel mouldings, the dado and the cornice exactly as they run on either side of it, with the two rose silk chairs against the wall complete and unchanged in front of the wall. Keep everything else exactly as it is: the big column in the middle, the candle-stand, the chair in the foreground, the doorway edge, the floor, the light and the colours. The second image is only a guide to the look of the room. No people, no text."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken at the scene shown in the reference image, which is a detail of the same room: the ballroom of a Venetian palazzo on the Grand Canal in 1756, at first light the morning after a masked ball, cold blue-grey dawn light meeting the last warm amber of candles. Keep exactly the same objects, materials, colours and lighting as the reference: polished pinkish terrazzo, grey-veined white marble, gilt, pale pistachio-green stucco, rose silk. Framed square, close, as a detective would photograph the thing, with shallow depth of field. Photoreal, not a painting or an illustration. No text overlays, captions, labels, evidence markers, rulers or numbers. No legible writing, letters or numbers anywhere. No living people, no hands.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -64,
+          "pitch": -40,
+          "fov": 45
+        },
+        "prompt": "Subject: the young woman from the reference lying dead on her back on the polished terrazzo floor in her ice-blue silk gown with silver lace and long white kid gloves, one gloved arm at her side, her powdered hair dressed high with pearls and a silver ribbon. Her head is turned aside, away from the camera, so her face is seen only in soft distant profile, pale, eyes closed; the mouth is not shown closely. The square marble base of the column is at the edge of the frame, and a few rose petals lie on the floor. Calm and still: no wound, no blood, no gore."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -81,
+          "pitch": 1,
+          "fov": 28
+        },
+        "prompt": "Subject: one plain black velvet oval mask, a moretta, seen straight from the front, propped upright on a small stand on top of the little black-lacquer and gilt cabinet, exactly as in the reference: a smooth black oval with two almond eye-holes, no straps, no ribbons, no decoration. Only the front of the mask is seen; its back and inside are not visible. The cabinet's open little doors and the gilt mirror on the wall are soft behind it. Nothing else on the cabinet top. No other mask."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 23,
+          "pitch": -46,
+          "fov": 30
+        },
+        "prompt": "Subject: a lady's folding fan of painted silk on ivory sticks lying half open on the polished terrazzo floor, exactly as in the reference, seen from above at an angle. Its outer guard stick is snapped through and bent aside, the broken ends of the ivory clearly visible. A rose petal or two on the floor nearby. Nothing else in frame."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": 56,
+          "pitch": -20,
+          "fov": 26
+        },
+        "prompt": "Subject: one tall wine glass standing on a round silver tray on a small gilt stand, exactly as in the reference, filled to near the brim with golden malvasia wine, untouched: the surface of the wine is still and level, no lip marks, no drops on the rim, nothing spilled on the tray. Nothing else on the tray. No other glass, bottle, decanter or cup anywhere in frame. The hall and columns are softly out of focus behind it."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": 129,
+          "pitch": -11,
+          "fov": 26
+        },
+        "prompt": "Subject: one sheet of white paper, folded once and laid on the dark green marble top of a gilt console table, exactly as in the reference, seen from a little above: a few short lines of brown ink handwriting on it, so blurred and small that not one word or letter can be read. Nothing else on the table. The gilt legs of the console and the pistachio wall below the gilt mirror at the edges of the frame."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -126,
+          "pitch": -14,
+          "fov": 28
+        },
+        "prompt": "Subject: one large sheet of cream paper lying open and flat on the marble top of a gilt console table, exactly as in the reference, seen from a little above: several paragraphs of faded brown ink handwriting, a short added line in a different hand below them, and two signatures with flourishes at the bottom, all so blurred and small that not one word, letter or number can be read. Nothing else on the table. The gilt carving of the console at the edge of the frame."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": 91,
+          "pitch": -22,
+          "fov": 25
+        },
+        "prompt": "Subject: one plump purse of dark wine-red silk standing on a plain dark walnut writing table, exactly as in the reference, gathered at the neck with a silk cord; the cord is fastened with one round red wax seal, intact and unbroken, pressed with a plain decorative crest that has no letters. Nothing else on the table. A wooden chair back soft at the edge of the frame."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": -45,
+          "pitch": -66,
+          "fov": 34
+        },
+        "prompt": "Subject: a folded white linen handkerchief laid flat on the polished terrazzo floor, exactly as in the reference, seen from above; on it, side by side, one small old iron door key and one small sheet of paper folded in quarters, its edges a little crumpled from being held in a hand, with faint lines of brown ink showing through, none of it readable. Nothing else in frame."
+      },
+      {
+        "file": "clue-9.png",
+        "view": {
+          "yaw": 101,
+          "pitch": -6,
+          "fov": 30
+        },
+        "prompt": "Subject: seen through the wide-open cream and gilt double door into the Count's small cabinet with green damask walls, exactly as in the reference: on a small round wooden table just inside the doorway stands one white glazed apothecary's jar with a cork stopper and a small paper label whose writing is too blurred to read, and lying beside the jar on the table one small brush with a slim wooden handle and a fine tip. Nothing else on the table. No other bottle or glass. The edge of the open door leaf at the side of the frame. Nobody in the room."
+      }
+    ]
+  }
+}

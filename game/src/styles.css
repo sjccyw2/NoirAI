@@ -1416,6 +1416,12 @@ main {
   filter: drop-shadow(0 3px 5px rgb(60 40 10 / 0.35));
 }
 
+/* An exhibit that is a list (a register, a log) keeps its lines. */
+.tag-card .typed,
+.drawer-list .slip {
+  white-space: pre-line;
+}
+
 /* The legal pad: handwriting on ruled yellow paper. */
 .pad {
   --rule: 1.9rem;
@@ -2593,6 +2599,12 @@ main {
   margin: 0 0 10px;
 }
 
+/* A long exhibit shows its first line; this opens the rest. */
+.exhibit-fold {
+  justify-self: start;
+  margin-top: 0.2rem;
+}
+
 /* An exhibit the detective found themselves gets a red pencil tick. */
 .tag-card.is-found .typed-label {
   color: var(--stamp);
@@ -2664,4 +2676,14 @@ main {
   margin-top: clamp(1.5rem, 3vw, 2.25rem);
   padding-top: 1.1rem;
   border-top: 1.5px dashed rgb(28 32 35 / 0.35);
+}
+
+/* A second place to walk has its own photograph in the case file, under the first. */
+.scene-photo-more {
+  margin-top: 1.1rem;
+  transform: rotate(1.1deg);
+}
+
+.exhibits-place + .exhibits-place {
+  margin-left: 0.9rem;
 }
