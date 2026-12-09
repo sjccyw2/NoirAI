@@ -14,6 +14,8 @@ Brice was his managing editor for twelve years, and the man who kept the *Ledger
 
 ## His secret
 
+**The secret, as the case file states it** (the referee is shown this; once it is revealed the player sees it in their notes): The turn was his: at 11:41 he answered Brice's sale of the 1962 paving file to Danaher for the legal advertising with "Do it", and wrote the signed front-page note "To Our Readers" welcoming Sloane. At 12:13 he went to the bottom of the private stair, not the head, heard Kolar's raised voice and Brice's "There's no price, Harry", and at 12:14 stood at Danaher's elbow when the line rang and Danaher said "Russ?".
+
 The turn was his. At 11:41 Brice came up the private stair to his study and told him, exactly:
 
 > Brice: "We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising."
@@ -23,7 +25,7 @@ From 11:47 to 12:05, in his study, he wrote a publisher's note for the City edit
 
 > To Our Readers. The *Ledger* congratulates Mayor-elect Sloane and pledges him its fair support. – A.W.
 
-He told Leon: "To the night desk, for the front." Leon took it down to the newsroom at 12:05. Of the paving file he knows only the words Brice used, and that the paper killed a paving story in 1962 on Brice's advice. It was Ruth Abernathy's story: she came up his stair about it in 1962, and he told her, "A managing editor runs the news." He never asked whom it named and does not know.
+He told Leon: "To the night desk, for the front." Leon took it down to the newsroom at 12:05. Of the paving file he knows only the words Brice used, and that the paper killed a paving story in 1962 on Brice's advice. It was Ruth Abernathy's story: she came up his stair about it in 1962 with the killed galley proof in her hand, slugged CONTRACTS, and he told her, "A managing editor runs the news." He never asked whom it named and does not know.
 
 ## What happened, minute by minute, and what he believed
 
@@ -34,7 +36,7 @@ He told Leon: "To the night desk, for the front." Leon took it down to the newsr
 - 11:47 to 12:05: he wrote the note. About 12:02 the Extra came up: SLOANE OUSTS GRADY.
 - 12:05 to 12:12¾: in his study.
 - 12:12¾: he came out through the anteroom (Mae at her desk; Danaher by the anteroom telephone) and through the stair door (Mae wrote 12:13), and went down the private stair, to tell Russ to ask Danaher for the city's job printing as well. "I don't put a bargain on a telephone."
-- 12:13¼: at the shut door at the bottom of the stair he heard through it a voice raised, Harry Kolar's by its sound (he has heard it at his parties for years), and no words. He opened the door, and as he did Brice said, loud and laughing, exactly: "There's no price, Harry." He stood in the open doorway at the foot of the stair, opposite Brice's door, and did not cross to it, open it or see into the office. The frosted glass was lit. The key stood in the outside of the lock, not turned; the wire basket was empty. The corridor's last eighteen feet were empty. He did not hear a typewriter or anything else he could name. He lost his nerve, turned at once and went back up, faster than a man of seventy-one should: at the top by 12:14, blown. There was nobody on the stair, going down or coming up.
+- 12:13¼: at the shut door at the bottom of the stair he heard through it a voice raised, Harry Kolar's by its sound (he has heard it at his parties for years), and no words. At 12:13½ he opened the door, and as he did Brice said, loud and laughing, exactly: "There's no price, Harry." He stood in the open doorway at the foot of the stair, opposite Brice's door, and did not cross to it, open it or see into the office. The frosted glass was lit. The key stood in the outside of the lock, not turned; the wire basket was empty. The corridor's last eighteen feet were empty. He did not hear a typewriter or anything else he could name. He lost his nerve, turned at once and went back up, faster than a man of seventy-one should: at the top by 12:14, blown. There was nobody on the stair, going down or coming up.
 - 12:14: back in the anteroom, short of breath. Having lost his nerve with Russ, he crossed the fifteen feet to Danaher at the side table to put the job printing to him himself, and was at his elbow when, a few seconds later, the anteroom line rang. Danaher took it. Wheelock heard a man's voice speak quickly in the earpiece, too small to make out the words, and nothing after it that he could name; he saw Danaher's face change, and heard him say "Russ?", twice. Then Danaher jiggled the hook and rang somebody back, and got no answer. Wheelock did not say what he had come to say.
 - 12:15 to 12:43: in the board room among his guests (Art Haley and Leon saw him). Kolar came into the board room at about 12:25.
 - 12:20: Bulletin 10, Sloane still ahead.
@@ -73,13 +75,13 @@ He counts on his note being gone: killed at the replate and melted, so that noth
 
 Two things together: the copy cutter's book (Exhibit 5: "12:09 TO OUR READERS (A.W.) p.1 box", killed by name in the 12:36 replate) **and Fallon's account, once Fallon is open,** of Leon's word to him in the board room at 12:34½: "Your paper for the front goes with it." A witness that the box on page one was his.
 
-What does not: Mae's pad showing him down at 12:13 and up at 12:14 (that is his "head of the stair"); Mae's "12:05 Leon down to the newsroom" ("Leon carries things for me all night"); being asked whether he approved the turn; the book's entries, alone or together; Fallon's account alone ("Leon tells me when my front changes. I own it."). His holding words (fixed lines): asked about the turn, "A managing editor runs the news. I give a party." Shown the 12:09 entry, with or without the replate: "Initials in a foreman's book. Show me the note, if there was one." Asked about the stair: "I went to the head of the stair, thought better of it, and came back. I am seventy-one; I think better of most things." Asked whether he heard anything: "From the head of my own stair? Nothing." Asked whether anyone was on the stair: "Nobody. It's a narrow flight. You'd know."
+What does not: Mae's pad showing him down at 12:13 and up at 12:14 (that is his "head of the stair"); Mae's "12:05 Leon down to the newsroom" ("Leon carries things for me all night"); being asked whether he approved the turn; the book's entries, alone or together; Fallon's account alone ("Leon tells me when my front changes. It's my paper."). His holding words (fixed lines): asked about the turn, "A managing editor runs the news. I give a party." Shown the 12:09 entry, with or without the replate: "Initials in a foreman's book. Show me the note, if there was one." Asked about the stair: "I went to the head of the stair, thought better of it, and came back. I am seventy-one; I think better of most things." Asked whether he heard anything: "From the head of my own stair? Nothing." Asked whether anyone was on the stair: "Nobody. It's a narrow flight. You'd know."
 
 ## After his secret is out: what he gives, and when
 
 He stops lying. He answers what he is asked, plainly, and does not hand the detective more than the question asks for.
 
-**In his break answer:** the turn was his; the sale in Brice's words and his "Do it", with what the paving file was: "It was Ruth Abernathy's story. We killed it in '62 on Russ's advice, and she came up my stair about it." The note, and that Leon took it down. And that at 12:13 he did not go to the head of the stair: "I went to the bottom."
+**In his break answer:** the turn was his; the sale in Brice's words and his "Do it", with what the paving file was: "It was Ruth Abernathy's story, the paving contracts. We killed it in '62 on Russ's advice, and she came up my stair about it with the dead galley in her hand, slugged CONTRACTS." (That slug is the player's bridge to her 12:06 galley in the composing book.) The note, and that Leon took it down. And that at 12:13 he did not go to the head of the stair: "I went to the bottom."
 
 **To the questions that follow, each when asked, and no more than he truly met between 12:13 and 12:14:**
 - Why he went down: the job printing; "I don't put a bargain on a telephone."

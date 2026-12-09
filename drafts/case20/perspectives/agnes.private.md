@@ -29,7 +29,7 @@ I had my watch for the afternoon; in the house I count bars, not minutes. The ex
 - About 9:42 to 9:44: the hoop pass. Silas passed the hoop over her and brought it to me. I took it, examined it as a lady does who's never seen one, and handed it back on the beat. SAW/DID.
 - The descent: the last strain of the waltz, 32 bars, about two seconds a bar. Fennick follows her down with his stick. I watch the last bars every night from A1, to see that the bar never shows. He kneels to cover the bar. It shows in the last four bars, nowhere else. SAW.
 - He stepped upstage of her head and knelt behind her, as every night. SAW.
-- Bar 28: his mouth came open, there was a sound like a groan, and his hands came down on her arm two bars early. She was still a hand above the couch, and she came down soft. SAW (and heard, or thought I did; see audit). From A1 the couch, Nell and her drapery hide everything of him below the chest. I saw his face. I did not see his back, or anything behind him but the cloth.
+- Bar 28: his mouth came open, there was a sound like a groan, and his hands came down on her arm two bars early. She was still a hand above the couch, and she came down soft. SAW (and heard, or thought I did). From A1 the couch, Nell and her drapery hide everything of him below the chest. I saw his face. I did not see his back, or anything behind him but the cloth.
 - At bar 28 I thought: his heart. Sixty-one, and the colour he's been. INFER.
 - Fennick held the last bar till she'd settled, then the final chord. Silas did not rise. He fell forward across her shoulder. SAW.
 - I left A1 at the chord and ran for the side steps and the pass door. The tabs came in behind me somewhere; the house clapped. HEARD. (The clock says 9:45:42 for the tabs. TOLD.)

@@ -83,26 +83,6 @@ That is the last thing I knew.
 - **Fallon's memo.** I didn't tell Fallon what I'd use it for, and I didn't name him in print. "A member of the Mayor's own staff."
 - **What I was not hiding:** that the paper was going to Sloane. I wanted the whole city to know that by breakfast, with my name on the turn.
 
-## Settled after round 1
+## Settled
 
-1. **Take 2 confesses in print.** He gets in front of Ruth, who was going to Sloane anyway; the card is a hold on Sloane's camp, not a shield in law.
-2. **Refusing $20,000.** Money from a man who's finished is a debt to a man who'll talk, and a second payment is a second count.
-3. **His own gain.** Safety, his chair, and a hold on the new men. No cut.
-4. **The telephone with Kolar beside him.** He rang in front of Harry on purpose; thirty years, and Harry always paid rather than fought. Told 12:30, Danaher might have gone back among the guests.
-5. **"You'll see Thursday"** is now "You'll see at half past twelve."
-6. **The card's wording.** Stands; delivery by Brice to the anteroom at 12:30.
-7. **11:36.** Brice: "Come down at five to. I've something from '62 your man will want." "Danaher wants to buy" was his own offer dressed for Wheelock.
-8. **Ruth and the file.** He knew only, from her shouting, that she had the story out of the box.
-9. **Wheelock.** Knew the paving story was Ruth's, and killed; not what was in the file, nor the $5,000.
-10. **The memo.** Left on the desk; Kolar not shown it.
-11. **The kill order.** Went down on take 1's slug at 12:01. The blue pencil is on his own desk copy of the Extra. The Extra carried his neutral editorial.
-12. **City edition.** Locked 12:25, due at press 12:43; the page proof of p.12 locked at 12:22, up by 12:23. (After the replate it went at 1:06.)
-13. **Kolar and the memo.** Not shown or read aloud.
-14. **Key.** In the outside of the lock all night, unturned; he did not lock up for short trips.
-15. **The library safe.** Ida opened it; she and Brice hold the combination.
-16. **Danaher came and went by the elevator and the corridor; Fallon round the blind corner.**
-17. **The door.** Open from Danaher's going until after Ruth; shut after 12:01; Benny knocked at 12:03.
-18. **The club money.** The captains' thank-you money for the morning.
-19. **The 1962 cash.** Not needed; nothing given.
-20. to 23. Unchanged: he knows nothing past "n—"; Wheelock reached the stair foot after he was back in; he knew a raised voice carries; quarter-minutes are the case's.
-24. **public.md.** No conflict.
+This file is settled as of round 3. Where anything in it differs from the briefs or the testimonies, the briefs and the testimonies win.

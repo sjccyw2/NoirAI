@@ -2,7 +2,7 @@
 
 The scene is Russell Brice's office. The records are on the sergeant's table.
 
-## The briefing (the corrected world only)
+## The briefing
 
 Election night, Tuesday 2 to Wednesday 3 November 1965. The *Bellport Morning Ledger*'s Extra called the city's mayoral race for the reformer Martin Sloane, until at 12:33 the Board of Elections found an adding-machine error and Mayor Tom Grady was re-elected. Russell Brice, the machine's managing editor for twelve years, was found at 12:41 in his darkened office, locked from outside, struck once on the head. The building has been shut since 12:44. Councilman Harry Kolar, his oldest friend, was with him after midnight and says he left him low but alive at ten past, minding some old papers for him. The papers were sealed in Kolar's envelope in the publisher's safe; the lieutenant opened it at 2:00, listed what was in it, and sealed it again for the prosecutor. Lieutenant Kerrigan suspects Sloane's people and has asked Mr Danaher and Miss Abernathy to stay.
 
@@ -61,8 +61,11 @@ Election night, Tuesday 2 to Wednesday 3 November 1965. The *Bellport Morning Le
 6. **Mae Corrigan's pad and safe log.** Mae notes the private ("back") stair, calls placed on the anteroom line (402) and calls she answers there herself, her own calls, messages, and the safe.
 
    > 9:40 Councilman Kolar in. His envelope to the safe, sealed.
+   > 10:46 The Lakeview on 401 for Mr W.: their count to half past ten, read over. Off 10:48.
+   > 11:16 The Lakeview on 401 for Mr W.: their count to eleven, read over. Off 11:18.
    > 11:36 Mr Danaher on 402 to Mr Brice.
    > 11:41 Mr Brice up the back stair to Mr W. 11:46 down.
+   > 11:46 The Lakeview on 401 for Mr W.: their count to half past eleven, read over. Off 11:48.
    > 11:50 The Mayor rang for Mr Fallon on 402 (Leon fetched him).
    > 12:03 Mr Brice rang: send Councilman Kolar to him, the back way. Leon fetched him. 12:04½ Councilman K. down the back stair.
    > 12:05 Leon down to the newsroom.
@@ -120,22 +123,18 @@ Election night, Tuesday 2 to Wednesday 3 November 1965. The *Bellport Morning Le
       > 12:03 Extras (3) + wire to M.E. Lit. "Come!"
       > 12:18 AP 12:13 bulletin to M.E. Dark, key turned outside. Basket.
 
-      "At three minutes past I took Mr Brice the Extras and the wire. His glass was lit; I knocked and he called 'Come!' At eighteen past I took him the AP bulletin that rang at thirteen past. His glass was dark and the key was turned in the outside of the lock. He's gone out, then, I thought. I knocked anyway, and nobody answered, so I put the wire in the basket on the door. I told Mr Lindqvist he was out."
+      "At three minutes past I took Mr Brice the Extras and the wire. His glass was lit; I knocked and he called 'Come!' At eighteen past I took him the AP bulletin that rang at thirteen past. His glass was dark and the key was turned in the outside of the lock. There was nobody at that end. He's gone out, then, I thought. I knocked anyway, and nobody answered, so I put the wire in the basket on the door. I told Mr Lindqvist he was out."
     - *Gus Lindqvist, night editor:* "At 12:24 I rang Mr Brice about the editorial proof. No answer; Benny had said he was out, so I passed the page myself. At 12:33 Ruth had Marek on the line. At 12:34 I rang Miss Corrigan for Mr Wheelock: the Board had corrected, Grady was in, I was replating the front. I asked if Mr Brice was up there; he wasn't. At 12:36 I ordered the replate. At 12:41 I went along to kill the editorial with Mr Brice, in case he'd come back in the front way. The glass was dark, the key turned outside. I turned it, put on the lamp, and found him. I touched nothing else. I went back to my desk and rang Miss Corrigan for Mr Wheelock, and the police, and went back along to wait at the door."
     - *Frank Dolan, composing foreman:* "The book's mine; every take is stamped the minute it lands on the hook. Mr Brice read every editorial proof the minute it came and rang me inside two minutes. Not that one. On the overset bank there's a galley slugged CONTRACTS – HOLD, R.A., in at 12:06, first line 'Mayor-elect Sloane, elected tonight by 8,070 votes, inherits...'. I don't read held copy. The replate didn't touch it; it's still standing." And: "A *take* is a sheet of copy sent down as it's written; we stamp it the minute it lands. *Standing type* is set and kept for later. A *page proof* is a print pulled off the locked page, and a *replate order* means remake a page for the next run and melt whatever's killed."
     - *Art Haley, political writer:* "Fallon sat down at the board-room typewriter beside me at about a quarter past twelve and typed till Leon came in with the correction, about twenty-five to one. Mr Wheelock came into the board room about a quarter past and stayed among his guests. Councilman Kolar came in about twenty-five past."
-    - *The copy desk (Ike Feeney in the slot) and Joe Kasza, elevator: the editors' corridor, 11:50 to 12:41.* "Mr Brice along to the library and back, ten to twelve. The mayor's man in the bow tie down the front stairs and into the editorial writers' room, six minutes to. Mr Danaher down in Joe's car at six minutes to, along to the end and back up at twelve. Miss Abernathy along at a minute to twelve, back at one minute past. Benny at three minutes past and eighteen past. The bow tie out of the writers' room and along to the end about eleven past, back to the landing some minutes later; I didn't time it. Gus along at twelve forty-one. Nobody else."
+    - *The copy desk (Ike Feeney in the slot) and Joe Kasza, elevator: the editors' corridor, 11:50 to 12:41.* "Mr Brice along to the library and back, ten to twelve. The mayor's man in the bow tie down the front stairs and into the editorial writers' room, six minutes to. Mr Danaher down in Joe's car at six minutes to, along to the end and back up at twelve. Miss Abernathy along at a minute to twelve, back at one minute past. Benny at three minutes past and eighteen past. The bow tie out of the writers' room and along to the end about eleven past, back to the landing later; how much later I couldn't say, I didn't time it. Gus along at twelve forty-one. Nobody else."
     - *Sid Marek, City Hall:* "The chief clerk told me at 12:31. At 12:32 I rang Mr Brice's direct line; no answer. At 12:33 I rang the city desk and gave Miss Abernathy Bulletin 11."
     - *Ida Sorensen, night librarian:* her out-card, in the library safe: "62-114 out R.B. 11:50". "When the lieutenant searched the office at one, the folder wasn't there, and I told him."
     - *Otto Fisk, lobby guard:* "No visitor went out by the front after 11:58. The doors were shut at 12:44. For the lieutenant at one I checked the Mill Alley clock and the dock book: no card punched out after 11:30, and nothing off the dock but the mailers' trucks, none away before the doors were shut."
     - *Dr Hamill, police surgeon, 1:00:* "One blow to the left temple from in front, by a heavy object with a straight hard edge; the edge of the desk telephone's base fits it and is marked. Not a fall: he fell away from the desk and nothing at the height of the wound. Dead at least half an hour."
     - *Lieutenant Kerrigan's note, 1:03 to 1:15,* in the anteroom (present: Miss Corrigan, Mr Danaher, Mr Wheelock, Councilman Kolar): "1:03. Told those present the Brice file, out of the library 11:50, is not in the office; all property to be examined; Miss C.'s book read, left with her till the opening. 1:05. Councilman Kolar: 'Russ asked me to mind some old papers for him tonight. They're in my envelope in Amos's safe. Ward business, Lieutenant, if you don't mind.' Asked that the envelope stay sealed. Agreed, pending the captain. 1:15. Captain by telephone: the envelope to be opened before its owner and Miss C. only. Anteroom cleared but for them."
 
-## Held back for the partner (Conan), given only when asked
+## Held by the partner (Conan)
 
-- Copy is typed on books of copy paper interleaved with carbons. Each carbon flimsy carries the same slug as its top copy, and the writer keeps it.
-- On the lobby's cord board, a receiver left off its hook keeps its line's lamp lit and cannot be rung. "Rang, no answer" means the set rang on its hook and nobody lifted it.
-
-## The partner's question (decided by the owner)
-
-Once a suspect is open and the player has the minute of death: "What did everybody in this building believe at a quarter past twelve?"
+- *What is a carbon flimsy, and who keeps it?* Copy is typed on books of copy paper interleaved with carbons. Each carbon flimsy carries the same slug as its top copy, and the writer keeps it.
+- *What does "rang, no answer" mean on the switchboard sheet?* On the lobby's cord board, a receiver left off its hook keeps its line's lamp lit and cannot be rung. "Rang, no answer" means the set rang on its hook and nobody lifted it.

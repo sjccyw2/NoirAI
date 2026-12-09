@@ -13,6 +13,8 @@ Brice was the Mayor's editor; Fallon has fed him the Mayor's lines for years. To
 
 ## His secret
 
+**The secret, as the case file states it** (the referee is shown this; once it is revealed the player sees it in their notes): From 11:54 to 12:10 he typed, unsigned, on his own press-office paper, the memo setting the river wards' $86,000 against Bulletin 9's margin, and at 12:12 he handed it to Brice at his door ("Not now, Ed"). He saw the folder under Brice's arm and the key unturned, came back past the glass as the AP bells rang, and at 12:34½ heard Leon tell Wheelock that his paper for the front was going.
+
 A leak from City Hall. Between 11:54 and 12:10, in the empty editorial writers' room on the third floor, on his own City Hall press-office paper, he typed an unsigned memo for Brice. It set what the river wards had cost Grady that autumn in walking-around money against Bulletin 9's margin. It opens, exactly:
 
 > Tonight's margin, 6,470, is less than what the river wards cost the Mayor this autumn in walking-around money: $86,000, carried by the ward leaders. It went out in cash in the last ten days of October, and the Mayor's office kept no receipts. The river wards came in tonight as they always do. The money bought nothing the Mayor did not already have. Nobody at City Hall will deny the figure, and nobody will put a name to it.
@@ -66,7 +68,7 @@ That he left Brice alive and that it does not matter to anyone but himself that 
 
 ## What breaks his secret
 
-The copy desk's sightings of "the mayor's man in the bow tie" (down the front stairs into the editorial writers' room at six minutes to twelve; out and along to the end at about eleven past, back to the landing "some minutes later; I didn't time it"), **together with** the unsigned memo on City Hall press-office paper found on the dead man's desk. Either alone does not break it. His holding line ("Up and down the fourth floor") covers Haley and the river-ward table, not the desk's sightings.
+The copy desk's sightings of "the mayor's man in the bow tie" (down the front stairs into the editorial writers' room at six minutes to twelve; out and along to the end at about eleven past, back to the landing "later; how much later I couldn't say, I didn't time it"), **together with** the unsigned memo on City Hall press-office paper found on the dead man's desk. Either alone does not break it. His holding line ("Up and down the fourth floor") covers Haley and the river-ward table, not the desk's sightings.
 
 ## After his secret is out: he tells everything, in that same answer
 

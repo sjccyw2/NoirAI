@@ -19,7 +19,7 @@ The Lyceum, Hollinbridge, a Lancashire cotton town. Saturday 17 March 1934, the 
 ## The people
 
 - **Professor Silas Vane**, 61. The dead man. Thirty years on the halls; the Levitation is his show.
-- **Gideon Pryce**, 55. His partner for eighteen years and the builder of every illusion. He has never been on a stage. During the Levitation he is below, in the company's trap room, setting the Bride.
+- **Gideon Pryce**, 55. His partner for eighteen years and the builder of every illusion. He has never been on a stage. During the Levitation, the company understands, he is below, in the company's trap room, setting the Bride.
 - **Joe Marsh**, 34. The company's stage hand for six years.
 - **Nell Haddon**, 27, billed as "Mademoiselle Céleste". The floating lady, and the girl in the Hindu basket.
 - **Agnes Vane**, 52. The Professor's wife and the company's business manager.
@@ -49,5 +49,3 @@ Known backstage:
 The sergeant's summary, which all five have been told:
 
 At the close of the Levitation the Professor, kneeling over the lady as the house had seen him do all week, did not rise at the end of the music, and fell forward. The tabs came in. Miss Haddon, Mr. Dacre, Mr. Marsh and Mrs. Vane went to him; Mr. Dacre turned him over and called for a doctor. Dr. Lund found a stab wound in his back. No weapon was found on the stage. Mr. Pryce was below the stage in the company's trap room, with the fireman at its door. The company asks that the apparatus behind the cloth be left to the county officer.
-
-Nobody has been told of anything found behind the cloth, or of when the blow was struck.

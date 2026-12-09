@@ -1,7 +1,5 @@
 # Case 23: the public brief
 
-What every one of the five suspects knows. Nothing here is hidden from anyone.
-
 ## The place and its rules
 
 The *Bellport Morning Ledger*, Ledger Square, Bellport, a Great Lakes steel city of 700,000. City election night, Tuesday 2 to Wednesday 3 November 1965: Mayor Tom Grady, who has held City Hall for sixteen years, against the reformer Martin Sloane. All autumn Sloane has promised "a special prosecutor for City Hall contracts, sworn in on the first day". The county prosecutor is a Grady man.
@@ -18,7 +16,7 @@ The *Bellport Morning Ledger*, Ledger Square, Bellport, a Great Lakes steel city
 - **The switchboard.** A manual cord board in the lobby, with a dial exchange for house calls; the night operator is Agnes Toll. Calls between house extensions are dialled direct and do not pass the board. Outside calls in and out go through the board, and so, on Mr Brice's standing order, does every call to the managing editor's extension (300). Brice's wall line is direct and does not.
 - **The safe.** By custom on election night each ward leader at the party lodges a sealed envelope with Mae, the precinct workers' money, "to be called for". Mae logs each in and out. Nobody opens them.
 - **Trade words** (as the composing foreman, Frank Dolan, would put them): a *take* is a sheet of copy sent down as it is written; *standing type* is set and kept for later; a *page proof* is a print pulled off the locked page; a *replate* means remaking a page for the next run and melting whatever is killed. On election night this plant takes about eighteen minutes from a locked page to papers off the press.
-- **What carries through Brice's door.** A voice raised inside can be heard, and its words made out, in the last eighteen feet and in the open doorway at the foot of the private stair; ordinary talk is a murmur there. Through the shut door at the foot of the stair a raised voice is only a voice: no words. Nothing said in the office carries round the blind corner to the alcove, the corridor or the newsroom.
+- **What carries through Brice's door.** A voice raised inside can be heard, and its words made out, in the last eighteen feet and in the open doorway at the foot of the private stair; ordinary talk is a murmur there. Through the shut door at the foot of the stair a raised voice is only a voice: no words. Nothing said in the office carries round the blind corner to the alcove, the corridor or the newsroom. The wire room's bulletin bells are heard along the corridor and in the newsroom, but not round the blind corner, through Brice's shut door, or on the fourth floor.
 - **The private stair** is one straight, narrow flight of twenty-two steps with a door at each end: half a minute for a man taking it steadily.
 - **The fourth floor.** The front stairs and the elevator come up at the west end, by the board room. The anteroom is at the far east end, about a hundred feet along the corridor, half a minute's walk. With its corridor door shut the anteroom is quiet; the party is a murmur.
 - **The bulletins at the party.** The *Ledger*'s City Hall line calls each bulletin up to the board room, where it is chalked on the board within a minute of its issue.
@@ -53,11 +51,11 @@ And the night:
 - The *Election Extra* went to press at 11:58, and copies came up to the party and the newsroom at about 12:02: **SLOANE OUSTS GRADY**. It was on the street at 12:05.
 - At 12:33 the Board issued Bulletin 11, the correction. The news reached the newsroom at 12:33, when Sid Marek rang the city desk from City Hall and Ruth Abernathy called it out. At 12:34 Gus Lindqvist rang Mae Corrigan with it, for Mr Wheelock; Mae sent Leon, and at 12:34½ Leon called it out in the board room. Grady was re-elected.
 - At 12:41 Gus Lindqvist, the night editor, found Russell Brice dead in his office, struck on the head. He came back to the night desk and rang Mae for Mr Wheelock and rang the police. Mr Wheelock went down the private stair at 12:43. The building's doors were shut at 12:44. Nobody has left since. By about a quarter to one it was known on both floors that Brice was dead.
-- Lieutenant Kerrigan arrived at 12:52, and the police surgeon at 1:00. At 12:55 a patrolman sent the guests in the anteroom back to the board room, keeping there only Mae, Mr Wheelock, and the two guests Mae said had used the private stair, Councilman Kolar and Mr Danaher. What was said in the anteroom after that is in the files of those who were there.
+- Lieutenant Kerrigan arrived at 12:52, and the police surgeon at 1:00. At 12:55 a patrolman sent the guests in the anteroom back to the board room, keeping there only Mae, Mr Wheelock, and the two guests Mae said had used the private stair, Councilman Kolar and Mr Danaher.
 - The *City* edition went to press at 1:06: **GRADY RE-ELECTED**.
 - At 1:15, on the police captain's order, the patrolman let Mr Wheelock and Mr Danaher leave the anteroom. Mr Wheelock went down and made Ruth Abernathy acting managing editor. Mr Danaher and Miss Abernathy were asked to stay in the building.
 - The detective arrived at 2:30.
 
 ## What has been reported
 
-All five have been told that Russell Brice was found dead in his office at 12:41, struck on the head. They have been told nothing of how he was struck, of the time he died, or of the police's papers. What any one of them saw, heard or was told beyond this is in that person's own file.
+All five have been told that Russell Brice was found dead in his office at 12:41, struck on the head. They have been told nothing of how he was struck, of the time he died, or of the police's papers.

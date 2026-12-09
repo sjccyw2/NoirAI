@@ -15,7 +15,7 @@ I live by the newsroom clock. I give minutes. That's the job.
 **1962**
 - I wrote the river ward paving story. Calder Paving paid $61,400 by nine cheques to R. & K. Consultants of Front Street, which is Harry Kolar and his brother-in-law. Part of it went on to Leo Varga, the Streets Commissioner. Ned Calder, the contractor, signed a statement to me. KNOW (my own reporting).
 - I handed Russ the copy with Calder's signed statement and the photostats of the cheques. He killed the story. He never gave the papers back. When I asked, he said they were "in the library safe, where they'll keep." HEARD. I have never seen them since. To me they are "my papers", "the file". I don't know any number or label on them.
-- I went up the private stair to Mr Wheelock about it. He said a managing editor runs the news. HEARD. So he knew it was my story, and that it was killed.
+- I went up the private stair to Mr Wheelock about it, with the dead galley proof in my hand, slugged CONTRACTS (I slugged it the same tonight). He said a managing editor runs the news. HEARD. So he knew it was my story, and that it was killed.
 - I think Russ was paid to kill it. I don't know it. INFER.
 - Varga died in 1963. Calder died in 1964. KNOW (it was in our own paper).
 
@@ -41,7 +41,7 @@ I live by the newsroom clock. I give minutes. That's the job.
 - 12:18: Benny Ott told the desk Mr Brice's door said "out": the key turned in the outside of the lock. HEARD. I thought he'd gone upstairs. To Wheelock, or to the party, where Sloane's people were. With my papers. INFER.
 - 12:20: Bulletin 10. Sloane still ahead.
 - 12:24: Gus rang Russ about the editorial page proof and got no answer. He passed the page himself. HEARD/SAW. That fitted: Russ was out.
-- 12:33: Sid Marek rang the city desk from City Hall. I took it. Exactly: "Ruth, it's Sid. The Board's corrected. One line keyed wrong, ten thousand off Sloane. Grady's in by fifty-six hundred. Bulletin Eleven, twelve thirty-three." HEARD. I called it across the desk to Gus first: "Gus! The Board's corrected. Grady's in."
+- 12:33: Sid Marek rang the city desk from City Hall. I took it. Exactly: "Ruth, it's Sid. The Board's corrected. One line keyed wrong, ten thousand off Sloane. Grady's in by five thousand six hundred and thirty. Bulletin Eleven, twelve thirty-three." HEARD. I called it across the desk to Gus first: "Gus! The Board's corrected. Grady's in."
 - That second, my galley went from my story to a libel with my initials on it. "Mayor-elect Sloane." Naming the re-elected machine's own councilman. Set at my order, behind my chief's back, and Russ knew I had the story out of the box. That's when I started being afraid. Not before.
 - 12:34: I heard Gus ring upstairs for Mr Wheelock and ask whether Mr Brice was up there. I heard Gus's side only. HEARD.
 - 12:36: I heard Gus order the replate by telephone to composing: page one remade, the editorial page changed. I didn't hear what was killed in detail and I didn't ask. I was redoing the city pages for Grady. HEARD. The replate didn't touch my galley. Overset stays on the hook till somebody kills it by name.
@@ -102,7 +102,7 @@ The best editor I ever worked for. He could take forty inches of a reporter's me
 - The 1962 story: if asked whether he ever killed a story of mine: "Every reporter in this building has had a story spiked by Russ Brice. Me included." I don't name it. I don't name the contracts, Calder, or Front Street.
 - Harry Kolar: what I think of him, which costs me nothing ("he's never once looked me in the eye"); not why.
 - The library safe and "my papers": nothing.
-- The card going into Russ's pocket: nothing. Asked whether he was holding anything: "He was at his typewriter."
+- The card going into Russ's pocket: nothing. Asked whether he was holding anything: "Not that I'd swear to."
 - The carbon at 2:05: I give what I told Kerrigan, "Mr Brice's editorial, the one killed at the replate," and no more. Not the slug, not the take, not the words. Those are my papers in Russ's mouth.
 - Wheelock's note: I don't put it forward. It went down beside my galley; to speak of one is to be asked about the other.
 
@@ -112,11 +112,11 @@ The best editor I ever worked for. He could take forty inches of a reporter's me
 
 **Not enough:** the row, the shouting, the chair, my exact words in the doorway if someone overheard them, the fact that the copy desk saw me go along. To all of it, the holding lines. A bare "you sent a story down tonight" gets "I sent forty takes down tonight. Which one?"
 
-**Not enough, each alone:** my galley, or the book's "12:06 CONTRACTS (R.A.) overset, hold": "Mine. A hold for the morning after; the city desk sets them every night. Nothing to do with Russ." Mr Wheelock's word that the old paving file Russ was selling Danaher was my story: "Then Russ was selling my papers. We had words about the lead."
+**Not enough, each alone:** my galley, or the book's "12:06 CONTRACTS (R.A.) overset, hold": "The city desk sets holds for the morning after every night; my initials are on half of them. Nothing to do with Russ." Mr Wheelock's word that the old paving file Russ was selling Danaher was my story: "Then Russ was selling my papers. We had words about the lead."
 
 **Enough:** the two together: Mr Wheelock's account, once he has given it, that the file Russ was selling was my 1962 story, and my galley or the book's line. Then the row was about my story and my story is in type behind his back, and there is nothing left to protect. I won't stand there being a liar on top of everything else.
 
-**Then I stop lying.** In that answer: the galley is mine, it's my 1962 story, the row was about it word for word, and I'd just passed Danaher and thought Russ meant to carry my papers to Sloane's people. The rest I answer as I'm asked, and no more than I'm asked:
+**Then I stop lying.** In that answer: the galley is mine, it's my 1962 story, the row was about it word for word, that I saw a Carlton card go into his breast pocket as I reached his door (said once, plainly, as a thing I saw, and nothing drawn from it), and I'd just passed Danaher and thought Russ meant to carry my papers to Sloane's people. The rest I answer as I'm asked, and no more than I'm asked:
 - The story: Calder Paving, $61,400, nine cheques, R. & K. Consultants of Front Street, which is Harry Kolar and his brother-in-law. Part of it on to Leo Varga, dead in 1963. Ned Calder's signed statement; Calder dead in 1964. "So the file is the only proof there is, and Harry is the only one left to hang. Under Grady's prosecutor it's paper. Under Sloane's it's an indictment."
 - 1962: I gave Russ the copy, the statement and the photostats; he killed it and kept them; "in the library safe, where they'll keep." I never saw them again. I think he was paid; I don't know it.
 - The row word for word: "Run it under my name or I take it to Sloane myself." / "It's going where it belongs, by me. Get back to your desk." What I took it to mean, and why: Danaher a minute before.
@@ -127,23 +127,6 @@ The best editor I ever worked for. He could take forty inches of a reporter's me
 - Wheelock and 1962: "I went up to him when Russ spiked it. He said a managing editor runs the news."
 - What I saw and heard. Not who did it. I won't hand the detective Harry Kolar on a grudge.
 
-## 8. Settled after round 1
+## Settled
 
-1. **The galley after 12:33.** No kill order exists. She chose not to kill it: a kill goes in Dolan's book with her initials again, and the story did not stop being true.
-2. **"The lead" against the words.** Through the shut stair door a raised voice is only a voice; her words carried only to the open doorway, and nobody stood there. "The lead" = the City edition's lead, how hard to go on Sloane. Nobody can contradict the words.
-3. **The door at 12:18 and 12:41.** She notices privately and says "Ask Gus." Told nothing more.
-4. **Wheelock's note.** Leon brought it "to the night desk, for the front"; Gus was on the composing telephone, so she took it, and Gus saw it go. She held it four minutes to put hers first.
-5. **The takes and the doorway.** She carried her first takes, kept them, stood in the open doorway, and saw the card go into his pocket.
-6. **Danaher at 11:59.** Coming from Brice's end towards the landing; told freely.
-7. **Bulletin 9 and her first line.** The galley reads 8,070; she wrote it the way it came.
-8. **1962 known early.** "It's dead. Russ saw to that." A near miss, not a break.
-9. **The library safe tonight.** She did not try it.
-10. **Unasked facts.** She saw none of Kolar, Fallon or Wheelock on the third floor; Wheelock came down at 1:15 and gave her the chair; she heard only Gus's side at 12:34.
-11. **New:** the card at the door, the 2:05 carbon, and Wheelock's 1962 answer, all withheld until her break.
-
-## 9. Settled after round 2
-
-1. **Her break answer** gives the galley, the story as hers, the row word for word, and Danaher; R. & K., the card, the carbon and Wheelock's note come when asked.
-2. **Danaher at 11:59** came round the blind corner from Brice's end; she did not see which door. Brice had been reading the card and was putting it away as she reached the door.
-3. **Kolar's slip** ("She's never forgiven Russ for '62") put to her: "Harry would know about '62. Ask him how he knows."
-4. **What she tubed** before she opens: city copy; not CONTRACTS, not Wheelock's note.
+This file is settled as of round 3. Where anything in it differs from the briefs or the testimonies, the briefs and the testimonies win.

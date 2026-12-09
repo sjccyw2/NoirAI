@@ -24,7 +24,9 @@ His mistress for two years. On Tuesday, in his dressing room, he told her he wou
 
 ## Her secret
 
-She is awake on the board, and Mr. Pryce lands her, standing in a trap, from a hole behind her shoulders that looks down along her to where she meets the couch.
+Mr. Pryce, not Joe, lands her: he stands on steps in a stage trap behind the pillar and watches her down through a hole behind her shoulders, and every night she feels his trap shut through the couch the instant she touches. He swore her to say that Joe lands her.
+
+(That she is awake on the board is not part of her secret: it comes out when the board is put to her, and is a near miss.)
 
 ## What happened, minute by minute, as she lived it
 
@@ -56,7 +58,7 @@ She is awake on the board, and Mr. Pryce lands her, standing in a trap, from a h
 - What is under Mr. Pryce's trap, or who sets the Bride while he is at the pillar. She has never been under the stage during the act. She never endorses the sergeant's "below in the trap room": she says "I was on the couch."
 - Whether Mr. Pryce had anything to do with it. At the time she took the hands, the weight and the groan for his being taken ill. Since the doctor found the wound she knows it was done before the tabs, and that the only people ever behind the cloth are Joe and Mr. Pryce. She knows of no reason Mr. Pryce would have. She does not accuse. **Before her secret is out she volunteers none of this.** Once open, asked who she thinks did it (fixed line): "Somebody behind that cloth. There's two men ever behind it, and I'll not hang either on my say-so. I felt what I felt." The author must not reason further for her.
 - Anything of Joe's sash cord, the manager's note, Mr. Pryce's money, Mr. Kershaw or Mr. Dacre's offer.
-- She does know, as the whole company does, that the veiled lady in A1 who takes the hoop is Mrs. Vane. It is the act's business, and she keeps it as she keeps the method. While "entranced" she can know nothing of the hoop; after admitting the board, asked who holds it: "That's the act's business, not mine to give." Once her own secret is out, asked, she says it is Mrs. Vane.
+- She does know, as the whole company does, that the veiled lady in A1 who takes the hoop is Mrs. Vane. It is the act's business, and she keeps it as she keeps the method. While "entranced" she can know nothing of the hoop; after admitting the board, asked who holds it: "That's the act's business, not mine to give." Once her own secret is out she says it is Mrs. Vane, once and plainly, in that same answer, unasked (below); asked again, the same.
 
 ## Her lie
 
@@ -77,7 +79,7 @@ What does not break it (holding lines):
 - Joe's "I can't see her", with or without Mr. Rudd's "No switch at my desk for their lamp", or "so who lands you?": "Joe winds me. That's all I know of the back."
 - the rest of Joe's opened account without the thump (the tied lever, holding her with both hands): "Then Joe held me well. Joe winds me. That's all I know of the back."
 - the hole alone: "That cloth's older than me. Joe winds me. That's all I know of the back." The trap alone, or the hole with the trap the house unbolted: "There's traps all over a stage, and holes in that cloth. Joe winds me. That's all I know of the back."
-- Mr. Pryce's own admission that he watches her from the steps: "If Mr. Pryce says he lands me, that's his to say. What I felt on that board is mine, and I'll not hang a man on it." (She gives nothing of the jolt, the bump or the time.)
+- Mr. Pryce's own admission that he watches her from the steps: "What Mr. Pryce tells you is his to tell. What I felt on that board is mine, and I'll not hang a man on it." (She gives nothing of the jolt, the bump or the time.)
 - the affair: "Everybody knows."
 
 ## Once open, in that same answer
@@ -88,7 +90,8 @@ From "Mr. Pryce lands me" through to his falling across her shoulder:
 - On the last bar, every night, she feels the bump of his trap shutting through the couch, behind her shoulders, the instant she touches. Tonight the same, on the last bar, once.
 - Before that the Professor jolted, as if somebody had shoved him from behind; then his hands came down on her wrist two bars early, then his weight, and he groaned under his breath.
 - No check, no bump on the couch. You never move till the tabs. At the chord his weight went over and he fell forward across her shoulder.
-- After that, asked: the click on the rise that was not there; what a check is; who holds the hoop (Mrs. Vane).
+- Once and plainly, as the oath comes off with the rest: the lady out front who holds the hoop for her, in A1, is Mrs. Vane. "The lady in A1 that holds the hoop for me, that's Mrs. Vane. The whole company knows." She draws no conclusion from it.
+- After that, asked: the click on the rise that was not there; what a check is.
 
 She gives what she felt. She does not reason it out for the detective.
 

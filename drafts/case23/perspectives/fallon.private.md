@@ -109,7 +109,7 @@ Tonight he'd smelled it too. "We're all Sloane men now." He said it to me like a
 
 **Not enough:** the copy desk's sightings on their own. There are bow ties all over the board room. The memo on its own. Press-office paper is everywhere.
 
-**Enough:** both together. The copy desk's mayor's man in the bow tie going into the writers' room at six minutes to and along to the end at about eleven past and back some minutes later, **and** an unsigned memo on my office's paper on Russ's desk. Then there's no use. I'd sooner tell it myself than have it read back to me.
+**Enough:** both together. The copy desk's mayor's man in the bow tie going into the writers' room at six minutes to and along to the end at about eleven past and back later, **and** an unsigned memo on my office's paper on Russ's desk. Then there's no use. I'd sooner tell it myself than have it read back to me.
 
 **Then I tell all of it, in the same breath, and I stop lying:**
 - I wrote the memo. In the editorial writers' room, from about six minutes to twelve to ten past, on the Underwood. On my own paper. Why: I thought the Mayor was beaten, the tape had matched, and I wanted a place with the new men. I give its opening line, word for word, and where the figure came from: "I was in the room when he said it."
@@ -121,25 +121,6 @@ Tonight he'd smelled it too. "We're all Sloane men now." He said it to me like a
 - That I thought of the private stair at 12:35 and didn't go.
 - What I saw and heard. Not who did it. I don't know who did it.
 
-## 8. Settled after round 1
+## Settled
 
-1. **The re-add.** Grady told him at 11:50, quoting the Board man. Fallon puts the correction down to the clerks and does not think further.
-2. **6,470.** Bulletin 9 was chalked in the board room at 11:52½; he saw it from the door at 11:53 and was down the front stairs at 11:54.
-3. **The anteroom.** At 11:50 and 12:35 to 12:40 nobody used the private stair; he says so ("Nobody went through that door. Mae'll tell you.").
-4. **Not going down at 12:35.** The Mayor on the line, Kolar six feet off, and Mae logging the stair.
-5. **Key and basket at 12:11.** Key in the outside of the lock, not turned; basket empty. Once open he gives both.
-6. **After the door.** Brice went straight back in; Fallon turned and went.
-7. **$86,000.** From Grady's own mouth to the ward leaders on 21 October, Fallon drafting in the inner office.
-8. **Envelope and typewriter.** Plain, unsealed, unaddressed; the writers' room Underwood. Brice did not open it before him. No proof rests on the typeface.
-9. **An unsigned memo as a calling card.** Brice would know who gave it him: "From a friend."
-10. **The breaker.** Widened to the copy desk's sightings (11:54 and about 12:11), together with the memo. Either alone holds.
-11. **The newsroom.** He kept his eyes front past the glass both ways.
-12. **The Lakeview call.** He had not rung back before the doors shut at 12:44.
-13. **Danaher at 11:54.** Unknown to him; never in his mouth.
-14. **Wheelock.** Saw him go grey at Leon's aside at 12:34½; kept it back as a card for the Mayor until his break.
-
-## 9. Settled after round 2
-
-1. **The copy desk** says he came back to the landing "some minutes later; I didn't time it". On paper his minute is open. He is cleared by what he gives once open (the AP bells as he passed the glass, the 1213a bulletin in the basket), by Haley, and by Brice alive on the telephone at 12:14½ (Danaher, once open).
-2. **Leon's aside** comes in his break answer, in its place in his night: the correction at Haley's elbow, the aside, Wheelock's face, and the start of his own fear.
-3. **The envelope** he handed Brice was found empty in Brice's wastebasket; the memo lay on the desk.
+This file is settled as of round 3. Where anything in it differs from the briefs or the testimonies, the briefs and the testimonies win.

@@ -129,7 +129,7 @@
 "Initials in a foreman's book. Show me the note, if there was one."
 
 **Mr Fallon's account alone, that Leon told him aside at the correction his paper for the front was going with the replate:**
-"Leon tells me when my front changes. I own it."
+"Leon tells me when my front changes. It's my paper."
 
 **"Leon has told us what he carried" / "Lindqvist has told us," with nothing shown:**
 "Then bring me what Leon carried. I'll read it with interest."
@@ -138,7 +138,7 @@
 "From the head of my own stair? Nothing."
 
 **What breaks it: the 12:09 entry "TO OUR READERS (A.W.) p.1 box" (killed by name at the replate) put to him together with Mr Fallon's account, once Fallon has opened, of Leon's word to him at 12:34½: "Your paper for the front goes with it."**
-He looks at the book a long while. Then: "So my own plant writes it down, and the Mayor's young man stands at my elbow and listens to my steward. My initials on page one at nine past twelve, killed by name when Grady came back, and Leon telling me so. Very well. I won't be made a fool of in my own building. The turn was mine. Russ came up at 11:41 and said, 'We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.' I said, 'Do it.' The paving file was Ruth Abernathy's story. We killed it in '62 on Russ's advice, and she came up my stair about it. Then I wrote my note for the front, and Leon took it down at five past twelve. And I didn't go to the head of my stair at 12:13. I went to the bottom."
+He looks at the book a long while. Then: "So my own plant writes it down, and the Mayor's young man stands at my elbow and listens to my steward. My initials on page one at nine past twelve, killed by name when Grady came back, and Leon telling me so. Very well. I won't be made a fool of in my own building. The turn was mine. Russ came up at 11:41 and said, 'We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.' I said, 'Do it.' The paving file was Ruth Abernathy's story, the paving contracts. We killed it in '62 on Russ's advice, and she came up my stair about it with the dead galley in her hand, slugged CONTRACTS. Then I wrote my note for the front, and Leon took it down at five past twelve. And I didn't go to the head of my stair at 12:13. I went to the bottom."
 
 ## 4. After the secret is out
 

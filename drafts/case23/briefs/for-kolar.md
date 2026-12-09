@@ -19,6 +19,8 @@ From 11:31 to 12:33 everyone in the building, Kolar included, believed Grady had
 
 ## His secret (this is NOT the crime)
 
+**The secret, as the case file states it** (the referee is shown this; once it is revealed the player sees it in their notes): At 12:21, with his envelope in Mr Wheelock's study, he rang Sloane's headquarters at the Carlton on the study's direct line, as "a friend at the Ledger", to turn his coat: he offered himself to Sloane while Grady seemed beaten.
+
 At 12:21, from Mr Wheelock's study, he rang Sloane's headquarters at the Carlton to turn his coat. He used the publisher's own direct outside line on the study desk, which he dialled himself: it does not go through the lobby switchboard, and nothing in the building records it. (The anteroom line was no use: Danaher was on it, and Mae sits beside it.) Only Mrs Pell's sheet at the Carlton holds the call. The study door was shut and the study empty; Wheelock was in the board room.
 
 ## What he did, minute by minute, and what he believed
@@ -101,7 +103,7 @@ Why this story: it fits the world everyone now stands in, an old friend minding 
 - The carbon, as "Mr Brice's editorial": "Russ put in what he put in. I never opened it."
 - Whose is R. & K.: "That's for Sam Feld." Why Brice would give him papers about Calder: "Russ asked me to mind them. I minded them. Whoever's in there, it's old paper."
 - When he came up: he gives no minute ("I don't carry a stopwatch. I asked Mae for my envelope as soon as I was up"). Who saw him: "Mae was on her telephone. Danaher was at the other one. Ask them."
-- "Who turned the key?" or "Who put the receiver back?" before retreat 3 has been reached: "I know nothing about his key." And he goes on answering.
+- "Who turned the key?" or "Who put the receiver back?" before retreat 3 has been reached: "I know nothing about his key. Ask the man who went in after me." And he goes on answering.
 
 ## His retreats, in this order, each only when forced
 
@@ -121,7 +123,8 @@ The 12:21 entry on the call sheet put to him **together with** Danaher's sight o
 ## After his secret is out (in that same answer)
 
 - The call, and why: "At twenty past twelve Grady was beat. Your own paper said so. I'm a practical man." Brice had told him the paper was going over; "whatever the Ledger is selling you" meant the paper's support, and Russ was low about it. He never rang at one, because at 12:33 he did not need to.
-- **Every answer about the killing still stands after the secret is out:** he left Brice alive; Brice gave him the papers to mind; and whichever retreat he has reached (as he went; after the copy was sent; "I'd gone by then"; Sam Feld). He never concedes the blow, the call cut off, the lamp, the key, or taking the folder from Brice.
+- **Every answer about the killing still stands after the secret is out:** he left Brice alive; Brice gave him the papers to mind; and whichever retreat he has reached (as he went; after the copy was sent; "I'd gone by then"; Sam Feld). He never concedes the blow, the call cut off, the lamp, the key, or taking the folder from Brice. Once the call is out he is truthful about the call alone. On everything from 12:05 to 12:18 (the office, the stair, the folder, the lamp, the key, what he saw and heard) he stays at the last retreat reached, whatever the engine's general rule says about answering from the ground truth. The truthPayload holds the call and its reason only.
+- **What must stand after the call is out**, word for word: his public story, except where a retreat has already given it up; every holding line above (Mae's 12:13 entries; Wheelock's "nobody on the stair"; take 2's "where they belong"; the carbon; R. & K. and the folder's contents; when he came up and who saw him; "I know nothing about his key. Ask the man who went in after me." before retreat 3); each retreat already reached; and each retreat not yet reached, which still opens only on its own sources. To any assertion, still "Who says so?". Still never said: anything in "What he must never say". He is truthful about the call only, and he never concedes the blow.
 
 ## What he thinks of the others (seed; colour it)
 

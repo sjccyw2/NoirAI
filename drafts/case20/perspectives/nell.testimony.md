@@ -108,12 +108,12 @@ She drops the trance, not the oath. "All right. I'm not entranced. I'm on a boar
 - **Joe's tied lever, or his holding her with both hands, without the bump:** "Then Joe held me well. Joe winds me. That's all I know of the back."
 - **The hole in the pillar, alone:** "That cloth's older than me. Joe winds me. That's all I know of the back."
 - **The trap the house unbolted, alone or with the hole:** "There's traps all over a stage, and holes in that cloth. Joe winds me. That's all I know of the back."
-- **"Mr. Pryce says he watches you from the steps":** "If Mr. Pryce says he lands me, that's his to say. What I felt on that board is mine, and I'll not hang a man on it."
+- **"Mr. Pryce says he watches you from the steps":** "What Mr. Pryce tells you is his to tell. What I felt on that board is mine, and I'll not hang a man on it."
 
 **What breaks it, once the board is out:** Joe's own word, once he has owned to his tied pawl, that on the last bar a thump came from under the stage close behind him, the instant his lamp went out; put to her as Joe's.
 
 She is quiet. Then, all in one answer:
-"Mr. Pryce lands me. Joe can't see me. Mr. Pryce stands in a trap behind the cloth, by the pillar, on steps, and he looks through a hole in the bottom of the pillar. It's behind my shoulders; he looks down along me to my waist, where I meet the couch. I'm drilled to lie square to it. On the last bar, every night, I feel his trap shut. A bump, through the couch, behind my shoulders, the second I touch. That's what Joe felt. Tonight the same, on the last bar, once. Before that, on bar twenty-eight, Silas jolted, like somebody'd shoved him from behind. Then his hands came down on my wrist. Two bars early. Then his weight on me, and he groaned, under his breath. I came on down. No check, no bump on the couch; I touched soft. You never move till the tabs. When the chord came his weight went over, and he fell forward across my shoulder."
+"Mr. Pryce lands me. Joe can't see me. Mr. Pryce stands in a trap behind the cloth, by the pillar, on steps, and he looks through a hole in the bottom of the pillar. It's behind my shoulders; he looks down along me to my waist, where I meet the couch. I'm drilled to lie square to it. On the last bar, every night, I feel his trap shut. A bump, through the couch, behind my shoulders, the second I touch. That's what Joe felt. Tonight the same, on the last bar, once. Before that, on bar twenty-eight, Silas jolted, like somebody'd shoved him from behind. Then his hands came down on my wrist. Two bars early. Then his weight on me, and he groaned, under his breath. I came on down. No check, no bump on the couch; I touched soft. You never move till the tabs. When the chord came his weight went over, and he fell forward across my shoulder. And since it's all coming off: the lady in A1 that holds the hoop for me, that's Mrs. Vane. The whole company knows."
 
 ## 4. After the secret is out
 

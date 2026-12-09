@@ -23,7 +23,7 @@ The state of things at 11:40: a constable on the prompt door, which nobody has o
 
 5. **The couch.** Under the valance, a padded board with a steel socket, the pin beside it. The Professor's painted mark behind the scroll head, 14 in from the cloth.
 
-6. **The clicking.** Hargreaves's note of 7:25, exactly:
+6. **The clicking.** Hargreaves's note of 7:25:
    > Stage Manager. Please tell Prof. Vane's people the machine in the Levitation is heard all over the circle. It must be stopped for the second house. H.H.
 
    Rudd kept the note on his desk after showing it to the company's man, and gave it to the sergeant. With Hargreaves's and Ethel Brierley's statements: a circle patron complained of a "clicking machine" in the silent rise at the first house; Saturday's circle is full and quiet, weeknights it is not. Ethel: clicking in the rise at the first house; none at the second.
@@ -41,18 +41,16 @@ The state of things at 11:40: a constable on the prompt door, which nobody has o
    - *Billy Ashworth, OP hand:* "Mr. Dacre stands by me for the Levitation every night, watching like a cat." Tonight, until the tabs.
 
 10. **Papers.**
-    - The stage-door book: "Mr. Kershaw for Prof. Vane 4.0, out 4.15"; "Mr. Pryce out 7.30, in 8.35"; no other caller. (No stranger after 4:15.)
+    - The stage-door book: "Mr. Kershaw for Prof. Vane 4.0, out 4.15"; "Mr. Pryce out 7.30, in 8.35"; no other caller.
     - Kershaw's card, found by the sergeant in Vane's stage waistcoat: "S. Kershaw. Moss & Abel. Bills of Sale. Deansgate, Manchester." On the back, in Vane's hand: "Burnley. Mon. Supt."
     - The box-office plan of the stalls, with A1 marked "Co."
 
 ## Held for the partner (Conan)
 
-These are not exhibits. Conan holds them and gives each when the detective asks the question beside it.
-
 | # | Asked | What Conan gives |
 |---|---|---|
-| H1 | About the traps, or the floor behind the cloth. | Dobson's line, exactly: "The company had the upstage trap by the OP pillar unbolted on Monday. Their business." |
-| H1, further | Which trap Coates and Dobson heard shut near the end, or when exactly. | Dobson, exactly: "Couldn't tell you which, from the door. Their traps knock about under there all evening. One went near the end, same as most nights. Ask the company." Coates says the same. Neither can put it to a bar, or before or after the chord. |
+| H1 | About the traps, or the floor behind the cloth. | Dobson: "The company had the upstage trap by the OP pillar unbolted on Monday. Their business." |
+| H1, further | Which trap Coates and Dobson heard shut near the end, or when. | Dobson: "Couldn't tell you which, from the door. Their traps knock about under there all evening. One went near the end, same as most nights. Ask the company." Coates says the same. |
 | H2 | About the trap by the OP pillar, or what is under it. | "It lifts from below. Under it, fixed wooden steps with a hand-rail go down into the company's trap room. A man on those steps has his head and shoulders above the stage, and his eye comes level with that hole in the pillar. There's a brass push on the head of the steps, at the right hand, and an iron ring on the underside of the trap to pull it shut. Both have a brown smear on them. Dr. Lund wet his handkerchief and tried each: pink, both." |
 | H3 | About Mr. Pryce's clothes or hands. | "Mr. Pryce's dustcoat is brown drill. There's a darker mark on the right cuff, on the inside. Dr. Lund's wet handkerchief came away pink from it. No cut or graze on either of his hands." |
 | H4 | Who puts out the lamp, or where the lamp's lead goes beyond the junction box. | The lead goes on from the junction box down through the floor, along the joists, into the company's trap room. |
@@ -60,5 +58,5 @@ These are not exhibits. Conan holds them and gives each when the detective asks 
 | H6 | About Kershaw, his card, or the 4:00 caller in the stage-door book. | "A bills-of-sale man from Manchester. He called on the Professor at four and left at a quarter past. That's all we have of him." |
 | H7 | About marks on the rope, or whether a lifter could land her by a mark. | Hemp line stretches with the damp, so a lifter cannot trust a mark on his rope. |
 | H8 | About the house: boxes, a gallery, or where else the stage can be seen from. | There are no boxes and no gallery. |
-| H9 | Who works the lamp, whether the prompt desk has a switch for it, or what Mr. Rudd says of the lamp. | Rudd, exactly: "No switch at my desk for their lamp. Their man asked me for nothing on Monday." And: nobody but Rudd was in the prompt corner during the act. |
-| H10 | When Mr. Pryce came out of the trap room or washed, or when Rudd shouted down. | Coates puts it at about twenty-five seconds before Rudd's shout, while the house was still clapping: Pryce came out and rinsed his hands then. Rudd's clock has the shout at 9:46:20, so the washing was at about 9:45:55. |
+| H9 | Who works the lamp, whether the prompt desk has a switch for it, or what Mr. Rudd says of the lamp. | Rudd: "No switch at my desk for their lamp. Their man asked me for nothing on Monday." And: nobody but Rudd was in the prompt corner during the act. |
+| H10 | When Mr. Pryce came out of the trap room or washed. | Coates saw Mr. Pryce rinsing his hands at the tap "about the end of the act". He did not time it. |

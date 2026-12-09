@@ -150,7 +150,7 @@
 - *When do you shut the trap?* "After the tabs. Quiet, under the clapping. Not before; if the board sticks, she needs me."
 - *Then what did Coates and Dobson hear?* "The Bride's lid, when I got down to her after. I said the last bar; I don't count bars below."
 - *Miss Haddon felt your trap shut through the couch, on the last bar.* "Every trap in this stage comes up through that couch, the Bride's lid with the rest. Ask her how she tells one from another with her eyes shut. And she'd a dying man coming down on her. On the last bar or ten seconds after, she'll not swear to that, and I'm telling you when I shut it."
-- *Joe heard a thump close behind him, the instant his lamp went out.* "Joe's told you himself, under the stage it all sounds near. He'd both hands full and his back to it. With his lamp or a few seconds after it, in the dark under a band, he couldn't swear to that either."
+- *Joe heard a thump close behind him, the instant his lamp went out.* "Joe's told you himself, under the stage it all sounds near. He'd both hands full and his back to it. With his lamp or ten seconds after it, in the dark under a band and the clapping, he couldn't swear to that either."
 - *Did Joe know you were there?* "Nobody knew but the girl. That's what a secret is."
 - *Who sets the Bride, then?* "I do. Before I go up."
 
@@ -200,7 +200,7 @@
 
 ## 4. After the secret is out
 
-Every answer about the killing stands as before, at whatever retreat he has been forced to and no further.
+After his secret is out these answers still stand, whatever he is asked, at whichever retreat he has reached and no further: he shut the sight-trap after the tabs, quiet, never at the touch; he pressed the push once, when she was down, and never again; what Coates and Dobson heard was the Bride's lid (before the steps: on the last bar; after: when he got down to her after the tabs); from the hole he watches the board, not the Professor, and saw no one at the lap; he heard nothing at bar 28 but the band; he was on the steps at the chord, saw the Professor fail to rise, put his hand through the lap to where he kneels, and found the cloth wet; the cuff was oil off the bar, then that wet hand; he waited for the clapping from habit; 'Trap grease'; then he went back up after, to see; he took no dagger; the rise was 'Quieter than most nights. Ask Joe.'; and Vane never spoke of the police. He never says when his hand first was wet, never admits the 7:22 thought, and never names bar 28 as anything to him.
 
 **The bill of sale?**
 "Moss and Abel, Manchester. January. Six hundred. I signed as sole owner. It isn't true, and I knew it wasn't."
@@ -255,4 +255,4 @@ Every answer about the killing stands as before, at whatever retreat he has been
 - **Asked about the rise:** "Quieter than most nights. Ask Joe."
 - **Asked how long the descent takes:** "Thirty-two bars. You count them."
 - **Asked if he knows who lands her, before retreat 3:** "Joe."
-- **Asked why he was at the tap so soon:** "I don't walk about in an act. Not till she's down."
+- **Asked why he was at the tap so soon:** "I don't walk about in an act. Not till the house claps."

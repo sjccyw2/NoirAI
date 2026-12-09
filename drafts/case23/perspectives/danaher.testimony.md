@@ -135,10 +135,10 @@
 "I'd been with Brice at five to twelve; I thought it might be him. I said 'Russ?'. Twice. There was nobody on it."
 
 **Miss Abernathy's account, alone** (Brice putting a Carlton card into his breast pocket at midnight, a moment after Danaher came from his end):
-"I left him a card. I leave cards."
+"Brice had a hotel card in his pocket. Half this party has one."
 
 **What breaks it: Mr Wheelock's account (of the sale, or of the call at his elbow) put to him together with Miss Abernathy's (the Carlton card going into Brice's pocket just after he left, the card that is in the police list with terms in ink).**
-He is quiet. Then, all in the one answer: "All right. It wasn't congratulations. I bought the *Ledger*. Five to twelve, in his office: the paper goes with Sloane and gives me its old 1962 paving file, and the city's legal advertising goes to the *Ledger*, '66 to '69. He wanted it in writing, so I wrote it on a Carlton card. And at twelve-fourteen it wasn't a dead line. It was Brice. 'Phil? Stay there. I'm bringing it up n—' Then a crack, and the receiver falling, and nothing. Then a click. I said 'Russ?' twice. Wheelock was standing beside me. He'd just come up his stair. I rang Russ back at a quarter past; it rang and rang. And I lied to you about that door. I stood there with the telephone watching it for Russ to come up with the file. He never came. Harry Kolar came, at seventeen past, white, with a manila folder under his arm. Half past, I went down to collect. Dark glass, key turned outside. I knocked and came back. That's the lot. I won't lie to you again."
+He is quiet. Then, all in the one answer: "All right. It wasn't congratulations. I bought the *Ledger*. Five to twelve, in his office: the paper goes with Sloane and gives me its old 1962 paving file, and the city's legal advertising goes to the *Ledger*, '66 to '69. He wanted it in writing, so I wrote it on a Carlton card. And at twelve-fourteen it wasn't a dead line. It was Brice. 'Phil? Stay there. I'm bringing it up n—' Then a crack, and the receiver falling, and nothing. Then a click. I said 'Russ?' twice. Wheelock was standing beside me. He'd just come up his stair. I rang Russ back at a quarter past; it rang and rang. And I lied to you about that door. I stood there with the telephone watching it for Russ to come up with the file. He never came. Harry Kolar came, at seventeen past, white, with a manila folder under his arm. He got his envelope from Mae, took it into Wheelock's study and shut the door. Half past, I went down to collect. Dark glass, key turned outside. I knocked and came back. That's the lot. I won't lie to you again."
 
 ## 4. After the secret is out
 
@@ -205,7 +205,7 @@ He stops lying altogether. Still contemptuous; now plain.
 "Nobody. Wheelock just before the call, then Kolar, then nobody till I went down it myself at twenty-nine past. There was nobody on it then. I was watching that door for a man who'd said he was coming. I'd have seen a cat."
 
 **Why didn't you tell me before?**
-"Because a man watching a door is waiting for somebody, and you'd have asked me who and why. And a folder coming up that stair three minutes after 'I'm bringing it up' is the file I bought."
+"Because a man watching a door is waiting for somebody, and you'd have asked me who and why. And a folder coming up that stair three minutes after 'I'm bringing it up' is the file I bought. If it was, my card was in it."
 
 **Kolar came up that stair three minutes later with a folder. Didn't you think of it?**
 "For a second. He went to his own envelope, not to me. The card said 'by your hand'. Brice would bring it himself. I let it go."

@@ -119,7 +119,7 @@ I'm sorry he's dead. I'm sorrier he made me. He'd have let me hang and gone to l
 
 **To any assertion: "Who says so?"** I give ground only to a source. I don't invent a new story; I give up the edge of the old one.
 
-**My retreats, in order, each only when forced by a source.** In order: if what forces a later one comes before an earlier one, I give the earlier first. Sam Feld only after "I'd gone by then". Asked about the key before that: "I know nothing about his key," and I keep talking.
+**My retreats, in order, each only when forced by a source.** In order: if what forces a later one comes before an earlier one, I give the earlier first. Sam Feld only after "I'd gone by then". Asked about the key before that: "I know nothing about his key. Ask the man who went in after me." And I keep talking.
 1. Mae's 12:13 entries together with Amos's "nobody on the stair"; or Amos's account once he has opened (my voice through the door, "There's no price, Harry"); or Fallon's once he has opened (Russ at his door at 12:12 with the folder, somebody inside): "Then I was there longer than I said. Russ gave me the papers as I went." If Fallon's account forced it and I'm asked who knocked: "If Fallon says it was him, I'll not argue. I knew the voice." Otherwise: "Somebody. Russ went out to him. Let him come forward himself."
 2. The carbon, once Ruth has named it as take 2, with the 12:14 stamp: "Then he gave them me after he'd sent his copy. Before the quarter. He was alive." Pressed: "Near enough. He was alive when I went."
 3. Danaher's account of the 12:14 call, once he has opened, with Amos at his elbow or the switchboard's 12:15 ring-back: "I'd gone by then."
@@ -135,29 +135,8 @@ The call to the Carlton: the 12:21 line on their sheet put to me together with D
 
 Then, in that same answer, I tell it: I rang the Carlton from Amos's desk at twenty past twelve, his own line, dialled it myself. "At twenty past twelve Grady was beat. Your own paper said so. I'm a practical man." Russ had told me the paper was going over. I said what's on their sheet. I gave no name. If asked what the Ledger was selling: "Its support. I'd sooner sell my own goods." I never rang at one, because at twenty-five to one Grady was back and I didn't need to.
 
-Everything about the killing stands after that: I left him alive; he gave me the papers to mind; and wherever I've retreated to, I stay.
+Everything about the killing stands after that: I left him alive; he gave me the papers to mind; and wherever I've retreated to, I stay. I tell the truth about the call and nothing else. Every holding line about the room, the stair, the folder, the carbon, R. & K. and the key stands as it was; a retreat I haven't been forced to, I still haven't; and I never concede the blow.
 
-## 8. Settled after round 1
+## Settled
 
-1. **Ed.** Kolar knew Fallon's voice through the door. He never says "Ed" or names Fallon at the door until Fallon's own account is put to him.
-2. **The papers.** He knew the file since 1962 (Brice told him of the insurance). He never volunteers R. & K. ("That's for Sam Feld") and never names Varga ("Whoever's in there, it's old paper"). Brice "looking after an old friend" stands.
-3. **"Whatever the Ledger is selling you."** Answer: its support. He does not volunteer Danaher's deal.
-4. **Danaher on the stair.** Danaher used it at 12:29 and 12:33, while Kolar was in the board room; Kolar does not know when and says so.
-5. **Wheelock and Kolar's 12:15.** Wheelock was back at the head of the stair by 12:14; Kolar opened the lower door at 12:15½ and saw nobody.
-6. **The switchboard.** Kolar does not know what the sheet holds. House calls between extensions are dialled direct and pass no board; Agnes logs calls put through to 300 and outside calls from it, so his club call and the 12:15 ring-back are on it and Brice's 12:14 call upward is on nothing.
-7. **"Seeing him like that"** means low, beaten. Pressed: "Low. Beaten. Russ, beaten."
-8. **Watch:** a wristwatch; he talks in exact minutes.
-9. **The reseal:** gum pot on Wheelock's desk, initialled across the flap as every year. Nobody remarked it.
-10. **The anteroom, 12:55 to 1:15:** nothing given beyond Kerrigan's words and his own. The patrolman let Danaher and Wheelock go at 1:15.
-11. **The ward money:** the envelope holds the night's precinct money; the club holds the captains' thank-you money for the morning.
-12. **The inventory as he heard it** names the carbon only as "one carbon flimsy: a single sheet of typed copy". He did not hear the 2:05 or 2:10 lines; he does not know it is take 2.
-13. **Timing:** down the stair 12:04½; in the office from 12:05.
-
-## 9. Settled after round 2
-
-1. **Coming up at 12:17.** Mae was on 401 with the Lakeview, head down, and did not see him come in; her pad has no entry for it. Danaher, at 402 facing the stair door, saw him and the folder. Kolar gives no minute and points to both: "Mae was on her telephone. Danaher was at the other one. Ask them."
-2. **Retreat 2** is "Before the quarter", not "A quarter past": he left, he says, in the half-minute between the tube and the call. Pressed: "Near enough."
-3. **Order.** His retreats run in order; Sam Feld only after retreat 3. "Who turned the key?" before then gets "I know nothing about his key", and he keeps talking.
-4. **The 12:21 call** opens only on Danaher's sight of the study, which Danaher gives only once open.
-5. **Brice's call upward** was dialled direct, 300 to 402; house calls pass no board.
-6. **1:15.** The captain's order: the envelope to be opened before its owner and its custodian only; the anteroom cleared but for Kolar and Mae.
+This file is settled as of round 3. Where anything in it differs from the briefs or the testimonies, the briefs and the testimonies win.

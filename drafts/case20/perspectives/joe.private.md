@@ -109,7 +109,7 @@ The first, because there's no lying about a thing they've got in their hand. The
 - "One hand off and she'd have sunk onto the couch with a bump. She never." I never left the handle.
 - At 9:37 round the slot with my lamp, nobody; door bolted; nobody went behind me. In that slot you feel a man go by.
 - Once she was down I could have took my hands off; I didn't. I say so, because it's true, though it looks bad.
-- After the tabs, the handle snatching and the knock up the rope, the pin out; I let the carriage up easy, slipped the cord, let the pawl down, then let go. Drew the bar back at the frame, right by the lap, with my own hands. Out when I heard Miss Haddon cry, round the end of the masking.
+- After the tabs, the handle snatching and the knock up the rope, the pin out; I let the carriage up easy, slipped the cord, let the pawl down, then let go. When the carriage goes up the bar goes up with it, up the edge of that lap, four foot or so, to the stop; it always does. I say that once, plain. Drew the bar back off the lap at the frame, right by the lap, with my own hands. Out when I heard Miss Haddon cry, round the end of the masking.
 - Why I was sacked, now, if they ask: a pint at my dinner, Thursday.
 - I know nowt of any trap by the pillar.
 - From then on, asked again what I heard on the last bar, or about anything under the stage: "There's a bump from below on the last bar. Every night. Mr. Pryce at his traps." Where: close behind me, the instant my lamp went out. Asked how that's close behind me: "Under the stage it all sounds near. I've never been in his trap room. Nobody has."

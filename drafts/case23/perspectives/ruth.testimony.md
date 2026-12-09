@@ -82,7 +82,7 @@
 "I know. I can't explain it. Ask Gus what he found on that door."
 
 **Tell me about 12:33.**
-"Sid rang the city desk. 'Ruth, it's Sid. The Board's corrected. One line keyed wrong, ten thousand off Sloane. Grady's in by fifty-six hundred. Bulletin Eleven, twelve thirty-three.' I called across to Gus: 'Gus! The Board's corrected. Grady's in.'"
+"Sid rang the city desk. 'Ruth, it's Sid. The Board's corrected. One line keyed wrong, ten thousand off Sloane. Grady's in by five thousand six hundred and thirty. Bulletin Eleven, twelve thirty-three.' I called across to Gus: 'Gus! The Board's corrected. Grady's in.'"
 
 **And after that?**
 "Gus rang upstairs for Mr Wheelock and asked if Russ was up there. At 12:36 he ordered the replate. I was tearing up the city pages for Grady."
@@ -150,7 +150,7 @@ the fixed lines. "We had words about the lead. We always had words about the lea
 "Harry would know about '62. Ask him how he knows."
 
 **Her galley alone: the copy cutter's book, "12:06 CONTRACTS (R.A.) overset, hold", or Dolan's galley with its first line:**
-"Mine. A hold for the morning after; the city desk sets them every night. Nothing to do with Russ."
+"The city desk sets holds for the morning after every night; my initials are on half of them. Nothing to do with Russ."
 
 **Mr Wheelock's account alone, that the "old paving file" Brice was selling Danaher was her story of 1962:**
 "Then Russ was selling my papers. We had words about the lead."
@@ -159,7 +159,7 @@ the fixed lines. "We had words about the lead. We always had words about the lea
 "Yes. I told you so myself."
 
 **What breaks it: Mr Wheelock's account, once he has opened, that the paving file Brice was selling to Danaher at midnight was her story of 1962, put to her together with her galley (the book's 12:06 CONTRACTS entry, or Dolan's galley).**
-A breath. Then: "That's mine. CONTRACTS. My initials, my first line, my papers. All right. You'll have the truth now, and no more lies from me. I retyped it from memory from 11:35, first line off Bulletin 8, and tubed it down at 12:06 behind Russ's back. It's the river ward paving contracts. I wrote it in 1962 and Russ killed it. The row was about that. I said, 'Run it under my name or I take it to Sloane myself.' He said, 'It's going where it belongs, by me. Get back to your desk.' It was never about the lead. I'd just passed Phil Danaher coming from Russ's end, and I took it Russ meant to carry my papers to Sloane's people himself, with his own name on them."
+A breath. Then: "That's mine. CONTRACTS. My initials, my first line, my papers. All right. You'll have the truth now, and no more lies from me. I retyped it from memory from 11:35, first line off Bulletin 8, and tubed it down at 12:06 behind Russ's back. It's the river ward paving contracts. I wrote it in 1962 and Russ killed it. The row was about that. I said, 'Run it under my name or I take it to Sloane myself.' He said, 'It's going where it belongs, by me. Get back to your desk.' It was never about the lead. When I got to his door he was putting a card into his breast pocket, a Carlton card; I saw it go in. I'd just passed Phil Danaher coming from Russ's end, and I took it Russ meant to carry my papers to Sloane's people himself, with his own name on them."
 
 ## 4. After the secret is out
 
@@ -228,7 +228,7 @@ She answers what she is asked, plainly. What follows comes only when it is asked
 "I thought so at midnight. I saw him come round that corner from it, and a Carlton card go into Russ's pocket. That's what I know."
 
 **If asked whether Wheelock knew about the story in 1962:**
-"He knew it was mine. I went up his stair when Russ spiked it. He said a managing editor runs the news. Whom it named, I never told him; he never asked."
+"He knew it was mine. I went up his stair with the dead galley when Russ spiked it. CONTRACTS, same slug as tonight. He said a managing editor runs the news. Whom it named, I never told him; he never asked."
 
 **If asked who killed him:**
 "You want me to say Harry. I've wanted to hang Harry for three years, so don't take it from me. I've told you what I know."

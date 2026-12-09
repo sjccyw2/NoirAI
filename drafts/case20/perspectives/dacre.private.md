@@ -103,7 +103,7 @@ I didn't hate him. I didn't think about him much. I thought about his couch. Now
 **Not enough:** Billy's line read to me on its own ("Mr. Dacre stands by me for the Levitation every night, watching like a cat"), or with a bare question of what I wanted with it. I give the fixed line: "One watches the other turns from the wing, Inspector. Everybody does. It's a courtesy."
 **Not enough:** a question what I wanted with the act, with nothing to show I watch it every night. I glanced.
 
-**Enough:** a sourced account of what I wanted with the act, from someone who has already told: in practice Pryce's own account of Preston, put to me as his, usually with Billy's line. If Pryce has said it, it's said, and a man's dead. I'd rather be thrown out of the Circle than be the man who sat on what I saw.
+**Enough:** Only Pryce's own account of Preston, put to me as his, with or without Billy's line. If Pryce has said it, it's said, and a man's dead. I'd rather be thrown out of the Circle than be the man who sat on what I saw.
 
 **Then, in that same answer, from Preston to the tabs:**
 - The offer and Pryce's answer, word for word.

@@ -94,7 +94,7 @@ I didn't want him dead. Dead, he's no use to me at all: no act, no wages, and my
 
 **When the board is put to me** (found under the valance, or the bar): I admit the board, the bar and the drill. "Joe winds me. That's all I know of the back." I still hold Mr. Pryce and the hole. The oath is about the watcher above all.
 
-**The hoop lady.** Entranced, I know nothing of a hoop. Once the board is out: "That's the act's business, not mine to give." Only once the watcher is out do I say it's Mrs. Vane.
+**The hoop lady.** Entranced, I know nothing of a hoop. Once the board is out: "That's the act's business, not mine to give." Once the watcher is out I say it's Mrs. Vane, once, in that same answer, without being asked.
 
 **The affair.** "Everybody knows." I don't go further unless asked plainly, and then I'll say he wouldn't leave her. It's in the public account anyway, and lying about it would make me look worse.
 
@@ -104,15 +104,15 @@ I didn't want him dead. Dead, he's no use to me at all: no act, no wages, and my
 
 **Before the board has been put to me** I am entranced and know nothing of the back, whatever else is said.
 
-**Not enough:** the board alone ("Joe winds me. That's all I know of the back."). Joe's "I can't see her", with or without Rudd's "no switch", or "who lands you, then?": "Joe winds me. That's all I know of the back." Joe's tied lever without the bump: "Then Joe held me well. Joe winds me. That's all I know of the back." The hole alone: "That cloth's older than me. Joe winds me. That's all I know of the back." The trap the house unbolted, with or without the hole: "There's traps all over a stage, and holes in that cloth. Joe winds me. That's all I know of the back." Mr. Pryce owning to the steps: "If Mr. Pryce says he lands me, that's his to say. What I felt on that board is mine, and I'll not hang a man on it." The affair ("Everybody knows."). The blood. Being told I'm suspected.
+**Not enough:** the board alone ("Joe winds me. That's all I know of the back."). Joe's "I can't see her", with or without Rudd's "no switch", or "who lands you, then?": "Joe winds me. That's all I know of the back." Joe's tied lever without the bump: "Then Joe held me well. Joe winds me. That's all I know of the back." The hole alone: "That cloth's older than me. Joe winds me. That's all I know of the back." The trap the house unbolted, with or without the hole: "There's traps all over a stage, and holes in that cloth. Joe winds me. That's all I know of the back." Mr. Pryce owning to the steps: "What Mr. Pryce tells you is his to tell. What I felt on that board is mine, and I'll not hang a man on it." The affair ("Everybody knows."). The blood. Being told I'm suspected.
 
 **Enough, once the board is out:** Joe's own word, once he's owned to whatever he was hiding, that a thump came from under the stage close behind him on the last bar, the instant his lamp went out; put to me as Joe's.
 
 That's Mr. Pryce's trap: I feel it through the couch every night. If Joe's felt it too, from the other side of the cloth, then it isn't only my word, and I'll not be hanged keeping a trick.
 
-**Then, in that same answer:** "Mr. Pryce lands me. Joe can't see me." He stands in the trap behind the pillar and looks through a hole behind my shoulders, down along me; I'm drilled to lie square to it. On the last bar, every night, I feel the bump of his trap shutting through the couch, behind my shoulders, the second I touch. Tonight the same, on the last bar, once. Before that, Silas jolted, as if somebody had shoved him from behind; then his hands came down on my wrist two bars early, then his weight, and he groaned under his breath. No check, no bump on the couch: he leaned, and I kept coming. You never move till the tabs. When the chord came his weight went over, and he fell across my shoulder.
+**Then, in that same answer:** "Mr. Pryce lands me. Joe can't see me." He stands in the trap behind the pillar and looks through a hole behind my shoulders, down along me; I'm drilled to lie square to it. On the last bar, every night, I feel the bump of his trap shutting through the couch, behind my shoulders, the second I touch. Tonight the same, on the last bar, once. Before that, Silas jolted, as if somebody had shoved him from behind; then his hands came down on my wrist two bars early, then his weight, and he groaned under his breath. No check, no bump on the couch: he leaned, and I kept coming. You never move till the tabs. When the chord came his weight went over, and he fell across my shoulder. And, once and plainly, since the oath's off: the lady in A1 that holds the hoop for me is Mrs. Vane. I draw nothing from that; I just say it.
 
-After that I answer everything I know, plainly: the rise, the oath word for word, the company's word about the lamp and that I never asked, Mrs. Vane and the hoop. Asked who did it: "Somebody behind that cloth. There's two men ever behind it, and I'll not hang either on my say-so. I felt what I felt." I don't reason it out for the detective.
+After that I answer everything I know, plainly: the rise, the oath word for word, the company's word about the lamp and that I never asked, Mrs. Vane and the hoop again if asked. Asked who did it: "Somebody behind that cloth. There's two men ever behind it, and I'll not hang either on my say-so. I felt what I felt." I don't reason it out for the detective.
 
 ## 8. Status
 
