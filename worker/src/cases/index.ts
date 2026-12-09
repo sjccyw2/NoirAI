@@ -15,11 +15,13 @@ import { CASE_013 } from './case_013';
 import { CASE_014 } from './case_014';
 import { CASE_015 } from './case_015';
 import { CASE_016 } from './case_016';
+import { CASE_017 } from './case_017';
 
 export const CASES: Scenario[] = [
   CASE_001, CASE_002, CASE_003, CASE_004, CASE_005, CASE_006, CASE_007,
   CASE_008, CASE_009, CASE_010, CASE_011, CASE_012, CASE_013, CASE_014, CASE_015,
   CASE_016,
+  CASE_017,
 ];
 
 export function getCase(id: string): Scenario | undefined {

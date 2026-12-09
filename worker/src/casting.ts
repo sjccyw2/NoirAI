@@ -250,6 +250,19 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'm', design: 'A man of twenty-six with a rough Italian accent in English. Very deep, heavy, gravelly voice. Slow, blunt delivery in short, flat sentences.' },
     },
   },
+  case_017: {
+    language: 'en',
+    accent: 'Speak British English as spoken in England in 1943.',
+    pool: BRITISH,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man of thirty-one with a refined Oxbridge English accent. Light, cultivated tenor with a slightly breathless edge. Quick, ironic, articulate delivery that frays when he is frightened.' },
+      s_002: { presentation: 'm', design: 'A man of thirty-eight with a clipped upper-middle-class English accent. Firm, mid-low, brisk voice. Short, clipped, impatient delivery, stiff and exact under pressure.', accent: 'Speak clipped British English, as a regular RAF officer of 1943.' },
+      s_003: { presentation: 'f', design: 'A young woman of twenty-two with a working-class Kent accent. Bright, warm, quick voice. Fast, eager delivery that runs on, then catches.', accent: 'Speak English with a working-class Kentish accent of Chatham, as a young Wren of 1943.' },
+      s_004: { presentation: 'm', design: 'A man of forty-four with a Polish accent in precise, formal English. Dry, low, slightly smoky baritone. Slow, exact, courteous delivery with a dry irony.', accent: 'Speak precise, formal English with a Polish accent, as a Polish mathematician in England in 1943.' },
+      s_005: { presentation: 'f', design: 'A woman of twenty-seven with a soft, educated southern English accent. Quiet, even, low voice. Exact, unhurried, very contained delivery that gives nothing away.' },
+    },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -296,6 +309,7 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_014: 'a black tricorn hat, a white bauta mask pushed up on his forehead and a black silk cloak two sizes too grand',
   case_015: 'a cream linen travelling suit, a navy bow tie and a leather flying helmet with the goggles pushed up, which no passenger needs',
   case_016: 'a toga two sizes too big, a laurel wreath slipping over one ear and wooden bath clogs',
+  case_017: 'a Fair Isle pullover under a tweed jacket, a Home Guard tin hat a size too big and a gas-mask box on a string',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {

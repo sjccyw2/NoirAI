@@ -45,12 +45,12 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
     {
       image: 'open/01-hut.png',
       caption: 'Station K. Hut 9. November 1943.',
-      say: 'England, November nineteen forty-three. In a wooden hut on a country estate, people work through the night at things they may never speak of. Not even to the next room.',
+      say: 'England, November nineteen forty-three. In a wooden hut on a country estate, people work all night at things they may never speak of. Not even to the next room.',
     },
     {
       image: 'open/02-pike.png',
       caption: 'Dr. Ambrose Pike, head of Hut 9.',
-      say: 'Dr. Ambrose Pike, a Cambridge mathematician, ran Hut 9. All night he worked at the machine on his desk, between the slips the runner brought him.',
+      say: 'Dr. Ambrose Pike, a Cambridge mathematician, ran Hut 9. All night he worked at the machine on his desk.',
     },
     {
       image: 'lineup',
@@ -60,17 +60,17 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
     {
       image: 'open/04-scream.png',
       caption: 'Eighteen minutes to four. A scream.',
-      say: 'At eighteen minutes to four the runner screamed. Dr. Pike lay over his machine, struck once on the back of the head. The poker stood in the coals of the corridor stove.',
+      say: 'At eighteen minutes to four the runner screamed. Dr. Pike lay over his machine, struck once from behind. The poker stood in the coals of the corridor stove.',
     },
     {
       image: 'open/05-strip.png',
       caption: 'Under his hand, a strip of tape.',
-      say: "Under the fingers of his right hand lay a strip of paper tape with five letters on it. L. I. S. L. E. The Squadron Leader read it aloud: 'Lisle. He's typed the man's name.'",
+      say: "Under his right hand lay a strip of paper tape with five letters. L. I. S. L. E. The Squadron Leader read it aloud: 'Lisle. He's typed the man's name.'",
     },
     {
       image: 'open/06-telephone.png',
       caption: 'Eight o\'clock. London.',
-      say: 'At eight o\'clock the Commander must telephone London and name a man. Before he does, he wants each of the five questioned.',
+      say: 'At eight the Commander must telephone London and name a man. First, he wants each of the five questioned.',
     },
     {
       image: 'lineup',
@@ -94,7 +94,7 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
         yaw: 0,
         pitch: 0,
         label: 'Dr. Pike at his desk',
-        line: "Dr. Pike, boss, pitched over his machine, head and left forearm on the keys. One blow to the base of the skull. His cup's on its side by his left elbow, the tea dried brown across that side. His right hand's half-curled at the machine's mouth.",
+        line: "Dr. Pike, boss, pitched over his machine, head and left forearm on the keys. One blow to the base of the skull. His cup's on its side by his left elbow, tea dried brown across that side. His right hand's at the machine's mouth.",
         photo: 'scene/clue-1.png',
       },
       {
@@ -153,7 +153,7 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
         yaw: 0,
         pitch: 0,
         label: 'Clipped papers',
-        line: "Three copies of one decrypt, boss, clipped together right of the machine, each headed 'Trans. J.L.': 1 of 3 signals, 2 registry, 3 translator's file. Word for word the same but one comma: struck out in pencil on 1 and 2; on 3 ringed, a cross in the margin.",
+        line: "Three copies of one decrypt, boss, clipped together, each headed 'Trans. J.L.': signals, registry, translator's file. Word for word the same but one comma: struck out in pencil on copies 1 and 2; on copy 3 ringed, with a cross in the margin.",
         photo: 'scene/clue-9.png',
       },
       {
@@ -191,22 +191,22 @@ The Squadron Leader's report to the Commander says that Dr. Pike was struck from
       {
         image: 'finale/h9tlw-2.png',
         caption: 'It goes as written.',
-        say: "At seventeen minutes past three she laid his answer to the Admiralty by his cup. 'My brother was in Pelham.' He did not turn. 'I should do the same tomorrow. It goes as written.'",
+        say: "At 3:17 she laid his answer to the Admiralty by his cup. 'My brother was in Pelham.' He did not turn. 'I should do the same tomorrow. It goes as written.'",
       },
       {
         image: 'finale/h9tlw-3.png',
         caption: 'The poker from the stove.',
-        say: 'She took the poker from its hook and struck once. His cup went over, and the tea ran under a corner of his sheet. She took the sheet up.',
+        say: 'She took the poker from its hook and struck once. His cup went over; the tea ran under a corner of his sheet. She took it up.',
       },
       {
         image: 'finale/h9tlw-4.png',
         caption: 'Five letters, on her own machine.',
-        say: 'She had heard every word through the wall at half past two. On her own teleprinter, line switched off, she typed LISLE, laid it under his hand, and burned his tape.',
+        say: 'She had heard every word through the wall at half past two. On her own teleprinter, line off, she typed LISLE, laid it under his hand and burned his tape.',
       },
       {
         image: 'finale/h9tlw-5.png',
         caption: 'Nobody had ever told her.',
-        say: 'Nobody had told her what his machine does. It never prints the key that is pressed. Her strip was gummed. And his tea was on the sheet only she had held. Only Enid Marlowe.',
+        say: 'Nobody had told her what his machine does: it never prints the key that is pressed. Her strip was gummed. His tea was on the sheet only she had held. Only Enid Marlowe.',
       },
     ],
   },
