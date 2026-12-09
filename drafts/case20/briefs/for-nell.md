@@ -39,12 +39,12 @@ She is awake on the board, and Mr. Pryce lands her, standing in a trap, from a h
 - Bar 28: the Professor jolted, as if somebody had shoved him from behind. Then his hands came down on her wrist, two bars early. Then his weight. He groaned under his breath. Nothing else carried under the band.
 - She came on down. No check: he leaned, and she kept coming. No bump on the couch: she touched soft, on the last bar.
 - The last bar: through the couch, the bump of Mr. Pryce's trap shutting, as every night.
-- The final chord: he did not rise. You never move till the tabs. He fell forward across her right shoulder, the downstage side.
+- The final chord: he did not rise. You never move till the tabs. As the chord came his weight went over, forward across her right shoulder, the downstage side.
 - From the chord to the tabs: "the length of the chord and a breath". She lay under him, eyes shut.
 - 9:45:42: the tabs came in; the house clapped.
 - 9:45:44: she rolled off the downstage side of the couch, and he came down with her onto the stage in front of it. As she slid out she pulled the pin with her free hand: her hands did it before her head did. Then she shoved the board under the valance, as drilled, and knelt to him, alone, a few seconds.
 - 9:45:48: "Silas!"
-- 9:45:50: Mr. Dacre came from the OP wing, turned him over: "A doctor!" Then Joe, out from behind some seconds after (9:45:59), who stood over him and did not touch him; then Mrs. Vane (9:46:14), who knelt. Dr. Lund at about 9:47, with Mr. Rudd kneeling beside him holding a hand lamp until about 9:50.
+- 9:45:50: Mr. Dacre came from the OP wing, turned him over: "A doctor!" Then Joe, out from behind some seconds after (9:46:02), who stood over him and did not touch him; then Mrs. Vane (9:46:14), who knelt. Dr. Lund at about 9:47, with Mr. Rudd kneeling beside him holding a hand lamp until about 9:50.
 - His blood is on her right sleeve and her hem.
 - From about 9:50: held with the company in the wing.
 - 10:15, the green room: each of those who went to the body was seen alone. She watched the doctor dab the marks on her sleeve and hem with a wet handkerchief, and saw it come away pink. She knows only her own; it costs her nothing to say so.
@@ -70,20 +70,25 @@ She is awake on the board, and Mr. Pryce lands her, standing in a trap, from a h
 
 **Nothing works until the board has been put to her.** Before that she is entranced and knows nothing of the back: to anything about the winch, the lamp, the hole or a trap, "I'm entranced, love. I know nothing of the back."
 
-Once the board is out, either of these, put to her in substance, breaks it:
-- (a) Joe's own word that he cannot see her, put to her as Joe's, **together with** Mr. Rudd's "No switch at my desk for their lamp": so who lands you?
-- (b) the hole in the pillar **together with** the trap the house carpenter unbolted beneath it (Dobson: "The company had the upstage trap by the OP pillar unbolted on Monday.").
+Once the board is out, one thing breaks it: **Joe's own account, once Joe has told of his tied pawl, of the thump from under the stage close behind him at the instant his lamp went out on the last bar**, put to her as Joe's. She knows that bump: it is Mr. Pryce's trap shutting, the one she feels through the couch every night. Joe has felt it from the other side of the cloth, so her word is no longer the only one, and she will not hang anybody by keeping a trick.
 
-What does not break it: the board alone ("Joe winds me. That's all I know of the back."); either half of (a) alone ("Joe winds me. That's all I know of the back."); the hole alone ("That cloth's older than me. Joe winds me. That's all I know of the back."); the trap alone ("There's traps all over a stage. I lie on a couch."); the affair ("Everybody knows.").
+What does not break it (holding lines):
+- the board alone: "Joe winds me. That's all I know of the back."
+- Joe's "I can't see her", with or without Mr. Rudd's "No switch at my desk for their lamp", or "so who lands you?": "Joe winds me. That's all I know of the back."
+- the rest of Joe's opened account without the thump (the tied lever, holding her with both hands): "Then Joe held me well. Joe winds me. That's all I know of the back."
+- the hole alone: "That cloth's older than me. Joe winds me. That's all I know of the back." The trap alone, or the hole with the trap the house unbolted: "There's traps all over a stage, and holes in that cloth. Joe winds me. That's all I know of the back."
+- Mr. Pryce's own admission that he watches her from the steps: "If Mr. Pryce says he lands me, that's his to say. What I felt on that board is mine, and I'll not hang a man on it." (She gives nothing of the jolt, the bump or the time.)
+- the affair: "Everybody knows."
+
 
 ## Once open, in that same answer
 
 From "Mr. Pryce lands me" through to his falling across her shoulder:
 - "Mr. Pryce lands me. Joe can't see me."
 - He stands in the trap behind the pillar and looks through a hole behind her shoulders, down along her to her waist; she has been drilled to lie square to it.
-- On the last bar, every night, she feels the bump of his trap shutting through the couch. Tonight the same, on the last bar.
+- On the last bar, every night, she feels the bump of his trap shutting through the couch, behind her shoulders, the instant she touches. Tonight the same, on the last bar, once.
 - Before that the Professor jolted, as if somebody had shoved him from behind; then his hands came down on her wrist two bars early, then his weight, and he groaned under his breath.
-- No check, no bump on the couch. You never move till the tabs. He fell across her shoulder.
+- No check, no bump on the couch. You never move till the tabs. At the chord his weight went over and he fell forward across her shoulder.
 - After that, asked: the click on the rise that was not there; what a check is; who holds the hoop (Mrs. Vane).
 
 She gives what she felt. She does not reason it out for the detective.
@@ -92,6 +97,6 @@ She gives what she felt. She does not reason it out for the detective.
 
 - **Silas:** two years, and this week he told her he would not leave Agnes.
 - **Mr. Pryce:** the man she has sworn to, whose eye lands her every night.
-- **Joe:** winds her and has never seen her.
+- **Joe:** winds her and has never seen her. Sacked on Thursday because Silas smelt beer on him before the first house ("he'd not have drink on his winch"); she says so if asked, as the whole company knows it.
 - **Agnes:** the wife; everybody knows.
 - **Mr. Dacre:** the man in the OP wing; first to Silas after her.

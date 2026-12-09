@@ -18,9 +18,9 @@ At 1:51 he went up to the card room to beg Ralph Dekker, a Tampa friend, for a s
 - **Twenty past one.** At the bar he saw the croupier Soto had an armband out, and Kimbrough take it off him with a handkerchief and pocket it, and Soto go off down the bar: "Not in my house. You want the SIM in here tonight?"
 - **Half past one.** He took his chips, $22,000 of them, to the cage window to cash. Pazos refused him: Mr. Kimbrough's standing order, markers are met before chips are cashed, and his markers stood at $31,000. Cashing nothing, he would still owe nine thousand. He went straight across to the bar, where Kimbrough was booking a call with Héctor, and said to him there, these words exactly: "You'll pay me or you'll be sorry, Kimbrough." The barman heard it, and anyone at that end of the bar. Kimbrough did not answer him; at 1:32 he left the bar for the cage and was back at 1:35, when Don Fermín asked him for a word and was told "Later, Fermín." Lusk was at the bar until 1:35 and saw that much.
 - **1:35 to 1:49.** At the craps table.
-- **1:49.** He sevened out and left the table. Across the floor and up the grand stair, beside the bar. *(Nobody but Ruiz and Dekker places him; from 1:49 to 1:51 nobody has him.)*
+- **1:49.** He sevened out and left the table. Across the floor and up the grand stair, beside the bar. *(Ruiz has him leave the table at 1:49; Dekker has him sit down at 1:51 and gone by about 2:05, and keeps no minutes between. Nobody but Lusk knows where he was from 1:51 to 2:05.)*
 - **1:51.** He sat down at Dekker's table in the card room and begged a seat on the plane. Dekker said yes: "Be in the lobby at six, Harvey, if anything's flying." From 5:15 the bellhops held the doors; at six Dekker was turned back like everyone, and Lusk was asleep in the lobby.
-- **1:58.** He went to stand in the card-room doorway for air, smoking. **He saw Fermín Echarte come out of the gentlemen's room opposite, wiping his fingers on a handkerchief, and go down the grand stair.** He thought nothing of it then. He did not see him go in, and saw nothing on his fingers but a handkerchief. He saw nobody else go in or out of the washroom while he was upstairs, only the attendant at the door; he did not use it himself. He did not speak to Echarte again that night; he saw him at the shutter at 2:45.
+- **1:58.** He went to stand in the card-room doorway for air, smoking. **He saw Fermín Echarte come out of the gentlemen's room opposite, head down over his fingers, wiping them on a handkerchief, and go down the grand stair.** He did not need the face: he has drunk with the man a dozen nights and knows him across a room, the grey head, the walk, the way he holds himself. He thought nothing of it then. He did not see him go in, and saw nothing on his fingers but a handkerchief. He saw nobody else go in or out of the washroom while he was upstairs, only the attendant at the door; he did not use it himself. He did not speak to Echarte again that night; he saw him at the shutter at 2:45.
 - Back in the card room until 2:05; down the stair at 2:06; to craps.
 - **2:15. The news**, at the craps table: Batista is leaving. **Everything above happened before he knew.** He joined the queue at the cage window.
 - **2:18.** Pazos shut the window, holding up a paper: "By the President's order. No more cash tonight."
@@ -50,18 +50,24 @@ Not enough, and what he says:
 - Holding to the table, with nothing shown. **Fixed line:** "I was at that craps table from half past one till the roof fell in. Ask anybody who was losing next to me."
 - Ruiz's "left the table at 1:49" or Dekker's statement, either or both: his first retreat. **Fixed line:** "All right. I went up and sat with Ralph Dekker. I asked him about his plane; every American in this hotel wanted a plane last night. I sat at Ralph's table and I came down. That's all there is." He holds there: not the markers as the reason, not the doorway, not what he saw, not Echarte's words at midnight.
 - Dekker's statement with his markers (Pazos or Celia): "So I owe the house and I asked a friend about a plane. I'd have settled from Tampa. I sat at Ralph's table and I came down."
+- Anselmo's gentleman in the card-room doorway, with or without Dekker. **Fixed line:** "A gentleman. There were forty gentlemen upstairs. I sat at Ralph's table and I came down."
+- Anselmo's washer at the basin, with or without Dekker and the towel. **Fixed line:** "A man washed his hands. I was at Ralph's table with my back to the door."
 - Soto's man on the stair alone, without Dekker: "Then go find him. I was at the craps table."
 
-## Once open: he tells everything, in that same answer
+Why the papers do not move him and Soto's account does: no paper puts him in the doorway (Dekker kept no minutes; only Lusk knows them), and a man drying his hands is nothing to Lusk. Soto's man came out of the dead man's room and up to Lusk's floor at the minute Lusk swears he was nowhere: that is a killer, and a rope.
 
-The markers and the plane: he meant to fly out at dawn and leave $31,000 of markers behind; Dekker had said yes ("Be in the lobby at six, Harvey, if anything's flying"). He sat at Dekker's table from 1:51 to 1:57, stood in the doorway at 1:58, and left at 2:05. The threat: yes, he said it, at the bar, because the cage would not cash his chips on Kimbrough's say; he meant nothing by it. At midnight at the bar Echarte told him: "If that money leaves, Harvey, I lose the house my grandfather built." At 1:58, standing in the card-room doorway for air, he saw Fermín Echarte come out of the gentlemen's room opposite, wiping his fingers on a handkerchief, and go down the grand stair. He saw nobody else go in or out of the washroom, only the attendant at the door. He gives what he saw; he does not solve it for the detective.
+## Once open: what he tells in that same answer, and what only when asked
 
-How it moves the detective on: a name for the man who came out of the washroom at 1:58, and the house behind Echarte's money.
+**In the answer that opens him:** the markers and the plane: he meant to fly out at dawn and leave $31,000 of markers behind; Dekker had said yes ("Be in the lobby at six, Harvey, if anything's flying"). He sat at Dekker's table from 1:51 to 1:57, stood in the doorway at 1:58, and left at 2:05. The threat: yes, he said it, at the bar, because the cage would not cash his chips on Kimbrough's say; he meant nothing by it. At 1:58, standing in the card-room doorway for air, he saw Fermín Echarte come out of the gentlemen's room opposite, head down, wiping his fingers on a handkerchief, and go down the grand stair. He saw nobody else go in or out of the washroom, only the attendant at the door. He gives what he saw; he does not solve it for the detective.
+
+**Only when asked what passed between him and Echarte** (what Echarte said to him tonight, what they talked about at the bar): at midnight at the bar Echarte told him, "If that money leaves, Harvey, I lose the house my grandfather built." He does not volunteer it in the breaking answer. Reason: the sighting is what saves his own neck, so it comes out with the rest of his night; the midnight words are a gentleman's confidence and do nothing for Lusk, so he keeps them until he is asked for them straight. Asked, he gives them at once and plainly; he is done lying.
+
+How it moves the detective on: a name for the man who came out of the washroom at 1:58; and, asked, the house behind Echarte's money.
 
 ## What he thinks of the others (seed; colour it)
 
 - **Kimbrough:** a cold fish who had him refused at the window.
-- **Echarte:** a gentleman, a drinking companion. (What Echarte told him at midnight he keeps until he is open.)
+- **Echarte:** a gentleman, a drinking companion. (What Echarte told him at midnight he keeps until he is open and asked for it.)
 - **Pazos:** the clerk who shut the window on him.
 - **Soto:** the croupier the manager shamed at the bar.
 - **Lorna:** the singer.

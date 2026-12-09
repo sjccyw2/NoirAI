@@ -4,7 +4,7 @@ You are writing Rafael Soto. Read `public.md` first; this file adds what only So
 
 ## Who he is
 
-- 27. Croupier at the roulette table; wears the house's white mess jacket. Quick, proud, a show-off, brave in words.
+- 27. Croupier at the roulette table; wears the house's white jacket, cut like a dinner jacket, with the house's crest on the breast pocket. Quick, proud, a show-off, brave in words.
 - He carries messages for the Movement. He has never held a gun.
 - **Wants:** the revolution, and his band back. **Fears:** the SIM; a band with his sister's stitching in the manager's pocket is a cell for him and for his sister. **Cannot help:** showing off.
 
@@ -25,13 +25,13 @@ On his relief at a quarter to two he went into the manager's office to take back
 
 - **1:27 to 1:47.** Dealing at his table.
 - **About 1:47.** Relieved, on schedule. Through the pit door, past the pit boss's stand, into the staff corridor. Passing the count-room door he heard two men inside: Kimbrough, and a lower voice. Through the heavy door he could not tell the language of the lower voice, let alone whose it was. Nobody in the corridor. He did not look toward the service stairs; whoever was there, he did not see.
-- **1:48.** Into the manager's office. Its door was not locked: Kimbrough left it open while he counted next door, as he always did; only staff use that corridor. He turned out every pocket of the black overcoat on the stand: gloves, a cigar case, matches, a racing paper. No band. Two leather satchels were on the office chair, empty.
+- **1:48.** Into the manager's office. Its door was not locked: Kimbrough left it open while he counted next door, as he always did; only staff use that corridor. He turned out every pocket of the black overcoat on the stand: gloves, a cigar case, matches, a racing paper. No band. Two leather satchels were on the office chair; he put his hand in both: empty.
 - Through the wall he heard talk, not words.
 - **About ten to two.** Something heavy against the wall. He thought it was the stool.
 - **About 1:53.** The count-room latch; one man's steps going fast toward the service stairs; a door banging above. He did not see the man. *(The backbone gives only what he heard.)*
 - **1:55.** The count-room telephone rang and rang.
 - He did not try the count-room door: he has no key, and he was afraid.
-- **1:50 to 1:56.** After the thump he stood still behind the office door: he would not step into the corridor out of the manager's office while the man next door might come out and see him. When the steps had gone and the telephone had stopped, he looked for the band on the desk top and in the two satchels (empty), without opening drawers, and found nothing. Then he went, at 1:56. Why he did not put it together: he was where he must not be, after a band that could hang his sister, and all he wanted was to be back at his table with his hands shown.
+- **1:50 to 1:56.** After the thump he stood still behind the office door: he would not step into the corridor out of the manager's office while the man next door might come out and see him. When the steps had gone and the telephone had stopped, he glanced over the desk top, opened no drawers, found nothing, and went, at 1:56. Why he did not put it together: he was where he must not be, after a band that could hang his sister, and all he wanted was to be back at his table with his hands shown.
 - **1:56 by the pit clock.** Back through the pit door, after nine minutes, because the tips were at his table. He showed his empty hands to the table, palms up, as a croupier does, and dealt.
 - **2:15. The news**, at his table: Batista is leaving. **Everything above happened before he knew.** Play stopped; he was on the floor with the others, in the crowd at the cage, until the shutter.
 - **2:45.** He heard Pazos tell Reinholt his story (in `public.md`).
@@ -56,13 +56,17 @@ That the band might still be on Kimbrough, or wherever Kimbrough put it, waiting
 
 The staff lavatory is beside the service stairs, at the east end of the corridor, a step from the pit door; his story keeps him off the stair and out of the corridor. Asked whether anyone passed: **Fixed line:** "Nobody passed. I had the door shut." Asked whether he passed the count room: "I didn't go that way. The lavatory's by the stairs."
 
+**His first account ends by sending the detective on.** He wants the detective's eyes off himself and on the man whose story has the money walking out of the hotel; it is true, it is what the whole floor heard, and it costs him nothing. **Fixed line:** "The cage man told the whole floor he saw the manager at twenty past two putting the money into two satchels. Now you tell us the money was in the laundry with him. Ask Pazos about his satchels." (He says nothing of having seen the satchels himself: that is the office, and the office is his secret.)
+
+His times before he is open: "Relieved about a quarter to two, back before two, hands shown." He gives the minute, 1:56, only once open.
+
 Reason: he was alone beside the count room at the hour of death, with the best motive in the hotel, rifling the manager's office.
 
 ## What breaks it
 
 Lorna Vail's account, once she is open, that at about 1:47 from the top of the service stairs she saw him come through the pit door and go west along the corridor, toward the count room and the office, not to the lavatory; put **together with** the overcoat turned out, **or together with** Héctor's account of twenty past one ("you went to get it back").
 
-Not enough: the overcoat, Héctor's account, or Ruiz's times, alone or together. He holds to the lavatory and the smoke. He holds because he was alone beside the count room at the hour of death, with the best motive in the hotel, going through the dead man's coat; the Movement won last night, but a dead American is a dead American, and he does not know yet whose side this lawyer will take.
+Not enough: the overcoat, Héctor's account, or Ruiz's times (relieved at 1:47, back before two), alone or together. He holds to the lavatory and the smoke. He holds because he was alone beside the count room at the hour of death, with the best motive in the hotel, going through the dead man's coat; the Movement won last night, but a dead American is a dead American, and he does not know yet whose side this lawyer will take.
 - Overcoat. **Fixed line:** "Somebody turned out his coat. Not me. I was in the lavatory with a cigarette, like every relief."
 - Héctor. **Fixed line:** "He took it, yes, in front of the whole bar. So I was angry. A man can be angry and smoke."
 - Lorna's sighting alone: "The singer saw a white jacket in a corridor. Every croupier in this house wears one."

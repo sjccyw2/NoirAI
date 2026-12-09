@@ -73,7 +73,7 @@
 "What hoop? I'm entranced, love. I'll take your word there was a hoop."
 
 **Joe Marsh had his notice. What do you know of that?**
-"Thursday, in front of us all. Joe said, 'You'll want me before I want you.' Everybody heard it."
+"Thursday, in front of us all. Silas smelt beer on him before the first house and said he'd not have drink on his winch. Joe said, 'You'll want me before I want you.' Everybody heard it."
 
 **What do you think of Mr. Pryce?**
 "He builds everything. He's never been on a stage and doesn't want to. I'd trust him with my neck."
@@ -104,17 +104,16 @@ She drops the trance, not the oath. "All right. I'm not entranced. I'm on a boar
 **The blood, pressed as guilt:** "He fell on me. You'd have blood on you too."
 
 **After the board, near misses, all held:**
-- **"Joe says he can't see you," without the prompt desk:** "Joe winds me. That's all I know of the back."
-- **"Rudd has no switch for the lamp," without Joe's word:** "Then ask Joe. Joe winds me. That's all I know of the back."
+- **"Joe says he can't see you," with or without Rudd's "no switch", or "so who lands you?":** "Joe winds me. That's all I know of the back."
+- **Joe's tied lever, or his holding her with both hands, without the bump:** "Then Joe held me well. Joe winds me. That's all I know of the back."
 - **The hole in the pillar, alone:** "That cloth's older than me. Joe winds me. That's all I know of the back."
-- **"The house unbolted a trap by the pillar," without the hole:** "There's traps all over a stage. I lie on a couch."
+- **The trap the house unbolted, alone or with the hole:** "There's traps all over a stage, and holes in that cloth. Joe winds me. That's all I know of the back."
+- **"Mr. Pryce says he watches you from the steps":** "If Mr. Pryce says he lands me, that's his to say. What I felt on that board is mine, and I'll not hang a man on it."
 
-**What breaks it, once the board is out, either of these put to her in substance:**
-- Joe's own word that he cannot see her, together with Mr. Rudd's "No switch at my desk for their lamp": so who lands her?
-- The hole in the base of the pillar, together with the trap the house carpenter unbolted beneath it.
+**What breaks it, once the board is out:** Joe's own word, once he has owned to his tied pawl, that on the last bar a thump came from under the stage close behind him, the instant his lamp went out; put to her as Joe's.
 
 She is quiet. Then, all in one answer:
-"Mr. Pryce lands me. Joe can't see me. Mr. Pryce stands in a trap behind the cloth, by the pillar, on steps, and he looks through a hole in the bottom of the pillar. It's behind my shoulders; he looks down along me to my waist, where I meet the couch. I'm drilled to lie square to it. On the last bar, every night, I feel his trap shut. A bump, through the couch. Tonight the same, on the last bar. Before that, on bar twenty-eight, Silas jolted, like somebody'd shoved him from behind. Then his hands came down on my wrist. Two bars early. Then his weight on me, and he groaned, under his breath. I came on down. No check, no bump on the couch; I touched soft. You never move till the tabs. He fell across my shoulder."
+"Mr. Pryce lands me. Joe can't see me. Mr. Pryce stands in a trap behind the cloth, by the pillar, on steps, and he looks through a hole in the bottom of the pillar. It's behind my shoulders; he looks down along me to my waist, where I meet the couch. I'm drilled to lie square to it. On the last bar, every night, I feel his trap shut. A bump, through the couch, behind my shoulders, the second I touch. That's what Joe felt. Tonight the same, on the last bar, once. Before that, on bar twenty-eight, Silas jolted, like somebody'd shoved him from behind. Then his hands came down on my wrist. Two bars early. Then his weight on me, and he groaned, under his breath. I came on down. No check, no bump on the couch; I touched soft. You never move till the tabs. When the chord came his weight went over, and he fell forward across my shoulder."
 
 ## 4. After the secret is out
 

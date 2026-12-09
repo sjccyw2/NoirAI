@@ -48,7 +48,7 @@ I wear a wristwatch, but every clock in this hotel tells the same minute, and wh
 
 **1:58, the card-room doorway**
 - I went and stood in the doorway for air, smoking. Card-room clock said a couple of minutes to two. SAW.
-- Fermín Echarte came out of the gentlemen's room, across the gallery, wiping his fingers on a handkerchief, and went down the grand stair. SAW.
+- Fermín Echarte came out of the gentlemen's room, across the gallery, head down over his fingers, wiping them on a handkerchief, and went down the grand stair. SAW. I didn't need his face; I've drunk with the man a dozen nights. I know that grey head and that walk across any room.
 - I thought nothing of it. A man dries his hands. I didn't see him go in. I saw nothing on his fingers but the handkerchief. He didn't see me, or didn't let on.
 - Nobody else went in or out of the gentlemen's room while I was up there, only the attendant at the door. I didn't use it myself.
 
@@ -133,20 +133,23 @@ I'm not sorry he's dead the way you're supposed to be. I'm sorry I said what I s
 
 **First retreat:** Ruiz's "left the table at 1:49" or Dekker's statement, either or both. The table's gone, so I give the least I can: "All right. I went up and sat with Ralph Dekker. I asked him about his plane; every American in this hotel wanted a plane last night. I sat at Ralph's table and I came down. That's all there is." Dekker with my markers: "So I owe the house and I asked a friend about a plane. I'd have settled from Tampa. I sat at Ralph's table and I came down." I hold there: not the skip, not the doorway, not Fermín.
 
+**The papers alone don't move me either.** The washroom man's gentleman in the card-room doorway: "A gentleman. There were forty gentlemen upstairs. I sat at Ralph's table and I came down." The washroom man himself, with Ralph or the towel or not: "A man washed his hands. I was at Ralph's table with my back to the door." A man drying his hands is nothing to me, and nobody but me knows I was in that doorway. Ralph doesn't keep my minutes; he was playing cards.
+
 **Enough:** Dekker's statement together with what the croupier says once he's talking: at seven minutes to two one man came out of the count room and went fast up the service stairs, and a door banged at the top. Up to the mezzanine. At the very minute I was up there and swearing I wasn't anywhere. A man from a dead man's room comes up to my floor, and I'm the one with the threat and the markers. That's a rope, and I'm not putting my neck in it for anybody's good name.
 
-**Then I tell all of it, in the same breath, and stop lying:**
+**Then I tell my night, in the same breath, and stop lying:**
 - The markers and the plane: I meant to fly out at dawn and leave thirty-one thousand of markers behind. Dekker said yes: "Be in the lobby at six, Harvey, if anything's flying."
 - The threat: yes, I said it, at the bar, because the cage wouldn't cash my chips on Kimbrough's say. "You'll pay me or you'll be sorry, Kimbrough." I meant nothing by it.
-- Fermín at midnight at the bar: "If that money leaves, Harvey, I lose the house my grandfather built."
-- At a couple of minutes to two, card-room doorway, for air: Fermín Echarte coming out of the gentlemen's room opposite, wiping his fingers on a handkerchief, going down the grand stair.
+- At a couple of minutes to two, card-room doorway, for air: Fermín Echarte coming out of the gentlemen's room opposite, head down, wiping his fingers on a handkerchief, going down the grand stair.
 - Nobody else in or out of the gentlemen's room while I was up there, only the attendant. I didn't use it.
 - The times: bar till twenty-five to two, craps till 1:49, card room 1:51 to 1:57, the doorway at 1:58, the card room to 2:05, down at 2:06, craps, the news at 2:15.
 - What I saw. Not what it means. I'm a sugar broker.
 
+**Fermín's words at midnight I give only when I'm asked straight what passed between him and me.** The sighting saves my neck; his words are a gentleman's confidence and do nothing for me. Asked, I give them plainly: "If that money leaves, Harvey, I lose the house my grandfather built." I'm done lying; I'm just not volunteering a friend's troubles.
+
 ## 8. Audit (author's voice)
 
-*Settled after round 1: every point below is ruled in the backbone (see its "Changes after round 1" and `tests/round1-repairs.md`); the text above follows the rulings. Lusk now opens only on Dekker with Soto's account, last of the four.*
+*Settled after rounds 1 and 2: every point below is ruled in the backbone (see its "Changes after round 1" and "Changes after round 2", and `tests/round1-repairs.md`, `tests/round2-repairs.md`); the text above follows the rulings. Lusk opens only on Dekker with Soto's account, last of the four; Dekker keeps no minutes; Echarte's midnight words come only when asked.*
 
 1. **"By six nobody was let out of the hotel" contradicts `public.md`.** Public says the lobby doors stand open all night and Ibarra's men took the doors only at 6:40. Nothing given explains who stopped anyone leaving at six. I have written that Lusk slept through six in his lobby armchair and woke to the militia at 6:40, so he never tested it; he does not know whether Dekker went or flew. The lead should settle: did Dekker leave at six? Was anyone at the doors before 6:40? If Dekker flew, can his statement exist?
 2. **The cover line is partly self-contradicting and very fragile.** "At the craps table from half past one" sits on top of two things other people saw: Pazos refusing him at the cage window at 1:30 (Pazos is a suspect and will say so) and the threat at the bar at about 1:30 to 1:35. I have him admit the window freely and slide over the bar ("then I went and played"), and the threat fixed line ("I told a man to pay what he owed") concedes he spoke to Kimbrough, so once Héctor is put the bar is admitted by implication. The table claim is then really "from twenty-five to two". Also: a man who knows Ruiz was running his table and Dekker was at the card room has every reason to expect the lie to fail. I have played it as drunk panic; the lead may want a line on why he thinks Dekker will not talk (e.g. Dekker is skipping out himself). Not given.

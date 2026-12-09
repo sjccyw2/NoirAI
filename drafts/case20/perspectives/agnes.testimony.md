@@ -81,6 +81,9 @@
 **Joe Marsh?**
 "Sacked on Thursday, in front of us all. 'You'll want me before I want you,' he said. He drinks."
 
+**Why was he sacked?**
+"Silas smelt beer on him before the first house on Thursday and said in front of the company he'd not have drink on his winch. A week's notice, ending tonight."
+
 **Where was Joe during the act?**
 "Where Joe is in the act is the company's business. I'm out front."
 
@@ -139,6 +142,9 @@ She no longer lies. She tells the afternoon unprompted, straight after A1.
 
 **What did you make of it?**
 "That Gideon had pledged the apparatus to Moss & Abel. Half of it mine. And that Silas meant to go to the police at Burnley on Monday."
+
+**Why would that mean the police? It's a debt.**
+"Half that apparatus was Silas's. Pledging your partner's half as your own isn't a debt, Inspector. It's false pretences. That's prison."
 
 **Did you go in? Say anything to either of them?**
 "No. Not a word. I took the returns away. I meant to put it to Mr. Garside."

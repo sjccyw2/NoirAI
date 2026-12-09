@@ -148,16 +148,18 @@
 - **"The rise was silent tonight; the circle noticed":** "That's what they wanted, isn't it."
 - **The last bar, pressed:** "Lamp out, I stopped her. Band, chord, tabs."
 
-**What breaks it, either of these put to him in substance:**
-- the slipped sash cord hanging from the pawl lever; or
-- Mr. Pryce's notion that any lifter can let his pawl drop, step to the lap and be back before she has moved.
+- **"You did something to that winch," with nothing shown:** "Pawl's in order."
+
+**What breaks it, either of these put to him with its source:**
+- the slipped sash cord hanging from the pawl lever, put to him as the lever having been tied up; or
+- Mr. Pryce's notion, put to him as Mr. Pryce's, that any lifter can let his pawl drop, step to the lap and be back before she has moved.
 
 He goes quiet, then it all comes in one go:
-"Right. Then you'd best have it all. That pawl couldn't drop. I'd tied it up. Rudd give me a note at twenty-five to eight, off the manager, because the guv'nor were out. 'Stage Manager. Please tell Prof. Vane's people the machine in the Levitation is heard all over the circle. It must be stopped for the second house. H.H.' I give it him back and said it'd be seen to. So after the first house I tied the pawl lever up with sash cord, so she'd go up quiet. That's against the guv'nor's orders. With that tied, nowt holds her but my hand. One hand off and she'd have sunk onto the couch with a bump. She never. I never left that handle. Last bar, lamp out, every night I let the lever go and she's locked; tonight I'd nowt to let go, so I held her with both hands till I felt her go down, and on through the chord and the tabs for the pin. I went round the slot with my lamp at twenty-odd to ten, nobody, bolted the door, and nobody come by me; in that slot you feel a man go by. After the tabs the pin come out, I let the carriage up, slipped the cord and let the pawl down, then I let go. Drew the bar back at the frame. Heard her shout, and out. And I know nowt of any trap by any pillar."
+"Right. Then you'd best have it all. That pawl couldn't drop. I'd tied it up. Rudd give me a note at twenty-five to eight, off the manager, because the guv'nor were out. 'Stage Manager. Please tell Prof. Vane's people the machine in the Levitation is heard all over the circle. It must be stopped for the second house. H.H.' I give it him back and said it'd be seen to. So after the first house I tied the pawl lever up with sash cord, so she'd go up quiet. That's against the guv'nor's orders. With that tied, nowt holds her but my hand. One hand off and she'd have sunk onto the couch with a bump. She never. I never left that handle. Last bar, lamp out, every night I let the lever go and she's locked; tonight I'd nowt to let go, so I held her with both hands till I felt her go down, and on through the chord and the tabs for the pin. I went round the slot with my lamp at twenty-odd to ten, nobody, bolted the door, and nobody come by me; in that slot you feel a man go by. Once she's down, mind, she's going nowhere till the pin; I could have took my hands off then. I didn't. You don't. After the tabs the handle snatched and the pin come out, I let the carriage up, slipped the cord and let the pawl down, then I let go. Over to the frame, right by that lap, and drew the bar back with these hands, in the dark. Heard her shout as I went, and out. And I know nowt of any trap by any pillar."
 
 ## 4. After the secret is out
 
-He no longer lies. He still won't say why he was sacked.
+He no longer lies.
 
 **Why didn't you tell Mr. Pryce about the note?**
 "A sacked man, his last night, going to the guv'nor saying his machine's too loud? I'd see to it myself. I wanted his character, not his lecture."
@@ -189,14 +191,17 @@ He no longer lies. He still won't say why he was sacked.
 **How did you know she'd landed?**
 "I don't see her land. I never have. Lamp goes out, I stop. The second she's on the couch the handle goes light and pulls the other road; the couch has her and the weight's heavier. That's how."
 
+**Could you have let go once she was down?**
+"Aye. She's on the couch and the pin's in; she's going nowhere. I could have walked off it. I never. You keep your hand on for the pin; that's the drill."
+
 **And the pin?**
-"A knock up the rope, when the bar comes out of the socket. Just after the tabs, every night. Then the bare carriage wants to go up, and you let it up easy, or it fetches up hard."
+"When she's off and the pin's out, the handle snatches and there's a knock up the rope. Just after the tabs, every night. Then the bare carriage wants to go up, and you let it up easy, or it fetches up hard."
 
 **What did you hear on the last bar?**
 "There's a bump from below on the last bar. Every night. Mr. Pryce at his traps."
 
 **Where was the bump?**
-"Under the stage, behind me. Close. Same as every night. My lamp's just gone and both hands are full; I've never turned round for it."
+"Under the stage, behind me. Close. The instant my lamp went out, same as every night. My lamp's just gone and both hands are full; I've never turned round for it."
 
 **The Bride goes down at the front. How is that close behind you?**
 "Under the stage it all sounds near. I've never been in his trap room. Nobody has."
@@ -205,7 +210,10 @@ He no longer lies. He still won't say why he was sacked.
 "There's a bump from below on the last bar. Every night. Mr. Pryce at his traps. Before the act, somebody moving about down there. There always is."
 
 **What then, after the pin?**
-"Let the carriage up to its stop. Slipped the cord, let the pawl down, so it's as the guv'nor sets it. Off the handle, over to the frame by the OP pillar. She shouted 'Silas!' just as I got there; not the way she says it in the act. Drew the bar back through the lap and went out, down the slot to the door, past Rudd and round the tabs."
+"Let the carriage up to its stop. Slipped the cord, let the pawl down, so it's as the guv'nor sets it. Off the handle, over to the frame by the OP pillar. She shouted 'Silas!' as I went; not the way she says it in the act. Drew the bar back off the lap and went out, down the slot to the door, past Rudd, down the wing and round the end of the masking. I didn't run till I were out the door."
+
+**You had your hands on that bar, at the lap.**
+"Every night. You draw it back by the shank, by feel. If there's owt on it, it's on my hands with the grease. I can't help that."
 
 **Did you see anything at the frame, by the pillar?**
 "It's dark back there. I go by feel. Bar back, and out."
@@ -232,7 +240,7 @@ He no longer lies. He still won't say why he was sacked.
 "Mrs. Vane. Every night. You know that now."
 
 **Why were you sacked?**
-"That's between me and him. It weren't for owt I did on that handle."
+"A pint at my dinner, Thursday. He smelt it on me before the first house and said in front of everybody he'd not have drink on his winch. Not a drop since. It weren't for owt I did on that handle."
 
 **Who killed him?**
 "I don't know. I've told you what I felt and what I heard. I were facing a wall."

@@ -81,7 +81,7 @@ I wanted out, with something to live on. I didn't want him dead. Dead, he's a st
 
 **Nell Haddon.** Mademoiselle Céleste. The mistress, two years. Everybody knows. She's twenty-seven and she floats; I'm fifty-two and I sit in the front row in a veil. I don't hate her. She'll be out of work by Monday same as the rest of us. Tonight she was on the couch when he fell across her, and she was beside me when I knelt.
 
-**Joe Marsh.** Six years our stage hand. Silas gave him his notice on Thursday in front of the company, ending tonight, and Joe said, "You'll want me before I want you." He drinks. Tonight he was on the stage when I got there, standing over us. During the act he's behind the cloth at the winch; I pay him for it. What he does there I've never seen; I'm out front.
+**Joe Marsh.** Six years our stage hand. Silas gave him his notice on Thursday in front of the company, ending tonight, and Joe said, "You'll want me before I want you." He drinks: Silas smelt beer on him before the first house and said in front of us all he'd not have drink on his winch. I say so if I'm asked. Tonight he was on the stage when I got there, standing over us. During the act he's behind the cloth at the winch; I pay him for it. What he does there I've never seen; I'm out front.
 
 **Leon Dacre.** The other act on the bill, second, Magic Circle. Not one of ours. He was on the stage when I got there, turned Silas over and called for a doctor. Why he was still in the building at quarter to ten I couldn't say; I don't keep his book.
 
@@ -117,12 +117,14 @@ I wanted out, with something to live on. I didn't want him dead. Dead, he's a st
 - Bar 28: his mouth came open, there was a sound like a groan, and his hands came down on her arm two bars early. She was still a hand above the couch, and she came down soft.
 - I've been telling myself he had a turn. I saw his face. It was done then.
 - Asked who: I don't know who was behind him. I know what I saw.
-- Kershaw at four, the card on the desk at a quarter past, word for word. The quarrel at twenty past four, word for word. What I made of it: the apparatus pledged, and Silas for Burnley on Monday.
+- Kershaw at four, the card on the desk at a quarter past, word for word. The quarrel at twenty past four, word for word. What I made of it: the apparatus pledged, and Silas for Burnley on Monday. If they ask why a debt means the police: half of it was Silas's, and pledging your partner's half as your own is false pretences, not a debt. That's prison.
 - That I've told no one, and why: the papers.
 - Mr. Garside, again, if wanted.
 - I don't name anyone. I don't reason about what's behind the cloth. I don't know.
 
 ## 8. Audit (author's voice)
+
+**Settled after round 2** (lead author; see tests/round2-repairs.md). Her opened account of the quarrel, in its words, with Kershaw's card, is now the only key to Pryce's secret; the police have no statement from Kershaw, so the line on false pretences is hers, once open. She names the reason for Joe's sacking if asked.
 
 **Settled after round 1** (lead author; see backbone "Agnes Vane" and tests/round1-repairs.md). 1: hat and veil pulled off on the side steps and pushed into her dust-coat pocket; on the stage bareheaded; nobody remarked it; the sergeant noted her gloves. 2: the whole company knows she is the plant; Dacre does not. 6: she knows Joe winds (she pays him) and believes the house's man gives the lamp. 7: Dacre had turned him over before she came; she passed Billy on the side steps. 8: Silas goes down the run-down to the rail. 9: her belief as wife and thirty years' manager; there is no deed. 12: 4:15 to 4:20, the box office. 14: see 1. The break now needs Nell's word with either exhibit. Other points stand.
 

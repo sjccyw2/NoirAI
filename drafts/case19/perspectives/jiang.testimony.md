@@ -217,8 +217,8 @@ He no longer lies. He tells what he heard, and does not reason about it for the 
 
 ## 5. Things he lets slip
 
-- **Asked whether the old man snored last night (before the break):** 「打得跟每晚一样……学生是说，他每晚都打。」 (Same as every night... I mean, he snored every night.) He catches himself: he knows how last night's snoring went.
-- **Asked about the quarrel or the threat (before the break):** 「那一夜学生都没——学生睡得不好。」 (That whole night I didn't... I slept badly.) Half a confession that he was awake.
-- **If the detective notices his fingertips:** 「蜡烛油，大人。」 (Candle wax, sir.) True: soot and wax from pinching out a lit wick, not from blowing out a lamp at 三更五点.
-- **Asked about ghosts (before the break):** 「鬼走道……是不出声的吧？」 (A ghost walking... makes no sound, doesn't it?) Asked as if to himself, as a man who heard footsteps and has been arguing with himself since.
-- **Throughout:** he calls the soldier 雷大哥, warmly. A careful listener hears a candidate on close terms with a soldier he says only fetches water.
+- **Asked whether the old man snored last night (before the break):** 「打得跟每晚一样……学生是说，他每晚都打。」 (Same as every night... I mean, he snored every night.) He catches himself.
+- **Asked about the quarrel or the threat (before the break):** 「那一夜学生都没——学生睡得不好。」 (That whole night I didn't... I slept badly.)
+- **If the detective notices his fingertips:** 「蜡烛油，大人。」 (Candle wax, sir.)
+- **Asked about ghosts (before the break):** 「鬼走道……是不出声的吧？」 (A ghost walking... makes no sound, doesn't it?) Asked as if to himself.
+- **Throughout:** he calls the soldier 雷大哥, warmly.

@@ -95,6 +95,8 @@ But he was an old man, and he'd been coming here forty years for a degree he was
 
 ## 8. Audit (author's voice)
 
+*Settled after round 2 (`../tests/round2-repairs.md`): the patrol report no longer records his clothes, so nothing on paper clears him (9); he is cleared by what the player earns (Jiang's 「雷大哥嗓子粗」, and the packet, which never passed through his hands). Speech: inner quotes as 『』, 「昨天夜里」, plain Mandarin.*
+
 *Settled after round 1: 1 (denial kept in the first account; 「就闭了一下眼」 on the patrol report), 2 (after the patrol: Guo's glow lit, Jiang's dark), 3 (his pail stands by his stool; the strange one was not there before he slept, and was empty), 4 (firm: the man stepped round his stool from inside), 5 (dim; feet at a kneeling man's height), 6 (peddler, 500 cash, under the water pot at the noon round), 7 (二十一号: a young candidate, asleep, dark all evening), 8 (allowed), 9 (as is), 10 (knows 黄 by sight if asked), 11 (spoken forms: 天刚亮; the patrol's return before 四更四点).*
 
 1. **The lie is already broken by public.md.** Public.md tells all five that Lei is held "for sleeping at his post when the patrol passed at 四更三点". The patrol report is therefore half-known before the detective puts it. His fixed lie 「没睡，没睡！」 sits badly against a fact the 监临 has already ruled on. I have him use 「没睡」 for the general question and give 「就闭了一下眼。」 the moment the patrol report is named, which the brief allows. The lead author should decide whether the first-account line should already concede the 闭眼 (I think it should not; I kept the denial in the first account as the brief's lie, but it will sound foolish to a player who has read the public brief). The real lie that protects his secret is the second half: 一夜没人过我这口子.

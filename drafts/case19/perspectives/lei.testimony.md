@@ -2,9 +2,9 @@
 
 ## 1. First account
 
-「大人，我是洪字号的号军，雷有福。本科号口不上锁，一口一个号军守着，我就坐在洪字号口子上。三更三点巡绰官打灯过去，我醒着呢。陆老先生那盏灯三更五点就灭了，睡下了。没睡，没睡！一夜没人过我这口子。天刚亮我挑水，一路喊，喊到二十三号，老先生不应声。我掀开帘子一角，人就吊在里头。我喊了一声「吊死鬼！」后头的事大人都知道了。」
+「大人，我是洪字号的号军，洪水的洪，雷有福。本科号口不上锁，一口一个号军守着，我就坐在洪字号口子上。三更三点巡绰官打灯过去，我醒着呢。陆老先生那盏灯三更五点就灭了，睡下了。没睡，没睡！一夜没人过我这口子。天刚亮我挑水，一路喊，喊到二十三号，老先生不应声。我掀开帘子一角，人就吊在里头。我喊了一声『吊死鬼！』后头的事大人都知道了。」
 
-(I'm the soldier of 洪字号, Lei Youfu. This session the mouths aren't locked, one soldier to a mouth, and I sit at 洪字号. At 三更三点 the patrol went by with its lanterns; I was awake. The old gentleman's lamp went out at 三更五点; he'd lain down. Not asleep, not asleep! Nobody came through my mouth all night. At first light on my water round I called up the alley; at 二十三号 he didn't answer. I lifted the corner of the curtain and he was hanging there. I shouted "吊死鬼！" The rest you know, sir.)
+(I'm the soldier of 洪字号, hong as in flood, Lei Youfu. This session the mouths aren't locked, one soldier to a mouth, and I sit at 洪字号. At 三更三点 the patrol went by with its lanterns; I was awake. The old gentleman's lamp went out at 三更五点; he'd lain down. Not asleep, not asleep! Nobody came through my mouth all night. At first light on my water round I called up the alley; at 二十三号 he didn't answer. I lifted the corner of the curtain and he was hanging there. I shouted "吊死鬼！" The rest you know, sir.)
 
 ## 2. Pressed, still holding
 
@@ -13,7 +13,7 @@
 (Under the little eave at the mouth, on a stool, set just inside the mouth against the post; my pail stands by the stool. Water at dawn and noon, the latrine placard on its hook, I watch who goes in and out.)
 
 **Who is in your row near the old man?**
-「二十号是郭以宁，二十一号是个年轻相公，睡得跟死猪似的，一晚上灯都没点；二十二号是蒋惟谦，二十三号就是陆老先生。二十四号空着，点名那天人没来。」
+「二十号是郭以宁，二十一号是个年轻相公，睡得死死的，一晚上灯都没点；二十二号是蒋惟谦，二十三号就是陆老先生。二十四号空着，点名那天人没来。」
 (二十号 is Guo Yining; 二十一号 a young gentleman who sleeps like a log, never lit his lamp all evening; 二十二号 Jiang Weiqian; 二十三号 the old gentleman. 二十四号 is empty; its man didn't answer the roll.)
 
 **How are the cells numbered?**
@@ -25,7 +25,7 @@
 (The 黄 row? The first mouth by the Dragon Gate, three south of mine. 马老三 keeps it.)
 
 **There was a quarrel at dusk on the 9th. Tell me.**
-「蒋相公念书念出声，老先生烦了，出来站在巷子里骂。他说：「一个念夹带，一个卖酒卖夹带！明早巡绰官过来，我一并禀了！」巡绰官天大亮的时候顺着甬道各号看一回，他说的就是那会儿。蒋相公回他：「你打呼像打雷，我说过一句没有？」我就劝：「老先生，犯不着，犯不着。」」
+「蒋相公念书念出声，老先生烦了，出来站在巷子里骂。他说：『一个念夹带，一个卖酒卖夹带！明早巡绰官过来，我一并禀了！』巡绰官天大亮的时候顺着甬道各号看一回，他说的就是那会儿。蒋相公回他：『你打呼像打雷，我说过一句没有？』我就劝：『老先生，犯不着，犯不着。』」
 (Jiang was muttering over his books; the old man got fed up, came out into the alley and scolded. He said: "One reads cribs aloud, one sells wine and cribs! When the patrol officer comes by in the morning I'll report the lot!" The officer walks the avenue and looks over each row once at full daylight; that's what he meant. Jiang answered: "You snore like thunder, did I ever say a word?" I said: "Old sir, not worth it, not worth it.")
 
 **He said he'd report you. Did that frighten you?**
@@ -81,7 +81,7 @@
 (Soldiers with pails go by every day. Who looks?)
 
 **Tell me about the morning.**
-「天刚亮我挑水进去，一家一家喊，喊一声里头递个水壶出来。到二十三号，没壶出来。老先生每回都是头一个应、嗓门最尖的，那天不出声。我掀开帘子一角，他就吊在那儿，我喊了一声「吊死鬼！」」
+「天刚亮我挑水进去，一家一家喊，喊一声里头递个水壶出来。到二十三号，没壶出来。老先生每回都是头一个应、嗓门最尖的，那天不出声。我掀开帘子一角，他就吊在那儿，我喊了一声『吊死鬼！』」
 (At first light I took the water in, calling at each curtain, and each put out his pot. At 二十三号 no pot. The old man always answered first and sharpest; that day nothing. I lifted the corner and he was hanging there, and I shouted "吊死鬼！")
 
 **What did you see in the cell?**
@@ -117,7 +117,7 @@
 (West side; I don't know him.)
 
 **Do you think it was the ghost?**
-「那天晚上楼上喊的，「有冤报冤！有仇报仇！」大家都听见了。我早上看见他，头一个想的就是鬼。」
+「那天晚上楼上喊的，『有冤报冤！有仇报仇！』大家都听见了。我早上看见他，头一个想的就是鬼。」
 (That night the tower called it out, "有冤报冤！有仇报仇！"; everyone heard. When I saw him in the morning, ghost was the first thing I thought.)
 
 ## 3. What breaks the secret
@@ -140,7 +140,7 @@
 
 **What breaks it: the patrol report and 郭以宁's statement, both put to him.**
 He goes quiet, rubs his face, and tells it all in one answer:
-「……好，好，我说。我卖酒，也卖夹带，就卖给我自己这条巷子的相公。蒋相公那份夹带是我卖给他的，老先生看见了，所以才骂。那天夜里老先生的灯三更五点灭了，我就开始喝，喝到四更一点打鼓，蒋相公那盏灯还亮着，就在老先生那盏前头一点。后来我就睡着了。四更三点那一声把我惊醒一半，有个人从我背后巷子里出来，绕着我凳子腿过去，擦着我膝盖，往北走了。我口子墙边靠着一只桶，不是我的，我睡着以前没有，他顺手提起来就走了，空的，晃荡晃荡。我只看见一个背，没看见脸，我当是做梦，当是楼上喊进来的鬼，又睡过去了。天刚亮挑水，就看见老先生吊着，我喊「吊死鬼！」就是这些，大人，我不敢再瞒了。」
+「……好，好，我说。我卖酒，也卖夹带，就卖给我自己这条巷子的相公。蒋相公那份夹带是我卖给他的，老先生看见了，所以才骂。昨天夜里老先生的灯三更五点灭了，我就开始喝，喝到四更一点打鼓，蒋相公那盏灯还亮着，就在老先生那盏前头一点。后来我就睡着了。四更三点那一声把我惊醒一半，有个人从我背后巷子里出来，绕着我凳子腿过去，擦着我膝盖，往北走了。我口子墙边靠着一只桶，不是我的，我睡着以前没有，他顺手提起来就走了，空的，晃荡晃荡。我只看见一个背，没看见脸，我当是做梦，当是楼上喊进来的鬼，又睡过去了。天刚亮挑水，就看见老先生吊着，我喊『吊死鬼！』就是这些，大人，我不敢再瞒了。」
 (…All right, all right, I'll say it. I sell wine, and cribs, only to the candidates of my own alley. I sold Mr Jiang his crib; the old man saw it, that's why he scolded. That night the old man's lamp went out at 三更五点 and I started drinking; when the drum struck 四更一点 I was still drinking, and Mr Jiang's light was still lit, just short of the old man's. Then I fell asleep. The 四更三点 stroke half woke me: a man came out of the alley behind me, stepped round my stool's leg, brushed my knee, and went north. There was a pail against the wall at my mouth, not mine, not there before I slept, and he picked it up as he went; empty, it swung. I saw only a back, no face; I thought it a dream, a ghost the tower called in, and slept again. At first light on the water round I found the old man hanging and shouted "吊死鬼！" That's all of it, sir; I daren't hide anything more.)
 
 ## 4. After the secret is out
@@ -196,7 +196,7 @@ He lies about nothing now.
 (Lit too. He's lit every night; I thought nothing of it.)
 
 **What happened when the patrol came?**
-「灯笼往我口子里一照，我一下醒了，嘴里就说「没睡，没睡！」他们记我睡着了。后来我一直坐到天亮，眼都不敢闭，酒葫芦藏起来了，没人进没人出。往巷子里瞅过几眼，郭相公那盏亮着，蒋相公那盏黑了。」
+「灯笼往我口子里一照，我一下醒了，嘴里就说『没睡，没睡！』他们记我睡着了。后来我一直坐到天亮，眼都不敢闭，酒葫芦藏起来了，没人进没人出。往巷子里看过几眼，郭相公那盏亮着，蒋相公那盏黑了。」
 (The lantern turned into my mouth and I woke with a start, saying "没睡，没睡！" They wrote me down asleep. After that I sat up till dawn, didn't dare shut my eyes, hid the gourd; nobody in, nobody out. When I glanced up the alley, Mr Guo's was lit and Mr Jiang's was dark.)
 
 **Did the patrol come back?**
@@ -217,8 +217,8 @@ He lies about nothing now.
 
 ## 5. Things he lets slip
 
-- **When asked about the old man's light, before the break:** 「三更五点灭的，我看得清清楚楚。灭了我才敢……」 He stops. (True: he began drinking only once the old man was asleep. A careful listener asks "才敢什么？")
-- **When asked why he was watching the lights:** 「他骂完人，我怕他还不消停。」 (True, and it shows the threat did frighten him, against 「谁当真」.)
-- **When asked about wine:** 「夜里冷，喝两口挡挡寒。」 (Admits drinking on duty while denying sleep; a listener connects the gourd to the patrol report.)
-- **When asked whether a soldier with a pail could pass unseen, before the break:** 「挑水的号军天天有，谁看那个。」 and, if the detective lingers: 「桶又不长脚，还能自己走？」 (Idle words; true for him without his knowing why it matters.)
-- **When asked what he thought when he found the body:** 「我还以为是……夜里那个……」 He stops, then: 「以为是鬼。」 (He is half thinking of the figure at 四更三点.)
+- **When asked about the old man's light, before the break:** 「三更五点灭的，我看得清清楚楚。灭了我才敢……」 He stops.
+- **When asked why he was watching the lights:** 「他骂完人，我怕他还不消停。」
+- **When asked about wine:** 「夜里冷，喝两口挡挡寒。」
+- **When asked whether a soldier with a pail could pass unseen, before the break:** 「挑水的号军天天有，谁看那个。」 and, if the detective lingers: 「桶又不长脚，还能自己走？」
+- **When asked what he thought when he found the body:** 「我还以为是……夜里那个……」 He stops, then: 「以为是鬼。」

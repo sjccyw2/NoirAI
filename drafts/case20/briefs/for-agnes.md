@@ -73,14 +73,15 @@ From A1 through to the quarrel:
 - A1, the hoop, the check from the front: "He kneels to cover the bar. It shows in the last four bars, nowhere else."
 - At bar 28: "his mouth came open, there was a sound like a groan, and his hands came down on her arm two bars early. She was still a hand above the couch, and she came down soft." Then: "I've been telling myself he had a turn. I saw his face. It was done then."
 - The 4:20 quarrel through the office door, in its exact words; Mr. Kershaw at 4:00 and his card on the desk at 4:15.
+- What it means, asked, or why Silas would go to the police over a debt (she has kept the books thirty years and knows what a bill of sale is): "Half that apparatus was Silas's. Pledging your partner's half as your own isn't a debt, Inspector. It's false pretences. That's prison." The police have no statement from Kershaw; this is the only place the player learns it before Mr. Pryce opens.
 - Freely, before or after: the separation solicitor.
 
-How it moves the detective: it puts her out of the crush; it times the collapse to bar 28 with the lady still above the couch and coming down soft; and the quarrel, with Kershaw's card, opens Mr. Pryce's secret.
+How it moves the detective: it puts her out of the crush; it times the collapse to bar 28 with the lady still above the couch and coming down soft; and the quarrel, in her words, with Kershaw's card, is the only thing that opens Mr. Pryce's secret.
 
 ## What she thinks of the others (seed; colour it)
 
 - **Silas:** generous on the stage and mean off it. She wanted out, with something to live on.
 - **Mr. Pryce:** eighteen years his partner; she heard what she heard at 4:20.
 - **Nell:** the mistress. Everybody knows.
-- **Joe:** sacked on Thursday; a drinker.
+- **Joe:** sacked on Thursday; a drinker. If asked why he was sacked, freely: Silas smelt beer on him before the first house on Thursday and said in front of the company he would not have drink on his winch.
 - **Mr. Dacre:** the other act on the bill.

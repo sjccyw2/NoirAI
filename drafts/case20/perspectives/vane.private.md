@@ -32,9 +32,9 @@ What I fear, though I'd not say it aloud: being made a fool of. Being the last t
   - HEARD, his part. I didn't answer it. That was the point.
   - Why Burnley and not the police here: I wanted the week's share out of the manager tonight, clean, with no constable in the office to make the manager nervous; I wanted the apparatus out of Gideon's hands before he could do more with it; and I wanted my own solicitor beside me, and he can get to Burnley. Why tell Gideon at all, and two days early: because I held the cards. Let him play a Saturday's two houses knowing it. Let him wait.
   - I did not know anyone was at the door. I'd have shut it if I had.
-- **Half past four to the first house.** [Not given; see the audit.]
+- **Half past four to the first house.** In my dressing room and on the stage. I did not see Gideon alone again.
 - **The first house, the Levitation [7:16 to 7:24].** As every night. Nell on the couch, entranced. The rise in silence: the drum stops and they hold their breath. The hoop, over her, down to the veiled lady in A1 to examine, and back. The waltz. Down she comes on the last strain. Bar 27 I step upstage of her head; bar 28 I kneel on my mark behind the scroll, my back to the cloth; bar 30, hands fall, spent; the chord, I rise and wake her. Clean. SAW / did.
-- **Between houses, and the opening of the second [8:20 to 9:05].** [Not given; see the audit.]
+- **Between houses, and the opening of the second [8:20 to 9:05].** In my dressing room and on the stage. I did not see Gideon alone again.
 - **The second house up [8:40].**
 - **The Hindu basket [9:05 to 9:12].** Nell in the basket. I thrust the twelve daggers through it and drew them out again, as every night. Did. After the act the Maidens laid them on the props table in the prompt wing, as every night. Nobody counts them. SAW.
 - **The Levitation, second house [about 9:40].**

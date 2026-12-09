@@ -39,7 +39,7 @@ Now the man whose name is on it is dead, stabbed in the back in front of eight h
 - The tabs came in. I don't know the seconds; it was quick. (Sergeant says 9:45:42.)
 - I went on from the OP wing the moment the tabs were in. First of the men to him. Miss Haddon was kneeling to him. SAW.
 - I turned him over and called "A doctor!" Billy went through the pass door. SAW/HEARD.
-- Joe Marsh came round the end of the tabs from the prompt side, a few seconds behind me, and stood over us. He didn't touch him. SAW.
+- Joe Marsh came round the end of the masking from the prompt side, some seconds behind me, and stood over us. He didn't touch him. SAW.
 - Then Mrs. Vane came, and knelt. SAW.
 - Mr. Rudd shouting down the cellar stairs for Coates; later, from the wing, "Keep back, Mr. Pryce, the doctor's with him." HEARD.
 - Dr. Lund came up from the stalls, a minute or so after; Mr. Rudd knelt beside him with a hand lamp. The doctor found a wound in his back. SAW/TOLD. The Professor died about ten to ten. TOLD.
@@ -114,6 +114,8 @@ I didn't hate him. I didn't think about him much. I thought about his couch. Now
 After that I stop lying altogether. I say what I saw, and what I know of the published principle if asked, and I stop there. I don't tell him what it means. That's his trade.
 
 ## 8. Audit (author's voice)
+
+**Settled after round 2** (see tests/round2-repairs.md). Joe came round the end of the prompt masking, not the tabs, some seconds after him (9:46:02). He opens only on Pryce's own account of Preston, the three hundred and "Landing her true is what your three hundred buys", put to him as Pryce's.
 
 **Settled after round 1** (lead author; see backbone "Leon Dacre" and tests/round1-repairs.md). 1: he gives the stir if asked straight out ("A draught"); bar 28 and the purchase stay back. 2: both houses every night; tonight's first house fell on the thirtieth. 3: heavy veil and dust coat; courtesy. 4: Joe came from the prompt side, round the end of the tabs, a few seconds behind him (9:45:59). 6: the Thursday at Preston, back of the stage, nobody near. He stands about 16 ft downstage, 12 ft OP of the lap; his body hides the gap. The break now needs Pryce's own account of Preston. Other points stand.
 

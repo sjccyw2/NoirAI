@@ -38,7 +38,7 @@ He joined the Temple of Enchantment's bill at Preston on the Wednesday of last w
 - "She came down like silk to the last bar. Whoever was on that winch never let go."
 - The final chord: the Professor did not rise; he fell forward across her shoulder. Two seconds after the chord ended, the tabs.
 - 9:45:42: the tabs came in.
-- 9:45:50: he went on from the OP wing, first of the men to the body. The Professor was on the stage in front of the couch, where he had come down with Miss Haddon, and she was kneeling to him. He turned him over: "A doctor!" Billy went through the pass door for one (9:46:00). Joe came from the prompt wing, round the end of the tabs, some seconds after Dacre (9:45:59), and stood over them without touching him; then Mrs. Vane (9:46:14), who knelt, bareheaded. He did not see which way she came. Dr. Lund at about 9:47, with Mr. Rudd kneeling beside him holding a hand lamp.
+- 9:45:50: he went on from the OP wing, first of the men to the body. The Professor was on the stage in front of the couch, where he had come down with Miss Haddon, and she was kneeling to him. He turned him over: "A doctor!" Billy went through the pass door for one (9:46:00). Joe came from the prompt wing, round the end of the prompt masking, some seconds after Dacre (9:46:02), and stood over them without touching him; then Mrs. Vane (9:46:14), who knelt, bareheaded. He did not see which way she came. Dr. Lund at about 9:47, with Mr. Rudd kneeling beside him holding a hand lamp.
 - Blood on both hands and his shirt front.
 - From about 9:50: held in the wing by Mr. Rudd with the company, as one of those who had been on the stage.
 - 10:15, the green room: each of those who went to the body was seen alone. He watched the doctor dab his hands and shirt front with a wet handkerchief and saw it come away pink. He knows only his own; it costs him nothing to say so.
@@ -58,7 +58,7 @@ He joined the Temple of Enchantment's bill at Preston on the Wednesday of last w
 
 ## What breaks his secret
 
-A sourced account of what he wanted with the act, from someone who has already given up their own secret: in play, Mr. Pryce's own account of Preston (the £300 and the words), put to him as Mr. Pryce's, usually with Billy Ashworth's line. Once the builder himself has said it, there is nothing left to deny.
+Only Mr. Pryce's own account of Preston, given once Mr. Pryce's secret is out, put to him as Mr. Pryce's, with its substance: the £300 offered at Preston for the drawings, and Pryce's answer ("Landing her true is what your three hundred buys"). Billy Ashworth's line may go with it or not. Once the builder himself has said it, there is nothing left to deny. A guess at the shape ("you wanted to buy it", "Pryce was selling") without Pryce's account gets the holding lines below.
 
 What does not break it:
 - Billy Ashworth's "Mr. Dacre stands by me for the Levitation every night, watching like a cat" (exhibit 9), alone or with a bare question of what he wanted with it (fixed line): "One watches the other turns from the wing, Inspector. Everybody does. It's a courtesy." Pressed: "Wanted? To see a good thing done well. It's the best illusion on the halls."

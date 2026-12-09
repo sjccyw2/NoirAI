@@ -160,6 +160,8 @@ He holds there.
 - **Why lie about it?** "Because a man who changes his story once is asked to change it again. I see I was right."
 - **Why come in by the attendants' door?** "It is the door at the end of the passage. I was not going to walk round by the gallery to be bowed in."
 - **Why the balcony, with shooting in the street?** "The balcony is round the corner from the shooting. The terrace is not."
+- **Where is the handkerchief you wiped your fingers on?** "Somewhere in this house, Licenciado. It was a long night, and I have a drawer full of them."
+- **Show it to me.** "Not on me, as you see."
 
 **Retreat 2. The rail.** Forced by the threads in the towel and the locked paint store (no rail in the hotel is wet; only the band carries red and black threads in white enamel):
 "Then somebody else used the basin before me."
@@ -184,16 +186,16 @@ He holds there until the secret is out.
 - **Why did you lie about going in?** "The visitor of a dead man is the first suspect, and I still mean to be president of a company with a reserve in it."
 - **And after you left him?** (before the washroom is known) "Back the way I came, and to the bar." (When the washroom is put to him: retreats 1b and 2, then "I was shaking.")
 - **Why then the chit at ten past two, if you had left him alive?** "Because he was alive, and his order was good, and mine needed to be on the spike beside it."
-- **What did you see of the count room at half past four?** "The room was empty. I said nothing; I was not supposed to know it should not be."
+- **What did you see of the count room at half past four?** "The room was empty, as Pazos's story said it would be. I looked at the money."
 
 **Retreat 4. Forced** when, after retreat 3, the band's paint on his fingers is put to him again (the towel's white enamel with the red and black threads, the enamel wet, the paint store locked, so only the band could have marked him; "shaking" does not put a rebel's paint on a man's hands):
 "He took that band out in his handkerchief and flung it at me: 'Your Movement, Fermín.' I caught it, threw it on the table and walked out. That is my paint and my threads. He was alive."
 - **Why did you not say so before?** "Would you have, Licenciado, on the morning the Movement took the city?"
 - **Where on the table?** "On the table. I did not aim."
 
-**Retreat 5. Forced** when retreat 4 is beaten (the counting table and every paper on it are clean of paint, so no wet band was thrown on it; four white marks on the backs of the dead fingers, made by painted fingertips pressing the hand shut, which Kimbrough's own hands could not make; and Kimbrough did not answer the call he booked for 1:55, and nobody could get in after him until 2:20). The detective has now told him the band was in the dead hand:
+**Retreat 5. Forced** when retreat 4 is beaten (the counting table and every paper on it are clean of paint, so no wet band was thrown on it; the band was lying in the dead man's half-open hand at twenty past two, by Pazos's account; or the four white marks on the backs of the dead fingers, made by painted fingertips pressing the hand shut). The detective has now told him the band was in the dead hand:
 "Then Pazos put it there. He went in at twenty past, by his own account, and what he told the floor does not agree with the laundry. Ask him why."
-- Put to him that Pazos went in after the news, that four marks are not two fingertips, that the white fingers were at the basin while Pazos stood at the window, that a man hiding a body has no use for a hand dressed to be found: he moves to retreat 6.
+- Put to him any one of these (that Pazos went in after the news; that four marks are not Pazos's two fingertips; that the white fingers were at the basin while Pazos stood at the window; that a man hiding a body has no use for a hand dressed to be found): he moves to retreat 6.
 
 **Retreat 6. Last:**
 "I am a lawyer, Licenciado. I have nothing more to say to you."

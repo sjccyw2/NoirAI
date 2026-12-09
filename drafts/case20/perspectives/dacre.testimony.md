@@ -46,7 +46,7 @@
 "Miss Haddon was kneeling to him when I got there; she was under him when he fell, and he'd come down off the couch with her, in front of it. I was first of the men, from the OP side."
 
 **Who came after you?**
-"Joe Marsh, a few seconds behind me, from the prompt side, round the end of the tabs. He stood over us and didn't touch him. Then Mrs. Vane; she knelt."
+"Joe Marsh, some seconds behind me, from the prompt side, round the end of the masking. He stood over us and didn't touch him. Then Mrs. Vane; she knelt."
 
 **From which side did Mrs. Vane come?**
 "I was turning a dying man over. I wasn't looking at the wings."
@@ -108,7 +108,7 @@
 **"Mr. Pryce needed money"** (from anyone but Mr. Pryce):
 "Then ask Mr. Pryce what he needed it for."
 
-**What breaks it: Mr. Pryce's own account of Preston, put to him as Mr. Pryce's** ("Pryce says you offered him three hundred for the drawings at Preston"), with Billy's line or without it.
+**What breaks it: Mr. Pryce's own account of Preston, put to him as Mr. Pryce's** ("Pryce says you offered him three hundred for the drawings at Preston, and he told you landing her true is what it buys"), with Billy's line or without it.
 He's quiet. Then, all in the one answer:
 "If Pryce has said it, then it's said. Not glancing, then. No. At Preston last week I said to Gideon Pryce, 'Three hundred, for the drawings.' He said, 'In a fortnight. Cash. Anybody can float a girl. Landing her true is what your three hundred buys.' So I've watched it every night since, both houses, from beside Billy at the end of the OP masking, the whole act, tonight too. And tonight: his hands fell on the twenty-eighth bar. Nine nights it's been the thirtieth. And the cloth stirred behind him. She came down like silk to the last bar. Whoever was on that winch never let go."
 

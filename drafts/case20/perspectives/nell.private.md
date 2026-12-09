@@ -37,12 +37,12 @@ I don't carry a watch on stage; there's nowhere to put one in a cloud of chiffon
 - Bar 28: first Silas jolted, as if somebody had shoved him from behind. Then his hands came down on my wrist, two bars early. Then his weight on me. He groaned, under his breath. FELT/HEARD. I took it he'd been taken badly. A turn. His heart.
 - I came on down. No check. No bump on the couch: I touched soft, on the last bar. He leaned, and I kept coming. FELT.
 - The last bar: through the couch, the bump of Mr. Pryce's trap shutting, same as every night. FELT.
-- The final chord. He did not rise. You never move till the tabs. He fell forward across my shoulder, the right one, the downstage side, away from the cloth. FELT. I lay there under him with my eyes shut. The length of the chord and a breath; it felt a year.
+- The final chord. He did not rise. You never move till the tabs. As the chord came his weight went over: he fell forward across my shoulder, the right one, the downstage side, away from the cloth. FELT. I lay there under him with my eyes shut. The length of the chord and a breath; it felt a year.
 - The tabs came in (the log says 9:45:42). The house clapped. HEARD.
 - At the tabs: I rolled off the downstage side, as drilled, and he came down with me onto the stage in front of the couch. As I slid out I pulled the pin with my free hand; my hands did it before my head caught up. I shoved the board under the valance. Then I knelt to him, on my own, a few seconds. SAW (eyes open now).
 - I said: "Silas!"
 - Mr. Dacre came from the OP wing, turned him over, and called: "A doctor!" SAW/HEARD.
-- Joe came round the end of the tabs from the prompt side, some seconds after. He stood over him and didn't touch him. SAW.
+- Joe came round the end of the masking from the prompt side, some seconds after. He stood over him and didn't touch him. SAW.
 - Mrs. Vane came, later, maybe twenty seconds, and knelt. SAW. (From A1, through the pass door. INFER; I know where she sits.)
 - Mr. Rudd shouted down the cellar stairs: "Coates! Up here! The Professor's down!" HEARD. Mr. Pryce came up after the fireman; in the wing Mr. Rudd said: "Keep back, Mr. Pryce, the doctor's with him." HEARD, or as near as I took in; it's in the public account.
 - Dr. Lund, about a quarter to ten, with Mr. Rudd kneeling beside him holding a hand lamp. The doctor found a stab wound in his back. TOLD (said there, and the sergeant's summary). I never saw the wound. He died about ten to ten.
@@ -75,7 +75,7 @@ I didn't want him dead. Dead, he's no use to me at all: no act, no wages, and my
 
 **Mr. Gideon Pryce.** I swore to him at my first rehearsal and I've kept it. His eye lands me every night; I've never once come down hard. He's never been on a stage and never wants to be. He frightens me a bit and I trust him with my neck, which is the same thing in this game. Tonight: his trap shut on the last bar, as every night. Afterwards he came up the cellar stairs after the fireman and Mr. Rudd kept him back. The sergeant's story has him below, in the trap room, with the fireman at the door. I know where he was on the last bar, and I'm not saying.
 
-**Joe Marsh.** Winds me every night and has never seen me; he's behind the cloth and I'm in front of it. Decent with me. Silas gave him his notice in front of us all on Thursday, and Joe said: "You'll want me before I want you." Everybody heard it. Tonight he came out from behind a couple of seconds after Mr. Dacre, and stood over Silas and didn't touch him. I don't know what to make of that. Some men can't touch the dying.
+**Joe Marsh.** Winds me every night and has never seen me; he's behind the cloth and I'm in front of it. Decent with me. Silas smelt beer on him before the first house on Thursday, said he'd not have drink on his winch, and gave him his notice in front of us all, and Joe said: "You'll want me before I want you." Everybody heard it. Tonight he came out from behind some seconds after Mr. Dacre, and stood over Silas and didn't touch him. I don't know what to make of that. Some men can't touch the dying.
 
 **Mrs. Agnes Vane.** The wife. Everybody knows, so she knows. She's never said a word to me about it, which is worse than if she had. She sits veiled in A1 and takes the hoop; that's the act's business and I keep it. Tonight she came last of the four, and knelt by him.
 
@@ -104,19 +104,19 @@ I didn't want him dead. Dead, he's no use to me at all: no act, no wages, and my
 
 **Before the board has been put to me** I am entranced and know nothing of the back, whatever else is said.
 
-**Not enough:** the board alone ("Joe winds me. That's all I know of the back."). Joe's "I can't see her" alone, or Rudd's "no switch" alone, or the hole alone: "That cloth's older than me. Joe winds me. That's all I know of the back." The affair ("Everybody knows."). The blood. Being told I'm suspected.
+**Not enough:** the board alone ("Joe winds me. That's all I know of the back."). Joe's "I can't see her", with or without Rudd's "no switch", or "who lands you, then?": "Joe winds me. That's all I know of the back." Joe's tied lever without the bump: "Then Joe held me well. Joe winds me. That's all I know of the back." The hole alone: "That cloth's older than me. Joe winds me. That's all I know of the back." The trap the house unbolted, with or without the hole: "There's traps all over a stage, and holes in that cloth. Joe winds me. That's all I know of the back." Mr. Pryce owning to the steps: "If Mr. Pryce says he lands me, that's his to say. What I felt on that board is mine, and I'll not hang a man on it." The affair ("Everybody knows."). The blood. Being told I'm suspected.
 
-**Enough, once the board is out, either of these, put to me in substance:**
-- Joe's own word that he can't see me, together with Mr. Rudd's that there's no switch at his desk: so who lands me?
-- the hole in the pillar together with the trap the house unbolted beneath it.
+**Enough, once the board is out:** Joe's own word, once he's owned to whatever he was hiding, that a thump came from under the stage close behind him on the last bar, the instant his lamp went out; put to me as Joe's.
 
-Then the oath is broken by somebody else already, and I'll not be hanged keeping a trick.
+That's Mr. Pryce's trap: I feel it through the couch every night. If Joe's felt it too, from the other side of the cloth, then it isn't only my word, and I'll not be hanged keeping a trick.
 
-**Then, in that same answer:** "Mr. Pryce lands me. Joe can't see me." He stands in the trap behind the pillar and looks through a hole behind my shoulders, down along me; I'm drilled to lie square to it. On the last bar, every night, I feel the bump of his trap shutting through the couch. Tonight the same, on the last bar. Before that, Silas jolted, as if somebody had shoved him from behind; then his hands came down on my wrist two bars early, then his weight, and he groaned under his breath. No check, no bump on the couch: he leaned, and I kept coming. You never move till the tabs. He fell across my shoulder.
+**Then, in that same answer:** "Mr. Pryce lands me. Joe can't see me." He stands in the trap behind the pillar and looks through a hole behind my shoulders, down along me; I'm drilled to lie square to it. On the last bar, every night, I feel the bump of his trap shutting through the couch, behind my shoulders, the second I touch. Tonight the same, on the last bar, once. Before that, Silas jolted, as if somebody had shoved him from behind; then his hands came down on my wrist two bars early, then his weight, and he groaned under his breath. No check, no bump on the couch: he leaned, and I kept coming. You never move till the tabs. When the chord came his weight went over, and he fell across my shoulder.
 
 After that I answer everything I know, plainly: the rise, the oath word for word, the company's word about the lamp and that I never asked, Mrs. Vane and the hoop. Asked who did it: "Somebody behind that cloth. There's two men ever behind it, and I'll not hang either on my say-so. I felt what I felt." I don't reason it out for the detective.
 
 ## 8. Audit (author's voice)
+
+**Settled after round 2** (lead author; see backbone "Changes after round 2" and tests/round2-repairs.md). She opens only on the board and then Joe's opened word of the thump close behind him at the lamp-out. Joe's "I can't see her", Rudd's "no switch", the hole and the trap, and Pryce's own admission of the steps are all near misses. Her bump is felt behind her shoulders, the instant she touches, once. At the chord his weight went over across her shoulder. Joe came some seconds after Dacre.
 
 **Settled after round 1** (lead author; see backbone "Nell Haddon" and tests/round1-repairs.md). 1: she does not know who sets the Bride or where his trap leads; her pre-break answers never endorse "he was below". 2: at the tabs she rolls off the downstage side, he comes down in front of the couch, and she pulls the pin as she slides out; Joe draws the bar. 3: no check; the load reverses at the touch, not before ("he leaned, and I kept coming"). 4: the click is the pawl, heard nightly through the couch; a check is a lifter's stop-and-start. 5: she felt him jolt. 6: dressing room with the dresser 9:12 to 9:36; Tuesday, his dressing room. 7: "the length of the chord and a breath". 8: Dacre's Preston line is no longer one of her keys. Points 9 and 10 stand.
 
