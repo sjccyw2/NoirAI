@@ -362,3 +362,9 @@ Nothing new. Conan needs two of his held facts conditioned: the lamp's lead beyo
 ## Decided by the owner
 
 - **The setup and the trick are "The Last Bar"**: the Professor killed through the backcloth during the Levitation, in full view; the hidden lifter cleared; the partner at the spyhole guilty.
+- **Decisions of 9 December 2026** (the owner agreed to every recommendation under "Open points for the owner"):
+  - **The sight-trap**, known only to Pryce and Nell, with the lifter told that the prompt desk works his lamp: approved.
+  - **The push, the ring and the cuff** are held for Conan, conditioned as under "What the engine needs", and are not exhibits.
+  - **The partner's question**, once Joe has said he cannot see her: "Then who saw her touch the couch?"
+  - **Title:** *The Last Bar*. **Difficulty:** Hard.
+  - **Go-ahead to build.**

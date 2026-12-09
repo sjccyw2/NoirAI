@@ -367,3 +367,9 @@ Nothing new.
 ## Decided by the owner
 
 - **The setup and the trick are "A New Day"** (candidate D): a newspaper on election night, 1965, and a motive that was true for only one edition.
+- **Decisions of 9 December 2026** (the owner agreed to every recommendation under "Open points for the owner"):
+  - **The manner of death** (one blow, face to face, with the desk telephone he was speaking on) is accepted beside Case 22.
+  - **Title:** *A New Day*. **Difficulty:** Medium-hard.
+  - **The partner's question**, once a suspect is open and the player has the minute of death: "What did everybody in this building believe at a quarter past twelve?"
+  - **The scene:** Brice's office.
+  - **Go-ahead to build.**

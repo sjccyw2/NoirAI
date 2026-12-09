@@ -392,3 +392,11 @@ Nothing new. The table "Words that speech recognition will get wrong" goes to th
 - **The setup and the trick** are "The Fourth Alley": the wrong victim. An illiterate alley soldier counts the opening line of the Thousand Character Classic to find the fourth row, but this compound skips 天, 地 and 玄, so the fourth row is 洪 and he kills a stranger.
 - **The case is written and played in Mandarin**, like Cases 11 and 12. The backbone is in English, with names, places, terms, fixed lines and exhibit texts in characters (traditional for now; the script is an open point).
 - **The victim is an old candidate**, not the chief examiner.
+- **Decisions of 9 December 2026** (the owner agreed to every recommendation under "Open points for the owner"):
+  - **Script:** simplified characters for the text the player reads and hears; traditional on period objects (the register, the plaques).
+  - **Title:** 「有冤報冤」.
+  - **The detective** is a 道員 serving as 監試.
+  - **The Gan line** on 黃 and 王 is kept.
+  - **Difficulty:** Hard.
+  - **The partner's question**, only after the count is known: 「這座貢院，從龍門數起，東邊第四條巷是什麼字？」
+  - **Go-ahead to build.**

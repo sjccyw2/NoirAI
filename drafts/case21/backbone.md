@@ -396,3 +396,9 @@ None names a killer. The chart says "eight" like everyone else. The register pla
 ## Decided by the owner
 
 - **The setup and the trick** are "The Major Owns Up" (A3).
+- **Decisions of 9 December 2026** (the owner agreed to every recommendation under "Open points for the owner"):
+  - **The engine change is approved**: one optional `belief` string on a suspect, read in the unlock rules, the gathering and the two leak guards, and one rewording of the statements-board sentence, checked on Case 16 before and after. The Major is to be tested without it and with it, and the difference shown to the owner.
+  - **Title:** *The Eight O'Clocks*. **Difficulty:** Medium.
+  - **The partner's question**, once a suspect has said they came up with the trolley: "In what order did the trolley reach them?"
+  - **The scene:** one place, the top landing.
+  - **Go-ahead to build.**

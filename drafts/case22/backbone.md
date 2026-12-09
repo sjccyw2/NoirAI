@@ -389,3 +389,11 @@ Held back for the partner, given when asked: enamel stays wet for hours; the hot
 ## Decided by the owner
 
 - **The setup and the trick** are "Dressed for the Morning" (candidate A2). It was shown as the only standing candidate for this setting; no objection was raised; it was not expressly confirmed (see Open points, 1).
+- **Decisions of 9 December 2026** (the owner agreed to every recommendation under "Open points for the owner"):
+  - **The setup and the trick are expressly confirmed.**
+  - **The lever** (the power of attorney that dies with its holder; a board that acts only by minutes the president signs) is kept.
+  - **Title:** *Dressed for the Morning*. **Difficulty:** Medium.
+  - **The partner's question**, once Pazos is open: "Who wanted him found, and who wanted him gone?"
+  - **The scene:** the count room, with the mezzanine washroom as a second place if the build allows.
+  - **Lusk is kept.**
+  - **Go-ahead to build.**
