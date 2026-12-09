@@ -224,6 +224,19 @@ export const CASTING: Record<string, CaseCasting> = {
     },
     host: { presentation: 'm', design: 'An elderly man of about sixty with a warm, old-fashioned Venetian Italian accent in English. Wheezy, kindly, slightly loud voice, as of a man a little deaf. Courteous, rueful delivery that stops now and then for breath.' },
   },
+  case_015: {
+    language: 'en',
+    accent: 'Speak English as a passenger or crewman of a German airship in 1936, in your own accent.',
+    pool: { f: ['gleam', 'delta', 'halo', 'pearl'], m: ['meridian', 'vesper', 'stone', 'ripple', 'beacon'] },
+    partner: 'vesper',
+    cast: {
+      s_001: { presentation: 'f', design: 'An adult woman in her mid-thirties with a Chicago American accent of the 1930s. Low, warm, slightly husky voice with a proud edge. Blunt, quick delivery that turns sharp when she is hurt.', accent: 'Speak American English with a Chicago accent of the 1930s.' },
+      s_002: { presentation: 'm', design: 'A man in his early fifties with a Swiss German accent in fluent English. Thin, dry, mid-pitched voice with a strained edge. Precise, careful, nervous delivery that gives the facts in order.', accent: 'Speak fluent, formal English with a Swiss German accent, as a scientist of Zurich in 1936.' },
+      s_003: { presentation: 'm', design: 'A man in his early sixties with a clipped upper-class English accent. Deep, dry, weathered voice. Terse, exact, unhurried delivery with long pauses.', accent: 'Speak British English with the clipped upper-class accent of a retired senior air officer of the 1930s.' },
+      s_004: { presentation: 'f', design: 'A young adult woman of about thirty with an East Coast American accent. Clear, bright, mid-pitched voice. Quick, dry, controlled delivery with a light, wry humour.', accent: 'Speak American English with the quick, dry manner of a New York newspaperwoman of the 1930s.' },
+      s_005: { presentation: 'm', design: 'An adult man in his early thirties with a German accent in good English. Light, pleasant, smooth tenor voice. Polite, quick, eager-to-please delivery that tightens under pressure.', accent: 'Speak good English with a German accent, as a polite German bar steward of 1936.' },
+    },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -268,6 +281,7 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_012: 'a long black down coat, a thick scarf and a fur-lined winter hat with ear flaps',
   case_013: 'a corporate fleece vest over a button-down shirt, with a blank name-tag sticker and a lanyard',
   case_014: 'a black tricorn hat, a white bauta mask pushed up on his forehead and a black silk cloak two sizes too grand',
+  case_015: 'a cream linen travelling suit, a navy bow tie and a leather flying helmet with the goggles pushed up, which no passenger needs',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {
