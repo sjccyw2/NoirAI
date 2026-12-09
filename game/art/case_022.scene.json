@@ -1,0 +1,102 @@
+{
+  "note": "Source prompts and settings for the Case 22 scene walk of the FIRST place, the count room behind the casino cage of the Hotel Almirante, Havana, on the morning of Thursday 1 January 1959, as found, with the detective's trestle table inside the corridor door: the 360° panorama (Case22/scene/panorama.png) and eight close-ups, one per hotspot of scenes[0], in the order of its hotspots (clue-3 the counting table, clue-1 Dr. Leiva's note, clue-2 what was on him, clue-4 the finds from the laundry, clue-6 the cage spike, clue-7 the switchboard tickets, clue-8 the statements from the floor, clue-10 Reinholt's statement). The room follows drafts/case22/build/looks.md ('The count room' and 'Fair play'). Directions: yaw 0 looks EAST at the shut steel door to the cage; the camera stands close to the south side of the detective's trestle table (north wall, left, negative yaw) so its seven things lie spread below the horizon; the counting table, stool and vault lie to the right (south, positive yaw); the plain west wall (shared with the office) is at the join. Regenerate with `CASE=case_022 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` from game/ (behind the proxy add NODE_USE_ENV_PROXY=1). Image generation is not repeatable: a new panorama means measuring the hotspots and the clue views again. Fair-play rules the prompts enforce: no body, no person, no blood (the wiped patch is only cleaner tiles with faintly pinkish grout), no money on the counting table, no satchels or overcoat, no window, no clock, no paint anywhere but the armband and the one towel, no legible writing anywhere.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case22/scene",
+  "reference": "Case22/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room, the one in the reference photograph: the windowless count room behind the cashier's cage of a grand 1950s Havana hotel casino, early on the morning of 1 January 1959, in exactly the same photoreal look as the reference photograph, like a still from a period film shot on fine colour film with a modern cinema camera: rich warm colour, deep shadows, faint film grain. Walls of pale institutional green plaster above a dark green glazed-tile dado to waist height; floor of small white hexagonal ceramic tiles with grey grout; low plain white ceiling. The only light is ONE green enamel pendant lamp hanging low over the counting table, warm and hard, the corners in shadow. Not a painting, not an illustration, not a render.\n\nThe camera stands at eye height about one metre out from the long front edge of the detective's trestle table, between that table and the counting table, so that the trestle table is seen near, flat and straight on the LEFT side of the image, and the counting table is a couple of steps away on the RIGHT side. The left and right edges of the image are the same point directly behind the camera and must join seamlessly: there, only the plain bare pale green wall above the dark green tile dado and the white hexagonal tile floor, nothing crossing the left or right edge of the image. The top edge is the plain white ceiling; the bottom edge is the tile floor straight below the camera, with nothing on it. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image (yaw 0 is the centre of the image; the room must be spread round the WHOLE width of the image, with things exactly where they are said to be):\n- The left-most and right-most twelfth of the image (directly behind the camera): plain bare green wall over the dark green tile dado, white tile floor. Nothing else. No door, no window there.\n- At about 150 degrees left: THE CORRIDOR DOOR, in the corner: a heavy dark wooden door, SHUT, with a brass knob and a heavy brass spring-latch lock box with a keyhole.\n- From about 140 to 25 degrees left, near and below the horizon: THE DETECTIVE'S TABLE, a long plain wooden trestle table against the wall, its top covered with a plain GREY ARMY BLANKET, its near long edge straight and close to the camera, its top about 35 to 60 degrees below the horizon. On the blanket, SEVEN separate things laid out in ONE row along the table, WELL APART, with clear grey blanket between each, exactly in this order from left to right:\n  (1) at about 125 degrees left: ONE single sheet of cream hotel writing paper lying flat, handwritten in ink (the doctor's note);\n  (2) at about 110 degrees left: the dead man's effects laid side by side on a small folded white cloth: a folded white handkerchief with a faint chalky white mark on one inner corner, a ring of brass keys on a short steel chain, a black leather wallet, closed, and a folded buff telegram form, partly open;\n  (3) at about 92 degrees left: the finds from the laundry, together in one group: a grey canvas money bag, closed and bulging, tied at the neck, its canvas body CLEAN with no mark, smudge or stain on it, and wound round its neck a cloth armband of RED cotton over BLACK cotton, hand-sewn, with white letters on it smeared into dry white streaks that cannot be read; beside the bag a squat polished brass cylindrical weight with a knob on top, the size of a fist, clean and gleaming; and beside those two towels: a white cotton hand towel opened out with one streak of white paint on it with a few short red and black threads in the streak, and a rolled loop of plain unbleached cotton roller towelling, clean;\n  (4) at about 72 degrees left: a cage spike, a steel spike standing upright on a small round iron base, two small paper slips pierced on it one above the other;\n  (5) at about 58 degrees left: four small printed switchboard tickets (little cards) fanned out flat;\n  (6) at about 44 degrees left: a sheaf of handwritten statement sheets held at the corner by a paper clip;\n  (7) at about 30 degrees left: a few typed sheets stapled at the corner, lying slightly fanned.\n  All the writing on every paper is only faint grey or blue texture: no letter, word or figure can be read. Nothing else on the trestle table.\n- From about 15 degrees left to 15 degrees right, a few steps away: the end wall with THE STEEL DOOR to the cage: a flush steel door painted dull grey-green, SHUT, with a keyhole and a fixed flat pull-handle, no lever; above it a small round metal bell. Just to its right, at about 22 degrees right, at shoulder height, a small wooden wall shelf with a BLACK BAKELITE DESK TELEPHONE on it, receiver on its cradle, its cord hanging down.\n- From about 55 to 140 degrees right, a couple of steps from the camera, under the green pendant lamp: THE COUNTING TABLE, a heavy plain worn wooden table about 1.8 metres long, its top clean and BARE OF MONEY, seen whole, its long side toward the camera. On it, from its left end to its right end: FOUR empty steel drop boxes with their lids open, stacked two and two, at the left end; a loose neat pile of empty buff and white paper currency straps; ONE printed ruled tally sheet with pencilled marks filling only the top part of its ruled boxes, the lower part blank; and at the right end a brass beam balance with two pans and, beside it, a wooden block of graduated brass weights standing in round holes, THE LARGEST HOLE EMPTY. Beyond the counting table, on the far wall at about 100 degrees right, THE VAULT: a heavy rectangular steel vault door set flush in the wall, dark green-black, SHUT, a round combination dial with fine tick marks and no numerals, a three-spoked handle.\n- At about 140 to 150 degrees right, at the right end of the counting table, a little out from it: ONE plain wooden four-legged STOOL, standing UPRIGHT. On the tiles under the right end of the table, one plain yellow pencil lying on the floor. Between the stool and the bare wall behind the camera, a roughly round patch of floor tiles about half a metre across that is visibly cleaner and brighter than the tiles round it, the grout lines in it faintly pinkish. No red, no stain, no spot anywhere else.\n- Overhead: the low plain white ceiling, the pendant lamp's flex, one small plain ceiling fixture.\n- Straight down: the white hexagonal tiles.\n\nStrict rules: nobody anywhere: no person, no body, no figure, no hand, no shadow or silhouette of anyone. No blood, no red stain, no pool, no drip, no napkin. No money, banknotes, coins or chips anywhere. No leather satchels, no overcoat, no bag other than the one canvas money bag on the trestle table. No window. No clock or watch of any kind. No second stool, no chair. No bottle, no rag, no ashtray, no cigarette, no gun. No paint anywhere except the smeared letters on the armband and the one streak on the white hand towel: the counting table, tally sheet, straps, stool, scale and money bag are clean. No posters, signs or notices. No legible writing, lettering, letters or numbers anywhere: the papers, the tickets, the telegram, the tally sheet, the armband and the vault dial show only shapes and marks that cannot be read."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken at the place shown in the reference image, which is a detail of the same place: the windowless count room behind the casino cage of a 1950s Havana hotel, early on 1 January 1959, lit by one warm green enamel pendant lamp, deep shadows. Keep exactly the same objects, materials, colours and light as the reference: rich warm colour, faint film grain, like a still from a period film shot on fine colour film. Framed square, close, looking down at the thing as a detective would photograph it, shallow depth of field. Photoreal, not a painting or an illustration. No text overlays, captions, labels, evidence markers, rulers or numbers. NO legible writing, letters, words, headings or numbers anywhere: every printed, typed or written line is only soft grey or blue texture, blurred and too small to read. No people, no hands, no body, no blood, no red stain, no money or banknotes, no clock, no watch, no pen.",
+    "clues": [
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 85,
+          "pitch": -20,
+          "fov": 45
+        },
+        "prompt": "Subject: the counting table, a heavy worn wooden table, its top clean and BARE OF MONEY: one printed ruled tally sheet lying flat with pencilled marks filling only the upper part of its ruled boxes, the lower part blank; a loose neat pile of empty buff and white paper currency straps; at one end a brass beam balance with two pans and beside it a wooden block of graduated brass weights standing in round holes, THE LARGEST HOLE EMPTY; at the other end four empty steel drop boxes, lids open. Below the table edge, on the white tiles, one yellow pencil lying on the floor. No paint, no stain, no money anywhere on the table. Nothing can be read."
+      },
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -137,
+          "pitch": -26,
+          "fov": 32
+        },
+        "prompt": "Subject: ONE single sheet of cream hotel writing paper lying on a plain grey army blanket that covers a trestle table, handwritten in ink in a doctor's hand, several paragraphs as soft blurred blue-black lines. Nothing else in the frame but the blanket. Nothing can be read."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -110,
+          "pitch": -26,
+          "fov": 35
+        },
+        "prompt": "Subject: a dead man's effects laid side by side on a small folded white cloth lying on a plain grey army blanket that covers a trestle table: a folded white linen handkerchief with a faint chalky white mark on one inner corner; a ring of brass keys on a short steel chain; a black leather wallet, closed; a folded buff telegram form, partly open, its strips of capitals blurred so nothing can be read. Nothing else."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -80,
+          "pitch": -18,
+          "fov": 42
+        },
+        "prompt": "Subject: finds from a hotel laundry, together lying on a plain grey army blanket that covers a trestle table: a grey canvas money bag, closed and bulging, tied at the neck, its canvas body CLEAN with no smudge or mark, and wound round its neck a hand-sewn cloth armband of RED cotton over BLACK cotton with white painted letters smeared into dry white streaks that cannot be read; beside it a squat polished brass cylindrical weight with a knob on top, the size of a fist, clean and gleaming; in front a white cotton hand towel opened out with one streak of white paint on it, a few short red and black threads caught in the streak; and beside it a rolled loop of plain unbleached cotton roller towelling, clean. No blood, no napkin, no money visible."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -59,
+          "pitch": -12,
+          "fov": 30
+        },
+        "prompt": "Subject: a cashier's cage spike standing upright on a small round iron base lying on a plain grey army blanket that covers a trestle table: a slim steel spike with two small paper slips pierced on it, one above the other, each with a few lines of writing as blurred grey marks, clean, no paint or stain on them. Nothing can be read."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": -48,
+          "pitch": -19,
+          "fov": 28
+        },
+        "prompt": "Subject: four small printed hotel switchboard tickets (little buff cards with a printed form and a few handwritten pencil entries) fanned out flat lying on a plain grey army blanket that covers a trestle table. Everything on them is blurred grey texture. Nothing can be read."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": -37,
+          "pitch": -15,
+          "fov": 28
+        },
+        "prompt": "Subject: a sheaf of handwritten witness statement sheets, held at the top corner by one steel paper clip, lying on a plain grey army blanket that covers a trestle table: lined sheets with lines of handwriting in ink as soft blurred texture, a scrawled signature line at the foot. Nothing can be read."
+      },
+      {
+        "file": "clue-10.png",
+        "view": {
+          "yaw": -28,
+          "pitch": -12,
+          "fov": 28
+        },
+        "prompt": "Subject: a few typed sheets stapled at the top corner, lying slightly fanned lying on a plain grey army blanket that covers a trestle table: paragraphs of 1950s typewriter lines as even grey texture, a signature line at the foot. Nothing can be read."
+      }
+    ]
+  }
+}
