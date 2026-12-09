@@ -72,109 +72,133 @@ A shout is no crime, and the sergeant would close it as an accident. But the age
       say: "A shout is no crime, detective. But the sergeant wants the night looked at before the file is closed on an old soldier's word.",
     },
   ],
-  // One place to walk, the owner's decision: the top landing of the back stairs, as found on
-  // Thursday morning, with the stair door open onto the first-floor corridor (Mrs Penrose's door
-  // ajar, the Sun Lounge door propped open). The papers lie on the Sun Lounge table, seen through its
-  // door. The body is not here: he was found at the foot of the flight and has been taken away.
-  // Exhibit 5 (the regulars' statement) has no hotspot. Yaw and pitch are measured on the panorama.
-  scene: {
-    panorama: 'scene/panorama.png',
-    hspan: 360,
-    vspan: 180,
-    start: { yaw: 0, pitch: -8 },
-    greeting: "The top landing of the back stairs, boss. The sergeant's papers are on the Sun Lounge table, through that propped door. Look round.",
-    hotspots: [
-      {
-        clue: 1,
-        yaw: 0,
-        pitch: 0,
-        label: 'The sill and the corner',
-        line: 'A full cold mug on the sill, boss. Under the radiator, a brass button and a chip of lens. Behind the curtain, a tin.',
-        photo: 'scene/clue-2.png',
-      },
-      {
-        clue: 0,
-        yaw: 0,
-        pitch: 0,
-        label: 'The head of the stairs',
-        line: "Sixteen steps down to the back lobby, boss. He was found at the foot. The surgeon's note is in the case file.",
-        photo: 'scene/clue-1.png',
-      },
-      {
-        clue: 2,
-        yaw: 0,
-        pitch: 0,
-        label: 'The medication chart',
-        line: "The evening round's medication chart, boss, as the night nurse printed it for the sergeant. It's in the case file.",
-        photo: 'scene/clue-3.png',
-        unread: true,
-      },
-      {
-        clue: 3,
-        yaw: 0,
-        pitch: 0,
-        label: 'The CD register',
-        line: 'The controlled-drugs register, boss: one entry in ink, 20:34, Mr Fenn, Room 6, given by K. Adeyemi, witnessed by L. Dyer.',
-        photo: 'scene/clue-4.png',
-      },
-      {
-        clue: 4,
-        yaw: 0,
-        pitch: 0,
-        label: 'Staff statements',
-        line: "Statements from the senior carer and the night nurse, boss. They're in the case file.",
-        photo: 'scene/clue-5.png',
-        unread: true,
-      },
-      {
-        clue: 6,
-        yaw: 0,
-        pitch: 0,
-        label: 'The handover sheets',
-        line: "The handover sheets, boss, with the signing-in book, the garden-door camera and the alarm panel. They're in the case file.",
-        photo: 'scene/clue-7.png',
-        unread: true,
-      },
-      {
-        clue: 7,
-        yaw: 0,
-        pitch: 0,
-        label: 'Papers from Room 14',
-        line: "Papers from the Commander's desk drawer, boss, brought out to the table. They're in the case file.",
-        photo: 'scene/clue-8.png',
-        unread: true,
-      },
-      {
-        clue: 8,
-        yaw: 0,
-        pitch: 0,
-        label: 'The post book',
-        line: "Reception's post book for yesterday, boss. It's in the case file.",
-        photo: 'scene/clue-9.png',
-        unread: true,
-      },
-    ],
-    extras: [
-      { name: 'The Commander', detail: "He isn't here, boss. He was found at the foot of the back stairs and has been taken away; the foot of the flight is bare floor now. How he lay is in the surgeon's note in the case file." },
-      { name: 'The back stairs', detail: 'One straight enclosed flight of sixteen steps going down to the back lobby, carpeted, with a pale strip on each nosing and the handrail on the wall side. The foot of the flight is in shadow. Nothing on the steps that helps.' },
-      { name: 'The back lobby', detail: "At the foot of the flight: the garden door, solid, on a code, alarmed at night, with a camera on its outside, and a fire door to the ground-floor corridor, kept shut. What the camera showed is in the handover entry in the case file, boss. Nothing more down there that helps." },
-      { name: 'The night-light and the light switch', detail: "One small night-light, low at skirting level beside the stair door, and nothing at the foot: by the night-light alone you can't see the bottom of the flight. The full light is a push-button timer, here at the top and at the foot, that stays on two minutes. Never say who pressed it, or when." },
-      { name: 'The stair door', detail: 'A solid white fire door, no glass and no sensor, on a closer. It opens inward onto the landing and is hinged on the side of the head of the flight, so that held open from the corridor it screens the head of the flight. Nothing more about it that helps.' },
-      { name: 'The window and the sill', detail: 'A tall sash window looking west over the harbour, open only the few inches its restrictor allows, and a deep painted sill. Apart from the mug, nothing on the sill. Nothing more about it that helps.' },
-      { name: 'The radiator and the corner', detail: "A plain white radiator under the sill, running into the far corner, where the curtain falls. That corner is in shadow; the night-light doesn't reach it. What lay there is in the landing's entry in the case file, boss." },
-      { name: 'The curtain', detail: 'One long faded striped curtain, drawn back into the corner. The tin was at its foot. Nothing else behind it.' },
-      { name: 'The ceiling', detail: "A pendant light, off, and a small heat detector: heat, not smoke, boss; the smoke one went off on sea fret through the window and was changed in 2022." },
-      { name: "Mrs Penrose's door", detail: "Room 15, a metre and a half along the corridor from the stair door, standing ajar a hand's width, as it always does. Her hearing aids sit in a pot by her bed. Mrs Penrose is in there; we don't go in." },
-      { name: "The Commander's door", detail: 'Room 14, next along from Mrs Penrose, shut. Nothing about it from here that helps.' },
-      { name: "Mrs Marsh's door", detail: 'Room 16, across the corridor from the stair door, shut. Nothing about it that helps.' },
-      { name: 'The Sun Lounge', detail: "About four metres along the corridor from the stair door, its door propped open. Inside, a wingback armchair facing the doorway and the corridor, a standard lamp beside it, and a low table by the door with the sergeant's papers on it. No clock in there. Nothing more about it that helps." },
-      { name: "Mrs Ainsley's door", detail: 'Room 12, past the Sun Lounge, shut. Nothing about it that helps.' },
-      { name: 'The corridor', detail: 'Carpeted, with handrails on both walls, running about forty metres east to the lift and the main stairs, past Rooms 17 to 24; the Major is in Room 22. No cameras indoors. Nobody in it now.' },
-      { name: 'Anything to read on the landing', detail: "No papers on the landing or the stairs, boss. What was on him is in the surgeon's note." },
-      { name: 'When the mug was set down, how he took his cocoa, or the order of the round', detail: "Nothing in this room says when that mug was set down or how long it stood, boss, and the order of the round isn't written anywhere here: the chart lists rooms. Those are for the people. Never say how he drank his cocoa, or where anyone came on the round." },
-      { name: "The nurse's handheld", detail: "Not here, boss. The agency nurse has it. What's on it is hers to tell." },
-    ],
-  },
+  // Two places to walk, the gatekeeper's ruling: (1) the Sun Lounge, four metres along the corridor
+  // from the stair door, where the sergeant's papers lie spread on the low table (first, because the
+  // check wants four hotspots in the first place); (2) the top landing of the back stairs, as found
+  // on Thursday morning, the stair door open onto the first-floor corridor (Mrs Penrose's door ajar).
+  // The body is not here: he was found at the foot of the flight and has been taken away.
+  // Exhibit 5 (the regulars' statement) has no hotspot. Yaw and pitch are placeholders until measured.
+  scenes: [
+    {
+      name: 'The Sun Lounge',
+      place: 'the Sun Lounge along the first-floor corridor, where the sergeant left his papers',
+      still: 'Crimescene2.png',
+      panorama: 'scene/panorama.png',
+      hspan: 360,
+      vspan: 180,
+      start: { yaw: 0, pitch: -8 },
+      greeting: "The Sun Lounge, boss. The sergeant's papers are spread on the low table. The landing is along the corridor, through the stair door.",
+      hotspots: [
+        {
+          clue: 2,
+          yaw: 0,
+          pitch: 0,
+          label: 'The medication chart',
+          line: "The evening round's medication chart, boss, as the night nurse printed it for the sergeant. It's in the case file.",
+          photo: 'scene/clue-3.png',
+          unread: true,
+        },
+        {
+          clue: 3,
+          yaw: 20,
+          pitch: 0,
+          label: 'The CD register',
+          line: 'The controlled-drugs register, boss: one entry in ink, 20:34, Mr Fenn, Room 6, given by K. Adeyemi, witnessed by L. Dyer.',
+          photo: 'scene/clue-4.png',
+        },
+        {
+          clue: 4,
+          yaw: 40,
+          pitch: 0,
+          label: 'Staff statements',
+          line: "Statements from the senior carer and the night nurse, boss. They're in the case file.",
+          photo: 'scene/clue-5.png',
+          unread: true,
+        },
+        {
+          clue: 6,
+          yaw: 60,
+          pitch: 0,
+          label: 'The handover sheets',
+          line: "The handover sheets, boss, with the signing-in book, the garden-door camera and the alarm panel. They're in the case file.",
+          photo: 'scene/clue-7.png',
+          unread: true,
+        },
+        {
+          clue: 7,
+          yaw: 80,
+          pitch: 0,
+          label: 'Papers from Room 14',
+          line: "Papers from the Commander's desk drawer, boss, brought along for the sergeant. They're in the case file.",
+          photo: 'scene/clue-8.png',
+          unread: true,
+        },
+        {
+          clue: 8,
+          yaw: 100,
+          pitch: 0,
+          label: 'The post book',
+          line: "Reception's post book for yesterday, boss. It's in the case file.",
+          photo: 'scene/clue-9.png',
+          unread: true,
+        },
+      ],
+      extras: [
+        { name: 'The armchair', detail: 'A wingback armchair facing the corridor through the propped door; the stair door is about four metres off.' },
+        { name: 'A clock', detail: 'There is no clock in this room.' },
+        { name: 'The table and the lamp', detail: "A low table by the door with the sergeant's papers spread on it, and a standard lamp beside the armchair, off. Nothing more about them that helps." },
+        { name: 'The order of the round', detail: "Nothing in this room gives the order of the round, boss: the chart lists rooms. That's for the people. Never say where anyone came on the round." },
+        { name: "The nurse's handheld", detail: "Not here, boss. The agency nurse has it. What's on it is hers to tell." },
+      ],
+    },
+    {
+      name: 'The top landing',
+      place: 'the top landing of the back stairs in the Main House, where he went over',
+      still: 'Crimescene.png',
+      panorama: 'scene2/panorama.png',
+      hspan: 360,
+      vspan: 180,
+      start: { yaw: 0, pitch: -8 },
+      greeting: "The top landing of the back stairs, boss. He was found at the foot of this flight. Look round.",
+      hotspots: [
+        {
+          clue: 1,
+          yaw: 0,
+          pitch: 0,
+          label: 'The sill and the corner',
+          line: 'A full cold mug on the sill, boss. Under the radiator, a brass button and a chip of lens. Behind the curtain, a tin.',
+          photo: 'scene2/clue-2.png',
+        },
+        {
+          clue: 0,
+          yaw: 20,
+          pitch: 0,
+          label: 'The head of the stairs',
+          line: "Sixteen steps down to the back lobby, boss. He was found at the foot. The surgeon's note is in the case file.",
+          photo: 'scene2/clue-1.png',
+        },
+      ],
+      extras: [
+        { name: 'The stair door', detail: 'Solid, no glass, on a closer, hinged at the stairs side: held open from the corridor, it screens the head of the flight.' },
+        { name: 'The light', detail: 'One low night-light by the stair door; a push-button for the full light.' },
+        { name: 'The Commander', detail: "He isn't here, boss. He was found at the foot of the back stairs and has been taken away; the foot of the flight is bare floor now. How he lay is in the surgeon's note in the case file." },
+        { name: 'The back stairs', detail: 'One straight enclosed flight of sixteen steps going down to the back lobby, carpeted, the handrail on the wall side. By the night-light alone you can\'t see the foot of the flight. The push-button is at the top and at the foot, and the full light stays on two minutes. Never say who pressed it, or when.' },
+        { name: 'The back lobby', detail: "At the foot of the flight: the garden door, solid, on a code, alarmed at night, with a camera on its outside, and a fire door to the ground-floor corridor, kept shut. What the camera showed is in the handover entry in the case file, boss. Nothing more down there that helps." },
+        { name: 'The window and the sill', detail: 'A tall sash window looking west over the harbour, open only the few inches its restrictor allows, and a deep painted sill. Apart from the mug, nothing on the sill. Nothing more about it that helps.' },
+        { name: 'The radiator and the corner', detail: "A plain white radiator under the sill, running into the far corner, where the curtain falls. That corner is in shadow; the night-light doesn't reach it. What lay there is in the landing's entry in the case file, boss." },
+        { name: 'The curtain', detail: 'One long faded striped curtain, drawn back into the corner. The tin was at its foot. Nothing else behind it.' },
+        { name: 'The ceiling', detail: "A pendant light, off, and a small heat detector: heat, not smoke, boss; the smoke one went off on sea fret through the window and was changed in 2022." },
+        { name: "Mrs Penrose's door", detail: "Room 15, a metre and a half along the corridor from the stair door, standing ajar a hand's width, as it always does. Her hearing aids sit in a pot by her bed. Mrs Penrose is in there; we don't go in." },
+        { name: "The Commander's door", detail: 'Room 14, next along from Mrs Penrose, shut. Nothing about it from here that helps.' },
+        { name: "Mrs Marsh's door", detail: 'Room 16, across the corridor from the stair door, shut. Nothing about it that helps.' },
+        { name: 'The Sun Lounge', detail: "About four metres along the corridor from the stair door, its door propped open. The sergeant's papers are in there; we can walk along." },
+        { name: "Mrs Ainsley's door", detail: 'Room 12, past the Sun Lounge, shut. Nothing about it that helps.' },
+        { name: 'The corridor', detail: 'Carpeted, with handrails on both walls, running about forty metres east to the lift and the main stairs, past Rooms 17 to 24; the Major is in Room 22. No cameras indoors. Nobody in it now.' },
+        { name: 'Anything to read on the landing', detail: "No papers on the landing or the stairs, boss. What was on him is in the surgeon's note." },
+        { name: 'When the mug was set down, or how he took his cocoa', detail: "Nothing here says when that mug was set down or how long it stood, boss. That's for the people. Never say how he drank his cocoa." },
+      ],
+    },
+  ],
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
     panels: [
@@ -528,7 +552,7 @@ A shout is no crime, and the sergeant would close it as an accident. But the age
       motive:
         "He held her lasting power of attorney and was drawing monthly 'expenses' and a car from her money; a woman who found herself robbed by the man she was to marry might hate him. Her door is a metre and a half from the stair door.",
       secret:
-        "She heard Gerald on the landing, before Bill ever came up: his boom 'The Public Guardian!', his laugh, his shout 'Take your hands off—', a crash on the stairs, then a long quiet, and only then Bill's bellow; she told everyone 'I heard nothing' because she took the hands for Bill's and was ashamed to have been laughed at. (She has never hidden that she heard a bang she took for Gerald kicking the stair door.)",
+        "She heard Gerald on the landing, before Bill ever came up: his boom 'The Public Guardian!', his laugh, his shout 'Take your hands off—', a crash on the stairs, then a long quiet, and only then Bill's bellow; she told everyone 'I heard nothing' because she took the hands for Bill's and was ashamed to have been laughed at. The bang alone she has never hidden: she took it for Gerald kicking the stair door.",
       truthPayload:
         "All right, dear. All right. I heard him. Gerald's boom, right outside my door, at the head of the stairs: 'The Public Guardian!' Then his laugh, that great bark of his. Then he shouted, 'Take your hands off—', and it stopped. Then a crash on the stairs. I took it for him kicking that door in one of his paddies. Then a long quiet. I cried all through it. And only then Bill: 'PASK! Come out of there and face me like a man!', and Edie's voice answering him from her door. No other voice. Not one. If anybody spoke to Gerald, they spoke low, and low's nothing to me without my ears. I thought it was Bill had hold of him. Bill writes to every authority in England, and he'd told me he'd have Gerald reported. So I said I heard nothing, to keep Bill out of prison. And because Gerald laughed. At my money. At me. The Public Guardian, and his laugh, and hands, and the crash. Then that long quiet. Then Bill shouting at him to come out and face him. Why would Bill shout 'come out' at a man he'd just had hold of? It wasn't Bill. Somebody go and tell that old fool he never killed anybody. Nobody's up our end but me and the Sun Lounge. Margaret was reading. Margaret was with me.",
       isKiller: false,
@@ -563,7 +587,7 @@ She does not know: who was on the landing with Gerald; what he said in his ordin
       motive:
         "He and the Commander were at each other most nights; he reported the Commander's driving to the DVLA, and he is sweet on Mrs Penrose, whom the Commander was to marry. He says himself that he roared him down the stairs.",
       secret:
-        "In October he proposed to Doris Penrose and she refused him, and pride has kept him silent; he owns it only in the same answer in which, hearing from Doris's account that the crash came long before his bellow, he sees that he was shouting at a dead man.",
+        "In October he proposed to Doris Penrose and she refused him; pride has kept him silent about it. And he killed nobody: the crash Doris heard came long before his bellow, so he was shouting at a dead man.",
       belief:
         "that his roar down the back stairs made Commander Pask, alive in the dark at the landing window, fall to his death.",
       truthPayload:
@@ -676,7 +700,7 @@ She does not know: anything about the body, the button or any glass; what was at
       motive:
         "A stranger in charge of the shift, whom he called 'the agency' to her face; she found his room empty and started no search, and somebody with training closed his eyes.",
       secret:
-        "At handover she said not one word about Room 14: the resident missing from his drops, whom she as nurse in charge had neither searched for nor escalated beyond the senior carer, so 'I handed it over' is a lie, and the N at 21:09 sits in her handheld history with 'escalated to:' left blank, which is why she will not open it; she hid it for fear of her agency's final warning. (She has said from the start that she asked up that end and radioed the senior carer, who told her to leave it for the night check.)",
+        "At handover she said not one word about Room 14: the resident missing from his drops, whom she as nurse in charge had neither searched for nor escalated beyond the senior carer, so 'I handed it over' is a lie, and the N at 21:09 sits in her handheld history with 'escalated to:' left blank, which is why she will not open it; she hid it for fear of her agency's final warning. That she asked up that end and radioed the senior carer, who told her to leave it for the night check, she has said from the start.",
       truthPayload:
         "She's right. I didn't say it. Not one word about Room 14. I didn't search, I didn't ring anybody, and I didn't hand it over. I should have searched the building and rung the provider's out-of-hours manager line, with the manager abroad. I had a final warning last spring for a late escalation, and the childminder goes at ten. Here. I'll show you. My own entries; I can give my own account from them. (She opens the handheld and reads.) Mr Pask, Room 14, N, 21:09. Escalated to: blank. I left it blank. Ask me any room and I'll read it you. Mrs Marsh, Mrs Penrose, anyone.",
       isKiller: false,

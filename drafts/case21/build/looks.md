@@ -216,17 +216,61 @@ Standing in the middle of the landing, facing the window:
   - **On the corridor's right (south) side, opposite Room 15: Room 16's door,** shut. **Then, about
     four metres from the stair door, the Sun Lounge doorway, its door propped open** (a wedge or a
     hook), and inside, seen from the side, **an upholstered wingback armchair facing the doorway and
-    the corridor**, a standard lamp beside it (off), and **a low table** near the door with **the
-    papers lying on it** in a loose stack and a few spread sheets (the chart, the register, the
-    statements, the handover sheets, the post book, the papers from Room 14: shapes only, no
-    writing). The Sun Lounge's own window light falls in from beyond. Then Room 12's door, shut.
-    *(Panorama only.)*
+    the corridor**, a standard lamp beside it (off), and the edge of a low table with pale papers on
+    it. The papers need not be made out from the landing: they are tapped in the Sun Lounge's own
+    panorama (the second place, below). The Sun Lounge's own grey window light falls in from beyond.
+    Then Room 12's door, shut. *(Panorama only.)*
   - Nobody in the corridor, in the Sun Lounge or in any doorway.
 - **Up:** the ceiling, pendant light off, heat detector.
 - **Down:** the blue-grey carpet; the top step's nosing at the left.
 
-The papers on the Sun Lounge table are the carriers for the exhibits that are papers; the landing
-itself has no paper on it.
+The landing itself has no paper on it. The papers are the second place's.
+
+## The Sun Lounge (second place; `Case21/Crimescene2.png`)
+
+A small residents' sitting room, about four metres by three and a half, at the west end of the
+first-floor corridor on its **south side**, between Room 16 (nearer the stair door) and Room 12.
+Same house, same finish as the landing: pale cream walls, white skirting and joinery, the same
+blue-grey carpet, a plain ceiling light (off). Thursday morning, the same soft flat grey November
+sea light. The sergeant's papers have been laid out here for the detective.
+
+**Standing in the middle of the room, all the way round:**
+- **North (the corridor wall): the doorway,** a plain white door **propped wide open** against the
+  wall with a rubber wedge, onto the corridor. **Through it, looking left (west) along the corridor,
+  about four metres off: the stair door** at the corridor's end, solid, white, no glass, **shut on
+  its overhead closer**; and on the far (north) side of the corridor, beside it, **Room 15's door
+  standing ajar** a hand's width, dim inside. (Room 16's door is on this side of the corridor, next
+  to the lounge, and is not seen from inside.) Looking right (east), the corridor runs away, long and
+  dim, with plain doors and blank number plates. Nobody in the corridor.
+- **Facing the doorway, a step or two inside it: one upholstered wingback armchair** in faded
+  sage-green velour, set square to the open doorway so whoever sits in it looks out into the
+  corridor. Beside it, on its right, a **standard lamp** with a cream pleated shade (off), and a small
+  round side table with **one closed large-print library hardback** lying flat (plain dull-red cover
+  in a clear plastic library jacket, no lettering, no label that reads).
+- **In the middle of the room: a low wooden coffee table** with **the sergeant's papers spread on it
+  so that six things can be told apart**: (1) a printed chart, a single landscape A4 sheet with a
+  ruled grid; (2) a bound register, a tall ledger lying open, ruled columns of handwriting; (3) a few
+  typed statement sheets, stapled, fanned; (4) a stack of handover sheets, printed forms clipped
+  together; (5) a small sheaf of papers from a desk drawer, mixed sizes, one folded letter, a bank
+  statement shape, an official form; (6) a ruled post book, a narrow hardback lying open. All are
+  shapes only: no legible word, figure or heading anywhere.
+- **South: the window,** wide, white-painted sash, looking out over roofs to grey sea and sky, the
+  same overcast light; a deep sill with a pot plant (a trailing green spider plant) and nothing else.
+- **East: bookshelves,** white-painted, with rows of old paperbacks and hardbacks (spines as colour
+  only, no titles that read), a jigsaw box shape, a china dog; a second armchair, a small upright
+  chair.
+- **West: the wall shared with Room 16:** a framed seascape print (a painting, no caption), a radiator.
+- **Up:** plain ceiling, a ceiling light off, a heat or smoke detector disc. **Down:** blue-grey carpet.
+
+**Never in this room:** no clock of any kind, no watch, no calendar, no television, no radio with
+a dial; no cup, mug or glass; no spectacles; no handbag; no letter or envelope other than the
+papers spread on the table; nobody in the room or the corridor.
+
+**The photograph** is taken from inside the room near its south-east corner, at eye height, looking
+north-west, so that in one frame are: the low table of papers in the foreground, the wingback
+armchair seen from behind and to one side facing the open doorway, the lamp and the side table
+with the book, and through the open doorway the corridor with the shut stair door at its end and
+Room 15's door ajar beside it.
 
 ## The photographic look
 
@@ -241,7 +285,7 @@ lettering.
 
 ## The pictures as made
 
-Eight pictures, two of them remakes (both of the scene photograph). The five portraits are first
+Nine pictures, two of them remakes (both of the landing photograph); the Sun Lounge photograph is a first take. The five portraits are first
 takes and follow this file: Doris's cardigan came out a dusty rose rather than bright pink;
 Margaret's silver bob has a warm ash-blonde cast and her jumper reads plain mid-blue (heather blue
 in name only); the Major's moustache is drooping rather than bristling; Edie's hair is swept up in
@@ -263,3 +307,15 @@ dull-silver tin, lid on. Not seen (behind the camera, for the panorama only): th
 night-light, the push-button, the corridor, Room 15, Room 16, the Sun Lounge and its table of
 papers. The panorama keeps the rain-spotted window, the striped curtain and the plain door at the
 foot of the flight.
+
+**Crimescene2.png** (first take). Left to right: the white door propped open against the wall on a
+black wedge; through the doorway the corridor seen along its length, the shut white stair door with
+its closer arm at the end and Room 15's door ajar just right of it (blank plates, nobody); the
+sage-green wingback armchair from behind, angled towards the corridor wall rather than squarely at
+the doorway (the panorama should turn it to face the doorway square); the standard lamp, off; the
+small round side table with the closed red library book; white bookshelves with a cupboard below;
+the sash window over slate roofs to a grey sea, a spider plant on the sill; a floral second armchair.
+Foreground: the low oak table with the six papers in a row, left to right the grid chart, the open
+ledger, the fanned typed sheets, the clipped forms, the drawer sheaf (one folded sheet), the open
+post book; writing all grey texture. The arms of two more chairs cut into the bottom corners. No
+clock, cup, spectacles, handbag or person.

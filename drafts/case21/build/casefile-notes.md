@@ -18,3 +18,10 @@
 - The backbone has Margaret "never says when she heard him come up", yet retreat 4's "Before Edie came out again" and "When Bill had gone off" give relative times for her going down; kept as written.
 - Doris's break needs Kemi's tears "once she had owned up"; Kemi can only say the tears after her own break, so the chain order Kemi, Edie, Doris is forced. Edie's break needs only Kemi's word of smoke, which Kemi gives at any stage when asked straight.
 - Exhibit 1 says "dead some hours, no closer on the night"; nothing in the papers fixes the fall, as intended.
+
+## After the gatekeeper's ruling
+- `scene` replaced by `scenes`: (1) "The top landing" (`scene/`), hotspots exhibits 2 and 1; (2) "The Sun Lounge" (`Crimescene2.png`, `scene2/`), the six paper hotspots with photos `scene2/clue-<n>.png`. Placeholder yaws 0, 20, 40 … per place.
+- Extras have no tappable form in `SceneWalk` (Case 20 uses plain `{name, detail}`), so the stair door and the light are ordinary extras cut to one line each. The landing keeps its other extras, because check-case needs at least three per place and Conan needs the inventory (the body not here, the doors, the never-say mug line). The Sun Lounge has the armchair, no clock, the table and lamp, the order-of-round never-say line and the handheld.
+- The landing's "Sun Lounge" extra now says only that the papers are in there; no other text placed the papers.
+- Secrets reworded as plain fact: the Major's (the proposal, and the dead man), and Doris's and Kemi's bracketed sentences folded in. The Major's condition stays in his playbook.
+- Open conflict: check-case requires the first place to have at least four hotspots (`scene 1: only 2 hotspots`). The landing has two physical exhibits. Fix: either put the Sun Lounge first, or have the check relaxed. Left as ruled.
