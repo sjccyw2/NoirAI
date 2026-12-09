@@ -59,7 +59,7 @@
           "pitch": -18,
           "fov": 42
         },
-        "prompt": "Subject: finds from a hotel laundry, together lying on a plain grey army blanket that covers a trestle table: a grey canvas money bag, closed and bulging, tied at the neck, its canvas body CLEAN with no smudge or mark, and wound round its neck a hand-sewn cloth armband of RED cotton over BLACK cotton with white painted letters smeared into dry white streaks that cannot be read; beside it a squat polished brass cylindrical weight with a knob on top, the size of a fist, clean and gleaming; in front a white cotton hand towel opened out with one streak of white paint on it, a few short red and black threads caught in the streak; and beside it a rolled loop of plain unbleached cotton roller towelling, clean. No blood, no napkin, no money visible."
+        "prompt": "Subject: finds from a hotel laundry, together lying on a plain grey army blanket that covers a trestle table: a grey canvas money bag, closed and bulging, tied at the neck, its canvas body CLEAN with no smudge or mark; wound round its neck a hand-sewn cloth armband made of exactly TWO bands of cotton sewn edge to edge: the UPPER half RED, the LOWER half BLACK (red over black, no third stripe), with white painted letters across it smeared into dry white streaks that cannot be read. Beside the bag a squat polished brass cylindrical weight with a knob on top, the size of a fist, clean and gleaming. In front, TWO SEPARATE towels lying apart with blanket between them: a white cotton hand towel opened out flat with one streak of white paint on it and a few short red and black threads caught in the streak; and, a hand's width away from it, a separate rolled loop of plain unbleached cotton roller towelling, clean. No blood, no napkin, no money visible."
       },
       {
         "file": "clue-6.png",
@@ -93,9 +93,9 @@
         "view": {
           "yaw": -28,
           "pitch": -12,
-          "fov": 28
+          "fov": 22
         },
-        "prompt": "Subject: a few typed sheets stapled at the top corner, lying slightly fanned lying on a plain grey army blanket that covers a trestle table: paragraphs of 1950s typewriter lines as even grey texture, a signature line at the foot. Nothing can be read."
+        "prompt": "Subject: ONE single small set of a few typed sheets, stapled at the top corner, lying slightly fanned lying on a plain grey army blanket that covers a trestle table: paragraphs of 1950s typewriter lines as even grey texture, a signature line at the foot. Only this one set of papers in the frame; no other papers. Nothing can be read."
       }
     ]
   }
