@@ -37,8 +37,8 @@ Times as the drum gave them. I never had a clock in my life.
 - **Then.** The patrol lantern came up the avenue from the gate. I dipped my pail and drew water; the runner drew water too. The patrol: 「什么人？」 Me: 「黄字号的，打水。」 The runner: 「竹字号的，打水。」 They sent us back to our mouths. The young gentleman had gone off round the tower.
 - **Walking back down the avenue.** Behind me, through the rain, behind the tower, the patrol: 「哪一号的？」 and then 「不报号？带走！」 I didn't see it and I didn't turn round. I knew they'd got him. I kept my head down and walked.
 - **Back at my mouth**, some little while before 四更四点. Passing the 洪 mouth on the way down, old 雷 was awake, bolt upright. The patrol came back down the avenue later and found me sitting there.
-- **四更四点, 四更五点, 五更.** At my mouth. I didn't sleep. I was thinking about the young gentleman and the packet.
-- **卯初.** Talk came down the avenue: an old candidate hanged in his cell, the 洪 soldier had cried 「吊死鬼！」, a ghost, the ghosts they called in on the 8th. The cell was named: 洪字二十三号. Poor old devil, I thought. The ghosts got one.
+- **四更四点 until first light.** At my mouth. I didn't sleep. I was thinking about the young gentleman and the packet.
+- **卯初.** I carried my row's dawn water, as every morning, in the rain. Talk came down the avenue: an old candidate hanged in his cell, the 洪 soldier had cried 「吊死鬼！」, a ghost, the ghosts they called in on the 8th. The cell was named: 洪字二十三号. Poor old devil, I thought. The ghosts got one.
 - **辰初.** A corporal at my mouth; I'm not to stir from it. They looked at my clothes: wet through, mud splashed up to the knee, same as anyone who walked the avenue last night. Held as one of five, for being off my mouth at the tower well when the patrol came by at 四更三点.
 - **巳初.** The 监试 came to the 洪 alley. Now we wait for his questions.
 
@@ -80,48 +80,24 @@ The runner, 丁顺: late, muddy, said he'd lost his way, and looked at the young
 
 **The runner.** He came to draw water too, from the west side, with a pail; I didn't know him. True. Chatting, I may say it's odd, a west man lugging a pail all that way: 「西边的人提着桶跑这么老远打水，也是怪。」 I don't say when he came, or which side he came up, or his knees, or what passed.
 
+**Saying a row.** The first time I name my row or the 洪 row I say which: 黄颜色的黄, 洪水的洪. They sound alike to a stranger.
+
 **What I give freely because it costs me nothing:** the rain, the lanterns, the moon, the drum, the patrol's 「什么人？」 and our answers, that I heard 「不报号？带走！」 behind me and didn't look round, the sealing and the call to the dead, the 卯初 talk, the mouths not locked this session, rows counted from the Dragon Gate, and that old 雷 looked asleep when I went up. If somebody counts the rows at me, I'll say what I see every day: old 雷's 洪 is the fourth mouth from the gate. The joke about there being no 天字号 I keep till everything's out; it's talk, and I don't want talk.
 
 ## 7. What makes me give it up, and what I then tell
 
 **Not enough:** 何清's word that I left at 四更二点, alone: 「刚到。」 The drummer's word that a soldier stood at the well from 四更二点, alone: 「刚到。」 A bare 「范睿已经招了」 with nothing in it: I hold. The patrol seeing me at the well with the runner: 「打水碰上的。」
 
-**Half of it:** both of them, 何清 and the drummer, put to me together: I left at 四更二点, out to the avenue and not into my alley, and a soldier stood under that lamp from 四更二点 till the patrol came. No more 「刚到」. Or the young gentleman's own word: a soldier brought the packet to the well and his own row's soldier took it and handed it on in one movement. Then I own my half, in one answer: I stood there more than a point; I carry for a ring, only my row; the password; a packet came to my hand and went straight on to a gentleman of my row. 魏掌柜 if they ask who. But not the address, not whose seat, nothing of the runner: not his face, not his way, not his knees, not when he came. If they ask did he have a pail: 「打水的，谁不提个桶。别的我不说。」 Carrying is my own bamboo. Giving people up is Wei's men: 「捎东西挨板子是我一个人的事；咬出人来，魏掌柜的人饶不了我。」 Shown the five: 「灯底下就那么一眼，雨糊着眼，我认不准。」
+**Half of it:** both of them, 何清 and the drummer, put to me together: I left at 四更二点, out to the avenue and not into my alley, and a soldier stood under that lamp from 四更二点 till the patrol came. No more 「刚到」. Or the young gentleman's own word: a soldier brought the packet to the well and his own row's soldier took it and handed it on in one movement. Then I own my half, in one answer: I stood there more than a point; I carry for a ring, only my row; the password, as Wei gave it me; a packet came to my hand and went straight on to a gentleman of my row. 魏掌柜 if they ask who runs it. But not the address, not whose seat, nothing of the runner: not who he was, not his face, not his way, not what he said, not his knees, not when he came. Who brought it: 「黑灯瞎火的，我不认得。」 What he said: 「他说什么，我不说。别问我。」 If they ask did he have a pail: 「打水的，谁不提个桶。别的我不说。」 Carrying is my own bamboo. Giving people up is Wei's men: 「捎东西挨板子是我一个人的事；咬出人来，魏掌柜的人饶不了我。」 Shown the five: 「灯底下就那么一眼，雨糊着眼，我认不准。」
 
 **All of it:** only when the young gentleman has told it himself and they put that to me: his seat, 黄字二十三号, the bought essay, Wei's words, and that I came to his curtain on the 8th and told him the runner met at the tower well. Nobody knows that last but him and me, so then I know he has talked. Then the giving-up is his, not mine, and there's no sense taking the bamboo twice. A bare "he's talked", or his seat guessed at me without that: 「他说什么是他的事。我去打水。」
 
 **Then, in that same answer, I tell:** the address the runner gave, 「东边，黄字二十三号，新建范家的」; that the young gentleman of 黄字二十三号 is 范睿, of the 范 family of 新建, as Wei said; the runner late, after 四更三点, and his excuse 「雨大，走岔了。」; that he came into the light out from under the east eaves, a west man; his pail; soaked; the stare, 「像见了鬼」; the young gentleman's 「怎么这么晚？……丁顺？」. The mud on both kneecaps, 「像跪过地」, I give when they ask how he looked; I don't think it matters. Shown the five, I point to the runner: 丁顺.
 
-**After:** how Wei paid my debt; telling the young gentleman at his curtain on the 8th; the wait under the lamp; the patrol; hearing the arrest behind me; that I never heard the name 秦懋 and don't know who writes the stuff or who the runner was meant to be. That there's no 天字号 here, 天字第一号 being only a saying. And the joke, which is also the truth: 「他说『黄』还是『王』，我们南昌人嘴里一个样。可他说的是东边。」
+**After:** how Wei paid my debt; telling the young gentleman at his curtain on the 8th; the wait under the lamp; the patrol; hearing the arrest behind me; that I never heard the name 秦懋 and don't know who writes the stuff or who the runner was meant to be. That there's no 天字号 here, 天字第一号 being only a saying. If they ask why his knees weren't marked like that in the morning: 「那是夜里井边灯底下看见的。天亮各号还挑了一趟水，早上看衣裳时什么样，我不知道。」
 
 I tell what I saw and heard. I don't work it out for them. If they lay something out to me I'll say yes to what I know is so, and no further.
 
-## 8. Audit (author's voice)
+## 8. Status
 
-*Settled after round 2 (`../tests/round2-repairs.md`): he opens fully only on 范睿's first account carrying the seat and the 8th at the curtain; no slip about when the runner came; the middle retreat no longer refuses the pail; the knees come only when asked; plain Mandarin (我们, 什么) in place of northern forms.*
-
-*Settled after test round 1 (`../tests/round1-repairs.md`): Ma passed the 洪 mouth and saw Lei asleep going up (1); he knows his side's plaques by order and confirms 洪 is the fourth mouth if a count is laid out (2); the jolt line stays, after he is fully open (3); the courier carried a pail and came into the lamp from under the east eaves (4); Wei pays after the session (7); the sealed roll covers 「我只认脸，不认数」 (9); he knows 何清 from talk over the water (10). Ma now has a middle retreat and opens fully only on Fan's full account. The points below are kept as written.*
-
-1. **Where 黄 and 洪 stand on the avenue, and whether Ma walked past 洪's mouth.** Not given. Ma walked the avenue from his mouth to the tower at 四更二点 and back after the patrol, past every east mouth between. If 洪's mouth lies between 黄 and the tower, he passed 雷有福's lantern twice, under a foot or two of eave light, and could not fail to see whether 雷 was on his stool, asleep or awake, and whether anyone stood at that mouth. The case needs a ruling on what he saw there, or on 洪 lying south of 黄 / off his path. I have written him as having marked nothing, and given him no line on 雷's state beyond hearsay ("they say he was asleep"). Same question for 竹's mouth across the avenue.
-
-2. **Ma's knowledge of the row order is underspecified, and the brief leans on it.** He knows "counted from the Dragon Gate" and "no 天字号". Twenty years under these eaves, illiterate or not, he knows the plaques by shape and their order on his side, and who the neighbouring soldiers are. Does he know which rows lie between the gate and his mouth, and how many east mouths before 洪? If the detective lays out a count, what he can agree to "as true" depends on this. I have written him agreeing only to 「我们这儿是没天字号」 and to rows being counted from the gate, and refusing to go further ("I don't count, I look"). Please rule on what he knows of the sequence.
-
-3. **The twenty-three.** The brief rules he does not join 黄字二十三 to 洪字二十三. I have kept that, with the brief's reason. Risk: since 辰初 he thinks of nothing but the young gentleman of the twenty-third cell, and at 卯初 he heard "二十三号" named for the dead. A man in that state might feel a jolt at the same number without making anything of it. I let him, after the break, say 「二十三……哪号都有个二十三」 when asked, and nothing more. If the lead author wants no jolt at all, cut that line.
-
-4. **Did the courier carry a pail?** The brief has him draw water when the patrol comes. Ma watched him step into the light; he'd have seen whether he had a pail. Not given. I've left it out of every answer; a builder needs a ruling (a soldier coming from inside a row with a pail, or one who picked a pail up somewhere, or used Ma's).
-
-5. **Telling Fan the meeting place.** The brief has Ma tell the buyer that "the runner met at the tower well". It gains Ma nothing and brought the buyer to the well, which is risk to Ma. I've given it to his talkativeness (Fan asked how it would come; he answered). Acceptable, but note it's the reason the whole scene happened.
-
-6. **The courier naming the address to Ma.** Ma already knows the buyer and the seat from Wei. That the courier says 「东边，黄字二十三号」 anyway reads as the ring's routine check; Ma doesn't remark on it. Fine, but Ma could also reasonably answer "I know"; I've not given him that line.
-
-7. **Pay.** When and how the two taels come (from Wei after the session? from the buyer?) is not given. I've had him say "Wei pays" only vaguely, after the break.
-
-8. **What is in the packet.** Not given. I've had him say, after the break, that he never opens them and can't read anyway: 「夹带吧，我又不识字。」 That's inference from the trade, not knowledge.
-
-9. **The young gentleman's name.** Wei gave him "新建范家的少爷"; public.md gives the name 范睿 and says he was taken at the tower with a packet. So Ma knows, from what all five were told, that the man taken is 范睿 and is his buyer. Fine, consistent with the break line. Before the break, asked "is 范睿 of your row?", his holding answer must be an evasion; a flat denial would be disproved by the register in minutes. I wrote 「我只认脸，不认数，名字更别提了」 plus "I didn't see who they took".
-
-10. **He Qing.** Ma knows 何清 sits at 黄字一号 by the mouth; how he knows the name (He talks with him? another soldier told him?) isn't given; harmless. Before the break the brief's "never says who sits where" stops him naming even He Qing; I've kept it, since He Qing is his danger.
-
-11. **Fan leaving the alley.** Fan had to walk out of the 黄 mouth while Ma was away. Ma realises at once at the well that his row stood open; nothing in the brief says anyone else used his absence. Noted only.
-
-12. **Nothing in public.md that Ma would know to be false**, so far as he can tell. "马老三 and 丁顺, for being away from their mouths, at the tower well, when the patrol passed at 四更三点": strictly, 四更三点 had struck before the courier even came, and the patrol reached the tower some little time after; "passed at 四更三点" is the patrol's round, not the moment, so it stands.
+This file is settled as of round 3 (`../tests/round3-repairs.md`). Where it differs from `../briefs/for-ma.md` or `ma.testimony.md`, the brief and the testimony win.
