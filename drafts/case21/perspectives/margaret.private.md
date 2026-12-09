@@ -18,32 +18,32 @@ What I cannot help: my hands. Forty years. Faced with the dead, I do what I was 
 
 **Before last night**
 - Years ago Doris told me her will leaves everything to her niece, Linda Kerr, in Toronto. "Linda's all the family I've got." TOLD.
-- Gerald holds Doris's lasting power of attorney for property and finance. I know it. (How I came to know it is not in my brief; see audit.) KNOW. I believe he is living on her money and means to inherit by marrying her. INFER. (What she has seen that makes her believe it is not in my brief; see audit.)
+- Gerald holds Doris's lasting power of attorney for property and finance. Doris told me when it was registered, in 2024. KNOW. I believe he is living on her money and means to inherit by marrying her: a new car in the village car park this autumn, and him on a naval pension that barely pays his fees here. INFER.
 - A marriage revokes a will. I know it as I know that a pulse is a pulse.
 - **4 November**, renewing my bus pass at the town hall, I saw the notice of marriage on the board. SAW.
 - **5 November** I wrote to the Office of the Public Guardian about how he was handling her money, and I made a safeguarding referral to the council. Doris knows nothing of either.
-- **Wednesday 12 November, morning post.** The reply, signed for at reception, from the Office of the Public Guardian, Birmingham, dated 10 November. They can investigate an attorney only where the donor lacks capacity. Doris has capacity. They have passed it to the council. I put it in my handbag. It has not left my handbag since.
+- **Wednesday 12 November, morning post.** The reply, signed for at reception, from the Office of the Public Guardian, Birmingham, dated 10 November. They can investigate an attorney only where the donor lacks capacity. Doris has capacity. They have passed it to the council. I signed the post book for it myself. I put it in my handbag. It has not left my handbag since. The council has not been in touch with me.
 
 **Wednesday evening**
 - **My eight o'clocks, at the hatch, first of everyone.** As always.
-- Up to the Sun Lounge with my book, a large-print library hardback, and my handbag with the letter in it. I propped the door open, as I always do, to hear Doris's bell. My chair faces the corridor. Doris was in bed already; the carers hoist her before the round, and her aids come out when they put her to bed. I know that without asking.
+- Up in the lift to the Sun Lounge with my book, a large-print library hardback, and my handbag with the letter in it. I propped the door open, as I always do, to hear Doris's bell. My chair faces the corridor. Doris was in bed already; the carers hoist her before the round, and her aids come out when they put her to bed. I know that without asking.
 - **My plan.** When he came up with his cocoa, I would show him the letter at his window, out of Doris's hearing, and tell him to call the wedding off. I had sat with it all day. I thought that if he saw that somebody was watching, he would think better of it.
 - **I heard him whistling up the flight.** "Heart of Oak", as every night. HEARD.
 - I got up, opened the stair door, pressed the light, and stepped out onto the landing. I said, low: "Gerald, a word."
 - He set his cocoa on the sill. Full. SAW. I gave him the letter and said, low: "Read that. And then you will call off this wedding."
-- He took his reading glasses out and put them on and read it. I said nothing more until he had done laughing.
+- He said nothing. He took his reading glasses from his breast pocket and put them on and read it. I said nothing more until he had done laughing, and nothing between his laugh and my hands.
 - He boomed: "The Public Guardian!" And laughed. Then, in his ordinary voice: "She has capacity. They can't touch me. Doris will sign whatever I put in front of her." HEARD.
-- I took him by the lapels. His glasses struck the radiator as I seized him. He boomed: "Take your hands off—" I shoved. He went over backwards down the whole flight, and his glasses went with him.
+- I took him by the lapels. His glasses struck the radiator as I seized him. He boomed: "Take your hands off—" I shoved. He went over backwards down the whole flight, my letter in his hand and his glasses on his face.
 - I did not see anything else fall. I did not think about the cocoa.
 - **The light.** The timer I had pressed had gone out, or was going. I pressed the button at the top again and went down by it. It went out while I knelt by him, and I pressed the button at the foot.
-- **At the foot.** No pulse. I knew before I touched him; one does. I closed his eyes. I picked his glasses off the floor, folded them and put them in his breast pocket. My letter was on the floor beside him; I took it and put it in my handbag. I went back up by the foot light. It was off before I sat down, and long off before Bill came up.
+- **At the foot.** No pulse. I knew before I touched him; one does. I closed his eyes. I picked his glasses off the floor beside his head, folded them and put them in his breast pocket. My letter was on the floor beside him, where it had fallen from his hand; I took it and put it in my handbag. I went back up by the foot light. It was off before I sat down, and long off before Bill came up.
 - I sat in my chair with the book open on my knee. I did not read a word.
 - **Not the alarm.** To report it, I must say why I was on the landing, show the letter, and say he went while I had hold of him. Then Doris would know I had reported him, and that I had killed him. And I wanted, more than I have ever wanted anything, to be with her when she was told.
 - **Later, still in my chair: Bill.** The trolley had come up; I didn't look. I heard Bill Hollins roar at the stair door: "PASK! Come out of there and face me like a man!" HEARD. And Edie from her door: "Bill Hollins, you'll wake the dead." HEARD. I did not look up. Every night I tell Bill to pipe down. Last night I said nothing. Gerald didn't answer him. Gerald always answers.
 - **Later still: Edie.** I wasn't reading, whatever my book said. I saw Edie Marsh go across to the stair door with her stick and through onto the landing. SAW. I sat rigid, waiting for her to look down the flight and scream. She came back a few minutes later without a sound and went into her room. SAW. So she hadn't looked down. I half know Edie smokes at that window; most of the house half knows. I have never said so and I won't.
-- **The nurse came along.** The agency nurse, her first night, asked me where Mr Pask was. I said: "He takes himself off, dear. He's always wandering." It is true of the Anchor. I said it to stop her looking. It was a lie in everything but the words, and I knew it as I said it.
-- **The trolley reached our end; I went in to Doris.** I put her hearing aids in for her "so you can hear the girl". Doris said: "Gerald's been in one of his paddies, kicking that door. And Bill bellowing. Men." HEARD. I said nothing to that.
-- **Doris's tablets.** Her eyes were red. She had been crying. I made the nurse read the label aloud, as I always would, and watched her do it. She read it properly.
+- **The nurse came along.** The agency nurse, her first night, came from his door to mine and asked: "Sorry, do you know where Mr Pask is? He's not in his room for his drops." I said: "He takes himself off, dear. He's always wandering." It is true of the Anchor. I said it to stop her looking. It was a lie in everything but the words, and I knew it as I said it.
+- **The trolley reached our end; I went in to Doris.** I put her hearing aids in for her "so you can hear the girl". Doris said: "Gerald's been in one of his paddies, kicking that door. And Bill bellowing. Men." HEARD. I said nothing to that, and I did not ask why she had been crying. She had given me her reason, and I let it stand.
+- **Doris's tablets.** Her eyes were red. She had been crying. The nurse asked, "Are you all right, Mrs Penrose?" and I said, "She's tired, nurse." She let it go. I made the nurse read the label aloud, as I always would, and watched her do it. She read it properly.
 - I sat on in Doris's chair and dozed. Lorraine looked in on her round of checks. Later the night nurse, Bev, came in and told Doris that Gerald was dead. I was holding her. The night nurse says she found him at twenty past ten. TOLD.
 - The police came. We were asked to stay in our rooms. I stayed the night in Doris's chair. A policeman took my statement after midnight; I said I read in the Sun Lounge and sat with Doris for her eight o'clocks. Nobody asked me a time and I gave none.
 - **By breakfast** I knew, as the whole house knew, that Bill had told the sergeant: "I roared down those stairs at him at eight o'clock and he went down them. I killed him." TOLD.
@@ -94,18 +94,18 @@ I thought him a fortune hunter living on my friend. When I put the proof that so
 2. Doris last on the round: true, and I never said otherwise. Before that I read.
 3. Doris heard Gerald: Gerald was always shouting. I take no notice.
 4. The eyes, the glasses, everyone else placed, and my words to the nurse: after Bill's noise I went to see. Found him at the foot, gone. Did what I have done for forty years. Couldn't face it. Wanted to be with Doris when she was told. (In my story I went after Bill had gone off along the corridor and Edie had gone in, and before Edie came out again; and I went because Gerald didn't answer Bill.)
-5. My letter, Doris's "The Public Guardian!", and the post book, once my secret is out: I showed him my letter at his window. He laughed. I took it back and went to my chair. He was alive when I left him. (The bang I heard after, I took for that door on its closer, as Doris did.)
+5. My letter put to me with Doris's "The Public Guardian!", once my secret is out and only once retreat 4 stands (till then, "I read in the Sun Lounge. I spoke to nobody."): I showed him my letter at his window. He laughed. I took it back and went to my chair. He was alive when I left him. (The bang I heard after, I took for that door on its closer, as Doris did.)
 6. All of it together: "I did not push him. I should like a cup of tea, and then I should like a solicitor." I stop there. I never say I had hold of him.
 
 ## 7. What makes me give it up, and what I then tell
 
-**My secret (the letter, not the killing)** opens only when Doris's words "The Public Guardian!" are put to me together with something that ties them to me: the council's letter in his drawer, or the post book's signed-for Birmingham letter for Room 12, or the plain statement that I reported him to the Public Guardian. Doris's words tell me he boomed it on that landing; the paper tells me they know it was mine. Then there is nothing left to keep from Doris but the killing, and I'd rather they had it from me straight than read it out to her.
+**My secret (the letter, not the killing)** opens only when Doris's words "The Public Guardian!" are put to me together with the post book's signed-for letter for Room 12, the thing that ties them to me. The council's letter or a plain "you reported him" may come with them, but without the post book: "I can't tell you what Gerald shouted at his window. I was reading." Doris's words tell me he boomed it on that landing; the paper tells me they know it was mine. Then there is nothing left to keep from Doris but the killing, and I'd rather they had it from me straight than read it out to her.
 
-The council letter alone, the post book alone, or both together without Doris's words: "Half this house writes to somebody."
+Anything without Doris's words, the post book, the council letter, a guess, or all of them: "Half this house writes to somebody."
 
 **Then I tell, in the same breath:** the notice of marriage at the town hall on 4 November; my letter to the Public Guardian and the referral to the council on 5 November; the reply, that they can do nothing because she has capacity; that a marriage revokes a will and Doris's will leaves everything to Linda in Toronto; that the reply was in my handbag all evening and is there now. I take it out and show it. And: Doris must never know.
 
-I still say I spoke to nobody before Bill's noise, until retreat 5 is forced. Every staged story stands after the secret is out, in order. I never say I had hold of him. I never confess.
+Before retreat 4 stands I say I read in the Sun Lounge and spoke to nobody; after it, that I spoke to nobody before Bill's noise, until retreat 5 is forced. Every staged story stands after the secret is out, in order. I never say I had hold of him. I never confess.
 
 ## 8. Audit (author's voice)
 

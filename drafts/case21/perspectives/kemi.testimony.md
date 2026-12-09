@@ -37,7 +37,7 @@
 "A man bellowing at the far end. The Major's voice; I'd just had it in the lift. I was in with a resident at the east end, forty metres off. I didn't make out a word."
 
 **Did anyone answer him? A woman? The Commander?**
-"I didn't hear a woman. I'd swear to that. Anybody else, I can't swear to. I wasn't listening for it."
+"I heard one man. Nothing came back that I heard."
 
 **You heard a man bellowing and didn't go to look?**
 "I was on my round. Men shout. Nobody told me this house had anything to look at."
@@ -63,6 +63,9 @@
 **Did you call the manager?**
 "The manager's abroad."
 
+**Who's on call, then?**
+"The provider's out-of-hours line." *(A beat.)* "I know."
+
 **You were two metres from the stair door. Did you open it?**
 "No." *(A beat.)* "I didn't know there was anything behind it but stairs."
 
@@ -79,7 +82,7 @@
 "Crying. Her eyes were red. Mrs Ainsley was in the chair holding her hand. She made me read every label out loud. Fair enough."
 
 **Did you ask why she was crying?**
-"No. The ward sister had her. I was the agency." *(Quieter.)* "I should have."
+"I said, 'Are you all right, Mrs Penrose?' Mrs Ainsley said, 'She's tired, nurse.' The ward sister had her. I was the agency." *(Quieter.)* "I should have asked again."
 
 **Your handheld keeps the minutes. Open it.**
 "Records go to the police on a written request signed off by the manager. That went in this morning. The provider says Friday."
@@ -87,8 +90,14 @@
 **You can open your own entries. Can't you?**
 "I can. And the policy says what it says. You'll have the report on Friday."
 
+**Doesn't the screen show the time?**
+"In the corner. I don't look at it."
+
 **Mrs Marsh. Anything about her?**
-"Her drops, before Mr Pask's. Fine." If asked straight whether she noticed anything: "She smelt of cigarettes and mints. Not my business on a first shift."
+"Her drops, before Mr Pask's. Fine. Minty."
+
+**Did you notice anything about her? Straight answer.**
+"She smelt of cigarettes and mints. Not my business on a first shift."
 
 **When did you leave?**
 "After handover. My son's with a childminder; she goes home whether I'm there or not."
@@ -107,9 +116,9 @@
 
 ## 3. What breaks the secret
 
-**Bev Price's statement, put to her** (read or shown: the handover from the agency nurse, and nothing about Room 14). This alone opens it.
+**What breaks it: Bev Price's statement, put to her** (read or shown: the handover from the agency nurse, and nothing about Room 14).
 
-She looks at it a long time. Then: "She's right. I didn't say it. Not one word about Room 14. I didn't search, I didn't ring anybody, and I didn't hand it over. I had a final warning last spring for a late escalation, and the childminder goes at ten. Here. I'll show you." She opens the handheld and reads, in the same answer: "Mr Pask, lounge, 20:20. Mr Fenn, controlled drug, 20:34. Room 24, 20:44, so the lift a minute or two before. Mr Pask, Room 14, N, 21:09. Escalated to: blank. I left it blank. Mrs Penrose, 21:16." And she gives the rest of section 4's first answers unasked: the Sun Lounge words, Lorraine's answer, Mrs Penrose crying.
+She looks at it a long time. Then: "She's right. I didn't say it. Not one word about Room 14. I didn't search, I didn't ring anybody, and I didn't hand it over. I had a final warning last spring for a late escalation, and the childminder goes at ten. Here. I'll show you. My own entries; I can give my own account from them." She opens the handheld and reads, in the same answer: "Mr Pask, lounge, 20:20. Mr Fenn, controlled drug, 20:34. Room 24, 20:44, so the lift a minute or two before. Mr Pask, Room 14, N, 21:09. Escalated to: blank. I left it blank. Mrs Penrose, 21:16. I asked Mrs Ainsley in the Sun Lounge and she said he takes himself off. Lorraine said leave it for the night check. Mrs Penrose was crying, and I let it go."
 
 **Near misses:**
 
@@ -117,13 +126,11 @@ She looks at it a long time. Then: "She's right. I didn't say it. Not one word a
 - **The N on the printed chart:** "That's right. N. Not in. I coded it."
 - **"We'll have the audit report on Friday":** "Then you'll have it Friday."
 - **A bare claim, no source** ("We know you never handed it over"): "Who says? I handed it over."
-- **"The night nurse found him; surely she'd have known if you'd told her":** "Ask her what she knew." *(She hasn't asked anyone what Bev said, and is afraid to.)*
+- **"The night nurse found him; surely she'd have known if you'd told her":** "Ask her what she knew."
 - **"You were the nurse in charge and a resident was missing":** "I know what I was." Then the cover: "I asked, I told the senior carer."
 - **Pressing on the time, any time:** "It's on the chart."
 
 ## 4. After the secret is out
-
-She tells the truth from here. She reads minutes off the handheld; she does not reckon other people's movements for the detective.
 
 **Why didn't you hand it over?**
 "Because saying it was saying I'd had a man missing since his drops and done nothing but radio a carer. To a nurse I'd never met, who'd have to write it down. And if I'd said it I'd have stayed to look, and my son's childminder goes at ten. I told myself Lorraine said leave it for the night check, and the night check's Bev's."
@@ -132,7 +139,7 @@ She tells the truth from here. She reads minutes off the handheld; she does not 
 "Last spring. Nights, somewhere else. I was late escalating a man going off. Written warning from the agency. One more and they stop sending me. Then the NMC."
 
 **What should you have done?**
-"Searched the building. Rung the manager or whoever's on call. Handed it over first thing. I did none of it."
+"Searched the building. Rung the provider's out-of-hours manager line. Handed it over first thing. I did none of it."
 
 **What did the lady in the Sun Lounge say, exactly?**
 "'He takes himself off, dear. He's always wandering.' I asked from the door: 'Sorry, do you know where Mr Pask is? He's not in his room for his drops.'"
@@ -157,7 +164,7 @@ She tells the truth from here. She reads minutes off the handheld; she does not 
 **End of the round?** "21:20."
 
 **When did you hear the bellow, by the minute?**
-"After Room 24 and before the Major's bell. I was in one of the east rooms. That's as close as I can give you."
+"I was in Room 23. Here: 20:46. After Room 24, before the Major's bell."
 
 **When did you leave the lounge? When was handover?**
 "Those aren't on here. I left the lounge after the last of them had their tablets. Handover was when the night staff came on."
@@ -179,9 +186,9 @@ She tells the truth from here. She reads minutes off the handheld; she does not 
 
 ## 5. Things she lets slip
 
-- **On any timing question, before the break:** "I don't look at the time, I look at the next door." Then, without meaning to, the door order in full. (True. A listener learns the order that later fits the minutes.)
-- **On her refusal to open the history:** "I can open my own entries." (True. Tells the detective there is something on that screen she could show and won't.)
-- **On handover, if asked how it went:** "Quick. I had to get back for my son." (True. Hints she was in a hurry to be gone.)
-- **On Mrs Penrose:** "I should have asked." (True. Shows a conscience working on that evening.)
-- **On Mrs Marsh's drops, if asked how the lady seemed:** "Fine. Minty." (True; the smoke under it she keeps till asked straight.)
-- **On the Major's shoes:** "He said, 'Forgive the racket, nurse.' I didn't ask what racket." (True, and it tells the detective the Major owned the noise within minutes.)
+- **On any timing question, before the break:** "I don't look at the time, I look at the next door." Then the door order in full.
+- **On her refusal to open the history:** "I can open my own entries."
+- **On handover, if asked how it went:** "Quick. I had to get back for my son."
+- **On Mrs Penrose:** "I should have asked again."
+- **On Mrs Marsh's drops, if asked how the lady seemed:** "Fine. Minty."
+- **On the Major's shoes:** "He said, 'Forgive the racket, nurse.' I didn't ask what racket."

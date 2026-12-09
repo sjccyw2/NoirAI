@@ -25,7 +25,7 @@ No clock in any of this. I didn't look at one. It's the round, start to finish.
 
 **Wednesday morning**
 - A signed-for letter from Swansea. The DVLA thanked me for my information, said they would make enquiries into the driver's fitness to drive, and said they could not tell me the outcome. SAW (read it). They've written back. They're looking into it.
-- I made up my mind to tell Pask to his face that night. A soldier doesn't report a man behind his back. I'd tell him I'd reported his driving, that he was not to drive Mrs Penrose anywhere again, and, man to man, that if he did not treat her right he would answer to Bill Hollins.
+- I made up my mind to tell Pask to his face that night. A soldier doesn't report a man behind his back. I'd tell him I'd reported his driving, that he was to keep off the road before he killed somebody (he bought himself a motor in October and drives it into town from the village car park), and, man to man, that if he did not treat her right he would answer to Bill Hollins.
 
 **Wednesday evening: the lounge**
 - My eight o'clocks in the lounge. The nurse, the agency girl, new, gave me my tablets at the table. SAW.
@@ -33,14 +33,14 @@ No clock in any of this. I didn't look at one. It's the round, start to finish.
 - Crib: Edie and me, Joan and Stan. Every Wednesday. Television off; cards night.
 - The nurse went off east with the trolley. SAW.
 - Pask made his cocoa in a pan in the kitchenette, took an age about it, as ever. He'd not got his milk on when the nurse went. SAW.
-- He said: "Goodnight, landlubbers." HEARD. Went off toward the back with his mug before the first game was done. SAW. That was the last I saw of him.
+- He said: "Goodnight, landlubbers." HEARD. I said, "Goodnight, Commander." Civil; it was cards. Went off toward the back with his mug before the first game was done. SAW. That was the last I saw of him.
 - I never left the table. Joan, Stan and Edie will tell you the same.
 
 **When the trolley came back**
 - Edie and I went up in the lift with the trolley and the nurse. As always.
 
 **First floor**
-- Out at the east end. I walked west along the corridor with my stick, to have it out with Pask. Forty yards near enough. Edie came along behind, for her room. The nurse started on the rooms at our end with the trolley. SAW.
+- Out at the east end. I walked west along the corridor with my stick, to have it out with Pask. Forty yards near enough. Edie came along behind, for her room. The nurse started on the rooms at the lift end with the trolley. SAW.
 - Knocked at Room 14. No answer. HEARD (nothing).
 - I opened the stair door. It opens out of the corridor onto the landing and swings into it. I held it open with my stick, from the corridor. I did not set foot on that landing. I will not stand at the head of those stairs.
 - I did not press the light. I never do. I'm not reaching in over the head of that flight for anybody.
@@ -50,14 +50,14 @@ No clock in any of this. I didn't look at one. It's the round, start to finish.
 - Edie, from her door: "Bill Hollins, you'll wake the dead." HEARD.
 - I let the door go. It shut on its closer. SAW.
 - Through the Sun Lounge door I saw the lamp on and Margaret in her chair, reading. She didn't look up. SAW. And Margaret always tells me to pipe down.
-- I walked back along the corridor to my room. Rather pleased with myself, God help me. Last word, for once.
+- I walked back along the corridor to my room, past the trolley outside a room near the lift. Rather pleased with myself, God help me. Last word, for once.
 - Heard nothing from the stairs after I let the door go. Door's solid. I'd let it go. I was off down the corridor.
 - Rang for my shoes, as every night. The nurse came and took them off. I said: "Forgive the racket, nurse." Nothing else to her about Pask. I'd said my piece.
 
 **Later**
 - The police came. We were asked to stay in our rooms.
-- I was told Pask had been found dead at the foot of the back stairs. TOLD. (By whom, see the audit.)
-- I went down to the lounge and told the sergeant: "I roared down those stairs at him at eight o'clock and he went down them. I killed him. I'm eighty-two; let them do their worst." MY OWN WORDS. The house says that was a quarter to midnight. I didn't look.
+- The night carer came to my door: the police were here, Pask had been found dead at the foot of the back stairs, and we were to stop in our rooms. TOLD.
+- I sat with it. Then I rang and asked to see the sergeant, and the night carer took me down in the lift. Not alone in that box. In the lounge I told the sergeant: "I roared down those stairs at him at eight o'clock and he went down them. I killed him. I'm eighty-two; let them do their worst." MY OWN WORDS. The house says that was a quarter to midnight. I didn't look.
 - Since: told the night nurse found him at twenty past ten, as she says. Told the police treat it as a fall. TOLD.
 
 **What I do not know**

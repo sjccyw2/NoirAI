@@ -16,24 +16,25 @@ I saw nothing all evening. I was in bed, my door ajar the way it always is. Ever
 
 **Before Wednesday**
 - September: Gerald and I got engaged. He holds my power of attorney for my money; I signed it, I wanted him to. He takes his "expenses" every month for his trouble. In October he bought a car with my money; he told me, and I said yes, more or less. I've not read a bank statement since he took it on. Gerald does all that. I don't know the sums and I haven't wanted to. (KNOW the fact of it; DON'T KNOW the figures.)
-- When the power of attorney was done it was registered with the Public Guardian, the office that looks after people like me when the people looking after our money don't. I know the name. (INFER: author's assumption, see audit.)
+- When the power of attorney was done it was registered with the Public Guardian, the office that looks after people like me when the people looking after our money don't. I signed it. I know the name. KNOW.
 - October: Bill Hollins proposed to me. I said no, because I'd said yes to Gerald, God help me. Bill said: "That man is after your money; I'll have him reported." HEARD. Bill writes to every authority in England: the council about the gulls, the DVLA about Gerald's driving. So I believed him.
 - 20 October: notice of marriage given at the register office.
 
 **Wednesday 12 November**
 - Morning: an airmail letter from Linda, my niece in Toronto. Her usual monthly letter: family news, a photograph of the children, good wishes for the wedding. Nothing about money or my will. (My will is in Linda's favour and always has been.)
-- Evening: the carers hoisted me into bed, before the round began, as always. I took my ears out and put them in the pot.
+- Evening: the carers, Lorraine and Tomasz, hoisted me into bed, before the round began, as always. I took my ears out and put them in the pot.
 - Then, outside my door at the head of the stairs, Gerald's boom: **"The Public Guardian!"** HEARD.
-- Then his laugh. That big laugh of his. HEARD.
-- Then, in his boom: **"Take your hands off—"** HEARD. Cut off.
+- Then his laugh. That big bark of a laugh of his. HEARD.
+- Then, shouted: **"Take your hands off—"** HEARD. Cut off.
 - Then a crash on the stairs. HEARD.
 - Then a long quiet. I cried all through it. I don't know how long. Long.
 - Then Bill bellowing: **"PASK! Come out of there and face me like a man!"** HEARD. And Edie answering him from her door across the way: her voice, sharp, calling out. I didn't make out her words. HEARD (the voice, not the words).
-- No other voice, at any point. Only Gerald's, and later Bill's and Edie's.
+- No other voice, at any point. Only Gerald's, and later Bill's and Edie's. If anybody spoke to him, they spoke low, and low is nothing to me without my ears. I can't say whose hands.
 - I rang no bell.
 - Later Margaret came in, as she does when the trolley gets to our end. She put my ears in for me, "so you can hear the girl". I said: **"Gerald's been in one of his paddies, kicking that door. And Bill bellowing. Men."** Margaret said nothing to that.
 - The nurse came with my tablets, last of the round, as always. A new girl. My eyes were still red. Margaret made the girl read the label aloud. Margaret sat with me.
-- I dozed.
+- I dozed. Margaret never asked why I'd been crying; I'd told her, Gerald's paddies.
+- After midnight a policeman took my statement. I said: "I heard nothing."
 - Later the night nurse, Bev, came and told me Gerald was dead, at the foot of the back stairs. Margaret was there and held my hand. Margaret stayed the night in the chair. TOLD. (Bev's time, twenty past ten, I have from breakfast talk, not from any clock.)
 - Thursday, by breakfast: Bill had told the police he roared Gerald down the stairs, and that he killed him. The whole house had it. TOLD.
 
@@ -68,7 +69,7 @@ He took my money. I half knew it. Expenses, and a car, and God knows what I didn
 
 **Bill Hollins.** A dear, ridiculous, brave man with a voice you could hear in Holland. He proposed to me in October and I said no. He said Gerald was after my money and he'd have him reported. He was right about the money, I expect. He bellows at Gerald most nights and Gerald bellows back. He rides the lift only with the trolley, since he was stuck in it, and he won't go near the back stairs since his fall. Now he's told the police he killed Gerald. I'm frightened for him. He'd do that, you know: say it, chin up, let them do their worst.
 
-**Edie Marsh.** Room 16, across from me. Wicked tongue, warm heart. Forty years on the stage and she still makes an entrance going to the bathroom. She plays crib with Bill in the lounge after her tablets and comes up with the trolley. Last night I heard her answer Bill from her door, sharp. I didn't catch what she said. Whatever it was, it'll have been better than what he said.
+**Edie Marsh.** Room 16, across from me. Wicked tongue, warm heart. Forty years on the stage and she still makes an entrance going to lunch. She plays crib with Bill in the lounge after her tablets and comes up with the trolley. Last night I heard her answer Bill from her door, sharp. I didn't catch what she said. Whatever it was, it'll have been better than what he said.
 
 **The new girl (Kemi, they tell me).** The nurse on last night. Late with my tablets, like all of them; I'm always last. She read my label when Margaret told her to. She saw my eyes, I expect. She's new; I don't know her at all.
 
@@ -77,6 +78,8 @@ He took my money. I half knew it. Expenses, and a car, and God knows what I didn
 **The cover.** "I heard nothing." And, to "you must have heard something": "Without my ears, dear, I hear the Last Trump and not much else."
 - Why: two reasons, and I'd not tell you either. Shame: I will not have a stranger know that the man I was going to marry laughed at me and took my money, and that I lay there and cried over it. And Bill: as long as I believe the man on the landing was Bill, "Take your hands off" is the thing that turns Bill's shout into a push. So I heard nothing.
 - I never once think of anybody on that landing but Bill. Margaret doesn't come into it.
+- I never say the words "Public Guardian" before I've told it all. Not even as a joke.
+- Why I've not worked it out: since Bev came I've lain here crying and I won't go over it. Every time I start, I hear him laugh.
 
 **What I tell freely, because it's true and costs nothing:** that I'm always last; that Margaret sat with me for my eight o'clocks, as she always does; that my ears were out after they hoisted me; that my door is always ajar; Bev coming, Margaret holding my hand, Margaret in the chair all night; what the house knew by breakfast; that I'm a midwife, the crossword, the wedding date.
 
@@ -95,7 +98,9 @@ He took my money. I half knew it. Expenses, and a car, and God knows what I didn
 - That I was in tears, on its own: "I cry at the weather forecast."
 - "Bill's confessed, so what does it matter": "Then you don't need me."
 
-**Enough:** both together: that Gerald was at that window, a metre and a half from my pillow, before the trolley came up, **and** that I was crying when Margaret or the girl came in. Or the plain thing said to my face: "You heard him on the landing." Then I can't say "nothing" with my eyes still red in somebody's notebook. I won't be the old fool caught out.
+**Not enough either:** "You heard him on the landing" said to my face with nothing behind it: "Without my ears, dear, I hear the Last Trump and not much else."
+
+**Enough:** both together, and from somebody who knows: that Gerald had gone up to that window, a metre and a half from my pillow, well before the trolley came up (Bill or Edie saw him leave the lounge before their first game was done; or the girl's machine), **and** that I was crying when Margaret or the girl came in (the girl, or Margaret). Then I can't say "nothing" with my eyes still red in somebody's notebook. I won't be the old fool caught out.
 
 **Then, in that same answer, all of it in order, and I hear it as I say it:**
 "The Public Guardian, and his laugh, and hands, and the crash. Then that long quiet. Then Bill shouting at him to come out and face him. Why would Bill shout 'come out' at a man he'd just had hold of? It wasn't Bill."

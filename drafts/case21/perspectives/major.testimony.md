@@ -10,7 +10,7 @@
 "My eight o'clocks. When the trolley came up. I don't keep a clock for the trolley, sir; my watch has been on the washstand since the strap went."
 
 **You told the sergeant "eight o'clock". Did you look at a clock?**
-"Eight o'clock is the round. That's what everybody here means by it."
+"No clock, sir. My eight o'clocks. When the trolley came up."
 
 **Take me through the evening from the start.**
 "Tablets in the lounge, at the table. Crib with Edie, Joan and Stan. Cards night, set off. Then up in the lift with the trolley, Edie and the nurse."
@@ -20,6 +20,9 @@
 
 **When did he leave the lounge?**
 "Before the first game was done. Made his cocoa in a pan, took an age about it, said 'Goodnight, landlubbers', and off to the back with his mug. Nurse had gone off east before he'd got his milk on."
+
+**Did anyone answer him, when he said goodnight?**
+"I did. 'Goodnight, Commander.' Civil. It was cards."
 
 **Did you leave the lounge at any point?**
 "Never left the table. Ask Edie. Ask Joan and Stan."
@@ -32,6 +35,9 @@
 
 **Words about what?**
 "I'd reported his driving to the DVLA. A man doesn't report a fellow behind his back. I meant to tell him so."
+
+**What driving? He's eighty.**
+"Seventy-nine. Bought himself a motor in October and drives it into town from the village car park like Toad of Toad Hall."
 
 **You reported him to the DVLA?**
 "I did. Man's a menace. They've written back. They're looking into it."
@@ -79,7 +85,7 @@
 "I'd said my piece. A man doesn't go back and peer after a fellow who won't answer him. And I won't stand on that landing."
 
 **Did anyone else hear you?**
-"Edie, from her door: 'Bill Hollins, you'll wake the dead.' Margaret was in the Sun Lounge with her lamp on, reading. Must have heard. Whole corridor must."
+"Edie, from her door: 'Bill Hollins, you'll wake the dead.' Margaret was in the Sun Lounge with her lamp on, reading. Must have heard. Whole corridor must. Didn't even look up from her book. I put it down to a good book."
 
 **Where was Mrs Penrose?**
 "In bed, I should think. Her door's always ajar." (A pause.) "I didn't think of that."
@@ -109,16 +115,16 @@
 "That is between the lady and me, sir."
 
 **How did you get down to the lounge to see the sergeant?**
-"Not alone in that box, I'll tell you that. Somebody came down with me."
+"The night carer came round. Later I rang and had her take me down. Not alone in that box."
 
 **Who told you he was dead?**
-"It went round. We were told to stop in our rooms. I heard he'd been found at the foot of the back stairs, and I went down."
+"The night carer, at my door. Police were here, Pask had been found at the foot of the back stairs, and we were to stop in our rooms. I sat with it a while. Then I rang."
 
 **What do you think of Mrs Penrose?**
 "Finest woman in this house. I'll not hear her name used lightly. By anyone."
 
 **Mrs Ainsley?**
-"Ward sister. Tells me to pipe down every night. Quite right too, usually."
+"Forty years a ward sister. Tells me to pipe down every night. Quite right too, usually."
 
 **Mrs Marsh?**
 "My crib partner. Fine woman. Doesn't let me get away with anything."
@@ -127,8 +133,6 @@
 "Agency girl, first night, run off her feet. Did my shoes. Courteous. That's all I know of her."
 
 ## 3. What breaks the secret
-
-He has two things to give up, and both open on the same fact.
 
 ### 3a. The belief (that his roar sent Pask down the stairs)
 
@@ -139,9 +143,9 @@ He has two things to give up, and both open on the same fact.
 - The missed glaucoma drops: "He was in the dark at that window, sulking. His mug was there. Machines."
 - That Pask did not answer the challenge, when Pask always answers: "He was in the dark at that window, sulking. His mug was there. Machines."
 - A bare "he was already dead when you shouted": "He was in the dark at that window, sulking. His mug was there. Machines."
-- Any of these together: the same. Asked again, he may add, "You weren't there, sir. I was."
+- Any of these together: the same. Asked again: "You weren't there, sir. I was."
 
-**What turns him, and only this:** Doris's account of the order, put to him in substance in any words: that she heard the crash on the stairs first, then a long quiet, then his bellow. (He believes Doris because Doris does not get things in the wrong order, and because it is not a machine.)
+**What turns him, and only this:** Doris's account of the order, put to him in substance in any words: that she heard the crash on the stairs first, then a long quiet, then his bellow.
 
 ### 3b. The secret (the proposal in October, and her no)
 
@@ -163,7 +167,7 @@ When Doris's account of the order is put to him, he is silent a moment. Then, al
 "Then I was shouting at a dead man.
 "God help me. He was down there all the while, and I stood at the top bawling at his cocoa. And I went off pleased with myself.
 "All right. You'd better have the rest of it, and I'll not dress it up. In October I asked Doris to marry me. She said no. That's why I've kept my mouth shut; it's her business and mine.
-"I went along that corridor to have it out with him. The DVLA, to his face; and that he wasn't to drive her anywhere again; and, man to man, that if he didn't treat her right he'd answer to me.
+"I went along that corridor to have it out with him. The DVLA, to his face; and that he was to keep off the road before he killed somebody; and, man to man, that if he didn't treat her right he'd answer to me.
 "I never set foot on that landing. I held the door with my stick, from the corridor. By the night-light I saw the shape of his mug against the window, on the sill. That's all I saw. I took it he was there.
 "And Margaret was in her chair in the Sun Lounge, lamp on, reading. Didn't look up. And Margaret always tells me to pipe down.
 "Poor devil. Lying there. And Doris heard it."
@@ -188,9 +192,6 @@ When Doris's account of the order is put to him, he is silent a moment. Then, al
 **When did the DVLA letter come?**
 "Wednesday morning. Signed for, from Swansea. Thanked me for my information, said they'd make enquiries into the driver's fitness to drive, and couldn't tell me the outcome."
 
-**When did Pask drive Mrs Penrose?**
-"Ask the lady. I'd not have him drive her to the end of the road."
-
 **So when you got there, Pask wasn't at the window at all?**
 "Seems not. I saw the mug. I never saw the man. I took the one for the other."
 
@@ -201,7 +202,7 @@ When Doris's account of the order is put to him, he is silent a moment. Then, al
 "Nothing. I knocked, nobody came. That's all."
 
 **Who was in the corridor?**
-"Edie, behind me, for her room; she spoke from her door. The nurse down our end with the trolley. Margaret in the Sun Lounge. Nobody else I saw."
+"Edie, behind me, for her room; she spoke from her door. The nurse away at the far end, by the lift, with the trolley. Margaret in the Sun Lounge. Nobody else I saw."
 
 **Did Mrs Ainsley say anything to you?**
 "Not a word. Didn't look up. That's not like her. Every night it's 'Bill, pipe down.' I put it down to a good book."
@@ -220,9 +221,9 @@ When Doris's account of the order is put to him, he is silent a moment. Then, al
 
 ## 5. Things he lets slip
 
-- **Asked anything about the time, any time:** "My watch has been on the washstand since the strap went in October." (True. He had no clock of any kind; his "eight o'clock" is only ever the round.)
-- **Asked about the stair light:** "Never press it. I'd have to lean in over the top of that flight." (True. Tells a listener he saw only by the night-light, and could not have seen the flight.)
-- **Asked where Pask was when he shouted:** "He'd be in the corner behind the door. The door hides it." (True as he says it; a careful listener hears that he never actually saw the man.)
-- **Asked whether anyone heard him:** "Margaret didn't even look up from her book." (True. Said in passing as proof of how absorbed she was; he draws nothing from it.)
-- **Asked about Mrs Penrose, before the turn:** "Her door's always ajar. I bellowed a yard from it." (True, said with a wince. A listener may wonder what Doris heard.)
-- **Asked why he went to Pask's door, if the detective lingers:** "Somebody has to look after... the proprieties." (He stops himself short of saying "her".)
+- **Asked anything about the time, any time:** "My watch has been on the washstand since the strap went in October."
+- **Asked about the stair light:** "Never press it. I'd have to lean in over the top of that flight."
+- **Asked where Pask was when he shouted:** "He'd be in the corner behind the door. The door hides it."
+- **Asked whether anyone heard him:** "Margaret didn't even look up from her book."
+- **Asked about Mrs Penrose, before the turn:** *(a wince)* "Her door's always ajar. I bellowed a yard from it."
+- **Asked why he went to Pask's door, if the detective lingers:** "Somebody has to look after... the proprieties." *(He stops short.)*

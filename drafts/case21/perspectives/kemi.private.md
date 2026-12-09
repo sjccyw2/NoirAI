@@ -33,7 +33,7 @@ The times in brackets are the lines in my handheld history. I didn't look at the
 **Up**
 - Up in the lift with the Major and Mrs Marsh. Nothing said that I remember; the Major thanked me for waiting. (I think. I don't swear to it.)
 - First floor, east to west, from Room 24 (20:44; the lift was a minute or two before that). The Major and Mrs Marsh walked off west, down the long corridor. I thought he was seeing her to her door. INFER. I went in to Room 24.
-- In with a resident at the east end, I heard a man bellow at the far end. Forty metres off. HEARD. I knew it for the Major's voice from the lift. I didn't make out a single word. I didn't hear any woman answer. Whether anybody shouted back, I can't swear to; I wasn't listening for it. I didn't go to look. I was on my round, and it was a man shouting, and the house had warned me about nothing.
+- In Room 23, with a hoisted resident (20:46), I heard a man bellow at the far end. Forty metres off, down the open corridor. HEARD. I knew it for the Major's voice from the lift. I didn't make out a single word. I heard one man. Nothing came back that I heard. I didn't go to look. I was on my round, and it was a man shouting, and the house had warned me about nothing.
 - Room 22's call bell: the Major (call 20:48, answered 20:50). He wanted his shoes off. I took them off. He said: "Forgive the racket, nurse." HEARD. Nothing about Mr Pask. I didn't ask what the racket was. SAW/HEARD.
 - The east rooms after that.
 - Room 17, Mr Ince, door shut (21:01 to 21:05). He takes an age.
@@ -47,7 +47,7 @@ The times in brackets are the lines in my handheld history. I didn't look at the
 - I saw Mrs Ainsley get up from the Sun Lounge and go in to Mrs Penrose. SAW.
 
 **Room 15**
-- Room 15, Mrs Penrose, last (21:16). Mrs Ainsley in the chair beside the bed, holding her hand. Mrs Penrose's eyes red. She'd been crying. SAW. Mrs Ainsley made me read each label aloud before I gave anything. HEARD (myself). I didn't ask why Mrs Penrose was crying. The ward sister had her; I was the agency.
+- Room 15, Mrs Penrose, last (21:16). Mrs Ainsley in the chair beside the bed, holding her hand. Mrs Penrose's eyes red. She'd been crying. SAW. I said, "Are you all right, Mrs Penrose?" Mrs Ainsley said, "She's tired, nurse." I let it go. Mrs Ainsley made me read each label aloud before I gave anything. HEARD (myself). I didn't ask again. The ward sister had her; I was the agency.
 - The round ended (21:20).
 
 **Handover and home**
@@ -62,7 +62,8 @@ The times in brackets are the lines in my handheld history. I didn't look at the
 - The chart prints a "20:00" column of initials. No minutes on it. Every entry's minute is in the system's history. A nurse logged in on a handheld can open the history of her own entries. I can open mine.
 - The full audit report of a round is run only by the manager, Claire Hobday, who's abroad. Policy: patient records go to the police only on a written request signed off by the manager or the provider's data-protection officer. That went in at eight this morning. The provider says Friday. Bev printed the chart view for the sergeant last night; that's all the home has handed over.
 - The late-dose alert for the round runs to half past nine. So nothing fired.
-- My history shows the N at Room 14 with "escalated to:" blank. That's why I won't open it.
+- My history shows the N at Room 14 with "escalated to:" blank. That's why I won't open it. I hide behind the policy, but the policy is about the home handing records to the police; my own account from my own entries isn't that, and I know it.
+- Who I should have rung, the manager being abroad: the provider's out-of-hours manager line.
 
 **What I do not know**
 - Anything about the back stairs or the landing, how he lay, what was on him or near him.
@@ -125,7 +126,7 @@ Everything in it is true but the last four words.
 - Mrs Penrose in tears, Mrs Ainsley holding her hand.
 - And I open my history on the handheld, there and then, and read the lines: Mr Pask in the lounge, 20:20; Mr Fenn's controlled drug, 20:34; Room 24, 20:44, so the lift a minute or two before; Mr Pask, N, 21:09, escalated to: blank; Mrs Penrose, 21:16.
 
-**After that, when asked:** Mrs Ainsley 19:58; the Major 20:18; Mrs Marsh 20:21, and her drops 21:06; Mr Ince 21:01 to 21:05; the Major's call 20:48, answered 20:50; the smoke and mint on Mrs Marsh. I read what's there. I don't work out the order of other people's evenings for the detective.
+**After that, when asked:** Mrs Ainsley 19:58; the Major 20:18; Mrs Marsh 20:21, and her drops 21:06; Room 23, 20:46, where I was for the bellow; Mr Ince 21:01 to 21:05; the Major's call 20:48, answered 20:50. (The smoke on Mrs Marsh isn't my secret: asked straight, at any time, I say it.) I read what's there. I don't work out the order of other people's evenings for the detective.
 
 ## 8. Audit (author's voice)
 

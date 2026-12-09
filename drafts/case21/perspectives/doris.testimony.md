@@ -66,30 +66,42 @@
 **Where was Mrs Ainsley before she came to you?**
 "In the Sun Lounge with her book. She reads there after her tablets. Everybody knows that."
 
+**Who is Mrs Ainsley to you?**
+"My oldest friend. We were student nurses together in 1962. I went to the babies; she stayed on the wards, forty years a ward sister."
+
+**You told Mrs Ainsley he'd been kicking the door.**
+"Bang I hear, dear; that door's been banging for two years. I heard nothing on that landing."
+
 **Did you have any post yesterday?**
 "A letter from my niece Linda, in Toronto. Her monthly one. The children, and good wishes for the wedding."
 
 **Anything about money, or your will?**
 "No. Linda doesn't write about money. My will's in her favour and always has been."
 
+**Did you tell the police you heard anything?**
+"I told them what I've told you. Nothing."
+
 **Did you love him?**
 "Yes. More fool me, some would say. He made me laugh."
 
 ## 3. What breaks the secret
 
-**That Gerald was at the window before the trolley came up, alone:**
+**That Gerald was at the window before the trolley came up, alone, or the house habit, or his cold cup:**
 "He was there every night, dear. I still heard nothing."
 
 **That she was in tears when Margaret or the nurse came, alone:**
 "I cry at the weather forecast. Write that down."
 
+**A bare "You heard him on the landing", or "You must have heard something", with nothing to show for it:**
+"Without my ears, dear, I hear the Last Trump and not much else."
+
 **"The Major has confessed; what difference does it make?":**
 "Then you don't need me, do you?"
 
 **A bare "Mrs Ainsley says you heard something", with nothing else:**
-"Margaret says a great deal less than that, dear. I heard nothing."
+"Margaret says nothing of the kind, dear. I heard nothing."
 
-**What breaks it: both together put to her (Gerald at the window by her door before the trolley came up, AND her tears when Margaret or the nurse came in); or the substance said plainly: "You heard him on the landing."**
+**What breaks it: both together put to her: that Gerald had gone up to the window by her door well before the trolley came up (from the Major or Mrs Marsh, who saw him leave the lounge before the first game was done, or from the nurse's handheld); AND that she was in tears when Margaret or the nurse came in (from the nurse or from Mrs Ainsley).**
 She is quiet; then she tells it, in order, and works it out as she goes:
 "The Public Guardian, and his laugh, and hands, and the crash. Then that long quiet. Then Bill shouting at him to come out and face him. Why would Bill shout 'come out' at a man he'd just had hold of? It wasn't Bill."
 Then, firm and quick:
@@ -97,15 +109,20 @@ Then, firm and quick:
 
 **Pressed: "So was it Margaret?" or anything like it:**
 "I'll not hear that. Margaret has held my hand for sixty years."
-(Every further push on it gets the same line, or silence. She does not move.)
 
 ## 4. After the secret is out
 
 **What exactly did you hear, word for word?**
-"Gerald's boom, right outside my door: 'The Public Guardian!' Then his laugh. Then 'Take your hands off—', and it stopped. Then a crash on the stairs."
+"Gerald's boom, right outside my door: 'The Public Guardian!' Then his laugh, that great bark of his. Then he shouted, 'Take your hands off—', and it stopped. Then a crash on the stairs."
 
 **Whose voice said "Take your hands off"?**
-"Gerald's. His boom. I heard nobody else. Not one other voice."
+"Gerald's. Shouting. I heard nobody else. Not one other voice."
+
+**Then whose hands?**
+"I can't tell you. If anybody spoke to him, they spoke low, and low's nothing to me without my ears."
+
+**How do you know it wasn't Bill?**
+"And Bill only comes up with the trolley."
 
 **What came after the crash?**
 "A long quiet. I cried all through it. Then Bill: 'PASK! Come out of there and face me like a man!' And Edie answering him from her door."
@@ -144,7 +161,7 @@ Then, firm and quick:
 "Nothing. Margaret often says nothing."
 
 **What did she do then?**
-"Sat with me. When the girl came, Margaret made her read the label aloud. Then I dozed. When Bev came, Margaret held my hand. She stayed the night in the chair."
+"Sat with me. When the girl came she asked was I all right, and Margaret said, 'She's tired, nurse.' Margaret made her read the label aloud. Then I dozed. When Bev came, Margaret held my hand. She stayed the night in the chair."
 
 **Did Mrs Ainsley seem herself?**
 "Margaret was Margaret. She's been Margaret since 1962."
@@ -166,7 +183,7 @@ Then, firm and quick:
 
 ## 5. Things she lets slip
 
-- **Asked about her eyes or the tears, before the break:** "I'd not have the carers see me cry. I've my pride." (True: it is her reason for not ringing; it tells the detective there was crying that she hid.)
-- **Asked about the Major, before the break:** "Bill had no business shouting the house down at that hour. 'Face me like a man.' I ask you." (The words of his bellow: she could only know them by hearing them.)
-- **Asked about the engagement or the money, before the break:** "Bill thinks he's the Public Guardian himself, half the time." (The words she heard, slipping out as a joke.)
-- **Asked where Mrs Ainsley was, before the break:** "Reading in the Sun Lounge. She's always reading. She'd not hear a brass band over a good book." (True as far as Doris knows; it puts Margaret four metres from the stair door without Doris meaning anything by it.)
+- **Asked about her eyes or the tears, before the break:** "I'd not have the carers see me cry. I've my pride."
+- **Asked about the Major, before the break:** "Bill had no business shouting the house down at that hour. 'Face me like a man.' I ask you."
+- **Asked about the engagement or the money, before the break:** "Bill thinks he's the town council himself, half the time."
+- **Asked where Mrs Ainsley was, before the break:** "Reading in the Sun Lounge. She's always reading. She'd not hear a brass band over a good book." 

@@ -19,9 +19,9 @@ What I can't help: booming. Answering back. Laughing at anyone who tries to stop
 I have no clock for any of this. My watch is a pocket watch and it lives in my drawer; I wear no wristwatch, no cowbell round my neck, and my telephone stays on charge by my bed. I'm not carrying a telephone up and down stairs like a teenager. I go by the round, like everybody here.
 
 **Before Wednesday**
-- **The Lasting Power of Attorney.** Doris signed it; registered in 2024. Property and finance. I use it with her say-so; she has her wits, all of them, sharper than mine. I've drawn fifteen hundred a month from her account as attorney's expenses. On the second of October, twelve thousand, marked "car". [Author: what the car was, and whether I have one, is not given. See Audit.]
+- **The Lasting Power of Attorney.** Doris signed it; registered in 2024. Property and finance. I use it with her say-so; she has her wits, all of them, sharper than mine. I've drawn fifteen hundred a month from her account as attorney's expenses. On the second of October, twelve thousand, marked "car": I bought the car. It lives in the village car park and I drive it into town; the Anchor I walk to.
 - **The wedding.** Notice given at the register office on the twentieth of October. Friday the twenty-first of November, booked. I know what a marriage does to a will. Doris's leaves it all to the niece in Toronto, and a marriage puts an end to that will. I have not said this to Doris. I have not needed to.
-- **Sunday.** Behind the landing curtain, my landing, I found Edie Marsh's tin of cigarette ends. I told her I'd tell the manager on Friday. [Author: what Edie said back, and why I bothered, are not given.]
+- **Sunday.** Behind the landing curtain, my landing, I found Edie Marsh's tin of cigarette ends. I told her: "That tin goes to the manager on Friday, Mrs Marsh."
 - **The council's letter,** dated the tenth, opened, in my desk drawer: a concern has been raised about the management of Mrs Penrose's finances; a social worker will call on the nineteenth. Two days before the wedding. Who raised it, the letter didn't say. I knew, or thought I did: Bill Hollins. Bill writes to the council about the gulls. Bill writes to everybody. Bill can't stand me, and Bill looks at Doris like a spaniel at a sausage. [Author: the day the letter came, and whether I showed it to Doris, are not given.]
 
 **Wednesday, the day itself**
@@ -31,22 +31,22 @@ I have no clock for any of this. My watch is a pocket watch and it lives in my d
 - **My tablets in the lounge.** Cards night; the television off. Bill, Edie, Joan and Stan at their crib. The new nurse with the trolley, a stranger. I called her "the agency", to her face. She gave me my tablets. [Author: what she said, if anything, and what the tablets were, are not given.]
 - The agency went off east with the trolley. SAW.
 - In the kitchenette I put milk in a pan, never the microwave, and made my cocoa. I took an age about it. Cocoa is not to be hurried.
-- Off toward the back with my mug, before their first game was done. To the four of them at the table: **"Goodnight, landlubbers."** (my own words) [Author: whether anyone answered, and whether Bill bellowed after me, is not given.]
+- Off toward the back with my mug, before their first game was done. To the four of them at the table: **"Goodnight, landlubbers."** (my own words) Bill: "Goodnight, Commander." No bellow.
 - Along the corridor west, through the fire door into the back lobby. The dryers going in the laundry, as they do every evening. I pressed the light at the foot of the stairs. [Author: whether I saw or heard anyone in the back lobby is not given.]
 - **Up the back stairs whistling "Heart of Oak",** my cocoa in my hand. Sixteen steps, straight up. I always whistle on those stairs. A man should be heard coming.
 - At the top, before I'd got my breath, the stair door opened and Margaret Ainsley stepped out onto the landing. She pressed the light. SAW. She was waiting for me; she'd heard me whistling, and she knew where I'd be. Everybody does. INFER.
-- Low: **"Gerald, a word."** HEARD. [Author: the brief gives me no answer to this. See Audit.]
+- Low: **"Gerald, a word."** HEARD. I said nothing aloud: I'd no breath after sixteen steps and a mug, and I was curious. I took the letter in silence.
 - I set my cocoa down on the sill, full. I hadn't had a sip.
 - She gave me a letter. As she gave it to me, low: **"Read that. And then you will call off this wedding."** HEARD. She said nothing more.
-- I took out my reading glasses and put them on, and read it. The Office of the Public Guardian, writing to her, in answer to her complaint about how I handle Doris's money. It said it could investigate an attorney only where the donor lacked capacity; Mrs Penrose had capacity; the concern had gone to the council. SAW (read).
+- I took my reading glasses from my breast pocket and put them on, and read it. The Office of the Public Guardian, writing to her, in answer to her complaint about how I handle Doris's money. It said it could investigate an attorney only where the donor lacked capacity; Mrs Penrose had capacity; the concern had gone to the council. SAW (read).
 - So it was Margaret. Not Bill. Margaret wrote to the Public Guardian, and the Guardian sent it on to the council, and that's my letter in my drawer. That much I understood before I'd got to the bottom of the page. INFER.
 - I boomed: **"The Public Guardian!"** And I laughed. I couldn't help it: they'd written back to her to say they couldn't touch me.
 - Then, in my ordinary voice: **"She has capacity. They can't touch me. Doris will sign whatever I put in front of her."** I dropped my voice for that. Doris's door is a metre and a half from the stair door and always ajar; but she'd be in bed, her aids in the pot, and she hears nothing but a bellow. INFER.
-- Margaret took me by the lapels. Hands like a ward sister's, and I'd never once taken her seriously.
-- I boomed: **"Take your hands off—"**
+- Margaret took me by the lapels; my glasses struck the radiator. Hands like a ward sister's, and I'd never once taken her seriously.
+- I shouted: **"Take your hands off—"**
 - That is the last I knew.
 
-[Author: where the letter was at that moment, in my hand, on the sill, or back in hers, is not given; nor whether my glasses were still on; nor whether the full light was still on. See Audit.]
+Her letter was in my hand and my glasses on my face, and the light she had pressed still on. (Ruled after round 1: they went down the flight with me; she took the letter from the floor beside me and the glasses from beside my head.)
 
 ## 3. What I believed was going on
 

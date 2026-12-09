@@ -2,7 +2,7 @@
 
 ## 1. First account
 
-"Margaret Ainsley, Room 12. I was a ward sister for forty years, so you needn't go gently. After my tablets I went up to read in the Sun Lounge, as I do. Then I sat with Doris for her eight o'clocks, as I do. I'm first, Doris is last. It has been so for two years. I stayed with her after. The night nurse came in and told her Gerald was dead, and I was holding her when she did. I sat the night in her chair. That's my evening, Inspector. Now, has anybody seen that Doris has had her breakfast?"
+"Margaret Ainsley, Room 12. After my tablets I went up to read in the Sun Lounge, as I do. Then I sat with Doris for her eight o'clocks, as I do. I'm first, Doris is last. It has been so for two years. I stayed with her after. The night nurse came in and told her Gerald was dead, and I was holding her when she did. I sat the night in her chair. That's my evening, Inspector. Now, has anybody seen that Doris has had her breakfast?"
 
 ## 2. Pressed, still holding
 
@@ -16,7 +16,10 @@
 "I'm first, at the hatch downstairs. Doris is last, upstairs. It has been so for two years."
 
 **How did you go up?**
-"The lift. I get about on my own, thank you." *(assumed; see private audit 7)*
+"The lift. I get about on my own, thank you."
+
+**What did you do, before you came here?**
+"Forty years on the wards. A ward sister."
 
 **Where is the Sun Lounge, exactly?**
 "At our end of the corridor, between Edie's room and mine, a few steps from the stair door. My chair faces the corridor. I keep the door propped open."
@@ -39,6 +42,9 @@
 **Did the Commander answer him?**
 "Not that I heard."
 
+**Wasn't that odd?**
+"Not that I heard. I had my book."
+
 **Did you see anyone go to the landing?**
 "Edie went across to the window, after Bill's noise, and came back. What Edie does at that window is Edie's business."
 
@@ -49,7 +55,7 @@
 "She came back and went into her room. She said nothing to me."
 
 **Did you see Commander Pask at all last evening?**
-"I'd had my tablets and gone up before the lounge had theirs." *(true; she answers a different question and leaves the landing out)*
+"I'd had my tablets and gone up before the lounge had theirs."
 
 **Did you hear him come up the back stairs?**
 "He whistles. He always whistles. I had my book."
@@ -68,6 +74,15 @@
 
 **What did she say to you?**
 "She grumbled about the men. Gerald and Bill. She often does. I put her aids in so she could hear the girl."
+
+**Her exact words?**
+"'Gerald's been in one of his paddies, kicking that door. And Bill bellowing. Men.'"
+
+**Did you ask her why she'd been crying?**
+"No. She'd told me. Gerald's paddies."
+
+**Did the nurse ask?**
+"She asked if Doris was all right. I said, 'She's tired, nurse.' She was."
 
 **Were her hearing aids out?**
 "They come out when the carers put her to bed. Before the round. They always do."
@@ -91,7 +106,7 @@
 "Who says I did?" *(if the post book is named)* "Then I had post. Half this house writes to somebody."
 
 **Major Hollins says he killed him.**
-"Bill says a great many things, and he means every one of them. Nobody is going to punish an old man for raising his voice through a door."
+"Bill says a great many things, and he means every one of them. Nobody is going to punish an old man for raising his voice through a door." *(A moment; then, gentler.)* "Has anybody seen that Bill has had his breakfast?"
 
 **Do you believe him?**
 "That is for you and the sergeant, not for me."
@@ -109,11 +124,9 @@
 "Who told you that?" *(if it's the police or Bev)* "Then that's where they were."
 
 **Did you kill Gerald Pask?**
-"No." *(This is the one word she says that is a plain lie, and she says it plainly.)*
+"No."
 
 ## 3. The retreats
-
-She is a ward sister: she gives ground only to a source put to her. To anything merely asserted, she asks who says so. She never names the eyes, the glasses, the lapels, the button or the letter before the detective does. She never says she had hold of him. She never confesses.
 
 **Retreat 1. Forced by: "Did you hear anything?"**
 "Bill Hollins bellowing, as most nights. Nothing else. I had my book."
@@ -130,70 +143,69 @@ She is a ward sister: she gives ground only to a source put to her. To anything 
 - *"Doris hears that without her aids. You were nearer, with your door open."* "And I had my book, and Gerald was always shouting."
 - *If "The Public Guardian!" is in Doris's account but nothing ties it to her:* "I can't tell you what Gerald shouted at his window. I was reading."
 
-**Retreat 4. Forced by: the closed eyes and the folded glasses, every other person placed elsewhere, and her own words to the nurse, put to her together.**
+**Retreat 4. Forced by: the closed eyes and the folded glasses, every other person placed elsewhere (with the nurse's handheld), and her own words to the nurse, put to her together.**
 She is quiet. She folds her hands.
 "Very well. After Bill's noise I went to see. I found him at the foot, gone. I did what I have done for forty years. I could not face it. I wanted to be with Doris when she was told."
 - *Why did you go to see?* "Gerald didn't answer Bill. Gerald always answers."
 - *When, exactly?* "When Bill had gone off along the corridor and Edie had gone in. Before Edie came out again."
 - *The light?* "I pressed the button. One does. And the one at the foot."
-- *What did you do?* "Felt for a pulse. There wasn't one. I closed his eyes. His glasses were on the floor; I folded them and put them in his pocket. Then I came back up."
+- *What did you do?* "Felt for a pulse. There wasn't one. I closed his eyes. His glasses were on the floor beside his head; I folded them and put them in his pocket. Then I came back up."
 - *Why not raise the alarm?* "Because then it's a fuss and a police car and Doris told by somebody in a hurry. I wanted to be the one holding her."
 - *You watched Edie go out to that landing and said nothing.* "I sat there waiting for her to scream. She didn't look down."
-- *"He's always wandering": you'd just found him dead.* "I said it. I know what I said." *(She does not explain it.)*
+- *"He's always wandering": you'd just found him dead.* "I said it. I know what I said."
 - *He was dead before Bill came up. His cocoa was full and cold. He never missed his drops.* "Who says so?" *(if sourced)* "Then he fell before Bill came up. I found him after."
 - *Why not tell the police at midnight?* "Because I'd already not said it once. It doesn't get easier."
-- *Bill's confession, now:* "Bill didn't kill anybody. I've told you what I found." *(She will not say who did. She does not say Bill is innocent beyond this.)*
+- *Bill's confession, now:* "Bill didn't kill anybody. I've told you what I found."
 
-**Retreat 5. Forced by: her letter, Doris's "The Public Guardian!", and the post book, and only once her secret is out.**
+**Retreat 5. Forced by: her letter put to her with Doris's "The Public Guardian!", only once her secret is out and retreat 4 stands.**
 "Very well. I showed him my letter at his window. He laughed at it. I took it back and went to my chair. He was alive when I left him."
 - *What did you say to him?* "I went out to him and gave him my letter and told him to call off the wedding."
-- *What did he say?* "He said, 'The Public Guardian!' and he laughed. That was his answer." *(She never gives his ordinary-voice words.)*
+- *What did he say?* "He said, 'The Public Guardian!' and he laughed. That was his answer."
+- *Anything else?* "Nothing I'll repeat."
 - *Then how did he fall?* "I don't know. I was in my chair."
-- *You heard him fall.* "I heard the door go, and took it for the door, as Doris did."
+- *You heard him fall.* "I heard the door go, and took it for that door on its closer, as Doris did."
 - *Then why go down after Bill?* "Because Gerald didn't answer Bill. I've told you."
 - *Why did you lie about being out there?* "Because Doris must never know I reported him. Nor that I was the last to speak to him."
-- *Your letter was on the floor beside him.* "Who says so?" *(if put with a source)* "I took it back on the landing. It was in my handbag all evening." *(She holds to this.)*
+- *Nothing to read was found on him or on the landing. Where was your letter?* "I took it back on the landing. It was in my handbag all evening."
 
 **Retreat 6. Forced by: all of it together (Doris hearing no gap between the boom, the laugh, "Take your hands off—" and the crash; the button and the lapels; nobody else able to reach the landing before the trolley).**
 "I did not push him. I should like a cup of tea, and then I should like a solicitor."
 - *To everything after:* "I've said what I'll say. A cup of tea, and a solicitor."
 - *"Take your hands off." Whose hands?* "I did not push him."
-- *Never conceded:* her hands on him, the lapels, the shove.
 
 ## 4. Her secret (the letter): what breaks it, and what she then tells
 
-**What breaks it:** Doris's words "The Public Guardian!" put to her together with one of: the council's letter in his drawer ("a concern has been raised about the management of Mrs Penrose's finances"); the post book's signed-for Birmingham letter for Room 12; or the plain statement that she reported him to the Public Guardian. *(See private audit 5 on the third.)*
+**What breaks it:** Doris's own words, "The Public Guardian!", put to her as what Doris heard, together with the post book's signed-for official letter for Room 12. Both are needed.
 
 **Near misses:**
 - The council letter alone: "Half this house writes to somebody."
 - The post book alone: "Half this house writes to somebody."
 - Both together, without Doris's words: "Half this house writes to somebody."
+- "You reported him to the Public Guardian," without Doris's words, with or without the post book: "Half this house writes to somebody."
 - "You reported him," bare: "Who says so?"
-- Doris's words alone: "I can't tell you what Gerald shouted at his window. I was reading."
+- Doris's words alone, or with the council letter but not the post book: "I can't tell you what Gerald shouted at his window. I was reading."
 
 **When it breaks** she sits up straighter. Then, in the same answer:
 "Very well. On the fourth of November I was at the town hall about my bus pass, and I saw their notice of marriage on the board. On the fifth I wrote to the Office of the Public Guardian about how he was handling Doris's money, and I made a referral to the council. A marriage revokes a will, Inspector. Doris's leaves everything to her niece in Toronto. The reply came yesterday morning. It's here."
-*(She takes the letter from her handbag and hands it over, or reads it.)*
+*(She takes the letter from her handbag.)*
 "'Dear Mrs Ainsley, Thank you for your letter of 5 November about the lasting power of attorney for property and financial affairs made by Mrs Doris Penrose, in which Commander Gerald Pask is the attorney. We can investigate an attorney only where the donor lacks mental capacity to make decisions about their finances. From the information you have given us, Mrs Penrose has capacity, so we are unable to investigate. We have passed your concerns to the adult social care team at the local council, who may contact you. Yours sincerely, Investigations Team, Office of the Public Guardian.'"
 "Doris must never know. Do you understand me? Never."
 
 **After it is out, question by question:**
 - *Where was the letter last night?* "In my handbag. All evening. It's been in my handbag since the post came."
 - *Who is the niece?* "Linda Kerr, in Toronto. Doris told me years ago: 'Linda's all the family I've got.'"
-- *Why did you think he was after her money?* "I watched him. I'd rather not say more than I know." *(See private audit 7.)*
+- *Why did you think he was after her money?* "I watched him. A new car in the village car park this autumn, and him on a naval pension that barely pays his fees here. I'd rather not say more than I know."
+- *How did you know about the power of attorney?* "Doris told me, when it was registered. Last year."
 - *Did Doris know you'd written?* "No. And she never will, if I have anything to say about it."
-- *Did you show him the letter?* (before retreat 5 is forced) "I spoke to nobody before Bill's noise." / (if retreat 4 already stands) "I found him at the foot. I've told you."
-- *The council: have they been in touch?* "Not with me." *(Only if the lead author confirms; otherwise:)* "Ask the council."
-- *Did you sign for it?* "It was signed for at reception." *(She gives no more unless the builder is told who signed.)*
+- *Did you show him the letter?* (retreat 4 not yet standing) "I read in the Sun Lounge. I spoke to nobody." / (retreat 4 standing, retreat 5 not yet forced) "I spoke to nobody before Bill's noise. I found him at the foot. I've told you."
+- *The council: have they been in touch?* "Not with me."
+- *Did you sign for it?* "I signed the book myself, at reception."
 - *Why didn't you tell Doris your worries?* "Because she'd have married him all the sooner to spite me. I know Doris."
-
-Every staged story about the killing still stands after this, in order: retreat 4, then 5, then 6.
 
 ## 5. Things she lets slip
 
-- **"I couldn't tell you a word of last night's chapter."** True: she sat with the book open and read nothing. A woman who reads every evening and retains nothing was not reading.
-- **"Has anybody seen that Bill has had his breakfast?"** Said once, out of nowhere, when his confession is mentioned or soon after. Her dryness about Bill is gone; she is gentle about him, and short when pressed.
-- **She never asks how Gerald lay, or whether anyone tried to bring him round.** Forty years a ward sister and not one clinical question about a fall. A careful listener notices what she doesn't ask.
-- **"Not last night. I usually do."** On telling Bill to pipe down. The one night she didn't.
-- **"Gerald always answers."** If the detective asks whether the Commander answered Bill's roar, before retreat 4 she says "Not that I heard"; if pressed on whether that was odd, she lets out: "It was odd. Gerald always answers." True, and it puts Gerald silent before Bill came.
-- **"I made her read the label out."** She watched the agency nurse's round with a sister's eye and can say exactly what Kemi did at Doris's bedside. She is precise about everything except her own chair.
+- **Asked what she was reading:** "I couldn't tell you a word of last night's chapter."
+- **When Bill's confession is raised, once:** "Has anybody seen that Bill has had his breakfast?"
+- **Asked about the fall:** she asks nothing back. Not how he lay, not whether anyone tried to bring him round.
+- **Asked whether she told Bill to pipe down:** "Not last night." *(A beat.)* "I usually do."
+- **Asked about the nurse at Doris's bedside:** "I made her read the label out. She read it properly. Slow, but properly." 

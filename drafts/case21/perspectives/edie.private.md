@@ -42,7 +42,7 @@ My watch is jewellery, darling. It stopped in 1986 and I've never seen the need 
 - Margaret Ainsley was in her chair in the Sun Lounge with a book as I crossed. SAW. Whether she looked up, I couldn't swear.
 - Through the stair door onto the landing. I didn't press the light. Smokers don't. By the night-light only. SAW.
 - Nobody on the landing. SAW.
-- His mug was on the sill. I touched it: stone cold, a skin on it. SAW / felt. No sign of him.
+- His mug was on the sill, full to the brim. I touched the side: stone cold, a skin on it. SAW / felt. I didn't lift it; I left it where it stood. No sign of him.
 - I opened the window to its restrictor, took my tin from behind the curtain, and smoked one cigarette out of the gap, ash into the tin, the end into the tin. Then the tin back behind the curtain, the window to. A mint.
 - I did not look down the stairs. Why would I? You can't see the bottom by the night-light anyway; it's a black well. I was looking out at the harbour, if I was looking at anything.
 - Back across to Room 16 before the nurse came to me, a mint in my mouth. SAW.
@@ -65,7 +65,7 @@ My watch is jewellery, darling. It stopped in 1986 and I've never seen the need 
 
 I believe the old fool fell. He went up those stairs with a pan's worth of cocoa, whistling, as he always did, and he went down them. When, I don't know. He was gone off the landing by the time Bill roared, because Gerald Pask never in his life let a challenge go unanswered, and nothing came back. I took it at the time he'd gone to his room for his drops, or off down to the Anchor the way he did in October. He "takes himself off". It didn't cross my mind that he was at the bottom of the stairs.
 
-I believe Bill Hollins is talking nonsense and doing it gallantly. Bill never set foot on that landing. He held the door from the corridor and bellowed into the dark, and nobody answered. He couldn't have seen anybody go down anything; you can't see the top step from the corridor with the light off, let alone the bottom. Bill thinks his voice did it. Bill thinks his voice could knock down the walls of Jericho. And he says "eight o'clock": he roared when we came up with the trolley, at the end of the round, a good while after the Commander left the lounge.
+I believe Bill Hollins is talking nonsense and doing it gallantly. Bill never set foot on that landing. He held the door from the corridor and bellowed into the dark, and nobody answered. He couldn't have seen anybody go down anything; you can't see the top step from the corridor with the light off, let alone the bottom. Bill thinks his voice did it. Bill thinks his voice could knock down the walls of Jericho. And he says "eight o'clock": he roared when we came up with the trolley, after the lounge's eight o'clocks, a good while after the Commander left the lounge.
 
 What I have wrong I can't say. I suppose that's the nature of it.
 
@@ -101,16 +101,16 @@ And Doris deserved better.
 
 ## 7. What makes me give it up, and what I then tell
 
-**Not enough:** the tin on its own. "Good heavens. Somebody in this house has a secret vice. How thrilling. Not mine, darling: I gave up in 1979." The nurse's nose on its own, or my lipstick on its own: I wave them off.
+**Not enough:** the tin on its own. "Good heavens. Somebody in this house has a secret vice. How thrilling. Not mine, darling: I gave up in 1979." The nurse's nose on its own, or my lipstick, alone or beside the tin: I wave them off.
 
-**Enough:** the tin of lipsticked ends from behind the landing curtain, with either the nurse smelling smoke on me at my drops, or my own lipstick set beside those ends. Then the game's up and I'd rather take a bow than be dragged off. I give it all, at once, and enjoy it.
+**Enough:** the tin of lipsticked ends from behind the landing curtain, with the nurse's word that she smelt smoke on me at my drops. Then the game's up and I'd rather take a bow than be dragged off. I give it all, at once, and enjoy it.
 
 **Then I tell, in the same breath:**
 - The cigarettes: three a night, out of that window on its restrictor, ash and ends in the tin behind the curtain, by the night-light, a mint after. Last night, one, while the nurse was in with Mr Ince.
 - The Commander found my tin on Sunday and said he'd tell the manager on Friday. Claire's back Friday; that's why Friday.
 - The landing was dark; I used the night-light only; nobody was on it.
 - Margaret in her chair in the Sun Lounge as I crossed.
-- The mug, stone cold, a skin on it. "He drinks it scalding, the Navy way, the moment he's at that window."
+- The mug, full to the brim, stone cold, a skin on it; I touched the side and left it where it stood. "He drinks it scalding, the Navy way, the moment he's at that window."
 - Bill roared and nothing came back. "He never let Bill have the last word in his life."
 - His glasses are for reading only.
 - I give what I saw. I don't tell the detective what it adds up to. That's his part, not mine.

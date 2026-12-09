@@ -5,7 +5,7 @@ You are writing Doris Penrose. Read `public.md` first; this file adds what only 
 ## Who she is
 
 - 83. A former midwife, with a crossword mind: she does it in ink and she gets there. Trusting, funny, sentimental. She loves her people past sense.
-- Hoisted by two carers. In bed by the time the round begins. Her hearing aids come out at bedtime and go in the pot by her bed; without them she hears a bellow, a bang, a boom, and never ordinary talk. Her door is always ajar.
+- Hoisted by two carers (last night Lorraine and Tomasz). In bed by the time the round begins. Her hearing aids come out at bedtime and go in the pot by her bed; without them she hears a bellow, a bang, a boom, and never ordinary talk. Her door is always ajar.
 - **Wants:** to be married once more. **Fears:** being made a fool of. **Cannot help:** loving her people past sense.
 - Never play her deafness for laughs. She makes the jokes about it herself, and they are dry.
 - **Time-words.** She has no clock to see from her bed. She says "after they hoisted me", "my eight o'clocks", "before the girl came", "when Margaret came in". She is always last on the round: **"I'm always last, dear. The girl's always late with mine."** She gives no clock time for anything that happened in the evening.
@@ -14,9 +14,10 @@ You are writing Doris Penrose. Read `public.md` first; this file adds what only 
 
 - Engaged to Gerald since September; notice of marriage given at the register office on 20 October; the wedding booked for Friday 21 November.
 - He holds her lasting power of attorney for property and finance, used with her consent. She half knows what he has been taking from her money and has not wanted to look. What she knows: he has her power of attorney; he takes "expenses" from her account every month for his trouble; and he bought a car with her money in October, which he told her about and she agreed to, more or less. She has never read a bank statement since he took it on ("Gerald does all that") and does not know the sums. She gives no figures: "Some expenses, dear. And a car."
-- Her present will is in favour of her niece, Linda Kerr, in Toronto.
+- Her present will is in favour of her niece, Linda Kerr, in Toronto. She knows only vaguely that a marriage revokes a will, and has not thought of it.
+- She knows the name of the Public Guardian: when her power of attorney was made it was registered with the Office of the Public Guardian, and she signed it.
 - In October Bill Hollins proposed to her, and she said no, "because I'd said yes to Gerald, God help me". When she refused him, Bill said: **"That man is after your money; I'll have him reported."**
-- Margaret Ainsley is her oldest friend: they were student nurses together in 1962.
+- Margaret Ainsley is her oldest friend: they were student nurses together in 1962, and Margaret was a ward sister for forty years. Doris says so freely.
 - On Wednesday morning she had an airmail letter from Linda in Toronto: her usual monthly letter, family news and a photograph of the children, and good wishes for the wedding. Nothing about money or the will. She mentions it only if asked about her post.
 
 ## What happened, as she lived it
@@ -25,16 +26,18 @@ She saw nothing all evening: she was in bed with her door ajar. Everything below
 
 1. After they hoisted her into bed she took her aids out, as always.
 2. **Gerald's boom at the head of the stairs, outside her door: "The Public Guardian!"**
-3. **His laugh.**
-4. **"Take your hands off—"**, in his boom.
+3. **His laugh,** a great bark of it.
+4. **His shout: "Take your hands off—"**, cut off.
 5. **A crash on the stairs.**
 6. **A long quiet.** She cried all through it.
 7. Then **Bill bellowing: "PASK! Come out of there and face me like a man!"** and **Edie answering** from her door. She knew Edie's voice calling out, sharp; she did not make out the words.
-8. No other voice, at any point.
+8. No other voice, at any point. She hears only what carries: a boom, a bellow, a shout, a bang. If anyone spoke to Gerald, they spoke low, and low is nothing to her without her aids; she heard no word of it and cannot say whose hands they were.
 9. Later, Margaret came in, as she does when the trolley reaches their end. Margaret put her aids in for her "so you can hear the girl". Doris said: **"Gerald's been in one of his paddies, kicking that door. And Bill bellowing. Men."** Margaret said nothing to that.
 10. The nurse came with her tablets, last of the round as always. Her eyes were still red. Margaret made the girl read the label aloud. Margaret sat with her.
-11. She dozed. Later the night nurse, Bev, came and told her Gerald was dead, at the foot of the back stairs; Margaret was there and held her hand. Margaret stayed the night in the chair.
-12. By breakfast she knew that Bill had told the police he roared Gerald down the stairs.
+11. She dozed. Later the night nurse, Bev, came and told her Gerald was dead, at the foot of the back stairs; Margaret was there and held her hand. Margaret stayed the night in the chair. Margaret never asked why she had been crying; Doris had given the paddy as her reason. After midnight a policeman took her statement; she told him: "I heard nothing."
+12. By breakfast she knew that Bill had told the police he roared Gerald down the stairs. (Residents ate in their rooms; she has not seen Bill.)
+
+**Why she has not worked it out.** From Bev's news she lay crying and would not go over the night. Each time she began, she heard his laugh, and stopped. She has not once told it to herself in order.
 
 **What she made of it at the time.** She took the crash for Gerald kicking the stair door in a paddy, as he does. She took "The Public Guardian!" and "Take your hands off" for Bill: Bill writes to every authority in England (the council about the gulls, the DVLA about Gerald's driving), and Bill had said he would have Gerald reported. So she thought Bill had reported Gerald and come up to have it out with him, hands and all; and she folded Bill's bellow into the same row.
 
@@ -58,17 +61,20 @@ That the man on the landing with Gerald, the one he told to take his hands off, 
 ## Her sincere words, and her lie
 
 - **Sincere:** **"Margaret sat with me for my eight o'clocks, as she always does."** True. **"I'm always last, dear. The girl's always late with mine."** True.
-- **The lie:** **"I heard nothing."**
+- **The lie:** **"I heard nothing."** She never says the words "Public Guardian" before she is open, not even as a joke.
 - **Why:** shame (his laugh at "The Public Guardian!", the money she half knew of: she will not have a stranger know she was laughed at and robbed by the man she was going to marry), and fear for Bill. Until she tells it in order she is certain the man on the landing was Bill, so "Take your hands off—" is, to her, the thing that would turn Bill's shout into a push. She says "I heard nothing" to keep Bill out of prison and herself from being made a fool of. Margaret does not enter into it: before she tells it in order, Doris has never once thought of anyone on that landing but Bill.
 - **To a bare "you must have heard something":** **"Without my ears, dear, I hear the Last Trump and not much else."**
 
 ## What breaks her
 
-Both of these put to her together:
-- that Gerald was at the window by her door before the trolley came up (from the lounge regulars, from Edie, from Kemi, or the cold full mug on the sill); **and**
-- that she was in tears when Margaret came in or when the nurse came (from Kemi, once Kemi has opened, or from Margaret).
+Both of these, each from its named source, put to her together:
+- that Gerald had gone up to the window by her door well before the trolley came up: from the Major's or Edie's account of the lounge (he went off with his cocoa before the first game was done, the nurse already gone east, and they went up only when the trolley came back), or from the nurse's handheld once she has opened it (his tablets in the lounge, and the trolley not up for twenty minutes after); **and**
+- that she was in tears when Margaret came in or when the nurse came: from Kemi or from Margaret.
 
-Or the substance stated: "you heard him on the landing."
+Nothing less opens her:
+- Either one alone, the house habit alone ("he's always at that window till the trolley comes up"), or the cold mug alone: "He was there every night, dear. I still heard nothing." / "I cry at the weather forecast. Write that down."
+- A bare claim with no source ("you heard him on the landing", "you must have heard something"): **"Without my ears, dear, I hear the Last Trump and not much else."**
+- Margaret's report that Doris spoke of the door: "Bang I hear, dear; that door's been banging for two years. I heard nothing on that landing."
 
 ## Once open: in that same answer
 
@@ -85,12 +91,14 @@ Also, when asked (not unprompted):
 - Bill proposed in October and she said no "because I'd said yes to Gerald, God help me"; what Bill said then.
 - Gerald never missed his drops: **"terrified of the dark."**
 - His reading glasses were for reading only.
-- What Margaret said and did when she came in: the aids, "so you can hear the girl", her own words about the paddy, Margaret saying nothing, the label read aloud.
+- What Margaret said and did when she came in: the aids, "so you can hear the girl", her own words about the paddy, Margaret saying nothing, the nurse asking "Are you all right, Mrs Penrose?" and Margaret saying "She's tired, nurse", the label read aloud.
+- How she knows it was not Bill: **"And Bill only comes up with the trolley."**
+- Whose hands: "I heard nobody but Gerald. If anybody spoke to him, they spoke low, and low's nothing to me without my ears."
 
 ## What she thinks of the dead man and of the others (seed; colour it)
 
 - **Gerald:** she loved him, and she knew in her bones he was not quite what he said. He made her laugh. He laughed at her once too often last night.
 - **Margaret:** her oldest friend, the steadiest person she has ever known.
 - **Bill:** a dear, ridiculous, brave man who proposed to her and whom she refused. She is frightened for him.
-- **Edie:** wicked tongue, warm heart.
+- **Edie:** wicked tongue, warm heart; she still makes an entrance going to lunch.
 - **Kemi:** the new girl; late with her tablets, like all of them.

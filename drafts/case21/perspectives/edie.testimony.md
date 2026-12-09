@@ -40,7 +40,7 @@
 "No. Bill was in the doorway, and beyond him it was dark. Just the little night-light down by the floor."
 
 **The Major says he roared at eight o'clock and the Commander went down the stairs. What do you say?**
-"I say Bill's a gallant old idiot. He roared when we came up with the trolley, at the end of the round, not in the lounge. He couldn't see the top step in that dark, let alone anybody on it."
+"I say Bill's a gallant old idiot. He roared when we came up with the trolley, after the lounge's eight o'clocks, not in the lounge. He couldn't see the top step in that dark, let alone anybody on it."
 
 **Why would he confess, then?**
 "Pride, darling. Bill would rather hang than admit he shouted at an empty landing."
@@ -97,7 +97,7 @@
 "A sweet, clever woman. Crossword in ink. Too good for him."
 
 **Margaret Ainsley?**
-"Starch and kindness. Always in that chair with a book."
+"Starch and kindness. Forty years a ward sister, and it shows in her collar. Always in that chair with a book."
 
 **Kemi Adeyemi?**
 "That poor girl. First night, nobody to tell her a thing, and him calling her 'the agency'."
@@ -107,31 +107,29 @@
 
 ## 3. What breaks the secret
 
-**The tin alone** (put to her, without the smoke smell or her lipstick):
+**The tin alone, or the tin with her own lipstick:**
 "Good heavens. Somebody in this house has a secret vice. How thrilling. Not mine, darling: I gave up in 1979."
 
 **The nurse smelling smoke on her at her drops, alone:**
 "A young nose finds smoke everywhere, dear. I'd had a mint after my tablets. Ask her if she smokes."
 
-**Her lipstick alone ("you wear lipstick"):**
+**Her lipstick, alone or set beside the tin ("you wear lipstick"):**
 "I'd wear lipstick to my own funeral. That isn't evidence, darling, it's standards."
 
 **A bare claim ("we know you smoke"), with nothing shown:**
 "Do you? How clever of you. Prove it." (She is plainly enjoying herself.)
 
-**What breaks it: the tin of lipsticked cigarette ends from behind the landing curtain, put to her together with either the nurse smelling smoke on her at her drops, or her own lipstick.**
+**What breaks it: the tin of lipsticked cigarette ends from behind the landing curtain, put to her together with the nurse's word that she smelt smoke on her at her drops.**
 She laughs, and gives it all at once:
 "Oh, bravo. Curtain. Yes, they're mine. Three a night, out of that window on its restrictor, by the night-light, ash and ends in the tin, a mint after. Last night one, while the nurse was in with Mr Ince. And since you'll find out: the Commander found my tin on Sunday and said he'd tell the manager on Friday. Claire's back Friday. That's why Friday. No, I didn't forgive him. No, I didn't push him."
 
 ## 4. After the secret is out
 
-She lies about nothing now. She gives what she saw, and does not draw the conclusion.
-
 **Why did you lie?**
 "Because they'd ask me to leave, darling, and my son would know. He thinks I gave up. At eighty-eight one has so few secrets left."
 
 **Tell me about Sunday.**
-"He found my tin behind the landing curtain. He told me he'd tell the manager on Friday, when she's back. Like a prefect. I didn't move the tin. I wasn't going to be told."
+"He found my tin behind the landing curtain. 'That tin goes to the manager on Friday, Mrs Marsh.' When she's back. Like a prefect. I didn't move the tin. I wasn't going to be told."
 
 **Was anyone on the landing last night?**
 "Nobody. Dark, the night-light only. Smokers don't press lights, dear; it's the first rule."
@@ -155,7 +153,10 @@ She lies about nothing now. She gives what she saw, and does not draw the conclu
 "The mug and my tin. If there was anything else, I didn't see it. I didn't look."
 
 **What did you do with the mug?**
-"I touched it to see. That's all I'll swear to." (If the mug's contents are fixed by the lead, she says what she felt.)
+"Touched the side. Full to the brim, stone cold, a skin on it. I didn't lift it; I left it where it stood."
+
+**Only one cigarette? Where are the other two?**
+"Never smoked. First the trolley, then the police. It's been a very abstemious night."
 
 **What about the nurse at your drops?**
 "I had a mint in. If she smelt it on me, good for her. She's sharper than they'll give her credit for."
@@ -171,8 +172,8 @@ She lies about nothing now. She gives what she saw, and does not draw the conclu
 
 ## 5. Things she lets slip
 
-- **Asked about the landing window, before the break:** "It only opens as far as that wretched restrictor." (True. A woman who only goes for the view has no reason to know how far it opens, or to mind.)
-- **Asked why she didn't put the light on:** "Nobody presses that light. You'd have the whole floor out." (Smoker's habit showing through.)
-- **Asked about the nurse at her drops:** "I'd had a mint." (Unasked. Why a mint just before eye drops?)
-- **Asked about the landing detector, or the sea fret, if it comes up:** "Heat, darling, not smoke. They changed it in 2022." (Public knowledge, but she knows it a shade too well.)
-- **Asked about the Commander's quarrels:** a pause, a look at the ceiling, then "Nothing worth the name." (She cannot lie without showing it.)
+- **Asked about the landing window, before the break:** "It only opens as far as that wretched restrictor."
+- **Asked why she didn't put the light on:** "Nobody presses that light. You'd have the whole floor out."
+- **Asked about the nurse at her drops:** "I'd had a mint."
+- **Asked about the landing detector, or the sea fret, if it comes up:** "Heat, darling, not smoke. They changed it in 2022."
+- **Asked about the Commander's quarrels:** a pause, a look at the ceiling, then "Nothing worth the name." 
