@@ -13,6 +13,7 @@ import {
   lineActorInstructions,
   narrationText,
   partnerActorInstructions,
+  partnerDirectorInstructions,
   partnerTextInstructions,
   sceneActorInstructions,
   sceneSchema,
@@ -913,5 +914,20 @@ describe('a suspect with a playbook', () => {
     expect(sceneActorInstructions(c)).not.toContain(note);
     // A suspect without one is directed exactly as before.
     expect(suspectDirectorInstructions(CASE1, KILLER, opts)).not.toContain('handles the questions that matter');
+  });
+});
+
+describe("the partner's one question", () => {
+  it('is given to his thinking, typed or spoken, with its condition, and only in a case that has one', () => {
+    const question = { when: 'a suspect has told the detective that the carriage window was open', ask: 'Has anyone told you who opened that window?' };
+    const c: Scenario = { ...CASE1, partnerQuestion: question };
+    for (const text of [partnerDirectorInstructions(c, undefined), partnerTextInstructions(c, undefined)]) {
+      expect(text).toContain(question.ask);
+      expect(text).toContain(`only once the notes above show that ${question.when}`);
+      for (const hidden of solution(c)) expect(text, hidden).not.toContain(hidden);
+    }
+    // The voice does not have it: the question comes from his thinking, when it is time.
+    expect(partnerActorInstructions(c)).not.toContain(question.ask);
+    expect(partnerDirectorInstructions(CASE1, undefined)).not.toContain('one plain question of your own');
   });
 });

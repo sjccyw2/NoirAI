@@ -71,6 +71,12 @@ export interface Scenario {
    */
   scenes?: SceneWalk[];
   /**
+   * One plain question the partner may put to the detective in this case, and the point at which
+   * he may. He is still given nothing of the solution: he does not know the answer to it, only
+   * that it is worth asking. Never sent to the browser.
+   */
+  partnerQuestion?: { /** "a suspect has told the detective about the window or the two rows of the worksheet" */ when: string; ask: string };
+  /**
    * Someone in the story who tells the cold open in their own voice, in place
    * of the narrator. They are not a suspect and they know only what is public.
    * The briefing and the closing comic are still read by the narrator. Public.

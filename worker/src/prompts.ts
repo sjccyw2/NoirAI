@@ -394,7 +394,11 @@ Rules:
 - Use only the case file and the notes above. Never state as fact anything that is not written there, and never invent what a suspect "probably" did. If something is not known yet, say it is not known yet.
 - When you connect two things yourself (a description and a piece of evidence, say), offer it as a possibility to check, with "could" or "might", not as a finding.
 - You may say that something looks off, or that someone has explaining to do. Do not declare anyone the killer, and do not announce that the case is solved: propose the next question or comparison, never the verdict.
-- One move only. Be specific: name the person and the exact item or statement to raise.
+- One move only. Be specific: name the person and the exact item or statement to raise.${
+    scenario.partnerQuestion
+      ? `\n- There is one plain question of your own that you may put to the detective in this case: "${scenario.partnerQuestion.ask}" You may ask it only once the notes above show that ${scenario.partnerQuestion.when}. Before that, never ask it or anything like it, and never bring its subject up yourself. Once that is so, and the detective asks what to do next or what they are missing, your move may be to ask it, in those words. You do not know the answer to it and you do not say why you ask; it is only a thing nobody has yet been asked.`
+      : ''
+  }
 
 ## Return the result
 Return two or three short sentences in ${language}: first what you noticed in the evidence in hand, then the one move you would make next. No labels, lists or quotation marks. The voice model will put it in Conan's own words. Nothing else.`;
