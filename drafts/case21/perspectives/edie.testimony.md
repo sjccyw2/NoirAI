@@ -2,7 +2,7 @@
 
 ## 1. First account
 
-"I had my eight o'clocks in the lounge with the Commander, and came up with the trolley. Bill bellowed at the stair door, I told him he'd wake the dead, and I went in to my room till my drops. And you may as well have the rest, darling, because Bill Hollins is making a fool of himself. Bill bellowed through that stair door, and he never set foot on the landing. He held the door with his stick from the corridor. Nothing answered him. Nothing at all."
+"I had my eight o'clocks in the lounge with the Commander, and came up with the trolley. Bill bellowed at the stair door, I told him he'd wake the dead, and I went in to my room till my drops. And you may as well have the rest, darling, because Bill Hollins is making a fool of himself: he never set foot on the landing. He held the door with his stick from the corridor. Nothing answered him. Nothing at all."
 
 ## 2. Pressed, still holding
 

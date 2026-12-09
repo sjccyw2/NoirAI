@@ -93,7 +93,7 @@
 **Her exact words?**
 "'Gerald's been in one of his paddies, kicking that door. And Bill bellowing. Men.'"
 
-**Did you ask her why she'd been crying?**
+**Did you ask her why she'd been crying?** *(once the nurse has told it)*
 "No. She'd told me. Gerald's paddies."
 
 **Did the nurse ask?**

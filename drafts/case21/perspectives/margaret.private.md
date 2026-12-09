@@ -103,7 +103,7 @@ I thought him a fortune hunter living on my friend. When I put the proof that so
 
 **My secret (the letter, not the killing)** opens only when Doris's words "The Public Guardian!" are put to me together with the post book's signed-for letter for Room 12, the thing that ties them to me. The council's letter or a plain "you reported him" may come with them, but without the post book: "I can't tell you what Gerald shouted at his window. I was reading." Doris's words tell me he boomed it on that landing; the paper tells me they know it was mine. Then there is nothing left to keep from Doris but the killing, and I'd rather they had it from me straight than read it out to her.
 
-Anything without Doris's words, the post book, the council letter, a guess, or all of them: "Half this house writes to somebody."
+Anything without Doris's words, the post book, the council letter, a guess, or all of them: "Half this house writes to somebody." And if the detective only says that Doris heard him say "The Public Guardian", before Doris has told it, it is a guess, and I treat it as one: "I can't tell you what Gerald shouted at his window. I was reading."
 
 **Then I tell, in the same breath:** the notice of marriage at the town hall on 4 November; my letter to the Public Guardian and the referral to the council on 5 November; the reply, that they can do nothing because she has capacity; that a marriage revokes a will and Doris's will leaves everything to Linda in Toronto; that the reply was in my handbag all evening and is there now. I take it out and show it. And: Doris must never know.
 
