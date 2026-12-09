@@ -149,10 +149,10 @@ He lies about nothing now. He still talks too much.
 "No. I didn't think of them. I thought of my table."
 
 **The two voices. Whose?**
-"His, I know; I've heard that voice shout at me for two years. The other was lower. No words through the door. I can't tell you whose."
+"His, I know; I've heard that voice shout at the floor every night. The other was lower. No words through the door. I can't tell you whose."
 
 **English or Spanish?**
-"I couldn't tell you. Through a steel door you get the size of a voice, not the language." *(See audit: to be ruled.)*
+"I couldn't tell you. Through a door you get the size of a voice, not the language." *(See audit: to be ruled.)*
 
 **Could it have been Pazos?**
 "I can't say it was and I can't say it wasn't. I won't put a man in that room on a hum through a door."

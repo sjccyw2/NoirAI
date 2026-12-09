@@ -39,8 +39,8 @@ One sheet, unsigned, headed "OFFICE OF THE MAYOR · PRESS OFFICE · CITY HALL, B
 
 - 12:34½: Leon came into the board room and called out the correction (Gus had rung Mae with it). Fallon heard it from Leon, first, and left the typewriter at once.
 - Now the memo is a knife at his own throat. Brice has it: an unsigned memo on press-office paper telling Grady's own paper what Grady's ward money cost. A turncoat editor could buy his way back to the re-elected Mayor by handing him the traitor on his own staff. This fear begins only now.
-- 12:35: along to the anteroom, where the Mayor would ring him (Kolar and other Grady men came too). 12:36 to 12:40: on the anteroom line with Grady. Grady (fixed line): "Ed. Write me a winner's statement, short, and nobody from my office says one word to any paper about that Extra. I'll be at the Ledger by one-thirty."
-- 12:40: back to the board room, to tell the Grady men the Mayor was coming and to write the statement. He was in the board room at about 12:45 when word went round that Brice had been found dead in his office. The doors had been shut at 12:44. He was not in the anteroom at 1:05 and knows nothing of what was said there.
+- 12:35: along to the anteroom, where the Mayor would ring him (Kolar and other Grady men came too). 12:36 to 12:40: on the anteroom line with Grady. Grady (fixed line): "Ed. Write me a winner's statement, short, and nobody from my office says one word to any paper about that Extra. Ring me at the Lakeview when it's done."
+- 12:40: back to the board room, to pass the Mayor's word to the Grady men and write the statement. He was in the board room at about 12:45 when word went round that Brice had been found dead in his office. The doors had been shut at 12:44. He was not in the anteroom at 1:05 and knows nothing of what was said there.
 
 ## What he does NOT know
 
