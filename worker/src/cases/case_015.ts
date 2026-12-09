@@ -158,7 +158,7 @@ At twenty past two the night steward, seeing his light still on, went into his c
     ],
     extras: [
       { name: 'The desk, the stool and the lamp', detail: "A birch desk fixed to the wall, a wall lamp over it, still lit, a stool, and a carafe of water and a glass on a tray. Apart from the letter, the pen and the splinters of watch glass at the desk's edge, nothing on it that helps." },
-      { name: 'The bunk', detail: 'The lower bunk is made up under a grey blanket; the upper is folded away against the wall. Herr Vogt has laid three papers on the blanket for you, and the sample case is under it. Nothing else there that helps.' },
+      { name: 'The bunk', detail: 'The lower bunk is made up under a grey blanket; the upper is folded away against the wall. Herr Vogt has laid three papers on the blanket for you, and the sample case has been drawn out from under it and lies open on the carpet by its foot. Nothing else there that helps.' },
       { name: 'The floor', detail: 'Dark blue carpet. Apart from Mr. Brandt and the watch glass under him, nothing on it that helps.' },
       { name: 'The washstand and the mirror', detail: 'A folding washstand, shut, with a round mirror over it. The passenger list from his pocket is lying on it. Nothing else that helps.' },
       { name: 'The wardrobe', detail: 'A niche behind a dark blue curtain. His clothes and his luggage. Nothing in it that helps.' },
