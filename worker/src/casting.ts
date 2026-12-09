@@ -289,6 +289,19 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'm', design: 'A man of fifty, a native Mandarin speaker from Jiangxi, an old garrison soldier. Rough, hearty, mid-low voice. Talkative, good-natured, chatty delivery that rushes when he is nervous.' },
     },
   },
+  case_020: {
+    language: 'en',
+    accent: 'Speak British English as people of a Lancashire cotton town and the variety stage spoke it in 1934.',
+    pool: BRITISH,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man of fifty-five with a London working-craftsman\'s accent, Clerkenwell-born. Dry, quiet, slightly thin mid-low voice. Neat, sparing, exact delivery in short finished sentences, growing quieter rather than louder under pressure.', accent: 'Speak British English with a London craftsman\'s accent of Clerkenwell, as a quiet instrument-maker of 1934.' },
+      s_002: { presentation: 'm', design: 'A man of thirty-four with a broad working-class Lancashire accent. Heavy, rough, mid-low voice. Blunt, sullen, short delivery that turns gruff and defensive when pressed.', accent: 'Speak broad working-class Lancashire English, as a theatre stage hand of 1934.' },
+      s_003: { presentation: 'f', design: 'A young woman of twenty-seven with a working-class Salford accent. Bright, quick, slightly husky voice. Wry, self-mocking delivery with a frightened edge, quick jokes that trail off.', accent: 'Speak working-class Salford English, as a young variety artiste of 1934.' },
+      s_004: { presentation: 'f', design: 'A woman of fifty-two with a plain, clipped northern English accent, a theatre business manager. Low, dry, tired voice. Short, exact, unsentimental delivery that goes flat and precise under pressure.', accent: 'Speak plain northern British English, as a touring company\'s business manager of 1934.' },
+      s_005: { presentation: 'm', design: 'A man of forty-one with a polished, educated southern English accent and a performer\'s ease. Smooth, warm, well-placed baritone. Courteous, fluent, measured delivery that turns a little too smooth when cornered.', accent: 'Speak polished, educated southern British English, as a London variety illusionist of 1934.' },
+    },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -338,6 +351,7 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_017: 'a Fair Isle pullover under a tweed jacket, a Home Guard tin hat a size too big and a gas-mask box on a string',
   case_018: 'a seersucker suit under a white chef\'s apron, a crew headset pushed back on his head and a blank laminated pass on a lanyard',
   case_019: 'a long blue cotton scholar\'s gown a size too long, a black skullcap with a red knot and an oiled-paper umbrella under one arm',
+  case_020: 'a rusty black tailcoat with a paper carnation, a collapsible opera hat that will not stay open and a programme rolled in his pocket',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {
