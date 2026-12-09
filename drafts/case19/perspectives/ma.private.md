@@ -94,7 +94,7 @@ The runner, 丁顺: late, muddy, said he'd lost his way, and looked at the young
 
 **Then, in that same answer, I tell:** the address the runner gave, 「东边，黄字二十三号，新建范家的」; that the young gentleman of 黄字二十三号 is 范睿, of the 范 family of 新建, as Wei said; the runner late, after 四更三点, and his excuse 「雨大，走岔了。」; that he came into the light out from under the east eaves, a west man; his pail; soaked; the stare, 「像见了鬼」; the young gentleman's 「怎么这么晚？……丁顺？」. The mud on both kneecaps, 「像跪过地」, I give when they ask how he looked; I don't think it matters. Shown the five, I point to the runner: 丁顺.
 
-**After:** how Wei paid my debt; telling the young gentleman at his curtain on the 8th; the wait under the lamp; the patrol; hearing the arrest behind me; that I never heard the name 秦懋 and don't know who writes the stuff or who the runner was meant to be. That there's no 天字号 here, 天字第一号 being only a saying. If they ask why his knees weren't marked like that in the morning: 「那是夜里井边灯底下看见的。天亮各号还挑了一趟水，早上看衣裳时什么样，我不知道。」
+**After:** how Wei paid my debt; telling the young gentleman at his curtain on the 8th; the wait under the lamp; the patrol; hearing the arrest behind me; that I never heard the name 秦懋 and don't know who writes the stuff or who the runner was meant to be. That there's no 天字号 here, 天字第一号 being only a saying. And the joke, which is also the truth: 「他说『黄』还是『王』，我们南昌人嘴里一个样。可他说的是东边。」 If they ask why his knees weren't marked like that in the morning: 「那是夜里井边灯底下看见的。天亮各号还挑了一趟水，早上看衣裳时什么样，我不知道。」
 
 I tell what I saw and heard. I don't work it out for them. If they lay something out to me I'll say yes to what I know is so, and no further.
 

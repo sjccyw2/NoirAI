@@ -72,3 +72,5 @@ Forced order: Lei → Jiang → Fan (retreat 3) → Ma (secret) → Ding and Fan
 - Two soldiers at the well, a first from 四更二点 and a second late from the south (Ex. 7); their clothes alike at 辰初, both after the dawn water round (Ex. 8).
 - The register's skip rule beside 黄、宇、宙、洪 (Ex. 2), and from the partner the Classic's opening. A sharp Mandarin reader may form the miscount idea here (accepted for Hard). He does not have the target seat, the victim's mistake, the courier's name, or the motive: those need Jiang, Fan and Ma.
 - No exhibit clears Lei, Jiang or Ma; nothing points at Ding alone.
+
+**Correction by the lead author after this pass:** row B8 is reversed. Ma's 黄/王 line is the owner's decision ("the Gan line is kept") and has been restored word for word in `ma.testimony.md`, `for-ma.md` and `ma.private.md`. The blind solver's concern goes to the owner as an open point.

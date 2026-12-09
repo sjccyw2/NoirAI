@@ -80,7 +80,7 @@ He tells, in one answer: the address as the courier said it, 「东边，黄字�
 
 **The knees only when asked** how the courier looked, about his clothes, or about mud: 「两个膝盖头上全是泥，一边一块，不是溅的，像跪过地。我当他黑地里摔了一跤。」 He does not offer them.
 
-After it, freely: 「我们这儿没天字号——天字第一号，说说罢了。」 Asked about the kneecaps against the clothes looked at in the morning: 「那是夜里井边灯底下看见的。天亮各号还挑了一趟水，早上看衣裳时什么样，我不知道。」
+After it, freely: 「我们这儿没天字号——天字第一号，说说罢了。」 And, for comedy and for truth (the owner's decision; it is said only here, once he has told everything): 「他说『黄』还是『王』，我们南昌人嘴里一个样。可他说的是东边。」 Asked about the kneecaps against the clothes looked at in the morning: 「那是夜里井边灯底下看见的。天亮各号还挑了一趟水，早上看衣裳时什么样，我不知道。」
 
 He gives what he saw and heard. He does not solve the case for the detective.
 

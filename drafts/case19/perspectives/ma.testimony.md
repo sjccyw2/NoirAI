@@ -250,8 +250,8 @@ He no longer lies. He tells what he saw and heard and does not work anything out
 (Soaked through. Mud on both kneecaps, a patch each, not splashes, like he'd knelt on the ground. I took it he'd fallen in the dark; he said himself he'd gone the wrong way.)
 
 **He said "东边，黄字二十三号，新建范家的" — exactly?**
-「就这几个字，一个不差。」
-(Those very words, not one different.)
+「就这几个字。他说『黄』还是『王』，我们南昌人嘴里一个样。可他说的是东边。」
+(Those very words. Whether he said 黄 or 王, in a Nanchang mouth it's all the same. But he said east side.)
 
 **The clothes this morning were splashed to the knee, his the same as yours. Where were the kneecap patches?**
 「那是夜里井边灯底下看见的。天亮各号还挑了一趟水，早上看衣裳时什么样，我不知道。」
