@@ -488,5 +488,7 @@ in these drawn rooms; all thirteen are on one sheet in `drafts/scene-photographs
   (close-up 7 remade to match); a plain ear; the finger marks in the spilt tea no longer read as letters.
 - Case 11: the fuse box seen through the door has its upper row pulled out, as its close-up shows; the
   lipstick is a crescent on the rim of the wine glass, not a kiss on the side of the bowl.
+- Case 12: the open door leaf now carries a keeper for the bolt, so the bar can hold the two leaves shut;
+  the seal is honey-coloured stone, not bright white; plain fretwork on the lantern's brass band.
 
 **Style samples for Cases 14 to 18** are in `drafts/style-samples/`, each beside the present photograph.

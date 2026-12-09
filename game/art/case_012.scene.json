@@ -106,7 +106,7 @@
   },
   "repaints": [
     {
-      "what": "bolt",
+      "what": "Door bolt: both brackets were on the shut left leaf and the open right leaf had no keeper, so the bolt could lock nothing. Cure: add a matching wooden keeper on the inner (free) edge of the open right leaf at the bolt's height; the bar stays drawn back in its brackets on the left leaf, as the door now stands open.",
       "view": {
         "yaw": 66,
         "pitch": 3,
@@ -115,27 +115,30 @@
       "size": "1536x1024",
       "mask": [
         [
-          700,
-          400
+          1075,
+          385
         ],
         [
-          900,
-          400
+          1265,
+          385
         ],
         [
-          900,
-          600
+          1265,
+          560
         ],
         [
-          700,
-          600
+          1075,
+          560
         ]
       ],
       "feather": 10,
-      "prompt": "x"
+      "prompt": "Edit the first image, a hand-drawn ink-and-watercolour picture-book view of a soft red lacquered double door seen from inside a Chinese study, its left leaf shut and its right leaf swung open, with a snowy courtyard seen through the opening. On the left leaf is a traditional horizontal wooden sliding door bolt: a thick square bar of pale bare wood held in two upright wooden brackets (the second image is a close-up of it), with the bar drawn back so that it stays on the left leaf. Change only one thing: on the open right leaf, on its inside face right next to its free edge (the vertical edge nearest the doorway, around x 1100 to 1240), at exactly the same height as the bolt bar, add the bolt's keeper: one upright wooden bracket of the same pale-brown wood, size, shape and ink line as the two brackets on the left leaf, a squared staple fixed to the door with two small dark iron nails, with an empty square opening the size of the bar, ready to receive the bar when the door is shut. It is empty: the bar is not in it. Keep everything else exactly as it is: the bolt bar and its two brackets on the left leaf unchanged, the ring handle, the door boards, the courtyard, the tree, the gate and the footprints; the same framing, perspective, lighting, colours and drawing style. Nothing else added, nothing moved, no writing.",
+      "references": [
+        "Case12/scene/clue-4.png"
+      ]
     },
     {
-      "what": "seal",
+      "what": "Seal on the floor: a bright white block with a red patterned end, while its close-up shows cream stone and the finale panel honey-coloured stone. Cure: the same small block in the same place, recoloured pale honey-coloured stone with its end glistening with wet red-black ink, the carving not readable.",
       "view": {
         "yaw": -53,
         "pitch": -50,
@@ -144,53 +147,56 @@
       "size": "1024x1024",
       "mask": [
         [
-          400,
-          400
+          442,
+          552
         ],
         [
-          600,
-          400
+          592,
+          552
         ],
         [
-          600,
-          600
+          592,
+          708
         ],
         [
-          400,
-          600
+          442,
+          708
         ]
       ],
       "feather": 10,
-      "prompt": "x"
+      "prompt": "Edit the first image, a hand-drawn ink-and-watercolour picture-book view looking down at the grey stone floor tiles beside the leg of a dark rosewood desk in a Chinese study. Change only the small square stone seal lying on the floor in the middle of the picture: keep its exact size, position, angle and outline, but make it a short block of pale honey-coloured stone (warm cream to light amber, softly mottled, with fine ink outline and watercolour wash, like the seal in the second image), not bright white. Its carved end, the end facing right, is wet with dark red-black ink, glistening, with the carving inside it lost in the ink so that nothing carved can be made out; one small wet smudge of the same ink on the tile just beside that end. Keep everything else exactly as it is: the floor tiles and their lines, the desk legs, the chair, the dead man's hand and trousers; the same framing, perspective, lighting, colours and drawing style. Nothing else added, nothing moved, no writing.",
+      "references": [
+        "Case12/scene/clue-6.png"
+      ]
     },
     {
-      "what": "lantern",
+      "what": "Ceiling lantern: the openwork of its lower brass band looked like pseudo-characters, plainly seen when looking up. Cure: the same band with plain geometric fretwork.",
       "view": {
         "yaw": 0,
-        "pitch": 42,
-        "fov": 45
+        "pitch": 50,
+        "fov": 60
       },
       "size": "1024x1024",
       "mask": [
         [
-          400,
-          400
+          430,
+          470
         ],
         [
-          600,
-          400
+          594,
+          470
         ],
         [
-          600,
-          600
+          594,
+          614
         ],
         [
-          400,
-          600
+          430,
+          614
         ]
       ],
-      "feather": 10,
-      "prompt": "x"
+      "feather": 8,
+      "prompt": "Edit the first image, a hand-drawn ink-and-watercolour picture-book view looking up at a glowing paper lantern hanging from the timber ceiling of a Chinese study. Change only the pierced brass band round the bottom of the lantern: keep its exact size, shape, position, brass colour and the warm light glowing through it, but make its openwork a plain, regular geometric fretwork, a simple repeating lattice of small square and rectangular openings like a window lattice, with no shapes that could look like letters, characters or writing. Keep the small brass base below it and the tassel as they are. Keep everything else exactly as it is: the paper lantern, the ceiling, the beams and the window; the same framing, perspective, lighting, colours and drawing style. Nothing else added, nothing moved, no writing."
     }
   ]
 }

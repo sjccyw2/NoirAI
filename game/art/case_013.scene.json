@@ -106,7 +106,11 @@
     "feather": 7,
     "prompt": "Edit this photograph, which was taken looking straight down at the end of a polished walnut conference table standing on pale beige carpet. The near end of the table has a deep notch in the middle of its edge: a concave bite with a small point. Remove the notch: fill it with the same polished walnut table top, continuing the wood grain and the soft reflections, so that the end of the table is one smooth, very gently rounded edge running straight across from the lower left corner of the table to the lower right corner of the table, with the same thin bevelled edge and the same soft shadow on the carpet beneath it. Change nothing else: every object on the table (the newspaper clippings and the printed sheet, the two bottles and the cap, the cup and saucer, the notebook and pen, the napkin and snack bar), the wastebasket, the hand and sleeve at the right, the furniture and the carpet stay exactly where they are and exactly as they are. No new objects. No text."
   },
-  "photograph": { "yaw": 42, "pitch": -20, "fov": 112 },
+  "photograph": {
+    "yaw": 42,
+    "pitch": -20,
+    "fov": 112
+  },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",
@@ -194,5 +198,68 @@
         "prompt": "Subject: the grey office laser printer standing on the low walnut cabinet against the walnut-panelled wall, seen from the front at a slight angle, exactly as in the reference: a short stack of plain white sheets lying in its output tray, the top sheet blank. The printer's small control panel is dark. No lettering, model name, logo or readable display anywhere on the printer, and nothing printed on the paper. No people."
       }
     ]
-  }
+  },
+  "repaints": [
+    {
+      "what": "The finished juice bottle still holds a centimetre-deep pool of green juice in its base; empty it to a film and a thin smear, as in clue-3.",
+      "view": {
+        "yaw": 5,
+        "pitch": -48,
+        "fov": 36
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          400,
+          300
+        ],
+        [
+          600,
+          300
+        ],
+        [
+          600,
+          700
+        ],
+        [
+          400,
+          700
+        ]
+      ],
+      "feather": 10,
+      "references": [
+        "Case13/scene/clue-3.png"
+      ],
+      "prompt": "x"
+    },
+    {
+      "what": "The dead man's visible eye is open and reads as a pale whitish smear, and the face looks waxy; give him a natural face with the eyes closed, calm.",
+      "view": {
+        "yaw": 111,
+        "pitch": -27,
+        "fov": 36
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          400,
+          300
+        ],
+        [
+          600,
+          300
+        ],
+        [
+          600,
+          700
+        ],
+        [
+          400,
+          700
+        ]
+      ],
+      "feather": 10,
+      "prompt": "x"
+    }
+  ]
 }
