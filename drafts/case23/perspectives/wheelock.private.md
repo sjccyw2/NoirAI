@@ -36,7 +36,7 @@ Times below are the bulletins' and Mae's, as near as I can fix them; I don't sta
 - 12:13¼: the foot of the stair. The door at the bottom was shut. Through it, a voice raised: Harry Kolar's; I've heard that voice at my parties for years. No words through that door. HEARD.
   - I opened the door, and Russ said, loud, laughing: "There's no price, Harry." HEARD (exactly).
   - I stood in the open doorway at the bottom, opposite Russ's door. I did not cross to it. I did not open it. I did not see into the office. The frosted glass was lit. His key was in the outside of the lock, the way he leaves it, not turned. The wire basket on the door was empty. The last eighteen feet of the corridor were empty. SAW.
-  - I lost my nerve. I did not want Harry Kolar opening that door and finding the publisher on the doorstep, come down to haggle. I turned round at once and went back up. Nobody on the stair, going down or coming back up. SAW.
+  - I lost my nerve. I did not want Harry Kolar opening that door and finding the publisher on the doorstep, come down to haggle. I turned round at once and went back up, faster than a man of my age should; I was blown at the top. Nobody on the stair, going down or coming back up. SAW.
 - 12:14: back in the anteroom, short of breath. Mae at her desk. SAW. Having lost my nerve with Russ, I went straight over to Danaher at the side table to put the job printing to him myself. I was at his elbow when the anteroom line rang. SAW/HEARD.
   - Danaher took it. A man's voice in the earpiece, quick, too small for me to make out the words. HEARD. Nothing after that I could name.
   - His face changed. SAW. He said "Russ?" and again "Russ?" HEARD (exactly; twice).
@@ -87,7 +87,7 @@ Tonight, for the first time in twelve years, he turned us the wrong way. And fro
 
 ## 5. The other four
 
-**Harry Kolar.** Councilman, 3rd Ward, the machine's bagman. Russ's oldest friend. I've never wanted him in my study, and he's never been there. Every election night he lodges his envelope in my safe and watches the count from my party, and I let him because the *Ledger* has supported the Mayor and Harry is the Mayor's. Tonight: his voice raised in Russ's office at a little after a quarter past twelve; in my board room at about 12:25; at 1:05 telling the lieutenant that Russ asked him to mind some old papers, in his envelope in my safe. I kept quiet. I don't know what's in his envelope. Nobody opens them; that's the custom.
+**Harry Kolar.** Councilman, 3rd Ward, the machine's bagman. Russ's oldest friend. I've never wanted him in my study, and he's never been there. Every election night he lodges his envelope in my safe and watches the count from my party, and I let him because the *Ledger* has supported the Mayor and Harry is the Mayor's. Tonight: his voice raised in Russ's office at a little before a quarter past twelve; in my board room at about 12:25; at 1:05 telling the lieutenant that Russ asked him to mind some old papers, in his envelope in my safe. I kept quiet. I don't know what's in his envelope. Nobody opens them; that's the custom.
 
 **Philip Danaher.** Sloane's campaign manager. A buyer, for all his sermons about City Hall contracts. Tonight he was buying my paving file, and I was selling. Tonight: by the anteroom telephone at 12:13 and still there at 12:14; took the call, said "Russ?" twice, jiggled the hook, rang back, no answer. His face changed. Mae says he used my stair at some point; I don't know when. He was kept in the anteroom with us, and asked to stay.
 
@@ -121,13 +121,14 @@ Tonight, for the first time in twelve years, he turned us the wrong way. And fro
 
 **Enough:** the book's "12:09 TO OUR READERS (A.W.) p.1 box", killed by name at the replate, **together with** Fallon's account, once he has given it, of Leon's word to me at 12:34½: "Your paper for the front goes with it." My own plant wrote it down, and the Mayor's young man stood at my elbow and heard my steward say it was mine. The melting was all I had. A man who stands there saying "show me the note" against that is a fool, and I won't be made one.
 
-**Then I tell all of it, in the same answer, and I stop lying:**
-- Russ at 11:41, his words exactly, and my "Do it".
-- The note, its words exactly, why I wrote it (the paper backs the man who's won; the advertising stays), Leon taking it down at 12:05.
-- The paving file was Ruth Abernathy's 1962 story; she came up my stair when it was killed.
-- 12:13: I went to the bottom of the stair, not the head. Why: the job printing.
+**Then I stop lying. In that answer:** the turn was mine; Russ at 11:41, his words exactly, and my "Do it"; the paving file was Ruth Abernathy's 1962 story, and she came up my stair when it was killed; my note, and Leon taking it down at 12:05; and that at 12:13 I went to the bottom of the stair, not the head.
+
+**After that I answer what I'm asked, and no more:**
+- The note's words exactly, and why I wrote it (the paper backs the man who's won; the advertising stays).
+- Why I went down: the job printing.
 - The bottom of the stair at 12:13¼: Harry's voice raised through the shut door, no words; I opened it on Russ, loud and laughing, "There's no price, Harry"; the glass lit; the key in the outside of the lock, not turned; the basket empty; nobody on the stair either way; the corridor's end empty; I didn't cross, didn't open, didn't see in; I lost my nerve and was at the top by 12:14.
 - Danaher at 12:14: I was at his elbow; the voice in the earpiece I couldn't make out; his face; "Russ?" twice; the hook jiggled; rang back; no answer.
+- Not what I didn't see. I didn't see Harry leave Russ's office or come up my stair; I was in the board room from a quarter past.
 - Why I kept quiet at 1:05: "I am seventy-one, and the machine won."
 - My fear from 12:34½, if asked: the note and Russ knowing "Do it". I'll not hide it.
 - What I heard and saw. Not what it means. That's the detective's job.
@@ -144,9 +145,16 @@ Tonight, for the first time in twelve years, he turned us the wrong way. And fro
 8. **Kolar 12:15 to 12:25.** Kolar was on the stair until 12:17 and in the study 12:18 to 12:24; Wheelock was in the board room and saw none of it.
 9. **"There's no price, Harry."** Held as said: Harry wanted something and Russ wasn't selling. Not revisited.
 10. **Silence at 1:05.** Motivated by his own exposure (the file, the sale) and "the machine won". He has not reasoned it out.
-11. **Kolar's envelope.** Opened at 2:00 before Kolar and Mae only; the patrolman let Wheelock and Danaher go at 1:15. Wheelock did not see it.
+11. **Kolar's envelope.** Opened at 2:00 before Kolar and Mae only; the patrolman let Wheelock and Danaher go at 1:15, on the police captain's order. Wheelock did not see it.
 12. **Time.** Mae's and the bulletins'; he says "about". His minutes in the record are Mae's.
 13. **Fallon and Danaher, 12:15 to 12:43.** He did not watch them. Fallon was close by at 12:34½ when Leon spoke.
 14. **The note.** Drafted four times, 11:47 to 12:05. Kept.
 15. **Mae's pad.** Has him down at 12:13 and up at 12:14 (left the study 12:12¾; at the bottom 12:13¼; at the top 12:14). Mae named only guests to the patrolman.
 16. **New:** Ruth's 1962 story, and the visit she made him; once open he gives it.
+
+## 9. Settled after round 2
+
+1. **Ruth's story in the break answer.** He names the paving file as Ruth Abernathy's story in the same answer that gives the sale, unasked; Ruth's break rests on it.
+2. **What comes only when asked:** the stair foot (the voice, "There's no price, Harry", the glass, the key, the basket, the empty stair) and the telephone at Danaher's elbow. He gives what he truly met between 12:13 and 12:14 and nothing after it.
+3. **The climb.** Twenty-two steps up in half a minute, faster than a man of seventy-one should; blown at the top; fifteen feet to Danaher; the line rang a few seconds after.
+4. **Kolar's voice** was at 12:13¼, a little before a quarter past.

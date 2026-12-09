@@ -21,7 +21,7 @@
 **Did you go down to the third floor at any time tonight?**
 "No. I was upstairs drafting the Mayor's statement."
 
-**The copy desk saw the mayor's man in the bow tie go along the editors' corridor at about eleven past twelve, and come back a minute or two later.**
+**The copy desk saw the mayor's man in the bow tie go along the editors' corridor at about eleven past twelve, and come back some minutes later.**
 "There are a dozen bow ties at that party. I was upstairs drafting the Mayor's statement."
 
 **They say he went into the editorial writers' room just before twelve.**
@@ -101,8 +101,8 @@
 **A bare claim ("we know you were at his door"), with nothing put to him:**
 "Then somebody's told you wrong. I was upstairs."
 
-**What breaks it: the copy desk's sightings of the mayor's man in the bow tie (into the editorial writers' room at six minutes to twelve; along to the end at about eleven past and back a minute or two later), together with the unsigned memo on City Hall press-office paper found on the dead man's desk, both put to him.**
-He goes quiet. Then, all in one: "All right. All right. That's mine. I wrote it, in the editorial writers' room, from six minutes to twelve till ten past, on my own paper. I took it to Russ's door at twelve past. His key was in the lock, the way it always is; the glass was lit. I knocked. He stepped out to me with a folder under his arm, red label, 'DO NOT FILE'. I said, 'Russ. For you. From a friend.' He took the envelope and said, 'Not now, Ed. We're all Sloane men now.' He pulled the door to behind him like somebody was in there. I didn't see who. The AP bells went as I came back past the glass. I was at Haley's elbow by a quarter past. And one more thing, since you'll have it all: when Leon brought the correction, he bent to Mr Wheelock and said, 'Mr Lindqvist's replating the front, sir. Your paper for the front goes with it, I expect.' The old man went grey. That's the truth, and the Mayor will have my hide for it."
+**What breaks it: the copy desk's sightings of the mayor's man in the bow tie (into the editorial writers' room at six minutes to twelve; along to the end at about eleven past and back some minutes later), together with the unsigned memo on City Hall press-office paper found on the dead man's desk, both put to him.**
+He goes quiet. Then, all in one: "All right. All right. That's mine. I wrote it, in the editorial writers' room, from six minutes to twelve till ten past, on my own paper. I took it to Russ's door at twelve past. His key was in the lock, the way it always is; the glass was lit. I knocked. He stepped out to me with a folder under his arm, red label, 'DO NOT FILE'. I said, 'Russ. For you. From a friend.' He took the envelope and said, 'Not now, Ed. We're all Sloane men now.' He pulled the door to behind him like somebody was in there. I didn't see who. The AP bells went as I came back past the glass. I was at Haley's elbow by a quarter past, typing the Mayor's concession, and I didn't get up till Leon came in with the correction. He called it to the room, and then he bent to Mr Wheelock: 'Mr Lindqvist's replating the front, sir. Your paper for the front goes with it, I expect.' The old man went grey, and I knew I wasn't the only one in this building who'd jumped. That's when I started to sweat about what I'd left on Russ's desk. That's the truth, and the Mayor will have my hide for it."
 
 ## 4. After the secret is out
 

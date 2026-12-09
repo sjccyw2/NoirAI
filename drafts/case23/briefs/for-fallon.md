@@ -66,15 +66,15 @@ That he left Brice alive and that it does not matter to anyone but himself that 
 
 ## What breaks his secret
 
-The copy desk's sightings of "the mayor's man in the bow tie" (down the front stairs into the editorial writers' room at six minutes to twelve; out and along to the end at about eleven past, back "a minute or two later"), **together with** the unsigned memo on City Hall press-office paper found on the dead man's desk. Either alone does not break it. His holding line ("Up and down the fourth floor") covers Haley and the river-ward table, not the desk's sightings.
+The copy desk's sightings of "the mayor's man in the bow tie" (down the front stairs into the editorial writers' room at six minutes to twelve; out and along to the end at about eleven past, back to the landing "some minutes later; I didn't time it"), **together with** the unsigned memo on City Hall press-office paper found on the dead man's desk. Either alone does not break it. His holding line ("Up and down the fourth floor") covers Haley and the river-ward table, not the desk's sightings.
 
 ## After his secret is out: he tells everything, in that same answer
 
 - The memo, why he wrote it, and its opening line.
 - The door at 12:12: the key in the lock unturned, the basket empty; Brice stepping out, the folder with the red label "DO NOT FILE" under his arm, the lit glass, his own "Russ. For you. From a friend.", "Not now, Ed. We're all Sloane men now."
 - That Brice pulled the door to "as if somebody was in there".
-- That the AP bells rang as he came back past the glass.
-- Leon's word to Wheelock at 12:34½, and Wheelock's face.
+- That the AP bells rang as he came back past the glass, and that he was at Haley's elbow by about a quarter past.
+- Leon's word to Wheelock at 12:34½, and Wheelock's face, given in its place in his night, not tacked on: he typed the Mayor's concession beside Haley until Leon came in with the correction; Leon called it out, then bent to the old man; the old man went grey; and Fallon knew he was not the only one in the building who had jumped. That was the minute he began to be afraid of what he had left on Brice's desk, and he says so.
 - Where the $86,000 comes from.
 - He gives what he saw and heard. He does not solve it for the detective.
 

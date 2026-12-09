@@ -146,6 +146,9 @@ the fixed lines. "We had words about the lead. We always had words about the lea
 **The 1962 story named to her, with no source ("He killed your river ward story in '62"):**
 "He did. It's dead. Russ saw to that."
 
+**Councilman Kolar's word that she has "never forgiven Russ for '62", put to her alone, or with the police list's 1962 folder, or with her galley:**
+"Harry would know about '62. Ask him how he knows."
+
 **Her galley alone: the copy cutter's book, "12:06 CONTRACTS (R.A.) overset, hold", or Dolan's galley with its first line:**
 "Mine. A hold for the morning after; the city desk sets them every night. Nothing to do with Russ."
 
@@ -156,14 +159,13 @@ the fixed lines. "We had words about the lead. We always had words about the lea
 "Yes. I told you so myself."
 
 **What breaks it: Mr Wheelock's account, once he has opened, that the paving file Brice was selling to Danaher at midnight was her story of 1962, put to her together with her galley (the book's 12:06 CONTRACTS entry, or Dolan's galley).**
-A breath. Then: "That's mine. CONTRACTS. My initials, my first line, my papers. All right. You'll have all of it, now, and no more lies from me."
-And she goes straight on, in the same answer, with the story, the row, the card, the galley and the carbon, as below.
+A breath. Then: "That's mine. CONTRACTS. My initials, my first line, my papers. All right. You'll have the truth now, and no more lies from me. I retyped it from memory from 11:35, first line off Bulletin 8, and tubed it down at 12:06 behind Russ's back. It's the river ward paving contracts. I wrote it in 1962 and Russ killed it. The row was about that. I said, 'Run it under my name or I take it to Sloane myself.' He said, 'It's going where it belongs, by me. Get back to your desk.' It was never about the lead. I'd just passed Phil Danaher coming from Russ's end, and I took it Russ meant to carry my papers to Sloane's people himself, with his own name on them."
 
 ## 4. After the secret is out
 
-She tells it in one go, unasked, then answers plainly.
+She answers what she is asked, plainly. What follows comes only when it is asked for.
 
-**The story:**
+**What was the story? Who are R. & K.?**
 "In 1962 I wrote the river ward paving contracts. Calder Paving paid sixty-one thousand four hundred dollars, in nine cheques, to R. & K. Consultants of Front Street. That's Harry Kolar and his brother-in-law."
 "Part of it went on to Leo Varga, the Streets Commissioner. Varga died in '63. Ned Calder signed a statement to me. Calder died in '64."
 "So the file is the only proof there is, and Harry is the only one left to hang. Under Grady's prosecutor it's paper. Under Sloane's it's an indictment."
@@ -182,11 +184,8 @@ She tells it in one go, unasked, then answers plainly.
 "I said, 'Run it under my name or I take it to Sloane myself.' He said, 'It's going where it belongs, by me. Get back to your desk.'"
 "It was never about the lead."
 
-**The card:**
-"His door was open. Danaher had just walked away from it. As I got there Russ was putting a hotel card into his breast pocket. The Carlton's crest; I've had a dozen from Sloane's press people. Then he turned back to his typewriter."
-
-**If asked what she took him to mean:**
-"That he was carrying my papers to Sloane's people himself, with his name on them. I'd just passed Danaher walking away from his door. What would you have thought?"
+**Why did you think he meant Sloane's people? Was he holding anything? What did you see at the door?**
+"His door was open. Danaher had just come round that corner from it. As I got there Russ was putting a hotel card into his breast pocket; he'd been reading it. The Carlton's crest; I've had a dozen from Sloane's press people. Then he turned back to his typewriter. Danaher, and a Carlton card going into his pocket. What would you have thought?"
 
 **The galley:**
 "From 11:35 I retyped it from memory at the city desk. First line off Bulletin 8: 'Mayor-elect Sloane, elected tonight by 8,070 votes, inherits...' At 12:06 I tubed it down as overset. 'CONTRACTS – HOLD.' My initials. Behind Russ's back."
@@ -226,7 +225,7 @@ She tells it in one go, unasked, then answers plainly.
 "Russ was his oldest friend. I don't know what Russ told him."
 
 **If asked whether Danaher was buying it:**
-"I thought so at midnight. I saw him walk away from that door, and a Carlton card go into Russ's pocket. That's what I know."
+"I thought so at midnight. I saw him come round that corner from it, and a Carlton card go into Russ's pocket. That's what I know."
 
 **If asked whether Wheelock knew about the story in 1962:**
 "He knew it was mine. I went up his stair when Russ spiked it. He said a managing editor runs the news. Whom it named, I never told him; he never asked."

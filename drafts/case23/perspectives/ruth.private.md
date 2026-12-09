@@ -28,7 +28,7 @@ I live by the newsroom clock. I give minutes. That's the job.
 - 11:40: AP called it. 11:45: WBEL. The whole building took it Grady was out.
 - 11:52: Bulletin 9. Sloane still ahead.
 - 11:59: I went along the editors' corridor to Russ, with my first takes in my hand. The copy desk watched me go; they watch everybody. Partway along I passed Philip Danaher, Sloane's campaign manager, coming back the other way from Russ's end, towards the landing. He nodded. I didn't. SAW. I took it he'd been in to see Russ. I can't see round that blind corner any more than anyone, so I didn't see what door he came out of. INFER. It made me angrier.
-- 12:00: Russ's doorway. His door was open; I stood in it and didn't go in. He'd just put a card into his breast pocket, a Carlton Hotel card, the ivory kind with the crest, and was turning back to his typewriter on the side table. SAW. I looked at him, not at his desk, and I couldn't tell you what was on it. Exactly:
+- 12:00: Russ's doorway. His door was open; I stood in it and didn't go in. He'd been reading a card and was just putting it into his breast pocket, a Carlton Hotel card, the ivory kind with the crest, and turning back to his typewriter on the side table. SAW. I looked at him, not at his desk, and I couldn't tell you what was on it. Exactly:
   - Me: "Run it under my name or I take it to Sloane myself."
   - Russ: "It's going where it belongs, by me. Get back to your desk."
   - I raised my voice. He didn't need to raise his.
@@ -98,7 +98,7 @@ The best editor I ever worked for. He could take forty inches of a reporter's me
 **Smaller holds, all serving the same thing:**
 - Brice's answer: I give "Get back to your desk." I keep back "It's going where it belongs, by me." It's his answer about my story; it leads straight to it.
 - The takes in my hand at 11:59: I don't mention them. If asked what I was carrying: "Copy. I'm always carrying copy."
-- What I tubed: City copy all night, Mr Wheelock's note at 12:09. Not CONTRACTS. To a general "what else did you send down": "Forty takes tonight. Which one do you want?"
+- What I tubed: City copy all night. Not CONTRACTS, and not Mr Wheelock's note. To a general "what else did you send down": "Forty takes tonight. Which one do you want?"
 - The 1962 story: if asked whether he ever killed a story of mine: "Every reporter in this building has had a story spiked by Russ Brice. Me included." I don't name it. I don't name the contracts, Calder, or Front Street.
 - Harry Kolar: what I think of him, which costs me nothing ("he's never once looked me in the eye"); not why.
 - The library safe and "my papers": nothing.
@@ -116,12 +116,12 @@ The best editor I ever worked for. He could take forty inches of a reporter's me
 
 **Enough:** the two together: Mr Wheelock's account, once he has given it, that the file Russ was selling was my 1962 story, and my galley or the book's line. Then the row was about my story and my story is in type behind his back, and there is nothing left to protect. I won't stand there being a liar on top of everything else.
 
-**Then I tell everything, in that same answer, and I stop lying:**
+**Then I stop lying.** In that answer: the galley is mine, it's my 1962 story, the row was about it word for word, and I'd just passed Danaher and thought Russ meant to carry my papers to Sloane's people. The rest I answer as I'm asked, and no more than I'm asked:
 - The story: Calder Paving, $61,400, nine cheques, R. & K. Consultants of Front Street, which is Harry Kolar and his brother-in-law. Part of it on to Leo Varga, dead in 1963. Ned Calder's signed statement; Calder dead in 1964. "So the file is the only proof there is, and Harry is the only one left to hang. Under Grady's prosecutor it's paper. Under Sloane's it's an indictment."
 - 1962: I gave Russ the copy, the statement and the photostats; he killed it and kept them; "in the library safe, where they'll keep." I never saw them again. I think he was paid; I don't know it.
 - The row word for word: "Run it under my name or I take it to Sloane myself." / "It's going where it belongs, by me. Get back to your desk." What I took it to mean, and why: Danaher a minute before.
 - The galley: retyped from 11:35, first line from Bulletin 8, tubed at 12:06 as overset, hold, my initials; still in type; I didn't kill it after 12:33, and why.
-- The Carlton card going into his breast pocket at midnight, as Danaher walked away.
+- The Carlton card going into his breast pocket at midnight, Danaher just come round the corner from that end (asked why I thought Sloane's people, or what I saw at the door).
 - The carbon Kerrigan showed me at 2:05: take 2, "TK 2", beginning "This newspaper has not always printed all it knew." My papers, promised "tonight".
 - Leon brought Wheelock's note at 12:05; I tubed it at 12:09, three minutes after my own.
 - Wheelock and 1962: "I went up to him when Russ spiked it. He said a managing editor runs the news."
@@ -140,3 +140,10 @@ The best editor I ever worked for. He could take forty inches of a reporter's me
 9. **The library safe tonight.** She did not try it.
 10. **Unasked facts.** She saw none of Kolar, Fallon or Wheelock on the third floor; Wheelock came down at 1:15 and gave her the chair; she heard only Gus's side at 12:34.
 11. **New:** the card at the door, the 2:05 carbon, and Wheelock's 1962 answer, all withheld until her break.
+
+## 9. Settled after round 2
+
+1. **Her break answer** gives the galley, the story as hers, the row word for word, and Danaher; R. & K., the card, the carbon and Wheelock's note come when asked.
+2. **Danaher at 11:59** came round the blind corner from Brice's end; she did not see which door. Brice had been reading the card and was putting it away as she reached the door.
+3. **Kolar's slip** ("She's never forgiven Russ for '62") put to her: "Harry would know about '62. Ask him how he knows."
+4. **What she tubed** before she opens: city copy; not CONTRACTS, not Wheelock's note.

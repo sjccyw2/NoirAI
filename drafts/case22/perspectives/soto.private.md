@@ -119,34 +119,6 @@ I didn't wish him dead. I wished him on the first plane to Miami without his mon
 - Mirta made the band yesterday afternoon and lettered it at nine. At twenty past one Kimbrough took it; about twenty-two past Héctor gave me a rag and white rum; five minutes to get the paint off my fingers. The paint was wet.
 - What I heard. Not who. That's the detective's work, and I've done enough damage being clever tonight.
 
-## 8. Audit (author's voice)
+## 8. Status
 
-*Settled after rounds 1 and 2: every point below is ruled in the backbone (see its "Changes after round 1" and "Changes after round 2", and `tests/round1-repairs.md`, `tests/round2-repairs.md`); the text above follows the rulings. The cover is the lavatory alone, off the stair; the house's jackets are cut like dinner jackets; his first account sends the detective to Pazos.*
-
-1. **The cover story puts him on the killer's stair.** "A smoke on the back stair" can only mean the service stairs (the staff corridor's only stair; "the service stairs" in public.md). At about 1:53 one man went fast from the count room toward the service stairs and a door banged above. If Soto was smoking on that stair 1:47 to 1:56, the man passed within arm's length. A sharp detective asks "who came up past you?" at once, and Soto must either tell a second lie ("nobody") or admit what he heard, which he cannot do from a lavatory. I have him say nobody passed and hedge that he was in the lavatory part of the time. This is an extra lie the brief does not give him; the lead author should either accept it or move the smoke somewhere else (a lavatory window, the garage, the balcony is upstairs and too far). Also: **where is the staff lavatory?** public.md names no staff lavatory in the corridor. If it is not there, his cover fails on the floor plan.
-
-2. **He would know, or at least narrow, the lower voice.** He recognised Kimbrough through a shut door. He works under Pazos every night; Echarte is a Cuban gentleman; Lusk is loud. At the very least he would know whether the lower voice spoke English or Spanish, and whether it was Pazos's. The brief says he does not know whose it was; I have kept that ("no words, lower, I can't say"), but the lead author should rule: what language, and can he rule anyone out? A detective will ask "English or Spanish?" first. I have written no answer beyond "I couldn't tell you."
-
-3. **Why was a croupier at the bar at twenty past one, and why a second relief at 1:47?** He was "back at his table at 1:27", which implies a break, then dealt only twenty minutes before another relief at 1:47, back at 1:56 (nine minutes). Not given: his relief schedule, how long a relief is, and whether nine minutes is short enough for Ruiz to remark on. If a relief is normally twenty minutes, coming back after nine is itself suspicious and Soto needs a line for it. I have him say "a cigarette and a piss, I came back; New Year's, the wheel was full."
-
-4. **How did a wet band get from Cayo Hueso at nine to his hand at the bar?** Was he there at nine (then his shift began after nine)? Did Mirta or a courier bring it? Carried in a pocket, the paint would mark the pocket. Also: sign-writer's enamel on cotton is usually touch-dry well within four hours; "still wet" at 1:20 is possible only if laid on thick. And why would a Movement messenger, whose life depends on discretion, take an M-26-7 band out at a casino bar, before the news, under Miami's house detective? "Cannot help showing off" covers some of it; the brief should say what he was doing with it (showing it to Héctor? to a girl?).
-
-5. **What was in the overcoat pockets?** He turned out every one. Once open he tells everything, and the first question is "what was in them?" Not given. In particular, if Kimbrough planned to leave (public.md hints at a plan known to Lorna and Chucho), tickets, a passport or keys could be in that coat, and Soto would have seen them. I have him answer "his things; I wasn't looking at his things, I was looking for mine" before the lead author rules. Also: he was there eight minutes and left the pockets turned out. I have written it as panic, but the lead author should confirm the coat was found still turned out (and that nobody, including Kimbrough per Pazos's 2:20 story, came back to the office and noticed).
-
-6. **Where he washed.** "Go and wash" but then a rag and white rum from Héctor. Did he wash at the bar end, or go through the pit door to a staff washroom at 1:22 (in which case Ruiz saw him go in then too)? I have written it as at the end of the bar.
-
-7. **Where his time-words come from.** No clock is listed for the manager's office, and he wears no watch at the table (my assumption; confirm). 1:48, 1:53, 1:55 are reckoning between the pit clock at 1:47 and at 1:56. He says "about" for all of them.
-
-8. **The office door.** "Stood still behind the office door": I have him push it to, not shut. If it was wide open he would have seen the man go by toward the stairs (the man went east, away from the office, so he might not). The lead author should fix the door's position.
-
-9. **His gaps.** 2:15 to 2:45 and 2:45 to 3:30: where was he? (At his table until play stopped? At the shutter for Pazos's words, so near the cage.) Not given.
-
-10. **The satchels and Pazos.** Soto saw the satchels empty on the office chair at 1:48–1:56, before the news. At 2:45 he hears that Kimbrough was packing two satchels at 2:20. He would notice that the satchels were ready before anybody knew Batista was going. That is a fact public.md says nobody but Kimbrough, Lorna and Chucho knows. Soto does not "know of a plan", but he holds evidence of one; he cannot say so without breaking.
-
-11. **The telephone.** If Kimbrough was alive and alone after 1:53, why did the booked call ring out at 1:55? Soto, a quick man, would wonder over the next five hours, especially after hearing he was found dead. The brief says he did not put it together at the time; I have him half-wondering in §3 without concluding. After 6:40 a quick man probably would conclude more than the brief allows.
-
-12. **Who the detective is.** Soto's fear turns on "whose side this lawyer will take". Is the detective Ibarra's man, Reinholt, or the police? It changes how a Movement man talks (whether he names the Movement at once, whether he says "compañero"). Not given; I have him wary and proud.
-
-13. **Fear of the band naming Mirta.** How would a band identify his sister? Stitching is not a signature; the enamel could be traced to the shop. The brief's "a cell for his sister" needs the band to be traceable to her. I have him fear the paint from her husband's shop.
-
-14. **An overcoat in Havana** at New Year: plausible for a fussy American, but worth a word in the backbone.
+This file is settled as of round 3. Where anything in it differs from `briefs/` or from the testimonies, the briefs and the testimonies win.

@@ -138,16 +138,16 @@
 "From the head of my own stair? Nothing."
 
 **What breaks it: the 12:09 entry "TO OUR READERS (A.W.) p.1 box" (killed by name at the replate) put to him together with Mr Fallon's account, once Fallon has opened, of Leon's word to him at 12:34½: "Your paper for the front goes with it."**
-He looks at the book a long while. Then: "So my own plant writes it down, and the Mayor's young man stands at my elbow and listens to my steward. My initials on page one at nine past twelve, killed by name when Grady came back, and Leon telling me so. Very well. I won't be made a fool of in my own building. The turn was mine. Russ came up at 11:41 and said, 'We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.' I said, 'Do it.' And I didn't go to the head of my stair at 12:13. I went to the bottom."
+He looks at the book a long while. Then: "So my own plant writes it down, and the Mayor's young man stands at my elbow and listens to my steward. My initials on page one at nine past twelve, killed by name when Grady came back, and Leon telling me so. Very well. I won't be made a fool of in my own building. The turn was mine. Russ came up at 11:41 and said, 'We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.' I said, 'Do it.' The paving file was Ruth Abernathy's story. We killed it in '62 on Russ's advice, and she came up my stair about it. Then I wrote my note for the front, and Leon took it down at five past twelve. And I didn't go to the head of my stair at 12:13. I went to the bottom."
 
 ## 4. After the secret is out
 
-He no longer lies about anything. He tells what he heard and saw, and stops there.
+He no longer lies about anything. He answers what he is asked, and stops there. The break answer above gives the turn, the sale, Ruth's story, the note and "the bottom"; everything below comes only when it is asked for.
 
-**The sale (he gives it at once, with the break):**
+**The sale, again:**
 "Russ came up my stair at 11:41. He said, 'We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.' I said, 'Do it.' He was gone by a quarter to twelve."
 
-**If asked what the paving file was:**
+**If asked more about the paving file:**
 "Whatever the paper had in 1962 on the paving contracts. Ruth Abernathy's story. We killed it on Russ's advice, and she came up my stair about it, and I told her a managing editor runs the news. Whom it named, I never asked, and I don't know."
 
 **If asked what "you keep the legal advertising" meant:**
@@ -179,13 +179,13 @@ He no longer lies about anything. He tells what he heard and saw, and stops ther
 "Nobody on the stair, going down or coming up. The end of the corridor was empty."
 
 **If asked why he didn't knock:**
-"I lost my nerve. I didn't want Harry Kolar opening that door on the publisher of the Ledger come down to haggle. I turned round and went back up. I was at the top by fourteen past."
+"I lost my nerve. I didn't want Harry Kolar opening that door on the publisher of the Ledger come down to haggle. I turned round and went back up. I took it faster than a man of my age should; I was blown at the top. That was fourteen past."
 
 **If asked what he made of "There's no price, Harry":**
 "At the time I took it Harry wanted something and Russ wasn't selling it. What, I don't know. I've told you the words. What they mean is yours."
 
 **The telephone at 12:14:**
-"I went straight to Danaher at the side table, to put the job printing to him myself. I was at his elbow when the anteroom line rang. He took it."
+"I went straight across to Danaher at the side table, to put the job printing to him myself. I'd hardly got to his elbow when the anteroom line rang. He took it."
 "There was a man's voice in the earpiece, quick. Too small for me to make out a word. His face changed. He said, 'Russ?' And again, 'Russ?'"
 "Then he jiggled the hook and rang somebody back. Nobody answered. I never said what I'd come to say. I went through to my guests."
 
@@ -200,6 +200,9 @@ He no longer lies about anything. He tells what he heard and saw, and stops ther
 
 **If asked why he kept quiet when Kolar spoke at 1:05:**
 "I am seventy-one, and the machine won."
+
+**If asked when Kolar left Brice's office, or whether he saw Kolar on the stair or in the anteroom:**
+"I didn't see Harry at all until he came into my board room at about twenty-five past. I heard his voice through a door at thirteen past. That's all I have of him."
 
 **If asked whether he thought the file in Kolar's envelope was the paving file:**
 "I thought the lieutenant's file was the paving file. What's in Harry's envelope, I don't know. Nobody opens them. That's the custom."
@@ -217,7 +220,7 @@ He no longer lies about anything. He tells what he heard and saw, and stops ther
 "Gus at the open door, the lamp on, Russ on the floor between the desk and the window, the telephone standing on the desk. I looked at Russ."
 
 **If asked about Kolar's envelope being opened:**
-"I wasn't there. The patrolman let Danaher and me go at a quarter past one; I came down and gave Miss Abernathy the chair."
+"I wasn't there. The patrolman let Danaher and me go at a quarter past one, on his captain's order; I came down and gave Miss Abernathy the chair."
 
 **If asked who killed Russell Brice:**
 "I've told you what I heard and what I saw. I'll not hang a man on a line through a door. That's your work."

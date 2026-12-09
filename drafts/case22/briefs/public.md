@@ -1,7 +1,5 @@
 # Case 22: the public brief
 
-What every one of the five suspects knows. Nothing here is hidden from anyone. The case is played in English; Spanish names, titles and words are kept as given.
-
 ## The place and its rules
 
 The Hotel Almirante, Vedado, Havana. The night of Wednesday 31 December 1958 into Thursday 1 January 1959. The hotel's casino is run by Casino Almirante S.A.

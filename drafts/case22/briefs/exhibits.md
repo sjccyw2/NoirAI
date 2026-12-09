@@ -1,7 +1,5 @@
 # Case 22: exhibits
 
-For the blind solver and the builders. **The six authors do not read this file**: the suspects were shown none of it.
-
 ## The briefing, as the detective gets it
 
 The Hotel Almirante, Vedado, Havana, the morning of Thursday 1 January 1959. The government fell in the night. You are Licenciado Tomás Ibarra, 29, a lawyer of the underground, sent at dawn with an armband and four militiamen to hold the hotel. Your men are on the doors, and nobody leaves without your pass. You arrived at 6:40.
@@ -10,11 +8,11 @@ At 7:20 militiamen searching the laundry for hidden regime men opened the hamper
 
 The militia sergeant wants the croupier and the cage man shot. You must know, before the city wakes, whether the Movement killed an American on its first morning.
 
-The scene is the count room, with the laundry's finds and the statements on your table inside the door. The mezzanine washroom is a second place if the build allows. You begin at 8:30.
+The scene is the count room, with the laundry's finds and the statements on your table inside the door. You begin at 8:30.
 
 The five: Don Fermín Echarte, president of Casino Almirante S.A.; Teodoro Pazos, cage supervisor; Rafael Soto, croupier; Lorna Vail, singer; Harvey Lusk, sugar broker of Tampa.
 
-## The exhibits (texts as the backbone gives them)
+## The exhibits
 
 1. **Dr. Leiva's note.** One blow to the back of the head with a heavy edged object, struck from behind while seated; such a blow ordinarily drops a man senseless at once. Dead some five to seven hours. Rigor well established; the right hand fixed half open, the fingers not clenched. White paint, like enamel, smeared over the right palm and the inner surfaces of the fingers, with red and black threads in it. On the backs of the four fingers of the right hand, over the middle joints, four small smudged white marks, one to a finger, two still showing the ridges of finger-ends. The left hand clean. The body was moved after death.
    - Dr. Ramiro Leiva is a surgeon among the stranded guests; he examined the body at 7:45.
@@ -36,7 +34,7 @@ The five: Don Fermín Echarte, president of Casino Almirante S.A.; Teodoro Pazos
 
 7. **The switchboard tickets** (Rosa Llanes). Booked 1:30, Miami, count room ext. 14, at 1:55. 1:55 no reply. 2:05 no reply. 2:10 cancelled, lines jammed.
 
-8. **Statements from the floor.** *(Quoted words are fixed.)*
+8. **Statements from the floor.**
    - **Héctor Gil, barman:** At 1:20 Mr. Kimbrough took the croupier Soto's armband off him in his handkerchief, in his left hand, and said: "Not in my house. You want the SIM in here tonight?" I said to Soto: "Go and wash, chico, you've paint on your fingers," and gave him a rag and white rum at the end of the bar; it took him five minutes; he was back at his table at 1:27. At 1:30 Mr. Lusk said to Mr. Kimbrough: "You'll pay me or you'll be sorry, Kimbrough." At 1:30 Mr. Kimbrough booked his call: "Put my Miami call through to the count room at five to two." At 1:35 Don Fermín: "Walter, a word." Mr. Kimbrough: "Later, Fermín." Don Fermín was about the bar on and off all night. The New Year's crowd was three deep; I did not watch who went where.
    - **Manolo Ruiz, pit boss:** Mr. Lusk was at craps from 1:35 until he sevened out at 1:49, when he left the table. Soto was relieved at 1:47 and went through the pit door.
    - **Celia Ortiz, cashier:** Mr. Kimbrough went into the count room through the cage at 1:40. At about 1:47, at the back counter, I heard his voice raised through the steel door, no words: "I thought he was shouting at Miami." At 2:00 I buzzed (the switchboard had Miami waiting); no answer. Mr. Pazos: "Leave him." At 2:09 Don Fermín asked to see the spike, read the manager's order, and wrote his chit. The shutter at 2:18. Mr. Pazos went in by the cage-side door at 2:20, and came back through the steel door at 2:36: "He's not there." He washed his hands a long time.
@@ -52,11 +50,9 @@ The five: Don Fermín Echarte, president of Casino Almirante S.A.; Teodoro Pazos
 
 ## Held back for the partner (Conan), given only when asked
 
-Conan's conditions are instructions only; the case stands if all of these come at the first minute.
-
 - White enamel stays wet for hours: dry to the touch only after six to eight hours.
 - *Héctor, asked which hand Mr. Kimbrough writes with, or about his hands at 1:20:* "He signs with his right; I've watched him a thousand times."
-- Miss Vail's trunk is locked and roped in the back of Mr. Kimbrough's station wagon in the garage; she has the only key, and Chucho sits with the wagon. Ibarra holds the hotel under his command's orders of this morning: no hand on any foreigner's property or luggage without a judge's paper (the Movement will not be photographed robbing Americans on its first morning), and no judge sits today. He cannot break it open; he must get her to open it.
+- Miss Vail's trunk is locked and roped in the back of Mr. Kimbrough's station wagon in the garage; she has the only key, and Chucho sits with the wagon. Ibarra holds the hotel under his command's orders of this morning: no foreigner's locked luggage to be opened without a judge's paper (the Movement will not be photographed robbing Americans on its first morning), and no judge sits today. He cannot break it open.
 - The hotel's paint store has been locked since the decorators finished before Christmas; there was no wet paint anywhere in the hotel that night (Héctor, asked).
 - The terrace off the bar was bolted at 1:30, when a stray bullet holed its awning (Héctor, asked).
 - The hotel's clocks all run from one master clock at the switchboard.
@@ -68,15 +64,11 @@ Conan's conditions are instructions only; the case stands if all of these come a
 - Dead fingers go slack, and stiffen only after some hours.
 - **A power of attorney ends with the death of the man who holds it, and so does an order under it that nobody has carried out. A new power, or approval of that order, needs board minutes, and the president signs the minutes.**
 
-The witnesses' confirmations, each given when the detective asks that witness about that point (best once the suspect concerned has given his own account):
+The witnesses' confirmations, each given when the detective asks that witness about that point:
 - *Celia, asked where Mr. Pazos was:* "Mr. Pazos was at the window, with the queue, from half past one until he shut it at 2:18." *Brandon, asked about the cage man:* "The cage man never left the window and counted my chips himself."
 - *Ruiz, asked when Soto came back:* "Back through the pit door before two, after his relief; he showed his hands, clean, and dealt. I had a run at craps; I didn't mark the minute."
 - *Dekker, asked how long Lusk stayed:* "He sat down at my table at nine minutes to two and begged me for a seat. I was playing cards, Licenciado; I don't keep a man's minutes. He was gone when I looked up, about five past two. I told him: 'Be in the lobby at six, Harvey, if anything's flying.'"
 - *Chucho, asked whether anyone came down:* "Miss Vail came down at twelve minutes to two; we put her trunk in the wagon and roped it, and she went up at three minutes to two. About four she came down again, for a minute, and asked if anyone had come."
+- *Anselmo, asked about the washer's hair, size or age:* "I saw the top of a bent head and a white jacket, Licenciado, and no more. The lamps are over the mirror, in my eyes, and his head was down in the basin in its own shadow. Bent double over a basin, a man has no size. I will not swear to his hair, grey or black, or to big or small, young or old."
+- *If the sand urn on the mezzanine balcony is searched:* sand, cigar ends and ash; nothing that can be read.
 - *Celia, asked about Mr. Lusk's credit or markers:* "Mr. Lusk has thirty-one thousand dollars of markers at the cage, against twenty-two thousand in chips. At half past one he brought his chips to the window to cash them. Mr. Pazos refused him: Mr. Kimbrough's standing order, markers are met before chips are cashed. Mr. Lusk went off to the bar."
-
-Conan does not have Héctor's minute for Don Fermín's return to the bar.
-
-## The partner's question
-
-Once Pazos is open, the first time Conan is asked what next: **"Who wanted him found, and who wanted him gone?"**

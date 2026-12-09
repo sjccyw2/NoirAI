@@ -144,12 +144,12 @@ I didn't want him dead. Dead, he's no use to me, and my card's in a dead man's o
 **Not enough, each alone:**
 - Wheelock's account of the sale, Brice's words at 11:41: "Brice told his publisher a story. Brice is dead, and I didn't buy a file. Show me I did."
 - Wheelock's account of the call at my elbow: "I'd been with Brice at five to twelve; I thought it might be him. I said 'Russ?'. Twice. There was nobody on it."
-- Ruth's account of Brice putting a Carlton card in his pocket as I left: "I left him a card. I leave cards."
+- Ruth's account of Brice putting a Carlton card in his pocket just after I left: "I left him a card. I leave cards."
 - The card in the inventory, "a Carlton Hotel card with terms in ink": "A hotel card. I write on a lot of them."
 - Wheelock's account of the sale together with the card in the inventory: "A Carlton card in Brice's file. Sloane's people hand those out by the box. Who says it's mine?"
 - That I was at his door at half past. I've said so.
 
-**Enough:** Wheelock's account (the sale or the call) together with Ruth's (the card going into his pocket as I left). The house knew what Brice was selling, and the card is mine, seen leaving my hand into his pocket. There's nothing left to hide.
+**Enough:** Wheelock's account (the sale or the call) together with Ruth's (the card going into his pocket just after I left). The house knew what Brice was selling, and the card is mine, seen leaving my hand into his pocket. There's nothing left to hide.
 
 **Then I tell all of it, in that same answer, and stop lying:**
 - The bargain; the card word for word; "no questions about '62", which he insisted on and I protested, and how I read it: "I took it to mean the paper: why the *Ledger* sat on it for three years. Not whoever's in it. I could live with that." "You'll see at half past twelve."

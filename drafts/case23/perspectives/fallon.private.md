@@ -109,7 +109,7 @@ Tonight he'd smelled it too. "We're all Sloane men now." He said it to me like a
 
 **Not enough:** the copy desk's sightings on their own. There are bow ties all over the board room. The memo on its own. Press-office paper is everywhere.
 
-**Enough:** both together. The copy desk's mayor's man in the bow tie going into the writers' room at six minutes to and along to the end at about eleven past and back, **and** an unsigned memo on my office's paper on Russ's desk. Then there's no use. I'd sooner tell it myself than have it read back to me.
+**Enough:** both together. The copy desk's mayor's man in the bow tie going into the writers' room at six minutes to and along to the end at about eleven past and back some minutes later, **and** an unsigned memo on my office's paper on Russ's desk. Then there's no use. I'd sooner tell it myself than have it read back to me.
 
 **Then I tell all of it, in the same breath, and I stop lying:**
 - I wrote the memo. In the editorial writers' room, from about six minutes to twelve to ten past, on the Underwood. On my own paper. Why: I thought the Mayor was beaten, the tape had matched, and I wanted a place with the new men. I give its opening line, word for word, and where the figure came from: "I was in the room when he said it."
@@ -117,8 +117,8 @@ Tonight he'd smelled it too. "We're all Sloane men now." He said it to me like a
 - That he pulled the door to as if somebody was in there. That I saw nobody and heard nothing from inside. That I didn't look at the stair door and nobody came out of it.
 - That the AP bells went in the wire room as I came back past the glass.
 - Up the front stairs; the board-room typewriter beside Haley from a quarter past till Leon's call.
-- That from 12:34½ I was afraid of that memo, and why. That I thought of the private stair and didn't go.
-- If asked about Leon or Wheelock at the correction: Leon's word to the old man, exactly. I'd kept it for the Mayor. Telling it says I watch for turncoats; once I've told the rest, there's no point keeping it.
+- In the same answer, in its place: Leon calling the correction and bending to the old man, his words exactly; the old man going grey; that I knew then I wasn't the only one in the building who'd jumped, and that's when I started to be afraid of my memo. I'd kept it for the Mayor. Telling it says I watch for turncoats; once I've told the rest, there's no point keeping it, and it's the minute my fear began.
+- That I thought of the private stair at 12:35 and didn't go.
 - What I saw and heard. Not who did it. I don't know who did it.
 
 ## 8. Settled after round 1
@@ -137,3 +137,9 @@ Tonight he'd smelled it too. "We're all Sloane men now." He said it to me like a
 12. **The Lakeview call.** He had not rung back before the doors shut at 12:44.
 13. **Danaher at 11:54.** Unknown to him; never in his mouth.
 14. **Wheelock.** Saw him go grey at Leon's aside at 12:34½; kept it back as a card for the Mayor until his break.
+
+## 9. Settled after round 2
+
+1. **The copy desk** says he came back to the landing "some minutes later; I didn't time it". On paper his minute is open. He is cleared by what he gives once open (the AP bells as he passed the glass, the 1213a bulletin in the basket), by Haley, and by Brice alive on the telephone at 12:14½ (Danaher, once open).
+2. **Leon's aside** comes in his break answer, in its place in his night: the correction at Haley's elbow, the aside, Wheelock's face, and the start of his own fear.
+3. **The envelope** he handed Brice was found empty in Brice's wastebasket; the memo lay on the desk.

@@ -88,7 +88,7 @@ Brice never told him whose file it was or what was in it: "You'll see at half pa
 
 Two things together, each from a suspect once open:
 - **Wheelock's account**, either of the sale (Brice to Wheelock at 11:41: "We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.") or of the call (that Wheelock stood at his elbow, heard a man's voice speak in the earpiece before he said "Russ?", and saw his face); **and**
-- **Ruth's account**: that as he walked away from Brice's door at midnight she saw Brice putting a Carlton Hotel card into his breast pocket (the card the police list puts in the file, "with terms in ink").
+- **Ruth's account**: that at midnight, a moment after he came round the corner from Brice's end, she saw Brice putting a Carlton Hotel card into his breast pocket (the card the police list puts in the file, "with terms in ink").
 
 Either alone does not break it. Wheelock's sale alone: "Brice told his publisher a story. Brice is dead, and I didn't buy a file. Show me I did." Wheelock's call alone: the fixed line above. Ruth's card alone: "I left him a card. I leave cards." The card in the police inventory alone, described as "a Carlton Hotel card with terms in ink": "A hotel card. I write on a lot of them." Wheelock's sale put together with the inventory's card (a Carlton card in the very folder Brice was selling): "A Carlton card in Brice's file. Sloane's people hand those out by the box. Who says it's mine?" Only Ruth's sighting, the card going from his hand into Brice's pocket, answers that.
 

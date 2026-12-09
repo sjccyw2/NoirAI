@@ -134,10 +134,10 @@
 **Mr Wheelock's account of the call, alone** (he stood at Danaher's elbow, heard a man's voice in the earpiece, heard "Russ?"):
 "I'd been with Brice at five to twelve; I thought it might be him. I said 'Russ?'. Twice. There was nobody on it."
 
-**Miss Abernathy's account, alone** (Brice putting a Carlton card into his breast pocket as Danaher walked away at midnight):
+**Miss Abernathy's account, alone** (Brice putting a Carlton card into his breast pocket at midnight, a moment after Danaher came from his end):
 "I left him a card. I leave cards."
 
-**What breaks it: Mr Wheelock's account (of the sale, or of the call at his elbow) put to him together with Miss Abernathy's (the Carlton card going into Brice's pocket as he left, the card that is in the police list with terms in ink).**
+**What breaks it: Mr Wheelock's account (of the sale, or of the call at his elbow) put to him together with Miss Abernathy's (the Carlton card going into Brice's pocket just after he left, the card that is in the police list with terms in ink).**
 He is quiet. Then, all in the one answer: "All right. It wasn't congratulations. I bought the *Ledger*. Five to twelve, in his office: the paper goes with Sloane and gives me its old 1962 paving file, and the city's legal advertising goes to the *Ledger*, '66 to '69. He wanted it in writing, so I wrote it on a Carlton card. And at twelve-fourteen it wasn't a dead line. It was Brice. 'Phil? Stay there. I'm bringing it up n—' Then a crack, and the receiver falling, and nothing. Then a click. I said 'Russ?' twice. Wheelock was standing beside me. He'd just come up his stair. I rang Russ back at a quarter past; it rang and rang. And I lied to you about that door. I stood there with the telephone watching it for Russ to come up with the file. He never came. Harry Kolar came, at seventeen past, white, with a manila folder under his arm. Half past, I went down to collect. Dark glass, key turned outside. I knocked and came back. That's the lot. I won't lie to you again."
 
 ## 4. After the secret is out

@@ -132,11 +132,14 @@ Pressed on what he saw upstairs, the doorway, the washroom, or Echarte, he gives
 **Anselmo's man at the washroom basin, with or without Dekker's statement and the towel:**
 "A man washed his hands. I was at Ralph's table with my back to the door."
 
+**The same, with the towel explained** (the man at that basin was washing the dead man's band off his fingers, across from your table, at 1:54):
+"Paint on a towel. You want me to swing for a towel? I was at Ralph's table with my back to the door."
+
 **Soto's man on the service stairs, without Dekker:**
 "Then go find him. I was at the craps table."
 
 **What breaks it: Dekker's statement, put together with Soto's account, once Soto is open, that at 1:53 one man left the count room and went fast up the service stairs, and a door banged above.**
-The colour goes out of him. "Up. To the mezzanine. While I was up there telling you I wasn't." He sags; the bluster goes out of him in one breath. "All right. All of it, then, because I'm not swinging for anybody. I wasn't at the table after ten to two. I sevened out and went up to the card room to beg Ralph Dekker for a seat on his plane. I was going to fly out at dawn and leave my paper behind. Thirty-one thousand dollars. Ralph said yes. 'Be in the lobby at six, Harvey, if anything's flying.' And yes, I said it to Kimbrough at the bar, 'You'll pay me or you'll be sorry,' because his cage wouldn't cash my chips on his say. I meant nothing by it. I sat at Ralph's table from 1:51 to about three minutes to two. And at a couple of minutes to two I was standing in the card-room door for air, and Fermín Echarte came out of the gentlemen's room opposite, head down, wiping his fingers on a handkerchief, and went down the grand stair. Nobody else went in or out of there while I was up, only the attendant. Back in with Ralph till five past two. That's what I saw. What it means, I don't know."
+The colour goes out of him. "Up. To the mezzanine. While I was up there telling you I wasn't." He sags; the bluster goes out of him in one breath. "All right. All of it, then, because I'm not swinging for anybody. I wasn't at the table after ten to two. I sevened out and went up to the card room to beg Ralph Dekker for a seat on his plane. I was going to fly out at dawn and leave my paper behind. Thirty-one thousand dollars. Ralph said yes. 'Be in the lobby at six, Harvey, if anything's flying.' And yes, I said it to Kimbrough at the bar, 'You'll pay me or you'll be sorry,' because his cage wouldn't cash my chips on his say. I meant nothing by it. I sat at Ralph's table from 1:51 to about three minutes to two. And at a couple of minutes to two I was standing in the card-room door for air, and Fermín Echarte came out of the gentlemen's room opposite, head down, wiping his fingers on a handkerchief, and went down the grand stair. Nobody else came out of there while I stood in the door, only the attendant. Back in with Ralph till five past two. That's what I saw. What it means, I don't know. And I'll say this much: Fermín had his reasons to be frightened for that money tonight, and he told me so at midnight."
 
 ## 4. After the secret is out
 
@@ -182,7 +185,7 @@ He stops lying. He is ashamed, and a little relieved.
 "He went down the stairs. I thought nothing of it. I'm not going to tell you I did now."
 
 **Did you see anyone else go in or out of the gentlemen's room?**
-"Nobody but the attendant at the door. I was looking at my cigarette and thanking God for Ralph Dekker, but I'd have seen."
+"Not while I stood in the door; nobody but the attendant. At Ralph's table I had my back to it."
 
 **Did you use the gentlemen's room yourself?**
 "Not while I was up there."
@@ -190,11 +193,11 @@ He stops lying. He is ashamed, and a little relieved.
 **How long were you upstairs?**
 "Ralph's table from 1:51 to about three minutes to two. The doorway a minute or so. Back in till five past two. Down the stair at six past. Back to craps. The news came at quarter past, at the table."
 
-**What passed between you and Echarte tonight? What did he say to you?**
+**What passed between you and Echarte tonight? What did he say to you at midnight?**
 "All right. At midnight, at the bar, he said to me, quiet: 'If that money leaves, Harvey, I lose the house my grandfather built.' That's all he said. I don't know his business. I took it for the rumours."
 
 **Why didn't you tell me that before?**
-"Because it's the morning the barbudos took the city, and you're their lawyer, and he's a Cuban gentleman of the old kind I drink with. I wasn't handing you his name for nothing. Then it was his name or my neck. What he told me over a drink saves nobody's neck, so I kept it till you asked."
+"Because it's the morning the barbudos took the city, and you're their lawyer, and he's a Cuban gentleman of the old kind I drink with. I wasn't handing you his name for nothing. Then it was his name or my neck. What he told me over a drink saves nobody's neck, so I didn't repeat it till you asked."
 
 **Do you think Echarte killed him?**
 "I think a gentleman came out of the washroom drying his hands. You're the detective."

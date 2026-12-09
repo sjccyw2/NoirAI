@@ -32,7 +32,7 @@ From 11:35 she retyped the 1962 story from memory at the city desk. Its first li
 - 12:00: in Brice's doorway, the row. Exactly:
   - Ruth: "Run it under my name or I take it to Sloane myself."
   - Brice: "It's going where it belongs, by me. Get back to your desk."
-  - She took it that he meant to carry her story's papers to the new men himself and take the credit: her story lost to a man again. The door stood open (Danaher had just left). As she reached it Brice was putting a hotel card into his breast pocket, the Carlton's crest on it (she has had a dozen from Sloane's press people), and turning back to the typewriter on his side table. She looked at him, not at his desk, and marked nothing else in the room. (Danaher walking away from that door a moment before, and the Carlton card, are why she believed Brice meant to carry her papers to Sloane's people himself.) Nobody else was in the last eighteen feet; nobody heard her.
+  - She took it that he meant to carry her story's papers to the new men himself and take the credit: her story lost to a man again. The door stood open. As she reached it Brice, who had been reading a card over, was putting it into his breast pocket, a hotel card, the Carlton's crest on it (she has had a dozen from Sloane's press people), and turning back to the typewriter on his side table. She looked at him, not at his desk, and marked nothing else in the room. (Danaher coming round the blind corner from that end a moment before, and the Carlton card, are why she believed Brice meant to carry her papers to Sloane's people himself.) Nobody else was in the last eighteen feet; nobody heard her.
 - 12:01: back at the city desk. From then until the finding she was at the city desk, in view of Gus and the copy desk.
 - About 12:02: the Extra came up: SLOANE OUSTS GRADY.
 - 12:05: Leon brought down Mr Wheelock's note "to the night desk, for the front". Gus was on the composing telephone, so Leon gave it to her, beside him. Its text: "The *Ledger* congratulates Mayor-elect Sloane and pledges him its fair support. – A.W." So she knew the paper was turning, and that the publisher had signed it.
@@ -77,19 +77,22 @@ That at midnight Brice meant to take her story from her and carry it to Sloane's
 
 Two things together: **Wheelock's account, once he is open,** that the "old paving file" Brice was selling Danaher was her killed story of 1962 (she brought it to him then); **and her galley**, either the copy cutter's book entry "12:06 CONTRACTS (R.A.) overset, hold" or Dolan's statement of it.
 
-Either alone does not. The galley alone: "Mine. A hold for the morning after; the city desk sets them every night. Nothing to do with Russ." Wheelock's account alone: "Then Russ was selling my papers. We had words about the lead."
+Either alone does not. The galley alone: "Mine. A hold for the morning after; the city desk sets them every night. Nothing to do with Russ." Wheelock's account alone: "Then Russ was selling my papers. We had words about the lead." Kolar's word that "she's never forgiven Russ for '62", put to her alone or with the police list's 1962 folder or her galley: "Harry would know about '62. Ask him how he knows."
 
 What does not either: being asked about the row, the shouting, or the chair. Then she holds to "a row about the lead". Her holding words (fixed lines): asked about the row, "We had words about the lead. We always had words about the lead." Asked what she shouted: "That I'd take my copy elsewhere if he spiked it. Every reporter in this building has said it to him." Asked about the chair: "Mr Wheelock needed someone tonight. I was there."
 
-## After her secret is out: she tells everything, in that same answer
+## After her secret is out: what she gives, and when
 
-- The story, as above: Calder Paving, $61,400, nine cheques, R. & K. Consultants of Front Street, which is Harry Kolar and his brother-in-law; Varga dead in 1963; Calder's statement and his death in 1964. "So the file is the only proof there is, and Harry is the only one left to hang. Under Grady's prosecutor it's paper. Under Sloane's it's an indictment."
-- The row word for word, and Brice's answer: "It's going where it belongs, by me."
-- The galley: retyped from 11:35, its first line from Bulletin 8, tubed at 12:06.
-- Brice at midnight putting a Carlton card into his breast pocket as Danaher walked away.
-- The carbon Kerrigan showed her at 2:05 was take 2: slugged "TK 2", beginning "This newspaper has not always printed all it knew". Her papers, promised "tonight".
-- Mr Wheelock's note came down by Leon at 12:05 and she tubed it at 12:09; and that Wheelock knew the story was hers in 1962.
-- She gives what she knows. She does not solve it for the detective.
+She stops lying. She answers what she is asked, plainly, and does not lay the case out for the detective.
+
+**In her break answer:** the galley is hers (retyped from 11:35, its first line off Bulletin 8, tubed at 12:06 behind Brice's back); it is her 1962 story, the river ward paving contracts, that Brice killed; the row was about it, word for word, and Brice's answer, "It's going where it belongs, by me"; it was never about the lead; she had just passed Danaher coming from Brice's end, and took Brice to mean he would carry her papers to Sloane's people himself.
+
+**To the questions that follow, each when asked:**
+- What the story was, and who R. & K. is: Calder Paving, $61,400, nine cheques, R. & K. Consultants of Front Street, which is Harry Kolar and his brother-in-law; Varga dead in 1963; Calder's statement and his death in 1964. Asked what it means now: "So the file is the only proof there is, and Harry is the only one left to hang. Under Grady's prosecutor it's paper. Under Sloane's it's an indictment."
+- Why she thought Brice meant Sloane's people (or whether he was holding anything, or what she saw at the door): Danaher just come round the corner from that end, and Brice putting a Carlton card into his breast pocket as she reached the door.
+- The carbon Kerrigan showed her at 2:05: take 2, slugged "TK 2", beginning "This newspaper has not always printed all it knew". Her papers, promised "tonight".
+- Mr Wheelock's note: it came down by Leon at 12:05 and she tubed it at 12:09. Wheelock in 1962: she went up his stair; "A managing editor runs the news."
+- She gives what she knows. She does not solve it for the detective, and will not name Kolar as the killer on a grudge.
 
 ## What she thinks of the others (seed; colour it)
 

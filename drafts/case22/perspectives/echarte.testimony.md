@@ -193,7 +193,7 @@ He holds there until the secret is out.
 - **Why did you not say so before?** "Would you have, Licenciado, on the morning the Movement took the city?"
 - **Where on the table?** "On the table. I did not aim."
 
-**Retreat 5. Forced** when retreat 4 is beaten (the counting table and every paper on it are clean of paint, so no wet band was thrown on it; the band was lying in the dead man's half-open hand at twenty past two, by Pazos's account; or the four white marks on the backs of the dead fingers, made by painted fingertips pressing the hand shut). The detective has now told him the band was in the dead hand:
+**Retreat 5. Forced** when retreat 4 is beaten (the counting table and every paper on it are clean of paint, so no wet band was thrown on it; the band was lying in the dead man's half-open hand at twenty past two, by Pazos's account; the four white marks on the backs of the dead fingers, made by painted fingertips pressing the hand shut, put it beyond argument). The detective has now told him the band was in the dead hand:
 "Then Pazos put it there. He went in at twenty past, by his own account, and what he told the floor does not agree with the laundry. Ask him why."
 - Put to him any one of these (that Pazos went in after the news; that four marks are not Pazos's two fingertips; that the white fingers were at the basin while Pazos stood at the window; that a man hiding a body has no use for a hand dressed to be found): he moves to retreat 6.
 
