@@ -183,7 +183,6 @@ export interface PublicSuspect {
   id: string;
   name: string;
   role: string;
-  description: string;
   portrait: string; // site-relative path, e.g. "cases/Case1/ArthurPendelton.webp"
 }
 

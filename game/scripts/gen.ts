@@ -72,7 +72,8 @@ for (const c of CASES) {
   const suspects = [];
   for (const s of c.suspects) {
     await convert(sourceFile(s.portraitUrl), join(outImages, c.id, `${s.id}.webp`), 1600);
-    suspects.push({ id: s.id, name: s.name, role: s.role, description: s.description, portrait: `cases/${c.id}/${s.id}.webp` });
+    // A suspect's description is for the models (how they come across); the player is never shown it.
+    suspects.push({ id: s.id, name: s.name, role: s.role, portrait: `cases/${c.id}/${s.id}.webp` });
   }
   publicCases.push({
     id: c.id,

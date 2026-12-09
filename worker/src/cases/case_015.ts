@@ -5,11 +5,11 @@ export const CASE_015: Scenario = {
   title: 'The Hour Twice',
   era: 'The airship Aurora, over the South Atlantic, 1936',
   difficulty: 'Medium',
-  introText: `The airship Aurora, Frankfurt to Rio de Janeiro, 1936: the third night out.
+  introText: `The airship Aurora, Frankfurt to Rio, 1936, the third night out.
 
-The Captain asked the passengers down to the bar for a toast on crossing the Line at half past one. All five you will question were there: his wife, his metallurgist, a retired air officer, a correspondent, the bar steward. Viktor Brandt, a Zurich financier, did not come down. At twenty past two the night steward found him dead in his cabin, No. 11, stabbed with a paper knife from the writing room.
+The Captain asked everyone to the bar for a toast on crossing the Line at half past one. All five you will question were there: his wife, his metallurgist, a retired air officer, a correspondent, the bar steward. Viktor Brandt, a Zurich financier, did not come down. At twenty past two the night steward found him dead in his cabin, No. 11, stabbed with a paper knife from the writing room.
 
-You and your partner are passengers. The night's papers are laid out in his cabin. Settle it before Recife.`,
+You and your partner are passengers. His cabin holds the night's papers. Settle it before Recife.`,
   commonKnowledge:
     "Viktor Brandt was found dead in his cabin, No. 11, by the night steward at twenty past two this morning, stabbed with one of the paper knives from the writing room; the Captain has said nothing more. Flying west, the ship's clocks are put back one hour every night at two, which becomes one. All five were in the bar for the Captain's toast at half past one, after the clocks had been put back, and the party broke up at a quarter past two.",
   summary:
@@ -22,10 +22,10 @@ You and your partner are passengers. The night's papers are laid out in his cabi
     timeOfDeath: 'Not stated. He was found dead at 2:20 AM.',
     clues: [
       "The body by the desk, a crested paper knife under the left shoulder blade. Nothing in the cabin overturned or broken but his watch.",
-      'His wristwatch: splinters of its glass on the desk edge and under the body. The hands jammed at 1:40.',
-      'In the door jamb at the latch, a radiogram, unopened, stamped 02:55 Greenwich: "YOUR INQUIRY STOP FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER STOP PRESENT NAME AND WHEREABOUTS NOT KNOWN STOP PINKERTON NEW YORK"',
-      'On the desk, by his pen: "Dear Keller, My wife has this night told me that she means to leave me. You will therefore strike"',
-      'Under the bunk, his sample case, lock unforced, his key on his ring. Typed in the lid: "6 ingots. Folder A: drawings, 14 sheets." Six ingots; no folder.',
+      'His wristwatch: glass splinters on the desk edge and under the body; hands jammed at 1:40.',
+      'Wedged in the door at the latch, a radiogram, unopened, stamped 02:55 Greenwich: "YOUR INQUIRY STOP FRANK HALLORAN PITTSBURGH DIED 1929 LEFT ONE DAUGHTER STOP PRESENT NAME AND WHEREABOUTS NOT KNOWN STOP PINKERTON NEW YORK"',
+      'On his desk, an unfinished letter beside his pen: "Dear Keller, My wife has this night told me that she means to leave me. You will therefore strike"',
+      'Under the bunk, his sample case, unforced; his key on his ring. Typed in the lid: "6 ingots. Folder A: drawings, 14 sheets." Six ingots; no folder.',
       'His passenger list, from his pocket: a pencil mark by Sir H. Calloway, London.',
       'The purser\'s notice: "Tonight at 2:00 AM ship\'s clocks will be put back one hour. The bar will remain open for the Captain\'s toast on crossing the Line at 1:30."',
       'The bar register, as written:\n11:50 Señor Ortega\'s party of four in, cards.\n12:05 round, Sr. Ortega.\n12:30 Sir H. Calloway in. 12:32 whisky.\n12:50 round, Sr. Ortega.\n1:15 whisky, Sir H.\n1:20 round, Sr. Ortega.\n1:45 round, Sr. Ortega.\n1:50 whisky, Sir H.\n(a ruled line across the page)\n1:08 Miss Hale in. Brandy. 1:09 brandy.\n1:10 Mrs. Brandt in.\n1:12 to 1:24 fourteen others in, by name.\n1:25 Dr. Roth in.\n1:27 Captain in. 1:30 toast.\n1:35 whisky, Sir H.\n1:40 round for the room, Miss Hale.\n1:50 Captain out.\n2:15 all out.\nTicks in the margin by some drinks.',
@@ -81,14 +81,14 @@ You and your partner are passengers. The night's papers are laid out in his cabi
     hspan: 360,
     vspan: 180,
     start: { yaw: 0, pitch: -15 },
-    greeting: "Mr. Brandt's cabin, boss. Herr Vogt has left the night's papers on the bunk. Look around, or ask me.",
+    greeting: "Mr. Brandt's cabin, boss. Herr Vogt left the night's papers on the bunk. Look around, or ask me.",
     hotspots: [
       {
         clue: 0,
         yaw: -7,
         pitch: -33,
         label: 'Beside the desk',
-        line: "Mr. Brandt, boss: a paper knife with the ship's crest under the left shoulder blade. Nothing here is overturned or broken but his watch.",
+        line: "Mr. Brandt, boss. A crested paper knife under the left shoulder blade. Nothing here overturned or broken but his watch.",
         photo: 'scene/clue-1.png',
       },
       {
@@ -96,7 +96,7 @@ You and your partner are passengers. The night's papers are laid out in his cabi
         yaw: -38,
         pitch: -44,
         label: 'Broken wristwatch',
-        line: "His watch, boss. The glass broke on the desk edge as he fell: splinters there and under him. The hands are jammed at 1:40 and won't turn.",
+        line: "His watch, boss. Glass splinters on the desk edge and under him. The hands are jammed at 1:40.",
         photo: 'scene/clue-2.png',
       },
       {
@@ -104,7 +104,7 @@ You and your partner are passengers. The night's papers are laid out in his cabi
         yaw: -105,
         pitch: 1,
         label: 'Radiogram in the door',
-        line: "A radiogram in the jamb at the latch, boss, the steward's way with a message nobody answers; still there at 2:20. Received 02:55 Greenwich, unopened. Inside: your inquiry, Frank Halloran, Pittsburgh, died 1929, left one daughter, present name and whereabouts not known. Pinkerton, New York.",
+        line: "A radiogram at the latch, boss, unopened. Stamped 02:55 Greenwich. Frank Halloran, Pittsburgh, died 1929, left one daughter. Pinkerton, New York.",
         photo: 'scene/clue-3.png',
       },
       {
@@ -112,7 +112,7 @@ You and your partner are passengers. The night's papers are laid out in his cabi
         yaw: -80,
         pitch: -16,
         label: 'Unfinished letter',
-        line: 'His unfinished letter, boss, the pen beside it: "Dear Keller, My wife has this night told me that she means to leave me. You will therefore strike" and there it breaks off.',
+        line: "Unfinished, boss: \"Dear Keller, My wife has this night told me that she means to leave me. You will therefore strike\"",
         photo: 'scene/clue-4.png',
       },
       {
@@ -120,7 +120,7 @@ You and your partner are passengers. The night's papers are laid out in his cabi
         yaw: 47,
         pitch: -51,
         label: 'Sample case',
-        line: "A sample case, boss, lock not forced: six ingots in green baize in the bottom tray, and typed in the lid, Folder A, drawings, fourteen sheets. No folder. His own key is on his ring.",
+        line: "His sample case, boss, not forced; his key on his ring. The lid lists Folder A, drawings. No folder.",
         photo: 'scene/clue-5.png',
       },
       {
@@ -128,7 +128,7 @@ You and your partner are passengers. The night's papers are laid out in his cabi
         yaw: 2,
         pitch: 4,
         label: 'Passenger list',
-        line: 'The passenger list from his pocket, boss. One pencil mark, beside Sir H. Calloway, London.',
+        line: "The passenger list from his pocket, boss. One pencil mark, by Sir H. Calloway, London.",
         photo: 'scene/clue-6.png',
       },
       {
@@ -136,7 +136,7 @@ You and your partner are passengers. The night's papers are laid out in his cabi
         yaw: 101,
         pitch: -27,
         label: 'Bar register',
-        line: "The bar register for the night, boss: everyone through the air-lock door and every drink, in ink, in the order Lindner wrote them, with a line ruled across the page partway down. It's in the case file to read through.",
+        line: "The bar register, boss: the air-lock door and every drink, with a line ruled partway down. It's in the case file.",
         photo: 'scene/clue-8.png',
         unread: true,
       },
@@ -145,7 +145,7 @@ You and your partner are passengers. The night's papers are laid out in his cabi
         yaw: 67,
         pitch: -15,
         label: "Night steward's sheet",
-        line: "The night steward's sheet, boss: his rounds of the deck and the bells he answered, in the order he wrote them. It's in the case file to read through.",
+        line: "The night steward's sheet, boss: his rounds and bells, in the order written. It's in the case file.",
         photo: 'scene/clue-9.png',
         unread: true,
       },
@@ -154,18 +154,18 @@ You and your partner are passengers. The night's papers are laid out in his cabi
         yaw: 46,
         pitch: -8,
         label: "Herr Vogt's summary",
-        line: "Herr Vogt's summary, boss, written for you, about the watch and the five. It's in the case file to read through.",
+        line: "Herr Vogt's note for you, boss, about the watch and the five. It's in the case file.",
         photo: 'scene/clue-12.png',
         unread: true,
       },
     ],
     extras: [
       { name: 'The desk, the stool and the lamp', detail: "A birch desk fixed to the wall, a wall lamp over it, still lit, a stool, and a carafe of water and a glass on a tray. Apart from the letter, the pen and the splinters of watch glass at the desk's edge, nothing on it that helps." },
-      { name: 'The bunk', detail: 'The lower bunk is made up under a grey blanket; the upper is folded away against the wall. Herr Vogt has laid three papers on the blanket for you, and the sample case has been drawn out from under it and lies open on the carpet by its foot. Nothing else there that helps.' },
-      { name: 'The floor', detail: 'Dark blue carpet. Apart from Mr. Brandt and the watch glass under him, nothing on it that helps.' },
+      { name: 'The bunk', detail: 'The lower bunk is made up under a grey blanket; the upper is folded away against the wall. Herr Vogt has laid three papers on the blanket for you, and the sample case has been drawn out from under it and lies open on the carpet by its foot, six ingots in green baize in its bottom tray. Nothing else there that helps.' },
+      { name: 'The floor', detail: 'Dark blue carpet. Apart from Mr. Brandt and the watch glass under him, nothing on it that helps. Little blood: the knife was left in.' },
       { name: 'The washstand and the mirror', detail: 'A folding washstand, shut, with a round mirror over it. The passenger list from his pocket is lying on it. Nothing else that helps.' },
       { name: 'The wardrobe', detail: 'A niche behind a dark blue curtain. His clothes and his luggage. Nothing in it that helps.' },
-      { name: 'The door', detail: 'The only way in or out, onto the corridor, with its latch. Coat hooks, a light switch and a bell push beside it. Apart from the radiogram, nothing about it that helps.' },
+      { name: 'The door', detail: 'The only way in or out, onto the corridor, with its latch. Coat hooks, a light switch and a bell push beside it. The radiogram was wedged in the jamb at the latch: the night steward leaves a message nobody answers that way. Nothing else about it that helps.' },
       { name: 'The walls and the ceiling', detail: "Fabric over foam, and sound carries through them. No window: no cabin on this deck has one. Dr. Roth's No. 12 is through the wall. The ceiling light is on." },
       { name: 'The corridor outside', detail: "The upper-deck corridor. Dr. Roth's No. 12 is next door, Mrs. Brandt's No. 14 opposite, Miss Hale's No. 9 and Sir Hugh's No. 6 along the same corridor, the lounge at the end, and the night steward's pantry at the head of the stairs." },
       { name: 'The writing room', detail: 'Off the lounge, not in this cabin, boss. What was found there is in the case file.' },
@@ -756,7 +756,7 @@ You and your partner are passengers. The night's papers are laid out in his cabi
       name: 'Greta Brandt',
       role: 'The Wife',
       description:
-        "His second wife; she kept a separate cabin.",
+        "Thirty-four, the dead man's second wife, an American from Chicago, five years married; she kept a separate cabin. Proud carriage, blunt and quick; she would rather give an honest answer than a pretty one.",
       personality:
         "Proud, impulsive and blunt: she acts first and thinks afterwards, and would rather give an honest answer than a pretty one. When she is upset she plays the piano. Tells: her fingers move on the table as if on keys, she says \"I didn't see anything\" once too often, and she flinches whenever anyone mentions how sound carries through the walls.",
       timeline:
@@ -799,7 +799,7 @@ She does not know when he died, anything about his watch, any telegram, or what 
       name: 'Dr. Emil Roth',
       role: 'The Metallurgist',
       description:
-        "A Zurich metallurgist on Mr. Brandt's business, in the cabin next door. A martyr to headaches.",
+        "Fifty-one, a Zurich metallurgist travelling on Mr. Brandt's business, in the cabin next door. Thin, stooped and anxious, a martyr to headaches; precise and formal, he tells things in order by his clock.",
       personality:
         'Precise, nervous and scrupulous: he gives data, not theories, and tells things in order by his clock. Noise and pressure make his head worse. Tells: he holds his glass in both hands, takes off his spectacles when he gives in, and becomes very formal ("sir") when the sample case or his contract comes up.',
       timeline:
@@ -838,7 +838,7 @@ He does not know who the visitor was, who played, when Brandt died, or what any 
       name: 'Sir Hugh Calloway',
       role: 'The Retired Air Officer',
       description:
-        "A retired Air Commodore, travelling alone; sat by himself at the next table.",
+        "Sixty-two, a retired Air Commodore of the Royal Air Force, travelling alone; he sat by himself at the next table. Ramrod-straight and still; speaks in short, exact sentences, an unlit pipe in hand.",
       personality:
         'Taciturn and exact: he answers the question asked and no more, and states what he saw without opinion. Tells: he knows every time to the minute ("Habit. Thirty years of keeping a log."), goes very still at any mention of family or airships, and says "If you have a question, ask it."',
       timeline:
@@ -884,7 +884,7 @@ He does not know when Brandt died or anything of a watch.`,
       name: 'Miss Dorothy Hale',
       role: 'The Correspondent',
       description:
-        "A New York correspondent; she sat at the Brandts' table.",
+        "Twenty-nine, an American correspondent covering the flight for a New York paper; she sat at the Brandts' table. Quick and composed, with a reporter's dry humour; she would rather ask than answer.",
       personality:
         'Clever, controlled and patient, with a reporter\'s dry humour; she would rather be asking than answering. Tells: she answers with a small joke, gives other people\'s faces in exact detail, never names a minute unprompted, and under strain grows very steady and very exact.',
       timeline:
@@ -930,7 +930,7 @@ She does not know that Dr. Roth rang, that the steward was in No. 12, that the f
       name: 'Kurt Lindner',
       role: 'The Bar Steward',
       description:
-        "The bar steward: works the air-lock door, keeps the register.",
+        "Thirty-three, the bar steward, who works the air-lock door and keeps the register. Neat in his white jacket, with a practised half-smile; says \"sir\" to everyone and is quick to oblige.",
       personality:
         "Quick, obliging and good at his work; says \"sir\" to everyone and remembers every passenger's drink. Afraid for his post. Tells: he says \"it's all in the book\" too often, offers to read the register rather than hand it over, stands close to it, and answers one question too fast.",
       timeline:

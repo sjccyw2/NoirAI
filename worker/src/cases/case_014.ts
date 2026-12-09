@@ -675,7 +675,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
       name: 'Senator Alvise Balbi',
       role: 'The Husband',
       description:
-        'Her husband, a Senator of fifty-five: the soberest man in the room. Courteous, still, gives nothing away.',
+        'Fifty-five, her husband, a Senator: tall, spare and very upright, the soberest man in the room in black velvet. Grave, courteous and still; speaks slowly and evenly, and gives nothing away.',
       personality:
         'Cold, patient and unfailingly courteous; he has never raised his voice in the Senate and does nothing in a hurry. He shows grief as stillness. He lays out his reasoning calmly and lets it sit. Tells: he turns his watch on its chain to check the hour, does not discuss his stiff gloved hands, and his voice grows even smoother when doors, keys or his hands come up.',
       timeline:
@@ -725,7 +725,7 @@ He does not know what his wife told anyone, who overheard the quarrel, the maid'
       name: 'Cavaliere Girolamo Dolfin',
       role: 'The Cavalier Servente',
       description:
-        "Her cavalier servente these six years. An old name, little money, and a new coat of sky-blue velvet.",
+        "Forty-one, her cavalier servente for six years, of an old family with little money, yet in a new coat of sky-blue silk velvet. Slight, mild and tired; speaks softly and carefully, with a thin careful smile.",
       personality:
         'Gentle, observant and timid; a patient man who watches, listens and waits, and is rarely wrong about what he sees. Discretion is his trade. Tells: he looks away rather than lie to a face, slides off the subject when money comes up, and goes pale at any mention of the Inquisitors.',
       timeline:
@@ -770,7 +770,7 @@ He does not know where the Senator was between six and half past eight, what is 
       name: 'Contessa Isabella Zanardi',
       role: 'The Stakeholder',
       description:
-        'The hostess, proud and capable. She held the stakes, the paper and the mask. Green stones at her throat.',
+        'Thirty-eight, the hostess, wife of the Count, who held the stakes and the wager paper. Tall, handsome and proud; crisp and procedural, and stands rather than sits. A collar of large square green stones at her throat.',
       personality:
         'Proud, capable and quick to act; a hostess who likes to be seen holding things: stakes, papers, opinions. Crisp, and stands on her duty as stakeholder. Tells: she turns haughty and procedural whenever money or her seal comes up, touches the emeralds at her throat, and will not sit down.',
       timeline:
@@ -815,7 +815,7 @@ She does not know who poisoned the mask, what happened at Ca' Balbi after twenty
       name: 'Marcantonio Zanardi',
       role: "The Host's Nephew",
       description:
-        "The host's nephew, twenty-four. A gambler who bet five hundred against her.",
+        "Twenty-four, the host's nephew, a gambler who bet five hundred against her. Slim, restless and flushed, with a lopsided grin and his cravat loosened; talks fast and loud, and laughs at the wrong moments.",
       personality:
         "Vain and quick-tongued, with a gambler's certainty; he would sooner lose with a flourish than be seen to mind. This morning he is aggrieved and loud, and points at the Senator. Tells: he talks fast and too much about his visit, laughs at the wrong moment, and goes suddenly flat when asked where his money came from.",
       timeline:
@@ -860,7 +860,7 @@ He knows nothing of what happened at Ca' Balbi after six, what was said in the g
       name: 'Zanetta',
       role: 'The Maid',
       description:
-        "Lucrezia's maid, twenty-two. Quiet and watchful; she keeps her hands under her apron.",
+        "Twenty-two, Lucrezia's maid. Small and quick, with sharp watchful dark eyes always taking in the room. Quiet, deferential and frightened; says 'sir', answers short, and keeps her hands under her apron.",
       personality:
         "Sharp-eyed, quiet and frightened. She cannot read, so she watches, and she notices everything in a house. Deferential; says 'sir'. Tells: she hides her hands under her apron, turns careful and vague about her master, and breaks faster under suspicion than under kindness.",
       timeline:

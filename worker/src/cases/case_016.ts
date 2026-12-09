@@ -710,7 +710,7 @@ A slave's word counts only under torture. Nicias goes to the question at sunset,
       name: 'Nicias',
       role: 'The Body Slave',
       description:
-        "Felix's body slave and secretary, nineteen, with ink on his fingers.",
+        "Nineteen, Felix's Greek body slave and secretary, born in his house; he keeps his master's accounts. Slight and quick, ink on his fingers. Careful and polite as a slave to a free man, frightened underneath.",
       personality:
         'Clever, proud and frightened, and trying hard not to show it; obedient by long habit. He calls the detective "sir" and answers carefully, as a slave does a free man. Tells: he hesitates before anything about his master\'s papers, speaks bitterly of the freedman, starts sentences about the bath-keeper and does not finish them, and says nothing at all of his own feelings for anyone in the house.',
       timeline:
@@ -755,7 +755,7 @@ He does not know who went in with his master, what Felix whispered to Varro, wha
       name: 'Marcia Hedone',
       role: 'The Bath-Keeper',
       description:
-        "Felix's freedwoman, who keeps the baths from her counter by the street door, missing little.",
+        "Forty-one, Felix's freedwoman, freed fifteen years ago; she keeps the baths under his mortgage and sits at her counter by the street door with the water clock and her tally board. Upright, sharp-eyed, sharp-tongued.",
       personality:
         'Hard-headed, proud of her house and quick to take offence for it; she counts everything and misses little. She answers fast and gives facts, never conclusions. Tells: her stress falls oddly on "between the bell and the half hour", she looks toward the bare nail where her board used to hang, she will not meet the detective\'s eye when asked who was in the changing room, and she bristles at any remark about what she cannot see.',
       timeline:
@@ -798,7 +798,7 @@ She does not know where her son went, what the tablet from the drain says, or wh
       name: 'Publius Cassius Varro',
       role: 'The Rival Candidate',
       description:
-        "Felix's rival, of an old family; once a military tribune in Judaea.",
+        "Forty-five, of an old family of the town, a former military tribune in Judaea; Felix's rival for duumvir and his guest today. Tall and very straight, a soldier's bearing, a gentleman's easy manners.",
       personality:
         'Easy, well-spoken and sure of himself, with an old family\'s contempt for fish-sauce money and freedmen; a soldier who decides fast and does not look back. To him a slave is furniture. Tells: he turns any question about himself to Judaea or his family, says "I\'m a Cassius" when he means "believe me", sneers at the people whose word is put against his, and goes very smooth when money comes up.',
       timeline:
@@ -848,7 +848,7 @@ Slips, one at a time: "I came on foot with one man behind me. My father never we
       name: 'Gnaeus Marcius Januarius',
       role: 'The Freedman',
       description:
-        "Felix's freedman and man of business for thirty years. Watchful eyes, a careful smile.",
+        "Fifty, Felix's freedman and his man of business for thirty years; he carries his patron's name before his own. Small, bald, neat grey beard; watchful eyes, a careful smile, smooth and ingratiating speech.",
       personality:
         'Patient, smooth and ingratiating; he answers readily and defends every word, and he can add. He would rather ask a question than make a claim. Tells: he answers a question about what he saw with "who else would it be?", calls things "a matter between free men", becomes very much the man of business whenever money comes up, and is careful never to name a man of rank.',
       timeline:
@@ -893,7 +893,7 @@ He does not know where the boy was sent, what was in the satchel, or what else w
       name: 'Ferox',
       role: 'The Gladiator',
       description:
-        "Felix's gladiator, fighting in tomorrow's games; the Capuan brand on his right shoulder.",
+        "Twenty-six, a gladiator Felix owns; he fights in tomorrow's games. Big and heavily muscled; the brand of the Capuan school is on his right shoulder, and the town knows his back. Says little. Held with Nicias.",
       personality:
         'Slow, blunt and plain-spoken: a fighter, not a lawyer, who says little and means it. He knows bodies and blades and nothing of paper. Tells: he answers in short flat sentences, shrugs, says "I\'m a slave" when he wants to stop, answers one question too quickly, and talks longer only about fighting.',
       timeline:

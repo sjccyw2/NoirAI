@@ -5,11 +5,11 @@ export const CASE_017: Scenario = {
   title: 'Five Letters',
   era: 'Station K, Farley Park, England, the night of 9 to 10 November 1943',
   difficulty: 'Medium',
-  introText: `Station K, Farley Park, England: the small hours of 10 November 1943. Nobody here may say what their work is, even to the next room.
+  introText: `Station K, Farley Park, England: the small hours of 10 November 1943. Nobody here may say what their work is.
 
-At 3:42 the night runner screamed in the office of Dr. Ambrose Pike, head of Hut 9. He lay over the machine on his desk, struck once on the back of the head. The poker stood in the coals of the corridor stove. Under his right hand, a strip of tape: L I S L E. "He's typed the man's name," said the Squadron Leader. Mr. Lisle was brought back from the main gate under escort.
+At 3:42 the night runner screamed in the office of Dr. Ambrose Pike, head of Hut 9. He lay over the machine on his desk, struck once on the back of the head. The poker stood in the coals of the corridor stove. Under his right hand, a strip of tape: L I S L E. "He's typed the man's name," said the Squadron Leader.
 
-Five were on the night watch: the translator, the duty officer, the runner, a Polish mathematician, the teleprinter operator. Your authority from the Commander covers persons and movements, not how the work is done. At eight he must telephone London and name a man.`,
+Five were on the night watch: the translator, the duty officer, the runner, a Polish mathematician, the teleprinter operator. The Commander's authority covers persons and movements, not how the work is done. At eight he must name a man to London.`,
   commonKnowledge:
     "At 3:42 this morning Leading Wren Hargreaves screamed in Dr. Ambrose Pike's office: Dr. Pike, head of Hut 9, was pitched forward over the machine on his desk, dead of a blow to the back of the head, with the poker standing in the coals of the corridor stove and a strip of tape under his right hand that reads LISLE. The Squadron Leader's report to the Commander says he was struck from behind at his machine some time after five past three and typed his killer's name dying, and that Mr. Lisle was taken at the main gate trying to leave the station; at eight the Commander must telephone London and name a man. Everyone in the hut has signed the Official Secrets Act, and nobody may say what their work is.",
   summary:
@@ -22,20 +22,20 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
     timeOfDeath:
       "Some time after five past three, by the Squadron Leader's report. Hargreaves screamed in his office at 3:42, and the medical officer saw him at four.",
     clues: [
-      'The body. Dr. Pike in his chair, pitched forward, head and left forearm on the keys. His cup on its side by his left elbow; the tea dried to a brown film across the left of the desk, crossed by a darker line that turns a square corner, about three inches each way. His right hand half-curled on the dry side, at the mouth of the machine.',
-      'The strip. Paper tape, torn at both ends: L I S L E. Pinned to the Squadron Leader\'s report, in his hand: "Found under deceased\'s right hand, 0343. R.C." The back of the strip is glossy.',
+      'The body. Dr. Pike in his chair, pitched forward, head and left forearm on the keys. His cup on its side by his left elbow; the tea dried to a brown film across the left of the desk, crossed by a darker line that turns a square corner, about three inches each way. His right hand on the dry side, at the mouth of the machine.',
+      'The strip. Tape torn at both ends: L I S L E. Pinned to the Squadron Leader\'s report, in his hand: "Found under deceased\'s right hand, 0343. R.C." Its back is glossy.',
       'The machine. A keyboard, wheels under a lid, and a small window with a number in it: 0212. Its tape torn off short at the mouth.',
       'Dr. Pike\'s worksheet, headed "Slip 7".\n0188.\nUpper row: Q X A M V K T R B E Z U.\nLower row: W E T T E R V O R H E R.\n0200.\nUpper row: N D R L P O H W S F M K.\nLower row: S A G E B I S K A Y A X.\n0212. Nothing is written under it.',
       'Slip 7. Across the corner, in Dr. Pike\'s hand: "A.P. 0305".',
-      'The corridor stove. The poker standing in the coals; its hook empty. In the ash pan, a curl of charred paper tape ending A Y A X.',
-      'A pink Admiralty signal, in the tray, marked "RECD 0150 E.M."\nPERSONAL FOR PIKE. CONVOY TX 12 ATTACKED 0140/5 BY GROUP ON PATROL LINE GIVEN IN YOUR SIGNAL OF 4 NOV. HMS PELHAM AND FOUR MERCHANT SHIPS LOST. YOUR SIGNAL BEARS TIME OF DECODE 1405 AND WAS RECEIVED HERE 2115. EXPLAIN DELAY.',
-      'The teleprinter room\'s file.\nA signal form. Pinned to it, a sheet in Dr. Pike\'s hand headed "IMMEDIATE", initialled "A.P.", one lower corner stained brown and cockled:\nYOUR 0150/10. DELAY DELIBERATE. USE OF THIS MATERIAL WITHOUT COVER WOULD HAVE COST THE SOURCE. ONE ESCORT AND FOUR SHIPS IS A PRICE I SHOULD PAY AGAIN. PIKE.\nPasted beneath, the operator\'s office copy on tape, the same words, stamped "SENT 0327 E.M."\nThe operator\'s log, each signal by the minute it was finished:\n0221\n0226\n0229\n0238\n0244 tea\n0303\n0309\n0327\n0333\n0339',
-      'Three copies of one decrypt, clipped together, each headed "Trans. J.L.": "copy 1 of 3: signals", "copy 2 of 3: registry", "copy 3 of 3: translator\'s file". One comma is struck out in pencil on copies 1 and 2; on copy 3 it stands, ringed, with a cross in the margin.',
-      'A folder cover, under the three copies: "Discipline: W.R.N.S.: L/Wren B. Hargreaves". Beneath, in pencil: "2 sheets. To D.O. 0800." Empty.',
-      'The night\'s books and statements.\nRegistry door book: "Dr. Wolski in 0255. Out 0335. M.P."\nBombe room run sheet: "Slip 7 out 0304. Runner back 0308. Menu on 0312 B.H./D.T. Stop 0331, checked B.H./D.T. Slip 8 out 0336."\nSwitchboard night sheet:\n0242. Ext. 9D (Duty Officer, Hut 9) to Main Gate. One minute.\n0255. 9D books scrambler call: Air Ministry, Directorate of Postings.\n0302. Connected. 0336. Cleared.\n0304. Main Gate to 9D. Engaged. Told 9D. "Let it wait."\n0315. Main Gate to 9D. Engaged. "Let it wait."\n0327. Main Gate to 9D. Engaged. "Let it wait."\n0337. Main Gate to 9D. One minute.\nMiss Pym: "Quarter past three I made up the stove, burnt the Doctor\'s waste and hung the poker on its hook. His door was ajar; he was at his machine, working. Half past two, raised voices from his end; no words. The teleprinter stopped a little before ten past three. Quiet a long while, but for a short rattle. Started properly before half past."\nThe gate book is not here: the Squadron Leader has it in his safe.',
+      'The corridor stove. Poker in the coals; hook empty. In the ash pan, a curl of charred tape ending A Y A X.',
+      'Pink Admiralty signal in the tray, marked "RECD 0150 E.M."\nCONVOY TX 12 ATTACKED 0140/5 BY GROUP ON PATROL LINE GIVEN IN YOUR SIGNAL OF 4 NOV. HMS PELHAM AND FOUR MERCHANT SHIPS LOST. YOUR SIGNAL BEARS TIME OF DECODE 1405 AND WAS RECEIVED HERE 2115. EXPLAIN DELAY.',
+      'The teleprinter room\'s file. Pinned to a signal form, a sheet in Dr. Pike\'s hand headed "IMMEDIATE", initialled "A.P.", one lower corner stained brown and cockled:\nYOUR 0150/10. DELAY DELIBERATE. USE OF THIS MATERIAL WITHOUT COVER WOULD HAVE COST THE SOURCE. ONE ESCORT AND FOUR SHIPS IS A PRICE I SHOULD PAY AGAIN. PIKE.\nPasted beneath, the operator\'s tape copy, stamped "SENT 0327 E.M."\nThe operator\'s log:\n0226\n0229\n0238\n0244 tea\n0303\n0309\n0327\n0333\n0339',
+      'Three copies of one decrypt, each headed "Trans. J.L.": copy 1 for signals, copy 2 for the registry, copy 3 the translator\'s file. A comma struck out in pencil on copies 1 and 2; on copy 3 it stands, ringed, a cross in the margin.',
+      'A folder cover under the copies: "Discipline: W.R.N.S.: L/Wren B. Hargreaves". Beneath, in pencil: "2 sheets. To D.O. 0800." Empty.',
+      'The night\'s books and statements.\nRegistry door book: "Dr. Wolski in 0255. Out 0335. M.P."\nBombe room run sheet: "Slip 7 out 0304. Runner back 0308. Menu on 0312 B.H./D.T. Stop 0331, checked B.H./D.T. Slip 8 out 0336."\nSwitchboard night sheet:\n0242. 9D (Duty Officer) to Main Gate. One minute.\n0255. 9D books scrambler call: Air Ministry, Directorate of Postings.\n0302. Connected. 0336. Cleared.\n0304. Main Gate to 9D. Engaged. Told 9D. "Let it wait."\n0315. Main Gate to 9D. Engaged. "Let it wait."\n0327. Main Gate to 9D. Engaged. "Let it wait."\n0337. Main Gate to 9D. One minute.\nMiss Pym: "Quarter past three I made up the stove, burnt the Doctor\'s waste and hung the poker on its hook. His door was ajar; he was at his machine, working. Half past two, raised voices from his end; no words. The teleprinter stopped a little before ten past three. Quiet a long while, but for a short rattle. Started properly before half past."\nThe gate book is not here: the Squadron Leader has it in his safe.',
     ],
     backgroundStory:
-      "Station K, Farley Park, England; Hut 9, the night watch, which runs from midnight to eight, in the small hours of Wednesday 10 November 1943. Everyone has signed the Official Secrets Act: nobody may say what their work is, even to the next room of the same hut, and people know their own table and little else. Every clock on the station is set by the time signal at midnight; the hut clock hangs in the corridor. The records: the guard corporal at the main gate keeps a gate book; the switchboard in the main house logs every call; the registry clerk keeps a door book of who comes in and who goes out; the Bombe room keeps a run sheet, initialled by both Wrens on duty; the teleprinter operator logs every signal received and sent, by the minute it was finished, and when she is at her machine it is seldom quiet: a signal every few minutes. Hut 9 is a wooden hut with one corridor. From the door at the south end, going north: the Duty Officer's room; the watch room; the cipher room, which is locked at night; the registry; the teleprinter room; and at the north end Dr. Pike's office. A coke stove stands in the corridor at the north end, between the teleprinter-room door and Dr. Pike's door, with its poker on a hook beside it. Miss Pym makes it up at a quarter past every hour, and nobody else is to touch it; on the same round she burns the secret waste from Dr. Pike's basket. The partitions are matchboard and sound carries from one room to the next; the duty room alone is lined with fibreboard, for the scrambler telephone. The hut door has a spring lock: at night it opens from inside, or with one of two keys, the Duty Officer's and the Bombe runner's; anyone else rings the bell and the Duty Officer lets them in. The windows are blacked out and screwed shut. The Bombe room is a brick building across the yard, one minute's walk from the hut door; all night the runner carries result slips from it to Dr. Pike's desk, and he writes his initials and the time on each. The main gate is half a mile down the drive, ten minutes on foot in the blackout, and nobody leaves the station except past the guard. The canteen is across the yard; the night staff may take a quarter of an hour's tea break there, and Miss Pym keeps a kettle in the registry. The machine on Dr. Pike's desk has a keyboard, wheels under a lid, and a paper tape that comes out at its right-hand side; Dr. Pike works at it all night, between the runner's slips; only he and Dr. Wolski use it, and what it does is not discussed. The teleprinter in the teleprinter room carries the hut's signals to the Admiralty and brings the Admiralty's back; the room is locked whenever the operator goes to her tea, and there is one key at night, which she carries. The people: Dr. Ambrose Pike, 49, the dead man, a Cambridge mathematician and head of Hut 9; Miss Enid Marlowe, 27, the night teleprinter operator, a civilian, two years in the hut; Mr. Julian Lisle, 31, a German scholar from Cambridge, the hut's translator on the night watch, whose desk is in the watch room and who lodges in the village; Squadron Leader Rupert Carrington, 38, the hut's duty and security officer; Leading Wren Betty Hargreaves, 22, a Bombe operator and the night runner; Dr. Tadeusz Wolski, 44, a Polish mathematician, whose desk is in the watch room. Others, not suspects: Miss Muriel Pym, 58, the registry clerk; Wren Doris Tate, Hargreaves's partner in the Bombe room; Corporal Hobbs and the sentry at the main gate. The night as all of them know it: the watch began at midnight, Dr. Pike in his office, Miss Marlowe in the teleprinter room, Miss Pym in the registry, Mr. Lisle and Dr. Wolski in the watch room, the Squadron Leader in the duty room, and Hargreaves coming and going with slips. From two o'clock on, the hut bell rang once: at three, Miss Marlowe back from her tea, let in by the Squadron Leader. At 3:42 Hargreaves screamed in Dr. Pike's office; Miss Marlowe, Dr. Wolski and Miss Pym came to the door, and the Squadron Leader a minute later. Dr. Pike was in his chair, pitched forward over the machine, his head and left forearm on the keys, dead of a blow to the back of the head. His cup lay on its side by his left elbow and the tea had run across that side of the desk. His right hand lay on the desk at the mouth of the machine, and under the fingers was a strip of tape. The poker was not on its hook: it was standing in the coals of the corridor stove, and the stove door was ajar. The Squadron Leader read the strip aloud, \"Lisle. He's typed the man's name,\" took it up from under the fingers and kept it; it is now pinned to the head of his written report, which the Commander has had put back in Dr. Pike's office with the night's books. Hargreaves said, \"He was alive at five past three, sir. He signed my slip.\" The Squadron Leader said, \"You're upset, Hargreaves. Sit down.\" Mr. Lisle was not in the hut; at 3:52 he was brought back from the main gate under escort, and he is held in the duty room. The medical officer came at four and the Commander a quarter of an hour later; the security sergeant took statements from Miss Pym and Wren Tate and collected the night's books. The Squadron Leader's report to the Commander, known to all: Dr. Pike was struck from behind at his machine some time after five past three; dying, he typed his killer's name; the strip under his hand reads LISLE; Mr. Lisle was taken at the main gate trying to leave the station. The Commander must telephone London at eight o'clock and name a man. Before he does, he has asked a detective to speak to each of the five. The detective carries the Commander's written authority: every question about persons and movements is to be answered. It does not cover how the work is done.",
+      "Station K, Farley Park, England; Hut 9, the night watch, which runs from midnight to eight, in the small hours of Wednesday 10 November 1943. Everyone has signed the Official Secrets Act: nobody may say what their work is, even to the next room of the same hut, and people know their own table and little else. Every clock on the station is set by the time signal at midnight; the hut clock hangs in the corridor. The records: the guard corporal at the main gate keeps a gate book; the switchboard in the main house logs every call; the registry clerk keeps a door book of who comes in and who goes out; the Bombe room keeps a run sheet, initialled by both Wrens on duty; the teleprinter operator logs every signal received and sent, by the minute it was finished, and when she is at her machine it is seldom quiet: a signal every few minutes. Hut 9 is a wooden hut with one corridor. From the door at the south end, going north: the Duty Officer's room; the watch room; the cipher room, which is locked at night; the registry; the teleprinter room; and at the north end Dr. Pike's office. A coke stove stands in the corridor at the north end, between the teleprinter-room door and Dr. Pike's door, with its poker on a hook beside it. Miss Pym makes it up at a quarter past every hour, and nobody else is to touch it; on the same round she burns the secret waste from Dr. Pike's basket. Dr. Pike keeps his door ajar for the runner, and his waste basket just inside it. On his desk everything he works with lies to the right of the machine or in the tray at the back; on the left he keeps only his cup. The partitions are matchboard and sound carries from one room to the next; the duty room alone is lined with fibreboard, for the scrambler telephone. The hut door has a spring lock: at night it opens from inside, or with one of two keys, the Duty Officer's and the Bombe runner's; anyone else rings the bell and the Duty Officer lets them in. The windows are blacked out and screwed shut. The Bombe room is a brick building across the yard, one minute's walk from the hut door; all night the runner carries result slips from it to Dr. Pike's desk, and he writes his initials and the time on each. The main gate is half a mile down the drive, ten minutes on foot in the blackout, and nobody leaves the station except past the guard. The canteen is across the yard; the night staff may take a quarter of an hour's tea break there, and Miss Pym keeps a kettle in the registry. The machine on Dr. Pike's desk has a keyboard, wheels under a lid, and a paper tape that comes out at its right-hand side; Dr. Pike works at it all night, between the runner's slips; only he and Dr. Wolski use it, and what it does is not discussed. The teleprinter in the teleprinter room carries the hut's signals to the Admiralty and brings the Admiralty's back; the room is locked whenever the operator goes to her tea, and there is one key at night, which she carries. The people: Dr. Ambrose Pike, 49, the dead man, a Cambridge mathematician and head of Hut 9; Miss Enid Marlowe, 27, the night teleprinter operator, a civilian, two years in the hut; Mr. Julian Lisle, 31, a German scholar from Cambridge, the hut's translator on the night watch, whose desk is in the watch room and who lodges in the village; Squadron Leader Rupert Carrington, 38, the hut's duty and security officer; Leading Wren Betty Hargreaves, 22, a Bombe operator and the night runner; Dr. Tadeusz Wolski, 44, a Polish mathematician, whose desk is in the watch room. Others, not suspects: Miss Muriel Pym, 58, the registry clerk; Wren Doris Tate, Hargreaves's partner in the Bombe room; Corporal Hobbs and the sentry at the main gate. The night as all of them know it: the watch began at midnight, Dr. Pike in his office, Miss Marlowe in the teleprinter room, Miss Pym in the registry, Mr. Lisle and Dr. Wolski in the watch room, the Squadron Leader in the duty room, and Hargreaves coming and going with slips. From two o'clock on, the hut bell rang once: at three, Miss Marlowe back from her tea, let in by the Squadron Leader. At 3:42 Hargreaves screamed in Dr. Pike's office; Miss Marlowe, Dr. Wolski and Miss Pym came to the door, and the Squadron Leader a minute later. Dr. Pike was in his chair, pitched forward over the machine, his head and left forearm on the keys, dead of a blow to the back of the head. His cup lay on its side by his left elbow and the tea had run across that side of the desk. His right hand lay on the desk at the mouth of the machine, and under the fingers was a strip of tape. The poker was not on its hook: it was standing in the coals of the corridor stove, and the stove door was ajar. The Squadron Leader read the strip aloud, \"Lisle. He's typed the man's name,\" took it up from under the fingers and kept it; it is now pinned to the head of his written report, which the Commander has had put back in Dr. Pike's office with the night's books. Hargreaves said, \"He was alive at five past three, sir. He signed my slip.\" The Squadron Leader said, \"You're upset, Hargreaves. Sit down.\" Mr. Lisle was not in the hut; at 3:52 he was brought back from the main gate under escort, and he is held in the duty room. The medical officer came at four and found him not long dead, of one blow to the base of the skull; whether he could have moved a hand after it, he could not say. The Commander came a quarter of an hour later; the security sergeant took statements from Miss Pym and Wren Tate and collected the night's books. Wren Tate's statement: Hargreaves went across with slip 7 at 3:04 and was back at 3:08; they put a menu on together at 3:12 and checked a stop together at 3:31; Hargreaves took slip 8 across at 3:36; Tate did not leave the Bombe room. The Squadron Leader's report to the Commander, known to all: Dr. Pike was struck from behind at his machine some time after five past three; dying, he typed his killer's name; the strip under his hand reads LISLE; Mr. Lisle was taken at the main gate trying to leave the station. The Commander must telephone London at eight o'clock and name a man. Before he does, he has asked a detective to speak to each of the five. The detective carries the Commander's written authority: every question about persons and movements is to be answered. It does not cover how the work is done.",
   },
   crimeSceneUrl: 'https://sjccyw.github.io/Mystery-Game/Case17/Crimescene.png',
   killerId: 's_005',
@@ -87,14 +87,14 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
     hspan: 360,
     vspan: 180,
     start: { yaw: 8, pitch: -24 },
-    greeting: "Dr. Pike's office, boss, at the north end of Hut 9, with the stove just through the open door. The night's papers are on the side table. Look around, or ask me.",
+    greeting: "Dr. Pike's office, boss, north end of Hut 9; the stove's just outside the door. The night's papers are on the side table.",
     hotspots: [
       {
         clue: 0,
         yaw: -22,
         pitch: -10,
         label: 'Dr. Pike at his desk',
-        line: "Dr. Pike, boss, pitched over his machine, head and left forearm on the keys. One blow to the base of the skull. His cup's on its side by his left elbow; the tea's dried brown across that side, with a darker square-cornered line in it.",
+        line: "Dr. Pike, boss, pitched over his machine. His cup's on its side by his left elbow, the tea dried across the desk.",
         photo: 'scene/clue-1.png',
       },
       {
@@ -102,7 +102,7 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
         yaw: -76,
         pitch: -7,
         label: "Squadron Leader's report",
-        line: "The strip, boss, pinned to the head of the Squadron Leader's report. Paper tape, torn at both ends, five letters: L I S L E. Found face up under his right fingertips. Under it: 'Found under deceased's right hand, 0343. R.C.' The back is glossy.",
+        line: "The strip, boss, on the Squadron Leader's report: L I S L E, from under his right hand. The back's glossy.",
         photo: 'scene/clue-2.png',
       },
       {
@@ -110,7 +110,7 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
         yaw: 6,
         pitch: -4,
         label: 'The machine',
-        line: 'His machine, boss: a keyboard, wheels under a lid, and a small window with a number in it, 0212. Its paper tape has been torn off short at the mouth, on the right-hand side. The waste basket just inside the door is empty.',
+        line: "His machine, boss. The little window reads 0212, and its tape's been torn off short at the mouth.",
         photo: 'scene/clue-3.png',
       },
       {
@@ -118,7 +118,7 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
         yaw: 36,
         pitch: -20,
         label: 'Worksheet',
-        line: "Dr. Pike's worksheet, boss, on the desk to the right of the machine. It's headed 'Slip 7', with numbered lines and two rows of letters to each. It's in the case file to read through.",
+        line: "Dr. Pike's worksheet, boss, headed 'Slip 7'. It's in the case file to read through.",
         photo: 'scene/clue-4.png',
         unread: true,
       },
@@ -127,7 +127,7 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
         yaw: 85,
         pitch: -5,
         label: 'Corridor stove',
-        line: 'The corridor stove, boss, through the open door. The poker is standing in the coals, and its hook on the wall is empty. In the ash pan, a curl of charred paper tape; the last letters can still be read: A Y A X.',
+        line: 'The stove, boss: poker in the coals, hook empty; charred tape in the ash pan, ending A Y A X.',
         photo: 'scene/clue-6.png',
       },
       {
@@ -135,7 +135,7 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
         yaw: 26,
         pitch: -6,
         label: 'Pink paper in the tray',
-        line: "A signal from the Admiralty, boss, on pink paper, in the tray at the back of the desk. It's in the case file to read through.",
+        line: "A signal from the Admiralty, boss, on pink paper in the tray. It's in the case file to read through.",
         photo: 'scene/clue-7.png',
         unread: true,
       },
@@ -144,7 +144,7 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
         yaw: -101,
         pitch: -11,
         label: "Teleprinter room's file",
-        line: "The teleprinter room's file for the night, boss, laid on the side table: a signal form on top, and the operator's log. It's in the case file to read through.",
+        line: "The teleprinter room's file, boss: a signal form and the operator's log. It's in the case file to read through.",
         photo: 'scene/clue-8.png',
         unread: true,
       },
@@ -153,7 +153,7 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
         yaw: 56,
         pitch: -18,
         label: 'Clipped papers',
-        line: "Three copies of one decrypt, boss, clipped together, each headed 'Trans. J.L.': signals, registry, translator's file. Word for word the same but one comma: struck out in pencil on copies 1 and 2; on copy 3 ringed, with a cross in the margin.",
+        line: "Three copies of one decrypt, boss, 'Trans. J.L.'. A comma struck out on the first two, ringed on the third.",
         photo: 'scene/clue-9.png',
       },
       {
@@ -161,17 +161,17 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
         yaw: -136,
         pitch: -17,
         label: "Night's books and statements",
-        line: "The night's books and statements, boss, collected by the security sergeant and laid on the side table: the registry door book, the Bombe room run sheet, the switchboard's night sheet, and Miss Pym's and Wren Tate's statements. It's in the case file to read through.",
+        line: "The night's books, boss, collected by the security sergeant. They're in the case file to read through.",
         photo: 'scene/clue-11.png',
         unread: true,
       },
     ],
     extras: [
       { name: 'The desk and the chair', detail: "A plain wooden desk with the machine in the middle of it, and Dr. Pike still in his chair. Apart from what's on the desk and Dr. Pike himself, nothing about them that helps." },
-      { name: 'The left side of the desk', detail: "His cup on its side by his left elbow and the tea dried across that side of the desk: that's part of Dr. Pike, boss, as I told you. Nothing else lies on that side." },
+      { name: 'The left side of the desk', detail: "His cup on its side by his left elbow, and the tea dried to a brown film across that side, with a darker line in it that turns a square corner. Nothing else lies on that side." },
       { name: 'The rest of the right side of the desk', detail: "Besides the worksheet and the clipped papers there's a result slip beside the worksheet and a folder under the clipped papers. Both are logged in the case file for you to read, boss." },
       { name: 'The tray', detail: 'A wire tray at the back of the desk. Apart from the pink signal, nothing in it that helps.' },
-      { name: 'The waste basket', detail: "Dr. Pike's waste basket, just inside the door. Empty." },
+      { name: 'The waste basket', detail: "Dr. Pike's waste basket, just inside the door. Empty: Miss Pym burns what's in it every hour." },
       { name: 'The side table', detail: "A plain trestle table along the left wall, with a chair pushed under it, where the Squadron Leader's report, the teleprinter room's file and the night's books have been laid out for you. Apart from those, nothing on it that helps." },
       { name: 'The window', detail: 'One window, blacked out and screwed shut, as every window in the hut is at night. Nothing about it that helps.' },
       { name: 'The door and the corridor', detail: "The office door stands open onto the corridor. Just outside is the stove, with the empty hook on the wall beside it where the poker hangs; next along is the teleprinter-room door, and the corridor runs on south to the hut door. Nothing more out there that helps." },
@@ -767,7 +767,7 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
       name: 'Julian Lisle',
       role: 'The Translator',
       description:
-        "The hut's translator, a German scholar from Cambridge; stopped at the main gate, held since in the duty room.",
+        "Thirty-one, a German scholar from Cambridge and the hut's translator under Dr. Pike; his desk is in the watch room. Clever and ironic, with a scholar's stoop, short of breath when upset. Held in the duty room since the gate.",
       personality:
         'Clever, ironic and articulate, and badly frightened under it; asthmatic, his breath short when he is upset. He answers fluently and a little too readily, and argues like a scholar. Tells: he says "Ambrose" for Pike once and corrects himself to "Dr. Pike", answers questions about the quarrel with a joke about commas, and goes stiff and formal whenever the machine or the work comes up.',
       timeline:
@@ -808,7 +808,7 @@ He does not know what Pike said in the duty room, where anyone was after 02:53, 
       name: 'Squadron Leader Rupert Carrington',
       role: 'The Duty Officer',
       description:
-        "The hut's RAF duty and security officer, whose room is by the hut door. He read the strip aloud.",
+        "Thirty-eight, a regular RAF officer and the hut's duty and security officer, whose room is by the hut door; Dr. Pike thought him a doorman. Upright and brisk, speaks in short clipped sentences, taps a pencil against his teeth.",
       personality:
         'Brisk, vain and not clever; careful of his career, and he sees what suits him. Quick to decide and fond of a tidy report; he dislikes clever civilians. Tells: he answers in short, clipped sentences and says "That\'s all you need" when he wants a subject closed, grabs the first excuse to hand, and grows stiff and exact when cornered.',
       timeline:
@@ -854,7 +854,7 @@ Slips, one at a time: "Kept it in my pocket-book till I'd a sheet to put it on. 
       name: 'Leading Wren Betty Hargreaves',
       role: 'The Runner',
       description:
-        "Leading Wren, twenty-two: the night runner between the Bombe room and Dr. Pike's desk. She found him.",
+        "Twenty-two, a Leading Wren: a Bombe operator and the night runner who carried Dr. Pike his result slips. She found him. Quick and warm, says \"sir\" to everyone, runs on when nervous, then catches herself.",
       personality:
         'Warm, quick and chatty; she talks before she thinks and runs on when she is nervous, then catches herself. Tells: she says "sir" to everyone, goes quiet and formal at any question about the work or about Dr. Pike\'s desk, answers "No, sir" too quickly when asked whether he ever had cause to complain of her, and keeps a hand near her tunic.',
       timeline:
@@ -899,7 +899,7 @@ She draws no conclusion from the chair, the stove, the tape or the strip, and ac
       name: 'Dr. Tadeusz Wolski',
       role: 'The Polish Mathematician',
       description:
-        "A Polish mathematician of the watch room, grave and exact. Only he and Dr. Pike work that machine.",
+        "Forty-four, a Polish mathematician in the watch room, kept by Dr. Pike to Army and air work; only he and Pike use that machine. Grave, dry and exact; courteous to all, gives times to the minute.",
       personality:
         'Proud, dry and exact; courteous to everyone and close to no one. He counts things without meaning to and answers precisely what he is asked, never the next thing. Tells: he gives times to the minute in words, smokes more when a question comes near what he reads, and retreats into "I may not discuss that" with relief.',
       timeline:
@@ -954,7 +954,7 @@ He knows nothing of brothers, convoys, the Admiralty's signals, the report on th
       name: 'Miss Enid Marlowe',
       role: 'The Teleprinter Operator',
       description:
-        "The night teleprinter operator, a civilian, two years in Hut 9: quiet, exact and well thought of.",
+        "Twenty-seven, the night teleprinter operator, a Post Office-trained civilian, two years in Hut 9; her room is next to Dr. Pike's office and she sent his signals. Quiet, composed, exact; answers in short, correct sentences.",
       personality:
         'Quiet, composed and exact; she answers precisely what she is asked and no more, in short, correct sentences, and never raises her voice. Tells: she says "One does" to close a subject, keeps her hands very still, and goes even quieter and more formal, not less, when a question comes close.',
       timeline:
@@ -1070,8 +1070,8 @@ THE TWO PROOFS (both are needed; neither is enough alone)
    - Alive at 03:15, poker on its hook (Pym in 11; Wolski heard the scuttle).
    - At 03:05 the cup stood half full at his left elbow and the desk was dry (Betty once open); it lies on its side
      by his left elbow: it went over when he fell (1).
-   - The sheet's corner is stained brown, about three inches each edge (8), and the dried tea on the desk has a
-     line in it with a square corner, about three inches each way; nothing else lay on that side (1).
+   - The sheet's lower corner is stained brown and cockled (8), and the dried tea on the desk has a line in it
+     with a square corner, about three inches each way (1); nothing else lay on that side (backgroundStory, extras).
    - The sheet was clean and dry in the runner's hand (Betty once open), was in Miss Marlowe's hands from 03:06,
      and went from her room at 03:27 (8). So it lay on his desk when he fell and was taken up afterwards, by the
      one person who had it, who says neither she nor it left her room.

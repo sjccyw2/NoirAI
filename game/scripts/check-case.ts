@@ -165,7 +165,7 @@ else {
   // in any case: say so here, where the line is named.
   const sent = JSON.stringify(CASES.map((k) => [
     k.title, k.summary, k.tags, k.introText, k.crimeScene.victimName, k.crimeScene.causeOfDeath, k.crimeScene.location,
-    k.crimeScene.timeOfDeath, k.crimeScene.clues, k.suspects.map((s) => [s.name, s.role, s.description]),
+    k.crimeScene.timeOfDeath, k.crimeScene.clues, k.suspects.map((s) => [s.name, s.role]),
     k.opening ?? [], scenesOf(k), k.host ? [k.host.name, k.host.role] : [],
   ]));
   for (const [i, p] of panels.entries()) {
