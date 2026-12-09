@@ -121,6 +121,9 @@ Export `CASE_0NN: Scenario`. Field by field:
     most 22 characters), a `place` (how Conan says where they are: "the ballroom of Ca' Zanardi"),
     a `still` (`Crimescene.png` for the first, a second photograph for the other), its own
     `panorama` (`scene/panorama.png`, `scene2/panorama.png`), greeting, hotspots and extras.
+    A hotspot for a long paper (a register, a log) that the player must read for themselves
+    carries `unread: true`: Conan is then told only its `line`, which says what the paper is and
+    that it is in the case file, and is not given its text, so he cannot read out an entry.
     Exhibits that are not things in a room (a report that exists only on paper can still be a
     sheet on a table) may be left without a hotspot: the case file lists them all.
   - `finale`: four to six panels named `finale/<five random lowercase letters and digits>-<n>.png`

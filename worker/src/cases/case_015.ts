@@ -138,6 +138,7 @@ At twenty past two the night steward, seeing his light still on, went into his c
         label: 'Bar register',
         line: "The bar register for the night, boss: everyone through the air-lock door and every drink, in ink, in the order Lindner wrote them, with a line ruled across the page partway down. It's in the case file to read through.",
         photo: 'scene/clue-8.png',
+        unread: true,
       },
       {
         clue: 8,
@@ -146,6 +147,7 @@ At twenty past two the night steward, seeing his light still on, went into his c
         label: "Night steward's sheet",
         line: "The night steward's sheet, boss: his rounds of the deck and the bells he answered, in the order he wrote them. It's in the case file to read through.",
         photo: 'scene/clue-9.png',
+        unread: true,
       },
       {
         clue: 11,
@@ -154,6 +156,7 @@ At twenty past two the night steward, seeing his light still on, went into his c
         label: "Herr Vogt's summary",
         line: "Herr Vogt's summary, boss, written for you, about the watch and the five. It's in the case file to read through.",
         photo: 'scene/clue-12.png',
+        unread: true,
       },
     ],
     extras: [
@@ -800,7 +803,7 @@ She does not know when he died, anything about his watch, any telegram, or what 
       personality:
         'Precise, nervous and scrupulous: he gives data, not theories, and tells things in order by his clock. Noise and pressure make his head worse. Tells: he holds his glass in both hands, takes off his spectacles when he gives in, and becomes very formal ("sir") when the sample case or his contract comes up.',
       timeline:
-        "Says he will tell it in order by his travelling clock, because that is what he looked at. From eleven he sat in the lounge while Mr. Brandt talked; at midnight he went to his cabin, No. 12, next to Brandt's, where the walls are cloth. Brandt came in about a quarter past and moved about, coughing, alone. About one, a woman's voice next door, angry, and Brandt laughing; he could not make out the words. Then someone began on the piano in the lounge and did not stop. At 1:33 he rang. A minute later someone knocked next door, a low voice, man or woman he cannot say, and Brandt let them in. Huber, the night steward, came at 1:35 and mixed him a powder; Brandt was talking, very pleased with himself, and Huber said, 'He has company.' At 1:40 Brandt's voice stopped in the middle of a sentence; then a heavy fall and a sharp crack, and he looked at his clock: twenty to two. Huber went and knocked, 'Mr. Brandt? Shall I take the glass, sir?', and nobody answered; he took his tray and left at 1:42. About 1:45 the door of No. 11 opened and closed, softly, then nothing; he thought the visitor had gone and all was well, took the powder and lay down. About five past two the steward knocked there again and pushed a paper in. Later he went down for the Captain's toast and stayed until the party ended.",
+        "Says he will tell it in order by his travelling clock, because that is what he looked at. From eleven he sat in the lounge while Mr. Brandt talked; at midnight he went to his cabin, No. 12, next to Brandt's, where the walls are cloth. Brandt came in about a quarter past and moved about, coughing, alone. About one, a woman's voice next door, angry, and Brandt laughing; he could not make out the words. Then someone began on the piano in the lounge and did not stop. At 1:33 he rang. A minute later someone knocked next door, a low voice, man or woman he cannot say, and Brandt let them in. Huber, the night steward, came at 1:35 and mixed him a powder; Brandt was talking, very pleased with himself, and Huber said, 'He has company.' At 1:40 Brandt's voice stopped in the middle of a sentence; then a heavy fall and a sharp crack, and he looked at his clock: twenty to two. Huber went and knocked, 'Mr. Brandt? Shall I take the glass, sir?', and nobody answered; he took his tray and left at 1:42. About 1:45 the door of No. 11 opened and closed, softly, then nothing; he thought the visitor had gone and all was well, took the powder and lay down. About five past two the steward knocked there again and pushed a paper into the door. Later he went down for the Captain's toast and stayed until the party ended.",
       motive:
         "The light alloy that is his life's work belongs by contract to Brandt, who was taking it to Rio to sell the licence and leave Roth his salary and his fare home. He has the cabin next door.",
       secret:
@@ -812,7 +815,7 @@ She does not know when he died, anything about his watch, any telegram, or what 
       postGameReveal:
         "Dr. Roth is innocent. He took his own drawings from Brandt's sample case at half past eleven with a key he had kept, and he kept back that Brandt had told him Miss Hale was Frank Halloran's daughter. Everything he heard through the wall was true, by a clock he had not put back: the night steward was in his cabin when Brandt fell.",
       secretKeywords: ['folder', 'drawings', 'key', 'sample case', 'inventory', 'portfolio', 'Halloran', 'half past eleven'],
-      playbook: `He tells his night at once, in order, by his travelling clock, and says at once that the steward was with him when the fall came: that is true and it is his protection. He gives each time exactly as his clock had it (about one the woman; 1:33 the bell; about 1:34 the knock; 1:35 Huber; 1:40 the fall and the crack; 1:42 Huber goes; about 1:45 the door; about two the piano stops; about 2:05 the knock and the paper; 2:25 he went down) and never puts them into any other clock. Nobody has told him when Brandt died or anything about a watch, so to him there is no puzzle and he draws no conclusion about the clocks.
+      playbook: `He tells his night at once, in order, by his travelling clock, and says at once that the steward was with him when the fall came: that is true and it is his protection. He gives each time exactly as his clock had it (about one the woman; 1:33 the bell; about 1:34 the knock; 1:35 Huber; 1:40 the fall and the crack; 1:42 Huber goes; about 1:45 the door; about two the piano stops; about 2:05 the knock and a paper wedged into the door at the latch, never "under the door"; 2:25 he went down) and never puts them into any other clock. Nobody has told him when Brandt died or anything about a watch, so to him there is no puzzle and he draws no conclusion about the clocks.
 Put to him that the register has him in the bar at twenty to two, or that his times do not fit the book, in any words: "Both are true. I was in my cabin at twenty to two by my clock, and in the bar at twenty to two by the bar clock. I had not put my clock back." When he went down: "Twenty-five past two by my clock. The bar clock said twenty-five past one." His clock: twenty years old, in a leather case, keeps good time; he put it back when he was sent to his cabin at about twenty past two. "The steward saw it at twenty to two; he was standing beside it when I looked." If told of a watch stopped at 1:40, he says only that his clock said twenty to two when he heard the fall, and goes no further.
 What he lies about, and his words:
 - The lounge: "No. I sat and listened to him until midnight."
@@ -910,7 +913,7 @@ Her answers, word for word:
 - The clocks: "That they went back. The steward called it in the corridor, the piano stopped, and I went down." Ever spoken to the bar steward about the clocks, or "So we get that hour twice?" put to her: "I may have. I talk to everybody; it's my trade."
 - Heard anything, a knock, a fall: "The piano. The steward calling the hour. You hear everything through those walls and attend to nothing, or you'd never sleep."
 - Who would want him dead: the Brandts kept separate cabins and hardly spoke in three days; Dr. Roth looked at Brandt "like a man who's being robbed and has to smile about it". The bar steward, only if asked: "I saw some business over a round on the second night. I didn't follow it. He's a good barman."
-- Her watch: she holds out her wrist without comment; it is an hour fast. Her gloves: "In my cabin. Why?"
+- Her watch, if asked to see it: she holds out her wrist and says only, "There. Still on yesterday's time; I haven't put it back." It is an hour fast. Her gloves: "In my cabin. Why?"
 - The radiogram alone: "It doesn't say who the daughter is, does it? Why show it to me?" The dinner lines alone: as above.
 Her secret breaks only on either of these, in any words: the radiogram naming Frank Halloran's daughter put to her together with Brandt's dinner lines (her father's eyes, or the telegram he was expecting about her), whether in one question or one after the other in this conversation; or Dr. Roth's account that Brandt told him she is Frank Halloran's daughter. On the radiogram and the lines she says, "No first name, no age; but with his dinner lines beside it there is no point pretending"; on Dr. Roth's account she begins at once. Either way, in that same answer, all of it, from "My name is Dorothy Halloran" to "Go and ask him."
 After her secret is out every staged answer about the killing still stands, word for word: in her cabin, No. 9, writing, alone, before the clocks went back; in the writing room only after dinner, for her notebook; she heard only the piano and the steward calling the hour, no knock and no fall; she asked the time because her watch was fast; she was never in No. 11 last night; she knows nothing of a watch; she may have talked about the clocks. On the knife, the writing room, No. 11 or the watch: "I've told you who I am. I haven't told you I killed him, because I didn't."

@@ -450,11 +450,15 @@ function elsewhere(scenario: Scenario, at: number): string {
  * is no solution in it to give away. What can still go wrong is invention,
  * which is why the list is closed. `tag` labels each exhibit for the reader.
  */
+/** What Conan is told of a paper the detective reads for themselves (Hotspot.unread). */
+const UNREAD =
+  'a long paper that the boss reads for themselves in the case file. You have not read it through, and its entries are not in front of you. Say what it is, as below, and nothing of what it says: never read out, quote, count, sum up or pick out an entry, a time or a name from it, whatever the boss asks. If they ask what it says, tell them it is in the case file to read through.';
+
 function sceneInventory(scenario: Scenario, at: number, tag: (clue: number, position: number) => string): string {
   const c = scenario.crimeScene;
   const all = scenesOf(scenario);
   const exhibits = sceneExhibits(scenario, at)
-    .map((h, i) => `${tag(h.clue, i)} ${h.label}. What it is: ${c.clues[h.clue]} How you put it: "${h.line}"`)
+    .map((h, i) => `${tag(h.clue, i)} ${h.label}. What it is: ${h.unread ? UNREAD : c.clues[h.clue]} How you put it: "${h.line}"`)
     .join('\n');
   const extras = (all[at]?.extras ?? []).map((e) => `- ${e.name}: ${e.detail}`).join('\n');
   const people = scenario.suspects.map((s) => `${s.name} (${s.role.replace(/^The /, 'the ')})`).join('; ');

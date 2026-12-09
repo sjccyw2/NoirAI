@@ -37,6 +37,7 @@ The player stands in the middle of the crime scene, looks around, and taps marke
 - One hotspot per exhibit, at most nine. `clue` is the index into `crimeScene.clues`. Each needs something to tap on in the room.
   - A physical exhibit is itself.
   - A report, a log or a witness's account needs a carrier that belongs in the room: a sheet of paper on the desk, a screen, a constable or guard at the door who tells Conan. Case 1 does this for the surgeon's report and the corridor guard.
+  - A long paper the detective must read for themselves (a register, a log) gets `unread: true` on its hotspot: Conan says what it is and sends the detective to the case file, and its text is kept out of his instructions at the scene.
   - If a case has more than nine exhibits, or one has no sensible carrier, leave it without a hotspot. The case file lists it as logged for the detective.
 - `line` is what Conan says, word for word. It carries that exhibit's facts, all of them, and nothing else: no theory, no hint at who. He is warm and quick and calls the detective "boss" (use the form of address the case's own language would). At most 45 words (110 Chinese characters).
 - `label` is the marker's name: at most 32 characters (14 in Chinese). It must not give away more than a glance would ("Crumpled paper", not "IOU from the gaming club").

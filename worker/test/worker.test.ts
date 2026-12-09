@@ -797,6 +797,25 @@ describe('the verdict', () => {
   });
 });
 
+describe('a paper the detective reads for themselves', () => {
+  const c = CASES.find((x) => x.scene?.hotspots.some((h) => h.unread))!;
+
+  it('is named at the scene but its text is kept from Conan there', () => {
+    expect(c).toBeDefined();
+    const unread = c.scene!.hotspots.filter((h) => h.unread);
+    for (const text of [sceneActorInstructions(c), sceneTextInstructions(c, [])]) {
+      for (const h of unread) {
+        expect(text).toContain(h.label);
+        expect(text).toContain(h.line);
+        expect(text).not.toContain(c.crimeScene.clues[h.clue]);
+      }
+      // An exhibit that is not marked is still given in full.
+      const read = c.scene!.hotspots.find((h) => !h.unread)!;
+      expect(text).toContain(c.crimeScene.clues[read.clue]);
+    }
+  });
+});
+
 describe('a case with two places to walk and a host for its cold open', () => {
   afterEach(() => vi.unstubAllGlobals());
   const one = CASE1.scene!;

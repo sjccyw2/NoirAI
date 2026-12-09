@@ -116,6 +116,12 @@ export interface Hotspot {
   line: string;
   /** Close-up photograph, below the case's art folder. */
   photo: string;
+  /**
+   * The exhibit is a long paper (a register, a log) that the detective reads for
+   * themselves in the case file. At the scene the partner is told what it is and
+   * no more: he is not given its text, so he cannot read out or single out an entry.
+   */
+  unread?: boolean;
 }
 
 /** A person of the story who tells the cold open (see Scenario.host). */
