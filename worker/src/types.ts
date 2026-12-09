@@ -27,6 +27,8 @@ export interface Suspect {
   secretFound?: boolean;
   secretKeywords?: string[]; // Now used only as "sensitive topics", never as triggers
   relationships: Relationship[];
+  /** A reading of this suspect, shown in the case wiki. The game does not use it. */
+  study?: SuspectStudy;
 }
 
 export interface CrimeScene {
@@ -59,6 +61,56 @@ export interface Scenario {
   scene?: SceneWalk;
   /** The ending: how the case must be argued, and the comic of what really happened. Never public. */
   finale?: Finale;
+  /** A reading of the case as a whole, shown in the case wiki. The game does not use it. Never public. */
+  study?: CaseStudy;
+}
+
+// ---- The character study (the case wiki's yellow pages) ----
+//
+// A reading of the case, written from the fields above and kept beside them so
+// that whoever changes a fact sees the prose that leans on it. It adds no facts
+// of its own, and nothing in the Worker or the game reads it: only the wiki
+// (game/scripts/wiki.ts). It gives the solution away, so it is never public.
+
+/** How one suspect saw the night. */
+export interface SuspectStudy {
+  /** How they see the victim, the night and themselves. */
+  perspective: string;
+  /** What they feel, about the death and under questioning. */
+  emotions: string;
+  /** What they want. */
+  motivations: string;
+  /** What they fear. */
+  fears: string;
+  /** What their account protects. */
+  whyTheyLie: string;
+  /** What they really did, in order, in the case's own times. */
+  truth: { time: string; what: string }[];
+  /** What the detective gets from them once they talk; for the killer, what catches them out. */
+  gives: string;
+  /** What gives them away in the room. */
+  tell: string;
+}
+
+/** The case as a whole. */
+export interface CaseStudy {
+  /** What really happened, in a paragraph. */
+  premise: string;
+  victim: {
+    who: string;
+    perspective: string;
+    emotions: string;
+    motivations: string;
+    fears: string;
+    lastHours: string;
+    /** What the victim had over each suspect, or what stood between them. `over` is a suspect id. */
+    holds: { over: string; what: string }[];
+  };
+  /** One entry per exhibit, in the order of crimeScene.clues: what it really is, and the suspect ids it concerns. */
+  evidence: { meaning: string; points: string[] }[];
+  solution: { how: string; why: string; proof: string[] };
+  /** Places where the case file disagrees with itself. */
+  continuity: string[];
 }
 
 // ---- The opening comic, the scene walk and the ending (cases that have them) ----

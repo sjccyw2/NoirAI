@@ -187,6 +187,53 @@ The tea house is on an island in the center of a lake, accessible only by a sing
       },
     ],
   },
+  // The character study: a reading of this file for the case wiki (see CaseStudy in types.ts).
+  // The game does not use it. If a fact above or below changes, change the prose that leans on it.
+  study: {
+    premise: "Lord Tanaka was planning to betray the Shogun, and nearly everyone near him wanted something from his fall: a spy watching him, a geisha come to kill him, a son come to rob him, an emissary bleeding him. The man who got there first was the one he never thought about. Sato, the tea master, dusted the bamboo whisk with wolfsbane he had kept for twenty years, laid the ceremony out in perfect order, and let his lord whisk his own death.",
+    victim: {
+      who: "A powerful daimyo at the end of the Warring States, and a man with a long list of people he has wronged. He killed Hana's father, disgraced Sato's clan and made servants of them, disowned his son and ordered his own bodyguard to commit seppuku. He is preparing to switch sides against the Shogun and has hidden a deed granting part of his land to a rival clan.",
+      perspective: "He believes the tea house is the one place he is beyond reach: an island, a single bridge, a loyal samurai on it. He takes the ritual, and the servant who prepares it, entirely for granted. The danger he sees is political, in the Emissary's letters, not domestic.",
+      emotions: "Outwardly composed; he meditates with his eyes closed while his disowned son is in the room. Under pressure all the same: a threatening letter lies half burned in his brazier.",
+      motivations: "To come out of the coming war on the winning side, and to keep his treason hidden until then.",
+      fears: "Exposure to the Shogun. He does not fear his tea.",
+      lastHours: "4:00 PM, watches Hana perform in the tea house until a shamisen string breaks and she leaves. 4:30 PM, Kenjiro crosses to deliver a message. 5:00 PM, Sato comes to prepare the ceremony. 5:15 PM, Hiro comes to beg forgiveness; Tanaka meditates with his eyes closed. At sunset, about 5:30 PM, alone, he whisks the tea himself, drinks, collapses, and traces a line of haiku in the spilled matcha before he dies.",
+      holds: [
+        { over: "s_001", what: "Ordered him to commit seppuku for a past failure. Kenjiro, for his part, was the Shogun's spy on him." },
+        { over: "s_002", what: "Killed her father years ago." },
+        { over: "s_003", what: "Disgraced his family's clan and reduced them to servants." },
+        { over: "s_004", what: "Disowned him for gambling." },
+        { over: "s_005", what: "Here the hold ran the other way: the Emissary knew of his treason and was blackmailing him to yield land." },
+      ],
+    },
+    evidence: [
+      { meaning: "The poison and where it was put: on the whisk, not in the bowl. Only the tea master handles the utensils.", points: ["s_003"] },
+      { meaning: "Tanaka's dying line, traced as he collapsed. It names nobody; it says he was betrayed by someone he trusted, and the hands he trusted with his tea were Sato's.", points: ["s_003"] },
+      { meaning: "From Hana's 4:00 PM performance. It is why she left the island early, before the utensils were prepared.", points: ["s_002"] },
+      { meaning: "The weapon Hana brought back at moonrise and never used. It shows her intent, and that she came too late.", points: ["s_002"] },
+      { meaning: "Where Tanaka hid the land deed. Hiro lifted the mat and took the scroll at 5:15 PM while his father's eyes were closed.", points: ["s_004"] },
+      { meaning: "Dropped by Kenjiro at his post. It leads to his secret: he is the Shogun's spy.", points: ["s_001"] },
+      { meaning: "Hiro's gambling debts, left where he knelt. They explain the theft of the scroll.", points: ["s_004"] },
+      { meaning: "The Emissary's blackmail, burned by Tanaka. A man extorting land from him wanted him alive.", points: ["s_005"] },
+    ],
+    solution: {
+      how: "At the fifth hour Sato entered the tea house to prepare the evening ceremony and dusted the bamboo whisk with wolfsbane. At sunset Tanaka, alone, whisked the tea himself with the poisoned whisk, drank it and died.",
+      why: "Tanaka had disgraced Sato's clan and reduced them to servants. Sato had kept the wolfsbane for twenty years, waiting for the chance to restore his family's honour.",
+      proof: [
+        "The poison is a bitter herbal powder, and its traces are on the bamboo whisk and the tatami beside it.",
+        "Only the tea master's hands touch the utensils, and Sato prepared them at the fifth hour.",
+        "Kenjiro watched the bridge: apart from himself only Hana, Sato and Hiro crossed, and the Emissary never did.",
+        "Hana left at 4:00 PM, before the whisk was laid out, and did not return until moonrise, when she found him dead and smelled wolfsbane.",
+        "Hiro came after the whisk was set, found the bowl still empty, took the scroll and left his father alive.",
+        "Sato has carried wolfsbane for twenty years over his clan's dishonour.",
+      ],
+    },
+    continuity: [
+      "The ground-truth notes keep Sato in the tea house from the fifth hour 'until shortly before sunset', and the logic check has him 'preparing and presenting the tea'. That puts him in the room during Hiro's 5:15 PM theft, which nobody mentions, and it conflicts with the timeline and the finale, where Tanaka whisks and drinks alone.",
+      "The logic check relies on Sato's sleeves smelling of bitter medicinal herbs. No such detail appears in his description, the clues or the scene.",
+      "Kenjiro's testimony is that he watched Hana, Sato and Hiro each cross the bridge, but he is not listed as a witness to the 4:00 PM, 5:00 PM or 5:15 PM events.",
+    ],
+  },
   globalTimeline: [
     {
       time: "4:00 PM",
@@ -229,6 +276,20 @@ The tea house is on an island in the center of a lake, accessible only by a sing
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case10/Kenjiro.png',
       postGameReveal: 'Kenjiro is innocent. He knew Tanaka was a traitor and reported him, but he did not poison him.',
       secretKeywords: ['spy', 'shogun', 'report', 'traitor', 'inform'],
+      study: {
+        perspective: "He serves the Shogun, and Tanaka is a traitor he was sent to watch and has already reported. A samurai deals with a traitor openly; poison is beneath him, and he is contemptuous of those who work by whispers, the Emissary most of all.",
+        emotions: "Stoic and silent, hand on his katana. The one crack is a flicker in the eyes at any mention of the Shogun.",
+        motivations: "To do his duty to his true master and keep his cover until war comes.",
+        fears: "Being exposed as a spy inside Tanaka's household. The Emissary already taunts him as 'the Shogun's dog'.",
+        whyTheyLie: "His account of the bridge is close to the truth, so there is little to lie about. What he holds back is whom he was watching for, and with it the exact list of who crossed.",
+        truth: [
+          { time: "4:30 PM", what: "Crosses the bridge to deliver a message and see the situation for his true master, then returns to his post. A fragment of parchment bearing the Shogun's crest catches in the bridge post." },
+          { time: "Throughout the day", what: "Stands at the bridge watching who crosses. Apart from himself, only Hana, Sato and Hiro go over; the Emissary never does." },
+          { time: "After the fifth hour", what: "Once Sato has entered the tea house, sees only Hiro go inside before Tanaka dies." },
+        ],
+        gives: "The key to the whole case: who had access. Only Hana, Sato and Hiro crossed, the Emissary never set foot on the bridge, and after Sato only Hiro went in. The scrap with the Shogun's crest is his.",
+        tell: "His eyes flicker at any mention of the Shogun.",
+      },
       relationships: [{targetId: 's_005', type: 'Enemy', description: 'Despises the Emissary.  He also knows that war is coming.'}]
     },
     {
@@ -245,6 +306,19 @@ The tea house is on an island in the center of a lake, accessible only by a sing
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case10/Hana.png',
       postGameReveal: 'Hana is innocent. She planned to kill Tanaka with a hairpin later that night, but found him already dead.',
       secretKeywords: ['assassin', 'kill', 'knife', 'hairpin', 'father'],
+      study: {
+        perspective: "Tanaka is the man who killed her father, and the performance is cover for a debt she came to collect herself. She does not think of herself as innocent, only as late.",
+        emotions: "Grace and wit over an old, hard anger; her eyes harden when talk turns to dead fathers and old grudges. Since moonrise, the bitterness of having been cheated of the kill.",
+        motivations: "To avenge her father. Beyond that, a life with Hiro.",
+        fears: "That intent will be taken for the deed: she came with a weapon and the man is dead. That Hiro learns what she came to do to his father.",
+        whyTheyLie: "She already admits she tried to sneak back. What she hides is why: she returned to kill him with a hairpin.",
+        truth: [
+          { time: "4:00 PM", what: "Crosses to the island and performs for Tanaka. A shamisen string snaps; she apologises and leaves for the main house to mend it." },
+          { time: "Night, at moonrise", what: "Creeps back to the tea house with the lacquered hairpin. From the threshold she finds the tea poured and the cup overturned, and smells wolfsbane. She withdraws; the hairpin is left bent near the threshold." },
+        ],
+        gives: "The broken string and the hairpin are hers. She names the poison by its smell, wolfsbane, and her return falls well after sunset, when Tanaka was already dead.",
+        tell: "Her eyes harden at any talk of dead fathers and old grudges.",
+      },
       relationships: [{targetId: 's_004', type: 'Love', description: 'In love with the Son.'}]
     },
     {
@@ -261,6 +335,19 @@ The tea house is on an island in the center of a lake, accessible only by a sing
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case10/Sato.png',
       postGameReveal: 'Sato is the killer. He poisoned the tea to restore his family\'s honor. "The tea was bitter, like my life."',
       secretKeywords: ['wolfsbane', 'wolfbane'],
+      study: {
+        perspective: "He has been a servant in the house of the man who disgraced his clan for twenty years, and has spent them waiting. To him this is not murder but the restoring of his family's honour, performed with the same care as the ceremony itself.",
+        emotions: "Serene, humble, almost at peace. Only the trembling hands give anything away, and a wariness of Kenjiro.",
+        motivations: "To avenge the dishonour done to his clan.",
+        fears: "That Kenjiro will see through him. Otherwise very little; he has had twenty years to accept the cost.",
+        whyTheyLie: "\"Prepared the tea and left\" is every evening's routine, and that is its strength. It turns the one act only he could perform into something nobody thinks to question.",
+        truth: [
+          { time: "5:00 PM, the fifth hour", what: "Crosses the bridge and enters the tea house to prepare the evening ceremony. Dusts the bamboo whisk with wolfsbane. No one else touches the utensils." },
+          { time: "Before sunset", what: "Sets everything in perfect order for Tanaka to do the final whisking himself, and leaves." },
+        ],
+        gives: "Admitting the wolfsbane gives motive and means together: twenty years of grievance, and 'only these hands may touch the whisk'. Beyond 'I served him what he deserved' he will say nothing. What catches him is the whisk: the poison was on an implement only he handles, laid out before Hiro arrived, and Kenjiro's count of the bridge leaves nobody else who could have done it.",
+        tell: "A serene face and trembling hands.",
+      },
       relationships: [{targetId: 's_001', type: 'Fear', description: 'Afraid Kenjiro will see through him.'}]
     },
     {
@@ -277,6 +364,19 @@ The tea house is on an island in the center of a lake, accessible only by a sing
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case10/Hiro.png',
       postGameReveal: 'Hiro is innocent. He stole the scroll to pay his debts, but he loved his father too much to kill him.',
       secretKeywords: ['scroll', 'steal', 'gamble', 'debt', 'money'],
+      study: {
+        perspective: "He sees himself as a coward and a disappointment, not a villain. He went to his father to beg and, finding his eyes closed, robbed him instead.",
+        emotions: "Dishevelled, smelling of sake, close to tears. Shame at the theft, and grief for a father he did not manage to reconcile with.",
+        motivations: "To pay his gambling debts, and to run away with Hana.",
+        fears: "His creditors. Being taken for a parricide because he was the last person inside with his father.",
+        whyTheyLie: "He admits the visit and that his father was alive when he left. He leaves out what he did while Tanaka's eyes were closed.",
+        truth: [
+          { time: "5:15 PM", what: "Crosses the bridge and enters the tea house to beg forgiveness. Tanaka is meditating with his eyes closed; the tea bowl is still empty and the whisk is already laid out." },
+          { time: "5:15 PM", what: "Lifts the tatami, takes the land-deed scroll from the hidden compartment, and leaves. His father is alive and the tea has not been made." },
+        ],
+        gives: "Explains the empty compartment and the gambling slip. More importantly, when he was there the bowl was still empty: the tea had not been made, so the poison was already waiting in the utensils.",
+        tell: "Flinches whenever money, debts or gambling are mentioned.",
+      },
       relationships: [{targetId: 's_002', type: 'Love', description: 'Wants to run away with Hana.'}]
     },
     {
@@ -293,6 +393,18 @@ The tea house is on an island in the center of a lake, accessible only by a sing
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case10/TheEmissary.png',
       postGameReveal: 'The Emissary is innocent. He preferred Tanaka alive to manipulate him.',
       secretKeywords: ['blackmail', 'threat', 'secret', 'control', 'power'],
+      study: {
+        perspective: "Other people's secrets are currency, and Tanaka's treason was the best he held. A dead lord is a lost investment; he regards the killing as someone else's clumsiness.",
+        emotions: "Sly amusement, and irritation at a puppet lost. He enjoys reminding people what he knows about them.",
+        motivations: "To weaken Tanaka's clan before the war by keeping its lord under his thumb.",
+        fears: "Kenjiro's loyalty, which he mocks and cannot buy. Being tied to a death that gained him nothing.",
+        whyTheyLie: "Waiting at the gate is true. He leaves out why he was waiting: he was blackmailing Tanaka.",
+        truth: [
+          { time: "Throughout the day", what: "Remains at or near the main gate awaiting an audience, where all can see him. He never crosses the bridge." },
+        ],
+        gives: "The threatening letter in the brazier is his. He wanted Tanaka alive, and both his own account and Kenjiro's keep him off the island altogether.",
+        tell: "Hooded, ink-stained fingers; delights in knowing others' secrets and saying so.",
+      },
       relationships: [{targetId: 's_001', type: 'Enemy', description: 'Mocks Kenjiro as the Shogun\'s dog, yet fears his loyalty.'}]
     }
   ]

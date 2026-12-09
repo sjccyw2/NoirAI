@@ -177,6 +177,54 @@ The official cause of death is suffocation—the car's climate control system su
       },
     ],
   },
+  // The character study: a reading of this file for the case wiki (see CaseStudy in types.ts).
+  // The game does not use it. If a fact above or below changes, change the prose that leans on it.
+  study: {
+    premise: "The Nebula Pod was never hacked; it did what its master account told it to. Miles Thorne had found out that his co-founder was selling user data to the government and told her he would lock her out and go public. Forty minutes later Elena Vance logged in as NEBULA_ROOT from her office and had the pod drain its own air, and an engineer's unpatched bug kept the emergency release from opening.",
+    victim: {
+      who: "The visionary CEO of Nebula Corp, the 'poster boy of the singularity', known for a crunch-culture management style. He has recently fired half the board and is about to announce a breakthrough that would make human coding obsolete.",
+      perspective: "He believes the company is his and that he is the one holding the cards. He has the evidence against Elena drafted to the board and thinks telling her so settles it. He reminds her himself that only the two of them hold the master override codes.",
+      emotions: "Confident and unyielding. He hears Elena out through the pod's window and does not move.",
+      motivations: "To launch the pod, to take sole control of Nebula, and to cut out the co-founder who has been selling user data behind his back.",
+      fears: "None that the file shows. He sits alone inside a sealed car that answers to the person he has just threatened.",
+      lastHours: "10:00 PM, enters the garage to test the pod alone. 10:12 PM, receives Elena's text: 'We need to talk. Now.' 10:15 PM, argues with her through the car window and tells her he will lock her out and go public. 10:55 PM, the climate control is overridden; he claws at the emergency door release and it does not open. 11:00 PM, he is dead.",
+      holds: [
+        { over: "s_001", what: "Stole Dev's code and claimed it was AI-generated." },
+        { over: "s_002", what: "Was forcing her out of the company she helped build, knew she was selling user data to the government, and threatened to lock her out and go public." },
+        { over: "s_003", what: "Sued her for libel and ruined her career." },
+        { over: "s_004", what: "His brother, and the one who inherits the company if Miles dies. The file gives nothing Miles held over him." },
+        { over: "s_005", what: "Fired him yesterday, effective tomorrow." },
+      ],
+    },
+    evidence: [
+      { meaning: "Shows the pod's safety system had recently been patched. It leads to Dev's door-release bug. The file never says who left the drive in the cup holder.", points: ["s_001"] },
+      { meaning: "The killing itself. The override was issued by the master account from inside Nebula's admin network, and only Miles and Elena held that account.", points: ["s_002"] },
+      { meaning: "Miles tried to get out by hand and the emergency release did not work. That is Dev's bug, not a second attacker.", points: ["s_001"] },
+      { meaning: "Elena was urgently after Miles less than an hour before he died, which contradicts her board dinner and leads to the 10:15 PM confrontation.", points: ["s_002"] },
+      { meaning: "Dev's remote session at 10:30 PM: his attempt to fix the door-release bug before launch. It is twenty-five minutes before the override and a different kind of access.", points: ["s_001"] },
+      { meaning: "Miles had found out about the sale of user data and was about to tell the board. It is the motive for whoever was doing the selling.", points: ["s_002"] },
+      { meaning: "Sarah Jenkins was hiding behind the pillar taking photographs at 10:45 PM. She was trespassing, not killing.", points: ["s_003"] },
+    ],
+    solution: {
+      how: "At 10:55 PM Elena Vance, in her office, logged in as NEBULA_ROOT and overrode the pod's climate control remotely so that it drew out the oxygen. Miles tried the emergency door release, which failed because of Dev's bug, and he was dead by 11:00 PM.",
+      why: "Miles was forcing her out of the company she helped build. He had discovered she was selling user data to the government and told her at 10:15 PM that he would lock her out and go public.",
+      proof: [
+        "The pod's log shows a manual override at 10:55 PM from NEBULA_ROOT, on Nebula's secure internal admin network.",
+        "Elena herself says only she and Miles hold the master override codes, and Miles was locked inside the pod.",
+        "Her text at 10:12 PM and the unsent email to the board show the quarrel and what it was about.",
+        "Marcus saw a glow in her office and heard her slam her tablet down at about 10:55 PM, when she claims to have been at a board dinner.",
+        "Dev's access at 10:30 PM was a patch, and he does not have the master account; his bug explains the failed release and the scratches, not the override.",
+        "Sarah was behind a pillar with a camera and Kenji was asleep at the front desk; neither holds the master account the log names.",
+      ],
+    },
+    continuity: [
+      "What Dev did at 10:30 PM is described three ways: the timeline says he accessed the car logs 'to delete his mistake', his post-game reveal says he was 'hacking the car logs to cover up his bug', and his admission and the ground-truth notes say he was patching the bug.",
+      "The server logs show the failsafe patch as 'partially rolled-back', but nothing in the file says who rolled it back or why.",
+      "Sarah's secret is that she was trespassing 'to steal a prototype'; her admission and post-game reveal say she was only taking photographs for a story.",
+      "Sarah says she was shooting at 10:45 PM 'when the pod lights came on', though Miles had been in the pod since 10:00 PM.",
+      "Kenji's story places him at the front desk, yet he is the timeline's witness to Sarah hiding behind a pillar in the garage at 10:45 PM; nothing says how he saw her from there.",
+    ],
+  },
   globalTimeline: [
     { time: "10:00 PM", description: "Miles enters the garage to test the Pod alone.", witnesses: ["s_005"] },
     { time: "10:15 PM", description: "Elena (Co-founder) argues with Miles through the car window.", witnesses: ["s_002"] },
@@ -200,6 +248,19 @@ The official cause of death is suffocation—the car's climate control system su
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case7/DevPatel.png',
       postGameReveal: 'Dev is innocent. He was hacking the car logs to cover up his bug that trapped Miles, but he didn\'t kill him.',
       secretKeywords: ['bug', 'error', 'code', 'mistake', 'glitch', 'patch'],
+      study: {
+        perspective: "He sees himself as the person who actually built the thing Miles took the credit for. The bug is his own mistake, and he has been trying to get it fixed quietly before anyone learns it was there.",
+        emotions: "Burnt out and jumpy. Resentment about the stolen code, and a growing horror that his bug is the reason Miles could not get out.",
+        motivations: "To patch the door-release bug before launch and keep his name off it.",
+        fears: "That the failed emergency release makes him responsible for the death. Being blamed for an override he had no rights to issue.",
+        whyTheyLie: "Coding at his desk upstairs is nearly true. What he leaves out is what he was coding: a remote patch at 10:30 PM to cover a safety bug he introduced.",
+        truth: [
+          { time: "10:30 PM", what: "Remotely accesses the pod's systems to patch the bug that sometimes disables the emergency door release." },
+          { time: "10:55 PM", what: "Not in the system when the manual override is issued. He does not have the NEBULA_ROOT account." },
+        ],
+        gives: "The reason Miles could not escape: a bug that disables the emergency door release, which explains the scratched handle and the half-finished failsafe patch. He also establishes that the override needed the master account, which he does not hold.",
+        tell: "Keeps muttering about how busy he has been fixing bugs.",
+      },
       relationships: [
         { targetId: 's_002', type: 'Subordinate', description: 'Thinks Elena is the only sane one left and keeps pestering her to sign off his safety-patch for a "bug".' },
         { targetId: 's_004', type: 'Friend', description: 'Marcus keeps hitting him up for cash and crashing on the office couch; Dev suspects he hasn\'t seen Ibiza in years.' }
@@ -219,6 +280,20 @@ The official cause of death is suffocation—the car's climate control system su
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case7/ElenaVance.png',
       postGameReveal: 'Elena is the killer. She used her exclusive admin access ("NEBULA_ROOT") to suffocate him in the pod. She knew Dev\'s bug might prevent him from escaping manually.',
       secretKeywords: ['data', 'sell', 'government', 'nsa', 'privacy'],
+      study: {
+        perspective: "She regards Nebula as the company she built and Miles as the man taking it from her. The data deals are, in her view, business she handled personally; his threat to go public left her one window in which her access still worked.",
+        emotions: "Icy control. Marcus heard the one crack in it: a tablet slammed down in her office at five to eleven.",
+        motivations: "To keep her place in the company and keep the government data sales from reaching the board.",
+        fears: "Exposure of the data sales and being locked out. In the room, the log line that names an account only two people held.",
+        whyTheyLie: "A board dinner puts her out of the building. It hides both the confrontation at the pod at 10:15 PM and her presence in her office at 10:55 PM.",
+        truth: [
+          { time: "10:12 PM", what: "Texts Miles: 'We need to talk. Now.'" },
+          { time: "10:15 PM", what: "Argues with him through the pod's window. He knows about the data sales and threatens to lock her out and go public. She leaves the garage." },
+          { time: "10:55 PM", what: "In her office, uses the NEBULA_ROOT master account to override the pod's climate control remotely. She slams her tablet down and leaves the building." },
+        ],
+        gives: "Admitting the data sales gives the detective the motive and the quarrel at 10:15 PM, and she states herself that only she and Miles hold the master override codes. What catches her is the log: the 10:55 PM override came from NEBULA_ROOT on the internal admin network, Miles was locked inside the pod, and Marcus puts her in her office at that minute.",
+        tell: "Insists on handling all 'sensitive data' and government partnership deals personally.",
+      },
       relationships: [
         { targetId: 's_001', type: 'Tool', description: 'Uses Dev\'s skills but despises his weakness; insists on personally handling all "sensitive data" and hush-hush government partnership deals.' },
         { targetId: 's_003', type: 'Enemy', description: 'Thinks Sarah twists their government partnerships into wild privacy-conspiracy headlines.' }
@@ -238,6 +313,18 @@ The official cause of death is suffocation—the car's climate control system su
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case7/SarahJenkins.png',
       postGameReveal: 'Sarah is innocent. She was innocent of murder. She was hiding in the garage taking photos for her exposé.',
       secretKeywords: ['trespass', 'photos', 'spy', 'garage', 'sneak'],
+      study: {
+        perspective: "She believes Nebula is hiding secret data deals behind talk of 'government partnerships' and that Miles ruined her for getting close. Breaking in is, to her, the only way left to do her job.",
+        emotions: "Cynical and combative, with an old grudge about the libel suit. Uneasy that she was hiding a few yards from a man as he died.",
+        motivations: "To get the scoop on the pod and rebuild the career Miles's lawsuit destroyed.",
+        fears: "Being charged with trespass, or worse, being the stranger found in the garage with a motive.",
+        whyTheyLie: "A source at a coffee shop keeps her out of the garage, where she had no right to be.",
+        truth: [
+          { time: "10:45 PM", what: "Sneaks into the garage and hides behind a concrete pillar facing the pod to take photographs. She drops her lens cap." },
+        ],
+        gives: "The lens cap by the pillar is hers. She was in the garage with a camera, taking pictures, at 10:45 PM; her suspicions about secret government data deals point towards Elena.",
+        tell: "Nosy and aggressive; she asks more questions than she answers.",
+      },
       relationships: [
         { targetId: 's_002', type: 'Enemy', description: 'Believes Nebula is hiding secret data deals behind vague talk of "government partnerships", and blames Elena as the polished public face who stonewalls her questions.' },
         { targetId: 's_005', type: 'Informant', description: 'Kenji sells her tips and is notorious for dozing off on night shifts, making it easy to slip past security.' }
@@ -257,6 +344,19 @@ The official cause of death is suffocation—the car's climate control system su
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case7/MarcusThorne.png',
       postGameReveal: 'Marcus is innocent. He lied about his location because he is ashamed of being broke. He witnessed Elena\'s anger at the time of the murder.',
       secretKeywords: ['broke', 'money', 'squatting', 'office', 'fake'],
+      study: {
+        perspective: "He sees himself as the charming brother who never needed to try, and cannot bear anyone knowing that he is sleeping in the server room. Inheriting the company looks like a motive to others; to him it is an embarrassment.",
+        emotions: "A carefree front over shame. He would rather look like a suspect in Ibiza than a squatter in the office.",
+        motivations: "To keep up the appearance of money, and to keep a roof over his head.",
+        fears: "Being exposed as broke. Being the obvious heir with no real alibi.",
+        whyTheyLie: "The Ibiza video call, with its suspiciously static background, hides that he is broke and living in the building.",
+        truth: [
+          { time: "All night", what: "In the server room at Nebula, where he has been sleeping." },
+          { time: "Around 10:55 PM", what: "Sees a glow from Elena's office window and hears her slam her tablet down. She leaves the building right after." },
+        ],
+        gives: "The witness who breaks Elena's board-dinner story: she was in her office at the moment of the override, and left straight afterwards.",
+        tell: "The background of his video call never moves. He borrows money from Dev constantly.",
+      },
       relationships: [{targetId: 's_001', type: 'Friend', description: 'Borrows money from Dev constantly.'}]
     },
     {
@@ -273,6 +373,20 @@ The official cause of death is suffocation—the car's climate control system su
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case7/Kenji.png',
       postGameReveal: 'Kenji is innocent. He missed the murder because he was asleep.',
       secretKeywords: ['sleep', 'nap', 'doze', 'missed', 'tired'],
+      study: {
+        perspective: "He has already been fired and sees no reason to care much about a company that is done with him. His only stake now is not being caught asleep.",
+        emotions: "Bored and tired, with a flicker of worry about his boss finding out.",
+        motivations: "To get through his final shifts without trouble, and to keep selling tips to Sarah.",
+        fears: "His boss learning he slept through a death on his watch.",
+        whyTheyLie: "He was at the front desk, as he says. He hides that he was asleep at it.",
+        truth: [
+          { time: "Around 10:00 PM", what: "Sees Miles go into the garage." },
+          { time: "10:45 PM", what: "Nodding off; thinks he sees someone sneaking around a pillar." },
+          { time: "10:50 PM", what: "Out cold. He sees and hears nothing at 10:55 PM." },
+        ],
+        gives: "He fixes Miles going into the garage at about ten and confirms a figure by the pillar at 10:45 PM, which fits Sarah. His sleeping explains how she got in and why nobody watched the garage at the end.",
+        tell: "Watches his phone and looks half asleep.",
+      },
       relationships: [{targetId: 's_003', type: 'Informant', description: 'Sells tips to Sarah.'}]
     }
   ]

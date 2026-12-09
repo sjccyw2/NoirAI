@@ -174,6 +174,53 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
       },
     ],
   },
+  // The character study: a reading of this file for the case wiki (see CaseStudy in types.ts).
+  // The game does not use it. If a fact above or below changes, change the prose that leans on it.
+  study: {
+    premise: "Madame Carlotta kept her private dressing room closed to almost everyone, and that is what narrows the case. Her understudy, Elise Daaé, had been slipping in for weeks to spoil her costumes; on the night of the premiere she went in alone at 8:45 PM, altered a hem, pinned up a forged Phantom letter and put arsenic in the throat spray Carlotta used before every act. The others were busy hiding thefts, debts, cooked books and a dropped sandbag.",
+    victim: {
+      who: "The legendary soprano of the Opera Garnier and a tyrant backstage. She fires staff on whims, humiliates her co-stars and guards her private dressing room jealously: normally only Elise and her personal guests are allowed inside. Tonight is her comeback.",
+      perspective: "She believes the house exists for her voice and that everyone in it is replaceable but her. The understudy who carries her messages is, to her, part of the furniture.",
+      emotions: "Imperious and combative all evening. She screams at the costume designer, threatens the stage manager, laughs at the Baron and shouts down the director's ultimatum, then calms herself and goes on.",
+      motivations: "To make her comeback on her own terms: triple her salary or she walks, and no world tour she has not chosen.",
+      fears: "The file shows none. She is surrounded by a forged threat and a fallen sandbag and trusts the one bottle she always clings to before the final aria.",
+      lastHours: "8:00 PM, berates Madame Giry over a hemline in front of others. 8:15 to 8:20 PM, a sandbag crashes down near her and she threatens to have Jean-Claude fired. 8:30 PM, laughs at Baron de Chagny's proposal and throws him out. 8:45 PM, away at warm-ups. 9:00 PM, a shouting match with Elise over Andre's salary ultimatum. 9:15 PM, uses her throat spray. 9:30 PM, collapses on stage in the middle of her high C.",
+      holds: [
+        { over: "s_001", what: "Blocked her career and kept her in the shadow; slapped her during rehearsal last week." },
+        { over: "s_002", what: "Publicly rejected his advances and laughed at his proposal, when her fortune was his only way out of bankruptcy." },
+        { over: "s_003", what: "Humiliated her over a hemline in front of others, and slapped her daughter." },
+        { over: "s_004", what: "Threatened to expose his incompetence and have him fired after the sandbag fell." },
+        { over: "s_005", what: "Demanded triple her salary or she would walk, and tore up the world-tour contract he had arranged." },
+      ],
+    },
+    evidence: [
+      { meaning: "The murder weapon. It lived on the vanity in a room almost no one could enter, and Carlotta used it before every act, so the poisoner needed access to the room and knowledge of her ritual.", points: ["s_001"] },
+      { meaning: "Looks like an earlier attempt on her life and is not. Jean-Claude failed to secure it at 7:30 PM and it fell by accident.", points: ["s_004"] },
+      { meaning: "Theatrical misdirection. Elise forged the letter and pinned it up with her own lily hairpin, which she also wears in her hair.", points: ["s_001"] },
+      { meaning: "The world-tour contract Andre had arranged, torn up by Carlotta. It is his grievance against her, alongside the demand for triple salary.", points: ["s_005"] },
+      { meaning: "Someone other than the costume designer altered the gown inside the private dressing room. Giry says the stitching is not hers; Elise did it at 8:45 PM.", points: ["s_001", "s_003"] },
+      { meaning: "The Baron is bankrupt. It puts him near the dressing rooms and explains the proposal, and it means he needed Carlotta alive.", points: ["s_002"] },
+      { meaning: "Andre has been forging ticket-sales figures to skim money, which is what he was doing in his office at 9:00 PM.", points: ["s_005"] },
+    ],
+    solution: {
+      how: "At 8:45 PM, while Carlotta was at warm-ups, Elise Daaé slipped alone into the private dressing room and put arsenic in the throat spray on the vanity. Carlotta used it at 9:15 PM and collapsed on stage at 9:30 PM.",
+      why: "Elise wanted the lead role and Carlotta blocked her career. She had come to believe she would never shine in Carlotta's shadow.",
+      proof: [
+        "The arsenic was in the throat spray, kept on the vanity in a dressing room Carlotta guarded jealously.",
+        "Only two people went into that room that night besides Carlotta: the Baron at 8:30 PM, as her guest and while she was there, and Elise at 8:45 PM and again at 9:00 PM.",
+        "The Baron is bankrupt and needed Carlotta alive to marry her fortune.",
+        "Giry, Andre and Jean-Claude were all kept out of the room; Giry was in the costume shop, Andre in his office with the ledger, Jean-Claude in the rafters.",
+        "The altered hem is not Giry's work, and the Phantom letter is pinned with Elise's own lily hairpin: both place Elise alone at the vanity.",
+        "Elise admits she was in the room at 8:45 PM with her hands on the things on the table, including the bottle, and she alone saw Carlotta use it at 9:15 PM.",
+      ],
+    },
+    continuity: [
+      "The ground-truth notes say Elise poisoned the spray 'intending to make Carlotta too sick to sing rather than thinking through the lethality'. Her post-game reveal and the closing comic present it as a deliberate killing, and her own admission denies touching the spray at all.",
+      "The sandbag is an exhibit, but its fall (8:15 to 8:20 PM) and Jean-Claude's negligence at 7:30 PM appear only in the ground-truth notes; the timeline has no entry for either.",
+      "The logic check relies on Elise being in the dressing room again at 9:00 PM and watching Carlotta use the spray at 9:15 PM, but no suspect's admission, including her own, mentions her second visit; her admission ends with 'I only meddled with her costume and ran'.",
+      "The Baron was inside the dressing room at 8:30 PM, before the spray was used. He is ruled out only on motive ('no evidence he touches the spray'), not on opportunity.",
+    ],
+  },
   globalTimeline: [
     { time: "8:00 PM", description: "Carlotta screams at the Costume Designer about a hemline.", witnesses: ["s_003", "s_004"] },
     { time: "8:30 PM", description: "The Patron visits Carlotta's room, she laughs at his proposal.", witnesses: ["s_002"] },
@@ -204,6 +251,21 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
         'sabotage', 'costume', 'needle', 'hem', 'thread',
         'spray', 'poison', 'phantom', 'hairpin', 'dress', 'gown'
       ],
+      study: {
+        perspective: "She sees herself as the real voice of the house, kept waiting behind a woman who will never step aside. The weeks of small sabotage were, in her mind, only evening the score; tonight she wanted Carlotta stopped, just once.",
+        emotions: "Wide-eyed meekness over a hard, patient ambition. Since the collapse there is real fright in it: she knows she was in the one room no one else could enter.",
+        motivations: "To sing the lead. To see Carlotta fail in front of an audience so that the chance promised 'one day' finally comes.",
+        fears: "That the hem, the hairpin and the letter all lead back to her, and that her mother will be dragged in with her.",
+        whyTheyLie: "Scales alone in the rehearsal room keeps her out of the private dressing room at 8:45 PM. Even when pressed she admits only to meddling with the costume, never to the bottle.",
+        truth: [
+          { time: "8:45 PM", what: "Sneaks alone into Carlotta's dressing room while she is at warm-ups. Alters the hem of the gown, pins a forged Phantom letter to the mirror with her own lily hairpin, and puts arsenic in the throat spray on the vanity." },
+          { time: "9:00 PM", what: "Returns to the dressing room to deliver Andre's salary ultimatum; a shouting match with Carlotta follows." },
+          { time: "9:15 PM", what: "The only person to see Carlotta use the spray before going on." },
+          { time: "9:20 to 9:30 PM", what: "Backstage or in a rehearsal room, listening." },
+        ],
+        gives: "Admitting the sabotage puts her alone in the dressing room at 8:45 PM with her hands on everything on the vanity, including the little bottle, and makes the Phantom letter and the hem hers. What catches her is access: the spray was poisoned in a room only she and the Baron entered that night, the Baron needed Carlotta alive, the mismatched hem is not Giry's stitching, and the hairpin on the mirror is her own.",
+        tell: "Picks at loose threads on costumes when nervous. Her alibi lets slip that she had 'just finished helping with a hem'.",
+      },
       relationships: [
         { targetId: 's_005', type: 'Protégé', description: 'The Director promised her a chance "one day".' },
         { targetId: 's_003', type: 'Mother', description: 'Madame Giry is her mother; they keep it quiet, but Elise trusts her more than anyone.' }
@@ -223,6 +285,19 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case6/BarondeChagny.png',
       postGameReveal: 'The Baron is innocent. He needed Carlotta alive to marry her and save his fortune.',
       secretKeywords: ['bankrupt', 'money', 'poor', 'broke', 'debts', 'bank', 'notice'],
+      study: {
+        perspective: "He still thinks of himself as the great patron of the house and of his proposal as a romance. In truth it was a rescue, and he was the one who needed rescuing.",
+        emotions: "Wounded vanity and a foolish, genuine sentiment for Carlotta. Shame about money sits under all of it.",
+        motivations: "To marry Carlotta for her fortune and so cover his debts, while keeping up the appearance of wealth.",
+        fears: "Being known as destitute. The bank, the overdue notices, and a director who keeps pressing him for money he does not have.",
+        whyTheyLie: "His box 'the entire time' hides the visit to her dressing room at 8:30 PM, and with it the proposal she laughed at and the reason he made it.",
+        truth: [
+          { time: "8:30 PM", what: "Admitted to Carlotta's dressing room as a personal guest. Begs her to marry him; she laughs and throws him out. An overdue bank notice in his name ends up in a wastebasket near the dressing rooms." },
+          { time: "After 8:30 PM", what: "Goes straight to his private box and watches the performance from there." },
+        ],
+        gives: "His bankruptcy explains the bank notice and turns his motive inside out: he needed Carlotta alive, rich and on stage. He also confirms how few people ever got into that room.",
+        tell: "Grows defensive when money, debts or banks are mentioned. His clothes are fine but frayed.",
+      },
       relationships: [{targetId: 's_005', type: 'Investor', description: 'Once funded the opera house generously, but lately has delayed payments.'}]
     },
     {
@@ -239,6 +314,20 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case6/MadameGiry.png',
       postGameReveal: 'Madame Giry is innocent. She hated Carlotta but wouldn\'t risk her job. She was busy hiding the stolen silk.',
       secretKeywords: ['steal', 'stolen', 'fabric', 'silk', 'scraps', 'sell', 'market'],
+      study: {
+        perspective: "She sees the opera house as a place that works her to the bone and pays starvation wages, and Carlotta as the woman who struck her daughter. Everything she does is weighed against keeping Elise safe.",
+        emotions: "Stern and tired, with anger at Carlotta she does not bother to hide. Under questioning the fear is for Elise, not for herself.",
+        motivations: "To feed her family, to keep her post, and above all to protect her daughter.",
+        fears: "Dismissal for the stolen silk. That Elise did something in that room she cannot be protected from.",
+        whyTheyLie: "Sewing a tear in the chorus dresses covers the costume shop at 9:00 PM, where she was hiding silk she steals to sell. She also keeps quiet that Elise is her daughter.",
+        truth: [
+          { time: "8:00 PM", what: "Berated by Carlotta over a hemline in a backstage corridor, in front of others." },
+          { time: "9:00 PM", what: "In the costume shop, hiding bundles of stolen silk." },
+          { time: "All evening", what: "Never enters Carlotta's private dressing room; she alters the diva's costumes only in the workroom." },
+        ],
+        gives: "The professional's verdict on the gown: the crooked hem with mismatched thread is not her stitching, so someone else altered the dress inside the private room. She also reveals that Elise is her daughter, and insists she did not help her kill.",
+        tell: "Snaps when asked about missing materials or the fabric budget. Her pockets bulge with fine scraps of silk.",
+      },
       relationships: [{
         targetId: 's_001',
         type: 'Mother',
@@ -259,6 +348,20 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case6/Jean-Claude.png',
       postGameReveal: 'Jean-Claude is innocent. He was terrified of being fired for the sandbag incident, not plotting murder.',
       secretKeywords: ['sandbag', 'bag', 'drop', 'accident', 'negligence', 'fall', 'rigging', 'rope'],
+      study: {
+        perspective: "He sees a show held together by his clipboard and one mistake that could end him. Carlotta was the person who would make sure it did.",
+        emotions: "Harried and loud, and frightened underneath. He is terrified of the Director and was terrified of Carlotta.",
+        motivations: "To put the rigging right, keep the performance running and keep his job.",
+        fears: "Being fired and exposed as incompetent. That a sandbag which fell near a woman who is now dead will be read as a first attempt.",
+        whyTheyLie: "He was in the rafters, as he says. What he hides is why the sandbag was 'stuck': he failed to secure it and it fell near Carlotta.",
+        truth: [
+          { time: "7:30 PM", what: "Rushing stage preparations, fails to secure a sandbag in the rafters properly." },
+          { time: "8:15 to 8:20 PM", what: "The sandbag slips and crashes down near Carlotta. She threatens to have him fired and exposed." },
+          { time: "Until 9:30 PM", what: "Up in the rafters trying to fix the mess. At 9:00 PM he hears the shouting match from the dressing room." },
+        ],
+        gives: "The sandbag was negligence, not an attempt on her life, which removes it from the case. From the rafters he heard the 9:00 PM row in the dressing room and was nowhere near the vanity.",
+        tell: "Sweats and talks fast.",
+      },
       relationships: [{targetId: 's_005', type: 'Employee', description: 'Terrified of the Director.'}]
     },
     {
@@ -275,6 +378,19 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case6/MonsieurAndre.png',
       postGameReveal: 'Andre is innocent. He was busy cooking the books in his office.',
       secretKeywords: ['books', 'ticket', 'tickets', 'sales', 'money', 'skim', 'fraud', 'ledger', 'numbers'],
+      study: {
+        perspective: "He sees the opera as a set of accounts and Carlotta as the most expensive line in them. She made him send his messages through an understudy, and he resented both the cost and the insult.",
+        emotions: "Anxious and fussy, furious about the torn contract and the salary demand. He twitches whenever the ledger is out of his hands.",
+        motivations: "To keep the house solvent, the Baron paying and a little coming off the top for himself.",
+        fears: "Anyone reading the ticket ledger closely. Losing his star and his patron in the same season.",
+        whyTheyLie: "Counting ticket sales in the office is where he was. What he was doing there was altering the figures to hide what he skims.",
+        truth: [
+          { time: "8:55 to 9:00 PM", what: "In his office, dictates a harsh salary ultimatum and sends Elise to deliver it to Carlotta." },
+          { time: "9:00 PM", what: "In his office adjusting the ticket-sales ledger. He does not go to the dressing room." },
+        ],
+        gives: "The scratched-out ledger is his fraud, not a motive for murder. More usefully, Carlotta never let him into her dressing room and made him send messages through Elise, which shows who did have the run of it.",
+        tell: "Clutches his ledger and mutters about 'rounding errors' in the books.",
+      },
       relationships: [{targetId: 's_002', type: 'Sycophant', description: 'Sucks up to the Baron for funding, yet keeps pressing him for more money despite sold-out performances.'}]
     }
   ]

@@ -195,6 +195,62 @@ export const CASE_012: Scenario = {
       },
     ],
   },
+  // The character study: a reading of this file for the case wiki (see CaseStudy in types.ts).
+  // The game does not use it. If a fact above or below changes, change the prose that leans on it.
+  study: {
+    premise: "林老先生 (Master Lin) meant to sell a scroll at auction as a genuine Su Dongpo, knowing his apprentice 云峰 (Yun Feng) had painted it. They quarrelled in the study; Lin swept Yun Feng's work to the floor, Yun Feng shoved him, and the old man fell back onto the edge of his own inkstone. Yun Feng then drew the inside bolt shut from outside with fishing line and oil, and an hour of heavy snow buried every track but the housekeeper's.",
+    victim: {
+      who: "林老先生 (Master Lin) is the most famous calligrapher and antiques collector of his day, living in the Lin family courtyard house inside Beijing's Second Ring Road. The family business is in a debt crisis, and he is about to sell a reputed Su Dongpo scroll at a private auction to ease it. He prefers his apprentice to his own son, scolds his housekeeper, and is the one holdout standing between a developer and the land.",
+      perspective: "He believes his name can carry anything, including a copy sold as an original. To him the scroll is a way out of the debts, and Yun Feng's objection is a pupil forgetting his place.",
+      emotions: "Proud and short-tempered. In the quarrel he sweeps Yun Feng's writing off the desk, and even after the fall he is still clutching the scroll.",
+      motivations: "To clear the family firm's debts with the sale, and to keep his house, his collection and his standing.",
+      fears: "The debts. He does not fear the apprentice who grew up in his house, which is why he is alone with him behind a closed door.",
+      lastHours: "10:00 PM, quarrels with Yun Feng in the study over selling Yun Feng's copy as a genuine work. 10:30 PM, his son bangs on the outer gate and nobody answers. By about 11:00 PM the quarrel has turned physical: he sweeps Yun Feng's work to the floor, is pushed, falls backwards and strikes his head on the edge of the Duan inkstone. 11:30 PM, his telephone rings unanswered. 7:00 AM, the housekeeper finds him behind a bolted door with the scroll in his hand.",
+      holds: [
+        { over: "s_001", what: "His son needs the sale money to pay gambling debts, has no key to his own father's gate, and knows the old man prefers the apprentice to him." },
+        { over: "s_002", what: "Was about to sell Yun Feng's own copy as a genuine Su Dongpo, making his pupil's hand the instrument of a fraud." },
+        { over: "s_003", what: "The biggest holdout (钉子户) against the redevelopment 王总 (Manager Wang) wants; he would not sell the courtyard." },
+        { over: "s_004", what: "Had taken to scolding her and had threatened to dismiss her." },
+        { over: "s_005", what: "If the scroll sold as genuine, the reputation of 陈教授 (Professor Chen), who had already judged it a fake, would be destroyed. Chen had warned him more than once." },
+      ],
+    },
+    evidence: [
+      { meaning: "What killed him. Read with the pathologist's report, it is not something anyone swung: he went down onto its edge.", points: ["s_002"] },
+      { meaning: "One injury, no defensive wounds, consistent with falling backwards onto the inkstone. A shove in a face-to-face quarrel, not a planned attack.", points: ["s_002"] },
+      { meaning: "The locked room itself. With nothing forced, either the dead man bolted the door or someone found a way to bolt it from outside.", points: [] },
+      { meaning: "How it was done: oil and a very fine line worked through the gap to slide the bolt home from outside.", points: ["s_002"] },
+      { meaning: "The scroll (《寒食帖》) is a copy made in the last day or two by someone in the household with the skill to do it. It is Yun Feng's work, and the cause of the quarrel.", points: ["s_002", "s_005"] },
+      { meaning: "Yun Feng's private seal, cut with the character 云, dropped in the study with the ink still wet. He was in that room last night, not in the side room.", points: ["s_002"] },
+      { meaning: "An illusion. Auntie Liu made these prints at 7:00 AM on top of the night's snow; they say nothing about who crossed the courtyard before midnight.", points: ["s_004"] },
+      { meaning: "The snow fell hard from 11:00 PM to about midnight, so any tracks made before then were buried. The killer left before or as the heavy snow began.", points: [] },
+      { meaning: "Someone was up and moving near the study at about 11:00 PM, though everyone says they were asleep or away. It is the way in to Auntie Liu's admission, and it fixes the time Yun Feng was at the door.", points: ["s_002", "s_004"] },
+      { meaning: "The tools for the bolt trick, in Yun Feng's own desk, with ink on the bottle.", points: ["s_002"] },
+      { meaning: "Lin Wei at the gate at about 10:30 PM. It breaks his story about not coming home and at the same time shows he never got in.", points: ["s_001"] },
+      { meaning: "Lin Wei's cigarette, smoked outside the gate last night.", points: ["s_001"] },
+      { meaning: "Manager Wang's bribes to Lin Wei, paid so that the son would press his father to sell the house.", points: ["s_001", "s_003"] },
+      { meaning: "Professor Chen went out last night, whatever he says about staying in his hotel. The time fits his arrival at the hutong at about half past ten.", points: ["s_005"] },
+    ],
+    solution: {
+      how: "During a quarrel in the study that began at 10:00 PM, Yun Feng shoved Master Lin, who fell backwards and struck his head on the edge of the Duan inkstone. At 11:00 PM Yun Feng left and pulled the inside bolt shut from outside with fishing line and oil. Heavy snow from 11:00 PM to midnight covered his tracks, and the housekeeper's morning walk left the only footprints.",
+      why: "The scroll Lin was about to sell as a genuine Su Dongpo was Yun Feng's own copy, and Lin knew it. To Yun Feng that was a desecration of the art and a betrayal by the master who was using him.",
+      proof: [
+        "The single wound matches a backward fall onto the inkstone: this was a quarrel at arm's length with someone Lin had let into the study.",
+        "The scroll is a fresh copy, and the seal cut with 云 on the floor, its ink still wet, is Yun Feng's own.",
+        "The bolt carries an oil ring and fine scratches; the fishing line and an ink-stained bottle of oil are in Yun Feng's desk.",
+        "Auntie Liu saw Yun Feng at the study door just after eleven, working at the gap, at the time the corridor light was logged on.",
+        "The snow fell heavily between 11:00 PM and midnight, so the unbroken courtyard proves nothing; Liu's prints were made at 7:00 AM.",
+        "Lin Wei and Professor Chen never got past the gate, as the camera, the cigarette end and the taxi receipt show, and Manager Wang had already bought the heir.",
+      ],
+    },
+    continuity: [
+      "Lin Wei's motive says his father had suddenly begun to hesitate about selling the scroll. Yun Feng's motive and admission, the finale and the notes all have Lin determined to sell it, which is what the fatal quarrel is about.",
+      "The ground-truth notes say Lin struck Yun Feng first and Yun Feng pushed back. Yun Feng's admission and the finale say Lin swept his writing to the floor and Yun Feng shoved him; no blow from Lin is mentioned.",
+      "The 11:00 PM timeline entry, where Yun Feng leaves and works the bolt, lists no witnesses, although Auntie Liu's whole secret is that she saw it. The 10:00 PM quarrel does list her as a witness, which nothing else in the file supports.",
+      "The seal: the exhibit and the finale have it lying on the floor beside the desk. The ground-truth notes say it was missing from the desk and found on Yun Feng, or merely implied by his name.",
+      "The scroll is described as a family heirloom and a reputed Su Dongpo original, yet its ink is a day or two old and Chen had already examined it and called it a fake. The file never says whether an original exists or what became of it.",
+      "Manager Wang's unanswered call at 11:30 PM appears only in the timeline. His admission does not mention it and no telephone record is among the exhibits.",
+    ],
+  },
   globalTimeline: [
     { time: "10:00 PM", description: "林老先生在书房与云峰 (得意门生) 争吵。", witnesses: ["s_004"] },
     { time: "10:30 PM", description: "林伟 (败家子) 在院门外徘徊，抽烟，因为没带钥匙进不来。", witnesses: ["s_005"] },
@@ -218,6 +274,19 @@ export const CASE_012: Scenario = {
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case12/LinWei.png',
       postGameReveal: '林伟是无辜的。他因为进不去家门而逃过一劫，虽然他有动机，但他没有作案时间。',
       secretKeywords: ['钥匙', '门口', '烟头', '监控', '桑拿', 'key', 'gate', 'door', 'cigarette', 'smoke', 'camera', 'monitor', 'sauna'],
+      study: {
+        perspective: "林伟 (Lin Wei) sees a father who loved a pupil more than a son and who sat on a fortune while his son drowned in debt. The house, the scroll and the land are, to him, money that has not yet been released.",
+        emotions: "Impatient, anxious and resentful. He is jealous of Yun Feng and reeks of cigarette smoke.",
+        motivations: "To get the sale money and pay off his gambling debts, and after that to cash in the courtyard as Manager Wang keeps hinting he could.",
+        fears: "His creditors, and being placed at the gate on the night his father died with every reason to want him dead.",
+        whyTheyLie: "A night at a bar and a friend's sofa keeps him away from the house altogether. Admitting he came home at about half past ten puts a debtor with a motive on the doorstep.",
+        truth: [
+          { time: "10:30 PM", what: "Arrives at the outer gate, the worse for drink, without his key. He bangs and kicks at the gate, gets no answer, smokes a cigarette and leaves. The camera over the gate records him; he never enters the courtyard." },
+          { time: "After 10:30 PM", what: "Spends the rest of the night at a sauna." },
+        ],
+        gives: "He never got through the gate, and the camera footage and the cigarette end in the hutong bear him out. Pressed on the transfers and red envelopes in his records, he leads the detective to Manager Wang.",
+        tell: "Careless and forgetful, always mislaying things, and quick to lose his temper.",
+      },
       relationships: [
         { targetId: 's_002', type: '嫉妒', description: '父亲更喜欢徒弟云峰，而不是亲生儿子。' },
         {
@@ -241,6 +310,20 @@ export const CASE_012: Scenario = {
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case12/YunFeng.png',
       postGameReveal: '云峰是凶手。为了维护艺术的尊严（以及被利用的愤怒），他在争执中杀死了师傅，并利用精巧的机关制造了密室假象。书桌旁掉落的那枚刻着“云”字的闲章，正是他的私人印章。',
       secretKeywords: ['赝品', '假画', '代笔', '鱼线', '机关', '印章', 'fake', 'forgery', 'painting', 'fishline', 'fishing line', 'mechanism', 'trick', 'seal', 'stamp'],
+      study: {
+        perspective: "云峰 (Yun Feng) holds that a brush either tells the truth or it does not. The copy is his; his master's decision to sell it as a Su Dongpo is a desecration of the art and a use of his hand he never agreed to. He despises Lin Wei, respects Professor Chen, and leans on 劉媽 (Auntie Liu) as family.",
+        emotions: "Humble and inward on the surface, with anger at being used underneath, and the shock of a man whose push killed the teacher in whose house he grew up.",
+        motivations: "To stop the forgery being sold under a great name, and then to keep himself from being taken for a murderer.",
+        fears: "That the bolt, the seal and the fishing line are read together. That Auntie Liu says what she saw.",
+        whyTheyLie: "An evening alone in the side room practising calligraphy for the auction removes him from the study entirely. The locked room and the unbroken snow are meant to make it impossible that anyone left.",
+        truth: [
+          { time: "10:00 PM", what: "In the study with Master Lin, quarrelling over the plan to sell his copy as a genuine work." },
+          { time: "About 11:00 PM", what: "The quarrel escalates. Lin sweeps his writing to the floor; he shoves Lin away, and Lin falls backwards onto the edge of the inkstone. His private seal, cut with the character 云, is left on the floor by the desk." },
+          { time: "11:00 PM", what: "Leaves the study and, from outside, draws the inside bolt shut through the gap in the door with fine fishing line and lubricating oil. He returns to his side room as the snow turns heavy and covers his tracks." },
+        ],
+        gives: "Admitting the secret gives the detective the forgery, the quarrel, the shove and his knowledge of how to work a bolt with thread, but he stops short of saying he bolted this door or that the push killed. What catches him is physical: the oil ring and scratches on the bolt, the fishing line and ink-stained oil bottle in his own desk, his seal on the study floor with the ink still wet, and Auntie Liu seeing him at the door crack just after eleven.",
+        tell: "Ink on his cuffs, long careful fingers, and an instinctive disgust at forgeries and speculation.",
+      },
       relationships: [
         { targetId: 's_001', type: '鄙视', description: '觉得林伟根本不懂书法。' },
         { targetId: 's_004', type: '感激', description: '从小在四合院长大，一直把劉媽当家人依靠。' },
@@ -261,6 +344,19 @@ export const CASE_012: Scenario = {
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case12/ManagerWang.png',
       postGameReveal: '王总是有無辜的。他虽然贪婪，但他选择的是通过林伟这条更容易的途经，而不是谋杀。',
       secretKeywords: ['賄賂', '买房', '拆迁', '继承权', '交易', 'bribe', 'bribery', 'buy', 'demolition', 'inherit', 'inheritance', 'deal'],
+      study: {
+        perspective: "王总 (Manager Wang) sees a plot of land with an old man sitting on it. People are doors, and money and favours open them; when the father would not open, he went round to the son.",
+        emotions: "Smooth and unbothered. He is irritated at being questioned over something he considers beneath him.",
+        motivations: "To buy the courtyard, pull it down and build.",
+        fears: "That the payments to Lin Wei are read as a motive for murder rather than as ordinary business.",
+        whyTheyLie: "The overseas conference call is a respectable evening. What he hides is that he has been bribing Lin Wei to push his father to sell, and that Lin Wei has promised him the house the moment he inherits.",
+        truth: [
+          { time: "Recently", what: "Takes Lin Wei drinking, gives him presents and sends him transfers and red envelopes, hinting that the two of them can talk about compensation later." },
+          { time: "11:30 PM", what: "Telephones Master Lin. Nobody answers." },
+        ],
+        gives: "He had already bought the heir, so he had no need to touch the father. His admission explains the transfers in Lin Wei's records and takes the developer off the board.",
+        tell: "Two telephones, a ready smile, and a habit of reaching for money and connections to settle anything.",
+      },
       relationships: [{targetId: 's_001', type: '利用', description: '把林伟当成拿下地皮的棋子，经常塞红包、请他喝酒。'}]
     },
     {
@@ -277,6 +373,19 @@ export const CASE_012: Scenario = {
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case12/AuntieLiu.png',
       postGameReveal: '劉媽是有無辜的。她是目击者，但因为情感原因选择了沉默，直到被你揭穿。',
       secretKeywords: ['看见', '目擊', '云少爷', '门縫', '隐瞒', 'see', 'saw', 'witness', 'yun', 'door', 'gap', 'crack', 'hide', 'secret'],
+      study: {
+        perspective: "劉媽 (Auntie Liu) has run this household long enough to know all its secrets. Yun Feng grew up in the courtyard and she loves him as her own son; she cannot make what she saw fit the boy she raised.",
+        emotions: "Loyal, timid and worn out. She has dark rings under her eyes and will not meet the detective's gaze.",
+        motivations: "To protect Yun Feng, and to keep a place that the master had begun to threaten.",
+        fears: "That her word sends Yun Feng to prison. That she is blamed for keeping quiet, when hers are the only footprints in the snow.",
+        whyTheyLie: "A cold and an early night mean she saw nothing. The truth is that she was up just after eleven and saw Yun Feng working at the gap in the study door.",
+        truth: [
+          { time: "Just after 11:00 PM", what: "Gets up to go to the lavatory and sees Yun Feng standing at the study door, doing something at the crack. She tells herself her eyes are playing tricks and says nothing." },
+          { time: "7:00 AM", what: "Sweeps snow and crosses the courtyard to bring the master his tea. Her footprints are the only ones on the fresh snow. She finds the body." },
+        ],
+        gives: "The only eyewitness: Yun Feng at the study door after eleven, busy with the gap. She also explains the single line of footprints, which were made in the morning on top of the night's snow.",
+        tell: "A light sleeper who wakes at the slightest sound, which sits badly with her claim to have slept through until dawn.",
+      },
       relationships: [{targetId: 's_002', type: '疼爱', description: '把云峰当亲生儿子看待。'}]
     },
     {
@@ -293,6 +402,19 @@ export const CASE_012: Scenario = {
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case12/ProfessorChen.png',
       postGameReveal: '陈教授是有無辜的。他确实担心名誉，但他没有机会进入案发现场。',
       secretKeywords: ['名誉', '鉴定', '假画', '胡同', '离开', 'reputation', 'fame', 'authenticate', 'fake', 'hutong', 'alley', 'leave', 'left'],
+      study: {
+        perspective: "陈教授 (Professor Chen) believes a scholar is worth exactly as much as his judgements. He had already pronounced the scroll a fake; its sale as genuine would make him a fraud or a fool. He privately thinks Yun Feng's talent exceeds his master's.",
+        emotions: "Stiff and pedantic, and unusually agitated the moment academic reputation is mentioned.",
+        motivations: "To persuade Lin, one last time, not to sell a forgery, and so to protect his own name and everyone else's.",
+        fears: "The ruin of his reputation, and being drawn into a family row or a police case.",
+        whyTheyLie: "A quiet night in the hotel preparing auction papers keeps him out of the hutong. In fact he came to plead with Lin one last time and turned back at the corner.",
+        truth: [
+          { time: "About 22:20", what: "Takes a taxi; the electronic receipt in his coat pocket is timed 22:20." },
+          { time: "10:30 PM", what: "Reaches the mouth of the hutong and sees Lin Wei kicking the gate and cursing. Unwilling to get mixed up in a family matter, he turns round and goes back without entering the courtyard." },
+        ],
+        gives: "A witness for Lin Wei: at half past ten the son was locked outside and making a noise about it. He also confirms that the scroll was known to be a fake and that he had warned Lin against selling it.",
+        tell: "Thick glasses, a scarf, and a voice that rises whenever his scholarly standing is touched.",
+      },
       relationships: [{targetId: 's_002', type: '欣赏', description: '私下认为云峰的才华超過了林老，多次提醒林老不要拿假畫去坑外行，否则会毀了所有人的名譽。'}]
     }
   ]
