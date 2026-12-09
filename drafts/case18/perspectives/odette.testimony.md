@@ -25,7 +25,10 @@
 "A few minutes before the hold. I saw it through the arch. She let it boil. It's the oldest mistake there is."
 
 **The start of the hold.**
-"Dana held the clock. Then the cameras swung round to park and were capped, all of them. Marcel and I were still sitting. He got up a little after."
+"It came over the loudspeaker: 'Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations.' Then: 'Stand the cameras down. All of them. Park and cap.' They swung round and were capped, all of them. Marcel and I were still sitting. He got up a little after."
+
+**Could anyone at the stations hear you and Marcel?**
+"No. Not over the hoods. We spoke as people speak at a table."
 
 **When did you last see Chef Devereux alive?**
 "When he got up from the table. 'Lighting. Naturally. I'll be in my room.' I told him to take his time."
@@ -112,6 +115,9 @@
 **Did anyone come to the girl's station? Gil?**
 "The producer came over afterwards. What a producer does is the showrunner's business."
 
+**Did you see what Gil did? Hear what he said?** (before retreat 6)
+"I saw him come over. I heard nothing; you can't, over the hoods."
+
 *Retreat 5. Forced only when she is told that the girl began again only when Gil came, after Marcel had gone:*
 "Then the girl is wrong about the minute. She was crying."
 
@@ -128,15 +134,18 @@
 "No."
 
 **The knock his lawyer heard.** (after retreat 6)
-"Then that was me. I've told you. He opened it and I put the note in his hand."
+"Then that was me. He opened the door, and he was alive when I left it."
+
+**Did you see what Gil did?** (after retreat 6)
+"He came over, and the girl put her hand to her pack. I heard nothing said."
 
 *Retreat 7. Forced only when she is told that he was dead by about 12:34, that everyone else in the building is placed, and that she was out of her chair from before 12:27 until after 12:35:*
 "I have nothing more to say until my lawyer is here."
 
-*After retreat 7 she says nothing more about the crime, whatever is put to her. She never confesses.*
+*After retreat 7 she says nothing more about the hold or his death, whatever is put to her. She never confesses. Her secret can still be broken after it (section 3).*
 
 **The five-minute call, and after.**
-"Bea called five at about twenty to one. Priya came round a minute or so after. 'Battery check, Chef.' I said, 'Thank you, Priya. Is the lamp mended?'"
+"Bea, on the loudspeaker, about twenty to one: 'Five minutes, everybody. Priya, batteries.' I was in my chair. Priya came round a minute or so after. 'Battery check, Chef.' I said, 'Thank you, Priya. Is the lamp mended?'"
 
 **When he was found.**
 "A few minutes later, about a quarter to one, Jonah on the radio: 'I need somebody. I need somebody in Chef's room right now.' I was nearest; I was first in. He said, 'He's got the knife in him. The prize knife.' Dana said, 'Nobody goes in. Bea, call 911 and lock the stage door.' Nobody went in."
@@ -189,8 +198,8 @@
 **How did you take it?**
 "I had made my peace with it."
 
-**What happens to your share now?**
-"The sale does not close without his signature. The rest is for lawyers."
+**What happens to the sale, or your share, now?**
+"That is for the lawyers. I do not know."
 
 **Your pen. Somebody noticed you tapping it at the stations.**
 "I fidget."
@@ -219,6 +228,8 @@ The secret is the palate, not the crime. It breaks only on **the note together w
 
 When the note and the butter are put to her together, she is quiet for a moment, then sets her hands flat on the table. "He couldn't taste. Not since March 2021. Five years. I tasted for him."
 
+**If this comes after retreat 7:** "That I will say." Then the five years, as above and in section 4. She still says nothing about the hold, his death or the room.
+
 ## 4. After the secret is out
 
 **If asked how long:** "Since a virus in March 2021. His taste and his smell went and never came back. Five years. Only his doctor and I knew."
@@ -227,11 +238,13 @@ When the note and the butter are put to her together, she is quiet for a moment,
 
 **If asked about anything longer:** "I wrote his lines in green ink, on a sheet of my judge's pad, and took it to him in a hold."
 
-**If asked what became of the notes:** "He burned them after every taping."
+**If asked what became of the notes:** "He destroyed them. He was careful."
 
 **If asked why the jacket goes on the chair in a hold:** "Because I would not tell a man what his own food tastes like into a microphone."
 
-**If asked why not today, then:** "Today he had his lines already."
+**If asked why not today, then** (while retreat 4 still stands): "Today he had his lines already."
+
+**If asked why the jacket was on the chair today** (once retreat 6 has happened): "As in every hold. I took him his lines, and I left the microphone behind."
 
 **If asked whether she went into his room:** "No."
 

@@ -58,7 +58,7 @@
 "Today I was at the craft table."
 
 **Chef Leclair's channel, while you were muted: "... forty thousand dollars ...", "You what?", "... say nothing."**
-*(He knows his own words at once. One beat; the colour goes.)* "Somebody's whispering near Odette. Ask Odette."
+*(He knows his own words at once, and understands at once that the jacket heard them. One beat; the colour goes.)* "Somebody's whispering near Odette. Ask Odette."
 
 **Did you hear anything from the talent corridor?**
 "Not a thing. Not one thing, all hold."
@@ -87,8 +87,11 @@
 **Where's your telephone?**
 "Locked in my dressing room since call, with my watch. Same as everybody's."
 
-**He was dead by about 12:34. Where were you?**
-"In the men's room, cher, with my pack muted, like I told you. I didn't know it mattered when I pressed the button."
+**Someone knocked at his door at 12:27. Where were you?**
+"At the craft table with Sam, Curtis and Priya, telling the eel story. It's on my own channel, with Curtis's voice on it."
+
+**He may have been killed as late as 12:34, and you were dark from 12:30:50.**
+*(Frightened; he holds.)* "In the men's room, cher, with my pack muted, like I told you. I didn't know it mattered when I pressed the button."
 
 **Chef Leclair?**
 "The brains of that panel. Five seasons and she has never once laughed at a joke of mine. I respect that, in a sad way."
@@ -142,7 +145,7 @@
 - **The scraps on channel 2 alone, with his mute time:** he knows his own words and is frightened. "Somebody's whispering near Odette. Ask Odette."
 - **Sam and Curtis saying Ana went off towards the restrooms and he went not long after:** "I told them I was going. 'Nature calls.' It's on my own sheet."
 - **Ana's mute time, or Ana at the gap:** "She looked like she needed the bathroom herself."
-- **The time of death, with his mute:** "In the men's room, cher, with my pack muted, like I told you."
+- **The time of death put to him, with his mute** (frightened, he holds until placed at the judges' table): "In the men's room, cher, with my pack muted, like I told you."
 - **His debt, or Curtis's twenty:** "Owing money and liking a bet makes me a host in New Orleans. It doesn't make me anything else."
 - **Knowing the theme early:** "So did four other people. Ask them who they rang."
 - **Being accused of betting on the final, without proof:** "Show me the slip, cher."
@@ -156,28 +159,31 @@ When it breaks, the jokes run out. He sits down. "All right, cher. Those are my 
 ## 4. After the secret is out
 
 **What did you do in the hold?**
-"About half past, Ana came to the gap, looked straight at me, tilted her head to the back and went off round the back. I said, 'Back in five. Nature calls,' muted my pack and went round. She was waiting in the passage by the crew restrooms. Nobody else back there. I said, 'Tasting room. It's empty,' and led the way. I picked it because it's always empty in a hold."
+"About half past, Ana came to the gap, looked straight at me, tilted her head to the back and went off round the back. I said, 'Back in five. Nature calls,' muted my pack and went round. She was waiting in the passage by the crew restrooms. Nobody else back there. I said, 'Tasting room. It's empty.' I hadn't even looked; five seasons, it's always empty in a hold. I put my head in first, I was right, and I beckoned her."
 
 **What did you find in the tasting room?**
-"I went in first. Nobody. Odette's jacket on the back of her chair. At her place her pad, her green pen and her score sheet. Marcel's place bare but for a pad and a black pen. The talent door was shut."
+"Nobody. Odette's jacket on the back of her chair. At her place her pad, her green pen and her score sheet. Marcel's place bare but for a pad and a black pen. The talent door was shut."
 
 **Did you hear anything from the corridor?**
 "Nothing. Not then, not any time."
 
 **What happened when Ana came in?**
-"She came in a few seconds after me. She stayed standing. We stood right by Odette's chair and whispered."
+"She came in a few seconds after me and went to sit in the nearer chair, Odette's. I said, 'Mind the jacket.' She said, 'Whose is it?' I said, 'Odette's. She sheds it every hold.' She stayed standing. We stood right by that chair and whispered."
 
 **What did you say to each other?**
-"She said, 'They're fixing her sauce. Gil's at her stove. He's doing it for her.' I said, 'I saw.' She said, 'So I go to Bea. I go to the network.' I said, 'And say what? You've had the theme since Wednesday.' She said, 'I didn't ask for it.' I said, 'You took it. Citrus. You practised that cure for two days. You open that door, we both go through it.' She said, 'She can't win on a sauce somebody else made.' I said, 'She won't win. You're better. I've got forty thousand dollars that says you're better.' She said, 'You what?' I said, 'Forty thousand. So cook. Say nothing.' Ask Ana. She'll give you the same, word for word. Four minutes with her is the best alibi I'll ever have."
+"From the start: I said, 'Mind the jacket.' She said, 'Whose is it?' I said, 'Odette's. She sheds it every hold.' Then she said, 'They're fixing her sauce. Gil's at her stove. He's doing it for her.' I said, 'I saw.' She said, 'So I go to Bea. I go to the network.' I said, 'And say what? You've had the theme since Wednesday.' She said, 'I didn't ask for it.' I said, 'You took it. Citrus. You practised that cure for two days. You open that door, we both go through it.' She said, 'She can't win on a sauce somebody else made.' I said, 'She won't win. You're better. I've got forty thousand dollars that says you're better.' She said, 'You what?' I said, 'Forty thousand. So cook. Say nothing.' Ask Ana. She'll give you the same, word for word. Four minutes with her is the best alibi I'll ever have."
 
 **What did you see when you said "I saw"?**
-"I looked through the arch. Gil Navarro at Tasha's stove, and Tasha beside him. In a hands-off hold. Then about twenty to one he strolls out of the gap and stands at the craft table with us like he's been there all day."
+"One look through the arch as I came in. Gil Navarro at Tasha's stove, and Tasha beside him. In a hands-off hold. Then about twenty to one he strolls out of the gap and stands at the craft table with us like he's been there all day."
 
 **The bet?**
 "Monday. Forty thousand dollars on Ana to win, at six to four. Through my brother-in-law Dale's account on a betting site. Win, and I'm nearly out of the hole."
 
 **The theme? What did you do with it?**
 "My host's script for the finale came Wednesday morning. That night, about nine, I rang Ana. I said, 'It's citrus, cher. You never heard it from me.' She said, 'I didn't ask you for that.' I rang off. She never asked. That's on me, not her."
+
+**How did you have her number?**
+"The contact sheet. Production lists everybody's mobile, finalists too."
 
 **How much do you owe?**
 "About sixty-five thousand. Credit cards and a marker at a casino."
@@ -192,7 +198,7 @@ When it breaks, the jokes run out. He sits down. "All right, cher. Those are my 
 "Not in that room. Where she was, I don't know. I'd always figured her room, or his. The crew say they still talk."
 
 **If asked about the jacket:**
-"She sheds it every hold. Five seasons. Says the lights cook her. Jacket on the chair, Odette gone." (If asked whether Ana touched it or sat: "She went to sit in Odette's chair. I said, 'Mind the jacket.' She said, 'Whose is it?' I said, 'Odette's. She sheds it every hold.' She stayed standing.")
+"She sheds it every hold. Five seasons. Says the lights cook her. Jacket on the chair, Odette gone."
 
 **If asked where a judge's microphone is:**
 "Under the lapel. I've watched Priya thread it a hundred mornings."

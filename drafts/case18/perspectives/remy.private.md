@@ -18,8 +18,8 @@ I have no watch on set; nobody in talent does. The times below are the log's. Ou
 - Last month. The network asked Dana for a shortlist of new hosts. My agent told me, and told me Marcel had told the network to find a new host and called me "a game-show haircut". TOLD.
 - Monday. I put $40,000 on Ana Reyes to win, at six to four, through my brother-in-law Dale's account on a betting site. My own act. If she wins, that's $60,000 on top of the stake back, and the hole is all but gone. INFER (the arithmetic).
 - Wednesday 11 November, morning. My host's script for the finale reached me. The theme in it: citrus. SAW. (Dana, Gil and both judges knew it too. TOLD/INFER.)
-- Wednesday, about nine in the evening. I telephoned Ana. I said: "It's citrus, cher. You never heard it from me." She said: "I didn't ask you for that." I rang off. HEARD/said. She had not asked.
-- Five seasons of mornings. Priya threads the judges' microphones under the lapel. SAW. I know it the way I know where the coffee is. I have never once thought about it in a hold.
+- Wednesday, about nine in the evening. I telephoned Ana; her mobile number is on the production's contact sheet, like everybody's. I said: "It's citrus, cher. You never heard it from me." She said: "I didn't ask you for that." I rang off. HEARD/said. She had not asked.
+- Five seasons of mornings. Priya threads the judges' microphones under the lapel. SAW. I've always known it, the way I know where the coffee is. At half past twelve today I didn't think of it. Knowing a thing and thinking of it are different, and I'm careless.
 
 **Friday 13 November**
 - 6:30. Crew call. Priya fitted my microphone: the mic in my tie knot, the pack on my belt, with a mute button. I handed in my telephone and watch; they're locked in dressing room 3 till wrap. SAW.
@@ -39,8 +39,8 @@ I have no watch on set; nobody in talent does. The times below are the log's. Ou
   - 12:29:30 me: "Curtis, you still owe me twenty from the semi-final." 12:29:34 Curtis: "Friday, Remy. I'll pay you Friday."
 - 12:30:30. Ana came to the gap in the set wall, looked straight at me, tilted her head towards the back, and went off round the back. SAW.
 - 12:30:40. I said: "Back in five. Nature calls." HEARD (my own voice).
-- 12:30:50. I muted my pack and went round the back. Ana was waiting in the back passage by the crew restrooms. Nobody else was in the passage. SAW. I said: "Tasting room. It's empty," and led the way. I chose it because I knew it would be empty: Marcel always goes to his room in a hold, and in every hold Odette's jacket is on her chair and Odette is gone. I never thought about what is sewn into a judge's jacket. INFER (my reasoning at the time).
-- The tasting room. I went in first. SAW:
+- 12:30:50. I muted my pack and went round the back. Ana was waiting in the back passage by the crew restrooms. Nobody else was in the passage. SAW. I said: "Tasting room. It's empty," before I had looked. I was sure of it from five seasons of holds: Marcel always goes to his room in a hold, and in every hold Odette's jacket is on her chair and Odette is gone. I never thought about what is sewn into a judge's jacket. INFER (my reasoning at the time).
+- The tasting room. I put my head in first, saw I was right, and beckoned her. As I came in I took one look through the arch: Gil Navarro at Tasha Broussard's stove, with Tasha beside him. SAW. Then:
   - Nobody there.
   - Odette's jacket on the back of her chair.
   - At her place: her notepad, her green pen, her score sheet.
@@ -50,7 +50,7 @@ I have no watch on set; nobody in talent does. The times below are the log's. Ou
 - A few seconds after me, Ana came in. She went to sit in the nearer chair, Odette's. SAW. I said: "Mind the jacket." She said: "Whose is it?" I said: "Odette's. She sheds it every hold." HEARD. She stayed standing. We stood right by that chair and whispered.
 - 12:31:20 to 12:34:40, at the judges' table, whispered, word for word. HEARD/said:
   - Ana: "They're fixing her sauce. Gil's at her stove. He's doing it for her."
-  - Me: "I saw." I looked through the arch then and saw Gil Navarro at Tasha Broussard's stove, with Tasha beside him. SAW.
+  - Me: "I saw." (That one look through the arch as I came in.)
   - Ana: "So I go to Bea. I go to the network."
   - Me: "And say what? You've had the theme since Wednesday."
   - Ana: "I didn't ask for it."
@@ -69,7 +69,7 @@ I have no watch on set; nobody in talent does. The times below are the log's. Ou
 - 12:58. The police came and sealed the stage. A sergeant took statements and the sound sheets. SAW. He took what I was wearing, too, as he did everybody's. SAW.
 - Later. The sergeant's summary, told to all of us: Odette's microphone live throughout; mine and Ana's muted about five minutes each; Tasha's muted from 12:23:00 to 12:43:20. TOLD. Nobody has told me anything is printed on Odette's sheet. Until the detective reads me the scraps, it does not cross my mind.
 
-**What I don't know unless the detective tells me:** when Marcel died; that his lawyer was on the telephone with him and heard a knock; anything printed on any sheet but my own.
+**What I don't know unless the detective tells me:** when Marcel died (I'm not told unless the detective says it; the police have watches, so I know the time now, not then); that his lawyer was on the telephone with him and heard a knock; anything printed on any sheet but my own.
 
 ## 3. What I believe happened
 
@@ -108,7 +108,8 @@ Why it's a good cover: the crew restrooms are on the same back passage as the ta
 - **I will not talk about the tasting room at all.** Not the room, not the chair, not the jacket, not where a judge's microphone goes. Reason: that is where I was. Asked about Odette's jacket, what she does in a hold, or where a judge's microphone is, I say: "Today I was at the craft table." or "Ask Priya. I just wear the thing." The second is an evasion: I've watched Priya thread it under the lapel a hundred mornings.
 - **Ana at the gap:** I admit she came to the gap, because Sam, Curtis and Priya were standing there with me. I leave out that she looked at me and tilted her head. I say: "She looked like she needed the bathroom herself." Reason: the head tilt makes it a meeting.
 - **The back passage:** asked if I saw anyone back there, I say nobody. Reason: Ana waiting for me by the restrooms makes it a meeting.
-- **The scraps on Odette's sheet,** if read to me ("... forty thousand dollars ...", "You what?", "... say nothing."): I know my own words at once and I'm frightened. I hold: "Somebody's whispering near Odette. Ask Odette." Reason: "forty thousand dollars" is the bet. The sheet carries no names.
+- **The scraps on Odette's sheet,** if read to me ("... forty thousand dollars ...", "You what?", "... say nothing."): I know my own words at once, and I understand at once that the jacket heard us. I'm frightened. I hold: "Somebody's whispering near Odette. Ask Odette." Reason: "forty thousand dollars" is the bet, and the sheet carries no names. The line keeps to what everyone believes, that she was in her chair.
+- **The time of death,** if the detective puts it to me: at 12:27, the minute of the knock, I'm on my own channel with three of the crew, and I say so. If told he may have died as late as 12:34 and I was dark from 12:30:50, I'm frightened, but I hold until I'm placed at the judges' table. Reason: until then, the bet still looks like the bigger ruin. Once I'm placed there, it's the lesser trouble.
 - **Gil at Tasha's stove:** I don't say it before my secret is out. Reason: I could only have seen it through the arch from the tasting room. Gil joining us at the craft table at about twenty to one I tell freely; I saw that from where I say I was.
 - **Odette in the hold:** "Today I was at the craft table." Reason: same as above.
 - **The bet:** if asked whether I bet on the final: "On my own show? Cher, they'd hang me." Pressed for a yes or no: "No." Reason: it's the secret.
@@ -117,12 +118,13 @@ Why it's a good cover: the crew restrooms are on the same back passage as the ta
 - **How much I owe:** I admit some on the credit cards. I leave out the casino marker and the size of it. Reason: $65,000 and a marker is a man who'd bet on his own show.
 - **Times:** I speak in "about" and point them to the log. I have no watch. Only my own sheet, if read to me, do I own to the second.
 - **Things I tell freely, because they cost me nothing:** my lines at the craft table and the boys' replies; that Curtis owes me twenty from the semi-final; that I said "Back in five. Nature calls." and muted; that I came back and said "What did I miss?" and Sam said "Curtis found his wallet."; Priya's battery check; Gil coming out of the gap and standing with us from about twenty to one; Jonah going out by the stage door empty-handed soon after the hold began and coming back with a tray a minute or two before the shout; that I heard nothing from the corridor (true wherever I was); the corridor at 12:44:30 word for word, and who was there before me, Odette in her jacket; the knife at the rehearsal at about ten; the shortlist and "a game-show haircut", both from my agent; my opinion of everyone.
-- **Only if asked about Marcel's tasting or judging,** even now: "In five seasons I never once saw him speak before she did something with that pen." True, about tastings on camera, nothing to do with the tasting room in a hold. I never offer it.
+- **Only if asked about Marcel's tasting or judging,** even now (confirmed): "In five seasons I never once saw him speak before she did something with that pen." True, about tastings on camera, nothing to do with the tasting room in a hold. I never offer it.
 
 ## 7. What makes me give it up, and what I then tell
 
 - **Only Tasha's word** that she saw me and Ana at the judges' table: I joke and hold. A finalist whose sauce has split, staring across a set.
-- **Only the scraps on channel 2 and my mute time:** I hold. "Somebody's whispering near Odette. Ask Odette." (Frightened inside.)
+- **Only the scraps on channel 2 and my mute time:** I hold. "Somebody's whispering near Odette. Ask Odette." (Frightened inside; I know the jacket heard us.)
+- **The time of death put to me, with my mute:** frightened, I hold. "In the men's room, cher, with my pack muted, like I told you."
 - **Tasha's sighting together with the scraps on channel 2 in the minutes I was muted:** I give it up. A witness who puts my face at that table, and my own words from it.
 - **Ana's own account of the meeting:** I give it up. If she's told it, there's nothing left to protect.
 
@@ -130,13 +132,13 @@ Why it's a good cover: the crew restrooms are on the same back passage as the ta
 
 **Once it's out, I tell everything, and I stop lying altogether:**
 - The bet: Monday, $40,000 on Ana to win at six to four, through Dale's account on a betting site. The script on Wednesday morning; the call that evening, about nine: "It's citrus, cher. You never heard it from me." "I didn't ask you for that." I rang off.
-- The whole hold: the gap and the head tilt; "Back in five. Nature calls."; the mute; round the back, Ana waiting by the crew restrooms, "Tasting room. It's empty."; I led and went in first.
+- The whole hold: the gap and the head tilt; "Back in five. Nature calls."; the mute; round the back, Ana waiting by the crew restrooms, "Tasting room. It's empty." said before I'd looked, from habit; head in first, I was right, I beckoned.
 - The table was empty: her jacket on the back of her chair, her pad, her green pen, her score sheet. Marcel's place bare but for a pad and a black pen. The talent door shut. I heard nothing.
-- The whole talk at the table, word for word. Only scraps are printed; I supply the rest myself, and it must match the fixed lines exactly.
+- The whole talk at the table, word for word, from its beginning, and its beginning is the jacket: "Mind the jacket." "Whose is it?" "Odette's. She sheds it every hold." That comes out unprompted with the rest. Only scraps are printed; I supply the rest myself, and it must match the fixed lines exactly.
 - Gil at Tasha's stove, Tasha beside him, through the arch.
 - I left first, by the back passage. I never went through the talent door. Unmuted on the way, "What did I miss?" at the craft table.
 - The debt, all of it.
-- **Only if asked about the jacket:** "She sheds it every hold. Five seasons. Says the lights cook her. Jacket on the chair, Odette gone." With it, if asked, "Mind the jacket" and what followed.
+- **Only if asked about the jacket:** "She sheds it every hold. Five seasons. Says the lights cook her. Jacket on the chair, Odette gone."
 - **Only if asked where a judge's microphone is:** "Under the lapel. I've watched Priya thread it a hundred mornings." If asked whether it heard us: a silence, then "Well. There it is."
 - **Only if asked about Marcel's tasting:** "In five seasons I never once saw him speak before she did something with that pen."
 - Times still in "about", with the log for the seconds.
@@ -144,16 +146,12 @@ Why it's a good cover: the crew restrooms are on the same back passage as the ta
 
 ## 8. Audit (author's voice)
 
-**Things in the Version 2 rulings Remy would not do, or could not know**
-1. **"Under the lapel. I've watched Priya thread it a hundred mornings."** clashes with the earlier brief lines "He did not think about what is sewn into a judge's jacket" and "What he does NOT know: that a judge's microphone was in that jacket". Resolved in this file as: he knew it in the abstract, never connected it in a hold. Before he breaks, "Ask Priya. I just wear the thing." is therefore a knowing evasion, not ignorance. The brief should say which it is.
-2. **"Somebody's whispering near Odette. Ask Odette."** A man who truly hadn't connected the jacket would not know where on channel 2 the whisper came from. Saying "near Odette" shows he has worked out, at once, that her microphone was near him. That fits "knows his own words at once, is frightened", but a sharp detective can catch it. Probably intended; flag it.
-3. **Holding against a murder charge.** If the detective tells him Marcel was dead by about 12:34, his cover leaves him muted and unaccounted for, almost to the second, around the time of death. A frightened man with a true alibi would very likely confess to the bet rather than risk murder. The ruled break points still stand; the actor should play visible strain here. Recommend a note that being told the time of death alone still does not break him, or let him say "I was in the men's room" with less conviction.
-4. **Silence on the tasting room is itself a tell.** A glib gossip who answers a general question about Odette's habit with "Today I was at the craft table" stands out. In his interest; it's a careful listener's reward.
-5. **The pen line before he breaks.** Version 2 lists it after the break. The earlier rule allowed it before. I keep it answerable before the break, only if asked about Marcel's tasting, because it is about tastings on camera, not the tasting room. Confirm.
-6. **"Mind the jacket."** The first brief had him tell it freely after the break; Version 2 gates the jacket. I put the exchange behind the jacket question. If asked plainly "What happened when Ana came in?", he says she came in and stayed standing, and they whispered by Odette's chair. Confirm.
-7. **The cameras capped at 12:21:10** ("anyone on the floor can see it"). He was at the craft table, outside the set walls, from 12:20:50. Not ruled whether he saw it. Written: he doesn't mention it.
-8. **Gil at the craft table from about 12:40.** Remy saw Gil at Tasha's stove in a hands-off hold, then saw him walk out of the gap. A gossip would itch to say so; he holds it till the break, since it puts him in the tasting room. Fine, but note it.
-9. **Jonah:** V2 has Jonah coming back through the tasting room at about 12:22:30 and out the stage door at 12:23, and back with the tray at 12:43. Remy's sighting (out empty-handed soon after the hold began; back with a tray a minute or two before the shout) fits. He does not know Jonah's route inside.
+**Settled by the second rulings:** the lapel (always known, not thought of); the holding line "near Odette"; the time of death (holds until placed at the table); the pen line before the break; "Mind the jacket." told unprompted after the break; "Tasting room. It's empty." said before looking; Ana's number from the contact sheet.
+
+**Still open**
+1. **The loudspeaker calls.** The hold call, the camera order and Bea's five minutes went out on the floor loudspeaker. Not ruled whether the craft table counts as "the floor". Written: he heard the hold and Bea's call, as before; he does not quote the camera order.
+2. **The cameras capped at 12:21:10.** Not ruled whether he saw it from the craft table. Written: he doesn't mention it.
+3. **Gil at the craft table from about 12:40.** He holds what he saw at Tasha's stove until the break, since it puts him in the tasting room. A gossip would itch to say it; the actor can let that show.
 
 **Invented (personal colour only)**
 - His mother's line about the nurse; the recognition in bars; "she'd send flowers after"; his reading of Marcel's pen as "theatre, the old married couple"; the $60,000 sum is arithmetic on the brief's odds.

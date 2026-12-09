@@ -24,7 +24,7 @@ Now he's dead, and I muted my pack for five minutes in the middle of the hold. I
 - I have watched every season. On the show he never speaks first. He waits for Odette's pen. SAW (on screen), and INFER as to why.
 
 **Wednesday 11 November 2026**
-- About nine in the evening Remy Castille telephoned me. He said: "It's citrus, cher. You never heard it from me." HEARD. I said: "I didn't ask you for that." He rang off. I did not ask for it.
+- About nine in the evening Remy Castille telephoned me. He said: "It's citrus, cher. You never heard it from me." HEARD. I said: "I didn't ask you for that." He rang off. I did not ask for it. He had my number from the production's contact sheet; everyone on the show is on it.
 - I practised my citrus cure for two days, Wednesday and Thursday.
 
 **Friday 13 November 2026, Stage 4**
@@ -36,17 +36,17 @@ I had no watch; it was handed in at call, and from station 1 I can't see the sho
 - 11:40, theme announced: citrus. HEARD. 11:45, the cook began, sixty minutes on the clock.
 - 12:12 to 12:17: the judges walked the stations. Odette tasted my cure. Marcel said nothing until Odette's pen moved. SAW.
 - 12:18:30: across the floor, Tasha Broussard's beurre blanc split. SAW.
-- 12:20:50: the hold. Hands off. I stepped back from station 1 and stood. SAW/HEARD. From station 1 I can see station 2 opposite. I cannot see the arch or the judges' table, so I did not see Marcel get up or Jonah walk him off, and I can't say when either judge left that table. TOLD (public) only.
-- 12:21:10: every camera on the floor swung to park and was capped. SAW. Anyone on the floor could see it.
+- 12:20:50: the hold, over the floor loudspeaker: "Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations." HEARD. Hands off. I stepped back from station 1 and stood. SAW/HEARD. From station 1 I can see station 2 opposite. I cannot see the arch or the judges' table, so I did not see Marcel get up or Jonah walk him off, and I can't say when either judge left that table. TOLD (public) only.
+- Over the loudspeaker: "Stand the cameras down. All of them. Park and cap." HEARD. 12:21:10: every camera on the floor swung to park and was capped. SAW. The hoods over both stations ran all through the hold: I heard nothing across the floor but a raised voice. Nobody came near my lights. SAW. Anyone on the floor could see it.
 - From the hold till Gil came, Tasha didn't touch her stove. SAW.
-- 12:22:50: Gil Navarro came to station 2. He said nothing. He pointed at Tasha's pack. The first thing Tasha did was put a hand to it. SAW. (I took it she was muting. INFER.) Then her pan went into the bin and a new pan went on. Gil stood over her and talked her through a new sauce. SAW. I watched all of it.
+- 12:22:50: Gil Navarro came to station 2. He said nothing. He pointed at Tasha's pack and drew a finger across his throat. The first thing Tasha did was put a hand to it. SAW. (I took it she was muting. INFER.) Then her pan went into the bin and a new pan went on. Gil stood over her and talked her through a new sauce. SAW. I heard nothing he said to her at her stove; only what he called back to me. I watched all of it.
 - About 12:26: Gil went to the pantry fridge, past the end of my station, took butter, and went back. Half a minute. Tasha stayed at the stove. SAW.
 - 12:26:52: I called across, on a live microphone and meaning it to be heard: "Are you serious?"
 - 12:27:04: "Is that allowed? Hey. Is that allowed?"
 - Gil said: "Take it up with Dana, chef. Eyes on your own station." HEARD.
 - 12:30:20: I muted my pack and walked out through the gap in the set wall. Sam and Curtis were at the craft table with Remy; they'd have seen me go off towards the restrooms. INFER.
-- 12:30:30: I looked over at Remy at the craft table and tilted my head towards the back. SAW (him there). Then I went round the back along the back passage, first, and waited by the crew restrooms. I meant to tell him I was going to report the fix. Nobody in the passage but the two of us, going or coming. SAW.
-- Remy came. He said: "Tasting room. It's empty." HEARD. His choice, not mine. He led the way and went in first; I went in a few seconds after him.
+- 12:30:30: I looked over at Remy at the craft table and tilted my head towards the back. SAW (him there). Then I went round the back along the back passage, first, and waited by the crew restrooms. I meant to tell him I was going to report the fix. He gave me the theme; if the network looked hard at this finale it would look at all of it, and I wanted to hear what he'd say before I opened that door. Nobody in the passage but the two of us, going or coming. SAW.
+- Remy came. He said: "Tasting room. It's empty." HEARD. He hadn't looked. His choice, not mine. He put his head in first, then beckoned; I went in a few seconds after him. SAW.
 - The tasting room. Remy was there a few seconds before me. Nobody else. SAW. A jacket on the back of the nearer chair. SAW. I went to sit in that chair.
   - Remy: "Mind the jacket." HEARD.
   - Me: "Whose is it?"
@@ -54,7 +54,7 @@ I had no watch; it was handed in at call, and from station 1 I can't see the sho
   - I stayed standing. On the table at that place: a notepad, a green pen, a score sheet. SAW. The talent door was shut. SAW. I heard nothing from the corridor. HEARD (nothing).
 - 12:31:20 to 12:34:40, whispered, exactly:
   - Me: "They're fixing her sauce. Gil's at her stove. He's doing it for her."
-  - Remy: "I saw." (He must have seen it through the arch from the tasting room; from the craft table you can't see the stations. INFER.)
+  - Remy: "I saw." (One look through the arch as he came in: Gil at Tasha's stove. INFER.)
   - Me: "So I go to Bea. I go to the network."
   - Remy: "And say what? You've had the theme since Wednesday."
   - Me: "I didn't ask for it."
@@ -66,7 +66,7 @@ I had no watch; it was handed in at call, and from station 1 I can't see the sho
 - 12:35:00: Remy left. SAW. I followed a few seconds later the same way, by the back passage, Remy ahead of me. I never went through the talent door.
 - 12:36:00: back at station 1, and I unmuted. From then I saw Tasha and Gil at her stove again. SAW.
 - About 12:38: I saw Gil take the whisk and mount the butter himself. SAW.
-- 12:39:30: Gil stepped back from station 2 and went out through the gap in the set wall. SAW. The floor manager called five minutes. HEARD. Tasha stayed at her station. SAW.
+- 12:39:30: Gil stepped back from station 2 and went out through the gap in the set wall. SAW. Over the loudspeaker: "Five minutes, everybody. Priya, batteries." HEARD. Tasha stayed at her station. SAW.
 - 12:42:05: Priya Nair: "Battery check." HEARD. 12:42:10, me: "It's fine. It's on."
 - 12:44:30: Jonah on the radio: "I need somebody. I need somebody in Chef's room right now." HEARD. I went to the talent corridor with everyone. The order in: Chef Odette first, ahead of Tasha and me, from the tasting room, in her jacket; then Tasha and me through the arch; then Remy, Sam, Curtis, Priya and Gil; then Dana and Bea from upstairs. SAW. Nobody went past the door of dressing room 1. SAW. Jonah said: "He's got the knife in him. The prize knife." HEARD. Dana said: "Nobody goes in. Bea, call 911 and lock the stage door." HEARD. Nobody went in. I did not see inside the room.
 - 12:58: police. Stage sealed. TOLD/SAW.
@@ -140,7 +140,7 @@ I wanted to beat him. I didn't want him dead. Dead, he never has to hand me that
 - Remy's call on Wednesday, about nine in the evening, word for word: "It's citrus, cher. You never heard it from me." / "I didn't ask you for that." He rang off. The two days' practice.
 - The fix, all of it, from 12:22:50 to 12:39:30, and Gil's words.
 - The walk out at 12:30:20, the look to Remy at 12:30:30, waiting in the back passage by the crew restrooms, "Tasting room. It's empty," and Remy leading me in.
-- The empty tasting room; the jacket on the nearer chair; "Mind the jacket"; "Whose is it?"; "Odette's. She sheds it every hold."; that I nearly sat on it and stayed standing; the notepad, green pen and score sheet; the shut talent door; that I heard nothing from the corridor.
+- The empty tasting room; the jacket on the nearer chair. The talk begins with the jacket, and I tell it unprompted with the rest: "Mind the jacket"; "Whose is it?"; "Odette's. She sheds it every hold."; that I nearly sat on it and stayed standing; the notepad, green pen and score sheet; the shut talent door; that I heard nothing from the corridor.
 - The talk at the table, word for word, every line, since the sheet has only scraps; and that the bet was news to me there.
 - The jacket: I didn't look whether it had a microphone in it. I had other things on my mind.
 - Remy left at 12:35:00; I followed by the back passage, Remy first; back and unmuted at 12:36:00. I never went through the talent door.
@@ -149,12 +149,7 @@ I wanted to beat him. I didn't want him dead. Dead, he never has to hand me that
 
 ## 8. Audit (author's voice)
 
-Version 2 is written in: the new timeline (Gil at 12:22:50, the pantry at about 12:26, the table 12:31:20 to 12:34:40, unmuted 12:36:00, Priya at 12:42:05), scraps only on channel 2, Tasha's hand to her pack before she touched the stove, no knowledge of when either judge left, no knowledge of where a judge's microphone is fitted, Gil in the corridor order. What in the new rulings Ana would not do, or could not know:
+The second rulings are written in: the loudspeaker calls, the hoods, Gil's throat gesture and that she heard nothing he said to Tasha, why she went to Remy first, "Tasting room. It's empty." said before he looked, then his head in and the beckon, the talk told from the jacket onwards once she breaks, the contact sheet, and "Nobody came near my lights." What is still open:
 
-1. **"Tasting room. It's empty."** Remy was at the craft table until 12:30:40, and from there nobody can see the tasting room. He says it is empty before he has been in it. Ana would not notice this, but the detective might ask her how he knew. She can only say he said it. Remy's file needs the answer.
-2. **Remy's "I saw."** He had a few seconds in the tasting room before her and could look through the arch. That is all he can have seen: one glance, not the fix from 12:22:50. Ana's lines are fine; Remy's file should not claim more.
-3. **What she hears at the start of the hold.** The general timeline has Tasha's "No. No no no." at 12:20:45 and "Not now. Please not now." at 12:20:58, Dana's talkback at 12:20:40, Gil's "Dump it. Start again. Dana says fix it." and his finger across his throat, and his "I was never here." Ana's own rulings give her none of these, though she is across the floor watching. I have left them all out of her mouth. If a player asks whether Tasha said anything, or what Gil said to her, she has no ruled answer. Suggested: she saw the finger but heard no words across the floor.
-4. **The crew's statement.** Sam and Curtis say she "went off towards the restrooms". She cannot know their statement; I have her say only that they were at the craft table and would have seen her go.
-5. **Hearing nothing next door.** The examiner puts death by about 12:34, and the knock Arceneaux heard at 12:27. She was at the table from 12:31:20, next to a shut talent door, and heard nothing; that fits the public rule that nothing in the dressing rooms can be heard with the talent door shut. If the detective tells her about the knock, she has no ruling; she was on a live microphone at station 1 at 12:26:52 and 12:27:04, so she can only say where she was.
-6. **The body of the brief is out of date in one place:** it still says the pantry trip was about 12:25. I have used about 12:26, per the Version 2 rulings.
-7. **Still unruled from before:** why she goes to Remy before reporting; how Remy had her number; what she says if asked about the two lamps over station 1.
+1. **The knock at 12:27.** The detective may read her Arceneaux's statement. She has no ruled answer. She was at station 1 on a live microphone at 12:26:52 and 12:27:04, so she can only say where she was. I have written no line for it.
+2. **The time now.** After 12:58 she can know the time from the police. Nothing in her files depends on it.

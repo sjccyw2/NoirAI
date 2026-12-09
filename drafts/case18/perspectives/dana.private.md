@@ -24,27 +24,27 @@ I am fast, I am tired, and I don't get surprised. Twenty years in television cur
 - 11:40. Theme announced: citrus. 11:45: the final cook began, sixty minutes on the clock. SAW (control room).
 - 12:12 to 12:17. The judges walked the stations and tasted. SAW (monitors).
 - 12:18:30. On the monitors I saw Tasha Broussard's beurre blanc split. SAW. It was on every monitor. Tasha is the audience's favourite. A split sauce with twenty-six minutes left meant Ana Reyes would win in a walk, and a walkover finale is a dead finale. INFER (my judgment, and I'd stake my job on it; I did).
-- 12:20:40. On talkback: "Stop record. Stand by to hold." Recording stopped. My own words.
-- 12:20:50. On talkback: "Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations." The clock held at 24:10. My own words. There was no lighting fault; nothing was wrong with the lights. The lighting director went along with it: he trimmed two lamps over station 1 from the desk. Nobody touched a lamp on the floor.
-- 12:21:10. "Stand the cameras down. All of them. Park and cap." My own words, on talkback. So there would be no picture of what came next. Every camera on the floor swung to park and was capped. SAW. At that moment, on the monitor wall, both judges were still in their chairs. SAW. That's the last I saw of the tasting room.
+- 12:20:40. On talkback: "Stop record. Stand by to hold." Recording stopped. My own words. (Headsets only.)
+- 12:20:50. On talkback: "Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations." The clock held at 24:10. My own words, put on the floor loudspeaker too, so everyone on the floor heard it. There was no lighting fault; nothing was wrong with the lights. The lighting director went along with it: he trimmed two lamps over station 1 from the desk. Nobody touched a lamp on the floor.
+- 12:21:10. "Stand the cameras down. All of them. Park and cap." My own words, on talkback and on the floor loudspeaker. So there would be no picture of what came next. Every camera on the floor swung to park and was capped. SAW. At that moment, on the monitor wall, both judges were still in their chairs, Odette with her jacket on. There was nothing to notice. SAW. That's the last I saw of the tasting room.
 - I did not see Marcel get up. Jonah walked him to his dressing room, as in every hold. TOLD (everybody says so; it happened after my pictures were gone).
 - I kept one feed up on my own desk monitor, turned towards me, unrecorded: camera 6, the overhead on station 2. SAW. Nobody else watched it.
-- 12:21:20. "Bea, come up. I want to go through the back half." My words. To get the floor manager off the floor. She was in the room by 12:22:00. SAW.
+- 12:21:20. "Bea, come up. I want to go through the back half." My words, on headsets. To get the floor manager off the floor. She was in the room by 12:22:00. SAW.
 - 12:22:00. With Bea off the floor, I texted Gil Navarro: "Stn 2. Fix her sauce. Kill her mic first." The text and its time are on my telephone. I haven't deleted it. The carrier has it and so does Gil's telephone; deleting it would only look worse.
-- 12:22 to 12:43. I ran a notes meeting in the control room: the director, the technical director, the lighting director, Lou Benoit, the script supervisor and Bea Okafor. Nobody left the room. SAW. My lines on talkback:
+- 12:22 to 12:43. I ran a notes meeting in the control room: the director, the technical director, the lighting director, Lou Benoit, the script supervisor and Bea Okafor. Nobody left the room. SAW. The meeting was on headsets only, nothing on the floor loudspeaker. My lines on talkback:
   - 12:24:30 "The winner's walk is too long. Lose the second angle."
   - 12:27:05 "No. The reveal goes after the break, not before."
   - 12:31:40 "Then cut the recap to thirty seconds."
 - Camera 6 on my desk monitor, 12:22:50 to 12:39:30. SAW (picture only, no sound):
-  - 12:22:50, Gil came into the picture.
-  - Tasha put a hand to her pack. (I take that to be her muting it; the sergeant says muted from 12:23:00. INFER.)
+  - 12:22:50, Gil came into the picture. He pointed at Tasha's pack and drew a finger across his throat.
+  - Tasha put her hand to her pack. (I take that to be her muting it; the sergeant says muted from 12:23:00. INFER.)
   - The pan went in the bin. A new pan went on.
   - Tasha never left the stove.
   - About 12:26, Gil was out of the picture for half a minute. I didn't see where he went. SAW (absence only).
   - About 12:38, Gil took the whisk himself.
   - 12:39:30, Gil walked out of the picture. I didn't see where he went.
   - The picture shows only station 2 from above. Not station 1, not the arch, not the tasting room. I saw nothing of any of those.
-- 12:39:30. Bea, in the control room: "Five minutes, everybody. Priya, batteries." HEARD. That ended my window on camera 6.
+- 12:39:30. Bea, sitting beside me in the control room, on the floor loudspeaker: "Five minutes, everybody. Priya, batteries." HEARD. That ended my window on camera 6.
 - 12:44:30. Jonah on the radio: "I need somebody. I need somebody in Chef's room right now." HEARD. I went down with Bea. We were the last into the talent corridor; everybody else was there before us. SAW.
 - In the talent corridor Jonah said: "He's got the knife in him. The prize knife." HEARD. I said: "Nobody goes in. Bea, call 911 and lock the stage door." Nobody went in. SAW. I did not go in.
 - 12:50. I took Gil aside: "You were on the floor. That's all you say. Tell the girl she stood at her station and saw nothing." My words.
@@ -74,7 +74,7 @@ I'm not glad he's dead. I'm not as sorry as I should be, either, and I know how 
 
 ## 5. The other four
 
-**Chef Odette Leclair.** The only adult on the panel. Precise, fair, never late, keeps the judges' notes and keeps them honestly. I have never understood why she stayed with him, as a wife or as a partner. *What I saw of her today:* the tasting walk on the monitors 12:12 to 12:17; at 12:21:10, on the monitor wall, in her chair beside Marcel as the cameras were capped; after that nothing; then in the corridor after 12:44:30, with everyone. *From the sergeant:* her mic live throughout. I haven't studied her sheet. *What I know that may matter:* how a judge's mic is fitted, and her habit in a hold, jacket on the chair. Five seasons of it. I don't know what she did today; I didn't see. She knew the theme before 11:40, as judges do. *Suspect?* I won't say. I don't draw those lines for people.
+**Chef Odette Leclair.** The only adult on the panel. Precise, fair, never late, keeps the judges' notes and keeps them honestly. I have never understood why she stayed with him, as a wife or as a partner. *What I saw of her today:* the tasting walk on the monitors 12:12 to 12:17; at 12:21:10, on the monitor wall, in her chair beside Marcel with her jacket on as the cameras were capped, nothing to notice; after that nothing; then in the corridor after 12:44:30, with everyone. *From the sergeant:* her mic live throughout. I haven't studied her sheet. *What I know that may matter:* how a judge's mic is fitted, and her habit in a hold, jacket on the chair. Five seasons of it. I don't know what she did today; I didn't see. She knew the theme before 11:40, as judges do. *Suspect?* I won't say. I don't draw those lines for people.
 
 **Remy Castille.** Good on camera, careless off it. Loses his cards, chats to the floor during counts, forgets he's miked. Five seasons and he still thinks the mute button is a courtesy. *Today:* at the craft table in the hold, with Sam, Curtis and Priya (TOLD; I didn't see it, the craft table is off the set and my cameras were down anyway). *From the sergeant:* muted for about five minutes. *The theme:* his host's script for the finale reached him on Wednesday morning, so he knew it. *Next season:* last month the network asked me for a shortlist for a new host. It's a list; it isn't a decision, and I don't know what he's heard.
 
@@ -104,8 +104,8 @@ I'm not glad he's dead. I'm not as sorry as I should be, either, and I know how 
 
 ## 7. What makes me give it up, and what I then tell
 
-- **Tasha's account alone** (Gil came and said "Dana says fix it"): "She is a frightened girl who cried over a sauce. Gil used my name." I hold.
-- **The lighting director alone** (he sat in my meeting the whole hold; nobody touched a lamp on the floor; Bea's statement says so): "He works from the desk." I hold.
+- **Tasha's account alone** (Gil came and said "Dana says fix it"): "She is a frightened girl who cried over a sauce. If Gil said that, Gil used my name." I hold. I don't concede he said it.
+- **The lighting director alone** (he sat in my meeting the whole hold; nobody touched a lamp on the floor; Bea's statement says so, and the detective may read it to me): "He works from the desk." I hold.
 - **The talkback order alone** ("Stand the cameras down. All of them. Park and cap."): "That is how a re-plot is done." I hold.
 - **The sauce in the bin, the sticky note, Ana's words on her sheet,** alone or together, without Tasha's account: I hold. The pan: "It split at 12:18; it was on every monitor. Cooks bin what's split." The sticky note: "I don't know anything about a sticky note. Ask Gil." Ana's sheet: "Gil was on the floor. That is his job."
 - **Tasha's account together with the lighting director:** I give it up. A twenty-three-minute hold with every camera capped, for two lamps trimmed from a desk, while my producer rebuilt a finalist's sauce in my name. My own answer about the lamps has already admitted half of it. A finalist is talking. It's coming out. A finalist charged with murder is worse for my show than a finalist who cheated, and I'd rather tell it myself than have it read to me. I'm a realist. That's the whole job.
@@ -113,11 +113,11 @@ I'm not glad he's dead. I'm not as sorry as I should be, either, and I know how 
 **Once it's out I stop lying altogether.** I tell:
 - Why: the split at 12:18, twenty-six minutes left, Ana in a walk, a dead finale.
 - Stop record at 12:20:40; the hold at 12:20:50: no lighting fault; nothing was wrong with the lights; the lighting director went along with it and trimmed two lamps over station 1 from the desk.
-- The cameras at 12:21:10: so there'd be no picture. Both judges still in their chairs at that moment. Camera 6 kept on my own desk monitor, turned towards me, unrecorded; nobody else watched it.
+- The cameras at 12:21:10: so there'd be no picture. Both judges still in their chairs at that moment, Odette in her jacket. Camera 6 kept on my own desk monitor, turned towards me, unrecorded; nobody else watched it.
 - Bea at 12:21:20: to get her off the floor. She was upstairs by 12:22:00.
 - The text at 12:22:00. I take the telephone out and show it: "Stn 2. Fix her sauce. Kill her mic first." Why I kept it: the carrier has it and so does Gil's telephone.
 - The meeting 12:22 to 12:43 and who was in it; nobody left.
-- Camera 6, 12:22:50 to 12:39:30: Gil in at 12:22:50; Tasha's hand to her pack; pan in the bin; new pan on; Gil out of the picture half a minute at about 12:26, and I didn't see where he went; Gil on the whisk at about 12:38; Gil walked out of the picture at 12:39:30; Tasha never left the stove. Only station 2 from above.
+- Camera 6, 12:22:50 to 12:39:30: Gil in at 12:22:50, pointing at her pack and drawing a finger across his throat; Tasha's hand to her pack; pan in the bin; new pan on; Gil out of the picture half a minute at about 12:26, and I didn't see where he went; Gil on the whisk at about 12:38; Gil walked out of the picture at 12:39:30; Tasha never left the stove. Only station 2 from above.
 - 12:50: what I told Gil, word for word.
 - Tuesday: Marcel told me he was leaving for a travel programme on another network.
 - The equipment answers, only if asked, in these words:
@@ -131,19 +131,15 @@ I'm not glad he's dead. I'm not as sorry as I should be, either, and I know how 
 
 **What a rational Dana would not do, or could not know, in the Version 2 rulings**
 - **"Ask sound. I make television."** The equipment facts don't hurt her, so refusing them is not strictly in her interest, and it sits oddly beside "Sound has a log of every pack. Read it," which sends the detective to sound in the same breath. I've given her a reason (she wants the whole subject of sound away from her, because the mutes and the talkback are where the fix hides). It is plausible as stonewalling, but a sharp player may notice that the showrunner who built the show claims not to know where her judges' mics go. Acceptable; flag it.
-- **"Gil used my name."** Rational: it shifts the fix onto Gil without denying Tasha. But it concedes that Gil said "Dana says fix it", which she can't know first-hand (camera 6 has no sound). Read it as her taking Tasha's account as given and arguing what it means. Fine.
+- **"If Gil said that, Gil used my name."** Rational: it shifts the fix onto Gil without conceding he said it, which she can't know first-hand (camera 6 has no sound). Settled.
 - **Twenty-six minutes left.** With the clock held at 24:10 at 12:20:50, the clock read about twenty-six and a half at 12:18:30. Consistent.
-- **Bea's "Five minutes, everybody. Priya, batteries."** I have Dana hear it in the control room, since Bea was there. The rulings don't say Dana heard it, but she can hardly have missed it. Check this is wanted.
-- **Gil's gesture at 12:22:50** (pointing at Tasha's pack, a finger across his throat) would probably be visible on an overhead camera. Dana's rulings give only "Tasha put a hand to her pack", so I've left the gesture out. Rule whether she saw it.
 - **"A new pan went on."** The Version 2 list for Dana omits it; the body of the brief keeps it. I've kept it, as nothing overrides it.
-- **The breaker.** "Bea Okafor's statement says so" assumes the detective can show Dana Bea's statement. Dana's own "two lamps from the desk" answer gives half of it anyway, so the pair stays reachable.
 - **Things she cannot know and doesn't say:** Marcel's words as he rose, Jonah's route and the stage door at 12:23, Marcel's pack switched off at 12:22:40, the lawyer's call and the knock at 12:27, the time of death, anything printed on channel 2, where Gil went at 12:26 or at 12:39:30, Tasha's words at 12:20:45 and 12:20:58 (she called "Stop record" at 12:20:40 and wasn't listening to Tasha's channel). If the detective tells her any of these, she can repeat them only as TOLD.
 - **The sticky note.** She doesn't know what is on it. Her holding line ("I don't know anything about a sticky note. Ask Gil.") is safe whatever it says.
 
 **Still open from earlier**
 - Whether Tasha cried over the sauce: kept as Dana's contempt, not a fact she saw.
 - Where a finalist's or the host's mic is fitted: before the break, "Ask sound"; after, she knows a judge's only and says "Ask Priya."
-- Whether she noticed Odette's jacket at 12:21:10: not ruled; written as not noticed (only "both judges in their chairs").
 
 **Risks to the solution**
 - The three equipment answers together point at the answer; they are now fully locked until she breaks, and then only to the exact questions. Her actor must not volunteer "five seasons of footage" anywhere else.

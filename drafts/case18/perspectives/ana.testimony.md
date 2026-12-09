@@ -76,7 +76,13 @@
 "I can't see the tasting room from station 1. Ask her."
 
 **What did you see at the start of the hold?**
-"Dana held the clock, hands off, I stepped back. Twenty seconds or so later every camera on the floor swung to park and got capped."
+"It came over the floor loudspeaker: 'Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations.' I stepped back. Then, 'Stand the cameras down. All of them. Park and cap,' and every camera on the floor swung to park and got capped."
+
+**Did Tasha say anything when the hold came?**
+"Not that I heard. The hoods run all through a hold; you hear nothing across the floor unless somebody raises their voice."
+
+**Did anyone touch the lamps over your station? Dana says they were trimmed.**
+"Nobody came near my lights."
 
 **When did you last see Chef Devereux?**
 "At my station, ten past twelve or so, when the judges walked round and tasted."
@@ -157,12 +163,13 @@
 
 **Middle stage: the detective tells her that Tasha has admitted the fix.**
 She confirms at once, coldly, and still hides the meeting.
-- "Then you know. A couple of minutes into the hold Gil Navarro came to station 2. He didn't say a word, he pointed at her pack, and she put a hand to it."
+- "Then you know. A couple of minutes into the hold Gil Navarro came to station 2. He didn't say a word, he pointed at her pack and drew a finger across his throat, and she put a hand to it."
 - **Did Tasha touch the stove before Gil came?** "No. She didn't touch that stove until Gil walked up. The first thing she did was put her hand to her pack."
 - "Then her pan went in the bin and a new pan went on, and Gil stood over her and talked her through a new sauce. I watched all of it."
 - "A few minutes later he went to the pantry fridge, past the end of my station, took butter, and went back. Half a minute. She stayed at the stove."
 - "That's what I shouted about. When I asked if it was allowed, Gil said, 'Take it up with Dana, chef. Eyes on your own station.'"
-- "Near the end of the hold he took the whisk and mounted the butter himself. When Bea called five minutes, he stepped back and went out through the gap in the set wall. Tasha stayed at her station."
+- "Near the end of the hold he took the whisk and mounted the butter himself. When the loudspeaker said, 'Five minutes, everybody. Priya, batteries,' he stepped back and went out through the gap in the set wall. Tasha stayed at her station."
+- **What did Gil say to her?** "I heard nothing he said to her at her stove. Over the hoods you only hear a raised voice. I heard what he called back to me."
 - **Did Tasha leave her station?** "No. At her station when I went, at her stove with Gil when I came back."
 - **When did the judges leave their table?** "I can't see that table from station 1. I don't know."
 - **Why did you lie about the spoon?** "Because if the network looks at this finale, it looks at all of it. I wanted to win clean, and I kept my mouth shut."
@@ -188,13 +195,13 @@ She no longer lies about anything. Where she was evasive before, she now answers
 "About nine on Wednesday evening. He said, 'It's citrus, cher. You never heard it from me.' I said, 'I didn't ask you for that.' He rang off."
 
 **If asked how Remy had her number:**
-"I don't know how he got it."
+"The contact sheet. The production lists a mobile number for everyone on the show, finalists too."
 
 **If asked why she left her station:**
-"I'd watched Gil cook her sauce since a couple of minutes into the hold. About half past I muted my pack and walked out through the gap in the set wall. I meant to tell Remy I was going to report the fix. He gave me the theme; I wasn't going to blow it up behind his back."
+"I'd watched Gil cook her sauce since a couple of minutes into the hold. About half past I muted my pack and walked out through the gap in the set wall. I meant to tell Remy I was going to report the fix. He gave me the theme. If the network looked hard at this finale it would look at all of it, and I wanted to hear what he'd say before I opened that door."
 
 **If asked how Remy knew to follow:**
-"As I went out I looked over at him at the craft table and tilted my head towards the back. I went round the back first and waited in the back passage by the crew restrooms. He came, said, 'Tasting room. It's empty,' and led the way. He went in first and I went in a few seconds after him."
+"As I went out I looked over at him at the craft table and tilted my head towards the back. I went round the back first and waited in the back passage by the crew restrooms. He came and said, 'Tasting room. It's empty.' He hadn't looked; he just said it. He put his head in first, then beckoned me, and I went in a few seconds after him."
 
 **If asked why the tasting room:**
 "His choice, not mine. I'd have said it in the passage."
@@ -220,8 +227,9 @@ She no longer lies about anything. Where she was evasive before, she now answers
 **If asked about the talent door, or sounds from the corridor:**
 "The talent door was shut. I heard nothing from the corridor."
 
-**If asked what was said at the table (she gives all of it; the sheet has only scraps):**
-"Whispered, all of it. I said, 'They're fixing her sauce. Gil's at her stove. He's doing it for her.' He said, 'I saw.' I said, 'So I go to Bea. I go to the network.' He said, 'And say what? You've had the theme since Wednesday.'"
+**What was said at the table (she tells it from the beginning, unprompted, as soon as she breaks; the sheet has only scraps):**
+"It started with the jacket. I went to sit in the nearer chair and Remy said, 'Mind the jacket.' I said, 'Whose is it?' He said, 'Odette's. She sheds it every hold.' I stayed standing."
+"Then, whispered, all of it. I said, 'They're fixing her sauce. Gil's at her stove. He's doing it for her.' He said, 'I saw.' I said, 'So I go to Bea. I go to the network.' He said, 'And say what? You've had the theme since Wednesday.'"
 "I said, 'I didn't ask for it.' He said, 'You took it. Citrus. You practised that cure for two days. You open that door, we both go through it.' I said, 'She can't win on a sauce somebody else made.'"
 "He said, 'She won't win. You're better. I've got forty thousand dollars that says you're better.' I said, 'You what?' He said, 'Forty thousand. So cook. Say nothing.'"
 

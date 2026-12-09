@@ -27,8 +27,11 @@
 **What did you see before the cameras went down?**
 "On the monitor wall, when we capped at twelve twenty-one ten, both judges were still in their chairs. Then the pictures were gone. I didn't see Marcel get up."
 
+**Was Chef Leclair wearing her jacket then?**
+"Yes. In her chair with her jacket on. There was nothing to notice."
+
 **Who was in the control room with you?**
-"The director, the technical director, the lighting director, Lou Benoit, the script supervisor, and Bea Okafor once she came up. She was there by twelve twenty-two. We went till about twelve forty-three. Nobody left the room."
+"The director, the technical director, the lighting director, Lou Benoit, the script supervisor, and Bea Okafor once she came up. She was there by twelve twenty-two. We went till about twelve forty-three. Nobody left the room. The meeting was on headsets; nothing went out on the floor speaker."
 
 **Why did you call the floor manager up?**
 "'Bea, come up. I want to go through the back half.' Twelve twenty-one twenty. I had dead clock and a lot of notes."
@@ -37,7 +40,7 @@
 "It's on the talkback sheet. Twelve twenty-four thirty, 'The winner's walk is too long. Lose the second angle.' Twelve twenty-seven oh five, 'No. The reveal goes after the break, not before.' Twelve thirty-one forty, 'Then cut the recap to thirty seconds.'"
 
 **When did the hold end?**
-"Bea called it at twelve thirty-nine thirty, from the control room: 'Five minutes, everybody. Priya, batteries.'"
+"Bea called it at twelve thirty-nine thirty. She was sitting beside me, and it went out on the floor speaker: 'Five minutes, everybody. Priya, batteries.'"
 
 **The sound log shows three microphones muted. Everybody stayed at their marks?**
 "Sound has a log of every pack. Read it. A mute is for the restroom; if you want to know why somebody pressed theirs, ask them."
@@ -131,8 +134,8 @@
 
 ## 3. What breaks the secret
 
-- **Tasha's account alone** (that Gil came to her station and said "Dana says fix it"): "She is a frightened girl who cried over a sauce. Gil used my name."
-- **The lighting director alone** (he sat in her meeting the whole hold; nobody touched a lamp on the floor; Bea's statement says so): "He works from the desk."
+- **Tasha's account alone** (that Gil came to her station and said "Dana says fix it"): "She is a frightened girl who cried over a sauce. If Gil said that, Gil used my name."
+- **The lighting director alone** (he sat in her meeting the whole hold; nobody touched a lamp on the floor; the detective may read her Bea's statement): "He works from the desk."
 - **The talkback order alone** ("Stand the cameras down. All of them. Park and cap."): "That is how a re-plot is done."
 - **The sauce in the bin:** "It split at 12:18; it was on every monitor. Cooks bin what's split."
 - **The sticky note:** "I don't know anything about a sticky note. Ask Gil."
@@ -166,7 +169,7 @@ She takes the telephone out of her pocket and shows it. "Twelve twenty-two. 'Stn
 "The carrier has it, and so does Gil's telephone. Deleting it would only look worse."
 
 **What did you see on camera 6?**
-"Gil came into the picture at twelve twenty-two fifty. Tasha put a hand to her pack. The pan went in the bin and a new pan went on. Gil was out of the picture for half a minute at about twelve twenty-six. At about twelve thirty-eight he took the whisk himself. At twelve thirty-nine thirty he walked out of the picture. Tasha never left the stove, not once, the whole time."
+"Gil came into the picture at twelve twenty-two fifty. He pointed at Tasha's pack and drew a finger across his throat, and her hand went to the pack. No sound, so I can't tell you what he said. The pan went in the bin and a new pan went on. Gil was out of the picture for half a minute at about twelve twenty-six. At about twelve thirty-eight he took the whisk himself. At twelve thirty-nine thirty he walked out of the picture. Tasha never left the stove, not once, the whole time."
 
 **What does camera 6 not show?**
 "Station 2 from above, that's all. No sound. Not station 1, not the arch, not the tasting room. I can't tell you anything about any of those."

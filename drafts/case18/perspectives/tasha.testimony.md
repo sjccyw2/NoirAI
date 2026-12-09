@@ -24,7 +24,16 @@ Play her close to cracking from the first question. She has no watch and the clo
 "I forgot. I just forgot it was on mute. Priya came and said, 'You're muted, hon,' and I said, 'Sorry. I'm sorry. It's on now.'"
 
 **When did Priya come?**
-"Near the end. After they called five minutes, she was going round everybody's packs."
+"Near the end. After Bea came on the loudspeaker, 'Five minutes, everybody. Priya, batteries,' she was going round everybody's packs."
+
+**What did you hear over the loudspeaker in the hold?**
+"Miss Dana calling it: 'Hold the clock. Lighting re-plot. Finalists, hands off, step back from your stations.' Then, 'Stand the cameras down. All of them. Park and cap.' And at the end Bea: 'Five minutes, everybody. Priya, batteries.'"
+
+**Did you hear anything on the crew headsets, the talkback?**
+"No. I don't wear one. I only heard what came on the loudspeaker."
+
+**The lamps over Ana's station. Did anybody touch them?**
+"I didn't notice."
 
 **Where's your microphone? Where do the judges wear theirs?**
 "Mine's on my apron bib, the pack's on my apron strings at the back. The judges, I don't know where theirs go."
@@ -75,7 +84,10 @@ Play her close to cracking from the first question. She has no watch and the clo
 "Chef Odette tasted my beurre blanc and nodded. Chef Marcel didn't say anything till she'd put her pen down. Then they moved on."
 
 **Did you hear anything from the tasting room in the hold?**
-"No. Nothing. Not the whole time."
+"No. Nothing. Not the whole time. The hoods were running."
+
+**Did you hear Chef Marcel say anything when he got up?**
+"No. The hoods were going and I had my hands over my face."
 
 **Could you see the craft table? Remy?**
 "No. You can't see the craft table from my station."
@@ -96,7 +108,7 @@ Play her close to cracking from the first question. She has no watch and the clo
 "Jonah said, 'He's got the knife in him. The prize knife.' And Miss Dana said, 'Nobody goes in. Bea, call 911 and lock the stage door.' I didn't see in the room."
 
 **Did anyone speak to you in the corridor, or after?**
-"No." (This hides Gil's warning.) "The sergeant, later on. He told me my mic was dark for the whole hold, that I was alone, and I wasn't to leave."
+"No." (This hides Gil's warning.) "The sergeant, about two; he told me the time. He told me my mic was dark for the whole hold, that I was alone, and I wasn't to leave."
 
 **He was dead by about 12:34, the doctor says.**
 "I was at my station. I never left my station."
@@ -192,7 +204,7 @@ When she breaks: she breaks fast, crying, and it comes out like relief. "Okay. O
 "Near the end Gil took the whisk off me and mounted the butter himself. It came out perfect. It's his sauce, not mine. I know it is."
 
 **When did Gil leave, and where did he go?**
-"When 'five minutes' came over his earpiece. He stepped back and said, 'I was never here.' And he went out through the gap in the set wall. Where he went after, I can't see from my station."
+"When Bea came on the loudspeaker, 'Five minutes, everybody. Priya, batteries.' He stepped back and said, 'I was never here.' And he went out through the gap in the set wall. Where he went after, I can't see from my station."
 
 **Then?**
 "I stood at my station till Priya came. She said, 'You're muted, hon.' I unmuted and said, 'Sorry. I'm sorry. It's on now.' Then the radio."
