@@ -157,7 +157,7 @@
 **Retreat 4. Forced by:** the descent put to him as unbroken (the house, the band, the lady: she never checked), with Joe's tied lever.
 "Then Joe let go once she was down. Ask him: the handle's light then and the pin holds her. He'd his hands free, and the Professor on his knees at the lap till the chord. Or someone came past him. I had my eye at a hole the size of a sixpence."
 - *Who?* "I don't know. I watch the board, not the cloth."
-- *He was struck on bar 28, not after she was down.* "Agnes says he'd a turn. Ask her what she saw."
+- *He was struck on bar 28, not after she was down.* "Who says so? He was sixty-one and the colour of a brick. A man can have a turn on his knees and be knifed after."
 - *A man at the lap stands over your open trap, or at your ear.* "I was looking at her. I've told you where I look."
 
 **Retreat 5. Forced by:** the cuff shown to be blood, after retreat 3.
