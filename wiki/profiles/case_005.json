@@ -1,0 +1,214 @@
+{
+  "caseId": "case_005",
+  "premise": "Giovanni Rossi called his family together to announce a major change to the business and his will, and every one of them had something to lose by it. While the others were shut away with their own secrets, his brother Dante walked in from the garden in his old riding boots and shot him once in the chest with a war pistol he had kept for decades. Then he went back to the terrace and finished his cigar.",
+  "victim": {
+    "name": "Giovanni Rossi",
+    "who": "The tyrannical patriarch of the Rossi Estate, five generations of Chianti and a man who rules it with an iron fist. He pits his children against each other, refuses to modernise, and took his brother's share of the inheritance thirty years ago.",
+    "perspective": "He sees the estate as his alone and the family as people who live on his terms. A revised will and a dinner announcement are, to him, one more way of reminding them who decides. He does not count his quiet brother among the dangers.",
+    "emotions": "Imperious and unbending. He argues with his son about selling the land a quarter of an hour before he dies and gives no ground.",
+    "motivations": "To keep the land and the name intact and under his hand, and to use the will to bring the family to heel. He will not sell to pay Marco's debts and he means to be rid of Luca.",
+    "fears": "The file shows none. He is alone in the cellar with the garden door open to a man he has humiliated for thirty years.",
+    "lastHours": "He gathers the family for dinner at 7:30 PM to announce a major change to the business and his will. At 6:45 PM he argues with Marco about selling the land. By 7:00 PM he is alone in the wine cellar, the revised will unsigned on the tasting table. At 7:00 PM Dante comes in by the garden entrance and shoots him once in the chest.",
+    "holds": [
+      {
+        "over": "s_001",
+        "what": "Threatened to cut off her allowance."
+      },
+      {
+        "over": "s_002",
+        "what": "Refused to sell the land that would have paid his gambling debts; they argued about it at 6:45 PM."
+      },
+      {
+        "over": "s_003",
+        "what": "Held the estate she wanted to control. She has been Luca's lover for years."
+      },
+      {
+        "over": "s_004",
+        "what": "Was going to fire him and ruin his reputation."
+      },
+      {
+        "over": "s_005",
+        "what": "Stole his share of the inheritance thirty years ago and has lived on it in front of him ever since."
+      }
+    ]
+  },
+  "suspects": {
+    "s_001": {
+      "perspective": "She sees the family name as a brand she is entitled to cash in on, and her father as the man with his hand on her allowance. The counterfeit bottles are, to her, simply monetising what she was born with.",
+      "emotions": "Petulant and image-conscious rather than grieving. Alarm shows only when the questions turn to what she was doing on her phone.",
+      "motivations": "To keep her allowance, her followers and her income from the fake bottles.",
+      "fears": "Being exposed as a fraud to the collectors and to her audience, and losing the money.",
+      "whyTheyLie": "Her account is true as far as it goes: she was in the garden with her phone. What she leaves out is that she was uploading listings for counterfeit vintage wine.",
+      "truth": [
+        {
+          "time": "6:50 PM",
+          "what": "Goes to the garden to take selfies and upload fake wine listings, and stays there glued to her phone."
+        },
+        {
+          "time": "Just before 7:00 PM",
+          "what": "Barely looks up, but sees a pair of big muddy boots walk past towards the cellar."
+        },
+        {
+          "time": "7:05 PM",
+          "what": "Still in the garden; her geotagged photos and upload timestamps cover the whole period."
+        }
+      ],
+      "gives": "An alibi her phone can prove, and the sighting that matters: big muddy boots heading for the cellar, the kind only Uncle Dante wears. She was in delicate sandals, so the prints are not hers. The email about a counterfeit Rossi bottle is her doing.",
+      "tell": "Talks about her followers and monetising them; never puts the phone down."
+    },
+    "s_002": {
+      "perspective": "He sees himself as a son whose father would rather watch him go under than sell a field. Dante is the man he looks up to in his father's place.",
+      "emotions": "Volatile and desperate. The anger at his father is real and so is the fear of the people he owes.",
+      "motivations": "To sell the vineyard, or anything, to pay what he owes before the week runs out.",
+      "fears": "The local mafia who hold his debts. Being taken for the killer because he argued with his father last and knows where the pistol is kept.",
+      "whyTheyLie": "He was in his room, as he says. He hides who he was talking to and why: a bookie, and a debt to dangerous people.",
+      "truth": [
+        {
+          "time": "6:45 PM",
+          "what": "Argues with Giovanni about selling the land, then storms to his room."
+        },
+        {
+          "time": "6:45 to 7:05 PM",
+          "what": "On the phone with his bookie, begging for another week. He does not leave the room."
+        }
+      ],
+      "gives": "A call log that covers the shooting. He also knows about Dante's old pistol and that it is kept in the wardrobe, which ties the nine millimetre casing to his uncle. The betting slip from the Siena bookmaker is his.",
+      "tell": "Flinches whenever money, debts or odds are mentioned."
+    },
+    "s_003": {
+      "perspective": "She regards the marriage as a business arrangement that stopped paying long ago. Giovanni stood between her and the estate; Luca is where her loyalty actually lies.",
+      "emotions": "Composed and cold, with no visible grief. Her guard drops only around Luca.",
+      "motivations": "To take control of the estate, and to keep Luca.",
+      "fears": "The affair coming out, and with it any claim she has on the estate under a revised will.",
+      "whyTheyLie": "Supervising dinner in the kitchen covers the pantry, where she was with Luca. Admitting her alibi means admitting the affair.",
+      "truth": [
+        {
+          "time": "6:20 PM",
+          "what": "Slips into the pantry with Luca."
+        },
+        {
+          "time": "7:00 PM",
+          "what": "Still in the pantry with him when Giovanni is shot."
+        },
+        {
+          "time": "7:10 PM",
+          "what": "The staff are banging on the door because dinner is late."
+        }
+      ],
+      "gives": "A shared alibi with Luca across the whole window, which the staff knocking at the pantry door can support.",
+      "tell": "Steps closer to Luca without thinking when she feels threatened; her eyes soften when he is near."
+    },
+    "s_004": {
+      "perspective": "He sees himself as the craftsman who made the wine the Rossi name is sold on, about to be thrown out and slandered by the man who profits from it. What he did to the barrels he did for Isabella.",
+      "emotions": "Proud and defensive. He burns at any slight on the vintage, knowing he spoiled it himself.",
+      "motivations": "To drive the estate's value down so that Isabella can afford to buy it out, and to stay beside her.",
+      "fears": "Being known as the winemaker who ruined his own batch. Losing his position and his name, and exposing Isabella.",
+      "whyTheyLie": "Checking the barrels in the barn covers two things: the pantry with Isabella, and the vinegar he put in the barrels that afternoon.",
+      "truth": [
+        {
+          "time": "Around 5:00 PM",
+          "what": "Puts vinegar in the barrels to sabotage the batch."
+        },
+        {
+          "time": "6:20 PM",
+          "what": "In the pantry with Isabella."
+        },
+        {
+          "time": "After 7:00 PM",
+          "what": "Still in the pantry; the staff keep knocking around 7:10 PM."
+        }
+      ],
+      "gives": "The other half of the pantry alibi, and the explanation for the barrels that smell of vinegar, which turns out to be a petty crime from the afternoon and nothing to do with the shooting.",
+      "tell": "Bristles when anyone questions the quality of this year's vintage. He smells faintly of vinegar."
+    },
+    "s_005": {
+      "perspective": "He believes he was robbed by his own brother and then made to live for thirty years as a guest on what should have been half his. In his own mind this is a score settled, late, in the way he was taught to settle them.",
+      "emotions": "Bitter and very quiet. No remorse shows; he has had three decades to get used to the idea.",
+      "motivations": "To end thirty years of humiliation, and now to let the missing pistol point at someone else.",
+      "fears": "The boots. He can explain away a gun that has 'gone missing', but not the prints of a worn right heel coming in from the garden.",
+      "whyTheyLie": "Smoking on the terrace is true of ten past seven and false of seven o'clock. It puts him outdoors, alone and unremarkable, on either side of the shot.",
+      "truth": [
+        {
+          "time": "Just before 7:00 PM",
+          "what": "Walks through the garden towards the cellar in his muddy riding boots, past Sofia."
+        },
+        {
+          "time": "7:00 PM",
+          "what": "Enters the cellar by the garden entrance and shoots Giovanni once in the chest with his unregistered 9mm pistol."
+        },
+        {
+          "time": "7:10 PM",
+          "what": "Back on the terrace, smoking a cigar and composing himself."
+        }
+      ],
+      "gives": "Admitting the pistol gives the detective the weapon: an old 9mm from the war, kept locked in his wardrobe, now gone, and he is quick to add that Marco knew where it was. What catches him is the mud: large prints with a heavily worn right heel leading in from the garden, the boots Sofia saw pass, and no one to say he was on the terrace at seven.",
+      "tell": "Drops dark war stories about settling scores with a pistol."
+    }
+  },
+  "evidence": [
+    {
+      "clue": 0,
+      "meaning": "A rare bottle smashed on the floor beside the body. The file never says who broke it or why; it marks where Giovanni fell and nothing more.",
+      "points": []
+    },
+    {
+      "clue": 1,
+      "meaning": "One shot from a 9mm. It matches Dante's unregistered war pistol, which is missing from his wardrobe. Marco knew where that gun was kept, which makes him the alternative until his call log clears him.",
+      "points": [
+        "s_005",
+        "s_002"
+      ]
+    },
+    {
+      "clue": 2,
+      "meaning": "The killer came in from the garden, not down from the villa, in large boots with a worn right heel. Those are Dante's old riding boots, and Sofia saw them go by.",
+      "points": [
+        "s_005"
+      ]
+    },
+    {
+      "clue": 3,
+      "meaning": "The 'major change' Giovanni was about to announce at dinner. Unsigned, it means the change had not yet taken effect when he died, but the file never says what it changed or for whom.",
+      "points": []
+    },
+    {
+      "clue": 4,
+      "meaning": "Sofia's trade in fake vintage bottles under the Rossi name, the thing her garden story leaves out.",
+      "points": [
+        "s_001"
+      ]
+    },
+    {
+      "clue": 5,
+      "meaning": "Marco's gambling, and the debts behind his demand that the land be sold.",
+      "points": [
+        "s_002"
+      ]
+    },
+    {
+      "clue": 6,
+      "meaning": "Luca's sabotage of the latest batch, done around five that afternoon to bring the estate's value down for Isabella.",
+      "points": [
+        "s_004"
+      ]
+    }
+  ],
+  "solution": {
+    "how": "At 7:00 PM Dante Rossi walked from the garden into the cellar in his muddy riding boots and shot his brother once in the chest with his unregistered 9mm war pistol. By 7:10 PM he was back on the terrace with a cigar.",
+    "why": "Giovanni stole Dante's share of the inheritance thirty years ago. After three decades of humiliation he finally snapped.",
+    "proof": [
+      "The boot prints lead in from the garden entrance, are large, and show a heavily worn right heel: Dante's old riding boots.",
+      "Sofia, in the garden in sandals from 6:50 to 7:05 PM, saw those boots walk past towards the cellar.",
+      "The casing is 9mm. Dante admits owning an unregistered 9mm pistol, and it is now missing.",
+      "Marco, the one other person who knew where the pistol was, was on the phone to his bookie from 6:45 to 7:05 PM, and the call log shows it.",
+      "Isabella and Luca were together in the pantry from about 6:20 PM until the staff knocked around 7:10 PM.",
+      "Dante has no one to place him on the terrace at 7:00 PM."
+    ]
+  },
+  "continuity": [
+    "The timeline has Isabella and Luca slip into the pantry at 6:30 PM; both of their admissions and the ground-truth notes say 6:20 PM. The timeline and notes end it 'just after 7:00 PM' while Isabella says they were there until the staff knocked around 7:10 PM.",
+    "The timeline and Sofia's own admission put her in the garden from 6:50 PM; the ground-truth notes, under the 6:50 PM heading, say she was there from 6:45 PM.",
+    "The logic check says of the pistol that 'no one else knew about it', but Dante's secret is that some family members know, and Marco's relationship, Dante's admission and the notes' own timeline all say Marco knows where it is kept.",
+    "The shattered 1945 Barolo and the contents of the revised will are never explained anywhere in the file: no one's account says who broke the bottle or what the will changed."
+  ]
+}

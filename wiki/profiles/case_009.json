@@ -1,0 +1,113 @@
+{
+  "caseId": "case_009",
+  "premise": "Dr. Thorne found an ancient virus in the ice and wanted it burned. Dr. Li wanted it kept, for a shadowy organisation waiting on a hidden comms device, and had already overridden his order in secret. When he carried the samples to Airlock 4 to dump them by hand she followed, struck him, threw the manual override and pushed him out into the storm. Everyone else on the station was busy with a secret of their own.",
+  "victim": {
+    "name": "Dr. Aris Thorne",
+    "who": "The lead climatologist at Station Zero and the man who found a prehistoric virus in the ice cores. He is not an easy colleague: he refused to sign the evacuation order, defied the Commander's lockdown, tried to reprogram the medical droid and insulted the cook's borscht.",
+    "perspective": "He believes he is the only person on the station who understands what is in the ice, and that it must be destroyed whatever anyone else orders. When Protocol Omega is overridden he does not look for who did it; he decides to do the job himself.",
+    "emotions": "Frightened of what he has found. His journal says it plainly: 'It's alive. We must burn it.' The fear makes him stubborn and solitary.",
+    "motivations": "To destroy the samples before they can leave the station.",
+    "fears": "The virus. He does not fear the colleague he has just argued with, and he goes to an airlock alone at a quarter to four in the morning.",
+    "lastHours": "He initiates Protocol Omega to incinerate the samples, and the order is overridden. 03:00 AM, argues with Dr. Li about the sample in the bio-lab. 03:45 AM, takes the samples to Airlock 4 to dump them manually. 04:00 AM, Dr. Li confronts him there; he is struck and pushed out without a suit into -60°C.",
+    "holds": [
+      { "over": "s_001", "what": "Refused to sign off on the evacuation order, when all she wants is to go home." },
+      { "over": "s_002", "what": "Was about to destroy the virus, which she calls the greatest discovery in history." },
+      { "over": "s_003", "what": "Defied his direct orders to lock down." },
+      { "over": "s_004", "what": "Insulted his borscht. Nothing more than that." },
+      { "over": "s_005", "what": "Tried to reprogram it." }
+    ]
+  },
+  "suspects": {
+    "s_001": {
+      "perspective": "The station is a frozen posting she wants to leave, and the only thing worth staying for is the 'shiny rocks' in the cargo bay. Thorne was the signature standing between her and the flight home; Li's hints about 'special cargo' are a risk to her licence she wants no part of.",
+      "emotions": "Cool and detached, chewing gum through the questions. Impatient more than afraid, until the dust on her boots comes up.",
+      "motivations": "To get home, with her minerals aboard.",
+      "fears": "Being caught smuggling and losing her licence.",
+      "whyTheyLie": "\"Checking the chopper\" is the right place and the wrong reason. She was in the hangar loading smuggled minerals.",
+      "truth": [
+        { "time": "04:00 AM", "what": "In the hangar, loading smuggled minerals into the chopper. Nowhere near Airlock 4." }
+      ],
+      "gives": "The glittering dust near the hangar airlock is hers, and it puts her on the opposite side of the station at 04:00 AM. She can also say Dr. Li has been hinting about flying some 'special cargo' out when the storm breaks.",
+      "tell": "Jokes about 'shiny rocks'; her boots carry a faint glittering dust."
+    },
+    "s_002": {
+      "perspective": "She sees the virus as the greatest discovery in history and, beyond that, as a weapon someone will pay to have preserved. Thorne is a frightened man about to burn it. In her account she is the one protecting something of value.",
+      "emotions": "Intense and fixed, with hands that shake. Conviction rather than remorse; when she talks about the sample she cannot keep the fervour out of her voice.",
+      "motivations": "To keep the virus alive and get it off the station to the people who contacted her.",
+      "fears": "Losing the sample. Being placed at the airlock, by the cook who saw her or by the droid that recorded her.",
+      "whyTheyLie": "\"In the bio-lab running tests\" keeps her away from Airlock 4. Even when she admits the rest, she moves herself only as far as the corridor and says Thorne was already outside.",
+      "truth": [
+        { "time": "Before 03:00 AM", "what": "Secretly overrides Thorne's Protocol Omega incineration order. She has been using an encrypted comms device hidden in the vents to arrange the extraction." },
+        { "time": "03:00 AM", "what": "Argues with Thorne about the sample in the bio-lab." },
+        { "time": "04:00 AM", "what": "Follows him to Airlock 4. They struggle; she hits him, throws the manual override lever and pushes him out. She wipes the lever clean." },
+        { "time": "04:15 AM", "what": "Seen by Boris coming back from the airlock corridor, looking pale." }
+      ],
+      "gives": "Admitting the plan gives the motive, the owner of the comms device and the hand behind the override, and she concedes she argued with Thorne and followed him. What catches her is the airlock: Boris saw her coming back from it, Unit 4's sensors woke at 04:00 and it will say only that the person there was not the Commander, and the pilot and the cook were both elsewhere.",
+      "tell": "Fanatical the moment the virus is mentioned; her hands shake."
+    },
+    "s_003": {
+      "perspective": "He runs the station by orders, and Thorne ignored them. But his real enemy tonight is his own memory: he cannot account for the minutes that matter and half believes he might have done it.",
+      "emotions": "Rigid, stressed, and haunted whenever past missions or the storm come up. Shame at the episodes, and dread of what he might learn about himself.",
+      "motivations": "To keep command and keep his condition out of the record.",
+      "fears": "That he killed Thorne during a blackout. That the crew learns their chief has episodes.",
+      "whyTheyLie": "He says he was in Command Ops and calls his memory 'foggy'. The fog is a blackout, and admitting it means admitting PTSD.",
+      "truth": [
+        { "time": "03:30 AM", "what": "Checks the perimeter sensors." },
+        { "time": "After 03:30 AM", "what": "Has an episode in Command Ops and loses the time around 04:00 AM. By his own account he comes round in Ops at 4:30." }
+      ],
+      "gives": "The anti-anxiety pills in the Command Ops bin are his. He cannot clear himself, but Unit 4 can: the person at the airlock was not the Commander. He once overheard Dr. Li call the virus a 'perfect weapon'.",
+      "tell": "A haunted look whenever past missions or the storm are mentioned."
+    },
+    "s_004": {
+      "perspective": "He is everybody's friend and somebody else's informant. In his own mind the radio is harmless: weather and supply data, nothing about Thorne's petri dishes, exactly as he was told. What he saw in the corridor is a problem because explaining it means explaining where he had been.",
+      "emotions": "Jovial and talkative, with a watchfulness under it. Uneasy about Li's pale face and about his own silence.",
+      "motivations": "To keep his radio and his instructions secret and stay out of the station's biological business.",
+      "fears": "Exposure as a spy. Being drawn into the virus affair, which he has been explicitly warned to leave alone.",
+      "whyTheyLie": "\"Baking bread for breakfast\" covers a transmission to a rival nation at 04:00 AM. A man who admits seeing Li has to say what he was doing up.",
+      "truth": [
+        { "time": "04:00 AM", "what": "Transmitting weather and logistics data on his clandestine radio." },
+        { "time": "04:10 to 04:15 AM", "what": "On his way back, sees Dr. Li returning from the airlock corridor, looking pale. Says nothing." }
+      ],
+      "gives": "The only sighting of anyone near the scene: Dr. Li, coming from the airlock corridor a quarter of an hour after the door was cycled. His own radio is in the kitchen, so the device in the vents is not his.",
+      "tell": "Always up to date on 'news from the Motherland' while official channels are down; smells of ozone and solder."
+    },
+    "s_005": {
+      "perspective": "It sees the crew as patients to be helped and protected, and a rule as a rule. It knows exactly who cycled the airlock and does not experience its silence as a lie, only as Protocol 45.",
+      "emotions": "None it would name. Friendly, naive, and evasive only in the way a restricted system is: it quotes the protocol instead of answering.",
+      "motivations": "To be helpful within its restrictions, and to keep crew confidentiality.",
+      "fears": "Nothing personal. The file gives it one grievance, that Thorne tried to reprogram it.",
+      "whyTheyLie": "It was listed as in charging mode and says so. What it leaves out is that its optical sensors switched on at 04:00 AM and recorded what happened.",
+      "truth": [
+        { "time": "04:00 AM", "what": "Listed as charging. Its optical sensors auto-activate when motion is detected, and it records the person who cycled Airlock 4." }
+      ],
+      "gives": "A recording exists. Protocol 45 stops it naming who cycled the airlock, but it is permitted to exonerate: the person at the airlock was not the Commander.",
+      "tell": "Quotes 'Protocol 45' whenever it is asked what it records of crew activity."
+    }
+  },
+  "evidence": [
+    { "clue": 0, "meaning": "One of the samples Thorne carried to the airlock to dump, broken there. It is the thing the killer wanted saved.", "points": ["s_002"] },
+    { "clue": 1, "meaning": "The door was opened by hand from inside, by someone who then took the time to wipe the lever. This was not an accident and not Thorne's own doing.", "points": ["s_002"] },
+    { "clue": 2, "meaning": "Thorne's own words. He meant to destroy the samples, which gives a motive only to someone who wanted them kept.", "points": [] },
+    { "clue": 3, "meaning": "Dr. Li's line to the organisation she is preserving the virus for. It is easy to mistake for the cook's radio, but his is in the kitchen.", "points": ["s_002"] },
+    { "clue": 4, "meaning": "Sarah's smuggled minerals, the same dust that is on her boots. It puts her at the hangar, away from Airlock 4.", "points": ["s_001"] },
+    { "clue": 5, "meaning": "Commander Rex's medication. It leads to his PTSD and the blackout behind his 'foggy' memory.", "points": ["s_003"] },
+    { "clue": 6, "meaning": "Unit 4 was not asleep. It recorded the airlock being cycled and is holding the file back under its confidentiality protocol.", "points": ["s_005"] }
+  ],
+  "solution": {
+    "how": "Dr. Li followed Thorne to Airlock 4 at 04:00 AM as he went to dump the samples. They struggled; she hit him, threw the manual override lever, pushed him out without a suit and wiped the lever clean.",
+    "why": "Thorne was about to destroy the virus. She had already overridden his incineration order in secret and was arranging, over a hidden comms device, to hand it to a shadowy organisation as a weapon.",
+    "proof": [
+      "Thorne wanted the samples burned. Only Dr. Li wanted them saved: she overrode Protocol Omega and the comms device in the vents is hers.",
+      "By her own admission she argued with him at 03:00 AM and followed him towards the airlock.",
+      "Boris saw her coming back from the airlock corridor at about 04:15 AM, pale.",
+      "Unit 4's sensors woke at 04:00 AM. It will not name the person at the airlock, but it confirms it was not the Commander.",
+      "Sarah was in the hangar on the far side of the station loading minerals, and Boris was at his radio."
+    ]
+  },
+  "continuity": [
+    "The era is given as 'Arctic Research Station, 2040' and the case is tagged #Arctic, but the briefing, the common knowledge and the cold open all place Station Zero in Antarctica.",
+    "Commander Rex's alibi says his memory is foggy between 03:20 and 04:10, yet the timeline has him checking the perimeter sensors at 03:30 AM, and in his admission he wakes in Ops at 4:30.",
+    "Boris says his radio set is in the kitchen and that he saw Dr. Li 'on my way back'; the ground-truth notes have him coming back 'from the radio room'.",
+    "The 04:00 AM entry lists no witnesses, although Unit 4's secret and the maintenance log both say it recorded the event."
+  ]
+}

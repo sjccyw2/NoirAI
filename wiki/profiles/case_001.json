@@ -1,0 +1,114 @@
+{
+  "caseId": "case_001",
+  "premise": "Lord Blackwood had something on everyone who came to his carriage that night, and he used it on all of them. His physician was the only one left alone with him inside the window the poison allows. Dr. Vane put cyanide in the brandy and called it a sedative, walked out past the guard at 11:15 PM, and let four other people's lies do the rest.",
+  "victim": {
+    "name": "Lord Alistair Blackwood",
+    "who": "A railway tycoon whose ambition is matched only by his ruthlessness. His new line makes him richer and flattens the homes of thousands, and he is celebrating it. He runs the people around him the same way he runs the railway: by knowing what each of them cannot afford to lose.",
+    "perspective": "He believes he is the one person on the train who is safe. Everyone who knocks tonight wants something from him or is afraid of him, and he reads that as control. He sees the doctor as a tool he owns, not as a man with a bag full of drugs and nothing left to lose.",
+    "emotions": "Triumphant and contemptuous. He quarrels with his wife and his partner inside half an hour and is not shaken by either; he sets his brandy aside to enjoy after the doctor has finished.",
+    "motivations": "To finish the line, and to keep every dependant in his debt. He has cut Eleanor out of his will, is about to expose Pendelton's embezzlement, and is holding Vane's licence over him so that the doctor stays 'useful'.",
+    "fears": "None that show, and that is what kills him. He takes a drink prepared by a man he has just threatened with ruin.",
+    "lastHours": "10:30 PM, quarrels with Lady Eleanor about money. 10:45 PM, a heated argument with Pendelton over the accounts; he grabs Pendelton's arm and a cufflink falls. 11:00 PM, admits Dr. Vane for his check-up, his brandy still untouched. Between 11:05 and 11:15 PM he drinks what the doctor has prepared. By 11:20 PM he is slumped and breathing hard. By 11:30 PM he is dead.",
+    "holds": [
+      { "over": "s_001", "what": "Cut her out of his will yesterday, while she is deep in debt to gambling dens." },
+      { "over": "s_002", "what": "Was about to expose his embezzlement." },
+      { "over": "s_003", "what": "Knew about the opium and threatened to have him struck off unless he stayed useful. Tonight was his 'last chance'." },
+      { "over": "s_004", "what": "Fired her brother without cause; she still has to wait on him." },
+      { "over": "s_005", "what": "His new line would bankrupt Sterling's shipping company, and he would not be bought off." }
+    ]
+  },
+  "suspects": {
+    "s_001": {
+      "perspective": "She regards the marriage as over in all but name and Alistair's death as an inconvenience that has come a day too late: the will was changed yesterday. To her the scandal worth hiding is the gambling, not the quarrel.",
+      "emotions": "Cold fury held under perfect manners. No grief; she is already in black. Real fear only shows when money, debts or creditors come up.",
+      "motivations": "To keep her debts out of sight and her standing intact, and to buy time from the men she owes.",
+      "fears": "Exposure as a gambler, and ruin now that the will has cut her off. A loan shark who will not wait.",
+      "whyTheyLie": "The tea in the dining car covers a meeting with a loan shark on the platform. She would sooner be suspected of murder than be known to owe money to a gaming club.",
+      "truth": [
+        { "time": "10:30 PM", "what": "Argues with Blackwood in his carriage about money, and leaves." },
+        { "time": "After 10:30 PM", "what": "On the platform with a loan shark, arguing for more time on her debts. The conductor and the guard both see her there." },
+        { "time": "11:45 PM", "what": "Still on the platform when the shouting starts about the body. She never returns to the carriage." }
+      ],
+      "gives": "An alibi the staff can confirm, which puts her outside for the whole of the poisoning window. The IOU from the Golden Hart Gaming Club by the carriage door is hers.",
+      "tell": "Grows tense and evasive the moment money, debts or creditors are raised."
+    },
+    "s_002": {
+      "perspective": "He sees himself as a decent man in love who took a wrong turn for a good reason. Blackwood is the bully who was about to end him; Mary is the life he stole the money for.",
+      "emotions": "Close to panic. Guilt about the embezzlement, dread of exposure, and a tenderness for Mary he cannot stop himself defending.",
+      "motivations": "To run away with Mary, and to keep both the affair and the embezzlement from coming out.",
+      "fears": "Society learning about a maid; Lady Eleanor, who terrifies him; prison for the money. Above all, dragging Mary down with him.",
+      "whyTheyLie": "The cargo hold covers the linen closet. Admitting where he was means admitting who he was with.",
+      "truth": [
+        { "time": "10:45 PM", "what": "Enters the carriage with documents. A heated argument about the finances; Blackwood grabs his arm and a gold cufflink falls under the desk." },
+        { "time": "11:00 PM", "what": "Leaves as Dr. Vane arrives. The brandy is untouched; Blackwood says he will enjoy it after the doctor has finished." },
+        { "time": "11:05 PM", "what": "In the linen closet down the corridor with Mary, talking about running away. He stays there until the commotion starts." }
+      ],
+      "gives": "The brandy was untouched at eleven, which starts the clock on the poisoning. He owns the cufflink, and he and Mary cover each other from just after eleven.",
+      "tell": "Stutters, sweats and tries to please. He cannot hear Mary's name without reacting."
+    },
+    "s_003": {
+      "perspective": "He considers himself the superior man in the room, a physician reduced to a servant by a patient who owns his secret. In his own account the murder is a clinical necessity: Blackwood left him one way out.",
+      "emotions": "Outward calm, contempt for the questions, and a tremor in the hands he cannot hide. Underneath, the cornered resentment of a man told that tonight was his last chance.",
+      "motivations": "To keep his licence and his supply, and to be free of the man holding both over him.",
+      "fears": "Exposure of the opium habit, being struck off, and the detail he cannot explain away: there is no water glass.",
+      "whyTheyLie": "His account turns a quarter of an hour alone with the victim into a brief routine visit. A sedative in water, a warning against alcohol, and leaving 'immediately' together make the brandy somebody else's business.",
+      "truth": [
+        { "time": "11:00 PM", "what": "Enters for the check-up as Pendelton leaves. The brandy is on the desk, untouched." },
+        { "time": "11:05 to 11:15 PM", "what": "Alone with Blackwood. Puts cyanide in the brandy and presents it as a sedative." },
+        { "time": "11:15 PM", "what": "Leaves. The corridor guard sees him go and notes the door closing." }
+      ],
+      "gives": "Admitting the opium gives the detective his motive and explains the smell on his bag, but never the crime. What catches him is the room: one glass, no water, brandy untouched at eleven and half gone by twenty past, and a guard who saw him leave at a quarter past, not 'immediately'.",
+      "tell": "Bristles at any mention of drugs or opium dens; his hands tremble faintly."
+    },
+    "s_004": {
+      "perspective": "She sees the household from below and misses very little. Blackwood is the master who put her brother out of work for nothing; Arthur is the one kind thing in her life.",
+      "emotions": "Frightened, of the police, of Lady Eleanor and of what she saw at twenty past eleven. Ashamed of the watch.",
+      "motivations": "To get away with Arthur, to keep her place until she can, and not to hang for a theft.",
+      "fears": "Being taken for a thief and so for a murderer; losing her position; Lady Eleanor finding out about Arthur.",
+      "whyTheyLie": "The sleeper cabin next door covers two things at once: the linen closet with Arthur, and the silver watch she took from a dying man's desk.",
+      "truth": [
+        { "time": "10:30 to 11:00 PM", "what": "In and around the corridor at her duties; she is aware of the quarrels with Lady Eleanor and with Arthur, and of the doctor going in." },
+        { "time": "11:05 PM", "what": "In the linen closet with Arthur." },
+        { "time": "11:20 PM", "what": "Enters the carriage to turn down the bed. Blackwood is slumped at the desk, breathing heavily, alive. One glass of brandy, half empty, and no water glass. She takes the silver pocket watch. Her wet shoes leave muddy prints towards the window." }
+      ],
+      "gives": "The last sight of Blackwood alive, already suffering, at 11:20 PM, and the fact that breaks the doctor's story: one half-empty brandy glass and nothing else to drink from. The footprints are hers.",
+      "tell": "Timid and quiet; she watches more than she speaks."
+    },
+    "s_005": {
+      "perspective": "He is a man of business who assumes every problem has a price. Blackwood was a rival to be bought, and the idea that he would be suspected of anything subtler than a bribe offends him.",
+      "emotions": "Loud indignation, wounded pride at a door that did not open, and real worry about his company under the bluster.",
+      "motivations": "To delay the rail line and save his shipping company.",
+      "fears": "Bankruptcy, and being known as a man who tried to buy a rival and was not even let in.",
+      "whyTheyLie": "The argument with the conductor covers a visit to the carriage door with an envelope of banknotes. Bribery is not murder, but it is not something a gentleman admits.",
+      "truth": [
+        { "time": "11:25 PM", "what": "Bangs on the carriage door to offer a bribe to delay the line. No answer; he takes it for a snub and leaves. The corridor guard sees that he never goes in." }
+      ],
+      "gives": "The envelope of banknotes and the draft proposal in the cloak compartment are his. By 11:25 PM Blackwood can no longer answer the door, and the guard confirms Sterling never entered.",
+      "tell": "Gets louder when challenged."
+    }
+  },
+  "evidence": [
+    { "clue": 0, "meaning": "The murder weapon. Because it is the only vessel in the carriage, there was no sedative in water: whatever Blackwood was given, he was given in the brandy.", "points": ["s_003"] },
+    { "clue": 1, "meaning": "Fixes the poisoning between 11:05 and 11:15 PM. Only one person was alone with him then.", "points": ["s_003"] },
+    { "clue": 2, "meaning": "Mary's wet shoes, from her visit at 11:20 PM. They put her in the carriage, where she stole the watch and saw him still alive.", "points": ["s_004"] },
+    { "clue": 3, "meaning": "Arthur's, lost when Blackwood grabbed his arm during the 10:45 PM argument, before the brandy had been touched.", "points": ["s_002"] },
+    { "clue": 4, "meaning": "Lady Eleanor's gambling debts, the thing her dining-car story is hiding.", "points": ["s_001"] },
+    { "clue": 5, "meaning": "Opium smoke. It leads to the doctor's addiction, and through that to the hold Blackwood had over him.", "points": ["s_003"] },
+    { "clue": 6, "meaning": "Captain Sterling's bribe, which he never got to offer. It shows he came to buy Blackwood, not to kill him.", "points": ["s_005"] }
+  ],
+  "solution": {
+    "how": "During the 11:00 PM check-up Dr. Vane added cyanide to the brandy Blackwood had been saving and presented it as a sedative. He left at 11:15 PM; Blackwood was dead by 11:30 PM.",
+    "why": "Blackwood had found out about Vane's opium habit and threatened to have his licence stripped unless he remained useful. He told him tonight was his last chance.",
+    "proof": [
+      "The surgeon puts the fatal swallow between 11:05 and 11:15 PM.",
+      "Arthur saw the brandy untouched at 11:00 PM; Mary saw it half empty at 11:20 PM, with Blackwood already slumped.",
+      "Between those two times only Dr. Vane was in the carriage, and the guard saw him leave at 11:15 PM.",
+      "Vane says he gave a sedative in water and left immediately. There is no water glass, and he was there for a quarter of an hour.",
+      "Eleanor was on the platform in front of the staff, Arthur and Mary were together in the linen closet, and Sterling never got through the door."
+    ]
+  },
+  "continuity": [
+    "The timeline has Dr. Vane nod to Mary in the corridor at 11:15 PM and lists her as a witness, but Arthur, Mary and the ground-truth notes all have her in the linen closet from just after 11:00 until 11:20 PM.",
+    "Vane's stated motive is a threat to his licence 'over a botched surgery'; in his own admission the threat is exposure of his opium habit. The two fit together but the surgery is never mentioned anywhere else."
+  ]
+}

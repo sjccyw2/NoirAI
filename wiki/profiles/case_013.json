@@ -1,0 +1,126 @@
+{
+  "caseId": "case_013",
+  "premise": "Ethan Rourke told his executives that today's board update would name a scapegoat, and all five had something that could make it them. The one who knew for certain was his assistant: the evening before, Stephanie Rowley saw a 'for cause' termination letter with her name on it, which would wipe out the stock that is her entire retirement. At 7:25 AM, alone in the executive pantry, she poisoned the green wellness juice that nobody but her ever prepares, and he finished it at 8:50 AM.",
+  "victim": {
+    "name": "Ethan Rourke",
+    "who": "Founder and CEO of SkyLattice, the beloved 'boy genius' of a B2B SaaS company nobody fully understands. He runs it by keeping every executive compromised and then deciding who pays: his whiteboard reads 'Single throat to choke'. He is picky and routine-driven, and helpless without the assistant who makes his juice and prepares his documents.",
+    "perspective": "He treats the rumours as a problem that one sacrificed executive will solve. In Celeste's words he likes having the paperwork ready before the story. He does not think of the person who hands him his drink every morning as someone with anything at stake.",
+    "emotions": "In command and enjoying it. He has a brief, tense exchange with each executive and leaves every one of them thinking they are the one. From 9:05 AM he is sweating and irritable, and everyone puts it down to stress and caffeine.",
+    "motivations": "To get through the board update with his own position intact by naming someone else in an 'Integrity Reset'.",
+    "fears": "The short-seller rumours and the board. Not the green juice.",
+    "lastHours": "The day before at 4:30 PM he warns the executive team that the board deck will include an 'Integrity Reset'. At 6:45 PM he has Celeste draft and print a 'for cause' termination letter for Stephanie, saying he will add the cause later. At 8:35 AM he arrives on the 34th floor and opens the 'RESET: TRUST' deck. At 8:45 AM he has tense words with each executive. At 8:50 AM he takes an espresso, some water, a few bites of a snack bar, and finishes his green juice. At 9:05 AM he begins to sweat. At 9:18 AM he collapses.",
+    "holds": [
+      { "over": "s_001", "what": "Brad's sales organisation runs on borderline-illegal tactics, partner slush funds and signature 'accidents', which make him an obvious fall person. In Brad's own words, Ethan owned him." },
+      { "over": "s_002", "what": "She carried out his questionable 'for cause' terminations, pregnant employees among them, so the paper trail for his decisions has her name on it." },
+      { "over": "s_003", "what": "Arjun signed off on ethically grey data 'visibility' under Ethan, and Ethan knew that losing the job would cost him his H-1B status and his place in the green card queue." },
+      { "over": "s_004", "what": "Finance is the classic place to lay blame for cooked books, and her self-approved expenses would ruin her if they surfaced." },
+      { "over": "s_005", "what": "Had a 'for cause' termination letter drafted in her name, cause to be added later. Fired for cause, she forfeits roughly $3M of stock that only vests when she retires at 60." }
+    ]
+  },
+  "suspects": {
+    "s_001": {
+      "perspective": "He presents himself as the closer who carries the company. Privately he knows Ethan owned him and that his own family thinks he is a loser for it. He takes Celeste for 'HR cosplay' out to frame Sales and Vivian for 'anti-growth'.",
+      "emotions": "Performed confidence over real panic and shame. He was unusually jittery all morning.",
+      "motivations": "To avoid being the scapegoat, and to look like a winner to his wife and children.",
+      "fears": "Being named in the board deck; the packet being taken for poison; how much Stephanie knows about him.",
+      "whyTheyLie": "His account of rehearsing and then staying in the bullpen leaves out a trip to the lobby entrance, where he took a small packet from a shady person. It was cocaine, to pump himself up.",
+      "truth": [
+        { "time": "7:40 AM", "what": "Arrives, loudly rehearses his motivational lines and mixes a neon nootropic drink." },
+        { "time": "7:55 AM", "what": "Takes a small packet of cocaine from a shady person near the lobby entrance. Celeste sees it as she arrives." },
+        { "time": "8:40 AM", "what": "Enters the War Room with the others. At 8:45 AM he has his tense exchange with Ethan." }
+      ],
+      "gives": "The packet was cocaine, not poison, and Ethan never drank Brad's mixes. He admits the shady sales tactics that made him a candidate for scapegoat, and says that if he had wanted Ethan gone he would have leaked on him, not killed him.",
+      "tell": "Talks in bullet points and gets louder and more 'LinkedIn' the more frightened he is."
+    },
+    "s_002": {
+      "perspective": "She believes she is the smartest person in the building and that HR is always blamed, so she must get ahead of it. She would like to pin everything on Sales, thinks Arjun soft, and regards Stephanie as replaceable.",
+      "emotions": "Smug on the surface and panicking underneath. The harder she works to look compliant, the worse she looks.",
+      "motivations": "To survive the board update, and to find out who Ethan meant to sacrifice.",
+      "fears": "Her past 'for cause' terminations, pregnant women included, coming to light, and being cast as the villain for decisions that were Ethan's.",
+      "whyTheyLie": "'Protecting the company' is a euphemism for cleaning up her own paper trail. It also leaves out the letter Ethan had her prepare for Stephanie the day before.",
+      "truth": [
+        { "time": "Day before, 6:45 PM", "what": "On Ethan's instruction, drafts and prints a 'for cause' termination letter for Stephanie, cause to be added later. She keeps it in her office, which has glass walls." },
+        { "time": "7:55 AM", "what": "Arrives and sees Brad taking a small packet from a shady person near the lobby entrance." },
+        { "time": "7:58 AM", "what": "Spends the morning pulling and re-filing paperwork on earlier 'for cause' terminations and printing policies, to look compliant before the board update." },
+        { "time": "8:40 AM", "what": "Enters the War Room with the others." }
+      ],
+      "gives": "The key to the case: Ethan ordered a 'for cause' letter for Stephanie the day before, and the printed draft sat in a glass-walled office. She also saw Brad's packet, and she needed Ethan alive to learn who he planned to name.",
+      "tell": "Speaks in smug HR euphemisms while everyone else exchanges looks."
+    },
+    "s_003": {
+      "perspective": "He talks about alignment and being in this together, and privately looks after himself first. He cannot afford to be the one who falls, so he has made sure someone else can be: Vivian, who has no idea.",
+      "emotions": "Warm in manner, rigid and anxious underneath. Tense, but not reckless.",
+      "motivations": "To keep the job that keeps him in the country, by any means short of violence.",
+      "fears": "Losing his H-1B status and years of green card progress, and being blamed for the data shortcuts he signed off.",
+      "whyTheyLie": "Demo prep and livestream tech are true as far as they go. He leaves out the audit trail on Vivian that he exported the night before and printed that morning, because it is a weapon he meant to use by surprise.",
+      "truth": [
+        { "time": "Day before, 9:30 PM", "what": "Quietly exports a finance audit trail of expense approvals and vendor invoices showing Vivian spent company funds on personal luxuries. Saves it as 'Finance Exceptions'." },
+        { "time": "8:10 AM", "what": "Passes the pantry corridor, asks Stephanie about the order of the decks, and goes back to demo prep." },
+        { "time": "8:20 AM", "what": "Prints a thin packet labelled 'Finance Exceptions' and slips it into his laptop bag. Vivian does not notice." },
+        { "time": "8:40 AM", "what": "Enters the War Room with the others." }
+      ],
+      "gives": "He explains the printer log and his pass by the pantry, and exposes Vivian's spending. His plan to redirect the blame in the meeting shows he had a way out that did not need Ethan dead. He also knows what everyone knows: only Stephanie makes Ethan's juice.",
+      "tell": "Keynote smile and team-first phrases that tighten when visas or the printout come up."
+    },
+    "s_004": {
+      "perspective": "She speaks the language of prudence and lives the opposite. She assumes Arjun is trapped and compliant, thinks Brad a lawsuit risk and Celeste someone who tries too hard, and resents that an assistant holds stock worth millions.",
+      "emotions": "Cold and crisp in public. Privately impulsive and cornered by debt.",
+      "motivations": "To keep her expenses buried and to control the story if a scapegoat is coming. In her words she needed leverage, not chaos.",
+      "fears": "The books being opened: her debts, the self-approved spending and the watch.",
+      "whyTheyLie": "'A courier issue' is a Rolex Daytona she ordered online, delivered to the office and hidden at once. Explaining it means explaining how a CFO in severe private debt pays for it.",
+      "truth": [
+        { "time": "8:05 AM", "what": "Receives a courier delivery, the Rolex Daytona, and hides it quickly." },
+        { "time": "8:40 AM", "what": "Enters the War Room with the others." }
+      ],
+      "gives": "The courier parcel was a watch, not a poison. She points at the right object, Ethan's 'gross founder shot', as something outside her domain, and from the shareholder list she knows Stephanie owns stock worth millions.",
+      "tell": "Says 'prudence', 'runway' and 'discipline' while wearing accessories that cost more than the office furniture."
+    },
+    "s_005": {
+      "perspective": "She has been there since the early days, always in the room and never counted. She thinks the company needs a competent CEO if it is to last the ten years until her stock vests, and she has spent weeks trying to make the board see that. After the letter, Ethan is no longer a problem for the company but a man who can erase her retirement whenever he chooses.",
+      "emotions": "Calm and precise on the surface. Shaken since 7:05 PM the evening before, and by morning the panic has hardened into a decision.",
+      "motivations": "To keep her stock alive until she retires at 60. First by having Ethan replaced, then by making sure he could not name her.",
+      "fears": "Termination for cause, and anyone connecting her to the Orchid rumours or learning that she saw the draft.",
+      "whyTheyLie": "Almost everything she says about her morning is true, which is its strength: she arrived early, set up the rooms, printed the decks and made the juice 'exactly as always'. What she hides is that she is the source of the rumours she calls an outside smear, and that she knew what was waiting for her.",
+      "truth": [
+        { "time": "For weeks", "what": "Feeds rumours to journalists and anonymous X accounts, letting the name 'Orchid Capital' stand, to push the board into replacing Ethan." },
+        { "time": "Day before, 7:05 PM", "what": "Passing Celeste's glass-walled office, sees the 'FOR CAUSE TERMINATION' draft with her name on it and the cause left blank. Leaves shaken." },
+        { "time": "7:10 AM", "what": "Arrives early, sets up the QKO rooms, prints the Q4 Board Decks and prepares the executive pantry for Ethan's routine." },
+        { "time": "7:25 AM", "what": "Alone in the pantry, prepares Ethan's green wellness juice and poisons it." },
+        { "time": "8:10 AM", "what": "Answers Arjun's question about the order of the decks near the pantry corridor." },
+        { "time": "8:40 AM", "what": "Enters the War Room with the others. At 8:50 AM Ethan finishes the juice." }
+      ],
+      "gives": "Admitting the secret gives the detective the vesting term, the $3M at stake and the truth about Orchid: she wanted Ethan replaced, not dead. What catches her is the letter and the routine. Celeste's draft, seen through the glass the evening before, made her motive urgent in a way nobody else's was, and of the four things Ethan consumed only the juice passed through one pair of hands, hers, before anyone else had arrived.",
+      "tell": "Quiet, humble and exact. She knows a private fact about every person in the room."
+    }
+  },
+  "evidence": [
+    { "clue": 0, "meaning": "Ethan's plan in his own hand: one person will pay for the rumours. It gives all five a motive and so, on its own, singles out nobody.", "points": [] },
+    { "clue": 1, "meaning": "The rumour campaign. Nobody has shown that Orchid Capital exists; the source of the stories is Stephanie.", "points": ["s_005"] },
+    { "clue": 2, "meaning": "How the poison reached him. It is the one thing on the table that only Ethan drinks and only Stephanie prepares.", "points": ["s_005"] },
+    { "clue": 3, "meaning": "One of four things he consumed at 8:50 AM. Anyone in the room could have reached it, which is why it proves nothing.", "points": [] },
+    { "clue": 4, "meaning": "The same again: taken in the War Room in front of everyone.", "points": [] },
+    { "clue": 5, "meaning": "The communal powders and snacks, Brad's sort of thing. It makes the room look full of suspect substances; Ethan did not drink Brad's mixes.", "points": ["s_001"] },
+    { "clue": 6, "meaning": "A few bites of a communal snack bar, the third of the four things he took. Open to everyone and tied to nobody.", "points": [] },
+    { "clue": 7, "meaning": "Opportunity looks broad. Arjun passed the pantry corridor at 8:10 AM, but the juice had been made at 7:25 AM, before anyone else arrived.", "points": ["s_003"] },
+    { "clue": 8, "meaning": "Celeste's secret, the 'for cause' firings she handled for Ethan, and inside it the letter drafted for Stephanie. It is the reason Stephanie could not wait for the board.", "points": ["s_002", "s_005"] },
+    { "clue": 9, "meaning": "Arjun's audit trail on Vivian's personal spending, his way out of being scapegoat. It explains his tension and exposes her.", "points": ["s_003", "s_004"] }
+  ],
+  "solution": {
+    "how": "Stephanie arrived at 7:10 AM, before anyone else, and at 7:25 AM prepared Ethan's green wellness juice in the executive pantry with a poison that brings on a fatal arrhythmia. Ethan finished the bottle in the War Room at 8:50 AM, began sweating at 9:05 AM and collapsed at 9:18 AM.",
+    "why": "Her stock, about $3M and her whole retirement, only vests when she retires at 60, and termination for cause forfeits it. She had been leaking rumours to get Ethan replaced; when she saw the 'for cause' draft with her name on it at 7:05 PM the evening before, she realised he could remove her first. Killing him before the board update was the one way to be sure he could not name her.",
+    "proof": [
+      "All five could have been the scapegoat, so motive alone does not separate them.",
+      "Ethan took four things at 8:50 AM. The espresso, the water and the snack bar were in a room everyone shared; the green juice is made every morning by Stephanie alone.",
+      "She made it at 7:25 AM. Brad did not arrive until 7:40 AM and Celeste until 7:55 AM.",
+      "Each of the others' suspicious acts is accounted for: Brad's packet was cocaine, Celeste's morning was paperwork, Vivian's parcel was a watch, and Arjun's printout was an audit trail on Vivian.",
+      "Arjun had a way to survive the meeting without violence, and Celeste needed Ethan alive to learn the name.",
+      "Celeste confirms Ethan ordered a 'for cause' letter for Stephanie at 6:45 PM and left it printed in a glass-walled office. Stephanie's motive was the only one with a deadline."
+    ]
+  },
+  "continuity": [
+    "The background story says Ethan warned the executives and 'minutes later' died during QKO prep. Everywhere else the warning is given at 4:30 PM the day before.",
+    "Stephanie's post-game reveal says the draft made her realise Ethan knew she was leaking to the press. The timeline, Celeste's admission and the notes say only that the cause was blank and to be added later; nothing shows Ethan knew about the leaks.",
+    "No exhibit establishes which of the four things Ethan consumed carried the poison. The notes concede that opportunity in the War Room was broad, so the case against Stephanie rests on her sole control of the juice and on her deadline, not on any test of the bottle.",
+    "Stephanie's relationship entry says she saw Arjun printing something that was not the demo, but the 8:20 AM timeline entry lists Arjun as its only witness."
+  ]
+}
