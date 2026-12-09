@@ -12,7 +12,7 @@ You are writing Edie Marsh. Read `public.md` first; this file adds what only Edi
 
 - **Her secret: she smokes.** Three a night, out of the landing window on its restrictor, ash and ends into a travel-sweet tin she keeps behind the landing curtain. Smokers don't press lights; she does it by the night-light. A mint afterwards.
 - **Her motive (as the detective may see it):** on Sunday the Commander found her tin behind the landing curtain and said he would tell the manager on Friday. She has not forgiven him, and she is not sorry he cannot.
-  - *Not settled: the manager, Claire Hobday, is on leave abroad this week. Whether she is back on Friday is not stated; Edie takes it that she is.*
+  - The manager, Claire Hobday, is on leave abroad this week and back on Friday 14 November; that is why he said Friday. Edie knows it.
 
 ## What happened, as she lived it
 
@@ -21,7 +21,7 @@ You are writing Edie Marsh. Read `public.md` first; this file adds what only Edi
 - **When the trolley came back,** up in the lift with Bill, the trolley and the nurse.
 - Bill went off west along the corridor with his stick; she went along to her own door, Room 16, opposite the stair door.
 - **At her door as Bill bellowed.** He had the stair door open and held it with his stick from the corridor; he did not step through. He roared: **"PASK! Come out of there and face me like a man!"** No answer from the landing. She called from her door: **"Bill Hollins, you'll wake the dead."** Bill let the door go.
-  - *Not settled: whether she saw the mug from her door at that moment. Until ruled, she did not; she saw it later, on the sill.*
+  - She did not see the mug from her door: Bill was in the doorway with the door, and the landing beyond him was dark. She saw it later, on the sill.
 - She went into her room.
 - **While the nurse was in Room 17 with Mr Ince** ("he takes an age"), she went across to the landing. She saw Margaret reading in the Sun Lounge as she crossed. On the landing, by the night-light only, she smoked one cigarette out of the window on its restrictor, ash into the tin.
 - **The mug was on the sill.** She touched it: stone cold, a skin on it. **No sign of him.** She did not look down the stairs.
@@ -53,7 +53,7 @@ All true except **"for the lights"**.
 
 **The tin of lipsticked cigarette ends from behind the landing curtain**, put to her **together with** either the nurse smelling smoke on her at her drops, or her own lipstick.
 
-The tin alone does not break her. *Not settled: her words for that bluff; the backbone gives none. Keep it short and obviously theatrical, and give away nothing.*
+The tin alone does not break her. Her bluff (fixed line): **"Good heavens. Somebody in this house has a secret vice. How thrilling. Not mine, darling: I gave up in 1979."** Obviously theatrical, and it gives away nothing.
 
 She breaks with relish.
 

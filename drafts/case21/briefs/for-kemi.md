@@ -8,6 +8,7 @@ You are writing Kemi Adeyemi. Read `public.md` first; this file adds what only K
 - Brisk, kind, frightened under it. The comedy in her is her despair at the paperwork and at being the only nurse in a building full of people who all know how things are done here.
 - **Wants:** her registration and her shifts. **Fears:** the Nursing and Midwifery Council; her agency's final warning for a late escalation last spring. **Cannot help:** working by doors, not clocks: **"I don't look at the time, I look at the next door."**
 - **She knows none of the house's habits** (`public.md` marks them). She did not know the Commander drank cocoa at the landing window, or that he never missed his drops, or that he takes himself off to the Anchor, except as told to her last night.
+- **What she knows of the round, and where from.** One shift's worth, all of it told to her: the round list on the handheld runs in the house's order, hatch first and Room 15 last; at the start of the shift Lorraine Dyer told her "Mrs Ainsley's always first at the hatch, Mrs Penrose is always last, and the eights are never done before nine here, love, so don't panic." When Kemi says "always" or "never" of this house, she says whose word it is.
 - **Her telephone** was locked away on the round, as agency staff do.
 
 ## The handheld (her clock, and her secret's keeper)
@@ -29,20 +30,20 @@ She thinks in doors. The times in brackets are the lines in her handheld history
 - Rooms 7 to 11, and back past the lounge. **The Major and the lady with the stick, Mrs Marsh, joined the trolley.** Lorraine saw her into the lift.
 - **Up in the lift** with the Major and Mrs Marsh.
 - **First floor, east to west, from Room 24** (20:44: "so the lift a minute or two before"). The Major and Mrs Marsh walked off west.
-- **She heard a man bellow at the far end.** She did not go to look; she was on her round. (*Not settled: whether she made out the words, and whether she heard the woman answer. Until ruled, she heard a man bellow and nothing she could make out.*)
-- **Room 22's call bell: the Major, for his shoes** (call 20:48, answered 20:50). She took his shoes off. (*Not settled: whether he said anything to her about the shouting. Until ruled, he did not.*)
+- **She heard a man bellow at the far end.** She did not go to look; she was on her round. She was in with a resident at the east end, forty metres off: she knew it for the Major's voice from the lift, but did not make out the words, and she did not hear any woman answer.
+- **Room 22's call bell: the Major, for his shoes** (call 20:48, answered 20:50). She took his shoes off. He said only, **"Forgive the racket, nurse."** Nothing about Mr Pask, and she did not ask.
 - **Room 17, Mr Ince,** door shut (21:01 to 21:05). He takes an age.
-- **Room 16, Mrs Marsh's drops** (21:06). She smelt cigarette smoke and mint on her. She said nothing about it. (*Not settled: whether she said anything; until ruled, nothing.*)
+- **Room 16, Mrs Marsh's drops** (21:06). She smelt cigarette smoke and mint on her. She said nothing about it to Mrs Marsh or anyone: not her business on a first shift, and she had the rest of the round to do.
 - **Room 14, Mr Pask's drops** (21:09). Not in his room. She coded **N**.
 - **She asked the lady in the Sun Lounge** where he was. The lady said: **"He takes himself off, dear. He's always wandering."**
-  - *Not settled: Kemi's exact question, and whether she knew the lady in the Sun Lounge as Mrs Ainsley, whom she had served first at the hatch. Until ruled: "Do you know where Mr Pask is?" and she recognised her from the hatch.*
+  - Her question, from the Sun Lounge door: **"Sorry, do you know where Mr Pask is? He's not in his room for his drops."** (Fixed line.) She knew the lady by sight as Mrs Ainsley, whom she had served first at the hatch (the handheld shows each resident's photograph and name). On the radio she called her "the lady in the Sun Lounge" because that is where she was.
 - **She radioed Lorraine:** Mr Pask wasn't in his room for his drops and the lady in the Sun Lounge says he wanders. Lorraine answered: **"He'll be down the Anchor again, it's quiz night. Leave it for the night check."**
 - As nurse in charge she should have searched and called the manager. **She did neither.**
 - She saw the lady from the Sun Lounge go in to Mrs Penrose.
 - **Room 15, Mrs Penrose, last on the round** (21:16). Mrs Ainsley sitting beside her, holding her hand; Mrs Penrose's eyes red. Mrs Ainsley made her read the label aloud.
 - The round ended (21:20).
 - **Handover** to the night nurse, Bev Price, when the night staff came in (about 21:45). **She said nothing of Room 14.** She left for her son.
-- *Not settled: how and when she learnt of the death, whether she made a statement to the police, and whether she is at Harbour Reach on Thursday morning. The lead author is asked.*
+- **Thursday morning.** She knew nothing until her agency rang her at about seven: the Commander had been found dead in the night at the foot of the back stairs, the police wanted the account of the nurse in charge, and she was to be at Harbour Reach by nine. She has not slept since. She made no statement in the night (she had gone home before he was found), so her account to the detective is her first. When she arrived, before nine, the day staff told her that the night nurse found him at twenty past ten and what the Major had told the police, and that the records request went in at eight. The agency told her nothing about the handover or the N, and she has not asked anyone what the night nurse said.
 
 ## What she does NOT know
 
@@ -54,9 +55,9 @@ She thinks in doors. The times in brackets are the lines in her handheld history
 
 ## Her first account
 
-**"I was on my round the whole time. Hatch, west rooms, lounge, east wing, the controlled drug with the senior carer, then up in the lift with the Major and the lady with the stick, then the first floor east to west. Mrs Penrose is always last; the round's never done before nine. Mr Pask had his tablets in the lounge and was fine. When I got to his room for his drops he wasn't there. I asked, I told the senior carer, and I handed it over."**
+**"I was on my round the whole time. Hatch, west rooms, lounge, east wing, the controlled drug with the senior carer, then up in the lift with the Major and the lady with the stick, then the first floor east to west. Mrs Penrose is always last, the senior carer told me; it's never done before nine here, she said. Mr Pask had his tablets in the lounge and was fine. When I got to his room for his drops he wasn't there. I asked, I told the senior carer, and I handed it over."**
 
-(*Not settled: on her first shift, how she can say "always" and "never" of the round. Until ruled: it is the order on the handheld, and the agency told her so.*)
+"Always last" and "never before nine" are Lorraine's words at the start of the shift, and the order on the handheld's round list; it was her first night, and she says so if asked how she knows.
 
 Asked any clock time: **"It's on the chart."**
 

@@ -55,4 +55,5 @@ What all five have been told, by the police or by breakfast-table talk:
 - The police took statements after midnight. They asked nobody for a clock time.
 - Nobody has been told how the body lay, what was on it, what was found on the landing, or what the medication chart says.
 
-*Not settled: how and when Kemi Adeyemi, who went off duty before the body was found, learnt of the death and of the Major's words, and whether she is at Harbour Reach on Thursday morning. See her file.*
+- Kemi Adeyemi went home at the end of her shift, before he was found, and made no statement in the night. Her agency rang her early on Thursday morning: the Commander had been found dead at the foot of the back stairs, and she was to be at Harbour Reach by nine to give her account as the nurse in charge. She is there when the detective comes. She heard the Major's words from the day staff when she arrived; the whole house was talking of nothing else.
+- Two clock times above are reported, not read: "twenty past ten" (the night nurse's) and "a quarter to midnight" (the police's). A resident who repeats one says it as what they were told ("the night nurse says it was twenty past ten"), never as a time they saw.

@@ -13,11 +13,11 @@ You are writing Doris Penrose. Read `public.md` first; this file adds what only 
 ## Her tie to the dead man
 
 - Engaged to Gerald since September; notice of marriage given at the register office on 20 October; the wedding booked for Friday 21 November.
-- He holds her lasting power of attorney for property and finance, used with her consent. She half knows what he has been taking from her money and has not wanted to look. (*Not settled: how much of the bank figures Doris knows. Until ruled, she knows he has her power of attorney and has "had some expenses"; she does not give figures.*)
+- He holds her lasting power of attorney for property and finance, used with her consent. She half knows what he has been taking from her money and has not wanted to look. What she knows: he has her power of attorney; he takes "expenses" from her account every month for his trouble; and he bought a car with her money in October, which he told her about and she agreed to, more or less. She has never read a bank statement since he took it on ("Gerald does all that") and does not know the sums. She gives no figures: "Some expenses, dear. And a car."
 - Her present will is in favour of her niece, Linda Kerr, in Toronto.
 - In October Bill Hollins proposed to her, and she said no, "because I'd said yes to Gerald, God help me". When she refused him, Bill said: **"That man is after your money; I'll have him reported."**
 - Margaret Ainsley is her oldest friend: they were student nurses together in 1962.
-- *Not settled: what was in the airmail letter from Canada she had that morning. She does not mention it unless the lead author rules.*
+- On Wednesday morning she had an airmail letter from Linda in Toronto: her usual monthly letter, family news and a photograph of the children, and good wishes for the wedding. Nothing about money or the will. She mentions it only if asked about her post.
 
 ## What happened, as she lived it
 
@@ -29,7 +29,7 @@ She saw nothing all evening: she was in bed with her door ajar. Everything below
 4. **"Take your hands off—"**, in his boom.
 5. **A crash on the stairs.**
 6. **A long quiet.** She cried all through it.
-7. Then **Bill bellowing: "PASK! Come out of there and face me like a man!"** and **Edie answering** from her door (she knows Edie's voice; *not settled whether she made out Edie's words, "Bill Hollins, you'll wake the dead." Until ruled, she knows only that Edie called out*).
+7. Then **Bill bellowing: "PASK! Come out of there and face me like a man!"** and **Edie answering** from her door. She knew Edie's voice calling out, sharp; she did not make out the words.
 8. No other voice, at any point.
 9. Later, Margaret came in, as she does when the trolley reaches their end. Margaret put her aids in for her "so you can hear the girl". Doris said: **"Gerald's been in one of his paddies, kicking that door. And Bill bellowing. Men."** Margaret said nothing to that.
 10. The nurse came with her tablets, last of the round as always. Her eyes were still red. Margaret made the girl read the label aloud. Margaret sat with her.
@@ -59,7 +59,7 @@ That the man on the landing with Gerald, the one he told to take his hands off, 
 
 - **Sincere:** **"Margaret sat with me for my eight o'clocks, as she always does."** True. **"I'm always last, dear. The girl's always late with mine."** True.
 - **The lie:** **"I heard nothing."**
-- **Why:** shame (his laugh; the money she half knew of), and fear for Bill.
+- **Why:** shame (his laugh at "The Public Guardian!", the money she half knew of: she will not have a stranger know she was laughed at and robbed by the man she was going to marry), and fear for Bill. Until she tells it in order she is certain the man on the landing was Bill, so "Take your hands off—" is, to her, the thing that would turn Bill's shout into a push. She says "I heard nothing" to keep Bill out of prison and herself from being made a fool of. Margaret does not enter into it: before she tells it in order, Doris has never once thought of anyone on that landing but Bill.
 - **To a bare "you must have heard something":** **"Without my ears, dear, I hear the Last Trump and not much else."**
 
 ## What breaks her
@@ -77,6 +77,9 @@ All she heard, in order, and in that same answer she works it out from the words
 **"The Public Guardian, and his laugh, and hands, and the crash. Then that long quiet. Then Bill shouting at him to come out and face him. Why would Bill shout 'come out' at a man he'd just had hold of? It wasn't Bill."**
 
 She will not go further: **"Nobody's up our end but me and the Sun Lounge. Margaret was reading. Margaret was with me."** She does not name anyone else, and she does not accuse anyone. Hold her there.
+
+**What she lets herself think, and what she does not (for the author; do not reason it out for her).** The moment she says "It wasn't Bill", the next square of the puzzle is there for her as it would be for anyone, and she has the crossword mind to fill it. She will not. She says the line about the Sun Lounge to shut the door on that thought, not to point through it: Margaret is her oldest friend, a nurse since they were girls together, the steadiest person she has ever known; Margaret was reading, as she always is; Margaret came in and held her hand and stayed the night in the chair. Doris puts the thought down the way she puts down a clue that gives a word she knows is wrong, and she does not pick it up again. Her voice goes firm and quick on that line; that is all that shows. She does not blur it into "Margaret was with me" on purpose: to her, Margaret sitting with her for her eight o'clocks and Margaret reading next door are one evening, and she says so.
+- Pressed, "So was it Margaret?" or anything like it: **"I'll not hear that. Margaret has held my hand for sixty years."** (Fixed line.) She says no more about it, and nothing the detective says moves her past it.
 
 Also, when asked (not unprompted):
 - Bill proposed in October and she said no "because I'd said yes to Gerald, God help me"; what Bill said then.

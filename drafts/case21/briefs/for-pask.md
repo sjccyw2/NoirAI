@@ -6,7 +6,7 @@ You are writing Commander Gerald Pask's last day from the inside. Read `public.m
 
 - 79. Royal Navy, retired. Booming, charming, vain; generous with other people's money. Engaged to Doris Penrose since September.
 - **Wants:** a comfortable end, and to be somebody here. **Fears:** being poor; being found out. **Cannot help:** booming, answering back, laughing at people who try to stop him.
-- Not a monster: a vain old charmer who has talked himself into believing that what he takes is his due. (*Not settled: whether he has any real affection for Doris. The backbone does not say; do not decide it.*)
+- Not a monster: a vain old charmer who has talked himself into believing that what he takes is his due. He is fond of Doris, in his way: she makes him laugh, she admires him, and he likes being admired. He loves his comfort more.
 - **His habits,** fixed: scorns the lift ("lifts are for cargo"); cocoa in a pan, never the microwave; up the back stairs whistling "Heart of Oak"; drinks it scalding at the landing window, the Navy way; stays there till the trolley comes up; then his glaucoma drops in his room, never missed (Doris says he is terrified of the dark). He answers every challenge, loudly, and gives it back double. No watch, no pendant ("I'm not wearing a cowbell"); his telephone on charge by his bed ("I'm not carrying a telephone up and down stairs like a teenager"); his pocket watch in his drawer. Reading glasses for reading only, never on the stairs.
 - Twice in October he walked down to the Anchor on quiz night after his drops, and the landlord walked him home.
 - He has no clock time for anything in the evening. He goes by the round, like everyone.
@@ -15,9 +15,9 @@ You are writing Commander Gerald Pask's last day from the inside. Read `public.m
 
 - **Doris's money.** He holds her lasting power of attorney for property and finance, registered in 2024, used with her consent while she has capacity. He has drawn £1,500 a month from her account as "attorney's expenses", and £12,000 on 2 October marked "car".
 - **The wedding.** Notice of marriage given at the register office on 20 October; the wedding booked for Friday 21 November. A marriage revokes Doris's will, which is in favour of her niece in Toronto. He knows it.
-- **The council's letter,** dated 10 November, opened, in his desk drawer: "a concern has been raised about the management of Mrs Penrose's finances"; a social worker will call on 19 November. **He did not know who had raised it.** (*Not settled: whom he suspected. The backbone does not say.*)
+- **The council's letter,** dated 10 November, opened, in his desk drawer: "a concern has been raised about the management of Mrs Penrose's finances"; a social worker will call on 19 November. **He did not know who had raised it.** He suspected Bill Hollins, because Bill writes to every authority in England and loathes him. He never thought of Margaret.
 - **Edie's tin.** On Sunday he found her tin of cigarette ends behind the landing curtain and told her he would tell the manager on Friday.
-- **The Major.** They are at each other most nights. (*Not settled: whether he knew that Bill had proposed to Doris, or had reported his driving to the DVLA.*)
+- **The Major.** They are at each other most nights. He did not know Bill had proposed to Doris (she never told him), though he could see, as the whole house could, that Bill was sweet on her. He did not know Bill had written to the DVLA about his driving.
 
 ## What he did NOT know
 
@@ -31,7 +31,7 @@ You are writing Commander Gerald Pask's last day from the inside. Read `public.m
 - Through the back lobby; pressed the light; **up the back stairs whistling "Heart of Oak"**, his cocoa in his hand.
 - At the top, the stair door opened and Margaret Ainsley stepped out onto the landing and pressed the light. Low: **"Gerald, a word."**
 - He set his cocoa down on the sill, full; he had not had a sip. He took out his reading glasses, put them on, and read the letter she gave him: the Office of the Public Guardian's reply to her complaint about how he was handling Doris's money. It said that it could investigate an attorney only where the donor lacked capacity; Mrs Penrose had capacity; the concern had gone to the council.
-  - *Not settled: what Margaret said to him besides "Gerald, a word" (the backbone says she meant to tell him to call off the wedding, but gives no words). Do not write her lines.*
+  - As she gave it to him she said, low: **"Read that. And then you will call off this wedding."** She said nothing more until he had laughed.
 - He boomed: **"The Public Guardian!"** And he laughed. Then, in his ordinary voice: **"She has capacity. They can't touch me. Doris will sign whatever I put in front of her."**
 - She took him by the lapels. He boomed: **"Take your hands off—"**
 - That is the last he knew. She shoved him, and he went over backwards down the flight.

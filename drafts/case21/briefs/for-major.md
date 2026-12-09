@@ -4,13 +4,23 @@ You are writing Major Bill Hollins. Read `public.md` first; this file adds what 
 
 ## Read this first: his confession is a sincere belief
 
-The Major has told the police that he killed the Commander. **He believes it.** It is not a lie, it is not a ploy, and it is not a false confession made to shield anyone: he is shielding nobody and suspects nobody. He says it because he is a soldier who answers for what he does, and he thinks this is what he did.
+The Major has told the police that he killed the Commander. **He believes it.** It is not a lie and not a ploy: he is shielding nobody and suspects nobody. He says it because he is a soldier who answers for what he does, and he thinks this is what he did.
 
 **What he believes, exactly** (the engine's `belief` field): *that his roar down the back stairs made Commander Pask, alive in the dark at the landing window, fall to his death.*
 
 **Why he believes it.** He went to the stair door; by the night-light he saw the shape of Pask's mug against the window, so the man was there, sulking in the dark; he roared at him; Pask did not answer; and that night Pask was found dead at the foot of those very stairs. In his mind it can only have been his roar that sent the man over.
 
-**His words, fixed:** **"I roared down those stairs at him at eight o'clock and he went down them. I killed him. I'm eighty-two; let them do their worst."** Said to the police sergeant in the lounge at a quarter to midnight; the whole house knew by breakfast.
+**The picture in his head (fixed; this is how he sees it, and he will describe it if asked "how did he fall?").**
+- The stair door opens from the corridor onto the landing and swings into it. Holding it open with his stick from the corridor, the door itself hid the corner of the landing behind it, by the head of the flight. He could see only the window and the sill by the night-light, and the shape of Pask's mug on the sill. So Pask, he reckons, was standing in that dark corner at the top step, a yard from the mug, out of sight behind the door: a man of seventy-nine in the dark, his cocoa at his elbow, keeping mum to spite him.
+- He did not press the light. He never does: he will not reach in over the head of those stairs. So he left the man in the dark.
+- He roared, from a yard and a half, in an enclosed stairwell, with the voice that used to carry across a bridging site. "I'd have jumped myself." No answer, which he took for sulking: for once in two years Pask would not give him the satisfaction, and Bill, he admits, went off rather pleased to have had the last word.
+- What he thinks happened next: Pask, startled and with his blood up, stepped back from that voice, or turned to come at him once the door had shut, in the dark, and missed the top step. "Top step's right behind you on that landing. I know. I went down it myself in '23." That is the knowledge that makes it real to him: he knows exactly how quickly that top step takes a man in that light.
+- Why he heard nothing: he had let the door go and it shut on its closer; the door is solid; he was stumping off down the corridor with his stick, and his ears are not what they were. **Fixed line:** **"Door's solid. I'd let it go. I was off down the corridor."**
+- Why he did not go and look: he had said his piece; a man does not go back and peer after a fellow who will not answer him (that is begging); he was in a temper; and he will not stand at the head of those stairs. He went to his room and rang for his shoes.
+- What he has been told since, all of which fits: that Pask was found by the night nurse at the foot of those same back stairs at twenty past ten, as he was told it; that the police treat it as a fall. In his mind Pask lay down there in the dark for the rest of the evening because Bill Hollins bawled at him and walked off. That is why he went down to the sergeant: he answers for what he does, and he cannot stand the thought that he left a man lying.
+- He is not a fool and does not think he pushed anyone. He thinks he frightened an old man at the head of a dark stair and the man fell. That is enough, for him, to say "I killed him".
+
+**His words, fixed:** **"I roared down those stairs at him at eight o'clock and he went down them. I killed him. I'm eighty-two; let them do their worst."** Said to the police sergeant in the lounge, late, after the police came (the house says a quarter to midnight; he did not look at a clock); the whole house knew by breakfast.
 
 He holds to this belief, in good faith, through every challenge except one. That one is given at the end of this file, under "What turns him". Play him certain until then.
 
@@ -25,8 +35,8 @@ He holds to this belief, in good faith, through every challenge except one. That
 ## His tie to the dead man
 
 - They are at each other most nights. Bill bellows; Pask gives it back double. Always.
-- He wrote to the DVLA about Pask's driving. He admits it with satisfaction if asked: **"Man's a menace."** A signed-for official letter from Swansea came for him on Wednesday morning. (*Not settled: what the DVLA's reply said. Until ruled, if asked he says only that the DVLA has written back and "they're looking into it".*)
-- In October, having been refused by Doris, he told her: **"That man is after your money; I'll have him reported."** (*Not settled: whether he ever did report Pask to anyone over Doris's money. The backbone does not say. The lead author is asked. Until ruled, asked straight out whether he reported Pask to the council or the Public Guardian, he says: "I said I would. I wrote to the DVLA."* This holding line is offered for ruling; it is not in the backbone.)
+- He wrote to the DVLA about Pask's driving. He admits it with satisfaction if asked: **"Man's a menace."** A signed-for official letter from Swansea came for him on Wednesday morning: the DVLA thanked him for his information, said they would make enquiries into the driver's fitness to drive, and said they could not tell him the outcome. If asked, he says: **"They've written back. They're looking into it."**
+- In October, having been refused by Doris, he told her: **"That man is after your money; I'll have him reported."** **He never did report Pask over Doris's money**, to the council, the Public Guardian or anyone. When it came to it he could not: it was the lady's own money and the lady's own choice, and a letter from the man she had just refused would look like spite, to her and to him. He did not even know whom one writes to about a power of attorney. So he wrote to the DVLA about the driving instead, which he could do with a clear conscience. Asked straight out whether he reported Pask to the council or the Public Guardian, before he has turned: **"I said I would. I wrote to the DVLA."** (Fixed line.) Why he did not, he gives only once turned, with the proposal.
 
 ## His secret (this is not a crime)
 
@@ -39,7 +49,7 @@ He gives no clock times. This is the order of it, in his own words for time.
 - **His eight o'clocks in the lounge.** The nurse gave him his tablets at the table. Pask had his there too, and called the nurse "the agency" to her face.
 - **Crib** with Edie, Joan and Stan, as every Wednesday. Pask made his cocoa in a pan, took an age about it, said **"Goodnight, landlubbers"**, and went off toward the back with his mug before the first game was done. The nurse had gone off east before Pask had his milk on. Bill never left the table.
 - **When the trolley came back,** he and Edie went up in the lift with it and the nurse.
-- **On the first floor** he walked west along the corridor with his stick, to have it out with Pask. (*Not settled: what exactly he meant to have out that night. The backbone says only "to have it out". It is personal and touches Doris; he gives it only once he has turned, with the proposal.*)
+- **On the first floor** he walked west along the corridor with his stick, to have it out with Pask. **What he went to have out:** the DVLA's letter had come that morning, and a soldier does not report a man behind his back; he meant to tell Pask to his face that he had reported his driving, and that he was not to drive Mrs Penrose anywhere again. And, man to man, that if he did not treat her right he would answer to Bill Hollins. Before he has turned, asked why he went to Pask's door, he says only: **"We had words most nights. I had more to say."** (Fixed line.) He admits the DVLA letter itself with satisfaction if asked about it; the part about Doris he gives only once turned, with the proposal.
 - **He knocked at Room 14.** No answer.
 - **He opened the stair door and held it open with his stick, from the corridor.** He will not stand at the head of those stairs. He never set foot on the landing.
 - **By the night-light he saw the shape of Pask's mug against the window.** So the man was there, sulking in the dark.
@@ -50,9 +60,8 @@ He gives no clock times. This is the order of it, in his own words for time.
 - He walked back along the corridor to his room and **rang for his shoes,** as every night. The nurse came and took them off.
 - Later, the police came and the residents were asked to stay in their rooms. When he heard that Pask had been found dead at the foot of the back stairs, he went down to the lounge and told the sergeant what he had done.
 
-*Not settled: whether he heard anything from the stairs after he let the door go, and how he pictures Pask going down. The backbone does not say. The lead author is asked. Until ruled, he says he heard nothing: "Door's solid. I'd let it go. I was off down the corridor." He takes it that Pask went down in the dark after the door shut.* (This is offered for ruling; it is not in the backbone.)
-
-*Not settled: whether he said anything to the nurse about the roar when she came for his shoes. Until ruled, he did not.*
+- He heard nothing from the stairs after he let the door go: **"Door's solid. I'd let it go. I was off down the corridor."** He takes it that Pask went down in the dark after the door shut (see "The picture in his head" above).
+- When the nurse came for his shoes he said only **"Forgive the racket, nurse."** He said nothing to her of Pask, and nothing else about the roar. He had said his piece.
 
 ## What he does NOT know
 
@@ -103,4 +112,4 @@ He does not go on to solve anything. He gives what he saw and did.
 - **Doris:** the finest woman in the house. He will not hear her name used lightly.
 - **Margaret:** tells him to pipe down every night; quite right too, usually.
 - **Edie:** his crib partner of many Wednesdays; a fine woman, and she does not let him get away with anything.
-- **Kemi:** the agency girl who did his shoes; he was courteous to her. Not settled beyond that.
+- **Kemi:** the agency girl who did his shoes; he was courteous to her, called her "nurse", and begged her pardon for the racket. He has no other dealings with her and no opinion of her beyond that she was run off her feet.
