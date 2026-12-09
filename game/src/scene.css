@@ -586,3 +586,56 @@
     display: none;
   }
 }
+
+/* A case with more than one place to walk: a row of keys under the top bar, one a place, each with its count. */
+.walk-places {
+  position: absolute;
+  left: 50%;
+  top: calc(max(var(--edge), env(safe-area-inset-top)) + 3.4rem);
+  z-index: 3;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.4rem;
+  max-width: calc(100% - 2 * var(--edge));
+}
+
+.walk-place {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  min-height: 2.4rem;
+  padding: 0.5rem 0.75rem 0.3rem;
+  border: 1.5px solid rgb(241 233 214 / 0.22);
+  border-radius: 3px;
+  background: rgb(11 15 17 / 0.62);
+  backdrop-filter: blur(6px);
+  color: inherit;
+  font-family: var(--typed-face);
+  font-size: 0.8125rem;
+  line-height: 1.15;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.walk-place b {
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+.walk-place[aria-current='true'] {
+  border-color: var(--lamp);
+  color: var(--lamp);
+  cursor: default;
+}
+
+.walk-place:not([aria-current]):hover {
+  background: rgb(11 15 17 / 0.82);
+}
+
+.walk.has-places .walk-hint {
+  top: calc(max(var(--edge), env(safe-area-inset-top)) + 7.4rem);
+}
+
+.walk.has-places .walk-note {
+  top: calc(max(var(--edge), env(safe-area-inset-top)) + 6.7rem);
+}

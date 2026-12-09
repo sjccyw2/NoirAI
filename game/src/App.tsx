@@ -146,7 +146,7 @@ export function App() {
     case 'open':
       return <ColdOpen caseId={view.caseId} />;
     case 'scene':
-      return <Scene caseId={view.caseId} />;
+      return <Scene caseId={view.caseId} at={view.at ?? 0} />;
     case 'brief':
       return <Brief caseId={view.caseId} />;
     case 'board':

@@ -2,7 +2,7 @@
 // deployed one below; VITE_API_BASE replaces it at build time (local
 // development), and ?api=https://… replaces it for one device (testing).
 import { answered, asking, standing } from '../../worker/src/gather';
-import { CASES } from './cases';
+import { CASES, scenesOf } from './cases';
 import { LEGACY_KEY_HEADER } from './legacy';
 import type { AccuseResponse, CommandRequest, CommandResponse, GatherRequest, GatherResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
 
@@ -197,7 +197,7 @@ export const api = {
   scene: (req: SceneRequest): Promise<SceneResponse> => {
     if (!MOCK) return call<SceneResponse>('/api/scene', req);
     // Mock mode: a question that names a hotspot finds it; anything else is nothing.
-    const spots = CASES.find((c) => c.id === req.caseId)?.scene?.hotspots ?? [];
+    const spots = scenesOf(CASES.find((c) => c.id === req.caseId))[req.scene ?? 0]?.hotspots ?? [];
     const text = req.question.toLowerCase();
     const hit = spots.find((h) => h.label.toLowerCase().split(/\s+/).some((word) => word.length > 3 && text.includes(word)));
     return new Promise((resolve) => setTimeout(() => resolve(hit ? { reply: hit.line, clue: hit.clue } : { reply: 'Nothing there that helps us, boss.', clue: null }), 250));

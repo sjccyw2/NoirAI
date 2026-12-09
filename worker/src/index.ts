@@ -27,6 +27,7 @@ import {
   judgeInstructions,
   partnerTextInstructions,
   sceneExhibits,
+  sceneIndex,
   sceneSchema,
   sceneTextInstructions,
   statementsInstructions,
@@ -447,8 +448,9 @@ async function handleStatements(request: Request, env: Env): Promise<StatementsR
 async function handleScene(request: Request, env: Env): Promise<SceneResponse> {
   const body = await readJson<SceneRequest>(request);
   const scenario = getCase(body.caseId);
-  const exhibits = scenario ? sceneExhibits(scenario).map((h) => h.clue) : [];
-  if (!scenario?.scene || !exhibits.length) throw new RequestError(404, 'Unknown case, or a case with no scene to walk.');
+  const at = scenario ? sceneIndex(scenario, body.scene) : 0;
+  const exhibits = scenario ? sceneExhibits(scenario, at).map((h) => h.clue) : [];
+  if (!scenario || !exhibits.length) throw new RequestError(404, 'Unknown case, or a case with no scene to walk.');
   const question = typeof body.question === 'string' ? body.question.trim().slice(0, 600) : '';
   if (!question) throw new RequestError(400, 'Nothing was asked.');
   const found = exhibits.filter((clue) => Array.isArray(body.found) && body.found.includes(clue));
@@ -457,11 +459,11 @@ async function handleScene(request: Request, env: Env): Promise<SceneResponse> {
   const transcript = history.map((t) => `${t.role === 'user' ? 'BOSS' : 'CONAN'}: ${t.text.slice(0, 400)}`).join('\n');
   const { status, data } = await openai(env, '/v1/responses', {
     model: env.TEXT_MODEL || 'gpt-6.2-sol',
-    instructions: sceneTextInstructions(scenario, found),
+    instructions: sceneTextInstructions(scenario, found, at),
     input: `${transcript ? `At the scene so far:\n${transcript}\n\n` : ''}BOSS: ${question}`,
     reasoning: { effort: 'low' },
     max_output_tokens: 500,
-    text: { verbosity: 'low', format: { type: 'json_schema', name: 'scene', strict: true, schema: sceneSchema(scenario) } },
+    text: { verbosity: 'low', format: { type: 'json_schema', name: 'scene', strict: true, schema: sceneSchema(scenario, at) } },
   });
   if (status >= 300) throw upstreamError(status, data);
 

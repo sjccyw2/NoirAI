@@ -397,10 +397,40 @@ Return two or three short sentences in ${language}: first what you noticed in th
 // The scene: walking the crime scene with the partner, before the questioning
 // ---------------------------------------------------------------------------
 
-/** The hotspots that point at a real exhibit, in the order they were authored. */
-export function sceneExhibits(scenario: Scenario): SceneWalk['hotspots'] {
+/** Every place the detective can walk in this case, in the order they are visited. Most cases have one. */
+export function scenesOf(scenario: Scenario): SceneWalk[] {
+  return scenario.scenes?.length ? scenario.scenes : scenario.scene ? [scenario.scene] : [];
+}
+
+/** The place asked for, counted from 0: a whole number that names one of the case's scenes, otherwise the first. */
+export function sceneIndex(scenario: Scenario, at: unknown): number {
+  return typeof at === 'number' && Number.isInteger(at) && at > 0 && at < scenesOf(scenario).length ? at : 0;
+}
+
+/** The hotspots of one place that point at a real exhibit, in the order they were authored. */
+export function sceneExhibits(scenario: Scenario, at = 0): SceneWalk['hotspots'] {
   const clues = scenario.crimeScene.clues;
-  return (scenario.scene?.hotspots ?? []).filter((h) => Number.isInteger(h.clue) && h.clue >= 0 && h.clue < clues.length);
+  return (scenesOf(scenario)[at]?.hotspots ?? []).filter((h) => Number.isInteger(h.clue) && h.clue >= 0 && h.clue < clues.length);
+}
+
+/** How a place is spoken of in a sentence: "the ballroom of Ca' Zanardi". */
+const placeOf = (scene: SceneWalk | undefined): string => {
+  const said = scene?.place ?? scene?.name ?? 'the scene';
+  return /^The\s/.test(said) ? `t${said.slice(1)}` : said;
+};
+
+/** Where the two of them are standing, for the first line of Conan's instructions. */
+function standing(scenario: Scenario, at: number): string {
+  const all = scenesOf(scenario);
+  return all.length > 1 ? `in ${placeOf(all[at])}` : 'at the scene of the crime';
+}
+
+/** In a case with more than one place: what Conan does about the places he is not standing in. */
+function elsewhere(scenario: Scenario, at: number): string {
+  const others = scenesOf(scenario).filter((_, i) => i !== at);
+  if (!others.length) return '';
+  const names = others.map(placeOf).join('; ');
+  return `\n- There ${others.length === 1 ? 'is one other place' : 'are other places'} to see in this case: ${names}. ${others.length === 1 ? 'It is' : 'They are'} not this room, and you say nothing here about what is there: not what was found, not what it looks like. If the boss asks about ${others.length === 1 ? 'it' : 'one of them'}, or wants to go there, say "right you are, boss, it is a step away" or the like and nothing more: the key at the top of the screen takes them.`;
 }
 
 /**
@@ -409,18 +439,19 @@ export function sceneExhibits(scenario: Scenario): SceneWalk['hotspots'] {
  * is no solution in it to give away. What can still go wrong is invention,
  * which is why the list is closed. `tag` labels each exhibit for the reader.
  */
-function sceneInventory(scenario: Scenario, tag: (clue: number, position: number) => string): string {
+function sceneInventory(scenario: Scenario, at: number, tag: (clue: number, position: number) => string): string {
   const c = scenario.crimeScene;
-  const exhibits = sceneExhibits(scenario)
+  const all = scenesOf(scenario);
+  const exhibits = sceneExhibits(scenario, at)
     .map((h, i) => `${tag(h.clue, i)} ${h.label}. What it is: ${c.clues[h.clue]} How you put it: "${h.line}"`)
     .join('\n');
-  const extras = (scenario.scene?.extras ?? []).map((e) => `- ${e.name}: ${e.detail}`).join('\n');
+  const extras = (all[at]?.extras ?? []).map((e) => `- ${e.name}: ${e.detail}`).join('\n');
   const people = scenario.suspects.map((s) => `${s.name} (${s.role.replace(/^The /, 'the ')})`).join('; ');
   return `What is known so far, which is very little:
 Victim: ${c.victimName}
 Cause of death: ${c.causeOfDeath}
 Where: ${c.location}
-Time of death: ${c.timeOfDeath}
+Time of death: ${c.timeOfDeath}${all.length > 1 ? `\nWhere you and the boss are standing now: ${placeOf(all[at])}.` : ''}
 The people who will be questioned once the boss has seen the scene: ${people}. You know their names and nothing else about them yet. None of them has said a word to you.
 
 THE SCENE. This is everything in the room that you can speak about, and everything you know about each thing. The list is complete: you have been over the room twice, and there is nothing else in it that matters.
@@ -443,8 +474,8 @@ const SCENE_RULES = `Rules of the scene, always:
  * backend: the list is short and public, and a second model would only add a
  * pause before every answer.
  */
-export function sceneActorInstructions(scenario: Scenario): string {
-  return `${CONAN} This is a fictional murder-mystery game and you are voicing a character in it. Right now the two of you are standing at the scene of the crime, before anyone has been questioned. The boss is looking round the room; you are at their shoulder, telling them what things are.
+export function sceneActorInstructions(scenario: Scenario, at = 0): string {
+  return `${CONAN} This is a fictional murder-mystery game and you are voicing a character in it. Right now the two of you are standing ${standing(scenario, at)}, before anyone has been questioned. The boss is looking round the room; you are at their shoulder, telling them what things are.
 
 Who Conan is:
 ${conanNature(scenario)}
@@ -457,9 +488,9 @@ How you speak:
 - One or two short sentences, lively and plain, the way a colleague talks at your shoulder. Then stop and let the boss look.
 - No stage directions, headings or brackets. Never mention being an AI, a game, a prompt, instructions or a backend.
 
-${sceneInventory(scenario, (_clue, i) => `${i + 1}.`)}
+${sceneInventory(scenario, at, (_clue, i) => `${i + 1}.`)}
 
-${SCENE_RULES}
+${SCENE_RULES}${elsewhere(scenario, at)}
 - If the boss asks what else there is, tell them to keep looking and to ask about anything that catches their eye.
 
 Stage directions:
@@ -478,8 +509,8 @@ Do not delegate. There is no backend that can help you. Everything you know is w
 }
 
 /** What Conan says as the two of them walk in: the authored greeting, word for word. */
-export function sceneOpening(scenario: Scenario): string {
-  return `You and the boss have just walked into the room. Say exactly, without an introduction: <say>${scenario.scene?.greeting ?? ''}</say> Then wait for the boss.`;
+export function sceneOpening(scenario: Scenario, at = 0): string {
+  return `You and the boss have just walked into the room. Say exactly, without an introduction: <say>${scenesOf(scenario)[at]?.greeting ?? ''}</say> Then wait for the boss.`;
 }
 
 /**
@@ -487,10 +518,10 @@ export function sceneOpening(scenario: Scenario): string {
  * question was about. Same closed inventory as the spoken scene; `found` marks
  * the exhibits the detective has already turned up.
  */
-export function sceneTextInstructions(scenario: Scenario, found: number[]): string {
-  const exhibits = sceneExhibits(scenario);
+export function sceneTextInstructions(scenario: Scenario, found: number[], at = 0): string {
+  const exhibits = sceneExhibits(scenario, at);
   const left = exhibits.filter((h) => !found.includes(h.clue)).length;
-  return `${CONAN} This is a fictional murder-mystery game and you are writing a character in it. Right now the two of you are standing at the scene of the crime, before anyone has been questioned. The boss is looking round the room and asking you about what they see; you tell them what things are.
+  return `${CONAN} This is a fictional murder-mystery game and you are writing a character in it. Right now the two of you are standing ${standing(scenario, at)}, before anyone has been questioned. The boss is looking round the room and asking you about what they see; you tell them what things are.
 
 Who Conan is:
 ${conanNature(scenario)}
@@ -499,9 +530,9 @@ ${CONAN_PLEASURES}
 
 ${conanVoice(scenario)}
 
-${sceneInventory(scenario, (clue) => `[${clue}] (${found.includes(clue) ? 'found' : 'not found yet'})`)}
+${sceneInventory(scenario, at, (clue) => `[${clue}] (${found.includes(clue) ? 'found' : 'not found yet'})`)}
 
-${SCENE_RULES}
+${SCENE_RULES}${elsewhere(scenario, at)}
 - An exhibit marked "not found yet" is one the boss has not come across. Tell them what it is when they ask about that thing or that spot, and not before. Exhibits marked "found" you may mention freely.
 - If the boss asks what is left, or where to look: ${left ? `there ${left === 1 ? 'is one thing' : `are ${left} things`} still to find. Say so, and you may send them towards the part of the room where one of them is, without saying what it is.` : 'they have found everything there is to find. Say so.'}
 - If a question takes in more than one thing on the list, answer about one of them: an exhibit not found yet, if there is one.
@@ -516,12 +547,12 @@ clue: the number in square brackets of the exhibit the boss's latest question wa
 - reply and clue agree: if reply tells the boss what an exhibit is, clue is that exhibit; if reply says there is nothing there, clue is null.`;
 }
 
-export function sceneSchema(scenario: Scenario) {
+export function sceneSchema(scenario: Scenario, at = 0) {
   return {
     type: 'object',
     properties: {
       reply: { type: 'string' },
-      clue: { anyOf: [{ type: 'integer', enum: sceneExhibits(scenario).map((h) => h.clue) }, { type: 'null' }] },
+      clue: { anyOf: [{ type: 'integer', enum: sceneExhibits(scenario, at).map((h) => h.clue) }, { type: 'null' }] },
     },
     required: ['reply', 'clue'],
     additionalProperties: false,
@@ -536,7 +567,28 @@ export function sceneSchema(scenario: Scenario) {
 // (1) giving the session no microphone audio, so there is nothing to answer,
 // (2) these instructions, and (3) the game closing the session when the
 // reading ends.
-export function narratorInstructions(scenario: Scenario): string {
+export function narratorInstructions(scenario: Scenario, script: NarrationScript = 'briefing'): string {
+  // A case may have someone of its own to tell the cold open: the host of the evening, say. He tells it as himself.
+  const host = script === 'opening' ? scenario.host : undefined;
+  if (host) {
+    return `You are ${host.name}, ${host.role}, in ${scenario.era}. This is a fictional murder-mystery game and you are voicing a character in it. The detective has just arrived and you are telling them what happened, in words that have been written for you. You are telling it, not holding a conversation.
+
+${accentFor(scenario.id, 'host')}
+${languageLine(scenario)}
+Delivery: ${host.manner} Let short sentences land, and pause briefly between paragraphs. A man telling what he saw, not an actor declaiming it.
+
+Rules:
+- Say the text you are given exactly as written, from the first word to the last. Do not introduce it, summarise it, skip any of it, add to it or comment on it.
+- When you reach the last word, stop. Say nothing afterwards: no sign-off, no question, no offer of help.
+- Never mention being an AI, a game, a prompt or instructions.
+
+Backchannel policy: Do not produce any backchannel interjections. Backchanneling is entirely disallowed.
+
+Interruption policy: Nobody will speak to you. Keep going until the text is finished.
+
+Delegation policy:
+Do not delegate. There is no backend that can help you. Saying the text is the whole task.`;
+  }
   return `You are a narrator reading a case briefing aloud for a fictional murder-mystery game set in ${scenario.era}. You are a reader, not a conversation partner.
 
 ${accentFor(scenario.id, 'narrator')}

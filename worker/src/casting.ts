@@ -30,6 +30,8 @@ export interface CaseCasting {
   /** Built-in voice for the player's partner and the narrator, where there are no designed voices (the Chinese-language cases). */
   partner: string;
   cast: Record<string, Cast>;
+  /** The voice of whoever tells this case's cold open, when the case has a host of its own (Scenario.host). */
+  host?: Cast;
 }
 
 const BRITISH = { f: ['halo', 'willow', 'pearl', 'gleam'], m: ['vesper', 'stone', 'ripple', 'meridian', 'beacon'] };
@@ -268,6 +270,15 @@ function builtInVoice(caseId: string, suspectId: string): string {
 export function voiceFor(caseId: string, characterId: string): VoiceRef {
   const casting = CASTING[caseId];
   if (!casting) return 'marin';
+  if (characterId === 'host') {
+    // The teller of the cold open: his designed voice, else a built-in one that no suspect of the case is using.
+    const custom = designed[caseId]?.host;
+    if (custom) return { id: custom };
+    if (!casting.host) return voiceFor(caseId, 'narrator');
+    const pool = casting.pool[casting.host.presentation];
+    const taken = Object.values(casting.cast).filter((c) => c.presentation === casting.host!.presentation).length;
+    return pool[taken % pool.length];
+  }
   if (characterId === 'partner' || characterId === 'narrator') {
     // Designed voices are English-only, so the Chinese-language cases keep a built-in voice (one for both).
     const custom = (designed as unknown as Record<string, string | undefined>)[characterId];
@@ -283,6 +294,7 @@ export function accentFor(caseId: string, characterId: string): string {
   if (!casting) return '';
   if (characterId === 'partner') return casting.language === 'en' ? PARTNER_CAST.accent : '';
   if (characterId === 'narrator') return casting.language === 'en' ? NARRATOR_CAST.accent : '';
+  if (characterId === 'host') return casting.host?.accent ?? casting.accent;
   return casting.cast[characterId]?.accent ?? casting.accent;
 }
 

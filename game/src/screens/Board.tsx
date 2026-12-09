@@ -1,7 +1,7 @@
 import { inFigures } from '../clock';
 import { useEffect, useState } from 'react';
 import { api } from '../api';
-import { PARTNER, PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait } from '../cases';
+import { PARTNER, PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait, scenesOf } from '../cases';
 import type { Turn } from '../shared';
 import { useStore } from '../store';
 import { Coach, useTouring } from '../tour';
@@ -67,6 +67,11 @@ export function Board({ caseId }: { caseId: string }) {
   const nameOf = (id: string) => c.suspects.find((s) => s.id === id)?.name ?? '';
   const kept = c.suspects.filter((s) => state.revealed[s.id]).length + state.pins.length;
   const found = new Set(state.found ?? []);
+  // The places there are to walk: one for most cases.
+  const places = scenesOf(c);
+  const toPlace = (i: number) => go(i ? { name: 'scene', caseId, at: i } : { name: 'scene', caseId });
+  /** "The ballroom" in a sentence: "the ballroom". */
+  const lower = (name?: string) => (name ? name[0].toLowerCase() + name.slice(1) : 'the scene');
   // A closed case keeps its file: the gathering is over, and its place is taken by the way to the verdict.
   const closed = Boolean(state.result);
   // The verdict sits beside the case file, not under it: it opens in the file's place, so its way back is still the case files.
@@ -108,9 +113,9 @@ export function Board({ caseId }: { caseId: string }) {
             {c.opening && (
               <button className="revisit-item" onClick={() => go({ name: 'open', caseId })}><Icon name="play" filled />The opening</button>
             )}
-            {c.scene && (
-              <button className="revisit-item" onClick={() => go({ name: 'scene', caseId })}><Icon name="zoom" />The scene</button>
-            )}
+            {places.map((place, i) => (
+              <button key={i} className="revisit-item" onClick={() => toPlace(i)}><Icon name="zoom" />{places.length > 1 ? (place.name ?? `Place ${i + 1}`) : 'The scene'}</button>
+            ))}
             <button className="revisit-item" onClick={() => setReading(true)}><Icon name="file" />The briefing</button>
             {closed && (
               <button className="revisit-item" onClick={toVerdict}><Icon name="accuse" />The verdict</button>
@@ -122,17 +127,27 @@ export function Board({ caseId }: { caseId: string }) {
               <figure className="print scene-photo">
                 <img className="prop prop-clip" src={asset('art/paperclip.webp')} alt="" />
                 {c.scene ? (
-                  <button className="scene-walk" onClick={() => go({ name: 'scene', caseId })} aria-label="Walk the scene">
-                    <img src={asset(c.crimeScene.image)} alt="" />
-                    <span className="scene-walk-cta typed">Walk the scene</span>
+                  <button className="scene-walk" onClick={() => toPlace(0)} aria-label={places.length > 1 ? `Walk ${lower(places[0].name)}` : 'Walk the scene'}>
+                    <img src={asset(places[0].still ?? c.crimeScene.image)} alt="" />
+                    <span className="scene-walk-cta typed">{places.length > 1 ? `Walk ${lower(places[0].name)}` : 'Walk the scene'}</span>
                   </button>
                 ) : (
                   <Zoomable src={asset(c.crimeScene.image)} alt={`The scene: ${c.crimeScene.location}`}>
                     <img src={asset(c.crimeScene.image)} alt="" />
                   </Zoomable>
                 )}
-                <figcaption className="typed">Scene as found</figcaption>
+                <figcaption className="typed">{places.length > 1 ? `${places[0].name}, as found` : 'Scene as found'}</figcaption>
               </figure>
+              {/* A case with more than one place to walk has a photograph of each. */}
+              {places.slice(1).map((place, i) => (
+                <figure key={i} className="print scene-photo scene-photo-more">
+                  <button className="scene-walk" onClick={() => toPlace(i + 1)} aria-label={`Walk ${lower(place.name)}`}>
+                    <img src={asset(place.still ?? c.crimeScene.image)} alt="" />
+                    <span className="scene-walk-cta typed">Walk {lower(place.name)}</span>
+                  </button>
+                  <figcaption className="typed">{place.name}, as found</figcaption>
+                </figure>
+              ))}
               <div className="sheet scene-form">
                 <dl className="form form-stacked">
                   <div><dt>Victim</dt><dd>{c.crimeScene.victimName}</dd></div>
@@ -175,7 +190,13 @@ export function Board({ caseId }: { caseId: string }) {
                     {found.size === c.crimeScene.clues.length
                       ? 'You found every one of these at the scene yourself.'
                       : `You found ${found.size} of these ${c.crimeScene.clues.length} at the scene yourself. The constables bagged the rest.`}{' '}
-                    <button className="link" onClick={() => go({ name: 'scene', caseId })}>Walk the scene{found.size ? ' again' : ''}</button>
+                    {places.length > 1 ? (
+                      places.map((place, i) => (
+                        <button key={i} className="link exhibits-place" onClick={() => toPlace(i)}>Walk {lower(place.name)}</button>
+                      ))
+                    ) : (
+                      <button className="link" onClick={() => toPlace(0)}>Walk the scene{found.size ? ' again' : ''}</button>
+                    )}
                   </p>
                 )}
                 <ol className="exhibits" data-tour="exhibits">

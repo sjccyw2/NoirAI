@@ -10,7 +10,8 @@ import sharp from 'sharp';
 import { artPath } from '../../worker/src/art';
 import { CASES } from '../../worker/src/cases';
 import { languageFor } from '../../worker/src/casting';
-import type { ComicPanel, PublicCase } from '../../worker/src/types';
+import { scenesOf } from '../../worker/src/prompts';
+import type { ComicPanel, PublicCase, SceneWalk } from '../../worker/src/types';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, '../..');
@@ -54,10 +55,20 @@ function recording(name: string): { src: string; cues: number[] } | undefined {
   return { src: `audio/${name}.mp3`, cues: JSON.parse(readFileSync(cues, 'utf8')) };
 }
 
+/** One place to walk, with its pictures converted and their paths made site-relative. */
+const place = async (c: (typeof CASES)[number], scene: SceneWalk): Promise<SceneWalk> => ({
+  ...scene,
+  ...(scene.still ? { still: await art(c, scene.still, 1600) } : {}),
+  panorama: await art(c, scene.panorama, 4096),
+  hotspots: await Promise.all(scene.hotspots.map(async (h) => ({ ...h, photo: await art(c, h.photo, 1000) }))),
+});
+
 const publicCases: PublicCase[] = [];
 for (const c of CASES) {
   const scene = `cases/${c.id}/scene.webp`;
   await convert(sourceFile(c.crimeSceneUrl ?? ''), join(outImages, c.id, 'scene.webp'), 1600);
+  const places: SceneWalk[] = [];
+  for (const scene of scenesOf(c)) places.push(await place(c, scene));
   const suspects = [];
   for (const s of c.suspects) {
     await convert(sourceFile(s.portraitUrl), join(outImages, c.id, `${s.id}.webp`), 1600);
@@ -83,15 +94,9 @@ for (const c of CASES) {
     },
     suspects,
     ...(c.opening ? { opening: { panels: await panels(c, c.opening), audio: recording(`${c.id}-opening`) } } : {}),
-    ...(c.scene
-      ? {
-          scene: {
-            ...c.scene,
-            panorama: await art(c, c.scene.panorama, 4096),
-            hotspots: await Promise.all(c.scene.hotspots.map(async (h) => ({ ...h, photo: await art(c, h.photo, 1000) }))),
-          },
-        }
-      : {}),
+    ...(places.length ? { scene: places[0] } : {}),
+    ...(places.length > 1 ? { scenes: places } : {}),
+    ...(c.host ? { host: { name: c.host.name, role: c.host.role } } : {}),
     ...(c.finale ? { finale: true } : {}),
   });
   // The ending's panels are converted too, but nothing in the public data points at them:

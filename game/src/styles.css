@@ -2665,3 +2665,13 @@ main {
   padding-top: 1.1rem;
   border-top: 1.5px dashed rgb(28 32 35 / 0.35);
 }
+
+/* A second place to walk has its own photograph in the case file, under the first. */
+.scene-photo-more {
+  margin-top: 1.1rem;
+  transform: rotate(1.1deg);
+}
+
+.exhibits-place + .exhibits-place {
+  margin-left: 0.9rem;
+}
