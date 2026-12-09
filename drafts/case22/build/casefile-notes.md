@@ -87,3 +87,18 @@ PARTNER_OUTFITS), `game/art/prompts.json` (partner.outfits) and the test count (
   retreat (the secret fields no longer carry the builders' sentences that named them).
 - Conan cold, "What should I do next?": the design opens on Pazos (or on Soto, whose first account
   sends you to Pazos).
+
+## The gatekeeper's rulings on the writer's choices
+
+- **Pazos names nobody** (the backbone rules: "without naming her"). "Ask Miss Vail." is struck;
+  his admission ends "What it means is not mine to say." The envelope carried "toward the stage"
+  is the pointer. The play-test is to say whether a player stalls there.
+- **Soto's sighting of Lusk is struck** (the new event, the two sentences in his admission, the
+  playbook clause). It was not in the draft, no adversary tested it, and "Ask Lusk who he saw up
+  there" presumes what Soto cannot know. His admission ends "Those stairs go up to the mezzanine.
+  Ask who was up there, Licenciado.", which sends the detective to the papers from upstairs.
+- Lorna's "Ask that boy Soto where he was going." stays: she saw him.
+- The two builders' sentences left out of Lorna's and Lusk's `secret` fields: agreed.
+- The three added holding lines (Echarte twice, Soto once): kept, for the verifier and the
+  play-tester to try.
+- Two places: the count room (eight hotspots) and the washroom (one). Agreed.
