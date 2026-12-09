@@ -10,6 +10,34 @@ import { Corner, Icon, Key, Report, Spotlight, Zoomable } from '../ui';
 const PRESSURE = ['Questioned', 'Uneasy', 'Rattled', 'Broken'];
 
 /** The case file, open on the desk. */
+/** How many words of an exhibit the file shows before it folds the rest away. */
+const FOLD_OVER = 60;
+
+/** Where a long exhibit folds: after its first line if that is short, else after its first sentence. */
+function foldAt(text: string): number {
+  const words = (t: string) => t.trim().split(/\s+/).length;
+  if (words(text) <= FOLD_OVER) return -1;
+  const line = text.indexOf('\n');
+  const sentence = /[.!?:。！？：]["”’')]?(?=\s|$)/.exec(text);
+  const cut = line > 0 && words(text.slice(0, line)) <= 40 ? line : sentence ? sentence.index + sentence[0].length : -1;
+  return cut > 0 && text.slice(cut).trim() ? cut : -1;
+}
+
+/** An exhibit's text. A long one (a log, a set of statements) shows its first line and opens on a tap. */
+function ExhibitText({ text }: { text: string }) {
+  const [open, setOpen] = useState(false);
+  const cut = foldAt(text);
+  if (cut < 0) return <span className="typed">{text}</span>;
+  return (
+    <>
+      <span className="typed">{open ? text : text.slice(0, cut).trimEnd()}</span>
+      <button className="link exhibit-fold" aria-expanded={open} onClick={() => setOpen(!open)}>
+        {open ? 'Fold it away' : 'Read it all'}
+      </button>
+    </>
+  );
+}
+
 export function Board({ caseId }: { caseId: string }) {
   const c = caseById(caseId)!;
   const go = useStore((s) => s.go);
@@ -203,7 +231,7 @@ export function Board({ caseId }: { caseId: string }) {
                   {c.crimeScene.clues.map((clue, i) => (
                     <li key={i} className={`tag-card ${c.scene && found.has(i) ? 'is-found' : ''}`}>
                       <span className="typed-label">Exhibit {i + 1}{c.scene && found.has(i) ? ' · found by you' : ''}</span>
-                      <span className="typed">{clue}</span>
+                      <ExhibitText text={clue} />
                     </li>
                   ))}
                 </ol>

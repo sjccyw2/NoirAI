@@ -2599,6 +2599,12 @@ main {
   margin: 0 0 10px;
 }
 
+/* A long exhibit shows its first line; this opens the rest. */
+.exhibit-fold {
+  justify-self: start;
+  margin-top: 0.2rem;
+}
+
 /* An exhibit the detective found themselves gets a red pencil tick. */
 .tag-card.is-found .typed-label {
   color: var(--stamp);
