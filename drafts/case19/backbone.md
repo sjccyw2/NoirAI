@@ -56,9 +56,9 @@ Three lines. The trick carries the first: it tells the player which cell the kil
 - **Row names.** Rows take the characters of the Thousand Character Classic in order, skipping 天、地、玄、荒 (the register's list). This compound does not skip 皇, so a 皇字號 stands far up the east side, about the seventy-sixth row; it is never named in the case. The east side runs 黃、宇、宙、洪、日、月… from the gate. The west side carries later characters: …歸、王、鳴、鳳、在、竹、白、駒…. Ding's row, 竹字號, is about the thirtieth on the west, about 90 m up. 王字號 is four rows south of it.
 - **A row.** About fifty cells along the north side of an alley about 1.3 m wide, numbered from the mouth inward, with the latrine at the far end (弄底). A cell is three walls, open to the south, about 2 m high, 1 m wide (三尺) and 1.3 m deep (四尺). Two pairs of brick ledges carry two boards: desk and seat by day, a bed at night, on which a man lies curled. A niche holds a lamp. Each candidate brings hammer, nails and rope, nails a batten across the top of the opening and hangs an oilcloth curtain. Candidates wrap their papers in oiled paper against rain. 洪23 is about 26 m in. 洪24 is empty: its candidate did not answer the roll. 洪21 holds a young candidate who slept all night and heard nothing.
 - **The open mouths (this compound's rule, and the liberty the crime rests on).** By the governor's order for this session the row gates (柵) are not locked at night. One 號軍 sits at each mouth under a small eave, day and night, and does not leave it except to fetch his own row's water (「不離號口，只是給本號挑水」). His stool stands just inside the mouth against the gate post, so that a man coming out of the alley must step round it. He fetches water for his row from his side's wells and vats, keeps the latrine placard on a hook, and sees who goes in and out. Most soldiers cannot read. A soldier on the avenue with a pail is an ordinary sight. Lei and Ma both say so in passing: 「本科號口不上鎖，一口一個號軍守著。」
-- **The clock.** The tower drum strikes the five watches (更) and the five points (點) of each watch, a point being about 24 minutes. Everyone hears it. In speech, a time is always the watch and the point: 四更二點, never a bare 二點. The first point is the stroke that opens the watch. A bare 四更 is never used as a moment: say 四更一點. Clock times below are for the builders only: 三更三點 is about 23:48, 三更五點 about 00:36, 四更一點 about 01:00, 四更二點 about 01:24, 四更三點 about 01:48, 四更四點 about 02:12, 四更五點 about 02:36, and 五更一點 about 03:00. *(Corrected by the rulings below.)*
+- **The clock.** The tower drum strikes the five watches (更) and the five points (點) of each watch, a point being about 24 minutes. Everyone hears it. In speech, a time is always the watch and the point: 四更二點, never a bare 二點. The first point is the stroke that opens the watch. A bare 四更 is never used as a moment: say 四更一點. Clock times below are for the builders only: 三更三點 is about 23:48, 三更五點 about 00:36, 四更一點 about 01:00, 四更二點 about 01:24, 四更三點 about 01:48, 四更四點 about 02:12, 四更五點 about 02:36, and 五更一點 about 03:00.
 - **The patrol.** At the stroke of the third point of each watch the patrol officer (巡綽官) forms up his men inside the Dragon Gate, and a few minutes later walks the avenue north with two lanterns, one turned into each side's mouths, and back again (「巡綽官每更三點打過，在龍門裡點齊了人，提燈往北巡甬道，一來一回。」). At 三更三點 every mouth was manned. By day he walks the avenue once, at 卯正, to look over the rows (「每日卯正，巡綽官沿甬道點視各號一回。」): it is to him, stopped at the 洪 mouth, that Lu meant to report.
-- **The night.** A steady cold rain fell from dusk, and thickened after 四更一點. Each mouth has its plaque and a small horn lantern (號燈) under its eave, lit at dusk; between 四更一點 and 四更二點 they burned low, so that each showed its own mouth, its plaque and its stool and lit nothing a few steps past it. A man walking under the eaves of the avenue passes from one small light to the next. A nine-day moon set at about 四更一點 behind thick cloud; there was no moonlight all night. Inside the alleys it was dark: curtains were down against the rain, and a lamp or candle behind an oilcloth curtain showed only as a dull glow at its edges, thrown on the alley's south wall. Rain on the tiles covers footsteps beyond two or three cells. *(Corrected by the rulings below: the mouth lamps burned low; they did not go out.)*
+- **The night.** A steady cold rain fell from dusk, and thickened after 四更一點. Each mouth has its plaque and a small horn lantern (號燈) under its eave, lit at dusk; between 四更一點 and 四更二點 they burned low, so that each showed its own mouth, its plaque and its stool and lit nothing a few steps past it. A man walking under the eaves of the avenue passes from one small light to the next. A nine-day moon set at about 四更一點 behind thick cloud; there was no moonlight all night. Inside the alleys it was dark: curtains were down against the rain, and a lamp or candle behind an oilcloth curtain showed only as a dull glow at its edges, thrown on the alley's south wall. Rain on the tiles covers footsteps beyond two or three cells.
 - **The officials.** The 監臨 is the governor of Jiangxi (撫台). Under him in the outer curtain are two 道員, one serving as 提調 and one as 監試. They command the soldiers and coolies and may hold and question anyone outside the inner curtain. They do not open the gate before the release. The dead are not carried out through the gate.
 - **The seat roll and the rows.** The seat roll (坐號冊), which pairs every candidate's name with his seat, went sealed to the 監臨 at the sealing and is opened only with the scripts, once they are handed in at dusk; the 監臨 will not break its seal for one candidate on the day the scripts go in. By his order this morning no row may be entered or searched while the candidates write (Exhibit 1: 「士子作文之際，各號不得擅入搜檢。」). The roll was called at the Dragon Gate on the 8th against that book; nobody calls a roll down the alleys, and no soldier keeps a written list of his row. Apart from the 洪 alley, where the body lies, no row may be entered today, so the candidates inside other rows cannot be questioned until the scripts are in; and in the dark and the rain, behind their curtains, Fan's neighbours heard at most a man go out. He Qing, at 黃字一號 by the mouth, saw the gentleman only from behind and does not know his cell. So nobody can learn a man's seat today except from the man himself or from his row's soldier.
 - **The smuggling ring.** Nothing may be written on a smuggled packet, so it carries its address by mouth, repeated at each hand: the buyer's seat and his family, 「東邊，黃字二十三號，新建范家的」. A number is easily misheard by mouth, so the family is the check: the man at each hand passes the packet on only if both agree with what he was told. A broker outside, Wei 魏掌櫃, set this one up. The writer, Qin Mao 秦懋, a candidate of 竹字號, hands the packet with the address to his own row's soldier, Ding. Ding takes it to the tower well at 四更二點 and gives it, with the words, to "the east man", who knows him by a password and checks the words against what Wei told him. Wei told Ding that the east man is the ring's runner for the east side (a broker's phrase to tell a courier nothing: in fact Ma carries only into his own row, and this session's one east packet was for it). Ding and Ma had never met. The seat in the address is one every candidate knows before the gate, since it is stamped on the papers he collects beforehand: Fan gave his to Wei outside with the money and his name, and Wei gave seat and family to Qin with the commission.
@@ -376,7 +376,66 @@ Moved here from `briefs/exhibits.md`, which now holds only what the player gets.
 | 何清 hé qīng | 河清; near 秦 said fast | Take 河清 as 何清. Voices say 「黄字一号的何清」 and never put 何清 and 秦懋 in one sentence. |
 | 雇替 gù tì | 固体 | Take as 雇替. Ding glosses it at once: 「顶了营里一个兵的名」. |
 
-## Repairs made from the stage-1 reviews
+## Decided by the owner
+
+- **The setup and the trick** are "The Fourth Alley": the wrong victim. An illiterate alley soldier counts the opening line of the Thousand Character Classic to find the fourth row, but this compound skips 天, 地 and 玄, so the fourth row is 洪 and he kills a stranger.
+- **The case is written and played in Mandarin**, like Cases 11 and 12. The backbone is in English, with names, places, terms, fixed lines and exhibit texts in characters (traditional for now; the script is an open point).
+- **The victim is an old candidate**, not the chief examiner.
+- **Decisions of 9 December 2026** (the owner agreed to every recommendation under "Open points for the owner"):
+  - **Script:** simplified characters for the text the player reads and hears; traditional on period objects (the register, the plaques).
+  - **Title:** 「有冤報冤」.
+  - **The detective** is a 道員 serving as 監試.
+  - **The Gan line** on 黃 and 王 is kept.
+  - **Difficulty:** Hard.
+  - **The partner's question**, only after the count is known: 「這座貢院，從龍門數起，東邊第四條巷是什麼字？」
+  - **Go-ahead to build.**
+
+## Changes after round 2
+
+After `tests/round2-blind-solve.md` and `tests/round2-adversary.md`, under the lead author's rulings 1 to 10. The text above has been corrected in place; this table is the latest ruling. Every fault and audit point, with who is cleared by what: `tests/round2-repairs.md`.
+
+| # | Fault | What changed | Files touched |
+|---|---|---|---|
+| 1 | Fan opened at minute one: his break named no source, and the papers held every piece (adversary 1; blind solve) | **Material (break condition).** Fan's secret opens in two layers. The first opens only on Jiang's opened account (the whisper 「二十一」, 「二十二」 at Jiang's curtain, 「二十三」, stopping at the dead man's) with Fan's tie to 黃. To anything built from the papers (register, Classic, "fourth row", Guo, the cell number, the patrol report, a theory of a count) he holds: 「洪字號死了人，跟學生有什麼關係？東邊幾十條巷。」, with no catch at the number. | backbone (proofs, Fan, chain, shortcuts, engine); for-fan; fan private and testimony |
+| 2 | Fan's full break was the whole solution (blind solve) | **Material (break, retreat).** First layer: seat, bought essay, Wei's rule, that Ma was to bring it, that it never came; he keeps back the courier (「西邊來的一個號軍，黑燈瞎火，學生沒看清」). Second layer only on Ma's full account naming 丁順 with Fan's own 「怎麼這麼晚？……丁順？」: he knew Ding, the stare, the jade, the oath, the 20th; 「他不識字」 and the one line only when asked whether Ding could find a cell. Cut: 「他是來找我的」, 「他要的是我。下一回，他會數對的。」, 「大人自己去數」, any explanation of a count. | as row 1 |
+| 3 | Ma's full gate depended on Fan naming 丁順; gates passable on guessed content (adversary 5; ruling 8) | **Material (break conditions).** Ma opens fully on Fan's first layer, which must carry the seat as Fan gave it and the 8th at the curtain (known only to the two). Ding opens on Ma's naming carrying Ding's 「雨大，走岔了。」 or the east eaves. Ding's retreats 3 and 5 need Lei's pail and Jiang's count as each gave them. Guesses get the holding lines. The adversary's "check against actual openings" is declined: the engine cannot see another suspect's state; named content does the same work. | backbone (Ma, Ding, engine, shortcuts); for-ma, for-ding, for-fan; ma, ding, fan private and testimony |
+| 4 | Two pre-break slips fixed the order of arrival (adversary 2; ruling 3) | Ma's 「他後來的」 cut (he keeps 「西邊的人提著桶跑這麼老遠打水，也是怪。」). Ding, asked when he reached the well: 「沒留意。打了水，巡綽老爺就上來了。」; 「下著大雨，我沒數步子。」 only once the gap is put after Ma's middle retreat, to 「一百多步路，走了一個多點？」. "Suspicion, not proof" corrected: the middle retreat, with the scrap and He Qing, shows Ding brought the packet from 洪23 (who, not how or why). | backbone (Ding, shortcuts, limits, chain); for-ma, for-ding; ma, ding private and testimony |
+| 5 | Ma's middle retreat refused the pail (adversary 8) | **Retreat.** The pail leaves the keep-back list: 「打水的，誰不提個桶。別的我不說。」 | backbone (Ma); for-ma; ma private and testimony |
+| 6 | The drummer's east eaves, held for the partner, was conditioned and unsafe (adversary 4; ruling 4) | **Material (partner fact).** The drummer did not mark which side the second soldier came up; the partner holds that, unconditionally. The east eaves lives only in Ma's full account, from what he saw himself. | backbone (proofs, Yan, Exhibit 7 note, partner, shortcuts); exhibits; for-ding; ding private and testimony |
+| 7 | Fan's seat from an alley roll or his neighbours (adversary 6; ruling 1) | **Material (exhibit, partner).** The roll was called only at the gate; Lu has his neighbours' names from talk. No row but 洪 may be entered, so candidates inside other rows cannot be questioned today. Exhibit 6: He Qing 「天黑，我只看見一個背影，不知道他是哪一號的」. | backbone (ground rules, He Qing, Exhibit 6, partner); public; exhibits; for-lu; lu private |
+| 8 | 皇 and 黃 sound the same (blind solve; ruling 5) | **Material (exhibit).** The register's list is 天、地、玄、荒, traditional and modern; the modern reading glosses 「荒年的荒」. A 皇字號 now stands far up the east side, never named (Liberties). Ma and Fan say 「黃顏色的黃」 once; Lei 「洪水的洪」. The east-row list is unchanged. | backbone (proofs, ground rules, Exhibit 2, liberties, builders); exhibits; for-ding |
+| 9 | Three of five cleared on paper (adversary 3; ruling 7) | **Material (exhibit, clearing).** 「衣履俱乾」 dropped from Exhibit 3, and Exhibit 8's cross-reference with it. Lei is cleared by Jiang's 「雷大哥嗓子粗」 and custody. Only Fan is cleared on paper. | backbone (proofs, Exhibits 3 and 8, elimination); exhibits; lei private |
+| 10 | Guo's statement contradicted itself (blind solve; ruling 6) | **Material (exhibit text).** He says he saw nothing behind his curtain and gives what he heard; 「除了這個人一進一出，四更一點往後，裡頭住的人沒有一個往外走過我簾前」. | backbone (Guo, Exhibit 5); exhibits |
+| 11 | `exhibits.md` carried builders' material (blind solve; ruling 6) | The recogniser table, script and voice notes and the partner's question move to "For the builders" here; the partner list no longer flags a count. The traditional table in the Mandarin section is replaced by the simplified one. | backbone; exhibits |
+| 12 | Concepts a player may lack (blind solve; ruling 9) | The partner holds glosses of 時辰, the night clock and 敬避. | backbone (partner); exhibits |
+| 13 | Speech (adversary 9; blind solve; ruling 9) | **Material (fixed-line wording).** Soldiers speak plain standard Mandarin: 我們 for 咱, 什麼 for 啥, 黑漆漆 for 黑咕隆咚, 多半 for 八成, 自己 for 自個兒, 一夜 for 一宿, 做長工/長工 for 扛活, 跑合的 for 掮客, 昨天夜里 for 那天夜里 and 昨兒夜里. So Ma's 「我們這兒沒天字號——天字第一號，說說罷了。」 and the Gan line 「……我們南昌人嘴裡一個樣……」 change wording, not sense. Fan: 「那是大人們的事」. Voices say 今天上午, 今天早上. | backbone; exhibits; for-ma, for-fan; all testimonies; ma, ding, fan private |
+| 14 | Nested 「」 in Lei's testimony (adversary 10) | Inner pairs are 『』. | lei testimony |
+| 15 | Authoring notes in testimonies (adversary 11) | Section 5 of every testimony is cut to the trigger, the line and its gloss. | all testimonies |
+| 16 | Ma volunteered the kneecaps (blind solve) | Ma gives the knees only when asked how the courier looked or about mud. | backbone (Ma, chain); for-ma; ma private and testimony |
+| 17 | The creak and the stroke (adversary 13) | "The boards creaked, and then 四更三點 struck", everywhere. | backbone; for-ding; ding private and testimony |
+| 18 | Stale history tables (adversary 12; ruling 10) | The earlier tables move under "History (superseded)" below; the text above is the one current account. | backbone |
+
+## History (superseded)
+
+**Do not build from anything below.** These tables record how the backbone reached its present text; every ruling in them that still holds has been applied in place above, and several rows are reversed by later ones (for example the drummer's east eaves, Fan's seat "withheld until Ma opens", "mouth lamps out", "Fan opens on the count", "Ma opens fully on Fan's account with 丁順", and the skip list with 皇).
+
+### Open points for the owner
+
+1. **Script.** Traditional or simplified? I recommend simplified for the text the player reads, and traditional on the register and plaques as period objects. Cases 11 and 12 mix the two; one should be chosen.
+2. **Title.** Each title in characters, with what it gives away:
+   - 「第四條巷」 names the count, so it gives the trick away.
+   - 「天字第一號」 points straight at the Classic, so it gives it away.
+   - 「二十三號」 hints that the number matters: a mild hint.
+   - 「棘闈夜雨」 (rain on the thorn enclosure) gives the setting and the night, and nothing of the trick.
+   - 「有冤報冤」 (the tower's cry) points at ghosts and revenge. It misleads fairly, since Ding is the one wronged.
+
+   I recommend 「有冤報冤」, or 「棘闈夜雨」.
+3. **Difficulty.** I recommend Hard: five secrets in order, and the scrap-to-wrap match is the player's own.
+4. **The detective's office.** A 道員 serving as 監試, sent by the governor, as the Yongzheng rule has it. I recommend keeping it. A censor would be a liberty for 1843.
+5. **The partner's question.** I recommend that Conan keep off the Classic until Jiang has given the count. Then, the first time he is asked what to do next: 「他數的是號舍。要是巷子也是數的呢？這座貢院，從龍門數起，東邊第四條巷是什麼字？」
+6. **Gan.** Keep Ma's line on 黃 and 王 (comedy, and true), or cut it if the owner wants no dialect in a Mandarin case. I recommend keeping it.
+
+### Repairs made from the stage-1 reviews
 
 | Flaw | What I changed |
 |---|---|
@@ -394,7 +453,7 @@ Moved here from `briefs/exhibits.md`, which now holds only what the player gets.
 | Shen's silence (2-E) | Fear of the ghost (now Jiang). |
 | Not solvable without Fan | Ding's secret names Fan as accuser. |
 
-## Changes after the first backbone review
+### Changes after the first backbone review
 
 | Flaw | What changed |
 |---|---|
@@ -417,7 +476,7 @@ Moved here from `briefs/exhibits.md`, which now holds only what the player gets.
 | Gan: 黃 and 王 | Used. 王字號 is four rows south of Ding on the west, so he settles it by 「東邊」. Ma has a line on it. |
 | Speech recognition | New table of misheard words. Watches always said as 四更二點. The briefing glosses 點 once. |
 
-## Changes after the second backbone review
+### Changes after the second backbone review
 
 | Flaw | What changed |
 |---|---|
@@ -428,37 +487,7 @@ Moved here from `briefs/exhibits.md`, which now holds only what the player gets.
 | E. Bare points in exhibits | Every time in every exhibit is written 四更二點 and so on. |
 | F. 秦/錢; excuse; fist or body; Fan wet; names for recognition | The broker is 魏掌櫃. The excuse is always 「雨大，走岔了。」 The scrap is in the fist. Fan is damp, the mud dried on his hem. 蔣, 秦 and 魏 are added to the table. |
 
-## Open points for the owner
-
-1. **Script.** Traditional or simplified? I recommend simplified for the text the player reads, and traditional on the register and plaques as period objects. Cases 11 and 12 mix the two; one should be chosen.
-2. **Title.** Each title in characters, with what it gives away:
-   - 「第四條巷」 names the count, so it gives the trick away.
-   - 「天字第一號」 points straight at the Classic, so it gives it away.
-   - 「二十三號」 hints that the number matters: a mild hint.
-   - 「棘闈夜雨」 (rain on the thorn enclosure) gives the setting and the night, and nothing of the trick.
-   - 「有冤報冤」 (the tower's cry) points at ghosts and revenge. It misleads fairly, since Ding is the one wronged.
-
-   I recommend 「有冤報冤」, or 「棘闈夜雨」.
-3. **Difficulty.** I recommend Hard: five secrets in order, and the scrap-to-wrap match is the player's own.
-4. **The detective's office.** A 道員 serving as 監試, sent by the governor, as the Yongzheng rule has it. I recommend keeping it. A censor would be a liberty for 1843.
-5. **The partner's question.** I recommend that Conan keep off the Classic until Jiang has given the count. Then, the first time he is asked what to do next: 「他數的是號舍。要是巷子也是數的呢？這座貢院，從龍門數起，東邊第四條巷是什麼字？」
-6. **Gan.** Keep Ma's line on 黃 and 王 (comedy, and true), or cut it if the owner wants no dialect in a Mandarin case. I recommend keeping it.
-
-## Decided by the owner
-
-- **The setup and the trick** are "The Fourth Alley": the wrong victim. An illiterate alley soldier counts the opening line of the Thousand Character Classic to find the fourth row, but this compound skips 天, 地 and 玄, so the fourth row is 洪 and he kills a stranger.
-- **The case is written and played in Mandarin**, like Cases 11 and 12. The backbone is in English, with names, places, terms, fixed lines and exhibit texts in characters (traditional for now; the script is an open point).
-- **The victim is an old candidate**, not the chief examiner.
-- **Decisions of 9 December 2026** (the owner agreed to every recommendation under "Open points for the owner"):
-  - **Script:** simplified characters for the text the player reads and hears; traditional on period objects (the register, the plaques).
-  - **Title:** 「有冤報冤」.
-  - **The detective** is a 道員 serving as 監試.
-  - **The Gan line** on 黃 and 王 is kept.
-  - **Difficulty:** Hard.
-  - **The partner's question**, only after the count is known: 「這座貢院，從龍門數起，東邊第四條巷是什麼字？」
-  - **Go-ahead to build.**
-
-## Rulings before the perspectives (lead author)
+### Rulings before the perspectives (lead author)
 
 Settled after the first agent cut the briefs. Where a ruling corrects this file's own text, the text above has been corrected in place, as the row says.
 
@@ -490,7 +519,7 @@ Settled after the first agent cut the briefs. Where a ruling corrects this file'
 | 24 | Would He Qing have marked Ding passing the 黃 mouth on the avenue (~01:27)? | No: he marked who went in or out of his row; soldiers with pails pass on the avenue all night. His statement stands. | backbone only |
 | 25 | Bare 三點 in Fan's night. | Now 四更三點. Corrected in place. | backbone (Fan) |
 
-## Changes after round 1
+### Changes after round 1
 
 After `tests/round1-blind-solve.md` and `tests/round1-adversary.md`, under the lead author's directions. The text above has been corrected in place; this table is the latest ruling. Full list of every fault and audit point: `tests/round1-repairs.md`.
 

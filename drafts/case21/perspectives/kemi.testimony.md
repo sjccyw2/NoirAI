@@ -148,7 +148,7 @@ She looks at it a long time. Then: "She's right. I didn't say it. Not one word a
 "Searched the building. Rung the provider's out-of-hours manager line. Handed it over first thing. I did none of it."
 
 **In what order did you do the round? In what order did the trolley reach them?**
-*(She reads down the list.)* "The hatch: Mrs Ainsley, first, 19:58. Rooms 1 to 3. The lounge: the Major 20:18, Mr Pask 20:20, Mrs Marsh 20:21, and the two regulars. Room 4, 20:25. Room 5, 20:27. Mr Fenn's controlled drug, 20:34. Rooms 7 to 11. Up in the lift. Room 24, 20:44, so the lift a minute or two before. Room 23, 20:46. Then west along the corridor. Mr Ince, 21:01 to 21:05. Mrs Marsh's drops, 21:06. Mr Pask's drops, 21:09, N. Mrs Penrose, last, 21:16. End of the round, 21:20. Lorraine told me at the start: 'Mrs Ainsley's always first at the hatch, Mrs Penrose is always last, and the eights are never done before nine here, love, so don't panic.'"
+*(She reads down the list.)* "The hatch: Mrs Ainsley, first, 19:58. Rooms 1 to 3. The lounge: the Major 20:18, Mr Pask 20:20, Mrs Marsh 20:21, and the two regulars. Room 4, 20:25. Room 5, 20:27. Mr Fenn's controlled drug, 20:34. Rooms 7 to 11. Up in the lift. Room 24, 20:44, so the lift a minute or two before. Room 23, 20:46. Then west along the corridor. Mr Ince, 21:01 to 21:05. Mrs Marsh's drops, 21:06. Mr Pask's drops, 21:09, N. Mrs Penrose, last, 21:16. She'd been crying. Mrs Ainsley answered for her, and I let it go. End of the round, 21:20. Lorraine told me at the start: 'Mrs Ainsley's always first at the hatch, Mrs Penrose is always last, and the eights are never done before nine here, love, so don't panic.'"
 
 **What time was Mrs Ainsley at the hatch?** "19:58."
 **The Major in the lounge?** "20:18."

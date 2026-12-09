@@ -12,6 +12,9 @@
 **Your door is a metre and a half from the stair door. You must have heard something.**
 "Without my ears, dear, I hear the Last Trump and not much else."
 
+**Then who would know what went on out there?**
+"Ask the ones who were up and about, dear. Edie. That poor girl with the trolley. I was in my bed."
+
 **When did you take your hearing aids out?**
 "After they hoisted me. They come out the minute my head's on the pillow."
 

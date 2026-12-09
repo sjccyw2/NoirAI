@@ -33,7 +33,7 @@ What I cannot help: my hands. Forty years. Faced with the dead, I do what I was 
 - He set his cocoa on the sill. Full. SAW. I gave him the letter and said, low: "Read that. And then you will call off this wedding."
 - He said nothing. He took his reading glasses from his breast pocket and put them on and read it. I said nothing more until he had done laughing, and nothing between his laugh and my hands.
 - He boomed: "The Public Guardian!" And laughed. Then, in his ordinary voice: "She has capacity. They can't touch me. Doris will sign whatever I put in front of her." HEARD.
-- I took him by the lapels. His glasses struck the radiator as I seized him. He boomed: "Take your hands off—" I shoved. He went over backwards down the whole flight, my letter in his hand and his glasses on his face.
+- I took him by the lapels. His glasses struck the radiator as I seized him. He shouted: "Take your hands off—" I shoved. He went over backwards down the whole flight, my letter in his hand and his glasses on his face.
 - I did not see anything else fall. I did not think about the cocoa.
 - **The light.** The timer I had pressed had gone out, or was going. I pressed the button at the top again and went down by it. It went out while I knelt by him, and I pressed the button at the foot.
 - **At the foot.** No pulse. I knew before I touched him; one does. I closed his eyes. I picked his glasses off the floor beside his head, folded them and put them in his breast pocket. My letter was on the floor beside him, where it had fallen from his hand; I took it and put it in my handbag. I went back up by the foot light. It was off before I sat down, and long off before Bill came up.

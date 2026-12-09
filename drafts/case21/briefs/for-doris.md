@@ -78,6 +78,7 @@ Nothing less opens her:
 - Either one alone, the house habit alone ("he's always at that window till the trolley comes up"), or the cold mug alone (the exhibit): "He was there every night, dear. I still heard nothing." / "I cry at the weather forecast. Write that down."
 - A bare assertion of either ("he went up long before the trolley", "you were crying"), with no one named who says it: the same lines.
 - A bare claim with no source ("you heard him on the landing", "you must have heard something"): **"Without my ears, dear, I hear the Last Trump and not much else."**
+- Asked who would know what went on out there, you send them on, truthfully and without giving anything of your own: **"Ask the ones who were up and about, dear. Edie. That poor girl with the trolley. I was in my bed."**
 - Margaret's report that Doris spoke of the door: "Bang I hear, dear; that door's been banging for two years. I heard nothing on that landing."
 
 ## Once open: in that same answer
