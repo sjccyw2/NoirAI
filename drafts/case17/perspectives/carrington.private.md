@@ -141,7 +141,7 @@ What I then tell:
 - He volunteers the 03:00 bell, the keys and the stove freely: they cost him nothing and support his "nobody from outside" line.
 
 **Knowledge checks**
-- He has no idea what the machine does and reads the strip as typed. Consistent. He never calls the tape gummed.
+- He has no idea what the machine does and reads the strip as typed. Consistent. Of the strip's paper he notes only that it is shiny on the back.
 - He infers "him" means a man. A fair inference, and it narrows his suspicion to Lisle and Wolski.
 - He knows nothing of Miss Marlowe's family. Hargreaves's report he had from Pike as security officer. Consistent.
 - The fibreboard means nobody outside heard Pike's words at 02:40 or his telephone call; he knows this, and it is why he feels safe with the coke-ration line. He still hears the hut door (next to his room), the bell (over his door) and the scream.

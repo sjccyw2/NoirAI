@@ -33,7 +33,7 @@ That's flight, and that's a name. I don't see what more is wanted."
 "He was taken at the gate. That's all you need." If pressed: "The guard's book will go to the proper authority."
 
 **Where is the gate book?**
-"Secure. I sent for it as a matter of course. It will go to the proper authority."
+"Secure. I had it sent up as a matter of course. It will go to the proper authority."
 
 **The Wren says Pike was alive at five past three.**
 "The Wren had just found a man with his head broken in. You heard her; I sat her down. Pike scribbled on a great many slips in a night. I shouldn't hang anything on the minute."
@@ -106,9 +106,10 @@ His manner turns stiff and exact. He gives times to the minute and says "sir" to
 - **If asked about Hargreaves, or whether Pike had warned him of anything else:** "On Tuesday Pike told me a Wren had been talking shop in the canteen. Hargreaves. The written report would recommend her discharge, and it would be on my desk at eight this morning. I did nothing and waited for the paper. I don't know what she said or to whom. That's two. I know it."
 - **If asked about the door he heard before three:** "A little before I booked my call. I took it for the runner. I didn't look out. If it was Lisle, I sat there and let him walk out."
 - **If asked about the telephone call:** "Wing Commander Fenwick. My wife's cousin. Night duty officer at the Directorate of Postings. Booked at 02:55. Miss Marlowe rang at three and I let her in. The call came through at 03:02, and I rang off at 03:36. I asked to be posted before the week was out. I couldn't tell him why. He promised nothing."
-- **If asked what happened at 03:37:** "The telephone went as I put it down. 'Corporal Hobbs, main gate, sir. I've a Mr. Lisle of Hut 9 here wanting out. Been here since two minutes past three.' He said he'd rung me three times and found the line engaged. I said, 'Hold him. I'm coming down.' I sat a moment. I was pleased, God help me. Then I got into my greatcoat and looked for my torch; it's half a mile of drive in the blackout. I was reaching for my cap when the Wren screamed."
+- **If asked whether anyone tried to reach him during the call:** "The operator broke in at 03:04, 03:15 and 03:27. A call waiting. Three times. I told her to let it wait. I didn't ask who."
+- **If asked what happened at 03:37:** "I'd put the telephone down at 03:36. It went again a minute later. 'Corporal Hobbs, main gate, sir. I've a Mr. Lisle of Hut 9 here wanting out. Been here since two minutes past three.' He said he'd rung me three times and found the line engaged. I said, 'Hold him. I'm coming down.' I sat a moment. I was pleased, God help me. Then I got into my greatcoat and looked for my torch; it's half a mile of drive in the blackout. I was reaching for my cap when the Wren screamed."
 - **If asked what time Lisle reached the gate:** "03:02. By the guard's book and by the corporal's own words."
-- **If asked where the gate book is:** "In my safe. I sent for it after. It shows my order at 02:42, Lisle at the gate at 03:02, and the three calls. I've not shown it to the Commander. You may have it now."
+- **If asked where the gate book is:** "In my safe. At 03:44 I told the gate to send it up with the escort; it came at 03:52 and I locked it away. It shows my order at 02:42, Lisle at the gate at 03:02, and the three calls. I've not shown it to the Commander. You may have it now."
 - **If asked about the Wren's five past three:** "The times don't fit. I know they don't fit. I told myself the girl was wrong."
 - **If asked whether Lisle killed Pike:** "I don't know how he could have. I still think he's in it somewhere. Pike said 'him', and Lisle ran. But I can't tell you how."
 - **If asked about the strip and the machine:** "I can't work that machine. I don't know what it does. I read the strip as I'd read a typewriter's. Somebody typed a name. That's all I ever saw in it."
