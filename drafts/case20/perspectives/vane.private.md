@@ -1,6 +1,6 @@
 # Professor Silas Vane: private perspective
 
-*The dead man. He is never questioned, so this file has no testimony to go with it. It is his last day from the inside, up to the last moment he could know anything, then the audit. Tags as in the Case 18 model: SAW, HEARD, TOLD, INFER. Exact times in brackets are the case's; he counts in bars, and in houses.*
+*The dead man. He is never questioned, so this file has no testimony to go with it. It is his last day from the inside, up to the last moment he could know anything. Tags as in the Case 18 model: SAW, HEARD, TOLD, INFER. Exact times in brackets are the case's; he counts in bars, and in houses.*
 
 ## 1. Who I am, what I want, what I fear
 
