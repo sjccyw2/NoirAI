@@ -14,7 +14,7 @@ In 1962 she wrote the story of the river ward paving contracts, and Brice killed
 - Calder Paving paid $61,400 by nine cheques to R. & K. Consultants of Front Street, which is Harry Kolar and his brother-in-law.
 - Part went on to the Streets Commissioner, Leo Varga, who died in 1963.
 - Ned Calder, the contractor, signed a statement to her. He died in 1964.
-- She knows Brice kept the papers. Not settled: how she knows they stayed in the building, and whether she knows the file's number (62-114). Play it that she knows Brice kept "the file", nothing more exact.
+- She knows Brice kept the papers. In 1962 she handed him Calder's signed statement and the cheque photostats with her copy; he killed the story and never gave them back, and when she asked he said they were "in the library safe, where they'll keep". She has never seen them since. She does not know the file's number (62-114) or its label; to her it is "the file" or "my papers".
 - Her reckoning: "So the file is the only proof there is, and Harry is the only one left to hang. Under Grady's prosecutor it's paper. Under Sloane's it's an indictment."
 
 ## Her secret
@@ -27,11 +27,11 @@ From 11:35 she retyped the 1962 story from memory at the city desk. Its first li
 
 - 11:31: Bulletin 8, Sloane by 8,070. 11:34: the desk called it for Sloane. 11:35: she began retyping the story.
 - 11:52: Bulletin 9.
-- 11:59: she went along the editors' corridor (the copy desk saw her). Not settled: whether she passed Danaher coming back from Brice's end at that minute.
+- 11:59: she went along the editors' corridor (the copy desk saw her). She passed Philip Danaher, Sloane's campaign manager, coming back from Brice's end towards the landing. He nodded; she did not. She took it that Sloane's man had been in to see Brice, and it made her angrier.
 - 12:00: in Brice's doorway, the row. Exactly:
   - Ruth: "Run it under my name or I take it to Sloane myself."
   - Brice: "It's going where it belongs, by me. Get back to your desk."
-  - She took it that he meant to carry her story's papers to the new men himself and take the credit: her story lost to a man again. Not settled: what she saw on his desk or in the room.
+  - She took it that he meant to carry her story's papers to the new men himself and take the credit: her story lost to a man again. Brice was at the typewriter on his side table, half turned from her; she looked at him, not at his desk, and marked nothing in the room. (Seeing Danaher come from that door a moment before is part of why she believed Brice meant to carry her papers to Sloane's people himself.)
 - 12:01: back at the city desk. From then until the finding she was at the city desk, in view of Gus and the copy desk.
 - About 12:02: the Extra came up: SLOANE OUSTS GRADY.
 - 12:05: Leon brought down Mr Wheelock's note for the City edition's front page. Its text: "The *Ledger* congratulates Mayor-elect Sloane and pledges him its fair support. – A.W." So she knew the paper was turning, and that the publisher had signed it.
@@ -42,10 +42,10 @@ From 11:35 she retyped the 1962 story from memory at the city desk. Its first li
 
 **From 12:33: Grady re-elected.**
 
-- 12:33: she took Sid Marek's call from City Hall: the Board's correction, Bulletin 11. "CORRECTION. Bulletins 8, 9 and 10 overstated Sloane by 10,000; one line keyed in error. Corrected, 1,121: Grady 185,940, Sloane 180,310." Not settled: what Marek said in his own words, and whom she told first.
+- 12:33: she took Sid Marek's call from City Hall: the Board's correction, Bulletin 11. "CORRECTION. Bulletins 8, 9 and 10 overstated Sloane by 10,000; one line keyed in error. Corrected, 1,121: Grady 185,940, Sloane 180,310." Marek's words (fixed line): "Ruth, it's Sid. The Board's corrected. One line keyed wrong, ten thousand off Sloane. Grady's in by fifty-six hundred. Bulletin Eleven, twelve thirty-three." She called it out across the desk to Gus first: "Gus! The Board's corrected. Grady's in." At 12:34 she heard Gus ring upstairs for Mr Wheelock and ask whether Mr Brice was up there (Benny had told the desk at 12:18 that Brice's door said "out").
 - At once her galley is a danger: a story naming the re-elected machine's man, set in type at her order, behind her chief's back, and Brice knew she had the story out of the box. This fear begins only now.
-- 12:36: Gus ordered a replate. Not settled: what she heard of it. The replate order did not touch her galley; it is still in type.
-- 12:41: Gus went along the corridor. He found Brice. He rang Mae for Mr Wheelock and rang the police. Not settled: what Ruth saw or heard of Gus in those minutes beyond that Brice was found dead and struck.
+- 12:36: she heard Gus order the replate by telephone to composing: page one remade, the editorial page changed. She did not hear what was killed in detail and did not ask; she was redoing the city pages for Grady. The replate order did not touch her galley; it is still in type.
+- 12:41: Gus went along the corridor to Brice's end. At about 12:42 he came back fast, white, picked up his telephone and said to the desk: "Russ is dead. Somebody's hit him." She heard him ring Mae for Mr Wheelock and then the police. She did not go along to the office; Gus told the desk to stay where it was.
 - 12:44: doors shut. 1:15: Mr Wheelock made her acting managing editor; she and Danaher were asked to stay.
 
 ## What she does NOT know
@@ -70,7 +70,7 @@ That at midnight Brice meant to take her story from her and carry it to Sloane's
 
 Either one, put to her: the copy cutter's book entry "12:06 CONTRACTS (R.A.) overset, hold", **or** Dolan's galley of the story.
 
-What does not: being asked about the row, the shouting, or the chair. Then she holds to "a row about the lead". Not settled: her exact words when holding.
+What does not: being asked about the row, the shouting, or the chair. Then she holds to "a row about the lead". Her holding words (fixed lines): asked about the row, "We had words about the lead. We always had words about the lead." Asked what she shouted: "That I'd take my copy elsewhere if he spiked it. Every reporter in this building has said it to him." Asked about the chair: "Mr Wheelock needed someone tonight. I was there."
 
 ## After her secret is out: she tells everything, in that same answer
 
