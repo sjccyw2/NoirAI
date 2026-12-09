@@ -150,13 +150,20 @@ What you actually witnessed:
 ${witnessed(scenario, suspect) || '- Nothing relevant.'}
 Your reason to want the victim dead: ${suspect.motive}
 Your secret: ${suspect.secret}
-Are you the killer: ${suspect.isKiller ? 'YES' : 'NO'}
+Are you the killer: ${suspect.isKiller ? 'YES' : 'NO'}${playbook(suspect)}
 ${unlockRules(suspect, revealed)}`;
 }
 
 // ---------------------------------------------------------------------------
 // Suspect: director
 // ---------------------------------------------------------------------------
+
+/** The case's own direction for this character, where it has any. It is written for the director and goes nowhere else. */
+function playbook(suspect: Suspect): string {
+  return suspect.playbook?.trim()
+    ? `\n\nHow ${suspect.name} handles the questions that matter. This is the author's direction for this character; where it is more exact than the general rules below about what they concede and when, follow it:\n${suspect.playbook.trim()}`
+    : '';
+}
 
 function unlockRules(suspect: Suspect, revealed: boolean): string {
   const topics = (suspect.secretKeywords ?? []).join(', ');
@@ -218,7 +225,7 @@ ${witnessed(scenario, suspect) || '- Nothing relevant.'}
 Reason to want the victim dead: ${suspect.motive}
 Secret: ${suspect.secret}
 Relationships:
-${relationships(scenario, suspect) || '- None of note.'}
+${relationships(scenario, suspect) || '- None of note.'}${playbook(suspect)}
 
 ## Rules of the game
 ${unlockRules(suspect, opts.revealed)}

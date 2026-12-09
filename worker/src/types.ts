@@ -25,7 +25,13 @@ export interface Suspect {
   portraitUrl: string;
   postGameReveal: string;
   secretFound?: boolean;
-  secretKeywords?: string[]; // Now used only as "sensitive topics", never as triggers
+  secretKeywords?: string[];
+  /**
+   * Private direction for the model that decides what this character says: what they know that matters and
+   * how they handle the questions that matter (what they hold to, what forces each step back, what they let
+   * slip). Plain sentences, read only by the director. Part of the solution: never public.
+   */
+  playbook?: string; // Now used only as "sensitive topics", never as triggers
   relationships: Relationship[];
 }
 

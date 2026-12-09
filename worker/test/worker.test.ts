@@ -37,10 +37,10 @@ const MARY = CASE1.suspects.find((x) => x.id === 's_004')!;
 /** Every string that is part of a case's solution. None of it may reach the partner, the scene or the browser early. */
 function solution(c: Scenario): string[] {
   return [
-    ...c.suspects.flatMap((x) => [x.secret, x.truthPayload, x.motive, x.postGameReveal, x.timeline]),
+    ...c.suspects.flatMap((x) => [x.secret, x.truthPayload, x.motive, x.postGameReveal, x.timeline, x.playbook ?? '']),
     ...c.globalTimeline.map((e) => e.description),
     ...(c.finale?.panels ?? []).map((p) => p.say),
-  ];
+  ].filter(Boolean);
 }
 const escaped = (text: string) => JSON.stringify(text).slice(1, -1);
 
@@ -892,5 +892,25 @@ describe('a case with two places to walk and a host for its cold open', () => {
     // A case without a host is read by the narrator from first to last.
     const plain = buildLiveSession({ caseId: 'case_001', sdp: 'v=0', characterId: 'narrator', mode: 'narration', script: 'opening' }, env) as any;
     expect(plain.instructions).toContain('film-noir narrator');
+  });
+});
+
+describe('a suspect with a playbook', () => {
+  it('gives the direction to the model that decides what they say, typed or spoken, and to nobody else', () => {
+    const note = 'If the detective says the guard saw him leave at a quarter past, he agrees at once and adds that he nodded to the maid.';
+    const vane = { ...KILLER, playbook: note };
+    const c: Scenario = { ...CASE1, suspects: CASE1.suspects.map((x) => (x.id === vane.id ? vane : x)) };
+    const opts = { mode: 'backend' as const, revealed: false };
+    expect(suspectDirectorInstructions(c, vane, opts)).toContain(note);
+    expect(suspectDirectorInstructions(c, vane, opts).indexOf(note)).toBeLessThan(suspectDirectorInstructions(c, vane, opts).indexOf('## Rules of the game'));
+    expect(suspectTextInstructions(c, vane, false)).toContain(note);
+    expect(suspectActorInstructions(c, vane, { mode: 'inline', revealed: false })).toContain(note);
+    // The voice has the manner and the cover story, never the direction; nor has anyone else in the case.
+    expect(suspectActorInstructions(c, vane, opts)).not.toContain(note);
+    expect(suspectDirectorInstructions(c, MARY, opts)).not.toContain(note);
+    expect(partnerActorInstructions(c)).not.toContain(note);
+    expect(sceneActorInstructions(c)).not.toContain(note);
+    // A suspect without one is directed exactly as before.
+    expect(suspectDirectorInstructions(CASE1, KILLER, opts)).not.toContain('handles the questions that matter');
   });
 });
