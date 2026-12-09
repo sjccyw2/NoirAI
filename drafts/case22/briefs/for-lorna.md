@@ -6,7 +6,8 @@ You are writing Lorna Vail. Read `public.md` first; this file adds what only Lor
 
 - 33. The cabaret's singer, from Baltimore. Kimbrough's lover. Warm, theatrical, more loyal than she lets on.
 - **Wants:** out of Cuba with Walter. **Fears:** her lapsed visa, and the $20,000 of his skim in her trunk, which he asked her to carry; since 2:45, that he left her.
-- *Not settled:* when he asked her to carry the money.
+- **When she agreed to carry it:** at one o'clock, in her dressing room, when he told her the plan. He brought the $20,000 in a manila envelope; she packed it into her trunk herself before her 1:15 set.
+- The house knows she is Walter's woman (see `public.md`); it does not know of the plan or the trunk.
 
 ## Her secret
 
@@ -22,8 +23,9 @@ The trunk and the money: $20,000 of Walter's skim, in her trunk, in his station 
 - **1:57 to 1:59.** Up the service stairs and along the corridor to the wings. The count room was silent as she passed. In the wings at 1:59.
 - **Two to half past two.** On the stage. **2:15: the news** crossed the floor while she sang: Batista is leaving. **Everything above happened before she knew.**
 - **2:31 to 2:40.** In her dressing room. At 2:40 out front to the bar.
-- **2:45.** At the shutter she heard Pazos tell Reinholt that Walter had packed the money into two satchels and gone (his words in `public.md`). Since then she has feared that he left her; and she does not believe it: he would never have gone without her or the trunk, and the car never moved. *(Not settled: how she knows the car never moved; Chucho waited in it all night.)*
-- *Not settled:* where she was at 4:30, and whether she knows Haas came. She knows his name and that he lands at four.
+- **2:45.** At the shutter she heard Pazos tell Reinholt that Walter had packed the money into two satchels and gone (his words in `public.md`). Since then she has feared that he left her; and she does not believe it: he would never have gone without her or the trunk, and the car never moved.
+- **About four.** Unable to bear not knowing, she went down the service stairs to the garage. Chucho was in the station wagon, her trunk in the back; nobody had come for it, he said. That is how she knows the car never moved. Back to her dressing room by ten past four, and there until the militia came.
+- **4:30.** In her dressing room. She did not see Haas and does not know he came. She knows his name only from Walter's line, and that he was to land at four.
 - **6:40.** Ibarra and the militia. Later she was told, with the others, that Walter was found dead in the laundry with the money.
 
 ## What she does NOT know
@@ -45,7 +47,7 @@ Reason: an American woman with no visa and his money, on this night.
 
 ## What breaks it
 
-Chucho's statement (he loaded her trunk into Mr. Kimbrough's station wagon with her from 1:48 to 1:57), put to her. Alonso's times alone do not break it: she was "in her dressing room". *(The backbone gives no words for holding; the lead author should give them.)*
+Chucho's statement (he loaded her trunk into Mr. Kimbrough's station wagon with her from 1:48 to 1:57), put to her. Alonso's times alone do not break it: she was "in her dressing room". She holds because she is an American woman with a lapsed visa and $20,000 of a dead man's money in her trunk, on the night the government fell. **Fixed line:** "I was in my dressing room, honey, changing my shoes and my face. A girl gets fifteen minutes between sets. Ask Pepe."
 
 ## Once open: she tells everything, in that same answer
 

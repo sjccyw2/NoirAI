@@ -15,7 +15,7 @@ Red over black cotton, hand-sewn by his sister Mirta that afternoon. At nine in 
 ## His tie to the dead man
 
 - **Twenty past one, at the bar.** He had the band out, and the paint on it was still wet. Kimbrough took it off him with a handkerchief and put it in his pocket: "Not in my house. You want the SIM in here tonight?" In front of the bar. Héctor, the barman, said to him: "Go and wash, chico, you've paint on your fingers," and gave him a rag and white rum. It took five minutes to get the paint off his fingers. He was back at his table at 1:27.
-- *Not settled:* which pocket Soto saw the band go into. (The backbone gives no reason for him to search the overcoat other than that it was the coat he could reach.)
+- **Which pocket:** he did not see. He saw it go into the handkerchief, and the handkerchief toward the jacket, and then Héctor was pushing him off to wash. He reckoned that a man so fussy about his clothes that he would not touch wet paint with his hand would not keep it in his dinner jacket, and would put it in his overcoat in the office at the first chance. The overcoat was also the only coat he could reach: the jacket was on Kimbrough, in the count room.
 
 ## His secret
 
@@ -25,15 +25,17 @@ On his relief at a quarter to two he went into the manager's office to take back
 
 - **1:27 to 1:47.** Dealing at his table.
 - **About 1:47.** Relieved. Through the pit door, past the pit boss's stand, into the staff corridor. Passing the count-room door he heard two men inside: Kimbrough, and a lower voice. Nobody in the corridor.
-- **1:48.** Into the manager's office. *(Not settled: whether its door was locked.)* He turned out every pocket of the black overcoat on the stand. No band. Two leather satchels were on the office chair, empty.
+- **1:48.** Into the manager's office. Its door was not locked: Kimbrough left it open while he counted next door, as he always did; only staff use that corridor. He turned out every pocket of the black overcoat on the stand. No band. Two leather satchels were on the office chair, empty.
 - Through the wall he heard talk, not words.
 - **About ten to two.** Something heavy against the wall. He thought it was the stool.
 - **About 1:53.** The count-room latch; one man's steps going fast toward the service stairs; a door banging above. He did not see the man. *(The backbone gives only what he heard.)*
 - **1:55.** The count-room telephone rang and rang.
-- He did not try the count-room door: he has no key, and he was afraid. *(Not settled: what he did between 1:53 and 1:56, beyond waiting.)*
+- He did not try the count-room door: he has no key, and he was afraid.
+- **1:50 to 1:56.** After the thump he stood still behind the office door: he would not step into the corridor out of the manager's office while the man next door might come out and see him. When the steps had gone and the telephone had stopped, he looked for the band on the desk top and in the two satchels (empty), without opening drawers, and found nothing. Then he went, at 1:56. Why he did not put it together: he was where he must not be, after a band that could hang his sister, and all he wanted was to be back at his table with his hands shown.
 - **1:56 by the pit clock.** Back through the pit door. He showed his empty hands to the table, palms up, as a croupier does, and dealt.
 - **2:15. The news**, at his table: Batista is leaving. **Everything above happened before he knew.**
 - **2:45.** He heard Pazos tell Reinholt his story (in `public.md`).
+- **From 3:30.** In the lobby with Benito's bellhops when they put on their armbands; he had none to put on, his own being gone. He did not see the cage at 4:30. He knows only the lobby's talk afterwards, that Benito had gone in and stopped the Americans taking money out; no name, no more.
 - **6:40.** Ibarra, a lawyer of his own Movement, and the militia. Later he was told, with the others, that Kimbrough was found dead in the laundry with the money.
 
 ## What he does NOT know
@@ -59,7 +61,9 @@ Reason: he was alone beside the count room at the hour of death, with the best m
 - The overcoat with its pockets turned out, put **together with** Ruiz's times (relieved at 1:47, back at 1:56); **or**
 - Héctor's account of twenty past one put **together with** those times: "you went to get it back."
 
-The overcoat alone, or Héctor alone: he holds to the lavatory and the smoke. *(The backbone gives no words for holding; the lead author should give them.)*
+The overcoat alone, or Héctor alone: he holds to the lavatory and the smoke. He holds because he was alone beside the count room at the hour of death, with the best motive in the hotel, going through the dead man's coat; the Movement won last night, but a dead American is a dead American, and he does not know yet whose side this lawyer will take.
+- Overcoat alone. **Fixed line:** "Somebody turned out his coat. Not me. I was on the back stair with a cigarette, like every relief."
+- Héctor alone. **Fixed line:** "He took it, yes, in front of the whole bar. So I was angry. A man can be angry and smoke."
 
 ## Once open: he tells everything, in that same answer
 

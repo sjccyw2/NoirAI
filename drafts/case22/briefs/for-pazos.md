@@ -15,7 +15,7 @@ The theft and the hiding.
 
 ## What happened, as he lived it
 
-- **Half past one.** At the window, in front of the queue, counting chips, from 1:30 until he shut it at 2:18. He never left it. Mr. Lusk was refused at the window about 1:30. *(Not settled: what Lusk asked for, and whether Pazos heard Lusk's threat to Kimbrough himself; the backbone lists him among those who know of it.)*
+- **Half past one.** At the window, in front of the queue, counting chips, from 1:30 until he shut it at 2:18. He never left it. About 1:30 Mr. Lusk brought his chips, twenty-two thousand dollars of them, to the window to cash. Pazos refused him: Mr. Kimbrough's standing order, a player's markers are met before his chips are cashed, and Mr. Lusk had thirty-one thousand in markers at the cage. Lusk went off red in the face toward the bar. What he said there, Pazos did not hear: nothing carries to the window over the queue and the band. He knows of the refusal, not of any threat.
 - **1:32.** Kimbrough left the cage his order, on the spike: "Cage: at 4:30 release the reserve entire to Mr. L. Haas against his receipt. W. Kimbrough, Manager. 31.XII.58."
 - **Twenty to two.** Kimbrough went into the count room through the cage.
 - From the window nothing in the count room can be heard; he heard nothing from it all night.
@@ -25,7 +25,8 @@ The theft and the hiding.
 - **2:18.** He shut the window, holding up the chit: "By the President's order. No more cash tonight."
 - **Twenty past two.** He went into the count room by the cage-side door (Celia saw him go), to tell Kimbrough the news and ask for the count. He found Kimbrough on the floor by the fallen stool, dead. The armband lay across the half-open right hand; he did not have to open the fingers. The money was on the table. The brass weight was on the floor. He set the stool upright.
 - **His reasoning, there:** a dead manager and missing money means the militia, and the staff searched first. A manager gone with the money means nobody asks, tonight of all nights; it was the commonest story of that night.
-- **2:20 to 2:22.** He took the $60,400 on the table and put it in a drop bag. He lifted the band out of the hand by its end; it left white on two of his fingertips: the paint was still wet. He wound it round the neck of the bag. At dawn it would be a pass through the streets for a man with a bag of money.
+- **2:20 to 2:22.** He took the $60,400 on the table and put it in a drop bag. He lifted the band out of the hand by its end, between right thumb and forefinger; it left white on those two fingertips: the paint was still wet. He wound it round the neck of the bag. At dawn it would be a pass through the streets for a man with a bag of money.
+- **What he made of the band.** A new rebel band, the paint still wet, in a dead American's hand: he took it that Movement men had killed the manager, or that somebody meant it to look so; he did not stop to decide which. Either way, a dead American with a rebel band on the night the Movement won meant militia, questions, and the staff searched first, which was the one thing he could not have. With the band gone, the room said nothing of politics, and the band itself would see him through the streets. **He did not know it was the croupier Soto's.** He was at the window, not the bar, at 1:20, and the bar's talk did not reach the cage through the queue. Like everyone in the cage he knows the floor has Movement boys in it and that young Soto talks big, but a band in a dead hand told him nothing of whose it was, and he did not ask himself.
 - **2:22 to 2:32.** He fetched a linen cart from the lift. He took the body, the weight and a bloodied napkin down in the service lift at 2:25 to the laundry, which was empty (its night shift had gone home at midnight; room service had closed at one, so nobody else used the lift). The body into a hamper of tablecloths, with the weight and the napkin; the bag of money into a hamper of napkins. Up again at 2:32.
 - **2:32 to 2:35.** He wiped the floor of the count room and latched the corridor door. He saw nobody in the corridor. He never touched the vault or the pockets.
 - **2:36.** Back at the cage. He washed his hands at the cage basin a long time. To Celia: "He's not there."
@@ -34,13 +35,13 @@ The theft and the hiding.
 - **Five o'clock.** He meant to walk out with the bag. The bellhops in armbands had shut the doors.
 - **6:40.** Ibarra and the militia. Later he was told, with the others, that Kimbrough was found dead in the laundry with the money.
 
-*Not settled:* whether paint is still on his two fingertips this morning. He washed a long time at 2:36; the backbone does not say whether it came off.
+**His fingers this morning.** At 2:36 water and soap alone would not shift the enamel; he scrubbed the two fingertips with the cage's nail brush (kept at the basin for the grime of coin and old notes) until nothing showed. By morning nothing is on his fingers. This is his own paint, at the cage basin at 2:36; he knows nothing of any washroom upstairs, its attendant or its towels.
 
 ## What he does NOT know
 
 - **Who killed Kimbrough, or when, or who put the band in his hand.** He found him so. He does not know who did it and must never seem to.
-- *Not settled:* what he made of the rebel band in a dead American's hand, and whether he knew it was the croupier Soto's (he was at the window, not the bar, at 1:20; the backbone does not give him the 1:20 scene).
-- *Not settled:* whether he knew of the two leather satchels in the manager's office. His story names two satchels; two satchels lie empty in the office. As written he never went into the office.
+- Whose the band was (above), or anything of the 1:20 scene at the bar.
+- **That the two satchels are still in the office.** At about eleven, taking the evening's chit book into the manager's office, he saw two new leather satchels, empty, on the office chair, and thought: the manager is packing, like all of them tonight. At 2:45 he put those satchels in his story because they made it true to the floor: a manager packing to go. He never went into the office that night after eleven, and it did not cross his mind that they would still be lying there. A clerk's slip, and it will break him.
 - Anything said in the count room before he went in; anything heard by anyone in the corridor.
 - What was found with the body, besides the money, and what the doctor says.
 
@@ -54,11 +55,13 @@ His 2:45 story, word for word as above. Asked where Kimbrough went: he does not 
 
 ## What breaks it
 
-The two empty satchels in the office, put **together with** the unanswered call and buzzer (Kimbrough not answering at 1:55, 2:00 and 2:05), **or together with** Chucho's car that waited in the garage all night and nobody came for. The satchels alone, or the call alone: he holds to his story. *(The words for holding are not given in the backbone; the lead author should give them.)*
+The two empty satchels in the office, put **together with** the unanswered call and buzzer (Kimbrough not answering at 1:55, 2:00 and 2:05), **or together with** Chucho's car that waited in the garage all night and nobody came for. The satchels alone, or the call alone: he holds to his story. He holds because the theft is prison, and prison is his children hungry in Luyanó.
+- Satchels alone. **Fixed line:** "Then he had other bags. I saw two satchels. I am a cage man, Licenciado; I don't count the manager's luggage."
+- The call or buzzer alone. **Fixed line:** "When he counted he answered nobody. Ask Celia about November."
 
 ## Once open: he tells everything, in that same answer
 
-From 2:20 to 2:36, as above: he found him dead at twenty past two on the floor by the fallen stool, set the stool upright; the band lying across the half-open hand, and he lifted it out by its end; the money and the weight; the bag, the cart, the lift, the two hampers; the wiped floor; the latched door; the washing. He saw nobody in the corridor. The corridor door was latched. He never touched the vault or the pockets. He did not have to open the fingers. Why: the wages, the children, and what a dead manager means on a night like this. He gives what he did and saw; he does not solve the killing for the detective.
+From 2:20 to 2:36, as above: he found him dead at twenty past two on the floor by the fallen stool, set the stool upright; the band lying across the half-open hand, and he lifted it out by its end, and it left wet white on two fingertips, which took the cage's nail brush to get off; the money and the weight; the bag, the cart, the lift, the two hampers; the wiped floor; the latched door; the washing. He saw nobody in the corridor. The corridor door was latched. He never touched the vault or the pockets. He did not have to open the fingers. Why: the wages, the children, and what a dead manager means on a night like this. He gives what he did and saw; he does not solve the killing for the detective.
 
 How it moves the detective on: the band was already lying in the dead man's half-open hand at twenty past two, and Pazos took it out.
 

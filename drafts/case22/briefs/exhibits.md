@@ -62,7 +62,7 @@ The five: Don Fermín Echarte, president of Casino Almirante S.A.; Teodoro Pazos
 - A croupier shows his hands when he takes a table.
 - Dead fingers go slack, and stiffen only after some hours.
 - **A power of attorney ends with the death of the man who holds it, and so does an order under it that nobody has carried out. A new power, or approval of that order, needs board minutes, and the president signs the minutes.**
-- *From Celia's statement, when asked:* Mr. Lusk's markers. (*Not settled:* the backbone gives no figure for Celia to state; Lusk's own file has $31,000 of markers against $22,000 in chips.)
+- *From Celia, given when the detective asks about Mr. Lusk's credit or markers:* "Mr. Lusk has thirty-one thousand dollars of markers at the cage, against twenty-two thousand in chips. At half past one he brought his chips to the window to cash them. Mr. Pazos refused him: Mr. Kimbrough's standing order, markers are met before chips are cashed. Mr. Lusk went off to the bar."
 
 ## The partner's question
 
