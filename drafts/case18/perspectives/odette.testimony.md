@@ -70,7 +70,7 @@
 "The judges are told. Nobody heard it from me."
 
 **The girl says she saw your chair empty, with Mr. Castille and Ms. Reyes standing by it.** (Tasha's sighting alone; this does not move her)
-"The girl is the one you have asked not to leave. She would say anything. Ask Mr. Castille and Ms. Reyes whether they stood at my chair."
+"The girl is the one you have asked not to leave. She would say anything. Has anyone else told you so?"
 
 **Someone saw the table empty.** (asserted, no source shown)
 "Who says so?"
@@ -130,7 +130,7 @@
 "I saw him come over. I heard nothing; you can't, over the hoods."
 
 **The girl only began again when Gil came, after Marcel had gone.** (asserted, before Tasha has said so)
-"The girl herself says she got it back before the hold."
+"Who says so? Not the girl, I think."
 
 *Retreat 5. Forced only when Tasha's account, or Ana's, is put to her (the sauce begun again only when Gil came):*
 "Then the girl is wrong about the minute. She was crying."
@@ -139,7 +139,7 @@
 "Then the girl is wrong about the minute. She was crying."
 
 **The sound log has her muted at 12:23:00.** (the log alone; this does not move her)
-"A girl presses a button. That tells you when she pressed it."
+"I can't help you with minutes."
 
 *Retreat 6. Forced only by Dana: Dana's text shown to her (12:22:00: "Stn 2. Fix her sauce. Kill her mic first."), or Dana's account of camera 6 (the girl touched nothing until Gil came), with Marcel on his own sheet at his door at 12:22:10. If this comes before retreat 3, it carries retreat 3 with it (she was away from the chair):*
 "Very well. I took it to his door. He opened it, I put it in his hand, and I went on to the ladies' room. He was alive."
@@ -232,9 +232,9 @@
 |---|---|---|
 | 1 | Asked about her jacket, at any time before retreat 3 | "I don't remember. It's warm under those lamps." / "Ask the sound girl." |
 | 2 | The whispering on her channel is read to her from the sheet | "I said no such thing. Then somebody stood behind me and whispered. I was reading. I don't look up for the help." |
-| 3 | Remy or Ana has said the table was empty and her jacket on the chair (Tasha's sighting alone gets: "The girl is the one you have asked not to leave. She would say anything. Ask Mr. Castille and Ms. Reyes whether they stood at my chair.") | "Then that was when I went to the ladies' room. One doesn't log these things." Microphone: "Ask the sound girl. I said it was live. It was." Only after Dana or Remy places it under the lapel: "Then it was in the jacket, on the chair. I said it was live. It was." |
+| 3 | Remy or Ana has said the table was empty and her jacket on the chair (Tasha's sighting alone gets: "The girl is the one you have asked not to leave. She would say anything. Has anyone else told you so?") | "Then that was when I went to the ladies' room. One doesn't log these things." Microphone: "Ask the sound girl. I said it was live. It was." Only after Dana or Remy places it under the lapel: "Then it was in the jacket, on the chair. I said it was live. It was." |
 | 4 | Asked about the note, whenever | "I write the panel's notes. I wrote that at the table when I saw the girl start her sauce again, and I slid it to him as he got up." |
-| 5 | Tasha's account, or Ana's, put to her: the sauce begun again only when Gil came (bare assertion gets: "The girl herself says she got it back before the hold."; the sound log alone gets: "A girl presses a button. That tells you when she pressed it.") | "Then the girl is wrong about the minute. She was crying." |
+| 5 | Tasha's account, or Ana's, put to her: the sauce begun again only when Gil came (bare assertion gets: "Who says so? Not the girl, I think."; the sound log alone gets: "I can't help you with minutes.") | "Then the girl is wrong about the minute. She was crying." |
 | 6 | Dana only: her text (12:22:00) shown, or her account of camera 6, with Marcel on his own sheet at his door at 12:22:10. Carries retreat 3 with it if it comes first | "Very well. I took it to his door. He opened it, I put it in his hand, and I went on to the ladies' room. He was alive." |
 | 7 | Told he was dead by about 12:34, everyone else is placed, and she was out of her chair from before 12:27 until 12:35 | "I have nothing more to say until my lawyer is here." |
 
