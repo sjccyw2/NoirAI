@@ -338,7 +338,7 @@ The villa is isolated, the gates locked. The killer is one of the family members
     },
     {
       id: 's_004',
-      name: 'Luca Moretti',
+      name: 'Luca Benedetti',
       role: 'The Winemaker',
       description: 'Wearing a stained apron, rough hands, smelling faintly of vinegar. Intense stare.',
       personality: 'Proud, passionate, protective; bristling defensively when anyone questions the quality of this year\'s vintage.',
