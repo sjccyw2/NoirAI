@@ -216,13 +216,14 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
     },
     continuity: [
       "The ground-truth notes say Elise poisoned the spray 'intending to make Carlotta too sick to sing rather than thinking through the lethality'. Her post-game reveal and the closing comic present it as a deliberate killing, and her own admission denies touching the spray at all.",
-      "The sandbag is an exhibit, but its fall (8:15 to 8:20 PM) and Jean-Claude's negligence at 7:30 PM appear only in the ground-truth notes; the timeline has no entry for either.",
+      "The sandbag is an exhibit, but Jean-Claude's negligence at 7:30 PM appears only in the ground-truth notes; the timeline has no entry for it.",
       "The logic check relies on Elise being in the dressing room again at 9:00 PM and watching Carlotta use the spray at 9:15 PM, but no suspect's admission, including her own, mentions her second visit; her admission ends with 'I only meddled with her costume and ran'.",
       "The Baron was inside the dressing room at 8:30 PM, before the spray was used. He is ruled out only on motive ('no evidence he touches the spray'), not on opportunity.",
     ],
   },
   globalTimeline: [
     { time: "8:00 PM", description: "Carlotta screams at the Costume Designer about a hemline.", witnesses: ["s_003", "s_004"] },
+    { time: "8:15 to 8:20 PM", description: "A sandbag Jean-Claude failed to secure crashes down near Carlotta; she threatens to have him fired.", witnesses: ["s_004"] },
     { time: "8:30 PM", description: "The Patron visits Carlotta's room, she laughs at his proposal.", witnesses: ["s_002"] },
     { time: "8:45 PM", description: "Elise (Understudy) sneaks into the dressing room while Carlotta is at warm-ups and poisons the spray.", witnesses: [] },
     {
@@ -241,7 +242,7 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
       description: 'Young, beautiful, innocent-looking wide eyes; a silver hairpin shaped like tiny lilies tucked into her hair.',
       personality: 'Meek, supportive, secretly ambitious; when nervous, she absentmindedly picks at loose threads on costumes.',
       timeline: 'Claims she was practicing her scales alone in the rehearsal room, saying she had "just finished helping with a hem".',
-      motive: 'She wanted the lead role and Carlotta blocked her career.',
+      motive: 'She wanted the lead role and Carlotta blocked her career; Carlotta slapped her during rehearsal last week.',
       secret: 'She has been sneaking into Carlotta\'s private dressing room to sabotage her costumes for weeks, including tonight at 8:45 PM.',
       truthPayload: 'Fine… I\'ll tell you everything. I\'ve been slipping into her dressing room for weeks, letting out seams, dusting itching powder on her corsets—little tricks to make her look ridiculous. I even forged that stupid "Phantom" letter and pinned it to her mirror with my own lily hairpin, hoping she\'d panic and refuse to go on. Tonight, at 8:45, I went into her room while she was at warm-ups. I was crouched by her gown, fussing with the hem, my hands all over her things on the table—the mirror, her jewels, that little bottle she always clung to before the final aria. I wanted to do something, anything, that would stop her singing, just once. But in the end I only meddled with her costume and ran. When she collapsed out there onstage… I knew I had been in the one place no one else was supposed to be, at exactly the wrong moment.',
       isKiller: true,
@@ -266,9 +267,13 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
         gives: "Admitting the sabotage puts her alone in the dressing room at 8:45 PM with her hands on everything on the vanity, including the little bottle, and makes the Phantom letter and the hem hers. What catches her is access: the spray was poisoned in a room only she and the Baron entered that night, the Baron needed Carlotta alive, the mismatched hem is not Giry's stitching, and the hairpin on the mirror is her own.",
         tell: "Picks at loose threads on costumes when nervous. Her alibi lets slip that she had 'just finished helping with a hem'.",
       },
+      playbook: 'Madame Giry is secretly Elise\'s mother; Elise trusts her more than anyone but keeps it quiet.',
       relationships: [
-        { targetId: 's_005', type: 'Protégé', description: 'The Director promised her a chance "one day".' },
-        { targetId: 's_003', type: 'Mother', description: 'Madame Giry is her mother; they keep it quiet, but Elise trusts her more than anyone.' }
+        { targetId: 'victim', type: 'Star she understudies', description: 'Elise was her understudy and carried her messages. Carlotta kept her in the shadow and slapped her during rehearsal last week.' },
+        { targetId: 's_002', type: 'Patron', description: 'The wealthy patron of the house and one of Carlotta\'s personal guests. Elise knows him by sight.' },
+        { targetId: 's_003', type: 'Costume designer', description: 'The costume designer; stern but kind to her, always slipping her spare silk scraps. There is more between them that she keeps private: before saying anything further about her, she consults memory.' },
+        { targetId: 's_004', type: 'Stage manager', description: 'The stage manager; loud and harried, always shouting cues.' },
+        { targetId: 's_005', type: 'Protégé', description: 'The Director promised her a chance "one day".' }
       ]
     },
     {
@@ -298,7 +303,14 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
         gives: "His bankruptcy explains the bank notice and turns his motive inside out: he needed Carlotta alive, rich and on stage. He also confirms how few people ever got into that room.",
         tell: "Grows defensive when money, debts or banks are mentioned. His clothes are fine but frayed.",
       },
-      relationships: [{targetId: 's_005', type: 'Investor', description: 'Once funded the opera house generously, but lately has delayed payments.'}]
+      playbook: 'Carlotta let almost no one into her private dressing room: only Elise and personal guests such as the Baron.',
+      relationships: [
+        { targetId: 'victim', type: 'Beloved', description: 'He courted Carlotta openly, foolishly and sincerely; she rejected his advances in public. He is more wounded than angry.' },
+        { targetId: 's_001', type: 'Acquaintance', description: 'Carlotta\'s understudy; a quiet girl he has seen about her dressing room.' },
+        { targetId: 's_003', type: 'Stranger', description: 'Has never dealt with her; knows her only as the costume designer.' },
+        { targetId: 's_004', type: 'Stranger', description: 'Has never dealt with him; knows him only as the stage manager.' },
+        { targetId: 's_005', type: 'Investor', description: 'Once funded the opera house generously, but lately has delayed payments.' }
+      ]
     },
     {
       id: 's_003',
@@ -328,11 +340,14 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
         gives: "The professional's verdict on the gown: the crooked hem with mismatched thread is not her stitching, so someone else altered the dress inside the private room. She also reveals that Elise is her daughter, and insists she did not help her kill.",
         tell: "Snaps when asked about missing materials or the fabric budget. Her pockets bulge with fine scraps of silk.",
       },
-      relationships: [{
-        targetId: 's_001',
-        type: 'Mother',
-        description: 'Secretly Elise\'s mother; to the others she only seems to fuss over the girl and slip her "spare" silk scraps for her dresses.'
-      }]
+      playbook: 'Elise is secretly Giry\'s daughter; Giry hides it until her secret is revealed, then protects her.',
+      relationships: [
+        { targetId: 'victim', type: 'Diva she dressed', description: 'The diva whose gowns she made; humiliated her over a hemline tonight in front of others and slapped Elise last week. Giry does not pretend to mourn.' },
+        { targetId: 's_001', type: 'Understudy', description: 'The understudy; Giry fusses over the girl and slips her "spare" silk scraps for her dresses. There is more between them that she keeps private: before saying anything further about her, she consults memory.' },
+        { targetId: 's_002', type: 'Stranger', description: 'Knows him only by sight, as the rich patron in Box 5.' },
+        { targetId: 's_004', type: 'Colleague', description: 'The stage manager; loud and harried, another one Carlotta made miserable.' },
+        { targetId: 's_005', type: 'Employer', description: 'The Director, who works her to the bone for poor pay and watches every franc of the costume budget.' }
+      ]
     },
     {
       id: 's_004',
@@ -362,7 +377,13 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
         gives: "The sandbag was negligence, not an attempt on her life, which removes it from the case. From the rafters he heard the 9:00 PM row in the dressing room and was nowhere near the vanity.",
         tell: "Sweats and talks fast.",
       },
-      relationships: [{targetId: 's_005', type: 'Employee', description: 'Terrified of the Director.'}]
+      relationships: [
+        { targetId: 'victim', type: 'Star', description: 'The star; demanding and cruel to the staff. She threatened to have him fired and exposed, and he was terrified of her.' },
+        { targetId: 's_001', type: 'Colleague', description: 'The understudy, Carlotta\'s errand girl. He heard her shouting match with Carlotta tonight.' },
+        { targetId: 's_002', type: 'Stranger', description: 'Knows him only as the patron who funds the house; has never dealt with him.' },
+        { targetId: 's_003', type: 'Colleague', description: 'The costume designer; overworked. He saw Carlotta tear into her over a hemline tonight.' },
+        { targetId: 's_005', type: 'Employee', description: 'Terrified of the Director.' }
+      ]
     },
     {
       id: 's_005',
@@ -391,7 +412,13 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
         gives: "The scratched-out ledger is his fraud, not a motive for murder. More usefully, Carlotta never let him into her dressing room and made him send messages through Elise, which shows who did have the run of it.",
         tell: "Clutches his ledger and mutters about 'rounding errors' in the books.",
       },
-      relationships: [{targetId: 's_002', type: 'Sycophant', description: 'Sucks up to the Baron for funding, yet keeps pressing him for more money despite sold-out performances.'}]
+      relationships: [
+        { targetId: 'victim', type: 'Star', description: 'His most expensive star. She demanded triple her salary and tore up the world-tour contract he arranged. He resented the cost and the insults.' },
+        { targetId: 's_001', type: 'Understudy', description: 'Carlotta\'s understudy and his messenger to the diva; he has promised her a chance "one day".' },
+        { targetId: 's_002', type: 'Sycophant', description: 'Sucks up to the Baron for funding, yet keeps pressing him for more money despite sold-out performances.' },
+        { targetId: 's_003', type: 'Employee', description: 'His costume designer; forever grumbling about the fabric budget.' },
+        { targetId: 's_004', type: 'Employee', description: 'His stage manager; harried and jumpy around him.' }
+      ]
     }
   ]
 };

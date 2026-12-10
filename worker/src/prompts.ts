@@ -10,12 +10,14 @@
 
 import { PARTNER_CAST, PARTNER_OUTFITS, accentFor, languageFor } from './casting';
 import { TRIES, asking } from './gather';
+import { VICTIM } from './types';
 import type { GatherEvent, GatherLine, GatherState, NarrationScript, Progress, Scenario, SceneWalk, Suspect, Turn } from './types';
 
 export type DirectorMode = 'backend' | 'inline';
 
+/** A suspect's name, or the victim's for the relationship target "victim". */
 const nameOf = (scenario: Scenario, id: string) =>
-  scenario.suspects.find((s) => s.id === id)?.name ?? id;
+  id === VICTIM ? scenario.crimeScene.victimName : (scenario.suspects.find((s) => s.id === id)?.name ?? id);
 
 function witnessed(scenario: Scenario, suspect: Suspect): string {
   return scenario.globalTimeline
@@ -26,7 +28,13 @@ function witnessed(scenario: Scenario, suspect: Suspect): string {
 
 function relationships(scenario: Scenario, suspect: Suspect): string {
   return suspect.relationships
-    .map((r) => `- ${nameOf(scenario, r.targetId)} (${r.type}): ${r.description}`)
+    .map((r) =>
+      // The entry for the victim says plainly who they are and that they are dead, so the name is never taken for
+      // someone still alive.
+      r.targetId === VICTIM
+        ? `- ${nameOf(scenario, r.targetId)}, the victim, now dead (${r.type}): ${r.description} Speak of them in the past tense.`
+        : `- ${nameOf(scenario, r.targetId)} (${r.type}): ${r.description}`,
+    )
     .join('\n');
 }
 

@@ -213,15 +213,16 @@ The villa is isolated, the gates locked. The killer is one of the family members
       ],
     },
     continuity: [
-      "The timeline has Isabella and Luca slip into the pantry at 6:30 PM; both of their admissions and the ground-truth notes say 6:20 PM. The timeline and notes end it 'just after 7:00 PM' while Isabella says they were there until the staff knocked around 7:10 PM.",
+      "The timeline and notes end Isabella and Luca's time in the pantry 'just after 7:00 PM' while Isabella says they were there until the staff knocked around 7:10 PM.",
       "The timeline and Sofia's own admission put her in the garden from 6:50 PM; the ground-truth notes, under the 6:50 PM heading, say she was there from 6:45 PM.",
       "The logic check says of the pistol that 'no one else knew about it', but Dante's secret is that some family members know, and Marco's relationship, Dante's admission and the notes' own timeline all say Marco knows where it is kept.",
       "The shattered 1945 Barolo and the contents of the revised will are never explained anywhere in the file: no one's account says who broke the bottle or what the will changed.",
     ],
   },
   globalTimeline: [
-    { time: "6:30 PM", description: "Isabella and Luca slip into the pantry together and stay there, unseen, until just after 7:00 PM (Affair alibi).", witnesses: ["s_003", "s_004"] },
-    { time: "6:45 PM", description: "Marco argues with Giovanni about selling the land, then storms to his room and stays on the phone with his bookie from 6:45 to 7:05 PM.", witnesses: ["s_002", "s_001"] },
+    { time: "6:20 PM", description: "Isabella and Luca slip into the pantry together and stay there, unseen, until just after 7:00 PM (Affair alibi).", witnesses: ["s_003", "s_004"] },
+    { time: "6:45 PM", description: "Marco argues with Giovanni about selling the land, then storms off to his room.", witnesses: ["s_002", "s_001"] },
+    { time: "6:45–7:05 PM", description: "Marco stays in his room on the phone with his bookie from 6:45 to 7:05 PM.", witnesses: ["s_002"] },
     { time: "6:50 PM", description: "Sofia goes to the garden to take selfies and upload fake wine listings; she stays there, glued to her phone, until about 7:05 PM.", witnesses: ["s_001"] },
     { time: "7:00 PM", description: "Dante enters the cellar from the garden with muddy boots, shoots Giovanni.", witnesses: ["s_005"] },
     { time: "7:10 PM", description: "Dante returns to the terrace to smoke a cigar.", witnesses: ["s_005"] },
@@ -255,7 +256,13 @@ The villa is isolated, the gates locked. The killer is one of the family members
         gives: "An alibi her phone can prove, and the sighting that matters: big muddy boots heading for the cellar, the kind only Uncle Dante wears. She was in delicate sandals, so the prints are not hers. The email about a counterfeit Rossi bottle is her doing.",
         tell: "Talks about her followers and monetising them; never puts the phone down.",
       },
-      relationships: [{targetId: 's_002', type: 'Sibling', description: 'Feel Marco is a useless drain on the family and mocks him for his constant "loser bets".'}]
+      relationships: [
+        {targetId: 'victim', type: 'Father', description: 'Papa ruled the estate with an iron fist, pitted his children against each other and held her allowance over her. She is more put out than heartbroken.'},
+        {targetId: 's_002', type: 'Sibling', description: 'Feel Marco is a useless drain on the family and mocks him for his constant "loser bets".'},
+        {targetId: 's_003', type: 'Stepmother', description: 'Papa\'s wife; cold and composed.'},
+        {targetId: 's_004', type: 'Family winemaker', description: 'The estate\'s winemaker; proud and touchy about his wine. To Sofia he is staff.'},
+        {targetId: 's_005', type: 'Uncle', description: 'Uncle Dante, Papa\'s brother; quiet, bitter and full of grim old war stories.'}
+      ]
     },
     {
       id: 's_002',
@@ -284,7 +291,13 @@ The villa is isolated, the gates locked. The killer is one of the family members
         gives: "A call log that covers the shooting. He also knows about Dante's old pistol and that it is kept in the wardrobe, which ties the nine millimetre casing to his uncle. The betting slip from the Siena bookmaker is his.",
         tell: "Flinches whenever money, debts or odds are mentioned.",
       },
-      relationships: [{targetId: 's_005', type: 'Uncle', description: 'Looks up to Dante more than his own father; Dante used to show him war souvenirs in his room, including the old pistol Marco knows is kept in the wardrobe.'}]
+      relationships: [
+        {targetId: 'victim', type: 'Father', description: 'Papa ran the family with an iron fist and would not sell a single field to help him. They argued just before he died.'},
+        {targetId: 's_001', type: 'Sister', description: 'His sister Sofia; glued to her phone, she sneers at him as a drain on the family and mocks his bets.'},
+        {targetId: 's_003', type: 'Stepmother', description: 'Papa\'s wife; cool and hard to read.'},
+        {targetId: 's_004', type: 'Family winemaker', description: 'The estate\'s winemaker; proud of his vintages and touchy with anyone who questions them.'},
+        {targetId: 's_005', type: 'Uncle', description: 'Looks up to Dante more than his own father; Dante used to show him war souvenirs in his room, including the old pistol Marco knows is kept in the wardrobe.'}
+      ]
     },
     {
       id: 's_003',
@@ -314,7 +327,14 @@ The villa is isolated, the gates locked. The killer is one of the family members
         gives: "A shared alibi with Luca across the whole window, which the staff knocking at the pantry door can support.",
         tell: "Steps closer to Luca without thinking when she feels threatened; her eyes soften when he is near.",
       },
-      relationships: [{targetId: 's_004', type: 'Lover', description: 'Secretly in love with Luca for years.'}]
+      playbook: 'Isabella has been Luca\'s lover for years; she hides it until her secret is revealed.',
+      relationships: [
+        {targetId: 'victim', type: 'Husband', description: 'Her husband Giovanni; a marriage that had become a cold arrangement. He kept the estate entirely in his own hands. She shows no grief.'},
+        {targetId: 's_001', type: 'Stepdaughter', description: 'Giovanni\'s daughter; vain and always on her phone.'},
+        {targetId: 's_002', type: 'Stepson', description: 'Giovanni\'s son; volatile and always short of money.'},
+        {targetId: 's_004', type: 'Winemaker', description: 'The estate\'s winemaker; she values his work and defends him when others run him down. There is more between them that she keeps private: before saying anything further about him, she consults memory.'},
+        {targetId: 's_005', type: 'Brother-in-law', description: 'Giovanni\'s brother, who has lived on the estate for decades; quiet and bitter.'}
+      ]
     },
     {
       id: 's_004',
@@ -344,7 +364,14 @@ The villa is isolated, the gates locked. The killer is one of the family members
         gives: "The other half of the pantry alibi, and the explanation for the barrels that smell of vinegar, which turns out to be a petty crime from the afternoon and nothing to do with the shooting.",
         tell: "Bristles when anyone questions the quality of this year's vintage. He smells faintly of vinegar.",
       },
-      relationships: [{targetId: 's_003', type: 'Lover', description: 'Would do anything for Isabella.'}]
+      playbook: 'Luca is Isabella\'s lover and would do anything for her; he hides the affair.',
+      relationships: [
+        {targetId: 'victim', type: 'Employer', description: 'Owner of the estate whose wine Luca makes; a hard, unbending man who sold the Rossi name on Luca\'s craft.'},
+        {targetId: 's_001', type: 'Employer\'s daughter', description: 'Giovanni\'s daughter; cares more about photos than the vines.'},
+        {targetId: 's_002', type: 'Employer\'s son', description: 'Giovanni\'s son; hot-tempered and desperate.'},
+        {targetId: 's_003', type: 'Employer\'s wife', description: 'The signora; Luca is fiercely loyal to her. There is more between them that he keeps private: before saying anything further about her, he consults memory.'},
+        {targetId: 's_005', type: 'Employer\'s brother', description: 'Giovanni\'s brother; a quiet old man who lives on the estate.'}
+      ]
     },
     {
       id: 's_005',
@@ -353,7 +380,7 @@ The villa is isolated, the gates locked. The killer is one of the family members
       description: 'Old suit, silver hair, heavy old riding boots with a worn right heel, smoking a cigar, with a faded army lapel pin on his jacket.',
       personality: 'Bitter, quiet, observant; occasionally dropping dark war stories about "settling scores with a pistol".',
       timeline: 'Claims he was smoking on the terrace.',
-      motive: 'Giovanni stole his share of the inheritance 30 years ago.',
+      motive: 'His brother Giovanni stole his share of the inheritance 30 years ago, and Dante has lived on the estate as a guest ever since.',
       secret: 'He owns an unregistered 9mm pistol that some family members know about.',
       truthPayload: 'I have a gun, yes. An old 9mm from the war. I kept it locked in my wardrobe, loaded with six bullets. Marco has seen it before, and he knows where I keep it – he always begged to see my war souvenirs. A few days ago it was still there. Now it\'s gone.',
       isKiller: true,
@@ -374,7 +401,13 @@ The villa is isolated, the gates locked. The killer is one of the family members
         gives: "Admitting the pistol gives the detective the weapon: an old 9mm from the war, kept locked in his wardrobe, now gone, and he is quick to add that Marco knew where it was. What catches him is the mud: large prints with a heavily worn right heel leading in from the garden, the boots Sofia saw pass, and no one to say he was on the terrace at seven.",
         tell: "Drops dark war stories about settling scores with a pistol.",
       },
-      relationships: [{targetId: 's_002', type: 'Nephew', description: 'Uses Marco to get information on Giovanni.'}]
+      relationships: [
+        {targetId: 'victim', type: 'Brother', description: 'His brother Giovanni, master of the estate. They fell out over the inheritance decades ago. Dante shows no grief.'},
+        {targetId: 's_001', type: 'Niece', description: 'Giovanni\'s daughter; vain and always on her phone.'},
+        {targetId: 's_002', type: 'Nephew', description: 'Uses Marco to get information on Giovanni.'},
+        {targetId: 's_003', type: 'Sister-in-law', description: 'His brother\'s wife; cold and calculating.'},
+        {targetId: 's_004', type: 'Estate staff', description: 'The estate\'s winemaker.'}
+      ]
     }
   ]
 };

@@ -231,7 +231,7 @@ The tea house is on an island in the center of a lake, accessible only by a sing
     continuity: [
       "The ground-truth notes keep Sato in the tea house from the fifth hour 'until shortly before sunset', and the logic check has him 'preparing and presenting the tea'. That puts him in the room during Hiro's 5:15 PM theft, which nobody mentions, and it conflicts with the timeline and the finale, where Tanaka whisks and drinks alone.",
       "The logic check relies on Sato's sleeves smelling of bitter medicinal herbs. No such detail appears in his description, the clues or the scene.",
-      "Kenjiro's testimony is that he watched Hana, Sato and Hiro each cross the bridge, but he is not listed as a witness to the 4:00 PM, 5:00 PM or 5:15 PM events.",
+      "Kenjiro's testimony is that he watched Hana, Sato and Hiro each cross the bridge, but he is not listed as a witness to the 4:00 PM, 5:00 PM or 5:15 PM events; those events' text would hand him Sato's and Hiro's secrets, so his playbook carries the crossings instead.",
     ],
   },
   globalTimeline: [
@@ -290,7 +290,16 @@ The tea house is on an island in the center of a lake, accessible only by a sing
         gives: "The key to the whole case: who had access. Only Hana, Sato and Hiro crossed, the Emissary never set foot on the bridge, and after Sato only Hiro went in. The scrap with the Shogun's crest is his.",
         tell: "His eyes flicker at any mention of the Shogun.",
       },
-      relationships: [{targetId: 's_005', type: 'Enemy', description: 'Despises the Emissary.  He also knows that war is coming.'}]
+      playbook: `Kenjiro knows exactly who crossed today: apart from himself, Hana at 4:00, Sato at the fifth hour and Hiro at 5:15. The Emissary never set foot on the bridge, and after Sato only Hiro went inside. Until the secret is out he confirms a crossing only when the detective names that person, refuses to give the full list or say whom he watches for, and never names anyone else as crossing.
+If asked why he still lives after the seppuku order, he says it is between him and his lord.
+The Emissary taunts him as 'the Shogun's dog'; Kenjiro fears the man suspects the truth.`,
+      relationships: [
+        {targetId: 'victim', type: 'Lord', description: 'His lord, whose tea-house bridge he guards. Tanaka once ordered his seppuku for a past failure; Kenjiro serves on and does not speak of it.'},
+        {targetId: 's_002', type: 'Visitor', description: 'The geisha brought to perform for his lord. Graceful and clever; he watches her as he watches everyone.'},
+        {targetId: 's_003', type: 'Fellow retainer', description: 'The house\'s old tea master, humble and exact. Only his hands touch the lord\'s tea utensils.'},
+        {targetId: 's_004', type: 'Lord\'s son', description: 'Tanaka\'s son, disowned for gambling. Reckless and weak; the boy smells of sake.'},
+        {targetId: 's_005', type: 'Enemy', description: 'Despises the Emissary.  He also knows that war is coming.'},
+      ]
     },
     {
       id: 's_002',
@@ -319,7 +328,14 @@ The tea house is on an island in the center of a lake, accessible only by a sing
         gives: "The broken string and the hairpin are hers. She names the poison by its smell, wolfsbane, and her return falls well after sunset, when Tanaka was already dead.",
         tell: "Her eyes harden at any talk of dead fathers and old grudges.",
       },
-      relationships: [{targetId: 's_004', type: 'Love', description: 'In love with the Son.'}]
+      playbook: `Hiro does not know she came to kill his father; she dreads him ever learning it.`,
+      relationships: [
+        {targetId: 'victim', type: 'Patron', description: 'The great lord she performed for in his tea house today. She played for him with a smile; she will not pretend to grieve.'},
+        {targetId: 's_001', type: 'Lord\'s samurai', description: 'Tanaka\'s scarred samurai at the bridge. She passed under his eyes to reach the tea house; a silent, dangerous man.'},
+        {targetId: 's_003', type: 'Stranger', description: 'Knows him only as Lord Tanaka\'s elderly tea master; she has no dealings with him.'},
+        {targetId: 's_004', type: 'Love', description: 'In love with Hiro, Tanaka\'s son. She dreams of a life with him, far from this house.'},
+        {targetId: 's_005', type: 'Stranger', description: 'A hooded envoy from a rival clan, here to see Lord Tanaka. She has never dealt with him.'},
+      ]
     },
     {
       id: 's_003',
@@ -348,7 +364,16 @@ The tea house is on an island in the center of a lake, accessible only by a sing
         gives: "Admitting the wolfsbane gives motive and means together: twenty years of grievance, and 'only these hands may touch the whisk'. Beyond 'I served him what he deserved' he will say nothing. What catches him is the whisk: the poison was on an implement only he handles, laid out before Hiro arrived, and Kenjiro's count of the bridge leaves nobody else who could have done it.",
         tell: "A serene face and trembling hands.",
       },
-      relationships: [{targetId: 's_001', type: 'Fear', description: 'Afraid Kenjiro will see through him.'}]
+      playbook: `Sato fears Kenjiro will see through him.
+Sato never speaks of his clan's disgrace unprompted; if it is raised he answers with humble sorrow.
+He never claims Hiro or anyone else touched the utensils. He had laid everything out and left the tea house before Hiro arrived, so he did not see him there.`,
+      relationships: [
+        {targetId: 'victim', type: 'Lord', description: 'The lord he has served as tea master for twenty years. He speaks of him with unfailing, humble courtesy.'},
+        {targetId: 's_001', type: 'Lord\'s samurai', description: 'The lord\'s samurai at the bridge, sharp-eyed and loyal. Sato is quiet and careful around him. There is more between them that he keeps private: before saying anything further about him, he consults memory.'},
+        {targetId: 's_002', type: 'Stranger', description: 'Knows her only as the geisha brought to perform for the lord; he has no dealings with her.'},
+        {targetId: 's_004', type: 'Lord\'s son', description: 'The young lord, disowned for gambling. Sato has served the house since the boy was small.'},
+        {targetId: 's_005', type: 'Stranger', description: 'Knows him only as the hooded envoy of a rival clan, come seeking an audience with the lord.'},
+      ]
     },
     {
       id: 's_004',
@@ -377,7 +402,14 @@ The tea house is on an island in the center of a lake, accessible only by a sing
         gives: "Explains the empty compartment and the gambling slip. More importantly, when he was there the bowl was still empty: the tea had not been made, so the poison was already waiting in the utensils.",
         tell: "Flinches whenever money, debts or gambling are mentioned.",
       },
-      relationships: [{targetId: 's_002', type: 'Love', description: 'Wants to run away with Hana.'}]
+      playbook: `Hiro does not know Hana came to kill his father, and he does not know that his father killed Hana's father.`,
+      relationships: [
+        {targetId: 'victim', type: 'Father', description: 'His father, who disowned him for gambling. He came today to beg forgiveness; now it will never be given.'},
+        {targetId: 's_001', type: 'Father\'s samurai', description: 'His father\'s grim bodyguard at the tea-house bridge. Hiro had to pass him today.'},
+        {targetId: 's_002', type: 'Love', description: 'Wants to run away with Hana.'},
+        {targetId: 's_003', type: 'Father\'s tea master', description: 'His father\'s old tea master, part of the house as long as Hiro can remember. Only his hands touch the tea things.'},
+        {targetId: 's_005', type: 'Stranger', description: 'A hooded envoy from a rival clan. Hiro knows nothing of his business with his father.'},
+      ]
     },
     {
       id: 's_005',
@@ -386,7 +418,7 @@ The tea house is on an island in the center of a lake, accessible only by a sing
       description: 'Dark robes, hood, hidden face, ink-stained fingers.',
       personality: 'Sly, political, manipulative; seems to delight in knowing others\' secrets and reminding them of it.',
       timeline: 'Claims he was waiting at the gate.',
-      motive: 'To weaken Tanaka\'s clan before the war.',
+      motive: 'To weaken Tanaka\'s clan before the war; Tanaka\'s treason gave him a hold over the lord, whom he needed alive.',
       secret: 'He was blackmailing Tanaka.',
       truthPayload: 'I was blackmailing him. I knew about his treason. I wanted him alive to be my puppet. Dead men pay no coin. I never crossed your precious bridge; I stayed at the gate where all could see me.',
       isKiller: false,
@@ -405,7 +437,15 @@ The tea house is on an island in the center of a lake, accessible only by a sing
         gives: "The threatening letter in the brazier is his. He wanted Tanaka alive, and both his own account and Kenjiro's keep him off the island altogether.",
         tell: "Hooded, ink-stained fingers; delights in knowing others' secrets and saying so.",
       },
-      relationships: [{targetId: 's_001', type: 'Enemy', description: 'Mocks Kenjiro as the Shogun\'s dog, yet fears his loyalty.'}]
+      playbook: `He hints that he knows things, but the only secret he holds about anyone here is Kenjiro's loyalty to the Shogun. He never invents secrets about the others.
+The land deed Tanaka hid was the land his blackmail demanded; he does not know it has been taken.`,
+      relationships: [
+        {targetId: 'victim', type: 'Daimyo', description: 'The lord whose audience he waited for at the gate all day. His death is an inconvenience, and someone else\'s clumsiness.'},
+        {targetId: 's_001', type: 'Enemy', description: 'Mocks Kenjiro as the Shogun\'s dog, yet fears his loyalty.'},
+        {targetId: 's_002', type: 'Stranger', description: 'Knows her only as the geisha brought to perform for Lord Tanaka.'},
+        {targetId: 's_003', type: 'Stranger', description: 'Knows him only as Lord Tanaka\'s old tea master.'},
+        {targetId: 's_004', type: 'Stranger', description: 'Knows him only by reputation, as Tanaka\'s disowned, wastrel son.'},
+      ]
     }
   ]
 };

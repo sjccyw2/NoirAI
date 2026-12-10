@@ -62,6 +62,11 @@ export class TextSession implements Conversation {
     }
   }
 
+  /** Each typed line goes to the Worker afresh, so from the next one on the character is played with the secret out. */
+  revealed(): void {
+    this.request.revealed = true;
+  }
+
   setMuted(): void {}
 
   async close(): Promise<void> {

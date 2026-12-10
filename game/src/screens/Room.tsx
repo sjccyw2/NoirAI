@@ -81,7 +81,10 @@ export function Room({ caseId, characterId, mode }: Props) {
         pressure: { ...s.pressure, [characterId]: Math.max(s.pressure[characterId] ?? 0, verdict.pressure) },
         revealed: verdict.revealed && verdict.secret ? { ...s.revealed, [characterId]: verdict.secret } : s.revealed,
       }));
-      if (verdict.revealed) setToast(`${name} gave up their secret. It is in your notes.`);
+      if (verdict.revealed) {
+        setToast(`${name} gave up their secret. It is in your notes.`);
+        if (verdict.secret) session.current?.revealed(verdict.secret);
+      }
     } catch {
       /* the referee is best-effort; the conversation carries on */
     } finally {

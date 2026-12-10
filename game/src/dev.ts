@@ -260,6 +260,19 @@ const panel = (() => {
  * the answer once a second until the line takes it back. Undefined when developer mode is off, so that a line does
  * no measuring nobody will read.
  */
+/**
+ * In developer mode, every event the voice service sends is written to the console and kept in `window.liveEvents`
+ * (`copy(liveEvents)` in the console copies them out). With the Worker's DEBUG_EVENTS=1 that includes what passes
+ * between a character's voice and its director, which the game itself never looks at.
+ */
+export const logEvent = on
+  ? (event: unknown): void => {
+      const w = window as unknown as { liveEvents?: unknown[] };
+      (w.liveEvents ??= []).push(event);
+      console.debug('[live]', (event as { type?: string })?.type, event);
+    }
+  : undefined;
+
 export const voiceCheck = panel && (() => {
   const watched = new Set<() => Promise<string[]>>();
   let last: string[] = ['no voice line open yet'];

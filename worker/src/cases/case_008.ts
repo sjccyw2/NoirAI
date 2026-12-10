@@ -165,7 +165,7 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
       emotions: "Intent on the game and for once ahead in it. The table is tense from the first hand, and when Jed accuses him of cheating a fight nearly breaks out.",
       motivations: "To win back the deed to his family ranch, land rumoured to sit on a rich gold vein.",
       fears: "Losing the ranch for good. He does not fear the man behind him, and the powder burns on his vest show how close that man was allowed to stand.",
-      lastHours: "9:00 PM, the game begins. 9:45 PM, Old Man Jed accuses him of cheating and a fight nearly breaks out. 9:55 PM, Deputy Clay comes to stand directly behind his chair. 10:00 PM, the final card is dealt, he shows a royal flush, and he is shot once in the back.",
+      lastHours: "9:00 PM, the game begins. 9:45 PM, Old Man Jed accuses him of cheating and a fight nearly breaks out. 9:55 PM, on his orders, Deputy Clay comes to stand directly behind his chair. 10:00 PM, the final card is dealt, he shows a royal flush, and he is shot once in the back.",
       holds: [
         { over: "s_001", what: "Arrested him for fraud in the last town." },
         { over: "s_002", what: "Threatened to shut down the saloon." },
@@ -193,19 +193,16 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
       ],
     },
     continuity: [
-      "The timeline has Miss Kitty slip a note to Ace at 9:30 PM. Nothing else in the file says what the note was; the ground-truth entry for 9:30 PM only has her finding the Derringer gone.",
       "The Derringer is out of Kitty's purse by 9:30 PM and in Clay's boot, but Clay does not enter the poker room until 9:55 PM and Kitty is 'always clutching' the purse. The file never says when or how he took it.",
-      "Clay's admission says Cody ordered him to stay on his feet and 'stand behind him' for this game; the timeline has Clay walk in at 9:55 PM and announce on his own account that he is 'guarding' him.",
-      "The 9:45 PM quarrel lists only Jed as a witness, although the game began at 9:00 PM with the whole table present.",
     ],
   },
   globalTimeline: [
     { time: "9:00 PM", description: "The game begins. Tension is high.", witnesses: ["all"] },
     { time: "9:30 PM", description: "Miss Kitty serves drinks. Slips a note to the Gambler.", witnesses: ["s_002", "s_001"] },
-    { time: "9:45 PM", description: "The Rancher accuses the Sheriff of cheating. A fight nearly breaks out.", witnesses: ["s_004"] },
-    { time: "9:55 PM", description: "The Deputy enters, moves to stand directly behind the Sheriff’s chair, and says he's 'guarding' him.", witnesses: ["s_001", "s_002", "s_004", "s_005", "s_003"] },
+    { time: "9:45 PM", description: "The Rancher accuses the Sheriff of cheating. A fight nearly breaks out.", witnesses: ["s_001", "s_002", "s_004", "s_005"] },
+    { time: "9:55 PM", description: "The Deputy enters and, on the Sheriff’s orders, stands directly behind his chair, saying he's 'guarding' him.", witnesses: ["s_001", "s_002", "s_004", "s_005", "s_003"] },
     { time: "10:00 PM", description: "The final card is dealt. Everyone looks at the Sheriff’s winning hand. A shot rings out from directly behind him.", witnesses: ["s_001", "s_002", "s_004", "s_005", "s_003"] },
-    { time: "10:05 PM", description: "The Outlaw tries to grab the pot and run.", witnesses: ["s_005"] },
+    { time: "10:05 PM", description: "The Outlaw tries to grab the pot and run.", witnesses: ["s_001", "s_002", "s_003", "s_004", "s_005"] },
   ],
   suspects: [
     {
@@ -230,14 +227,21 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
         whyTheyLie: "\"Shuffling the deck\" keeps his hands innocent. The truth is that he was palming an ace.",
         truth: [
           { time: "9:00 PM", what: "At the table when the game begins." },
-          { time: "9:30 PM", what: "Miss Kitty, serving drinks, slips him a note." },
+          { time: "9:30 PM", what: "Miss Kitty, serving drinks, slips him a note about their split of the pot." },
           { time: "During the game", what: "Palms an extra ace to cheat for the pot." },
           { time: "10:00 PM", what: "In his seat when the final card is dealt and the shot comes from behind the Sheriff." },
         ],
         gives: "Explains the five aces in the deck and the bent, smudged ace of spades, and takes the cheating out of the murder. He was seated at the table, not behind the Sheriff.",
         tell: "Slick and slippery; there is a card up his sleeve.",
       },
-      relationships: [{targetId: 's_002', type: 'Partner', description: 'Splits winnings with Kitty.'}]
+      playbook: 'The note Kitty slipped him at 9:30 was a signal about their split of the pot. It had nothing to do with the Sheriff.',
+      relationships: [
+        { targetId: 'victim', type: 'Old nemesis', description: 'The Sheriff who arrested him for fraud in the last town. Lousy luck at cards and the fastest draw around. Ace doesn\'t pretend to miss him.' },
+        { targetId: 's_002', type: 'Partner', description: 'Splits winnings with Kitty.' },
+        { targetId: 's_003', type: 'Deputy', description: 'Cody\'s deputy. Sweats, keeps a hand on his holster, and has a coin purse that jingles loudly.' },
+        { targetId: 's_004', type: 'Mark', description: 'The old rancher whose cows Ace won off him last week; Jed signed the papers. A loud, sore loser.' },
+        { targetId: 's_005', type: 'Feared', description: 'The outlaw whose brother the Sheriff killed; everyone knows it. Sat opposite Cody all game and said almost nothing.' }
+      ]
     },
     {
       id: 's_002',
@@ -260,16 +264,19 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
         fears: "That owning the Derringer is all anyone will need to hear. And Clay.",
         whyTheyLie: "Her account of where she stood is true. What she keeps back is that the gun is hers, because the stolen-pistol story sounds like exactly what a guilty woman would say.",
         truth: [
-          { time: "9:30 PM", what: "Serves drinks and slips a note to Ace. Looks for the Derringer in her purse and finds it gone." },
+          { time: "9:30 PM", what: "Serves drinks and slips a note to Ace about their split of the pot. Looks for the Derringer in her purse and finds it gone." },
           { time: "10:00 PM", what: "By the door with the tray when the shot goes off behind the Sheriff." },
         ],
         gives: "The Derringer was missing from her purse half an hour before the shot, so the weapon was taken in advance. She was by the door, in front of the Sheriff, and she can say Clay has been taking money from Black Jack.",
         tell: "Always clutching the small beaded purse.",
       },
+      playbook: 'Kitty has seen Clay take envelopes of cash from Black Jack in dark corners of the saloon. She tells it when asked about Clay\'s money or loyalties, or once she feels safe.\nHer 9:30 note to Ace was a signal about their split of the pot. It had nothing to do with the Sheriff.',
       relationships: [
+        { targetId: 'victim', type: 'Sheriff', description: 'The Sheriff who threatened to shut down the saloon. Bad at cards, quick on the draw. She wanted him out of her business.' },
         { targetId: 's_001', type: 'Partner', description: 'Runs small cheating schemes with Ace and quietly splits some of his winnings.' },
-        { targetId: 's_003', type: 'Fear', description: 'Knows the Deputy is corrupt.' },
-        { targetId: 's_003', type: 'Suspicion', description: 'Has seen Clay take envelopes of cash from Black Jack in dark corners of the saloon.' }
+        { targetId: 's_003', type: 'Fear', description: 'Knows the Deputy is crooked and is afraid of him. There is more she has seen of him that she keeps private: before saying anything further about him, she consults memory.' },
+        { targetId: 's_004', type: 'Customer', description: 'Grumpy old rancher at tonight\'s table. Loud and honest; she poured his whiskey.' },
+        { targetId: 's_005', type: 'Dangerous customer', description: 'The outlaw whose brother the Sheriff killed. Quiet and scarred; she keeps clear of him.' }
       ]
     },
     {
@@ -294,14 +301,21 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
         whyTheyLie: "\"By the door, guarding the room\" moves him from behind the Sheriff to in front of him. A shot in the back cannot come from the door.",
         truth: [
           { time: "By 9:30 PM", what: "Has Miss Kitty's Derringer out of her purse and hidden in his boot." },
-          { time: "9:55 PM", what: "Enters the poker room and stands directly behind the Sheriff's chair, saying he is 'guarding' him." },
+          { time: "9:55 PM", what: "Enters the poker room and, on Cody's orders, stands directly behind the Sheriff's chair, saying he is 'guarding' him." },
           { time: "10:00 PM", what: "As the final card is dealt and everyone looks at the Sheriff's hand, draws the Derringer and fires once into his back." },
           { time: "10:05 PM", what: "Uses the chaos of Black Jack lunging for the pot to blend in. The Derringer goes back into Kitty's purse to frame her." },
         ],
         gives: "Admitting the bribes gives the motive: Black Jack pays him, and Cody was getting curious. In the same breath he puts himself 'right at his back'. What catches him is position: a close shot from directly behind a man who faced the door, and only one person standing there, with Kitty and Black Jack both placing the shot behind the Sheriff.",
         tell: "Sweats, keeps a hand on his holster, and carries a coin purse that jingles loudly.",
       },
-      relationships: [{targetId: 's_005', type: 'Ally', description: 'Works with the Outlaw, always seems to find extra "protection money" after Black Jack rides into town.'}]
+      playbook: 'Black Jack pays Clay protection money; extra coin turns up whenever Black Jack rides into town. Cody had started asking where Clay\'s coin came from.\nClay took Kitty\'s Derringer from her purse before he came up, kept it in his boot, and slipped it back into her purse while Black Jack lunged for the pot. He never admits this; he may point at whose gun it is.',
+      relationships: [
+        { targetId: 'victim', type: 'Boss', description: 'Cody, the Sheriff he serves as deputy. Bad luck at cards, lightning draw, never sat with his back to the door. A hard man to work for.' },
+        { targetId: 's_001', type: 'Known cheat', description: 'A card sharp. The Sheriff arrested him for fraud in the last town.' },
+        { targetId: 's_002', type: 'Saloon girl', description: 'Works the Gem, flirts with everyone, and never lets go of that beaded purse.' },
+        { targetId: 's_004', type: 'Local', description: 'Old rancher the Sheriff ruled against in a land dispute. All bluster.' },
+        { targetId: 's_005', type: 'Outlaw', description: 'The outlaw whose brother Cody killed. In public, Clay keeps his distance. There is more to their dealings that he keeps private: before saying anything further about him, he consults memory.' }
+      ]
     },
     {
       id: 's_004',
@@ -331,7 +345,13 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
         gives: "Explains the court ruling signed with a single shaky 'J', and shows his quarrel with the Sheriff was bluster. He was seated when the shot was fired.",
         tell: "Covers confusion with bluster whenever he is asked to read or count.",
       },
-      relationships: [{targetId: 's_001', type: 'Victim', description: 'Lost his cows to Ace last week after signing some papers.'}]
+      relationships: [
+        { targetId: 'victim', type: 'Sheriff', description: 'The Sheriff who ruled against him in a land dispute. Jed was sure Cody was cheating tonight and said so to his face.' },
+        { targetId: 's_001', type: 'Swindler', description: 'Lost his cows to Ace last week after signing some papers.' },
+        { targetId: 's_002', type: 'Saloon girl', description: 'Pours the whiskey at the Gem. Sharp-eyed, quick with a smile.' },
+        { targetId: 's_003', type: 'Deputy', description: 'Cody\'s deputy. Nervous and sweaty, always fingering his holster.' },
+        { targetId: 's_005', type: 'Outlaw', description: 'The outlaw whose brother Cody killed; everyone knows it. Sat across the table glaring all night.' }
+      ]
     },
     {
       id: 's_005',
@@ -361,7 +381,14 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
         gives: "From the seat opposite he had the clearest view in the room: the shot came from behind the Sheriff. He is also the source of the money Clay has been taking.",
         tell: "Says very little, and says it menacingly.",
       },
-      relationships: [{targetId: 's_003', type: 'Partner', description: 'Pays the Deputy to stay out of jail.'}]
+      playbook: 'Black Jack pays Clay to keep the heat off his boys. He admits it only when confronted with it, or after his own secret is out.',
+      relationships: [
+        { targetId: 'victim', type: 'Enemy', description: 'The Sheriff who killed his brother. No tears for him, and no respect for whoever shot him in the back.' },
+        { targetId: 's_001', type: 'Card sharp', description: 'Slick gambler at the table. Too slick by half.' },
+        { targetId: 's_002', type: 'Saloon girl', description: 'Pours the drinks. Minds her purse.' },
+        { targetId: 's_003', type: 'Lawman', description: 'Cody\'s deputy. Black Jack has no use for lawmen. There is more to their dealings that he keeps private: before saying anything further about him, he consults memory.' },
+        { targetId: 's_004', type: 'Rancher', description: 'Loud old rancher. Harmless.' }
+      ]
     }
   ]
 };

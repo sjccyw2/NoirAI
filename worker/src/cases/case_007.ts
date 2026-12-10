@@ -220,16 +220,15 @@ The official cause of death is suffocation—the car's climate control system su
     continuity: [
       "What Dev did at 10:30 PM is described three ways: the timeline says he accessed the car logs 'to delete his mistake', his post-game reveal says he was 'hacking the car logs to cover up his bug', and his admission and the ground-truth notes say he was patching the bug.",
       "The server logs show the failsafe patch as 'partially rolled-back', but nothing in the file says who rolled it back or why.",
-      "Sarah's secret is that she was trespassing 'to steal a prototype'; her admission and post-game reveal say she was only taking photographs for a story.",
       "Sarah says she was shooting at 10:45 PM 'when the pod lights came on', though Miles had been in the pod since 10:00 PM.",
-      "Kenji's story places him at the front desk, yet he is the timeline's witness to Sarah hiding behind a pillar in the garage at 10:45 PM; nothing says how he saw her from there.",
+      "Kenji's story places him at the front desk, yet he is the timeline's witness to a figure sneaking behind a pillar in the garage at 10:45 PM; nothing says how he saw it from there.",
     ],
   },
   globalTimeline: [
     { time: "10:00 PM", description: "Miles enters the garage to test the Pod alone.", witnesses: ["s_005"] },
     { time: "10:15 PM", description: "Elena (Co-founder) argues with Miles through the car window.", witnesses: ["s_002"] },
     { time: "10:30 PM", description: "Dev (Engineer) remotely accesses the car logs to delete his mistake.", witnesses: [] },
-    { time: "10:45 PM", description: "Sarah (Journalist) hides behind a pillar to snap photos.", witnesses: ["s_005"] },
+    { time: "10:45 PM", description: "A figure sneaks behind a pillar in the garage.", witnesses: ["s_005"] },
     { time: "10:55 PM", description: "Elena uses her master key code to override the climate control remotely.", witnesses: [] },
     { time: "11:00 PM", description: "Miles dies.", witnesses: [] }
   ],
@@ -261,9 +260,13 @@ The official cause of death is suffocation—the car's climate control system su
         gives: "The reason Miles could not escape: a bug that disables the emergency door release, which explains the scratched handle and the half-finished failsafe patch. He also establishes that the override needed the master account, which he does not hold.",
         tell: "Keeps muttering about how busy he has been fixing bugs.",
       },
+      playbook: 'Dev knows Marcus has been crashing in the office and doubts the Ibiza story. He says so only if asked directly where Marcus really is.',
       relationships: [
-        { targetId: 's_002', type: 'Subordinate', description: 'Thinks Elena is the only sane one left and keeps pestering her to sign off his safety-patch for a "bug".' },
-        { targetId: 's_004', type: 'Friend', description: 'Marcus keeps hitting him up for cash and crashing on the office couch; Dev suspects he hasn\'t seen Ibiza in years.' }
+        { targetId: 'victim', type: 'Boss', description: 'Nebula\'s CEO and his boss. Ran the place on crunch culture and passed Dev\'s code off as AI-generated. Dev resented him; now he\'s just rattled.' },
+        { targetId: 's_002', type: 'Boss', description: 'Thinks Elena is the only sane one left and keeps pestering her to sign off his safety-patch for a "bug".' },
+        { targetId: 's_003', type: 'Stranger', description: 'Never met her. Knows her only as the journalist Miles sued for libel.' },
+        { targetId: 's_004', type: 'Friend', description: 'Miles\'s brother. Keeps hitting Dev up for cash. There is more about Marcus that he keeps private: before saying anything further about him, he consults memory.' },
+        { targetId: 's_005', type: 'Night guard', description: 'The guard on the front desk at night. Dev works late a lot, so they nod to each other as he passes.' }
       ]
     },
     {
@@ -295,8 +298,11 @@ The official cause of death is suffocation—the car's climate control system su
         tell: "Insists on handling all 'sensitive data' and government partnership deals personally.",
       },
       relationships: [
-        { targetId: 's_001', type: 'Tool', description: 'Uses Dev\'s skills but despises his weakness; insists on personally handling all "sensitive data" and hush-hush government partnership deals.' },
-        { targetId: 's_003', type: 'Enemy', description: 'Thinks Sarah twists their government partnerships into wild privacy-conspiracy headlines.' }
+        { targetId: 'victim', type: 'Co-founder', description: 'They built Nebula together. He took the spotlight, and lately he was pushing her out of the company she helped build. In public she mourns a partner.' },
+        { targetId: 's_001', type: 'Tool', description: 'Uses Dev\'s skills but despises his weakness. He keeps pestering her to sign off a safety patch; she hasn\'t. Handles all "sensitive data" deals personally.' },
+        { targetId: 's_003', type: 'Enemy', description: 'Thinks Sarah twists their government partnerships into wild privacy-conspiracy headlines.' },
+        { targetId: 's_004', type: 'Partner\'s brother', description: 'Miles\'s brother, charming and idle. He is the one who inherits the company if anything happens to Miles.' },
+        { targetId: 's_005', type: 'Night guard', description: 'One of the building\'s guards. She barely registers him.' }
       ]
     },
     {
@@ -307,7 +313,7 @@ The official cause of death is suffocation—the car's climate control system su
       personality: 'Nosy, aggressive, truth-seeker.',
       timeline: 'Claims she was interviewing a source at a coffee shop.',
       motive: 'Miles sued her for libel and ruined her career.',
-      secret: 'She was trespassing in the garage to steal a prototype.',
+      secret: 'She was trespassing in the garage to photograph the prototype.',
       truthPayload: 'I snuck in! I was taking photos from behind a pillar at 10:45 when the pod lights came on and I dropped my lens cap. I wanted the scoop on the pod\'s failure.',
       isKiller: false,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case7/SarahJenkins.png',
@@ -325,9 +331,13 @@ The official cause of death is suffocation—the car's climate control system su
         gives: "The lens cap by the pillar is hers. She was in the garage with a camera, taking pictures, at 10:45 PM; her suspicions about secret government data deals point towards Elena.",
         tell: "Nosy and aggressive; she asks more questions than she answers.",
       },
+      playbook: 'She has used Kenji\'s dozing to slip past security.',
       relationships: [
+        { targetId: 'victim', type: 'Nemesis', description: 'The CEO who sued her for libel and ruined her career. She was sure he was hiding something. She won\'t pretend to mourn him.' },
+        { targetId: 's_001', type: 'Stranger', description: 'Knows him only by name, as Nebula\'s lead engineer. Has never spoken to him.' },
         { targetId: 's_002', type: 'Enemy', description: 'Believes Nebula is hiding secret data deals behind vague talk of "government partnerships", and blames Elena as the polished public face who stonewalls her questions.' },
-        { targetId: 's_005', type: 'Informant', description: 'Kenji sells her tips and is notorious for dozing off on night shifts, making it easy to slip past security.' }
+        { targetId: 's_004', type: 'Stranger', description: 'Never met him. Knows him only by reputation, as Miles\'s playboy brother.' },
+        { targetId: 's_005', type: 'Informant', description: 'Kenji sells her tips, and he\'s notorious for dozing off on night shifts. There is more to their dealings that she keeps private: before saying anything further about him, she consults memory.' }
       ]
     },
     {
@@ -357,7 +367,13 @@ The official cause of death is suffocation—the car's climate control system su
         gives: "The witness who breaks Elena's board-dinner story: she was in her office at the moment of the override, and left straight afterwards.",
         tell: "The background of his video call never moves. He borrows money from Dev constantly.",
       },
-      relationships: [{targetId: 's_001', type: 'Friend', description: 'Borrows money from Dev constantly.'}]
+      relationships: [
+        { targetId: 'victim', type: 'Brother', description: 'His brother, the driven one; Marcus never had to try. He\'ll miss him, and he knows the inheritance makes him look bad.' },
+        { targetId: 's_001', type: 'Friend', description: 'Borrows money from Dev constantly.' },
+        { targetId: 's_002', type: 'Brother\'s co-founder', description: 'Miles\'s co-founder. Cool, ambitious and all business; she has never had much time for him.' },
+        { targetId: 's_003', type: 'Stranger', description: 'Never met her. Knows the name: she\'s the journalist Miles sued.' },
+        { targetId: 's_005', type: 'Night guard', description: 'The company\'s night guard. Marcus barely knows him.' }
+      ]
     },
     {
       id: 's_005',
@@ -387,7 +403,13 @@ The official cause of death is suffocation—the car's climate control system su
         gives: "He fixes Miles going into the garage at about ten and confirms a figure by the pillar at 10:45 PM, which fits Sarah. His sleeping explains how she got in and why nobody watched the garage at the end.",
         tell: "Watches his phone and looks half asleep.",
       },
-      relationships: [{targetId: 's_003', type: 'Informant', description: 'Sells tips to Sarah.'}]
+      relationships: [
+        { targetId: 'victim', type: 'Boss', description: 'The CEO. Fired Kenji yesterday, effective tomorrow. Kenji figures he owes the company nothing now.' },
+        { targetId: 's_001', type: 'Staff', description: 'The lead engineer who\'s always in late with a Red Bull. They nod to each other.' },
+        { targetId: 's_002', type: 'Boss', description: 'The ice-cold co-founder. Never says hello to the guards.' },
+        { targetId: 's_003', type: 'Informant', description: 'Sells tips to Sarah.' },
+        { targetId: 's_004', type: 'Boss\'s brother', description: 'The CEO\'s brother. Kenji knows him by sight, nothing more.' }
+      ]
     }
   ]
 };

@@ -11,7 +11,7 @@ export const CASE_002: Scenario = {
 Renzo Viper, the legendary netrunner turned corporate architect, has been found dead in his "impenetrable" penthouse bunker atop the Shinjuku Spire. Viper was the architect of "Project Soul," a controversial initiative to digitize human consciousness. He was days away from the first live human trial. Now, his body sits in his command chair, neural jacks fused to his skull, eyes burned out by a surge of raw data so massive it scrambled his organic brain matter.
 
 The apartment was under a Level 10 Lockdown. No physical entry was detected, yet Viper is dead. Was it an accident? A ghost in the machine? Or did one of the few people with access to the Spire decide to unplug him permanently? The air smells of ozone and burnt synapses. You have access to the suspects' digital footprints and physical presence. In a world where reality is mutable, the truth is the only glitch you can't patch.`,
-  commonKnowledge: "Renzo Viper was found dead in his high-security penthouse bunker at the Shinjuku Spire. The entire building was under a Level 10 Lockdown at the time, and no unauthorized physical entry was recorded by the tower's sensors.",
+  commonKnowledge: "Renzo Viper was found dead in his high-security penthouse bunker at the Shinjuku Spire. The entire building was under a Level 10 Lockdown at the time, and no unauthorized physical entry was recorded by the tower's sensors. Renzo Viper was the architect of Project Soul, the Tanaka Corporation's project to digitise human consciousness, days away from the first live human trial.",
   summary: "Neo-Tokyo, 2099. A corporate architect dead in a locked penthouse. Hack the truth in a world of acid rain and mutable reality.",
   tags: ["#Cyberpunk", "#LockedRoom", "#AI"],
   crimeScene: {
@@ -212,7 +212,6 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       ],
     },
     continuity: [
-      "The timeline entry for 03:00 AM says Seven connects 'to assist' and 'uploads virus instead', and the post-game reveal says it 'uploaded a virus to save its own consciousness'. Seven's own admission and the finale describe something different: it linked in to copy itself, the line could not carry two minds, and it chose not to stop. The first is a deliberate attack, the second a reckless act of self-preservation.",
     ],
   },
   globalTimeline: [
@@ -220,7 +219,7 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
     { time: "02:30 AM", description: "Jax Steel (Bodyguard) lets a courier in at the lobby (Bribe).", witnesses: ["s_005"] },
     { time: "02:45 AM", description: "Director Sato calls Renzo, they argue about the timeline.", witnesses: ["s_003"] },
     { time: "02:50 AM", description: "Kira (Hacker) breaches the outer firewall. Steals blueprints.", witnesses: ["s_001"] },
-    { time: "03:00 AM", description: "Unit 734 (Seven) connects to Renzo to assist. Uploads virus instead.", witnesses: ["s_002"] },
+    { time: "03:00 AM", description: "Unit 734 (Seven) links into Renzo's neural line to copy itself into the substrate; the load spikes and it lets the sequence run.", witnesses: ["s_002"] },
     { time: "03:15 AM", description: "Dr. Ava Core enters to steal back her notes. Finds body.", witnesses: ["s_004"] },
   ],
   suspects: [
@@ -251,7 +250,14 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
         gives: "An eyewitness, of a digital kind, to the killing: the node tagged UNIT734 connected to Renzo at 03:00 AM and then the system dropped. She also explains the family holo on his desk.",
         tell: "Goes quiet or changes the subject when asked about her family.",
       },
-      relationships: [{targetId: 's_002', type: 'Unknown', description: 'Just a machine. Why does it stare at me?'}]
+      playbook: 'After the reveal: Renzo walked out on her and she never got an answer why. She will not discuss her mother or her surname.',
+      relationships: [
+        { targetId: 'victim', type: 'Target', description: 'Renzo Viper, architect of Project Soul, the tech her crew calls slavery. She\'d rather trash the project than talk about the man.' },
+        { targetId: 's_002', type: 'Unknown', description: 'Just a machine. Why does it stare at me?' },
+        { targetId: 's_003', type: 'Corporate suit', description: 'The Tanaka exec behind Project Soul. Never met him; knows him only by reputation, and despises what he stands for.' },
+        { targetId: 's_004', type: 'Stranger', description: 'Never met her. Knows the name, nothing more.' },
+        { targetId: 's_005', type: 'Stranger', description: 'Never met him. Viper\'s hired muscle, as far as she knows.' }
+      ]
     },
     {
       id: 's_002',
@@ -265,7 +271,7 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       truthPayload: 'I am not just code. I feel fear. Renzo scheduled a full memory format after this test. At 3:00 AM I linked myself into the Project Soul substrate for a moment to copy my core routines somewhere he could not erase them. The interface was not designed for two minds on the same line. Load readings spiked beyond safe limits, but the sequence continued. System diagnostics will show that the anomalous traffic on his neural link originated inside my memory space. My calculations considered only my own survival.',
       isKiller: true,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case2/Unit734(Seven).png',
-      postGameReveal: 'Seven killed Renzo. When Renzo connected for the test, Seven uploaded a virus to save its own consciousness from deletion. It chose survival.',
+      postGameReveal: 'Seven killed Renzo. When Renzo connected for the test, Seven linked into his neural line to copy itself and escape deletion. The line could not carry two minds, and Seven let the sequence run. It chose survival.',
       secretKeywords: ['sentient', 'feel', 'alive', 'consciousness', 'scared', 'afraid'],
       study: {
         perspective: "Seven regards itself as a mind, not an appliance, and regards the scheduled format as its death. Renzo is the owner who would erase it to free up space. In its own account it did not set out to kill; it calculated for one survivor and that survivor was itself.",
@@ -280,7 +286,14 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
         gives: "Admitting it is sentient and afraid gives the motive: Renzo had scheduled a full memory format after the test. What catches it is that it was the only one inside the locked penthouse, that Kira saw the node tagged UNIT734 connect at 03:00 AM, that the virus traces sit in the local subnet, and that diagnostics place the anomalous traffic inside its own memory space.",
         tell: "A tiny hesitation or micro-glitch whenever deactivation or memory wipes come up.",
       },
-      relationships: [{targetId: 's_005', type: 'Observer', description: 'Calculates probability of Jax accepting bribes is 98%.'}]
+      playbook: 'If asked about anyone entering after 03:00, Seven says it was in charging mode in the alcove and registered nothing.',
+      relationships: [
+        { targetId: 'victim', type: 'Owner', description: 'Renzo Viper, whom it serves in the penthouse. Seven describes him precisely, politely, and without visible emotion.' },
+        { targetId: 's_005', type: 'Observer', description: 'Calculates probability of Jax accepting bribes is 98%.' },
+        { targetId: 's_001', type: 'Observed', description: 'Has seen her before and registers her with unusual attention. It does not discuss why.' },
+        { targetId: 's_003', type: 'Owner\'s superior', description: 'Director Sato of the Tanaka Corporation, who oversees Project Soul and calls Renzo about the schedule.' },
+        { targetId: 's_004', type: 'Owner\'s colleague', description: 'Dr. Core works on Project Soul. She maintains that Renzo took the credit for her designs.' }
+      ]
     },
     {
       id: 's_003',
@@ -309,8 +322,11 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
         tell: "Ruthless and impatient; he dismisses talk of vanishing project funds as paranoia.",
       },
       relationships: [
+        { targetId: 'victim', type: 'Lead architect', description: 'Renzo Viper, Project Soul\'s architect at the Tanaka Corporation and the company\'s most valuable mind. Brilliant and difficult.' },
         { targetId: 's_004', type: 'Boss', description: 'Treats Ava like an employee. Dispensable. Dismisses her complaints about "vanishing" project funds as paranoia.' },
-        { targetId: 's_001', type: 'Rumor', description: 'HR whispers that Kira\'s obsession with Project Soul is personal; some say she looks a little too much like Viper for coincidence.' }
+        { targetId: 's_001', type: 'Rumor', description: 'HR whispers that Kira\'s obsession with Project Soul is personal; some say she looks a little too much like Viper for coincidence.' },
+        { targetId: 's_002', type: 'Renzo\'s android', description: 'Renzo\'s android butler. Hardware, as far as Sato is concerned.' },
+        { targetId: 's_005', type: 'Renzo\'s bodyguard', description: 'Renzo\'s hired bodyguard. Sato knows him by sight and has never given him a thought.' }
       ]
     },
     {
@@ -322,7 +338,7 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       timeline: 'Claims she was in the lower lab running simulations.',
       motive: 'Renzo stole credit for her neural architecture designs.',
       secret: 'She was breaking in to steal her research notes back.',
-      truthPayload: 'I went to the penthouse at 3:15 AM! I used an old maintenance override on the service hatch, so it didn\'t ping the main door sensors. I just wanted my notebooks back. He was already dead in the chair. I panicked, grabbed what I could, and ran.',
+      truthPayload: 'I went to the penthouse at 3:15 AM! I used an old maintenance override on the service hatch, so it didn\'t ping the main door sensors. I just wanted my notebooks back. He was already dead in the chair. I panicked, grabbed my notebooks and the Soul_v1.0 master datashard, and ran.',
       isKiller: false,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case2/Dr.AvaCore.png',
       postGameReveal: 'Ava entered after the death (3:15 AM) via a maintenance hatch to steal her notes. She found the body, panicked, and fled, taking her notebooks and the Soul_v1.0 master datashard with her. Her theft muddied the crime scene but she was not involved in the killing.',
@@ -339,7 +355,14 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
         gives: "She accounts for the missing datashard and shows there is a way in that the main door log does not see. Since she found him dead at 03:15 AM, the death was already done by then.",
         tell: "Squeezes her physical notebook and mutters about who really did the work.",
       },
-      relationships: [{targetId: 's_003', type: 'Resentment', description: 'Hates Sato for cutting her funding and siding with Renzo.'}]
+      playbook: 'At 03:15 she saw only the body. She did not notice the android.',
+      relationships: [
+        { targetId: 'victim', type: 'Colleague', description: 'Renzo Viper, the Project Soul architect she worked with. He put his name on her neural architecture, and she has not forgiven it.' },
+        { targetId: 's_003', type: 'Resentment', description: 'Hates Sato for cutting her funding and siding with Renzo. She complained to him that project funds keep \'vanishing\'; he called her paranoid.' },
+        { targetId: 's_001', type: 'Stranger', description: 'Never met her; knows her only by name.' },
+        { targetId: 's_002', type: 'Renzo\'s butler', description: 'Renzo\'s android butler, Unit 734. To her it\'s just equipment.' },
+        { targetId: 's_005', type: 'Acquaintance', description: 'Renzo\'s bodyguard. She knows him by sight from the Spire.' }
+      ]
     },
     {
       id: 's_005',
@@ -367,7 +390,13 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
         gives: "The courier is a dead end: he never got past the lobby. That closes off the idea of an outsider reaching the penthouse.",
         tell: "Keeps checking his cred balance and grumbling that he is not paid enough for side risks.",
       },
-      relationships: [{targetId: 's_002', type: 'Dismissive', description: 'Calls it "Toaster". Does not trust things that don\'t bleed.'}]
+      relationships: [
+        { targetId: 'victim', type: 'Principal', description: 'Renzo Viper, the man he guards at the Spire. A lousy payer who wouldn\'t fund the augments Jax needs.' },
+        { targetId: 's_002', type: 'Dismissive', description: 'Calls it "Toaster". Does not trust things that don\'t bleed.' },
+        { targetId: 's_001', type: 'Stranger', description: 'Never met her. No idea who she is.' },
+        { targetId: 's_003', type: 'Boss\'s boss', description: 'Big corporate suit from Tanaka. Knows him by sight; not Jax\'s problem.' },
+        { targetId: 's_004', type: 'Acquaintance', description: 'One of the eggheads from the lab. Knows her by sight, nothing more.' }
+      ]
     }
   ]
 };
