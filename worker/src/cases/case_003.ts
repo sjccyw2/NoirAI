@@ -343,7 +343,7 @@ The club is locked down. The patrons are restless. The police are on their way, 
       },
       relationships: [
         { targetId: 'victim', type: 'Bandmate', description: 'The band\'s star sax man, who liked taking the bows. Johnny keeps his opinion of him to himself.' },
-        { targetId: 's_002', type: 'Obsession', description: 'Secretly in love with Lola. Hated Jimmy for mistreating her.' },
+        { targetId: 's_002', type: 'Singer', description: 'Secretly in love with Lola. Hated Jimmy for mistreating her.' },
         { targetId: 's_001', type: 'Boss', description: 'Owns the club. Pays the band peanuts and never notices who does the real work.' },
         { targetId: 's_003', type: 'Co-worker', description: 'The bouncer. Big and dim; Jimmy liked to call him stupid.' },
         { targetId: 's_005', type: 'Stranger', description: 'A cop. Johnny\'s never had any dealings with him.' }

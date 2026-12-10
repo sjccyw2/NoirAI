@@ -52,7 +52,10 @@ Follow the models' section order:
 - **Ground rules**: the facts of the place the logic depends on: the plan (rooms, doors, sight
   lines, what can be heard from where, distances in seconds of walking), what closes the circle,
   who else was in the building and where, the clocks and records of the place and who keeps them.
-- **The people**: the victim and five suspects (name, age, role). For each: wants, fears, cannot
+- **The people**: the victim and five suspects (name, age, role). No name, on stage or off, may repeat
+  a full name, a surname or a first name borne by a suspect or a victim of any other case, built or
+  in draft (`cd worker && grep -rn "<name>" src/cases/` and the other backbones under `drafts/`);
+  list the names you checked. For each: wants, fears, cannot
   help; tie to the victim; public story; the lie and its reason; the secret (for the killer, a
   secret that is not the crime); what breaks them (the fact that, put to them, opens the secret);
   what they give once open, and how it moves the player on. For the killer also: the best lie

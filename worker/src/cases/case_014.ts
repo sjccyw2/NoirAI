@@ -473,7 +473,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
     {
       time: '3:00 PM to 3:20 PM',
       description:
-        "Isabella calls at Ca' Balbi; Tonio lets her in and she is received in the downstairs salon. As if for convenience she asks whether a banker's note would do for part of the stakes, if Lucrezia wins. Lucrezia sees through it: \"Coin, my dear, or I shall wonder aloud what became of the Zanardi emeralds.\" She mentions that her mask is out of the house being fitted with a new button; she bit the old one through. Isabella leaves at twenty past three and does not go back. Until the guests come she is at Ca' Zanardi among thirty servants and tradesmen.",
+        "Orsola calls at Ca' Balbi; Tonio lets her in and she is received in the downstairs salon. As if for convenience she asks whether a banker's note would do for part of the stakes, if Lucrezia wins. Lucrezia sees through it: \"Coin, my dear, or I shall wonder aloud what became of the Zanardi emeralds.\" She mentions that her mask is out of the house being fitted with a new button; she bit the old one through. Orsola leaves at twenty past three and does not go back. Until the guests come she is at Ca' Zanardi among thirty servants and tradesmen.",
       witnesses: ['s_003'],
     },
     {
@@ -867,7 +867,7 @@ He does not know where the Senator was between six and half past eight, what is 
     },
     {
       id: 's_003',
-      name: 'Contessa Isabella Zanardi',
+      name: 'Contessa Orsola Zanardi',
       role: 'The Stakeholder',
       description:
         'Thirty-eight, the hostess, wife of the Count, who held the stakes and the wager paper. Tall, handsome and proud; crisp and procedural, and stands rather than sits. A collar of large square green stones at her throat.',
@@ -1108,7 +1108,7 @@ CHAIN OF PROOF
 8. Why: Zanetta's "French gold", "San Barnaba"; Girolamo's account of Monday; his own admission of the suppers.
 
 ELIMINATION
-Isabella: at Ca' Balbi only at three, with the mask out of the house; never touched it at the ball until 12:05, after she fell.
+Orsola: at Ca' Balbi only at three, with the mask out of the house; never touched it at the ball until 12:05, after she fell.
 Marcantonio: the mask was in her teeth or hand all the while he was there; locked away after; he kissed it.
 Girolamo: left at 5:30 before the clean practice; returned when the case was in her lap; no key.
 Zanetta: no key to the room or the closet; never alone with it after 5:55; named the brandy smell herself.

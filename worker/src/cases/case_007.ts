@@ -337,7 +337,7 @@ The official cause of death is suffocation—the car's climate control system su
         { targetId: 's_001', type: 'Stranger', description: 'Knows him only by name, as Nebula\'s lead engineer. Has never spoken to him.' },
         { targetId: 's_002', type: 'Enemy', description: 'Believes Nebula is hiding secret data deals behind vague talk of "government partnerships", and blames Elena as the polished public face who stonewalls her questions.' },
         { targetId: 's_004', type: 'Stranger', description: 'Never met him. Knows him only by reputation, as Miles\'s playboy brother.' },
-        { targetId: 's_005', type: 'Informant', description: 'Kenji sells her tips, and he\'s notorious for dozing off on night shifts. There is more to their dealings that she keeps private: before saying anything further about him, she consults memory.' }
+        { targetId: 's_005', type: 'Informant', description: 'Kenji, the night guard, sells her tips. There is more to their dealings that she keeps private: before saying anything further about him, she consults memory.' }
       ]
     },
     {
@@ -407,7 +407,7 @@ The official cause of death is suffocation—the car's climate control system su
         { targetId: 'victim', type: 'Boss', description: 'The CEO. Fired Kenji yesterday, effective tomorrow. Kenji figures he owes the company nothing now.' },
         { targetId: 's_001', type: 'Staff', description: 'The lead engineer who\'s always in late with a Red Bull. They nod to each other.' },
         { targetId: 's_002', type: 'Boss', description: 'The ice-cold co-founder. Never says hello to the guards.' },
-        { targetId: 's_003', type: 'Informant', description: 'Sells tips to Sarah.' },
+        { targetId: 's_003', type: 'Client', description: 'Kenji sells her tips.' },
         { targetId: 's_004', type: 'Boss\'s brother', description: 'The CEO\'s brother. Kenji knows him by sight, nothing more.' }
       ]
     }

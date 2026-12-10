@@ -273,7 +273,7 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
         { targetId: 's_002', type: 'Patron', description: 'The wealthy patron of the house and one of Carlotta\'s personal guests. Elise knows him by sight.' },
         { targetId: 's_003', type: 'Costume designer', description: 'The costume designer; stern but kind to her, always slipping her spare silk scraps. There is more between them that she keeps private: before saying anything further about her, she consults memory.' },
         { targetId: 's_004', type: 'Stage manager', description: 'The stage manager; loud and harried, always shouting cues.' },
-        { targetId: 's_005', type: 'Protégé', description: 'The Director promised her a chance "one day".' }
+        { targetId: 's_005', type: 'Director', description: 'The Director promised her a chance "one day".' }
       ]
     },
     {
@@ -309,7 +309,7 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
         { targetId: 's_001', type: 'Acquaintance', description: 'Carlotta\'s understudy; a quiet girl he has seen about her dressing room.' },
         { targetId: 's_003', type: 'Stranger', description: 'Has never dealt with her; knows her only as the costume designer.' },
         { targetId: 's_004', type: 'Stranger', description: 'Has never dealt with him; knows him only as the stage manager.' },
-        { targetId: 's_005', type: 'Investor', description: 'Once funded the opera house generously, but lately has delayed payments.' }
+        { targetId: 's_005', type: 'Director', description: 'The Baron has funded Andre\'s opera house generously for years, but lately he has been slow to pay.' }
       ]
     },
     {
@@ -382,7 +382,7 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
         { targetId: 's_001', type: 'Colleague', description: 'The understudy, Carlotta\'s errand girl. He heard her shouting match with Carlotta tonight.' },
         { targetId: 's_002', type: 'Stranger', description: 'Knows him only as the patron who funds the house; has never dealt with him.' },
         { targetId: 's_003', type: 'Colleague', description: 'The costume designer; overworked. He saw Carlotta tear into her over a hemline tonight.' },
-        { targetId: 's_005', type: 'Employee', description: 'Terrified of the Director.' }
+        { targetId: 's_005', type: 'Employer', description: 'Jean-Claude is terrified of him.' }
       ]
     },
     {
@@ -415,7 +415,7 @@ The backstage area is a snake pit of jealousy and ambition. Everyone envied Carl
       relationships: [
         { targetId: 'victim', type: 'Star', description: 'His most expensive star. She demanded triple her salary and tore up the world-tour contract he arranged. He resented the cost and the insults.' },
         { targetId: 's_001', type: 'Understudy', description: 'Carlotta\'s understudy and his messenger to the diva; he has promised her a chance "one day".' },
-        { targetId: 's_002', type: 'Sycophant', description: 'Sucks up to the Baron for funding, yet keeps pressing him for more money despite sold-out performances.' },
+        { targetId: 's_002', type: 'Patron', description: 'Andre flatters the Baron for funding, yet keeps pressing him for more money despite sold-out performances.' },
         { targetId: 's_003', type: 'Employee', description: 'His costume designer; forever grumbling about the fabric budget.' },
         { targetId: 's_004', type: 'Employee', description: 'His stage manager; harried and jumpy around him.' }
       ]

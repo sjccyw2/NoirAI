@@ -285,14 +285,15 @@ export const CASE_012: Scenario = {
         gives: "He never got through the gate, and the camera footage and the cigarette end in the hutong bear him out. Pressed on the transfers and red envelopes in his records, he leads the detective to Manager Wang.",
         tell: "Careless and forgetful, always mislaying things, and quick to lose his temper.",
       },
-      playbook: `林伟 has promised 王总 to sell him the courtyard as soon as he inherits. He hides this unless confronted with 王总's words or the transfer records.`,
+      playbook: `林伟 has promised 王总 to sell him the courtyard as soon as he inherits. He hides this unless confronted with 王总's words or the transfer records.
+王总 has been taking him out drinking and giving him presents, hinting that they should later "一起好好谈谈拆迁补偿". Until the transfers or red envelopes are put to him, 林伟 speaks of 王总 only as a drinking friend and does not mention the presents, the money or the compensation.`,
       relationships: [
         { targetId: 'victim', type: '父亲', description: '我爸，有名的书法家。他偏心徒弟云峰，从来看不上我这个亲儿子。' },
         { targetId: 's_002', type: '嫉妒', description: '父亲更喜欢徒弟云峰，而不是亲生儿子。' },
         {
           targetId: 's_003',
           type: '纠缠',
-          description: '王总最近总请他出去喝酒、送礼物，暗示之後可以“一起好好谈谈拆迁补偿”。'
+          description: '王总最近老约他出去喝酒，算是酒肉朋友。(There is more to their dealings that he keeps private: before saying anything further about him, he consults memory.)'
         },
         { targetId: 's_004', type: '管家', description: '家里的老管家，把云峰当亲儿子疼。' },
         { targetId: 's_005', type: '父亲的熟人', description: '听说是搞鉴定的专家，跟我爸有来往。我跟他不熟。' }
