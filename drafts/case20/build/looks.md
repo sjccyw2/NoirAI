@@ -251,7 +251,15 @@ canvas, the frame and the winch picked out; the far door dim but visible. Cool, 
 **Nothing else:** no people, no hand lamp left lying, no second rope, no tools, no props, no ladder,
 no steps, no trap, no wire into the floor, no writing.
 
-## The photographic look
+## The look
+
+The owner's decision of 10 December 2026: Case 20 leaves photography for a style of its own, Conan included. Every picture of the case is in this look; the text below is `shared.style` in the cast and comic files and stands in the scene files' panorama prompts and `closeups.common`:
+
+> Look and finish: a British lithographed poster of the 1930s painted in flat gouache: bold simplified shapes, crisp edges, no outlines, a limited palette of crimson, old gold, soot black, cream, a pale limelight green and one dull rust brown, large flat areas of colour with a little lithographic grain; faces are individual and modelled in two or three flat tones, hands simple and correct. Light is shown as flat shapes of paler colour, never as photographic glow. Not a photograph, not a 3D render, not a cartoon, and with no lettering, no title, no border and no signature.
+
+Each picture is redrawn from its photographic master in `Case20/photo/` (the same relative name, JPEG), so composition, faces and objects stay where the audit passed them. The risk of the style is that small evidence vanishes into flat shapes: the brown smudge on the bar, the hole and the brown smear on the cloth, the painted mark, the pawl and the sash cord must each stay plainly visible in the room and in its close-up; the brown marks use the dull rust brown of the palette, never crimson.
+
+## The photographic look (the masters in `Case20/photo/`)
 
 Photoreal full colour, like a still from a present-day prestige period drama shot with a fine modern
 digital cinema camera in a real old English theatre: real skin and pores, real wool, drill, chiffon,

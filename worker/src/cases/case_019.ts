@@ -141,8 +141,8 @@ export const CASE_019: Scenario = {
       },
       {
         clue: 8,
-        yaw: 98,
-        pitch: 35,
+        yaw: 95,
+        pitch: 39,
         label: '帘杆和绳子',
         line: '帘杆钉在门口上方，头儿，绳子是士子自带的麻绳。靠帘边那颗挂绳的钉子空了。床板和被子上有两处湿泥膝印。',
         photo: 'scene/clue-9.png',
