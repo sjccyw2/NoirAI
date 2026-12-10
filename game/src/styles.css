@@ -1640,7 +1640,9 @@ main {
    wide screen, and more of it on a narrow one. A blurred copy of the same picture fills what is left. */
 .room-portrait {
   --ar: 1.5; /* width / height, set from the picture once it loads */
-  --cover: max(100vw, 100dvh * var(--ar));
+  /* A taller copy with room painted above the head (--lift, as a fraction of the original's height) is sized as the
+     original would be, so the face keeps its size and the new room shows above it. */
+  --cover: max(100vw, 100dvh * var(--ar) * (1 + var(--lift, 0)));
   --contain: min(100vw, 100dvh * var(--ar));
   --w: max(var(--contain), var(--cover) * 0.8);
   inset: auto;
