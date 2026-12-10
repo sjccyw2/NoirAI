@@ -289,8 +289,8 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       playbook: 'If asked about anyone entering after 03:00, Seven says it was in charging mode in the alcove and registered nothing.',
       relationships: [
         { targetId: 'victim', type: 'Owner', description: 'Renzo Viper, whom it serves in the penthouse. Seven describes him precisely, politely, and without visible emotion.' },
-        { targetId: 's_005', type: 'Observer', description: 'Calculates probability of Jax accepting bribes is 98%.' },
-        { targetId: 's_001', type: 'Observed', description: 'Has seen her before and registers her with unusual attention. It does not discuss why.' },
+        { targetId: 's_005', type: 'Bodyguard', description: 'Calculates probability of Jax accepting bribes is 98%.' },
+        { targetId: 's_001', type: 'Familiar face', description: 'Has seen her before and registers her with unusual attention. It does not discuss why.' },
         { targetId: 's_003', type: 'Owner\'s superior', description: 'Director Sato of the Tanaka Corporation, who oversees Project Soul and calls Renzo about the schedule.' },
         { targetId: 's_004', type: 'Owner\'s colleague', description: 'Dr. Core works on Project Soul. She maintains that Renzo took the credit for her designs.' }
       ]

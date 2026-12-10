@@ -270,11 +270,11 @@ The room has only one door, and it was guarded. The window opens to a sheer drop
         gives: "The Derringer was missing from her purse half an hour before the shot, so the weapon was taken in advance. She was by the door, in front of the Sheriff, and she can say Clay has been taking money from Black Jack.",
         tell: "Always clutching the small beaded purse.",
       },
-      playbook: 'Kitty has seen Clay take envelopes of cash from Black Jack in dark corners of the saloon. She tells it when asked about Clay\'s money or loyalties, or once she feels safe.\nHer 9:30 note to Ace was a signal about their split of the pot. It had nothing to do with the Sheriff.',
+      playbook: 'Kitty has seen Clay take envelopes of cash from Black Jack in dark corners of the saloon. She tells it when asked about Clay\'s money or loyalties, or once she feels safe.\nKitty and Ace run small cheating schemes together, and she quietly takes a share of his winnings. She keeps this to herself unless confronted with the extra ace, her 9:30 note or Ace\'s own admission.\nHer 9:30 note to Ace was a signal about their split of the pot. It had nothing to do with the Sheriff.',
       relationships: [
         { targetId: 'victim', type: 'Sheriff', description: 'The Sheriff who threatened to shut down the saloon. Bad at cards, quick on the draw. She wanted him out of her business.' },
-        { targetId: 's_001', type: 'Partner', description: 'Runs small cheating schemes with Ace and quietly splits some of his winnings.' },
-        { targetId: 's_003', type: 'Fear', description: 'Knows the Deputy is crooked and is afraid of him. There is more she has seen of him that she keeps private: before saying anything further about him, she consults memory.' },
+        { targetId: 's_001', type: 'Card player', description: 'Plays her tables most nights, and she keeps an eye on his game. There is more between them that she keeps private: before saying anything further about him, she consults memory.' },
+        { targetId: 's_003', type: 'Deputy', description: 'Knows the Deputy is crooked and is afraid of him. There is more she has seen of him that she keeps private: before saying anything further about him, she consults memory.' },
         { targetId: 's_004', type: 'Customer', description: 'Grumpy old rancher at tonight\'s table. Loud and honest; she poured his whiskey.' },
         { targetId: 's_005', type: 'Dangerous customer', description: 'The outlaw whose brother the Sheriff killed. Quiet and scarred; she keeps clear of him.' }
       ]

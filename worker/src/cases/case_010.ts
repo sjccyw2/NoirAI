@@ -441,7 +441,7 @@ He never claims Hiro or anyone else touched the utensils. He had laid everything
 The land deed Tanaka hid was the land his blackmail demanded; he does not know it has been taken.`,
       relationships: [
         {targetId: 'victim', type: 'Daimyo', description: 'The lord whose audience he waited for at the gate all day. His death is an inconvenience, and someone else\'s clumsiness.'},
-        {targetId: 's_001', type: 'Enemy', description: 'Mocks Kenjiro as the Shogun\'s dog, yet fears his loyalty.'},
+        {targetId: 's_001', type: 'Enemy', description: 'Mocks Kenjiro as "the Shogun\'s dog", and is wary of him.'},
         {targetId: 's_002', type: 'Stranger', description: 'Knows her only as the geisha brought to perform for Lord Tanaka.'},
         {targetId: 's_003', type: 'Stranger', description: 'Knows him only as Lord Tanaka\'s old tea master.'},
         {targetId: 's_004', type: 'Stranger', description: 'Knows him only by reputation, as Tanaka\'s disowned, wastrel son.'},
