@@ -31,10 +31,10 @@
       ]
     },
     "agnes": {
-      "out": "Case20/AgnesVane.png",
+      "out": "Case20/AgnesAshby.png",
       "prompt": "Redraw the first reference picture exactly: the same composition, the same people with the same faces, hair and dress, the same objects in the same places, nothing added and nothing left out, in this look and finish: {style} {portrait} The subject: an Englishwoman of fifty-two, the business manager of her husband's touring magic company; sharp, tired, exact about money. Upright and spare. A thin, sharp-featured face, high cheekbones, a long straight nose, shrewd tired grey eyes with fine lines round them, thin firm lips, a strong chin; a little face powder, no rouge. Her hair is dark going iron-grey, set in close neat waves and pinned in a low knot at the nape. Bareheaded: no hat, no veil. She wears a plain dark navy wool day dress of 1934, long-sleeved, with a small white collar and a small cameo brooch at the throat. No coat, no gloves. Her expression is composed and guarded, a woman who will not cry in front of a policeman.",
       "refs": [
-        "Case20/photo/AgnesVane.jpg"
+        "Case20/photo/AgnesAshby.jpg"
       ]
     },
     "dacre": {
