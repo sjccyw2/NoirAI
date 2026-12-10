@@ -138,5 +138,25 @@
   "s_003": "86a3e3485b96",
   "s_004": "6e31361c64fa",
   "s_005": "cee9cd18ad47"
+ },
+ "case_020": {
+  "facts": "5e8cb153f6e8",
+  "timeline": "fe0229a3dd13",
+  "ending": "99ed049ea526",
+  "s_001": "d1c1be7e55a8",
+  "s_002": "f063c2cc23e2",
+  "s_003": "effd8a87be06",
+  "s_004": "9e1d2f7f743c",
+  "s_005": "ab05345a190b"
+ },
+ "case_023": {
+  "facts": "be55a0475226",
+  "timeline": "1861666696da",
+  "ending": "6aab49132cb0",
+  "s_001": "12caaef0c5f4",
+  "s_002": "bfe52e9b0bee",
+  "s_003": "e9f7b135de2c",
+  "s_004": "3aaec71d1462",
+  "s_005": "b33c66b4d195"
  }
 }

@@ -263,9 +263,7 @@ Five are held: Gideon Pryce, the partner; Joe Marsh, the stage hand; Nell Haddon
         "The others are cleared. Nell lay in the light with her hands folded and his back to her (exhibit 8). Agnes was in A1, in front of the house. Dacre stood beside Billy Ashworth until the tabs (exhibit 9). Joe's hands were on a live handle at bar 28, and from the chord the Professor had fallen forward, out of his reach.",
       ],
     },
-    continuity: [
-      "What the hole shows. Pryce's own timeline says that through it he sees the board meet the couch 'from her waist to her knees'; Nell's timeline says he looks 'down along her to her waist', and she says the same in her playbook. Second reader's verdict: not a contradiction in the case. The view from the hole is Pryce's knowledge ('which only Pryce knows'; the backbone's ground rules: waist to knees, past the kneeling hip); Nell has never looked through it and lies with her eyes shut, so 'to her waist' is her own understanding, and nothing in the proof or any trigger turns on it. Her timeline states it flatly rather than as what she has been told; the lead may choose to mark it so.",
-    ],
+    continuity: [],
   },
   globalTimeline: [
     // ---- What everyone knows ----
