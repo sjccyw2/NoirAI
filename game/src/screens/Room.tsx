@@ -33,6 +33,8 @@ export function Room({ caseId, characterId, mode }: Props) {
   const name = isPartner ? PARTNER_NAME : suspect!.name;
   const role = isPartner ? PARTNER_ROLE : suspect!.role;
   const backdrop = asset(isPartner ? partnerPortrait(caseId) : suspect!.portrait);
+  // The portrait's own shape, so it can be framed whole rather than cropped to the screen.
+  const [aspect, setAspect] = useState(1.5);
 
   const replace = useStore((s) => s.replace);
   const up = useStore((s) => s.up);
@@ -286,7 +288,14 @@ export function Room({ caseId, characterId, mode }: Props) {
 
   return (
     <main className="room" ref={stage}>
-      <img className="room-backdrop" src={backdrop} alt="" />
+      <img className="room-backdrop room-backdrop-fill" src={backdrop} alt="" />
+      <img
+        className="room-backdrop room-portrait"
+        src={backdrop}
+        alt=""
+        style={{ '--ar': aspect } as React.CSSProperties}
+        onLoad={(e) => e.currentTarget.naturalHeight && setAspect(e.currentTarget.naturalWidth / e.currentTarget.naturalHeight)}
+      />
       <div className="room-shade" />
 
       <header className="room-head">
