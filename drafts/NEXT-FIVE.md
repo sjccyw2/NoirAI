@@ -79,6 +79,13 @@ poster, a print of the period. A photograph is allowed and is sometimes best, bu
 and no more than two cases in a batch of five. Say why the style suits the place and year, show
 me one sample portrait in it, and I decide.
 
+**Names.** No person in a new case, on stage or off, takes a name from an earlier case or from
+another new case: not the full name, and not the surname or the first name of a suspect or a
+victim elsewhere. Check the backbone's cast against every earlier case before the perspectives are
+written, and run `game/scripts/names.ts` on the built case file; the same full name twice is an
+error. (Case 20's victim was first named after Case 1's killer, and nobody caught it until the
+case was built.)
+
 **3. The perspectives.** With the backbone settled, give one Opus subagent to each of the five
 suspects and one to the victim. Each is given the timeline and only its own person's vantage
 point, so that no one's knowledge leaks into another's. Each writes what that person privately

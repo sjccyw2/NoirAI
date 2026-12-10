@@ -458,6 +458,7 @@ Each truthPayload carries the whole of the suspect's "Once open, in that same an
   - **The partner's question**, once Joe has said he cannot see her: "Then who saw her touch the couch?"
   - **Title:** *The Last Bar*. **Difficulty:** Hard.
   - **Go-ahead to build.**
+- **Decision of 10 December 2026:** the victim is renamed **Professor Tobias Ashby** and his wife **Agnes Ashby** in the case file, the art recipes and the picture files, because "Silas Vane" is the killer of Case 1. This backbone, the perspectives, the tests and the build records were written before the change and still say Silas Vane and Agnes Vane; read those names as Ashby. Four more names in this case changed the same day (Joe Marsh, Leon Dacre, Harold Hargreaves, Tom Coates); the full list for every case is in `drafts/RENAMES.md`.
 
 ## Rulings before the perspectives (lead author)
 

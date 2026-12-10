@@ -131,11 +131,11 @@
  },
  "case_014": {
   "facts": "faf1355dd2b4",
-  "timeline": "cc222359c37e",
-  "ending": "dd9fa0379ea9",
+  "timeline": "93f25c859a47",
+  "ending": "22603a0ba20a",
   "s_001": "0daaca9d4fdd",
   "s_002": "1a4dd22c9c61",
-  "s_003": "6e1409be1e16",
+  "s_003": "639ed8aa2e8a",
   "s_004": "8d9cb77950a5",
   "s_005": "fa7bc879ef7d"
  },
@@ -160,8 +160,8 @@
   "s_005": "ebc36b850d70"
  },
  "case_017": {
-  "facts": "399e555bb1d7",
-  "timeline": "4933e008fb9b",
+  "facts": "579b492f8123",
+  "timeline": "db0538a0c6ec",
   "ending": "00a54b5ccfda",
   "s_001": "251427fdb90b",
   "s_002": "8e9a35eeb83b",
@@ -170,11 +170,11 @@
   "s_005": "a9252020dd61"
  },
  "case_018": {
-  "facts": "c63c83b44eb1",
-  "timeline": "554f42d45f68",
+  "facts": "7df5fcb2409c",
+  "timeline": "4b1fa81f594d",
   "ending": "2579cc5358f8",
   "s_001": "4e19128fe7e5",
-  "s_002": "8c4fed07ec4f",
+  "s_002": "a067d5b0ed98",
   "s_003": "39e76ffe8ef6",
   "s_004": "55632293a46b",
   "s_005": "02c2d55f5f86"
@@ -190,18 +190,18 @@
   "s_005": "cee9cd18ad47"
  },
  "case_020": {
-  "facts": "5e8cb153f6e8",
-  "timeline": "fe0229a3dd13",
-  "ending": "99ed049ea526",
-  "s_001": "d1c1be7e55a8",
-  "s_002": "f063c2cc23e2",
-  "s_003": "effd8a87be06",
-  "s_004": "9e1d2f7f743c",
-  "s_005": "ab05345a190b"
+  "facts": "b92fb1740c95",
+  "timeline": "d43effb6d5fc",
+  "ending": "f0aa20647f50",
+  "s_001": "214b46fe2d5c",
+  "s_002": "81ec782efd82",
+  "s_003": "9911c931c781",
+  "s_004": "83c98e2c8cb0",
+  "s_005": "b4a001448077"
  },
  "case_021": {
-  "facts": "fa805a53d567",
-  "timeline": "32ecb02a9794",
+  "facts": "a98a6109393c",
+  "timeline": "1b1aaa63947d",
   "ending": "aec3716b098c",
   "s_001": "b209d4b2a4b6",
   "s_002": "2ec301257602",
@@ -210,8 +210,8 @@
   "s_005": "3d40baf8b5f2"
  },
  "case_022": {
-  "facts": "06ca59356ec0",
-  "timeline": "cf3f6cb64bf8",
+  "facts": "d8f6424a8f06",
+  "timeline": "82f4ac230f50",
   "ending": "200c7a4a2414",
   "s_001": "d74b16de8972",
   "s_002": "78fbbc95190c",
@@ -220,13 +220,13 @@
   "s_005": "4647fcc96164"
  },
  "case_023": {
-  "facts": "be55a0475226",
-  "timeline": "1861666696da",
+  "facts": "4cb39a7b4faa",
+  "timeline": "ac722f424395",
   "ending": "6aab49132cb0",
   "s_001": "12caaef0c5f4",
-  "s_002": "bfe52e9b0bee",
+  "s_002": "a0d97823b722",
   "s_003": "e9f7b135de2c",
   "s_004": "3aaec71d1462",
-  "s_005": "b33c66b4d195"
+  "s_005": "6feb2e1eff46"
  }
 }
