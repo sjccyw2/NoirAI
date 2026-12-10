@@ -755,8 +755,8 @@ She does not know: that a button was torn off or a chip of lens lies beside it; 
           { time: "About 21:12 to 21:16", what: "In to Doris; puts her aids in; does not ask why she has been crying. Answers for her, 'She's tired, nurse.'" },
           { time: "22:40", what: "Holds Doris while Bev tells her; stays the night. After midnight tells the police she read and sat with Doris." },
         ],
-        gives: "Her secret, opened by Doris's 'The Public Guardian!' with Room 12's signed-for letter: the notice, the complaint, the referral, and the reply, which she takes from her handbag. Then only staged retreats on the killing: Doris was last, as she never denied; she heard only Gerald shouting; she found him dead after Bill's noise and closed his eyes; she showed him the letter and he was alive when she left. What catches her is the gap that is not there: Doris heard the laugh, the shout and the crash with nothing between, the button lies under the radiator, the lapels were pulled, and nobody else could reach the landing before the trolley.",
-        tell: "'Who says?' to anything not sourced; 'The trolley's my clock'; short with Bill's confession; no 'pipe down' last night; she never asks how he lay or whether anyone tried to bring him round; she folds her hands before each retreat.",
+        gives: "Her secret, opened by Doris's 'The Public Guardian!' with Room 12's signed-for letter: the complaint and the reply, which she takes from her handbag. On the killing only staged retreats: she found him dead after Bill's noise; he was alive when she left him. What catches her is the gap that is not there: Doris heard the laugh, the shout and the crash with nothing between, the button lies under the radiator, and nobody else could reach the landing before the trolley.",
+        tell: "'Who says?' to anything not sourced; 'The trolley's my clock'; no 'pipe down' last night; she never asks how he lay.",
       },
       relationships: [
         { targetId: 's_001', type: 'Oldest friend', description: 'Student nurses together in 1962. The person she loves best in the world; everything she has done and not said is for Doris.' },
