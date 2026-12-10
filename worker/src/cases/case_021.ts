@@ -146,7 +146,7 @@ A shout is no crime, and the sergeant would close it as an accident. But the age
       extras: [
         { name: 'The armchair', detail: 'A wingback armchair facing the corridor through the propped door; the stair door is about four metres off.' },
         { name: 'A clock', detail: 'There is no clock in this room.' },
-        { name: 'The table and the lamp', detail: "A low table with the sergeant's papers spread on it; a standard lamp by the armchair, off." },
+        { name: 'The table and the lamp', detail: "A low table with the sergeant's papers spread on it; a standard lamp by the armchair." },
         { name: 'The window and the shelves', detail: 'A sash window over the roofs to the sea; bookshelves, a second armchair. Nothing that helps.' },
         { name: "Mrs Penrose's door", detail: "Room 15, beside the stair door, ajar a hand's width, as always. Mrs Penrose is in there; we don't go in." },
         { name: 'The order of the round', detail: "Nothing here gives the order of the round, boss: the chart lists rooms, not the round. That's for the people." },
