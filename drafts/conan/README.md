@@ -1,8 +1,10 @@
 # The arc across the cases: three candidate backbones
 
-Why do Conan and the boss turn up in a different century each time, and who is he? Three answers, each complete without the others, for the owner to choose between. Drafts of 10 December 2026. Nothing is decided and nothing is built.
+Why do Conan and the boss turn up in a different century each time, and who is he? Six answers for the owner to choose between: three separate ideas (1 to 3), then three more built on the first (4 to 6). Drafts of 10 December 2026. Nothing is decided and nothing is built.
 
 **Every file in this folder gives its answer away.**
+
+## The first three
 
 | | 1. The Wrong Name | 2. The Shelf | 3. The Desk |
 |---|---|---|---|
@@ -23,6 +25,33 @@ Why do Conan and the boss turn up in a different century each time, and who is h
 | Main risk | Leaves the first question unanswered | "Nobody really died" | The frame is fantastical |
 
 `combined-first-draft.md` is the earlier draft. It joins 1 and 2 with his mother alive and writing the cases herself.
+
+## Three more, built on the Wrong Name
+
+*Owner, 10 December 2026: the first is the favourite so far, but it is not there yet.* Its gaps, as its own file lists them: it does not explain the centuries; it makes him a time traveller with no machinery; it is the darkest. Each of these keeps the wrong name, the man in prison and the last case, and closes those gaps a different way.
+
+| | 4. The Narrator | 5. The Suspended Coffee | 6. The Broadcast |
+|---|---|---|---|
+| File | `4-narrator.md` | `5-suspended-coffee.md` | `6-broadcast.md` |
+| In a sentence | The man he named was his own partner, who writes the cases from prison and is the voice that opens every one | His mother pays for a coffee in Naples every morning, the wrongly named dead carry it, and drinking it is how they get there | *Five Liars* is a live mystery programme; he is a real detective hiding in a game, and the man he named is its most faithful listener |
+| The cases are | Stories, written by the wronged man | Real | A programme, played by a company of actors |
+| How the centuries are bridged | One author with seven years and a prison library | Two real Neapolitan customs | A new setting every week |
+| Magic | None | A little, and all of it Neapolitan | None |
+| The line it hangs on | The narrator's first sentence in every case | "The usual way, boss! Coffee?" | The title, with six at the microphones |
+| "Is that your accusation, boss?" | His friend's last words to him | The question nobody asked him | The rule he wrote into the format |
+| Already in the game, and now a clue | Every cold-open recording; the comic outfits | The cup in his hand; the offer of a coffee | The actor and director; the reused voices; the grade |
+| The man he named | A character with a voice, heard since Case 1 | In prison, silent | Heard only in his letters |
+| The last case | The player questions the narrator | He drinks the cold cup | Live from the courtyard, with no envelope |
+| Tone | Dry, a quarrel between friends | Warm, a little uncanny | The lightest |
+| Main risk | Nobody really died in the numbered cases | It is a ghost story, lightly | The cases shrink to entertainment |
+
+### A turn that can be laid over 1 or 4: The Visitor
+
+Not written up as a backbone, because it is a single turn and it breaks shared rule 6.
+
+**The boss is the man he named.** The desk is a prison visiting room. Conan comes every week with a coffee and a mystery, wearing a visitor's pass with nothing written on it, and has done for seven years. "He turns up on every case the boss works" is the visits. "Boss" is literal: the player was his inspector. The last case is the player's own.
+
+It gives the player the highest stake of any version and answers "why me?" completely. It costs the rule that the boss has no past, and some players will not want to be told who they are.
 
 ## What the three share
 
@@ -72,8 +101,12 @@ Parts that cannot: the three disagree on whether the cases are real, whether his
 
 ## The author's view
 
-For feeling, 2. Its turn costs one word the game already uses in every case, and it needs no magic.
-For fit to the game as a game, 3. It explains the most of what is on screen.
-For stakes, 1. It is the only one with someone to save.
+Among the first three: for feeling, 2; for fit to the game as a game, 3; for stakes, 1.
 
-If one had to be built as it stands: 2. Its weakness, low stakes, is the easiest of the three weaknesses to live with in a game of hand-made puzzles, and its last case is the one a player is least likely to see coming.
+Among the three built on 1:
+
+- **5 is the truest to 1.** The cases stay real and every piece of the first backbone survives. Its mechanism is something the game already shows in every case, and his dodge turns out to be the answer.
+- **4 has the best single turn.** The player has been listening to the wronged man since the first minute of Case 1, and no recording has to change.
+- **6 fits the workings best** and is the lightest, at the cost of making the cases a show.
+
+If one had to be built as it stands: 5 if the cases must be real, 4 if they need not be.
