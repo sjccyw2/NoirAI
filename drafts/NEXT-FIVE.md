@@ -116,8 +116,9 @@ the design intends and does not hand over the trick. Where he would, give the ca
 question (`partnerQuestion`), as Cases 15, 17 and 18 have.
 
 **6. The study and the publishing.** Write the case's character study for the wiki (the `study`
-fields; Cases 14–18 are the models), stamp it, run every check and test the brief names, rebuild
-`play/` and the wiki, and commit.
+fields; Cases 14–18 are the models), have a second reader check it against the case, stamp it, run
+every check and test the brief names, rebuild `play/` and the wiki, and commit. The briefs are
+`drafts/proposals/briefs/stage6-study-brief.md` and `stage6b-study-review-brief.md`.
 
 ## The five settings
 
