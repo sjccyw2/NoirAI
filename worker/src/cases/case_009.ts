@@ -202,7 +202,7 @@ Thorne had just discovered something deep in the ice core samples—something th
       { meaning: "The door was opened by hand from inside, by someone who then took the time to wipe the lever. This was not an accident and not Thorne's own doing.", points: ["s_002"] },
       { meaning: "Thorne's own words. He meant to destroy the samples, which gives a motive only to someone who wanted them kept.", points: [] },
       { meaning: "Dr. Li's line to the organisation she is preserving the virus for. It is easy to mistake for the cook's radio, but his is in the kitchen.", points: ["s_002"] },
-      { meaning: "Sarah's smuggled minerals, the same dust that is on her boots. It puts her at the hangar, away from Airlock 4.", points: ["s_001"] },
+      { meaning: "Nora's smuggled minerals, the same dust that is on her boots. It puts her at the hangar, away from Airlock 4.", points: ["s_001"] },
       { meaning: "Commander Rex's medication. It leads to his PTSD and the blackout behind his 'foggy' memory.", points: ["s_003"] },
       { meaning: "Unit 4 was not asleep. It recorded the airlock being cycled and is holding the file back under its confidentiality protocol.", points: ["s_005"] },
     ],
@@ -214,7 +214,7 @@ Thorne had just discovered something deep in the ice core samples—something th
         "By her own admission she argued with him at 03:00 AM and followed him towards the airlock.",
         "Boris saw her coming back from the airlock corridor at about 04:15 AM, pale.",
         "Unit 4's sensors woke at 04:00 AM. It will not name the person at the airlock, but it confirms it was not the Commander.",
-        "Sarah was in the hangar on the far side of the station loading minerals, and Boris was at his radio.",
+        "Nora was in the hangar on the far side of the station loading minerals, and Boris was at his radio.",
       ],
     },
     continuity: [
@@ -234,7 +234,7 @@ Thorne had just discovered something deep in the ice core samples—something th
   suspects: [
     {
       id: 's_001',
-      name: 'Sarah O\'Neil',
+      name: 'Nora O\'Neil',
       role: 'The Pilot',
       description: 'Flight suit, aviators, gum chewer, boots dusted with faint glittering mineral dust.',
       personality: 'Cool, detached, wants to go home; always joking that the only thing worth staying for in this frozen hell is the "shiny rocks" in the cargo bay.',
@@ -244,7 +244,7 @@ Thorne had just discovered something deep in the ice core samples—something th
       truthPayload: 'I\'m smuggling diamonds. Geological samples. I was loading them in the chopper at 04:00. I wasn\'t near the airlock.',
       isKiller: false,
       portraitUrl: "https://sjccyw.github.io/Mystery-Game/Case9/SarahO'Neil.png",
-      postGameReveal: 'Sarah is innocent. She was loading her smuggled rocks into the chopper.',
+      postGameReveal: 'Nora is innocent. She was loading her smuggled rocks into the chopper.',
       secretKeywords: ['smuggle', 'rocks', 'minerals', 'gold', 'diamonds', 'shiny', 'dust'],
       study: {
         perspective: "The station is a frozen posting she wants to leave, and the only thing worth staying for is the 'shiny rocks' in the cargo bay. Thorne was the signature standing between her and the flight home; Li's hints about 'special cargo' are a risk to her licence she wants no part of.",
@@ -292,7 +292,7 @@ Thorne had just discovered something deep in the ice core samples—something th
         gives: "Admitting the plan gives the motive, the owner of the comms device and the hand behind the override, and she concedes she argued with Thorne and followed him. What catches her is the airlock: Boris saw her coming back from it, Unit 4's sensors woke at 04:00 and it will say only that the person there was not the Commander, and the pilot and the cook were both elsewhere.",
         tell: "Fanatical the moment the virus is mentioned; her hands shake.",
       },
-      relationships: [{targetId: 's_001', type: 'Planned Accomplice', description: 'Needs Sarah to fly the sample out and assumes she can be pressured into helping.'}]
+      relationships: [{targetId: 's_001', type: 'Planned Accomplice', description: 'Needs Nora to fly the sample out and assumes she can be pressured into helping.'}]
     },
     {
       id: 's_003',
@@ -350,7 +350,7 @@ Thorne had just discovered something deep in the ice core samples—something th
         gives: "The only sighting of anyone near the scene: Dr. Li, coming from the airlock corridor a quarter of an hour after the door was cycled. His own radio is in the kitchen, so the device in the vents is not his.",
         tell: "Always up to date on 'news from the Motherland' while official channels are down; smells of ozone and solder.",
       },
-      relationships: [{targetId: 's_001', type: 'Drinking Buddy', description: 'Best friends with Sarah; shares contraband vodka and mysterious "news from home" no one else seems to get.'}]
+      relationships: [{targetId: 's_001', type: 'Drinking Buddy', description: 'Best friends with Nora; shares contraband vodka and mysterious "news from home" no one else seems to get.'}]
     },
     {
       id: 's_005',
@@ -393,7 +393,7 @@ TIMELINE:
 04:00 AM - Dr. Li (s_002) confronts Thorne at Airlock.
           - MOTIVE: Fanaticism. Believes virus is key to evolution/weapon.
           - ACTION: She hits him, throws the manual lever, and pushes him out.
-04:00 AM - Sarah (s_001) is in Hangar.
+04:00 AM - Nora (s_001) is in Hangar.
           - SECRET: Loading diamonds/minerals.
 04:00 AM - Boris (s_004) is transmitting spy data.
 04:10–04:15 AM - On his way back from the radio room, Boris sees Li returning from the airlock corridor, looking shaken.
@@ -402,7 +402,7 @@ TIMELINE:
 
 LOGIC CHECK:
 - Li was the only one with a motive to *save* the virus (by killing the man destroying it).
-- Sarah was in the Hangar (opposite side).
+- Nora was in the Hangar (opposite side).
 - Rex was incapacitated.
 - Boris saw Li near the scene.
 */

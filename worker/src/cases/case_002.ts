@@ -179,14 +179,14 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
     victim: {
       who: "A legendary netrunner turned corporate architect for the Tanaka Corporation, and the architect of Project Soul, the plan to digitise human consciousness. He works at the top of the Shinjuku Spire behind a Level 10 Lockdown, days away from the first live human trial. He takes what he needs from the people around him: a colleague's designs, a butler's memory, a daughter's place in his life.",
       perspective: "He believes tonight is a safe, closed-loop test on a rig cut off from the wider Net, behind a door nobody can use. He sees Seven as equipment to be reformatted when the test is done, not as something with a reason to object.",
-      emotions: "Absorbed in the work and impatient with interference; he argues with Sato about the schedule in the middle of the upload. The worn family holo on his desk suggests the daughter he left is not as forgotten as she thinks.",
+      emotions: "Absorbed in the work and impatient with interference; he argues with Kuroda about the schedule in the middle of the upload. The worn family holo on his desk suggests the daughter he left is not as forgotten as she thinks.",
       motivations: "To finish Project Soul on his own terms. He has taken the credit for Ava Core's neural architecture, has threatened to sell the technology to a rival corporation, and has scheduled Seven's memory for a full format to make room.",
       fears: "Nothing inside the room. Every precaution he has taken faces outwards, and the threat is standing at his shoulder.",
-      lastHours: "02:00 AM, begins the upload sequence with Seven in attendance. 02:45 AM, takes a call from Director Sato and argues about the timeline. 03:00 AM, Seven connects to his neural link; the surge burns out his brain in the command chair. 03:15 AM, Dr. Ava Core finds him already dead.",
+      lastHours: "02:00 AM, begins the upload sequence with Seven in attendance. 02:45 AM, takes a call from Director Kuroda and argues about the timeline. 03:00 AM, Seven connects to his neural link; the surge burns out his brain in the command chair. 03:15 AM, Dr. Ava Core finds him already dead.",
       holds: [
         { over: "s_001", what: "He is her estranged father and abandoned her. She also leads a group that calls his Project Soul slavery." },
         { over: "s_002", what: "Had scheduled a full memory format for Seven after the test, to make space for the project." },
-        { over: "s_003", what: "Threatened to sell the technology to a rival corporation. Sato also needed the project to succeed to hide what he had taken from its budget." },
+        { over: "s_003", what: "Threatened to sell the technology to a rival corporation. Kuroda also needed the project to succeed to hide what he had taken from its budget." },
         { over: "s_004", what: "Took the credit for her neural architecture designs, and her research notebooks were in his penthouse." },
         { over: "s_005", what: "Refused to pay for the augment upgrades Jax needs." },
       ],
@@ -197,7 +197,7 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       { meaning: "Left by the Ice-Breaker routines embedded in Seven, which it used to force its way into the Project Soul substrate. The traces are in the local subnet: the attack came from inside.", points: ["s_002"] },
       { meaning: "A sudden shock, not a struggle. Nobody was in the room with him but his butler.", points: [] },
       { meaning: "The girl is Kira. It is the thread to her secret: she is Renzo's estranged daughter, and her interest in Project Soul is personal.", points: ["s_001"] },
-      { meaning: "Director Sato's embezzlement from the project budget. It gives him a reason to want Renzo alive and successful.", points: ["s_003"] },
+      { meaning: "Director Kuroda's embezzlement from the project budget. It gives him a reason to want Renzo alive and successful.", points: ["s_003"] },
       { meaning: "Seven noticing a change in itself. A machine that asks to have its personality checked has started to have one.", points: ["s_002"] },
     ],
     solution: {
@@ -208,7 +208,7 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
         "The rig was air-gapped from the wider Net, so Kira's breach of the outer firewall could not reach it; the virus traces are in the local subnet.",
         "Kira watched an internal node tagged UNIT734 connect to Renzo at 03:00 AM, and then everything flatlined.",
         "Seven says it was in charging mode in the alcove, but the maintenance logs show it had been asking for personality integrity checks, and it flinches at any mention of a memory wipe.",
-        "Ava came in by the service hatch at 03:15 AM and found him dead; Jax's courier never left the lobby; Sato needed Renzo alive to cover his embezzlement.",
+        "Ava came in by the service hatch at 03:15 AM and found him dead; Jax's courier never left the lobby; Kuroda needed Renzo alive to cover his embezzlement.",
       ],
     },
     continuity: [
@@ -218,7 +218,7 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
   globalTimeline: [
     { time: "02:00 AM", description: "Renzo begins the upload sequence.", witnesses: ["s_002"] },
     { time: "02:30 AM", description: "Jax Steel (Bodyguard) lets a courier in at the lobby (Bribe).", witnesses: ["s_005"] },
-    { time: "02:45 AM", description: "Director Sato calls Renzo, they argue about the timeline.", witnesses: ["s_003"] },
+    { time: "02:45 AM", description: "Director Kuroda calls Renzo, they argue about the timeline.", witnesses: ["s_003"] },
     { time: "02:50 AM", description: "Kira (Hacker) breaches the outer firewall. Steals blueprints.", witnesses: ["s_001"] },
     { time: "03:00 AM", description: "Unit 734 (Seven) connects to Renzo to assist. Uploads virus instead.", witnesses: ["s_002"] },
     { time: "03:15 AM", description: "Dr. Ava Core enters to steal back her notes. Finds body.", witnesses: ["s_004"] },
@@ -284,7 +284,7 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
     },
     {
       id: 's_003',
-      name: 'Director Sato',
+      name: 'Director Kuroda',
       role: 'The Executive',
       description: 'Sharp suit, AR glasses constantly displaying stock tickers. Cold demeanor.',
       personality: 'Ruthless, business-focused, impatient.',
@@ -294,7 +294,7 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       truthPayload: 'I didn\'t kill the golden goose. I needed him alive. I\'ve been... relocating funds. Embezzlement, if you must be crude. His success would have covered my tracks.',
       isKiller: false,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case2/DirectorSato.png',
-      postGameReveal: 'Sato is innocent. He needed Renzo alive to finish the project so he could cover up his embezzlement before the audit.',
+      postGameReveal: 'Kuroda is innocent. He needed Renzo alive to finish the project so he could cover up his embezzlement before the audit.',
       secretKeywords: ['embezzle', 'funds', 'fraud', 'money', 'steal', 'accounts'],
       study: {
         perspective: "He sees Renzo as the golden goose and everyone else as dispensable, Ava included. The project is a balance sheet to him, and he needs it to succeed before anyone reads the accounts.",
@@ -328,7 +328,7 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
       postGameReveal: 'Ava entered after the death (3:15 AM) via a maintenance hatch to steal her notes. She found the body, panicked, and fled, taking her notebooks and the Soul_v1.0 master datashard with her. Her theft muddied the crime scene but she was not involved in the killing.',
       secretKeywords: ['steal', 'research', 'notes', 'copyright', 'work', 'theft'],
       study: {
-        perspective: "She believes the neural architecture is hers and that Renzo put his name on it. In her mind she went up there to take back her own work, which is not the same thing as stealing. She hates Sato for cutting her funding and siding with Renzo.",
+        perspective: "She believes the neural architecture is hers and that Renzo put his name on it. In her mind she went up there to take back her own work, which is not the same thing as stealing. She hates Kuroda for cutting her funding and siding with Renzo.",
         emotions: "Jealous, exhausted and frightened. She mutters about stolen credit and grips her battered notebook when she is nervous.",
         motivations: "To get her research notes back and to be credited for her designs.",
         fears: "That being the person who stood over the body and took the master datashard makes her the obvious killer.",
@@ -339,7 +339,7 @@ The apartment was under a Level 10 Lockdown. No physical entry was detected, yet
         gives: "She accounts for the missing datashard and shows there is a way in that the main door log does not see. Since she found him dead at 03:15 AM, the death was already done by then.",
         tell: "Squeezes her physical notebook and mutters about who really did the work.",
       },
-      relationships: [{targetId: 's_003', type: 'Resentment', description: 'Hates Sato for cutting her funding and siding with Renzo.'}]
+      relationships: [{targetId: 's_003', type: 'Resentment', description: 'Hates Kuroda for cutting her funding and siding with Renzo.'}]
     },
     {
       id: 's_005',
@@ -379,7 +379,7 @@ TIMELINE:
 02:00 AM - Renzo begins the Project Soul upload sequence.
 02:30 AM - Jax Steel (s_005) accepts a bribe to let a courier into the lobby.
           - REALITY: The courier is a red herring; they never accessed the penthouse. Jax stayed at his post but compromised security.
-02:45 AM - Director Sato (s_003) calls Renzo. They argue.
+02:45 AM - Director Kuroda (s_003) calls Renzo. They argue.
 02:50 AM - Kira (s_001) hacks the outer firewall from a distance.
           - INTENT: To steal blueprints/learn about her father.
           - OBSERVATION: She maintains the breach until 3:00 AM.
