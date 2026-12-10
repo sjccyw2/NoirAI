@@ -31,3 +31,6 @@ desktop.ini
 
 # Logs
 *.log
+
+# The site the Worker serves, gathered from play/ and wiki/ at deploy time (worker/scripts/site.mjs)
+worker/site/

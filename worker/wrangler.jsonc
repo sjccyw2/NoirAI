@@ -4,9 +4,15 @@
   "name": "noirai",
   "main": "src/index.ts",
   "compatibility_date": "2026-11-01",
+  // The game (play/) and the case wiki (wiki/) are served from this Worker as static files, at /play/ and /wiki/.
+  // The build command gathers them into the assets folder before every deploy. A request that matches no file
+  // (every /api/ call) runs the Worker; requests for files cost nothing.
+  "build": { "command": "node scripts/site.mjs" },
+  "assets": { "directory": "./site" },
   "vars": {
-    // Comma-separated list of origins allowed to call this Worker (your GitHub Pages origin).
-    "ALLOWED_ORIGINS": "https://sjccyw2.github.io,http://localhost:5173",
+    // Comma-separated list of origins allowed to call this Worker: the game as this Worker serves it, the old
+    // GitHub Pages copy, and the local dev server.
+    "ALLOWED_ORIGINS": "https://noirai.oakaystudio.workers.dev,https://sjccyw2.github.io,http://localhost:5173",
     "LIVE_MODEL": "gpt-live-1.1",
     "DIRECTOR_MODEL": "gpt-6-luna",
     "JUDGE_MODEL": "gpt-6-luna",
