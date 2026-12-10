@@ -28,8 +28,8 @@ const PROMPT =
   'Extend this picture upwards. The transparent area at the top and sides is new canvas: fill it by continuing the ' +
   'background exactly as it is, in the same style, medium, lighting, colours and grain, and complete the top of the ' +
   "person's head, hair or hat where the old top edge cut it, so the picture now has natural space above the head. " +
-  'Do not change the person, their face, clothes, pose or anything already in the picture. No text, lettering, logos, ' +
-  'borders or frames.';
+  'Do not change the person, their face, clothes, pose or anything already in the picture. The picture fills the whole ' +
+  'canvas edge to edge: no vignette, no oval or rounded frame, no dark or black corners, no border. No text, lettering or logos.';
 
 const SIZES = [
   { w: 1536, h: 1024 },
@@ -47,17 +47,27 @@ async function extend(path: string): Promise<number> {
   const src = await sharp(file).extract({ left: cutX, top: cutY, width: W, height: H }).png().toBuffer();
   const band = Math.round(H * lift);
   const EH = H + band; // the extended picture: the original with the band on top
-  // The canvas the model gets: the widest of its sizes that is still at least as wide as the extended picture's shape.
+  // The canvas the model gets: the widest of its sizes that is still at least as wide as the extended picture's
+  // shape, fitted by height. HEADROOM_SIZE=1024x1536 forces a taller canvas, fitted by width, so the only new area is
+  // above the head: a square canvas with new strips at the sides as well is sometimes painted as an oval frame.
   const target = W / EH;
-  const size = SIZES.filter((s) => s.w / s.h >= target).sort((a, b) => a.w / a.h - b.w / b.h)[0] ?? SIZES[0];
-  const s = size.h / EH; // scale of the extended picture on the canvas, fitted by height
+  const forced = process.env.HEADROOM_SIZE?.split('x').map(Number);
+  const size = forced
+    ? { w: forced[0], h: forced[1] }
+    : (SIZES.filter((c) => c.w / c.h >= target).sort((a, b) => a.w / a.h - b.w / b.h)[0] ?? SIZES[0]);
+  const byWidth = size.w / size.h < target;
+  const s = byWidth ? size.w / W : size.h / EH;
   const pw = Math.round(W * s);
   const ph = Math.round(H * s);
   const left = Math.round((size.w - pw) / 2);
   const top = size.h - ph;
+  const crop = { left, top: top - Math.round(band * s), width: pw, height: Math.round(EH * s) };
 
   const placed = await sharp(src).resize(pw, ph).ensureAlpha().png().toBuffer();
-  const canvas = await sharp({ create: { width: size.w, height: size.h, channels: 4, background: { r: 0, g: 0, b: 0, alpha: 0 } } })
+  // The new canvas is not left empty: a blurred copy of the picture stretched over it tells the model to carry the
+  // background on. Left transparent, it often painted a black vignette or an oval frame there instead.
+  const blur = await sharp(src).resize(size.w, size.h, { fit: 'cover' }).blur(40).ensureAlpha().png().toBuffer();
+  const canvas = await sharp(blur)
     .composite([{ input: placed, left, top }])
     .png()
     .toBuffer();
@@ -98,7 +108,7 @@ async function extend(path: string): Promise<number> {
   const outPath = draftDir ? join(draftDir, path.replace(/\.webp$/, '.room.webp')) : join(pub, path.replace(/\.webp$/, '.room.webp'));
   mkdirSync(dirname(outPath), { recursive: true });
   await sharp(Buffer.from(data.data[0].b64_json, 'base64'))
-    .extract({ left, top: 0, width: pw, height: size.h })
+    .extract(crop)
     .resize(W, EH)
     .webp({ quality: 82 })
     .toFile(outPath);
