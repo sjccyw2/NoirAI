@@ -183,6 +183,7 @@ Five are held: Gideon Pryce, the partner; Joe Ogden, the stage hand; Nell Haddon
   ],
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_020-w3h8k.mp3', cues: [0,9.46,18.67,27.49,37.33] },
     panels: [
       {
         image: 'finale/w3h8k-1.png',

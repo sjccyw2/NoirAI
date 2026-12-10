@@ -205,6 +205,7 @@ A shout is no crime, and the sergeant would close it as an accident. But the age
   ],
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_021-r7m2k.mp3', cues: [0,9.18,18.18,29.22,35.34] },
     panels: [
       {
         image: 'finale/r7m2k-1.png',
