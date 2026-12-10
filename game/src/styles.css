@@ -1645,7 +1645,7 @@ main {
   --w: max(var(--contain), var(--cover) * 0.8);
   inset: auto;
   left: calc((100vw - var(--w)) / 2);
-  top: calc((100dvh - var(--w) / var(--ar)) * 0.22);
+  top: calc((100dvh - var(--w) / var(--ar)) * 0.22 + var(--drop, 0px));
   width: var(--w);
   max-width: none;
   height: auto;
@@ -1655,6 +1655,13 @@ main {
   -webkit-mask-composite: source-in;
   mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 7%, #000 93%, transparent);
   mask-composite: intersect;
+}
+
+/* On a phone the portrait sits a little lower, clear of the recorder and the buttons at the top. */
+@media (max-width: 40rem) {
+  .room-portrait {
+    --drop: 6dvh;
+  }
 }
 
 .room-backdrop-fill {
