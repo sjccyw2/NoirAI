@@ -440,6 +440,9 @@ Re-run after round 2, against the lead author's rulings; restated after round 3.
   - **The partner's question**, once a suspect has said they came up with the trolley: "In what order did the trolley reach them?"
   - **The scene:** one place, the top landing.
   - **Go-ahead to build.**
+- **Decisions of 10 December 2026** (the owner followed the lead author's recommendations):
+  - **Title** confirmed again: *The Eight O'Clocks*.
+  - **The two cold-open pictures that show a suspect in part stay** (`open/04-lounge.png`, the Major from behind; `open/02-trolley.png`, the nurse's forearms and sleeve). Each shows only what the narration says at that moment.
 
 ## Rulings before the perspectives (lead author)
 

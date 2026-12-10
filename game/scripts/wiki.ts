@@ -433,7 +433,7 @@ ${c.suspects
       const p = s.study;
       const voice = cast?.cast[s.id];
       const rel = s.relationships.length
-        ? `<ul class="rel">${s.relationships.map((r) => `<li>${chip(c, r.targetId)} <b${L}>${esc(r.type)}</b> <span${L}>${esc(r.description)}</span></li>`).join('')}</ul>`
+        ? `<ul class="rel">${s.relationships.map((r) => `<li>${c.suspects.some((x) => x.id === r.targetId) ? chip(c, r.targetId) : `<b${L}>${esc(r.targetId)}</b>`} <b${L}>${esc(r.type)}</b> <span${L}>${esc(r.description)}</span></li>`).join('')}</ul>`
         : 'No strong feelings on file.';
       return `<article class="suspect${s.isKiller ? ' is-killer' : ''}" id="${s.id}">
 <header>

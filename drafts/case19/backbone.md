@@ -446,6 +446,10 @@ In simplified characters, since the recogniser and the voices work in simplified
   - **Difficulty:** Hard.
   - **The partner's question**, only after the count is known: 「這座貢院，從龍門數起，東邊第四條巷是什麼字？」
   - **Go-ahead to build.**
+- **Decisions of 10 December 2026** (after the trim; the owner followed the lead author's recommendations):
+  - **Period text:** the trimmed papers stand. One period sentence is kept in the coroner's report (the torn corner) and the register keeps its order-and-skip line in period and modern wording; the patrol report and the clerk's slip are modern only; the row plaque in the scene stays in traditional characters. This narrows "traditional on period objects" above.
+  - **The register's avoided-characters line is kept**, word for word. The miscount can be guessed early from the papers; that is accepted for a Hard case.
+  - **Look:** the case leaves photography (see `build/looks.md`).
 
 ## Changes after round 2
 
