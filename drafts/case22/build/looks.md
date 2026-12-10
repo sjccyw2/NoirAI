@@ -341,3 +341,18 @@ chequerboard floor, a frosted ceiling light. No person, no used towel, no writin
 the clock is above the left part of the mirror, not centred between the lamps, and its hands show
 about twenty-three to eight, not twenty-five to nine. Neither matters to any exhibit (the clock
 tells only the morning); the panorama may keep the photograph's clock position.
+
+**Stage 4e (10 December 2026).** Fixed first, as photographs: `Crimescene.png` (two tries: the
+money bag's body cleaned, white only on its band; then the weight block given its biggest hole
+empty, at its left end) and `finale/q8v3n-5.png` (one try: Echarte in the open wooden corridor
+door with its brass latch box, a cream corridor behind him, no bars). Masters of every photograph
+kept in `Case22/photo/`. Then every picture redrawn in "The look" from its master: portraits,
+both stills, both panoramas, nine close-ups, four cold-open pictures, five closing-comic panels,
+Conan. Cured in the words on the way: both panoramas join at their side edges (floor and dado,
+floor and skirting); the towel's smear has its red and black threads; clue-3 has hexagonal tiles;
+clue-2's keys are on a chain; 02-news has six hands, each on a visible arm; no dome through the
+laundry window; the weight block full before the blow in finales 1 and 2; the band round the bag's
+neck in finale 4. Still as the photographs had them: the count-room floor in the panorama is small
+irregular rounded tiles; the band reads red, black and red in places; in 03-shutter the cage man's
+cuffs are plain shirt cuffs at the top of the grille and most women wear dark updos; the mirror in
+the washroom panorama reflects the cubicles squarely; the washroom clock reads about twenty to eight.

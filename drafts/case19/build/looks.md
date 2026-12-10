@@ -229,6 +229,8 @@ gateway with lattice gate leaves, a hanging horn lantern and a plaque of three b
 brush shapes (looks.md says one character; keep any later plaque unreadable); the empty stool and one
 pail stand just inside it on the alley's south side. The panorama should keep this look.
 
+**After the conversion (stage 4e, 10 December 2026).** 01-compound was first remade as a photograph (the rows run east and west away from the avenue, each row's alley opening on it through a small roofed mouth; 明远楼 a free-standing two-storey tower on the avenue with the well at its foot) and clue-1 likewise (the western curtain on cloth ties, the knot at the top edge, the lifted east corner and the empty nail). Then every picture was redrawn in "The look" from its master in `Case19/photo/`. Cured by wording on the way: 马老三's closed-mouth half-smile; no rain and no knot or lifted curtain in 02-tower; plain plaques in 03-rain and the panorama; no rope rising from the knot into the eave in the scene picture, panorama, clue-1, clue-9 and 04-found; the curtain on ties; one knee-mark on the quilt in clue-9; a two-finger tear in clue-4; Lei's whole back crown in his queue in 04-found; a town street behind the pawnshop in q7d2k-1. Not cured: the scene picture and the panorama keep the master's two knee-marks on the board (the scene picture also a smudge on the quilt); clue-3's grey marks still read as blurred near-characters; Conan's watch-tower and open-fronted rows come from his own prompt.
+
 ## Rulings by the lead author after the case file was written (these overrule the text above)
 
 - **The clerk's table.** The case file puts the detective's papers on a small folding table set by
