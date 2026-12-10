@@ -722,7 +722,7 @@ She does not know: anything on the fourth floor, the private stair or in Brice's
       motive:
         "Sloane's man had business with Brice all night: he saw him at 11:55, rang his extension at 12:15 and went down to his dark door at 12:29, and a Carlton card with terms in ink lies in the file. Once Grady was back at 12:33, Brice could print whatever Sloane's camp had offered him and sink the reform.",
       secret:
-        "He bought the Ledger and its 1962 file on a Carlton card. At 12:14 Brice rang him: \"I'm bringing it up\", cut off by a crack and a click. Watching the stair door, he saw only Kolar come up, at 12:17.",
+        "He bought the Ledger and its 1962 file on a Carlton card. At 12:14 Brice rang: \"I'm bringing it up\", cut off by a crack and a click. Watching the stair door, he saw only Kolar come up, at 12:17.",
       truthPayload:
         "All right. I bought the Ledger at five to twelve, on a Carlton card in my own hand. And at fourteen past it wasn't a dead line. It was Brice: 'Phil? Stay there. I'm bringing it up n—', a crack, and a click. I watched the stair door for him. Harry Kolar came up it at seventeen past, white, a folder under his arm, took his envelope from Mae into Wheelock's study and shut the door. Nobody else came up. The terms: the paper goes with Sloane and gives me its old 1962 paving file; the city's legal advertising goes to the Ledger. I said 'Russ?' twice, with Wheelock beside me, just up his stair. I rang Russ back at a quarter past; it rang and rang. At half past I went down to collect: dark glass, key turned outside. I won't lie to you again.",
       isKiller: false,
