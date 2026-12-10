@@ -538,6 +538,16 @@ main {
   .lightbox-hint {
     display: block;
   }
+  /* A portrait is shown whole, fitted to the screen. */
+  .lightbox-fit {
+    padding-inline: clamp(0.75rem, 3vw, 2.5rem);
+  }
+  .lightbox-fit img {
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100dvh - 6rem);
+    border-inline-width: clamp(0.35rem, 1vw, 0.7rem);
+  }
 }
 
 .lightbox-close {

@@ -27,6 +27,7 @@ const PATHS: Record<string, string> = {
   shrink: 'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5',
   sound: 'M4 9.5h3l4.5-4v13L7 14.5H4zM15 9a4 4 0 0 1 0 6M17.5 6.5a7.5 7.5 0 0 1 0 11',
   soundOff: 'M4 9.5h3l4.5-4v13L7 14.5H4zM15.5 9.5l5 5M20.5 9.5l-5 5',
+  portrait: 'M4 4h16v16H4zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM7.5 20a4.5 4.5 0 0 1 9 0',
 };
 
 export function Icon({ name, filled }: { name: keyof typeof PATHS; filled?: boolean }) {
@@ -128,7 +129,8 @@ export const canFullScreen = () => Boolean(document.fullscreenEnabled ?? fsDoc()
  * The two fixtures at the top right of every screen: sound on or off, and full
  * screen. The full screen key is absent where the browser cannot do it.
  */
-export function Corner() {
+/** The keys at the top right of every screen: sound and full screen, after any the screen adds of its own. */
+export function Corner({ children }: { children?: React.ReactNode }) {
   const sound = useStore((s) => s.sound);
   const setSound = useStore((s) => s.setSound);
   const current = () => Boolean(document.fullscreenElement ?? fsDoc().webkitFullscreenElement);
@@ -152,6 +154,7 @@ export function Corner() {
   const soundLabel = sound ? 'Turn sound off' : 'Turn sound on';
   return (
     <span className="corner" data-tour="corner">
+      {children}
       <button className="btn btn-quiet btn-icon" aria-label={soundLabel} title={soundLabel} onClick={() => setSound(!sound)}>
         <Icon name={sound ? 'sound' : 'soundOff'} />
       </button>
@@ -164,39 +167,45 @@ export function Corner() {
   );
 }
 
-/** A photograph that can be picked up for a closer look. */
-export function Zoomable({ src, alt, children }: { src: string; alt: string; children: React.ReactNode }) {
-  const [open, setOpen] = useState(false);
+/**
+ * A picture shown on its own over everything, as large as the screen allows, with a key to put it down. Escape puts
+ * it down too, and only it: a sheet open underneath stays open. On an upright phone a wide picture is shown tall and
+ * wider than the screen, to be dragged across, unless `fit` asks for it whole.
+ */
+export function Lightbox({ src, alt, fit, onClose }: { src: string; alt: string; fit?: boolean; onClose: () => void }) {
   useEffect(() => {
-    if (!open) return;
-    // Escape puts the photograph down, and only the photograph: a sheet open underneath stays open.
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== 'Escape') return;
       e.stopPropagation();
-      setOpen(false);
+      onClose();
     };
     window.addEventListener('keydown', onKey, true);
     return () => window.removeEventListener('keydown', onKey, true);
-  }, [open]);
+  }, [onClose]);
+  // Rendered at the top of the page: a print it came from may be tilted, which would otherwise trap it inside the frame.
+  return createPortal(
+    <div className={`lightbox${fit ? ' lightbox-fit' : ''}`} role="dialog" aria-modal="true" aria-label={alt} onClick={onClose}>
+      {/* A wide picture dragged across on a phone starts on its middle. */}
+      <div className="lightbox-pan" ref={(el) => void (el && (el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2))}>
+        <img src={src} alt={alt} onLoad={(e) => { const el = e.currentTarget.parentElement!; el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2; }} />
+      </div>
+      {!fit && <p className="lightbox-hint typed" aria-hidden="true">Drag to look around</p>}
+      <button className="btn btn-quiet lightbox-close" autoFocus onClick={onClose}><Icon name="close" />Close</button>
+    </div>,
+    document.body,
+  );
+}
+
+/** A photograph that can be picked up for a closer look. */
+export function Zoomable({ src, alt, children }: { src: string; alt: string; children: React.ReactNode }) {
+  const [open, setOpen] = useState(false);
   return (
     <>
       <button className="zoomable" onClick={() => setOpen(true)} aria-label={`Look closer: ${alt}`}>
         {children}
         <span className="zoom-hint" aria-hidden="true"><Icon name="zoom" /></span>
       </button>
-      {open &&
-        // Rendered at the top of the page: the print it came from is tilted, which would otherwise trap it inside the frame.
-        createPortal(
-          <div className="lightbox" role="dialog" aria-modal="true" aria-label={alt} onClick={() => setOpen(false)}>
-            {/* On an upright phone the print is shown tall and wider than the screen, to be dragged across; it starts on its middle. */}
-            <div className="lightbox-pan" ref={(el) => void (el && (el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2))}>
-              <img src={src} alt={alt} onLoad={(e) => { const el = e.currentTarget.parentElement!; el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2; }} />
-            </div>
-            <p className="lightbox-hint typed" aria-hidden="true">Drag to look around</p>
-            <button className="btn btn-quiet lightbox-close" autoFocus onClick={() => setOpen(false)}><Icon name="close" />Close</button>
-          </div>,
-          document.body,
-        )}
+      {open && <Lightbox src={src} alt={alt} onClose={() => setOpen(false)} />}
     </>
   );
 }
