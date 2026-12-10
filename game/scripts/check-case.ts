@@ -44,7 +44,7 @@ async function picture(image: string, what: string, ratio: number, minWidth: num
 
 /** Everything that is part of the solution. None of it may be in the opening or at the scene. */
 const solution = [
-  ...c.suspects.flatMap((s) => [s.secret, s.truthPayload, s.motive, s.postGameReveal, s.timeline, s.playbook ?? '']),
+  ...c.suspects.flatMap((s) => [s.secret, s.truthPayload, s.motive, s.postGameReveal, s.timeline, s.playbook ?? '', s.belief ?? '']),
   ...c.globalTimeline.map((e) => e.description),
   ...(c.finale?.panels ?? []).map((p) => p.say),
 ].filter((text) => text && text.length > 12);

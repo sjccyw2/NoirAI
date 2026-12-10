@@ -1,0 +1,84 @@
+{
+  "note": "Source prompts and settings for the Case 21 scene walk of the FIRST place, the Sun Lounge on the first-floor corridor of the Main House at Harbour Reach, Thursday morning 13 November 2025, where the police sergeant has laid out his papers: the 360° panorama (Case21/scene/panorama.png) and six close-up photographs, one per hotspot of scenes[0], in the order of its hotspots (clue-3 the medication chart, clue-4 the CD register, clue-5 the staff statements, clue-7 the handover sheets, clue-8 the papers from Room 14, clue-9 the post book; the number is the exhibit's place in crimeScene.clues counted from 1). The place follows drafts/case21/build/looks.md ('The Sun Lounge (second place)', 'Fair play' and 'The gatekeeper's rulings on the two places'). Directions: yaw 0 looks NORTH across the low table of papers to the wingback armchair seen from behind and the open doorway beyond it, as the scene photograph (Case21/Crimescene2.png) does; the camera stands close to the table's near long side so that the six papers lie spread left to right below the horizon, at least eight degrees apart. East (positive yaw) the lamp, the side table with the closed library book and the bookshelves; south-east the window with the spider plant and the floral second armchair; west (negative yaw) the framed seascape and the radiator; behind the camera (180) plain cream wall. Regenerate with `CASE=case_021 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` from game/ (behind the proxy add NODE_USE_ENV_PROXY=1). Image generation is not repeatable: a new panorama means measuring the hotspots and the clue views again. Fair-play rules the prompts enforce: no clock, watch, calendar, television, radio or telephone; nobody; no cup, mug or glass; no spectacles; no handbag; no letter or envelope apart from the sergeant's papers on the table; the stair door solid with no glass, shut on its closer; no legible writing or numbers anywhere. What was made: two panoramas; the second kept (the first had the armchair facing the wall, not the doorway). As drawn: the table runs across the lower middle close to the camera, its six papers from yaw -89 to +80 at pitch about -60 (about 30 degrees apart); the doorway at about -80 with the door on its black wedge, the corridor through it with the shut stair door (closer, no glass) and the next door ajar just right of it; the armchair at about -25, its back and right side to the camera, turned towards the doorway; lamp (off) and side table with the red book at about 0; bookshelves +35 to +60; upright chair +65; window with the spider plant +95 to +130; floral armchair +125; seascape and radiator -130 to -115; plain wall at the join. The model bends the near table in the phone views, and the open register in the panorama is drawn full of illegible lines (its close-up shows the one entry). Hotspots measured by hand on the grid and checked with `scene-art.ts check`: chart -89/-59, register -52/-59, statements -11/-60, handover sheets 20/-60, Room 14 papers 48/-61, post book 80/-59; start -50/-18 (the register, the armchair and the corridor to the stair door). The six close-ups are each the first generation.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case21/scene",
+  "reference": "Case21/Crimescene2.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room, the one in the reference photograph: a small residents' sitting room (the Sun Lounge) on the first floor of a large Victorian seaside villa in England that is now a present-day care home, on a grey November morning, in exactly the same photoreal look as the reference photograph, like a still from a present-day British television drama shot with a fine modern digital cinema camera in a real English care home. Pale cream painted walls, white skirting and white painted joinery, hard-wearing blue-grey carpet, a plain ceiling light (off). Soft, flat, grey overcast sea daylight from the window, gentle shadows; natural, slightly desaturated full colour with faint grain. Not a painting, not an illustration, not a render.\n\nThe camera stands at eye height about one metre back from the near long side of the low wooden coffee table, looking across the table towards the open doorway, so that the whole table is seen near, flat and straight in the lower middle of the image, and the six papers on it are seen clearly, spread apart from left to right. No chair, chair arm or other furniture close to the camera. The left and right edges of the image are the same point directly behind the camera and must join seamlessly: there, only plain cream painted wall with white skirting and blue-grey carpet, nothing crossing the left or right edge of the image. The top edge is the plain white ceiling; the bottom edge is the blue-grey carpet straight below the camera, with nothing on it. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image (yaw 0 is straight ahead, the centre of the image; the room must be spread round the WHOLE width of the image, with things exactly where they are said to be):\n- The left-most sixth and the right-most sixth of the image (directly behind the camera, 150 to 180 degrees either way): plain bare cream painted wall, white skirting, blue-grey carpet. Nothing else.\n- From about 150 to 80 degrees left: the side wall, pale cream: a plain white panel radiator low on the wall at about 110 degrees left, and above it, at eye level, one framed seascape painting (a grey-green sea and sky in a plain wooden frame, no caption, no label).\n- From about 70 to 20 degrees left, beyond the table: the corridor wall with THE DOORWAY at about 50 to 30 degrees left, exactly as in the reference photograph: a plain white door propped wide open back against the wall to the left of the doorway, held by a black rubber wedge on the carpet. Through the doorway, the first-floor corridor seen along its length, cream walls, white dado rail, blue-grey carpet, ceiling lights: about four metres off at the corridor's end, the STAIR DOOR, a solid white-painted fire door with NO glass panel, SHUT, with a metal overhead closer arm at its top; and just to the right of it, on the far side of the corridor, another white room door STANDING AJAR a hand's width, dim inside. Plain blank plates on the doors. Nobody in the corridor.\n- From about 20 degrees left to 5 degrees right, beyond the table, a few steps away and a step inside the doorway: ONE upholstered WINGBACK ARMCHAIR in faded sage-green velour, TURNED TO FACE THE OPEN DOORWAY SQUARELY: its seat and front point straight at the doorway on the left, so the camera sees its tall back and its right-hand side (the right wing and right arm), and whoever sat in it would look straight out through the doorway and along the corridor to the stair door. Its cabriole wooden legs. The armchair is empty.\n- From about 10 to 30 degrees right: just to the right of the armchair, a tall STANDARD LAMP with a cream pleated fabric shade, switched OFF, and a small round dark-wood side table; on the side table ONE closed hardback library book lying flat, a plain dull-red cover in a clear plastic library jacket, no lettering, no label. Nothing else on the side table.\n- From about 45 to 90 degrees right: white-painted built-in BOOKSHELVES with a panelled cupboard below, rows of old hardbacks and paperbacks (the spines plain colours only, no titles), a jigsaw box and a small china dog on a shelf; a small plain upright wooden chair against the wall beside them.\n- From about 100 to 145 degrees right: THE WINDOW, a wide white-painted sash window looking out over grey slate roofs and chimneys to a grey sea under an overcast sky; on its deep white sill one trailing green spider plant in a pot and nothing else; in front of it, angled into the room, a second armchair upholstered in a faded floral print.\n- THE LOW COFFEE TABLE, in front of the camera, a long low rectangular oak coffee table with straight edges, running across the image from about 50 degrees left to 50 degrees right, its top about 30 to 50 degrees below the horizon. On it, the police sergeant's SIX PAPERS lie in one row along the table, well apart from each other with bare wood between them, exactly in this order from left to right, exactly as in the reference photograph:\n  (1) at about 36 degrees left: a single printed landscape sheet of white paper with a ruled grid of small boxes (a chart);\n  (2) at about 22 degrees left: a tall bound ledger (a register) with a dark red cover lying OPEN at a nearly blank page of ruled columns, only ONE line of ink handwriting across it;\n  (3) at about 8 degrees left: a few typed white sheets, stapled at the corner, fanned out slightly;\n  (4) at about 8 degrees right: a thick stack of printed forms held together with one black bulldog clip at the top;\n  (5) at about 22 degrees right: a small loose sheaf of mixed papers of different sizes, a folded official form, a bank statement with columns, an opened folded letter lying on top;\n  (6) at about 36 degrees right: a narrow ruled hardback book (a post book) lying OPEN, faint grey handwriting in ruled lines.\n  All the writing on every paper is only faint grey texture: no letter, word, figure, number or heading can be read. Nothing else on the table.\n- Overhead (more than 30 degrees above the horizon): the plain white ceiling, one plain ceiling light (off), one small white smoke detector disc.\n- Straight down: blue-grey carpet.\n\nStrict rules: nobody anywhere: no person, no figure, no face, no hand, no shadow or silhouette of anyone, in the room, the corridor or any doorway. No clock of any kind anywhere, no wall clock, no watch, no calendar, no television, no radio, no telephone, no screen, nothing that tells the time. No cup, no mug, no glass, no tray, no teapot. No spectacles. No handbag, no bag. No letter or envelope anywhere except the papers on the low table; nothing on the floor. The stair door at the end of the corridor is solid with no window. No posters, signs or notices. No legible writing, lettering, letters or numbers anywhere: the papers, the book, the spines, the door plates show only shapes and faint marks that cannot be read."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Photoreal close-up evidence photograph taken at the place shown in the reference image, which is a detail of the same place: a residents' sitting room in a present-day English care home on a grey November morning, a low oak coffee table with papers laid out on it. Keep exactly the same objects, materials, colours and light as the reference: warm oak, white paper, soft flat grey daylight from a window, natural slightly desaturated full colour with the faint grain of a modern digital cinema camera. Framed square, close, looking down at the paper on the table as a detective would photograph it, with shallow depth of field. Photoreal, not a painting or an illustration. No text overlays, captions, labels, evidence markers, rulers or numbers. NO legible writing, letters, words, headings or numbers anywhere: every printed or written line is only soft grey texture, blurred and too small to read. No people, no hands, no clock, no watch, no cup or mug, no spectacles, no pen.",
+    "clues": [
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": -89,
+          "pitch": -59,
+          "fov": 35
+        },
+        "prompt": "Subject: a single printed landscape A4 sheet of white paper lying flat on the oak table: a ruled chart, a grid of small boxes in rows and columns with thin grey lines, short initials in some boxes as tiny grey marks, a short line of small grey print at the foot. Nothing on the sheet can be read."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -52,
+          "pitch": -59,
+          "fov": 35
+        },
+        "prompt": "Subject: a tall bound ledger with a dark red cloth spine lying open flat on the oak table: two ruled pages with printed column lines; the pages are mostly blank ruled lines, with ONE single line of handwritten entry in blue-black ink across the columns, as a blurred line of ink too small and soft to read. Nothing on the pages can be read."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": -11,
+          "pitch": -60,
+          "fov": 35
+        },
+        "prompt": "Subject: a few typed white A4 sheets, stapled at the top corner, fanned out slightly on the oak table: paragraphs of typed lines as even grey texture, a short line at the foot of each like a signature line. Nothing can be read."
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": 20,
+          "pitch": -60,
+          "fov": 35
+        },
+        "prompt": "Subject: a thick stack of printed A4 forms held together at the top by one black metal bulldog clip, lying on the oak table: the top sheet a printed form with boxes and rows, filled in by hand in places, all as grey texture. Nothing can be read."
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": 48,
+          "pitch": -61,
+          "fov": 35
+        },
+        "prompt": "Subject: a small loose sheaf of papers from a desk drawer, of mixed sizes, slightly spread on the oak table: a folded official printed form with boxes, a bank statement showing neat columns of figures as grey texture only, and on top an opened letter, unfolded, its creases showing, a few typed lines as grey texture. No letterhead, logo, heading or figure that can be read. No envelope. Nothing can be read."
+      },
+      {
+        "file": "clue-9.png",
+        "view": {
+          "yaw": 80,
+          "pitch": -59,
+          "fov": 35
+        },
+        "prompt": "Subject: a narrow ruled hardback book with a dark cover lying open on the oak table (a reception post book): ruled lines across both pages with a few short handwritten lines in ink near the top of the right-hand page, the rest blank ruled lines. The handwriting is only soft blurred ink marks that cannot be read."
+      }
+    ]
+  }
+}

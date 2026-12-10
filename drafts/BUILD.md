@@ -145,6 +145,11 @@ accent, the sound of the voice, the delivery; never a real or fictional person's
 line in `PARTNER_OUTFITS`; add Conan's outfit to `game/art/prompts.json` (`partner.outfits`); and
 bring the count in `worker/test/worker.test.ts` ("has thirteen cases") up to date.
 
+Voices: the account holds at most 100 designed voices and is full. Until the owner says otherwise, a
+new character takes the closest existing voice (the same id written twice in `worker/src/voices.json`),
+chosen from the saved voices' descriptions, and the pairing is added to
+`drafts/proposals/voices-reused.md`. Do not design or delete a voice without the owner's word.
+
 ## The art
 
 Everything is made through the OpenAI image API by the scripts in `game/scripts`, from prompt
@@ -165,6 +170,42 @@ files that are committed with the pictures. Run them from `game/` with `NODE_USE
   with `CASE=case_0NN npx tsx scripts/scene-art.ts panorama | grid <dir> | clues | check <dir>`:
   the 360° panorama and one square close-up for each hotspot.
 - Conan's outfit: `npx tsx scripts/art.ts partner case_0NN`.
+
+### The look of the case: one art style for each case, chosen with the owner
+
+The owner's rule: the cases should not all look alike. Cases 1 to 13 each had a look of their own
+and Cases 14 to 23 were all first built as photographs, which is ten in a row. So a case's art
+style is a decision, made before any picture is made:
+
+- The lead proposes a style for the case **with the backbone**, and the owner decides it there
+  (photorealistic is allowed, and is sometimes the best answer, but it has to be chosen, not
+  fallen into: in a batch of five, no more than two). The proposal says why the style suits the
+  place and year, and names any risk (faces that would stop being told apart; papers that must
+  stay readable as objects).
+- A style unlike its neighbours and unlike any already used. Used so far: 1 sepia Victorian film
+  still; 2 painterly cyberpunk concept art; 3 black-and-white film noir still; 4 painted
+  science-fiction concept art; 5 warm photographic film still; 6 academic oil painting; 7 cold
+  teal photographic film still; 8 photoreal digital painting; 9 inked comic book with cel
+  colour; 10 Japanese period anime film; 11 hand-inked 1980s Hong Kong crime comic; 12 ink line
+  and watercolour wash, Chinese picture book; 13 clean editorial photograph; 14 to 18
+  photographs; 19 gongbi fine-line painting on aged silk; 20 flat gouache British poster of the
+  1930s; 21 photograph (present-day television drama); 22 gouache magazine illustration of the
+  late 1950s; 23 inked newsprint illustration with halftone and two spot colours. Add each new
+  case's style to this list.
+- A case first made as photographs can be converted: fix what the audit found, keep reduced
+  copies of the photographs in `CaseNN/photo/` as masters, and redraw each picture from its
+  master so that the composition the audit passed is kept
+  (`drafts/proposals/briefs/stage4e-restyle-brief.md`).
+- The style is written once, in `looks.md` under "The look", as the `shared.style` text, and the
+  cast, comic and scene prompt files all carry that same text. **Every picture of the case is in
+  it**: portraits, scene photograph, panorama, close-ups, cold open, closing comic.
+- **Conan too.** His outfit in `game/art/prompts.json` takes a `look`: the same style in a
+  sentence or two, ending "not a photograph" where it is not one. It replaces the word
+  "Photorealistic." in his common prompt (`game/scripts/art.ts`).
+- Before a whole case is made in a new style, make **one sample portrait** in it and look: the
+  face must still be an individual, and the five must still be on a level. A style that makes
+  one suspect look guiltier than the rest is changed.
+- Whatever the style: believable anatomy and hands, no lettering, and the same fair-play rules.
 
 Look at every picture you make (the Read tool shows images) before you keep it: faces against the
 portraits, hands, no lettering, no extra people, nothing in the frame that gives the solution
@@ -190,6 +231,22 @@ it, and none commits or pushes.
    it), then makes the portraits, the scene photograph(s) and Conan's outfit.
 2. When both are done, together: the **comic artist**, a **panorama artist** for each place, the
    **verifier** and the **play-tester**.
+3. When every picture is made: the **picture auditor**, who made none of them. The lead does not
+   send a built case to the owner before the audit is back and its `remake` findings are dealt
+   with or reported.
+
+### Picture auditor
+
+The owner's rule: every picture is looked at by someone who did not make it, for two things: is
+anything in it weird (a hand, a foot, a body, an object or the physics of the room that a player
+would stop at), and does any picture seen before the ending give a secret away. The brief is
+`drafts/proposals/briefs/stage4d-art-audit-brief.md`: every file under `CaseNN/` and Conan's
+outfit picture, each looked at whole and then in full-size crops of every hand, foot and face.
+The auditor makes no picture and calls no model, and writes only
+`drafts/caseNN/build/art-audit.md`: one row for each file with a verdict (`sound`, `minor`,
+`remake`), the give-aways found, and the remakes proposed. The lead decides the remakes, has the
+artist who made the picture remake it within that artist's limit, and has the auditor look at
+the remade pictures again.
 
 ### Comic artist
 
@@ -284,6 +341,27 @@ The owner's rule, after the first builds came out four times longer than the ori
 do not have much patience for reading, the game does not need to spell everything out, and a real
 crime gives a detective sparse information that their own imagination has to complete.
 
+- **Measure against the earlier cases, every time, and show the owner the table.** `cd game &&
+  npx tsx scripts/words.ts` prints every case and the median of each group. New cases have run
+  long at every build: as first built, Cases 20 to 23 carried a median of 1,507 words on the page
+  against 307 for the English originals (Cases 1 to 13) and 546 for Cases 14 to 18 as trimmed.
+  The lead puts the new case's row beside those medians in the report at the built-case
+  checkpoint, and again after the trim. The trim covers **everything the player reads or hears**,
+  not only the page:
+
+  | What | Originals (median) | Cases 14–18 | The limit for a new case |
+  |---|---|---|---|
+  | `briefing` | 190 | 137 | 200 |
+  | `exhibits` (all) | 94 | 455 | 500; a document puzzle 700 |
+  | `longest` exhibit | 25 | 137 | 200 |
+  | `extras` (all) | 121 | 393 | 25 words each |
+  | `admit` (the five admissions) | 259 | 1,863 | 150 words each: a minute aloud |
+  | `notes` (the five secrets) | 48 | 266 | 40 words each |
+  | `ending` (closing comic and reveals) | 259 | 558 | 150 for the comic, 40 for each reveal |
+
+  A Chinese case is counted in characters: compare it with Cases 11 and 12 and allow about one
+  and two-thirds characters for an English word. An admission over its limit keeps only the
+  break answer and the fact that opens the next suspect; the rest is given when asked.
 - **What the player reads is the briefing and the exhibits.** Measure them with
   `cd game && npx tsx scripts/words.ts case_0NN`. The original English cases run 300 to 500 words;
   a document puzzle may need more, but aim for 400 to 700 and never write an exhibit over about 200.

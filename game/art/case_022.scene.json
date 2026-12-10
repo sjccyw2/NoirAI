@@ -1,0 +1,126 @@
+{
+  "note": "Source prompts and settings for the Case 22 scene walk of the FIRST place, the count room behind the casino cage of the Hotel Almirante, Havana, on the morning of Thursday 1 January 1959, as found, with the detective's trestle table inside the corridor door: the 360° panorama (Case22/scene/panorama.png) and eight close-ups, one per hotspot of scenes[0], in the order of its hotspots (clue-3 the counting table, clue-1 Dr. Leiva's note, clue-2 what was on him, clue-4 the finds from the laundry, clue-6 the cage spike, clue-7 the switchboard tickets, clue-8 the statements from the floor, clue-10 Reinholt's statement). The room follows drafts/case22/build/looks.md ('The count room' and 'Fair play'). Directions: yaw 0 looks EAST at the shut steel door to the cage; the camera stands close to the south side of the detective's trestle table (north wall, left, negative yaw) so its seven things lie spread below the horizon; the counting table, stool and vault lie to the right (south, positive yaw); the plain west wall (shared with the office) is at the join. Regenerate with `CASE=case_022 npx tsx scripts/scene-art.ts panorama | clues [n …] | check | grid` from game/ (behind the proxy add NODE_USE_ENV_PROXY=1). Image generation is not repeatable: a new panorama means measuring the hotspots and the clue views again. Fair-play rules the prompts enforce: no body, no person, no blood (the wiped patch is only cleaner tiles with faintly pinkish grout), no money on the counting table, no satchels or overcoat, no window, no clock, no paint anywhere but the armband and the one towel, no legible writing anywhere. What was made: one panorama, kept. As drawn: the trestle table runs along the left from about -150 to -25 (the corridor door, dark wood with its brass latch box, just behind its left end at about -150); its seven things lie from -137 to -28 at pitch -12 to -26 (the laundry finds grouped: bag with band, weight, the opened towel and the rolled roller towel); the steel door with the bell at about -5, the telephone on its shelf at about +12; the counting table from +10 to +130 under the lamp (drop boxes, straps, tally sheet, scale with the largest hole empty), the pencil on the floor at about +95/-55, the vault at about +100, the upright stool at about +145, the cleaner patch of floor beyond it toward the join; plain wall at the join. The floor tiles are drawn as small irregular rounded tiles rather than true hexagons. Hotspots measured on the grid and checked with `scene-art.ts check`: counting table 85/-22, note -137/-26, what was on him -110/-26, laundry finds -80/-16, spike -59/-12, tickets -48/-19, floor statements -37/-15, Reinholt -28/-12; start 95/-15 (tally sheet, scale and weights, vault, pencil). Close-ups: six first takes; clue-10 remade once (the first showed both piles of statements); clue-4 remade twice (the first had the band red-black-red and the two towels run together, the second still a red-black-red band; the third has red over black and two separate towels). Stage 4e (10 December 2026): the case was moved from photography to a late-1950s gouache magazine illustration (drafts/case22/build/looks.md, 'The look'). A reduced copy of every photograph was kept as its master in Case22/photo/ (JPEG, 1,600 px; the panorama 2,048 px). The panorama is now redrawn from the master panorama (`reference`), keeping its layout exactly, and each close-up from a view of the new panorama with its own master as a second reference.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case22/scene",
+  "reference": "Case22/photo/scene/panorama.jpg",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Redraw the reference picture exactly, keeping its layout exactly: it is a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of the windowless count room behind the cashier's cage of a grand 1950s Havana hotel casino, early on the morning of 1 January 1959, and the new picture is the same 360° panorama, every wall, door, table and object at exactly the same place in the image, the same size and the same height, nothing added and nothing left out, the horizon in the same place. Its two side edges are the same point behind the camera and must join: at the far left and far right edges the floor, the top of the dark green tile dado and the wall continue at exactly the same height, the same colour and the same tone on both sides, so that they meet without a step or a line. In this look and finish: Look and finish: a glossy American magazine story illustration of the late 1950s painted in gouache: confident loose brushwork, realistic and glamorous, rich saturated colour (turquoise, coral, ivory, deep tropical green, warm skin tones, deep night blues), soft painted edges, visible brush strokes in backgrounds, faces and hands painted with care as individuals. A painting, not a photograph, not a 3D render, not a cartoon, with no lettering, no title, no border and no signature. Walls of pale institutional green plaster above a dark green glazed-tile dado to waist height; floor of small regular white hexagonal ceramic tiles with grey grout, the same tone all round the room; low plain white ceiling. The only light is ONE green enamel pendant lamp hanging low over the counting table, warm and hard, the corners in shadow.\n\nThe camera stands at eye height about one metre out from the long front edge of the detective's trestle table, between that table and the counting table, so that the trestle table is seen near, flat and straight on the LEFT side of the image, and the counting table is a couple of steps away on the RIGHT side. The left and right edges of the image are the same point directly behind the camera and must join seamlessly: there, only the plain bare pale green wall above the dark green tile dado and the white hexagonal tile floor, nothing crossing the left or right edge of the image. The top edge is the plain white ceiling; the bottom edge is the tile floor straight below the camera, with nothing on it. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image (yaw 0 is the centre of the image; the room must be spread round the WHOLE width of the image, with things exactly where they are said to be):\n- The left-most and right-most twelfth of the image (directly behind the camera): plain bare green wall over the dark green tile dado, white tile floor. Nothing else. No door, no window there.\n- At about 150 degrees left: THE CORRIDOR DOOR, in the corner: a heavy dark wooden door, SHUT, with a brass knob and a heavy brass spring-latch lock box with a keyhole.\n- From about 140 to 25 degrees left, near and below the horizon: THE DETECTIVE'S TABLE, a long plain wooden trestle table against the wall, its top covered with a plain GREY ARMY BLANKET, its near long edge straight and close to the camera, its top about 35 to 60 degrees below the horizon. On the blanket, SEVEN separate things laid out in ONE row along the table, WELL APART, with clear grey blanket between each, exactly in this order from left to right:\n  (1) at about 125 degrees left: ONE single sheet of cream hotel writing paper lying flat, handwritten in ink (the doctor's note);\n  (2) at about 110 degrees left: the dead man's effects laid side by side on a small folded white cloth: a folded white handkerchief with a faint chalky white mark on one inner corner, a ring of brass keys on a short steel chain, a black leather wallet, closed, and a folded buff telegram form, partly open;\n  (3) at about 92 degrees left: the finds from the laundry, together in one group: a grey canvas money bag, closed and bulging, tied at the neck, its canvas body CLEAN with no mark, smudge or stain on it, and wound round its neck a cloth armband of RED cotton over BLACK cotton, hand-sewn, with white letters on it smeared into dry white streaks that cannot be read; beside the bag a squat polished brass cylindrical weight with a knob on top, the size of a fist, clean and gleaming; and beside those two towels: a white cotton hand towel opened out with one streak of white paint on it with a few short red and black threads in the streak, and a rolled loop of plain unbleached cotton roller towelling, clean;\n  (4) at about 72 degrees left: a cage spike, a steel spike standing upright on a small round iron base, two small paper slips pierced on it one above the other;\n  (5) at about 58 degrees left: four small printed switchboard tickets (little cards) fanned out flat;\n  (6) at about 44 degrees left: a sheaf of handwritten statement sheets held at the corner by a paper clip;\n  (7) at about 30 degrees left: a few typed sheets stapled at the corner, lying slightly fanned.\n  All the writing on every paper is only faint grey or blue texture: no letter, word or figure can be read. Nothing else on the trestle table.\n- From about 15 degrees left to 15 degrees right, a few steps away: the end wall with THE STEEL DOOR to the cage: a flush steel door painted dull grey-green, SHUT, with a keyhole and a fixed flat pull-handle, no lever; above it a small round metal bell. Just to its right, at about 22 degrees right, at shoulder height, a small wooden wall shelf with a BLACK BAKELITE DESK TELEPHONE on it, receiver on its cradle, its cord hanging down.\n- From about 55 to 140 degrees right, a couple of steps from the camera, under the green pendant lamp: THE COUNTING TABLE, a heavy plain worn wooden table about 1.8 metres long, its top clean and BARE OF MONEY, seen whole, its long side toward the camera. On it, from its left end to its right end: FOUR empty steel drop boxes with their lids open, stacked two and two, at the left end; a loose neat pile of empty buff and white paper currency straps; ONE printed ruled tally sheet with pencilled marks filling only the top part of its ruled boxes, the lower part blank; and at the right end a brass beam balance with two pans and, beside it, a wooden block of graduated brass weights standing in round holes, THE LARGEST HOLE EMPTY. Beyond the counting table, on the far wall at about 100 degrees right, THE VAULT: a heavy rectangular steel vault door set flush in the wall, dark green-black, SHUT, a round combination dial with fine tick marks and no numerals, a three-spoked handle.\n- At about 140 to 150 degrees right, at the right end of the counting table, a little out from it: ONE plain wooden four-legged STOOL, standing UPRIGHT. On the tiles under the right end of the table, one plain yellow pencil lying on the floor. Between the stool and the bare wall behind the camera, a roughly round patch of floor tiles about half a metre across that is visibly cleaner and brighter than the tiles round it, the grout lines in it faintly pinkish. No red, no stain, no spot anywhere else.\n- Overhead: the low plain white ceiling, the pendant lamp's flex, one small plain ceiling fixture.\n- Straight down: the white hexagonal tiles.\n\nStrict rules: nobody anywhere: no person, no body, no figure, no hand, no shadow or silhouette of anyone. No blood, no red stain, no pool, no drip, no napkin. No money, banknotes, coins or chips anywhere. No leather satchels, no overcoat, no bag other than the one canvas money bag on the trestle table. No window. No clock or watch of any kind. No second stool, no chair. No bottle, no rag, no ashtray, no cigarette, no gun. No paint anywhere except the smeared letters on the armband and the one streak on the white hand towel: the counting table, tally sheet, straps, stool, scale and money bag are clean. No posters, signs or notices. No legible writing, lettering, letters or numbers anywhere: the papers, the tickets, the telegram, the tally sheet, the armband and the vault dial show only shapes and marks that cannot be read."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Redraw the second reference picture exactly: the same composition, the same objects in the same places, nothing added and nothing left out, in this look and finish: Look and finish: a glossy American magazine story illustration of the late 1950s painted in gouache: confident loose brushwork, realistic and glamorous, rich saturated colour (turquoise, coral, ivory, deep tropical green, warm skin tones, deep night blues), soft painted edges, visible brush strokes in backgrounds, faces and hands painted with care as individuals. A painting, not a photograph, not a 3D render, not a cartoon, with no lettering, no title, no border and no signature. The first reference is a view of the same place already painted in that look: match its colours and brushwork. The place: the windowless count room behind the casino cage of a 1950s Havana hotel, early on 1 January 1959, lit by one warm green enamel pendant lamp, deep shadows. Keep exactly the same objects, materials, colours and light. Framed square, close, looking down at the thing as a detective would look at it. No text overlays, captions, labels, evidence markers, rulers or numbers. NO legible writing, letters, words, headings or numbers anywhere: every printed, typed or written line is only soft grey or blue painted texture, too small to read. No people, no hands, no body, no blood, no red stain, no money or banknotes, no clock, no watch, no pen.",
+    "clues": [
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": 85,
+          "pitch": -20,
+          "fov": 45
+        },
+        "prompt": "Subject: the counting table, a heavy worn wooden table, its top clean and BARE OF MONEY: one printed ruled tally sheet lying flat with pencilled marks filling only the upper part of its ruled boxes, the lower part blank; a loose neat pile of empty buff and white paper currency straps; at one end a brass beam balance with two pans and beside it a wooden block of graduated brass weights standing in round holes, THE LARGEST HOLE EMPTY; at the other end four empty steel drop boxes, lids open. Below the table edge, on the white tiles, one yellow pencil lying on the floor. No paint, no stain, no money anywhere on the table. Nothing can be read. The floor below the table is small regular white HEXAGONAL tiles with grey grout, not large square tiles. All four drop boxes have their lids, standing open.",
+        "references": [
+          "Case22/photo/scene/clue-3.jpg"
+        ]
+      },
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -137,
+          "pitch": -26,
+          "fov": 32
+        },
+        "prompt": "Subject: ONE single sheet of cream hotel writing paper lying on a plain grey army blanket that covers a trestle table, handwritten in ink in a doctor's hand, several paragraphs as soft blurred blue-black lines. Nothing else in the frame but the blanket. Nothing can be read.",
+        "references": [
+          "Case22/photo/scene/clue-1.jpg"
+        ]
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -110,
+          "pitch": -26,
+          "fov": 35
+        },
+        "prompt": "Subject: a dead man's effects laid side by side on a small folded white cloth lying on a plain grey army blanket that covers a trestle table: a folded white linen handkerchief with a faint chalky white mark on one inner corner only (at a corner of the fold, not in the middle of the square); three brass keys on a short steel key CHAIN: a length of small steel links lying stretched out on the cloth, with the keys hanging from its end; unlike the reference, NO key ring, no round ring at all; a black leather wallet, closed; a folded buff telegram form, partly open, its strips of capitals blurred so nothing can be read. Nothing else.",
+        "references": [
+          "Case22/photo/scene/clue-2.jpg"
+        ]
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -80,
+          "pitch": -18,
+          "fov": 42
+        },
+        "prompt": "Subject: finds from a hotel laundry, together lying on a plain grey army blanket that covers a trestle table: a grey canvas money bag, closed and bulging, tied at the neck, its canvas body CLEAN with no smudge or mark; wound once round its neck a hand-sewn cloth armband, the flag of a 1950s Cuban rebel movement: a strip of cloth whose TOP HALF is solid RED cotton and whose BOTTOM HALF is solid BLACK cotton, joined by one seam along the middle; the band's lower edge is BLACK, NOT red, and there is no red border below the black, with white painted letters across it smeared into dry white streaks that cannot be read. Beside the bag a squat polished brass cylindrical weight with a knob on top, the size of a fist, clean and gleaming. In front, TWO SEPARATE towels lying apart with blanket between them: a white cotton hand towel opened out flat with one streak of white paint on it and a few short red and black threads caught in the streak; and, a hand's width away from it, a separate rolled loop of plain unbleached cotton roller towelling, clean. No blood, no napkin, no money visible. The white on the band and on the towel stays white; no white anywhere on the bag's canvas body.",
+        "references": [
+          "Case22/photo/scene/clue-4.jpg"
+        ]
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -59,
+          "pitch": -12,
+          "fov": 30
+        },
+        "prompt": "Subject: a cashier's cage spike standing upright on a small round iron base lying on a plain grey army blanket that covers a trestle table: a slim steel spike with two small paper slips pierced on it, one above the other, each with a few lines of writing as blurred grey marks, clean, no paint or stain on them. Nothing can be read.",
+        "references": [
+          "Case22/photo/scene/clue-6.jpg"
+        ]
+      },
+      {
+        "file": "clue-7.png",
+        "view": {
+          "yaw": -48,
+          "pitch": -19,
+          "fov": 28
+        },
+        "prompt": "Subject: four small printed hotel switchboard tickets (little buff cards with a printed form and a few handwritten pencil entries) fanned out flat lying on a plain grey army blanket that covers a trestle table. Everything on them is blurred grey texture. Nothing can be read.",
+        "references": [
+          "Case22/photo/scene/clue-7.jpg"
+        ]
+      },
+      {
+        "file": "clue-8.png",
+        "view": {
+          "yaw": -37,
+          "pitch": -15,
+          "fov": 28
+        },
+        "prompt": "Subject: a sheaf of handwritten witness statement sheets, held at the top corner by one steel paper clip, lying on a plain grey army blanket that covers a trestle table: lined sheets with lines of handwriting in ink as soft blurred texture, a scrawled signature line at the foot. Nothing can be read.",
+        "references": [
+          "Case22/photo/scene/clue-8.jpg"
+        ]
+      },
+      {
+        "file": "clue-10.png",
+        "view": {
+          "yaw": -28,
+          "pitch": -12,
+          "fov": 22
+        },
+        "prompt": "Subject: ONE single small set of a few typed sheets, stapled at the top corner, lying slightly fanned lying on a plain grey army blanket that covers a trestle table: paragraphs of 1950s typewriter lines as even grey texture, a signature line at the foot. Only this one set of papers in the frame; no other papers. Nothing can be read.",
+        "references": [
+          "Case22/photo/scene/clue-10.jpg"
+        ]
+      }
+    ]
+  }
+}

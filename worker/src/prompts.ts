@@ -169,7 +169,9 @@ function unlockRules(suspect: Suspect, revealed: boolean): string {
   const topics = (suspect.secretKeywords ?? []).join(', ');
   const killer = suspect.isKiller
     ? `${suspect.name} IS the killer. They never confess to the killing and never admit any fact that directly proves it, however hard they are pressed; they deny, deflect, or demand proof. Their secret below is a separate matter from the killing and follows the normal rules.`
-    : `${suspect.name} is NOT the killer and never falsely confesses.`;
+    : suspect.belief
+      ? `${suspect.name} is NOT the killer. ${suspect.name} sincerely believes: ${suspect.belief} This is not a lie and not a false confession: they say it in good faith, and hold to it until their secret is earned; the admission below is where they see the truth.`
+      : `${suspect.name} is NOT the killer and never falsely confesses.`;
 
   if (revealed) {
     return `${killer}
@@ -337,7 +339,7 @@ function caseNotes(scenario: Scenario, progress: Progress | undefined, keep = 16
         .filter((t) => t && (t.role === 'user' || t.role === 'assistant') && typeof t.text === 'string' && t.text.trim())
         .slice(-keep);
       if (!turns.length) return `### ${s.name}, ${s.role}\nNot questioned yet.`;
-      const lines = turns.map((t) => `${t.role === 'user' ? 'Detective' : s.name}: ${t.text.trim().slice(0, 500)}`).join('\n');
+      const lines = turns.map((t) => `${t.role === 'user' ? 'Detective' : s.name}: ${t.text.trim().slice(0, 1200)}`).join('\n');
       const note = found.has(s.id) ? `\n(${s.name} has since admitted they were hiding something; the admission is above.)` : '';
       return `### ${s.name}, ${s.role}\n${lines}${note}`;
     })
@@ -794,7 +796,7 @@ export function gatheringInstructions(scenario: Scenario, found: string[], state
     .map(
       (s) => `## ${s.id}: ${s.name}, ${s.role}${s.isKiller ? ' — THE KILLER' : ' — innocent of the murder'}
 Manner: ${s.personality}
-Story they have told: ${s.timeline}
+Story they have told: ${s.timeline}${s.belief ? `\nSincerely believes, until their secret is out: ${s.belief}` : ''}
 Secret: ${s.secret}
 How they put it when they admit it: "${s.truthPayload}"
 Reason they might have wanted the victim dead: ${s.motive}
@@ -809,7 +811,12 @@ Already admitted the secret to the detective in private: ${found.includes(s.id) 
   } else if (event.type === 'accuse') {
     const accused = scenario.suspects.find((s) => s.id === event.suspectId)!;
     if (!accused.isKiller) {
-      task = `The detective has formally accused ${accused.name} of the murder, and has confirmed it. ${accused.name} is innocent. Write ${accused.name}'s answer: outrage, and the truth that clears them (where they really were or what they were really hiding), in their own words, at most 40 words. Then Conan, quietly, one line of at most 14 words: it has gone wrong. He does not say who did it. Nobody else speaks.`;
+      // An innocent who sincerely believes they caused the death accepts the charge until their secret is out.
+      const answer =
+        accused.belief && !found.includes(accused.id)
+          ? `they accept it, in keeping with what they sincerely believe, in their own words, at most 30 words`
+          : `outrage, and the truth that clears them (where they really were or what they were really hiding), in their own words, at most 40 words`;
+      task = `The detective has formally accused ${accused.name} of the murder, and has confirmed it. ${accused.name} is innocent. Write ${accused.name}'s answer: ${answer}. Then Conan, quietly, one line of at most 14 words: it has gone wrong. He does not say who did it. Nobody else speaks.`;
     } else if (state.why && state.how) {
       task = `The detective has formally accused ${accused.name}, the killer, and has already laid out both why and how. ${accused.name} breaks. Write the moment they give in: the start of a confession in their own manner, at most 45 words, admitting the act itself. Nobody else speaks. breaks is true.`;
     } else {
@@ -872,7 +879,7 @@ ${people}
 - Everyone hears everything. A suspect speaks when the detective addresses them, exposes them, or says something about them they cannot let pass. Most beats need one line. Never more than three lines in a beat, each from a different person. Unless told otherwise a line is at most 30 words.
 - Lines are spoken aloud by actors: plain speech only, in that person's manner and period. No stage directions, no asterisks, no quotation marks, no name labels.
 - An innocent suspect admits their secret in front of everyone only when the detective states the substance of it. If they had already admitted it in private, they give in at once. If they had not, they admit it only when the detective is specific and right; a vague stab gets a denial. The admission is short, in their own words. Once someone has admitted it, list them in cleared.
-- A suspect accused of something false denies it flatly.
+- A suspect accused of something false denies it flatly, unless it is what they sincerely believe and their secret is not yet out; then they agree.
 - The killer protects themselves: cool, plausible, deflecting. They may concede their lesser secret if the detective states it, but they never admit the murder unless told below that they break. The killer is never listed in cleared.
 - Nobody volunteers a fact the detective has not stated. Nobody names the killer. Conan never hints and speaks only when told to.
 
@@ -1020,7 +1027,7 @@ ${c.clues.map((clue, i) => `${i + 1}. ${clue}`).join('\n')}
 
 # Suspects
 ${scenario.suspects.map((s) => `${s.id}: ${s.name}, ${s.role}`).join('\n')}
-${scenario.timekeeping ? `\n# How time is told in this case\n${scenario.timekeeping}\nThe people of this case speak of the time in those words and not by the clock. In "when", keep the words they used and add the clock time in brackets ("at the bell (2:00 PM)"); work out "minute" from it. Never put a clock time into "claim" or "quote" that the suspect did not say.\n` : ''}
+${scenario.timekeeping ? `\n# How time is told in this case\n${scenario.timekeeping}\nThe people of this case speak of the time in those words and not by the clock. In "when", keep the words they used; where the lines above give a clock time for those words, add it in brackets ("at the bell (2:00 PM)") and work out "minute" from it; where they give none, minute is null. Never put a clock time into "claim" or "quote" that the suspect did not say.\n` : ''}
 # Interview transcripts
 ${caseNotes(scenario, { conversations: conversations ?? {}, pins: [], secretsFound: [] }, 40)}
 
