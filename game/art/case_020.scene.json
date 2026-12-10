@@ -44,10 +44,8 @@
           "pitch": -48,
           "fov": 45
         },
-        "prompt": "Subject: looking down at the worn dark-stained stage boards in front of the fringed dark red and gold valance of a long couch (its fringe along the top of the frame, the carved gilded scroll head at the top left): a rough white chalk outline of a man lying along the front of the couch, his head towards the left, drawn in one thin, slightly wavering closed chalk line, as in the first reference: its head end in the frame, a plain rounded chalk head at the left, the shoulders and both arms, the body running on towards the right edge. The head must be plainly there. The valance hangs in a straight line along the straight front of the couch. Inside and around it only the bare scuffed boards with a little dust: no body, no clothing, no blood, no stain, no mark, no object of any kind.",
-        "references": [
-          "Case20/photo/scene/clue-2.jpg"
-        ]
+        "prompt": "(This close-up is drawn from the first reference alone: its photographic master has a headless outline, which the audit faulted, so the master is not sent; ignore any mention of a second reference.) Subject: looking down at the worn dark-stained stage boards in front of the fringed dark red and gold valance of a long couch (its fringe along the top of the frame, the carved gilded scroll head at the top left): a rough white chalk outline of a man lying along the front of the couch, his head towards the left, drawn in one thin, slightly wavering closed chalk line, exactly as in the first reference: its head end in the frame, a plain rounded chalk head at the left, the shoulders and both arms, the body running on towards the right edge. The head must be plainly there. The valance hangs in a straight line along the straight front of the couch. Inside and around it only the bare scuffed boards with a little dust: no body, no clothing, no blood, no stain, no mark, no object of any kind.",
+        "references": []
       },
       {
         "file": "clue-6.png",
