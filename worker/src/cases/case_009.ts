@@ -260,7 +260,7 @@ Thorne had just discovered something deep in the ice core samples—something th
       relationships: [
         { targetId: 'victim', type: 'Station scientist', description: 'The lead climatologist. He kept refusing to sign the evacuation order when all she wants is to go home. She\'s sorry he\'s dead, and sorrier she\'s still here.' },
         { targetId: 's_004', type: 'Friend', description: 'Shares vodka with the Cook; teases him about trading "shiny rocks" from the core samples for a ride home.' },
-        { targetId: 's_002', type: 'Reluctant Associate', description: 'Keeps hinting about flying some "special cargo" out when the storm breaks. Nora won\'t risk her license for Li\'s science experiments.' },
+        { targetId: 's_002', type: 'Reluctant Associate', description: 'Li keeps hinting that she wants some "special cargo" flown out when the storm breaks. Nora won\'t risk her license for Li\'s science experiments.' },
         { targetId: 's_003', type: 'Station Chief', description: 'Runs Station Zero by the book and has it locked down for the storm. Rigid.' },
         { targetId: 's_005', type: 'Medical droid', description: 'The station\'s medical droid. Friendly, and quotes Protocol 45 at everyone.' }
       ]

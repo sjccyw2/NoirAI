@@ -286,7 +286,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         {targetId: 'victim', type: 'Commanding officer', description: 'The station commander; a by-the-book martinet who threatened to throw him in the brig over safety violations. McCoy won\'t pretend to miss him.'},
         {targetId: 's_001', type: 'Superior officer', description: 'The XO; all reports and regulations. McCoy has no time for authority and keeps out of her way.'},
         {targetId: 's_003', type: 'Friend', description: 'The odd doctor from the bio-lab; he gets on with her and builds cages for her specimens.'},
-        {targetId: 's_004', type: 'Creator', description: 'He tinkers with the bot\'s programming.'},
+        {targetId: 's_004', type: 'Maintenance bot', description: 'He tinkers with the bot\'s programming.'},
         {targetId: 's_005', type: 'Fellow crewman', description: 'The security chief; jumpy and quick to accuse. McCoy steers clear of him.'}
       ]
     },
@@ -388,7 +388,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
       playbook: 'The smugglers who bribed Riggs are outside contacts; they have nothing to do with Dr. Maren or anyone else aboard.',
       relationships: [
         {targetId: 'victim', type: 'Commanding officer', description: 'His commanding officer; strict and by the book. Riggs felt the Commander was always looking for a reason to come down on him.'},
-        {targetId: 's_001', type: 'Fear', description: 'Knows Chen watches him like a hawk.'},
+        {targetId: 's_001', type: 'XO', description: 'Knows Chen watches him like a hawk.'},
         {targetId: 's_002', type: 'Fellow crewman', description: 'The engineer; a grumbler who ignores safety rules. Riggs doesn\'t trust him.'},
         {targetId: 's_003', type: 'Fellow crewman', description: 'The xenobiologist; strange and secretive about her lab. Riggs keeps an eye on her.'},
         {targetId: 's_004', type: 'Station equipment', description: 'The maintenance bot. Riggs has never trusted it.'}

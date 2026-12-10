@@ -217,10 +217,10 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
     { time: "10:30 PM", description: "Lady Eleanor argues with Blackwood in his carriage about money. She leaves shortly after the quarrel.", witnesses: ["s_001", "s_004"] },
     { time: "10:45 PM", description: "Arthur Pendelton enters Blackwood's carriage with documents. A heated discussion about finances ensues.", witnesses: ["s_002", "s_004"] },
     { time: "11:00 PM", description: "Arthur leaves. Dr. Vane enters for Blackwood's checkup.", witnesses: ["s_002", "s_003", "s_004"] },
-    { time: "11:05 PM", description: "Arthur and Mary slip into a linen closet down the corridor, unseen by most. They remain together there until Mary leaves for her duties.", witnesses: [] },
+    { time: "11:05 PM", description: "Arthur and Mary slip into a linen closet down the corridor, unseen by most. They remain together there until Mary leaves at a quarter past to fetch fresh linen.", witnesses: [] },
     { time: "11:10 PM", description: "During the examination, Dr. Vane has Blackwood alone in the carriage. The poison is introduced under the guise of treatment.", witnesses: [] },
-    { time: "11:15 PM", description: "Dr. Vane leaves. The corridor guard, posted outside, sees Vane exit and notes the door closing.", witnesses: ["s_003"] },
-    { time: "11:20 PM", description: "Mary leaves the linen closet and enters the carriage to turn down the bed (and steal the watch). Blackwood is slumped at his desk, breathing heavily, but alive.", witnesses: ["s_004"] },
+    { time: "11:15 PM", description: "Dr. Vane leaves. The corridor guard, posted outside, sees Vane exit and notes the door closing. Mary, just out of the linen closet for fresh linen, passes Dr. Vane in the corridor, and the doctor nods to her.", witnesses: ["s_003", "s_004"] },
+    { time: "11:20 PM", description: "Mary enters the carriage to turn down the bed (and steal the watch). Blackwood is slumped at his desk, breathing heavily, but alive.", witnesses: ["s_004"] },
     { time: "11:25 PM", description: "Captain Sterling bangs on the door, gets no answer, assumes Blackwood is ignoring him, and leaves. The corridor guard later confirms Sterling never enters the carriage.", witnesses: ["s_005"] },
     { time: "11:30 PM", description: "Blackwood succumbs to the poison administered by Dr. Vane earlier.", witnesses: [] },
     { time: "11:35 PM", description: "The station surgeon later estimates, based on cyanide’s effects, that Blackwood ingested the poison between approximately 11:05 PM and 11:15 PM.", witnesses: [] },
@@ -273,7 +273,7 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
       timeline: 'Says he was checking the cargo hold manifest until midnight.',
       motive: 'Blackwood was about to expose Pendelton\'s embezzlement.',
       secret: 'He is having an affair with the maid, Mary.',
-      truthPayload: 'I wasn\'t in the cargo hold. I was... with Mary. In the linen closet down the corridor, from just after eleven until the commotion started. We are in love! I embezzled to run away with her. When I left Blackwood at eleven, his brandy was untouched—he said he\'d enjoy it after the doctor was done poking at him. And if you found a cufflink under his desk, it\'s probably mine. He grabbed my arm when we argued, and I didn\'t notice I\'d lost it.',
+      truthPayload: 'I wasn\'t in the cargo hold. I was... with Mary. In the linen closet down the corridor, from just after eleven. She went off to see to his lordship\'s bed, and I stayed there until the commotion started. We are in love! I embezzled to run away with her. When I left Blackwood at eleven, his brandy was untouched—he said he\'d enjoy it after the doctor was done poking at him. And if you found a cufflink under his desk, it\'s probably mine. He grabbed my arm when we argued, and I didn\'t notice I\'d lost it.',
       isKiller: false,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case1/ArthurPendelton.jpeg',
       postGameReveal: 'Arthur is innocent. He wasn\'t in the cargo hold; he was with Mary in the linen closet during the crucial window and embezzled money to run away with her. The stray cufflink under the desk is his, dropped during an earlier argument with Blackwood.',
@@ -287,16 +287,16 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
         truth: [
           { time: "10:45 PM", what: "Enters the carriage with documents. A heated argument about the finances; Blackwood grabs his arm and a gold cufflink falls under the desk." },
           { time: "11:00 PM", what: "Leaves as Dr. Vane arrives. The brandy is untouched; Blackwood says he will enjoy it after the doctor has finished." },
-          { time: "11:05 PM", what: "In the linen closet down the corridor with Mary, talking about running away. He stays there until the commotion starts." },
+          { time: "11:05 PM", what: "In the linen closet down the corridor with Mary, talking about running away. She leaves at a quarter past for her duties; he stays there until the commotion starts." },
         ],
-        gives: "The brandy was untouched at eleven, which starts the clock on the poisoning. He owns the cufflink, and he and Mary cover each other from just after eleven.",
+        gives: "The brandy was untouched at eleven, which starts the clock on the poisoning. He owns the cufflink, and he and Mary cover each other from just after eleven to a quarter past, which is the whole of the poisoning window.",
         tell: "Stutters, sweats and tries to please. He cannot hear Mary's name without reacting.",
       },
-      playbook: 'Arthur and Mary are secret lovers and plan to run away together; this stays hidden until his secret is earned. Mary left the linen closet around 11:20 PM for her duties; Arthur stayed there alone until the commotion.',
+      playbook: 'Arthur and Mary are secret lovers and plan to run away together; this stays hidden until his secret is earned. Mary left the linen closet around a quarter past eleven for her duties; Arthur stayed there alone until the commotion.',
       relationships: [
         { targetId: 'victim', type: 'Business partner', description: 'His partner in the railway business, and a bully who could ruin him with a word. Arthur is shaken, and frightened.' },
         { targetId: 's_004', type: 'Maid', description: 'The Blackwood maid; a kind, quiet girl. He gets flustered whenever her name comes up. There is more between them that he keeps private: before saying anything further about her, he consults memory.' },
-        { targetId: 's_001', type: 'Fear', description: 'Terrified of Lady Eleanor.' },
+        { targetId: 's_001', type: 'Partner\'s widow', description: 'Arthur is terrified of her.' },
         { targetId: 's_003', type: 'Acquaintance', description: 'Blackwood\'s personal physician. Arthur passed him at the door at eleven as the doctor came in for the check-up.' },
         { targetId: 's_005', type: 'Partner\'s rival', description: 'Blackwood\'s rival in shipping; the new line would ruin him. Loud, and plainly thinks Arthur weak.' }
       ]
@@ -326,7 +326,7 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
           { time: "11:05 to 11:15 PM", what: "Alone with Blackwood. Puts cyanide in the brandy and presents it as a sedative." },
           { time: "11:15 PM", what: "Leaves. The corridor guard sees him go and notes the door closing." },
         ],
-        gives: "Admitting the opium gives the detective his motive and explains the smell on his bag, but never the crime. What catches him is the room: one glass, no water, brandy untouched at eleven and half gone by twenty past, and a guard who saw him leave at a quarter past, not 'immediately'.",
+        gives: "Admitting the opium gives the detective his motive and explains the smell on his bag, but never the crime. What catches him is the room: one glass, no water, brandy untouched at eleven and half gone by twenty past, and a guard and a maid who saw him leave at a quarter past, not 'immediately'.",
         tell: "Bristles at any mention of drugs or opium dens; his hands tremble faintly.",
       },
       relationships: [
@@ -346,7 +346,7 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
       timeline: 'Says she was preparing the bed in the sleeper cabin next door.',
       motive: 'Blackwood, her master, fired her brother without cause, and she must still wait on him.',
       secret: 'She stole a silver pocket watch from the desk.',
-      truthPayload: 'I went into the carriage at 11:20 PM to turn down the bed. Before that, I was with Mr. Pendelton in the linen closet from just after eleven—we were talking about running away. I... I took his silver watch from the desk. He was slumped at the desk, breathing heavily, like he\'d had too much to drink, but he was alive. There was only the one glass of brandy on the desk, half empty—no water glass that I saw. I must have left those muddy marks by the window; my shoes were still wet from the platform.',
+      truthPayload: 'I went into the carriage at 11:20 PM to turn down the bed. Before that, I was with Mr. Pendelton in the linen closet from just after eleven—we were talking about running away. I came out at a quarter past for fresh linen, and the doctor was just leaving his lordship\'s door; he nodded to me. I... I took his silver watch from the desk. He was slumped at the desk, breathing heavily, like he\'d had too much to drink, but he was alive. There was only the one glass of brandy on the desk, half empty—no water glass that I saw. I must have left those muddy marks by the window; my shoes were still wet from the platform.',
       isKiller: false,
       portraitUrl: "https://sjccyw.github.io/Mystery-Game/Case1/MaryO'Connell.jpeg",
       postGameReveal: 'Mary is innocent. She entered at 11:20 PM to steal the watch and turn down the bed. Blackwood was alive but groggy. Her muddy shoes explain the footprints by the window, and she shares a secret alibi with Arthur.',
@@ -360,9 +360,10 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
         truth: [
           { time: "10:30 to 11:00 PM", what: "In and around the corridor at her duties; she is aware of the quarrels with Lady Eleanor and with Arthur, and of the doctor going in." },
           { time: "11:05 PM", what: "In the linen closet with Arthur." },
+          { time: "11:15 PM", what: "Leaves the closet for fresh linen and passes Dr. Vane in the corridor as he comes out of the carriage. The doctor nods to her." },
           { time: "11:20 PM", what: "Enters the carriage to turn down the bed. Blackwood is slumped at the desk, breathing heavily, alive. One glass of brandy, half empty, and no water glass. She takes the silver pocket watch. Her wet shoes leave muddy prints towards the window." },
         ],
-        gives: "The last sight of Blackwood alive, already suffering, at 11:20 PM, and the fact that breaks the doctor's story: one half-empty brandy glass and nothing else to drink from. The footprints are hers.",
+        gives: "The doctor leaving at a quarter past, not 'immediately'; the last sight of Blackwood alive, already suffering, at 11:20 PM; and the fact that breaks the doctor's story: one half-empty brandy glass and nothing else to drink from. The footprints are hers.",
         tell: "Timid and quiet; she watches more than she speaks.",
       },
       playbook: 'She loves Arthur and wants to run away with him; she hides it as long as she hides the watch. If asked about her brother\'s name or work, she won\'t talk about it.',
@@ -425,8 +426,8 @@ TIMELINE:
 11:00 PM - Arthur leaves. Dr. Vane (s_003) enters for medical check.
           - OBSERVATION: When Arthur leaves, the brandy is untouched. Blackwood says he will drink it after the doctor is done.
 11:05–11:15 PM - MURDER WINDOW: Vane has Blackwood alone. He spikes the brandy with cyanide, describing it as a sedative.
-11:05–11:20 PM - Arthur and Mary (s_004) meet secretly in the linen closet down the corridor, giving each other an alibi.
-11:15 PM - Vane leaves; the corridor guard sees him exit.
+11:05–11:15 PM - Arthur and Mary (s_004) meet secretly in the linen closet down the corridor, giving each other an alibi.
+11:15 PM - Vane leaves; the corridor guard sees him exit. Mary, leaving the closet for fresh linen, passes him in the corridor and the doctor nods to her. Arthur stays in the closet.
 11:20 PM - Mary enters to turn down bed.
           - ACTION: She steals the pocket watch (Secret).
           - OBSERVATION: Blackwood is slumped, breathing heavily (already suffering cyanide effects). Only a half-empty glass of brandy is on the desk; she sees no water glass. Her wet shoes leave muddy prints near the window.
@@ -442,7 +443,7 @@ LOGIC CHECK:
 - Only Vane is alone with Blackwood in that window, and he has a plausible reason to administer a “sedative”.
 - When Arthur leaves at 11:00, the brandy is untouched; by 11:20, Mary sees it half-empty and notes no other drinking vessel, contradicting Vane’s claim of a sedative in water.
 - Eleanor is on the platform (guard and staff can confirm), and cannot poison him within the medical window.
-- Arthur and Mary have a shared alibi in the linen closet from just after 11:00 until Mary’s brief visit at 11:20, during which Blackwood is already symptomatic but alive.
+- Arthur and Mary have a shared alibi in the linen closet from just after 11:00 until 11:15, the whole of the poisoning window. Mary then passes Vane leaving and makes her brief visit at 11:20, during which Blackwood is already symptomatic but alive.
 - Sterling never enters the carriage; the guard sees him only at the door.
 
 Conclusion: given the medical timing, physical clues, guard’s testimony, and revealed secrets, Dr. Vane is the only suspect who can fit all constraints without contradiction.
