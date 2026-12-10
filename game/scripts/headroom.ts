@@ -3,9 +3,9 @@
 // whole picture is on screen. This paints a band of the same background above it with the image edit
 // endpoint. The person is kept as drawn: the model is told to change nothing already in the picture.
 //
-// The result is written beside the original as <name>.room.webp and listed in src/headroom.json with the
-// band's height as a fraction of the original's; the room uses it there and every other screen keeps
-// the original.
+// The result is written to public/room/ under the original's own path (public/cases is rebuilt from the source
+// art on every build, so it cannot live beside the original) and listed in src/headroom.json with the band's
+// height as a fraction of the original's; the room uses it there and every other screen keeps the original.
 //   npx tsx scripts/headroom.ts art/partner/case_012.webp cases/case_011/s_001.webp …
 //   HEADROOM_LIFT=0.18   band height, as a fraction of the original's height (default 0.16)
 //   HEADROOM_TRIM=0.03   first cut this fraction off every side, for art drawn with a paper border round it
@@ -105,7 +105,7 @@ async function extend(path: string): Promise<number> {
   // Cut the extended picture out of what came back and bring it to the original's resolution. The model redraws
   // the whole canvas, the kept part very close to the original but not pixel for pixel: laying the original back
   // over it left a visible step where the two met, so its picture is used whole.
-  const outPath = draftDir ? join(draftDir, path.replace(/\.webp$/, '.room.webp')) : join(pub, path.replace(/\.webp$/, '.room.webp'));
+  const outPath = join(draftDir ?? join(pub, 'room'), path);
   mkdirSync(dirname(outPath), { recursive: true });
   await sharp(Buffer.from(data.data[0].b64_json, 'base64'))
     .extract(crop)

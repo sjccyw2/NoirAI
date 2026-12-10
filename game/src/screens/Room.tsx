@@ -36,7 +36,7 @@ export function Room({ caseId, characterId, mode }: Props) {
   const portrait = isPartner ? partnerPortrait(caseId) : suspect!.portrait;
   // A portrait drawn tight to the top edge has a taller copy with room above the head, made for this screen.
   const lift = (HEADROOM as Record<string, number>)[portrait] ?? 0;
-  const backdrop = asset(lift ? portrait.replace(/\.webp$/, '.room.webp') : portrait);
+  const backdrop = asset(lift ? `room/${portrait}` : portrait);
   // The portrait's own shape, so it can be framed whole rather than cropped to the screen.
   const [aspect, setAspect] = useState(1.5);
 
