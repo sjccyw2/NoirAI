@@ -32,6 +32,11 @@ Work on the cases **one at a time, in order**. Finish a case before starting the
 your attention is never spread across two. Within a case, use parallel Opus subagents for the
 work that can be done independently (the brief says where).
 
+*Owner's instruction, 9 December 2026:* the suspects (stage 3: the briefs and the perspectives of
+every suspect and victim) are written for all five cases in parallel by Opus subagents. The
+cases themselves are still built one at a time, in order, from stage 4 on, with the lead as
+orchestrator and gatekeeper.
+
 ## The order of work for each case
 
 Do not skip ahead. Each stage rests on the one before, and a mistake in an early stage is cheap
@@ -68,6 +73,12 @@ accept; the liberties you took with history. Three rules govern it:
 Bring me the backbone. My decisions go in a final section, "Decided by the owner", which
 overrides everything above it.
 
+With the backbone, **propose the case's art style** (BUILD.md, "The look of the case"). I like
+the cases to look different from one another, Conan included: an oil painting, an inked comic, a
+poster, a print of the period. A photograph is allowed and is sometimes best, but it is a choice,
+and no more than two cases in a batch of five. Say why the style suits the place and year, show
+me one sample portrait in it, and I decide.
+
 **3. The perspectives.** With the backbone settled, give one Opus subagent to each of the five
 suspects and one to the victim. Each is given the timeline and only its own person's vantage
 point, so that no one's knowledge leaks into another's. Each writes what that person privately
@@ -81,10 +92,20 @@ both come back clean, and keep each round in `drafts/caseNN/tests/`.
 
 **4. The build.** Follow `drafts/BUILD.md` exactly: the case file, the cast and their voices, the
 opening and closing comics, the scene and its close-ups, then a verifier who only reports and a
-play-tester who questions the real models. Apply what they find and test each fix again.
+play-tester who questions the real models. Apply what they find and test each fix again. Every
+picture is in the case's chosen art style. When the pictures are all made, a **picture auditor**
+who made none of them looks at every one (BUILD.md, "Picture auditor"): nothing weird (hands,
+feet, bodies, objects, the physics of the room) and nothing that gives a secret away before the
+ending. Pictures marked for remaking are remade and looked at again before you bring me the case.
 
-**5. The trim.** A finished case is always too long. Cut what the player reads (the briefing and
-the exhibits) to the standard in BUILD.md's last section, "How much text: write sparse". Real
+When you bring me the built case, bring with it the **length table**: the case's row from
+`game/scripts/words.ts` beside the medians for Cases 1 to 13 and Cases 14 to 18, for everything
+the player reads or hears. New cases have run long every time; I want to see by how much.
+
+**5. The trim.** A finished case is always too long. Cut what the player reads and hears (the
+briefing and the exhibits first, then the admissions, what Conan says of things in the room, the
+secrets printed in the notes and the ending) to the limits in BUILD.md's section "How much text:
+write sparse", and show me the length table again after the cut. Real
 crimes give a detective sparse information, and much of the pleasure is in bridging the gaps
 oneself: state what was found, do not explain it, do not draw the inference, and give enough
 that a careful player can bridge each gap and no more. Character belongs in how a suspect
@@ -95,8 +116,9 @@ the design intends and does not hand over the trick. Where he would, give the ca
 question (`partnerQuestion`), as Cases 15, 17 and 18 have.
 
 **6. The study and the publishing.** Write the case's character study for the wiki (the `study`
-fields; Cases 14–18 are the models), stamp it, run every check and test the brief names, rebuild
-`play/` and the wiki, and commit.
+fields; Cases 14–18 are the models), have a second reader check it against the case, stamp it, run
+every check and test the brief names, rebuild `play/` and the wiki, and commit. The briefs are
+`drafts/proposals/briefs/stage6-study-brief.md` and `stage6b-study-review-brief.md`.
 
 ## The five settings
 
@@ -129,7 +151,8 @@ reason and stops once caught); if a case wants it, tell me what the engine would
 ## How we work together
 
 - Stop and bring me your work at three points in each case: the setup and trick, the finished
-  backbone, and the built case before it is trimmed. Between those points, do not wait for me.
+  backbone (with the proposed art style and a sample), and the built case before it is trimmed
+  (with the picture audit and the length table). Between those points, do not wait for me.
 - Tell me plainly what failed, what you could not close, and what you are unsure of. A reported
   weakness is worth more to me than a confident summary.
 - When a test with the real models disagrees with your reading of the case file, the test is

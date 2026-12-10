@@ -276,6 +276,71 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'f', design: 'A woman of thirty-three with a Texas accent, a Mexican-American from Houston. Cool, level, mid-low voice. Clipped, exact, economical delivery that turns colder when she is pushed.', accent: 'Speak present-day American English with a light Texas accent, as a chef from Houston.' },
     },
   },
+  case_019: {
+    language: 'zh',
+    accent: '只说普通话，是道光年间江西人说的普通话，平实、不紧不慢；士子说话文气些，号军说话直白。Speak only Mandarin Chinese, as Jiangxi people of 1843 would speak it: plain and unhurried, the candidates more bookish, the soldiers plain.',
+    pool: AMERICAN,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man of thirty-one, a native Mandarin speaker from Jiangxi, a poor scholar. Soft, light, slightly breathy voice that drops low when he is frightened. Quiet, apologetic, bookish delivery that breaks off in mid-sentence.' },
+      s_002: { presentation: 'm', design: 'A man of fifty-five, a native Mandarin speaker from Jiangxi, an old soldier. Slow, thick, warm, slightly hoarse voice. Plain, unhurried delivery that repeats itself when he is frightened.' },
+      s_003: { presentation: 'm', design: 'A young man of twenty-four, a native Mandarin speaker from Jiangxi, of a rich family. Smooth, light, slightly petulant tenor. Polite, vain, quick delivery that turns sullen and frightened when pressed.' },
+      s_004: { presentation: 'm', design: 'A man of forty-one, a native Mandarin speaker from Jiangxi, a hired labourer. Low, flat, cold voice. Short, deferential, clipped answers with no colour in them, never volunteering a word.' },
+      s_005: { presentation: 'm', design: 'A man of fifty, a native Mandarin speaker from Jiangxi, an old garrison soldier. Rough, hearty, mid-low voice. Talkative, good-natured, chatty delivery that rushes when he is nervous.' },
+    },
+  },
+  case_020: {
+    language: 'en',
+    accent: 'Speak British English as people of a Lancashire cotton town and the variety stage spoke it in 1934.',
+    pool: BRITISH,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man of fifty-five with a London working-craftsman\'s accent, Clerkenwell-born. Dry, quiet, slightly thin mid-low voice. Neat, sparing, exact delivery in short finished sentences, growing quieter rather than louder under pressure.', accent: 'Speak British English with a London craftsman\'s accent of Clerkenwell, as a quiet instrument-maker of 1934.' },
+      s_002: { presentation: 'm', design: 'A man of thirty-four with a broad working-class Lancashire accent. Heavy, rough, mid-low voice. Blunt, sullen, short delivery that turns gruff and defensive when pressed.', accent: 'Speak broad working-class Lancashire English, as a theatre stage hand of 1934.' },
+      s_003: { presentation: 'f', design: 'A young woman of twenty-seven with a working-class Salford accent. Bright, quick, slightly husky voice. Wry, self-mocking delivery with a frightened edge, quick jokes that trail off.', accent: 'Speak working-class Salford English, as a young variety artiste of 1934.' },
+      s_004: { presentation: 'f', design: 'A woman of fifty-two with a plain, clipped northern English accent, a theatre business manager. Low, dry, tired voice. Short, exact, unsentimental delivery that goes flat and precise under pressure.', accent: 'Speak plain northern British English, as a touring company\'s business manager of 1934.' },
+      s_005: { presentation: 'm', design: 'A man of forty-one with a polished, educated southern English accent and a performer\'s ease. Smooth, warm, well-placed baritone. Courteous, fluent, measured delivery that turns a little too smooth when cornered.', accent: 'Speak polished, educated southern British English, as a London variety illusionist of 1934.' },
+    },
+  },
+  case_021: {
+    language: 'en',
+    accent: 'Speak present-day British English, as people of a care home on the east coast of England speak it in 2025.',
+    pool: BRITISH,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'f', design: 'A woman of eighty-three with a warm East Yorkshire accent, a retired midwife. Bright, clear, slightly reedy voice with plenty of life in it. Quick, dry, affectionate delivery, full of "dear", that goes firm and fast when she will not hear a thing.', accent: 'Speak present-day British English with a warm East Yorkshire accent, as a retired midwife in her eighties.' },
+      s_002: { presentation: 'm', design: 'A man of eighty-two with a clipped, old-fashioned English officer\'s accent. Big, booming, resonant parade-ground voice, a little roughened with age. Loud, gallant, brisk delivery in short barked sentences, gruff with feeling and courteous to a fault.', accent: 'Speak clipped, old-fashioned British English, as a retired Royal Engineers officer in his eighties.' },
+      s_003: { presentation: 'f', design: 'A woman of eighty-one with a precise, educated northern English accent, softened by years in the south. Low, cool, even voice with a dry edge. Exact, unhurried delivery in finished sentences, kind underneath and very contained.', accent: 'Speak precise, educated British English with a faint northern edge, as a reserved woman in her eighties.' },
+      s_004: { presentation: 'f', design: 'A woman of eighty-eight with a rich, plummy English stage accent, a retired repertory actress. Husky, warm, beautifully placed voice. Theatrical, relishing delivery full of "darling", wicked and generous, with a laugh never far off.', accent: 'Speak rich, theatrical British English, as a retired repertory actress in her eighties.' },
+      s_005: { presentation: 'f', design: 'A woman of thirty-four with a London accent, British-born of Nigerian parents. Clear, warm, mid-pitched voice, tired at the edges. Brisk, practical, professional delivery that speeds up and tightens when she is frightened.', accent: 'Speak present-day British English with a London accent, as a British-Nigerian agency nurse.' },
+    },
+  },
+  case_022: {
+    language: 'en',
+    accent: 'Speak English as it was spoken in a Havana hotel casino on New Year\'s night 1959: the Cubans in fluent English with a Havana Spanish accent, the Americans in their own.',
+    pool: AMERICAN,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man of forty-four with a Havana Spanish accent in plain, careful English. Quiet, flat, slightly tired mid-low voice. Short, exact, clerk-like delivery that grows quieter and more halting when he is frightened.', accent: 'Speak plain, careful English with a Havana Spanish accent, as a Cuban casino cage supervisor of 1959.' },
+      s_002: { presentation: 'm', design: 'A young man of twenty-seven with a lively Havana Spanish accent in quick, fluent English. Bright, light, confident tenor with a grin in it. Fast, showy, joking delivery that rushes and talks too much when he is cornered.', accent: 'Speak quick, fluent English with a lively Havana Spanish accent, as a young Cuban croupier of 1959.' },
+      s_003: { presentation: 'f', design: 'A woman of thirty-three with a Baltimore American accent, a nightclub singer. Warm, husky, musical alto. Easy, theatrical, affectionate delivery full of "honey", that turns small and frightened underneath when pressed.', accent: 'Speak American English with a Baltimore accent, as a nightclub singer of 1959.' },
+      s_004: { presentation: 'm', design: 'A man of fifty with a Florida Gulf Coast American accent, a businessman from Tampa. Big, loud, beefy baritone, roughened by drink. Blustering, back-slapping delivery that goes suddenly thin and quick when he is scared.', accent: 'Speak American English with a Tampa, Florida accent, as a sugar broker of 1959.' },
+      s_005: { presentation: 'm', design: 'A man of sixty-one with an educated Havana Spanish accent in exact, old-fashioned English. Low, even, cultivated voice, never raised. Courteous, measured, precise delivery like a lawyer reading a brief, cooling rather than rising under pressure.', accent: 'Speak exact, old-fashioned English with an educated Havana Spanish accent, as a Cuban lawyer of an old family in 1959.' },
+    },
+  },
+  case_023: {
+    language: 'en',
+    accent: 'Speak American English as people of a Great Lakes steel city spoke it in 1965.',
+    pool: AMERICAN,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A young man of thirty-four with a smooth Great Lakes American accent, a mayor\'s press secretary. Bright, light, pleasant tenor with a ready smile in it. Quick, eager, charming delivery that gets faster and more repetitive when he is cornered.', accent: 'Speak American English with a Great Lakes city accent, as a smooth young political press secretary of 1965.' },
+      s_002: { presentation: 'm', design: 'A man of fifty-six with a broad working-class Great Lakes American accent, a ward boss. Heavy, slow, gravelly bass. Unhurried, practical, flat delivery in short sentences, never raised, that only goes slower and quieter under pressure.', accent: 'Speak American English with a broad working-class Great Lakes accent, as a 1965 city ward boss.' },
+      s_003: { presentation: 'm', design: 'A man of seventy-one with an old-money, educated East Coast American accent, a newspaper publisher. Thin, dry, slightly reedy voice, roughened with age. Sparing, clipped, proud delivery in few words, with a dry edge.', accent: 'Speak educated, old-fashioned American English with an old-money accent, as a 1965 newspaper publisher in his seventies.' },
+      s_004: { presentation: 'f', design: 'A woman of thirty-nine with a plain Great Lakes American accent, a night city editor. Low, husky, tired alto. Blunt, fast, no-nonsense delivery that goes hard and clipped when she is angry.', accent: 'Speak American English with a plain Great Lakes city accent, as a hard-working newspaperwoman of 1965.' },
+      s_005: { presentation: 'm', design: 'A man of forty-eight with a crisp, educated Midwestern American accent, a reform campaign manager. Sharp, dry, mid-pitched voice. Clipped, precise, contemptuous delivery that gives times to the minute and goes quiet when he is caught.', accent: 'Speak crisp, educated Midwestern American English, as a 1965 reform campaign manager.' },
+    },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -324,6 +389,11 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_016: 'a toga two sizes too big, a laurel wreath slipping over one ear and wooden bath clogs',
   case_017: 'a Fair Isle pullover under a tweed jacket, a Home Guard tin hat a size too big and a gas-mask box on a string',
   case_018: 'a seersucker suit under a white chef\'s apron, a crew headset pushed back on his head and a blank laminated pass on a lanyard',
+  case_019: 'a long blue cotton scholar\'s gown a size too long, a black skullcap with a red knot and an oiled-paper umbrella under one arm',
+  case_020: 'a rusty black tailcoat with a paper carnation, a collapsible opera hat that will not stay open and a programme rolled in his pocket',
+  case_021: 'a quilted gilet over a cardigan, a visitor\'s lanyard with a blank badge and a pair of tartan carpet slippers he has borrowed from somebody',
+  case_022: 'a loose white linen guayabera, a cream straw Panama hat and a pair of painted maracas sticking out of his breast pocket',
+  case_023: 'a green celluloid eyeshade, a rumpled white shirt with red sleeve garters, a loosened knitted tie and a stub of pencil behind his ear',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {
