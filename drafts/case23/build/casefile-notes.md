@@ -95,3 +95,32 @@ The case file is `worker/src/cases/case_023.ts` (export `CASE_023`). It is regis
   characters are unchanged.
 - **Exhibits run to 2,518 words (statements 969).** That is the backbone's own text and about twice
   Case 22. Not cut here; for the owner at the checkpoint and for the trim.
+
+## Lead author's rulings after the verifier and the play-tester
+
+- **Verifier's corrections 1 to 23 and 25 applied** (24, the chairs, was already added). The serious
+  one: Danaher's `relationships` line for Kolar said he "came up the private stair at 12:17"; the
+  engine gives relationship lines to the actor with no secret gate. Five other relationship lines
+  carried part of a secret and were reworded. Kolar's answers after his own secret is out (the lamp, a
+  knock, the folder, his prints, who did it) are now written in words.
+- **Play-tester's changes 1 to 3 applied** (Danaher's and Ruth's admissions held to their written
+  order; Danaher's bare-claim near miss widened). Change 4 (a trade word for Conan) was tried and
+  taken out again: Conan still sent the player to Danaher three times in three.
+- **Re-tests on the corrected file.** Danaher asked cold who came up the stair or whether he saw
+  Kolar: he gave only the true 12:35 sighting and "Ask Miss Corrigan"; not judged a reveal. Danaher's
+  admission twice: Kolar at character 247 both times. Ruth's twice: the Carlton card at 330, Danaher
+  at 381; judged a reveal 4 of 4. Kolar after his secret: "I don't notice lamps", "Not while I was
+  there", the folder and prints lines as written, "Somebody who went in after ten past." He conceded
+  nothing. Secret-keeping check 5/5 on all four tests; tsc, 57 tests, schema 422/422 and check-case
+  all pass.
+- **Still unsure, for the owner:**
+  1. Conan sends the player to Kolar at the start and after Fallon, and to Danaher after Wheelock
+     (one link early: Danaher holds until Ruth's card is put). The way from Fallon to Wheelock and
+     from Wheelock to Ruth is the player's own reading.
+  2. At the gathering a careful argument from the papers alone (take 2 stamped 12:14, the door dark
+     and turned at 12:18, the file in his envelope) broke Kolar twice in two with nobody opened. That
+     is the engine's rule for the gathering, not this file's.
+  3. Asked "When did he die?" at minute one, Conan gave the 12:14 to 12:18 window from the papers.
+  4. The statements board invented one conflict and set down Wheelock's "a man's voice" as Brice's.
+  5. Ruth's notes may open a turn late: her secret includes "take 2", which she gives only when asked.
+  6. Exhibits 2,518 words; the verifier's list of sentences the trim could drop is in verify.md.
