@@ -25,7 +25,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
       'A missing oxygen tank from the emergency rack; station logs show Halloway never checked one out, suggesting his EVA prep was interrupted.',
       'A manifest log showing "Biological Sample X" was loaded secretly.',
       'Maintenance reports note faint alcohol fumes repeatedly detected near the water recycler on the lower deck.',
-      'An internal security audit shows a sidearm missing from the weapons locker, last signed out to Vance two cycles ago.'
+      'An internal security audit shows a sidearm missing from the weapons locker, last signed out to Riggs two cycles ago.'
     ],
     backgroundStory: 'Halloway was prepping for a routine EVA to check the comms array. He was known to be investigating a discrepancy in the supply logs.'
   },
@@ -119,7 +119,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         yaw: 137,
         pitch: 1,
         label: 'Security terminal',
-        line: "An internal security audit, boss. There's a sidearm missing from the weapons locker. It was last signed out to Vance, two cycles ago.",
+        line: "An internal security audit, boss. There's a sidearm missing from the weapons locker. It was last signed out to Riggs, two cycles ago.",
         photo: 'scene/clue-6.png',
       },
     ],
@@ -173,7 +173,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
       who: "A decorated war hero and strict disciplinarian in command of Deep Space Station 12, a small and isolated crew in orbit around Betelgeuse. He runs the station by the book and has a threat outstanding against nearly everyone on it. He was known to be looking into a discrepancy in the supply logs.",
       perspective: "He sees a crew that has let standards slip and regards it as his job to put each of them right. Having confronted Chen, he considers the matter dealt with and goes on to the next task. It does not occur to him that the station's own systems could be turned on him by his second-in-command.",
       emotions: "Stern and certain. He goes straight from ending an officer's career to prepping an EVA to check the comms array.",
-      motivations: "Discipline and a clean station: a court martial for Chen, the brig for McCoy, Aris's samples out of the airlock, Unit 9 scrapped, Vance's bribes exposed.",
+      motivations: "Discipline and a clean station: a court martial for Chen, the brig for McCoy, Maren's samples out of the airlock, Unit 9 scrapped, Riggs's bribes exposed.",
       fears: "None that the file shows. He turns his back on an officer he has just told is finished.",
       lastHours: "44:00, orders Lt. Chen to his office over 'irregularities', confronts her with the falsified fuel reports and threatens a court martial. Afterwards he goes down to Airlock 3 on the lower deck to prepare for a routine EVA. 45:00, a remote override cycles the airlock with him inside and without a suit.",
       holds: [
@@ -181,16 +181,16 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         { over: "s_002", what: "Threatened to put him in the brig for safety violations." },
         { over: "s_003", what: "Wanted to eject her 'dangerous' samples, which would have meant destroying her specimen." },
         { over: "s_004", what: "Had scheduled Unit 9 for scrapping." },
-        { over: "s_005", what: "Had discovered that Vance was taking bribes from smugglers." },
+        { over: "s_005", what: "Had discovered that Riggs was taking bribes from smugglers." },
       ],
     },
     evidence: [
       { meaning: "The method. The airlock was cycled by remote command with a master code, so the killer did not need to be anywhere near it. Mother's log cannot say whose code; Unit 9's logs can.", points: ["s_001"] },
       { meaning: "Suggests a hand-to-hand attack at the airlock, which sends suspicion towards whoever was on the lower deck. The killing itself was done from the Bridge.", points: [] },
       { meaning: "Halloway had not finished preparing for his spacewalk when the airlock opened. He was caught without a suit.", points: [] },
-      { meaning: "Dr. Aris's smuggled silicate lifeform, the specimen Halloway wanted destroyed.", points: ["s_003"] },
+      { meaning: "Dr. Maren's smuggled silicate lifeform, the specimen Halloway wanted destroyed.", points: ["s_003"] },
       { meaning: "McCoy's moonshine still, hidden behind the water recycler.", points: ["s_002"] },
-      { meaning: "Vance's lost service pistol, the reason he left his post to search Cargo. It played no part in the death.", points: ["s_005"] },
+      { meaning: "Riggs's lost service pistol, the reason he left his post to search Cargo. It played no part in the death.", points: ["s_005"] },
     ],
     solution: {
       how: "At 45:00, from the Bridge console, Lt. Chen issued a remote override to Airlock 3 signed with her XO key. The safeties dropped and the airlock cycled while Halloway was inside preparing for an EVA, without a suit.",
@@ -201,23 +201,23 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         "Unit 9's logs place the override at the Bridge console and match its access hash to Chen's XO account.",
         "No other account was active on the Bridge console in that window.",
         "Halloway had discovered her falsified reports at 44:00; hers was the most immediate threat of anyone aboard.",
-        "McCoy was at his still, Vance was hunting for a pistol that was never used, Dr. Aris was with her specimen and Unit 9 was recharging.",
+        "McCoy was at his still, Riggs was hunting for a pistol that was never used, Dr. Maren was with her specimen and Unit 9 was recharging.",
       ],
     },
     continuity: [
       "The ground-truth logic check says 'the base clues show an XO-level override was used', but the clue itself says the corrupted log 'only confirms that a master code was used'. The XO level comes only from Unit 9's admission. The handwritten code on the scrap of paper is never attributed to anyone outside the ground-truth note.",
       "The scuff marks are described as 'indicating a struggle', but the killing was remote and the finale says Chen 'never had to touch him'. Nothing in the file says who or what made them.",
       "One oxygen tank is missing from the emergency rack and the logs show Halloway never checked one out. The file never says who took it or where it went.",
-      "None of the human innocents' admitted times covers 45:00 itself: McCoy is at the still at 44:30, Vance in Cargo at 44:45 and Dr. Aris in the bio-lab at 45:10. They are cleared only by Unit 9's statement that no other account was active on the Bridge console.",
+      "None of the human innocents' admitted times covers 45:00 itself: McCoy is at the still at 44:30, Riggs in Cargo at 44:45 and Dr. Maren in the bio-lab at 45:10. They are cleared only by Unit 9's statement that no other account was active on the Bridge console.",
       "Chen's secret is given as 'heavily in debt to gambling dens', the same wording as Lady Eleanor's in Case 1, but her sensitive topics are all about falsified reports and her admission speaks of a syndicate.",
     ],
   },
   globalTimeline: [
     { time: "44:00", description: "Halloway orders Chen to his office to discuss 'irregularities'.", witnesses: ["s_001"] },
     { time: "44:30", description: "McCoy goes to lower deck to check his moonshine still.", witnesses: ["s_002"] },
-    { time: "44:45", description: "Vance leaves his post to search for his lost service pistol in Cargo.", witnesses: ["s_005"] },
+    { time: "44:45", description: "Riggs leaves his post to search for his lost service pistol in Cargo.", witnesses: ["s_005"] },
     { time: "45:00", description: "Chen overrides airlock from Bridge using remote access, venting Halloway.", witnesses: [] },
-    { time: "45:10", description: "Dr. Aris feeds the alien entity in the bio-lab (Smuggling operation).", witnesses: ["s_003"] },
+    { time: "45:10", description: "Dr. Maren feeds the alien entity in the bio-lab (Smuggling operation).", witnesses: ["s_003"] },
   ],
   suspects: [
     {
@@ -252,7 +252,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         {targetId: 's_002', type: 'Subordinate', description: 'The engineer; grumbling and contemptuous of rank. She considers him a safety liability.'},
         {targetId: 's_003', type: 'Subordinate', description: 'The xenobiologist; distracted, cares more about her samples than the crew. Chen leaves her to her lab.'},
         {targetId: 's_004', type: 'Station equipment', description: 'The maintenance bot. To her it is equipment; the Commander had already scheduled it for scrapping.'},
-        {targetId: 's_005', type: 'Contempt', description: 'Thinks Vance is sloppy and dangerous; recently wrote him up for falsifying security logs.'}
+        {targetId: 's_005', type: 'Contempt', description: 'Thinks Riggs is sloppy and dangerous; recently wrote him up for falsifying security logs.'}
       ]
     },
     {
@@ -270,7 +270,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
       postGameReveal: 'McCoy is innocent. He was tending to his illegal alcohol still when the murder happened.',
       secretKeywords: ['moonshine', 'still', 'alcohol', 'booze', 'drink'],
       study: {
-        perspective: "He has no time for authority and regards his still as a harmless comfort on a miserable posting. Halloway was a martinet who wanted him in the brig. He helps Dr. Aris build cages and tinkers with Unit 9's programming.",
+        perspective: "He has no time for authority and regards his still as a harmless comfort on a miserable posting. Halloway was a martinet who wanted him in the brig. He helps Dr. Maren build cages and tinkers with Unit 9's programming.",
         emotions: "Grumpy and tired, more annoyed than afraid. He makes a joke of it when he can.",
         motivations: "To be left alone to do his job and keep his 'engineer's brew' going.",
         fears: "The brig, and losing the still.",
@@ -281,7 +281,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         gives: "The still accounts for the alcohol fumes logged near the recycler. He was on the lower deck and saw nobody, which fits a killing done from somewhere else.",
         tell: "Smells faintly of strong alcohol and jokes about his 'engineer's brew' when the recycler is mentioned.",
       },
-      playbook: 'McCoy builds cages for Dr. Aris but has not been told what she keeps in them.\nMcCoy tinkers with Unit 9\'s programming but knows nothing about its inhibitors being bypassed, or by whom.',
+      playbook: 'McCoy builds cages for Dr. Maren but has not been told what she keeps in them.\nMcCoy tinkers with Unit 9\'s programming but knows nothing about its inhibitors being bypassed, or by whom.',
       relationships: [
         {targetId: 'victim', type: 'Commanding officer', description: 'The station commander; a by-the-book martinet who threatened to throw him in the brig over safety violations. McCoy won\'t pretend to miss him.'},
         {targetId: 's_001', type: 'Superior officer', description: 'The XO; all reports and regulations. McCoy has no time for authority and keeps out of her way.'},
@@ -292,7 +292,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
     },
     {
       id: 's_003',
-      name: 'Dr. Aris',
+      name: 'Dr. Maren',
       role: 'The Xenobiologist',
       description: 'Lab coat, thick glasses, distant stare. Occasionally glances at her specimen jars.',
       personality: 'Weird, detached, cares more about samples than people.',
@@ -302,7 +302,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
       truthPayload: 'I have a specimen... a rare silicate lifeform. Fluffy. I was feeding it at 45:10. It\'s harmless, I swear, but Halloway wanted to destroy it.',
       isKiller: false,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case4/Dr.Aris.png',
-      postGameReveal: 'Dr. Aris is innocent. She was busy feeding her illegal alien pet "Fluffy".',
+      postGameReveal: 'Dr. Maren is innocent. She was busy feeding her illegal alien pet "Fluffy".',
       secretKeywords: ['alien', 'smuggle', 'creature', 'specimen', 'pet'],
       study: {
         perspective: "Her specimens matter more to her than the crew does. Halloway was the man who wanted to destroy something rare and harmless, and she sees hiding it as protecting it, not smuggling.",
@@ -318,7 +318,7 @@ Someone on this station overrode the safety protocols, manually disabled the saf
       },
       relationships: [
         {targetId: 'victim', type: 'Commanding officer', description: 'The station commander; a rigid disciplinarian who wanted her "dangerous" samples ejected. She saw him as a threat to her work.'},
-        {targetId: 's_001', type: 'Superior officer', description: 'The XO; efficient and ambitious. Aris pays her little attention.'},
+        {targetId: 's_001', type: 'Superior officer', description: 'The XO; efficient and ambitious. Maren pays her little attention.'},
         {targetId: 's_002', type: 'Friend', description: 'McCoy helps build cages for her.'},
         {targetId: 's_004', type: 'Station equipment', description: 'The maintenance bot. She has no interest in it.'},
         {targetId: 's_005', type: 'Fellow crewman', description: 'The security chief; aggressive and suspicious. She prefers he stays out of her lab.'}
@@ -361,17 +361,17 @@ Someone on this station overrode the safety protocols, manually disabled the saf
     },
     {
       id: 's_005',
-      name: 'Vance',
+      name: 'Riggs',
       role: 'Security Chief',
       description: 'Muscular, scar over eye, nervous twitch. His holster is conspicuously empty.',
       personality: 'Paranoid, aggressive, insecure.',
       timeline: 'Claims he was on patrol on the upper deck.',
-      motive: 'Halloway discovered Vance was taking bribes from smugglers.',
+      motive: 'Halloway discovered Riggs was taking bribes from smugglers.',
       secret: 'He lost his service pistol two days ago and didn\'t report it.',
       truthPayload: 'I lost my gun! My pistol. It went missing two days ago. I was in Cargo searching for it at 44:45. Don\'t put this on me!',
       isKiller: false,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case4/Vance.png',
-      postGameReveal: 'Vance is innocent. He was frantically searching the cargo bay for his lost gun.',
+      postGameReveal: 'Riggs is innocent. He was frantically searching the cargo bay for his lost gun.',
       secretKeywords: ['gun', 'lost', 'pistol', 'weapon', 'missing'],
       study: {
         perspective: "He believes everyone is watching him, and Chen in particular. A security chief who has lost his sidearm is finished, so in his mind the missing gun is the real emergency on the station.",
@@ -385,13 +385,13 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         gives: "He accounts for the missing sidearm in the security audit. The gun is a false trail: nobody was shot, and the weapon was the station itself.",
         tell: "A nervous twitch and a conspicuously empty holster.",
       },
-      playbook: 'The smugglers who bribed Vance are outside contacts; they have nothing to do with Dr. Aris or anyone else aboard.',
+      playbook: 'The smugglers who bribed Riggs are outside contacts; they have nothing to do with Dr. Maren or anyone else aboard.',
       relationships: [
-        {targetId: 'victim', type: 'Commanding officer', description: 'His commanding officer; strict and by the book. Vance felt the Commander was always looking for a reason to come down on him.'},
+        {targetId: 'victim', type: 'Commanding officer', description: 'His commanding officer; strict and by the book. Riggs felt the Commander was always looking for a reason to come down on him.'},
         {targetId: 's_001', type: 'Fear', description: 'Knows Chen watches him like a hawk.'},
-        {targetId: 's_002', type: 'Fellow crewman', description: 'The engineer; a grumbler who ignores safety rules. Vance doesn\'t trust him.'},
-        {targetId: 's_003', type: 'Fellow crewman', description: 'The xenobiologist; strange and secretive about her lab. Vance keeps an eye on her.'},
-        {targetId: 's_004', type: 'Station equipment', description: 'The maintenance bot. Vance has never trusted it.'}
+        {targetId: 's_002', type: 'Fellow crewman', description: 'The engineer; a grumbler who ignores safety rules. Riggs doesn\'t trust him.'},
+        {targetId: 's_003', type: 'Fellow crewman', description: 'The xenobiologist; strange and secretive about her lab. Riggs keeps an eye on her.'},
+        {targetId: 's_004', type: 'Station equipment', description: 'The maintenance bot. Riggs has never trusted it.'}
       ]
     }
   ]
@@ -405,12 +405,12 @@ TIMELINE:
        - DISCOVERY: He found her falsified fuel reports covering her gambling debts. He threatens court martial.
 44:30 - McCoy (s_002) goes to the lower deck.
        - SECRET: Brewing moonshine. Alibi valid but illegal.
-44:45 - Vance (s_005) leaves his post.
+44:45 - Riggs (s_005) leaves his post.
        - SECRET: Searching Cargo for his lost gun.
 45:00 - Lt. Chen (s_001) is on the Bridge.
        - ACTION: She accesses the airlock controls remotely (using the XO override code mentioned in clues).
        - MURDER: She cycles the airlock while Halloway is inside prepping for EVA (or trapped there).
-45:10 - Dr. Aris (s_003) is in the Bio-Lab.
+45:10 - Dr. Maren (s_003) is in the Bio-Lab.
        - SECRET: Feeding her smuggled alien.
 
 LOGIC CHECK:
@@ -420,5 +420,5 @@ LOGIC CHECK:
 - Halloway was "spaced". The airlock requires an override to open if safety sensors detect a person without a suit (unless overridden).
 - Chen had the most immediate threat (career ending/prison).
 - Unit 9 was recharging.
-- Vance was looking for a physical weapon (gun), but the murder weapon was the station itself.
+- Riggs was looking for a physical weapon (gun), but the murder weapon was the station itself.
 */

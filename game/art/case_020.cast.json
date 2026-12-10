@@ -17,10 +17,10 @@
       ]
     },
     "joe": {
-      "out": "Case20/JoeMarsh.png",
+      "out": "Case20/JoeOgden.png",
       "prompt": "Redraw the first reference picture exactly: the same composition, the same people with the same faces, hair and dress, the same objects in the same places, nothing added and nothing left out, in this look and finish: {style} {portrait} The subject: a Lancashire working man of thirty-four, a theatre stage hand who works the heavy apparatus for a touring magic company; blunt, proud, quick to take offence. Broad, solid, thick-necked, with heavy shoulders. A square, weathered, ruddy face, a broad nose that was once broken, heavy dark brows, deep-set brown eyes, a firm jaw with a day's dark stubble; short dark brown hair under a flat cloth cap of dark grey tweed. He wears a collarless working shirt of blue-and-white striped flannel with the brass collar stud showing at the neckband, no tie, under an old unbuttoned black waistcoat. Clean hands out of frame; clean shirt. His expression is guarded and sullen, a working man who expects to be blamed; not menacing.",
       "refs": [
-        "Case20/photo/JoeMarsh.jpg"
+        "Case20/photo/JoeOgden.jpg"
       ]
     },
     "nell": {
@@ -31,17 +31,17 @@
       ]
     },
     "agnes": {
-      "out": "Case20/AgnesVane.png",
+      "out": "Case20/AgnesAshby.png",
       "prompt": "Redraw the first reference picture exactly: the same composition, the same people with the same faces, hair and dress, the same objects in the same places, nothing added and nothing left out, in this look and finish: {style} {portrait} The subject: an Englishwoman of fifty-two, the business manager of her husband's touring magic company; sharp, tired, exact about money. Upright and spare. A thin, sharp-featured face, high cheekbones, a long straight nose, shrewd tired grey eyes with fine lines round them, thin firm lips, a strong chin; a little face powder, no rouge. Her hair is dark going iron-grey, set in close neat waves and pinned in a low knot at the nape. Bareheaded: no hat, no veil. She wears a plain dark navy wool day dress of 1934, long-sleeved, with a small white collar and a small cameo brooch at the throat. No coat, no gloves. Her expression is composed and guarded, a woman who will not cry in front of a policeman.",
       "refs": [
-        "Case20/photo/AgnesVane.jpg"
+        "Case20/photo/AgnesAshby.jpg"
       ]
     },
     "dacre": {
-      "out": "Case20/LeonDacre.png",
+      "out": "Case20/LucienDacre.png",
       "prompt": "Redraw the first reference picture exactly: the same composition, the same people with the same faces, hair and dress, the same objects in the same places, nothing added and nothing left out, in this look and finish: {style} {portrait} The subject: an Englishman of forty-one, a polished variety-stage illusionist; ambitious, courteous, watchful. Tall, lean and well kept. A handsome long face with clean lines, a straight nose, dark watchful brown eyes, a thin, neatly trimmed dark moustache; glossy dark hair brushed straight back from a high forehead, a touch of grey at the temples. He wears his stage evening dress: a black tail coat, a white wing collar, a white bow tie, a white piqué waistcoat and a starched white shirt front, all spotless. His expression is composed and courteous, a little wary; not a villain's smile, not sinister.",
       "refs": [
-        "Case20/photo/LeonDacre.jpg"
+        "Case20/photo/LucienDacre.jpg"
       ]
     },
     "crimescene": {
