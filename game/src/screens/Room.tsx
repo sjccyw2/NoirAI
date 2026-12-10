@@ -7,7 +7,8 @@ import type { CommandResponse, Progress, Turn } from '../shared';
 import { type RoomMode, useStore } from '../store';
 import { play } from '../sound';
 import { Coach, useTouring } from '../tour';
-import { Corner, Icon, Key } from '../ui';
+import { Corner, Icon, Key, Lightbox } from '../ui';
+import HEADROOM from '../headroom.json';
 
 interface Props {
   caseId: string;
@@ -32,9 +33,14 @@ export function Room({ caseId, characterId, mode }: Props) {
   const isPartner = characterId === PARTNER;
   const name = isPartner ? PARTNER_NAME : suspect!.name;
   const role = isPartner ? PARTNER_ROLE : suspect!.role;
-  const backdrop = asset(isPartner ? partnerPortrait(caseId) : suspect!.portrait);
+  const portrait = isPartner ? partnerPortrait(caseId) : suspect!.portrait;
+  // A portrait drawn tight to the top edge has a taller copy with room above the head, made for this screen.
+  const lift = (HEADROOM as Record<string, number>)[portrait] ?? 0;
+  const backdrop = asset(lift ? `room/${portrait}` : portrait);
   // The portrait's own shape, so it can be framed whole rather than cropped to the screen.
   const [aspect, setAspect] = useState(1.5);
+  const [viewing, setViewing] = useState(false);
+  const closeView = useCallback(() => setViewing(false), []);
 
   const replace = useStore((s) => s.replace);
   const up = useStore((s) => s.up);
@@ -293,7 +299,7 @@ export function Room({ caseId, characterId, mode }: Props) {
         className="room-backdrop room-portrait"
         src={backdrop}
         alt=""
-        style={{ '--ar': aspect } as React.CSSProperties}
+        style={{ '--ar': aspect, '--lift': lift } as React.CSSProperties}
         onLoad={(e) => e.currentTarget.naturalHeight && setAspect(e.currentTarget.naturalWidth / e.currentTarget.naturalHeight)}
       />
       <div className="room-shade" />
@@ -304,8 +310,14 @@ export function Room({ caseId, characterId, mode }: Props) {
           <span>{statusLabel}</span>
           {!typing && <span className="recorder-clock" aria-label="Time in this conversation">{clock}</span>}
         </p>
-        <Corner />
+        <Corner>
+          <button className="btn btn-quiet btn-icon" aria-label={`See the portrait of ${name}`} title="See the portrait" onClick={() => setViewing(true)}>
+            <Icon name="portrait" />
+          </button>
+        </Corner>
       </header>
+      {/* The whole picture, as drawn, for a proper look at it. */}
+      {viewing && <Lightbox src={backdrop} alt={`${name}, ${role}`} fit={aspect < 1.25} onClose={closeView} />}
 
       <div className="nameplate">
         <p className="nameplate-role">{role}</p>

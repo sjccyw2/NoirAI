@@ -136,6 +136,12 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await say('Where were you at eleven?');
     await page.getByText(/I was exactly where I said I was/).waitFor();
     await shot('4-room');
+    // The portrait can be seen whole, from a key beside the sound key, and put down again.
+    await page.getByRole('button', { name: /See the portrait of/ }).click();
+    await page.getByRole('dialog', { name: /Lady Eleanor Blackwood|Arthur Pendelton/ }).waitFor();
+    await shot('4a-portrait');
+    await page.getByRole('button', { name: 'Close' }).click();
+    await page.locator('.lightbox').waitFor({ state: 'detached' });
     await page.getByRole('button', { name: 'Show evidence' }).click();
     await page.locator('.slip').first().click();
     await page.getByText(/That proves nothing/).waitFor();

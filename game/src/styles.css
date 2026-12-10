@@ -538,6 +538,16 @@ main {
   .lightbox-hint {
     display: block;
   }
+  /* A portrait is shown whole, fitted to the screen. */
+  .lightbox-fit {
+    padding-inline: clamp(0.75rem, 3vw, 2.5rem);
+  }
+  .lightbox-fit img {
+    height: auto;
+    max-width: 100%;
+    max-height: calc(100dvh - 6rem);
+    border-inline-width: clamp(0.35rem, 1vw, 0.7rem);
+  }
 }
 
 .lightbox-close {
@@ -1640,12 +1650,14 @@ main {
    wide screen, and more of it on a narrow one. A blurred copy of the same picture fills what is left. */
 .room-portrait {
   --ar: 1.5; /* width / height, set from the picture once it loads */
-  --cover: max(100vw, 100dvh * var(--ar));
+  /* A taller copy with room painted above the head (--lift, as a fraction of the original's height) is sized as the
+     original would be, so the face keeps its size and the new room shows above it. */
+  --cover: max(100vw, 100dvh * var(--ar) * (1 + var(--lift, 0)));
   --contain: min(100vw, 100dvh * var(--ar));
   --w: max(var(--contain), var(--cover) * 0.8);
   inset: auto;
   left: calc((100vw - var(--w)) / 2);
-  top: calc((100dvh - var(--w) / var(--ar)) * 0.22 + var(--drop, 0px));
+  top: calc((100dvh - var(--w) / var(--ar)) * 0.22);
   width: var(--w);
   max-width: none;
   height: auto;
@@ -1657,10 +1669,13 @@ main {
   mask-composite: intersect;
 }
 
-/* On a phone the portrait sits a little lower, clear of the recorder and the buttons at the top. */
+/* On a phone the portrait starts at the very top of the screen, with no band of blur above it: the pictures have
+   room above the head, so the recorder and buttons sit over background, not the face. */
 @media (max-width: 40rem) {
   .room-portrait {
-    --drop: 6dvh;
+    top: 0;
+    -webkit-mask-image: linear-gradient(to bottom, #000 93%, transparent);
+    mask-image: linear-gradient(to bottom, #000 93%, transparent);
   }
 }
 
