@@ -197,6 +197,14 @@ base, with its drum in the upper storey and a lamp under its lower eave; the wel
 stone curb with a wooden windlass frame. At night: rain, black sky, small pools of lantern light at each
 mouth, nothing lit between.
 
+## The look
+
+The owner's decision of 10 December 2026: Case 19 leaves photography. Every picture of the case (portraits, scene picture, panorama, close-ups, cold open, closing comic, Conan) is in this look, and it is the `shared.style` of the cast and comic prompt files and the style of the scene file's panorama prompt and `closeups.common`:
+
+Look and finish: a Chinese gongbi fine-line painting of the Qing dynasty on aged tea-coloured silk: even, hair-fine ink outlines, flat layered mineral colours (malachite green, azurite blue, cinnabar red, ochre, ink black, shell white), delicate graded washes on faces and cloth, no cast shadows and no photographic lighting, the weave of the silk faintly visible. People are drawn as individuals with believable anatomy and hands. Night and rain are shown the way such a painting shows them: a darker, cooler wash and fine slanting lines, never photographic darkness. Not a photograph, not a 3D render, not anime, no seals, no inscriptions, no writing of any kind.
+
+Each picture is redrawn from its photographic master in `Case19/photo/`, which keeps the composition the audit passed. The photographic look below is the look of those masters.
+
 ## The photographic look
 
 Photoreal, like a still from a present-day prestige historical drama shot on location with real

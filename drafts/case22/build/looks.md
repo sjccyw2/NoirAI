@@ -287,7 +287,17 @@ frosted lamps and the clock centred above the mirror; AHEAD on the north wall, t
 door near the basins, then the towel cupboard and the chrome chute hatch; on the RIGHT edge, the
 first of the mahogany cubicle doors. Behind the camera, not seen: the front door and the ashtray.
 
+## The look
+
+The owner's decision of 10 December 2026: the case leaves photography for this style, Conan included. Every picture of the case is redrawn in it from its photographic master in `Case22/photo/` (stage 4e), and the cast, comic and scene prompt files carry this same text as `shared.style`, in the panorama prompts and in `closeups.common`:
+
+Look and finish: a glossy American magazine story illustration of the late 1950s painted in gouache: confident loose brushwork, realistic and glamorous, rich saturated colour (turquoise, coral, ivory, deep tropical green, warm skin tones, deep night blues), soft painted edges, visible brush strokes in backgrounds, faces and hands painted with care as individuals. A painting, not a photograph, not a 3D render, not a cartoon, with no lettering, no title, no border and no signature.
+
+What the style must keep exactly: all four men in the same ivory-white shawl-collar dinner jacket and black bow tie, the gold anchor crest only on Pazos's and Soto's breast pockets, no pocket square on anyone; the white paint smears white and only where they are (the band's letters, the one towel, the handkerchief's corner, Echarte's fingertips in the closing comic); the band red over black; no suspect's face or distinguishing dress in the cold open.
+
 ## The photographic look
+
+The look of the first build, kept now only in the masters in `Case22/photo/`.
 
 Photoreal full colour, like a still from a period film set in Havana in 1959, shot on fine colour
 film with a modern cinema camera: rich warm colour, deep shadows, real skin and pores and the true
