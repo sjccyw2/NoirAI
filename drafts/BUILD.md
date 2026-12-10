@@ -183,7 +183,14 @@ style is a decision, made before any picture is made:
   teal photographic film still; 8 photoreal digital painting; 9 inked comic book with cel
   colour; 10 Japanese period anime film; 11 hand-inked 1980s Hong Kong crime comic; 12 ink line
   and watercolour wash, Chinese picture book; 13 clean editorial photograph; 14 to 18
-  photographs. Add each new case's style to this list.
+  photographs; 19 gongbi fine-line painting on aged silk; 20 flat gouache British poster of the
+  1930s; 21 photograph (present-day television drama); 22 gouache magazine illustration of the
+  late 1950s; 23 inked newsprint illustration with halftone and two spot colours. Add each new
+  case's style to this list.
+- A case first made as photographs can be converted: fix what the audit found, keep reduced
+  copies of the photographs in `CaseNN/photo/` as masters, and redraw each picture from its
+  master so that the composition the audit passed is kept
+  (`drafts/proposals/briefs/stage4e-restyle-brief.md`).
 - The style is written once, in `looks.md` under "The look", as the `shared.style` text, and the
   cast, comic and scene prompt files all carry that same text. **Every picture of the case is in
   it**: portraits, scene photograph, panorama, close-ups, cold open, closing comic.
