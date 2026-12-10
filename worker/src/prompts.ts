@@ -339,7 +339,7 @@ function caseNotes(scenario: Scenario, progress: Progress | undefined, keep = 16
         .filter((t) => t && (t.role === 'user' || t.role === 'assistant') && typeof t.text === 'string' && t.text.trim())
         .slice(-keep);
       if (!turns.length) return `### ${s.name}, ${s.role}\nNot questioned yet.`;
-      const lines = turns.map((t) => `${t.role === 'user' ? 'Detective' : s.name}: ${t.text.trim().slice(0, 500)}`).join('\n');
+      const lines = turns.map((t) => `${t.role === 'user' ? 'Detective' : s.name}: ${t.text.trim().slice(0, 1200)}`).join('\n');
       const note = found.has(s.id) ? `\n(${s.name} has since admitted they were hiding something; the admission is above.)` : '';
       return `### ${s.name}, ${s.role}\n${lines}${note}`;
     })

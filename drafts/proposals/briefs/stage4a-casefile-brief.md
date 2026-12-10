@@ -78,7 +78,7 @@ killer's suspect number, the language, and anything particular to the case.
 - **No instruction inside an `extra` or a hotspot line.** "Never say …" belongs in
   `backgroundStory`, which is direction; an extra's `detail` is words Conan may say.
 - **The fact that opens the next suspect comes in the first 400 characters of the admission**
-  (learned on Case 22). Conan is shown only the first 500 characters of each answer
+  (learned on Case 22). Conan is shown only the first 1,200 characters of each answer (500 until 10 December 2026)
   (`caseNotes` in `worker/src/prompts.ts`), and an admission runs to 1,500 or more: a link or a
   "go and ask …" placed at its end never reaches him, and he sends the player to the wrong
   person. Open the `truthPayload` with the plain admission in a sentence or two, then at once the

@@ -67,7 +67,7 @@ where meeting it would break the logic; say so, with the reason, in the report.
 3. **Cut the admissions.** Each `truthPayload` keeps, in this order: the admission of the
    secret's substance in the suspect's own words (the referee marks the secret out only when it
    hears that), and, **within the first 400 characters**, the fact that opens the next suspect
-   (Conan is shown only the first 500 characters of an answer). Everything else the old admission
+   (Conan is shown only the first 1,200 characters of an answer; 500 until 10 December 2026). Everything else the old admission
    said moves into the `playbook` as answers given when asked, once the secret is out, in the
    suspect's words. Nothing the chain needs may be lost: it must still be said, either in the
    admission or as a written answer the detective can get by asking the obvious question.
