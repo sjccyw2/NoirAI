@@ -28,11 +28,11 @@
       {
         "file": "clue-1.png",
         "view": {
-          "yaw": 76,
-          "pitch": 12,
-          "fov": 45
+          "yaw": 88,
+          "pitch": 20,
+          "fov": 60
         },
-        "prompt": "Subject: straight on, the front of a small brick examination cell, an arm's length away: a rough round wooden batten nailed across the top of the opening under a dripping tiled eave, and hanging from it an old matt tan-ochre oilcloth curtain, creased, rain-spotted and patched, let down to just above the wet brick paving and hanging straight, flat and still. Only the cloth and the batten: the curtain is opaque and plain, with NO shape behind it, no bulge, no shadow, no silhouette, no outline of anything, and nothing below its hem but the wet paving and the brick sill: no feet, no shoes, no hand, no clothing. Grey brick side walls at the edges of the frame. Water dripping from the eave. No rope in this picture except, at most, the edge of a knot at the very right of the batten."
+        "prompt": "Subject: a close view, straight on and a little from below, of the front of the small brick examination cell in the reference image, an arm's length away, keeping the batten, knot, curtain and nail exactly where the reference has them. Across the top of the opening, under the dripping tiled eave, the same rough round wooden batten as in the reference, nailed across. Hanging from the batten by short ties of cloth or twine knotted round it (NO metal hooks, no metal rings, no curtain rings), an old matt tan-ochre oilcloth curtain, creased, rain-spotted and patched. Its LEFT and middle part, the western part, fills most of the frame: let down to just above the wet brick paving, hanging straight, flat, still and opaque, with NO shape behind it, no bulge, no shadow, no silhouette, no outline of anything, and nothing below its hem but the wet paving: no feet, no shoes, no hand, no clothing. At the top edge of the curtain, toward the right, a thick, coarse knot of brown hemp rope tied tightly round the batten, the rope from the knot running DOWN behind the curtain out of sight; no rope goes UP from the knot: above the batten there is only the dark underside of the eave, with no rope rising into it. At the curtain's right-hand edge, the corner pulled a hand's breadth aside, hanging askew, leaving a narrow dim gap at the right of the opening (inside, only the end of a wooden board, a fold of dark-blue quilt and the back brick wall in shadow; no person, nothing else). At the batten's right-hand end, beside the curtain edge, one square-headed iron nail sticking out of the wood with NOTHING hanging on it. Grey brick side walls at the edges of the frame. Water dripping from the eave."
       },
       {
         "file": "clue-9.png",

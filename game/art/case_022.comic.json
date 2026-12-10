@@ -64,9 +64,10 @@
       "out": "Case22/finale/q8v3n-5.png",
       "refs": [
         "Case22/FerminEcharte.png",
-        "Case22/Crimescene.png"
+        "Case22/finale/q8v3n-5.png",
+        "Case22/finale/q8v3n-4.png"
       ],
-      "prompt": "Two reference pictures: the first is the portrait of Don Fermín Echarte, and his face must be exactly that man's; the second is the count room, for the place (no blanket-covered side table now). Half past four in the morning. Seen from inside the count room: the counting table is bare, no money, no papers, the wooden stool upright beside it, the green lamp hanging low; the room is empty of anyone. In the east wall the grey-green steel door stands open on the warm lit cage beyond, and in that doorway stands {echarte} He stands upright in the doorway, one hand on the door's edge, looking into the empty room, composed, tired and proud, his face lit by the green lamp, a faint unreadable stillness in his eyes. Nobody else in view. No body, no blood, no clock, no lettering. The lower part of the picture is the dark white-tiled floor in shadow. {style} {frame}"
+      "prompt": "Three reference pictures: the first is the portrait of Don Fermín Echarte, and his face must be exactly that man's; the second is this same moment as drawn before, for Echarte's pose, the light and the count room (the bare counting table, the stool, the green lamp); the third shows the count room's CORRIDOR DOOR, for the door itself. Half past four in the morning. Seen from inside the count room: the counting table is bare, no money, no papers, the wooden stool upright beside it, the green lamp hanging low; the room is empty of anyone. In the wall stands the count room's corridor door, a plain heavy door of dark-stained WOOD with a small brass knob and a heavy brass spring-latch lock box with a keyhole (no lever, no wheel, not a steel, grey or vault door), swung open on a narrow, dim staff corridor with cream walls and a dark floor; in that doorway stands {echarte} He stands upright in the doorway of the wooden door, one hand on the wooden door's edge, looking into the empty room, composed, tired and proud, his face lit by the green lamp, a faint unreadable stillness in his eyes. Behind him only the plain cream wall of the empty corridor: NO bars, no grille, no cage, no metal door anywhere behind him; no bell above the door. Nobody else in view. No body, no blood, no clock, no lettering. The lower part of the picture is the dark white-tiled floor in shadow. {style} {frame}"
     }
   }
 }

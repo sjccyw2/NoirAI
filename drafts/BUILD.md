@@ -145,6 +145,11 @@ accent, the sound of the voice, the delivery; never a real or fictional person's
 line in `PARTNER_OUTFITS`; add Conan's outfit to `game/art/prompts.json` (`partner.outfits`); and
 bring the count in `worker/test/worker.test.ts` ("has thirteen cases") up to date.
 
+Voices: the account holds at most 100 designed voices and is full. Until the owner says otherwise, a
+new character takes the closest existing voice (the same id written twice in `worker/src/voices.json`),
+chosen from the saved voices' descriptions, and the pairing is added to
+`drafts/proposals/voices-reused.md`. Do not design or delete a voice without the owner's word.
+
 ## The art
 
 Everything is made through the OpenAI image API by the scripts in `game/scripts`, from prompt

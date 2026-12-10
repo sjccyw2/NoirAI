@@ -26,6 +26,21 @@ the wire, the unsigned memo, the blue pencil marks, the letterhead, any headline
 GRADY RE-ELECTED, "A New Day"), any sign or name on a door or a desk: shapes only, too small, blurred
 or at an angle to read. No clock anywhere in the office (no exhibit gives a clock reading).
 
+## The look
+
+Owner's decision, 10 December 2026: the case leaves photography for this style, Conan included.
+This is the `shared.style` text of the cast and comic files, and the style in the scene file's
+panorama prompt and `closeups.common`:
+
+Look and finish: a newspaper illustration of the 1960s printed on newsprint: a confident black brush-and-pen ink drawing with solid black shadows and some hatching, a coarse halftone dot screen in the mid-tones, and two flat spot colours only, used sparingly and a little out of register: a dull red and a soft blue; slightly off-white newsprint paper with a little grain and ink spread. Faces and hands are drawn with care as individuals, with believable anatomy. Not a photograph, not a 3D render, not anime, and with no lettering, no headline, no caption, no border and no signature: papers in the picture carry only grey lines and blocks.
+
+Colours the case names survive in the two spot colours: Brice's blue pencil (across the Extra and
+on the page proof) is the soft blue; the folder's red label in the closing comic is the dull red.
+The green lamp shade becomes black and halftone. Every picture is redrawn from its photographic
+master in `Case23/photo/` (same relative name, JPEG), which records the case as first built. The
+desk telephone has a rotary dial on the front of its base in every picture (house calls are
+dialled direct).
+
 ## Fair play: what is evidence, and what must never be drawn
 
 - **The portraits show nothing of the night.** Studio head and shoulders, cut at the upper chest:
