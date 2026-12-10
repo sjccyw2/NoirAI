@@ -164,14 +164,14 @@ Lieutenant Kerrigan suspects Sloane's people and has asked Mr Danaher and Miss A
       { name: 'Russell Brice', detail: "Out of sight behind the desk, boss, between it and the window, where Gus Lindqvist found him. The surgeon's finding is in the statements." },
       { name: 'The bookcase', detail: 'Bound volumes of the Ledger, years of them, on a tall oak bookcase by the door.' },
       { name: 'The filing cabinet', detail: 'A grey steel filing cabinet, drawers shut, and an empty coat stand beside it.' },
-      { name: 'The desk', detail: 'A big desk facing the door, the window behind. On it: the telephone at the left front corner, the lamp, the marked Extra, the unsigned sheet.' },
+      { name: 'The desk', detail: 'A desk facing the door, the window behind. On it: the telephone at its left corner, the lamp, the marked Extra, the unsigned sheet.' },
       { name: 'The unsigned sheet', detail: "One typed sheet on the desk, on City Hall press-office paper, no signature. Its text is with the office as Gus found it." },
       { name: 'The lamp', detail: 'The desk lamp, on now. It was off at its switch when Gus opened the door; he put it on.' },
       { name: 'The door and the key', detail: "Frosted glass, lit when the lamp's on, and a mortise lock. The key was turned in the outside when Gus came; he turned it back." },
       { name: 'The wire basket', detail: "On the outside of the door, for copy left when he's out or the door is shut. Benny's run sheet is in the statements." },
       { name: 'The wastebasket', detail: 'Beside the desk. A plain envelope in it, empty, nothing written on it.' },
       { name: 'The typewriter', detail: "On the side table, with a book of copy paper interleaved with carbons. The spike beside it went to the laboratory, its carbons unread." },
-      { name: 'The tube', detail: "His tube to composing, behind the desk; his editorial copy goes straight down it. In its basket, an unopened carrier: the page proof, out at 12:23." },
+      { name: 'The tube', detail: "His tube to composing, behind the desk; his editorial copy goes down it. In its basket, an unopened carrier: the page proof, out at 12:23." },
       { name: 'The wall telephone', detail: "A separate direct outside line on the wall. It doesn't go through the switchboard." },
       { name: 'The window', detail: "Behind the desk, three floors above Ledger Square. It's the only window at this end; the last eighteen feet of corridor have none." },
       { name: "The sergeant's table", detail: "A plain table the police have set inside the door, near enough to stand over, with the lieutenant's papers laid out on it, each apart." },
@@ -583,7 +583,7 @@ Lieutenant Kerrigan suspects Sloane's people and has asked Mr Danaher and Miss A
       secret:
         "He typed the unsigned memo on his press-office paper and at 12:12 handed it to Brice at his door, seeing the folder and the key unturned; at 12:34½ he heard Leon tell Wheelock his paper for the front was going.",
       truthPayload:
-        "All right. All right. That memo's mine. I typed it in the editorial writers' room from six minutes to twelve till ten past, and took it to Russ's door at twelve past. And I'm not the only one who jumped. When Leon came in with the correction he bent to Mr Wheelock: 'Mr Lindqvist's replating the front, sir. Your paper for the front goes with it, I expect.' The old man went grey. Now the door. His key was in the outside of the lock, not turned; the glass was lit. Russ stepped out with a folder under his arm, red label, 'DO NOT FILE', and pulled the door to, like somebody was in there. He took my envelope: 'Not now, Ed. We're all Sloane men now.' The AP bells went as I came back past the glass, and I was at Art Haley's elbow by a quarter past. The Mayor will have my hide for it.",
+        "All right. All right. That memo's mine. I typed it in the editorial writers' room from six minutes to twelve till ten past, and took it to Russ's door at twelve past. When Leon came in with the correction he bent to Mr Wheelock: 'Mr Lindqvist's replating the front, sir. Your paper for the front goes with it, I expect.' The old man went grey. Now the door. His key was in the outside of the lock, not turned; the glass was lit. Russ stepped out with a folder under his arm, red label, 'DO NOT FILE', and pulled the door to, like somebody was in there. He took my envelope: 'Not now, Ed. We're all Sloane men now.' The AP bells went as I came back past the glass, and I was at Art Haley's elbow by a quarter past. The Mayor will have my hide for it.",
       isKiller: false,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case23/EdwardFallon.png',
       postGameReveal:
@@ -654,7 +654,7 @@ He does not know: that Mr Wheelock came down the stair at 12:13 and heard him; t
       motive:
         "His paper called the race for Sloane and turned for him. Once Grady was back at 12:33, Brice could tell the re-elected Mayor who in the building had ordered the turn. Mae has him going down the private stair at 12:13 and up at 12:14.",
       secret:
-        "The turn was his: he said \"Do it\" to Brice's sale of the 1962 paving file to Danaher, and signed the front-page note welcoming Sloane. At 12:13 he went to the bottom of his stair and heard Kolar in Brice's office.",
+        "The turn was his: he said \"Do it\" to Brice selling Danaher the 1962 paving file, and signed the front-page note welcoming Sloane. At 12:13 he went to the bottom of his stair and heard Kolar in Brice's office.",
       truthPayload:
         "Very well. The turn was mine. Russ came up at 11:41 and said, 'We go with Sloane. Danaher wants to buy the old paving file, and you keep the legal advertising.' I said, 'Do it.' The paving file was Ruth Abernathy's story: we killed it in '62 on Russ's advice, and she came up my stair about it with the dead galley in her hand, slugged CONTRACTS. I wrote my note for the front, 'To Our Readers', congratulating Mayor-elect Sloane, signed A.W.; Leon took it down at five past twelve. And I didn't go to the head of my stair at 12:13. I went to the bottom, and I heard Harry Kolar in Russ's office.",
       isKiller: false,
@@ -722,7 +722,7 @@ She does not know: anything on the fourth floor, the private stair or in Brice's
       motive:
         "Sloane's man had business with Brice all night: he saw him at 11:55, rang his extension at 12:15 and went down to his dark door at 12:29, and a Carlton card with terms in ink lies in the file. Once Grady was back at 12:33, Brice could print whatever Sloane's camp had offered him and sink the reform.",
       secret:
-        "He bought the Ledger's support and its 1962 file from Brice on a Carlton card. At 12:14 Brice rang him, \"I'm bringing it up\", cut off by a crack and a click; watching the stair door, he saw only Kolar come up, at 12:17.",
+        "He bought the Ledger and its 1962 file on a Carlton card. At 12:14 Brice rang him: \"I'm bringing it up\", cut off by a crack and a click. Watching the stair door, he saw only Kolar come up, at 12:17.",
       truthPayload:
         "All right. I bought the Ledger at five to twelve, on a Carlton card in my own hand. And at fourteen past it wasn't a dead line. It was Brice: 'Phil? Stay there. I'm bringing it up n—', a crack, and a click. I watched the stair door for him. Harry Kolar came up it at seventeen past, white, a folder under his arm, took his envelope from Mae into Wheelock's study and shut the door. Nobody else came up. The terms: the paper goes with Sloane and gives me its old 1962 paving file; the city's legal advertising goes to the Ledger. I said 'Russ?' twice, with Wheelock beside me, just up his stair. I rang Russ back at a quarter past; it rang and rang. At half past I went down to collect: dark glass, key turned outside. I won't lie to you again.",
       isKiller: false,
