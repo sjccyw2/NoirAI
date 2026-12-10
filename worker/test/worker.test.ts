@@ -505,12 +505,18 @@ describe('deployment config', () => {
     return JSON.parse(withoutComments) as Record<string, unknown>;
   };
 
-  it('keeps the root and worker Wrangler configs identical apart from the entry path', () => {
+  it('keeps the root and worker Wrangler configs identical apart from their paths', () => {
     const inner = load('../wrangler.jsonc');
     const outer = load('../../wrangler.jsonc');
     expect(inner.main).toBe('src/index.ts');
     expect(outer.main).toBe('worker/src/index.ts');
-    expect({ ...outer, main: null }).toEqual({ ...inner, main: null });
+    // Both gather the same site, each from where it stands.
+    expect(inner.build).toEqual({ command: 'node scripts/site.mjs' });
+    expect(outer.build).toEqual({ command: 'node worker/scripts/site.mjs' });
+    expect(inner.assets).toEqual({ directory: './site' });
+    expect(outer.assets).toEqual({ directory: './worker/site' });
+    const rest = (c: Record<string, unknown>) => ({ ...c, main: null, build: null, assets: null });
+    expect(rest(outer)).toEqual(rest(inner));
   });
 });
 
