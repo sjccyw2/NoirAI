@@ -209,7 +209,6 @@ Someone on this station overrode the safety protocols, manually disabled the saf
       "The scuff marks are described as 'indicating a struggle', but the killing was remote and the finale says Chen 'never had to touch him'. Nothing in the file says who or what made them.",
       "One oxygen tank is missing from the emergency rack and the logs show Halloway never checked one out. The file never says who took it or where it went.",
       "None of the human innocents' admitted times covers 45:00 itself: McCoy is at the still at 44:30, Vance in Cargo at 44:45 and Dr. Aris in the bio-lab at 45:10. They are cleared only by Unit 9's statement that no other account was active on the Bridge console.",
-      "Vance's secret is that he lost his pistol 'and didn't report it', yet Chen's relationship entry says she recently wrote him up for misplacing his sidearm.",
       "Chen's secret is given as 'heavily in debt to gambling dens', the same wording as Lady Eleanor's in Case 1, but her sensitive topics are all about falsified reports and her admission speaks of a syndicate.",
     ],
   },
@@ -248,7 +247,13 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         gives: "Admitting the falsified reports and the debt gives the motive and the timing: Halloway found out at 44:00. What catches her is her own alibi. She says she was on the Bridge, and Unit 9's logs show an XO-level override sent from the Bridge console at 45:00 under her account, with no other account active there.",
         tell: "Nervous tapping, and a sharp change of tone when anyone asks about reports or fuel figures.",
       },
-      relationships: [{targetId: 's_005', type: 'Contempt', description: 'Thinks Vance is sloppy and dangerous; recently wrote him up for misplacing his sidearm and falsifying security logs.'}]
+      relationships: [
+        {targetId: 'victim', type: 'Commanding officer', description: 'The station commander; a decorated war hero and strict disciplinarian. She kept the station running for him and resented that he held back her promotion.'},
+        {targetId: 's_002', type: 'Subordinate', description: 'The engineer; grumbling and contemptuous of rank. She considers him a safety liability.'},
+        {targetId: 's_003', type: 'Subordinate', description: 'The xenobiologist; distracted, cares more about her samples than the crew. Chen leaves her to her lab.'},
+        {targetId: 's_004', type: 'Station equipment', description: 'The maintenance bot. To her it is equipment; the Commander had already scheduled it for scrapping.'},
+        {targetId: 's_005', type: 'Contempt', description: 'Thinks Vance is sloppy and dangerous; recently wrote him up for falsifying security logs.'}
+      ]
     },
     {
       id: 's_002',
@@ -276,7 +281,14 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         gives: "The still accounts for the alcohol fumes logged near the recycler. He was on the lower deck and saw nobody, which fits a killing done from somewhere else.",
         tell: "Smells faintly of strong alcohol and jokes about his 'engineer's brew' when the recycler is mentioned.",
       },
-      relationships: [{targetId: 's_004', type: 'Creator', description: 'He tinkers with the bot\'s programming.'}]
+      playbook: 'McCoy builds cages for Dr. Aris but has not been told what she keeps in them.\nMcCoy tinkers with Unit 9\'s programming but knows nothing about its inhibitors being bypassed, or by whom.',
+      relationships: [
+        {targetId: 'victim', type: 'Commanding officer', description: 'The station commander; a by-the-book martinet who threatened to throw him in the brig over safety violations. McCoy won\'t pretend to miss him.'},
+        {targetId: 's_001', type: 'Superior officer', description: 'The XO; all reports and regulations. McCoy has no time for authority and keeps out of her way.'},
+        {targetId: 's_003', type: 'Friend', description: 'The odd doctor from the bio-lab; he gets on with her and builds cages for her specimens.'},
+        {targetId: 's_004', type: 'Creator', description: 'He tinkers with the bot\'s programming.'},
+        {targetId: 's_005', type: 'Fellow crewman', description: 'The security chief; jumpy and quick to accuse. McCoy steers clear of him.'}
+      ]
     },
     {
       id: 's_003',
@@ -304,7 +316,13 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         gives: "She explains 'Biological Sample X' on the manifest. It was a smuggled pet and has nothing to do with the airlock.",
         tell: "A distant stare, and glances towards her specimen jars.",
       },
-      relationships: [{targetId: 's_002', type: 'Friend', description: 'McCoy helps build cages for her.'}]
+      relationships: [
+        {targetId: 'victim', type: 'Commanding officer', description: 'The station commander; a rigid disciplinarian who wanted her "dangerous" samples ejected. She saw him as a threat to her work.'},
+        {targetId: 's_001', type: 'Superior officer', description: 'The XO; efficient and ambitious. Aris pays her little attention.'},
+        {targetId: 's_002', type: 'Friend', description: 'McCoy helps build cages for her.'},
+        {targetId: 's_004', type: 'Station equipment', description: 'The maintenance bot. She has no interest in it.'},
+        {targetId: 's_005', type: 'Fellow crewman', description: 'The security chief; aggressive and suspicious. She prefers he stays out of her lab.'}
+      ]
     },
     {
       id: 's_004',
@@ -332,7 +350,14 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         gives: "The proof. The override at 45:00 came from the Bridge console, the access hash matches Lt. Chen's XO account, and no other account was active on that console in the window.",
         tell: "A slightly misaligned access panel on its chassis with fresh solder marks.",
       },
-      relationships: []
+      playbook: 'Unit 9 has no record of who bypassed its inhibitors.',
+      relationships: [
+        {targetId: 'victim', type: 'Commanding officer', description: 'Commanding officer of Station 12. He scheduled Unit 9 for scrapping. Unit 9 records this as a fact.'},
+        {targetId: 's_001', type: 'Officer', description: 'Station XO. Second in command.'},
+        {targetId: 's_002', type: 'Engineer', description: 'Station engineer. Performs modifications to Unit 9\'s programming.'},
+        {targetId: 's_003', type: 'Crew member', description: 'Xenobiologist. Assigned to the bio-lab.'},
+        {targetId: 's_005', type: 'Crew member', description: 'Security Chief.'}
+      ]
     },
     {
       id: 's_005',
@@ -360,7 +385,14 @@ Someone on this station overrode the safety protocols, manually disabled the saf
         gives: "He accounts for the missing sidearm in the security audit. The gun is a false trail: nobody was shot, and the weapon was the station itself.",
         tell: "A nervous twitch and a conspicuously empty holster.",
       },
-      relationships: [{targetId: 's_001', type: 'Fear', description: 'Knows Chen watches him like a hawk.'}]
+      playbook: 'The smugglers who bribed Vance are outside contacts; they have nothing to do with Dr. Aris or anyone else aboard.',
+      relationships: [
+        {targetId: 'victim', type: 'Commanding officer', description: 'His commanding officer; strict and by the book. Vance felt the Commander was always looking for a reason to come down on him.'},
+        {targetId: 's_001', type: 'Fear', description: 'Knows Chen watches him like a hawk.'},
+        {targetId: 's_002', type: 'Fellow crewman', description: 'The engineer; a grumbler who ignores safety rules. Vance doesn\'t trust him.'},
+        {targetId: 's_003', type: 'Fellow crewman', description: 'The xenobiologist; strange and secretive about her lab. Vance keeps an eye on her.'},
+        {targetId: 's_004', type: 'Station equipment', description: 'The maintenance bot. Vance has never trusted it.'}
+      ]
     }
   ]
 };

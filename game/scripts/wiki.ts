@@ -87,6 +87,8 @@ const named = (s: Suspect) => (gloss(s) ? `${esc(s.name)} <span class="gloss">${
 
 /** A suspect's name as a link to their entry, with their face. */
 function chip(c: Scenario, id: string, href = `#${id}`): string {
+  // The victim is not a suspect: no portrait and nothing to link to.
+  if (id === 'victim') return `<span class="chip is-victim"><span${la(c)}>${esc(c.crimeScene.victimName)}</span></span>`;
   const s = c.suspects.find((x) => x.id === id);
   if (!s) throw new Error(`${c.id}: no suspect ${id}`);
   return `<a class="chip${s.isKiller ? ' is-killer' : ''}" href="${href}"><img src="${portrait(c, s)}" alt="" loading="lazy" width="28" height="28"><span${la(c)}>${esc(s.name)}</span>${gloss(s) ? `<span class="gloss">${esc(gloss(s)!)}</span>` : ''}</a>`;

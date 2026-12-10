@@ -243,18 +243,16 @@ export const CASE_012: Scenario = {
       ],
     },
     continuity: [
-      "Lin Wei's motive says his father had suddenly begun to hesitate about selling the scroll. Yun Feng's motive and admission, the finale and the notes all have Lin determined to sell it, which is what the fatal quarrel is about.",
       "The ground-truth notes say Lin struck Yun Feng first and Yun Feng pushed back. Yun Feng's admission and the finale say Lin swept his writing to the floor and Yun Feng shoved him; no blow from Lin is mentioned.",
-      "The 11:00 PM timeline entry, where Yun Feng leaves and works the bolt, lists no witnesses, although Auntie Liu's whole secret is that she saw it. The 10:00 PM quarrel does list her as a witness, which nothing else in the file supports.",
       "The seal: the exhibit and the finale have it lying on the floor beside the desk. The ground-truth notes say it was missing from the desk and found on Yun Feng, or merely implied by his name.",
       "The scroll is described as a family heirloom and a reputed Su Dongpo original, yet its ink is a day or two old and Chen had already examined it and called it a fake. The file never says whether an original exists or what became of it.",
       "Manager Wang's unanswered call at 11:30 PM appears only in the timeline. His admission does not mention it and no telephone record is among the exhibits.",
     ],
   },
   globalTimeline: [
-    { time: "10:00 PM", description: "林老先生在书房与云峰 (得意门生) 争吵。", witnesses: ["s_004"] },
-    { time: "10:30 PM", description: "林伟 (败家子) 在院门外徘徊，抽烟，因为没带钥匙进不来。", witnesses: ["s_005"] },
-    { time: "11:00 PM", description: "云峰离开书房，利用机关锁上了门栓。雪开始下大。", witnesses: [] },
+    { time: "10:00 PM", description: "林老先生在书房与云峰 (得意门生) 争吵。", witnesses: ["s_002"] },
+    { time: "10:30 PM", description: "林伟 (败家子) 在院门外徘徊，抽烟，因为没带钥匙进不来。", witnesses: ["s_001", "s_005"] },
+    { time: "11:00 PM", description: "云峰离开书房，利用机关锁上了门栓。雪开始下大。", witnesses: ["s_002"] },
     { time: "11:30 PM", description: "王总 (房地产商) 给林老打电话，无人接听。", witnesses: ["s_003"] },
     { time: "12:00 AM", description: "雪停了。院子被覆盖。", witnesses: [] },
     { time: "7:00 AM", description: "劉媽 (管家) 扫雪去送茶，发现尸体。", witnesses: ["s_004"] }
@@ -267,7 +265,7 @@ export const CASE_012: Scenario = {
       description: '穿着名牌羽绒服，神情焦虑，满身烟味。',
       personality: '急躁，贪婪，不学无术; 经常丢三落四。',
       timeline: '声称昨晚在酒吧喝酒，喝醉了直接在朋友家睡，一整晚都没回过家门。',
-      motive: '急需卖画的钱还赌债，父亲却突然犹豫不想卖了。',
+      motive: '急需父亲卖画的钱还赌债；父亲偏爱徒弟，连院门钥匙都没给他。',
       secret: '他昨晚其实回来了，但在门外进不来。他在院墙外留下了烟头。',
       truthPayload: '行了！我昨晚是回来了！大概十点半。我没带钥匙，拍门也没人应。我在门口抽了根烟就走了，去了桑拿房过夜。我根本没进院子！门口的监控应该拍到我了！',
       isKiller: false,
@@ -287,13 +285,17 @@ export const CASE_012: Scenario = {
         gives: "He never got through the gate, and the camera footage and the cigarette end in the hutong bear him out. Pressed on the transfers and red envelopes in his records, he leads the detective to Manager Wang.",
         tell: "Careless and forgetful, always mislaying things, and quick to lose his temper.",
       },
+      playbook: `林伟 has promised 王总 to sell him the courtyard as soon as he inherits. He hides this unless confronted with 王总's words or the transfer records.`,
       relationships: [
+        { targetId: 'victim', type: '父亲', description: '我爸，有名的书法家。他偏心徒弟云峰，从来看不上我这个亲儿子。' },
         { targetId: 's_002', type: '嫉妒', description: '父亲更喜欢徒弟云峰，而不是亲生儿子。' },
         {
           targetId: 's_003',
           type: '纠缠',
           description: '王总最近总请他出去喝酒、送礼物，暗示之後可以“一起好好谈谈拆迁补偿”。'
-        }
+        },
+        { targetId: 's_004', type: '管家', description: '家里的老管家，把云峰当亲儿子疼。' },
+        { targetId: 's_005', type: '父亲的熟人', description: '听说是搞鉴定的专家，跟我爸有来往。我跟他不熟。' }
       ]
     },
     {
@@ -325,7 +327,9 @@ export const CASE_012: Scenario = {
         tell: "Ink on his cuffs, long careful fingers, and an instinctive disgust at forgeries and speculation.",
       },
       relationships: [
+        { targetId: 'victim', type: '师父', description: '我从小在师父家长大，跟他学书法。他脾气大、要面子，但我一直敬重他。' },
         { targetId: 's_001', type: '鄙视', description: '觉得林伟根本不懂书法。' },
+        { targetId: 's_003', type: '开发商', description: '想拆了四合院盖楼的开发商，师父一直不肯卖。我看不惯这种人。' },
         { targetId: 's_004', type: '感激', description: '从小在四合院长大，一直把劉媽当家人依靠。' },
         { targetId: 's_005', type: '敬重', description: '非常尊敬陈教授的眼光，认为他是少数真正在乎学术声誉的专家。' }
       ]
@@ -357,7 +361,14 @@ export const CASE_012: Scenario = {
         gives: "He had already bought the heir, so he had no need to touch the father. His admission explains the transfers in Lin Wei's records and takes the developer off the board.",
         tell: "Two telephones, a ready smile, and a habit of reaching for money and connections to settle anything.",
       },
-      relationships: [{targetId: 's_001', type: '利用', description: '把林伟当成拿下地皮的棋子，经常塞红包、请他喝酒。'}]
+      playbook: `王总 treats 林伟 as a pawn for the land: red envelopes, transfers, drinks. 林伟 has promised to sell the courtyard as soon as he inherits.`,
+      relationships: [
+        {targetId: 'victim', type: '钉子户', description: '我一直想买他的院子，他就是不卖，是项目里最大的钉子户。人走了，我也遗憾。'},
+        {targetId: 's_001', type: '林老的儿子', description: '林老的儿子，一起喝过几次酒，交个朋友而已。(There is more to their dealings that he keeps private: before saying anything further about him, he consults memory.)'},
+        {targetId: 's_002', type: '陌生人', description: '林老的徒弟，听说过，没打过交道。'},
+        {targetId: 's_004', type: '陌生人', description: '林家的管家，没打过交道。'},
+        {targetId: 's_005', type: '陌生人', description: '搞文物鉴定的教授，不认识。'},
+      ]
     },
     {
       id: 's_004',
@@ -367,7 +378,7 @@ export const CASE_012: Scenario = {
       personality: '忠诚，胆小，知道太多秘密; 睡眠很浅，夜里一点风吹草动都会醒。',
       timeline: '声称昨晚因为感冒很早就睡了，一觉到天亮，几乎没起床。',
       motive: '林老最近总是责骂她，还威胁要辞退她。',
-      secret: '她看见云峰深夜从书房出来，但因为看着云峰长大，不想揭发他。',
+      secret: '她十一点多起来上厕所，看见云峰站在书房门口摆弄门缝，但因为看着云峰长大，不想揭发他。',
       truthPayload: '我... 我其实看见了。十一點多的时候，我起来上厕所，看见云少爷站在书房门口，在那摆弄门縫。但我不敢信啊！云少爷那麼好的人... 我以为我看花眼了。',
       isKiller: false,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case12/AuntieLiu.png',
@@ -386,7 +397,14 @@ export const CASE_012: Scenario = {
         gives: "The only eyewitness: Yun Feng at the study door after eleven, busy with the gap. She also explains the single line of footprints, which were made in the morning on top of the night's snow.",
         tell: "A light sleeper who wakes at the slightest sound, which sits badly with her claim to have slept through until dawn.",
       },
-      relationships: [{targetId: 's_002', type: '疼爱', description: '把云峰当亲生儿子看待。'}]
+      playbook: `She knows no household secrets beyond those written here; pressed, she frets and evades but invents none. She did not hear 林伟 at the gate at 10:30.`,
+      relationships: [
+        {targetId: 'victim', type: '东家', description: '我伺候老爷很多年了。他最近脾气不好，常常骂人。'},
+        {targetId: 's_001', type: '少爷', description: '林家的少爷，不学好，整天在外头混。'},
+        {targetId: 's_002', type: '疼爱', description: '把云峰当亲生儿子看待。'},
+        {targetId: 's_003', type: '开发商', description: '老想买咱们院子的开发商，老爷一直不肯卖。'},
+        {targetId: 's_005', type: '老爷的熟人', description: '听说是老爷认识的鉴定专家，我没怎么打过交道。'},
+      ]
     },
     {
       id: 's_005',
@@ -415,7 +433,14 @@ export const CASE_012: Scenario = {
         gives: "A witness for Lin Wei: at half past ten the son was locked outside and making a noise about it. He also confirms that the scroll was known to be a fake and that he had warned Lin against selling it.",
         tell: "Thick glasses, a scarf, and a voice that rises whenever his scholarly standing is touched.",
       },
-      relationships: [{targetId: 's_002', type: '欣赏', description: '私下认为云峰的才华超過了林老，多次提醒林老不要拿假畫去坑外行，否则会毀了所有人的名譽。'}]
+      playbook: `He knows the scroll is a fake but does not know who painted it.`,
+      relationships: [
+        {targetId: 'victim', type: '老友', description: '书画界泰斗，我叫他老林。我多次提醒他不要拿假画去坑外行，否则会毁了所有人的名誉。'},
+        {targetId: 's_001', type: '老林的儿子', description: '老林的儿子，不学无术，对书画一窍不通。'},
+        {targetId: 's_002', type: '欣赏', description: '老林的得意门生，私下认为他的才华超过了老林。'},
+        {targetId: 's_003', type: '陌生人', description: '只知道是做房地产的，从未打过交道。'},
+        {targetId: 's_004', type: '陌生人', description: '林家的管家，没打过交道。'},
+      ]
     }
   ]
 };

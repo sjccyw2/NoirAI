@@ -10,12 +10,14 @@
 
 import { PARTNER_CAST, PARTNER_OUTFITS, accentFor, languageFor } from './casting';
 import { TRIES, asking } from './gather';
+import { VICTIM } from './types';
 import type { GatherEvent, GatherLine, GatherState, NarrationScript, Progress, Scenario, SceneWalk, Suspect, Turn } from './types';
 
 export type DirectorMode = 'backend' | 'inline';
 
+/** A suspect's name, or the victim's for the relationship target "victim". */
 const nameOf = (scenario: Scenario, id: string) =>
-  scenario.suspects.find((s) => s.id === id)?.name ?? id;
+  id === VICTIM ? scenario.crimeScene.victimName : (scenario.suspects.find((s) => s.id === id)?.name ?? id);
 
 function witnessed(scenario: Scenario, suspect: Suspect): string {
   return scenario.globalTimeline

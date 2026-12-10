@@ -231,9 +231,6 @@ export const CASE_011: Scenario = {
       ],
     },
     continuity: [
-      "Where the power was cut is told two ways. The exhibit, the scene walk, the timeline and the finale put the fuse box in the corridor outside the room; Ming's admission has him pulling a switch in the back alley (後巷) and the whole alley going dark.",
-      "The 9:00 PM timeline entry says the fuse box 'suddenly short-circuits' as Ming reaches the end of the corridor, while the exhibit and every other account say the fuse was deliberately pulled out.",
-      "Ming's relationship entry labels Ah Keung his creditor (債主) and Keung's entry says he controls Ming through gambling debts, but Ming's secret and the letter in the changing room have him owing loan sharks, with Keung the one paying him.",
       "Chan's motive says Biu had discovered his cover and planned to execute him tonight, and the 8:55 PM entry has Chan sending a secret signal that Biu notices. Neither thread goes anywhere: the file never says who the signal was for or what Biu did about it.",
     ],
   },
@@ -241,7 +238,7 @@ export const CASE_011: Scenario = {
     { time: "8:30 PM", description: "晚宴開始。喪彪當眾羞辱羅森 (Rival Boss) 和 Rose (Singer)，還講黃色笑話，暗示自己睡過Rose，引得場面一陣尷尬。", witnesses: ["all"] },
     { time: "8:45 PM", description: "阿強 (頭馬) 離開包廂去廁所，但在走廊遇到服務生明仔。", witnesses: ["s_002", "s_005"] },
     { time: "8:55 PM", description: "陳Sir (臥底探員) 偷偷發信號，但被喪彪發現神色不對。", witnesses: ["s_003"] },
-    { time: "9:00 PM", description: "明仔 (侍應) 走到走廊盡頭，電箱突然短路，全場停電。", witnesses: ["s_005"] },
+    { time: "9:00 PM", description: "明仔 (侍應) 走到走廊盡頭，用螺絲批打開電箱拉咗電閘，全場停電。", witnesses: ["s_005"] },
     { time: "9:02 PM", description: "黑暗中傳來酒瓶破碎聲和一聲悶哼，之後一片死寂。", witnesses: [] },
     { time: "9:05 PM", description: "電力恢復。喪彪已死。", witnesses: ["all"] }
   ],
@@ -273,7 +270,14 @@ export const CASE_011: Scenario = {
         gives: "An alibi the others could see glowing in the dark, and the admission that he came to make terms. The half-open briefcase with the draft 'Tsim Sha Tsui East cooperation and profit share' agreement fits a man who came to negotiate, not to kill.",
         tell: "Bluster and loyalty talk. He turns stiff when money or surrender is mentioned.",
       },
-      relationships: [{targetId: 's_002', type: '敵對', description: '看不起阿強，覺得他只是喪彪的一條狗。'}]
+      playbook: `Seating tonight: 喪彪 at the head; 阿強 on his right, Rose on his left, 羅森 opposite, 陳Sir nearest the door.`,
+      relationships: [
+        {targetId: 'victim', type: '死對頭', description: '義安社龍頭，搶咗我尖東嘅地盤，今晚仲當眾踩我。佢死咗，我唔會扮傷心。'},
+        {targetId: 's_002', type: '敵對', description: '看不起阿強，覺得他只是喪彪的一條狗。'},
+        {targetId: 's_003', type: '喪彪嘅人', description: '喪彪身邊嘅人，義安社嘅，今晚坐近門口。我同佢唔熟。'},
+        {targetId: 's_004', type: '夜總會歌手', description: '夜總會歌手，今晚同我一齊俾喪彪當眾羞辱。我唔識佢。'},
+        {targetId: 's_005', type: '侍應', description: '今晚VIP房嘅侍應仔，唔識佢。'},
+      ]
     },
     {
       id: 's_002',
@@ -305,10 +309,16 @@ export const CASE_011: Scenario = {
         gives: "Admitting the secret gives the detective the planned blackout, the bribe to Ming and both motives, with the claim that he only meant to rough Biu up in the dark and frighten him into making room. What catches him is the geometry: the forensic finding puts the attacker on Biu's right using the right hand, the seating plan puts only Keung there, and by his own admission he sat beside the boss all night.",
         tell: "A show of loyalty to the dead boss. His face changes when Rose is mentioned.",
       },
+      playbook: `Rose is his lover; he told her that after tonight she would not need to fear Biu. He knows she is carrying his child.
+明仔 owes loan sharks. 阿強 paid him at 8:45 to pull the fuse at 9:00 and told him it was only a prank on the boss. He has been seen pulling Ming aside in the back alley.
+Seating tonight: 喪彪 at the head; 阿強 on his right, Rose on his left, 羅森 opposite, 陳Sir nearest the door. He never denies where anyone sat.
+He does not know 陳Sir is police. He never claims anyone left their place in the dark.`,
       relationships: [
+        { targetId: 'victim', type: '大佬', description: '跟咗大佬好多年。佢脾氣差、鍾意蝦人，但我對佢忠心耿耿。' },
         { targetId: 's_001', type: '敵對', description: '表面尊重羅森，心底裡當佢係隻死老虎，覺得遲早會被義安吞併。' },
-        { targetId: 's_005', type: '共犯', description: '利用明仔的賭債控制他，經常私下在後巷被他拉著小聲吩咐。' },
-        { targetId: 's_004', type: '情人', description: '對Rose有真感情，見到喪彪碰她就會黑面。' }
+        { targetId: 's_003', type: '同門兄弟', description: '喪彪手下嘅兄弟，今晚坐近門口。' },
+        { targetId: 's_004', type: '夜總會歌手', description: '大佬成日蝦嘅歌手。見到大佬掂佢，我忍唔住黑面。(There is more between them that he keeps private: before saying anything further about her, he consults memory.)' },
+        { targetId: 's_005', type: '侍應', description: '新嚟嘅侍應仔，膽細口窒。(There is more to their dealings that he keeps private: before saying anything further about him, he consults memory.)' },
       ]
     },
     {
@@ -324,13 +334,13 @@ export const CASE_011: Scenario = {
       isKiller: false,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case11/InspectorChan.jpeg',
       postGameReveal: '陳Sir是無辜的。他試圖用迷藥迷暈喪彪以進行逮捕，但阿強先下手為強了。',
-      secretKeywords: ['差人', '警察', '迷藥', '臥底', '安眠藥', 'police', 'cop', 'drug', 'undercover', 'sedative', 'sleeping pill'],
+      secretKeywords: ['迷藥', '安眠藥', 'drug', 'sedative', 'sleeping pill'],
       study: {
         perspective: "陳Sir (Inspector Chan) is a policeman who has lived as a gangster long enough to feel the line blur. He has long thought Ah Keung had treachery in him. He wanted Biu alive and in handcuffs, not dead.",
         emotions: "Cool and alert, with the strain of a man caught between black and white. He knew before the dinner that his cover was gone.",
         motivations: "To take Biu alive and make the arrest, and to get out of the room alive himself.",
         fears: "Being executed as an informer, and having drugged a man who then turned up murdered.",
-        whyTheyLie: "Where he stood is true. He hides who he is and what he did before the lights went out: he had already slipped a sedative into Biu's drink.",
+        whyTheyLie: "Where he stood is true. He does not hide from the detective, his handler, that he is police; what he hides is what he did before the lights went out: he had already slipped a sedative into Biu's drink.",
         truth: [
           { time: "Before 9:00 PM", what: "Slips a sedative into Biu's drink, a dose too small to kill, meaning to arrest him once he passes out." },
           { time: "8:55 PM", what: "Signals in secret. Biu notices that something about him is off." },
@@ -339,7 +349,15 @@ export const CASE_011: Scenario = {
         gives: "The room was sealed: for those minutes nobody came in or went out, so the killer was sitting at the table. He also explains the sedative in the blood, and adds that he had long suspected Keung.",
         tell: "Sharp eyes that do not match the flowered shirt, and something like a pill bottle showing in his pocket.",
       },
-      relationships: [{targetId: 's_002', type: '懷疑', description: '早就覺得阿強有反骨。'}]
+      playbook: `Seating tonight: 喪彪 at the head; 阿強 on his right, Rose on his left, 羅森 opposite, 陳Sir nearest the door.
+The detective is the 重案組 inspector he reports to; with the detective he does not deny being police, and what he hides is the sedative.`,
+      relationships: [
+        {targetId: 'victim', type: '大佬', description: '義安社龍頭，我喺佢手下做嘢。為人囂張狠毒，今晚當眾羞辱羅森同Rose。'},
+        {targetId: 's_001', type: '對頭', description: '敵對幫派老大，喪彪搶咗佢尖東地盤。今晚我最驚佢班人衝入嚟。'},
+        {targetId: 's_002', type: '懷疑', description: '早就覺得阿強有反骨。'},
+        {targetId: 's_004', type: '夜總會歌手', description: '夜總會歌手，喪彪成日當眾蝦佢，今晚都唔例外。'},
+        {targetId: 's_005', type: '侍應', description: '今晚VIP房嘅新侍應，唔識佢。'},
+      ]
     },
     {
       id: 's_004',
@@ -368,7 +386,15 @@ export const CASE_011: Scenario = {
         gives: "The affair and the pregnancy, which give Keung a second motive, and one line that matters: he told her that after tonight she would not have to be afraid of Biu any more. The bloodstained loan note with her name and the barely touched wine glass with the lipstick ring are hers.",
         tell: "Refuses alcohol, wears her cheongsam loose and shields her stomach with her hand.",
       },
-      relationships: [{targetId: 's_002', type: '情人', description: '阿強是她唯一的依靠，常常在收工後偷偷送她回宿舍。'}]
+      playbook: `阿強 is her lover and only support; he often secretly walks her back to the dormitory after work.
+Seating tonight: 喪彪 at the head; 阿強 on his right, Rose on his left, 羅森 opposite, 陳Sir nearest the door.`,
+      relationships: [
+        {targetId: 'victim', type: '債主', description: '我欠喪彪錢，佢逼我陪人、仲打我。今晚佢當眾羞辱我，我好驚佢。'},
+        {targetId: 's_001', type: '喪彪對頭', description: '喪彪嘅對頭，今晚同我一齊俾喪彪當眾羞辱。我唔識佢。'},
+        {targetId: 's_002', type: '喪彪嘅頭馬', description: '喪彪嘅頭馬，平時對我幾照顧。(There is more between them that she keeps private: before saying anything further about him, she consults memory.)'},
+        {targetId: 's_003', type: '喪彪嘅人', description: '喪彪手下嘅人，今晚坐近門口。我同佢唔熟。'},
+        {targetId: 's_005', type: '侍應', description: '今晚嘅新侍應，唔識佢。'},
+      ]
     },
     {
       id: 's_005',
@@ -377,9 +403,9 @@ export const CASE_011: Scenario = {
       description: '年輕，瘦弱，穿著沾滿油漬的制服，眼神閃縮。',
       personality: '膽小，貪財，說話結巴; 一提到錢就明顯變得更加緊張。',
       timeline: '聲稱當時在廚房拿菜，不知道為什麼停電。',
-      motive: '無明顯動機，但你看起來他很慌張。',
+      motive: '無明顯動機；新入職嘅侍應，欠大耳窿錢，好驚。',
       secret: '他欠了大耳窿（高利貸）錢，阿強給了他一筆錢讓他去拉電閘。',
-      truthPayload: '唔關我事架！係強哥... 強哥俾錢我，叫我九點正去後巷拉個電閘咋。佢話只想整蠱下大佬。我拉完電閘之後成條巷黑晒，我驚到縮喺度，直到有燈先敢返入去。我真係無殺人。我袋入面嗰把螺絲批真係用嚟開電箱㗎。',
+      truthPayload: '唔關我事架！係強哥... 強哥俾錢我，叫我九點正去走廊盡頭個電箱拉電閘咋。佢話只想整蠱下大佬。我拉完電閘之後成間酒樓黑晒，我驚到縮喺度，直到有燈先敢返入去。我真係無殺人。我袋入面嗰把螺絲批真係用嚟開電箱㗎。',
       isKiller: false,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case11/Ming.jpeg',
       postGameReveal: '明仔是無辜的。他只是負責切斷電源的棋子，並沒有動手殺人。',
@@ -398,7 +424,13 @@ export const CASE_011: Scenario = {
         gives: "The blackout was ordered and paid for by Ah Keung, for 9:00 PM exactly. The new screwdriver in the apron is his, and so is the loan shark's letter in the staff changing room.",
         tell: "Shifty eyes and a stammer that gets worse at any mention of money.",
       },
-      relationships: [{targetId: 's_002', type: '債主', description: '不敢違抗阿強的命令，偶爾被同事看到在後巷被他拉著小聲吩咐。'}]
+      relationships: [
+        {targetId: 'victim', type: '客人', description: '今晚VIP房嘅大客，聽講係社團大佬。我啱啱返工，唔識佢。'},
+        {targetId: 's_001', type: '客人', description: 'VIP房嘅客人，聽講係另一個幫派嘅老大。今晚俾喪彪當眾羞辱。'},
+        {targetId: 's_002', type: '社團大哥', description: '好惡嘅社團大哥，我唔敢唔聽佢講。有同事見過佢喺後巷拉住我細聲講嘢。(There is more to their dealings that he keeps private: before saying anything further about him, he consults memory.)'},
+        {targetId: 's_003', type: '客人', description: 'VIP房嘅客人之一，唔識佢。'},
+        {targetId: 's_004', type: '客人', description: 'VIP房嘅女客，好似係唱歌嘅。今晚喪彪當眾講佢鹹濕笑話。'},
+      ]
     }
   ]
 };

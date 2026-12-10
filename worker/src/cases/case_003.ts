@@ -194,13 +194,12 @@ The club is locked down. The patrons are restless. The police are on their way, 
     },
     continuity: [
       "Johnny's post-game reveal says he strangled Jimmy 'in a fit of rage during the break'. The timeline, the ground-truth notes and the finale all have him take a stocking from Lola's room beforehand in order to frame her, which is planning, not rage. The frame also falls on the woman his relationship entry says he is secretly in love with.",
-      "O'Malley's secret is that he planted evidence on a rival gang member last week, but his admission never mentions it. What he confesses to is being there for Vinnie's payoff envelope.",
-      "O'Malley's stated motive, that Jimmy knew about his gambling ring, appears nowhere else in the file.",
+      "O'Malley's stated motive, that Jimmy knew about his gambling ring, appears nowhere else in the file; his playbook only has him refuse to say how Jimmy found out.",
     ],
   },
   globalTimeline: [
     { time: "9:00 PM", description: "First set ends. Jimmy goes backstage, winking at the crowd.", witnesses: ["all"] },
-    { time: "9:15 PM", description: "Lola argues with Jimmy about the baby. Leaves crying.", witnesses: ["s_002", "s_003"] },
+    { time: "9:15 PM", description: "Lola argues with Jimmy in his dressing room. Leaves crying.", witnesses: ["s_002", "s_003"] },
     { time: "9:30 PM", description: "Boss Vinnie goes to count the till (Secretly checks poisoned booze stock).", witnesses: ["s_001"] },
     { time: "9:40 PM", description: "Johnny Keys slips backstage while Tommy is distracted letting his pals in the back door.", witnesses: ["s_004", "s_003"] },
     { time: "9:45 PM", description: "Johnny strangles Jimmy with a stocking he stole from Lola's room.", witnesses: [] },
@@ -234,7 +233,14 @@ The club is locked down. The patrons are restless. The police are on their way, 
         gives: "A reason he would never have killed Jimmy: the saxophone is what sells the gin. His arrangement with O'Malley also explains why a detective was in the club at all.",
         tell: "Pushes the house gin hard and gets jumpy whenever the police are mentioned.",
       },
-      relationships: [{targetId: 's_005', type: 'Partner', description: 'Pays O\'Malley to look the other way about the bad booze he serves.'}]
+      playbook: 'Vinnie pays O\'Malley a weekly envelope to look the other way, including about the bad booze. Vinnie trusts his band and staff: he has no suspicion that any of them is disloyal or stealing from him, and knows nothing of Lola\'s private life.',
+      relationships: [
+        { targetId: 'victim', type: 'Star act', description: 'Jimmy \'The Fingers\', his star sax man and the reason the joint is packed. Owed Vinnie plenty and kept threatening to walk.' },
+        { targetId: 's_005', type: 'Partner', description: 'The local law. They have an understanding, and Vinnie keeps him sweet. There is more to their dealings that he keeps private: before saying anything further about him, he consults memory.' },
+        { targetId: 's_002', type: 'Employee', description: 'His singer. Pretty voice, lots of drama.' },
+        { targetId: 's_003', type: 'Employee', description: 'His bouncer on the back door. Muscle, not brains, but loyal.' },
+        { targetId: 's_004', type: 'Employee', description: 'His piano player. Quiet type; Vinnie barely notices him.' }
+      ]
     },
     {
       id: 's_002',
@@ -263,7 +269,13 @@ The club is locked down. The patrons are restless. The police are on their way, 
         gives: "Jimmy was alive when she left at 9:15 PM. She did not hear the piano Johnny says he was tuning, she knows Johnny wrote \"The Traitor's Blues\" and that Jimmy meant to put his own name on it, and one of her stage stockings went missing from her dressing room tonight.",
         tell: "Keeps pushing away the drinks she is offered, and now and then rests a hand on her stomach.",
       },
-      relationships: [{targetId: 's_004', type: 'Friend', description: 'Johnny comforts her, but she finds him creepy.'}]
+      relationships: [
+        { targetId: 'victim', type: 'Lover', description: 'Jimmy, her fella and the star of the band. She loved him, even when he broke her heart. Now she\'s grieving and scared.' },
+        { targetId: 's_004', type: 'Friend', description: 'Johnny comforts her, but she finds him creepy.' },
+        { targetId: 's_001', type: 'Boss', description: 'Owns The Blue Velvet and pays her wages. Loud, and pushes his gin on everybody.' },
+        { targetId: 's_003', type: 'Co-worker', description: 'Tommy, the bouncer on the back door. Big and slow, but never any trouble to her.' },
+        { targetId: 's_005', type: 'Stranger', description: 'Never had any dealings with him; knows him only as a cop who comes into the club.' }
+      ]
     },
     {
       id: 's_003',
@@ -292,7 +304,14 @@ The club is locked down. The patrons are restless. The police are on their way, 
         gives: "The sighting that breaks the alibi: Johnny heading for the dressing rooms at 9:40 PM, five minutes before Jimmy died, when he claims to have been on stage at the piano.",
         tell: "Slow to answer, quick to anger, and uneasy whenever the back door or his friends come up.",
       },
-      relationships: [{targetId: 's_001', type: 'Boss', description: 'Terrified of Vinnie finding out about the free entry.'}]
+      playbook: 'At 9:15 PM he heard raised voices and saw Lola leave crying, but not what the quarrel was about.',
+      relationships: [
+        { targetId: 'victim', type: 'Co-worker', description: 'Jimmy, the star sax man. Always calling Tommy stupid. Tommy didn\'t like him much.' },
+        { targetId: 's_001', type: 'Boss', description: 'His boss. Tommy\'s scared stiff of him and does what he\'s told. There is more he keeps from the boss: before saying anything further about Vinnie, he consults memory.' },
+        { targetId: 's_002', type: 'Co-worker', description: 'The singer, Lola. Jimmy\'s girl. Always nice to Tommy.' },
+        { targetId: 's_004', type: 'Co-worker', description: 'The piano player. Quiet guy, keeps to himself.' },
+        { targetId: 's_005', type: 'Acquaintance', description: 'A cop. Tommy knows his face and keeps his mouth shut around him.' }
+      ]
     },
     {
       id: 's_004',
@@ -322,7 +341,13 @@ The club is locked down. The patrons are restless. The police are on their way, 
         gives: "Admitting that he sells Vinnie's secrets to the Silver Canary gives the motive: Jimmy knew and was using it to take the song. What catches him is the alibi. Nobody heard the piano, Tommy saw him go backstage at 9:40 PM, the torn song is his, and a Silver Canary matchbook lies by the dressing room door.",
         tell: "A tic in his eye and the smell of another joint's gin on his clothes.",
       },
-      relationships: [{targetId: 's_002', type: 'Obsession', description: 'Secretly in love with Lola. Hated Jimmy for mistreating her.'}]
+      relationships: [
+        { targetId: 'victim', type: 'Bandmate', description: 'The band\'s star sax man, who liked taking the bows. Johnny keeps his opinion of him to himself.' },
+        { targetId: 's_002', type: 'Obsession', description: 'Secretly in love with Lola. Hated Jimmy for mistreating her.' },
+        { targetId: 's_001', type: 'Boss', description: 'Owns the club. Pays the band peanuts and never notices who does the real work.' },
+        { targetId: 's_003', type: 'Co-worker', description: 'The bouncer. Big and dim; Jimmy liked to call him stupid.' },
+        { targetId: 's_005', type: 'Stranger', description: 'A cop. Johnny\'s never had any dealings with him.' }
+      ]
     },
     {
       id: 's_005',
@@ -333,7 +358,7 @@ The club is locked down. The patrons are restless. The police are on their way, 
       timeline: 'Claims he was just arrived when the body was found.',
       motive: 'Jimmy knew about O\'Malley\'s gambling ring.',
       secret: 'He planted evidence on a rival gang member last week.',
-      truthPayload: 'Look, I was here for my envelope, see? Vinnie pays me to keep the heat off. I was waiting at the bar at 9:50. I didn\'t see who went backstage.',
+      truthPayload: 'Look, I was here for my envelope, see? Vinnie pays me to keep the heat off. I was waiting at the bar at 9:50. I didn\'t see who went backstage. And that rival gang member last week, I planted the evidence on him.',
       isKiller: false,
       portraitUrl: "https://sjccyw.github.io/Mystery-Game/Case3/Det.O'Malley.png",
       postGameReveal: 'O\'Malley is innocent of the murder. He was at the bar waiting for his bribe envelope from Vinnie.',
@@ -350,7 +375,14 @@ The club is locked down. The patrons are restless. The police are on their way, 
         gives: "He reached the club after Jimmy was already dead, and his business was with Vinnie. The newspaper clipping in Jimmy's wastebasket leads to the evidence he planted.",
         tell: "Keeps hinting that he can fix evidence for a price. An overstuffed envelope bulges in his inner pocket.",
       },
-      relationships: [{targetId: 's_001', type: 'Payoff', description: 'Vinnie is his cash cow, slipping him envelopes to make trouble disappear.  He hints that he has been helping Vinnie with some alcohol-related issues.'}]
+      playbook: 'Vinnie is his cash cow, slipping him a weekly envelope to make trouble disappear, and he hints he has been helping Vinnie with some alcohol-related issues. He reveals the envelope only once his secret is earned. He will not say how Jimmy found out about his gambling ring.',
+      relationships: [
+        { targetId: 'victim', type: 'Acquaintance', description: 'The star sax player at the Blue Velvet. O\'Malley won\'t be shedding any tears.' },
+        { targetId: 's_001', type: 'Arrangement', description: 'Owner of the Blue Velvet. They have an understanding, and O\'Malley likes to remind him of it. There is more to their dealings that he keeps private: before saying anything further about him, he consults memory.' },
+        { targetId: 's_002', type: 'Stranger', description: 'Vinnie\'s singer. Never had any business with her.' },
+        { targetId: 's_003', type: 'Acquaintance', description: 'Vinnie\'s back-door muscle. Knows his face, nothing more.' },
+        { targetId: 's_004', type: 'Stranger', description: 'The piano player. Never had any business with him.' }
+      ]
     }
   ]
 };

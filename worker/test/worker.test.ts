@@ -957,6 +957,29 @@ describe('a suspect with a playbook', () => {
   });
 });
 
+describe('relationships', () => {
+  it('name the victim when a suspect has an entry for them, for the voice and for the director', () => {
+    const entry = { targetId: 'victim', type: 'Patient', description: 'His most important patient, and a demanding one.' };
+    const vane = { ...KILLER, relationships: [entry, ...KILLER.relationships] };
+    const c: Scenario = { ...CASE1, suspects: CASE1.suspects.map((x) => (x.id === vane.id ? vane : x)) };
+    const line = `- ${CASE1.crimeScene.victimName} (Patient): ${entry.description}`;
+    expect(suspectActorInstructions(c, vane, { mode: 'backend', revealed: false })).toContain(line);
+    expect(suspectDirectorInstructions(c, vane, { mode: 'backend', revealed: false })).toContain(line);
+    expect(suspectActorInstructions(c, vane, { mode: 'backend', revealed: false })).not.toContain('- victim (');
+  });
+
+  it('point only at another suspect in the same case or at the victim', () => {
+    for (const c of CASES) {
+      const ids = new Set(c.suspects.map((s) => s.id));
+      for (const s of c.suspects) {
+        for (const r of s.relationships) {
+          expect(r.targetId === 'victim' || (ids.has(r.targetId) && r.targetId !== s.id), `${c.id} ${s.id} -> ${r.targetId}`).toBe(true);
+        }
+      }
+    }
+  });
+});
+
 describe("the partner's one question", () => {
   it('is given to his thinking, typed or spoken, with its condition, and only in a case that has one', () => {
     const question = { when: 'a suspect has told the detective that the carriage window was open', ask: 'Has anyone told you who opened that window?' };

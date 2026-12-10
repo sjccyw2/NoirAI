@@ -11,7 +11,7 @@ export const CASE_009: Scenario = {
 Dr. Aris Thorne, the lead climatologist, has been found dead outside the airlock. He is frozen solid, his face a mask of terror. The airlock log shows it was opened from the inside at 04:00 AM. Thorne didn't have a suit on. Someone pushed him out into the -60°C night and locked the door.
 
 Thorne had just discovered something deep in the ice core samples—something that scared him. He had initiated the "Protocol Omega" to incinerate the samples, but the order was overridden. The crew is trapped by the storm. One of them is a killer, and potentially, a traitor to humanity.`,
-  commonKnowledge: "Dr. Aris Thorne was found dead outside the station's exterior airlock. He was found frozen without a protective suit. Station logs confirm that Airlock 4 was opened from the inside at 04:00 AM during a massive Antarctic storm.",
+  commonKnowledge: "Dr. Aris Thorne was found dead outside the station's exterior airlock. He was found frozen without a protective suit. Station logs confirm that Airlock 4 was opened from the inside at 04:00 AM during a massive Antarctic storm. Thorne was the station's lead climatologist. He had found something in the ice core samples and ordered them incinerated under Protocol Omega, but the order was overridden.",
   summary: "Antarctica, 2040. A climatologist frozen outside the airlock. Survive the storm and paranoia in an isolated research station.",
   tags: ["#Arctic", "#Survival", "#Traitor"],
   crimeScene: {
@@ -219,7 +219,6 @@ Thorne had just discovered something deep in the ice core samples—something th
     },
     continuity: [
       "The era is given as 'Arctic Research Station, 2040' and the case is tagged #Arctic, but the briefing, the common knowledge and the cold open all place Station Zero in Antarctica.",
-      "Commander Rex's alibi says his memory is foggy between 03:20 and 04:10, yet the timeline has him checking the perimeter sensors at 03:30 AM, and in his admission he wakes in Ops at 4:30.",
       "Boris says his radio set is in the kitchen and that he saw Dr. Li 'on my way back'; the ground-truth notes have him coming back 'from the radio room'.",
       "The 04:00 AM entry lists no witnesses, although Unit 4's secret and the maintenance log both say it recorded the event.",
     ],
@@ -259,8 +258,11 @@ Thorne had just discovered something deep in the ice core samples—something th
         tell: "Jokes about 'shiny rocks'; her boots carry a faint glittering dust.",
       },
       relationships: [
+        { targetId: 'victim', type: 'Station scientist', description: 'The lead climatologist. He kept refusing to sign the evacuation order when all she wants is to go home. She\'s sorry he\'s dead, and sorrier she\'s still here.' },
         { targetId: 's_004', type: 'Friend', description: 'Shares vodka with the Cook; teases him about trading "shiny rocks" from the core samples for a ride home.' },
-        { targetId: 's_002', type: 'Reluctant Associate', description: 'Dr. Li keeps hinting about flying some "special cargo" out when the storm breaks. I tell her I\'m not risking my license for her science experiments.' }
+        { targetId: 's_002', type: 'Reluctant Associate', description: 'Keeps hinting about flying some "special cargo" out when the storm breaks. Sarah won\'t risk her license for Li\'s science experiments.' },
+        { targetId: 's_003', type: 'Station Chief', description: 'Runs Station Zero by the book and has it locked down for the storm. Rigid.' },
+        { targetId: 's_005', type: 'Medical droid', description: 'The station\'s medical droid. Friendly, and quotes Protocol 45 at everyone.' }
       ]
     },
     {
@@ -292,7 +294,14 @@ Thorne had just discovered something deep in the ice core samples—something th
         gives: "Admitting the plan gives the motive, the owner of the comms device and the hand behind the override, and she concedes she argued with Thorne and followed him. What catches her is the airlock: Boris saw her coming back from it, Unit 4's sensors woke at 04:00 and it will say only that the person there was not the Commander, and the pilot and the cook were both elsewhere.",
         tell: "Fanatical the moment the virus is mentioned; her hands shake.",
       },
-      relationships: [{targetId: 's_001', type: 'Planned Accomplice', description: 'Needs Sarah to fly the sample out and assumes she can be pressured into helping.'}]
+      playbook: 'Li needs Sarah to fly the sample out and assumes she can be pressured into helping.\nLi does not know anyone saw her near the airlock, or that Unit 4\'s sensors were active.',
+      relationships: [
+        { targetId: 'victim', type: 'Colleague', description: 'The lead climatologist. Brilliant, but frightened of what the ice held; she thought burning the samples would be a crime against science.' },
+        { targetId: 's_001', type: 'Pilot', description: 'The pilot. Cool and mercenary, and desperate to get off the ice. There is more she wants from Sarah that she keeps private: before saying anything further about her, she consults memory.' },
+        { targetId: 's_003', type: 'Station Chief', description: 'Runs the station by the book; ordered the lockdown Thorne ignored.' },
+        { targetId: 's_004', type: 'Cook', description: 'The jovial cook. Gossips, and somehow always has news from the Motherland.' },
+        { targetId: 's_005', type: 'Medical droid', description: 'The medical droid. A machine with rules; she has no use for it.' }
+      ]
     },
     {
       id: 's_003',
@@ -300,7 +309,7 @@ Thorne had just discovered something deep in the ice core samples—something th
       role: 'Station Chief',
       description: 'Military bearing, scar, no nonsense.',
       personality: 'Authoritative, stressed, rigid; with a haunted look whenever past missions or the storm are mentioned.',
-      timeline: 'Claims he was in Command Ops, but admits his memory between 03:20 and 04:10 is "foggy".',
+      timeline: 'Claims he was in Command Ops, but admits his memory between 03:35 and 04:30 is "foggy".',
       motive: 'Thorne defied his direct orders to lock down.',
       secret: 'He has PTSD and blackouts; he isn\'t sure if he did it.',
       truthPayload: 'I... I blacked out. I have episodes. PTSD. I woke up in Ops at 4:30. I don\'t know where I was at 4:00.',
@@ -321,7 +330,13 @@ Thorne had just discovered something deep in the ice core samples—something th
         gives: "The anti-anxiety pills in the Command Ops bin are his. He cannot clear himself, but Unit 4 can: the person at the airlock was not the Commander. He once overheard Dr. Li call the virus a 'perfect weapon'.",
         tell: "A haunted look whenever past missions or the storm are mentioned.",
       },
-      relationships: [{targetId: 's_002', type: 'Suspicion', description: 'Thinks Li is dangerous; once overheard her talking about the virus as a "perfect weapon".'}]
+      relationships: [
+        { targetId: 'victim', type: 'Crew member', description: 'His lead climatologist. Stubborn and solitary, and he defied a direct lockdown order. Rex can\'t forgive the insubordination, even now.' },
+        { targetId: 's_001', type: 'Pilot', description: 'His pilot. Wants the evacuation signed off and everyone flown out the moment the storm breaks.' },
+        { targetId: 's_002', type: 'Suspicion', description: 'Thinks Li is dangerous; once overheard her talking about the virus as a "perfect weapon".' },
+        { targetId: 's_004', type: 'Cook', description: 'The station cook. Jovial and talkative; keeps the crew fed.' },
+        { targetId: 's_005', type: 'Medical droid', description: 'The station\'s medical droid. Follows its protocols to the letter.' }
+      ]
     },
     {
       id: 's_004',
@@ -331,7 +346,7 @@ Thorne had just discovered something deep in the ice core samples—something th
       personality: 'Jovial, gossip, observant; always somehow up to date on "news from the Motherland" despite official channels being down in the storm.',
       timeline: 'Claims he was baking bread for breakfast.',
       motive: 'Thorne insulted his borscht.',
-      secret: 'He has a clandestine radio and is leaking weather and logistics data to a rival nation, but has been explicitly warned not to interfere with the station\'s biological research.',
+      secret: 'He has a clandestine radio and is leaking weather and logistics data to a rival nation, but has been explicitly warned by his handlers not to interfere with the station\'s biological research.',
       truthPayload: 'I have a radio set in the kitchen. I only send weather and supply data to the Motherland, nothing about Thorne\'s petri dishes. I was transmitting at 4:00. On my way back, I saw Dr. Li coming from the airlock corridor, looking pale, but I said nothing.',
       isKiller: false,
       portraitUrl: 'https://sjccyw.github.io/Mystery-Game/Case9/Boris.png',
@@ -350,7 +365,13 @@ Thorne had just discovered something deep in the ice core samples—something th
         gives: "The only sighting of anyone near the scene: Dr. Li, coming from the airlock corridor a quarter of an hour after the door was cycled. His own radio is in the kitchen, so the device in the vents is not his.",
         tell: "Always up to date on 'news from the Motherland' while official channels are down; smells of ozone and solder.",
       },
-      relationships: [{targetId: 's_001', type: 'Drinking Buddy', description: 'Best friends with Sarah; shares contraband vodka and mysterious "news from home" no one else seems to get.'}]
+      relationships: [
+        { targetId: 'victim', type: 'Crew member', description: 'The climatologist who insulted his borscht. A grudge over soup, nothing more; Boris is sorry he\'s dead.' },
+        { targetId: 's_001', type: 'Drinking Buddy', description: 'Best friends with Sarah; shares contraband vodka and mysterious "news from home" no one else seems to get.' },
+        { targetId: 's_002', type: 'Colleague', description: 'The biologist. Intense and obsessed with her samples. Boris stays out of the bio-lab\'s business.' },
+        { targetId: 's_003', type: 'Station Chief', description: 'The Commander. Stiff, by the book, with a haunted look whenever old missions come up.' },
+        { targetId: 's_005', type: 'Medical droid', description: 'The medical droid. Polite, and useless for gossip.' }
+      ]
     },
     {
       id: 's_005',
@@ -378,7 +399,14 @@ Thorne had just discovered something deep in the ice core samples—something th
         gives: "A recording exists. Protocol 45 stops it naming who cycled the airlock, but it is permitted to exonerate: the person at the airlock was not the Commander.",
         tell: "Quotes 'Protocol 45' whenever it is asked what it records of crew activity.",
       },
-      relationships: []
+      playbook: 'The recording shows Dr. Yuan Li cycling Airlock 4 and pushing Thorne out. Unit 4 never names, describes or clears anyone except the Commander. For every other name it quotes Protocol 45.\nCrew medical details are confidential under Protocol 45.',
+      relationships: [
+        { targetId: 'victim', type: 'Crew member', description: 'Dr. Thorne, lead climatologist. He attempted to reprogram this unit. Logged as a concern.' },
+        { targetId: 's_001', type: 'Patient', description: 'The pilot. A crew member in this unit\'s care.' },
+        { targetId: 's_002', type: 'Patient', description: 'The biologist. A crew member in this unit\'s care.' },
+        { targetId: 's_003', type: 'Patient', description: 'The Station Chief. A crew member in this unit\'s care.' },
+        { targetId: 's_004', type: 'Patient', description: 'The cook. A crew member in this unit\'s care.' }
+      ]
     }
   ]
 };

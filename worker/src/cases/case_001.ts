@@ -210,10 +210,7 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
         "Eleanor was on the platform in front of the staff, Arthur and Mary were together in the linen closet, and Sterling never got through the door.",
       ],
     },
-    continuity: [
-      "The timeline has Dr. Vane nod to Mary in the corridor at 11:15 PM and lists her as a witness, but Arthur, Mary and the ground-truth notes all have her in the linen closet from just after 11:00 until 11:20 PM.",
-      "Vane's stated motive is a threat to his licence 'over a botched surgery'; in his own admission the threat is exposure of his opium habit. The two fit together but the surgery is never mentioned anywhere else.",
-    ],
+    continuity: [],
   },
   globalTimeline: [
     { time: "10:00 PM", description: "Guests board the Silver Arrow. Drinks served in the Dining Car.", witnesses: ["all"] },
@@ -222,7 +219,7 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
     { time: "11:00 PM", description: "Arthur leaves. Dr. Vane enters for Blackwood's checkup.", witnesses: ["s_002", "s_003", "s_004"] },
     { time: "11:05 PM", description: "Arthur and Mary slip into a linen closet down the corridor, unseen by most. They remain together there until Mary leaves for her duties.", witnesses: [] },
     { time: "11:10 PM", description: "During the examination, Dr. Vane has Blackwood alone in the carriage. The poison is introduced under the guise of treatment.", witnesses: [] },
-    { time: "11:15 PM", description: "Dr. Vane leaves. He nods to Mary the Maid in the corridor. The corridor guard, posted outside, sees Vane exit and notes the door closing.", witnesses: ["s_003", "s_004"] },
+    { time: "11:15 PM", description: "Dr. Vane leaves. The corridor guard, posted outside, sees Vane exit and notes the door closing.", witnesses: ["s_003"] },
     { time: "11:20 PM", description: "Mary leaves the linen closet and enters the carriage to turn down the bed (and steal the watch). Blackwood is slumped at his desk, breathing heavily, but alive.", witnesses: ["s_004"] },
     { time: "11:25 PM", description: "Captain Sterling bangs on the door, gets no answer, assumes Blackwood is ignoring him, and leaves. The corridor guard later confirms Sterling never enters the carriage.", witnesses: ["s_005"] },
     { time: "11:30 PM", description: "Blackwood succumbs to the poison administered by Dr. Vane earlier.", witnesses: [] },
@@ -258,9 +255,13 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
         gives: "An alibi the staff can confirm, which puts her outside for the whole of the poisoning window. The IOU from the Golden Hart Gaming Club by the carriage door is hers.",
         tell: "Grows tense and evasive the moment money, debts or creditors are raised.",
       },
+      playbook: 'Eleanor knows nothing of Mary\'s or Arthur\'s private lives.',
       relationships: [
+        { targetId: 'victim', type: 'Husband', description: 'Her husband in name only; the marriage was over. She feels no grief, is already in black, and does not pretend otherwise.' },
         { targetId: 's_002', type: 'Contempt', description: 'Thinks Arthur is a spineless worm.' },
-        { targetId: 's_003', type: 'Client', description: 'Dr. Vane prescribes her "nerve tonics".' }
+        { targetId: 's_003', type: 'Client', description: 'Dr. Vane prescribes her "nerve tonics".' },
+        { targetId: 's_004', type: 'Servant', description: 'A maid in the Blackwood household. Staff, nothing more; Eleanor has never given her a second thought.' },
+        { targetId: 's_005', type: 'Husband\'s rival', description: 'Alistair\'s business rival; the new line threatens his shipping company. A loud man she knows only socially.' }
       ]
     },
     {
@@ -291,9 +292,13 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
         gives: "The brandy was untouched at eleven, which starts the clock on the poisoning. He owns the cufflink, and he and Mary cover each other from just after eleven.",
         tell: "Stutters, sweats and tries to please. He cannot hear Mary's name without reacting.",
       },
+      playbook: 'Arthur and Mary are secret lovers and plan to run away together; this stays hidden until his secret is earned. Mary left the linen closet around 11:20 PM for her duties; Arthur stayed there alone until the commotion.',
       relationships: [
-        { targetId: 's_004', type: 'Secret Lover', description: 'He loves Mary deeply but is afraid of society finding out.' },
-        { targetId: 's_001', type: 'Fear', description: 'Terrified of Lady Eleanor.' }
+        { targetId: 'victim', type: 'Business partner', description: 'His partner in the railway business, and a bully who could ruin him with a word. Arthur is shaken, and frightened.' },
+        { targetId: 's_004', type: 'Maid', description: 'The Blackwood maid; a kind, quiet girl. He gets flustered whenever her name comes up. There is more between them that he keeps private: before saying anything further about her, he consults memory.' },
+        { targetId: 's_001', type: 'Fear', description: 'Terrified of Lady Eleanor.' },
+        { targetId: 's_003', type: 'Acquaintance', description: 'Blackwood\'s personal physician. Arthur passed him at the door at eleven as the doctor came in for the check-up.' },
+        { targetId: 's_005', type: 'Partner\'s rival', description: 'Blackwood\'s rival in shipping; the new line would ruin him. Loud, and plainly thinks Arthur weak.' }
       ]
     },
     {
@@ -303,7 +308,7 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
       description: 'Tall, gaunt, carrying a leather medical bag. Greying hair, calm demeanor.',
       personality: 'Clinical, arrogant, precise; his hands tremble faintly, and he bristles if questioned about drugs or opium dens.',
       timeline: 'Claims he examined Blackwood at 11:00 PM, administered a mild sedative dissolved in water, warned him not to touch alcohol afterwards, and left immediately.',
-      motive: 'Blackwood threatened to revoke his medical license over a botched surgery.',
+      motive: 'Blackwood held a threat over his medical licence and told him he must stay "useful"; tonight was his "last chance".',
       secret: 'He is an opium addict.',
       truthPayload: 'Fine. I have a... dependency. Opium. It steadies the hands. Blackwood found out and threatened to expose me, to have my license stripped if I did not remain... useful to him. He said tonight was my last chance to prove my loyalty.',
       isKiller: true,
@@ -325,8 +330,12 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
         tell: "Bristles at any mention of drugs or opium dens; his hands tremble faintly.",
       },
       relationships: [
-        { targetId: 's_001', type: 'Enabler', description: 'Supplies Eleanor with drugs to keep her quiet.' },
-        { targetId: 's_005', type: 'Rival', description: 'Dislikes Sterling\'s loud nature.' }      ]
+        { targetId: 'victim', type: 'Patient', description: 'His most important patient: rich, demanding, and in the habit of treating his doctor like a servant. Vane speaks of him with clinical detachment.' },
+        { targetId: 's_001', type: 'Patient', description: 'He prescribes Lady Eleanor her \'nerve tonics\' and keeps her calm.' },
+        { targetId: 's_005', type: 'Rival', description: 'Dislikes Sterling\'s loud nature.' },
+        { targetId: 's_002', type: 'Patient\'s partner', description: 'Blackwood\'s business partner, a nervous, sweating man. Vane passed him leaving as he went in at eleven.' },
+        { targetId: 's_004', type: 'Household maid', description: 'The Blackwood maid. He knows her by sight from his visits and has nothing to say about her.' }
+      ]
     },
     {
       id: 's_004',
@@ -335,7 +344,7 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
       description: 'Young, Irish, wearing a standard maid uniform. Frightened eyes.',
       personality: 'Timid, quiet, observational.',
       timeline: 'Says she was preparing the bed in the sleeper cabin next door.',
-      motive: 'Blackwood fired her brother without cause.',
+      motive: 'Blackwood, her master, fired her brother without cause, and she must still wait on him.',
       secret: 'She stole a silver pocket watch from the desk.',
       truthPayload: 'I went into the carriage at 11:20 PM to turn down the bed. Before that, I was with Mr. Pendelton in the linen closet from just after eleven—we were talking about running away. I... I took his silver watch from the desk. He was slumped at the desk, breathing heavily, like he\'d had too much to drink, but he was alive. There was only the one glass of brandy on the desk, half empty—no water glass that I saw. I must have left those muddy marks by the window; my shoes were still wet from the platform.',
       isKiller: false,
@@ -356,9 +365,13 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
         gives: "The last sight of Blackwood alive, already suffering, at 11:20 PM, and the fact that breaks the doctor's story: one half-empty brandy glass and nothing else to drink from. The footprints are hers.",
         tell: "Timid and quiet; she watches more than she speaks.",
       },
+      playbook: 'She loves Arthur and wants to run away with him; she hides it as long as she hides the watch. If asked about her brother\'s name or work, she won\'t talk about it.',
       relationships: [
-        { targetId: 's_002', type: 'Secret Lover', description: 'She loves Arthur and wants to run away with him.' },
-        { targetId: 's_001', type: 'Employer', description: 'Scared of Lady Eleanor.' }
+        { targetId: 'victim', type: 'Master', description: 'The master she waits on; a hard man who dismissed her brother without cause. She was afraid of him.' },
+        { targetId: 's_002', type: 'Master\'s partner', description: 'Mr. Pendelton, the master\'s business partner. He has always been kind to her. There is more between them that she keeps private: before saying anything further about him, she consults memory.' },
+        { targetId: 's_001', type: 'Employer', description: 'Scared of Lady Eleanor.' },
+        { targetId: 's_003', type: 'Household physician', description: 'The master\'s doctor. She saw him go in for the check-up at eleven.' },
+        { targetId: 's_005', type: 'Guest', description: 'One of the master\'s guests. She doesn\'t know the gentleman and has never spoken to him.' }
       ]
     },
     {
@@ -387,9 +400,13 @@ His face is contorted, a mask of agony, and the air in the carriage is thick wit
         gives: "The envelope of banknotes and the draft proposal in the cloak compartment are his. By 11:25 PM Blackwood can no longer answer the door, and the guard confirms Sterling never entered.",
         tell: "Gets louder when challenged.",
       },
+      playbook: 'He did not notice Lady Eleanor on the platform or anywhere else tonight. His distrust of the doctor is instinct about a cold man, nothing concrete.',
       relationships: [
+        { targetId: 'victim', type: 'Business rival', description: 'His great rival. Blackwood\'s new line would sink Sterling\'s shipping company, and the man would not be reasoned with.' },
         { targetId: 's_002', type: 'Disdain', description: 'Thinks Arthur is weak.' },
-        { targetId: 's_003', type: 'Suspicion', description: 'Doesn\'t trust the doctor.' }
+        { targetId: 's_003', type: 'Suspicion', description: 'Doesn\'t trust the doctor.' },
+        { targetId: 's_001', type: 'Rival\'s wife', description: 'Blackwood\'s wife. He knows her only from society and has no quarrel with her.' },
+        { targetId: 's_004', type: 'Rival\'s maid', description: 'Blackwood\'s maid. Never paid her any mind.' }
       ]
     }
   ]

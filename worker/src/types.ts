@@ -1,5 +1,9 @@
 // ---- Case data (unchanged from the original game) ----
+/** The relationship target that stands for the victim, who is not a suspect and has no id of their own. */
+export const VICTIM = 'victim';
+
 export interface Relationship {
+  /** A suspect's id, or "victim" for how this suspect saw the victim. */
   targetId: string;
   type: string;
   description: string;
