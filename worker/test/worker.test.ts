@@ -962,7 +962,7 @@ describe('relationships', () => {
     const entry = { targetId: 'victim', type: 'Patient', description: 'His most important patient, and a demanding one.' };
     const vane = { ...KILLER, relationships: [entry, ...KILLER.relationships] };
     const c: Scenario = { ...CASE1, suspects: CASE1.suspects.map((x) => (x.id === vane.id ? vane : x)) };
-    const line = `- ${CASE1.crimeScene.victimName} (Patient): ${entry.description}`;
+    const line = `- ${CASE1.crimeScene.victimName}, the victim, now dead (Patient): ${entry.description} Speak of them in the past tense.`;
     expect(suspectActorInstructions(c, vane, { mode: 'backend', revealed: false })).toContain(line);
     expect(suspectDirectorInstructions(c, vane, { mode: 'backend', revealed: false })).toContain(line);
     expect(suspectActorInstructions(c, vane, { mode: 'backend', revealed: false })).not.toContain('- victim (');
