@@ -181,11 +181,12 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
       { name: 'The teleprinter room', detail: "Next door, through the matchboard. It isn't ours to walk, boss: its file and log are here on the trestle table." },
       { name: 'The coke scuttle', detail: "Miss Pym's coke scuttle, by the stove in the corridor. Nothing about it that helps." },
       { name: 'The lamp', detail: 'A shaded lamp on the desk and a bulb overhead. Nothing about them that helps.' },
-      { name: 'The floor', detail: 'Bare boards. Apart from the pencil under his right hand, nothing on the floor that helps.' },
+      { name: 'The floor', detail: 'Bare boards. Nothing on the floor that helps.' },
     ],
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_017-h9tlw.mp3', cues: [0,10.29,20.97,30.01,40.17] },
     panels: [
       {
         image: 'finale/h9tlw-1.png',
@@ -262,9 +263,7 @@ Five were on the night watch: the translator, the duty officer, the runner, a Po
         "The innocent are cleared. Lisle was at the gate from 03:02 to 03:52. Wolski was in the registry with Miss Pym from 0255 to 0335 by her door book, at his desk at 03:36 and seen there by Hargreaves at 03:37. Hargreaves was in the Bombe room with Wren Tate from 03:08 to 03:36, the poker was already in the coals when she came, and the stained sheet was never in her hands after 03:06. The Squadron Leader was on a connected call from 03:02 to 03:36, the operator breaking in at 03:04, 03:15 and 03:27; he never had the name and was never in the teleprinter room.",
       ],
     },
-    continuity: [
-      "The scene's note on the floor says bare boards 'apart from the pencil under his right hand'. Everywhere else his right hand lies on the desk at the mouth of the machine with the strip under the fingers, and no pencil is mentioned under it or on the floor.",
-    ],
+    continuity: [],
   },
   partnerQuestion: {
     when: 'a suspect has actually told the detective something about the window of the machine (what its number does) or about the two rows of the worksheet (what each row is); a refusal to talk about the machine or the work does not count',

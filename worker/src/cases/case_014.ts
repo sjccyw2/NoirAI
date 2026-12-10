@@ -217,6 +217,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
   ],
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_014-v5k8m.mp3', cues: [0,11.54,20.5,31.29,41.07] },
     panels: [
       {
         image: 'finale/v5k8m-1.png',
@@ -292,10 +293,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
         "The others are cleared. The Contessa was at Ca' Balbi only from 3:00 PM to 3:20 PM, with the mask out of the house, and did not touch it before 12:05 AM. Young Zanardi saw it only in her teeth or her hand, it was locked away after he left, and he kissed it. Girolamo left at 5:30 PM, before the clean practice, and came back when the case was in her lap. Zanetta had no key to the room or the closet, was never alone with the mask after it came out of her mistress's mouth, and named the smell of brandy herself.",
       ],
     },
-    continuity: [
-      "The author's notes, clearing the Contessa, say she never touched the mask at the ball; the timeline has her take it up in her handkerchief at 12:05 AM and show it to Bassi at 12:30 AM, and her post-game reveal says she never touched it until 12:05. The notes must mean before Lucrezia fell.",
-      "The timeline has the Contessa keep purse and paper in the locked cabinet in her closet, the key on her chatelaine; the ballroom scene shows 'the Contessa's cabinet' by the ballroom's left wall as the one she kept mask, paper and stakes in. The file does not say whether it is the same cabinet, brought out for the ball.",
-    ],
+    continuity: [],
   },
   globalTimeline: [
     {
@@ -401,7 +399,7 @@ The watch has kept her husband, her cavaliere, the Contessa, the nephew and her 
     {
       time: 'A week before',
       description:
-        "The Contessa receives a thousand zecchini in coin, five hundred from Marcantonio and five hundred for Lucrezia counted out by the Senator, writes the receipt of a thousand on the wager paper in her own hand, seals the purse with her seal, and keeps purse and paper in the locked cabinet in her closet, the key on her chatelaine.",
+        "The Contessa receives a thousand zecchini in coin, five hundred from Marcantonio and five hundred for Lucrezia counted out by the Senator, writes the receipt of a thousand on the wager paper in her own hand, seals the purse with her seal, and keeps purse and paper in her little black-lacquer cabinet, locked, the key on her chatelaine.",
       witnesses: ['s_003'],
     },
     {
@@ -1110,7 +1108,7 @@ CHAIN OF PROOF
 8. Why: Zanetta's "French gold", "San Barnaba"; Girolamo's account of Monday; his own admission of the suppers.
 
 ELIMINATION
-Isabella: at Ca' Balbi only at three, with the mask out of the house; never touched it at the ball.
+Isabella: at Ca' Balbi only at three, with the mask out of the house; never touched it at the ball until 12:05, after she fell.
 Marcantonio: the mask was in her teeth or hand all the while he was there; locked away after; he kissed it.
 Girolamo: left at 5:30 before the clean practice; returned when the case was in her lap; no key.
 Zanetta: no key to the room or the closet; never alone with it after 5:55; named the brandy smell herself.

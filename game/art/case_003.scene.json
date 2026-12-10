@@ -20,6 +20,7 @@
     },
     "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: a small, shabby backstage dressing room in a Harlem speakeasy, New York 1924, at night, in exactly the same look as the reference photograph: a photoreal black-and-white film-noir photograph with a very faint warm tone, deep black shadows, soft silver-grey mid-tones, glowing bare bulbs with a soft halo, a little cigarette haze, fine film grain. Monochrome only, no colour anywhere. Rough dark plaster walls with a dark wooden skirting board, bare dark wooden floorboards. The camera stands in the middle of the room at eye height. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the dark plaster ceiling, the bottom edge is the dark floorboards. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the front wall. The same man as in the reference sits on the floor, slumped back against the wall exactly as in the reference, perfectly still: a grey fedora with a dark band tipped forward over his face, a grey three-piece suit, a white shirt, his head sunk on his chest, his legs stretched out across the floorboards towards the camera, his hands limp. A long dark sheer silk stocking is knotted round his collar like a necktie, its two ends hanging down his shirt front. His brass tenor saxophone lies across his lap and legs. His right foot wears a black leather shoe; his left foot is in a dark sock only, with no shoe. A dark overcoat hangs from a hook on the wall above and beside him.\n- On the floorboards in front of him and a little to the left (about 20 degrees left, well below the horizon): one leather saxophone neck strap lying on the floor, snapped in two, its broken ends frayed and its metal hook lying beside it.\n- About 50 degrees left: in the same front wall, the room's only door, a dark panelled wooden door with a round knob, closed. On the floorboards just inside the door, by itself: one small used-up paper matchbook: just a little folded piece of printed card lying open on the boards, its inside bare, blank cardboard with nothing in it at all. Every match has been torn out and is gone: no matchsticks, no match heads, no row of matches, no loose matches near it. Its cover is printed with a small bird emblem and no words.\n- On the floorboards to the right of his legs (about 25 degrees right, well below the horizon): his other shoe, one black leather lace-up shoe lying on its side by itself, with a small folded stack of handwritten paper slips tucked inside it and sticking out of its opening.\n- About 55 degrees right, on the floorboards in front of the dressing table: one sheet of handwritten sheet music, staves and notes, torn in half from top to bottom, the two torn halves lying close together.\n- Right quarter of the image (about 80 degrees right): against the right wall, the wooden dressing table from the reference with its mirror framed by bare glowing light bulbs, and on the table face-cream jars, a hairbrush, a comb and a powder puff. The mirror glass is old, clouded and smoky and shows only dim grey haze: no reflection of any person or figure.\n- About 115 degrees right, on the floor beside the dressing table: one round galvanised metal wastebasket, as in the reference, with one torn-out newspaper clipping standing up out of it among crumpled paper, a column of tiny blurred print with one small blurred photograph.\n- Left quarter of the image (about 100 degrees to the left): the left wall, with a simple iron clothes rail holding three or four men's stage jackets on hangers, and beside it a plain wooden chair with an open, empty saxophone case lying on its seat.\n- Left rear (about 145 degrees left): a worn leather armchair in the corner.\n- Far left and far right edges (directly behind the camera): plain cracked plaster wall with an old cast-iron steam radiator.\n\nIn the middle of the room, directly below the camera and filling the bottom edge of the image, lies a worn, plain, dark round rug with a frayed edge and nothing on it. The things on the floor lie on the bare floorboards beyond the rug's edge, out towards the walls, a good two paces from the camera, not at the camera's feet. The floorboards are straight planks. The room is a plain rectangular box: four flat walls that meet at four straight corners.\n\nStrict rules: no people other than the still man on the floor, no figure in the mirror, in the doorway or anywhere. Only one door, closed. No window. Exactly one saxophone strap, one torn sheet of music in two halves and no other sheet music anywhere, one matchbook, one wastebasket, one loose shoe. The matchbook is empty: no matches anywhere, no cigarettes, no ashtray. The stocking at his collar is the only stocking in the room. No banknotes, no coins, no money anywhere. No bottle, glass, flask, cup or jug anywhere. Nothing violent or gory anywhere. No posters, no pictures on the walls, no clock. No legible writing or lettering anywhere: the sheet music shows only notes, the newspaper only blurred print, the paper slips only an unreadable scrawl."
   },
+  "photograph": { "yaw": 2, "pitch": -12, "fov": 100 },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",
@@ -72,6 +73,166 @@
       }
     ]
   },
+  "repaints": [
+    {
+      "what": "The stocking ran from his collar down onto the floorboards and its toe lay between his legs like a third foot; it is redrawn as a sheer silk stocking knotted at his collar whose loose end lies on his shirt front and lap, off the floor.",
+      "view": {
+        "yaw": 8,
+        "pitch": -24,
+        "fov": 45
+      },
+      "size": "1024x1536",
+      "mask": [
+        [
+          340,
+          395
+        ],
+        [
+          470,
+          378
+        ],
+        [
+          530,
+          430
+        ],
+        [
+          600,
+          600
+        ],
+        [
+          645,
+          720
+        ],
+        [
+          640,
+          900
+        ],
+        [
+          720,
+          980
+        ],
+        [
+          910,
+          1090
+        ],
+        [
+          930,
+          1260
+        ],
+        [
+          700,
+          1270
+        ],
+        [
+          610,
+          1110
+        ],
+        [
+          530,
+          900
+        ],
+        [
+          460,
+          700
+        ],
+        [
+          390,
+          500
+        ],
+        [
+          330,
+          430
+        ]
+      ],
+      "feather": 16,
+      "prompt": "Edit the first image, a black-and-white film-noir photograph of a jazz musician in a grey suit and fedora sitting slumped against a dressing-room wall with his saxophone across his legs. Change only one thing: the long dark band that runs from his collar down his shirt and onto the floorboards between his legs. Replace it with a woman's sheer dark silk stocking, thin and slightly translucent so the white shirt shows faintly through it, tied snugly round his shirt collar like a loose necktie with a small knot under his chin. Its single loose end hangs down the middle of his shirt front and ends lying softly on his lap at his belt. Nothing of it reaches the floor: where the band lay between his legs and on the floorboards, show only his grey trouser legs and the bare wooden floorboards, matching their surroundings. Keep his face, hat, jacket, shirt, hands, the saxophone, his shoe and sock, the coat and the wall exactly as they are. Same framing, perspective, lighting, grain and black-and-white tone. Nothing added, nothing moved, no writing."
+    },
+    {
+      "what": "His visible face looked older and heavier than Jimmy in the comics (open-02): it is redrawn as Jimmy's lean face of about thirty-five, calm, eyes closed, under the same tipped hat.",
+      "view": {
+        "yaw": 5,
+        "pitch": -8,
+        "fov": 30
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          260,
+          380
+        ],
+        [
+          330,
+          330
+        ],
+        [
+          420,
+          270
+        ],
+        [
+          480,
+          225
+        ],
+        [
+          510,
+          280
+        ],
+        [
+          530,
+          330
+        ],
+        [
+          520,
+          480
+        ],
+        [
+          430,
+          500
+        ],
+        [
+          300,
+          470
+        ]
+      ],
+      "feather": 12,
+      "references": [
+        "Case3/open/02-jimmy.png"
+      ],
+      "prompt": "Edit the first image, a black-and-white film-noir photograph of a man in a grey fedora resting with his head bowed against a wall. Change only the part of his face that shows under the hat brim: make it the face of the man in the second image, a lean, clean-shaven man of about thirty-five with a narrow jaw, straight nose and high cheekbones, not heavy or jowly. His face is calm and peaceful, eyes closed, mouth relaxed and closed, not smiling, as if asleep. Keep the hat, its brim and shadow, the head's angle, the collar, the wall and everything else exactly as they are. Same framing, perspective, lighting, grain and black-and-white tone. Nothing added, nothing moved, no writing."
+    },
+    {
+      "what": "The open saxophone case on the chair was a violin-shaped teardrop; it is redrawn as a long rectangular saxophone case, open and empty, in the same place on the chair.",
+      "view": {
+        "yaw": -78,
+        "pitch": -12,
+        "fov": 40
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          95,
+          300
+        ],
+        [
+          820,
+          290
+        ],
+        [
+          905,
+          560
+        ],
+        [
+          900,
+          800
+        ],
+        [
+          95,
+          800
+        ]
+      ],
+      "feather": 14,
+      "prompt": "Edit the first image, a black-and-white film-noir photograph of an old wooden chair in a dressing room with an open instrument case on its seat. Change only the case: it is a violin-shaped case. Make it a 1920s tenor saxophone case instead: a long, plain rectangular hard case of worn dark leather with rounded corners, metal latches and a handle on the front, its lid standing open, the inside lined with worn dark plush and completely empty. Same size and place on the seat, same angle. Keep the chair, the jackets behind, the wall and the door frame exactly as they are. Same framing, perspective, lighting, grain and black-and-white tone. Nothing added, nothing moved, no writing."
+    }
+  ],
   "floorRepair": {
     "what": "The rug under the camera came out with a notch in its edge, like a heart, and showed in most views of the floor. It was repainted as one round rug. Nothing else moved.",
     "how": "Not a step of scene-art.ts: a straight-down view of the panorama (yaw 0, pitch -90, field of view 110, 1024x1024) was sent to the edit endpoint with the prompt below, and the result was projected back through a feathered ellipse (centre 505,437; radii 200 and 150 in that view).",

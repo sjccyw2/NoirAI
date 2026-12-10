@@ -67,6 +67,11 @@
       "feather": 5
     }
   ],
+  "photograph": {
+    "yaw": -7,
+    "pitch": -10,
+    "fov": 100
+  },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",
@@ -97,7 +102,7 @@
           "pitch": -48,
           "fov": 55
         },
-        "prompt": "Subject: faint muddy footprints on the deep red patterned carpet, seen from above at an angle: three or four small, narrow prints of a woman's shoe, each a slim pointed sole with a small separate heel mark, in thin grey-brown dried mud, leading away across the carpet. Nothing else on the floor, no shoes, no feet, no people."
+        "prompt": "Subject: faint muddy footprints on the deep red patterned carpet, seen from above at an angle: three or four small, narrow prints of a woman's shoe, each a slim pointed sole with a small separate heel mark, in thin grey-brown dried mud. They come in from the carriage door: as in the reference, each print has its small heel mark at its upper end, towards the door at the top of the picture, and its pointed toe at its lower end, pointing down the picture away from the door. Nothing else on the floor, no shoes, no feet, no people."
       },
       {
         "file": "clue-4.png",
@@ -139,5 +144,210 @@
         "prompt": "Subject: the dark wool overcoat hanging from a brass hook in the panelled cloak alcove, seen close with one lapel fallen open to show the inside breast pocket: a thick unsealed envelope stuffed with banknotes pokes out of the pocket together with some folded papers. The printing on the banknotes and the writing on the papers are too small and blurred to read. No hands, no people, nothing else in the alcove."
       }
     ]
-  }
+  },
+  "repaints": [
+    {
+      "what": "The dead man lay across the right end of the desk with the chair empty behind him and one long leg stretched out to a shoe on the carpet; now he sits in his armchair at the desk, slumped forward onto it, legs under the desk. Head, arms, hands and desk top untouched.",
+      "view": {
+        "yaw": 44,
+        "pitch": -40,
+        "fov": 80
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          492,
+          318
+        ],
+        [
+          590,
+          236
+        ],
+        [
+          700,
+          196
+        ],
+        [
+          800,
+          200
+        ],
+        [
+          812,
+          470
+        ],
+        [
+          730,
+          640
+        ],
+        [
+          712,
+          940
+        ],
+        [
+          520,
+          945
+        ],
+        [
+          474,
+          860
+        ],
+        [
+          474,
+          420
+        ]
+      ],
+      "feather": 16,
+      "prompt": "Edit the first image, a detail of a photoreal 1885 railway carriage at night in warm sepia gaslight: a dead man in a dark frock coat is slumped forward over the right end of a mahogany pedestal desk, his head and arms resting on the railway plans, with a red velvet armchair just behind him. Fix his lower body only: at present he seems to be half-kneeling, with one long leg stretched out diagonally across the carpet to a shoe, and his other leg missing. Instead he must be SITTING in the red velvet armchair, as a man who died at his desk: his hips rest deep on the chair's velvet seat, the chair pulled in close behind the right-hand end of the desk, and his thighs run forward under the desk so that both his legs are hidden behind the desk's right-hand drawer pedestal. Show the front edge of the chair seat with his coat tails falling over it, the chair's padded arm and its carved wooden front legs standing on the carpet, and plain red patterned carpet around it. No leg, foot or shoe anywhere on the open carpet. Keep his head, face, shoulders, arms, hands and cuffs, the desk, its drawers and brass handles, the papers on it, the chair back, the wall panelling, the small gold cufflink and the muddy footprints on the carpet exactly as they are. Same framing, perspective, lighting, colours, materials and photographic style; nothing added, nothing moved, no writing."
+    },
+    {
+      "what": "The tall framed panel just left of the open corridor door was shaped like a closed door leaf, so the carriage seemed to have two doors; now it is plain wall panelling of the same pattern as the wall beside it.",
+      "view": {
+        "yaw": 84,
+        "pitch": 6,
+        "fov": 60
+      },
+      "size": "1024x1536",
+      "mask": [
+        [
+          436,
+          118
+        ],
+        [
+          664,
+          150
+        ],
+        [
+          664,
+          1300
+        ],
+        [
+          668,
+          1408
+        ],
+        [
+          436,
+          1408
+        ]
+      ],
+      "feather": 10,
+      "prompt": "Edit the first image, a detail of a photoreal 1885 railway carriage at night in warm sepia gaslight: mahogany-panelled end wall with the single corridor door standing open on the right and a railway guard in the corridor. The tall narrow framed wooden leaf in the middle, between the plain wall on the left and the open doorway, looks like a second door standing ajar beside the real one. Remove that door leaf: replace it with ordinary fixed wall panelling, flat and flush with the wall on the left, of exactly the same pattern as that wall: one tall rectangular moulded panel above a chair-rail and one shorter moulded panel below it, the same dark mahogany grain, the same mouldings and the same skirting board along the carpet, running right up to the moulded frame of the open doorway. It must not look like a door: no gap or shadow line round it, no hinges, no handle, no keyhole, no edge standing out from the wall. Keep the open doorway and its frame, the open door on the right, the guard, the corridor, the armchair, the ceiling and the carpet exactly as they are. Same framing, perspective, lighting, colours, materials and photographic style; nothing added, nothing moved, no writing."
+    },
+    {
+      "what": "The muddy footprints had their toes towards the corridor door, so the trail read as walking out; now each print has its toe pointing away from the door, into the room towards the window, as the case says (from the door towards the window).",
+      "view": {
+        "yaw": 84,
+        "pitch": -60,
+        "fov": 76
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          555,
+          135
+        ],
+        [
+          630,
+          80
+        ],
+        [
+          715,
+          80
+        ],
+        [
+          700,
+          135
+        ],
+        [
+          655,
+          150
+        ],
+        [
+          640,
+          260
+        ],
+        [
+          615,
+          360
+        ],
+        [
+          600,
+          470
+        ],
+        [
+          615,
+          560
+        ],
+        [
+          625,
+          690
+        ],
+        [
+          580,
+          780
+        ],
+        [
+          585,
+          850
+        ],
+        [
+          465,
+          850
+        ],
+        [
+          470,
+          760
+        ],
+        [
+          440,
+          560
+        ],
+        [
+          440,
+          400
+        ],
+        [
+          480,
+          270
+        ]
+      ],
+      "feather": 12,
+      "prompt": "Edit the first image, a photoreal view looking down at the red patterned carpet of an 1885 railway carriage in warm sepia gaslight, with the open corridor doorway at the top of the picture. A trail of seven small muddy footprints runs from the doorway at the top down towards the bottom of the picture. At present every print has its toe at the top end, towards the doorway, so the walker seems to be leaving. Turn every print round, each in its own place: the woman walked IN from the doorway, so each print must have its pointed toe at its lower end, pointing down the picture away from the door, and its small separate square heel mark at its upper end, nearer the door. Keep the prints exactly where they are, the same number, the same size, the same left-right alternation and the same thin grey-brown dried mud; each a narrow, slim pointed sole of a small woman's shoe with a small separate heel mark. Keep the carpet, its flower pattern, the chair, the desk, the crumpled paper, the cufflink and the door exactly as they are. Same framing, perspective, lighting, colours and photographic style; nothing added, nothing moved, no writing."
+    },
+    {
+      "what": "The surgeon's note that close-up 2 shows beside his hand was nowhere in the room: a small handwritten note laid on the plans just past the fingertips of his nearer hand.",
+      "view": {
+        "yaw": -6,
+        "pitch": -19,
+        "fov": 42
+      },
+      "size": "1536x1024",
+      "references": [
+        "Case1/scene/clue-2.png"
+      ],
+      "prompt": "Edit the first image, a sepia photograph of the 1890s: a dead man's hands lying on railway plans spread over a desk. Add one thing only: a small slip of cream notepaper, about the size of a visiting card and a half, lying flat on the plans just beyond the fingertips of the nearer hand, with three short lines of handwriting in brown ink too small and too cursive to read, exactly as the note in the second image lies beside the hand there. The fingertips rest at the edge of the note; the note does not cover the hand. Keep everything else exactly as it is: both hands with their thumb and four fingers each, the cuffs, the plans, the desk, the framing, the perspective, the light and the sepia photographic look. Nothing else added, nothing moved, no readable writing.",
+      "mask": [
+        [
+          215,
+          435
+        ],
+        [
+          545,
+          435
+        ],
+        [
+          560,
+          525
+        ],
+        [
+          525,
+          655
+        ],
+        [
+          215,
+          660
+        ]
+      ],
+      "feather": 10
+    }
+  ]
 }

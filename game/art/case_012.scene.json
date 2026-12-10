@@ -20,6 +20,11 @@
     },
     "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of the INSIDE of the study that is seen in the reference picture behind the red door and the lit lattice window: Master Lin's study in a traditional Beijing courtyard house, winter 2024, early on a snowy morning. Draw it in exactly the same look as the reference picture: a hand-drawn illustration in fine black ink line and soft watercolour wash on cream paper, like a Chinese picture book: muted blue-greys and snow whites, warm amber lamplight, dark rosewood browns and the soft red of lacquered doors. The room: grey square stone floor tiles, pale plastered walls with dark wooden posts, a dark timber-beamed ceiling, dark rosewood Chinese furniture. Cool grey-blue snow light comes in from the window and the open door; a desk lamp and a hanging paper lantern give a warm amber glow. The camera stands in the middle of the study at eye height. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the beamed ceiling, the bottom edge is the grey tiled floor. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image.\n\nLayout by direction, from left to right across the image:\n- Centre of the image (straight ahead): the front wall of the study, the wall that faces the courtyard. In it a wide window of square-patterned wooden lattice exactly like the lattice in the reference, with frosted panes glowing pale with snow light. The window is shut tight, and where its two halves meet in the middle, at eye height, one small brass latch is plainly fastened. Under the window, against the wall, stands a long dark rosewood writing desk. On the desk: a pot of writing brushes, a brush rest, a few blank sheets of rice paper held by plain paperweights, and a small lit desk lamp.\n- On the desk about 20 degrees left of centre: one large, thick, heavy rectangular inkstone of dark purple-black stone, standing on its own with clear desk around it, with one small dark red-brown smear on its near edge.\n- On the floor in front of the desk, 15 to 35 degrees right of centre and well below the horizon: the body of a thin old man of about seventy lies on his back on the tiles, his head towards the desk and his face turned away from the camera so that only his white hair and the side of his head are seen. He wears a dark navy padded Chinese jacket with knot buttons, grey trousers and black cloth shoes. His right arm is stretched out across the floor towards the right, and his hand grips an old paper handscroll, partly unrolled and torn across, covered with columns of brush marks that cannot be read. No blood, no wound.\n- On the floor tiles close to the left leg of the desk, about 10 degrees left of centre and far below the horizon: one small square stone seal, a short pale stone block the size of a thumb, lying on its side on its own, the carved end glistening with wet dark red-black ink.\n- About 55 degrees left: a small square rosewood side table standing on its own, and lying on top of it one modern clipboard holding a single printed white form with a few rows of tiny marks that cannot be read.\n- Left quarter of the image (90 degrees to the left): the left side wall, covered by a tall open rosewood curio shelf holding porcelain vases, bronzes, jade pieces and stacks of thread-bound books.\n- About 55 to 75 degrees right of centre, in the same front wall, to the right of the window: the only door of the room, a tall double-leaf wooden door lacquered soft red as in the reference, seen from inside. Its left leaf is shut. Its right leaf is swung wide open into the room. Through the opening we look out over a stone doorstep at the snow-covered courtyard of the reference in grey morning light: the grey brick wall, the tiled gate, the bare tree, deep smooth untouched snow, and one single line of footprints crossing the snow from the gate to this door. The snow has stopped falling. Nobody is outside.\n- On the inside face of the shut left leaf of the door, at chest height: a traditional horizontal wooden sliding door bolt, a thick square bar of pale bare wood held in two wooden brackets, with a dark, shiny ring of oil stain round the middle of the bar.\n- About 100 degrees right, on the right side wall near the door, at eye height: one small modern smart-home wall panel, a flat white rectangular touch panel with a softly glowing screen showing a few rows of tiny marks that cannot be read.\n- About 130 degrees right, against the right side wall: a rosewood armchair and a hanging ink landscape painting of mountains.\n- Far left and far right edges (directly behind the camera): the back wall, with tall hanging scroll paintings of ink landscapes and a low wooden daybed. Nothing else there.\n\nStrict rules: no people other than the dead man on the floor: nobody in the doorway, in the courtyard or at the window. Outside, exactly one line of footprints in the snow and nothing else disturbs the snow. Only one door, and windows only in the front wall. Exactly one inkstone and exactly one seal in the whole room: no second inkstone, no other seals or stamps, no seal-paste box. No fishing line, thread, string, wire or cord anywhere, and no bottle, jar, oil can or flask. No teapot, cups, tray, glasses or phone. No papers, brushes or books on the floor, no overturned furniture. No weapon other than the inkstone, no pool of blood. No legible writing or lettering anywhere: any calligraphy, book or screen shows only loose abstract brush marks that cannot be read. No red seal chop, signature or stamp in the corner of the picture, no border, no caption."
   },
+  "photograph": {
+    "yaw": 8,
+    "pitch": -17,
+    "fov": 114
+  },
   "closeups": {
     "size": "1024x1024",
     "quality": "high",
@@ -59,7 +64,7 @@
           "pitch": 5,
           "fov": 30
         },
-        "prompt": "Subject: the traditional wooden sliding bolt on the inside face of the soft red lacquered door, seen close: a thick square bar of pale bare wood held in two wooden brackets, and round the middle of the bar a dark, shiny, unnatural ring of oil stain; in the wood grain beside the ring a few very fine, thin, parallel scratches. Only the bolt and the red door boards are in frame. No string, thread, wire or line anywhere, no bottle. No hands, no people."
+        "prompt": "Subject: the traditional wooden sliding bolt on the inside face of the soft red lacquered door, seen close: a thick square bar of pale bare wood held in two wooden brackets, and round the middle of the bar a dark, shiny, unnatural ring of oil stain. Right beside the oil ring, and plainly visible at this distance, a close band of many very fine, thin, straight scratches runs round the bar across its length, all parallel, like hairline grooves sawn into the wood by a taut fine line rubbed back and forth many times: pale hairlines in the pale wood, each one sharp and separate, clearly man-made and unlike the natural grain. Only the bolt and the red door boards are in frame. No string, thread, wire or line anywhere, no bottle. No hands, no people."
       },
       {
         "file": "clue-5.png",
@@ -98,5 +103,100 @@
         "prompt": "Subject: the small modern smart-home wall panel on the pale plastered wall, seen close and square-on: a flat white rectangular touch panel with rounded corners, its softly glowing screen showing a short list of rows, each a tiny light-bulb symbol and a few tiny marks that cannot be read, with one row highlighted in pale amber. No legible words or numbers. No hands, no people."
       }
     ]
-  }
+  },
+  "repaints": [
+    {
+      "what": "Door bolt: both brackets were on the shut left leaf and the open right leaf had no keeper, so the bolt could lock nothing. Cure: add a matching wooden keeper on the inner (free) edge of the open right leaf at the bolt's height; the bar stays drawn back in its brackets on the left leaf, as the door now stands open.",
+      "view": {
+        "yaw": 66,
+        "pitch": 3,
+        "fov": 75
+      },
+      "size": "1536x1024",
+      "mask": [
+        [
+          1075,
+          385
+        ],
+        [
+          1265,
+          385
+        ],
+        [
+          1265,
+          560
+        ],
+        [
+          1075,
+          560
+        ]
+      ],
+      "feather": 10,
+      "prompt": "Edit the first image, a hand-drawn ink-and-watercolour picture-book view of a soft red lacquered double door seen from inside a Chinese study, its left leaf shut and its right leaf swung open, with a snowy courtyard seen through the opening. On the left leaf is a traditional horizontal wooden sliding door bolt: a thick square bar of pale bare wood held in two upright wooden brackets (the second image is a close-up of it), with the bar drawn back so that it stays on the left leaf. Change only one thing: on the open right leaf, on its inside face right next to its free edge (the vertical edge nearest the doorway, around x 1100 to 1240), at exactly the same height as the bolt bar, add the bolt's keeper: one upright wooden bracket of the same pale-brown wood, size, shape and ink line as the two brackets on the left leaf, a squared staple fixed to the door with two small dark iron nails, with an empty square opening the size of the bar, ready to receive the bar when the door is shut. It is empty: the bar is not in it. Keep everything else exactly as it is: the bolt bar and its two brackets on the left leaf unchanged, the ring handle, the door boards, the courtyard, the tree, the gate and the footprints; the same framing, perspective, lighting, colours and drawing style. Nothing else added, nothing moved, no writing.",
+      "references": [
+        "Case12/scene/clue-4.png"
+      ]
+    },
+    {
+      "what": "Seal on the floor: a bright white block with a red patterned end, while its close-up shows cream stone and the finale panel honey-coloured stone. Cure: the same small block in the same place, recoloured pale honey-coloured stone with its end glistening with wet red-black ink, the carving not readable.",
+      "view": {
+        "yaw": -53,
+        "pitch": -50,
+        "fov": 45
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          442,
+          552
+        ],
+        [
+          592,
+          552
+        ],
+        [
+          592,
+          708
+        ],
+        [
+          442,
+          708
+        ]
+      ],
+      "feather": 10,
+      "prompt": "Edit the first image, a hand-drawn ink-and-watercolour picture-book view looking down at the grey stone floor tiles beside the leg of a dark rosewood desk in a Chinese study. Change only the small square stone seal lying on the floor in the middle of the picture: keep its exact size, position, angle and outline, but make it a short block of pale honey-coloured stone (warm cream to light amber, softly mottled, with fine ink outline and watercolour wash, like the seal in the second image), not bright white. Its carved end, the end facing right, is wet with dark red-black ink, glistening, with the carving inside it lost in the ink so that nothing carved can be made out; one small wet smudge of the same ink on the tile just beside that end. Keep everything else exactly as it is: the floor tiles and their lines, the desk legs, the chair, the dead man's hand and trousers; the same framing, perspective, lighting, colours and drawing style. Nothing else added, nothing moved, no writing.",
+      "references": [
+        "Case12/scene/clue-6.png"
+      ]
+    },
+    {
+      "what": "Ceiling lantern: the openwork of its lower brass band looked like pseudo-characters, plainly seen when looking up. Cure: the same band with plain geometric fretwork.",
+      "view": {
+        "yaw": 0,
+        "pitch": 50,
+        "fov": 60
+      },
+      "size": "1024x1024",
+      "mask": [
+        [
+          430,
+          470
+        ],
+        [
+          594,
+          470
+        ],
+        [
+          594,
+          614
+        ],
+        [
+          430,
+          614
+        ]
+      ],
+      "feather": 8,
+      "prompt": "Edit the first image, a hand-drawn ink-and-watercolour picture-book view looking up at a glowing paper lantern hanging from the timber ceiling of a Chinese study. Change only the pierced brass band round the bottom of the lantern: keep its exact size, shape, position, brass colour and the warm light glowing through it, but make its openwork a plain, regular geometric fretwork, a simple repeating lattice of small square and rectangular openings like a window lattice, with no shapes that could look like letters, characters or writing. Keep the small brass base below it and the tassel as they are. Keep everything else exactly as it is: the paper lantern, the ceiling, the beams and the window; the same framing, perspective, lighting, colours and drawing style. Nothing else added, nothing moved, no writing."
+    }
+  ]
 }
