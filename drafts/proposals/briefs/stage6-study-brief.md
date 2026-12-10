@@ -9,8 +9,8 @@ no fact and change no fact.
 1. `drafts/BUILD.md`, the section "The character study, for the wiki". Those rules bind.
 2. `worker/src/types.ts`: `CaseStudy` and `SuspectStudy`, field by field.
 3. Two models: the `study` on the case and on each suspect in `worker/src/cases/case_018.ts` and
-   `worker/src/cases/case_017.ts`. Match their plainness and their length (a study of a whole case
-   runs to about 2,500 to 3,500 words in all; do not write more).
+   `worker/src/cases/case_017.ts`. Match their plainness and their length (about 2,500 words on the
+   case and 450 to 900 on each suspect, some 5,500 in all; do not write more).
 4. The whole of `worker/src/cases/case_0NN.ts`, slowly: the page (briefing, exhibits), Conan's
    held facts, `globalTimeline`, and each suspect's `timeline`, `motive`, `secret`, `truthPayload`,
    `playbook` and `postGameReveal`. The case's backbone (`drafts/caseNN/backbone.md`) says why
@@ -54,7 +54,8 @@ Put each `study` where Cases 17 and 18 put theirs.
 ## Checks
 
 From `worker/`: `npx tsc --noEmit`. From `game/`: `npm run wiki` and read what it reports for
-your case (a clock time in the study that is nowhere in the case, a wrong count of exhibits, a
+your case (if it stops for want of a built picture under `play/cases/`, tell the lead, who
+rebuilds `play/`; do not build it yourself) (a clock time in the study that is nowhere in the case, a wrong count of exhibits, a
 suspect without a study): make the report clean for your case. Do NOT run `--stamp`; the lead
 stamps after reading. `npx tsx scripts/check-case.ts case_0NN` must still pass.
 
