@@ -3,7 +3,7 @@
 The arc that runs across every case: who Conan Christie is, why he and the boss turn up in a different century each time, and why he never says who did it.
 Shape: a mystery about the partner, solved at his desk with the game's own rule. A bare question gets a joke; a specific, evidenced one gets the truth.
 
-**This file holds the answer to the arc.** First draft, 10 December 2026. Nothing in it is decided and nothing is built. Once the owner has ruled, it becomes the ruling document for everything said about Conan outside a case.
+**This file holds an answer to the arc.** First draft, 10 December 2026: it joins the wrong name (`1-wrong-name.md`) with his mother's stories (close to `2-shelf.md`, but with her alive and writing them). Kept for comparison with the three separate backbones; see `README.md`. Nothing in it is decided and nothing is built.
 
 ## What is already in the game
 
