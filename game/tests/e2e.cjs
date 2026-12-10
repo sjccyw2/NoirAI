@@ -57,7 +57,7 @@ const shots = process.env.SHOTS; // directory to save screenshots into, optional
     await page.getByRole('button', { name: /Case files/ }).click();
     await page.getByRole('heading', { name: 'Case files' }).waitFor();
     assert.ok(page.url().endsWith('#/files'), 'the case files have their own address');
-    assert.equal(await page.locator('.dossier').count(), 13, 'thirteen cases listed');
+    assert.equal(await page.locator('.dossier').count(), 23, 'twenty-three cases listed');
     await page.waitForTimeout(1200);
     await shot('1b-files');
 
