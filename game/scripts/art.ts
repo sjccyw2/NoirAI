@@ -42,14 +42,19 @@ async function generate(name: string): Promise<void> {
 
 // The partner in a different outfit for each case: the same man, redressed
 // from his base portrait with the image edit endpoint so his face stays his.
+// An outfit may carry a `look`: the case's art style in a sentence or two ("A gouache
+// magazine illustration of the 1950s ... not a photograph."). It then takes the place of the
+// word "Photorealistic." in the common prompt, so that Conan is drawn in the style of his case.
 //   npx tsx scripts/art.ts partner [case_001 …]
 async function outfit(caseId: string): Promise<void> {
-  const partner = (spec as any).partner as { base: string; common: string; outfits: Record<string, { prompt: string }> };
+  const partner = (spec as any).partner as { base: string; common: string; outfits: Record<string, { prompt: string; look?: string }> };
+  const look = partner.outfits[caseId].look;
+  const common = look ? partner.common.replace('Photorealistic.', look) : partner.common;
   const base = await sharp(join(out, `${partner.base}.webp`)).png().toBuffer();
   const form = new FormData();
   form.set('model', process.env.IMAGE_MODEL ?? spec.model);
   form.set('image[]', new Blob([new Uint8Array(base)], { type: 'image/png' }), 'base.png');
-  form.set('prompt', `${partner.common} ${partner.outfits[caseId].prompt}`);
+  form.set('prompt', `${common} ${partner.outfits[caseId].prompt}`);
   form.set('size', '1536x1024');
   form.set('quality', 'high');
   form.set('output_format', 'png');
