@@ -8,7 +8,7 @@ import { MOCK, api } from '../api';
 import type { SessionRequest } from '../shared';
 import { rouseSound, soundContext, voiceLevel } from '../sound';
 import { keepAwake } from '../awake';
-import { voiceCheck } from '../dev';
+import { logEvent, voiceCheck } from '../dev';
 import { MockTransport } from './mock';
 
 export type LiveStatus = 'connecting' | 'live' | 'standby' | 'closed' | 'error';
@@ -63,6 +63,11 @@ export interface Conversation {
   /** Typed input. Spoken conversations ignore it, except in mock mode. */
   say(text: string): void;
   present(text: string, source: string): void;
+  /**
+   * The referee has just heard the character give up their secret. The session was opened with the secret still
+   * hidden, so the character is told now, rather than at the next visit, that there is nothing left to protect.
+   */
+  revealed(secret: string): void;
   setMuted(muted: boolean): void;
   close(reason?: string): Promise<void>;
 }
@@ -165,6 +170,14 @@ export class LiveSession implements Conversation {
       type: 'session.instructions.append',
       delegation_id: null,
       content: `The detective has just put this in front of you without a word (${source}): "${text.slice(0, 900)}". React to it now, in character, in one or two sentences. Consult the backend about it before you say anything about the facts.`,
+    });
+  }
+
+  revealed(secret: string): void {
+    this.transport?.send({
+      type: 'session.instructions.append',
+      delegation_id: null,
+      content: `Something has changed: you have just admitted your secret to the detective (${secret.slice(0, 600)}). From now on you no longer deny or hide it. If the detective asks about it, speak about it openly and in character, and consult memory for the details. Do not repeat the admission unprompted.`,
     });
   }
 
@@ -373,7 +386,9 @@ class RtcTransport implements Transport {
     });
     channel.addEventListener('message', (e) => {
       try {
-        onEvent(JSON.parse(String(e.data)));
+        const event = JSON.parse(String(e.data));
+        logEvent?.(event);
+        onEvent(event);
       } catch {
         /* ignore malformed events */
       }
