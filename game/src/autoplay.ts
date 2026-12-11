@@ -19,6 +19,7 @@ import { useTour } from './tour';
 import { watch } from './watch';
 import { MODELS, type ModelId, type Persona } from './personas';
 import { asking } from '../../worker/src/gather';
+import { API_BASE, accessCode } from './api';
 
 /** Moves allowed in one playtest before it is wound up. A thorough player needs about eighty. */
 const MOVES = 160;
@@ -426,11 +427,29 @@ export interface Options {
   caseId: string;
   persona: Persona;
   model: ModelId;
+  /** An Anthropic API key of your own. Empty, the game server plays with its own (CLAUDE_TESTER). */
   key: string;
   onEntry: (entry: Entry) => void;
   /** The running cost in dollars, as it changes. */
   onCost?: (dollars: number) => void;
 }
+
+/**
+ * The playtester through the game server: each request the SDK would send to Anthropic goes to the Worker's
+ * /api/playtest instead, which adds the server's key and sends it on. The answer comes back just as Anthropic gave it,
+ * so the SDK reads it, errors included, as if it had asked Anthropic itself.
+ */
+const viaServer: typeof fetch = (input, init) => {
+  const headers = new Headers(init?.headers);
+  const betas = (headers.get('anthropic-beta') ?? '').split(',').map((b) => b.trim()).filter(Boolean);
+  const body = JSON.parse(String(init?.body ?? '{}'));
+  return fetch(`${API_BASE}/api/playtest`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-Five-Liars-Key': accessCode.get() },
+    body: JSON.stringify({ betas, body }),
+    signal: init?.signal,
+  });
+};
 
 export function playtest(o: Options): { stop: () => void; done: Promise<Run> } {
   const abort = new AbortController();
@@ -441,7 +460,10 @@ export function playtest(o: Options): { stop: () => void; done: Promise<Run> } {
 async function run(o: Options, signal: AbortSignal): Promise<Run> {
   const c = caseById(o.caseId)!;
   const model = MODELS.find((m) => m.id === o.model)!;
-  const client = new Anthropic({ apiKey: o.key, dangerouslyAllowBrowser: true });
+  const server = !o.key;
+  const client = server
+    ? new Anthropic({ apiKey: 'kept-on-the-server', dangerouslyAllowBrowser: true, fetch: viaServer })
+    : new Anthropic({ apiKey: o.key, dangerouslyAllowBrowser: true });
   const table = new Table(c);
   const entries: Entry[] = [];
   const log = (kind: Kind, text: string) => {
@@ -579,7 +601,10 @@ async function run(o: Options, signal: AbortSignal): Promise<Run> {
   } catch (err) {
     if (err instanceof DOMException && err.name === 'AbortError') outcome = `Stopped by you after ${moves} moves. ${outcome === 'Did not finish.' ? '' : outcome}`.trim();
     else if (err instanceof Anthropic.APIUserAbortError) outcome = `Stopped by you after ${moves} moves.`;
-    else if (err instanceof Anthropic.AuthenticationError) (outcome = 'The Anthropic key was refused.'), log('error', outcome);
+    else if (err instanceof Anthropic.AuthenticationError)
+      (outcome = server ? `The game server refused: ${err.message}. Check the access code.` : 'The Anthropic key was refused.'), log('error', outcome);
+    else if (server && err instanceof Anthropic.APIError && err.status === 503)
+      (outcome = 'The game server has no playtester key yet (CLAUDE_TESTER), or has not been redeployed since it was added.'), log('error', outcome);
     else if (err instanceof Anthropic.RateLimitError) (outcome = 'Rate limited by the Anthropic API. Try again in a minute.'), log('error', outcome);
     else if (err instanceof Anthropic.APIError) (outcome = `Anthropic API error ${err.status ?? ''}: ${err.message}`), log('error', outcome);
     else (outcome = `The playtest broke: ${err instanceof Error ? err.message : String(err)}`), log('error', outcome);

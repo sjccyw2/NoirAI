@@ -22,7 +22,8 @@
 //                  what they think and do runs down the log under the keys.
 //                  It ends with their own short report on how it went and how
 //                  it felt (under 300 words), shown in the panel with a Copy
-//                  key, and Full session downloads every move. It needs an Anthropic API key, asked for once and
+//                  key, and Full session downloads every move. It plays with the game server's key
+//                  (the Worker's CLAUDE_TESTER, behind the access code), or with an Anthropic key of your own,
 //                  kept in this browser (Key). See autoplay.ts.
 //   (readout)      the voice check: what the open voice line is doing, for
 //                  telling a silent server from a silent phone on a device
@@ -40,6 +41,7 @@ import { ApiError, MOCK, api } from './api';
 import { CASES } from './cases';
 import { WIPE } from './fresh';
 import { KEY_STORE, MODELS, PERSONAS } from './personas';
+import { accessCode } from './api';
 import type { Wanted } from './record';
 import { type View, useStore } from './store';
 
@@ -193,7 +195,7 @@ const panel = (() => {
   const go = make('button', 'dev-play-go');
   const halt = make('button', 'dev-play-stop', 'Stop playtest');
   const keyButton = make('button', 'dev-play-key', 'Key');
-  keyButton.title = 'Set the Anthropic API key the playtester plays with. It is kept in this browser only, and sent only to the Anthropic API.';
+  keyButton.title = 'The playtester plays with the game server\'s key. Set an Anthropic API key of your own to play with that instead.';
   const save = make('a', 'dev-play-report', 'Full session');
   save.title = 'Download the whole of the last playtest: the report, and every thought, move and reply.';
   const playLog = make('div', 'dev-log');
@@ -407,12 +409,20 @@ const panel = (() => {
 
   // ---- The playtester ----
 
-  const askKey = () => {
-    const given = prompt('Anthropic API key for the playtester. It is kept in this browser only and sent only to the Anthropic API.', '')?.trim();
-    if (given) localStorage.setItem(KEY_STORE, given);
-    return given || localStorage.getItem(KEY_STORE) || '';
+  /** Whose key the playtester plays with: the game server's, unless one of your own is set. */
+  const whose = () => (localStorage.getItem(KEY_STORE) ? 'your own Anthropic key' : 'the game server\'s key');
+  keyButton.onclick = () => {
+    const mine = !!localStorage.getItem(KEY_STORE);
+    const given = prompt(
+      `The playtester plays with ${whose()}.\n\nTo play with an Anthropic API key of your own, paste it here; it is kept in this browser only and sent only to the Anthropic API.` +
+        (mine ? '\n\nLeave it empty to go back to the game server\'s key.' : ''),
+      '',
+    );
+    if (given === null) return;
+    if (given.trim()) localStorage.setItem(KEY_STORE, given.trim());
+    else localStorage.removeItem(KEY_STORE);
+    note.textContent = `The playtester plays with ${whose()}.`;
   };
-  keyButton.onclick = () => void askKey();
   let playing: { stop: () => void } | null = null;
   halt.onclick = () => {
     note.textContent = 'Stopping…';
@@ -465,8 +475,13 @@ const panel = (() => {
   };
   go.onclick = async () => {
     if (playing) return;
-    const key = localStorage.getItem(KEY_STORE) || askKey();
-    if (!key) return void (note.textContent = 'The playtester needs an Anthropic API key: press Key.');
+    const key = localStorage.getItem(KEY_STORE) ?? '';
+    // The server's key is behind the game's access code.
+    if (!key && !accessCode.get()) {
+      const code = prompt('The playtester plays with the game server\'s key, behind the game\'s access code. Access code:', '')?.trim();
+      if (!code) return void (note.textContent = 'The playtester needs the game\'s access code, or a key of your own (press Key).');
+      accessCode.set(code);
+    }
     const caseId = pick.value;
     const cast = persona.value === 'all' ? PERSONAS : PERSONAS.filter((p) => p.id === persona.value);
     let stopped = false;
@@ -484,7 +499,7 @@ const panel = (() => {
       showReport('', '');
       for (const p of cast) {
         if (stopped) break;
-        const status = `${p.label} is playing case ${number(caseId)}.`;
+        const status = `${p.label} is playing case ${number(caseId)}, with ${whose()}.`;
         note.textContent = status;
         const going = playtest({
           caseId,

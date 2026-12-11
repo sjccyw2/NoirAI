@@ -1000,3 +1000,48 @@ describe("the partner's one question", () => {
     expect(partnerDirectorInstructions(CASE1, undefined)).not.toContain('one plain question of your own');
   });
 });
+
+describe('the playtester', () => {
+  const tester: Env = { ...env, CLAUDE_TESTER: 'sk-ant-test' };
+  const turn = { model: 'claude-opus-5-5', max_tokens: 4000, system: 'You are playtesting.', tools: [{ name: 'say', input_schema: { type: 'object' } }], messages: [{ role: 'user', content: 'Go.' }], fallbacks: 'default' };
+  const send = (body: unknown, e: Env = tester, h: Record<string, string> = headers) =>
+    worker.fetch(new Request('http://w/api/playtest', { method: 'POST', headers: { 'Content-Type': 'application/json', ...h }, body: JSON.stringify(body) }), e);
+  afterEach(() => vi.unstubAllGlobals());
+
+  it('sends a turn on to Anthropic with the server\'s key, and hands back the answer as it came', async () => {
+    const calls: { url: string; init: RequestInit }[] = [];
+    vi.stubGlobal('fetch', async (url: string, init: RequestInit) => {
+      calls.push({ url, init });
+      return new Response(JSON.stringify({ id: 'msg_1', content: [] }), { status: 200, headers: { 'content-type': 'application/json' } });
+    });
+    const res = await send({ betas: ['server-side-fallback-2026-07-01'], body: turn });
+    expect(res.status).toBe(200);
+    expect(await res.json()).toEqual({ id: 'msg_1', content: [] });
+    expect(calls).toHaveLength(1);
+    expect(calls[0].url).toBe('https://api.anthropic.com/v1/messages');
+    const sentHeaders = calls[0].init.headers as Record<string, string>;
+    expect(sentHeaders['x-api-key']).toBe('sk-ant-test');
+    expect(sentHeaders['anthropic-beta']).toBe('server-side-fallback-2026-07-01');
+    expect(JSON.parse(String(calls[0].init.body))).toEqual(turn);
+  });
+
+  it('passes an error from Anthropic back with its status', async () => {
+    vi.stubGlobal('fetch', async () => new Response(JSON.stringify({ type: 'error', error: { type: 'rate_limit_error', message: 'slow down' } }), { status: 429 }));
+    const res = await send({ body: turn });
+    expect(res.status).toBe(429);
+  });
+
+  it('needs the access code and the key, and sends nothing that is not shaped like a playtest', async () => {
+    const spy = vi.fn();
+    vi.stubGlobal('fetch', spy);
+    expect((await send({ body: turn }, tester, {})).status).toBe(401);
+    expect((await send({ body: turn }, env)).status).toBe(503);
+    expect((await send({ body: { ...turn, model: 'claude-fable-5-2' } })).status).toBe(400);
+    expect((await send({ body: { ...turn, max_tokens: 64000 } })).status).toBe(400);
+    expect((await send({ body: { ...turn, mcp_servers: [] } })).status).toBe(400);
+    expect((await send({ body: { ...turn, tools: [{ type: 'web_search_20260318', name: 'web_search' }] } })).status).toBe(400);
+    expect((await send({ betas: ['mcp-client-2025-11-20'], body: turn })).status).toBe(400);
+    expect((await send({})).status).toBe(400);
+    expect(spy).not.toHaveBeenCalled();
+  });
+});
