@@ -53,3 +53,8 @@ For the case-file writer and everyone after. Where a perspective file and this f
 8. **On Thursday** the administrator went out after him; Assunta, Lucia and Rino saw that much and no more.
 9. **The gathering confession** stands as written. Its last sentence is exact: the band gives a weak pulse until 6:47.
 10. **The order rule** stands as written in lorusso.md: one retreat in one answer; Retreats 1 and 2 in either order; Retreat 3 only after 2; the terminal line only after 3; the secret moves no retreat and no retreat moves the secret.
+
+## The room as painted (from the panorama artist)
+- Hotspots, yaw/pitch, in the order lock, hook, floor, tell-tales, cup, printout: 31/4, 44/21, 8/-50, -106/44, -27/-22, -73/-52. Start view: yaw -40, pitch -15.
+- Close-ups: `scene/clue-<exhibit number + 1>.png` (lock clue-4, hook clue-1, floor clue-2, tell-tales clue-5, cup clue-6, printout clue-3).
+- Two more extras, because both things are plain in the room: **The photograph on the dresser**: "My son at thirty-two, Detective. The last photograph I have of him." **The niche with the red glass**: "A red glass and a sprig of bay. A little light for the house, nothing more."

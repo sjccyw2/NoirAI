@@ -1,0 +1,115 @@
+{
+  "note": "Source prompts and settings for the last_8 scene walk: Donna Imma's kitchen, Vico della Calce, Naples, Saturday 19 September 2026, the afternoon of the day of questioning: the 360 panorama (Last8/scene/panorama.png) and six close-ups, one per hotspot in the order of the hotspots (clue-4 lock, clue-1 hook, clue-2 floor, clue-5 tell-tales, clue-6 cup, clue-3 printout). The room follows drafts/last8/build/looks.md; reference Last8/Crimescene.png; style text word for word from looks.md, 'The look'. Following last_1's lesson, the camera stands one pace back from the near corner of the table (west end, stove side), so the table runs away on the front-left and nothing is under the camera. Regenerate with `CASE=last_8 npx tsx scripts/scene-art.ts panorama | grid | check | clues [n] | repaint` from game/ (NODE_USE_ENV_PROXY=1). Image generation is not repeatable: a new panorama means measuring hotspots and clue views again. What was made: one panorama, kept, and one repaint (`repaint 1`, one take) through a small feathered mask on the floor under the window: the first take drew five or six shards there, one shaped like a blade; now three thin slivers. As drawn: the hall door wide open straight ahead-right, the front door through it with the box lock and brass bolt into the keeper about yaw 31, pitch 4, no key; the empty brass double hook on the hall wall about 44/21; the bare floor between the stove-side chairs and the stove about 8/-50; the table on the front-left with the full cup by the empty end chair about -27/-22 and the clipped printout at the near end about -73/-52; the niche (red glass, bay) -27/+5 and the clock (ten past three, strokes only) -26/+38 on the far wall; the dresser with the young man's photograph -65; the window with the green grille -110, the crack and three whole tell-tales above it about -106/+44, the three slivers on the floor under its left side about -119/-50 (small); the pantry cupboard and a chair -150; the stove with the flip pot +65, the sink +90, pans and garlic above; a shelf of jars +130; bare wall at the join. Hotspots measured on the grid and checked by eye in narrow views (the case file did not yet exist, so `check` could not run); start -40/-15. The floor pinches mildly at the nadir (radial tile lines) under the near table corner. Close-ups: six first takes, none remade.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Last8/scene",
+  "reference": "Last8/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: Donna Imma's kitchen, the same kitchen as the reference picture, on the first floor of an old house in the Sanita, Naples, on a clear September afternoon in our own day: a high ceiling washed white, walls of old cream and yellow-ochre plaster, majolica tiles of blue and yellow to shoulder height behind the stove and in a band on the far wall, a floor of old hexagonal terracotta tiles, soft daylight from the one window. The kitchen is about four metres by three and a half. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the white ceiling; the bottom edge is the terracotta floor straight below the camera, with nothing on it. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image. The naive manner is in how each thing is painted, NOT in the geometry: the projection is a true spherical panorama. No border, no white margin, no frame round the picture. In this look and finish: Look and finish: a Neapolitan ex-voto, one of the small votive pictures that the people of Naples hang in a sanctuary to thank a saint for a grace received, painted in our own day in the old manner: oil and egg tempera on a small panel of old wood, by the plain, sincere hand of a provincial sign-painter. Rooms, streets and objects are painted in his naive manner: simple honest drawing, flattened space with simple, slightly tilted perspective, floors and tables that tip a little towards the viewer, every shape clearly outlined in a thin dark line and filled with strong, flat, matte colour (brick red, yellow ochre, a deep sky blue, sage and olive green, chalk white, soft black), the whole picture gone a little warm and brown under an old, slightly yellowed varnish, with a fine craquelure of hairline cracks over the whole surface and the grain of the wood faintly showing through in places. Present-day things are painted in that same old manner, flat and plain, as real ex-votos paint motor cars and hospital beds: a mobile telephone, a plastic key fob, a wheeled suitcase, a gas cooker. Faces are where the painter takes the most care, like the better ex-voto painters and the makers of small devotional portraits: each face is a true likeness of one particular grown-up person, with natural adult proportions and its own shape of head, nose, eyes, mouth, lines and age, modelled softly in warm flesh tones with gentle shading, the eyes clear, alive and looking out, the expression calm, serious and dignified; a face you could recognise again in a crowd. Never a doll, a puppet, a cartoon, a caricature or a child's drawing: no oversized heads, no round doll eyes, no rosy spots on the cheeks, nothing grotesque or comic. Hands, when they show, are plain and believable, each with four fingers and a thumb. The light is quiet and even, from one side. No lettering of any kind: none of the initials, dates, captions or inscriptions that real ex-votos carry, no painted plaque or strip of text along the bottom, no signature, no numbers; any writing on paper, plaster or a sign is only a few tiny brown marks that cannot be read. No saint, Madonna, angel or vision in the sky or in any corner. The painting runs to every edge of the frame: no painted border, no wooden frame, no edge of the panel showing. Not a photograph, not a digital illustration, not a 3D render, not a cartoon: a small, sincere painting on old wood.\n\nThe camera stands at eye height in the corner of the room between the near (west) end of the table and the stove side, ONE PACE BACK from the table's near corner, so that the table is seen whole, from a little above, running AWAY from the camera on the front-left, and the open door to the hall is nearly straight ahead. Nothing stands right under or around the camera: straight below it there is only bare terracotta floor.\n\nLayout by direction (yaw 0 is the centre of the image, negative to the left, positive to the right):\n- Straight ahead (yaw 0 to +20): the far (east) wall, and in its right-hand part THE DOOR TO THE HALL, a white-painted panelled door with a frosted pane, standing WIDE OPEN against the wall. Through the doorway, straight across a small hall floored with patterned grey, ochre and white cement tiles, THE FRONT DOOR, an old panelled door varnished dark brown, shut, seen square-on and plain to see, centred at about yaw 8. On its inside face at waist height, at about yaw 4: THE BOX LOCK, a flat rectangular box of black-painted iron with a keyhole, and below it a square-ended BRASS BOLT standing HALF OUT into an iron keeper on the door frame; NO key in the lock, nothing hanging from it. On the hall wall to the RIGHT of the front door, a good arm's length from the door frame, at about yaw 16 and a little above eye height: THE HOOK, one old brass double coat hook on a small dark wooden board, EMPTY: no coat, no hat, no bag, nothing on it, and nothing on the floor under it.\n- Lower front, at about yaw -5, between the table on the left and the stove on the right, close to the camera: THE BARE FLOOR by the table, an open stretch of clean hexagonal terracotta tiles beside the middle of the table's long side, with nothing on it at all.\n- On the front-left (yaw -60 to -15, below the horizon): THE TABLE, a plain wooden table covered with a RED-AND-WHITE CHECKED OILCLOTH, its long side to the window, running away from the camera towards the far wall. Five rush-seated wooden chairs painted dark green: two on the window side, two on the stove side, all pushed in, and ONE at the FAR (east) end of the table, pushed in, EMPTY, its back to the far wall: THE CHAIR NOBODY SITS IN. No chair at the near end. On the oilcloth only TWO things, far apart, at the two ends of the table:\n  (1) at the FAR end, at about yaw -24, on the corner right by the empty end chair: THE CUP, a small thick white china espresso cup on a white saucer, FULL to the brim of black coffee, no spoon; painted clearly, white against the red checks, easy to see;\n  (2) at the NEAR end, at about yaw -50, the end nearest the camera: THE INSPECTOR'S PRINTOUT, two or three printed white sheets held with a paper clip, covered in rows of tiny grey marks that cannot be read.\n  Nothing else on the table: no other cup, no plate, no glass, no keys, no file, no tool.\n- On the far wall above the end chair: at about yaw -20, shoulder height, THE NICHE, a small arched recess edged with blue-and-yellow tiles, holding a red glass votive light (unlit) and a sprig of dried bay leaves, NO figure; higher, at about yaw -26, THE KITCHEN CLOCK, a plain round wall clock, white face with simple black strokes for the hours (no numerals), black hands at ten past three, a thin red rim.\n- At about yaw -50 to -38, against the window wall beyond the table: THE DRESSER, a dark walnut cupboard with two drawers, a marble top and a glass-fronted rack above with white cups and plates on its shelves; on its top a small silver-framed photograph of a young clean-shaven smiling man.\n- At about yaw -78, on the left (north) wall: THE WINDOW, a pair of glazed casements standing open inward, a DARK GREEN IRON GRILLE of plain vertical bars with two horizontal bands fixed outside, a white half-curtain drawn back, a clay pot of basil on the sill; through it a bright courtyard with ochre walls and green shutters and a strip of blue sky. ABOVE the window and to its left, high on the plaster at about yaw -86 and 20 to 35 degrees above the horizon: ONE thin dark CRACK running diagonally up and to the left towards the ceiling, about a metre long, and across it at right angles, spaced along it, THREE small strips of clear glass, each the size of a microscope slide, WHOLE and clean, fixed at both ends with a blob of fresh pale grey resin; beside each, two or three tiny grey pencil strokes on the plaster (not readable). On the terracotta floor right under the window, at about yaw -78 and 30 degrees below the horizon: THREE thin small slivers of old glass, catching the light.\n- On the right (south) wall, at about yaw +35 to +80: THE STOVE, a plain white four-burner gas cooker with an oven, and on its front burner THE COFFEE POT, a Neapolitan flip coffee pot of dull aluminium, two cylinders, one with a spout, a black handle; beside it a short marble counter with a white sink and a draining rack with two plates; a string of garlic and two copper pans hanging on the blue-and-yellow tiled wall above.\n- Behind the camera (yaw +110 to +180 and -180 to -110): the west wall and corners: at about yaw +130 a plain wooden shelf with a few jars; at about yaw -135 a tall painted pantry cupboard, sage green, and one dark green chair beside it. Directly behind the camera, at both the left and right edges of the image: only plain bare ochre plaster wall and terracotta floor, nothing crossing the edges.\n\nStrict rules: nobody anywhere: no person, no figure, no body, no shoe, no hand, no shadow of anyone, nobody in the hall or in the courtyard. No blood, no stain, no mark, no chalk, no wet patch, no puddle, no footprints on any floor. No hammer, no chisel, no tool of any kind, no bag, no box file, no binder. No keys anywhere, no key ring, no key fob, none in the lock. No coat, no raincoat, no hat anywhere. Exactly ONE cup on the table and it is full; other cups only on the dresser shelves. The three glass strips are whole, not cracked. No saint, no Madonna, no statue, no little monk figure anywhere, nothing in the niche but the red glass and the bay. No police tape, no evidence markers, no numbers. No legible writing, lettering, letters or numbers anywhere: the clock has stroke marks only."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "A close-up painting of one thing in Donna Imma's kitchen in Naples, on an afternoon in September of our own day, the same thing as in the reference picture, which is that spot of the room: keep the same object, its shape and colours, the same wall, floor or oilcloth round it, and the same quiet daylight. In this look and finish: Look and finish: a Neapolitan ex-voto, one of the small votive pictures that the people of Naples hang in a sanctuary to thank a saint for a grace received, painted in our own day in the old manner: oil and egg tempera on a small panel of old wood, by the plain, sincere hand of a provincial sign-painter. Rooms, streets and objects are painted in his naive manner: simple honest drawing, flattened space with simple, slightly tilted perspective, floors and tables that tip a little towards the viewer, every shape clearly outlined in a thin dark line and filled with strong, flat, matte colour (brick red, yellow ochre, a deep sky blue, sage and olive green, chalk white, soft black), the whole picture gone a little warm and brown under an old, slightly yellowed varnish, with a fine craquelure of hairline cracks over the whole surface and the grain of the wood faintly showing through in places. Present-day things are painted in that same old manner, flat and plain, as real ex-votos paint motor cars and hospital beds: a mobile telephone, a plastic key fob, a wheeled suitcase, a gas cooker. Faces are where the painter takes the most care, like the better ex-voto painters and the makers of small devotional portraits: each face is a true likeness of one particular grown-up person, with natural adult proportions and its own shape of head, nose, eyes, mouth, lines and age, modelled softly in warm flesh tones with gentle shading, the eyes clear, alive and looking out, the expression calm, serious and dignified; a face you could recognise again in a crowd. Never a doll, a puppet, a cartoon, a caricature or a child's drawing: no oversized heads, no round doll eyes, no rosy spots on the cheeks, nothing grotesque or comic. Hands, when they show, are plain and believable, each with four fingers and a thumb. The light is quiet and even, from one side. No lettering of any kind: none of the initials, dates, captions or inscriptions that real ex-votos carry, no painted plaque or strip of text along the bottom, no signature, no numbers; any writing on paper, plaster or a sign is only a few tiny brown marks that cannot be read. No saint, Madonna, angel or vision in the sky or in any corner. The painting runs to every edge of the frame: no painted border, no wooden frame, no edge of the panel showing. Not a photograph, not a digital illustration, not a 3D render, not a cartoon: a small, sincere painting on old wood. Framed square and close, looking at the thing as a detective would, the thing whole and in the middle. No captions, labels, evidence markers, rulers or numbers. NO legible writing, letters, words or numbers anywhere: any marks on paper or plaster are only tiny brown or grey strokes. No people, no hands, no body, no shoe, no blood, no stain, no wet mark, no chalk, no hammer, no chisel, no tool, no keys, no key ring, no key fob, no coat, no box file. No saint or figure. No border or white margin round the picture.",
+    "clues": [
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": 32,
+          "pitch": 3,
+          "fov": 30
+        },
+        "prompt": "Subject: THE LOCK ON THE FRONT DOOR, seen on the inside face of the old panelled front door varnished dark brown: an old BOX LOCK, a flat rectangular box of black-painted iron screwed to the door at waist height, with a plain keyhole and NO key in it, nothing hanging from it; from its side a square-ended BRASS BOLT stands HALF OUT, its end resting in an iron keeper screwed to the plain door frame. No latch, no handle bolt, no chain, no other lock. Only the door, the lock, the bolt, the keeper and the frame."
+      },
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": 44,
+          "pitch": 20,
+          "fov": 28
+        },
+        "prompt": "Subject: THE HOOK IN THE HALL: one old brass double coat hook (two curved arms) screwed to a small dark wooden board on the pale plastered hall wall, beside the edge of the dark brown front door's frame. The hook is EMPTY: no coat, no raincoat, no hat, no bag, no keys, nothing hanging from it, nothing on the wall below it."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": 8,
+          "pitch": -52,
+          "fov": 42
+        },
+        "prompt": "Subject: THE FLOOR BY THE TABLE: a stretch of old hexagonal terracotta floor tiles, waxed and clean, seen from above, with at one side the legs of a dark green rush-seated chair and the hanging edge of the red-and-white checked oilcloth. The tiles are BARE: nothing on them at all, no mark, no stain, no chalk outline, no tape, no marker, no shoe, no shadow of anyone. Only the bare floor in quiet daylight."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": -106,
+          "pitch": 44,
+          "fov": 34
+        },
+        "prompt": "Subject: THE THREE GLASS TELL-TALES: on the old cream-ochre plaster wall above the window, one thin dark crack runs diagonally, and across it at right angles, spaced along it, THREE small strips of clear glass, each the size of a microscope slide, WHOLE and clean, not cracked, each fixed at both ends with a blob of FRESH, PALE grey resin, smooth and new-looking against the old wall; in the resin at one end of the MIDDLE strip, a small clear THUMBPRINT pressed into it (the whorl of the print showing in the resin). Beside each strip, two or three tiny grey pencil tick strokes on the plaster, not readable as numbers. At the bottom edge of the picture, the top of the window frame. Nothing else on the wall."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -27,
+          "pitch": -18,
+          "fov": 28
+        },
+        "prompt": "Subject: THE CUP BY THE EMPTY CHAIR: on the corner of the table covered with a red-and-white checked oilcloth, a small thick white china espresso cup on a white saucer, FULL to the brim of black coffee, dark and still, COLD: no steam, no spoon, no stain on the saucer. Right behind it, the empty dark green rush-seated chair at the end of the table, pushed in, nobody on it. Only this one cup on the table."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": -73,
+          "pitch": -52,
+          "fov": 32
+        },
+        "prompt": "Subject: THE INSPECTOR'S PRINTOUT: two or three printed white sheets held together at the top corner with a metal paper clip, lying flat on the red-and-white checked oilcloth, each covered in neat ROWS of tiny grey marks like a printed log in columns, none of them readable: no letters, no numbers, no times. Only these sheets on the oilcloth."
+      }
+    ]
+  },
+  "repaints": [
+    {
+      "what": "The slivers of glass on the floor under the window: the first take drew five or six, one of them a long pointed shard like a blade; redrawn as three thin small slivers.",
+      "view": {
+        "yaw": -119,
+        "pitch": -50,
+        "fov": 30
+      },
+      "size": "1024x1024",
+      "feather": 14,
+      "prompt": "Redraw this picture exactly: the same terracotta hexagonal floor tiles, the same skirting, the same green rush-seated chair, the same corner of the red-and-white checked oilcloth, in exactly the same places, the same light, the same naive painted ex-voto finish on old wood (flat matte colour, thin dark outlines, warm old varnish, fine craquelure). Change ONLY the broken pieces lying on the floor in the middle: in their place paint EXACTLY THREE thin, small slivers of old clear window glass, each a narrow flat splinter no longer than a finger, pale, transparent, the tile showing through, each catching a little white light on one edge, lying a little apart on the tiles. Nothing thick, no metal, no handle, nothing shaped like a knife, a blade or a chisel. Nothing else changes.",
+      "mask": [
+        [
+          340,
+          490
+        ],
+        [
+          750,
+          490
+        ],
+        [
+          770,
+          770
+        ],
+        [
+          330,
+          770
+        ]
+      ]
+    }
+  ]
+}
