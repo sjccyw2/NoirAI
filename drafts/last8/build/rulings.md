@@ -30,3 +30,14 @@ For the case-file writer and everyone after. Where a perspective file and this f
 3. **The wet coat** is in Greco's note ("still damp at the shoulders") as well as in Assunta's and Conan's accounts.
 4. **What Conan can know.** The fobs, the ring, the works and Thursday's meeting all came after he went. He has them from the inspector and from his mother, today, and says so if asked: "I have that from the inspector, boss. I was not here."
 5. **No line of the closing comic or the epilogue** may repeat a line of the cold open, the briefing or an exhibit word for word (check-case).
+
+## Conan (s_005)
+1. **When he is named at the gathering** he says: "It is the first answer, boss. It always is. Take your time." (Not "I told you it would be": a player can reach the last case without having got the sixth line out of him.) The backbone and ending.md are changed; where conan.md has the old words, these win.
+2. **His mother's letter on the desk** is ten years old. She posted it to his station the week before his leave in September 2016, and it reached him a day too late. She has had no address since. In the case he turns it aside like the rest of what belongs to the epilogue.
+3. **The kitchen clock** is one of Imma's extras in the room (public.md).
+4. **The coat** was taken by the police at 7:55. What he wears at the commissariato and at the gathering is in `build/looks.md`; the case file's description follows it.
+5. **No field his director reads says how he came.** The 7:25 timeline event loses "as he has in every house in every century": he "takes the coat from the hook and puts it on before he has looked at anything". The same care for his `description`, `personality`, relationships and every timeline event he witnesses.
+6. **Lo Russo's first retreat** is forced only by Assunta's account of the coat on the hook. Conan's own word that he took it from the hook does not force it: he is the accused.
+7. **Imma has always given that lock one turn.** Conan: "When I lived here, one, boss. Always."
+8. **The gathering's opening beat.** If the stage director may pick one suspect "who resents being here", it must never be Conan; check how `guide.open` and the gathering prompt behave for a last case, and say so in the case file's notes if a guard is needed.
+9. His holding line for a bare guess stays: "You are guessing, boss. You never guess."

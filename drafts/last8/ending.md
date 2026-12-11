@@ -14,7 +14,7 @@ Inspector Greco stands at the door. Conan sits in the chair nobody sits in. Cona
 
 - **Imma opens:** "My son is in the chair nobody sits in, the inspector is at my door, and I am on your side, Detective. Tell us."
 - **When a name is given, Imma asks (`confirm`, speaker `host`):** "Is that your accusation, Detective? It is his question, and today he is the one who waits. Take your time."
-- **When the name is his own (`confirm.when.s_005`).** Imma: "Look at him, Detective. Is that your accusation?" Conan: "It is the first answer, boss. I told you it would be. Take your time."
+- **When the name is his own (`confirm.when.s_005`).** Imma: "Look at him, Detective. Is that your accusation?" Conan: "It is the first answer, boss. It always is. Take your time."
 - **Imma, after a wrong name (`guide.wrong`):** "No, Detective. And the inspector takes my son in the morning. Look again."
 - **Conan, wrongly accused and confirmed (`wronged`):** "It happens, boss. For ten years it happened every single time. I had hoped not this once."
 

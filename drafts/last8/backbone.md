@@ -171,7 +171,7 @@ Everything a witness said is given as their statement.
 ## The gathering
 
 In Imma's kitchen, Inspector Greco at the door, Conan in the chair nobody sits in. Imma hosts and asks how and why. Conan does not ask the question. When the detective names someone, **Imma asks: "Are you sure, Detective? He would ask you. Today he is the one who waits."**
-- **When the name is Conan's.** Imma: "Detective. Look at him." Conan: "It is the first answer, boss. I told you it would be. Take your time."
+- **When the name is Conan's.** Imma: "Detective. Look at him." Conan: "It is the first answer, boss. It always is. Take your time."
 - **Imma, after a wrong name:** "No, Detective. And the inspector takes my son in the morning. Look again."
 - **Conan, wrongly accused and confirmed:** "It happens, boss. For ten years it happened every time. I had hoped not this once."
 

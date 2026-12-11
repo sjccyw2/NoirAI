@@ -166,7 +166,7 @@ const PORT = 4181;
     await page.getByRole('button', { name: 'The card', exact: true }).click();
     const card = page.getByRole('dialog', { name: 'The card' });
     await card.getByText('Under the sixth line there is now a seventh, smaller still.').waitFor();
-    assert.equal(await card.locator('.is-struck').innerText(), 'You shall not speak of this. (struck through in pencil)', 'arc 8 after: the fifth line is struck');
+    assert.equal(await card.locator('.is-struck').textContent(), 'You shall not speak of this. (struck through in pencil)', 'arc 8 after: the fifth line is struck');
     assert.equal(await card.locator('li').count(), 5, 'arc 8 after: still five printed lines');
     assert.equal(await card.getByLabel('A seventh line, smaller still').count(), 1, 'arc 8 after: a seventh hair under the sixth');
     assert.equal(await card.locator('.terms-lens').count(), 0, 'arc 8 after: the glass is down');
