@@ -404,18 +404,21 @@ How this playtest works:
 - If this person would give up, quit, and say why. A player who quits is worth knowing about.`;
 }
 
-const FEEDBACK = `The game is over for you. Step out of play, but answer as the person you played, in plain text, with these headings:
+/** Words in the report the playtester is asked for, at most. */
+export const REPORT_WORDS = 300;
 
-Verdict: one line on how it went and how it felt.
-What worked: the moments you enjoyed, specifically.
-What frustrated or confused you: name the screen, what you tried and what happened.
-Anything that seemed broken: odd replies, characters breaking character, repeated or contradictory lines, buttons or commands that did nothing.
-Would you keep playing, or tell a friend? Why?
-Score: out of 10.
+const FEEDBACK = `The game is over for you. Step out of play and write a short report on your experience: as the person you played, in the first person, in their own voice. Plain text, under ${REPORT_WORDS} words in all, with these headings:
 
-Then, under "Notes for the developers", step fully out of the persona and list the concrete changes you would make, most important first.
+How it went: what you did and how the case ended, in two or three sentences.
+How it felt: your feelings along the way (hooked, pleased, bored, lost, annoyed), and what caused them.
+What worked: the best moments.
+What got in the way: anything confusing, frustrating or broken (odd replies, characters breaking character, keys or orders that did nothing), and where it happened.
+Score: out of 10, and one line on whether you would play another case.
 
-Keep the whole of it under 450 words. Do not use any tool.`;
+Do not use any tool.`;
+
+/** How many words a text runs to. */
+export const words = (text: string) => text.split(/\s+/).filter(Boolean).length;
 
 // ---- The run ----
 
@@ -565,9 +568,14 @@ async function run(o: Options, signal: AbortSignal): Promise<Run> {
     const last = messages[messages.length - 1];
     if (last.role === 'user' && Array.isArray(last.content)) last.content.push({ type: 'text', text: FEEDBACK });
     else messages.push({ role: 'user', content: FEEDBACK });
-    const res = await ask(true);
-    feedback = res.content.flatMap((b) => (b.type === 'text' ? [b.text] : [])).join('\n').trim();
-    log('feedback', feedback || '(No feedback came back.)');
+    const text = (res: Anthropic.Beta.Messages.BetaMessage) => res.content.flatMap((b) => (b.type === 'text' ? [b.text] : [])).join('\n').trim();
+    feedback = text(await ask(true));
+    // Once more if it ran long: the report is meant to be read at a glance.
+    if (words(feedback) > REPORT_WORDS) {
+      messages.push({ role: 'user', content: `That is ${words(feedback)} words. Cut it to under ${REPORT_WORDS}, with the same headings.` });
+      feedback = text(await ask(true)) || feedback;
+    }
+    log('feedback', feedback || '(No report came back.)');
   } catch (err) {
     if (err instanceof DOMException && err.name === 'AbortError') outcome = `Stopped by you after ${moves} moves. ${outcome === 'Did not finish.' ? '' : outcome}`.trim();
     else if (err instanceof Anthropic.APIUserAbortError) outcome = `Stopped by you after ${moves} moves.`;
@@ -811,6 +819,19 @@ function report(r: Omit<Run, 'report'>, c: PublicCase): string {
     else if (e.kind !== 'feedback') lines.push(`_${e.text}_`, '');
   }
   return lines.join('\n');
+}
+
+/** A playtest's report as it is copied from the panel to be shared: who played what, how it ended, and the report itself. */
+export function shareable(r: Run): string {
+  const c = caseById(r.caseId)!;
+  const model = MODELS.find((m) => m.id === r.model)!;
+  return [
+    `Five Liars playtest: case ${caseNumber(c.id)}, "${c.title}"`,
+    `Player: ${r.persona.label}. ${r.persona.who}`,
+    `Model: ${model.label}. Outcome: ${r.outcome} ${r.moves} moves, about $${r.cost.toFixed(2)}.`,
+    '',
+    r.feedback || '(No report: the playtest ended before one was written.)',
+  ].join('\n');
 }
 
 /** Several playtests of one case, one after another: a table of how each went, then each report in full. */

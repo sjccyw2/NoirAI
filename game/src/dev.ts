@@ -20,8 +20,9 @@
 //                  the game might reach (personas.ts), or as each of them in
 //                  turn, through the game's own screens, while you watch:
 //                  what they think and do runs down the log under the keys.
-//                  It ends with their feedback, and Report downloads the whole
-//                  session. It needs an Anthropic API key, asked for once and
+//                  It ends with their own short report on how it went and how
+//                  it felt (under 300 words), shown in the panel with a Copy
+//                  key, and Full session downloads every move. It needs an Anthropic API key, asked for once and
 //                  kept in this browser (Key). See autoplay.ts.
 //   (readout)      the voice check: what the open voice line is doing, for
 //                  telling a silent server from a silent phone on a device
@@ -78,7 +79,14 @@ const CSS = `
 #dev-log .is-see{color:#9fb89a}
 #dev-log .is-note{color:#9cd2ff}
 #dev-log .is-error{color:#ffb0a0}
-#dev-log .is-feedback{color:#fff;border-top:1px solid rgba(216,255,208,.3);padding-top:4px}
+#dev #dev-play-persona{max-width:19em}
+#dev-who{margin:-2px 0 4px;padding:4px 8px;max-width:min(34rem,calc(100vw - 12px));box-sizing:border-box;background:rgba(0,0,0,.78);border-radius:6px;color:#cfe3c9}
+#dev.is-playing #dev-who{display:none}
+#dev-report{pointer-events:auto;margin:0 0 4px;width:min(34rem,calc(100vw - 12px));box-sizing:border-box;background:rgba(0,0,0,.88);border:1px solid rgba(255,233,168,.45);border-radius:6px}
+#dev-report[hidden]{display:none}
+#dev-report-head{display:flex;align-items:center;gap:6px;padding:4px 4px 4px 8px;color:#ffe9a8;border-bottom:1px solid rgba(255,233,168,.25)}
+#dev-report-head b{flex:1}
+#dev-report-text{margin:0;padding:6px 8px;max-height:40vh;overflow:auto;white-space:pre-wrap;color:#fff;font:12px/1.45 ui-sans-serif,system-ui,sans-serif}
 #dev.is-recording #dev-rec>:not(#dev-stop),#dev:not(.is-recording) #dev-stop{display:none}
 #dev-stop{color:#ffb0a0;border-color:rgba(255,176,160,.6)}
 #dev button{pointer-events:auto;font:inherit;font-size:12px;color:inherit;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px;padding:5px 8px;min-height:28px;cursor:pointer;touch-action:manipulation}
@@ -157,8 +165,18 @@ const panel = (() => {
   const play = make('div', 'dev-play');
   const persona = make('select', 'dev-play-persona');
   persona.setAttribute('aria-label', 'Who plays');
-  for (const p of PERSONAS) persona.append(new Option(p.label, p.id));
-  persona.append(new Option('Everyone, one after another', 'all'));
+  persona.title = 'Who plays the case: one of the people the game might reach, or each of them in turn.';
+  for (const p of PERSONAS) persona.append(new Option(`Player: ${p.label}`, p.id));
+  persona.append(new Option('Player: everyone, one after another', 'all'));
+  // Who the chosen player is, under the keys, so the choice is plain before it is made.
+  const who = make('p', 'dev-who');
+  const describe = () => {
+    const p = PERSONAS.find((x) => x.id === persona.value);
+    who.textContent = p ? p.who : `All ${PERSONAS.length}, one after another, each from a fresh start on the case.`;
+    who.title = p ? `How they play: ${p.style}` : '';
+  };
+  persona.onchange = describe;
+  describe();
   const model = make('select', 'dev-play-model');
   model.setAttribute('aria-label', 'The model that plays');
   for (const m of MODELS) model.append(new Option(m.label, m.id));
@@ -166,13 +184,24 @@ const panel = (() => {
   const halt = make('button', 'dev-play-stop', 'Stop playtest');
   const keyButton = make('button', 'dev-play-key', 'Key');
   keyButton.title = 'Set the Anthropic API key the playtester plays with. It is kept in this browser only, and sent only to the Anthropic API.';
-  const save = make('a', 'dev-play-report', 'Report');
-  save.title = 'Download the last playtest: the feedback, and every thought, move and reply.';
+  const save = make('a', 'dev-play-report', 'Full session');
+  save.title = 'Download the whole of the last playtest: the report, and every thought, move and reply.';
   const playLog = make('div', 'dev-log');
   playLog.setAttribute('aria-live', 'polite');
+  // The playtester's own short report: what it was like to play, ready to copy and pass on.
+  const reportBox = make('section', 'dev-report');
+  const reportHead = make('div', 'dev-report-head');
+  const reportTitle = make('b', 'dev-report-title', "Playtester's report");
+  const reportCount = make('span', 'dev-report-count');
+  const copy = make('button', 'dev-report-copy', 'Copy');
+  copy.title = 'Copy the report, with who played which case and how it ended, to paste to Claude or anyone else.';
+  const reportText = make('pre', 'dev-report-text');
+  reportHead.append(reportTitle, reportCount, copy);
+  reportBox.append(reportHead, reportText);
+  reportBox.hidden = true;
   play.append(persona, model, go, halt, keyButton, save);
   bar.append(grip, fold, clear, pick, gathering, ending);
-  box.append(bar, rec, play, playLog, note, readout);
+  box.append(bar, rec, play, who, playLog, reportBox, note, readout);
 
   const shut = () => {
     try {
@@ -366,6 +395,40 @@ const panel = (() => {
     note.textContent = 'Stopping…';
     playing?.stop();
   };
+  /** Puts the report up, and keeps it for the rest of the tab's life, reloads included. */
+  const REPORT = 'five-liars.dev.report';
+  const showReport = (text: string, count: string) => {
+    reportBox.hidden = !text;
+    reportText.textContent = text;
+    reportCount.textContent = count;
+    try {
+      sessionStorage.setItem(REPORT, JSON.stringify({ text, count }));
+    } catch {
+      /* shown, but not kept */
+    }
+  };
+  try {
+    const kept = JSON.parse(sessionStorage.getItem(REPORT) ?? 'null');
+    if (kept?.text) showReport(kept.text, kept.count ?? '');
+  } catch {
+    /* nothing kept */
+  }
+  copy.onclick = async () => {
+    const text = reportText.textContent ?? '';
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      // Without the clipboard (an address that is not https, an older browser), the old way.
+      const area = document.createElement('textarea');
+      area.value = text;
+      document.body.append(area);
+      area.select();
+      document.execCommand('copy');
+      area.remove();
+    }
+    copy.textContent = 'Copied';
+    setTimeout(() => (copy.textContent = 'Copy'), 1800);
+  };
   const MARK: Record<string, string> = { thought: '💭 ', act: '▶ ', see: '   ', note: '· ', error: '✗ ', feedback: '' };
   const write = (kind: string, text: string) => {
     const line = document.createElement('p');
@@ -390,8 +453,9 @@ const panel = (() => {
     save.removeAttribute('href');
     note.textContent = 'Loading the playtester…';
     try {
-      const { playtest, summary } = await import('./autoplay');
-      const runs = [];
+      const { playtest, summary, shareable, words } = await import('./autoplay');
+      const runs: Awaited<ReturnType<typeof playtest>['done']>[] = [];
+      showReport('', '');
       for (const p of cast) {
         if (stopped) break;
         const status = `${p.label} is playing case ${number(caseId)}.`;
@@ -401,17 +465,22 @@ const panel = (() => {
           persona: p,
           model: model.value as (typeof MODELS)[number]['id'],
           key,
-          onEntry: (e) => write(e.kind, e.text),
+          // The report has its own box below the log.
+          onEntry: (e) => (e.kind === 'feedback' ? write('note', 'The report is written: see below.') : write(e.kind, e.text)),
           onCost: (dollars) => (note.textContent = `${status} About $${dollars.toFixed(2)} so far.`),
         });
         playing = { stop: () => ((stopped = true), going.stop()) };
         runs.push(await going.done);
+        // Each report goes up as it is written, so a long round of everyone can be read as it goes.
+        const reports = runs.map(shareable).join('\n\n---\n\n');
+        const counts = runs.map((r) => (r.feedback ? `${words(r.feedback)} words` : 'no report'));
+        showReport(reports, runs.length > 1 ? counts.join(' · ') : counts[0]);
       }
       if (runs.length) {
         const text = runs.length > 1 ? summary(runs) : runs[0].report;
         save.href = URL.createObjectURL(new Blob([text], { type: 'text/markdown' }));
         save.download = `five-liars-playtest-${number(caseId)}-${runs.length > 1 ? 'everyone' : runs[0].persona.id}.md`;
-        note.textContent = `${runs.map((r) => `${r.persona.label}: ${r.outcome}`).join('\n')}\nAbout $${runs.reduce((n, r) => n + r.cost, 0).toFixed(2)} in all. Report downloads the session.`;
+        note.textContent = `${runs.map((r) => `${r.persona.label}: ${r.outcome}`).join('\n')}\nAbout $${runs.reduce((n, r) => n + r.cost, 0).toFixed(2)} in all. Full session downloads every move.`;
       } else note.textContent = 'Stopped.';
     } catch (err) {
       note.textContent = err instanceof Error ? err.message : 'The playtest could not run.';
