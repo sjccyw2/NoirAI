@@ -17,6 +17,11 @@
 //   Arc / Stage    the trial of the arc across cases (arc.ts): which of the two
 //                  candidate arcs is on, if either, and how far along it is
 //                  shown, whatever has been closed. Desk goes to his desk.
+//                  Grey file opens the arc's last case as if he had just
+//                  handed it over (the arc is shown at stage 4 if it was
+//                  earlier). At stage 5 with the last case not played, the
+//                  name that closes it is fetched, so that the Worker
+//                  serves the desk as it is afterwards.
 //   (readout)      the voice check: what the open voice line is doing, for
 //                  telling a silent server from a silent phone on a device
 //                  nobody can attach a debugger to. `?voicecheck` still
@@ -30,7 +35,7 @@
 // outside the game's own page, so it is in reach whatever the game is doing,
 // Conan's tour included.
 import { ApiError, MOCK, api, closingVerdict } from './api';
-import { ARCS, stageNow, useArc } from './arc';
+import { AFTER, ARCS, FILE, lastCaseOf, lastClosed, stageNow, useArc } from './arc';
 import { CASES, caseById } from './cases';
 import { WIPE } from './fresh';
 import type { Wanted } from './record';
@@ -69,7 +74,8 @@ const CSS = `
 `;
 
 const store = () => useStore.getState();
-const number = (caseId: string) => String(CASES.findIndex((c) => c.id === caseId) + 1).padStart(2, '0');
+/** A case's number as the panel's keys show it; a last case has none, and is the grey file. */
+const number = (caseId: string) => (caseById(caseId)?.lastOf ? 'grey file' : String(CASES.findIndex((c) => c.id === caseId) + 1).padStart(2, '0'));
 /** The case the skips act on: the one on screen, or the first. */
 function target(): string {
   const view = store().view;
@@ -134,12 +140,14 @@ const panel = (() => {
   const arcPick = make('select', 'dev-arc-pick');
   const stagePick = make('select', 'dev-arc-stage');
   const toDesk = make('button', 'dev-arc-desk', 'Desk');
+  const toFile = make('button', 'dev-arc-file', 'Grey file');
   const arcNote = make('span', 'dev-arc-note');
   arcPick.setAttribute('aria-label', 'The arc across cases being tried');
   stagePick.setAttribute('aria-label', 'The stage the arc is shown at');
   arcPick.title = 'Which candidate arc is on: his desk, the grey file among the case files, and his line on the verdict sheet. Off is the game as players have it.';
   stagePick.title = 'How far along the arc is shown. As earned: by the cases closed (first verdict, then 3, 6 and 10 closed).';
   toDesk.title = "Go to Conan's desk.";
+  toFile.title = "Open the arc's last case, the grey file, as if Conan had just handed it over. The arc is shown at stage 4 if it was earlier.";
   for (const [value, text] of [['', 'Arc: off'], ...Object.values(ARCS).map((a) => [a.id, `Arc ${a.id}: ${a.name}`])]) {
     const option = document.createElement('option');
     option.value = value;
@@ -152,26 +160,74 @@ const panel = (() => {
     option.textContent = text;
     stagePick.append(option);
   }
-  trial.append(arcPick, stagePick, toDesk, arcNote);
+  trial.append(arcPick, stagePick, toDesk, toFile, arcNote);
   const arcLabel = () => {
     const a = useArc.getState();
     arcPick.value = a.arc ?? '';
     stagePick.value = a.force === null ? '' : String(a.force);
-    stagePick.disabled = toDesk.disabled = !a.arc;
+    stagePick.disabled = toDesk.disabled = toFile.disabled = !a.arc;
     arcNote.textContent = a.arc ? `stage ${stageNow(a)} · ${a.closed.length} closed · told ${a.desks[a.arc].out}/2` : '';
   };
   arcPick.onchange = () => {
     useArc.getState().choose((arcPick.value || null) as '1' | '8' | null);
     // A desk on screen belongs to the arc that was on: go by way of the case files so it is made again.
     if (store().view.name === 'desk') arcPick.value ? jump({ name: 'desk' }) : store().replace({ name: 'files' });
+    void prove();
   };
-  stagePick.onchange = () => useArc.getState().setForce(stagePick.value === '' ? null : (Number(stagePick.value) as 0 | 1 | 2 | 3 | 4 | 5));
-  toDesk.onclick = () => {
+  /**
+   * The last stage, shown without the last case having been played: the Worker serves the desk as it is afterwards
+   * only to someone who names the killer, so the name is asked for here, as Ending asks for it.
+   */
+  let proving: Promise<void> | undefined;
+  const prove = () =>
+    (proving ??= (async () => {
+      const a = useArc.getState();
+      const last = a.arc && lastCaseOf(a.arc);
+      if (!a.arc || !last || a.force !== AFTER || a.proof[a.arc] || lastClosed(a.arc)) return;
+      try {
+        const verdict = await closingVerdict(last.id, last.suspects.map((s) => s.id));
+        useArc.getState().setProof(a.arc, verdict.killer.id);
+        note.textContent = '';
+      } catch (err) {
+        note.textContent = `Stage 5 is shown, but Conan will answer as at stage 4: ${err instanceof ApiError ? err.message : 'the server could not be asked who closes the last case.'}`;
+      }
+    })().finally(() => (proving = undefined)));
+  stagePick.onchange = () => {
+    useArc.getState().setForce(stagePick.value === '' ? null : (Number(stagePick.value) as 0 | 1 | 2 | 3 | 4 | 5));
+    void prove();
+  };
+  toDesk.onclick = async () => {
+    await prove();
     setShut(true);
     jump({ name: 'desk' });
   };
+  toFile.onclick = async () => {
+    const arc = useArc.getState().arc;
+    const last = arc && lastCaseOf(arc);
+    if (!arc || !last) return void (note.textContent = "This arc's last case is not written yet.");
+    if (stageNow(useArc.getState()) < 4) useArc.getState().setForce(4);
+    toFile.disabled = true;
+    try {
+      // He hands it over, as he would at his desk: the file's own title is the Worker's to give.
+      const d = useArc.getState().desks[arc];
+      if (!d.last) {
+        const res = await api.desk({ arc, stage: stageNow(useArc.getState()), seen: d.seen, out: d.out, event: { type: 'file' }, history: [] });
+        if (!res.last) return void (note.textContent = 'He did not hand the file over.');
+        useArc.getState().patch(arc, (x) => ({ ...x, last: res.last, out: Math.max(x.out, res.out), seen: x.seen.includes(FILE) ? x.seen : [...x.seen, FILE] }));
+      }
+      const state = store().cases[last.id];
+      note.textContent = '';
+      setShut(true);
+      jump(state?.result ? { name: 'verdict', caseId: last.id } : state?.briefed ? { name: 'board', caseId: last.id } : { name: last.opening ? 'open' : 'brief', caseId: last.id });
+    } catch (err) {
+      note.textContent = err instanceof ApiError ? err.message : 'The grey file could not be fetched.';
+    } finally {
+      toFile.disabled = !useArc.getState().arc;
+    }
+  };
   useArc.subscribe(arcLabel);
   arcLabel();
+  void prove();
   box.append(bar, rec, trial, note, readout);
 
   const shut = () => {
@@ -187,13 +243,13 @@ const panel = (() => {
     fold.textContent = shut() ? 'DEV' : 'DEV: hide';
     fold.setAttribute('aria-expanded', String(!shut()));
     gathering.textContent = `Gathering ${n}`;
-    gathering.title = `Go straight to the gathering of case ${n}. A closed case is opened again; what was gathered is kept.`;
-    if (!picked) pick.value = target();
+    gathering.title = `Go straight to the gathering of ${n === 'grey file' ? 'the grey file' : `case ${n}`}. A closed case is opened again; what was gathered is kept.`;
+    if (!picked && CASES.some((c) => c.id === target())) pick.value = target();
     const chosen = number(pick.value);
     recCase.textContent = `Rec comics ${chosen}`;
     if (!MOCK) recCase.title = `Record the narrator reading the opening and closing comic of case ${chosen}, a panel a take, and download the takes as a zip. A few minutes.`;
     ending.textContent = `Ending ${n}`;
-    ending.title = `Close case ${n} as solved and go to its verdict: the stamp, the closing comic and the verdict sheet.`;
+    ending.title = `Close ${n === 'grey file' ? 'the grey file' : `case ${n}`} as solved and go to its verdict: the stamp, the closing comic and the verdict sheet.`;
   };
 
   const setShut = (to: boolean) => {

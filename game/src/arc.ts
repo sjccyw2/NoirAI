@@ -46,11 +46,17 @@ interface ArcStore {
   /** The case in which the boss first named the wrong person. */
   wrongAt: string | null;
   desks: Record<ArcId, DeskState>;
+  /**
+   * Developer mode: the name that closes each arc's last case, fetched from the Worker when the last stage is shown
+   * without the case having been played, so that the desk is served as it is afterwards (see namedInLast).
+   */
+  proof: Partial<Record<ArcId, string>>;
   /** A thing to pick up on arriving at the desk (the grey file, from the case files). Not kept. */
   reach: string | null;
   choose: (arc: ArcId | null) => void;
   setForce: (stage: Stage | null) => void;
   setReach: (id: string | null) => void;
+  setProof: (arc: ArcId, suspectId: string) => void;
   patch: (arc: ArcId, change: (d: DeskState) => DeskState) => void;
   note: (cases: Record<string, CaseState>) => void;
 }
@@ -67,10 +73,12 @@ export const useArc = create<ArcStore>()(
       closed: [],
       wrongAt: null,
       desks: { '1': emptyDesk(), '8': emptyDesk() },
+      proof: {},
       reach: null,
       choose: (arc) => set({ arc }),
       setForce: (force) => set({ force }),
       setReach: (reach) => set({ reach }),
+      setProof: (arc, suspectId) => set((s) => ({ proof: { ...s.proof, [arc]: suspectId } })),
       patch: (arc, change) => set((s) => ({ desks: { ...s.desks, [arc]: change(s.desks[arc] ?? emptyDesk()) } })),
       note: (cases) => {
         const s = get();
@@ -84,7 +92,7 @@ export const useArc = create<ArcStore>()(
     }),
     {
       name: 'five-liars.arc',
-      partialize: (s) => ({ arc: s.arc, force: s.force, judged: s.judged, closed: s.closed, wrongAt: s.wrongAt, desks: s.desks }),
+      partialize: (s) => ({ arc: s.arc, force: s.force, judged: s.judged, closed: s.closed, wrongAt: s.wrongAt, desks: s.desks, proof: s.proof }),
     },
   ),
 );
@@ -146,8 +154,14 @@ export function mayOpen(caseId: string): boolean {
 /** An arc's last case, when it has been written (it is in the game's data). */
 export const lastCaseOf = (arcId: ArcId) => caseById(ARCS[arcId].lastCase);
 
-/** Whom the boss named in an arc's last case, if they have named anyone: the Worker asks for it (DeskRequest.proof). */
-export const namedInLast = (arcId: ArcId): string | undefined => useStore.getState().cases[ARCS[arcId].lastCase]?.result?.accused.id;
+/**
+ * Whom the boss named in an arc's last case, if they have named anyone: the Worker asks for it (DeskRequest.proof).
+ * When developer mode is showing the last stage and the case has not been played, the name developer mode fetched.
+ */
+export const namedInLast = (arcId: ArcId): string | undefined => {
+  const arc = useArc.getState();
+  return useStore.getState().cases[ARCS[arcId].lastCase]?.result?.accused.id ?? (arc.force === AFTER ? arc.proof[arcId] : undefined);
+};
 
 /** Whether an arc's last case has been closed with the right name. */
 export function lastClosed(arcId: ArcId): boolean {
