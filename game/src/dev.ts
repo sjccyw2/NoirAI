@@ -25,7 +25,8 @@
 //                  key, and Full session downloads every move. It plays with the game server's key
 //                  (the Worker's CLAUDE_TESTER, behind the access code), or with an Anthropic key of your own,
 //                  kept in this browser (Key). See autoplay.ts.
-//   Arc / Stage    the trial of the arc across cases (arc.ts): which of the two
+//   Arc / Stage    the trial of the arc across cases (arc.ts), which is seen
+//                  only in developer mode: which of the two
 //                  candidate arcs is on, if either, and how far along it is
 //                  shown, whatever has been closed. Desk goes to his desk.
 //                  Grey file opens the arc's last case as if he had just
@@ -49,26 +50,18 @@
 import { ApiError, MOCK, api, closingVerdict } from './api';
 import { AFTER, ARCS, FILE, lastCaseOf, lastClosed, stageNow, useArc } from './arc';
 import { CASES, LAST_CASES, caseById } from './cases';
+import { DEV_MODE } from './devmode';
 import { WIPE } from './fresh';
 import { KEY_STORE, MODELS, PERSONAS } from './personas';
 import { accessCode } from './api';
 import type { Wanted } from './record';
 import { type View, useStore } from './store';
 
-const KEY = 'five-liars.dev';
 const SHUT = 'five-liars.dev.shut';
 /** Where the panel was moved to: {x, y} in pixels from the top left. */
 const AT = 'five-liars.dev.at';
 
-const on = (() => {
-  try {
-    // Anywhere in the address will do, including run onto the end of another setting ("?api=…?voicecheck").
-    if (/[?&#](dev|voice(check|test))\b/i.test(location.href)) sessionStorage.setItem(KEY, '1');
-    return Boolean(sessionStorage.getItem(KEY));
-  } catch {
-    return false;
-  }
-})();
+const on = DEV_MODE;
 
 const CSS = `
 #dev{position:fixed;left:6px;top:6px;z-index:99;max-width:calc(100vw - 12px);max-height:calc(100dvh - 12px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;font:11px/1.35 ui-monospace,Menlo,monospace;color:#d8ffd0;pointer-events:none}
@@ -249,7 +242,7 @@ const panel = (() => {
   const arcNote = make('span', 'dev-arc-note');
   arcPick.setAttribute('aria-label', 'The arc across cases being tried');
   stagePick.setAttribute('aria-label', 'The stage the arc is shown at');
-  arcPick.title = 'Which candidate arc is on: his desk, the grey file among the case files, and his line on the verdict sheet. Off is the game as players have it.';
+  arcPick.title = 'Which candidate arc is on: his desk, the grey file among the case files, and his line on the verdict sheet. Off is the game as players have it. An arc is shown only while developer mode is on.';
   stagePick.title = 'How far along the arc is shown. As earned: by the cases closed (first verdict, then 3, 6 and 10 closed).';
   toDesk.title = "Go to Conan's desk.";
   toFile.title = "Open the arc's last case, the grey file, as if Conan had just handed it over. The arc is shown at stage 4 if it was earlier.";

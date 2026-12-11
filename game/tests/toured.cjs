@@ -11,6 +11,18 @@ module.exports = async (context) => {
 };
 
 /**
+ * Puts a browser context in developer mode with the panel folded to its tab, as someone trying the arc across cases
+ * has it (the arc is shown only in developer mode), and hands it back.
+ */
+module.exports.dev = async (context) => {
+  await context.addInitScript(() => {
+    sessionStorage.setItem('five-liars.dev', '1');
+    sessionStorage.setItem('five-liars.dev.shut', '1');
+  });
+  return context;
+};
+
+/**
  * A sound file to stand in for one of Conan's recorded lines: five seconds of a steady note, as a WAV. (A browser
  * goes by what is in a sound file, not by its name, so it serves for an .mp3.)
  */

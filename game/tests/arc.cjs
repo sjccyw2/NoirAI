@@ -16,12 +16,16 @@ const PORT = 4181;
   await new Promise((r) => setTimeout(r, 2500));
   const browser = await chromium.launch();
   const errors = [];
-  const open = async (query, hash = '') => {
-    const page = await (await toured(await browser.newContext({ viewport: { width: 1440, height: 900 } }))).newPage();
+  const open = async (query, hash = '', dev = false) => {
+    const context = await toured(await browser.newContext({ viewport: { width: 1440, height: 900 } }));
+    if (dev) await toured.dev(context);
+    const page = await context.newPage();
     page.on('pageerror', (e) => errors.push(String(e)));
     await page.goto(`http://localhost:${PORT}/?mock${query}${hash}`);
     return page;
   };
+  /** In developer mode, its panel folded: the arc across cases is shown only there. */
+  const openDev = (query, hash = '') => open(query, hash, true);
   // The microphone is closed while he speaks, and so is the box that stands in for it: a line waits for him to finish.
   const say = async (page, text) => {
     await page.locator('.recorder', { hasText: /Waiting for you|Listening/ }).waitFor();
@@ -46,13 +50,32 @@ const PORT = 4181;
     page = await open('', '#/desk');
     await page.getByRole('heading', { name: 'Case files' }).waitFor();
     await page.close();
+    // Nor is there anything of it outside developer mode, whatever the address asks for and whatever was chosen
+    // the last time developer mode was on. The choice itself is kept for the next time.
+    page = await open('&arc=1', '#/files');
+    await page.getByRole('heading', { name: 'Case files' }).waitFor();
+    assert.equal(await page.locator('.dossier').count(), 23, 'the address alone switches no arc on');
+    await page.evaluate(() => {
+      const empty = () => ({ seen: [], out: 0, greeted: -1, log: [] });
+      localStorage.setItem('five-liars.arc', JSON.stringify({ state: { arc: '8', force: 4, judged: false, closed: [], wrongAt: null, desks: { 1: empty(), 8: empty() }, proof: {} }, version: 0 }));
+    });
+    await page.goto(`http://localhost:${PORT}/?mock#/desk`);
+    await page.reload();
+    await page.getByRole('heading', { name: 'Case files' }).waitFor();
+    assert.equal(await page.locator('.dossier').count(), 23, 'an arc chosen in developer mode is not shown outside it');
+    assert.equal(await page.getByRole('button', { name: /^Conan's desk/ }).count(), 0, 'and there is no way to a desk');
+    assert.equal((await arc(page)).arc, '8', 'the choice is kept');
+    await page.goto(`http://localhost:${PORT}/?mock&dev#/files`);
+    await page.reload();
+    await page.locator('.dossier-grey').waitFor();
+    await page.close();
 
     for (const [id, start, later] of [
       ['1', ['The coffee tin', 'The grey file'], ['The coffee tin', 'The cutting', 'The wallet', 'The letters', 'The grey file']],
       ['8', ['The letter', 'The grey file'], ['The letter', 'The coins', 'The card', 'His list', 'The grey file']],
     ]) {
       // ?arc= switches it on, and it is remembered.
-      page = await open(`&arc=${id}`, '#/files');
+      page = await openDev(`&arc=${id}`, '#/files');
       await page.getByRole('heading', { name: 'Case files' }).waitFor();
       assert.equal(await page.locator('.dossier').count(), 24, `arc ${id}: the grey file is listed after the cases`);
       // Before the first visit the key is marked: there is something to see.
@@ -121,7 +144,7 @@ const PORT = 4181;
 
     // After the last case (arc 1's is written): the bundle and the file are gone, an answered letter and the ring
     // the file left are there, the key is marked again, and the things he lied about he now tells the truth of.
-    page = await open('&arc=1', '#/files');
+    page = await openDev('&arc=1', '#/files');
     await page.getByRole('heading', { name: 'Case files' }).waitFor();
     await force(page, 5);
     await page.reload();
@@ -140,7 +163,7 @@ const PORT = 4181;
     // Arc 8 after its last case: the file gone and his cup on bare leather, the fifth line of the card struck in
     // pencil, a seventh line under the sixth that the glass reads even when the sixth was read long before, one
     // more row in his list, and a euro in the heap.
-    page = await open('&arc=8', '#/files');
+    page = await openDev('&arc=8', '#/files');
     await page.getByRole('heading', { name: 'Case files' }).waitFor();
     await force(page, 3);
     await page.reload();
@@ -209,7 +232,7 @@ const PORT = 4181;
     await page.close();
 
     // ?arc=off puts it away again.
-    page = await open('&arc=1', '#/files');
+    page = await openDev('&arc=1', '#/files');
     await page.locator('.dossier-grey').waitFor();
     await page.goto(`http://localhost:${PORT}/?mock&arc=off#/files`);
     await page.reload();

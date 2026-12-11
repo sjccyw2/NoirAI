@@ -1,8 +1,10 @@
 // The arc across cases: who Conan is, told at his desk between cases.
 //
-// TRIAL BUILD. Two candidate arcs can be looked at, and neither is on for players: the desk, the grey file among
-// the case files and his line on the verdict sheet appear only once an arc has been chosen, with ?arc=1 or ?arc=8
-// in the address (?arc=off puts it away again) or from developer mode.
+// TRIAL BUILD. Two candidate arcs can be looked at, 1 and 8, and neither is on for players: the desk, the grey
+// file among the case files and his line on the verdict sheet appear only in developer mode (?dev), once an arc has
+// been chosen from its panel. In developer mode ?arc=1 or ?arc=8 in the address chooses one too, and ?arc=off
+// puts it away again. Without developer mode no arc is on, whatever was chosen before; the choice is kept for the
+// next time developer mode is.
 //
 // What is kept here is what the player has done at the desk, apart from the case files and under a key of its own.
 // How far along the arc is comes from the cases closed, never from which (drafts/conan/README.md).
@@ -10,6 +12,7 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { ARCS, type ArcId, CLOSED_FOR, type Stage, isArc, stageOf, AFTER } from '../../worker/src/arc';
 import { CASES, caseById } from './cases';
+import { DEV_MODE } from './devmode';
 import { type CaseState, type LogLine, useStore } from './store';
 
 export { AFTER, ARCS, FILE, GLASS_FROM, onDesk } from '../../worker/src/arc';
@@ -35,8 +38,10 @@ export interface DeskState {
 const emptyDesk = (): DeskState => ({ seen: [], out: 0, greeted: -1, log: [] });
 
 interface ArcStore {
-  /** The arc being tried, or none. */
+  /** The arc being tried, or none. Outside developer mode it is always none: the trial is not for players. */
   arc: ArcId | null;
+  /** The arc chosen in developer mode, kept for the next time developer mode is on. */
+  chosen: ArcId | null;
   /** Developer mode: show the arc as it stands at this stage, whatever has been closed. */
   force: Stage | null;
   /** A verdict has been reached in some case, right or wrong. */
@@ -68,6 +73,7 @@ export const useArc = create<ArcStore>()(
   persist(
     (set, get) => ({
       arc: null,
+      chosen: null,
       force: null,
       judged: false,
       closed: [],
@@ -75,7 +81,7 @@ export const useArc = create<ArcStore>()(
       desks: { '1': emptyDesk(), '8': emptyDesk() },
       proof: {},
       reach: null,
-      choose: (arc) => set({ arc }),
+      choose: (arc) => set({ chosen: arc, arc: DEV_MODE ? arc : null }),
       setForce: (force) => set({ force }),
       setReach: (reach) => set({ reach }),
       setProof: (arc, suspectId) => set((s) => ({ proof: { ...s.proof, [arc]: suspectId } })),
@@ -92,13 +98,19 @@ export const useArc = create<ArcStore>()(
     }),
     {
       name: 'five-liars.arc',
-      partialize: (s) => ({ arc: s.arc, force: s.force, judged: s.judged, closed: s.closed, wrongAt: s.wrongAt, desks: s.desks, proof: s.proof }),
+      // What is kept under "arc" is the arc chosen; whether it is on is decided afresh each time the game is opened.
+      merge: (kept, now) => {
+        const saved = (kept ?? {}) as Partial<ArcStore>;
+        const chosen = isArc(saved.arc) ? saved.arc : null;
+        return { ...now, ...saved, chosen, arc: DEV_MODE ? chosen : null };
+      },
+      partialize: (s) => ({ arc: s.chosen, force: s.force, judged: s.judged, closed: s.closed, wrongAt: s.wrongAt, desks: s.desks, proof: s.proof }),
     },
   ),
 );
 
-// The address chooses the arc: ?arc=1, ?arc=8, or ?arc=off to put it away.
-const asked = new URLSearchParams(location.search).get('arc');
+// In developer mode the address chooses the arc too: ?arc=1, ?arc=8, or ?arc=off to put it away.
+const asked = DEV_MODE ? new URLSearchParams(location.search).get('arc') : null;
 if (isArc(asked)) useArc.getState().choose(asked);
 else if (asked !== null) useArc.getState().choose(null);
 

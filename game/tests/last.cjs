@@ -25,12 +25,16 @@ const killer = last.suspects.find((s) => s.id === 's_003');
   const browser = await chromium.launch();
   const errors = [];
   const step = (text) => console.log(`  ${text}`);
-  const open = async (query, hash = '') => {
-    const page = await (await toured(await browser.newContext({ viewport: { width: 1440, height: 900 } }))).newPage();
+  const open = async (query, hash = '', dev = false) => {
+    const context = await toured(await browser.newContext({ viewport: { width: 1440, height: 900 } }));
+    if (dev) await toured.dev(context);
+    const page = await context.newPage();
     page.on('pageerror', (e) => errors.push(String(e)));
     await page.goto(`http://localhost:${PORT}/?mock${query}${hash}`);
     return page;
   };
+  /** In developer mode, its panel folded: the arc across cases is shown only there. */
+  const openDev = (query, hash = '') => open(query, hash, true);
   const say = async (page, text) => {
     await page.locator('.recorder', { hasText: /The floor is yours|Waiting for you|Listening/ }).waitFor();
     await page.getByLabel('Say (mock mode)').fill(text);
@@ -50,7 +54,7 @@ const killer = last.suspects.find((s) => s.id === 's_003');
     assert.equal(hash(page), '#/files', 'with no arc chosen, the address falls back to the case files');
     assert.equal(await page.locator('.dossier').count(), 23, 'the last case is not listed among the cases');
     await page.close();
-    page = await open('&arc=1', '#/files');
+    page = await openDev('&arc=1', '#/files');
     await page.getByRole('heading', { name: 'Case files' }).waitFor();
     await page.goto(`http://localhost:${PORT}/?mock#/case/${ID}`);
     await page.getByRole('heading', { name: 'Case files' }).waitFor();
@@ -194,7 +198,7 @@ const killer = last.suspects.find((s) => s.id === 's_003');
     await page.close();
 
     step('Case 1 still has Conan to ask');
-    page = await open('&arc=1', '#/case/case_001');
+    page = await openDev('&arc=1', '#/case/case_001');
     await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
     await page.getByRole('button', { name: /^Ask Conan/ }).first().waitFor();
     await page.close();
