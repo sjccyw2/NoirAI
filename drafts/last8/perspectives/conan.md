@@ -217,7 +217,7 @@ In that same answer, every sentence of it in order and in these words:
 
 "I did not tell you that, boss. You told me. Yes. When that man died I was not in my mother's house. The first time I looked at her kitchen clock, it said twenty-five past seven. Fifteen minutes I looked, as you would have; then the pot, then the grille. How I came to be standing in that hall, I may not say. You did not need it."
 
-(66 words. The first three sentences are the backbone's and the desk's own formula; the clock is the backbone's "one thing more"; "fifteen minutes" is what was kept back with it; the last two shut the how and give the boss the credit, which is the whole case.)
+(68 words. The first three sentences are the backbone's and the desk's own formula; the clock is the backbone's "one thing more"; "fifteen minutes" is what was kept back with it; the last two shut the how and give the boss the credit, which is the whole case.)
 
 ## 5. After that, when asked
 
@@ -292,7 +292,7 @@ In his mother's kitchen, in the chair nobody sits in, the inspector at the door.
 
 **wronged:** "It happens, boss. For ten years it happened every time. I had hoped not this once."
 
-**postGameReveal** (36 words): "Conan Christie is innocent. He was not in the house when Ettore Malinconico died: he first stood in his mother's hall at twenty-five past seven, the door already locked from the landing. How he came, he may not say."
+**postGameReveal** (39 words): "Conan Christie is innocent. He was not in the house when Ettore Malinconico died: he first stood in his mother's hall at twenty-five past seven, the door already locked from the landing. How he came, he may not say."
 
 ## Risks, and the playbook sentences against them
 
