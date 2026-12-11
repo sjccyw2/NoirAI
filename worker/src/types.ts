@@ -26,6 +26,8 @@ export interface Suspect {
   timeline: string; // Public alibi (may be a lie)
   motive: string;
   secret: string;
+  /** An innocent's answer, word for word, when wrongly accused at the gathering, in place of outrage (a last case's Conan). */
+  wronged?: string;
   belief?: string; // What an innocent sincerely believes that is not so (e.g. that they caused the death). Private.
   truthPayload: string; // What they reveal once the secret is earned
   isKiller: boolean;

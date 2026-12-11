@@ -1051,8 +1051,9 @@ Already admitted the secret to the detective in private: ${found.includes(s.id) 
     const accused = scenario.suspects.find((s) => s.id === event.suspectId)!;
     if (!accused.isKiller) {
       // An innocent who sincerely believes they caused the death accepts the charge until their secret is out.
-      const answer =
-        accused.belief && !found.includes(accused.id)
+      const answer = accused.wronged
+        ? `exactly these words and no others: "${accused.wronged}"`
+        : accused.belief && !found.includes(accused.id)
           ? `they accept it, in keeping with what they sincerely believe, in their own words, at most 30 words`
           : `outrage, and the truth that clears them (where they really were or what they were really hiding), in their own words, at most 40 words`;
       task = `The detective has formally accused ${accused.name} of the murder, and has confirmed it. ${accused.name} is innocent. Write ${accused.name}'s answer: ${answer}. Then ${h.name}, quietly, one line of at most 14 words: it has gone wrong. ${h.He} does not say who did it. Nobody else speaks.`;

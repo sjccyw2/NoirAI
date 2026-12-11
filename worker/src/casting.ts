@@ -349,23 +349,23 @@ export const CASTING: Record<string, CaseCasting> = {
 
   // ---- The last cases (Scenario.lastOf): not numbered, and Conan is one of the five ----
 
-  // PLACEHOLDER, with the placeholder case in cases/last_1.ts: Case 1's people under new names. The case-file writer
-  // replaces this entry with the real one.
+  // The Last Page (cases/last_1.ts): Naples, 1949 and 1956. Conan is s_005 and speaks in his own voice; his mother,
+  // the guide, is "host". Every other voice is a saved one shared with an earlier case (drafts/proposals/voices-reused.md).
   last_1: {
     language: 'en',
-    accent: 'Speak English with a light Neapolitan Italian accent, as people of Naples in 1956 would.',
-    pool: BRITISH,
-    partner: 'stone',
+    accent: 'Speak fluent English with a Neapolitan Italian accent, as people of Naples spoke it in 1956: warm and plain, never a caricature.',
+    pool: FRENCH,
+    partner: 'meridian',
     cast: {
-      s_001: { presentation: 'f', design: 'An adult woman in her forties with an upper-class English accent. Low, cool, controlled pitch with a crisp, cutting edge. Unhurried, clipped delivery, quiet but commanding.' },
-      s_002: { presentation: 'm', design: 'An adult man in his thirties with a middle-class English accent. Light, slightly high, thin voice that wavers. Quick, breathless, hesitant delivery with nervous energy.' },
-      s_003: { presentation: 'm', design: 'An adult man in his fifties with a refined English accent. Dry, low, precise voice with a faint rasp. Slow, measured, clinical delivery with very little warmth.' },
-      s_004: { presentation: 'f', design: 'A young adult woman in her early twenties with a soft Irish accent. Gentle, breathy, quiet voice. Timid, careful delivery that trails off.' },
-      // Conan himself: the partner's voice and accent (PARTNER_CAST).
-      s_005: { presentation: 'm', design: 'Conan Christie himself: the partner\'s designed voice.', same: 'partner' },
+      s_001: { presentation: 'm', design: 'A man of forty-eight with a working-class Neapolitan accent in plain English, a cobbler seven years in prison. Dry, low, slightly rough voice. Short, exact, unhurried delivery, proud and never pleading, with a quiet bitterness.', accent: 'Speak plain English with a strong working-class Neapolitan accent, as a cobbler of the Sanità in 1956.' },
+      s_002: { presentation: 'f', design: 'A woman of fifty-eight with a working-class Neapolitan accent in quick English, the portinaia of a tenement. Warm, slightly hoarse mid-low voice. Fast, chattering, devout delivery that goes tight and quick when she steers round something.', accent: 'Speak quick English with a working-class Neapolitan accent, as the portinaia of a Naples tenement in 1956.' },
+      s_003: { presentation: 'm', design: 'A man of thirty-four with a smooth, educated Neapolitan accent in fluent English, a young landlord. Pleasant, soft, well-placed baritone. Polished, full-sentenced delivery that turns touchy and clipped when he takes offence.', accent: 'Speak fluent, polished English with a light educated Neapolitan accent, as a young Naples landlord of 1956.' },
+      s_004: { presentation: 'm', design: 'A man of sixty-three with a cultivated Neapolitan accent in exact, old-fashioned English, a pharmacist. Gentle, low, slightly tired voice, never raised. Courteous, precise, unhurried delivery that grows quieter and more exact under pressure.', accent: 'Speak exact, old-fashioned English with a cultivated Neapolitan accent, as a Naples pharmacist of 1956 in his sixties.' },
+      // Conan himself: the partner's voice and accent (PARTNER_CAST), whatever is written here.
+      s_005: { presentation: 'm', design: "The partner's own designed voice, a little quieter and steadier than usual.", same: 'partner' },
     },
-    // The guide (Scenario.guide), who walks the scene and hosts the gathering: voice key "host".
-    host: { presentation: 'f', design: 'A woman of sixty-six with a warm Neapolitan Italian accent in English. Low, husky, unhurried voice with a laugh never far off. Plain, motherly, shrewd delivery.', accent: 'Speak English with a warm Neapolitan Italian accent, as a woman of Naples in her sixties.' },
+    // The guide (Scenario.guide), Conan's mother, who walks the room and hosts the gathering: voice key "host".
+    host: { presentation: 'f', design: 'A woman of sixty-six with a warm Neapolitan accent in plain English, a widow and a mother. Low, a little husky, unhurried voice with a laugh never far off. Plain, motherly, shrewd delivery that goes quieter and slower when she speaks of her son.', accent: 'Speak plain English with a warm Neapolitan accent, as a woman of Naples in her sixties in 1956.' },
   },
 };
 

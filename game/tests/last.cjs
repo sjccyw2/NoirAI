@@ -1,4 +1,4 @@
-// A last case (Scenario.lastOf; arc 1's placeholder, last_1), walked in mock mode: no server, no microphone.
+// A last case (Scenario.lastOf; arc 1's, last_1, The Last Page), walked in mock mode: no server, no microphone.
 //   npm run build && node tests/last.cjs
 // It opens from the grey file only once Conan has handed it over; nobody can be asked for help in it; its guide
 // walks the scene and keeps the floor at the gathering; naming someone is asked in the case's own words, and can be
@@ -14,10 +14,11 @@ const PORT = 4190;
 const ID = 'last_1';
 const last = require('../src/generated/last.json').find((c) => c.id === ID);
 const conan = last.suspects.find((s) => s.name === 'Conan Christie');
-const killer = last.suspects.find((s) => s.id === 's_003'); // mock mode's killer, as in case 1
+// Mock mode's killer is s_003 in every case (src/api.ts), whoever the case's own killer is (here s_004, on the server).
+const killer = last.suspects.find((s) => s.id === 's_003');
 
 (async () => {
-  assert.ok(last && conan && last.guide && last.confirm?.when?.[conan.id], 'the placeholder last case is in the build, with a guide and its own words for naming Conan');
+  assert.ok(last && conan && last.guide && last.confirm?.when?.[conan.id], 'the last case is in the build, with a guide and its own words for naming Conan');
   const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { cwd: path.join(__dirname, '..'), stdio: 'ignore' });
   await new Promise((r) => setTimeout(r, 2500));
   const browser = await chromium.launch();
@@ -116,9 +117,9 @@ const killer = last.suspects.find((s) => s.id === 's_003'); // mock mode's kille
     await page.getByRole('button', { name: 'Not yet' }).first().click();
     await page.getByText(/You are accusing Conan Christie/).waitFor({ state: 'detached' });
     // The case is made (typed, as mock mode stands in for the microphone), and the killer named with the buttons.
-    await say(page, 'Here is how it was done: poison in the brandy.');
+    await say(page, 'Here is how it was done: the weight from his scales, while the coffee was made.');
     await page.locator('.docket .is-made', { hasText: 'How it was done' }).waitFor();
-    await say(page, 'And why? Because he was about to be ruined.');
+    await say(page, 'And why? Because he held the penicillin receipts.');
     await page.locator('.docket .is-made', { hasText: 'Why' }).waitFor();
     await page.locator('.parade li.is-speaking').waitFor({ state: 'detached' });
     await page.getByRole('button', { name: new RegExp(killer.name) }).first().click();
