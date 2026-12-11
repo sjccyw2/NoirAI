@@ -40,7 +40,7 @@ const PORT = 4181;
     let page = await open('', '#/files');
     await page.getByRole('heading', { name: 'Case files' }).waitFor();
     assert.equal(await page.locator('.dossier').count(), 23, 'twenty-three case files and nothing else');
-    assert.equal(await page.getByRole('button', { name: "Conan's desk", exact: true }).count(), 0, 'no way to a desk');
+    assert.equal(await page.getByRole('button', { name: /^Conan's desk/ }).count(), 0, 'no way to a desk');
     await page.close();
     page = await open('', '#/desk');
     await page.getByRole('heading', { name: 'Case files' }).waitFor();
@@ -54,7 +54,9 @@ const PORT = 4181;
       page = await open(`&arc=${id}`, '#/files');
       await page.getByRole('heading', { name: 'Case files' }).waitFor();
       assert.equal(await page.locator('.dossier').count(), 24, `arc ${id}: the grey file is listed after the cases`);
-      await page.getByRole('button', { name: "Conan's desk", exact: true }).click();
+      // Before the first visit the key is marked: there is something to see.
+      assert.equal(await page.locator('.files-desk-new').count(), 1, `arc ${id}: the key is marked before the first visit`);
+      await page.getByRole('button', { name: /^Conan's desk/ }).click();
       await page.locator('.deskroom').waitFor();
       assert.deepEqual(await props(page), start, `arc ${id}: the desk at the start`);
       // He greets the boss, and the greeting is written down.
@@ -78,11 +80,13 @@ const PORT = 4181;
       // Back goes to the case files.
       await page.getByRole('button', { name: 'Back to the case files' }).click();
       await page.getByRole('heading', { name: 'Case files' }).waitFor();
+      assert.equal(await page.locator('.files-desk-new').count(), 0, `arc ${id}: the mark goes once the boss has been`);
 
       // A later stage: everything is out, the card's last line can be read, and a deduction is admitted.
       await force(page, 3);
       await page.reload();
-      await page.getByRole('button', { name: "Conan's desk", exact: true }).click();
+      assert.equal(await page.locator('.files-desk-new').count(), 1, `arc ${id}: the mark comes back when something new arrives`);
+      await page.getByRole('button', { name: /^Conan's desk/ }).click();
       await page.locator('.deskroom').waitFor();
       assert.deepEqual(await props(page), later, `arc ${id}: the desk at stage 3`);
       if (id === '8') {

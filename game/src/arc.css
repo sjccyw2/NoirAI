@@ -648,6 +648,24 @@
   object-position: 56% 30%;
 }
 
+/* Something new has come onto his desk: a small lit mark on the key, until the boss has been to see. */
+.files-desk-new {
+  width: 0.6rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--lamp, #f2b84b);
+  box-shadow: 0 0 0 3px rgb(242 184 75 / 0.25), 0 0 10px rgb(242 184 75 / 0.8);
+  animation: files-desk-new 2.4s ease-in-out infinite;
+}
+
+@keyframes files-desk-new {
+  50% { box-shadow: 0 0 0 5px rgb(242 184 75 / 0.12), 0 0 14px rgb(242 184 75 / 0.5); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .files-desk-new { animation: none; }
+}
+
 /* The last file: grey where the others are manila, with his cup on it. */
 .dossier-grey .dossier-tab {
   background: #8d9093;

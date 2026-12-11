@@ -1,4 +1,4 @@
-import { FILE, useArc, useDesk } from '../arc';
+import { FILE, useArc, useDesk, useStage } from '../arc';
 import '../arc.css';
 import { gradeOf, starRow } from '../grade';
 import { CASES, PARTNER_FIRST, asset, caseNumber, partnerPortrait } from '../cases';
@@ -19,6 +19,9 @@ export function Files() {
   // The arc across cases, when one is being tried: his desk, and the grey file that cannot be opened yet.
   const trial = useDesk();
   const reach = useArc((s) => s.setReach);
+  // Something has come onto his desk since the boss was last there (and before the first visit, everything has).
+  const stage = useStage();
+  const fresh = trial !== null && stage > trial.desk.greeted;
 
   return (
     <main className="desk files">
@@ -27,6 +30,7 @@ export function Files() {
         {trial && (
           <button className="btn btn-quiet files-desk" onClick={() => go({ name: 'desk' })}>
             <img src={asset(partnerPortrait())} alt="" />{PARTNER_FIRST}'s desk
+            {fresh && <span className="files-desk-new" role="img" aria-label="Something new is on it" />}
           </button>
         )}
         <Corner />
