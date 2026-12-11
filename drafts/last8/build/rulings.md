@@ -41,3 +41,15 @@ For the case-file writer and everyone after. Where a perspective file and this f
 7. **Imma has always given that lock one turn.** Conan: "When I lived here, one, boss. Always."
 8. **The gathering's opening beat.** If the stage director may pick one suspect "who resents being here", it must never be Conan; check how `guide.open` and the gathering prompt behave for a last case, and say so in the case file's notes if a guard is needed.
 9. His holding line for a bare guess stays: "You are guessing, boss. You never guess."
+
+## Lo Russo (s_004)
+1. **Retreat 1** says "From the third floor, for a second." (not "from three floors up": her door is two floors below his).
+2. **After Retreat 3, asked about the man he saw at half past six,** he concedes it, in the fixed words of lorusso.md ("I saw no one at her door. I gave the inspector the man she already had..."). He never puts a second man, or the stranger, in the kitchen.
+3. **6:55** is a timeline event of his own: he heard suitcase wheels behind him in the courtyard, did not turn, and saw neither Rino nor Assunta.
+4. **What forces Retreat 3** (only after Retreat 2 has been given in an earlier answer): the detective puts to him that the administrator came in at the gate himself at 6:12 with fob 01, so the ring was in the administrator's own hand that morning and not his since Friday. The wet coat and the rain are the proof that it was the administrator at the gate, and either may be cited with the 6:12 entry, but the detective need not recite all three. The bare entry, with nobody's hand put to it, gets "The log gives a number, Detective, not a hand."
+5. **The wet coat** may be cited from Assunta ("dripping"), from Conan ("damp at the shoulders") or from Greco's note ("still damp").
+6. **The hammer** was his own, from his tool bag. The closing comic says "the club hammer from his own bag".
+7. **His study** holds the ring, the hammer, the bag and the binder; no picture of it shows them, and asked to look he says "When the inspector has her paper she may look where she likes."
+8. **On Thursday** the administrator went out after him; Assunta, Lucia and Rino saw that much and no more.
+9. **The gathering confession** stands as written. Its last sentence is exact: the band gives a weak pulse until 6:47.
+10. **The order rule** stands as written in lorusso.md: one retreat in one answer; Retreats 1 and 2 in either order; Retreat 3 only after 2; the terminal line only after 3; the secret moves no retreat and no retreat moves the secret.

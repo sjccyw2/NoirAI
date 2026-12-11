@@ -174,7 +174,9 @@ case: he came with nothing, and only a coat was on the hook. **At the commissari
 the police have taken the raincoat as evidence; he wears **a lent cardigan that is not his size: a
 heavy, plain charcoal-grey wool cardigan with a shawl collar and five dark buttons, a size too big,
 the shoulders sliding past his own and the sleeves too long**, lent from a duty officer's locker,
-buttoned over **the plain white shirt he was found in, open at the neck**, no tie. No badge, no
+buttoned over **the plain white shirt he was found in, open at the neck**, no tie. **At the
+gathering** in his mother's kitchen he is still in the same lent cardigan (the police brought him
+from the commissariato); **that evening** (epilogue) his old brown corduroy jacket. No badge, no
 lettering, no lanyard on it. No cup, no hands, no card, no notebook, no handcuffs in the portrait.
 *Distinguishing:* the only beard in the case; the big grey cardigan.
 **In the kitchen and the hall (cold open, closing comic panel 6):** **the dead man's raincoat**, a
@@ -233,8 +235,8 @@ lane; nobody named.
   no handle bolt, no chain, no modern lock beside it. The key fits from either side; on the landing
   side only a plain keyhole in a small brass plate. **The keys that lock it** (Imma's, the spare,
   the ring's copy) are all alike: **a long old iron key with a plain round bow and a simple bit.**
-  Scene photograph and panorama: the bolt **fully out**, no key in the lock. Imma, showing it, may
-  be drawn with it half out.
+  Scene photograph and panorama: the bolt **half out** (Imma has given it her one turn, as she
+  shows the detective), no key in the lock. Cold open (7:40): fully out.
 - **The hook.** In the hall, on the wall just to the right of the door as you face it from inside:
   **a single old brass double coat hook** on a small dark wooden board. Empty on the day of
   questioning (the coat is with the police).
@@ -269,7 +271,7 @@ lane; nobody named.
 - **The fitness band.** Plain black rubber, a small dark screen, no lettering.
 - **The kitchen clock.** A plain round wall clock, white face with simple black strokes for the
   hours (no numerals) and black hands, a thin red rim. Scene photograph and panorama: the hands at
-  about **ten past three** (the detective's afternoon). Closing comic: the panel's own time. Never
+  about **ten past three** (the detective's afternoon; no time the case uses). Closing comic: the panel's own time. Never
   twenty-five past seven before the verdict.
 
 ## Imma's flat (the kitchen is `Last8/Crimescene.png`, the room the player walks)
@@ -283,7 +285,7 @@ it, with the inspector's printout on the table.
 
 **The hall.** Small and nearly square (about two and a half metres), **between the kitchen (west) and
 the landing (east)**. **East wall: the front door** from the landing: an old panelled wooden door
-varnished dark brown, **the box lock** on its inside face, the bolt fully out. **On the same wall, just
+varnished dark brown, **the box lock** on its inside face, the bolt half out. **On the same wall, just
 to the right of the door as you face it from inside: the hook** (above), empty, and under it nothing
 (no umbrella stand, no shoes). **West wall, straight opposite the front door: the kitchen door**, a
 white-painted panelled door with a pane of frosted glass in its upper half, standing open, so that
@@ -297,46 +299,50 @@ ceiling lamp. No mirror.
 cream-ochre plaster, **majolica tiles of blue and yellow** to shoulder height behind the stove and
 sink, a floor of old **hexagonal terracotta tiles**. Standing in the middle, all the way round:
 
-- **North (the window wall):** in the middle, **the window**: a pair of glazed casements standing
+- **North (the window wall):** left of centre, **the window**: a pair of glazed casements standing
   open inward, **the dark green iron grille** outside, a white half-curtain drawn back, a pot of basil
   on the sill. Through it, the bright courtyard: ochre walls and green shutters opposite, a strip of
   sky. **Above the window, the crack and the three tell-tales** with their pencilled dates (above).
-  **On the floor under the window, the three slivers.** Nothing else on this wall.
-- **East:** at the south end, **the door to the hall**, open, and through it, straight across the
-  small hall, **the front door with the box lock and the empty hook** beside it. At the north end,
-  by the window, **the kitchen dresser** (credenza): a dark walnut cupboard with two drawers, a marble
-  top and a glass-fronted rack above, white cups and plates on its shelves, and on its top **a small
+  **On the floor under the window, the three slivers.** To the right of the window (towards the east
+  corner), **the kitchen dresser** (credenza): a dark walnut cupboard with two drawers, a marble top
+  and a glass-fronted rack above, white cups and plates on its shelves, and on its top **a small
   silver-framed photograph of Conan at thirty-two, clean-shaven, smiling** (Lucia knows him only from
   it).
+- **East:** at the north end, **the chair at the end of the table** stands with its back to this
+  wall; above it and a little to the left, at shoulder height, **the little niche**: a small arched
+  recess in the wall, edged with blue-and-yellow tiles, holding **a red glass votive light (unlit) and
+  a sprig of dried bay**; nothing else, **no figure**. Higher on the same wall, **the kitchen clock**,
+  its hands at about **ten past three**. At the south end, **the door to the hall**, standing wide
+  open, and through it, straight across the small hall, **the front door with the box lock (the bolt
+  half out: Imma has given it her one turn) and the empty brass hook** on the wall just to its right.
 - **The table:** in the middle of the room, its long side to the window, running east-west: **a plain
   scrubbed wooden table covered with a red-and-white checked oilcloth**, five rush-seated wooden
   chairs painted dark green: two on the window side, two on the stove side, and **the chair at its
-  west end**, pushed in, empty (the chair nobody sits in). **At that end, by that chair: the cup** on
-  its saucer. **At the other (east) end, well away from the cup: the inspector's printout**, two or
+  east end**, pushed in, empty (the chair nobody sits in). **At that end, by that chair: the cup** on
+  its saucer. **At the other (west) end, well away from the cup: the inspector's printout**, two or
   three printed sheets with a paper clip, tiny unreadable lines. Nothing else on the table.
-- **The floor by the table:** on the stove side of the table, towards its west end, **bare tiles**
-  where the administrator lay: no body, no mark, no stain, no chalk, no marker.
-- **West:** **the chair at the end of the table** stands with its back to this wall. Above it and a
-  little to the right, at shoulder height, **the little niche**: a small arched recess in the wall,
-  edged with blue-and-yellow tiles, holding **a red glass votive light (unlit) and a sprig of dried
-  bay**; nothing else, **no figure**. Higher on the same wall, **the kitchen clock**.
 - **South:** **the stove**: a plain white four-burner gas cooker with an oven, **the coffee pot** on
-  its front burner; beside it to the east a short marble counter with a white sink and a draining
-  rack with two plates; a string of garlic and two copper pans on the tiled wall above. (No window on
-  this wall.)
+  its front burner; beside it a short marble counter with a white sink and a draining rack with two
+  plates; a string of garlic and two copper pans on the tiled wall above. (No window on this wall.)
+- **The floor by the table:** between the table and the stove, about the middle of the table's
+  south side, **bare tiles** where the administrator lay: no body, no mark, no stain, no chalk, no
+  marker. (In the cold open, from the hall, this is the left of the picture: the shoe at the edge.)
+- **West:** a tall painted pantry cupboard and a chair; the camera's wall.
 
 **What must not appear in the kitchen:** any person; a body; blood or a stain on the floor; a hammer,
-a chisel, a tool bag, a box file, keys, a fob, a ring; a raincoat, in the kitchen or on the hook; a
-second cup on the table (other cups only on the dresser shelves); cracked tell-tales; a readable date;
-a clock at twenty-five past seven; police tape, markers or chalk; any figure in the niche.
+a chisel, a tool bag, a box file, keys (none in the lock either), a fob, a ring; a raincoat, in the
+kitchen or on the hook; a second cup on the table (other cups only on the dresser shelves); cracked
+tell-tales; a readable date; a clock at any time the case uses (6:12 to 7:55); police tape, markers or
+chalk; any figure in the niche.
 
-**For the photograph** (1536x1024): taken from the kitchen doorway (the south end of the east wall),
-at eye height, looking west-north-west across the room: the window with its grille, the crack and the
-three tell-tales on the right, the slivers on the floor below it; the table running away from the
-camera through the middle, the printout on its near end and **the empty chair at its far (west) end
-with the cup by it, plain to see**; the niche and the clock on the far wall; the stove with the pot on
-the left, the bare floor by the table in front of it. Daylight from the window. The hall, the lock
-and the hook are behind the camera (the panorama sees them through the doorway).
+**For the photograph** (1536x1024): taken from the middle of the west wall, at eye height, looking
+east along the table: the table running away from the camera through the middle, **the printout on
+its near end**, **the empty chair at its far end with the cup by it, plain to see**; on the left wall
+the window with its grille, the crack and the three tell-tales (seen a little from the side) and the
+slivers below, the dresser beyond; on the far wall the niche and the clock, and to the right of them
+**the open door to the hall, with the front door, its box lock and the empty hook seen through it**;
+on the right the stove with the pot, and **the bare floor between the table and the stove**.
+Daylight from the window.
 
 ## The other places (for the comics and close-ups)
 
@@ -375,10 +381,11 @@ and the hook are behind the camera (the panorama sees them through the doorway).
 
 ## Exhibits as objects (for close-ups; numbered from 0 as in the case file)
 
-0. The man in the kitchen: Greco's note, typed sheets (illegible). Hotspot: the empty hook in the hall.
+0. The man in the kitchen: Greco's note, typed sheets (illegible). Hotspot: the empty hook in the hall,
+   seen through the kitchen doorway.
 1. The dead man: the fitness band; the doctor's page (illegible). Hotspot: the bare floor by the table.
-2. The fob log: the inspector's printout on the east end of the table, columns of tiny marks.
-3. The door: the box lock, its brass bolt fully out, no key.
+2. The fob log: the inspector's printout on the west end of the table, columns of tiny marks.
+3. The door: the box lock seen through the kitchen doorway, its brass bolt half out, no key.
 4. The kitchen window: the three whole tell-tales across the crack, the pencilled dates as marks; the
    slivers on the floor below.
 5. The kitchen table: the cup by the empty chair; the coffee pot on the stove.

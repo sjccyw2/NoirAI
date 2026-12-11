@@ -156,7 +156,7 @@ Everything a witness said is given as their statement.
 7. Lo Russo's man at the door wore a coat that was on the hook (6, Assunta): he falls back. The office at 6:52 (3, Rino): he falls back. The wet coat, the rain and the 6:12 entry (1, 3): the ring was the administrator's that morning, so he was with him. He stops at "alive when I pulled that door to", with the ring in his own hand.
 8. Three keys lock that door (4). By 6:50 it was locked on a dead man. One key was in the cathedral, one was in Via Vergini until a quarter to seven, and the third was his.
 
-**How, in a sentence:** the surveyor struck the administrator down with his own club hammer in the old woman's kitchen, locked the door behind him with the dead man's keys and went downstairs for the file that named him.
+**How, in a sentence:** the surveyor struck the administrator down in the old woman's kitchen with the club hammer from his own tool bag, locked the door behind him with the dead man's keys and went downstairs for the file that named him.
 **Why:** the administrator meant to tell Monday's auditors that he had only passed on what the technician certified.
 
 ## Elimination
