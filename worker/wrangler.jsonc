@@ -30,7 +30,9 @@
   // A branch preview (`npx wrangler preview`, which Cloudflare runs for every branch but main) inherits nothing
   // from the settings above, so the variables are repeated here. A preview serves its own copy of the game and that
   // copy calls the preview itself, so no other origin needs to be allowed. Its OpenAI key and access code are the
-  // secrets of the "Previews Base" in the Worker's settings; they cannot be kept in this file.
+  // secrets of the "Previews Base" in the Worker's settings; they cannot be kept in this file. A preview takes
+  // them once, when it is first created: a secret added to the base later reaches only previews made after it, so
+  // an older preview must be deleted and built again (or given the secret itself, `wrangler preview secret put`).
   "previews": {
     "vars": {
       "ALLOWED_ORIGINS": "http://localhost:5173",
