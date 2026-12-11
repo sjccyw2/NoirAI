@@ -12,7 +12,7 @@ import { ARCS, type ArcId, CLOSED_FOR, type Stage, isArc, stageOf } from '../../
 import { CASES, caseById } from './cases';
 import { type CaseState, type LogLine, useStore } from './store';
 
-export { ARCS, FILE, GLASS_FROM, onDesk } from '../../worker/src/arc';
+export { AFTER, ARCS, FILE, GLASS_FROM, onDesk } from '../../worker/src/arc';
 export type { Arc, ArcId, Exhibit, Paper, Stage } from '../../worker/src/arc';
 
 /** What the boss has done at one arc's desk. */
@@ -97,7 +97,8 @@ useArc.getState().note(useStore.getState().cases);
 useStore.subscribe((now, before) => now.cases !== before.cases && useArc.getState().note(now.cases));
 
 /** How far along the arc is. */
-export const stageNow = (s: Pick<ArcStore, 'force' | 'judged' | 'closed'>): Stage => s.force ?? stageOf(s.judged, s.closed.length);
+export const stageNow = (s: Pick<ArcStore, 'arc' | 'force' | 'judged' | 'closed'>): Stage =>
+  s.force ?? stageOf(s.judged, s.closed.length, s.arc !== null && s.closed.includes(ARCS[s.arc].lastCase));
 export const useStage = (): Stage => useArc(stageNow);
 
 /** The arc being tried, with its desk, or null when none is. */
@@ -119,7 +120,7 @@ function minted(era: string): string {
  * have earned, the heap is made up to what that stage would have, from the first cases not yet closed.
  */
 export function coins(s: Pick<ArcStore, 'force' | 'closed'>): string[] {
-  const due = s.force === null ? 0 : s.force >= 2 ? CLOSED_FOR[s.force as 2 | 3 | 4] : s.force;
+  const due = s.force === null ? 0 : s.force >= 4 ? CLOSED_FOR[4] : s.force >= 2 ? CLOSED_FOR[s.force as 2 | 3] : s.force;
   const ids = [...s.closed];
   for (const c of CASES) if (ids.length < due && !ids.includes(c.id)) ids.push(c.id);
   return ids.map((id) => CASES.find((c) => c.id === id)).filter((c) => c !== undefined).map((c) => minted(c.era));
@@ -139,6 +140,9 @@ export function mayOpen(caseId: string): boolean {
 
 /** An arc's last case, when it has been written (it is in the game's data). */
 export const lastCaseOf = (arcId: ArcId) => caseById(ARCS[arcId].lastCase);
+
+/** Whom the boss named in an arc's last case, if they have named anyone: the Worker asks for it (DeskRequest.proof). */
+export const namedInLast = (arcId: ArcId): string | undefined => useStore.getState().cases[ARCS[arcId].lastCase]?.result?.accused.id;
 
 /** Whether an arc's last case has been closed with the right name. */
 export function lastClosed(arcId: ArcId): boolean {

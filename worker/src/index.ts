@@ -12,7 +12,7 @@
 //   POST /api/accuse   name the killer and get the verdict
 //   GET  /api/health   check the deployment
 
-import { asStage, isArc, onDesk } from './arc';
+import { AFTER, ARCS, asStage, isArc, onDesk } from './arc';
 import { SIXTH, TRUTH, glassReads, inPlay } from './arcTruth';
 import { artPath } from './art';
 import { getCase } from './cases';
@@ -522,7 +522,11 @@ async function handleDesk(request: Request, env: Env): Promise<DeskResponse> {
   if (!isArc(body.arc)) throw new RequestError(404, 'Unknown arc.');
   const arc = body.arc;
   const truth = TRUTH[arc];
-  const stage = asStage(body.stage);
+  let stage = asStage(body.stage);
+  // The desk as it is afterwards is only for a boss who closed the last case: they say whom they named, and it has
+  // to be the right name. Anything else gets the desk as it was before.
+  const closedLast = Boolean(truth.after) && typeof body.proof === 'string' && getCase(ARCS[arc].lastCase)?.suspects.some((s) => s.isKiller && s.id === body.proof);
+  if (stage >= AFTER && !closedLast) stage = 4;
   const desk = onDesk(arc, stage).map((e) => e.id);
   const given = Array.isArray(body.seen) ? body.seen : [];
   const seen = desk.filter((id) => given.includes(id));
@@ -530,6 +534,8 @@ async function handleDesk(request: Request, env: Env): Promise<DeskResponse> {
   // A secret that could not have been admitted yet is not out, whatever the game says.
   let out = 0;
   while (out < 2 && out < Number(body.out) && stage >= truth.secrets[out].from) out += 1;
+  // By then everything is out, whether he was made to say it or told it himself.
+  if (stage >= AFTER) out = 2;
   const event = body.event;
 
   if (event?.type === 'file') {

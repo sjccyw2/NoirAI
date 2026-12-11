@@ -122,6 +122,24 @@ const PORT = 4181;
       await page.close();
     }
 
+    // After the last case (arc 1's is written): the bundle and the file are gone, an answered letter and the ring
+    // the file left are there, the key is marked again, and the things he lied about he now tells the truth of.
+    page = await open('&arc=1', '#/files');
+    await page.getByRole('heading', { name: 'Case files' }).waitFor();
+    await force(page, 5);
+    await page.reload();
+    assert.equal(await page.locator('.files-desk-new').count(), 1, 'after: the key is marked');
+    await page.getByRole('button', { name: /^Conan's desk/ }).click();
+    await page.locator('.deskroom').waitFor();
+    assert.deepEqual(await props(page), ['The coffee tin', 'The cutting', 'The wallet', 'The answered letter', 'The ring'], 'after: what is on the desk');
+    await page.locator('.subtitle', { hasText: 'Nothing under my cup now' }).waitFor();
+    await page.getByRole('button', { name: 'The answered letter', exact: true }).click();
+    await page.getByRole('dialog', { name: 'The answered letter' }).getByText('Come on Sunday. Bring the boss.').waitFor();
+    await page.keyboard.press('Escape');
+    await page.getByRole('button', { name: 'The coffee tin', exact: true }).click();
+    await page.locator('.closeup-says', { hasText: 'She meant Gennaro' }).waitFor();
+    await page.close();
+
     // ?arc=off puts it away again.
     page = await open('&arc=1', '#/files');
     await page.locator('.dossier-grey').waitFor();

@@ -146,7 +146,7 @@ const panel = (() => {
     option.textContent = text;
     arcPick.append(option);
   }
-  for (const [value, text] of [['', 'Stage: as earned'], ['0', 'Stage 0: the start'], ['1', 'Stage 1: first verdict'], ['2', 'Stage 2: 3 closed'], ['3', 'Stage 3: 6 closed'], ['4', 'Stage 4: 10 closed']]) {
+  for (const [value, text] of [['', 'Stage: as earned'], ['0', 'Stage 0: the start'], ['1', 'Stage 1: first verdict'], ['2', 'Stage 2: 3 closed'], ['3', 'Stage 3: 6 closed'], ['4', 'Stage 4: 10 closed'], ['5', 'Stage 5: the last case closed']]) {
     const option = document.createElement('option');
     option.value = value;
     option.textContent = text;
@@ -165,7 +165,7 @@ const panel = (() => {
     // A desk on screen belongs to the arc that was on: go by way of the case files so it is made again.
     if (store().view.name === 'desk') arcPick.value ? jump({ name: 'desk' }) : store().replace({ name: 'files' });
   };
-  stagePick.onchange = () => useArc.getState().setForce(stagePick.value === '' ? null : (Number(stagePick.value) as 0 | 1 | 2 | 3 | 4));
+  stagePick.onchange = () => useArc.getState().setForce(stagePick.value === '' ? null : (Number(stagePick.value) as 0 | 1 | 2 | 3 | 4 | 5));
   toDesk.onclick = () => {
     setShut(true);
     jump({ name: 'desk' });

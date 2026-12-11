@@ -608,6 +608,11 @@ export interface DeskRequest {
   seen: string[];
   /** How many of his secrets he has admitted: 0, 1 or 2. */
   out: number;
+  /**
+   * For the desk as it is after the last case (stage 5): the suspect the boss named in that case. The Worker keeps
+   * nothing, so this is how it knows the case was closed: a wrong name gets the desk as it was before.
+   */
+  proof?: string;
   event:
     /** The boss says something to him. */
     | { type: 'say'; text: string }

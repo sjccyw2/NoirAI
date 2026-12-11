@@ -219,7 +219,9 @@ export const api = {
     // a deduction gets a stand-in for the admission, so the steps can be seen.
     const e = req.event;
     let res: DeskResponse;
-    if (e.type === 'file') {
+    if (req.stage >= 5) {
+      res = { lines: e.type === 'say' ? ['Ask me anything, boss. (Mock mode: his own words are on the server.)'] : [], out: 2 };
+    } else if (e.type === 'file') {
       res = req.stage >= 4
         ? { lines: ['You hold it, boss. (Mock mode: his own words are on the server.)'], out: req.out, last: { title: 'The last case', era: 'Mock mode', lines: ['What is in the file is kept on the server.'] } }
         : { lines: ['Not that one, boss.'], out: req.out };

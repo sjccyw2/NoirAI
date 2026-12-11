@@ -10,25 +10,32 @@
 //
 // The arc's own rules (drafts/conan/README.md): nothing in it is a fact inside a numbered case; he lies about
 // himself and never about a case; it lives at the desk and on the verdict sheet and nowhere else; and it moves on
-// how many cases have been closed, never on which.
+// how many cases have been closed, never on which. The one exception is the last case, the grey file itself: once
+// that is closed with the right name the desk is as it is afterwards (AFTER), and he hides nothing.
 
 export type ArcId = '1' | '8';
 export const ARC_IDS: ArcId[] = ['1', '8'];
 export const isArc = (id: unknown): id is ArcId => id === '1' || id === '8';
 
-/** How far along the arc is. 0 at the start; 1 after the first verdict, right or wrong; then by cases closed. */
-export type Stage = 0 | 1 | 2 | 3 | 4;
+/**
+ * How far along the arc is. 0 at the start; 1 after the first verdict, right or wrong; then by cases closed; and 5
+ * once the last case, the one in the grey file, has been closed with the right name.
+ */
+export type Stage = 0 | 1 | 2 | 3 | 4 | 5;
+/** The desk as it is after the last case. */
+export const AFTER: Stage = 5;
 /** Cases closed with the right name for stages 2, 3 and 4. */
 export const CLOSED_FOR: Record<2 | 3 | 4, number> = { 2: 3, 3: 6, 4: 10 };
 
-export function stageOf(judged: boolean, closed: number): Stage {
+export function stageOf(judged: boolean, closed: number, after = false): Stage {
+  if (after) return AFTER;
   if (closed >= CLOSED_FOR[4]) return 4;
   if (closed >= CLOSED_FOR[3]) return 3;
   if (closed >= CLOSED_FOR[2]) return 2;
   return judged || closed > 0 ? 1 : 0;
 }
 
-export const asStage = (n: unknown): Stage => (n === 1 || n === 2 || n === 3 || n === 4 ? n : 0);
+export const asStage = (n: unknown): Stage => (n === 1 || n === 2 || n === 3 || n === 4 || n === 5 ? n : 0);
 
 /** How a thing on the desk is drawn when it is picked up. */
 export type Paper =
@@ -54,6 +61,10 @@ export interface Exhibit {
   label: string;
   /** The stage at which it is first on the desk. */
   from: Stage;
+  /** The stage from which it is on the desk no longer. */
+  until?: Stage;
+  /** What changes about it once the last case is closed. */
+  after?: { look?: string; says: string };
   /** Its picture, under the game's art folder. */
   art: string;
   /**
@@ -104,6 +115,7 @@ export const ARCS: Record<ArcId, Arc> = {
       2: 'Boss! They are starting to talk about you, you know. Good things! Coffee?',
       3: 'Boss! Sit. You do not take the first answer, do you? I have been watching.',
       4: 'Boss. Sit down a moment. There is something on this desk I should stop putting my cup on.',
+      5: 'Boss! Sit, sit. Nothing under my cup now, and I still put it down in the same place. Coffee?',
     },
     firstWrong: 'It happens, boss. It happens to people who were very sure. Believe me.',
     file: { tab: 'No number', title: 'A grey file', line: 'Official, Italian, and stamped. His cup stands on the label.', stamp: 'Chiuso' },
@@ -117,6 +129,7 @@ export const ARCS: Record<ArcId, Arc> = {
         look: 'A coffee tin with a Naples label and Italian stamps on the wrapping it came in. Under the lid, on top of the coffee, a note in a round hand.',
         paper: { kind: 'note', text: 'He asks after you. Come home.', signed: 'M.' },
         says: 'My mother posts it, boss! The only coffee worth carrying across a room. Cup?',
+        after: { says: '"He asks after you." She meant Gennaro, boss. Every month he asked after me and sent my letters back. Both. That is Naples.' },
       },
       {
         id: 'cutting',
@@ -131,12 +144,13 @@ export const ARCS: Record<ArcId, Arc> = {
           date: 'Monday, 17 April 1950',
           headline: 'Scots detective solves Naples murder in an afternoon',
           body: [
-            'A Naples court yesterday convicted a man of a murder done last September in a tenement of that city, on a case made in a single afternoon by an officer of the Glasgow police who had no business there but his Sunday lunch.',
+            'A Naples court on Saturday convicted a man of a murder done last September in a tenement of that city, on a case made in a single afternoon by an officer of the Glasgow police who had no business there but his Sunday lunch.',
             'Detective Sergeant Conan Christie, on leave at his mother\'s table when the alarm was raised, took charge of the building, gathered its tenants in the courtyard and named his man before the magistrate had arrived. "He had it within the hour," a neighbour said. "Nobody thought to argue."',
             'Sergeant Christie, who gave his evidence in Italian, returns to duty in Glasgow this week.',
           ],
         },
         says: 'A good day, that. Everyone said so.',
+        after: { says: '"Nobody thought to argue." I keep it for that line now, boss. Not the headline.' },
       },
       {
         id: 'wallet',
@@ -147,11 +161,13 @@ export const ARCS: Record<ArcId, Arc> = {
         look: 'A leather wallet of the kind a policeman carries his warrant card in. It is empty. Behind the window there is a pale rectangle where a card lay for a good many years.',
         paper: { kind: 'plain' },
         says: 'An old wallet, boss. It holds nothing at all, and it holds it very well.',
+        after: { says: 'Still empty, boss. Glasgow wrote; they would have me back. It holds nothing so well, I would hate to spoil it.' },
       },
       {
         id: 'letters',
         label: 'The letters',
         from: 3,
+        until: 5,
         art: 'art/arc/letters.webp',
         at: { x: 0.71, y: 0.64, w: 0.42, turn: 6 },
         look: 'A bundle of letters tied with string, a dozen or more, every one addressed in his hand to the same place. The string lies across the name. Not one has been opened.',
@@ -159,9 +175,30 @@ export const ARCS: Record<ArcId, Arc> = {
         says: 'The post in Naples, boss. Terrible. It always was.',
       },
       {
+        id: 'reply',
+        label: 'The answered letter',
+        from: 5,
+        art: 'art/arc/reply.webp',
+        at: { x: 0.71, y: 0.64, w: 0.4, turn: 6 },
+        look: 'One envelope, opened, with a Naples postmark and an address in a hand that is not his. One sheet inside.',
+        paper: { kind: 'note', text: 'Come on Sunday. Bring the boss.', signed: 'G.A.' },
+        says: 'Six words, boss, after five years. I have read them more often than the whole file. Sunday. And that, for once, is not a question.',
+      },
+      {
+        id: 'stain',
+        label: 'The ring',
+        from: 5,
+        art: 'art/coffee.webp',
+        at: { x: 0.88, y: 0.5, w: 0.3, turn: 0 },
+        look: 'Where the grey file lay, a pale ring in the leather. His cup stands in it.',
+        paper: { kind: 'plain' },
+        says: 'Seven years of cup on one label, boss. It left a ring. I keep putting the cup back in it. Habit.',
+      },
+      {
         id: FILE,
         label: 'The grey file',
         from: 0,
+        until: 5,
         art: 'art/arc/file.webp',
         at: { x: 0.88, y: 0.5, w: 0.5, turn: -4 },
         look: 'A grey file, thick, tied with tape. The printing on it is Italian and official. His cup stands on the label.',
@@ -181,6 +218,8 @@ export const ARCS: Record<ArcId, Arc> = {
       2: 'Boss! Mind the desk, things turn up on it. Coffee?',
       3: 'Boss! Good, you are here. Your eyes are better than mine, and they may be needed.',
       4: 'Boss. Sit down. The folder is not empty this morning.',
+      // Arc 8's last case is not written yet: its desk afterwards is still to come.
+      5: HELLO,
     },
     firstWrong: 'It happens, boss. For ten years it happened every single time, and I stood there with my mouth shut.',
     file: { tab: 'No number', title: 'A grey file', line: 'Labelled in a very small hand. Empty. His cup stands on it.', stamp: 'Empty' },
@@ -256,5 +295,8 @@ export const ARCS: Record<ArcId, Arc> = {
   },
 };
 
-/** What is on the desk at a stage, in the order it was put there. */
-export const onDesk = (arc: ArcId, stage: Stage): Exhibit[] => ARCS[arc].exhibits.filter((e) => e.from <= stage);
+/** What is on the desk at a stage, in the order it was put there, each thing as it is at that stage. */
+export const onDesk = (arc: ArcId, stage: Stage): Exhibit[] =>
+  ARCS[arc].exhibits
+    .filter((e) => e.from <= stage && (e.until === undefined || stage < e.until))
+    .map((e) => (stage >= AFTER && e.after ? { ...e, ...e.after } : e));

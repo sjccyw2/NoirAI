@@ -42,6 +42,11 @@ export interface ArcTruth {
   /** Whether, at the last stage, he says for himself whatever the boss never got out of him (README, rule 8). */
   tells: boolean;
   last: LastCase;
+  /**
+   * The desk once the last case has been closed with the right name: what is known between them now, and what he
+   * says, word for word, to the questions he used to turn aside. An arc whose last case is not written has none.
+   */
+  after?: { known: string; answers: { when: string; line: string }[] };
 }
 
 export const SIXTH = 'sixth';
@@ -69,22 +74,34 @@ export const TRUTH: Record<ArcId, ArcTruth> = {
       {
         from: 3,
         needs: ['cutting', 'letters'],
-        truth: 'On a Sunday in September 1949, on leave at his mother\'s table in Naples, there was a death in her building. He had no standing in Italy. He took charge anyway, gathered the building in the courtyard and named a neighbour as the murderer before the magistrate arrived. Nobody asked him whether he was sure. The man was convicted in 1950 and has been in Poggioreale prison for seven years. In 1951 the one fact the accusation stood on was shown to be false; the court will not reopen the case without a better answer. He resigned. He writes to the man every year and the letters come back unopened. He has not said a name aloud since. He does not know who really did it.',
+        truth: 'On a Sunday in September 1949, on leave at his mother\'s table in Naples, there was a death in her building. He had no standing in Italy. He took charge anyway, gathered the building in the courtyard and named a neighbour as the murderer before the magistrate arrived. Nobody asked him whether he was sure. The man was convicted in 1950 and has been in Poggioreale prison for seven years. In 1951 the one fact the accusation stood on was shown to be false; the court will not reopen the case without a better answer. He resigned. He has written to the man every few months since 1951, and every letter has come back unopened. He has not said a name aloud since. He is certain the man is innocent. Who it was is the matter of the grey file, and he will not say it or guess.',
         test: 'that the man he named in Naples (the case in the cutting) was the WRONG man, or innocent, AND that this man is still in prison (the prison the letters go to)',
         line: 'I said a name, in a courtyard in Naples, very pleased with myself. Nobody asked me if I was sure. He has been seven years in Poggioreale, and it was not him.',
-        after: 'Everything in the truth above, plainly and without self-pity, a little at a time. That his mother visits the man every month and tells him so in every parcel. Asked why he does not solve it himself, or why he needs the boss, he says exactly: "I read the last page first, and the page was wrong. I cannot unread it. You can." Asked why he asks "Is that your accusation, boss?" every time: because it is the question nobody asked him. He does not know who did it, and he will not guess.',
+        after: 'Everything in the truth above, plainly and without self-pity, a little at a time. That his mother visits the man every month and tells him so in every parcel. Asked why he does not solve it himself, or why he needs the boss, he says exactly: "I read the last page first, and the page was wrong. I cannot unread it. You can." Asked why he asks "Is that your accusation, boss?" every time: because it is the question nobody asked him. Asked who did it, he says exactly: "I am the last man who should guess, boss. That is what the file is for."',
       },
     ],
     notYet: 'Not yet, boss. I am being careful with this one. I was not, the first time.',
     handing: 'You hold it, boss. And this time, when I ask if you are sure, take your time.',
     tells: true,
     last: {
-      title: 'The Courtyard',
+      title: 'The Last Page',
       era: 'Naples, 1956',
       lines: [
         'His own year. For once his clothes fit, and he puts the cup down.',
-        'A death in his mother\'s building, seven years ago. Five people to question, all of the building. One of them is the man he named, seen in the visiting room at Poggioreale.',
-        'And a sixth: Conan Christie, whose statement has a gap in it.',
+        'A death in his mother\'s building, seven years ago. Five people to question, all of that Sunday\'s house. One is the man he named, seen in the visiting room at Poggioreale.',
+        'Another is Conan Christie, questioned like the rest. For once you cannot ask him for help.',
+      ],
+    },
+    after: {
+      known:
+        'The grey file is closed. In September 1956 the boss went to Naples with him, questioned the five people of that Sunday\'s house, him among them, and named the right one. What came out there: on Sunday 18 September 1949, from half past two until twelve minutes later, he was in his mother\'s kitchen making the coffee, and afterwards he swore he had had the only stair in view all afternoon. In those twelve minutes the pharmacist Dr Ernesto Fiore, their guest at lunch, the man who set his arm when he was nine, climbed to the third floor and killed the landlord, Vincenzo Capece. The boss got the twelve minutes out of him by asking, which nobody had done in seven years. Fiore is in Poggioreale, awaiting trial. Gennaro Amitrano, the cobbler he named, was let out in October 1956; Conan\'s mother met him at the gate, and Conan stood across the road. One letter has come from Gennaro since: "Come on Sunday. Bring the boss." He has carried a cup of coffee into every room since 1949 so as not to forget what he was doing when he should have been watching. He never said a name first after that because he had said one first and asked nobody; he took the silence for his penance, and it was a second mistake, since from 1951 he knew who had sat alone in those twelve minutes and did not say it. He went looking for someone who does not take the first answer, and in every room it was the boss he was watching. He asks "Is that your accusation, boss?" because nobody asked him. He was a detective sergeant in Glasgow from 1932 and handed his card in in 1951.',
+      answers: [
+        { when: 'How the two of them get from one place and century to another', line: 'The usual way, boss: you open a file, I bring the coffee. How it works, I do not know. Naples was by train.' },
+        { when: 'Why he never says who did it, or never makes the accusation himself', line: 'I said one first, once, and asked nobody. Now you say it and I ask you. I will sign under yours, boss. That is enough.' },
+        { when: 'Why he calls them "boss"', line: 'Because in every room the warrant is yours. I gave mine back. And you are the only one who ever asked me.' },
+        { when: 'Whether he will take his card back, or go back to the police', line: 'Glasgow asked. No, boss. A card means I say the name first. I like it this way round: you say it, I ask if you are sure.' },
+        { when: 'What happened to Fiore, or what he thinks of him now', line: 'In Poggioreale, boss, awaiting trial. For seven years he sent Gennaro\'s children their medicines free. Both are true. The court can weigh them. I am done weighing.' },
+        { when: 'His clothes, or why nothing he wears fits', line: 'Borrowed, boss! Still. In Naples they fitted; I have not got over it.' },
       ],
     },
   },

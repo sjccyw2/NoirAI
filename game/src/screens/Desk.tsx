@@ -8,7 +8,7 @@
 // boss's words reach the game the same way as there: through a listener that says nothing and writes them down.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ApiError, MOCK, api } from '../api';
-import { ARCS, type DeskState, type Exhibit, FILE, GLASS_FROM, type Paper, coins, lastCaseOf, lineId, onDesk, stageNow, useArc } from '../arc';
+import { AFTER, ARCS, type DeskState, type Exhibit, FILE, GLASS_FROM, type Paper, coins, lastCaseOf, lineId, namedInLast, onDesk, stageNow, useArc } from '../arc';
 import '../arc.css';
 import { PARTNER, PARTNER_FIRST, asset, partnerPortrait } from '../cases';
 import { type Spoken, speakLine } from '../live/line';
@@ -160,7 +160,7 @@ export function Desk() {
       const d = state.desks[arcId];
       setBusy(true);
       try {
-        await take(await api.desk({ arc: arcId, stage: stageNow(state), seen: d.seen, out: d.out, event, history }));
+        await take(await api.desk({ arc: arcId, stage: stageNow(state), seen: d.seen, out: d.out, proof: namedInLast(arcId), event, history }));
       } catch (err) {
         if (alive.current) setToast(err instanceof ApiError ? err.message : `${PARTNER_FIRST} did not answer. Try again.`);
       } finally {
@@ -350,6 +350,8 @@ export function Desk() {
               {/* His cup stands on the label until the day he hands the file over; after that there is only the ring it left. */}
               {e.id === FILE && <img className="deskprop-ring" src={asset('art/coffee.webp')} alt="" />}
               {e.id === FILE && <img className="deskprop-cup" src={asset('art/arc/cup.webp')} alt="" draggable={false} />}
+              {/* Afterwards the file is gone, and the cup stands in the ring it left. */}
+              {e.id === 'stain' && <img className="deskprop-cup deskprop-cup-home" src={asset('art/arc/cup.webp')} alt="" draggable={false} />}
               <span className="deskprop-tag typed">{e.label}</span>
             </button>
           ))}
@@ -369,9 +371,11 @@ export function Desk() {
         <div className="subtitles deskroom-subtitles" aria-live="polite">
           {you && <p className="subtitle subtitle-you">{you}</p>}
           {caption && <p className="subtitle">{caption}</p>}
-          {idle && !you && desk.log.length < 5 && (
+          {idle && !you && (desk.log.length < 5 || (stage >= AFTER && !desk.seen.includes('reply'))) && (
             <p className="subtitle subtitle-hint">
-              Pick up anything on his desk, or ask him about himself{typing ? '' : ', aloud'}. A guess gets you a joke. Tell him what you have worked out, and why.
+              {stage >= AFTER
+                ? `Pick up anything on his desk, or ask him about himself${typing ? '' : ', aloud'}. He has nothing left to hide.`
+                : `Pick up anything on his desk, or ask him about himself${typing ? '' : ', aloud'}. A guess gets you a joke. Tell him what you have worked out, and why.`}
             </p>
           )}
           {down && (
@@ -424,6 +428,7 @@ export function Desk() {
               <img src={asset(inHand.art)} alt="" />
               {inHand.id === FILE && <img className="deskprop-ring" src={asset('art/coffee.webp')} alt="" />}
               {inHand.id === FILE && <img className="deskprop-cup" src={asset('art/arc/cup.webp')} alt="" />}
+              {inHand.id === 'stain' && <img className="deskprop-cup deskprop-cup-home" src={asset('art/arc/cup.webp')} alt="" />}
             </figure>
             <div className="sheet closeup-sheet">
               <p className="typed-label">On his desk</p>

@@ -1,8 +1,8 @@
 // The arc across cases (a trial: arc.ts, arcTruth.ts): what the desk's director is told, and what the game is sent.
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { ARCS, ARC_IDS, FILE, type Stage, onDesk, stageOf } from '../src/arc';
+import { AFTER, ARCS, ARC_IDS, FILE, type Stage, onDesk, stageOf } from '../src/arc';
 import { SIXTH, TRUTH, inPlay } from '../src/arcTruth';
-import { CASES } from '../src/cases';
+import { CASES, getCase } from '../src/cases';
 import worker from '../src/index';
 import { buildLiveSession } from '../src/live';
 import { deskInstructions, fileLines } from '../src/prompts';
@@ -169,6 +169,55 @@ describe('/api/desk', () => {
     expect(early.last).toBeUndefined();
     const late = (await (await post({ arc: '1', stage: 4, seen: [], out: 0, event: { type: 'file' } })).json()) as any;
     expect(late).toEqual({ lines: [...TRUTH['1'].secrets.map((s) => s.line), TRUTH['1'].handing], out: 2, admitted: true, last: TRUTH['1'].last });
+    expect(spy).not.toHaveBeenCalled();
+  });
+});
+
+describe('the desk after the last case', () => {
+  const killer = getCase(ARCS['1'].lastCase)!.suspects.find((x) => x.isKiller)!.id;
+  const innocent = getCase(ARCS['1'].lastCase)!.suspects.find((x) => !x.isKiller)!.id;
+
+  it('is stage 5, whatever else has been closed', () => {
+    expect(stageOf(true, 1, true)).toBe(AFTER);
+    expect(stageOf(true, 23, false)).toBe(4);
+  });
+
+  it('has the answered letter and the ring where the bundle and the file were, and his things said of anew', () => {
+    const ids = onDesk('1', AFTER).map((e) => e.id);
+    expect(ids).toEqual(expect.arrayContaining(['tin', 'cutting', 'wallet', 'reply', 'stain']));
+    expect(ids).not.toContain('letters');
+    expect(ids).not.toContain(FILE);
+    expect(onDesk('1', 4).map((e) => e.id)).not.toContain('reply');
+    const tin = (stage: Stage) => onDesk('1', stage).find((e) => e.id === 'tin')!.says;
+    expect(tin(AFTER)).toContain('Gennaro');
+    expect(tin(4)).not.toContain('Gennaro');
+  });
+
+  it('tells the director everything, and no longer to turn the boss aside', () => {
+    const text = deskInstructions('1', AFTER, [], 2);
+    expect(text).toContain(TRUTH['1'].after!.known);
+    for (const a of TRUTH['1'].after!.answers) expect(text).toContain(a.line);
+    for (const d of TRUTH['1'].dodges) expect(text).not.toContain(d.line);
+    expect(text).toContain('admitted: always false');
+  });
+
+  it('is given only to a boss who named the right person in the last case', async () => {
+    const { calls } = stubModel({ reply: 'Sit, boss.', admitted: false });
+    const ask = (proof?: string) => post({ arc: '1', stage: 5, seen: [], out: 0, ...(proof ? { proof } : {}), event: { type: 'say', text: 'What happened to him?' } });
+    expect(await (await ask(killer)).json()).toEqual({ lines: ['Sit, boss.'], out: 2 });
+    expect(calls[0].instructions).toContain(TRUTH['1'].after!.known);
+    for (const proof of [undefined, innocent, 'partner']) {
+      expect(((await (await ask(proof)).json()) as any).out).toBe(0);
+      expect(calls.at(-1).instructions).not.toContain(TRUTH['1'].after!.known);
+      expect(calls.at(-1).instructions).not.toContain('Fiore');
+    }
+  });
+
+  it('has no grey file to reach for, and an arc whose last case is not written stays as it was', async () => {
+    const { spy } = stubModel({});
+    expect(await (await post({ arc: '1', stage: 5, seen: [], out: 2, proof: killer, event: { type: 'file' } })).json()).toEqual({ lines: [], out: 2 });
+    const eight = (await (await post({ arc: '8', stage: 5, seen: [], out: 0, proof: killer, event: { type: 'file' } })).json()) as any;
+    expect(eight.last).toEqual(TRUTH['8'].last);
     expect(spy).not.toHaveBeenCalled();
   });
 });

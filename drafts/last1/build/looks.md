@@ -42,8 +42,8 @@ How it is used, picture by picture: colour follows the colourist's habits, so th
 the same tints in every picture. Skin always warm and light; Nunzia's shawl a faded wine-red; Imma's
 coral cameo coral-pink; Aldo's tie a muted gold; Fiore's tie a dull bottle-green and his spectacle
 rims gold; Conan's raincoat a pale putty-beige and his hat band dark brown; Amitrano's jacket the
-faintest khaki-grey. In rooms: sky a pale faded blue, plants a soft sage green, the gold watch a dull
-gold, brass a dull gold, the anisette bottle clear glass with no colour, the coffee pot dull
+faintest khaki-grey. In rooms: sky a pale faded blue, plants a soft sage green, the gold pocket watch a dull
+gold, brass a dull gold, the anisette bottle (1949 only) clear glass with no colour, the coffee pot dull
 aluminium grey, iron black-grey, paper untinted. Nothing glows, nothing is saturated, no picture is
 brown all over.
 
@@ -80,8 +80,9 @@ Not a painting, not a modern colour photograph."
   label (illegible) and an intact red wax seal. Never opened, never torn, never in anyone's hand in a
   picture shown before the ending.
 - **The weight is clean** (it was wiped): a plain black iron weight, no mark, no stain.
-- **The anisette is a household bottle on the sideboard**, with the coffee things, not among the
-  file's papers on the table, and no glass poured beside it.
+- **No anisette in 1956** (the lead's ruling): there is no bottle of anisette anywhere in Imma's
+  dining room on the day of questioning, not on the table, not on the sideboard. The bottle belongs
+  only to the 1949 pictures of the closing comic (the table when the tray comes in).
 - **No body, no blood, no person** in the scene photograph or the panorama of the dining room. No
   police tape, evidence markers, or chalk anywhere in this case.
 - **The stair through the window is empty** in every 1956 picture (no figure on it), and in the
@@ -197,9 +198,9 @@ man. Heavy and thick-bodied, short-necked. A broad, fleshy, jowled face, sallow,
 **small, sharp, pale grey eyes**, a thick, drooping **grey moustache** stained a little with tobacco,
 a bulbous nose, a mocking mouth. Hair: **bald on top, a fringe of white hair** round the back of the
 head, cut short. Dress, at home on a Sunday: **shirt-sleeves held by elastic armbands, a black
-waistcoat unbuttoned**, a collarless white shirt, dark trousers with braces, felt slippers; on his
-left wrist **a gold wristwatch on a brown leather strap** (dead since 2 September, its hands at
-twenty past three). Smokes Nazionali. Never shown dead with a wound; the finding is not drawn with
+waistcoat unbuttoned**, a collarless white shirt, dark trousers with braces, felt slippers; in his
+waistcoat pocket **a gold pocket watch on a short gold chain** (dead since 2 September, its hands at
+twenty past three; no wristwatch). Smokes Nazionali. Never shown dead with a wound; the finding is not drawn with
 more of him visible than a shoulder and an arm across the desk, if at all.
 
 **Others, for the comics and the case file only.** *Pasquale Imparato*, wine-shop keeper: sixties,
@@ -232,28 +233,30 @@ Standing in the middle of the room, all the way round:
   sill a pot of basil. Nothing else outside: the gate is directly under this wall and cannot be seen.
 - **The table:** square in front of the window, its long side to it: a dark walnut dining table for
   six, **a white cotton cloth**, six rush-seated walnut chairs; **the chair facing the window**
-  (Conan's chair) on the room side, pushed back a little. On the table, **laid out apart, nothing
-  stacked or overlapping** (the file as the detective is given it):
-  - **the gold watch**: a man's gold wristwatch on a cracked brown leather strap, **its glass broken**
-    in a star, the hands at twenty past three;
-  - **the powders**: a small folded white paper packet, a printed label (illegible) and **an
-    unbroken red wax seal**;
-  - **the weight**: a black iron two-kilo weight of the bell shape used with shop scales, a ring on
-    top, clean;
-  - **the strongbox inventory**: a long typed sheet;
+  (Conan's chair) on the room side, **pulled out and turned a little, plain to see**, its back to
+  the camera and its seat facing the window. On the table, **six things the player will tap, each
+  well apart from the others, nothing stacked or overlapping** (the file as the detective is given
+  it):
+  - **the sergeant's statement**: a few handwritten sheets, pinned together at a corner;
+  - **the gold watch**: **a gold pocket watch**, a round gold case with its ring (bow) and a short
+    gold chain, **no strap**, lying open-faced on the cloth, **its glass broken** in a star, the hands
+    at twenty past three;
+  - **the court's box**: an open, low brown cardboard box of the kind evidence is kept in, its lid
+    leaning against it; in it and just beside it: **the iron weight** (a black two-kilo weight of the
+    bell shape used with shop scales, a ring on top, clean), **the powders** (a small folded white
+    paper packet with a printed label, illegible, and **an unbroken red wax seal**), **an empty
+    cigarette packet** (soft, white and blue, crumpled a little, no readable name) and **a typed
+    inventory sheet**;
+  - **the laundress's statement** (taken in 1956): one newer, whiter typed sheet with **a round
+    stamp at its top corner** (illegible);
   - **the telegram**: a pale buff telegraph form with strips of pasted tape;
-  - **the statements**: a few small stacks of typed sheets, two held with a pin; one handwritten
-    sheet;
-  - **the court's ruling**: a few printed sheets with a crest at the head (illegible), stapled;
-  - **the surgeon's report**: two typed sheets;
-  - **the watchmaker's deposition**: one sheet with a small page torn from a repair book pinned to it;
-  - and a **grey cardboard file**, opened flat, empty, its tape loose: the file they came from.
+  - **the court's ruling**: a printed document of several pages, stapled, a small crest at its head
+    (illegible).
   All writing tiny grey marks, unreadable. No cup, no glass, no bottle on the table.
 - **East (the back of the room):** toward the window end, **the sideboard**, dark walnut with a
   marble top; on it **the Neapolitan flip coffee pot** (a *cuccumella*: two
   aluminium cylinders, one with a spout, one handle each), six small white coffee cups on saucers on
-  a tray, a sugar bowl, and **a bottle of anisette**, clear glass, a paper label (illegible), about a
-  third gone, corked. Above it a small framed coloured print of the Madonna dell'Arco. Toward the
+  a tray, and a sugar bowl. **No bottle.** Above it a small framed coloured print of the Madonna dell'Arco. Toward the
   south end of the wall, **the kitchen door**: a plain panelled door painted cream, **standing half
   open**, showing a glimpse of the kitchen's white-tiled wall and nothing else (no window seen from
   here).
@@ -263,14 +266,14 @@ Standing in the middle of the room, all the way round:
 - **West:** **the door** to the hall, dark walnut, open; beside it a small armchair with a crocheted
   cover and a little round table with a lace cloth and a radio set, switched off.
 
-**What must not appear:** any person, a body, blood, a second weight, an opened packet, a poured
-glass or a glass beside the bottle, a burnt-out cigarette, money, keys, a clock, any legible line,
+**What must not appear:** any person, a body, blood, a second weight, an opened packet, a bottle
+of anisette or any bottle, a drinking glass on the table or sideboard, a burnt-out cigarette, money, keys, a clock, any legible line,
 any figure on the stair, police tape, evidence markers.
 
 **For the photograph:** taken from the room's south-west corner, by the hall door, at eye height,
 looking north-east: the table and its papers in the foreground-left, the open window behind it with
-the empty stair across the courtyard, the sideboard with the coffee pot and the anisette on the
-right, the kitchen door half open at the far right. Daylight from the window.
+the empty stair across the courtyard, the chair facing the window plain in front of it, the sideboard with
+the coffee pot on the right, the kitchen door half open at the far right (the back of the room). Daylight from the window.
 
 ## The other places (for the comics)
 

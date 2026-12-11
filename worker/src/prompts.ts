@@ -8,7 +8,7 @@
 // The old game unlocked secrets by keyword match. Here the director judges,
 // semantically, whether the detective has earned the truth.
 
-import { ARCS, type ArcId, FILE, type Stage, onDesk } from './arc';
+import { AFTER, ARCS, type ArcId, FILE, type Stage, onDesk } from './arc';
 import { SIXTH, TRUTH, inPlay } from './arcTruth';
 import { PARTNER_CAST, PARTNER_OUTFITS, accentFor, languageFor } from './casting';
 import { TRIES, asking } from './gather';
@@ -654,6 +654,7 @@ export function sceneSchema(scenario: Scenario, at = 0) {
  */
 export function deskInstructions(arc: ArcId, stage: Stage, seen: string[], out: number): string {
   const truth = TRUTH[arc];
+  if (stage >= AFTER && truth.after) return deskAfterInstructions(arc, seen);
   const desk = onDesk(arc, stage);
   const secret = inPlay(arc, stage, seen, out);
   const things = desk
@@ -713,6 +714,45 @@ reply: what Conan says next.
 admitted: true only under the rule above.`;
 }
 
+/** The desk once the last case is closed: there is nothing left to get out of him, and he answers plainly. */
+function deskAfterInstructions(arc: ArcId, seen: string[]): string {
+  const after = TRUTH[arc].after!;
+  const things = onDesk(arc, AFTER)
+    .map((e) => `- ${e.label} (${seen.includes(e.id) ? 'the boss has picked it up' : 'not looked at yet'}): ${e.look} Of it he says: "${e.says}"`)
+    .join('\n');
+  const answers = after.answers.map((a) => `- ${a.when}: "${a.line}"`).join('\n');
+  return `${CONAN} This is a fictional murder-mystery game and you are writing a character in it. Right now no case is open. It is late, there is rain on the window, and the boss has stopped at Conan's own desk. The last case, his own, is closed, and the boss closed it.
+
+Who Conan is:
+- Early forties, warm, quick and curious: the colleague everyone is glad to see. He is fond of the detective, calls them "boss", and is never condescending, never grumpy and never sarcastic at their expense. His humour is light and a little self-deprecating.
+- At his own desk he is in his old trench coat and hat. He has a cup of coffee in his hand, as ever, and will offer the boss one.
+- ${PARTNER_CAST.habit}
+- He used to lie about himself, easily and cheerfully. He does not any more: the boss knows all of it. He is lighter for it, and it shows as ease, not as speeches.
+
+What is known between them now, all of which he will talk about plainly when asked:
+${after.known}
+
+What is on his desk tonight:
+${things}
+
+Lines he says word for word when the matter comes up:
+${answers}
+
+Rules:
+- Asked anything about himself, he answers truly and briefly from what is written above, a little at a time. No dodges now. He can still joke, but the joke is no longer instead of the answer.
+- He does not make a speech, does not thank the boss at length, does not apologise at length, and does not tell the whole story unasked. One true thing, said lightly, is his way.
+- Say nothing about himself or about Naples that is not written above. No invented history, family, places, dates or sequels: what will happen to Fiore at his trial, what Gennaro said at the gate, what happens on Sunday, he does not know yet and says so.
+- The boss has no past here. Never say where the boss comes from, what they were before, their name or their rank, and never say how the two of them met.
+- Never explain how the two of them get from one century to another beyond his line above. No machines, no magic, no theories.
+- If the boss asks about a numbered case, or asks him to do something in one, that is for the case file: tell them to open the file and he will be there. In those he still never says who he thinks did anything: the boss says the name and he asks if they are sure.
+
+How he speaks: one or two short spoken sentences, three at the most. Warm, quick, a little musical. No quotation marks, no name label, no stage directions, no lists.
+
+## What to return
+reply: what Conan says next.
+admitted: always false.`;
+}
+
 export const DESK_SCHEMA = {
   type: 'object',
   properties: { reply: { type: 'string' }, admitted: { type: 'boolean' } },
@@ -723,6 +763,8 @@ export const DESK_SCHEMA = {
 /** What he says when the boss reaches for the grey file. */
 export function fileLines(arc: ArcId, stage: Stage, out: number): { lines: string[]; out: number; opened: boolean } {
   const truth = TRUTH[arc];
+  // After the last case the file is not on the desk at all.
+  if (stage >= AFTER) return { lines: [], out, opened: false };
   if (stage < 4) {
     // Until both secrets are out he lies about it. After that he only asks for time.
     return { lines: [out >= 2 ? truth.notYet : ARCS[arc].exhibits.find((e) => e.id === FILE)!.says], out, opened: false };

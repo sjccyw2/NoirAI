@@ -110,6 +110,12 @@
       "transparent": true,
       "prompt": "A small black pocket notebook lying open, both pages filled with neat fountain-pen handwriting in three narrow columns, a pencil stub lying in the gutter. The writing is too small to read. Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
     },
+    "arc/reply": {
+      "size": "1024x1024",
+      "width": 720,
+      "transparent": true,
+      "prompt": "A single cheap buff envelope, slit open along the top, with two Italian postage stamps of the 1950s and a round postmark reading NAPOLI whose date is smudged and cannot be read, addressed in a plain upright working man's pencil handwriting too small to read. One small sheet of cheap lined paper lies half drawn out of it, with a single short line of pencil handwriting, too small to read, and under it the two initials \"G.A.\" written clearly. No other writing. Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
+    },
     "arc/letter": {
       "size": "1024x1024",
       "width": 720,

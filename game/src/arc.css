@@ -185,6 +185,20 @@
   opacity: 0.7;
 }
 
+/* After the last case: the ring the file left, with his cup back in it. */
+.deskprop-stain > img:first-child,
+.closeup-art > img[src$='coffee.webp']:first-child {
+  mix-blend-mode: multiply;
+  opacity: 0.75;
+}
+
+.deskprop-cup.deskprop-cup-home {
+  left: 14%;
+  top: 12%;
+  width: 78%;
+  transform: rotate(18deg);
+}
+
 /* An upright phone: his things go in two rows (Desk.tsx), and are sized to fit three across. */
 @media (max-aspect-ratio: 4 / 5) {
   .desktop {

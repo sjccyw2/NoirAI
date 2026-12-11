@@ -192,6 +192,8 @@ export function Verdict({ caseId }: { caseId: string }) {
                   {confession}
                   {hasComic && <button className="btn btn-ink" onClick={() => setStep('comic')}><Icon name="play" filled />Watch what happened again</button>}
                   {epilogue && <button className="btn btn-ink" onClick={() => setStep('epilogue')}><Icon name="play" filled />The rest of it</button>}
+                  {/* A last case closed: his desk is not as it was. */}
+                  {epilogue && trial && <button className="btn btn-stamp" onClick={() => go({ name: 'desk' })}>{PARTNER_FIRST}'s desk</button>}
                 </div>
               ) : (
                 confession
