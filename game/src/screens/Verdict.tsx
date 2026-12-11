@@ -2,7 +2,7 @@ import { gradeOf, starRow } from '../grade';
 import { useEffect, useState } from 'react';
 import { useArc, useDesk } from '../arc';
 import '../arc.css';
-import { PARTNER_FIRST, asset, caseById, caseNo, isLast, partnerPortrait } from '../cases';
+import { PARTNER_FIRST, asset, caseById, caseNo, isLast, partnerPortrait, walkerOf } from '../cases';
 import { Comic } from '../comic';
 import { useStore } from '../store';
 import { Corner, Icon } from '../ui';
@@ -58,6 +58,44 @@ export function Verdict({ caseId }: { caseId: string }) {
       window.removeEventListener('keydown', onKey);
     };
   }, [step, finale]);
+
+  // A last case named wrongly is not closed: who was named, that they did not do it, and the way back in.
+  // Nothing of the solution was sent, so there is nothing more to show.
+  if (!result && state?.reopened) {
+    const named = state.reopened;
+    const guide = c.guide ? walkerOf(caseId) : undefined;
+    const lookAgain = () => {
+      patchCase(caseId, (s) => ({ ...s, reopened: undefined }));
+      replace({ name: 'board', caseId });
+    };
+    return (
+      <main className="desk verdict verdict-open">
+        <nav className="topbar">
+          <button className="btn btn-quiet" onClick={() => up({ name: 'files' })}><Icon name="back" />Case files</button>
+          <Corner />
+        </nav>
+        <div className="folder">
+          <div className="folder-tab typed">{caseNo(caseId)}</div>
+          <div className="folder-body">
+            <header className="verdict-head">
+              <p className="typed">{c.title}</p>
+              <h1 className="verdict-stamp">Not yet</h1>
+              <p className="verdict-line">{named.name} did not do it. The case stays open.</p>
+            </header>
+            {guide && named.said && (
+              <aside className="verdict-conan" aria-label={`${guide.first} says`}>
+                <img src={asset(guide.portrait)} alt="" />
+                <p>{named.said}<span>{guide.first}</span></p>
+              </aside>
+            )}
+            <footer className="verdict-foot">
+              <button className="btn btn-stamp" onClick={lookAgain}><Icon name="folder" />Look again</button>
+            </footer>
+          </div>
+        </div>
+      </main>
+    );
+  }
 
   if (!result) {
     return (

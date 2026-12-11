@@ -164,7 +164,16 @@ export function Gathering({ caseId }: { caseId: string }) {
         try {
           const verdict = await api.accuse(caseId, accused);
           if (!alive.current) return;
-          patchCase(caseId, (s) => ({ ...s, result: verdict, summation: { ...sceneRef.current, outcome: how } }));
+          if (verdict.open) {
+            // A last case named wrongly is not over. Nothing is kept of this gathering but who was named and the
+            // guide's last word on it, if hers was the last line said, so the case is just as it was before the room was called.
+            const last = transcript.current.at(-1);
+            const said = last?.speaker === host ? last.text : undefined;
+            patchCase(caseId, (s) => ({ ...s, reopened: { ...verdict.accused, ...(said ? { said } : {}) } }));
+            replace({ name: 'verdict', caseId });
+            return;
+          }
+          patchCase(caseId, (s) => ({ ...s, result: verdict, reopened: undefined, summation: { ...sceneRef.current, outcome: how } }));
           replace({ name: 'verdict', caseId });
           return;
         } catch (err) {
@@ -173,7 +182,7 @@ export function Gathering({ caseId }: { caseId: string }) {
         }
       }
     },
-    [caseId, patchCase, replace],
+    [caseId, host, patchCase, replace],
   );
 
   /** Sends one event to the director and plays out what comes back. */
@@ -304,6 +313,8 @@ export function Gathering({ caseId }: { caseId: string }) {
       replace({ name: 'verdict', caseId });
       return;
     }
+    // A last case called together again after a wrong name: that name is behind it now.
+    patchCase(caseId, (s) => (s.reopened ? { ...s, reopened: undefined } : s));
     pumping.current = true; // nothing the detective says is answered until the room has settled
     void direct({ type: 'open' }).then(() => {
       pumping.current = false;

@@ -12,7 +12,7 @@ Public text only. Nothing here may state or point at the solution. Exhibits are 
 
 Naples, September 1956. For once the file on the table is Conan Christie's own.
 
-On Sunday 18 September 1949 the landlord and moneylender Vincenzo Capece was found dead at his desk on the third floor of Vico della Calce 9, struck once from behind. That house has one stair. A detective sergeant, home on leave from Glasgow, sat at his mother's window and had it in view all afternoon, and one man climbed to the third floor: the cobbler Gennaro Amitrano, three months behind with his rent. Within the hour the sergeant named him in the courtyard. Amitrano has been in Poggioreale ever since.
+On Sunday 18 September 1949 the landlord and moneylender Vincenzo Capece was found dead at his desk on the third floor of Vico della Calce 9, struck once from behind. That house has one stair. A detective sergeant, home on leave from Glasgow, sat at his mother's window and swore he had it in view all afternoon: one man climbed to the third floor, the cobbler Gennaro Amitrano, three months behind with his rent. Within the hour the sergeant named him in the courtyard. Amitrano has been in Poggioreale ever since.
 
 The sergeant was Conan. He believes he named the wrong man, and he cannot tell you the right one. The examining magistrate has given you one day, on one condition: the sergeant is questioned like the rest. So you have no partner today. His mother, Donna Imma, will show you the room. Five people to question: the cobbler, the portinaia, the heir, the pharmacist who lunched at that table, and Conan Christie. If Amitrano did not do it, someone in that house did, and the sergeant's own statement says nobody could have.
 
@@ -31,7 +31,7 @@ In 1951 the dead man's watch, stopped at 3:20, was shown to have been broken sin
 | 1 | `open/01-courtyard.png`: the courtyard of an old Naples tenement on a hot afternoon, the open staircase at the back climbing three floors, nobody about | Naples, 18 September 1949. | A Sunday in the Sanità. One house, one gate, one open stair, and most of its families away at a wedding. |
 | 2 | `open/02-window.png`: from behind, a man in shirtsleeves at a dining table by a tall window, the staircase across the courtyard in front of him; his face is not seen | A sergeant at his mother's window. | On the first floor a detective sergeant, home on leave, sat at his mother's table with that stair in front of him. |
 | 3 | `open/03-landing.png`: the third-floor landing, a door standing ajar, a dropped newspaper and a telegram envelope on the tiles, a woman's shadow on the wall; the room is not seen | Twenty to five. A cry. | At twenty to five the portinaia climbed to the third floor with a telegram, and found the landlord dead at his desk. |
-| 4 | `open/04-watch.png`: close on a gold pocket watch with broken glass lying on a desk blotter, its hands at twenty past three | Stopped at twenty past three. | His gold watch was smashed, and stopped at twenty past three. At twenty past three, one man had been up that stair. |
+| 4 | `open/04-watch.png`: close on a gold pocket watch with broken glass lying on a desk blotter, its hands at twenty past three | Stopped at twenty past three. | His gold watch was smashed, and stopped at twenty past three. At twenty past three, one man was up that stair. |
 | 5 | `open/05-crowd.png`: the courtyard at dusk seen from above, crowded with neighbours' backs and raised hands, a man in shirtsleeves seen from behind at the foot of the stair | The sergeant said a name. | Within the hour the sergeant named him in the courtyard, and the street clapped. Nobody asked him if he was sure. |
 | 6 | `lineup` | Seven years on: five to question. | Seven years on, a magistrate has given one day. The cobbler. The portinaia. The heir. The pharmacist. And the sergeant himself. |
 | 7 | `lineup` | No partner today. | Your partner sits among them today, detective. Ask him what you would ask anyone. |
@@ -39,7 +39,7 @@ In 1951 the dead man's watch, stopped at 3:20, was shown to have been broken sin
 ## The room: Donna Imma's dining room (the walk; the guide speaks, and calls the player "Detective")
 
 - Name: "Donna Imma's table". Place: "the dining room of the Esposito flat, on the first floor".
-- Greeting (25 words at most): "Come in, Detective. This is the table. The magistrate sent the file and the box. Look at what you like; the afternoon itself, ask my son."
+- Greeting (25 words at most): "Come in, Detective. This is the table. The magistrate sent the file and the box. Look at what you like; the afternoon, ask my son."
 
 Hotspots (a thing on or by the table for each; each line 22 words at most; she says what the thing is and no more):
 
@@ -47,7 +47,7 @@ Hotspots (a thing on or by the table for each; each line 22 words at most; she s
 |---|---|---|
 | 0, the sergeant's statement | The sergeant's statement | My son's statement, Detective, every time on that stair. I signed one line under it. |
 | 1, the watch | The gold watch | Don Vincenzo's watch, stopped at twenty past three. I found the watchmaker myself, in 'fifty-one. |
-| 3, the study as found | The box from the court | What they took from his desk: his powders, still sealed, the weight, an empty packet of cigarettes. And the list of his strongbox. |
+| 3, the study as found | The box from the court | What they took from his study: his powders, still sealed, the weight, an empty packet of cigarettes. And the strongbox list. |
 | 5, Ruotolo | The laundress's statement | Carmela Ruotolo, from the back lane. The magistrate took this in August. Nobody asked her in 'forty-nine. |
 | 8, the telegram | The telegram | It came for him at half past four, from Salerno. Nunzia took it up. That is how he was found. |
 | 9, the Court of Cassation | The court's answer | Rome's answer to my first petition, Detective. I know it by heart. Read it yourself. |
@@ -59,6 +59,9 @@ Extras (the closed list of what else she may speak of in the room; 25 words each
 - **The third floor.** "All of it was his. His balcony is on the street side; you cannot see it from here. Aldo lives there now."
 - **The kitchen door.** "The kitchen is at the back. Its window gives on Vico Storto: you see washing and nothing else."
 - **The table that Sunday.** "Three of us: my son there, Don Ernesto here, and I nearest the kitchen. Lunch at one."
+- **The basket.** "Every day at three, Sundays too, he let a basket down from his balcony for his paper. That is the street side; not from here."
+- **What was on the table that Sunday (glasses, a bottle, the cake).** "Seven years ago, Detective. What was on my table that afternoon, ask my son."
+- **Who made the coffee.** "My son, Detective. In this house the son makes the coffee. The rest of that afternoon is his to tell."
 - **The coffee pot on the sideboard.** "A Neapolitan pot. You fill it, boil it, turn it over and wait. It will not be hurried."
 - **The other papers in the file.** "The surgeon, the wine shop, the tobacconist's boy, Nunzia. They are all in the file, Detective."
 - **That afternoon, or what she saw.** "I signed what my son signed. Ask him. It is his to say."

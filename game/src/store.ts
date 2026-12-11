@@ -4,7 +4,7 @@ import './fresh'; // developer mode's "Clear memory": forgets the saved game, be
 import './legacy'; // carries progress saved under the game's old name over, before anything reads it
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { AccuseResponse, Conflict, GatherState, Statement } from './shared';
+import type { ClosedVerdict, Conflict, GatherState, Statement } from './shared';
 
 /** The three kinds of conversation held in a room. */
 export type RoomMode = 'interrogation' | 'partner' | 'confession';
@@ -41,7 +41,13 @@ export interface CaseState {
   pins: Pin[];
   /** The statements board in the notes: what each suspect has claimed and what clashes. */
   board?: { /** which lines it was written up from */ basis: string; statements: Statement[]; conflicts: Conflict[] };
-  result?: AccuseResponse;
+  /** The verdict, once the case is closed. A wrong name in a last case does not close it, and is never kept here. */
+  result?: ClosedVerdict;
+  /**
+   * A last case named wrongly: who was named, and the guide's last words at the gathering. The case is open again
+   * just as it was before the gathering; this is only what its Verdict screen shows until the detective looks again.
+   */
+  reopened?: { id: string; name: string; said?: string };
   /** How the gathering went: what the detective established in front of everyone before the case closed. */
   summation?: GatherState & { outcome: 'broken' | 'unproven' | 'wrong' };
 }

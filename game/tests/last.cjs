@@ -2,7 +2,8 @@
 //   npm run build && node tests/last.cjs
 // It opens from the grey file only once Conan has handed it over; nobody can be asked for help in it; its guide
 // walks the scene and keeps the floor at the gathering; naming someone is asked in the case's own words, and can be
-// done with the buttons alone; and a right verdict goes comic, then the rest of it, then the sheet. Case 1, beside
+// done with the buttons alone; a wrong name keeps the case open and gives nothing away, and "Look again" goes back
+// to it with everything kept; and a right verdict goes comic, then the rest of it, then the sheet. Case 1, beside
 // it, still has Conan to ask.
 const { chromium } = require('playwright');
 const { spawn } = require('node:child_process');
@@ -89,6 +90,10 @@ const killer = last.suspects.find((s) => s.id === 's_003');
     assert.match(hash(page), new RegExp(`#/case/${ID}/room/${killer.id}`), 'a line naming Conan is not a command: the room stays');
     assert.equal(await page.getByText(/that's all" to finish/).count(), 0, 'no hint to speak to Conan');
     assert.equal(await page.getByRole('button', { name: /^Ask Conan/ }).count(), 0, 'no Ask Conan in the room');
+    // A line kept in the notes, to see that it survives a wrong name.
+    await page.getByRole('button', { name: 'Transcript' }).click();
+    await page.getByRole('button', { name: 'Pin to notes' }).first().click();
+    await page.getByRole('button', { name: 'Close' }).click();
     await page.goto(`http://localhost:${PORT}/?mock#/case/${ID}/partner`);
     await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
     assert.equal(hash(page), `#/case/${ID}`, 'the partner\'s room sends the detective back to the board');
@@ -114,8 +119,45 @@ const killer = last.suspects.find((s) => s.id === 's_003');
     await page.waitForFunction(() => !window.__mockReaders && window.__mockLines?.length >= 2);
     const named = await page.evaluate(() => window.__mockLines.map((l) => l.who));
     assert.deepEqual(named, last.confirm.when[conan.id].map((l) => l.speaker), 'each line is said by its own speaker, in order');
-    await page.getByRole('button', { name: 'Not yet' }).first().click();
-    await page.getByText(/You are accusing Conan Christie/).waitFor({ state: 'detached' });
+    const notes = await page.evaluate((id) => JSON.parse(localStorage.getItem('five-liars')).state.cases[id], ID);
+    assert.ok(notes.pins.length >= 1, 'a line is pinned before the gathering');
+    await page.getByRole('button', { name: /Yes, I accuse/ }).click();
+
+    step('A wrong name: "Not yet", nothing of the solution, and the case stays open');
+    await page.getByRole('heading', { name: 'Not yet' }).waitFor({ timeout: 10000 });
+    await page.getByText('Conan Christie did not do it. The case stays open.').waitFor();
+    await page.locator('.verdict-conan', { hasText: `That is not how it went, ${last.guide.address}.` }).waitFor(); // her last word at the gathering
+    assert.equal(await page.locator('.comic').count(), 0, 'no comic');
+    const shown = await page.locator('body').innerText();
+    assert.ok(!shown.includes(killer.name), 'the killer is named nowhere on the page');
+    for (const gone of ['Hear the confession', 'What happened', 'Secrets:', 'stars']) assert.ok(!shown.includes(gone), `no "${gone}"`);
+    assert.equal(await page.getByRole('button').filter({ hasText: /Look again/ }).count(), 1, 'one way on: look again');
+    let saved = await page.evaluate((id) => JSON.parse(localStorage.getItem('five-liars')).state.cases[id], ID);
+    assert.equal(saved.result, undefined, 'no verdict is kept');
+    let arcNow = await page.evaluate(() => JSON.parse(localStorage.getItem('five-liars.arc')).state);
+    assert.ok(!arcNow.closed.includes(ID) && arcNow.wrongAt === null, `a wrong name in the last case is neither closed nor the first wrong name: ${JSON.stringify(arcNow)}`);
+    // Leaving another way leaves it open too: the grey file is not stamped as a verdict, and opens on the case file.
+    await page.getByRole('button', { name: 'Case files' }).click();
+    await page.getByRole('heading', { name: 'Case files' }).waitFor();
+    assert.ok(!/Wrong suspect|Closed/.test(await page.locator('.dossier-grey').innerText()), 'the grey file carries no verdict');
+    await page.locator('.dossier-grey').click();
+    await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
+    // And "Look again" goes back to the case file with everything kept.
+    await page.goto(`http://localhost:${PORT}/?mock#/case/${ID}/verdict`);
+    await page.getByRole('heading', { name: 'Not yet' }).waitFor();
+    await page.getByRole('button', { name: 'Look again' }).click();
+    await page.getByRole('heading', { name: 'Persons of interest' }).waitFor();
+    assert.equal(hash(page), `#/case/${ID}`, 'look again opens the case file');
+    saved = await page.evaluate((id) => JSON.parse(localStorage.getItem('five-liars')).state.cases[id], ID);
+    assert.deepEqual([saved.pins, saved.log, saved.revealed, saved.found], [notes.pins, notes.log, notes.revealed, notes.found], 'notes, conversations, secrets and exhibits are kept');
+    assert.equal(saved.reopened, undefined, 'the wrong name is behind it');
+    assert.ok(await page.locator('.pad-note').count() >= 1, 'the pinned line is in the notes');
+
+    step('A new gathering, and the right name');
+    await page.getByRole('button', { name: 'Gather the suspects' }).click();
+    await page.getByRole('button', { name: 'Bring them in' }).click();
+    await page.getByRole('list', { name: 'The suspects' }).waitFor();
+    await page.waitForFunction(() => !window.__mockReaders);
     // The case is made (typed, as mock mode stands in for the microphone), and the killer named with the buttons.
     await say(page, 'Here is how it was done: the weight from his scales, while the coffee was made.');
     await page.locator('.docket .is-made', { hasText: 'How it was done' }).waitFor();
@@ -136,6 +178,9 @@ const killer = last.suspects.find((s) => s.id === 's_003');
     await page.getByRole('button', { name: 'Skip' }).click();
     await page.getByRole('heading', { name: 'Case closed' }).waitFor();
     assert.equal(await page.getByText(/Case no\./).count(), 0, 'the verdict has no case number');
+    await page.getByRole('button', { name: "Conan's desk" }).waitFor(); // the case closed, his desk is not as it was
+    arcNow = await page.evaluate(() => JSON.parse(localStorage.getItem('five-liars.arc')).state);
+    assert.ok(arcNow.closed.includes(ID), 'the right name closes the last case');
     // Seen once, it is not shown again by itself, but it can be played again.
     await page.reload();
     await page.getByRole('heading', { name: 'Case closed' }).waitFor();
@@ -146,27 +191,6 @@ const killer = last.suspects.find((s) => s.id === 's_003');
     // The grey file now carries its stamp, and the case is not counted among the twenty-three.
     await page.goto(`http://localhost:${PORT}/?mock#/files`);
     await page.locator('.dossier-grey .stamp').waitFor();
-    await page.close();
-
-    step('A wrong name gets no epilogue');
-    page = await open('&arc=1', '#/files');
-    await page.getByRole('heading', { name: 'Case files' }).waitFor();
-    await force(page, 4);
-    await page.reload();
-    await page.locator('.dossier-grey').click();
-    await page.getByRole('button', { name: 'Open the file' }).click();
-    await page.waitForURL(new RegExp(`#/case/${ID}/open`));
-    await page.goto(`http://localhost:${PORT}/?mock#/case/${ID}/gathering`);
-    await page.getByRole('list', { name: 'The suspects' }).waitFor();
-    await page.waitForFunction(() => !window.__mockReaders);
-    await page.getByRole('button', { name: /Conan Christie/ }).first().click();
-    await page.getByRole('button', { name: 'Accuse Conan Christie' }).click();
-    await page.getByRole('button', { name: /Yes, I accuse/ }).click();
-    await page.getByRole('heading', { name: 'Wrong suspect' }).waitFor({ timeout: 10000 });
-    await page.locator('.comic').waitFor();
-    await page.getByRole('button', { name: 'Skip' }).click();
-    await page.getByText('Collapsed', { exact: true }).waitFor();
-    assert.equal(await page.getByRole('button', { name: 'The rest of it' }).count(), 0, 'no epilogue after a wrong name');
     await page.close();
 
     step('Case 1 still has Conan to ask');

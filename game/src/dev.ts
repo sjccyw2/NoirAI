@@ -29,7 +29,7 @@
 // of its keys is used, so the game is seen as a player sees it. It is plain DOM
 // outside the game's own page, so it is in reach whatever the game is doing,
 // Conan's tour included.
-import { ApiError, MOCK, api } from './api';
+import { ApiError, MOCK, api, closingVerdict } from './api';
 import { ARCS, stageNow, useArc } from './arc';
 import { CASES, caseById } from './cases';
 import { WIPE } from './fresh';
@@ -238,9 +238,9 @@ const panel = (() => {
     ending.disabled = true;
     note.textContent = 'Asking the server for the verdict…';
     try {
-      // The game does not know who did it. The verdict on anyone names the killer; the verdict on the killer is the one wanted.
-      let verdict = await api.accuse(caseId, suspects[0]);
-      if (!verdict.correct) verdict = await api.accuse(caseId, verdict.killer.id);
+      // The game does not know who did it. A verdict that closes the case names the killer; the verdict on the killer is the one wanted.
+      let verdict = await closingVerdict(caseId, suspects);
+      if (!verdict.correct) verdict = await closingVerdict(caseId, [verdict.killer.id]);
       const killer = verdict.killer.id;
       // As if the gathering had gone as well as it can: everyone else cleared, the method and motive shown, the killer broken.
       store().patchCase(caseId, (c) => ({

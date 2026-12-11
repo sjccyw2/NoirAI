@@ -1171,18 +1171,45 @@ describe('last cases', () => {
     }
   });
 
-  it('hand over the epilogue only to a correct accusation', async () => {
+  it('keep the case open on a wrong name, and send nothing of the solution with it', async () => {
     for (const c of LAST_CASES) {
-      if (!c.epilogue) continue;
-      const innocent = c.suspects.find((s) => !s.isKiller)!;
-      const wrong = (await (await post('/api/accuse', { caseId: c.id, suspectId: innocent.id }, headers)).json()) as any;
-      expect(wrong.correct).toBe(false);
-      expect(wrong.epilogue).toBeUndefined();
-      expect(JSON.stringify(wrong)).not.toContain(escaped(c.epilogue.panels[0].say));
+      for (const innocent of c.suspects.filter((s) => !s.isKiller)) {
+        const res = await post('/api/accuse', { caseId: c.id, suspectId: innocent.id }, headers);
+        expect(res.status).toBe(200);
+        const wrong = (await res.json()) as any;
+        // Who was named, and nothing else: not even the innocent's own reveal, which can give a link of the chain away.
+        expect(wrong, `${c.id}/${innocent.id}`).toEqual({ correct: false, open: true, accused: { id: innocent.id, name: innocent.name } });
+        const text = JSON.stringify(wrong);
+        for (const hidden of solution(c)) expect(text).not.toContain(escaped(hidden));
+        expect(text).not.toContain(c.suspects.find((s) => s.isKiller)!.name);
+      }
+    }
+  });
+
+  it('close the case on the right name, with the ending and then the epilogue', async () => {
+    for (const c of LAST_CASES) {
       const right = (await (await post('/api/accuse', { caseId: c.id, suspectId: c.killerId }, headers)).json()) as any;
       expect(right.correct).toBe(true);
-      expect(right.epilogue.panels).toHaveLength(c.epilogue.panels.length);
-      expect(right.epilogue.voice).toBe(c.epilogue.voice ?? 'narrator');
+      expect(right.open).toBeUndefined();
+      expect(right.killer.id).toBe(c.killerId);
+      expect(right.suspects).toHaveLength(5);
+      if (c.finale) expect(right.finale.panels).toHaveLength(c.finale.panels.length);
+      if (c.epilogue) {
+        expect(right.epilogue.panels).toHaveLength(c.epilogue.panels.length);
+        expect(right.epilogue.voice).toBe(c.epilogue.voice ?? 'narrator');
+      }
     }
+  });
+
+  it('leave a numbered case as it was: a wrong name closes it and tells all', async () => {
+    const innocent = CASE1.suspects.find((s) => !s.isKiller)!;
+    const wrong = (await (await post('/api/accuse', { caseId: CASE1.id, suspectId: innocent.id }, headers)).json()) as any;
+    expect(wrong.correct).toBe(false);
+    expect(wrong.open).toBeUndefined();
+    expect(wrong.killer).toEqual({ id: KILLER.id, name: KILLER.name, reveal: KILLER.postGameReveal });
+    expect(wrong.accused).toEqual({ id: innocent.id, name: innocent.name, reveal: innocent.postGameReveal });
+    expect(wrong.suspects).toHaveLength(5);
+    expect(wrong.finale.panels).toHaveLength(CASE1.finale!.panels.length);
+    expect(wrong.epilogue).toBeUndefined();
   });
 });

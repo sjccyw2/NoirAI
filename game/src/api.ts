@@ -5,7 +5,7 @@
 import { answered, asking, standing } from '../../worker/src/gather';
 import { caseById, scenesOf } from './cases';
 import { LEGACY_KEY_HEADER } from './legacy';
-import type { AccuseResponse, CommandRequest, CommandResponse, DeskRequest, DeskResponse, GatherRequest, GatherResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
+import type { AccuseResponse, ClosedVerdict, CommandRequest, CommandResponse, DeskRequest, DeskResponse, GatherRequest, GatherResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
 
 /** The deployed Worker. Not a secret: it only answers with the access code. */
 const DEPLOYED_API_BASE = 'https://noirai.oakaystudio.workers.dev';
@@ -238,6 +238,11 @@ export const api = {
     if (MOCK) {
       const blank = (id: string) => ({ id, name: id, secret: 'Placeholder secret.', reveal: 'Placeholder explanation (mock mode).' });
       const c = caseById(caseId);
+      // A last case named wrongly stays open, and nothing of the solution comes back, as the Worker does it.
+      if (c?.lastOf && suspectId !== 's_003') {
+        const accused = c.suspects.find((s) => s.id === suspectId);
+        return Promise.resolve({ correct: false, open: true, accused: { id: suspectId, name: accused?.name ?? suspectId } });
+      }
       return Promise.resolve({
         correct: suspectId === 's_003',
         killer: blank('s_003'),
@@ -258,3 +263,15 @@ export const api = {
     return call<AccuseResponse>('/api/accuse', { caseId, suspectId });
   },
 };
+
+/**
+ * A verdict that closes the case, for the dev tools and the recording script, which need the ending's words.
+ * In a numbered case a verdict on anyone does. In a last case only the right name does, so each is tried in turn.
+ */
+export async function closingVerdict(caseId: string, suspectIds: string[]): Promise<ClosedVerdict> {
+  for (const id of suspectIds) {
+    const verdict = await api.accuse(caseId, id);
+    if (!verdict.open) return verdict;
+  }
+  throw new ApiError(0, 'No name closes this case.');
+}

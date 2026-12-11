@@ -133,7 +133,7 @@ const json = JSON.stringify(publicCases, null, 1) + lastJson;
 // Guard: nothing from the solution may leak into the public bundle.
 for (const c of [...CASES, ...LAST_CASES]) {
   for (const s of c.suspects) {
-    for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive, s.belief ?? '']) {
+    for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive, s.belief ?? '', s.counts ?? '']) {
       if (hidden.length > 12 && json.includes(JSON.stringify(hidden).slice(1, -1))) {
         throw new Error(`Solution text leaked into public data: ${c.id}/${s.id}`);
       }

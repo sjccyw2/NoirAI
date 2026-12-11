@@ -1,5 +1,7 @@
 export type {
   AccuseResponse,
+  ClosedVerdict,
+  OpenVerdict,
   ComicPanel,
   Hotspot,
   NarrationScript,

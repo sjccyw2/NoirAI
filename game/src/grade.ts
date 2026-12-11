@@ -3,7 +3,7 @@
 // Naming the killer closes the case and is the first star. The rest are for what the detective showed in front of
 // the room at the gathering: how it was done, why, and the secrets the others were keeping (a star for half of
 // them, another for all). A wrong accusation earns none. The verdict sheet lists each star with what was missed.
-import type { AccuseResponse, PublicCase } from './shared';
+import type { ClosedVerdict, PublicCase } from './shared';
 import type { CaseState } from './store';
 
 export interface Point {
@@ -25,7 +25,7 @@ export interface Grade {
 const NAMES = ['Collapsed', 'On instinct', 'Thin', 'Solid', 'Sound', 'Airtight'];
 
 /** The marks for a case that has been through the gathering. Null for one closed before there was a gathering to mark. */
-export function gradeOf(c: PublicCase, result: AccuseResponse, sum: CaseState['summation']): Grade | null {
+export function gradeOf(c: PublicCase, result: ClosedVerdict, sum: CaseState['summation']): Grade | null {
   if (!sum) return null;
   const others = c.suspects.filter((s) => s.id !== result.killer.id);
   const kept = others.filter((s) => !sum.cleared.includes(s.id));
