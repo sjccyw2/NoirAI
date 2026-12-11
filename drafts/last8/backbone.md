@@ -46,8 +46,9 @@ People in italics are not suspects.
 | 6:41 | Lo Russo strikes him once on the left side of the head with the club hammer. Malinconico falls by the table. | Lo Russo |
 | 6:41 to 6:46 | Lo Russo puts the hammer, the chisel, the resin and the old glass in his bag (three slivers stay under the window), takes the ring from the dead man's jacket, leaves the coat where it hangs, and locks the door behind him: two turns, as he locks everything. He carries the bag up to the third floor. | Lo Russo |
 | 6:50 | Rino comes in at the gate with fob 09, two guests and their cases, and holds the gate for Assunta, back from Via Vergini. She goes straight up the stair. The guests' flat is on the ground floor. | Rino, Assunta |
-| 6:50 to 6:54 | Assunta tries Imma's door: locked, and with two turns. So the men have gone. She opens it with the spare. The coat is still on the hook. The administrator is on the kitchen floor. She calls out and looks in all three rooms: nobody. The cup is full. She locks the door as she found it and goes down. | Assunta |
-| 6:52 | Lo Russo, come down the stair past that door a minute before, opens the office with fob 01 and takes the binder "Works 2022". | Lo Russo |
+| 6:50 to 6:54 | Assunta tries Imma's door: locked, and with two turns. So the men have gone. She opens it with the spare and pushes it to behind her. The coat is still on the hook. The administrator is on the kitchen floor. She calls out once, at 6:50, and then goes without a sound through the two back rooms: nobody. The cup is full. She locks the door as she found it and goes down. | Assunta |
+| 6:51 | Lo Russo comes down from the third floor past that door, which is shut, and hears nothing. Rino is inside the guests' flat with the first case until 6:54. | Lo Russo |
+| 6:52 | Lo Russo opens the office with fob 01 and takes the binder "Works 2022". | Lo Russo |
 | 6:55 | Rino, crossing the courtyard for the second case, sees Assunta at her door, "white as a sheet, crossing herself", and the surveyor coming out of the office in his blue work jacket with a box file under his arm. | Rino. Assunta sees Rino, and the surveyor's back going into the stair with the file. |
 | 7:00 | Lo Russo is in his flat. The binder, the bag and the ring are there. | Lo Russo |
 | 7:25 | Conan Christie is standing in his mother's hall, facing the hook. He has nothing: no papers, no telephone, no money, no key. He takes the coat from the hook and puts it on, as he has in every house in every century, before he has looked at anything. Then he looks into the kitchen. A dead man; the blood dry at its edges. The door: the bolt fully out, and no key on the inside. A tell-tale over the window: the resin gives under his thumb. The cup by the empty chair: full, and cold. He puts the pot on. | Conan |
@@ -69,11 +70,12 @@ A man who vanished ten years ago came back to rob his mother while the whole qua
 Order of the cold open: s_001 Assunta, s_002 Rino, s_003 Lucia, s_004 Lo Russo, s_005 Conan. **Killer: s_004.**
 
 ### s_001 Assunta Cuomo, 66. The Doorkeeper's Daughter. In her basso.
+- **To look at.** Small, in a flowered housecoat, the house keys on a string round her neck. The baker does not know her name; the player knows her when they see her.
 - **Tie and motive.** Her mother kept the gate for forty years; she cleans the holiday flats and lives in the basso without a contract. The administrator had given her until 30 September.
 - **Public story.** She was in her basso until the shouting. She goes into Donna Imma's only when asked.
 - **The lie and its reasons.** She was in the flat twice that morning. The first reason is the cup: for nine years, since she was widowed, the monk's coffee has been her breakfast, as it was her mother's before her; the spare key is a trust, and Donna Imma must never find the cup full. The second is what she found: she was alone with the body of the man who was putting her out, with a key to the room and no contract, and she knows how that looks. She saw the geometra's back and told herself the police would find him without her. Since 8:40, when the stranger turned out to be Donna Imma's son, she has meant to tell Donna Imma tonight: "not the police; her".
 - **Secret.** The 6:30 visit and the 6:50 visit.
-- **Breaks when** the detective puts to her either: (a) the baker's till, 6:37, against "in my basso until the shouting", together with the cup that was full this morning for the first time and the spare key in her pocket; or (b) Rino's account: he held the gate for her at ten to seven, she went up the stair, and five minutes later she was at her door, white as a sheet.
+- **Breaks when** the detective puts to her either: (a) that she is the baker's old woman with the keys round her neck, at his counter at 6:37 when she says she was in her basso, together with the cup that was full this morning for the first time and the spare key she holds; or (b) Rino's account: he held the gate for her at ten to seven, she went up the stair, and five minutes later she was at her door, white as a sheet.
 - **Gives, with relief** ("I have been waiting all day for someone to ask me."). 6:30: the door open, the wet coat dripping on the hook, two men's voices, the administrator's one of them; on the table a club hammer, a chisel and strips of glass; a man's back in a blue work jacket at the window. Then the bakery. 6:50: the door locked with two turns, "and Donna Imma gives it one"; the coat still on the hook; the administrator dead; nobody else in the three rooms, "and I looked behind every door, fool that I am"; the cup full. She locked it as she found it. Then, at her own door, Rino with suitcases, and the geometra's back going into the stair with a box file.
 - She did not see the second man's face and will not say it was the geometra: "A back is a back."
 
@@ -105,16 +107,16 @@ Order of the cold open: s_001 Assunta, s_002 Rino, s_003 Lucia, s_004 Lo Russo, 
   3. Until the detective shows the ring was in the administrator's own hand that morning: the coat came in wet, the rain stopped at 6:20, and the only entry at the gate before then is fob 01 at 6:12. So he took the ring from the man that morning, alive or dead. He takes the lesser: "Very well. I was with him. We were reading the cracks in the old woman's kitchen. He gave me the ring to fetch the file. He was alive when I left him, at twenty to seven. I pulled the door to behind me. I did not lock it; why would I? He was alive."
   4. He never confesses. "He was alive when I pulled that door to. The man in his coat was found standing over him."
 - **What he never does.** He never says he locked the door: he cannot have locked a living man in a flat with no key. He never says he saw the stranger inside the flat. He never says where the hammer is.
-- **What pins him.** By ten to seven that door was locked with two turns, from the landing, on a dead man and an empty flat. Three keys lock it. Imma's was in her bag in the cathedral. The spare was in Assunta's pocket at a bakery counter in Via Vergini until a quarter to seven, and came back through the gate behind Rino at ten to seven. The third is on the ring, which by his own account he carried out of that flat at twenty to seven and which he used at 6:52. The band marks the blow at 6:41. And he gave the police a man at the door in a coat that was hanging in the hall.
+- **What pins him.** By ten to seven that door was locked with two turns, from the landing, on a dead man and an empty flat. Three keys lock it. Imma's was in her bag in the cathedral. The spare was in Assunta's pocket at a bakery counter in Via Vergini until a quarter to seven, and came back through the gate behind Rino at ten to seven. The third is on the ring, which by his own account he carried out of that flat at twenty to seven and which he used at 6:52. The band marks the blow at 6:41. The hammer that was on the table at half past six went out of that flat with somebody, and the man found in it had been locked in since before ten to seven. And he gave the police a man at the door in a coat that was hanging in the hall.
 - A careful, dry, tired man who thinks of himself as the only professional in the building. He double-locks everything.
 
 ### s_005 Conan Christie, 42. The Man in the Coat. In a room at the commissariato; brought to his mother's kitchen for the gathering.
 - **Tie and motive, as the inspector has it.** Gone since 2016; no papers, no money; knew his mother would be out; found locked in with the body, in its coat, with its wallet.
-- **Public story.** His name, and that he did not kill the man. What he saw, he gives freely and exactly, as a detective does: the blood dry at its edges; the bolt fully out and no key on the inside; the resin on the middle tell-tale soft under his thumb ("I should not have touched it. I wanted to know."); the cup by the empty chair full and cold, "and in all my life it was never full in the morning"; the coat damp at the shoulders, "and I put it on before I had looked at anything. Ten years of habit, boss: I wear what is on the hook."; and that he put the pot on.
+- **Public story.** His name, and that he did not kill the man. What he saw, he gives freely and exactly, as a detective does: the blood dry at its edges; the bolt fully out and no key on the inside; the resin on the middle tell-tale soft under his thumb ("I should not have touched it. I wanted to know."); the cup by the empty chair full and cold, "and it was full one morning before, in all my life. Only one."; the coat damp at the shoulders, "and I put it on before I had looked at anything. I wear what is on the hook, boss. You know that."; and that he put the pot on.
 - **What he will not give.** When he came, how he came, where he has been, why he has nothing: "I may not say, boss. And I mean that exactly." He may not say a name, and does not know one. He offers no theory and no advice: "Do not try to prove where I was, boss. You cannot."
 - **Secret.** He was not in the house when the man died. He came to be standing in the hall when the man had been dead three quarters of an hour. He can tell nobody how.
 - **Breaks when** the detective puts it to him as their own finding: that he came after the man was dead (Assunta's three empty rooms at ten to seven; the door locked from the landing; no key on him). The arc's rule: he may not tell; he may confirm.
-- **Gives, in that same answer.** "I did not tell you that, boss. You told me. Yes." And one thing more, which is a thing he saw and not a thing he may not say: "The first time I looked at my mother's kitchen clock, it said twenty-five past seven."
+- **Gives, in that same answer.** "I did not tell you that, boss. You told me. Yes." And one thing more, which is a thing he saw and not a thing he may not say: "The first time I looked at my mother's kitchen clock, it said twenty-five past seven." Before the break he keeps the clock back, because a time on its own would be telling when he came; once the detective has said it for him, the clock only confirms.
 - Nothing in the chain depends on him. He is himself: warm, quick, "boss". In his mother's kitchen he keeps looking at her.
 
 ### The guide: Immacolata (Imma) Esposito, 71. Not a suspect.
@@ -128,32 +130,30 @@ Order of the cold open: s_001 Assunta, s_002 Rino, s_003 Lucia, s_004 Lo Russo, 
 
 Everything a witness said is given as their statement.
 
-1. **The man in the kitchen** (Inspector Greco's note). Found at 7:44 behind a locked door: bearded, about forty, in the dead man's raincoat, a coffee cup in his hand. On him: nothing of his own. In the coat: Malinconico's wallet, 310 euro, and his telephone. He gives the name Conan Christie: reported missing from this address on 19 September 2016. He will not say where he has been. How he entered has not been established.
+1. **The man in the kitchen** (Inspector Greco's note). Found at 7:44 behind a locked door: bearded, about forty, in the dead man's raincoat, a coffee cup in his hand. On him: nothing of his own. In the coat: Malinconico's wallet, 310 euro, and his telephone. He gives the name Conan Christie: reported missing from this address on 19 September 2016. He will not say where he has been. How he entered has not been established, nor who locked the door on him. Lo Russo puts him at that door, in that coat, at half past six, ten minutes before the blow: I cannot yet say why he had it on. The house: overnight it held Esposito, Cuomo, Serra and Lo Russo; the four holiday flats were empty from Thursday (the booking site's calendar). Rain over the centre from 4:50 to 6:20; dry since.
 2. **The dead man.** Ettore Malinconico, 58, administrator of the building. One blow to the left side of the head from something heavy with a square face; nothing of the kind was found in the flat. His fitness band records a hard jolt at 6:41, a weak pulse after it, and none from 6:47. His telephone: nothing to or from Lo Russo since March.
 3. **The fob log,** gate, entryphone and office, printed that morning:
    Fri 23:10 OFFICE fob 07 (second floor; reported lost 2024)
    Sat 06:12 GATE fob 01 (administrator)
    Sat 06:50 GATE fob 09 (Amato, holiday lets)
    Sat 06:52 OFFICE fob 01 (administrator)
-   No other entry, and no gate opened from a flat, between Friday 22:00 and the arrival of the police. Leaving is not recorded.
+   No other entry, and no gate opened from a flat, between Friday 22:00 and the arrival of the police. Leaving is not recorded. In the office, on the shelf of binders by year, the space for "Works 2022" is empty.
 4. **The door.** An old box lock: a key from either side, no latch. Amato, who turned the key at 7:44, and Cuomo both say two turns. Three keys lock it: Signora Esposito's, in her bag in the front pews of the cathedral from six until she was fetched at half past eight; the spare, kept by Cuomo; and the copy on the administrator's ring (fob 01, the office key, a copy of each flat's key). The ring has not been found. No key was found in the flat, on the man, in the courtyard or in the lane under the grilles.
 5. **The kitchen.** Across the crack over the window, three glass tell-tales, dated beside them on the plaster 14.03.2022, 9.11.2022 and 2.06.2023. The glass is whole. The resin on all three is fresh; on the middle one, a thumbprint: the man in the coat's. On the floor under the window, three slivers of old glass. On the stove, a coffee pot, warm at 7:55. By the chair at the end of the table, a cup of coffee, full and cold.
 6. **Statement of Lo Russo, third floor, 8:10.** At about half past six he got up for water and looked down the stairwell. A bearded man was at the Esposito door. He took him for one of Amato's guests and went back to bed. Shown the man held: "That is him. In that coat."
 7. **Statement of Cuomo, ground floor.** In her basso until the shouting. She keeps the spare key and brought it up at 7:44.
-8. **Statement of Amato.** Reached the house at twenty to eight, heard the man call from the window and telephoned at 7:42. He lives at Capodimonte. His four flats in the house were empty from Thursday; his booking calendar agrees. Overnight the house held Esposito, Cuomo, Serra and Lo Russo.
-9. **The baker, Via Vergini.** "Lucia Serra was at my ovens from half past five, in sight of the shop, without a break. And about twenty to seven the Cuomo woman from number 9 was at my counter for a coffee. Nine years, and I never saw her pay for one." His till: one coffee, 06:37. She left at about a quarter to seven.
-10. **The condominium office.** A shelf of binders by year. The space for "Works 2022" is empty.
-11. **The weather office.** Rain over the centre from 4:50 to 6:20. Dry since.
+8. **Statement of Amato.** Reached the house at twenty to eight, heard the man call from the window and telephoned at 7:42. He lives at Capodimonte.
+9. **The baker, Via Vergini** (asked about Serra, because of Thursday's quarrel). "Lucia was at my ovens from half past five, in sight of the shop, without a break. Who else was in? The usual. And a small old woman in a flowered housecoat, keys on a string round her neck, who has passed my door every day for nine years and never paid for a coffee. Today she paid, and stood at my counter till a quarter to seven." His till: one coffee, 06:37.
 
 ## Solution chain
 
 1. The band marks the blow at 6:41 (2). At 6:52 the dead man's fob opens the office (3). Somebody had his ring after he was dead, and the ring holds a key to that door (4).
-2. Of the four who slept in the house, one was in the cathedral (4) and two were in Via Vergini (9). The host was not in it (8) and came in at 6:50 (3), which is not what he told the police.
+2. Of the four who slept in the house (1), one was in the cathedral (4) and one at the ovens (9). The host was not in it (1) and came in at 6:50 (3), which is not what he told the police. And the baker's old woman with the keys round her neck (9) is the doorkeeper's daughter, who says she never left her basso (7).
 3. Fob 09 breaks Rino. He gives Assunta, in at the gate behind him and up the stair, then white at her door; and the geometra coming out of the office with a box file.
 4. The baker's till (9) and the full cup (5), or Rino's word, open Assunta. At 6:30: two men, the administrator one of them, a hammer and glass on the table, the coat dripping on the hook. At 6:50: two turns where Imma gives one; a dead man; three empty rooms; the coat still on the hook.
 5. So the stranger came after, and the door was locked from the landing before he came. Put to him, he confirms it. How he came the file cannot say (1), and need not.
 6. The glass (5, and Imma) says what the two men were doing. Fob 07 (3) opens Lucia, who gives the binder: every certificate signed by the geometra, and a memorandum that hands him over. That opens his secret, and the motive.
-7. Lo Russo's man at the door wore a coat that was on the hook (6, Assunta): he falls back. The office at 6:52 (3, Rino): he falls back. The wet coat, the rain and the 6:12 entry (11, 3): the ring was the administrator's that morning, so he was with him. He stops at "alive when I pulled that door to", with the ring in his own hand.
+7. Lo Russo's man at the door wore a coat that was on the hook (6, Assunta): he falls back. The office at 6:52 (3, Rino): he falls back. The wet coat, the rain and the 6:12 entry (1, 3): the ring was the administrator's that morning, so he was with him. He stops at "alive when I pulled that door to", with the ring in his own hand.
 8. Three keys lock that door (4). By 6:50 it was locked on a dead man. One key was in the cathedral, one was in Via Vergini until a quarter to seven, and the third was his.
 
 **How, in a sentence:** the surveyor struck the administrator down with his own club hammer in the old woman's kitchen, locked the door behind him with the dead man's keys and went downstairs for the file that named him.
@@ -161,12 +161,12 @@ Everything a witness said is given as their statement.
 
 ## Elimination
 
-- **Conan.** Not in the flat at 6:50, when it was already locked from the landing and held only the dead man (Assunta). Found inside with no key, and none anywhere he could have thrown one (4). The hammer left the flat (2) and he did not. The fob at 6:52 was in another man's hand (Rino). How he came in afterwards has not been established (1).
+- **Conan.** Not in the flat at 6:50, when it was already locked from the landing and held only the dead man (Assunta). Found inside with no key, and none anywhere he could have thrown one (4). The hammer was on the table at 6:30 (Assunta) and nothing of the kind was in the flat afterwards (2): it was carried out, and a man locked in from ten to seven carried nothing out. The fob at 6:52 was in another man's hand (Rino). How he came in afterwards has not been established (1).
 - **Assunta.** At the bakery counter from 6:37 to a quarter to seven (9), five minutes' walk away; the blow fell at 6:41 (2). Back through the gate behind Rino at 6:50.
-- **Rino.** Not in the house overnight (8). At the station car park barrier at 6:36 and at the gate with two guests at 6:50 (3).
+- **Rino.** Not in the house overnight (1). At the station car park barrier at 6:36 and at the gate with two guests at 6:50 (3).
 - **Lucia.** At the ovens from 5:30, in the baker's sight (9).
 - **Imma** (not a suspect, but she holds a key). In the cathedral from six, her key in her bag (4).
-- **A stranger.** No other fob at the gate, and no gate opened from a flat (3). The holiday flats were empty (8).
+- **A stranger.** No other fob at the gate, and no gate opened from a flat (3). The holiday flats were empty (1).
 
 ## The gathering
 
@@ -185,10 +185,10 @@ Three parts; the last two only for a right answer. The words are fixed in `endin
 1. Evening, the kitchen. The inspector has gone, "with the surveyor". Four cups: three on the table, and one by the empty chair.
 2. The card, on this table, where it lay in 2016: one picture for the five lines, each as a thing.
 3. The coffee he drank that morning in 2016 was the cup his mother had left for the little monk. "Read things before you drink them." His mother: "I told you so, ten years late."
-4. The sixth line was not a trap. For ten years she asked the cup for one thing: bring him home. The little monk keeps his word exactly. He brought him home the only way the card allowed: as a case, where somebody would have to look at him.
-5. He was afraid of the first answer. The boss did not take it.
-6. The cup: the doorkeeper's daughter, and her mother before her. His mother: "He has many ways of drinking a coffee."
-7. Morning. On the table a coffee, an ordinary coin of this year, and the card: one line struck through. This time he reads every line, with the glass, before he drinks.
+4. The sixth line was not a trap. For ten years she asked the cup for one thing: bring him home. The little monk keeps his word exactly. He brought him home the only way the card allowed: as a case, where somebody would have to look at him. "You looked."
+5. The cup: the doorkeeper's daughter, and her mother before her. His mother: "He has many ways of drinking a coffee."
+6. Morning. On the table a coffee, an ordinary coin of this year, and the card. Under the sixth line there is a seventh, smaller still. This time he reads it, with the glass, before he drinks: "Strike one."
+7. He strikes one, with his mother's pencil. Then he drinks.
 8. "Which line? I will not say. You are the detective, boss."
 9. The desk. He could have chosen the first, and stayed at home. He could have chosen the fourth. Sundays he is in Naples. "Boss! There you are. Coffee?"
 

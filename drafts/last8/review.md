@@ -142,3 +142,97 @@ When she breaks, it should come with relief, in that same answer: "I have been w
 - **The fifth line struck**, deduced by the player, and now doubly fixed by S18.
 - **The ex-voto look**: a grace received, a saint's day, present-day objects in an old hand. Exactly right.
 - **The witness web.** Each innocent's secret is small, human and reachable from an exhibit (fob 09, fob 07, the cup). Each gives one piece no one else has.
+
+---
+
+# Second pass
+
+I read the rewritten `backbone.md` from the top, against the arc document and the arc 8 desk text in `worker/src/arcTruth.ts`. The rewrite is a large improvement. The proof now stands on a witness who is alibied for the blow, and the scheme, the band and the house are closed.
+
+## The first-pass must-fixes
+
+- **M1:** resolved. Assunta is at the bakery counter from 6:37 to about 6:45 and comes back in on Rino's gate at 6:50. But exhibit 9 now names her on the face of the file: see N1.
+- **M2:** resolved in substance (entryphone openings logged, flats empty, Rino not resident). But the roster sits in the wrong mouth: see N2.
+- **M3:** resolved. The baker covers Lucia, and exhibit 4 places Imma and her key.
+- **M4:** resolved. The secret now excludes the kitchen, and the retreats "stand whether or not his secret is out".
+- **M5:** resolved. The dilemma and "pulled to, not locked" are both written in. One variant still needs words in the playbook: S2.
+- **M6:** resolved (nothing in writing; a fitness band; jolt at 6:41, no pulse from 6:47).
+- **M7:** resolved. The cracked tell-tales are replaced; the hammer and chisel have a reason; Imma's "cracked since the winter" and the slivers are good fair clues.
+- **M8:** resolved. Her reasons are written out, and "I have been waiting all day for someone to ask me" is right.
+- **M9:** resolved. The 6:36 barrier stamp is in Rino's own account only, which is acceptable: an innocent's admitted secret is true by the house rules.
+
+## MUST-FIX
+
+### N1. The baker names Assunta, so the inspector looks a fool and Assunta stops being a suspect
+**Fault.** Exhibit 9 ("the Cuomo woman from number 9 … at my counter … 06:37") flatly contradicts exhibit 7 ("in her basso until the shouting"), and both are in Greco's own file. A fair inspector who holds a man for murder while a building witness is plainly lying about the hour of the death is not fair; she is careless. It also clears Assunta of the blow on page one. That leaves her no shadow at all before her break, although she is the woman the victim was evicting and she holds a key. And break (a) becomes a matter of reading two exhibits side by side.
+
+**Fix: the baker does not know her name.** Rewrite the second half of exhibit 9: *"And about twenty to seven an old woman was at my counter for a coffee: small, a flowered housecoat, a ring of keys on a string round her neck. From the Sanità; I see her go past most mornings, and in nine years I never saw her pay for a coffee." His till: one coffee, 06:37. She left at about a quarter to seven.*
+- Give the same housecoat and the keys on a string to Assunta's public `description` and portrait. The link is then the player's to make by looking. Greco, who took the statement about Lucia, had no reason to make it.
+- Break (a) becomes: "the old woman at the baker's counter at 6:37 was you", with the full cup and the spare. Her elimination then reads "(9, and her own account)".
+- Before her break she is again a real suspect: in the house, a key, a motive, no alibi on file.
+
+### N2. The house roster is in the statement of a man who lies, and who cannot know it
+**Fault.** "Overnight the house held Esposito, Cuomo, Serra and Lo Russo" and "his booking calendar agrees" are in exhibit 8. That is Amato's statement, which lies about his arrival in the same breath, and he could not know who slept in other people's flats. The elimination of "a stranger" and of Rino himself then rests on a liar's word.
+
+**Fix.** Move both into Greco's note (exhibit 1): *"Overnight the house held four residents: Esposito, Cuomo, Serra and Lo Russo (the residents' statements). Amato, who lets four flats there, lives at Capodimonte; his booking calendar shows the four flats empty from Thursday."* Exhibit 8 keeps only his own story. Rino keeps the shadow he should have: he could have slept in an empty flat of his own, and only his 6:36 ticket, given on his break, rules that out.
+
+### N3. Conan says something false, and the epilogue shows it
+**Fault.** He says, freely: "in all my life it was never full in the morning". Beat 3 of the epilogue says that on the morning of 19 September 2016 the cup was full, and he drank it. So inside the case he states a falsehood about a case fact, which the game never allows him.
+
+**Fix.** *"The cup by the empty chair, full and cold. It was full one morning before, in all my life. Only one."* He says no more. That stays inside line 5 (it is a thing he saw), it is true, and it becomes a clue the epilogue pays back.
+
+### N4. 6:51: the killer walks past the flat while Assunta is inside it calling out
+**Fault.** Assunta is inside Imma's flat from 6:50 to 6:54, and "she calls out". Lo Russo comes down from the third floor "past that door a minute before" 6:52. He would hear a woman's voice in the flat he has just locked on a dying man. Then he would either flee or not go to the office, and the story says nothing about it. Rino, at the gate at 6:50, is also in the courtyard while Lo Russo crosses it to the office at 6:52, and sees nothing until 6:55.
+
+**Fix (three facts, no new clue).**
+- **6:50.** Assunta goes in and pushes the door to behind her. She calls out once, at once, before Lo Russo has left the third floor.
+- **6:51 to 6:54.** She is in the back rooms looking. Lo Russo passes the landing at 6:51 and hears nothing.
+- **Rino, 6:51 to 6:54.** He is inside the ground-floor flat with the guests, showing them the boiler, so he does not see the surveyor cross the courtyard. He sees him only coming out.
+
+Write all three into the timeline, so that no writer has a witness who should have seen the killer and did not.
+
+## SHOULD-FIX
+
+**T1. Name the hammer in the pin; it is the answer to "Assunta was wrong about the lock".** A player can still argue the other way. Lo Russo pulled the door to at 6:40, as he says; Conan was hiding and struck at 6:41; Assunta, in a fright, mistook an unlocked door and missed a man behind a door; then she locked him in herself. The file already answers it, but the pin does not say so:
+- Assunta saw the club hammer on the table at 6:30.
+- The wound has a square face, and nothing of the kind was found in the flat, the courtyard or the lane.
+- A man locked in from 6:50 until 7:44, with nothing on him, cannot have carried it out.
+
+So whoever struck the blow left the flat with the hammer. Add one sentence to "What pins him" and to step 8 of the chain. In exhibit 4, make the search "no key, and no weapon".
+
+**T2. The other way out of retreat 3.** He can say: "Ettore gave me the ring at the door at 6:12 and went in alone; I went back to bed and came down at 6:52 for the file." That is worse for him, not better. From 6:12 the administrator had no key of his own, so the door locked on him at 6:50 was locked with the one key Lo Russo held. And Assunta heard two men at 6:30, with a back in his blue work jacket at the window. Give the playbook those words: if he tries this, the detective's answer is the lock, and he falls back to "I was with him" as written. The dilemma is airtight either way.
+
+**T3. The police theory holds up well enough for a *fermo*, with one honest line.** A man locked in with the body, wearing its coat with its wallet, and a witness at the door: that is enough to hold someone with no papers. The theory's weak point (the stranger in the coat at 6:30, while its owner was alive in the kitchen) is answered by Greco's own admitted hole. Add one sentence so the hole reads as fairness, not stupidity: "Why he put on the dead man's coat before he killed him, she does not pretend to know."
+
+**T4. The kitchen clock is a fair loophole: keep it, and say why it waits for the break.** Before the boss has said "after", any time he gives is an account of how he came. Once the boss has said it, a time is only a thing he saw, confirming. That is the arc's own rule, put in the playbook. Cut "Ten years of habit" from his free line about the coat ("Habit, boss: I wear what is on the hook."). "Ten years" gives the length of his absence, which he may not speak of.
+
+**T5. The exhibits run to about 600 words.** To reach about 500 without losing a chain fact:
+- Fold 10 (the office shelf) into 3, as the last line of the log: *"In the office, the space on the shelf for 'Works 2022' is empty."*
+- Fold 11 (the weather) into 1, Greco's note: *"Rain from 4:50 to 6:20; dry since."*
+- Move the roster into 1 (N2).
+- Shorten 4: "Signora Esposito's key was in her bag at the cathedral from six until 8:30."
+
+That leaves nine exhibits, the same as last1's ten or fewer.
+
+**T6. Suspects: none is redundant once N1 is in.**
+- *Assunta* gets her shadow back.
+- *Rino* keeps one: a lie about the hour, and an unverified night, until his break.
+- *Lucia* is cleared of the blow on the file, as Aldo was by his telegram. She keeps the binder suspicion: a secret fob, and the very office that was emptied. She is the only route to the motive.
+
+Do not reopen her alibi with a "break" from the ovens: she had no key to lock the door, so it would buy nothing but noise. The case still turns on the right question, how to prove Conan was not there, and the killer is the man who held the third key.
+
+**T7. Epilogue: make the choice visible, not only implied.** Beat 9 says he "could have chosen". The player is never shown that a choice was offered. Make beat 7 the payoff of the whole arc:
+- On the table: a coffee, an ordinary coin, the card.
+- Under the sixth line, a seventh, newly printed, a hair's width of grey: *"Strike one."*
+- This time he reads every line with the glass before he touches the cup. Then he takes his mother's pencil, strikes one line, and drinks.
+
+Beat 8 ("Which line? I will not say. You are the detective, boss.") and beat 9 then say the meaning without spelling it out. Beat 9 does that well as it stands: "he could have chosen the first, and stayed at home; he could have chosen the fourth" leaves the player to supply "and he chose to be able to tell me". It is the right last meaning, because it chooses the partnership over both home and power. The sentence "Of everything he could have had back, he chose to be able to tell the boss" must stay a note to the writers and never be said aloud.
+
+**T8. Epilogue: what still retells or falls flat.**
+- Beat 5 ("He was afraid of the first answer. The boss did not take it.") restates the reason the desk already gave for the question. Fold it into the last sentence of beat 4: "…where somebody would have to look at him. You looked."
+- Beat 2 (one picture for the five lines) is fine if it stays a picture with a single line of words.
+- Nothing contradicts `8-small-print.md`. The arc's "I find I like it this way, boss" is already spent at the desk (the 'after' of Secret 2), and it is right that the epilogue does not repeat it.
+- Beat 3: the arc's letter is the desk's "always a little too late" joke, and "I told you so, ten years late" depends on it. Keep it.
+- With N3, "it was full one morning before" now pays back in beat 3. Let the player connect it; do not point it out.
+
+**T9. Strength to keep, and note for the closing comic:** with the band reading "a weak pulse after it, none from 6:47", Lo Russo's last words, "He was alive when I pulled that door to", are literally true. He locked a dying man in. Keep that; it is the most chilling line in the case. The closing comic may show the door and the key, never the man.
