@@ -365,7 +365,7 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'm', design: 'Conan Christie himself: the partner\'s designed voice.', same: 'partner' },
     },
     // The guide (Scenario.guide), who walks the scene and hosts the gathering: voice key "host".
-    host: { presentation: 'f', design: 'A woman of about seventy with a warm Neapolitan Italian accent in English. Low, husky, unhurried voice with a laugh never far off. Plain, motherly, shrewd delivery.', accent: 'Speak English with a warm Neapolitan Italian accent, as a woman of Naples in her seventies.' },
+    host: { presentation: 'f', design: 'A woman of sixty-six with a warm Neapolitan Italian accent in English. Low, husky, unhurried voice with a laugh never far off. Plain, motherly, shrewd delivery.', accent: 'Speak English with a warm Neapolitan Italian accent, as a woman of Naples in her sixties.' },
   },
 };
 

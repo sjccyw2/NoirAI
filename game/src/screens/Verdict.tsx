@@ -96,6 +96,8 @@ export function Verdict({ caseId }: { caseId: string }) {
   if (step === 'comic' && finale) {
     return (
       <Comic
+        // Its own key, as is the epilogue's: one comic straight after the other must start at its own first page.
+        key="closing"
         caseId={caseId}
         panels={finale.panels}
         audio={finale.audio}
@@ -112,6 +114,7 @@ export function Verdict({ caseId }: { caseId: string }) {
   if (step === 'epilogue' && epilogue) {
     return (
       <Comic
+        key="epilogue"
         caseId={caseId}
         panels={epilogue.panels}
         script="epilogue"

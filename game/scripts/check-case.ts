@@ -169,7 +169,8 @@ else {
   const sent = JSON.stringify([...CASES, ...LAST_CASES].map((k) => [
     k.title, k.summary, k.tags, k.introText, k.crimeScene.victimName, k.crimeScene.causeOfDeath, k.crimeScene.location,
     k.crimeScene.timeOfDeath, k.crimeScene.clues, k.suspects.map((s) => [s.name, s.role]),
-    k.opening ?? [], scenesOf(k), k.host ? [k.host.name, k.host.role] : [], k.guide ? [k.guide.name, k.guide.role] : [], k.confirm?.line ?? '',
+    k.opening ?? [], scenesOf(k), k.host ? [k.host.name, k.host.role] : [], k.guide ? [k.guide.name, k.guide.role, k.guide.open ?? '', k.guide.wrong ?? ''] : [], k.confirm?.line ?? '',
+    Object.values(k.confirm?.when ?? {}).map((said) => said.map((l) => l.line)),
   ]));
   for (const [i, p] of panels.entries()) {
     for (const [what, text] of [['caption', p.caption], ['narration', p.say]] as const) {
@@ -188,7 +189,16 @@ if (c.lastOf) {
     const tail = decodeURIComponent(c.guide.portraitUrl.split('/Mystery-Game/')[1] ?? '');
     if (!tail || !existsSync(join(repo, tail))) bad(`guide: no portrait at ${c.guide.portraitUrl}`);
   }
-  if (c.confirm && c.confirm.speaker !== 'host' && !c.suspects.some((s) => s.id === c.confirm!.speaker)) bad(`confirm: the speaker "${c.confirm.speaker}" is neither "host" nor one of the suspects`);
+  const speaks = (who: string) => who === 'host' || c.suspects.some((s) => s.id === who);
+  if (c.confirm && !speaks(c.confirm.speaker)) bad(`confirm: the speaker "${c.confirm.speaker}" is neither "host" nor one of the suspects`);
+  for (const [id, said] of Object.entries(c.confirm?.when ?? {})) {
+    if (!c.suspects.some((s) => s.id === id)) bad(`confirm.when: "${id}" is not one of the suspects`);
+    if (!said.length) bad(`confirm.when.${id}: no lines`);
+    for (const l of said) {
+      if (!speaks(l.speaker)) bad(`confirm.when.${id}: the speaker "${l.speaker}" is neither "host" nor one of the suspects`);
+      if (!l.line?.trim()) bad(`confirm.when.${id}: an empty line`);
+    }
+  }
   // The epilogue has no limits of length: only its pictures are checked, and that it is named so it cannot be guessed.
   for (const [i, p] of (c.epilogue?.panels ?? []).entries()) {
     if (!/^finale\/[a-z0-9]{5}-[a-z0-9-]+\.png$/.test(p.image)) bad(`epilogue panel ${i + 1}: "${p.image}" must be under finale/ with the case's random prefix, so it cannot be guessed`);

@@ -108,7 +108,16 @@ for (const c of [...CASES, ...LAST_CASES]) {
     ...(c.host ? { host: { name: c.host.name, role: c.host.role } } : {}),
     ...(c.finale ? { finale: true } : {}),
     ...(c.lastOf ? { lastOf: c.lastOf } : {}),
-    ...(c.confirm ? { confirm: { speaker: c.confirm.speaker, line: c.confirm.line } } : {}),
+    ...(c.confirm
+      ? {
+          confirm: {
+            speaker: c.confirm.speaker,
+            line: c.confirm.line,
+            // The game says these itself when someone is named with the buttons rather than aloud.
+            ...(c.confirm.when ? { when: Object.fromEntries(Object.entries(c.confirm.when).map(([id, said]) => [id, said.map((l) => ({ speaker: l.speaker, line: l.line }))])) } : {}),
+          },
+        }
+      : {}),
     ...(c.guide ? { guide: { name: c.guide.name, first: c.guide.first, role: c.guide.role, address: c.guide.address, portrait: `cases/${c.id}/guide.webp` } } : {}),
   });
   // The ending's panels are converted too, but nothing in the public data points at them:

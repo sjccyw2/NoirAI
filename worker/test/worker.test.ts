@@ -1064,7 +1064,7 @@ describe('last cases', () => {
       expect(c.suspects).toHaveLength(5);
       expect(c.suspects.filter((s) => s.isKiller).map((s) => s.id)).toEqual([c.killerId]);
       for (const s of c.suspects) expect(CASTING[c.id].cast[s.id], `${c.id}/${s.id}`).toBeTruthy();
-      expect(CASTING[c.id].cast.host, `${c.id}/host`).toBeTruthy();
+      expect(CASTING[c.id].host, `${c.id}/host`).toBeTruthy();
       expect(c.guide?.name && c.guide.first && c.guide.address && c.guide.persona && c.guide.manner && c.guide.portraitUrl).toBeTruthy();
     }
   });
@@ -1131,7 +1131,7 @@ describe('last cases', () => {
 
   it('let the guide keep the floor at the gathering, as "host" and never as "conan"', () => {
     for (const c of LAST_CASES) {
-      const speakers = (GATHERING_SCHEMA(c).properties.lines.items.properties.speaker as { enum: string[] }).enum;
+      const speakers = [...GATHERING_SCHEMA(c).properties.lines.items.properties.speaker.enum] as string[];
       expect(speakers).toContain('host');
       expect(speakers).not.toContain('conan');
       const text = gatheringInstructions(c, [], { cleared: [], accused: null, why: false, how: false }, [], { type: 'open' });
@@ -1139,16 +1139,35 @@ describe('last cases', () => {
     }
   });
 
-  it("ask the accusation in the case's own fixed words", async () => {
-    for (const c of LAST_CASES) {
-      if (!c.confirm) continue;
-      stubModel({ addressed: null, lines: [{ speaker: 'host', text: 'Something else.' }, { speaker: c.killerId, text: 'I did it.' }], cleared: [], why: true, how: true, naming: c.killerId, breaks: false });
-      const res = await post('/api/gathering', { caseId: c.id, transcript: [], found: [], state: { cleared: [], accused: null, why: true, how: true }, event: { type: 'say', text: 'It was you.', to: null } }, headers);
-      const body = (await res.json()) as any;
+  it("ask the accusation in the case's own fixed words, and keep the guide's own lines word for word", async () => {
+    const gather = async (c: Scenario, beat: Record<string, unknown>, event: unknown, state: Record<string, unknown> = {}) => {
+      stubModel({ addressed: null, lines: [], cleared: [], why: false, how: false, naming: null, breaks: false, ...beat });
+      const res = await post('/api/gathering', { caseId: c.id, transcript: [], found: [], state: { cleared: [], accused: null, why: true, how: true, ...state }, event }, headers);
       expect(res.status).toBe(200);
-      expect(body.naming).toBe(c.killerId);
-      expect(body.lines).toEqual([{ speaker: c.confirm.speaker, text: c.confirm.line }]);
-      expect(body.state.accused).toBeNull();
+      return (await res.json()) as any;
+    };
+    for (const c of LAST_CASES) {
+      const written = [{ speaker: 'host', text: 'Something the model wrote.' }, { speaker: c.killerId, text: 'I did it.' }];
+      if (c.confirm) {
+        for (const s of c.suspects) {
+          const body = await gather(c, { lines: written, naming: s.id }, { type: 'say', text: 'It was you.', to: null });
+          expect(body.naming).toBe(s.id);
+          expect(body.state.accused).toBeNull();
+          // Every line for naming this one, in order and each by its own speaker; or else the one default line.
+          const said = c.confirm.when?.[s.id] ?? [c.confirm];
+          expect(body.lines, `${c.id}/${s.id}`).toEqual(said.map((l) => ({ speaker: l.speaker, text: l.line })));
+        }
+      }
+      if (c.guide?.open) {
+        const body = await gather(c, { lines: [{ speaker: 'host', text: 'An opening the model wrote.' }, { speaker: 's_001', text: 'Why are we here?' }] }, { type: 'open' });
+        expect(body.lines).toEqual([{ speaker: 'host', text: c.guide.open }, { speaker: 's_001', text: 'Why are we here?' }]);
+      }
+      if (c.guide?.wrong) {
+        const innocent = c.suspects.find((s) => !s.isKiller)!;
+        const body = await gather(c, { lines: [{ speaker: innocent.id, text: 'I was nowhere near him.' }, { speaker: 'host', text: 'Something the model wrote.' }] }, { type: 'accuse', suspectId: innocent.id });
+        expect(body.outcome).toBe('wrong');
+        expect(body.lines).toEqual([{ speaker: innocent.id, text: 'I was nowhere near him.' }, { speaker: 'host', text: c.guide.wrong }]);
+      }
     }
   });
 

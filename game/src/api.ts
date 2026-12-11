@@ -171,7 +171,8 @@ export const api = {
         if (!state.accused && who && /killed|murder|it was you|did it/.test(text)) {
           naming = who;
           // A case may ask it in fixed words, by a speaker of its own (Scenario.confirm), as the Worker does.
-          lines.push(c?.confirm ? { speaker: c.confirm.speaker, text: c.confirm.line } : { speaker: host, text: `Is that your accusation, ${boss}?` });
+          const fixed = c?.confirm ? (c.confirm.when?.[who] ?? [c.confirm]) : [{ speaker: host, line: `Is that your accusation, ${boss}?` }];
+          lines.push(...fixed.map((l) => ({ speaker: l.speaker, text: l.line })));
         } else if (who && who !== killer && /secret|lied|hiding/.test(text)) {
           if (!state.cleared.includes(who)) state.cleared.push(who);
           lines.push({ speaker: who, text: 'All right. It is true. But I never laid a hand on him.' });

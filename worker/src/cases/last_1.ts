@@ -25,19 +25,30 @@ export const LAST_1: Scenario = {
       : s,
   ),
   guide: {
-    name: 'Assunta Esposito',
-    first: 'Assunta',
-    role: "Conan's mother, who lives on the second floor",
+    name: 'Imma Esposito',
+    first: 'Imma',
+    role: "Conan's mother",
     address: 'Detective',
     persona:
-      'A widow of about seventy who has lived in this building all her life and raised her son in it. Warm, shrewd and plain-spoken, fond of the detective on sight, and proud of her son without saying so. She is not a detective and does not pretend to be: she tells you what a thing is and who it belongs to, and leaves the thinking to you.',
+      'A widow of sixty-six who lives on the first floor of this building, has lived in it all her life, and raised her son in it. Warm, shrewd and plain-spoken, fond of the detective on sight, and proud of her son without saying so. She is not a detective and does not pretend to be: she tells you what a thing is and who it belongs to, and leaves the thinking to you.',
     manner: 'Warm and unhurried, a little husky, with a laugh never far off; quieter and slower when the talk comes near her son.',
     // Placeholder art: Case 1's maid. The real one will be Last1/<Name>.png.
     portraitUrl: "https://sjccyw.github.io/Mystery-Game/Case1/MaryO'Connell.jpeg",
     people: 'You have known every one of them for years: they are your neighbours, and one of them is your son. You know nothing of what any of them did tonight.',
+    open: 'Sit down, all of you. The Detective has questions, and nobody leaves this room until they are answered.',
+    wrong: 'No, Detective. Not that one.',
   },
-  // Arc 1: Conan himself asks it, as he always does, even when the name is his own.
-  confirm: { speaker: 's_005', line: 'Is that your accusation, boss? Take your time.' },
+  // Arc 1: Conan himself asks it, as he always does, even when the name is his own. When it is, his mother speaks first.
+  confirm: {
+    speaker: 's_005',
+    line: 'Is that your accusation, boss? Take your time.',
+    when: {
+      s_005: [
+        { speaker: 'host', line: 'Conà.' },
+        { speaker: 's_005', line: "It's all right, Mamma. Is that your accusation, boss? Good. Nobody looked at me in nineteen forty-nine. Somebody should. Take your time." },
+      ],
+    },
+  },
   epilogue: {
     voice: 'partner',
     panels: [

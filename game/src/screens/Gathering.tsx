@@ -139,15 +139,16 @@ export function Gathering({ caseId }: { caseId: string }) {
 
   /**
    * Someone named with the buttons rather than aloud. Where the case asks the question in fixed words
-   * (PublicCase.confirm), they are said now, as the Worker has them said when someone is named aloud.
+   * (PublicCase.confirm), they are said now, as the Worker has them said when someone is named aloud:
+   * the lines kept for naming this one suspect if there are any, each by its own speaker, or else the one default line.
    */
   const nameByHand = (next: Naming) => {
     const before = namingRef.current;
     name(next);
     if (!next || next === before || !c.confirm || performing.current) return;
-    const asked: GatherLine = { speaker: c.confirm.speaker, text: c.confirm.line };
-    transcript.current.push(asked);
-    void perform([asked]);
+    const asked: GatherLine[] = (c.confirm.when?.[next] ?? [c.confirm]).map((l) => ({ speaker: l.speaker, text: l.line }));
+    transcript.current.push(...asked);
+    void perform(asked);
   };
 
   /** The case is over: file the verdict and move on to it. */

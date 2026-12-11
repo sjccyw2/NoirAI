@@ -108,10 +108,17 @@ const PORT = 4181;
       await page.locator('.dossier-grey').click();
       await page.getByRole('dialog', { name: 'The grey file' }).waitFor();
       await page.getByRole('button', { name: 'Open the file' }).click();
-      await page.getByRole('dialog', { name: 'The last case' }).waitFor();
-      await page.keyboard.press('Escape');
-      await page.keyboard.press('Escape');
-      assert.equal(await page.locator('.deskprop.is-handed').count(), 1, `arc ${id}: his cup is off the file`);
+      if (id === '1') {
+        // Arc 1's last case has been written: the file opens on it (tests/last.cjs walks it).
+        await page.waitForURL(/#\/case\/last_1\//);
+        assert.ok((await arc(page)).desks[id].last, `arc ${id}: the file is handed over`);
+      } else {
+        // Arc 8's has not: the file shows what is in it so far.
+        await page.getByRole('dialog', { name: 'The last case' }).waitFor();
+        await page.keyboard.press('Escape');
+        await page.keyboard.press('Escape');
+        assert.equal(await page.locator('.deskprop.is-handed').count(), 1, `arc ${id}: his cup is off the file`);
+      }
       await page.close();
     }
 

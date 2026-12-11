@@ -123,11 +123,11 @@ export interface Scenario {
 
 /** The guide of a last case (Scenario.guide). Not a suspect; she knows only what is public, and what `people` gives her. */
 export interface Guide {
-  /** "Assunta Esposito". */
+  /** "Imma Esposito". */
   name: string;
-  /** What she is called on the screen: "Assunta". */
+  /** What she is called on the screen: "Imma". */
   first: string;
-  /** Who she is to the story, in a phrase: "Conan's mother, who lives on the second floor". */
+  /** Who she is to the story, in a phrase: "Conan's mother". */
   role: string;
   /** The word she calls the detective by, where Conan says "boss": "Detective". */
   address: string;
