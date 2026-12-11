@@ -111,7 +111,7 @@ The first time the player names the wrong suspect in any case, he has one line o
 - The stage, counted in the browser from saved cases and sent with each desk request. The Worker stays stateless.
 - A desk director that holds the two secrets and the rule for giving them. The existing referee marks them.
 - The fixed lines recorded in his voice, as the tour's are.
-- The last case shown in the case files from the first day, opened at stage 4. It needs its own backbone, made and tested like any other, with a sixth person to question.
+- The last case shown in the case files from the first day, opened at stage 4. It needs its own backbone, made and tested like any other. As built for arc 1 (`drafts/last1/`), Conan is one of its five suspects, his mother shows the room and hosts the gathering, there is no Ask Conan, and closing it brings the desk to a fifth stage: the desk afterwards.
 
 ## Mixing
 

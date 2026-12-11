@@ -57,7 +57,7 @@ What the player must say at the desk:
 | 1949, his statement | He states that he had the stair in view all afternoon. He did not. He leaves the gap out, from pride. |
 | 1950 | The man is convicted. The Glasgow papers call it a triumph. |
 | 1951 | The fact the accusation stood on is shown to be false. The court will not reopen the case without a better answer. He resigns. |
-| 1951 on | A desk in Glasgow, where it rains. He writes to the prison every year. The letters come back. |
+| 1951 on | A desk in Glasgow, where it rains. He writes to the prison every few months. The letters come back. |
 | Now, 1956 | "Boss! There you are!" |
 
 ## The lie, the secrets, and what he gives
@@ -110,7 +110,7 @@ What the player must say at the desk:
 
 - **Naples, 1956: his own year.** For once his clothes fit, and he puts the cup down.
 - Five suspects, one killer, all of the building. The man he named is one of the five, questioned in the prison visiting room, and is innocent.
-- **Conan is the sixth person to question.** His secret is the gap: he did not have the stair in view. Once out, it opens the hour for someone else.
+- **Conan is one of the five people to question** (as built: `drafts/last1/backbone.md`, "The Last Page"). His secret is the gap: he did not have the stair in view. Once out, it opens the hour for someone else.
 - He offers no theory in this case. He has had his turn.
 - A wrong name here is a second collapse, and the man stays where he is. The case can be tried again.
 
