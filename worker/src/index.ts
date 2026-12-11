@@ -10,6 +10,8 @@
 //   POST /api/statements  write up who says they were where, from the player's own interviews
 //   POST /api/scene    ask the partner about something at the crime scene
 //   POST /api/accuse   name the killer and get the verdict
+//   POST /api/playtest developer mode's playtester: one turn of the model playing the game (game/src/autoplay.ts),
+//                      sent on to Anthropic with the Worker's CLAUDE_TESTER key
 //   GET  /api/health   check the deployment
 
 import { AFTER, ARCS, asStage, isArc, onDesk } from './arc';
@@ -612,6 +614,59 @@ async function handleAccuse(request: Request, env: Env): Promise<AccuseResponse>
   return verdict;
 }
 
+// ---- The playtester ----
+
+/** The models the playtester may play on (game/src/personas.ts). */
+const PLAYTEST_MODELS = ['claude-opus-5-5', 'claude-sonnet-5-5', 'claude-haiku-5-5'];
+/** What a playtester's request may carry, and nothing else. */
+const PLAYTEST_FIELDS = ['model', 'max_tokens', 'system', 'tools', 'tool_choice', 'output_config', 'cache_control', 'messages', 'fallbacks'];
+const PLAYTEST_BETAS = ['server-side-fallback-2026-07-01'];
+/** A whole playthrough is sent each turn: a long one runs to several hundred kilobytes. */
+const PLAYTEST_MAX_BYTES = 4_000_000;
+const PLAYTEST_MAX_TOKENS = 8_000;
+
+/**
+ * One turn of developer mode's playtester, sent on to the Anthropic API with the Worker's own key, so that the key
+ * never reaches a browser. Only a request shaped like the playtester's is sent: its models, its fields, its betas, a
+ * capped length, and tools of its own (none of Anthropic's server tools, which would spend on more than talk).
+ * Anthropic's answer, error or not, is handed back as it came.
+ */
+async function handlePlaytest(request: Request, env: Env, cors: Record<string, string>): Promise<Response> {
+  if (!env.CLAUDE_TESTER) throw new RequestError(503, 'The server has no playtester key (CLAUDE_TESTER).');
+  const text = await request.text();
+  if (text.length > PLAYTEST_MAX_BYTES) throw new RequestError(413, 'The playtest has grown too long to send.');
+  let sent: { betas?: unknown; body?: Record<string, unknown> };
+  try {
+    sent = JSON.parse(text);
+  } catch {
+    throw new RequestError(400, 'Invalid JSON.');
+  }
+  const body = sent.body;
+  const betas = Array.isArray(sent.betas) ? sent.betas : [];
+  if (!body || typeof body !== 'object' || Array.isArray(body)) throw new RequestError(400, 'No request to send.');
+  if (!PLAYTEST_MODELS.includes(String(body.model))) throw new RequestError(400, `The playtester plays on ${PLAYTEST_MODELS.join(', ')} only.`);
+  const extra = Object.keys(body).filter((k) => !PLAYTEST_FIELDS.includes(k));
+  if (extra.length) throw new RequestError(400, `Not allowed in a playtest: ${extra.join(', ')}.`);
+  if (typeof body.max_tokens !== 'number' || body.max_tokens > PLAYTEST_MAX_TOKENS) throw new RequestError(400, `max_tokens must be at most ${PLAYTEST_MAX_TOKENS}.`);
+  if (betas.some((b) => !PLAYTEST_BETAS.includes(String(b)))) throw new RequestError(400, 'Not an allowed beta.');
+  const tools = Array.isArray(body.tools) ? (body.tools as { type?: string }[]) : [];
+  if (tools.some((t) => t.type !== undefined && t.type !== 'custom')) throw new RequestError(400, 'Only the playtester\'s own tools are allowed.');
+  const res = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: {
+      'content-type': 'application/json',
+      'x-api-key': env.CLAUDE_TESTER,
+      'anthropic-version': '2023-06-01',
+      ...(betas.length ? { 'anthropic-beta': betas.join(',') } : {}),
+    },
+    body: JSON.stringify(body),
+  });
+  return new Response(res.body, {
+    status: res.status,
+    headers: { 'Content-Type': res.headers.get('content-type') ?? 'application/json', 'Cache-Control': 'no-store', ...cors },
+  });
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const cors = corsHeaders(request, env);
@@ -628,6 +683,8 @@ export default {
       if (env.ACCESS_CODE && !sameSecret(request.headers.get('X-Five-Liars-Key') ?? request.headers.get('X-Noir-Key') ?? '', env.ACCESS_CODE)) {
         throw new RequestError(401, 'Wrong access code.');
       }
+      // The playtester talks to Anthropic, not OpenAI.
+      if (pathname === '/api/playtest') return await handlePlaytest(request, env, cors);
       if (!env.OPENAI_API_KEY && pathname !== '/api/accuse') {
         throw new RequestError(503, 'The server has no OpenAI key configured.');
       }

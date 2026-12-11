@@ -682,6 +682,8 @@ export interface ClosedVerdict {
 export interface Env {
   OPENAI_API_KEY: string;
   ACCESS_CODE?: string;
+  /** An Anthropic API key for developer mode's playtester (/api/playtest). A secret, set in the dashboard or with `wrangler secret put`. */
+  CLAUDE_TESTER?: string;
   ALLOWED_ORIGINS?: string;
   LIVE_MODEL?: string;
   DIRECTOR_MODEL?: string;

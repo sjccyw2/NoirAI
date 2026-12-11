@@ -191,7 +191,7 @@ const PORT = 4181;
       let now = await arc(page);
       assert.ok(now.force === 4 && now.desks[id].last, `arc ${id}: the Grey file key hands the file over at stage 4`);
       await page.locator('#dev-fold').click();
-      assert.equal(await page.locator('#dev-ending').innerText(), 'Ending grey file', 'the skips name the grey file');
+      assert.equal(await page.locator('#dev-ending').innerText(), `Ending grey file ${id}`, 'the skips name the grey file');
       await page.getByLabel('The stage the arc is shown at').selectOption('5');
       await page.waitForFunction((id) => JSON.parse(localStorage.getItem('five-liars.arc')).state.proof?.[id], id);
       await page.close();
@@ -199,6 +199,13 @@ const PORT = 4181;
     page = await open('&dev', '#/files');
     await page.getByRole('heading', { name: 'Case files' }).waitFor();
     assert.ok(await page.locator('#dev-arc-file').isDisabled(), 'with no arc, there is no grey file to open');
+    // The grey files are at the end of the case list: chosen there, Ending puts the arc on and hands the file over first.
+    await page.getByLabel('The case the keys act on').selectOption('last_8');
+    assert.ok(await page.locator('#dev-play-go').isDisabled(), 'the playtester is not offered a grey file');
+    await page.locator('#dev-ending').click();
+    await page.waitForURL(/#\/case\/last_8\/verdict/);
+    const ended = await arc(page);
+    assert.ok(ended.arc === '8' && ended.desks['8'].last, 'Ending on a grey file puts its arc on and hands it over');
     await page.close();
 
     // ?arc=off puts it away again.

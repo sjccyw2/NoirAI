@@ -21,6 +21,7 @@ import type { GatherEvent, GatherLine, GatherResponse, GatherState } from '../sh
 import { play } from '../sound';
 import { useStore } from '../store';
 import { Corner, Key } from '../ui';
+import { watch } from '../watch';
 
 // Speech recognition does not always spell the partner's name the same way.
 const WAKE = /\b(conan|konan|conon|connan|conin)\b/i;
@@ -87,6 +88,8 @@ export function Gathering({ caseId }: { caseId: string }) {
   const outcome = useRef<'broken' | 'unproven' | 'wrong'>('unproven');
   const typingRef = useRef(typing);
   typingRef.current = typing;
+  /** Requests to the director still out. */
+  const asked = useRef(0);
 
   const turnTo = useCallback((id: string | null) => {
     if (id && id !== spotRef.current) play('lamp');
@@ -191,6 +194,7 @@ export function Gathering({ caseId }: { caseId: string }) {
       if (overRef.current) return;
       setBusy(true);
       let res: GatherResponse;
+      asked.current++;
       try {
         res = await api.gathering({
           caseId,
@@ -203,6 +207,8 @@ export function Gathering({ caseId }: { caseId: string }) {
         setBusy(false);
         setToast(err instanceof ApiError ? err.message : 'The room did not hear that. Say it again.');
         return;
+      } finally {
+        asked.current--;
       }
       if (!alive.current) return;
       setBusy(false);
@@ -309,6 +315,14 @@ export function Gathering({ caseId }: { caseId: string }) {
   // The scene opens once: the door closes, and Conan hands over the floor.
   useEffect(() => {
     alive.current = true;
+    // For developer mode's playtester, which reads the room as a player would.
+    watch.gathering = {
+      transcript: () => transcript.current,
+      scene: () => sceneRef.current,
+      naming: () => namingRef.current,
+      over: () => overRef.current,
+      working: () => pumping.current || performing.current || asked.current > 0 || waiting.current.length > 0,
+    };
     if (useStore.getState().caseState(caseId).result) {
       replace({ name: 'verdict', caseId });
       return;
@@ -322,6 +336,7 @@ export function Gathering({ caseId }: { caseId: string }) {
     });
     return () => {
       alive.current = false;
+      watch.gathering = undefined;
       clearTimeout(breath.current);
       line.current?.cancel();
       standby.current?.drop();

@@ -123,6 +123,8 @@ The game calls the Worker at `https://noirai.oakaystudio.workers.dev`, set as `D
 - `OPENAI_API_KEY`: your OpenAI key. Its project needs access to `gpt-live-1.1` and `gpt-6-luna`.
 - `ACCESS_CODE`: a password of your choosing. The game asks for it once.
 
+Optionally, a third: `CLAUDE_TESTER`, an Anthropic API key for developer mode's playtester (`?dev`, Playtest). With it, the playtester plays with the server's key behind the access code, so nobody needs to paste a key into the browser. It only sends requests shaped like the playtester's: the Claude 5.5 models, capped length, and no Anthropic server tools. Without it, the playtester's Key button takes a key of your own.
+
 **Or from a terminal**, in `worker/`:
 
 ```bash

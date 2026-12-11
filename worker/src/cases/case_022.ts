@@ -212,6 +212,7 @@ The militia sergeant wants the croupier and the cage man shot. You must know, be
   ],
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_022-q8v3n.mp3', cues: [0,12.43,17.31,26.19,34.33] },
     panels: [
       {
         image: "finale/q8v3n-1.png",

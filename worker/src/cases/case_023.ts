@@ -188,6 +188,7 @@ Lieutenant Kerrigan suspects Sloane's people and has asked Mr Danaher and Miss A
   },
   // The ending. Never sent to the browser until an accusation has been filed.
   finale: {
+    audio: { src: 'audio/case_023-w4k8r.mp3', cues: [0,9.12,21.83,31.73,40.7] },
     panels: [
       {
         image: 'finale/w4k8r-1.png',
