@@ -21,10 +21,10 @@ No wound and no weapon touching anyone in any picture.
 |---|---|---|---|
 | 1 | Imma's kitchen. Conan, thirty-five, at the stove with the Neapolitan pot, his back to the door; Imma beside him cutting a cake. | Naples, 18 September 1949. | After lunch the sergeant went to the kitchen to make the coffee, and his mother went with him. |
 | 2 | The dining table by the window, plates cleared. Fiore, mid-fifties, alone, rising, one hand on a folded paper packet in his pocket. | Alone at the table. | Dr Fiore was left alone at the window, the old man's powders in his pocket. He went straight up the stair. |
-| 3 | Capece's study. Capece at his desk, laughing, holding up a sheaf of receipts beside the open strongbox; the unopened packet on the desk; Fiore standing, hat in hand; the scales on a shelf behind. | Two million by Monday noon. | Capece put the powders on his desk unopened and took out Fiore's penicillin receipts. Two million lire by Monday noon, or the Questura. |
+| 3 | Capece's study. Capece at his desk, laughing, holding up a sheaf of receipts beside the open strongbox; the unopened packet on the desk; Fiore standing, hat in hand; the scales on a shelf behind. | Two million by Tuesday noon. | Capece put the powders on his desk unopened and took out Fiore's penicillin receipts. Two million lire by Tuesday noon, or the Questura. |
 | 4 | The third-floor landing. Fiore pulling the study door to behind him, one hand flat on his breast pocket, nothing in his hands, the room unseen. | The weight from his own scales. | Fiore took up the iron weight from the scales. When he pulled the door to, Capece was dead and the receipts were in his pocket. |
 | 5 | The table again. Fiore seated with a bottle of anisette as Conan and Imma come in with the coffee tray, all three smiling. | Back before the tray. | He fetched the anisette from his flat and was in his chair before the tray. Nobody had passed, he told the sergeant. The sergeant swore to it. |
-| 6 | Close on the desk: the folded powder paper with its seal unbroken, beside a cold cigarette on a tray. | Only he had the powders. | Capece sent for those powders at five to two. They reached his desk from a pharmacy shut on Sundays, in the only twelve minutes nobody watched the stair. Only the pharmacist could have carried them up. |
+| 6 | Close on the desk: the folded powder paper with its seal unbroken, beside a cold cigarette in an ashtray. | Only he had the powders. | Capece sent for those powders at five to two. They reached his desk from a pharmacy shut on Sundays, in the only twelve minutes nobody watched the stair. Only the pharmacist could have carried them up. |
 
 ## The epilogue (only after a right answer; told aloud by Conan, in the first person; 9 panels)
 
@@ -68,5 +68,5 @@ What he now answers:
 1. Secret 2's truth ends "He does not know who really did it": replace with "He is certain the man is innocent. Who it was is the matter of the grey file, and he will not say it or guess." And in what he says afterwards, in place of "He does not know who did it, and he will not guess": asked who did it, he says exactly, "I am the last man who should guess, boss. That is what the file is for."
 2. "He writes to the man every year" becomes "He has written to the man every few months since 1951, and every letter has come back unopened."
 3. The grey file as handed over: title "The Last Page"; lines: "His own year. For once his clothes fit, and he puts the cup down." / "A death in his mother's building, seven years ago. Five people to question, all of that Sunday's house. One is the man he named, seen in the visiting room at Poggioreale." / "Another is Conan Christie, questioned like the rest. For once you cannot ask him for help."
-4. The cutting is dated Tuesday, 18 April 1950, so that "yesterday" is not a Sunday.
-5. The letters are addressed to "Carcere Giudiziario di Poggioreale" (to be checked for 1956).
+4. The cutting keeps its printed date, Monday 17 April 1950 (it is in the picture), and its body says the court convicted "on Saturday", not "yesterday".
+5. The letters' picture already carries a prison address; it is left as drawn.
