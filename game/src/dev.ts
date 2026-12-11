@@ -59,7 +59,7 @@ const on = (() => {
 })();
 
 const CSS = `
-#dev{position:fixed;left:6px;top:6px;z-index:99;max-width:calc(100vw - 12px);font:11px/1.35 ui-monospace,Menlo,monospace;color:#d8ffd0;pointer-events:none}
+#dev{position:fixed;left:6px;top:6px;z-index:99;max-width:calc(100vw - 12px);max-height:calc(100dvh - 12px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;font:11px/1.35 ui-monospace,Menlo,monospace;color:#d8ffd0;pointer-events:none}
 #dev.is-shut{left:0;top:42%}
 #dev.is-shut>:not(#dev-bar),#dev.is-shut #dev-bar>:not(#dev-fold){display:none}
 #dev-bar,#dev-rec,#dev-play{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px}
@@ -80,12 +80,17 @@ const CSS = `
 #dev-log .is-note{color:#9cd2ff}
 #dev-log .is-error{color:#ffb0a0}
 #dev #dev-play-persona{max-width:19em}
+#dev-note,#dev-who,#voicecheck{pointer-events:auto}
 #dev-who{margin:-2px 0 4px;padding:4px 8px;max-width:min(34rem,calc(100vw - 12px));box-sizing:border-box;background:rgba(0,0,0,.78);border-radius:6px;color:#cfe3c9}
 #dev.is-playing #dev-who{display:none}
 #dev-report{pointer-events:auto;margin:0 0 4px;width:min(34rem,calc(100vw - 12px));box-sizing:border-box;background:rgba(0,0,0,.88);border:1px solid rgba(255,233,168,.45);border-radius:6px}
 #dev-report[hidden]{display:none}
 #dev-report-head{display:flex;align-items:center;gap:6px;padding:4px 4px 4px 8px;color:#ffe9a8;border-bottom:1px solid rgba(255,233,168,.25)}
 #dev-report-head b{flex:1}
+#dev-tick{display:none;pointer-events:none;align-self:center;max-width:min(70vw,26rem);padding:4px 8px;background:rgba(0,0,0,.8);border-radius:0 6px 6px 0;color:#ffe9a8;font-style:italic}
+#dev-tick>span{display:-webkit-box;overflow:hidden;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+#dev.is-shut.is-playing #dev-bar>#dev-tick.is-on{display:block}
+#dev.is-shut #dev-bar{flex-wrap:nowrap;gap:0}
 #dev-report-text{margin:0;padding:6px 8px;max-height:40vh;overflow:auto;white-space:pre-wrap;color:#fff;font:12px/1.45 ui-sans-serif,system-ui,sans-serif}
 #dev.is-recording #dev-rec>:not(#dev-stop),#dev:not(.is-recording) #dev-stop{display:none}
 #dev-stop{color:#ffb0a0;border-color:rgba(255,176,160,.6)}
@@ -97,6 +102,11 @@ const CSS = `
 #dev-note,#voicecheck{margin:0;padding:6px 8px;background:rgba(0,0,0,.82);border-radius:6px;white-space:pre-wrap}
 #dev-note{margin-bottom:4px;color:#ffe9a8}
 #dev-note:empty{display:none}
+@media (max-width:40rem){
+#dev-log{height:20dvh}
+#dev-report-text{max-height:34dvh}
+#dev #dev-play-persona{max-width:15em}
+}
 `;
 
 const store = () => useStore.getState();
@@ -200,8 +210,18 @@ const panel = (() => {
   reportBox.append(reportHead, reportText);
   reportBox.hidden = true;
   play.append(persona, model, go, halt, keyButton, save);
-  bar.append(grip, fold, clear, pick, gathering, ending);
-  box.append(bar, rec, play, who, playLog, reportBox, note, readout);
+  // Folded during a playtest, the tab carries the player's latest thought, so the game can be watched full size (a phone).
+  const tick = make('span', 'dev-tick');
+  const tickText = document.createElement('span');
+  tick.append(tickText);
+  tick.setAttribute('aria-hidden', 'true');
+  const ticker = (text: string) => {
+    tickText.textContent = text;
+    tick.classList.toggle('is-on', Boolean(text));
+  };
+  bar.append(grip, fold, tick, clear, pick, gathering, ending);
+  // The report sits straight under the keys, so that when a playtest ends it is the first thing seen (a phone has room for little else).
+  box.append(bar, rec, play, reportBox, who, playLog, note, readout);
 
   const shut = () => {
     try {
@@ -212,7 +232,7 @@ const panel = (() => {
   };
   const label = () => {
     box.classList.toggle('is-shut', shut());
-    fold.textContent = shut() ? 'DEV' : 'DEV: hide';
+    fold.textContent = shut() ? (box.classList.contains('is-playing') ? 'DEV ▶' : 'DEV') : 'DEV: hide';
     fold.setAttribute('aria-expanded', String(!shut()));
     if (!picked) pick.value = target();
     const chosen = number(pick.value);
@@ -251,8 +271,11 @@ const panel = (() => {
     } catch {
       /* never moved */
     }
-    if (!at) return;
-    box.style.top = `${Math.max(0, Math.min(at.y, innerHeight - 40))}px`;
+    if (!at) return void (box.style.maxHeight = '');
+    const top = Math.max(0, Math.min(at.y, innerHeight - 40));
+    box.style.top = `${top}px`;
+    // Moved down the screen, it is shorter, and scrolls sooner.
+    box.style.maxHeight = `${innerHeight - top - 6}px`;
     box.style.left = shut() ? '0px' : `${Math.max(0, Math.min(at.x, innerWidth - 60))}px`;
   }
   let dragged = false;
@@ -431,6 +454,7 @@ const panel = (() => {
   };
   const MARK: Record<string, string> = { thought: '💭 ', act: '▶ ', see: '   ', note: '· ', error: '✗ ', feedback: '' };
   const write = (kind: string, text: string) => {
+    if (kind === 'thought') ticker(`💭 ${text}`);
     const line = document.createElement('p');
     line.className = `is-${kind}`;
     line.textContent = (MARK[kind] ?? '') + (kind === 'see' && text.length > 600 ? `${text.slice(0, 600)}…` : text);
@@ -448,6 +472,8 @@ const panel = (() => {
     let stopped = false;
     playing = { stop: () => void (stopped = true) };
     box.classList.add('is-playing');
+    ticker('');
+    label();
     playLog.textContent = '';
     if (save.href) URL.revokeObjectURL(save.href);
     save.removeAttribute('href');
@@ -475,6 +501,7 @@ const panel = (() => {
         const reports = runs.map(shareable).join('\n\n---\n\n');
         const counts = runs.map((r) => (r.feedback ? `${words(r.feedback)} words` : 'no report'));
         showReport(reports, runs.length > 1 ? counts.join(' · ') : counts[0]);
+        reportBox.scrollIntoView({ block: 'nearest' });
       }
       if (runs.length) {
         const text = runs.length > 1 ? summary(runs) : runs[0].report;
@@ -487,6 +514,7 @@ const panel = (() => {
     } finally {
       playing = null;
       box.classList.remove('is-playing');
+      label();
     }
   };
 
