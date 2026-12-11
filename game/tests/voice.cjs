@@ -386,7 +386,12 @@ const standIn = () => {
       // Which case's comics: any of them, chosen from the list. It is the first until one is chosen, and then it stays put.
       {
         const pick = page.locator('#dev-rec-pick');
-        assert.equal(await pick.locator('option').count(), cases.length, 'every case is in the list');
+        // Every numbered case, and after them the grey files (each arc's last case), which are not recorded from here.
+        const grey = require('../src/generated/last.json');
+        assert.equal(await pick.locator('option').count(), cases.length + grey.length, 'every case is in the list, and the grey files after them');
+        await pick.selectOption(grey[0].id);
+        assert.ok(await page.locator('#dev-rec-case').isDisabled(), 'a grey file is not recorded');
+        await pick.selectOption(cases[0].id);
         assert.equal(await page.locator('#dev-rec-case').textContent(), 'Rec comics 01');
         await pick.selectOption(cases[1].id);
         assert.equal(await page.locator('#dev-rec-case').textContent(), 'Rec comics 02', 'the key records the case chosen');
