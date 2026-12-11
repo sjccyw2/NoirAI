@@ -9,7 +9,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { ARCS, type ArcId, CLOSED_FOR, type Stage, isArc, stageOf } from '../../worker/src/arc';
-import { CASES } from './cases';
+import { CASES, caseById } from './cases';
 import { type CaseState, type LogLine, useStore } from './store';
 
 export { ARCS, FILE, GLASS_FROM, onDesk } from '../../worker/src/arc';
@@ -123,4 +123,24 @@ export function coins(s: Pick<ArcStore, 'force' | 'closed'>): string[] {
   const ids = [...s.closed];
   for (const c of CASES) if (ids.length < due && !ids.includes(c.id)) ids.push(c.id);
   return ids.map((id) => CASES.find((c) => c.id === id)).filter((c) => c !== undefined).map((c) => minted(c.era));
+}
+
+/**
+ * Whether a case may be opened. Every numbered case may. A last case only when its arc is the one being tried and he
+ * has handed its file over; until then its address leads to the case files.
+ */
+export function mayOpen(caseId: string): boolean {
+  const c = caseById(caseId);
+  if (!c) return false;
+  if (!c.lastOf) return true;
+  const s = useArc.getState();
+  return s.arc === c.lastOf && Boolean(s.desks[c.lastOf]?.last);
+}
+
+/** An arc's last case, when it has been written (it is in the game's data). */
+export const lastCaseOf = (arcId: ArcId) => caseById(ARCS[arcId].lastCase);
+
+/** Whether an arc's last case has been closed with the right name. */
+export function lastClosed(arcId: ArcId): boolean {
+  return Boolean(useStore.getState().cases[ARCS[arcId].lastCase]?.result?.correct);
 }

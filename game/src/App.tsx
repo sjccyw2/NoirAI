@@ -11,11 +11,11 @@ import { Room } from './screens/Room';
 import { Scene } from './screens/Scene';
 import { Setup } from './screens/Setup';
 import { Verdict } from './screens/Verdict';
-import { useArc } from './arc';
+import { mayOpen, useArc } from './arc';
 import { caseById } from './cases';
 import { installKeys } from './keys';
 import { ambience, bedFor, installSound, play, setSoundEnabled } from './sound';
-import { useStore, viewOf } from './store';
+import { pathOf, useStore, viewOf } from './store';
 import { TOUR_CASE, useSetupDue } from './tour';
 import { Wordmark } from './ui';
 
@@ -33,7 +33,15 @@ export function App() {
   // Keep the screen in step with the address bar: on load, and whenever the
   // player uses the browser's Back or Forward buttons.
   useEffect(() => {
-    const sync = () => useStore.getState().sync(viewOf(location.hash, (id) => Boolean(caseById(id))));
+    const sync = () => {
+      const view = viewOf(location.hash, (id) => Boolean(caseById(id)));
+      // A last case opens only once its arc has come that far (arc.ts); before that its address is the case files.
+      if ('caseId' in view && !mayOpen(view.caseId)) {
+        history.replaceState(history.state, '', pathOf({ name: 'files' }));
+        return useStore.getState().sync({ name: 'files' });
+      }
+      useStore.getState().sync(view);
+    };
     sync();
     window.addEventListener('popstate', sync);
     return () => window.removeEventListener('popstate', sync);

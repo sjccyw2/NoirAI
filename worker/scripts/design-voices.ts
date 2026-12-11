@@ -9,13 +9,14 @@
 // Listen to the result in the game (or the OpenAI voice playground), adjust the
 // description in casting.ts, delete the entry from voices.json and run again.
 import { readFileSync, writeFileSync } from 'node:fs';
-import { CASES } from '../src/cases';
+import { getCase } from '../src/cases';
 import { CASTING, NARRATOR_CAST, PARTNER_CAST } from '../src/casting';
 
 const file = new URL('../src/voices.json', import.meta.url);
 const voices = JSON.parse(readFileSync(file, 'utf8')) as Record<string, Record<string, string>>;
 const voicesAny = voices as unknown as Record<string, unknown>;
-const wanted = process.argv.slice(2).filter((a) => a.startsWith('case_'));
+// Numbered cases (case_001 …) and last cases (last_1 …).
+const wanted = process.argv.slice(2).filter((a) => a.startsWith('case_') || a.startsWith('last_'));
 const wantPartner = process.argv.includes('partner');
 const wantNarrator = process.argv.includes('narrator');
 
@@ -56,7 +57,7 @@ if (!wanted.length && !wantPartner && !wantNarrator) {
 }
 
 for (const caseId of wanted) {
-  const scenario = CASES.find((c) => c.id === caseId);
+  const scenario = getCase(caseId);
   const casting = CASTING[caseId];
   if (!scenario || !casting) {
     console.error(`Unknown case ${caseId}.`);
@@ -72,6 +73,11 @@ for (const caseId of wanted) {
     }
   }
   for (const suspect of scenario.suspects) {
+    // Conan himself, a suspect in a last case: he has his own voice already (partner).
+    if (casting.cast[suspect.id]?.same === 'partner') {
+      console.log(`${caseId}/${suspect.id} is Conan: the partner's voice`);
+      continue;
+    }
     if (voices[caseId]?.[suspect.id]) {
       console.log(`${caseId}/${suspect.id} already has ${voices[caseId][suspect.id]}`);
       continue;

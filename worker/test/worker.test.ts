@@ -1,11 +1,13 @@
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { artPath } from '../src/art';
-import { CASES } from '../src/cases';
-import { CASTING, voiceFor } from '../src/casting';
+import { CASES, LAST_CASES, getCase } from '../src/cases';
+import { CASTING, accentFor, voiceFor } from '../src/casting';
 import worker from '../src/index';
 import { RequestError, buildLiveSession } from '../src/live';
 import {
+  GATHERING_SCHEMA,
   NO_BACKEND_INSTRUCTIONS,
   commandInstructions,
   commandSchema,
@@ -15,6 +17,7 @@ import {
   partnerActorInstructions,
   partnerDirectorInstructions,
   partnerTextInstructions,
+  scenesOf,
   sceneActorInstructions,
   sceneSchema,
   sceneTextInstructions,
@@ -998,5 +1001,169 @@ describe("the partner's one question", () => {
     // The voice does not have it: the question comes from his thinking, when it is time.
     expect(partnerActorInstructions(c)).not.toContain(question.ask);
     expect(partnerDirectorInstructions(CASE1, undefined)).not.toContain('one plain question of your own');
+  });
+});
+
+/**
+ * Every prompt and session a numbered case can produce, boiled down to one short fingerprint.
+ * The values were taken before the last cases were added, so a change for them that leaks into
+ * the numbered cases fails here, not in front of a player.
+ */
+function fingerprint(c: Scenario): string {
+  const s0 = c.suspects[0];
+  const items: unknown[] = [];
+  for (const s of c.suspects) {
+    items.push(suspectActorInstructions(c, s, { mode: 'backend', revealed: false }), suspectDirectorInstructions(c, s, { mode: 'backend', revealed: true }), suspectTextInstructions(c, s, false));
+    items.push(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: s.id, mode: 'line', line: 'Hello there.' }, env));
+  }
+  items.push(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'partner' }, env));
+  if (scenesOf(c).length) items.push(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'scene' }, env), sceneTextInstructions(c, [0]));
+  items.push(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'line', line: 'Hi.' }, env));
+  items.push(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'narrator', mode: 'narration' }, env));
+  if (c.finale) items.push(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'narrator', mode: 'narration', script: 'closing' }, env));
+  const st = { cleared: [], accused: null, why: false, how: false };
+  items.push(gatheringInstructions(c, [], st, [{ speaker: 'conan', text: 'Boss.' }], { type: 'open' }));
+  items.push(gatheringInstructions(c, [], st, [], { type: 'say', text: 'It was you', to: s0.id }));
+  items.push(gatheringInstructions(c, [], { ...st, accused: c.killerId }, [], { type: 'say', text: 'Because', to: null }));
+  items.push(gatheringInstructions(c, [], st, [], { type: 'accuse', suspectId: c.killerId }));
+  items.push(gatheringInstructions(c, [], st, [], { type: 'accuse', suspectId: c.suspects.find((s) => !s.isKiller)!.id }));
+  items.push(gatheringInstructions(c, [], { ...st, accused: c.killerId }, [], { type: 'close' }));
+  items.push(GATHERING_SCHEMA(c), commandInstructions(c, 'suspect', undefined), partnerTextInstructions(c, undefined), statementsInstructions(c, {}));
+  return createHash('sha256').update(JSON.stringify(items)).digest('hex').slice(0, 16);
+}
+
+describe('numbered cases are untouched by the last cases', () => {
+  const BEFORE: Record<string, string> = {
+    case_001: 'a8be71bee528ad8c', case_002: 'e46a5301af67dd06', case_003: 'd1ef76f265c04ba1', case_004: '24eae7666a0ff6a5',
+    case_005: '2cebc779fe336d09', case_006: '321139bcfb0825fb', case_007: 'b32e0283d189e80a', case_008: '2c94ba753d0bcb0d',
+    case_009: '266a7aa68a03a6df', case_010: 'ec9f87987019d734', case_011: 'e4ceed95555f0be0', case_012: '819cb8854fdaba4c',
+    case_013: 'd68702dc3af36b21', case_014: 'f591159fd7eaaaf5', case_015: '3b7e581e428ed569', case_016: 'b2f8abead8495d25',
+    case_017: 'e0d9c84aa2c1763b', case_018: 'd7b975a4992957bc', case_019: '34119bf2d425de46', case_020: '87155884ffec8de7',
+    case_021: '7efe6cb3aebb81ee', case_022: '65feb68ad7484175', case_023: '101feb64190c3064',
+  };
+  it('gives every numbered case byte for byte the prompts and sessions it had before', () => {
+    expect(Object.fromEntries(CASES.map((c) => [c.id, fingerprint(c)]))).toEqual(BEFORE);
+  });
+});
+
+describe('last cases', () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it('are kept apart from the numbered list, but found by id', () => {
+    expect(CASES).toHaveLength(23);
+    expect(LAST_CASES.length).toBeGreaterThan(0);
+    for (const c of LAST_CASES) {
+      expect(c.lastOf, c.id).toBeTruthy();
+      expect(CASES.some((n) => n.id === c.id)).toBe(false);
+      expect(getCase(c.id)).toBe(c);
+    }
+  });
+
+  it('each have five suspects, one killer and full casting, a guide and the host cast', () => {
+    for (const c of LAST_CASES) {
+      expect(c.suspects).toHaveLength(5);
+      expect(c.suspects.filter((s) => s.isKiller).map((s) => s.id)).toEqual([c.killerId]);
+      for (const s of c.suspects) expect(CASTING[c.id].cast[s.id], `${c.id}/${s.id}`).toBeTruthy();
+      expect(CASTING[c.id].cast.host, `${c.id}/host`).toBeTruthy();
+      expect(c.guide?.name && c.guide.first && c.guide.address && c.guide.persona && c.guide.manner && c.guide.portraitUrl).toBeTruthy();
+    }
+  });
+
+  it("give the Conan suspect the partner's own voice and accent, and everyone else a voice of their own", () => {
+    for (const c of LAST_CASES) {
+      const slots = Object.entries(CASTING[c.id].cast).filter(([id]) => id.startsWith('s_'));
+      const conan = slots.filter(([, cast]) => cast.same === 'partner').map(([id]) => id);
+      expect(conan, c.id).toHaveLength(1);
+      expect(voiceFor(c.id, conan[0])).toEqual(voiceFor(c.id, 'partner'));
+      expect(accentFor(c.id, conan[0])).toBe(accentFor(c.id, 'partner'));
+      const others = c.suspects.filter((s) => s.id !== conan[0]).map((s) => JSON.stringify(voiceFor(c.id, s.id)));
+      expect(new Set([...others, JSON.stringify(voiceFor(c.id, 'partner'))]).size, c.id).toBe(others.length + 1);
+    }
+  });
+
+  it('have no partner to call: no partner session, no partner scene, no partner chat and no commands', async () => {
+    for (const c of LAST_CASES) {
+      for (const mode of ['partner', 'scene', 'line'] as const) {
+        expect(() => buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode, line: 'Hi.' }, env), mode).toThrow(RequestError);
+      }
+      // The silent listener at the gathering still runs.
+      expect(() => buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'listen' }, env)).not.toThrow();
+      const { spy } = stubModel({ reply: 'x' });
+      expect((await post('/api/talk', { caseId: c.id, characterId: 'partner', mode: 'partner', message: 'Hello' }, headers)).status).toBe(400);
+      expect((await post('/api/command', { caseId: c.id, where: 'board', utterance: 'Conan, who did it?' }, headers)).status).toBe(400);
+      expect(spy).not.toHaveBeenCalled();
+    }
+  });
+
+  it("tell no suspect about a partner, and never hand them the partner's persona", () => {
+    for (const c of LAST_CASES) {
+      for (const s of c.suspects) {
+        const texts = [
+          suspectActorInstructions(c, s, { mode: 'backend', revealed: false }),
+          suspectDirectorInstructions(c, s, { mode: 'backend', revealed: true }),
+          suspectTextInstructions(c, s, false),
+          JSON.stringify(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: s.id, mode: 'interrogation' }, env)),
+        ];
+        for (const text of texts) {
+          expect(text, `${c.id}/${s.id}`).not.toContain("partner is called Conan");
+          expect(text, `${c.id}/${s.id}`).not.toContain("You are Detective Conan Christie, the detective's partner");
+        }
+      }
+    }
+  });
+
+  it('walk the scene with the guide, in her words and her voice, and never the solution', () => {
+    for (const c of LAST_CASES) {
+      if (!scenesOf(c).length) continue;
+      const session = buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'host', mode: 'scene' }, env) as any;
+      const text = JSON.stringify(session);
+      expect(session.instructions).toContain(c.guide!.persona);
+      expect(session.instructions).toContain(c.guide!.address);
+      expect(session.instructions).not.toMatch(/\bboss\b/i);
+      expect(session.instructions).not.toContain("the detective's partner");
+      expect(session.audio.output.voice).toEqual(voiceFor(c.id, 'host'));
+      for (const hidden of solution(c)) expect(text).not.toContain(escaped(hidden));
+      const typed = sceneTextInstructions(c, [0]);
+      expect(typed).toContain(c.guide!.persona);
+      for (const hidden of solution(c)) expect(typed).not.toContain(hidden);
+    }
+  });
+
+  it('let the guide keep the floor at the gathering, as "host" and never as "conan"', () => {
+    for (const c of LAST_CASES) {
+      const speakers = (GATHERING_SCHEMA(c).properties.lines.items.properties.speaker as { enum: string[] }).enum;
+      expect(speakers).toContain('host');
+      expect(speakers).not.toContain('conan');
+      const text = gatheringInstructions(c, [], { cleared: [], accused: null, why: false, how: false }, [], { type: 'open' });
+      expect(text).toContain(c.guide!.name);
+    }
+  });
+
+  it("ask the accusation in the case's own fixed words", async () => {
+    for (const c of LAST_CASES) {
+      if (!c.confirm) continue;
+      stubModel({ addressed: null, lines: [{ speaker: 'host', text: 'Something else.' }, { speaker: c.killerId, text: 'I did it.' }], cleared: [], why: true, how: true, naming: c.killerId, breaks: false });
+      const res = await post('/api/gathering', { caseId: c.id, transcript: [], found: [], state: { cleared: [], accused: null, why: true, how: true }, event: { type: 'say', text: 'It was you.', to: null } }, headers);
+      const body = (await res.json()) as any;
+      expect(res.status).toBe(200);
+      expect(body.naming).toBe(c.killerId);
+      expect(body.lines).toEqual([{ speaker: c.confirm.speaker, text: c.confirm.line }]);
+      expect(body.state.accused).toBeNull();
+    }
+  });
+
+  it('hand over the epilogue only to a correct accusation', async () => {
+    for (const c of LAST_CASES) {
+      if (!c.epilogue) continue;
+      const innocent = c.suspects.find((s) => !s.isKiller)!;
+      const wrong = (await (await post('/api/accuse', { caseId: c.id, suspectId: innocent.id }, headers)).json()) as any;
+      expect(wrong.correct).toBe(false);
+      expect(wrong.epilogue).toBeUndefined();
+      expect(JSON.stringify(wrong)).not.toContain(escaped(c.epilogue.panels[0].say));
+      const right = (await (await post('/api/accuse', { caseId: c.id, suspectId: c.killerId }, headers)).json()) as any;
+      expect(right.correct).toBe(true);
+      expect(right.epilogue.panels).toHaveLength(c.epilogue.panels.length);
+      expect(right.epilogue.voice).toBe(c.epilogue.voice ?? 'narrator');
+    }
   });
 });

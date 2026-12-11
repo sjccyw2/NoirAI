@@ -1,3 +1,5 @@
+import type { ArcId } from './arc';
+
 // ---- Case data (unchanged from the original game) ----
 /** The relationship target that stands for the victim, who is not a suspect and has no id of their own. */
 export const VICTIM = 'victim';
@@ -100,6 +102,55 @@ export interface Scenario {
   finale?: Finale;
   /** A reading of the case as a whole, shown in the case wiki. The game does not use it. Never public. */
   study?: CaseStudy;
+  /**
+   * A last case: the one Conan hands over in the grey file at the end of this arc (arc.ts). It is not numbered and
+   * is not in the list of cases, and in it Conan is not the partner: he is one of the five, questioned like the
+   * others. Nobody can be asked for help, and the scene and the gathering are led by the `guide`. Public.
+   */
+  lastOf?: ArcId;
+  /** Who walks the scene with the detective and hosts the gathering in Conan's place (last cases). Spoken with voice key "host". */
+  guide?: Guide;
+  /**
+   * At the gathering, when the detective names someone: the line that asks whether they mean it, said word for word
+   * by this speaker ("host" for the guide, or a suspect id) in place of one written by the stage director.
+   * `when` gives other words for naming a particular suspect (keyed by the named suspect's id): every line in it is
+   * said, in order, each by its own speaker, in place of the single default line.
+   */
+  confirm?: Confirm;
+  /** More of the ending, shown only after a correct verdict, after the closing comic. Never public. */
+  epilogue?: Epilogue;
+}
+
+/** The guide of a last case (Scenario.guide). Not a suspect; she knows only what is public, and what `people` gives her. */
+export interface Guide {
+  /** "Assunta Esposito". */
+  name: string;
+  /** What she is called on the screen: "Assunta". */
+  first: string;
+  /** Who she is to the story, in a phrase: "Conan's mother, who lives on the second floor". */
+  role: string;
+  /** The word she calls the detective by, where Conan says "boss": "Detective". */
+  address: string;
+  /** Who she is, for the models, in place of Conan's own description: a few sentences in the third person. */
+  persona: string;
+  /** How she sounds: the delivery direction for her voice. */
+  manner: string;
+  /** Her portrait, as a suspect's portraitUrl. */
+  portraitUrl: string;
+  /** What she knows of the people to be questioned, in place of "You know their names and nothing else about them yet". */
+  people?: string;
+  /** Her opening line at the gathering, said word for word in place of one the stage director writes. */
+  open?: string;
+  /** Her line once a wrong accusation has been confirmed, said word for word in place of one the stage director writes. */
+  wrong?: string;
+}
+
+/** The rest of the ending of a last case (Scenario.epilogue). */
+export interface Epilogue {
+  /** Image paths below the case's art folder, named so they cannot be guessed, as the finale's are. */
+  panels: ComicPanel[];
+  /** Who tells it: the narrator (the default), or Conan himself, in the first person. */
+  voice?: 'narrator' | 'partner';
 }
 
 // ---- The character study (the case wiki's yellow pages) ----
@@ -273,6 +324,32 @@ export interface PublicCase {
   host?: { name: string; role: string };
   /** True when the verdict is followed by a comic of what really happened. */
   finale?: boolean;
+  /** A last case (Scenario.lastOf): the arc it closes. Kept out of the list of cases. */
+  lastOf?: ArcId;
+  /** Who walks the scene and hosts the gathering in Conan's place. */
+  guide?: PublicGuide;
+  /** The fixed words that ask whether the detective means an accusation, and who says them (Scenario.confirm). They give nothing away. */
+  confirm?: Confirm;
+}
+
+/** One fixed line at the gathering, and who says it: "host" for the guide, or a suspect id. */
+export interface FixedLine {
+  speaker: string;
+  line: string;
+}
+
+/** The words that ask whether the detective means an accusation (Scenario.confirm). */
+export interface Confirm extends FixedLine {
+  when?: Record<string, FixedLine[]>;
+}
+
+export interface PublicGuide {
+  name: string;
+  first: string;
+  role: string;
+  address: string;
+  /** Site-relative path. */
+  portrait: string;
 }
 
 /** A comic as the browser receives it. */
@@ -294,8 +371,8 @@ export interface PublicComic {
  */
 export type SessionMode = 'interrogation' | 'partner' | 'scene' | 'confession' | 'narration' | 'line' | 'listen';
 
-/** What the narrator reads: the written briefing, the cold open, or (after the verdict) what really happened. */
-export type NarrationScript = 'briefing' | 'opening' | 'closing';
+/** What the narrator reads: the written briefing, the cold open, or (after the verdict) what really happened, and in a last case the rest of it. */
+export type NarrationScript = 'briefing' | 'opening' | 'closing' | 'epilogue';
 
 export interface Turn {
   role: 'user' | 'assistant';
@@ -571,6 +648,8 @@ export interface AccuseResponse {
     panels: ComicPanel[];
     audio?: { src: string; cues: number[] };
   };
+  /** A last case, and only on a correct verdict: the rest of the ending, after the closing comic. */
+  epilogue?: { panels: ComicPanel[]; voice: 'narrator' | 'partner' };
 }
 
 export interface Env {

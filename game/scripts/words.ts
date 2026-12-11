@@ -11,7 +11,7 @@
 // Chinese cases are counted in characters, so compare them only with each other.
 // With no argument the table is followed by the median of each group of cases, so a new case can
 // be set beside the originals (1 to 13) and the last batch (14 to 18): see BUILD.md, "How much text".
-import { CASES } from '../../worker/src/cases';
+import { CASES, LAST_CASES } from '../../worker/src/cases';
 import { scenesOf } from '../../worker/src/prompts';
 
 const count = (s: string | undefined) => {
@@ -23,7 +23,8 @@ const count = (s: string | undefined) => {
 const sum = (xs: number[]) => xs.reduce((a, b) => a + b, 0);
 
 const only = process.argv[2];
-const rows = CASES.filter((c) => !only || c.id === only).map((c) => {
+// Every numbered case, or the one named, which may be a last case (a last case is never in the medians).
+const rows = (only ? [...CASES, ...LAST_CASES] : CASES).filter((c) => !only || c.id === only).map((c) => {
   const exhibits = c.crimeScene.clues.map(count);
   const hotspots = scenesOf(c).flatMap((s) => s.hotspots ?? []);
   const row = {

@@ -13,7 +13,7 @@ import { SIXTH, TRUTH, inPlay } from './arcTruth';
 import { PARTNER_CAST, PARTNER_OUTFITS, accentFor, languageFor } from './casting';
 import { TRIES, asking } from './gather';
 import { VICTIM } from './types';
-import type { GatherEvent, GatherLine, GatherState, NarrationScript, Progress, Scenario, SceneWalk, Suspect, Turn } from './types';
+import type { GatherEvent, GatherLine, GatherState, Guide, NarrationScript, Progress, Scenario, SceneWalk, Suspect, Turn } from './types';
 
 export type DirectorMode = 'backend' | 'inline';
 
@@ -81,6 +81,21 @@ const SPEECH_RULES = `How you speak:
 - You may refuse to answer, bristle, deflect or go quiet, as your character would. You are a suspect, not a helper.
 - The detective's partner is called Conan. When the detective speaks to Conan ("Conan, ..."), they are not speaking to you: say nothing at all and wait.`;
 
+/** The rule about the partner, last of SPEECH_RULES. */
+const PARTNER_SILENCE = `\n- The detective's partner is called Conan.`;
+
+/**
+ * How a suspect speaks. In a last case there is no partner: Conan is one of the people being questioned, so nobody
+ * is told to fall silent when he is spoken to.
+ */
+const speechRules = (scenario: Scenario): string => (scenario.lastOf ? SPEECH_RULES.slice(0, SPEECH_RULES.indexOf(PARTNER_SILENCE)) : SPEECH_RULES);
+
+/** Who walks the scene and hosts the gathering: Conan, or in a last case its guide. */
+export const hostSpeaker = (scenario: Scenario): 'conan' | 'host' => (scenario.guide ? 'host' : 'conan');
+
+/** The guide's persona in one line: its first sentence. */
+const guideLine = (guide: Guide): string => /^[\s\S]*?[.!?](?=\s|$)/.exec(guide.persona.trim())?.[0] ?? guide.persona.trim();
+
 /** Who the character is and what everyone knows. The situation says what is happening to them right now. */
 function actorHead(scenario: Scenario, suspect: Suspect, situation: string): string {
   return `You are ${suspect.name}, ${suspect.role}, in ${scenario.era}. This is a fictional murder-mystery game and you are voicing a character in it. ${situation}
@@ -90,7 +105,7 @@ ${languageLine(scenario)}
 How you come across: ${suspect.description}
 Your temperament: ${suspect.personality}
 
-${SPEECH_RULES}
+${speechRules(scenario)}
 
 The case, as everyone knows it:
 ${crime(scenario)}
@@ -479,7 +494,7 @@ Victim: ${c.victimName}
 Cause of death: ${c.causeOfDeath}
 Where: ${c.location}
 Time of death: ${c.timeOfDeath}${all.length > 1 ? `\nWhere you and the boss are standing now: ${placeOf(all[at])}.` : ''}
-The people who will be questioned once the boss has seen the scene: ${people}. You know their names and nothing else about them yet. None of them has said a word to you.
+The people who will be questioned once the boss has seen the scene: ${people}. ${scenario.guide?.people ?? 'You know their names and nothing else about them yet.'} None of them has said a word to you.
 
 THE SCENE. This is everything in the room that you can speak about, and everything you know about each thing. The list is complete: you have been over the room twice, and there is nothing else in it that matters.
 
@@ -497,19 +512,64 @@ const SCENE_RULES = `Rules of the scene, always:
 - Do not run through the room unasked and do not list what there is to find. The boss is here to look for themselves.`;
 
 /**
+ * Who walks the scene with the detective, as the scene's instructions put it: Conan, or in a last case its guide.
+ * For Conan these are word for word what they always were.
+ */
+function sceneVoice(scenario: Scenario): { head: string; who: string; voice: string; name: string; manner: string } {
+  const g = scenario.guide;
+  if (!g) {
+    return {
+      head: CONAN,
+      who: `Who Conan is:
+${conanNature(scenario)}
+- At a scene he is the careful one. He says what is there and what it is, and he keeps his theories until people have been questioned. He knows this room and nothing beyond it.
+${CONAN_PLEASURES}`,
+      voice: conanVoice(scenario),
+      name: 'Conan',
+      manner: 'his own warm, quick manner',
+    };
+  }
+  return {
+    head: `You are ${g.name}, ${g.role}. You are walking a detective round the scene of a death. The detective is the user.`,
+    who: `Who ${g.first} is:
+${g.persona}
+- At the scene she says what is there and what it is, and she keeps any theory to herself. She knows this room and nothing beyond it.`,
+    voice: `This case is set in ${scenario.era}.
+${accentFor(scenario.id, 'host')}
+${languageLine(scenario)}
+Delivery: ${g.manner}`,
+    name: g.first,
+    manner: 'her own manner',
+  };
+}
+
+/**
+ * The scene's instructions in the guide's words: she calls the detective by her own word for them, where Conan says
+ * "boss", and they are "the detective" to her. Conan's are returned as they are.
+ */
+function guided(scenario: Scenario, text: string): string {
+  const g = scenario.guide;
+  if (!g) return text;
+  return text
+    .replace(/"boss"/g, `"${g.address}"`)
+    .replace(/, boss\b/g, `, ${g.address}`)
+    .replace(/\bThe boss\b/g, 'The detective')
+    .replace(/\bthe boss\b/g, 'the detective')
+    .replace(/\bboss\b/g, g.address);
+}
+
+/**
  * Conan at the scene, spoken. He holds the whole inventory himself and has no
  * backend: the list is short and public, and a second model would only add a
  * pause before every answer.
  */
 export function sceneActorInstructions(scenario: Scenario, at = 0): string {
-  return `${CONAN} This is a fictional murder-mystery game and you are voicing a character in it. Right now the two of you are standing ${standing(scenario, at)}, before anyone has been questioned. The boss is looking round the room; you are at their shoulder, telling them what things are.
+  const v = sceneVoice(scenario);
+  return guided(scenario, `${v.head} This is a fictional murder-mystery game and you are voicing a character in it. Right now the two of you are standing ${standing(scenario, at)}, before anyone has been questioned. The boss is looking round the room; you are at their shoulder, telling them what things are.
 
-Who Conan is:
-${conanNature(scenario)}
-- At a scene he is the careful one. He says what is there and what it is, and he keeps his theories until people have been questioned. He knows this room and nothing beyond it.
-${CONAN_PLEASURES}
+${v.who}
 
-${conanVoice(scenario)}
+${v.voice}
 
 How you speak:
 - One or two short sentences, lively and plain, the way a colleague talks at your shoulder. Then stop and let the boss look.
@@ -532,12 +592,12 @@ Backchannel policy: Use sparse backchannels. The boss is looking, not talking; a
 Interruption policy: Stop speaking when the boss interrupts. Listen to what they say.
 
 Delegation policy:
-Do not delegate. There is no backend that can help you. Everything you know is written above.`;
+Do not delegate. There is no backend that can help you. Everything you know is written above.`);
 }
 
 /** What Conan says as the two of them walk in: the authored greeting, word for word. */
 export function sceneOpening(scenario: Scenario, at = 0): string {
-  return `You and the boss have just walked into the room. Say exactly, without an introduction: <say>${scenesOf(scenario)[at]?.greeting ?? ''}</say> Then wait for the boss.`;
+  return guided(scenario, `You and the boss have just walked into the room. Say exactly, without an introduction: <say>${scenesOf(scenario)[at]?.greeting ?? ''}</say> Then wait for the boss.`);
 }
 
 /**
@@ -548,14 +608,12 @@ export function sceneOpening(scenario: Scenario, at = 0): string {
 export function sceneTextInstructions(scenario: Scenario, found: number[], at = 0): string {
   const exhibits = sceneExhibits(scenario, at);
   const left = exhibits.filter((h) => !found.includes(h.clue)).length;
-  return `${CONAN} This is a fictional murder-mystery game and you are writing a character in it. Right now the two of you are standing ${standing(scenario, at)}, before anyone has been questioned. The boss is looking round the room and asking you about what they see; you tell them what things are.
+  const v = sceneVoice(scenario);
+  return guided(scenario, `${v.head} This is a fictional murder-mystery game and you are writing a character in it. Right now the two of you are standing ${standing(scenario, at)}, before anyone has been questioned. The boss is looking round the room and asking you about what they see; you tell them what things are.
 
-Who Conan is:
-${conanNature(scenario)}
-- At a scene he is the careful one. He says what is there and what it is, and he keeps his theories until people have been questioned. He knows this room and nothing beyond it.
-${CONAN_PLEASURES}
+${v.who}
 
-${conanVoice(scenario)}
+${v.voice}
 
 ${sceneInventory(scenario, at, (clue) => `[${clue}] (${found.includes(clue) ? 'found' : 'not found yet'})`)}
 
@@ -565,13 +623,13 @@ ${SCENE_RULES}${elsewhere(scenario, at)}
 - If a question takes in more than one thing on the list, answer about one of them: an exhibit not found yet, if there is one.
 
 ## What to return
-reply: what Conan says next, in his own warm, quick manner, in ${languageName(scenario)}: one or two short sentences. No quotation marks, no name label, no stage directions, no lists.
+reply: what ${v.name} says next, in ${v.manner}, in ${languageName(scenario)}: one or two short sentences. No quotation marks, no name label, no stage directions, no lists.
 
 clue: the number in square brackets of the exhibit the boss's latest question was about, or null.
 - Give the number when the boss asks about that exhibit's object, names it, describes it, or points at the place where it is, in any words. A question that would be answered by the exhibit counts even if the boss does not know what the thing is or calls it something else, and whether or not it has been found already.
 - null when the question is general (what happened, what is left, who did it), when it is about something under "Also in the room", and when it is about something that is not in the room.
 - The question must be about the exhibit itself, not about something near it or something like it. If the nearest thing on the list is under "Also in the room", clue is null.
-- reply and clue agree: if reply tells the boss what an exhibit is, clue is that exhibit; if reply says there is nothing there, clue is null.`;
+- reply and clue agree: if reply tells the boss what an exhibit is, clue is that exhibit; if reply says there is nothing there, clue is null.`);
 }
 
 export function sceneSchema(scenario: Scenario, at = 0) {
@@ -683,6 +741,8 @@ export function fileLines(arc: ArcId, stage: Stage, out: number): { lines: strin
 // (2) these instructions, and (3) the game closing the session when the
 // reading ends.
 export function narratorInstructions(scenario: Scenario, script: NarrationScript = 'briefing'): string {
+  // The rest of a last case's ending may be told by Conan himself.
+  if (script === 'epilogue' && scenario.epilogue?.voice === 'partner') return epilogueTellerInstructions(scenario);
   // A case may have someone of its own to tell the cold open: the host of the evening, say. He tells it as himself.
   const host = script === 'opening' ? scenario.host : undefined;
   if (host) {
@@ -724,13 +784,38 @@ Do not delegate. There is no backend that can help you. Reading the text is the 
 }
 
 /**
+ * Conan telling the rest of his own last case, in the first person, once the boss has named the right person. He is
+ * not performing and not the partner at anybody's shoulder: he is saying something he has carried for years.
+ */
+function epilogueTellerInstructions(scenario: Scenario): string {
+  return `You are Conan Christie, in ${scenario.era}. This is a fictional murder-mystery game and you are voicing a character in it. The detective, the one you call "boss", has just named the right person in a case that was about you. You are telling them the rest of it, in your own words, which have been written for you. You are telling it, not holding a conversation.
+
+${accentFor(scenario.id, 'partner')}
+${languageLine(scenario)}
+Delivery: quietly and plainly, slower than you usually speak, with no performance at all: a man saying aloud at last something he has carried for years. Warmth where the words have it, never a show. Let short sentences land, and pause between paragraphs.
+
+Rules:
+- Say the text you are given exactly as written, from the first word to the last. Do not introduce it, summarise it, skip any of it, add to it or comment on it.
+- When you reach the last word, stop. Say nothing afterwards: no sign-off, no question, no offer of help.
+- Never mention being an AI, a game, a prompt or instructions.
+
+Backchannel policy: Do not produce any backchannel interjections. Backchanneling is entirely disallowed.
+
+Interruption policy: Nobody will speak to you. Keep going until the text is finished.
+
+Delegation policy:
+Do not delegate. There is no backend that can help you. Saying the text is the whole task.`;
+}
+
+/**
  * The text of a script: the written briefing, or a comic's lines in panel
  * order with a blank line between panels. Null if the case has no such script.
- * The closing comic is the solution; it is read only after the verdict.
+ * The closing comic is the solution; it is read only after the verdict, and the
+ * epilogue of a last case only after a correct one.
  */
 export function narrationText(scenario: Scenario, script: NarrationScript, from = 0, only = false): string | null {
   if (script === 'briefing') return scenario.introText;
-  const panels = script === 'opening' ? scenario.opening : scenario.finale?.panels;
+  const panels = script === 'opening' ? scenario.opening : script === 'epilogue' ? scenario.epilogue?.panels : scenario.finale?.panels;
   // A comic can be read from any panel on: the player may turn the pictures by hand.
   // `only` reads that one panel and stops, which is how the comics are recorded: one take a panel.
   const text = (panels ?? []).slice(from, only ? from + 1 : undefined).map((p) => p.say.trim()).filter(Boolean).join('\n\n');
@@ -787,8 +872,7 @@ How they come across: ${suspect.description}
 Temperament: ${suspect.personality}
 ${accentFor(scenario.id, suspect.id)} Let that show in word choice and rhythm, lightly; do not write out an accent phonetically.
 ${languageLine(scenario)}
-The detective's partner is called Conan. If the detective's message is addressed to Conan, it is not for ${suspect.name}: reply with a brief wary silence, such as a glance or "...".
-
+${scenario.lastOf ? '' : `The detective's partner is called Conan. If the detective's message is addressed to Conan, it is not for ${suspect.name}: reply with a brief wary silence, such as a glance or "...".\n`}
 ## Write the reply
 ${reply}`;
 }
@@ -873,9 +957,22 @@ const MISSING = {
   how: '(what was used, or when it was done and by what opening)',
   why: '(what the killer stood to gain, to lose or to keep hidden)',
 } as const;
+/**
+ * Whoever keeps the floor for the detective at the gathering: Conan, or in a last case its guide. `name` is how the
+ * stage director is told of them, `boss` what they call the detective. For Conan, the words are what they always were.
+ */
+interface Host {
+  name: string;
+  he: string;
+  He: string;
+  boss: string;
+}
+const hostOf = (scenario: Scenario): Host =>
+  scenario.guide ? { name: scenario.guide.first, he: 'she', He: 'She', boss: scenario.guide.address } : { name: 'Conan', he: 'he', He: 'He', boss: 'boss' };
+
 /** The scene's last beat when the killer is rightly accused but not everything was shown: the case is closed all the same. */
-const ending = (killer: string) =>
-  `The scene ends here. ${killer} first: a parting line, shaken but admitting nothing, in their own manner, at most 22 words. Then Conan, at most 16 words: it is enough to hold them, boss, and the case is closed. Nobody else speaks.`;
+const ending = (killer: string, h: Host) =>
+  `The scene ends here. ${killer} first: a parting line, shaken but admitting nothing, in their own manner, at most 22 words. Then ${h.name}, at most 16 words: it is enough to hold them, ${h.boss}, and the case is closed. Nobody else speaks.`;
 
 /**
  * The stage director of the final scene. One text model, holding the whole
@@ -889,7 +986,9 @@ const ending = (killer: string) =>
 export function gatheringInstructions(scenario: Scenario, found: string[], state: GatherState, transcript: GatherLine[], event: GatherEvent): string {
   const c = scenario.crimeScene;
   const killer = scenario.suspects.find((s) => s.id === scenario.killerId)!;
-  const name = (id: string) => (id === 'detective' ? 'DETECTIVE' : id === 'conan' ? 'CONAN' : nameOf(scenario, id).toUpperCase());
+  const h = hostOf(scenario);
+  const host = hostSpeaker(scenario);
+  const name = (id: string) => (id === 'detective' ? 'DETECTIVE' : id === host ? h.name.toUpperCase() : nameOf(scenario, id).toUpperCase());
   const people = scenario.suspects
     .map(
       (s) => `## ${s.id}: ${s.name}, ${s.role}${s.isKiller ? ' — THE KILLER' : ' — innocent of the murder'}
@@ -905,7 +1004,7 @@ Already admitted the secret to the detective in private: ${found.includes(s.id) 
 
   let task: string;
   if (event.type === 'open') {
-    task = 'The scene opens. Everyone has just been brought into the room and the door has closed. Write Conan\'s one opening line handing the floor to the detective (he calls the detective "boss"; at most 20 words; no hints), then one short, uneasy line from one suspect who resents being here. Nothing else. addressed and naming are null.';
+    task = `The scene opens. Everyone has just been brought into the room and the door has closed. Write ${h.name}'s one opening line handing the floor to the detective (${h.he} calls the detective "${h.boss}"; at most 20 words; no hints), then one short, uneasy line from one suspect who resents being here. Nothing else. addressed and naming are null.`;
   } else if (event.type === 'accuse') {
     const accused = scenario.suspects.find((s) => s.id === event.suspectId)!;
     if (!accused.isKiller) {
@@ -914,51 +1013,54 @@ Already admitted the secret to the detective in private: ${found.includes(s.id) 
         accused.belief && !found.includes(accused.id)
           ? `they accept it, in keeping with what they sincerely believe, in their own words, at most 30 words`
           : `outrage, and the truth that clears them (where they really were or what they were really hiding), in their own words, at most 40 words`;
-      task = `The detective has formally accused ${accused.name} of the murder, and has confirmed it. ${accused.name} is innocent. Write ${accused.name}'s answer: ${answer}. Then Conan, quietly, one line of at most 14 words: it has gone wrong. He does not say who did it. Nobody else speaks.`;
+      task = `The detective has formally accused ${accused.name} of the murder, and has confirmed it. ${accused.name} is innocent. Write ${accused.name}'s answer: ${answer}. Then ${h.name}, quietly, one line of at most 14 words: it has gone wrong. ${h.He} does not say who did it. Nobody else speaks.`;
     } else if (state.why && state.how) {
       task = `The detective has formally accused ${accused.name}, the killer, and has already laid out both why and how. ${accused.name} breaks. Write the moment they give in: the start of a confession in their own manner, at most 45 words, admitting the act itself. Nobody else speaks. breaks is true.`;
     } else {
       const first = asking({ ...state, accused: accused.id })!;
-      task = `The detective has formally accused ${accused.name}, and has confirmed it. ${accused.name} is the killer: the detective has the right person, and from here Conan draws the rest of the case out of the detective one question at a time. Write two lines and no more. First ${accused.name}: caught off guard for a moment, then composed and contemptuous, admitting nothing and supplying nothing, at most 22 words. Then Conan, at most 18 words: he is sure they have their killer, boss, and he asks the detective to tell the room ${QUESTION[first]}. breaks is false.`;
+      task = `The detective has formally accused ${accused.name}, and has confirmed it. ${accused.name} is the killer: the detective has the right person, and from here ${h.name} draws the rest of the case out of the detective one question at a time. Write two lines and no more. First ${accused.name}: caught off guard for a moment, then composed and contemptuous, admitting nothing and supplying nothing, at most 22 words. Then ${h.name}, at most 18 words: ${h.he} is sure they have their killer, ${h.boss}, and ${h.he} asks the detective to tell the room ${QUESTION[first]}. breaks is false.`;
     }
   } else if (event.type === 'close') {
-    task = `${killer.name} stands accused, and is the killer, but the detective has not shown everything and rests the case there. ${ending(killer.name)} breaks is false.`;
+    task = `${killer.name} stands accused, and is the killer, but the detective has not shown everything and rests the case there. ${ending(killer.name, h)} breaks is false.`;
   } else {
     const facing = event.to ? `${nameOf(scenario, event.to)} (${event.to})` : 'the room at large';
     let accusedNote: string;
     if (state.accused !== scenario.killerId) {
-      accusedNote = `\nNobody has been formally accused yet. Whatever has been established, the killer does not confess in this beat. If naming is not null, the only line is Conan's: at most 14 words, asking the boss to confirm that this is the formal accusation, saying the person's name, with no opinion on whether it is right.`;
+      accusedNote = scenario.confirm
+        ? // The question is asked in fixed words, added by the Worker: nothing is written for it here.
+          `\nNobody has been formally accused yet. Whatever has been established, the killer does not confess in this beat. If naming is not null, write no lines at all.`
+        : `\nNobody has been formally accused yet. Whatever has been established, the killer does not confess in this beat. If naming is not null, the only line is ${h.name}'s: at most 14 words, asking the ${h.boss} to confirm that this is the formal accusation, saying the person's name, with no opinion on whether it is right.`;
     } else {
-      // Conan's question in hand, and what follows from each way the answer can go. The Worker settles the score by
+      // The host's question in hand, and what follows from each way the answer can go. The Worker settles the score by
       // the same rules (gather.ts), so the lines written here and the outcome it reaches agree.
       const inHand = asking(state) ?? 'how';
       const other = inHand === 'how' ? 'why' : 'how';
       const last = (state.tries ?? 0) + 1 >= TRIES;
       const otherOpen = !state[other] && !(state.passed ?? []).includes(other);
-      const end = ending(killer.name);
+      const end = ending(killer.name, h);
       const cases = [
         `(a) how and why are now both true: ${killer.name} breaks. Their line is the start of a confession, in their own manner, at most 45 words, admitting the act itself. Nobody else speaks. breaks is true.`,
-        `(b) ${inHand} is now true and ${other} is not: ${otherOpen ? `Conan only, at most 18 words: the boss has it, said in a word or two, and then he asks ${QUESTION[other]}.` : end}`,
+        `(b) ${inHand} is now true and ${other} is not: ${otherOpen ? `${h.name} only, at most 18 words: the ${h.boss} has it, said in a word or two, and then ${h.he} asks ${QUESTION[other]}.` : end}`,
         ...(state[other]
           ? []
-          : [`(c) ${inHand} is still not true, but ${other} has become true with this speech: Conan only, at most 20 words: that is ${QUESTION[other]}, boss, and well said; and he asks again ${QUESTION[inHand]}.`]),
+          : [`(c) ${inHand} is still not true, but ${other} has become true with this speech: ${h.name} only, at most 20 words: that is ${QUESTION[other]}, ${h.boss}, and well said; and ${h.he} asks again ${QUESTION[inHand]}.`]),
         `(${state[other] ? 'c' : 'd'}) ${inHand} is still not true, and nothing new was shown: ${
           last
             ? otherOpen
-              ? `Conan only, at most 22 words: they will leave that one for now, boss, and he asks ${QUESTION[other]}.`
+              ? `${h.name} only, at most 22 words: they will leave that one for now, ${h.boss}, and ${h.he} asks ${QUESTION[other]}.`
               : end
-            : `${killer.name} first, at most 14 words: a cold denial that concedes nothing and supplies nothing. Then Conan, at most 30 words: he tells the boss what is still missing from their account of ${QUESTION[inHand]} ${MISSING[inHand]}, naming the kind of thing and never the fact itself, gives credit for any part of it they have right, and asks again.`
+            : `${killer.name} first, at most 14 words: a cold denial that concedes nothing and supplies nothing. Then ${h.name}, at most 30 words: ${h.he} tells the ${h.boss} what is still missing from their account of ${QUESTION[inHand]} ${MISSING[inHand]}, naming the kind of thing and never the fact itself, gives credit for any part of it they have right, and asks again.`
         }`,
       ];
-      accusedNote = `\n${killer.name} stands formally accused, and is the killer. Conan is drawing the rest of the case out of the detective one question at a time, and the question in hand is ${QUESTION[inHand]}.${last ? " This is the detective's last try at it." : ''}
+      accusedNote = `\n${killer.name} stands formally accused, and is the killer. ${h.name} is drawing the rest of the case out of the detective one question at a time, and the question in hand is ${QUESTION[inHand]}.${last ? " This is the detective's last try at it." : ''}
 Decide first, by the scoring rules, whether how and why are true counting this latest speech. Then write the beat for whichever one of these holds, and only that:
 ${cases.join('\n')}
-breaks is true only in (a). In every case Conan gives away no fact of the solution, and nobody but ${killer.name} and Conan speaks.`;
+breaks is true only in (a). In every case ${h.name} gives away no fact of the solution, and nobody but ${killer.name} and ${h.name} speaks.`;
     }
     task = `The detective, facing ${facing}, has just said:\n"${event.text}"\n\nWrite what is said in reply, following the rules above, and update the score. If the speech calls for no reply (the detective is still mid-thought, or is thinking aloud), return no lines.${accusedNote}`;
   }
 
-  return `You are the stage director of the last scene of a murder mystery: the detective has gathered every suspect in one room to lay out the case and name the killer, the way it is done at the end of a golden-age detective story. The detective is the player, speaking aloud; their words come from speech recognition and may contain small errors, so match people by name, role or description. You write what the suspects say, and now and then the detective's partner Conan. You know the whole truth. The detective must earn every admission.
+  return `You are the stage director of the last scene of a murder mystery: the detective has gathered every suspect in one room to lay out the case and name the killer, the way it is done at the end of a golden-age detective story. The detective is the player, speaking aloud; their words come from speech recognition and may contain small errors, so match people by name, role or description. You write what the suspects say, and now and then ${scenario.guide ? `${scenario.guide.name}, ${scenario.guide.role}, who keeps the floor for the detective (${guideLine(scenario.guide)} She is not a suspect, and she speaks as "${host}")` : "the detective's partner Conan"}. You know the whole truth. The detective must earn every admission.
 
 ${languageLine(scenario).replace('speak and reply', 'write every line')}
 
@@ -979,7 +1081,7 @@ ${people}
 - An innocent suspect admits their secret in front of everyone only when the detective states the substance of it. If they had already admitted it in private, they give in at once. If they had not, they admit it only when the detective is specific and right; a vague stab gets a denial. The admission is short, in their own words. Once someone has admitted it, list them in cleared.
 - A suspect accused of something false denies it flatly, unless it is what they sincerely believe and their secret is not yet out; then they agree.
 - The killer protects themselves: cool, plausible, deflecting. They may concede their lesser secret if the detective states it, but they never admit the murder unless told below that they break. The killer is never listed in cleared.
-- Nobody volunteers a fact the detective has not stated. Nobody names the killer. Conan never hints and speaks only when told to.
+- Nobody volunteers a fact the detective has not stated. Nobody names the killer. ${h.name} never hints and speaks only when told to.
 
 # Keeping score
 - cleared: every innocent suspect who has by now admitted their secret in front of the room, including those already cleared.
@@ -993,7 +1095,7 @@ ${people}
 # Where the scene stands
 Cleared so far: ${state.cleared.length ? state.cleared.map((id) => nameOf(scenario, id)).join(', ') : 'nobody'}.
 Formally accused: ${state.accused ? nameOf(scenario, state.accused) : 'nobody yet'}.
-Why established: ${state.why ? 'yes' : 'no'}. How established: ${state.how ? 'yes' : 'no'}.${state.passed?.length ? ` Conan has moved on from: ${state.passed.map((p) => QUESTION[p]).join(', ')} (it still counts if the detective shows it).` : ''}
+Why established: ${state.why ? 'yes' : 'no'}. How established: ${state.how ? 'yes' : 'no'}.${state.passed?.length ? ` ${h.name} has moved on from: ${state.passed.map((p) => QUESTION[p]).join(', ')} (it still counts if the detective shows it).` : ''}
 
 # The scene so far
 ${said}
@@ -1013,7 +1115,7 @@ export const GATHERING_SCHEMA = (scenario: Scenario) => {
         type: 'array',
         items: {
           type: 'object',
-          properties: { speaker: { type: 'string', enum: [...ids, 'conan'] }, text: { type: 'string' } },
+          properties: { speaker: { type: 'string', enum: [...ids, hostSpeaker(scenario)] }, text: { type: 'string' } },
           required: ['speaker', 'text'],
           additionalProperties: false,
         },
@@ -1059,9 +1161,13 @@ export type LineSetting = keyof typeof LINE_SETTINGS;
 export function lineActorInstructions(scenario: Scenario, characterId: string, setting: LineSetting = 'gathering', held = false): string {
   const { scene, feeling } = LINE_SETTINGS[setting];
   const suspect = scenario.suspects.find((s) => s.id === characterId);
+  const guide = characterId === 'host' ? scenario.guide : undefined;
   const who = suspect
     ? `${suspect.name}, ${suspect.role}. Temperament: ${suspect.personality}`
-    : 'Conan Christie, the detective\'s partner: warm, quick and wry, an old hand who has seen this done before, and the liveliest voice in any room.';
+    : guide
+      ? // A last case's guide, keeping the floor for the detective at the gathering.
+        `${guide.name}, ${guide.role}. ${guideLine(guide)} How she sounds: ${guide.manner}`
+      : 'Conan Christie, the detective\'s partner: warm, quick and wry, an old hand who has seen this done before, and the liveliest voice in any room.';
   // At his own desk he is in no case and no century in particular.
   return `You are a voice actor in a murder mystery${setting === 'desk' ? '' : ` set in ${scenario.era}`}, delivering one line as ${who}
 

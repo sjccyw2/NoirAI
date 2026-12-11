@@ -20,7 +20,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
-import { CASES } from '../../worker/src/cases';
+import { getCase } from '../../worker/src/cases';
 import { scenesOf } from '../../worker/src/prompts';
 import { allow, charge } from './ledger';
 
@@ -368,7 +368,7 @@ async function closeup(n: number, pano: Raw): Promise<void> {
 
 /** Marks the case's hotspots on the panorama, flat and as a phone would show each one, so they can be checked by eye. */
 async function check(dir: string): Promise<void> {
-  const found = CASES.find((c) => c.id === caseId);
+  const found = getCase(caseId); // a numbered case or a last one
   const scene = found ? scenesOf(found)[sceneNumber - 1] : undefined;
   if (!scene) throw new Error(`${caseId} has no scene${sceneNumber > 1 ? ` ${sceneNumber}` : ''}`);
   mkdirSync(dir, { recursive: true });
@@ -471,7 +471,7 @@ try {
     // The scene photograph shown in the case file: what the detective sees on walking in, cut from the
     // panorama itself so that it can never disagree with the room. With no numbers it is the view kept in the
     // recipe as `photograph`, or else the case's opening view.
-    const scene = scenesOf(CASES.find((c) => c.id === caseId)!)[sceneNumber - 1];
+    const scene = scenesOf(getCase(caseId)!)[sceneNumber - 1];
     const [yaw, pitch, fov, flatter] = rest.slice(0, 4).map(Number);
     const kept = spec.photograph;
     const flat = Number.isFinite(flatter) ? flatter : kept?.flat ?? 1;

@@ -86,6 +86,8 @@ export interface Arc {
   firstWrong: string;
   /** The last file, as it is listed with the case files. */
   file: { tab: string; title: string; line: string; stamp: string };
+  /** The id of the last case, the one in the grey file (Scenario.lastOf). It may not be written yet. */
+  lastCase: string;
 }
 
 const HELLO = 'Boss! Sit, sit. Coffee?';
@@ -94,6 +96,7 @@ export const ARCS: Record<ArcId, Arc> = {
   '1': {
     id: '1',
     name: 'The Wrong Name',
+    lastCase: 'last_1',
     hello: HELLO,
     greetings: {
       0: 'Boss! There you are! Pull up a chair. Coffee?',
@@ -170,6 +173,7 @@ export const ARCS: Record<ArcId, Arc> = {
   '8': {
     id: '8',
     name: 'The Small Print',
+    lastCase: 'last_8',
     hello: HELLO,
     greetings: {
       0: 'Boss! There you are! Pull up a chair. Coffee?',

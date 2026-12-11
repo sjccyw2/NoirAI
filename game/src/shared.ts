@@ -20,6 +20,7 @@ export type {
   JudgeResponse,
   Progress,
   PublicCase,
+  PublicGuide,
   PublicSuspect,
   SessionMode,
   SessionRequest,

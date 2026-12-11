@@ -7,7 +7,7 @@ import { existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
-import { CASES } from '../../worker/src/cases';
+import { CASES, LAST_CASES, getCase } from '../../worker/src/cases';
 import { languageFor } from '../../worker/src/casting';
 import { buildLiveSession } from '../../worker/src/live';
 import { sceneActorInstructions, sceneTextInstructions, scenesOf } from '../../worker/src/prompts';
@@ -16,9 +16,10 @@ import type { Env } from '../../worker/src/types';
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, '../..');
 const caseId = process.argv[2];
-const c = CASES.find((x) => x.id === caseId);
+// A last case (Scenario.lastOf) is checked like the others, by its own id.
+const c = getCase(caseId ?? '');
 if (!c) {
-  console.error(`usage: check-case.ts <case id>. Cases: ${CASES.map((x) => x.id).join(', ')}`);
+  console.error(`usage: check-case.ts <case id>. Cases: ${[...CASES, ...LAST_CASES].map((x) => x.id).join(', ')}`);
   process.exit(2);
 }
 
@@ -49,6 +50,8 @@ const solution = [
   ...(c.finale?.panels ?? []).map((p) => p.say),
 ].filter((text) => text && text.length > 12);
 const env = { OPENAI_API_KEY: 'check' } as Env;
+// Who walks the scene: the partner, or in a last case its guide (voice key "host").
+const walker = c.guide ? 'host' : 'partner';
 
 // ---- The suspects ----
 // A confession is delivered whole, in one answer, and the models' replies are capped: one that
@@ -127,7 +130,7 @@ for (const [n, scene] of places.entries()) {
       if (apart < 8) bad(`${at} and hotspot ${j + 1} (${o.label}) are only ${apart.toFixed(1)} degrees apart; their markers would overlap`);
     }
   }
-  const texts = [JSON.stringify(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: 'partner', mode: 'scene', scene: n }, env)), escaped(sceneTextInstructions(c, [], n))];
+  const texts = [JSON.stringify(buildLiveSession({ caseId: c.id, sdp: 'v=0', characterId: walker, mode: 'scene', scene: n }, env)), escaped(sceneTextInstructions(c, [], n))];
   for (const text of texts) {
     for (const hidden of solution) if (text.includes(escaped(hidden))) bad(`${scn}: contains solution text: "${hidden.slice(0, 60)}…"`);
     if (text.includes(escaped(c.crimeScene.backgroundStory))) bad(`${scn}: contains the background story`);
@@ -163,15 +166,33 @@ else {
   if (total < lo || total > hi) bad(`finale: the narration is ${total} ${cjk ? 'characters' : 'words'}, expected ${lo} to ${hi}`);
   // gen.ts refuses to build if a line of the ending also stands in what the browser is sent,
   // in any case: say so here, where the line is named.
-  const sent = JSON.stringify(CASES.map((k) => [
+  const sent = JSON.stringify([...CASES, ...LAST_CASES].map((k) => [
     k.title, k.summary, k.tags, k.introText, k.crimeScene.victimName, k.crimeScene.causeOfDeath, k.crimeScene.location,
     k.crimeScene.timeOfDeath, k.crimeScene.clues, k.suspects.map((s) => [s.name, s.role]),
-    k.opening ?? [], scenesOf(k), k.host ? [k.host.name, k.host.role] : [],
+    k.opening ?? [], scenesOf(k), k.host ? [k.host.name, k.host.role] : [], k.guide ? [k.guide.name, k.guide.role] : [], k.confirm?.line ?? '',
   ]));
   for (const [i, p] of panels.entries()) {
     for (const [what, text] of [['caption', p.caption], ['narration', p.say]] as const) {
       if (sent.includes(JSON.stringify(text).slice(1, -1))) bad(`finale panel ${i + 1}: the ${what} "${text}" also stands word for word in what the player is shown before the verdict; reword it`);
     }
+  }
+}
+
+// ---- A last case: no partner, a guide in his place, and the rest of the ending ----
+if (c.lastOf) {
+  if (c.suspects.length !== 5) bad(`a last case has five suspects, and Conan is one of them; this one has ${c.suspects.length}`);
+  if (!c.suspects.some((s) => s.name === 'Conan Christie')) bad('a last case needs Conan Christie among its five suspects');
+  if (!c.guide) bad('a last case needs a `guide` to walk the scene and keep the floor at the gathering');
+  else {
+    for (const key of ['name', 'first', 'role', 'address', 'persona', 'manner', 'portraitUrl'] as const) if (!c.guide[key]?.trim()) bad(`guide: no ${key}`);
+    const tail = decodeURIComponent(c.guide.portraitUrl.split('/Mystery-Game/')[1] ?? '');
+    if (!tail || !existsSync(join(repo, tail))) bad(`guide: no portrait at ${c.guide.portraitUrl}`);
+  }
+  if (c.confirm && c.confirm.speaker !== 'host' && !c.suspects.some((s) => s.id === c.confirm!.speaker)) bad(`confirm: the speaker "${c.confirm.speaker}" is neither "host" nor one of the suspects`);
+  // The epilogue has no limits of length: only its pictures are checked, and that it is named so it cannot be guessed.
+  for (const [i, p] of (c.epilogue?.panels ?? []).entries()) {
+    if (!/^finale\/[a-z0-9]{5}-[a-z0-9-]+\.png$/.test(p.image)) bad(`epilogue panel ${i + 1}: "${p.image}" must be under finale/ with the case's random prefix, so it cannot be guessed`);
+    await picture(p.image, `epilogue panel ${i + 1}`, 2 / 3, 1024);
   }
 }
 

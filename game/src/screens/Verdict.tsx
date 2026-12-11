@@ -2,7 +2,7 @@ import { gradeOf, starRow } from '../grade';
 import { useEffect, useState } from 'react';
 import { useArc, useDesk } from '../arc';
 import '../arc.css';
-import { PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait } from '../cases';
+import { PARTNER_FIRST, asset, caseById, caseNo, isLast, partnerPortrait } from '../cases';
 import { Comic } from '../comic';
 import { useStore } from '../store';
 import { Corner, Icon } from '../ui';
@@ -11,9 +11,11 @@ import { Corner, Icon } from '../ui';
  * A case with a closing comic is closed in three steps once the gathering is
  * over: the stamp comes down, a short comic shows what really happened, and
  * then the verdict sheet is on the desk. The first two are seen once; after
- * that the sheet opens directly.
+ * that the sheet opens directly. A last case closed with the right name has a
+ * fourth, between the comic and the sheet: the rest of it (its epilogue), also
+ * seen once and to be watched again from the sheet.
  */
-type Step = 'beat' | 'comic' | 'sheet';
+type Step = 'beat' | 'comic' | 'epilogue' | 'sheet';
 
 /** How long the stamp is held before the comic starts, unless the player taps first. */
 const BEAT_MS = 2200;
@@ -29,10 +31,17 @@ export function Verdict({ caseId }: { caseId: string }) {
   const result = state?.result;
   const finale = result?.finale;
   const hasComic = Boolean(finale?.panels.length);
-  const [step, setStep] = useState<Step>(() => (hasComic && !state?.closingSeen ? 'beat' : 'sheet'));
-  // The arc across cases, when one is being tried: the first wrong name in any case gets a line of his own, kept on that case's sheet.
+  // Only ever sent with a correct verdict in a last case.
+  const epilogue = result?.epilogue?.panels.length ? result.epilogue : undefined;
+  const [step, setStep] = useState<Step>(() =>
+    hasComic && !state?.closingSeen ? 'beat' : epilogue && !state?.epilogueSeen ? 'epilogue' : 'sheet',
+  );
+  /** After the closing comic: the rest of it, the first time, or the sheet. */
+  const afterComic = (): Step => (epilogue && !useStore.getState().cases[caseId]?.epilogueSeen ? 'epilogue' : 'sheet');
+  // The arc across cases, when one is being tried: the first wrong name in any case gets a line of his own, kept on that
+  // case's sheet. Not in a last case: there he is one of the five, not the man seeing the boss out.
   const trial = useDesk();
-  const firstWrong = useArc((s) => s.wrongAt) === caseId && result && !result.correct ? trial?.arc.firstWrong : undefined;
+  const firstWrong = useArc((s) => s.wrongAt) === caseId && result && !result.correct && !isLast(c) ? trial?.arc.firstWrong : undefined;
 
   // The beat: long enough to read the stamp and the line, then on to the comic. A tap or a key moves it on sooner.
   useEffect(() => {
@@ -76,7 +85,7 @@ export function Verdict({ caseId }: { caseId: string }) {
     return (
       <main className="desk verdict verdict-beat" onClick={() => setStep('comic')}>
         <div className="sheet verdict-slip">
-          <p className="typed">Case no. {caseNumber(caseId)}, {c.title}</p>
+          <p className="typed">{caseNo(caseId)}, {c.title}</p>
           <h1 className={`verdict-stamp ${result.correct ? 'is-ok' : ''}`}>{stamp}</h1>
           <p className="verdict-line">{line}</p>
         </div>
@@ -94,6 +103,22 @@ export function Verdict({ caseId }: { caseId: string }) {
         doneLabel="See the verdict"
         onDone={() => {
           patchCase(caseId, (s) => ({ ...s, closingSeen: true }));
+          setStep(afterComic());
+        }}
+      />
+    );
+  }
+
+  if (step === 'epilogue' && epilogue) {
+    return (
+      <Comic
+        caseId={caseId}
+        panels={epilogue.panels}
+        script="epilogue"
+        doneLabel="See the verdict"
+        teller={epilogue.voice === 'partner' ? PARTNER_FIRST : undefined}
+        onDone={() => {
+          patchCase(caseId, (s) => ({ ...s, epilogueSeen: true }));
           setStep('sheet');
         }}
       />
@@ -114,7 +139,7 @@ export function Verdict({ caseId }: { caseId: string }) {
       </nav>
 
       <div className="folder">
-        <div className="folder-tab typed">Case no. {caseNumber(caseId)}</div>
+        <div className="folder-tab typed">{caseNo(caseId)}</div>
         <div className="folder-body">
           <header className="verdict-head">
             <p className="typed">{c.title}</p>
@@ -159,10 +184,11 @@ export function Verdict({ caseId }: { caseId: string }) {
               <h2 className="section-title section-title-ink">What happened</h2>
               <p className="typed">{result.killer.reveal}</p>
               {!result.correct && (<><h2 className="section-title section-title-ink">Why {result.accused.name} is innocent</h2><p className="typed">{result.accused.reveal}</p></>)}
-              {hasComic ? (
+              {hasComic || epilogue ? (
                 <div className="verdict-actions">
                   {confession}
-                  <button className="btn btn-ink" onClick={() => setStep('comic')}><Icon name="play" filled />Watch what happened again</button>
+                  {hasComic && <button className="btn btn-ink" onClick={() => setStep('comic')}><Icon name="play" filled />Watch what happened again</button>}
+                  {epilogue && <button className="btn btn-ink" onClick={() => setStep('epilogue')}><Icon name="play" filled />The rest of it</button>}
                 </div>
               ) : (
                 confession

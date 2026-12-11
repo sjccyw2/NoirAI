@@ -14,7 +14,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { asking } from '../../../worker/src/gather';
 import { ApiError, MOCK, api } from '../api';
-import { PARTNER, PARTNER_FIRST, asset, caseById, partnerPortrait } from '../cases';
+import { PARTNER, PARTNER_FIRST, asset, caseById, isLast, walkerOf } from '../cases';
 import { prepareLine, speakLine, type Spoken, type Standby } from '../live/line';
 import { LiveSession, type LiveStatus } from '../live/session';
 import type { GatherEvent, GatherLine, GatherResponse, GatherState } from '../shared';
@@ -24,6 +24,9 @@ import { Corner, Key } from '../ui';
 
 // Speech recognition does not always spell the partner's name the same way.
 const WAKE = /\b(conan|konan|conon|connan|conin)\b/i;
+/** In a last case there is nobody to read a reply as a command: a plain yes or no to "is that your accusation?" is read here. */
+const YES = /^\s*(yes|yeah|yep|aye|i do|i am|i'm sure|i am sure|sure|certain|it is|that's right|that is right)\b/i;
+const NO = /^\s*(no|nope|not yet|wait|hold on|never mind)\b/i;
 /** Someone summing up pauses for breath: wait this long after a finished line before the room answers. */
 const BREATH_MS = 700;
 
@@ -40,7 +43,12 @@ export function Gathering({ caseId }: { caseId: string }) {
   const input = useStore((s) => s.input);
   const setInput = useStore((s) => s.setInput);
   const typing = input === 'text';
-  const nameOf = (id: string) => (id === 'conan' ? PARTNER_FIRST : (c.suspects.find((s) => s.id === id)?.name ?? ''));
+  // Who keeps the floor: Conan, or in a last case its guide, who speaks as "host". There Conan is one of the five,
+  // and nothing said to him is a command.
+  const walker = walkerOf(caseId);
+  const host = c.guide ? 'host' : 'conan';
+  const wake = isLast(c) ? null : WAKE;
+  const nameOf = (id: string) => (id === host ? walker.first : id === 'conan' ? PARTNER_FIRST : (c.suspects.find((s) => s.id === id)?.name ?? ''));
 
   const [scene, setScene] = useState<GatherState>({ cleared: [], accused: null, why: false, how: false });
   const [spot, setSpot] = useState<string | null>(null);
@@ -128,6 +136,19 @@ export function Gathering({ caseId }: { caseId: string }) {
     },
     [caseId],
   );
+
+  /**
+   * Someone named with the buttons rather than aloud. Where the case asks the question in fixed words
+   * (PublicCase.confirm), they are said now, as the Worker has them said when someone is named aloud.
+   */
+  const nameByHand = (next: Naming) => {
+    const before = namingRef.current;
+    name(next);
+    if (!next || next === before || !c.confirm || performing.current) return;
+    const asked: GatherLine = { speaker: c.confirm.speaker, text: c.confirm.line };
+    transcript.current.push(asked);
+    void perform([asked]);
+  };
 
   /** The case is over: file the verdict and move on to it. */
   const conclude = useCallback(
@@ -217,8 +238,14 @@ export function Gathering({ caseId }: { caseId: string }) {
       setCaption(null);
       setYou(said);
       const pending = namingRef.current;
+      if (!wake && pending !== undefined) {
+        // No partner: a yes makes it formal, a no takes it back, and anything else is the detective carrying on.
+        if (pending && YES.test(said)) return accuse(pending);
+        name(undefined);
+        if (NO.test(said)) return setYou('');
+      }
       // A word to the partner, or an answer to "is that your accusation?", is read as a command first.
-      if (pending !== undefined || WAKE.test(said)) {
+      else if (pending !== undefined || wake?.test(said)) {
         const result = await api.command({ caseId, where: 'partner', utterance: said, pending: pending !== undefined ? { accuse: pending } : undefined }).catch(() => null);
         if (!alive.current) return;
         if (result?.action === 'file' && !sceneRef.current.accused) return leave();
@@ -246,7 +273,7 @@ export function Gathering({ caseId }: { caseId: string }) {
       await direct({ type: 'say', text: said, to: spotRef.current });
       setYou('');
     },
-    [accuse, caseId, direct, leave, name, turnTo],
+    [accuse, caseId, direct, leave, name, turnTo, wake],
   );
 
   /** Lines are answered one at a time; anything said meanwhile is taken together as the next speech. */
@@ -356,7 +383,7 @@ export function Gathering({ caseId }: { caseId: string }) {
   }
 
   const accused = scene.accused ? c.suspects.find((s) => s.id === scene.accused) : undefined;
-  const lit = speaking && speaking !== 'conan' ? speaking : spot;
+  const lit = speaking && speaking !== host ? speaking : spot;
   const litSuspect = c.suspects.find((s) => s.id === lit);
   const ended = !typing && (status === 'closed' || status === 'error') && !over;
   /** With the killer accused, what Conan is asking for: how, then why. */
@@ -403,7 +430,7 @@ export function Gathering({ caseId }: { caseId: string }) {
             return (
               <li key={point} className={`is-${state}`}>
                 <span aria-hidden="true">{state === 'made' ? '☑' : '☐'}</span> {point === 'how' ? 'How it was done' : 'Why'}
-                <span className="sr-only">{state === 'made' ? ': shown' : state === 'missed' ? ': not shown' : state === 'asked' ? `: ${PARTNER_FIRST} is asking` : ': not yet shown'}</span>
+                <span className="sr-only">{state === 'made' ? ': shown' : state === 'missed' ? ': not shown' : state === 'asked' ? `: ${walker.first} is asking` : ': not yet shown'}</span>
               </li>
             );
           })}
@@ -424,7 +451,7 @@ export function Gathering({ caseId }: { caseId: string }) {
                   disabled={over}
                   onClick={() => {
                     turnTo(s.id);
-                    if (naming !== undefined && !scene.accused) name(s.id);
+                    if (naming !== undefined && !scene.accused) nameByHand(s.id);
                   }}
                 >
                   <img src={asset(s.portrait)} alt="" />
@@ -439,8 +466,8 @@ export function Gathering({ caseId }: { caseId: string }) {
       </div>
 
       <div className="nameplate gathering-plate">
-        {speaking === 'conan' ? (
-          <p className="gathering-conan"><img src={asset(partnerPortrait(caseId))} alt="" /><span className="nameplate-role">{PARTNER_FIRST}, at your shoulder</span></p>
+        {speaking === host ? (
+          <p className="gathering-conan"><img src={asset(walker.portrait)} alt="" /><span className="nameplate-role">{walker.first}, at your shoulder</span></p>
         ) : litSuspect ? (
           <>
             <p className="nameplate-role">{speaking ? litSuspect.role : `You are facing ${litSuspect.role.replace(/^The /, 'the ')}`}</p>
@@ -482,7 +509,7 @@ export function Gathering({ caseId }: { caseId: string }) {
         {busy && !speaking && !over && <p className="subtitle subtitle-hint" aria-hidden="true">. . .</p>}
         {idle && !spoken && (
           <p className="subtitle subtitle-hint">
-            Name the killer when you are ready: that closes the case. {PARTNER_FIRST} will then ask you how and why. Exposing what the others were hiding first earns extra stars.
+            Name the killer when you are ready: that closes the case. {walker.first} will then ask you how and why. Exposing what the others were hiding first earns extra stars.
           </p>
         )}
         {idle && spoken && !accused && !caption && (
@@ -544,7 +571,7 @@ export function Gathering({ caseId }: { caseId: string }) {
               tone="oxblood"
               on={naming !== undefined}
               disabled={over || busy || Boolean(speaking)}
-              onClick={() => name(naming !== undefined ? undefined : spot)}
+              onClick={() => nameByHand(naming !== undefined ? undefined : spot)}
             />
           )}
           {accused ? (

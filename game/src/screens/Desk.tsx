@@ -8,7 +8,7 @@
 // boss's words reach the game the same way as there: through a listener that says nothing and writes them down.
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ApiError, MOCK, api } from '../api';
-import { ARCS, type DeskState, type Exhibit, FILE, GLASS_FROM, type Paper, coins, lineId, onDesk, stageNow, useArc } from '../arc';
+import { ARCS, type DeskState, type Exhibit, FILE, GLASS_FROM, type Paper, coins, lastCaseOf, lineId, onDesk, stageNow, useArc } from '../arc';
 import '../arc.css';
 import { PARTNER, PARTNER_FIRST, asset, partnerPortrait } from '../cases';
 import { type Spoken, speakLine } from '../live/line';
@@ -46,6 +46,7 @@ export function Desk() {
   const force = useArc((s) => s.force);
   const purse = useMemo(() => coins({ closed, force }), [closed, force]);
   const up = useStore((s) => s.up);
+  const go = useStore((s) => s.go);
   const input = useStore((s) => s.input);
   const setInput = useStore((s) => s.setInput);
   const typing = input === 'text';
@@ -62,6 +63,16 @@ export function Desk() {
   const [draft, setDraft] = useState('');
   const [glass, setGlass] = useState<'down' | 'up' | 'grey'>('down');
   const [reading, setReading] = useState(false);
+  /**
+   * The grey file, handed over: its case, where it has been written, opened like any other (from its verdict, its
+   * case file or its beginning). Where it has not, what is in the file so far.
+   */
+  const openFile = () => {
+    const c = lastCaseOf(arcId);
+    if (!c) return setReading(true);
+    const state = useStore.getState().cases[c.id];
+    go(state?.result ? { name: 'verdict', caseId: c.id } : state?.briefed ? { name: 'board', caseId: c.id } : { name: c.opening ? 'open' : 'brief', caseId: c.id });
+  };
   const [attempt, setAttempt] = useState(0);
   const [narrow, setNarrow] = useState(() => matchMedia(NARROW).matches);
   useEffect(() => {
@@ -420,7 +431,7 @@ export function Desk() {
               <p className="typed">{inHand.id === FILE && desk.last ? 'A grey file. The cup has gone from the label, and has left a ring.' : inHand.look}</p>
               <PaperView paper={inHand.paper} desk={desk} purse={purse} glass={glass} busy={busy} onGlass={() => void lookThrough()} />
               <div className="closeup-actions">
-                {inHand.id === FILE && desk.last && <button className="btn btn-stamp" onClick={() => setReading(true)}>Open the file</button>}
+                {inHand.id === FILE && desk.last && <button className="btn btn-stamp" onClick={openFile}>Open the file</button>}
                 <button className="btn btn-ink" onClick={() => setOpen(null)}>Put it down</button>
               </div>
             </div>

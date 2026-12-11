@@ -357,7 +357,7 @@ export function Report({ c }: { c: PublicCase }) {
     <article className="sheet report">
       <img className="prop prop-coffee" src={asset('art/coffee.webp')} alt="" />
       <header className="report-head">
-        <p className="typed-label">Incident report, case no. {caseNumber(c.id)}</p>
+        <p className="typed-label">Incident report, {caseNumber(c.id) ? `case no. ${caseNumber(c.id)}` : 'no number'}</p>
         <h1 className="report-title">{c.title}</h1>
         <p className="typed">{c.era}</p>
       </header>

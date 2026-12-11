@@ -32,6 +32,8 @@ export interface CaseState {
   sceneLogs?: Record<number, LogLine[]>;
   /** The closing comic has been watched. */
   closingSeen?: boolean;
+  /** The rest of a last case's ending (its epilogue) has been watched. */
+  epilogueSeen?: boolean;
   log: Record<string, LogLine[]>;
   /** suspect id -> one-line statement of the secret they gave up */
   revealed: Record<string, string>;

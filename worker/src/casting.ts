@@ -18,6 +18,11 @@ export interface Cast {
   design: string;
   /** Overrides the case-level accent instruction for this character. */
   accent?: string;
+  /**
+   * This character is Conan himself (a suspect in a last case): his voice and accent are the partner's, whatever
+   * `design` and `accent` say, and no voice is designed for the slot.
+   */
+  same?: 'partner';
 }
 
 export interface CaseCasting {
@@ -341,6 +346,27 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'm', design: 'A man of forty-eight with a crisp, educated Midwestern American accent, a reform campaign manager. Sharp, dry, mid-pitched voice. Clipped, precise, contemptuous delivery that gives times to the minute and goes quiet when he is caught.', accent: 'Speak crisp, educated Midwestern American English, as a 1965 reform campaign manager.' },
     },
   },
+
+  // ---- The last cases (Scenario.lastOf): not numbered, and Conan is one of the five ----
+
+  // PLACEHOLDER, with the placeholder case in cases/last_1.ts: Case 1's people under new names. The case-file writer
+  // replaces this entry with the real one.
+  last_1: {
+    language: 'en',
+    accent: 'Speak English with a light Neapolitan Italian accent, as people of Naples in 1956 would.',
+    pool: BRITISH,
+    partner: 'stone',
+    cast: {
+      s_001: { presentation: 'f', design: 'An adult woman in her forties with an upper-class English accent. Low, cool, controlled pitch with a crisp, cutting edge. Unhurried, clipped delivery, quiet but commanding.' },
+      s_002: { presentation: 'm', design: 'An adult man in his thirties with a middle-class English accent. Light, slightly high, thin voice that wavers. Quick, breathless, hesitant delivery with nervous energy.' },
+      s_003: { presentation: 'm', design: 'An adult man in his fifties with a refined English accent. Dry, low, precise voice with a faint rasp. Slow, measured, clinical delivery with very little warmth.' },
+      s_004: { presentation: 'f', design: 'A young adult woman in her early twenties with a soft Irish accent. Gentle, breathy, quiet voice. Timid, careful delivery that trails off.' },
+      // Conan himself: the partner's voice and accent (PARTNER_CAST).
+      s_005: { presentation: 'm', design: 'Conan Christie himself: the partner\'s designed voice.', same: 'partner' },
+    },
+    // The guide (Scenario.guide), who walks the scene and hosts the gathering: voice key "host".
+    host: { presentation: 'f', design: 'A woman of about seventy with a warm Neapolitan Italian accent in English. Low, husky, unhurried voice with a laugh never far off. Plain, motherly, shrewd delivery.', accent: 'Speak English with a warm Neapolitan Italian accent, as a woman of Naples in her seventies.' },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -411,6 +437,8 @@ function builtInVoice(caseId: string, suspectId: string): string {
 export function voiceFor(caseId: string, characterId: string): VoiceRef {
   const casting = CASTING[caseId];
   if (!casting) return 'marin';
+  // A suspect who is Conan himself speaks in his own voice.
+  if (casting.cast[characterId]?.same === 'partner') return voiceFor(caseId, 'partner');
   if (characterId === 'host') {
     // The teller of the cold open: his designed voice, else a built-in one that no suspect of the case is using.
     const custom = designed[caseId]?.host;
@@ -436,6 +464,7 @@ export function accentFor(caseId: string, characterId: string): string {
   if (characterId === 'partner') return casting.language === 'en' ? PARTNER_CAST.accent : '';
   if (characterId === 'narrator') return casting.language === 'en' ? NARRATOR_CAST.accent : '';
   if (characterId === 'host') return casting.host?.accent ?? casting.accent;
+  if (casting.cast[characterId]?.same === 'partner') return accentFor(caseId, 'partner');
   return casting.cast[characterId]?.accent ?? casting.accent;
 }
 

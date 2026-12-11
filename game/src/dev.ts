@@ -31,7 +31,7 @@
 // Conan's tour included.
 import { ApiError, MOCK, api } from './api';
 import { ARCS, stageNow, useArc } from './arc';
-import { CASES } from './cases';
+import { CASES, caseById } from './cases';
 import { WIPE } from './fresh';
 import type { Wanted } from './record';
 import { type View, useStore } from './store';
@@ -234,7 +234,7 @@ const panel = (() => {
 
   ending.onclick = async () => {
     const caseId = target();
-    const suspects = CASES.find((c) => c.id === caseId)!.suspects.map((s) => s.id);
+    const suspects = caseById(caseId)!.suspects.map((s) => s.id);
     ending.disabled = true;
     note.textContent = 'Asking the server for the verdict…';
     try {

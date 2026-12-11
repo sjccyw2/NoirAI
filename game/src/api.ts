@@ -3,7 +3,7 @@
 // development), and ?api=https://… replaces it for one device (testing). A
 // branch preview's copy of the game calls the preview.
 import { answered, asking, standing } from '../../worker/src/gather';
-import { CASES, scenesOf } from './cases';
+import { caseById, scenesOf } from './cases';
 import { LEGACY_KEY_HEADER } from './legacy';
 import type { AccuseResponse, CommandRequest, CommandResponse, DeskRequest, DeskResponse, GatherRequest, GatherResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
 
@@ -106,7 +106,7 @@ export const api = {
   command: (req: CommandRequest): Promise<CommandResponse> => {
     if (!MOCK) return call<CommandResponse>('/api/command', req);
     const text = req.utterance.toLowerCase();
-    const suspects = CASES.find((c) => c.id === req.caseId)?.suspects ?? [];
+    const suspects = caseById(req.caseId)?.suspects ?? [];
     const named = suspects.find((s) => s.name.toLowerCase().split(/[\s.']+/).some((part) => part.length > 2 && text.includes(part)));
     let action: CommandResponse['action'] = 'none';
     if (req.pending?.accuse && /\b(yes|sure|certain)\b/.test(text)) action = 'confirm';
@@ -135,17 +135,21 @@ export const api = {
   gathering: (req: GatherRequest): Promise<GatherResponse> => {
     if (!MOCK) return call<GatherResponse>('/api/gathering', req);
     // Mock mode: a room that follows simple cues, so the whole scene can be played without a server.
-    const suspects = CASES.find((c) => c.id === req.caseId)?.suspects ?? [];
+    const c = caseById(req.caseId);
+    const suspects = c?.suspects ?? [];
     const killer = 's_003';
+    // Who keeps the floor: Conan, or in a last case its guide ("host"), who calls the detective by her own word.
+    const host = c?.guide ? 'host' : 'conan';
+    const boss = c?.guide?.address ?? 'boss';
     let state = { ...req.state, cleared: [...req.state.cleared] };
     const lines: GatherResponse['lines'] = [];
     let spotlight: string | null = null;
     let naming: string | null = null;
     const e = req.event;
-    const QUESTION = { how: 'How did they do it, boss?', why: 'And why, boss?' };
-    const END: GatherResponse['lines'] = [{ speaker: killer, text: 'You can prove none of the rest. Good evening.' }, { speaker: 'conan', text: 'It is enough to hold them, boss. Case closed.' }];
+    const QUESTION = { how: `How did they do it, ${boss}?`, why: `And why, ${boss}?` };
+    const END: GatherResponse['lines'] = [{ speaker: killer, text: 'You can prove none of the rest. Good evening.' }, { speaker: host, text: `It is enough to hold them, ${boss}. Case closed.` }];
     if (e.type === 'open') {
-      lines.push({ speaker: 'conan', text: 'Everyone is here, boss. The floor is yours.' }, { speaker: suspects[0].id, text: 'Must you keep us here with the door shut?' });
+      lines.push({ speaker: host, text: `Everyone is here, ${boss}. The floor is yours.` }, { speaker: suspects[0].id, text: 'Must you keep us here with the door shut?' });
     } else if (e.type === 'say') {
       const text = e.text.toLowerCase();
       const named = suspects.find((s) => s.name.toLowerCase().split(/[\s.']+/).some((part) => part.length > 2 && text.includes(part)));
@@ -159,14 +163,15 @@ export const api = {
         const next = asking(state);
         if (state.how && state.why) lines.push({ speaker: killer, text: 'Enough. Yes. It was me.' });
         else if (!next) lines.push(...END);
-        else if (next !== inHand) lines.push({ speaker: 'conan', text: `${inHand && state[inHand] ? 'That is it.' : 'We will leave that one.'} ${QUESTION[next]}` });
-        else if ((state.how && !before.how) || (state.why && !before.why)) lines.push({ speaker: 'conan', text: `Good. ${QUESTION[next]}` });
-        else lines.push({ speaker: killer, text: 'You have proved nothing at all.' }, { speaker: 'conan', text: `Something is still missing, boss. ${QUESTION[next]}` });
+        else if (next !== inHand) lines.push({ speaker: host, text: `${inHand && state[inHand] ? 'That is it.' : 'We will leave that one.'} ${QUESTION[next]}` });
+        else if ((state.how && !before.how) || (state.why && !before.why)) lines.push({ speaker: host, text: `Good. ${QUESTION[next]}` });
+        else lines.push({ speaker: killer, text: 'You have proved nothing at all.' }, { speaker: host, text: `Something is still missing, ${boss}. ${QUESTION[next]}` });
       } else {
         state = { ...state, ...shown };
         if (!state.accused && who && /killed|murder|it was you|did it/.test(text)) {
           naming = who;
-          lines.push({ speaker: 'conan', text: 'Is that your accusation, boss?' });
+          // A case may ask it in fixed words, by a speaker of its own (Scenario.confirm), as the Worker does.
+          lines.push(c?.confirm ? { speaker: c.confirm.speaker, text: c.confirm.line } : { speaker: host, text: `Is that your accusation, ${boss}?` });
         } else if (who && who !== killer && /secret|lied|hiding/.test(text)) {
           if (!state.cleared.includes(who)) state.cleared.push(who);
           lines.push({ speaker: who, text: 'All right. It is true. But I never laid a hand on him.' });
@@ -178,9 +183,9 @@ export const api = {
     } else if (e.type === 'accuse') {
       state.accused = e.suspectId;
       spotlight = e.suspectId;
-      if (e.suspectId !== killer) lines.push({ speaker: e.suspectId, text: 'Me? You are out of your mind. I can prove where I was.' }, { speaker: 'conan', text: 'That is not how it went, boss.' });
+      if (e.suspectId !== killer) lines.push({ speaker: e.suspectId, text: 'Me? You are out of your mind. I can prove where I was.' }, { speaker: host, text: `That is not how it went, ${boss}.` });
       else if (state.why && state.how) lines.push({ speaker: killer, text: 'Enough. Yes. It was me.' });
-      else lines.push({ speaker: killer, text: 'A fine story. You have nothing.' }, { speaker: 'conan', text: `We have our killer, boss. ${QUESTION[asking(state)!]}` });
+      else lines.push({ speaker: killer, text: 'A fine story. You have nothing.' }, { speaker: host, text: `We have our killer, ${boss}. ${QUESTION[asking(state)!]}` });
     } else {
       lines.push(...END);
     }
@@ -201,7 +206,7 @@ export const api = {
   scene: (req: SceneRequest): Promise<SceneResponse> => {
     if (!MOCK) return call<SceneResponse>('/api/scene', req);
     // Mock mode: a question that names a hotspot finds it; anything else is nothing.
-    const spots = scenesOf(CASES.find((c) => c.id === req.caseId))[req.scene ?? 0]?.hotspots ?? [];
+    const spots = scenesOf(caseById(req.caseId))[req.scene ?? 0]?.hotspots ?? [];
     const text = req.question.toLowerCase();
     const hit = spots.find((h) => h.label.toLowerCase().split(/\s+/).some((word) => word.length > 3 && text.includes(word)));
     return new Promise((resolve) => setTimeout(() => resolve(hit ? { reply: hit.line, clue: hit.clue } : { reply: 'Nothing there that helps us, boss.', clue: null }), 250));
@@ -229,7 +234,7 @@ export const api = {
   accuse: (caseId: string, suspectId: string): Promise<AccuseResponse> => {
     if (MOCK) {
       const blank = (id: string) => ({ id, name: id, secret: 'Placeholder secret.', reveal: 'Placeholder explanation (mock mode).' });
-      const c = CASES.find((x) => x.id === caseId);
+      const c = caseById(caseId);
       return Promise.resolve({
         correct: suspectId === 's_003',
         killer: blank('s_003'),
@@ -240,6 +245,10 @@ export const api = {
           ? {
               finale: { panels: (c.opening?.panels ?? []).filter((p) => p.image !== 'lineup').slice(0, 3) },
             }
+          : {}),
+        // A last case, named rightly: the rest of it, told by Conan (the opening's last pictures stand in for its own).
+        ...(c?.lastOf && suspectId === 's_003'
+          ? { epilogue: { panels: (c.opening?.panels ?? []).filter((p) => p.image !== 'lineup').slice(-2).map((p, i) => ({ ...p, say: `The rest of it, page ${i + 1} (mock mode).` })), voice: 'partner' as const } }
           : {}),
       });
     }
