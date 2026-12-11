@@ -109,17 +109,13 @@ const PORT = 4181;
       await page.locator('.dossier-grey').click();
       await page.getByRole('dialog', { name: 'The grey file' }).waitFor();
       await page.getByRole('button', { name: 'Open the file' }).click();
-      if (id === '1') {
-        // Arc 1's last case has been written: the file opens on it (tests/last.cjs walks it).
-        await page.waitForURL(/#\/case\/last_1\//);
-        assert.ok((await arc(page)).desks[id].last, `arc ${id}: the file is handed over`);
-      } else {
-        // Arc 8's has not: the file shows what is in it so far.
-        await page.getByRole('dialog', { name: 'The last case' }).waitFor();
-        await page.keyboard.press('Escape');
-        await page.keyboard.press('Escape');
-        assert.equal(await page.locator('.deskprop.is-handed').count(), 1, `arc ${id}: his cup is off the file`);
-      }
+      // Both last cases have been written: the file opens on its case (tests/last.cjs walks arc 1's).
+      await page.waitForURL(new RegExp(`#/case/last_${id}/`));
+      assert.ok((await arc(page)).desks[id].last, `arc ${id}: the file is handed over`);
+      // Back at his desk, his cup is off the file.
+      await page.goto(`http://localhost:${PORT}/?mock#/desk`);
+      await page.locator('.deskroom').waitFor();
+      assert.equal(await page.locator('.deskprop.is-handed').count(), 1, `arc ${id}: his cup is off the file`);
       await page.close();
     }
 
@@ -183,6 +179,26 @@ const PORT = 4181;
     await page.getByRole('button', { name: 'The coins', exact: true }).click();
     await page.getByRole('dialog', { name: 'The coins' }).locator('.coin-euro', { hasText: 'Naples, 2026, one euro' }).waitFor();
     await page.locator('.closeup-says', { hasText: 'I think he and I are square' }).waitFor();
+    await page.close();
+
+    // Developer mode: the Grey file key opens an arc's last case as if he had handed it over, setting stage 4 when
+    // the arc was earlier; and at stage 5 the name that closes the case is fetched, to be sent to the Worker as proof.
+    for (const id of ['1', '8']) {
+      page = await open(`&dev&arc=${id}`, '#/files');
+      await page.getByRole('heading', { name: 'Case files' }).waitFor();
+      await page.locator('#dev-arc-file').click();
+      await page.waitForURL(new RegExp(`#/case/last_${id}/open`));
+      let now = await arc(page);
+      assert.ok(now.force === 4 && now.desks[id].last, `arc ${id}: the Grey file key hands the file over at stage 4`);
+      await page.locator('#dev-fold').click();
+      assert.equal(await page.locator('#dev-ending').innerText(), 'Ending grey file', 'the skips name the grey file');
+      await page.getByLabel('The stage the arc is shown at').selectOption('5');
+      await page.waitForFunction((id) => JSON.parse(localStorage.getItem('five-liars.arc')).state.proof?.[id], id);
+      await page.close();
+    }
+    page = await open('&dev', '#/files');
+    await page.getByRole('heading', { name: 'Case files' }).waitFor();
+    assert.ok(await page.locator('#dev-arc-file').isDisabled(), 'with no arc, there is no grey file to open');
     await page.close();
 
     // ?arc=off puts it away again.
