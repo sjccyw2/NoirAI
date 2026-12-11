@@ -360,7 +360,7 @@ export function Desk() {
           {caption && <p className="subtitle">{caption}</p>}
           {idle && !you && desk.log.length < 5 && (
             <p className="subtitle subtitle-hint">
-              Pick up anything on his desk, or {typing ? 'ask' : 'ask aloud'} him about himself. A guess gets you a joke. Tell him what you have worked out, and why.
+              Pick up anything on his desk, or ask him about himself{typing ? '' : ', aloud'}. A guess gets you a joke. Tell him what you have worked out, and why.
             </p>
           )}
           {down && (
