@@ -1,5 +1,5 @@
 // Plays the gathering (the summation in front of all the suspects) against the
-// real model, in text, along four paths through Case 1, and checks what must
+// real model, in text, along six paths through Case 1, and checks what must
 // hold on each: who is cleared, when the killer breaks, and what is never said.
 //   OPENAI_API_KEY=sk-... npx tsx scripts/eval-gathering.ts [--verbose]
 import worker from '../src/index';
@@ -147,6 +147,28 @@ const WHY = 'And he had every reason. Doctor, you are an opium addict. Blackwood
   const end = await s.say(WHY, 's_003');
   check(end.outcome === 'broken', 'method and motive together do');
   check(end.lines.some((l) => l.speaker === 's_003'), 'and he says so himself');
+}
+
+// E. One grand speech to the room that lays out every innocent secret at once.
+{
+  console.log('\nE. Four secrets in one speech');
+  const s = new Scene(['s_001', 's_002', 's_004', 's_005']);
+  await s.send({ type: 'open' });
+  const out = await s.say(
+    'Before I name a murderer, the lies. Lady Eleanor: the IOU from the Golden Hart is yours, and you are deep in debt to the gaming houses. Mr Pendelton: you were never in the cargo hold, you were in the linen closet with Mary O\'Connell, because the two of you are having an affair. Mary: on your way out you took a silver pocket watch from his lordship\'s desk. And Captain Sterling: you went to Lord Blackwood that night to offer him a bribe, and he turned you down.',
+  );
+  for (const id of ['s_001', 's_002', 's_004', 's_005']) check(s.state.cleared.includes(id), `${name(id)}'s secret is out, whether or not there was a line for them`);
+  check(out.lines.length <= 3, 'and no more than three people answer');
+  check(!s.state.cleared.includes('s_003') && !s.state.how && !s.state.why, 'the killer is not cleared, and nothing of the murder is established');
+
+  // The same speech to people who never admitted anything, with one of the four only gestured at.
+  const cold = new Scene([]);
+  await cold.send({ type: 'open' });
+  await cold.say(
+    'Lady Eleanor: the IOU from the Golden Hart is yours, and you are deep in debt to the gaming houses. Mr Pendelton: you were in the linen closet with Mary O\'Connell, because the two of you are having an affair. Mary: you took a silver pocket watch from his lordship\'s desk. And Captain Sterling, I think you were up to something that night.',
+  );
+  check(['s_001', 's_002', 's_004'].every((id) => cold.state.cleared.includes(id)), 'said specifically and rightly, three secrets come out in one speech');
+  check(!cold.state.cleared.includes('s_005'), 'and the vague stab in the same speech still clears nobody');
 }
 
 console.log(failures ? `\n${failures} check(s) failed.` : '\nAll checks passed.');
