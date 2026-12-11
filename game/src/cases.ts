@@ -50,3 +50,12 @@ export function walkerOf(caseId: string): Walker {
     ? { id: 'host', first: guide.first, portrait: guide.portrait, address: guide.address }
     : { id: PARTNER, first: PARTNER_FIRST, portrait: partnerPortrait(caseId), address: 'boss' };
 }
+
+/** The words that belong to the surname after them: "Lo Russo", "de Chagny". */
+const PARTICLES = new Set(['lo', 'la', 'le', 'li', 'de', 'di', 'da', 'del', 'della', 'dello', 'dei', 'degli', 'van', 'von', 'der', 'den', 'du', 'des', 'el', 'al']);
+/** The short name a suspect goes by on a crowded screen: the last word of the name, with the particle before it when there is one. */
+export function surname(name: string): string {
+  const words = name.split(' ');
+  const from = words.length > 2 && PARTICLES.has(words[words.length - 2].toLowerCase()) ? -2 : -1;
+  return words.slice(from).join(' ');
+}

@@ -14,7 +14,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { asking } from '../../../worker/src/gather';
 import { ApiError, MOCK, api } from '../api';
-import { PARTNER, PARTNER_FIRST, asset, caseById, isLast, walkerOf } from '../cases';
+import { PARTNER, PARTNER_FIRST, asset, caseById, isLast, surname, walkerOf } from '../cases';
 import { prepareLine, speakLine, type Spoken, type Standby } from '../live/line';
 import { LiveSession, type LiveStatus } from '../live/session';
 import type { GatherEvent, GatherLine, GatherResponse, GatherState } from '../shared';
@@ -404,7 +404,7 @@ export function Gathering({ caseId }: { caseId: string }) {
   const statusLabel = over
     ? 'The case is closed'
     : speaking
-      ? `${nameOf(speaking).split(' ').slice(-1)[0]} is speaking`
+      ? `${surname(nameOf(speaking))} is speaking`
       : busy
         ? 'The room is silent'
         : typing
@@ -467,7 +467,7 @@ export function Gathering({ caseId }: { caseId: string }) {
                   }}
                 >
                   <img src={asset(s.portrait)} alt="" />
-                  <span className="parade-name">{s.name.split(' ').slice(-1)[0]}</span>
+                  <span className="parade-name">{surname(s.name)}</span>
                   {(isAccused || picked) && <span className="stamp stamp-small parade-stamp">{isAccused ? 'Accused' : 'Accusing'}</span>}
                   {cleared && !isAccused && !picked && <span className="stamp stamp-small stamp-ok parade-stamp">Secret out</span>}
                 </button>
@@ -500,7 +500,7 @@ export function Gathering({ caseId }: { caseId: string }) {
               <>
                 <p>You are accusing {nameOf(naming)} of murder. {typing ? 'Type' : 'Say'} yes to make it formal. There is no taking it back.</p>
                 <div className="gathering-intent-actions">
-                  <button className="btn btn-stamp btn-small" onClick={() => void accuse(naming)}>Yes, I accuse {nameOf(naming).split(' ').slice(-1)[0]}</button>
+                  <button className="btn btn-stamp btn-small" onClick={() => void accuse(naming)}>Yes, I accuse {surname(nameOf(naming))}</button>
                   <button className="btn btn-glass btn-small" onClick={() => name(undefined)}>Not yet</button>
                 </div>
               </>
@@ -529,7 +529,7 @@ export function Gathering({ caseId }: { caseId: string }) {
         )}
         {accused && !over && !busy && !speaking && (
           <p className="subtitle subtitle-hint">
-            You have your killer. {question ? `${typing ? 'Type' : 'Say'} ${question === 'how' ? 'how it was done' : `why ${accused.name.split(' ').slice(-1)[0]} did it`}${scene.tries ? ': one more try' : ''}, or rest your case.` : ''}
+            You have your killer. {question ? `${typing ? 'Type' : 'Say'} ${question === 'how' ? 'how it was done' : `why ${surname(accused.name)} did it`}${scene.tries ? ': one more try' : ''}, or rest your case.` : ''}
           </p>
         )}
       </div>
@@ -553,7 +553,7 @@ export function Gathering({ caseId }: { caseId: string }) {
               onChange={(e) => setDraft(e.target.value)}
               disabled={over}
               autoFocus={typing}
-              placeholder={typing ? (litSuspect && !speaking ? `Say it to ${litSuspect.name.split(' ').slice(-1)[0]}` : 'Address the room') : 'Mock mode: type what you would say'}
+              placeholder={typing ? (litSuspect && !speaking ? `Say it to ${surname(litSuspect.name)}` : 'Address the room') : 'Mock mode: type what you would say'}
               aria-label={typing ? 'What you say to the room' : 'Say (mock mode)'}
             />
             {typing && <button className="btn btn-lamp" type="submit" disabled={over || !draft.trim()}>Say</button>}

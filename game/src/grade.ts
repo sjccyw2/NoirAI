@@ -3,6 +3,7 @@
 // Naming the killer closes the case and is the first star. The rest are for what the detective showed in front of
 // the room at the gathering: how it was done, why, and the secrets the others were keeping (a star for half of
 // them, another for all). A wrong accusation earns none. The verdict sheet lists each star with what was missed.
+import { surname } from './cases';
 import type { ClosedVerdict, PublicCase } from './shared';
 import type { CaseState } from './store';
 
@@ -31,14 +32,13 @@ export function gradeOf(c: PublicCase, result: ClosedVerdict, sum: CaseState['su
   const kept = others.filter((s) => !sum.cleared.includes(s.id));
   const out = others.length - kept.length;
   const half = Math.ceil(others.length / 2);
-  const last = (name: string) => name.split(' ').slice(-1)[0];
   const list = (names: string[]) => (names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names.at(-1)}` : (names[0] ?? ''));
   const points: Point[] = [
     { made: result.correct, label: 'Named the killer', missed: `It was ${result.killer.name}, not ${result.accused.name}.` },
     { made: sum.how, label: 'Showed how it was done', missed: 'You did not show the room how it was done. It is set out under “What happened”.' },
     { made: sum.why, label: 'Showed why', missed: 'You did not show the room why. It is set out under “What happened”.' },
     { made: out >= half, label: `Brought out ${half} of the others' secrets`, missed: `Only ${out} of the others' secrets came out in front of the room.` },
-    { made: kept.length === 0, label: "Brought out every one of the others' secrets", missed: `${list(kept.map((s) => last(s.name)))} left the room with ${kept.length === 1 ? 'a secret' : 'their secrets'} intact.` },
+    { made: kept.length === 0, label: "Brought out every one of the others' secrets", missed: `${list(kept.map((s) => surname(s.name)))} left the room with ${kept.length === 1 ? 'a secret' : 'their secrets'} intact.` },
   ];
   // An innocent accused: whatever else was shown, the killer walked out with the rest.
   const stars = result.correct ? points.filter((p) => p.made).length : 0;
