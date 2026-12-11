@@ -1371,7 +1371,7 @@ export function judgeInstructions(scenario: Scenario, suspect: Suspect): string 
 Suspect: ${suspect.name}, ${suspect.role}
 Cover story: "${suspect.timeline}"
 Secret: ${suspect.secret}
-What they say when they finally admit it: "${suspect.truthPayload}"
+What they say when they finally admit it: "${suspect.truthPayload}"${suspect.counts ? `\nWhat counts as the secret coming out: ${suspect.counts}` : ''}
 
 Decide two things about the SUSPECT's lines only. What the detective says never counts as an admission.
 

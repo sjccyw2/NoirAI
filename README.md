@@ -278,7 +278,14 @@ Two of the story backbones in `drafts/conan/` are built so they can be looked at
 
 With an arc on, the case files gain a **Conan's desk** key and a last grey file with no number. The desk is where the whole of it lives: what lies on it grows as cases are judged (after the first verdict, then at 3, 6 and 10 cases closed), each thing can be picked up and read, and Conan can be asked about himself by voice or by typing. A bare question gets a joke. A deduction that rests on things the player has looked at gets the admission, in fixed words. After the first wrong name he also leaves one line on the verdict sheet. No case file is changed.
 
-His secrets are in `worker/src/arcTruth.ts` and never reach the browser; `worker/src/arc.ts` holds what is on the desk. `POST /api/desk` answers for him. The last case of each arc is not written: the grey file opens on a single page that says so.
+His secrets are in `worker/src/arcTruth.ts` and never reach the browser; `worker/src/arc.ts` holds what is on the desk. `POST /api/desk` answers for him.
+
+**The last case.** Once the desk's last admission is made (stage 4), Conan hands the grey file over and it opens a case of its own, kept apart from the numbered ones in `LAST_CASES` (`worker/src/cases/index.ts`). Arc 1's is written: **The Last Page** (`last_1`, pictures in `Last1/`, drafts in `drafts/last1/`). Arc 8's is not yet, and its grey file still opens on a page that says so. A last case differs from a numbered one in these ways:
+
+- Conan is one of the five suspects, in his own voice, and there is no Ask Conan. A guide (in The Last Page, his mother) shows the room and hosts the gathering, with some lines in fixed words (`guide`, `confirm`).
+- A wrong name does not end it: nothing of the solution is sent, the verdict sheet says "Not yet", and the case is put back as it was before the gathering.
+- The right name gives the closing comic and then an `epilogue`, told by Conan, which the Worker sends to nobody else.
+- After it the desk is at a fifth stage: some things have gone from it, new ones have come, and he answers anything plainly. The browser must name the suspect it accused (`proof` in the desk request), and the Worker checks it, so the fifth stage cannot be had by asking for it.
 
 ## Tests
 

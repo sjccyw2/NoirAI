@@ -190,7 +190,8 @@ style is a decision, made before any picture is made:
   and watercolour wash, Chinese picture book; 13 clean editorial photograph; 14 to 18
   photographs; 19 gongbi fine-line painting on aged silk; 20 flat gouache British poster of the
   1930s; 21 photograph (present-day television drama); 22 gouache magazine illustration of the
-  late 1950s; 23 inked newsprint illustration with halftone and two spot colours. Add each new
+  late 1950s; 23 inked newsprint illustration with halftone and two spot colours; last_1 hand-tinted
+  silver-gelatin studio photograph of about 1950. Add each new
   case's style to this list.
 - A case first made as photographs can be converted: fix what the audit found, keep reduced
   copies of the photographs in `CaseNN/photo/` as masters, and redraw each picture from its

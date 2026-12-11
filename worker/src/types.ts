@@ -28,6 +28,8 @@ export interface Suspect {
   secret: string;
   /** An innocent's answer, word for word, when wrongly accused at the gathering, in place of outrage (a last case's Conan). */
   wronged?: string;
+  /** For the referee only: which admission counts as the secret coming out, and which true answers do not (a last case's Conan). */
+  counts?: string;
   belief?: string; // What an innocent sincerely believes that is not so (e.g. that they caused the death). Private.
   truthPayload: string; // What they reveal once the secret is earned
   isKiller: boolean;
