@@ -101,7 +101,7 @@ care as a true likeness, adult and dignified, plainly himself. No lettering. Not
   - any readable lettering or number; any real person, brand, logo or real shop;
   - a saint's figure, a munaciello figure or any little monk anywhere (the monk is never shown).
 - **The cup by the chair is never in anyone's hand before the verdict.** The cup in Conan's hand
-  at 7:44 (exhibit 1) is a second cup he took from the dresser and filled from the pot he made.
+  at 7:44 (exhibit 0) is a second cup he took from the dresser and filled from the pot he made.
 
 ## The people
 
@@ -178,8 +178,8 @@ buttoned over **the plain white shirt he was found in, open at the neck**, no ti
 lettering, no lanyard on it. No cup, no hands, no card, no notebook, no handcuffs in the portrait.
 *Distinguishing:* the only beard in the case; the big grey cardigan.
 **In the kitchen and the hall (cold open, closing comic panel 6):** **the dead man's raincoat**, a
-size wrong for him (made for a shorter, stouter man): the sleeves stop short of his wrists, it hangs
-loose round the middle and falls only to just above his knee; over the white shirt and dark trousers;
+size wrong for him (made for a shorter, stouter man): too wide at the shoulders, which droop past his
+own, loose round the middle, the sleeves stopping short of his wrists, the hem only just above his knee; over the white shirt and dark trousers;
 damp at the shoulders. At 7:44: a small white espresso cup in his hand (the second cup, from the
 dresser). **In the epilogue:** his old brown corduroy jacket that his mother kept ten years, which
 fits; in panel 2 (2016, aged 32) clean-shaven, in a white vest.
@@ -209,8 +209,8 @@ in closing comic panel 4 he is below the edge of the frame.
 
 **The raincoat (one coat; it is evidence).** A **pale stone-beige** cotton gabardine trench coat,
 **double-breasted with a belt and buckle**, shoulder straps, a storm flap, plain horn buttons,
-knee-length on its owner. Cut for a short, stout man: on Conan it is short in the sleeves and at the
-hem and loose round the middle. At 6:12 to 6:30 wet and dripping; at 7:25 damp at the shoulders. Its
+knee-length on its owner. Cut for a short, stout man: on Conan it is too big at the shoulders and loose
+round the middle, yet short in the sleeves and at the hem. At 6:12 to 6:30 wet and dripping; at 7:25 damp at the shoulders. Its
 pockets hold the wallet and the telephone, never drawn out before the verdict. This is the coat Conan
 is found in.
 
@@ -228,7 +228,7 @@ lane; nobody named.
 
 - **The door's lock.** An old **box lock** screwed to the inside face of Imma's door at waist
   height: a flat rectangular box of **black-painted iron** (about 20 by 12 cm) with a keyhole, and
-  below it **a square-ended steel bolt** that slides out sideways into **an iron keeper** screwed to
+  below it **a square-ended brass bolt** that slides out sideways into **an iron keeper** screwed to
   the door frame. The bolt is in plain sight: **half out on one turn, fully out on two.** No latch,
   no handle bolt, no chain, no modern lock beside it. The key fits from either side; on the landing
   side only a plain keyhole in a small brass plate. **The keys that lock it** (Imma's, the spare,
@@ -275,19 +275,23 @@ lane; nobody named.
 ## Imma's flat (the kitchen is `Last8/Crimescene.png`, the room the player walks)
 
 First floor, the front wing over the street gate (as in her house in every century). Directions are
-the house's: **the courtyard is north** of the kitchen; the vico is south; the stair is in the
-north-east corner of the courtyard. The day of questioning: early afternoon, clear sunlight in the
-courtyard, soft daylight in the kitchen from the north window. The body has been taken away; the
-flat is as the police left it.
+the house's: **the courtyard is north** of the kitchen; the vico is south; **the stair rises in the
+south-east corner of the courtyard, beside the gate arch**, so the first-floor landing is just east of
+Imma's flat. The day of questioning: early afternoon, clear sunlight in the courtyard, soft daylight
+in the kitchen from the north window. The body has been taken away; the flat is as the police left
+it, with the inspector's printout on the table.
 
-**The hall.** Small, narrow, running east-west. **East end: the front door** from the first-floor
-landing: an old panelled wooden door varnished dark brown, **the box lock** on its inside face, the
-bolt fully out. **On the wall to the right of the door, the hook** (above), and under it nothing (no
-umbrella stand, no shoes). **North side, near the door: the kitchen door**, a white-painted panelled
-door with a pane of frosted glass in its upper half, standing open; from the hook you look straight
-into the kitchen through it. **West end:** the doors of the two back rooms (bedroom and the second
-room), white, shut. Floor of old **patterned cement tiles** (grey, ochre and white). A small walnut
-console with a lace mat and a dish for keys, **empty**. A brass ceiling lamp. No mirror.
+**The hall.** Small and nearly square (about two and a half metres), **between the kitchen (west) and
+the landing (east)**. **East wall: the front door** from the landing: an old panelled wooden door
+varnished dark brown, **the box lock** on its inside face, the bolt fully out. **On the same wall, just
+to the right of the door as you face it from inside: the hook** (above), empty, and under it nothing
+(no umbrella stand, no shoes). **West wall, straight opposite the front door: the kitchen door**, a
+white-painted panelled door with a pane of frosted glass in its upper half, standing open, so that
+**from the kitchen you see straight across the hall to the front door, the lock and the hook**, and
+from the hook you look straight into the kitchen. **South side:** the doors of the two back rooms
+(bedroom and the second room), white, shut. **North side:** a small walnut console with a lace mat and
+a dish for keys, **empty**. Floor of old **patterned cement tiles** (grey, ochre and white). A brass
+ceiling lamp. No mirror.
 
 **The kitchen.** About four metres by three and a half, a high ceiling washed white, walls of old
 cream-ochre plaster, **majolica tiles of blue and yellow** to shoulder height behind the stove and
@@ -298,50 +302,57 @@ sink, a floor of old **hexagonal terracotta tiles**. Standing in the middle, all
   on the sill. Through it, the bright courtyard: ochre walls and green shutters opposite, a strip of
   sky. **Above the window, the crack and the three tell-tales** with their pencilled dates (above).
   **On the floor under the window, the three slivers.** Nothing else on this wall.
-- **West:** from the window corner, **the stove**: a plain white four-burner gas cooker with an
-  oven, **the coffee pot** on its front burner; then a short marble counter with a white sink, a
-  draining rack with two plates, a string of garlic and two copper pans on the tiled wall above.
-- **The table:** in the middle of the room, its long side to the window: **a plain scrubbed wooden
-  table covered with a red-and-white checked oilcloth**, five rush-seated wooden chairs painted dark
-  green: two on the window side, two on the room side, and **the chair at its east end**, pushed in,
-  empty (the chair nobody sits in). **On the table at that end, by that chair: the cup** on its
-  saucer. Nothing else on the table: no hammer, no tool, no glass strips, no keys, no papers, no
-  second cup.
-- **East:** **the chair at the end of the table** stands with its back to this wall. Above it and a
+- **East:** at the south end, **the door to the hall**, open, and through it, straight across the
+  small hall, **the front door with the box lock and the empty hook** beside it. At the north end,
+  by the window, **the kitchen dresser** (credenza): a dark walnut cupboard with two drawers, a marble
+  top and a glass-fronted rack above, white cups and plates on its shelves, and on its top **a small
+  silver-framed photograph of Conan at thirty-two, clean-shaven, smiling** (Lucia knows him only from
+  it).
+- **The table:** in the middle of the room, its long side to the window, running east-west: **a plain
+  scrubbed wooden table covered with a red-and-white checked oilcloth**, five rush-seated wooden
+  chairs painted dark green: two on the window side, two on the stove side, and **the chair at its
+  west end**, pushed in, empty (the chair nobody sits in). **At that end, by that chair: the cup** on
+  its saucer. **At the other (east) end, well away from the cup: the inspector's printout**, two or
+  three printed sheets with a paper clip, tiny unreadable lines. Nothing else on the table.
+- **The floor by the table:** on the stove side of the table, towards its west end, **bare tiles**
+  where the administrator lay: no body, no mark, no stain, no chalk, no marker.
+- **West:** **the chair at the end of the table** stands with its back to this wall. Above it and a
   little to the right, at shoulder height, **the little niche**: a small arched recess in the wall,
   edged with blue-and-yellow tiles, holding **a red glass votive light (unlit) and a sprig of dried
   bay**; nothing else, **no figure**. Higher on the same wall, **the kitchen clock**.
-- **South:** at the east end, **the kitchen dresser** (credenza): a dark walnut cupboard with two
-  drawers, a marble top and a glass-fronted rack above, white cups and plates on its shelves, and on
-  its top **a small silver-framed photograph of Conan at thirty-two, clean-shaven, smiling** (Lucia
-  knows him only from it). At the west end, **the door to the hall**, open, the hall beyond.
+- **South:** **the stove**: a plain white four-burner gas cooker with an oven, **the coffee pot** on
+  its front burner; beside it to the east a short marble counter with a white sink and a draining
+  rack with two plates; a string of garlic and two copper pans on the tiled wall above. (No window on
+  this wall.)
 
 **What must not appear in the kitchen:** any person; a body; blood or a stain on the floor; a hammer,
-a chisel, a tool bag, a box file, keys, a fob, a ring; a raincoat; a second cup on the table (other
-cups only on the dresser shelves); cracked tell-tales; a readable date; a clock at twenty-five past
-seven; police tape, markers or chalk; any figure in the niche.
+a chisel, a tool bag, a box file, keys, a fob, a ring; a raincoat, in the kitchen or on the hook; a
+second cup on the table (other cups only on the dresser shelves); cracked tell-tales; a readable date;
+a clock at twenty-five past seven; police tape, markers or chalk; any figure in the niche.
 
-**For the photograph** (1536x1024): taken from the kitchen door (south-west), at eye height, looking
-north-east: the stove with the pot at the left edge, the window and its grille with the crack and
-the three tell-tales in the middle of the picture, the slivers on the floor below it, the table in
-the foreground with **the empty chair at its far (east) end and the cup by it, plain to see**, the
-niche and the clock on the right-hand wall. Daylight from the window.
+**For the photograph** (1536x1024): taken from the kitchen doorway (the south end of the east wall),
+at eye height, looking west-north-west across the room: the window with its grille, the crack and the
+three tell-tales on the right, the slivers on the floor below it; the table running away from the
+camera through the middle, the printout on its near end and **the empty chair at its far (west) end
+with the cup by it, plain to see**; the niche and the clock on the far wall; the stove with the pot on
+the left, the bare floor by the table in front of it. Daylight from the window. The hall, the lock
+and the hook are behind the camera (the panorama sees them through the doorway).
 
 ## The other places (for the comics and close-ups)
 
 - **The courtyard.** Small and square, paved with grey volcanic flags, a drain in the middle, a fig
   in a tub, washing high up, a square of sky; walls of flaking ochre and grey plaster, green shutters.
-  **South: the arched street gate**, two big brown wooden leaves with a small modern door (wicket) cut
-  into the right-hand one; inside it, beside the wicket, a plain push-button to go out. **On the
-  street side of the gate:** the **entryphone**, a vertical steel panel with a speaker grille and a
-  column of small buttons with name cards (illegible), and beside it **the fob reader**, a small black
-  square pad with a tiny red light. **East, just inside the gate: Assunta's basso**, a low door of
-  green-painted wood with a glazed upper half and a white lace curtain, a rush chair outside it and
-  two pots of geraniums. **West: the condominium office**, a modern door of grey metal and frosted
-  glass with its own **fob reader** beside it. **North:** the doors of the two ground-floor holiday
-  flats, freshly painted white, and by each and at the foot of the stair **Rino's key boxes**: four
-  small black metal key safes with combination dials (no readable figures) fixed to the wall at
-  shoulder height. **North-east corner: the foot of the stair**, an archway.
+  **South: the arched street gateway** (Imma's flat is over it), closed by **a tall gate of dark iron
+  bars** with a small pedestrian door in it; inside, beside the door, a plain push-button to go out.
+  **On the street side of the gate:** the **entryphone**, a vertical steel panel with a speaker grille
+  and a column of small buttons with name cards (illegible), and beside it **the fob reader**, a small
+  black square pad with a tiny red light. **West, just inside the gate: Assunta's basso**, a low door of
+  green-painted wood with a glazed upper half and a white lace curtain, a rush chair outside it and two
+  pots of geraniums. **East, just inside the gate: the foot of the stair**, an archway. **Further along
+  the west side: the condominium office**, a modern door of grey metal and frosted glass with its own
+  **fob reader** beside it. **North:** the doors of the two ground-floor holiday flats, freshly painted
+  white, and by each and at the foot of the stair **Rino's key boxes**: four small black metal key
+  safes with combination dials (no readable figures) fixed to the wall at shoulder height.
 - **The stair.** Grey stone treads with worn edges, whitewashed walls, a plain dark iron railing
   round **an open well** in the middle, so that from the third floor you look straight down past the
   landings to the first. **The first-floor landing:** Imma's door (dark brown, a brass keyhole plate,
@@ -362,12 +373,18 @@ niche and the clock on the right-hand wall. Daylight from the window.
 - **Conan's desk** (epilogue panel 9), as on the game's desk screen (`game/public/art/desk.webp`),
   in this case's painted look.
 
-## Exhibits as objects (for close-ups)
+## Exhibits as objects (for close-ups; numbered from 0 as in the case file)
 
-1. The man in the kitchen: Greco's note, typed sheets (illegible).
-2. The dead man: the fitness band on a grey cloth; the post-mortem sheet (illegible).
-3. The fob log: a printed strip of paper, columns of tiny marks.
-4. The door: the box lock, bolt fully out, no key.
-5. The kitchen: the three tell-tales on the crack; the slivers on the floor; the coffee pot on the
-   stove; the cup by the chair.
+0. The man in the kitchen: Greco's note, typed sheets (illegible). Hotspot: the empty hook in the hall.
+1. The dead man: the fitness band; the doctor's page (illegible). Hotspot: the bare floor by the table.
+2. The fob log: the inspector's printout on the east end of the table, columns of tiny marks.
+3. The door: the box lock, its brass bolt fully out, no key.
+4. The kitchen window: the three whole tell-tales across the crack, the pencilled dates as marks; the
+   slivers on the floor below.
+5. The kitchen table: the cup by the empty chair; the coffee pot on the stove.
 6. to 9. Statements: typed sheets; the baker's with a small till receipt pinned to it (illegible).
+
+**The cold open** (`briefs/public.md`) follows this file: the gate is the iron-barred gate; the cup
+by the empty chair with the window out of frame; the box lock with its brass bolt fully out; Conan
+in the raincoat against the barred window with at most a shoe at the frame's edge; no hook, no coat
+on a hook, nothing on the wall above the window, no slivers, no face of a suspect outside the line-up.
