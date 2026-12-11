@@ -136,9 +136,9 @@ She stops lying, draws no conclusions, accuses nobody.
 
 **Did the doctor go up?** "I don't know. At a quarter past two I was out of the gate. From ten to three I saw nobody cross to the stair until Gennaro."
 
-**What did he have to say to the doctor?** "He didn't tell me. With Don Vincenzo, 'something to say' was usually money."
+**What did he have to say to the doctor?** "He didn't tell me and I didn't ask."
 
-**Who held the gate?** "Nobody. Locked, the key in my pocket. The tenants with keys were at Pozzuoli."
+**Who held the gate?** "Nobody. Locked, the key in my pocket."
 
 **Whom did you see?** "Gennaro on Imparato's bench. Carmela at her lines."
 
