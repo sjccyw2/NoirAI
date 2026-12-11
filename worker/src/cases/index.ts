@@ -22,6 +22,8 @@ import { CASE_020 } from './case_020';
 import { CASE_021 } from './case_021';
 import { CASE_022 } from './case_022';
 import { CASE_023 } from './case_023';
+import { LAST_1 } from './last_1';
+import { LAST_8 } from './last_8';
 
 export const CASES: Scenario[] = [
   CASE_001, CASE_002, CASE_003, CASE_004, CASE_005, CASE_006, CASE_007,
@@ -36,6 +38,16 @@ export const CASES: Scenario[] = [
   CASE_023,
 ];
 
+/**
+ * The last cases: one for each arc across cases (arc.ts), handed over in the grey file at the end of it. They are not
+ * numbered, they are kept out of CASES (so everything that counts or lists the cases is unchanged), and every one of
+ * them has `lastOf` set.
+ */
+export const LAST_CASES: Scenario[] = [LAST_1, LAST_8];
+
+/** Every case, numbered or last. Looked up afresh each time, so a case added to either list is found. */
+export const allCases = (): Scenario[] => [...CASES, ...LAST_CASES];
+
 export function getCase(id: string): Scenario | undefined {
-  return CASES.find((c) => c.id === id);
+  return CASES.find((c) => c.id === id) ?? LAST_CASES.find((c) => c.id === id);
 }

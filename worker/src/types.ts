@@ -1,3 +1,5 @@
+import type { ArcId } from './arc';
+
 // ---- Case data (unchanged from the original game) ----
 /** The relationship target that stands for the victim, who is not a suspect and has no id of their own. */
 export const VICTIM = 'victim';
@@ -24,6 +26,12 @@ export interface Suspect {
   timeline: string; // Public alibi (may be a lie)
   motive: string;
   secret: string;
+  /** An innocent's answer, word for word, when wrongly accused at the gathering, in place of outrage (a last case's Conan). */
+  wronged?: string;
+  /** For the referee only: which admission counts as the secret coming out, and which true answers do not (a last case's Conan). */
+  counts?: string;
+  /** The killer's words, exactly, when they break at the gathering, in place of a confession the stage director writes. */
+  confession?: string;
   belief?: string; // What an innocent sincerely believes that is not so (e.g. that they caused the death). Private.
   truthPayload: string; // What they reveal once the secret is earned
   isKiller: boolean;
@@ -100,6 +108,55 @@ export interface Scenario {
   finale?: Finale;
   /** A reading of the case as a whole, shown in the case wiki. The game does not use it. Never public. */
   study?: CaseStudy;
+  /**
+   * A last case: the one Conan hands over in the grey file at the end of this arc (arc.ts). It is not numbered and
+   * is not in the list of cases, and in it Conan is not the partner: he is one of the five, questioned like the
+   * others. Nobody can be asked for help, and the scene and the gathering are led by the `guide`. Public.
+   */
+  lastOf?: ArcId;
+  /** Who walks the scene with the detective and hosts the gathering in Conan's place (last cases). Spoken with voice key "host". */
+  guide?: Guide;
+  /**
+   * At the gathering, when the detective names someone: the line that asks whether they mean it, said word for word
+   * by this speaker ("host" for the guide, or a suspect id) in place of one written by the stage director.
+   * `when` gives other words for naming a particular suspect (keyed by the named suspect's id): every line in it is
+   * said, in order, each by its own speaker, in place of the single default line.
+   */
+  confirm?: Confirm;
+  /** More of the ending, shown only after a correct verdict, after the closing comic. Never public. */
+  epilogue?: Epilogue;
+}
+
+/** The guide of a last case (Scenario.guide). Not a suspect; she knows only what is public, and what `people` gives her. */
+export interface Guide {
+  /** "Imma Esposito". */
+  name: string;
+  /** What she is called on the screen: "Imma". */
+  first: string;
+  /** Who she is to the story, in a phrase: "Conan's mother". */
+  role: string;
+  /** The word she calls the detective by, where Conan says "boss": "Detective". */
+  address: string;
+  /** Who she is, for the models, in place of Conan's own description: a few sentences in the third person. */
+  persona: string;
+  /** How she sounds: the delivery direction for her voice. */
+  manner: string;
+  /** Her portrait, as a suspect's portraitUrl. */
+  portraitUrl: string;
+  /** What she knows of the people to be questioned, in place of "You know their names and nothing else about them yet". */
+  people?: string;
+  /** Her opening line at the gathering, said word for word in place of one the stage director writes. */
+  open?: string;
+  /** Her line once a wrong accusation has been confirmed, said word for word in place of one the stage director writes. */
+  wrong?: string;
+}
+
+/** The rest of the ending of a last case (Scenario.epilogue). */
+export interface Epilogue {
+  /** Image paths below the case's art folder, named so they cannot be guessed, as the finale's are. */
+  panels: ComicPanel[];
+  /** Who tells it: the narrator (the default), or Conan himself, in the first person. */
+  voice?: 'narrator' | 'partner';
 }
 
 // ---- The character study (the case wiki's yellow pages) ----
@@ -273,6 +330,32 @@ export interface PublicCase {
   host?: { name: string; role: string };
   /** True when the verdict is followed by a comic of what really happened. */
   finale?: boolean;
+  /** A last case (Scenario.lastOf): the arc it closes. Kept out of the list of cases. */
+  lastOf?: ArcId;
+  /** Who walks the scene and hosts the gathering in Conan's place. */
+  guide?: PublicGuide;
+  /** The fixed words that ask whether the detective means an accusation, and who says them (Scenario.confirm). They give nothing away. */
+  confirm?: Confirm;
+}
+
+/** One fixed line at the gathering, and who says it: "host" for the guide, or a suspect id. */
+export interface FixedLine {
+  speaker: string;
+  line: string;
+}
+
+/** The words that ask whether the detective means an accusation (Scenario.confirm). */
+export interface Confirm extends FixedLine {
+  when?: Record<string, FixedLine[]>;
+}
+
+export interface PublicGuide {
+  name: string;
+  first: string;
+  role: string;
+  address: string;
+  /** Site-relative path. */
+  portrait: string;
 }
 
 /** A comic as the browser receives it. */
@@ -294,8 +377,8 @@ export interface PublicComic {
  */
 export type SessionMode = 'interrogation' | 'partner' | 'scene' | 'confession' | 'narration' | 'line' | 'listen';
 
-/** What the narrator reads: the written briefing, the cold open, or (after the verdict) what really happened. */
-export type NarrationScript = 'briefing' | 'opening' | 'closing';
+/** What the narrator reads: the written briefing, the cold open, or (after the verdict) what really happened, and in a last case the rest of it. */
+export type NarrationScript = 'briefing' | 'opening' | 'closing' | 'epilogue';
 
 export interface Turn {
   role: 'user' | 'assistant';
@@ -336,8 +419,11 @@ export interface SessionRequest {
   scene?: number;
   /** Line mode only: the words to say. */
   line?: string;
-  /** Line mode only, and only for the partner: "tour" when the line is Conan showing a new detective round, rather than a line at the gathering. */
-  setting?: 'tour';
+  /**
+   * Line mode only, and only for the partner: "tour" when the line is Conan showing a new detective round, and "desk"
+   * when it is Conan at his own desk between cases, rather than a line at the gathering.
+   */
+  setting?: 'tour' | 'desk';
   /**
    * Line mode: the actor is made ready and kept waiting. The line is handed over later, on the session itself, so
    * that the next speaker at the gathering can be standing by while the one before is still talking.
@@ -517,13 +603,69 @@ export interface SceneResponse {
   clue: number | null;
 }
 
+/**
+ * Conan's desk, between cases (the arc across cases; see arc.ts). The Worker keeps nothing: the game says how far
+ * along the arc is, what has been looked at on the desk and how many of his two secrets are out.
+ */
+export interface DeskRequest {
+  arc: string;
+  stage: number;
+  /** Things on the desk the boss has picked up (exhibit ids), and "sixth" once the card's last line has been read. */
+  seen: string[];
+  /** How many of his secrets he has admitted: 0, 1 or 2. */
+  out: number;
+  /**
+   * For the desk as it is after the last case (stage 5): the suspect the boss named in that case. The Worker keeps
+   * nothing, so this is how it knows the case was closed: a wrong name gets the desk as it was before.
+   */
+  proof?: string;
+  event:
+    /** The boss says something to him. */
+    | { type: 'say'; text: string }
+    /** The boss reaches for the grey file. */
+    | { type: 'file' }
+    /** The boss looks at the card's last line through the glass. */
+    | { type: 'glass' };
+  /** What the two of them have said at the desk so far, most recent last. */
+  history?: Turn[];
+}
+
+export interface DeskResponse {
+  /** What Conan says, in order. */
+  lines: string[];
+  /** How many of his secrets are out now. */
+  out: number;
+  /** A secret was admitted in this answer. */
+  admitted?: boolean;
+  /** The glass: what the card's last line says, when it can be read. */
+  small?: string;
+  /** The glass, once the last case is closed: the seventh line, under the sixth and smaller still. */
+  seventh?: string;
+  /** The grey file: he has handed it over, and this is what is in it. */
+  last?: { title: string; era: string; lines: string[] };
+}
+
 export interface AccuseRequest {
   caseId: string;
   suspectId: string;
 }
 
-export interface AccuseResponse {
+/**
+ * The answer to an accusation. In a numbered case it always closes the case, right or wrong. In a last case
+ * (Scenario.lastOf) a wrong name does not: the case stays open, and nothing of its solution is sent (OpenVerdict).
+ */
+export type AccuseResponse = ClosedVerdict | OpenVerdict;
+
+/** A last case named wrongly: who was named, and nothing else. Not even the innocent's reveal, which can give a link of the chain away. */
+export interface OpenVerdict {
+  correct: false;
+  open: true;
+  accused: { id: string; name: string };
+}
+
+export interface ClosedVerdict {
   correct: boolean;
+  open?: undefined;
   killer: { id: string; name: string; reveal: string };
   accused: { id: string; name: string; reveal: string };
   suspects: { id: string; name: string; secret: string; reveal: string }[];
@@ -533,6 +675,8 @@ export interface AccuseResponse {
     panels: ComicPanel[];
     audio?: { src: string; cues: number[] };
   };
+  /** A last case, and only on a correct verdict: the rest of the ending, after the closing comic. */
+  epilogue?: { panels: ComicPanel[]; voice: 'narrator' | 'partner' };
 }
 
 export interface Env {

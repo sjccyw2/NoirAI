@@ -74,11 +74,14 @@ const developer = (text: string): InputItem => ({
   content: [{ type: 'input_text', text }],
 });
 
-const SCRIPTS: NarrationScript[] = ['briefing', 'opening', 'closing'];
+const SCRIPTS: NarrationScript[] = ['briefing', 'opening', 'closing', 'epilogue'];
 
 export function buildLiveSession(req: SessionRequest, env: Env): Record<string, unknown> {
   const scenario = getCase(req.caseId);
   if (!scenario) throw new RequestError(404, 'Unknown case.');
+  // A last case has no partner: Conan is one of the people being questioned, and nobody is there to ask for help.
+  // Only the silent listener at the gathering still goes by his id, and its voice is never heard.
+  if (scenario.lastOf && req.characterId === 'partner' && req.mode !== 'listen') throw new RequestError(400, 'There is no partner in this case.');
 
   const directorMode: DirectorMode = env.DIRECTOR_MODE === 'inline' ? 'inline' : 'backend';
   let directorModel = env.DIRECTOR_MODEL || 'gpt-6-luna';
@@ -104,11 +107,15 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     if (!narrationText(scenario, script, from, only)) throw new RequestError(400, from ? 'There is nothing left to read from there.' : 'This case has no such script.');
     instructions = narratorInstructions(scenario, script);
     if (script === 'opening' && scenario.host) voice = 'host';
+    // The rest of a last case's ending may be told by Conan himself, in his own voice.
+    if (script === 'epilogue' && scenario.epilogue?.voice === 'partner') voice = 'partner';
     backend = NO_BACKEND_INSTRUCTIONS;
     input = [developer(narratorOpening(scenario, script, from, only))];
     wakeOnSpeech = false; // the narrator starts reading at once
   } else if (req.mode === 'scene') {
-    if (req.characterId !== 'partner') throw new RequestError(400, 'Scene mode requires characterId "partner".');
+    // The partner walks the scene with the detective; in a last case, its guide does (voice key "host").
+    const walker = scenario.guide ? 'host' : 'partner';
+    if (req.characterId !== walker) throw new RequestError(400, `Scene mode requires characterId "${walker}".`);
     // A case may have more than one place to walk; a place that is not there is the first.
     const at = sceneIndex(scenario, req.scene);
     if (!scenesOf(scenario).length || !sceneExhibits(scenario, at).length) throw new RequestError(404, 'This case has no scene to walk.');
@@ -124,13 +131,14 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     }
   } else if (req.mode === 'line') {
     // The gathering: one line, written by the stage director, said in this character's voice.
-    if (req.characterId !== 'partner' && !scenario.suspects.some((s) => s.id === req.characterId)) throw new RequestError(404, 'Unknown character.');
+    const host = req.characterId === 'host' && Boolean(scenario.guide); // a last case's guide, hosting the gathering
+    if (req.characterId !== 'partner' && !host && !scenario.suspects.some((s) => s.id === req.characterId)) throw new RequestError(404, 'Unknown character.');
     const line = typeof req.line === 'string' ? req.line.replace(/[<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 500) : '';
     // An actor made ready ahead of time has no line yet: it is handed over on the session when the turn comes.
     const held = req.hold === true;
     if (!line && !held) throw new RequestError(400, 'There is no line to say.');
     // Conan's lines on the tour of the first case are said as to a newcomer, not to a room full of suspects.
-    instructions = lineActorInstructions(scenario, req.characterId, req.setting === 'tour' && req.characterId === 'partner' ? 'tour' : 'gathering', held);
+    instructions = lineActorInstructions(scenario, req.characterId, (req.setting === 'tour' || req.setting === 'desk') && req.characterId === 'partner' ? req.setting : 'gathering', held);
     backend = NO_BACKEND_INSTRUCTIONS;
     if (held) input = [developer(LINE_HELD)]; // and it waits: nobody speaks to it, so nothing wakes it but the cue
     else {

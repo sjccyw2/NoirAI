@@ -1,0 +1,243 @@
+{
+  "note": "Source prompts and settings for the last_1 scene walk: Donna Imma's dining room, Vico della Calce 9, Naples, September 1956, with the magistrate's file and the court's box on the table: the 360 panorama (Last1/scene/panorama.png) and six close-ups, one per hotspot in the order of the hotspots (clue-1, clue-2, clue-4, clue-6, clue-9, clue-10). The room follows drafts/last1/build/looks.md; reference Last1/Crimescene.png. The camera stands at the table's near long edge so that the six things are spread across a wide arc. Regenerate with `CASE=last_1 npx tsx scripts/scene-art.ts panorama | grid | check | clues [n]` from game/ (NODE_USE_ENV_PROXY=1). Image generation is not repeatable: a new panorama means measuring hotspots and clue views again. What was made: two panoramas. The first stood the camera inside the table's edge (the things at pitch -60, the cloth wrapping round under the camera with a pinch at the nadir) and was dropped; the second, camera one pace back, is kept. As drawn: window straight ahead (yaw 0) with the empty zigzag stair across the courtyard; the table across the lower middle, its six things in one row at pitch -44 to -49: statement -82, watch -52, box -17, laundress's sheet +27, telegram +55, ruling +83; the chair pulled out at the table's near left end about -105, seen from behind; hall door open -95, armchair and radio -122, glass cabinet -150; sideboard with the coffee pot, six cups and sugar bowl +70, Madonna print +78; kitchen door half open +118 with white tiles beyond; the husband's photograph +155; bare wall at the join. No bottle, no person. Hotspots measured on the grid and checked; start 0/-15. Close-ups: six first takes; clue-4 remade once (the box drawn bent by the wide view). After the picture audit: two repaints (`scene-art.ts repaint 1 2`, one take each) laid back through small feathered masks, changing only the watch's dial (now twenty past three, glass cracked) and the ruling's crest (a plain round emblem, no crown); nothing else in the panorama moved, the join and the hotspots unchanged. clue-10 remade once (no crown on the crest) and clue-9 remade once, framed tighter (an upholstered chair back had come into its corner).",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Last1/scene",
+  "reference": "Last1/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room: a modest, very clean Neapolitan dining room of the 1930s on the first floor of an old tenement in the Rione Sanità, Naples, at three o'clock on a clear September afternoon in 1956, the same room as the reference photograph: walls washed a pale grey-green, a high plain whitewashed ceiling with one small glass ceiling lamp, a floor of old hexagonal terracotta tiles waxed to a dull shine, soft daylight from the one open window. The room is about five metres by four. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the whitewashed ceiling; the bottom edge is the terracotta floor straight below the camera, with nothing on it. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image. No border, no white margin, no frame round the picture. In this look and finish: Look and finish: a hand-tinted black-and-white photograph, the way a Neapolitan portrait studio coloured its prints around 1950. Underneath is a real silver-gelatin print on matte fibre paper: a true photograph in neutral silver greys, soft deep blacks and creamy paper-white highlights, with visible fine film grain over everything, the slightly soft focus and gentle glow of a 1950 studio lens, and the tonal range of an old matte print rather than of a modern sensor. Over it the colourist has laid thin, pale, transparent oil tints by hand with a small brush and cotton: a little uneven and blotchy, sometimes a hair outside an edge, never opaque, so that the grey of the photograph shows clearly through the colour everywhere and the picture still reads at first glance as a black-and-white print with colour added; overall the colour is about half as strong as in a colour photograph, the skin a pale wash rather than a full natural colour, and every tinted area keeps its grey shading underneath. The tint is strongest, though still pale, on skin (a light warm flesh wash, a little rose dabbed on the cheeks and lips) and on one or two chosen things such as a scarf, a tie, a shawl, a piece of jewellery, a sky or a plant, each in one muted, faded, chalky colour with the grey modelling showing through; it is weakest in shadows, hair, black or dark clothes and backgrounds, which stay silver-grey and black. Walls and backdrops get only the faintest wash of grey-blue or warm cream. Paper stays paper: flat matte grey-white, its writing only tiny grey marks. Faces keep every line and individual feature of the photograph underneath. Light is soft and natural, from one window or one studio lamp, with gentle shadows. Not a painting, not an illustration, not a modern colour photograph, not a digitally colourised image, not sepia-toned: a black-and-white print coloured by hand.\n\nThe camera stands at eye height ONE PACE BACK from the near long edge of the dining table, in the middle of that edge, so that the table is seen close and from above and spreads wide across the lower middle of the image, from about 65 degrees left to 65 degrees right, with the open window straight ahead beyond it. The table's near edge is ONE STRAIGHT edge in front of the camera: the table does NOT wrap round under or behind the camera. Straight below the camera there is only bare terracotta floor.\n\nLayout by direction (yaw 0 is the centre of the image, negative to the left, positive to the right):\n- Straight ahead (yaw 0), in the far wall: THE WINDOW, a tall pair of glazed wooden casements standing open inward, brown wooden louvred shutters folded back, a thin white curtain drawn aside, a clay pot of basil on the sill. Through it, across a small paved courtyard, THE OPEN STAIRCASE of the back wing of the house: grey stone flights rising in a zigzag with a plain iron railing, open on every flight and landing, up three floors, each landing with a plain door; NOBODY on it; above it a strip of pale faded blue sky.\n- Lower middle, NEAR: THE DINING TABLE, a dark walnut table for six under a plain WHITE cotton cloth, its long side square to the window. It is laid for nobody: no plates, no cutlery, no cups, no glasses. On the white cloth, SIX separate things spread out in ONE long row across the WHOLE length of the table, WIDE apart, with a good stretch of bare white cloth between each and the next, nothing stacked, nothing touching, in this order from left to right:\n  (1) at about 50 degrees left: THE SERGEANT'S STATEMENT, three or four HANDWRITTEN sheets of ruled paper pinned together at one corner, lines of faded ink handwriting as grey marks;\n  (2) at about 30 degrees left: THE GOLD POCKET WATCH, a round gold pocket-watch case with its ring at the top and a short gold chain, NO strap, lying face up on the cloth, its glass BROKEN in a star of cracks, the hands standing at twenty past three;\n  (3) at about 8 degrees left, the biggest thing: THE COURT'S BOX, an OPEN low brown cardboard evidence box, its lid leaning against its side; in it, clearly seen from above: ONE black iron bell-shaped two-kilo scale weight with a ring on top, clean; ONE small folded white paper packet with a small printed label and an UNBROKEN round red wax seal; ONE empty soft cigarette packet, white and blue, a little crumpled; and ONE typed sheet of paper;\n  (4) at about 15 degrees right: THE LAUNDRESS'S STATEMENT, ONE single newer, whiter typed sheet with a small round violet-grey rubber stamp at its top corner;\n  (5) at about 35 degrees right: THE TELEGRAM, ONE pale buff telegraph form with two or three white strips of pasted tape across it;\n  (6) at about 55 degrees right: THE COURT'S RULING, a printed document of several pages stapled at the corner, a small crest at its head.\n  All writing on them only tiny grey marks that cannot be read.\n- Rush-seated walnut chairs stand pushed in round the table on its far side and its ends, six chairs in all. At about 75 degrees left, NEAR, at the left end of the near side of the table: CONAN'S CHAIR, one rush-seated walnut chair pulled out a little from the table and turned a little, plain to see, seen from BEHIND: its back towards the camera and its seat facing the window, as if someone had just got up from looking out of the window. No chair stands between the camera and the table.\n- At about 85 to 100 degrees right, against the right wall, toward the window end: THE SIDEBOARD, dark walnut with a grey marble top; on it a Neapolitan flip coffee pot of dull grey aluminium (two tall cylinders, one with a spout), a small tray with six small white coffee cups on saucers, and a white sugar bowl; above it a small framed tinted print of the Madonna. No bottle.\n- At about 125 degrees right, further along the right wall: THE KITCHEN DOOR, a plain panelled door painted cream, standing HALF OPEN, showing only a strip of white-tiled kitchen wall beyond.\n- At about 150 degrees right: a framed studio photograph of a man in a 1920s suit hanging on the wall.\n- Directly behind the camera, at both the left and right edges of the image: only plain bare grey-green wall and terracotta floor, nothing crossing the edges.\n- At about 145 degrees left: a tall walnut glass-fronted cabinet of good plates and glasses.\n- At about 100 degrees left: THE DOOR to the hall, dark walnut, standing open, a dim hall beyond; beside it, at about 120 degrees left, a small armchair with a white crocheted cover and a little round table with a lace cloth and a wooden radio set.\n\nStrict rules: nobody anywhere: no person, no figure, no body, no hand, no shadow of anyone, nobody on the stair or in the courtyard. No bottle of any kind anywhere in the room, not on the table and not on the sideboard: no anisette, no wine, no carafe. No drinking glass on the table or the sideboard. Exactly ONE watch and it is a pocket watch; ONE iron weight; ONE sealed packet, its seal whole, not opened, not torn; ONE cigarette packet, no cigarettes, no ashtray. No clock anywhere, no calendar. No money, no keys. No police tape, no evidence markers, no numbers. No legible writing, lettering, letters or numbers anywhere."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "A close-up photograph of one thing lying on a white cotton tablecloth on Donna Imma's dining table in Naples, September 1956, the same thing as in the reference picture, which is that spot of the room: keep the same object, its shape, colours and the cloth, and the same light from the window. In this look and finish: Look and finish: a hand-tinted black-and-white photograph, the way a Neapolitan portrait studio coloured its prints around 1950. Underneath is a real silver-gelatin print on matte fibre paper: a true photograph in neutral silver greys, soft deep blacks and creamy paper-white highlights, with visible fine film grain over everything, the slightly soft focus and gentle glow of a 1950 studio lens, and the tonal range of an old matte print rather than of a modern sensor. Over it the colourist has laid thin, pale, transparent oil tints by hand with a small brush and cotton: a little uneven and blotchy, sometimes a hair outside an edge, never opaque, so that the grey of the photograph shows clearly through the colour everywhere and the picture still reads at first glance as a black-and-white print with colour added; overall the colour is about half as strong as in a colour photograph, the skin a pale wash rather than a full natural colour, and every tinted area keeps its grey shading underneath. The tint is strongest, though still pale, on skin (a light warm flesh wash, a little rose dabbed on the cheeks and lips) and on one or two chosen things such as a scarf, a tie, a shawl, a piece of jewellery, a sky or a plant, each in one muted, faded, chalky colour with the grey modelling showing through; it is weakest in shadows, hair, black or dark clothes and backgrounds, which stay silver-grey and black. Walls and backdrops get only the faintest wash of grey-blue or warm cream. Paper stays paper: flat matte grey-white, its writing only tiny grey marks. Faces keep every line and individual feature of the photograph underneath. Light is soft and natural, from one window or one studio lamp, with gentle shadows. Not a painting, not an illustration, not a modern colour photograph, not a digitally colourised image, not sepia-toned: a black-and-white print coloured by hand. Framed square, close, looking down at the thing as a detective would. No captions, labels, evidence markers, rulers or numbers. NO legible writing, letters, words or numbers anywhere: every printed, typed or written line is only tiny grey marks. No people, no hands, no body, no blood, no bottle, no glass, no cup, no clock, no money, no keys. No border or white margin round the picture.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": -82,
+          "pitch": -45,
+          "fov": 32
+        },
+        "prompt": "Subject: THE SERGEANT'S STATEMENT: three or four sheets of ruled paper, slightly yellowed, pinned together at the top left corner with one brass pin, lying flat on the white cloth; the top sheet covered in lines of faded ink HANDWRITING, slanting, as grey and brown marks that cannot be read, a scrawled signature at the foot as a loop of ink. Only these sheets; nothing else on the cloth."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -52,
+          "pitch": -49,
+          "fov": 26
+        },
+        "prompt": "Subject: THE GOLD POCKET WATCH: a round gold pocket-watch case, dull gold tint, with its ring (bow) at the top and a short gold chain curled beside it, NO strap, lying face up on the white cloth. Its glass is BROKEN in a star of cracks radiating from near the centre. A white enamel dial with plain black hour marks (strokes, not readable numerals) and two black hands: the short hour hand just past the three o'clock position, the long minute hand pointing at the four o'clock position: twenty past three. No second watch. Nothing else on the cloth."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -17,
+          "pitch": -46,
+          "fov": 40
+        },
+        "prompt": "Subject: THE COURT'S BOX: an open low brown cardboard evidence box on the white cloth, a true RECTANGULAR box with STRAIGHT sides and square corners (the reference is bent by a wide lens: straighten it), its lid leaning against its side, seen from above. In it, each clearly apart: ONE black iron bell-shaped scale weight of two kilos with a ring on top, its iron smooth, plain and clean, no cracks, no mark, no stain; ONE small folded white paper packet with a small printed paper label (unreadable) and a round RED WAX SEAL on its fold, the seal WHOLE and UNBROKEN, the packet never opened; ONE empty soft cigarette packet, white and blue, a little crumpled, no readable name, no cigarettes; and ONE typed inventory sheet, lines of typing as grey marks. Nothing else: no second weight, no ashtray, no cigarette, no bottle."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": 27,
+          "pitch": -48,
+          "fov": 32
+        },
+        "prompt": "Subject: THE LAUNDRESS'S STATEMENT: ONE single sheet of newer, whiter typing paper lying flat on the white cloth, paragraphs of typewriter lines as even grey marks, and at its top corner a small ROUND rubber stamp in faded violet-grey ink, its ring of tiny letters unreadable. Only this one sheet."
+      },
+      {
+        "file": "clue-9.png",
+        "view": {
+          "yaw": 55,
+          "pitch": -47,
+          "fov": 26
+        },
+        "prompt": "Subject: THE TELEGRAM: ONE pale buff telegraph form lying flat on the white cloth, printed ruled boxes in faint grey, with two or three narrow strips of white paper tape pasted across it, carrying rows of tiny grey printed marks; a little handwriting in pencil in the boxes, unreadable. Only this one form. Only the white tablecloth round it: no chair, no furniture and no floor in the frame."
+      },
+      {
+        "file": "clue-10.png",
+        "view": {
+          "yaw": 83,
+          "pitch": -44,
+          "fov": 34
+        },
+        "prompt": "Subject: THE COURT'S RULING: a printed document of several pages, stapled at the top left corner, lying on the white cloth, the top page with a small plain ROUND emblem printed in grey at its head (a simple circle with a faint star or wreath inside: the Italian Republic, 1951, so NO crown, no crowned shield, no letters), and columns of dense printed type as even grey texture. Nothing can be read. Only this one document."
+      }
+    ]
+  },
+  "repaints": [
+    {
+      "what": "The gold pocket watch on the table: its dial redrawn so that the hands stand at twenty past three behind a glass cracked in a star (the audit found made-up numerals and hands near 1 and 7).",
+      "view": {
+        "yaw": -52,
+        "pitch": -49,
+        "fov": 20
+      },
+      "size": "1024x1024",
+      "feather": 10,
+      "references": [
+        "Last1/scene/clue-2.png"
+      ],
+      "prompt": "Redraw this picture exactly, the same composition, the same white tablecloth, the same gold pocket watch with its ring and short gold chain in exactly the same place, size, angle and shape, the same light and the same hand-tinted black-and-white photograph finish (fine grain, pale transparent tints, dull gold on the watch). Change ONLY the watch's dial: a plain white enamel dial with simple black stroke hour marks (no numerals, nothing readable), two black hands: the short hour hand just past the three o'clock mark and the long minute hand pointing exactly at the four o'clock mark: twenty past three, as on the watch in the second reference picture; the glass over the dial BROKEN in a star of fine cracks. Nothing else changes. No lettering, no numbers.",
+      "mask": [
+        [
+          680,
+          630
+        ],
+        [
+          667,
+          703
+        ],
+        [
+          630,
+          764
+        ],
+        [
+          575,
+          806
+        ],
+        [
+          510,
+          820
+        ],
+        [
+          445,
+          806
+        ],
+        [
+          390,
+          764
+        ],
+        [
+          353,
+          703
+        ],
+        [
+          340,
+          630
+        ],
+        [
+          353,
+          557
+        ],
+        [
+          390,
+          496
+        ],
+        [
+          445,
+          454
+        ],
+        [
+          510,
+          440
+        ],
+        [
+          575,
+          454
+        ],
+        [
+          630,
+          496
+        ],
+        [
+          667,
+          557
+        ]
+      ]
+    },
+    {
+      "what": "The crest at the head of the court's ruling on the table: the crowned shield softened to a plain round emblem with no crown (the Republic, 1951).",
+      "view": {
+        "yaw": 80,
+        "pitch": -43,
+        "fov": 20
+      },
+      "size": "1024x1024",
+      "feather": 10,
+      "prompt": "Redraw this picture exactly, the same composition, the same white tablecloth, the same stapled printed document in exactly the same place, size and angle, its grey lines of type unchanged, the same light and the same hand-tinted black-and-white photograph finish. Change ONLY the small crest at the head of the top page: make it a small plain ROUND seal-like emblem printed in grey (a simple circle with a faint star or wreath inside), with NO crown, no shield with a crown, and no letters. Nothing else changes.",
+      "mask": [
+        [
+          626,
+          290
+        ],
+        [
+          617,
+          328
+        ],
+        [
+          591,
+          361
+        ],
+        [
+          552,
+          382
+        ],
+        [
+          506,
+          390
+        ],
+        [
+          460,
+          382
+        ],
+        [
+          421,
+          361
+        ],
+        [
+          395,
+          328
+        ],
+        [
+          386,
+          290
+        ],
+        [
+          395,
+          252
+        ],
+        [
+          421,
+          219
+        ],
+        [
+          460,
+          198
+        ],
+        [
+          506,
+          190
+        ],
+        [
+          552,
+          198
+        ],
+        [
+          591,
+          219
+        ],
+        [
+          617,
+          252
+        ]
+      ]
+    }
+  ]
+}

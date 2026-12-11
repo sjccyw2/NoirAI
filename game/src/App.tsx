@@ -3,6 +3,7 @@ import { API_BASE, ApiError, MOCK, accessCode, api } from './api';
 import { Board } from './screens/Board';
 import { Brief } from './screens/Brief';
 import { ColdOpen } from './screens/ColdOpen';
+import { Desk } from './screens/Desk';
 import { Files } from './screens/Files';
 import { Gathering } from './screens/Gathering';
 import { Home } from './screens/Home';
@@ -10,10 +11,11 @@ import { Room } from './screens/Room';
 import { Scene } from './screens/Scene';
 import { Setup } from './screens/Setup';
 import { Verdict } from './screens/Verdict';
+import { mayOpen, useArc } from './arc';
 import { caseById } from './cases';
 import { installKeys } from './keys';
 import { ambience, bedFor, installSound, play, setSoundEnabled } from './sound';
-import { useStore, viewOf } from './store';
+import { pathOf, useStore, viewOf } from './store';
 import { TOUR_CASE, useSetupDue } from './tour';
 import { Wordmark } from './ui';
 
@@ -25,11 +27,21 @@ export function App() {
   const [code, setCode] = useState('');
   const [wrong, setWrong] = useState(false);
   const setupDue = useSetupDue();
+  // The arc across cases is a trial: his desk is there only when an arc has been chosen.
+  const arc = useArc((s) => s.arc);
 
   // Keep the screen in step with the address bar: on load, and whenever the
   // player uses the browser's Back or Forward buttons.
   useEffect(() => {
-    const sync = () => useStore.getState().sync(viewOf(location.hash, (id) => Boolean(caseById(id))));
+    const sync = () => {
+      const view = viewOf(location.hash, (id) => Boolean(caseById(id)));
+      // A last case opens only once its arc has come that far (arc.ts); before that its address is the case files.
+      if ('caseId' in view && !mayOpen(view.caseId)) {
+        history.replaceState(history.state, '', pathOf({ name: 'files' }));
+        return useStore.getState().sync({ name: 'files' });
+      }
+      useStore.getState().sync(view);
+    };
     sync();
     window.addEventListener('popstate', sync);
     return () => window.removeEventListener('popstate', sync);
@@ -64,6 +76,8 @@ export function App() {
   useEffect(() => {
     // The room tone is quiet everywhere, rises and falls by itself (bedChain in sound.ts), and drops further while a voice is speaking (voiceLevel).
     if (view.name === 'home' || view.name === 'files') ambience('rain', 0.18);
+    // His desk is by the same window. Under a live microphone the rain stays low, as a room's air does.
+    else if (view.name === 'desk') ambience('rain', input === 'voice' ? 0.05 : 0.14);
     // Under a live microphone the room's air stays very low, so it is never mistaken for someone speaking.
     else if (view.name === 'room' || view.name === 'gathering') ambience('tape', input === 'voice' ? 0.04 : 0.08);
     else ambience(bedFor(view.caseId), 0.15);
@@ -143,6 +157,8 @@ export function App() {
   switch (view.name) {
     case 'files':
       return <Files />;
+    case 'desk':
+      return arc ? <Desk key={arc} /> : <Files />;
     case 'open':
       return <ColdOpen caseId={view.caseId} />;
     case 'scene':

@@ -37,6 +37,8 @@ async function generate(name: string): Promise<void> {
   let image = sharp(Buffer.from(data.data[0].b64_json, 'base64'));
   // Props are trimmed to their own outline so they can be placed precisely.
   if (asset.transparent) image = image.trim();
+  // A name may put its picture in a folder of its own ("arc/tin").
+  mkdirSync(dirname(join(out, `${name}.webp`)), { recursive: true });
   await image.resize({ width: asset.width, withoutEnlargement: true }).webp({ quality: asset.transparent ? 90 : 82 }).toFile(join(out, `${name}.webp`));
   console.log(`wrote public/art/${name}.webp`);
 }

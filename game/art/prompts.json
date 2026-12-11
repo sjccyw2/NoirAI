@@ -55,6 +55,72 @@
       "width": 960,
       "transparent": true,
       "prompt": "A bold game logotype in very heavy, condensed grotesque capitals, warm cream white with a subtle worn letterpress texture. Stacked on two lines, FIVE above LIARS, tightly set, both lines the same width. Exactly one letter, the A in LIARS, is printed in deep oxblood red instead of cream; every other letter is cream. The image contains ONLY the lettering, centred, on a fully transparent background: no scene, no objects, no frame, no border, no background texture, no tagline, no other text, letters, numbers, signatures or logos. The lettering must read exactly \"FIVE LIARS\", two words, spelled F-I-V-E L-I-A-R-S, large, filling most of the width, and perfectly legible."
+    },
+    "arc/file": {
+      "size": "1024x1024",
+      "width": 720,
+      "transparent": true,
+      "prompt": "A thick grey cardboard document file, closed, tied shut with faded cotton tape, lying flat. A rectangular off-white paper label is pasted on the front, blank. Institutional and mid-century, with worn, softened corners. No text, no writing. Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
+    },
+    "arc/cup": {
+      "size": "1024x1024",
+      "width": 360,
+      "transparent": true,
+      "prompt": "A cream speckled stoneware mug full of black coffee, its handle pointing to the right, a faint curl of steam. Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
+    },
+    "arc/tin": {
+      "size": "1024x1024",
+      "width": 720,
+      "transparent": true,
+      "prompt": "A vintage rectangular Italian coffee tin lying flat on its back with its printed label facing up: cream and deep red enamel, worn at the corners, with the words \"CAFFÈ\" and \"NAPOLI\" in old-fashioned lettering around a small engraving of a bay with a volcano. Its lid lies beside it, and on the lid rests a small square of notepaper with a short note in a round, looping hand in blue ink, in English, reading exactly: \"He asks after you. Come home. M.\" Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
+    },
+    "arc/cutting": {
+      "size": "1024x1024",
+      "width": 720,
+      "transparent": true,
+      "prompt": "A single-column newspaper cutting from 1950, yellowed, cut out with scissors a little unevenly. A bold serif headline in capitals over four lines reads \"SCOTS DETECTIVE SOLVES NAPLES MURDER IN AN AFTERNOON\", with a short column of small print below it, too small to read. No photograph in it. Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
+    },
+    "arc/wallet": {
+      "size": "1024x1024",
+      "width": 720,
+      "transparent": true,
+      "prompt": "An old dark brown leather warrant-card wallet lying open and flat. One half has an empty clear celluloid window, and behind it a paler rectangle of unfaded leather where a card lay for many years. The other half has an empty round recess where a badge was once pinned. Worn edges, hand stitching. It is empty: no card, no badge, no text. Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
+    },
+    "arc/letters": {
+      "size": "1024x1024",
+      "width": 720,
+      "transparent": true,
+      "prompt": "A bundle of a dozen old airmail envelopes tied crosswise with brown string. The top envelope has two British postage stamps and a round Glasgow postmark dated \"12 MAR 1955\", and is addressed in fountain-pen handwriting. The first line of the address, the name, is hidden under the string. The lines below it read \"Casa Circondariale di Poggioreale\", \"Napoli\", \"Italia\". The envelope is struck diagonally with a red rubber stamp reading \"RESPINTA AL MITTENTE\". Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
+    },
+    "arc/coins": {
+      "size": "1024x1024",
+      "width": 520,
+      "transparent": true,
+      "prompt": "Three old coins lying close together, one overlapping another: a worn Roman bronze sestertius with a green patina, a Chinese bronze cash coin with a square hole, and a small hexagonal token of brushed titanium with a thin glowing blue line round its edge. Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
+    },
+    "arc/card": {
+      "size": "1024x1024",
+      "width": 720,
+      "transparent": true,
+      "prompt": "A stiff cream card the size of a postcard, printed in small black serif type with exactly these five numbered lines and no others: \"1. You shall be taken to every one.\" \"2. You shall arrive with nothing.\" \"3. You shall hold no office there.\" \"4. You shall not say the name.\" \"5. You shall not speak of this.\" Under them is one more line so small and pale that it is only a short grey hairline, impossible to read. A brass-rimmed magnifying glass with a dark wooden handle lies across the card's lower right corner, not covering the five lines. Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
+    },
+    "arc/list": {
+      "size": "1024x1024",
+      "width": 720,
+      "transparent": true,
+      "prompt": "A small black pocket notebook lying open, both pages filled with neat fountain-pen handwriting in three narrow columns, a pencil stub lying in the gutter. The writing is too small to read. Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
+    },
+    "arc/reply": {
+      "size": "1024x1024",
+      "width": 720,
+      "transparent": true,
+      "prompt": "A single cheap buff envelope, slit open along the top, with two Italian postage stamps of the 1950s and a round postmark reading NAPOLI whose date is smudged and cannot be read, addressed in a plain upright working man's pencil handwriting too small to read. One small sheet of cheap lined paper lies half drawn out of it, with a single short line of pencil handwriting, too small to read, and under it the two initials \"G.A.\" written clearly. No other writing. Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
+    },
+    "arc/letter": {
+      "size": "1024x1024",
+      "width": 720,
+      "transparent": true,
+      "prompt": "A handwritten letter on one sheet of pale blue writing paper, folded in three and opened flat, in round looping blue-ink handwriting too small to read, the last two lines underlined. Beside it lies its torn-open envelope with Italian postage stamps. Viewed from directly above, lit by warm tungsten lamp light from the upper left, with a soft realistic shadow beneath it, isolated on a transparent background. Photorealistic, like a prop in a 1940s film noir, muted colour. Nothing else in the image."
     }
   },
   "partner": {

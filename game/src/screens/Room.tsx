@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { MOCK, api } from '../api';
-import { PARTNER, PARTNER_FIRST, PARTNER_NAME, PARTNER_ROLE, asset, caseById, partnerPortrait } from '../cases';
+import { PARTNER, PARTNER_FIRST, PARTNER_NAME, PARTNER_ROLE, asset, caseById, isLast, partnerPortrait } from '../cases';
 import { type Conversation, LiveSession, type LiveStatus } from '../live/session';
 import { TextSession } from '../live/text';
 import type { CommandResponse, Progress, Turn } from '../shared';
@@ -27,8 +27,21 @@ const STATUS: Record<LiveStatus, string> = {
 // Speech recognition does not always spell the partner's name the same way.
 const WAKE = /\b(conan|konan|conon|connan|conin)\b/i;
 
-export function Room({ caseId, characterId, mode }: Props) {
+/** In a last case there is no partner: Conan is one of the five, and his desk is not there to go to. */
+export function Room(props: Props) {
+  const refused = isLast(caseById(props.caseId)) && props.characterId === PARTNER;
+  const replace = useStore((s) => s.replace);
+  useEffect(() => {
+    if (refused) replace({ name: 'board', caseId: props.caseId });
+  }, [refused, replace, props.caseId]);
+  return refused ? null : <Interview {...props} />;
+}
+
+function Interview({ caseId, characterId, mode }: Props) {
   const c = caseById(caseId)!;
+  // A last case has no partner to speak to, so nothing said is a command to him: the buttons do everything, and a
+  // line that names Conan is meant for Conan, who is one of the people being questioned.
+  const wake = isLast(c) ? null : WAKE;
   const suspect = c.suspects.find((s) => s.id === characterId);
   const isPartner = characterId === PARTNER;
   const name = isPartner ? PARTNER_NAME : suspect!.name;
@@ -151,7 +164,7 @@ export function Room({ caseId, characterId, mode }: Props) {
     async (said: string): Promise<boolean> => {
       if (mode === 'confession') return false;
       // With a suspect, only lines addressed to the partner by name are commands.
-      if (!isPartner && !WAKE.test(said)) return false;
+      if (!isPartner && !wake?.test(said)) return false;
       try {
         const result = await api.command({ caseId, where: isPartner ? 'partner' : 'suspect', utterance: said });
         return await act(result, said);
@@ -159,7 +172,7 @@ export function Room({ caseId, characterId, mode }: Props) {
         return false; // commands are a convenience; the conversation carries on without them
       }
     },
-    [act, caseId, isPartner, mode],
+    [act, caseId, isPartner, mode, wake],
   );
 
   useEffect(() => {
@@ -169,7 +182,7 @@ export function Room({ caseId, characterId, mode }: Props) {
     const turns = (): Turn[] =>
       (useStore.getState().caseState(caseId).log[characterId] ?? [])
         // Evidence is replayed separately, and asides to the partner are not part of a suspect's conversation.
-        .filter((l) => l.role !== 'evidence' && !(l.role === 'user' && !isPartner && WAKE.test(l.text)))
+        .filter((l) => l.role !== 'evidence' && !(l.role === 'user' && !isPartner && wake?.test(l.text)))
         .map((l) => ({ role: l.role as Turn['role'], text: l.text }));
     // The partner reasons from exactly what the detective has gathered: every conversation so far, and the pinned lines.
     const progress: Progress = {
@@ -335,7 +348,7 @@ export function Room({ caseId, characterId, mode }: Props) {
             {typing ? 'Ask' : 'Ask aloud'} what you are missing, or {typing ? 'type' : 'say'} "{PARTNER_FIRST}, bring me {c.suspects[0].name.split(' ').at(-1)}", "back to the case file" or, when you know who did it, "let's bring the suspects in".
           </p>
         )}
-        {idle && mode === 'interrogation' && log.length > 0 && !typing && (
+        {idle && mode === 'interrogation' && log.length > 0 && !typing && wake && (
           <p className="subtitle subtitle-hint">Say "{PARTNER_FIRST}, that's all" to finish, or "{PARTNER_FIRST}, note that" to keep the last answer.</p>
         )}
       </div>

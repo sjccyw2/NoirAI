@@ -25,6 +25,16 @@
 //                  key, and Full session downloads every move. It plays with the game server's key
 //                  (the Worker's CLAUDE_TESTER, behind the access code), or with an Anthropic key of your own,
 //                  kept in this browser (Key). See autoplay.ts.
+//   Arc / Stage    the trial of the arc across cases (arc.ts), which is seen
+//                  only in developer mode: which of the two
+//                  candidate arcs is on, if either, and how far along it is
+//                  shown, whatever has been closed. Desk goes to his desk.
+//                  Grey file opens the arc's last case as if he had just
+//                  handed it over (the arc is shown at stage 4 if it was
+//                  earlier). The two grey files are also at the end of the
+//                  case list, for Gathering and Ending. At stage 5 with the last case not played, the
+//                  name that closes it is fetched, so that the Worker
+//                  serves the desk as it is afterwards.
 //   (readout)      the voice check: what the open voice line is doing, for
 //                  telling a silent server from a silent phone on a device
 //                  nobody can attach a debugger to. `?voicecheck` still
@@ -37,40 +47,33 @@
 // stays where it was put until the tab is closed. It is plain DOM
 // outside the game's own page, so it is in reach whatever the game is doing,
 // Conan's tour included.
-import { ApiError, MOCK, api } from './api';
-import { CASES } from './cases';
+import { ApiError, MOCK, api, closingVerdict } from './api';
+import { AFTER, ARCS, FILE, lastCaseOf, lastClosed, stageNow, useArc } from './arc';
+import { CASES, LAST_CASES, caseById } from './cases';
+import { DEV_MODE } from './devmode';
 import { WIPE } from './fresh';
 import { KEY_STORE, MODELS, PERSONAS } from './personas';
 import { accessCode } from './api';
 import type { Wanted } from './record';
 import { type View, useStore } from './store';
 
-const KEY = 'five-liars.dev';
 const SHUT = 'five-liars.dev.shut';
 /** Where the panel was moved to: {x, y} in pixels from the top left. */
 const AT = 'five-liars.dev.at';
 
-const on = (() => {
-  try {
-    // Anywhere in the address will do, including run onto the end of another setting ("?api=…?voicecheck").
-    if (/[?&#](dev|voice(check|test))\b/i.test(location.href)) sessionStorage.setItem(KEY, '1');
-    return Boolean(sessionStorage.getItem(KEY));
-  } catch {
-    return false;
-  }
-})();
+const on = DEV_MODE;
 
 const CSS = `
 #dev{position:fixed;left:6px;top:6px;z-index:99;max-width:calc(100vw - 12px);max-height:calc(100dvh - 12px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;font:11px/1.35 ui-monospace,Menlo,monospace;color:#d8ffd0;pointer-events:none}
 #dev.is-shut{left:0;top:42%}
 #dev.is-shut>:not(#dev-bar),#dev.is-shut #dev-bar>:not(#dev-fold){display:none}
-#dev-bar,#dev-rec,#dev-play{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px}
+#dev-bar,#dev-rec,#dev-play,#dev-arc{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px}
 #dev-grip{pointer-events:auto;cursor:grab;touch-action:none;user-select:none;display:flex;align-items:center;padding:0 6px;font-size:15px;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px}
 #dev.is-dragging #dev-grip,#dev.is-dragging #dev-fold{cursor:grabbing}
 #dev.is-shut #dev-fold{touch-action:none}
 #dev.is-playing #dev-play>:not(#dev-play-stop):not(#dev-play-report),#dev:not(.is-playing) #dev-play-stop{display:none}
 #dev-play-stop{color:#ffb0a0;border-color:rgba(255,176,160,.6)}
-#dev.is-playing #dev-rec,#dev.is-playing #voicecheck{display:none}
+#dev.is-playing #dev-rec,#dev.is-playing #dev-arc,#dev.is-playing #voicecheck{display:none}
 #dev-play-report:not([href]){display:none}
 #dev-play-report{pointer-events:auto;color:inherit;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px;padding:5px 8px;font-size:12px;text-decoration:none}
 #dev-log{pointer-events:auto;margin:0 0 4px;padding:6px 8px;width:min(34rem,calc(100vw - 12px));height:30vh;min-height:4rem;max-height:80vh;overflow:auto;resize:vertical;background:rgba(0,0,0,.84);border-radius:6px;white-space:pre-wrap;box-sizing:border-box}
@@ -94,6 +97,9 @@ const CSS = `
 #dev.is-shut.is-playing #dev-bar>#dev-tick.is-on{display:block}
 #dev.is-shut #dev-bar{flex-wrap:nowrap;gap:0}
 #dev-report-text{margin:0;padding:6px 8px;max-height:40vh;overflow:auto;white-space:pre-wrap;color:#fff;font:12px/1.45 ui-sans-serif,system-ui,sans-serif}
+#dev-arc{align-items:center}
+#dev-arc-note{padding:3px 6px;background:rgba(0,0,0,.82);border-radius:5px}
+#dev-arc-note:empty{display:none}
 #dev.is-recording #dev-rec>:not(#dev-stop),#dev:not(.is-recording) #dev-stop{display:none}
 #dev-stop{color:#ffb0a0;border-color:rgba(255,176,160,.6)}
 #dev button{pointer-events:auto;font:inherit;font-size:12px;color:inherit;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px;padding:5px 8px;min-height:28px;cursor:pointer;touch-action:manipulation}
@@ -112,7 +118,11 @@ const CSS = `
 `;
 
 const store = () => useStore.getState();
-const number = (caseId: string) => String(CASES.findIndex((c) => c.id === caseId) + 1).padStart(2, '0');
+/** A case's number as the panel's keys show it; a last case has none, and is the grey file of its arc. */
+const number = (caseId: string) => {
+  const last = caseById(caseId)?.lastOf;
+  return last ? `grey file ${last}` : String(CASES.findIndex((c) => c.id === caseId) + 1).padStart(2, '0');
+};
 /** The case on screen, or the first: where the case list stands until a case is chosen from it. */
 function target(): string {
   const view = store().view;
@@ -152,7 +162,8 @@ const panel = (() => {
   const recCase = make('button', 'dev-rec-case');
   pick.setAttribute('aria-label', 'The case the keys act on');
   pick.title = 'Which case Gathering, Ending and Rec comics act on. It follows the case on screen until one is chosen here.';
-  for (const c of CASES) {
+  // The numbered cases, then each arc's last case: the grey files, which only the arc row's trial shows to a player.
+  for (const c of [...CASES, ...LAST_CASES]) {
     const option = document.createElement('option');
     option.value = c.id;
     option.textContent = `${number(c.id)} ${c.title}`;
@@ -222,8 +233,118 @@ const panel = (() => {
     tick.classList.toggle('is-on', Boolean(text));
   };
   bar.append(grip, fold, tick, clear, pick, gathering, ending);
+  // The trial of the arc across cases: which arc, and the stage it is shown at.
+  const trial = make('div', 'dev-arc');
+  const arcPick = make('select', 'dev-arc-pick');
+  const stagePick = make('select', 'dev-arc-stage');
+  const toDesk = make('button', 'dev-arc-desk', 'Desk');
+  const toFile = make('button', 'dev-arc-file', 'Grey file');
+  const arcNote = make('span', 'dev-arc-note');
+  arcPick.setAttribute('aria-label', 'The arc across cases being tried');
+  stagePick.setAttribute('aria-label', 'The stage the arc is shown at');
+  arcPick.title = 'Which candidate arc is on: his desk, the grey file among the case files, and his line on the verdict sheet. Off is the game as players have it. An arc is shown only while developer mode is on.';
+  stagePick.title = 'How far along the arc is shown. As earned: by the cases closed (first verdict, then 3, 6 and 10 closed).';
+  toDesk.title = "Go to Conan's desk.";
+  toFile.title = "Open the arc's last case, the grey file, as if Conan had just handed it over. The arc is shown at stage 4 if it was earlier.";
+  for (const [value, text] of [['', 'Arc: off'], ...Object.values(ARCS).map((a) => [a.id, `Arc ${a.id}: ${a.name}`])]) {
+    const option = document.createElement('option');
+    option.value = value;
+    option.textContent = text;
+    arcPick.append(option);
+  }
+  for (const [value, text] of [['', 'Stage: as earned'], ['0', 'Stage 0: the start'], ['1', 'Stage 1: first verdict'], ['2', 'Stage 2: 3 closed'], ['3', 'Stage 3: 6 closed'], ['4', 'Stage 4: 10 closed'], ['5', 'Stage 5: the last case closed']]) {
+    const option = document.createElement('option');
+    option.value = value;
+    option.textContent = text;
+    stagePick.append(option);
+  }
+  trial.append(arcPick, stagePick, toDesk, toFile, arcNote);
+  const arcLabel = () => {
+    const a = useArc.getState();
+    arcPick.value = a.arc ?? '';
+    stagePick.value = a.force === null ? '' : String(a.force);
+    stagePick.disabled = toDesk.disabled = toFile.disabled = !a.arc;
+    arcNote.textContent = a.arc ? `stage ${stageNow(a)} · ${a.closed.length} closed · told ${a.desks[a.arc].out}/2` : '';
+  };
+  arcPick.onchange = () => {
+    useArc.getState().choose((arcPick.value || null) as '1' | '8' | null);
+    // A desk on screen belongs to the arc that was on: go by way of the case files so it is made again.
+    if (store().view.name === 'desk') arcPick.value ? jump({ name: 'desk' }) : store().replace({ name: 'files' });
+    void prove();
+  };
+  /**
+   * The last stage, shown without the last case having been played: the Worker serves the desk as it is afterwards
+   * only to someone who names the killer, so the name is asked for here, as Ending asks for it.
+   */
+  let proving: Promise<void> | undefined;
+  const prove = () =>
+    (proving ??= (async () => {
+      const a = useArc.getState();
+      const last = a.arc && lastCaseOf(a.arc);
+      if (!a.arc || !last || a.force !== AFTER || a.proof[a.arc] || lastClosed(a.arc)) return;
+      try {
+        const verdict = await closingVerdict(last.id, last.suspects.map((s) => s.id));
+        useArc.getState().setProof(a.arc, verdict.killer.id);
+        note.textContent = '';
+      } catch (err) {
+        note.textContent = `Stage 5 is shown, but Conan will answer as at stage 4: ${err instanceof ApiError ? err.message : 'the server could not be asked who closes the last case.'}`;
+      }
+    })().finally(() => (proving = undefined)));
+  stagePick.onchange = () => {
+    useArc.getState().setForce(stagePick.value === '' ? null : (Number(stagePick.value) as 0 | 1 | 2 | 3 | 4 | 5));
+    void prove();
+  };
+  toDesk.onclick = async () => {
+    await prove();
+    setShut(true);
+    jump({ name: 'desk' });
+  };
+  /**
+   * Makes an arc's last case one that can be opened: the arc is put on, shown at stage 4 if it was earlier, and he
+   * hands the file over as he would at his desk (the file's own title is the Worker's to give). False when he did not.
+   */
+  const handOver = async (arc: '1' | '8'): Promise<boolean> => {
+    if (useArc.getState().arc !== arc) useArc.getState().choose(arc);
+    if (stageNow(useArc.getState()) < 4) useArc.getState().setForce(4);
+    const d = useArc.getState().desks[arc];
+    if (d.last) return true;
+    const res = await api.desk({ arc, stage: stageNow(useArc.getState()), seen: d.seen, out: d.out, event: { type: 'file' }, history: [] });
+    if (!res.last) return false;
+    useArc.getState().patch(arc, (x) => ({ ...x, last: res.last, out: Math.max(x.out, res.out), seen: x.seen.includes(FILE) ? x.seen : [...x.seen, FILE] }));
+    return true;
+  };
+  /** Before a skip acts on a case: a grey file is handed over first. Says why not, and is false, when it could not be. */
+  const ready = async (caseId: string): Promise<boolean> => {
+    const arc = caseById(caseId)?.lastOf;
+    if (!arc) return true;
+    try {
+      if (await handOver(arc)) return true;
+      note.textContent = 'He did not hand the file over.';
+    } catch (err) {
+      note.textContent = err instanceof ApiError ? err.message : 'The grey file could not be fetched.';
+    }
+    return false;
+  };
+  toFile.onclick = async () => {
+    const arc = useArc.getState().arc;
+    const last = arc && lastCaseOf(arc);
+    if (!arc || !last) return void (note.textContent = "This arc's last case is not written yet.");
+    toFile.disabled = true;
+    try {
+      if (!(await ready(last.id))) return;
+      const state = store().cases[last.id];
+      note.textContent = '';
+      setShut(true);
+      jump(state?.result ? { name: 'verdict', caseId: last.id } : state?.briefed ? { name: 'board', caseId: last.id } : { name: last.opening ? 'open' : 'brief', caseId: last.id });
+    } finally {
+      toFile.disabled = !useArc.getState().arc;
+    }
+  };
+  useArc.subscribe(arcLabel);
+  arcLabel();
+  void prove();
   // The report sits straight under the keys, so that when a playtest ends it is the first thing seen (a phone has room for little else).
-  box.append(bar, rec, play, reportBox, who, playLog, note, readout);
+  box.append(bar, rec, trial, play, reportBox, who, playLog, note, readout);
 
   const shut = () => {
     try {
@@ -238,14 +359,19 @@ const panel = (() => {
     fold.setAttribute('aria-expanded', String(!shut()));
     if (!picked) pick.value = target();
     const chosen = number(pick.value);
+    // A grey file has no number, and neither the recorder nor the playtester has been taught it.
+    const grey = Boolean(caseById(pick.value)?.lastOf);
+    const named = grey ? `the ${chosen}` : `case ${chosen}`;
     gathering.textContent = `Gathering ${chosen}`;
-    gathering.title = `Go straight to the gathering of case ${chosen}. A closed case is opened again; what was gathered is kept.`;
+    gathering.title = `Go straight to the gathering of ${named}. A closed case is opened again; what was gathered is kept.${grey ? ' The arc is put on and the file handed over first.' : ''}`;
     recCase.textContent = `Rec comics ${chosen}`;
-    if (!MOCK) recCase.title = `Record the narrator reading the opening and closing comic of case ${chosen}, a panel a take, and download the takes as a zip. A few minutes.`;
+    recCase.disabled = MOCK || grey;
+    if (!MOCK) recCase.title = grey ? 'The comics of a grey file are not recorded from here.' : `Record the narrator reading the opening and closing comic of case ${chosen}, a panel a take, and download the takes as a zip. A few minutes.`;
     go.textContent = `Playtest ${chosen}`;
-    go.title = `A model plays case ${chosen} from the start, in text, as the person chosen, while you watch. The case's saved progress is cleared first.`;
+    go.disabled = grey;
+    go.title = grey ? 'The playtester has not been taught the grey files: they have no partner to ask, and a wrong name keeps them open.' : `A model plays case ${chosen} from the start, in text, as the person chosen, while you watch. The case's saved progress is cleared first.`;
     ending.textContent = `Ending ${chosen}`;
-    ending.title = `Close case ${chosen} as solved and go to its verdict: the stamp, the closing comic and the verdict sheet.`;
+    ending.title = `Close ${named} as solved and go to its verdict: the stamp, the closing comic and the verdict sheet.${grey ? ' The arc is put on and the file handed over first.' : ''}`;
   };
 
   const setShut = (to: boolean) => {
@@ -341,8 +467,9 @@ const panel = (() => {
     location.reload();
   };
 
-  gathering.onclick = () => {
+  gathering.onclick = async () => {
     const caseId = pick.value;
+    if (!(await ready(caseId))) return;
     store().patchCase(caseId, (c) => ({ ...c, briefed: true, result: undefined, summation: undefined, closingSeen: undefined }));
     note.textContent = '';
     setShut(true);
@@ -351,13 +478,14 @@ const panel = (() => {
 
   ending.onclick = async () => {
     const caseId = pick.value;
-    const suspects = CASES.find((c) => c.id === caseId)!.suspects.map((s) => s.id);
+    const suspects = caseById(caseId)!.suspects.map((s) => s.id);
     ending.disabled = true;
     note.textContent = 'Asking the server for the verdict…';
     try {
-      // The game does not know who did it. The verdict on anyone names the killer; the verdict on the killer is the one wanted.
-      let verdict = await api.accuse(caseId, suspects[0]);
-      if (!verdict.correct) verdict = await api.accuse(caseId, verdict.killer.id);
+      if (!(await ready(caseId))) return;
+      // The game does not know who did it. A verdict that closes the case names the killer; the verdict on the killer is the one wanted.
+      let verdict = await closingVerdict(caseId, suspects);
+      if (!verdict.correct) verdict = await closingVerdict(caseId, [verdict.killer.id]);
       const killer = verdict.killer.id;
       // As if the gathering had gone as well as it can: everyone else cleared, the method and motive shown, the killer broken.
       store().patchCase(caseId, (c) => ({

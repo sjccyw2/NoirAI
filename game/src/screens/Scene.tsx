@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { MOCK, api } from '../api';
-import { PARTNER, PARTNER_FIRST, asset, caseById, partnerPortrait, scenesOf } from '../cases';
+import { asset, caseById, scenesOf, walkerOf } from '../cases';
 import { LiveSession, type LiveStatus } from '../live/session';
 import { type Pano, canTilt, createPano } from '../pano';
 import type { Hotspot, SceneWalk, Turn } from '../shared';
@@ -19,10 +19,10 @@ declare global {
 }
 
 const NONE: number[] = [];
-/** What Conan says when the last exhibit has been found. */
-const DONE = "That's everything, boss. Let's open the case file.";
+/** What Conan says when the last exhibit has been found. `a` is what the one walking the scene calls the detective. */
+const DONE = (a: string) => `That's everything, ${a}. Let's open the case file.`;
 /** What he says when asked where to look. */
-const OVER_HERE = 'Try over here, boss.';
+const OVER_HERE = (a: string) => `Try over here, ${a}.`;
 /** How long without a find before the "Where?" key lights up. */
 const NUDGE_MS = 20_000;
 
@@ -53,11 +53,20 @@ const REMARKS: Record<string, string[]> = {
   yue: ['有啲意思。', '好眼力，阿頭。', '嗯，值得留意。', '呢樣嘢幾有趣喎。', '阿頭，睇真啲。', '記低佢先。'],
   zh: ['有点意思。', '好眼力，头儿。', '嗯，值得留意。', '这个有意思。', '头儿，您仔细看看。', '先记下来。'],
 };
-/** The `n`th remark of a walk about an exhibit: "The brandy glass? That's interesting." */
-function remark(label: string, language: string, n: number): string {
-  const lines = REMARKS[language] ?? REMARKS.en;
+// A last case's guide is not Conan: she has her own words in the lines written for her, and none of his here. She
+// calls the detective by her own word for them (Scenario.guide.address).
+const GUIDE_REMARKS: Record<string, (a: string) => string[]> = {
+  en: (a) => ["That's interesting.", `Good eye, ${a}.`, 'Hm. Worth a closer look.', 'Now that is interesting.', 'Ah, I wondered about that.', `Well spotted, ${a}.`, 'Have a good look.', 'Into the file with it.'],
+  yue: () => ['有啲意思。', '好眼力。', '嗯，值得留意。', '呢樣嘢幾有趣喎。', '睇真啲。', '記低佢先。'],
+  zh: () => ['有点意思。', '好眼力。', '嗯，值得留意。', '这个有意思。', '您仔细看看。', '先记下来。'],
+};
+
+/** The `n`th remark of a walk about an exhibit: "The brandy glass? That's interesting." Conan's, or with `guide` set a guide's. */
+function remark(label: string, language: string, n: number, guide?: string): string {
+  const lines = guide === undefined ? (REMARKS[language] ?? REMARKS.en) : (GUIDE_REMARKS[language] ?? GUIDE_REMARKS.en)(guide);
+  const english = guide === undefined ? lines === REMARKS.en : !GUIDE_REMARKS[language] || language === 'en';
   const line = lines[n % lines.length];
-  if (lines !== REMARKS.en) return `${label}？${line}`;
+  if (!english) return `${label}？${line}`;
   const name = named(label);
   return `${name[0].toUpperCase()}${name.slice(1)}? ${line}`;
 }
@@ -108,9 +117,9 @@ function nextPlace(scenes: SceneWalk[], at: number, found: number[]): number | n
 }
 
 /** What Conan says when the last exhibit of a place has been found: on to the next place, or to the case file. */
-function lastWord(scenes: SceneWalk[], at: number, found: number[]): string {
+function lastWord(scenes: SceneWalk[], at: number, found: number[], a: string): string {
   const next = nextPlace(scenes, at, found);
-  return next === null ? DONE : `That's everything here, boss. On to ${named(scenes[next].name ?? 'The next room')}.`;
+  return next === null ? DONE(a) : `That's everything here, ${a}. On to ${named(scenes[next].name ?? 'The next room')}.`;
 }
 
 function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: SceneWalk[] }) {
@@ -124,6 +133,9 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
 
   const spots = scene.hotspots;
   const language = caseById(caseId)?.language ?? 'en';
+  // Who walks it with the detective: Conan, or in a last case its guide.
+  const walker = useMemo(() => walkerOf(caseId), [caseId]);
+  const guide = caseById(caseId)?.guide ? walker.address : undefined;
   const count = spots.filter((h) => found.includes(h.clue)).length;
   const done = count === spots.length;
   /** The place to go on to from here, if another still has something to find. */
@@ -131,7 +143,7 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
 
   /** The exhibit whose card is open. */
   const [open, setOpen] = useState<number | null>(null);
-  const [caption, setCaption] = useState(done ? lastWord(scenes, at, found) : scene.greeting);
+  const [caption, setCaption] = useState(done ? lastWord(scenes, at, found, walker.address) : scene.greeting);
   /** What the detective is saying, or has just asked. */
   const [heard, setHeard] = useState('');
   const [thinking, setThinking] = useState(false);
@@ -248,7 +260,7 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
       const fresh = !before.includes(clue);
       const after = fresh ? [...before, clue] : before;
       const complete = fresh && spots.every((h) => after.includes(h.clue));
-      const word = lastWord(scenes, at, after);
+      const word = lastWord(scenes, at, after, walker.address);
       if (fresh) {
         patchCase(caseId, (c) => ({ ...c, found: [...new Set([...(c.found ?? []), clue])].sort((a, b) => a - b) }));
         play('pin');
@@ -263,7 +275,7 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
         if (speaking.current) {
           const again = lastSaid.current.clue === clue && Date.now() - lastSaid.current.at < 12_000;
           lastSaid.current = { clue, at: Date.now() };
-          if (!again) session.current?.direct(`The detective is looking at ${named(spot.label)}. Say exactly: <say>${remark(spot.label, language, remarks.current++)}${complete ? ` ${word}` : ''}</say>`);
+          if (!again) session.current?.direct(`The detective is looking at ${named(spot.label)}. Say exactly: <say>${remark(spot.label, language, remarks.current++, guide)}${complete ? ` ${word}` : ''}</say>`);
         } else if (complete) setCaption(word);
       } else if (complete) {
         // He is already answering the question; the last word waits until he has finished.
@@ -358,7 +370,7 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
     if (typing || touring) return;
     let current = true;
     const conversation = new LiveSession(
-      { caseId, characterId: PARTNER, mode: 'scene', ...(at ? { scene: at } : {}) },
+      { caseId, characterId: walker.id, mode: 'scene', ...(at ? { scene: at } : {}) },
       {
         onStatus: (status: LiveStatus) => {
           if (!current) return;
@@ -369,7 +381,7 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
             setFallback(true);
             setThinking(false);
             setHeard('');
-            if (status === 'error') setNote(`No voice line here. You can type to ${PARTNER_FIRST} instead.`);
+            if (status === 'error') setNote(`No voice line here. You can type to ${walker.first} instead.`);
           }
         },
         onCaption: (speaker, text) => {
@@ -390,7 +402,7 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
             if (awaiting.current) record('assistant', text);
             awaiting.current = false;
             if (!current) return;
-            const word = lastWord(scenes, at, useStore.getState().caseState(caseId).found ?? []);
+            const word = lastWord(scenes, at, useStore.getState().caseState(caseId).found ?? [], walker.address);
             if (owed.current) {
               owed.current = false;
               conversation.direct(`Say exactly: <say>${word}</say>`);
@@ -435,7 +447,7 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
       setCaption(res.reply);
       if (res.clue !== null) reveal(res.clue, 'ask');
     } catch {
-      setCaption('I lost that, boss. Ask me again.');
+      setCaption(`I lost that, ${walker.address}. Ask me again.`);
     } finally {
       setThinking(false);
       setHeard('');
@@ -454,14 +466,14 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
     if (!p) return;
     setNudges((n) => n + 1);
     const rest = spots.filter((h) => !found.includes(h.clue));
-    if (rest.length === 0) return tell(lastWord(scenes, at, found));
+    if (rest.length === 0) return tell(lastWord(scenes, at, found, walker.address));
     const view = p.view();
     const nearest = rest.reduce((a, b) => (apart(view, a) <= apart(view, b) ? a : b));
     setOpen(null);
     setCalled(nearest.clue);
     setTouched(true);
     p.lookAt(nearest.yaw, nearest.pitch);
-    tell(OVER_HERE);
+    tell(OVER_HERE(walker.address));
   }
 
   async function toggleTilt() {
@@ -543,7 +555,7 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
     if (!shown) return false;
     const line = plain(shown.line);
     // He may have said "Try over here" in the same breath, just before.
-    const said = plain(caption).replace(new RegExp(`^${plain(OVER_HERE)} ?`), '');
+    const said = plain(caption).replace(new RegExp(`^${plain(OVER_HERE(walker.address))} ?`), '');
     return line.startsWith(said) || said.includes(line.slice(0, 32));
   })();
 
@@ -620,10 +632,10 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
 
       <footer className="walk-foot">
         <div className="walk-partner">
-          <img className="walk-face" src={asset(partnerPortrait(caseId))} alt="" />
+          <img className="walk-face" src={asset(walker.portrait)} alt="" />
           <div className="walk-words" aria-live="polite">
             <p className="walk-name">
-              {PARTNER_FIRST}
+              {walker.first}
               {thinking && <span className="walk-thinking" aria-label="thinking"> . . .</span>}
             </p>
             {heard && <p className="subtitle subtitle-you">{heard}</p>}
@@ -643,8 +655,8 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
             <input
               value={draft}
               onChange={(e) => setDraft(e.target.value)}
-              placeholder={typing ? `Ask ${PARTNER_FIRST} about anything here` : 'Mock mode: type what you would say'}
-              aria-label={typing ? `Ask ${PARTNER_FIRST}` : 'Say (mock mode)'}
+              placeholder={typing ? `Ask ${walker.first} about anything here` : 'Mock mode: type what you would say'}
+              aria-label={typing ? `Ask ${walker.first}` : 'Say (mock mode)'}
               enterKeyHint="send"
             />
             {typing && <button className="btn btn-lamp" type="submit" disabled={thinking || !draft.trim()}>Ask</button>}
@@ -690,7 +702,7 @@ function Walk({ caseId, at, scenes }: { caseId: string; at: number; scenes: Scen
             <p className="stamp stamp-small stamp-ok">In the file</p>
           </div>
           <p className="typed walk-card-line">
-            <img src={asset(partnerPortrait(caseId))} alt={`${PARTNER_FIRST}:`} />
+            <img src={asset(walker.portrait)} alt={`${walker.first}:`} />
             {shown.line}
           </p>
           <button className="btn btn-ink walk-card-close" onClick={close}>Close</button>

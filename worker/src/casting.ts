@@ -18,6 +18,11 @@ export interface Cast {
   design: string;
   /** Overrides the case-level accent instruction for this character. */
   accent?: string;
+  /**
+   * This character is Conan himself (a suspect in a last case): his voice and accent are the partner's, whatever
+   * `design` and `accent` say, and no voice is designed for the slot.
+   */
+  same?: 'partner';
 }
 
 export interface CaseCasting {
@@ -341,6 +346,47 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'm', design: 'A man of forty-eight with a crisp, educated Midwestern American accent, a reform campaign manager. Sharp, dry, mid-pitched voice. Clipped, precise, contemptuous delivery that gives times to the minute and goes quiet when he is caught.', accent: 'Speak crisp, educated Midwestern American English, as a 1965 reform campaign manager.' },
     },
   },
+
+  // ---- The last cases (Scenario.lastOf): not numbered, and Conan is one of the five ----
+
+  // The Last Page (cases/last_1.ts): Naples, 1949 and 1956. Conan is s_005 and speaks in his own voice; his mother,
+  // the guide, is "host". Every other voice is a saved one shared with an earlier case (drafts/proposals/voices-reused.md).
+  last_1: {
+    language: 'en',
+    accent: 'Speak fluent English with a Neapolitan Italian accent, as people of Naples spoke it in 1956: warm and plain, never a caricature.',
+    pool: FRENCH,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man of forty-eight with a working-class Neapolitan accent in plain English, a cobbler seven years in prison. Dry, low, slightly rough voice. Short, exact, unhurried delivery, proud and never pleading, with a quiet bitterness.', accent: 'Speak plain English with a strong working-class Neapolitan accent, as a cobbler of the Sanità in 1956.' },
+      s_002: { presentation: 'f', design: 'A woman of fifty-eight with a working-class Neapolitan accent in quick English, the portinaia of a tenement. Warm, slightly hoarse mid-low voice. Fast, chattering, devout delivery that goes tight and quick when she steers round something.', accent: 'Speak quick English with a working-class Neapolitan accent, as the portinaia of a Naples tenement in 1956.' },
+      s_003: { presentation: 'm', design: 'A man of thirty-four with a smooth, educated Neapolitan accent in fluent English, a young landlord. Pleasant, soft, well-placed baritone. Polished, full-sentenced delivery that turns touchy and clipped when he takes offence.', accent: 'Speak fluent, polished English with a light educated Neapolitan accent, as a young Naples landlord of 1956.' },
+      s_004: { presentation: 'm', design: 'A man of sixty-three with a cultivated Neapolitan accent in exact, old-fashioned English, a pharmacist. Gentle, low, slightly tired voice, never raised. Courteous, precise, unhurried delivery that grows quieter and more exact under pressure.', accent: 'Speak exact, old-fashioned English with a cultivated Neapolitan accent, as a Naples pharmacist of 1956 in his sixties.' },
+      // Conan himself: the partner's voice and accent (PARTNER_CAST), whatever is written here.
+      s_005: { presentation: 'm', design: "The partner's own designed voice, a little quieter and steadier than usual.", same: 'partner' },
+    },
+    // The guide (Scenario.guide), Conan's mother, who walks the room and hosts the gathering: voice key "host".
+    host: { presentation: 'f', design: 'A woman of sixty-six with a warm Neapolitan accent in plain English, a widow and a mother. Low, a little husky, unhurried voice with a laugh never far off. Plain, motherly, shrewd delivery that goes quieter and slower when she speaks of her son.', accent: 'Speak plain English with a warm Neapolitan accent, as a woman of Naples in her sixties in 1956.' },
+  },
+
+  // Mine (cases/last_8.ts): Naples, 2026. Conan is s_005 and speaks in his own voice; his mother, the guide, is "host"
+  // and keeps the voice she had in last_1. Every other voice is a saved one shared with an earlier case
+  // (drafts/proposals/voices-reused.md).
+  last_8: {
+    language: 'en',
+    accent: 'Speak fluent English with a Neapolitan Italian accent of today: warm and plain, never a caricature.',
+    pool: { f: ['halo', 'gleam', 'pearl', 'delta'], m: ['meridian', 'vesper', 'stone', 'cinder', 'ripple'] },
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'f', design: 'A woman of sixty-six with a working-class Neapolitan accent in quick English, the doorkeeper\'s daughter of a tenement. Firm, mid-low, slightly hoarse voice. Brisk, warm, fast delivery that answers before the question is done and goes tight and quick when she steers round something.', accent: 'Speak quick English with a working-class Neapolitan accent of today, as an old woman of the Sanità.' },
+      s_002: { presentation: 'm', design: 'A young man of thirty-four with a lively Neapolitan accent in fast English, a holiday-flat host. Bright, quick tenor with a salesman\'s smile in it. Fast, eager, too-helpful delivery that rushes and talks too much when he is cornered.', accent: 'Speak fast, easy English with a lively Neapolitan accent of today, as a young Naples landlord.' },
+      s_003: { presentation: 'f', design: 'A woman of thirty-nine with a plain Neapolitan accent in English, a baker. Rich, firm, mid-low voice, tired at the edges. Blunt, crisp, dry delivery in short sentences, with a joke where a sigh would be.', accent: 'Speak plain, direct English with a Neapolitan accent of today, as a working baker of Naples.' },
+      s_004: { presentation: 'm', design: 'A man of fifty-one with an educated Neapolitan accent in exact English, a surveyor. Low, dry, smooth voice with no warmth in it. Slow, courteous, perfectly even delivery that grows quieter and more exact under pressure and never rises.', accent: 'Speak exact, careful English with an educated Neapolitan accent of today, as a Naples surveyor in his fifties.' },
+      // Conan himself: the partner's voice and accent (PARTNER_CAST), whatever is written here.
+      s_005: { presentation: 'm', design: "The partner's own designed voice, a little quieter and more exact than usual.", same: 'partner' },
+    },
+    // The guide (Scenario.guide), Conan's mother: the same saved voice as in last_1, ten years older in the story.
+    host: { presentation: 'f', design: 'A woman of seventy-one with a warm Neapolitan accent in plain English, a widow and a mother. Low, a little husky, unhurried voice with a laugh never far off. Plain, motherly, shrewd delivery that goes quieter and slower when she speaks of her son.', accent: 'Speak plain English with a warm Neapolitan accent of today, as a woman of Naples in her seventies.' },
+  },
 };
 
 // { case_001: { s_001: "voice_…" }, …, partner: "voice_…", narrator: "voice_…" }
@@ -411,6 +457,8 @@ function builtInVoice(caseId: string, suspectId: string): string {
 export function voiceFor(caseId: string, characterId: string): VoiceRef {
   const casting = CASTING[caseId];
   if (!casting) return 'marin';
+  // A suspect who is Conan himself speaks in his own voice.
+  if (casting.cast[characterId]?.same === 'partner') return voiceFor(caseId, 'partner');
   if (characterId === 'host') {
     // The teller of the cold open: his designed voice, else a built-in one that no suspect of the case is using.
     const custom = designed[caseId]?.host;
@@ -436,6 +484,7 @@ export function accentFor(caseId: string, characterId: string): string {
   if (characterId === 'partner') return casting.language === 'en' ? PARTNER_CAST.accent : '';
   if (characterId === 'narrator') return casting.language === 'en' ? NARRATOR_CAST.accent : '';
   if (characterId === 'host') return casting.host?.accent ?? casting.accent;
+  if (casting.cast[characterId]?.same === 'partner') return accentFor(caseId, 'partner');
   return casting.cast[characterId]?.accent ?? casting.accent;
 }
 

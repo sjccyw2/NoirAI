@@ -1,6 +1,7 @@
 // A stand-in for GPT-Live used with ?mock in the address bar. It lets the whole
 // interface be exercised, by hand or in automated tests, with no server, no
 // microphone and no cost. Type in the box in the room to play the detective.
+import { caseById, walkerOf } from '../cases';
 import type { SessionRequest } from '../shared';
 import { voiceLevel } from '../sound';
 import type { LiveHandlers, Transport } from './session';
@@ -79,7 +80,7 @@ export class MockTransport implements Transport {
       const comic = this.request.script && this.request.script !== 'briefing' ? window.__mockScript : undefined;
       await this.speak(comic ?? 'London, 1885. The city is a labyrinth of shadows and gaslight. This is the mock narrator reading the briefing.');
     }
-    if (this.request.mode === 'scene') await this.speak('Here we are, boss. Look around, and tap anything that catches your eye.');
+    if (this.request.mode === 'scene') await this.speak(`Here we are, ${walkerOf(this.request.caseId).address}. Look around, and tap anything that catches your eye.`);
     if (this.request.mode === 'confession') await this.speak('Very well. You have me. I did it, and I would do it again.');
   }
 
@@ -87,14 +88,15 @@ export class MockTransport implements Transport {
     this.emit({ type: 'session.resumed' });
     this.emit({ type: 'session.input_transcript.delta', delta: text });
     if (this.request.mode === 'listen') return; // the listener only writes it down
-    // Like the real suspects, the mock one says nothing when the detective turns to speak to Conan.
-    if (this.request.mode === 'interrogation' && /\bconan\b/i.test(text)) return;
+    // Like the real suspects, the mock one says nothing when the detective turns to speak to Conan. In a last case
+    // there is no partner to turn to: Conan is one of the people in the room.
+    if (this.request.mode === 'interrogation' && /\bconan\b/i.test(text) && !caseById(this.request.caseId)?.lastOf) return;
     await sleep(300);
     this.emit({ type: 'session.delegation.created', delegation: { id: 'mock' } });
     await sleep(400);
     const reply =
       this.request.mode === 'scene'
-        ? 'Nothing there that helps us, boss.'
+        ? `Nothing there that helps us, ${walkerOf(this.request.caseId).address}.`
         : /evidence|proof|saw you/i.test(text)
           ? 'All right. I lied about where I was. The truth is I was somewhere I should not have been.'
           : 'I have told the constable everything already. I was exactly where I said I was.';

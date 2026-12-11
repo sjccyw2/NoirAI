@@ -1,5 +1,7 @@
 // Build step: produces everything the browser is allowed to see.
 //   src/generated/cases.json  public case data (no killer, secrets, alibis or timelines)
+//   src/generated/last.json   the same for the last cases (Scenario.lastOf), kept apart so that nothing that lists
+//                             or counts the cases ever sees them
 //   public/cases/<id>/*.webp  portraits and crime-scene art, resized for the web
 // It also notes which cases have a recorded briefing in public/audio (see narrate.ts).
 // The full case files stay in ../worker and are only ever bundled into the Worker.
@@ -8,7 +10,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { artPath } from '../../worker/src/art';
-import { CASES } from '../../worker/src/cases';
+import { CASES, LAST_CASES } from '../../worker/src/cases';
 import { languageFor } from '../../worker/src/casting';
 import { scenesOf } from '../../worker/src/prompts';
 import type { ComicPanel, PublicCase, SceneWalk } from '../../worker/src/types';
@@ -64,7 +66,8 @@ const place = async (c: (typeof CASES)[number], scene: SceneWalk): Promise<Scene
 });
 
 const publicCases: PublicCase[] = [];
-for (const c of CASES) {
+const lastCases: PublicCase[] = [];
+for (const c of [...CASES, ...LAST_CASES]) {
   const scene = `cases/${c.id}/scene.webp`;
   // The scene photograph: where a case has one cut from its own panorama (scene-art.ts photograph), that one,
   // so that the photograph in the case file can never disagree with the room the player walks round.
@@ -78,7 +81,9 @@ for (const c of CASES) {
     // A suspect's description is for the models (how they come across); the player is never shown it.
     suspects.push({ id: s.id, name: s.name, role: s.role, portrait: `cases/${c.id}/${s.id}.webp` });
   }
-  publicCases.push({
+  // A last case's guide walks the scene and hosts the gathering; her portrait is converted like a suspect's.
+  if (c.guide) await convert(sourceFile(c.guide.portraitUrl), join(outImages, c.id, 'guide.webp'), 1600);
+  (c.lastOf ? lastCases : publicCases).push({
     id: c.id,
     title: c.title,
     era: c.era,
@@ -102,24 +107,39 @@ for (const c of CASES) {
     ...(places.length > 1 ? { scenes: places } : {}),
     ...(c.host ? { host: { name: c.host.name, role: c.host.role } } : {}),
     ...(c.finale ? { finale: true } : {}),
+    ...(c.lastOf ? { lastOf: c.lastOf } : {}),
+    ...(c.confirm
+      ? {
+          confirm: {
+            speaker: c.confirm.speaker,
+            line: c.confirm.line,
+            // The game says these itself when someone is named with the buttons rather than aloud.
+            ...(c.confirm.when ? { when: Object.fromEntries(Object.entries(c.confirm.when).map(([id, said]) => [id, said.map((l) => ({ speaker: l.speaker, line: l.line }))])) } : {}),
+          },
+        }
+      : {}),
+    ...(c.guide ? { guide: { name: c.guide.name, first: c.guide.first, role: c.guide.role, address: c.guide.address, portrait: `cases/${c.id}/guide.webp` } } : {}),
   });
   // The ending's panels are converted too, but nothing in the public data points at them:
-  // the Worker hands out their paths with the verdict.
+  // the Worker hands out their paths with the verdict (the epilogue's only with a correct one).
   if (c.finale) await panels(c, c.finale.panels);
+  if (c.epilogue) await panels(c, c.epilogue.panels);
 }
 
 mkdirSync(outData, { recursive: true });
-const json = JSON.stringify(publicCases, null, 1);
+const lastJson = JSON.stringify(lastCases, null, 1);
+// Everything the browser is sent, numbered and last, is checked as one.
+const json = JSON.stringify(publicCases, null, 1) + lastJson;
 // Guard: nothing from the solution may leak into the public bundle.
-for (const c of CASES) {
+for (const c of [...CASES, ...LAST_CASES]) {
   for (const s of c.suspects) {
-    for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive, s.belief ?? '']) {
+    for (const hidden of [s.secret, s.truthPayload, s.postGameReveal, s.motive, s.belief ?? '', s.counts ?? '', s.confession ?? '']) {
       if (hidden.length > 12 && json.includes(JSON.stringify(hidden).slice(1, -1))) {
         throw new Error(`Solution text leaked into public data: ${c.id}/${s.id}`);
       }
     }
   }
-  for (const p of c.finale?.panels ?? []) {
+  for (const p of [...(c.finale?.panels ?? []), ...(c.epilogue?.panels ?? [])]) {
     for (const hidden of [p.say, p.caption, artPath(c.id, p.image)]) {
       if (json.includes(JSON.stringify(hidden).slice(1, -1))) throw new Error(`The ending leaked into public data: ${c.id}`);
     }
@@ -130,5 +150,6 @@ for (const c of CASES) {
     if (hidden && json.includes(JSON.stringify(hidden).slice(1, -1))) throw new Error(`The character study leaked into public data: ${c.id}`);
   }
 }
-writeFileSync(join(outData, 'cases.json'), json);
-console.log(`Wrote ${publicCases.length} public cases and their images.`);
+writeFileSync(join(outData, 'cases.json'), JSON.stringify(publicCases, null, 1));
+writeFileSync(join(outData, 'last.json'), lastJson);
+console.log(`Wrote ${publicCases.length} public cases, ${lastCases.length} last case${lastCases.length === 1 ? '' : 's'} and their images.`);

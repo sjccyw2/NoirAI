@@ -22,7 +22,21 @@ voice changes both characters, so check this table first.
 | Case 23, Amos Wheelock (s_003) | Case 15, s_003 | elderly, dry, weathered, terse |
 | Case 23, Ruth Abernathy (s_004) | Case 15, s_001 | Chicago, low, husky, blunt and quick |
 | Case 23, Philip Danaher (s_005) | Case 2, s_003 | crisp, cold, clipped American |
+| Last 1, Gennaro Amitrano (s_001) | Case 5, s_004 | a southern Italian working man in English, deep, earthy, proud |
+| Last 1, Nunzia Russo (s_002) | Case 16, s_002 | working-class Italian woman, mid-low, slightly hoarse, brisk |
+| Last 1, Aldo Capece (s_003) | Case 16, s_003 | cultivated Italian, smooth baritone, courtesy with contempt under it |
+| Last 1, Dr Ernesto Fiore (s_004) | Case 5, s_005 | an old Italian in fluent English, dry, quiet, slow and weary |
+| Last 1, Imma Esposito (the guide, `host`) | Case 5, s_003 | the one older Italian woman saved: low, smooth, unhurried |
+| Last 8, Assunta Cuomo (s_001) | Case 16, s_002 | working-class Italian woman, mid-low, slightly hoarse, brisk |
+| Last 8, Rino Amato (s_002) | Case 14, s_004 | young, bright, quick, cocky tenor |
+| Last 8, Lucia Serra (s_003) | Case 14, s_003 | Italian woman in her late thirties, rich, firm, mid-low, crisp |
+| Last 8, Carmine Lo Russo (s_004) | Case 14, s_001 | Italian man in his fifties, low, dry, smooth, slow and even |
+| Last 8, Imma Esposito (the guide, `host`) | Case 5, s_003 (as in Last 1) | the one older Italian woman saved: low, smooth, unhurried |
 
 Case 21's Doris Penrose (s_001) has her own designed voice. Case 19 is in Mandarin and uses the
-built-in voices, by design. With these, every saved voice on the account is in use and none was
+built-in voices, by design. In Last 1, Conan Christie (s_005) speaks with the partner's own voice
+(`same: 'partner'` in casting), so he takes no slot. With these, every saved voice on the account is in use and none was
 deleted. Not yet heard in play: the fit of each was judged from the written voice descriptions.
+
+In Last 8, Conan Christie (s_005) again speaks with the partner's own voice (`same: 'partner'`), and Imma Esposito keeps
+the voice she has in Last 1, so the player hears the same mother five years on. No new voice was designed for Last 8.

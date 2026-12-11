@@ -1,10 +1,11 @@
 // Client for the Cloudflare Worker. The Worker's address defaults to the
 // deployed one below; VITE_API_BASE replaces it at build time (local
-// development), and ?api=https://… replaces it for one device (testing).
+// development), and ?api=https://… replaces it for one device (testing). A
+// branch preview's copy of the game calls the preview.
 import { answered, asking, standing } from '../../worker/src/gather';
-import { CASES, scenesOf } from './cases';
+import { caseById, scenesOf } from './cases';
 import { LEGACY_KEY_HEADER } from './legacy';
-import type { AccuseResponse, CommandRequest, CommandResponse, GatherRequest, GatherResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
+import type { AccuseResponse, ClosedVerdict, CommandRequest, CommandResponse, DeskRequest, DeskResponse, GatherRequest, GatherResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
 
 /** The deployed Worker. Not a secret: it only answers with the access code. */
 const DEPLOYED_API_BASE = 'https://noirai.oakaystudio.workers.dev';
@@ -32,7 +33,10 @@ function resolveBase(): string {
   const kept = override || address(stored);
   if (kept && kept !== stored) localStorage.setItem('five-liars.api', kept);
   else if (!kept && stored) localStorage.removeItem('five-liars.api');
-  return (kept || import.meta.env.VITE_API_BASE || DEPLOYED_API_BASE).replace(/\/+$/, '');
+  // A copy of the game that a Worker serves calls that Worker: the deployed one for the deployed game, and a branch
+  // preview (another workers.dev address) for the copy it serves, so a preview tries its own server's changes.
+  const served = /\.workers\.dev$/.test(location.hostname) ? location.origin : '';
+  return (kept || import.meta.env.VITE_API_BASE || served || DEPLOYED_API_BASE).replace(/\/+$/, '');
 }
 
 export const API_BASE = resolveBase();
@@ -102,7 +106,7 @@ export const api = {
   command: (req: CommandRequest): Promise<CommandResponse> => {
     if (!MOCK) return call<CommandResponse>('/api/command', req);
     const text = req.utterance.toLowerCase();
-    const suspects = CASES.find((c) => c.id === req.caseId)?.suspects ?? [];
+    const suspects = caseById(req.caseId)?.suspects ?? [];
     const named = suspects.find((s) => s.name.toLowerCase().split(/[\s.']+/).some((part) => part.length > 2 && text.includes(part)));
     let action: CommandResponse['action'] = 'none';
     if (req.pending?.accuse && /\b(yes|sure|certain)\b/.test(text)) action = 'confirm';
@@ -131,17 +135,21 @@ export const api = {
   gathering: (req: GatherRequest): Promise<GatherResponse> => {
     if (!MOCK) return call<GatherResponse>('/api/gathering', req);
     // Mock mode: a room that follows simple cues, so the whole scene can be played without a server.
-    const suspects = CASES.find((c) => c.id === req.caseId)?.suspects ?? [];
+    const c = caseById(req.caseId);
+    const suspects = c?.suspects ?? [];
     const killer = 's_003';
+    // Who keeps the floor: Conan, or in a last case its guide ("host"), who calls the detective by her own word.
+    const host = c?.guide ? 'host' : 'conan';
+    const boss = c?.guide?.address ?? 'boss';
     let state = { ...req.state, cleared: [...req.state.cleared] };
     const lines: GatherResponse['lines'] = [];
     let spotlight: string | null = null;
     let naming: string | null = null;
     const e = req.event;
-    const QUESTION = { how: 'How did they do it, boss?', why: 'And why, boss?' };
-    const END: GatherResponse['lines'] = [{ speaker: killer, text: 'You can prove none of the rest. Good evening.' }, { speaker: 'conan', text: 'It is enough to hold them, boss. Case closed.' }];
+    const QUESTION = { how: `How did they do it, ${boss}?`, why: `And why, ${boss}?` };
+    const END: GatherResponse['lines'] = [{ speaker: killer, text: 'You can prove none of the rest. Good evening.' }, { speaker: host, text: `It is enough to hold them, ${boss}. Case closed.` }];
     if (e.type === 'open') {
-      lines.push({ speaker: 'conan', text: 'Everyone is here, boss. The floor is yours.' }, { speaker: suspects[0].id, text: 'Must you keep us here with the door shut?' });
+      lines.push({ speaker: host, text: `Everyone is here, ${boss}. The floor is yours.` }, { speaker: suspects[0].id, text: 'Must you keep us here with the door shut?' });
     } else if (e.type === 'say') {
       const text = e.text.toLowerCase();
       const named = suspects.find((s) => s.name.toLowerCase().split(/[\s.']+/).some((part) => part.length > 2 && text.includes(part)));
@@ -155,14 +163,16 @@ export const api = {
         const next = asking(state);
         if (state.how && state.why) lines.push({ speaker: killer, text: 'Enough. Yes. It was me.' });
         else if (!next) lines.push(...END);
-        else if (next !== inHand) lines.push({ speaker: 'conan', text: `${inHand && state[inHand] ? 'That is it.' : 'We will leave that one.'} ${QUESTION[next]}` });
-        else if ((state.how && !before.how) || (state.why && !before.why)) lines.push({ speaker: 'conan', text: `Good. ${QUESTION[next]}` });
-        else lines.push({ speaker: killer, text: 'You have proved nothing at all.' }, { speaker: 'conan', text: `Something is still missing, boss. ${QUESTION[next]}` });
+        else if (next !== inHand) lines.push({ speaker: host, text: `${inHand && state[inHand] ? 'That is it.' : 'We will leave that one.'} ${QUESTION[next]}` });
+        else if ((state.how && !before.how) || (state.why && !before.why)) lines.push({ speaker: host, text: `Good. ${QUESTION[next]}` });
+        else lines.push({ speaker: killer, text: 'You have proved nothing at all.' }, { speaker: host, text: `Something is still missing, ${boss}. ${QUESTION[next]}` });
       } else {
         state = { ...state, ...shown };
         if (!state.accused && who && /killed|murder|it was you|did it/.test(text)) {
           naming = who;
-          lines.push({ speaker: 'conan', text: 'Is that your accusation, boss?' });
+          // A case may ask it in fixed words, by a speaker of its own (Scenario.confirm), as the Worker does.
+          const fixed = c?.confirm ? (c.confirm.when?.[who] ?? [c.confirm]) : [{ speaker: host, line: `Is that your accusation, ${boss}?` }];
+          lines.push(...fixed.map((l) => ({ speaker: l.speaker, text: l.line })));
         } else if (who && who !== killer && /secret|lied|hiding/.test(text)) {
           if (!state.cleared.includes(who)) state.cleared.push(who);
           lines.push({ speaker: who, text: 'All right. It is true. But I never laid a hand on him.' });
@@ -174,9 +184,9 @@ export const api = {
     } else if (e.type === 'accuse') {
       state.accused = e.suspectId;
       spotlight = e.suspectId;
-      if (e.suspectId !== killer) lines.push({ speaker: e.suspectId, text: 'Me? You are out of your mind. I can prove where I was.' }, { speaker: 'conan', text: 'That is not how it went, boss.' });
+      if (e.suspectId !== killer) lines.push({ speaker: e.suspectId, text: 'Me? You are out of your mind. I can prove where I was.' }, { speaker: host, text: `That is not how it went, ${boss}.` });
       else if (state.why && state.how) lines.push({ speaker: killer, text: 'Enough. Yes. It was me.' });
-      else lines.push({ speaker: killer, text: 'A fine story. You have nothing.' }, { speaker: 'conan', text: `We have our killer, boss. ${QUESTION[asking(state)!]}` });
+      else lines.push({ speaker: killer, text: 'A fine story. You have nothing.' }, { speaker: host, text: `We have our killer, ${boss}. ${QUESTION[asking(state)!]}` });
     } else {
       lines.push(...END);
     }
@@ -197,15 +207,45 @@ export const api = {
   scene: (req: SceneRequest): Promise<SceneResponse> => {
     if (!MOCK) return call<SceneResponse>('/api/scene', req);
     // Mock mode: a question that names a hotspot finds it; anything else is nothing.
-    const spots = scenesOf(CASES.find((c) => c.id === req.caseId))[req.scene ?? 0]?.hotspots ?? [];
+    const spots = scenesOf(caseById(req.caseId))[req.scene ?? 0]?.hotspots ?? [];
     const text = req.question.toLowerCase();
     const hit = spots.find((h) => h.label.toLowerCase().split(/\s+/).some((word) => word.length > 3 && text.includes(word)));
     return new Promise((resolve) => setTimeout(() => resolve(hit ? { reply: hit.line, clue: hit.clue } : { reply: 'Nothing there that helps us, boss.', clue: null }), 250));
   },
+  /** Conan's desk, between cases: what he says to one thing the boss did there (the arc across cases). */
+  desk: (req: DeskRequest): Promise<DeskResponse> => {
+    if (!MOCK) return call<DeskResponse>('/api/desk', req);
+    // Mock mode: the desk can be walked round, but what he is hiding stays on the server. A line that sounds like
+    // a deduction gets a stand-in for the admission, so the steps can be seen.
+    const e = req.event;
+    let res: DeskResponse;
+    if (req.stage >= 5 && e.type === 'glass') {
+      // After the last case the glass reads the sixth line and a seventh under it.
+      res = { lines: ['Two words, boss. (Mock mode: his own words are on the server.)'], out: 2, small: 'The sixth line (mock mode).', seventh: 'The seventh line (mock mode).' };
+    } else if (req.stage >= 5) {
+      res = { lines: e.type === 'say' ? ['Ask me anything, boss. (Mock mode: his own words are on the server.)'] : [], out: 2 };
+    } else if (e.type === 'file') {
+      res = req.stage >= 4
+        ? { lines: ['You hold it, boss. (Mock mode: his own words are on the server.)'], out: req.out, last: { title: 'The last case', era: 'Mock mode', lines: ['What is in the file is kept on the server.'] } }
+        : { lines: ['Not that one, boss.'], out: req.out };
+    } else if (e.type === 'glass') {
+      res = req.stage >= 3 ? { lines: ['Good eyes, boss.'], out: req.out, small: 'The sixth line (mock mode).' } : { lines: [], out: req.out };
+    } else if (/you (were|made|are)|because|that is why/i.test(e.text) && req.out < 2 && req.stage >= req.out + 2) {
+      res = { lines: [`All right, boss. (Mock mode: secret ${req.out + 1} of 2. His own words are on the server.)`], out: req.out + 1, admitted: true };
+    } else {
+      res = { lines: ['The usual way, boss! Coffee?'], out: req.out };
+    }
+    return new Promise((resolve) => setTimeout(() => resolve(res), 250));
+  },
   accuse: (caseId: string, suspectId: string): Promise<AccuseResponse> => {
     if (MOCK) {
       const blank = (id: string) => ({ id, name: id, secret: 'Placeholder secret.', reveal: 'Placeholder explanation (mock mode).' });
-      const c = CASES.find((x) => x.id === caseId);
+      const c = caseById(caseId);
+      // A last case named wrongly stays open, and nothing of the solution comes back, as the Worker does it.
+      if (c?.lastOf && suspectId !== 's_003') {
+        const accused = c.suspects.find((s) => s.id === suspectId);
+        return Promise.resolve({ correct: false, open: true, accused: { id: suspectId, name: accused?.name ?? suspectId } });
+      }
       return Promise.resolve({
         correct: suspectId === 's_003',
         killer: blank('s_003'),
@@ -217,8 +257,24 @@ export const api = {
               finale: { panels: (c.opening?.panels ?? []).filter((p) => p.image !== 'lineup').slice(0, 3) },
             }
           : {}),
+        // A last case, named rightly: the rest of it, told by Conan (the opening's last pictures stand in for its own).
+        ...(c?.lastOf && suspectId === 's_003'
+          ? { epilogue: { panels: (c.opening?.panels ?? []).filter((p) => p.image !== 'lineup').slice(-2).map((p, i) => ({ ...p, say: `The rest of it, page ${i + 1} (mock mode).` })), voice: 'partner' as const } }
+          : {}),
       });
     }
     return call<AccuseResponse>('/api/accuse', { caseId, suspectId });
   },
 };
+
+/**
+ * A verdict that closes the case, for the dev tools and the recording script, which need the ending's words.
+ * In a numbered case a verdict on anyone does. In a last case only the right name does, so each is tried in turn.
+ */
+export async function closingVerdict(caseId: string, suspectIds: string[]): Promise<ClosedVerdict> {
+  for (const id of suspectIds) {
+    const verdict = await api.accuse(caseId, id);
+    if (!verdict.open) return verdict;
+  }
+  throw new ApiError(0, 'No name closes this case.');
+}

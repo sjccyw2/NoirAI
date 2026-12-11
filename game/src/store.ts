@@ -4,7 +4,7 @@ import './fresh'; // developer mode's "Clear memory": forgets the saved game, be
 import './legacy'; // carries progress saved under the game's old name over, before anything reads it
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { AccuseResponse, Conflict, GatherState, Statement } from './shared';
+import type { ClosedVerdict, Conflict, GatherState, Statement } from './shared';
 
 /** The three kinds of conversation held in a room. */
 export type RoomMode = 'interrogation' | 'partner' | 'confession';
@@ -32,6 +32,8 @@ export interface CaseState {
   sceneLogs?: Record<number, LogLine[]>;
   /** The closing comic has been watched. */
   closingSeen?: boolean;
+  /** The rest of a last case's ending (its epilogue) has been watched. */
+  epilogueSeen?: boolean;
   log: Record<string, LogLine[]>;
   /** suspect id -> one-line statement of the secret they gave up */
   revealed: Record<string, string>;
@@ -39,7 +41,13 @@ export interface CaseState {
   pins: Pin[];
   /** The statements board in the notes: what each suspect has claimed and what clashes. */
   board?: { /** which lines it was written up from */ basis: string; statements: Statement[]; conflicts: Conflict[] };
-  result?: AccuseResponse;
+  /** The verdict, once the case is closed. A wrong name in a last case does not close it, and is never kept here. */
+  result?: ClosedVerdict;
+  /**
+   * A last case named wrongly: who was named, and the guide's last words at the gathering. The case is open again
+   * just as it was before the gathering; this is only what its Verdict screen shows until the detective looks again.
+   */
+  reopened?: { id: string; name: string; said?: string };
   /** How the gathering went: what the detective established in front of everyone before the case closed. */
   summation?: GatherState & { outcome: 'broken' | 'unproven' | 'wrong' };
 }
@@ -47,6 +55,8 @@ export interface CaseState {
 export type View =
   | { name: 'home' }
   | { name: 'files' }
+  /** Conan's desk, between cases: the arc across cases (arc.ts). There only when an arc is being tried. */
+  | { name: 'desk' }
   /** The cold open: a short motion comic before the case (cases that have one). */
   | { name: 'open'; caseId: string }
   /** The crime scene, walked with the partner (cases that have one). `at` is the place, counted from 0, in a case with more than one. */
@@ -79,6 +89,8 @@ export function pathOf(view: View): string {
       return `#/case/${view.caseId}/verdict`;
     case 'files':
       return '#/files';
+    case 'desk':
+      return '#/desk';
     default:
       return '#/';
   }
@@ -87,6 +99,7 @@ export function pathOf(view: View): string {
 export function viewOf(hash: string, isCase: (id: string) => boolean): View {
   const [, kind, caseId, page, characterId] = hash.replace(/^#/, '').split('/');
   if (kind === 'files') return { name: 'files' };
+  if (kind === 'desk') return { name: 'desk' };
   if (kind !== 'case' || !caseId || !isCase(caseId)) return { name: 'home' };
   if (!page) return { name: 'board', caseId };
   if (page === 'brief') return { name: 'brief', caseId };
@@ -123,6 +136,7 @@ export function parentOf(view: View): View {
       return { name: 'home' };
     case 'board':
     case 'verdict':
+    case 'desk':
       return { name: 'files' };
     case 'room':
       return view.mode === 'confession' ? { name: 'verdict', caseId: view.caseId } : { name: 'board', caseId: view.caseId };

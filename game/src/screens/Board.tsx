@@ -1,7 +1,7 @@
 import { inFigures } from '../clock';
 import { useEffect, useState } from 'react';
 import { api } from '../api';
-import { PARTNER, PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait, scenesOf } from '../cases';
+import { PARTNER, PARTNER_FIRST, asset, caseById, caseNo, isLast, partnerPortrait, scenesOf } from '../cases';
 import type { Turn } from '../shared';
 import { useStore } from '../store';
 import { Coach, useTouring } from '../tour';
@@ -104,6 +104,10 @@ export function Board({ caseId }: { caseId: string }) {
   const closed = Boolean(state.result);
   // The verdict sits beside the case file, not under it: it opens in the file's place, so its way back is still the case files.
   const toVerdict = () => replace({ name: 'verdict', caseId });
+  // In a last case Conan is one of the five: there is nobody to ask for help.
+  const partner = !isLast(c);
+  /** Who asks for how and why once the killer is named: Conan, the guide of a last case, or nobody in particular. */
+  const asker = partner ? `${PARTNER_FIRST} will ask you for each` : c.guide ? `${c.guide.first} will ask you for each` : 'you will be asked for each';
 
   return (
     <main className="desk board">
@@ -111,10 +115,12 @@ export function Board({ caseId }: { caseId: string }) {
         <button className="btn btn-quiet" onClick={() => up({ name: 'files' })}><Icon name="back" />Case files</button>
         <div className="topbar-actions">
           <button className="btn btn-quiet" onClick={() => setReading(true)}><Icon name="file" />Case briefing</button>
-          <button className="btn btn-partner" data-tour="conan" onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
-            <img src={asset(partnerPortrait(caseId))} alt="" />
-            Ask {PARTNER_FIRST}
-          </button>
+          {partner && (
+            <button className="btn btn-partner" data-tour="conan" onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
+              <img src={asset(partnerPortrait(caseId))} alt="" />
+              Ask {PARTNER_FIRST}
+            </button>
+          )}
           {closed ? (
             <button className="btn btn-stamp" onClick={toVerdict}>See the verdict</button>
           ) : (
@@ -125,7 +131,7 @@ export function Board({ caseId }: { caseId: string }) {
       </nav>
 
       <div className="folder">
-        <div className="folder-tab typed">Case no. {caseNumber(caseId)}</div>
+        <div className="folder-tab typed">{caseNo(caseId)}</div>
         <div className="folder-body">
           <header className="folder-head">
             <div>
@@ -312,9 +318,11 @@ export function Board({ caseId }: { caseId: string }) {
       {/* On a phone the three actions live in a dock at the bottom, within reach of a thumb. */}
       <div className="dock dock-fixed" role="group" aria-label="Case actions">
         <Key icon="file" label="Briefing" title="Case briefing" onClick={() => setReading(true)} />
-        <Key tour="conan" label={PARTNER_FIRST} title={`Ask ${PARTNER_FIRST}`} onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
-          <img src={asset(partnerPortrait(caseId))} alt="" />
-        </Key>
+        {partner && (
+          <Key tour="conan" label={PARTNER_FIRST} title={`Ask ${PARTNER_FIRST}`} onClick={() => go({ name: 'room', caseId, characterId: PARTNER, mode: 'partner' })}>
+            <img src={asset(partnerPortrait(caseId))} alt="" />
+          </Key>
+        )}
         {closed ? (
           <Key icon="accuse" label="Verdict" title="See the verdict" tone="oxblood" onClick={toVerdict} />
         ) : (
@@ -342,7 +350,7 @@ export function Board({ caseId }: { caseId: string }) {
             </p>
             <ol className="summons typed">
               <li>the killer named,</li>
-              <li>how it was done, and why: {PARTNER_FIRST} will ask you for each,</li>
+              <li>how it was done, and why: {asker},</li>
               <li>and what the others were hiding, said to their faces before you accuse.</li>
             </ol>
             <p className="typed">You can send them away and keep investigating at any time, until you accuse someone. An accusation closes the case, right or wrong.</p>

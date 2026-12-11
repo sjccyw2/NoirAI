@@ -1,0 +1,817 @@
+/*
+  Conan's desk, between cases: the arc across cases (arc.ts). TRIAL BUILD.
+  The desk is seen from above, under the same lamp as the case files. His things lie on the blotter and can be
+  picked up; what he says runs along the bottom as subtitles, as it does in a room.
+*/
+
+.deskroom {
+  --voice: 0;
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #0b0906;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+}
+
+.deskroom-wood {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: 30% 30%;
+  /* The lamp warms a little while he is speaking. */
+  filter: brightness(calc(0.95 + var(--voice) * 0.12));
+  transition: filter 140ms linear;
+  animation: lamp-on 1.6s ease-out both;
+}
+
+.deskroom-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(to top, rgb(6 8 9 / 0.97) 0%, rgb(6 8 9 / 0.78) 22%, transparent 48%),
+    linear-gradient(to bottom, rgb(6 8 9 / 0.55) 0%, transparent 14%);
+}
+
+.deskroom-head,
+.deskroom-top,
+.deskroom-talk,
+.deskroom-foot {
+  position: relative;
+}
+
+.deskroom-head {
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: clamp(0.9rem, 2.5vw, 1.75rem);
+}
+
+.deskroom-head > :first-child {
+  margin-right: auto;
+}
+
+/* The top of the desk: his things lie across it, in the room the screen has above what is said. */
+.deskroom-top {
+  z-index: 1;
+  container-type: size;
+  min-height: 9rem;
+}
+
+.desktop {
+  /* What a thing's width is a share of: the desktop's height, or less of it on a narrow screen. */
+  --unit: min(100cqh, 60cqw);
+  position: absolute;
+  inset: 0;
+}
+
+.deskprop {
+  position: absolute;
+  left: calc(var(--x) * 100%);
+  top: calc(var(--y) * 100%);
+  width: calc(var(--w) * var(--unit));
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform: translate(-50%, -50%) rotate(var(--turn));
+  transition: transform 180ms ease-out, filter 180ms ease-out;
+  filter: drop-shadow(0 6px 8px rgb(0 0 0 / 0.55));
+  -webkit-tap-highlight-color: transparent;
+}
+
+.deskprop > img:first-child {
+  display: block;
+  width: 100%;
+  pointer-events: none;
+  user-select: none;
+}
+
+.deskprop:hover,
+.deskprop:focus-visible {
+  transform: translate(-50%, calc(-50% - 0.35rem)) rotate(calc(var(--turn) * 0.6)) scale(1.04);
+  filter: drop-shadow(0 16px 14px rgb(0 0 0 / 0.6)) brightness(1.08);
+  outline: none;
+  z-index: 2;
+}
+
+/* Something he has put out since the boss last looked: the lamp catches it. */
+.deskprop.is-new > img:first-child {
+  animation: catch-light 2.6s ease-in-out infinite;
+}
+
+@keyframes catch-light {
+  0%,
+  100% {
+    filter: brightness(1) drop-shadow(0 0 0 rgb(242 184 79 / 0));
+  }
+  50% {
+    filter: brightness(1.16) drop-shadow(0 0 10px rgb(242 184 79 / 0.55));
+  }
+}
+
+.deskprop-tag {
+  position: absolute;
+  left: 50%;
+  bottom: -0.15rem;
+  transform: translate(-50%, 100%) rotate(calc(var(--turn) * -1));
+  padding: 0.2rem 0.5rem 0.05rem;
+  background: var(--paper);
+  color: var(--type);
+  font-size: 0.8125rem;
+  white-space: nowrap;
+  box-shadow: var(--lift);
+  opacity: 0.82;
+  transition: opacity 160ms ease-out;
+  pointer-events: none;
+}
+
+.deskprop:hover .deskprop-tag,
+.deskprop:focus-visible .deskprop-tag,
+.deskprop.is-new .deskprop-tag {
+  opacity: 1;
+}
+
+.deskprop.is-new .deskprop-tag {
+  background: var(--lamp);
+}
+
+.deskprop-count {
+  position: absolute;
+  right: -0.4rem;
+  top: -0.4rem;
+  min-width: 1.6rem;
+  padding: 0.2rem 0.35rem 0;
+  border-radius: 999px;
+  background: var(--lamp);
+  color: var(--ink);
+  font-size: 0.8125rem;
+  text-align: center;
+  transform: rotate(calc(var(--turn) * -1));
+}
+
+/* His cup stands on the file's label. */
+.deskprop-cup {
+  position: absolute;
+  left: 30%;
+  top: 6%;
+  width: 46%;
+  transform: rotate(18deg);
+  filter: drop-shadow(0 5px 6px rgb(0 0 0 / 0.55));
+  transition: transform 900ms cubic-bezier(0.3, 0.7, 0.2, 1);
+  pointer-events: none;
+}
+
+.deskprop-ring {
+  position: absolute;
+  left: 33%;
+  top: 9%;
+  width: 34%;
+  opacity: 0;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+/* The day he hands it over, the cup comes off it. */
+.deskprop.is-handed .deskprop-cup {
+  transform: translate(-115%, -30%) rotate(-8deg);
+}
+
+.deskprop.is-handed .deskprop-ring {
+  opacity: 0.7;
+}
+
+/* After the last case: the ring the file left, with his cup back in it. */
+.deskprop-stain > img:first-child,
+.closeup-art > img[src$='coffee.webp']:first-child {
+  mix-blend-mode: multiply;
+  opacity: 0.75;
+}
+
+.deskprop-cup.deskprop-cup-home {
+  left: 14%;
+  top: 12%;
+  width: 78%;
+  transform: rotate(18deg);
+}
+
+/* An upright phone: his things go in two rows (Desk.tsx), and are sized to fit three across. */
+@media (max-aspect-ratio: 4 / 5) {
+  .desktop {
+    --unit: min(64cqh, 58cqw);
+  }
+}
+
+/* ---------- What is said ---------- */
+
+.deskroom-talk {
+  z-index: 2;
+  display: grid;
+  gap: 0.35rem;
+  padding: 0 clamp(1rem, 4vw, 3.5rem);
+}
+
+.deskroom-plate {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.deskroom-face {
+  width: clamp(3rem, 7vw, 4.25rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 56% 30%;
+  border: 2px solid rgb(241 233 214 / 0.5);
+  box-shadow: 0 0 0 calc(var(--voice) * 0.5rem) rgb(242 184 79 / 0.28), var(--lift);
+  transition: box-shadow 140ms linear, border-color 200ms;
+}
+
+.deskroom-face.is-speaking {
+  border-color: var(--lamp);
+}
+
+.deskroom-name {
+  font-stretch: 66%;
+  font-weight: 900;
+  font-size: clamp(1.5rem, 4vw, 2.4rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+  text-shadow: 0 2px 20px rgb(0 0 0 / 0.7);
+}
+
+.deskroom .subtitles {
+  min-height: 5rem;
+  padding: 0.4rem 0 0.25rem;
+}
+
+.deskroom .room-foot {
+  z-index: 2;
+}
+
+.deskroom .toast {
+  z-index: 6;
+}
+
+.deskroom .drawer {
+  z-index: 7;
+}
+
+/* ---------- A thing picked up ---------- */
+
+.closeup {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  overflow: auto;
+  padding: clamp(0.75rem, 3vw, 2.5rem);
+  background: rgb(6 8 9 / 0.84);
+  backdrop-filter: blur(4px);
+  animation: arrive 200ms ease-out both;
+}
+
+.closeup-body {
+  align-self: center;
+  justify-self: center;
+  width: min(100%, 62rem);
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(1rem, 3vw, 2.5rem);
+  align-items: center;
+}
+
+.closeup-art {
+  position: relative;
+  justify-self: center;
+  width: max-content;
+  max-width: 100%;
+  transform: rotate(-2deg);
+}
+
+.closeup-art > img:first-child {
+  display: block;
+  max-width: 100%;
+  max-height: min(60dvh, 30rem);
+  filter: drop-shadow(0 18px 22px rgb(0 0 0 / 0.7));
+}
+
+.closeup-art.is-handed .deskprop-cup {
+  display: none;
+}
+
+.closeup-art.is-handed .deskprop-ring {
+  opacity: 0.7;
+}
+
+.closeup-sheet {
+  display: grid;
+  gap: 0.9rem;
+  transform: rotate(0.4deg);
+}
+
+.closeup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.closeup-says {
+  justify-self: center;
+  width: min(100%, 46rem);
+  padding-top: 1rem;
+  text-align: center;
+}
+
+.closeup-who {
+  display: block;
+  font-family: var(--typed-face);
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--lamp);
+}
+
+@media (max-width: 46rem) {
+  .closeup-body {
+    grid-template-columns: 1fr;
+  }
+
+  .closeup-art > img:first-child {
+    max-height: 26dvh;
+  }
+}
+
+/* ---------- What is written on them ---------- */
+
+.paper {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 24rem);
+  color: #23201a;
+  box-shadow: 0 1px 0 rgb(0 0 0 / 0.2), 0 6px 14px rgb(0 0 0 / 0.28);
+}
+
+/* A note in his mother's round hand. */
+.paper-note {
+  padding: 1.1rem 1.4rem 0.9rem;
+  background: #f4efe1;
+  font-family: var(--hand);
+  font-size: 2rem;
+  line-height: 1.05;
+  color: #26356b;
+  transform: rotate(-1.5deg);
+}
+
+.paper-signed {
+  text-align: right;
+  padding-right: 1rem;
+}
+
+/* A newspaper cutting: one column, cut out by hand. */
+.paper-cutting {
+  width: min(100%, 19rem);
+  padding: 0.8rem 0.9rem 1rem;
+  background: #e2d3a8;
+  font-family: Georgia, 'Times New Roman', serif;
+  transform: rotate(-1deg);
+  clip-path: polygon(0 1%, 38% 0, 100% 1.5%, 99% 52%, 100% 99%, 55% 100%, 1% 98.5%, 0.5% 40%);
+}
+
+.cutting-paper {
+  font-size: 0.7rem;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
+.cutting-date {
+  margin-bottom: 0.4rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid rgb(35 32 26 / 0.6);
+  font-size: 0.65rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.cutting-headline {
+  margin: 0 0 0.5rem;
+  font-family: var(--display);
+  font-stretch: 62%;
+  font-weight: 900;
+  font-size: 1.55rem;
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.cutting-text {
+  font-size: 0.8rem;
+  line-height: 1.3;
+  text-align: justify;
+  hyphens: auto;
+  text-indent: 0.9em;
+}
+
+/* The envelope on top of the bundle. The string lies across the name. */
+.paper-envelope {
+  padding: 1.5rem 1.5rem 1.1rem 2.2rem;
+  background: #e9dfc6;
+  border: 6px solid;
+  border-image: repeating-linear-gradient(-45deg, #9a3a2e 0 9px, #e9dfc6 9px 18px, #3b4a73 18px 27px, #e9dfc6 27px 36px) 6;
+  font-family: var(--hand);
+  font-size: 1.9rem;
+  line-height: 1.1;
+  color: #1f2d5c;
+}
+
+.envelope-string {
+  height: 0.45rem;
+  margin: 0.4rem -1.5rem 0.7rem -2.2rem;
+  background: repeating-linear-gradient(60deg, #8a6a3c 0 3px, #a98752 3px 6px);
+  box-shadow: 0 2px 2px rgb(0 0 0 / 0.3);
+}
+
+.envelope-stamp {
+  position: absolute;
+  right: 0.7rem;
+  top: 3.4rem;
+  transform: rotate(-12deg);
+  font-size: 0.95rem;
+}
+
+.envelope-means {
+  margin-top: 0.8rem;
+  font-size: 0.8125rem;
+  color: var(--type-soft);
+}
+
+/* The printed card. The sixth line is a hair of grey until it can be read. */
+.paper-terms {
+  padding: 1.4rem 1.5rem 1.1rem;
+  background: #efe5c9;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1rem;
+}
+
+.paper-terms ol {
+  list-style: decimal;
+  margin: 0;
+  padding-left: 1.5rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.terms-hair {
+  width: 22%;
+  height: 1px;
+  margin: 0.9rem 0 0.9rem 1.5rem;
+  background: rgb(35 32 26 / 0.35);
+}
+
+/* After the last case: one line struck through with his mother's pencil, firm and straight. */
+.paper-terms .is-struck s {
+  position: relative;
+  text-decoration: none;
+}
+
+.paper-terms .is-struck s::after {
+  content: '';
+  position: absolute;
+  left: -0.15em;
+  right: -0.45em;
+  top: 0.32em;
+  height: 0.55em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6.4C50 5.2 120 5.5 198 3.8' stroke='%23454542' stroke-width='2.6' stroke-linecap='round' fill='none' opacity='.7'/%3E%3Cpath d='M4 5.6C60 4.8 130 5 196 3.4' stroke='%23626260' stroke-width='1.2' stroke-linecap='round' fill='none' opacity='.5'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  transform: rotate(-0.6deg);
+  pointer-events: none;
+}
+
+/* Under the sixth line, a seventh, smaller still. */
+.terms-hair-seventh {
+  width: 14%;
+  margin-top: -0.45rem;
+  background: rgb(35 32 26 / 0.25);
+}
+
+/* Through the glass. */
+.terms-lens {
+  width: max-content;
+  max-width: 100%;
+  margin: 0.7rem 0 0.8rem -0.4rem;
+  padding: 0.9rem 1.5rem;
+  border: 5px solid #a8843f;
+  border-radius: 999px;
+  background: radial-gradient(ellipse at 35% 30%, #fffaf0, #e8dcba);
+  box-shadow: inset 0 0 14px rgb(0 0 0 / 0.25), 0 6px 14px rgb(0 0 0 / 0.35);
+  font-style: italic;
+  animation: arrive 320ms ease-out both;
+}
+
+.terms-lens span {
+  font-style: normal;
+}
+
+.terms-lens-seventh {
+  margin-top: -0.2rem;
+  padding: 0.6rem 1.2rem;
+  border-width: 4px;
+  font-size: 0.85rem;
+}
+
+.terms-note {
+  margin-bottom: 0.7rem;
+  font-size: 0.8125rem;
+  color: var(--type-soft);
+}
+
+.terms-glass {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* His notebook: ten years of it. */
+.paper-list {
+  padding: 0.9rem 1rem 0.8rem 1.4rem;
+  background: repeating-linear-gradient(transparent 0 calc(1.75rem - 1px), rgb(70 110 150 / 0.3) calc(1.75rem - 1px) 1.75rem), #f1ead6;
+  font-family: var(--hand);
+  font-size: 1.55rem;
+  line-height: 1.75rem;
+  color: #1d2a4a;
+}
+
+.paper-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.paper-list td {
+  padding: 0 0.3rem 0 0;
+  white-space: nowrap;
+}
+
+.paper-list td:last-child {
+  text-align: right;
+}
+
+.list-last td {
+  padding-top: 1.75rem;
+}
+
+/* The row he wrote after the last case, in fresher ink. */
+.list-then td {
+  color: #23305e;
+}
+
+.list-note {
+  line-height: 1.4;
+  margin-top: 0.4rem;
+  font-size: 0.8125rem;
+  color: var(--type-soft);
+}
+
+.paper-coins {
+  width: 100%;
+  box-shadow: none;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.paper-coins ul {
+  list-style: none;
+  padding: 0;
+  columns: 2;
+  column-gap: 1.5rem;
+}
+
+.paper-coins li::before {
+  content: '◉  ';
+  color: var(--manila-dark);
+}
+
+/* The last case's coin: an ordinary one-euro coin, silver in the middle and brass round the edge. Drawn here
+   until there is a picture of it. */
+.paper-coins li.coin-euro::before {
+  content: none;
+}
+
+.euro {
+  display: inline-block;
+  width: 1.05em;
+  height: 1.05em;
+  margin-right: 0.45em;
+  vertical-align: -0.17em;
+  border-radius: 50%;
+  background: radial-gradient(circle closest-side, #e9ebe6 0 25%, #a9aca5 56%, #7d8079 60%, #e2c26b 63%, #c9a24a 85%, #8f6f28 100%);
+  box-shadow: inset 0 0 0 1px rgb(60 45 15 / 0.35), 0 1px 1px rgb(0 0 0 / 0.25);
+}
+
+/* The label on the grey file. */
+.paper-label {
+  padding: 1rem 1.2rem 0.9rem;
+  background: #ece6d6;
+  border: 1px solid rgb(35 32 26 / 0.35);
+  font-family: var(--typed-face);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.paper-label .stamp {
+  position: absolute;
+  right: 0.8rem;
+  bottom: 0.6rem;
+  font-size: 1.3rem;
+}
+
+/* Written in a tiny hand that is not his. */
+.paper-label.is-hand {
+  min-height: 5.5rem;
+  display: grid;
+  place-items: center;
+  font-family: var(--hand);
+  font-size: 0.95rem;
+  text-transform: none;
+  letter-spacing: 0;
+  color: #3a3a3a;
+}
+
+.label-ring {
+  position: absolute;
+  left: 22%;
+  top: -18%;
+  width: 7.5rem;
+  opacity: 0.6;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+/* ---------- The last case ---------- */
+
+.closeup-last {
+  z-index: 6;
+  grid-template-rows: 1fr;
+  place-items: center;
+}
+
+.lastcase {
+  width: min(100%, 38rem);
+  filter: drop-shadow(0 22px 30px rgb(0 0 0 / 0.7));
+}
+
+.lastcase-tab {
+  width: max-content;
+  padding: 0.45rem 1.1rem 0.25rem;
+  background: #8d9093;
+  color: #16191b;
+  border-radius: 4px 4px 0 0;
+}
+
+.lastcase-body {
+  display: grid;
+  gap: 0.85rem;
+  justify-items: start;
+  padding: clamp(1.2rem, 4vw, 2.2rem);
+  background: linear-gradient(#9da0a2, #84878a);
+  color: #14171a;
+}
+
+.lastcase-title {
+  font-stretch: 66%;
+  font-weight: 900;
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.lastcase-note {
+  display: grid;
+  gap: 0.6rem;
+  justify-items: start;
+  margin-top: 0.5rem;
+  padding-top: 0.9rem;
+  border-top: 1px dashed rgb(20 23 26 / 0.5);
+  font-size: 0.875rem;
+}
+
+/* ---------- Among the case files ---------- */
+
+.files-desk {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.files-desk img {
+  width: 1.6rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 56% 30%;
+}
+
+/* Something new has come onto his desk: a small lit mark on the key, until the boss has been to see. */
+.files-desk-new {
+  width: 0.6rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--lamp, #f2b84b);
+  box-shadow: 0 0 0 3px rgb(242 184 75 / 0.25), 0 0 10px rgb(242 184 75 / 0.8);
+  animation: files-desk-new 2.4s ease-in-out infinite;
+}
+
+@keyframes files-desk-new {
+  50% { box-shadow: 0 0 0 5px rgb(242 184 75 / 0.12), 0 0 14px rgb(242 184 75 / 0.5); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .files-desk-new { animation: none; }
+}
+
+/* The last file: grey where the others are manila, with his cup on it. */
+.dossier-grey .dossier-tab {
+  background: #8d9093;
+  color: #16191b;
+}
+
+.dossier-grey .dossier-body {
+  background: linear-gradient(#9da0a2, #84878a);
+  color: #14171a;
+}
+
+.dossier-grey .dossier-photo {
+  background: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+/* The file itself, whole, lying on its own folder: as tall as the photographs beside it. */
+.greyfile {
+  position: relative;
+  display: block;
+  width: 46%;
+  margin: 0 auto;
+  aspect-ratio: 0.81;
+}
+
+.greyfile .greyfile-art {
+  position: static;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 8px rgb(0 0 0 / 0.45));
+}
+
+.greyfile .greyfile-cup {
+  left: 30%;
+  top: 5%;
+  width: 46%;
+  transform: rotate(18deg);
+  filter: drop-shadow(0 5px 6px rgb(0 0 0 / 0.5));
+}
+
+.dossier-grey .dossier-summary {
+  color: #23272a;
+}
+
+/* ---------- On the verdict sheet ---------- */
+
+.verdict-conan {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--pad);
+  color: #1d2a4a;
+  box-shadow: var(--lift);
+  transform: rotate(-0.6deg);
+}
+
+.verdict-conan img {
+  flex: none;
+  width: 3.5rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 56% 30%;
+}
+
+.verdict-conan p {
+  font-family: var(--hand);
+  font-size: 1.9rem;
+  line-height: 1.05;
+}
+
+.verdict-conan span {
+  display: block;
+  font-family: var(--typed-face);
+  font-size: 0.8125rem;
+  color: var(--type-soft);
+}

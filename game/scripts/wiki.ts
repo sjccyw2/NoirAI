@@ -696,7 +696,8 @@ ${
 const at = process.argv.indexOf('--stamp');
 if (at >= 0) {
   const named = process.argv.slice(at + 1).filter((a) => !a.startsWith('-'));
-  for (const id of named) if (!CASES.some((c) => c.id === id)) throw new Error(`No case "${id}". Cases are named like case_003.`);
+  // The last cases (LAST_CASES) are not in the wiki, for now: only the numbered cases are read here.
+  for (const id of named) if (!CASES.some((c) => c.id === id)) throw new Error(`No case "${id}" in the wiki. Cases are named like case_003; the last cases are left out.`);
   const which = CASES.filter((c) => !named.length || named.includes(c.id));
   for (const c of which) lock[c.id] = fingerprint(c);
   for (const id of Object.keys(lock)) if (!CASES.some((c) => c.id === id)) delete lock[id];

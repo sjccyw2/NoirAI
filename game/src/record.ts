@@ -10,7 +10,7 @@
 // What comes out is one zip of takes and a list of what is in it (takes.json).
 // `npx tsx scripts/takes.ts <the zip>` turns that into the files the game
 // plays: it trims each take, joins a comic's panels and notes when each starts.
-import { api } from './api';
+import { api, closingVerdict } from './api';
 import { CASES, PARTNER } from './cases';
 import { speak } from './live/line';
 import { voiceKey } from './live/recorded';
@@ -66,8 +66,8 @@ async function comicJobs(caseIds: string[]): Promise<Job[]> {
     });
     (c.opening?.panels ?? []).forEach((p, i) => p.say.trim() && jobs.push(panel('opening', p.say, i)));
     if (c.finale) {
-      // The ending's words are the Worker's to give: they come with a verdict, on anyone.
-      const verdict = await api.accuse(caseId, c.suspects[0].id);
+      // The ending's words are the Worker's to give: they come with a verdict that closes the case.
+      const verdict = await closingVerdict(caseId, c.suspects.map((s) => s.id));
       (verdict.finale?.panels ?? []).forEach((p, i) => p.say.trim() && jobs.push(panel('closing', p.say, i)));
     }
   }

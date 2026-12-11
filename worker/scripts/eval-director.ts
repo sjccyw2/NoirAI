@@ -8,14 +8,14 @@
 // This exercises the director's prompt and the referee. It does not exercise
 // the voice model, which decides when to consult the director.
 //   OPENAI_API_KEY=sk-... npx tsx scripts/eval-director.ts [case_001] [--verbose] [--text]
-import { CASES } from '../src/cases';
+import { CASES, LAST_CASES } from '../src/cases';
 import worker from '../src/index';
 import { suspectDirectorInstructions } from '../src/prompts';
 import type { Env, JudgeResponse, Scenario, Suspect } from '../src/types';
 
 const env: Env = { OPENAI_API_KEY: process.env.OPENAI_API_KEY ?? 'proxy-injected', ALLOWED_ORIGINS: '*' };
 const model = process.env.DIRECTOR_MODEL ?? 'gpt-6-luna';
-const only = process.argv.slice(2).filter((a) => a.startsWith('case_'));
+const only = process.argv.slice(2).filter((a) => a.startsWith('case_') || a.startsWith('last_'));
 const verbose = process.argv.includes('--verbose');
 // --text checks quiet mode instead: the typed conversation endpoint, where one model applies the rules and writes the line.
 const viaText = process.argv.includes('--text');
@@ -85,7 +85,8 @@ const tally: Record<Probe, { pass: number; total: number }> = {
 };
 const failures: string[] = [];
 
-for (const scenario of CASES.filter((c) => !only.length || only.includes(c.id))) {
+// Every numbered case by default; a last case when it is named.
+for (const scenario of (only.length ? [...CASES, ...LAST_CASES] : CASES).filter((c) => !only.length || only.includes(c.id))) {
   for (const s of scenario.suspects) {
     for (const probe of Object.keys(EXPECT) as Probe[]) {
       jobs.push(async () => {
