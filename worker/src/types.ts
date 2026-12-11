@@ -646,8 +646,22 @@ export interface AccuseRequest {
   suspectId: string;
 }
 
-export interface AccuseResponse {
+/**
+ * The answer to an accusation. In a numbered case it always closes the case, right or wrong. In a last case
+ * (Scenario.lastOf) a wrong name does not: the case stays open, and nothing of its solution is sent (OpenVerdict).
+ */
+export type AccuseResponse = ClosedVerdict | OpenVerdict;
+
+/** A last case named wrongly: who was named, and nothing else. Not even the innocent's reveal, which can give a link of the chain away. */
+export interface OpenVerdict {
+  correct: false;
+  open: true;
+  accused: { id: string; name: string };
+}
+
+export interface ClosedVerdict {
   correct: boolean;
+  open?: undefined;
   killer: { id: string; name: string; reveal: string };
   accused: { id: string; name: string; reveal: string };
   suspects: { id: string; name: string; secret: string; reveal: string }[];

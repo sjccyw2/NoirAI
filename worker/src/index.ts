@@ -65,6 +65,7 @@ import type {
   StatementsRequest,
   StatementsResponse,
   Conflict,
+  ClosedVerdict,
   Suspect,
   Turn,
   FixedLine,
@@ -585,7 +586,10 @@ async function handleAccuse(request: Request, env: Env): Promise<AccuseResponse>
   const accused = scenario?.suspects.find((s) => s.id === body.suspectId);
   const killer = scenario?.suspects.find((s) => s.isKiller);
   if (!scenario || !accused || !killer) throw new RequestError(404, 'Unknown case or suspect.');
-  const verdict: AccuseResponse = {
+  // A last case is not lost on a wrong name: it stays open and the detective looks again, so nothing of the
+  // solution may go with the answer. Who did it, every secret and the closing comic wait for the right name.
+  if (scenario.lastOf && accused.id !== killer.id) return { correct: false, open: true, accused: { id: accused.id, name: accused.name } };
+  const verdict: ClosedVerdict = {
     correct: accused.id === killer.id,
     killer: { id: killer.id, name: killer.name, reveal: killer.postGameReveal },
     accused: { id: accused.id, name: accused.name, reveal: accused.postGameReveal },
