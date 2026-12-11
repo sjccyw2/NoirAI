@@ -4,7 +4,7 @@
 import { answered, asking, standing } from '../../worker/src/gather';
 import { CASES, scenesOf } from './cases';
 import { LEGACY_KEY_HEADER } from './legacy';
-import type { AccuseResponse, CommandRequest, CommandResponse, GatherRequest, GatherResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
+import type { AccuseResponse, CommandRequest, CommandResponse, DeskRequest, DeskResponse, GatherRequest, GatherResponse, JudgeResponse, SceneRequest, SceneResponse, SessionRequest, SessionResponse, StatementsResponse, TalkRequest, TalkResponse, Turn } from './shared';
 
 /** The deployed Worker. Not a secret: it only answers with the access code. */
 const DEPLOYED_API_BASE = 'https://noirai.oakaystudio.workers.dev';
@@ -201,6 +201,26 @@ export const api = {
     const text = req.question.toLowerCase();
     const hit = spots.find((h) => h.label.toLowerCase().split(/\s+/).some((word) => word.length > 3 && text.includes(word)));
     return new Promise((resolve) => setTimeout(() => resolve(hit ? { reply: hit.line, clue: hit.clue } : { reply: 'Nothing there that helps us, boss.', clue: null }), 250));
+  },
+  /** Conan's desk, between cases: what he says to one thing the boss did there (the arc across cases). */
+  desk: (req: DeskRequest): Promise<DeskResponse> => {
+    if (!MOCK) return call<DeskResponse>('/api/desk', req);
+    // Mock mode: the desk can be walked round, but what he is hiding stays on the server. A line that sounds like
+    // a deduction gets a stand-in for the admission, so the steps can be seen.
+    const e = req.event;
+    let res: DeskResponse;
+    if (e.type === 'file') {
+      res = req.stage >= 4
+        ? { lines: ['You hold it, boss. (Mock mode: his own words are on the server.)'], out: req.out, last: { title: 'The last case', era: 'Mock mode', lines: ['What is in the file is kept on the server.'] } }
+        : { lines: ['Not that one, boss.'], out: req.out };
+    } else if (e.type === 'glass') {
+      res = req.stage >= 3 ? { lines: ['Good eyes, boss.'], out: req.out, small: 'The sixth line (mock mode).' } : { lines: [], out: req.out };
+    } else if (/you (were|made|are)|because|that is why/i.test(e.text) && req.out < 2 && req.stage >= req.out + 2) {
+      res = { lines: [`All right, boss. (Mock mode: secret ${req.out + 1} of 2. His own words are on the server.)`], out: req.out + 1, admitted: true };
+    } else {
+      res = { lines: ['The usual way, boss! Coffee?'], out: req.out };
+    }
+    return new Promise((resolve) => setTimeout(() => resolve(res), 250));
   },
   accuse: (caseId: string, suspectId: string): Promise<AccuseResponse> => {
     if (MOCK) {

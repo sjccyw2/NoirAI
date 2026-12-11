@@ -1,6 +1,8 @@
 import { gradeOf, starRow } from '../grade';
 import { useEffect, useState } from 'react';
-import { asset, caseById, caseNumber } from '../cases';
+import { useArc, useDesk } from '../arc';
+import '../arc.css';
+import { PARTNER_FIRST, asset, caseById, caseNumber, partnerPortrait } from '../cases';
 import { Comic } from '../comic';
 import { useStore } from '../store';
 import { Corner, Icon } from '../ui';
@@ -28,6 +30,9 @@ export function Verdict({ caseId }: { caseId: string }) {
   const finale = result?.finale;
   const hasComic = Boolean(finale?.panels.length);
   const [step, setStep] = useState<Step>(() => (hasComic && !state?.closingSeen ? 'beat' : 'sheet'));
+  // The arc across cases, when one is being tried: the first wrong name in any case gets a line of his own, kept on that case's sheet.
+  const trial = useDesk();
+  const firstWrong = useArc((s) => s.wrongAt) === caseId && result && !result.correct ? trial?.arc.firstWrong : undefined;
 
   // The beat: long enough to read the stamp and the line, then on to the comic. A tap or a key moves it on sooner.
   useEffect(() => {
@@ -116,6 +121,13 @@ export function Verdict({ caseId }: { caseId: string }) {
             <h1 className={`verdict-stamp ${result.correct ? 'is-ok' : ''}`}>{stamp}</h1>
             <p className="verdict-line">{line}</p>
           </header>
+
+          {firstWrong && (
+            <aside className="verdict-conan" aria-label={`${PARTNER_FIRST} says`}>
+              <img src={asset(partnerPortrait())} alt="" />
+              <p>{firstWrong}<span>{PARTNER_FIRST}, on the way out</span></p>
+            </aside>
+          )}
 
           {grade && (
             <section className="sheet summation" aria-labelledby="h-summation">

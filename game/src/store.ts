@@ -47,6 +47,8 @@ export interface CaseState {
 export type View =
   | { name: 'home' }
   | { name: 'files' }
+  /** Conan's desk, between cases: the arc across cases (arc.ts). There only when an arc is being tried. */
+  | { name: 'desk' }
   /** The cold open: a short motion comic before the case (cases that have one). */
   | { name: 'open'; caseId: string }
   /** The crime scene, walked with the partner (cases that have one). `at` is the place, counted from 0, in a case with more than one. */
@@ -79,6 +81,8 @@ export function pathOf(view: View): string {
       return `#/case/${view.caseId}/verdict`;
     case 'files':
       return '#/files';
+    case 'desk':
+      return '#/desk';
     default:
       return '#/';
   }
@@ -87,6 +91,7 @@ export function pathOf(view: View): string {
 export function viewOf(hash: string, isCase: (id: string) => boolean): View {
   const [, kind, caseId, page, characterId] = hash.replace(/^#/, '').split('/');
   if (kind === 'files') return { name: 'files' };
+  if (kind === 'desk') return { name: 'desk' };
   if (kind !== 'case' || !caseId || !isCase(caseId)) return { name: 'home' };
   if (!page) return { name: 'board', caseId };
   if (page === 'brief') return { name: 'brief', caseId };
@@ -123,6 +128,7 @@ export function parentOf(view: View): View {
       return { name: 'home' };
     case 'board':
     case 'verdict':
+    case 'desk':
       return { name: 'files' };
     case 'room':
       return view.mode === 'confession' ? { name: 'verdict', caseId: view.caseId } : { name: 'board', caseId: view.caseId };

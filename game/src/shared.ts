@@ -10,6 +10,8 @@ export type {
   CommandRequest,
   CommandResponse,
   Conflict,
+  DeskRequest,
+  DeskResponse,
   GatherEvent,
   GatherLine,
   GatherRequest,

@@ -1,5 +1,7 @@
+import { FILE, useArc, useDesk } from '../arc';
+import '../arc.css';
 import { gradeOf, starRow } from '../grade';
-import { CASES, asset, caseNumber } from '../cases';
+import { CASES, PARTNER_FIRST, asset, caseNumber, partnerPortrait } from '../cases';
 import { useStore } from '../store';
 import { TOUR_CASE, useTour } from '../tour';
 import { Corner, Icon } from '../ui';
@@ -14,11 +16,19 @@ export function Files() {
   const solved = CASES.filter((c) => cases[c.id]?.result?.correct).length;
   // On a first visit the first case is marked as the place to begin: Conan shows a new detective round in it.
   const touring = useTour((s) => s.on);
+  // The arc across cases, when one is being tried: his desk, and the grey file that cannot be opened yet.
+  const trial = useDesk();
+  const reach = useArc((s) => s.setReach);
 
   return (
     <main className="desk files">
       <nav className="topbar">
         <button className="btn btn-quiet" onClick={() => up({ name: 'home' })}><Icon name="back" />Title</button>
+        {trial && (
+          <button className="btn btn-quiet files-desk" onClick={() => go({ name: 'desk' })}>
+            <img src={asset(partnerPortrait())} alt="" />{PARTNER_FIRST}'s desk
+          </button>
+        )}
         <Corner />
       </nav>
       <div className="files-head">
@@ -56,6 +66,34 @@ export function Files() {
             </li>
           );
         })}
+        {trial && (
+          <li style={{ '--deal': CASES.length } as React.CSSProperties}>
+            {/* The last file. It is on his desk, under his cup, and reaching for it here goes there. */}
+            <button
+              className="dossier dossier-grey"
+              onClick={() => {
+                reach(FILE);
+                go({ name: 'desk' });
+              }}
+            >
+              <span className="dossier-tab typed">{trial.arc.file.tab}</span>
+              <span className="dossier-body">
+                <span className="dossier-photo">
+                  <span className="greyfile">
+                    <img className="prop greyfile-art" src={asset('art/arc/file.webp')} alt="" loading="lazy" />
+                    {!trial.desk.last && <img className="prop greyfile-cup" src={asset('art/arc/cup.webp')} alt="" />}
+                  </span>
+                </span>
+                <span className="dossier-label">
+                  <span className="dossier-title">{trial.desk.last ? trial.desk.last.title : trial.arc.file.title}</span>
+                  <span className="typed">{trial.desk.last ? trial.desk.last.era : `On ${PARTNER_FIRST}'s desk`}</span>
+                  <span className="dossier-summary">{trial.desk.last ? 'He has handed it over.' : trial.arc.file.line}</span>
+                </span>
+                {!trial.desk.last && <span className="stamp stamp-ink">{trial.arc.file.stamp}</span>}
+              </span>
+            </button>
+          </li>
+        )}
       </ul>
     </main>
   );

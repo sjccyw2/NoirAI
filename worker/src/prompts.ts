@@ -8,6 +8,8 @@
 // The old game unlocked secrets by keyword match. Here the director judges,
 // semantically, whether the detective has earned the truth.
 
+import { ARCS, type ArcId, FILE, type Stage, onDesk } from './arc';
+import { SIXTH, TRUTH, inPlay } from './arcTruth';
 import { PARTNER_CAST, PARTNER_OUTFITS, accentFor, languageFor } from './casting';
 import { TRIES, asking } from './gather';
 import { VICTIM } from './types';
@@ -585,6 +587,94 @@ export function sceneSchema(scenario: Scenario, at = 0) {
 }
 
 // ---------------------------------------------------------------------------
+// Conan's desk, between cases: the arc across cases (arc.ts, arcTruth.ts)
+// ---------------------------------------------------------------------------
+
+/**
+ * The director for the desk. It is told only as much of the truth as the boss could get out of him right now: a
+ * secret that cannot be admitted yet is not in the prompt at all, so it cannot be let slip.
+ */
+export function deskInstructions(arc: ArcId, stage: Stage, seen: string[], out: number): string {
+  const truth = TRUTH[arc];
+  const desk = onDesk(arc, stage);
+  const secret = inPlay(arc, stage, seen, out);
+  const things = desk
+    .map((e) => `- ${e.label} (${seen.includes(e.id) ? 'the boss has picked it up' : 'not looked at yet'}): ${e.look}${e.id === 'card' && seen.includes(SIXTH) ? ' The boss has read the sixth line through the glass.' : ''}`)
+    .join('\n');
+  const dodges = truth.dodges
+    .filter((d) => (d.from ?? 0) <= stage)
+    // Once the last secret is out there is nothing left to hide about the file.
+    .filter((d) => !(out >= 2 && d.when.startsWith('The grey file')))
+    .map((d) => `- ${d.when}: "${d.line}"`)
+    .join('\n');
+  const known = truth.secrets
+    .slice(0, out)
+    .map((s) => `- ${s.truth}\n  Now that it is out: ${s.after}`)
+    .join('\n');
+  return `${CONAN} This is a fictional murder-mystery game and you are writing a character in it. Right now no case is open. It is late, there is rain on the window, and the boss has stopped at Conan's own desk between cases. They are asking about him.
+
+Who Conan is:
+- Early forties, warm, quick and curious: the colleague everyone is glad to see. His mother loved mystery novels and named him accordingly; he has heard every joke about it and still likes the name.
+- He loves a good puzzle the way other people love football. He is fond of the detective, calls them "boss", and is never condescending, never grumpy and never sarcastic at their expense. His humour is light and a little self-deprecating.
+- He turns up on every case the boss works, wherever and whenever it is, dressed for the occasion. At his own desk he is in his old trench coat and hat. He always has a cup of coffee in his hand and will offer the boss one.
+- ${PARTNER_CAST.habit}
+- ${truth.cover}
+- He lies about himself easily and cheerfully. He never lies about a case.
+
+What is on his desk tonight:
+${things}
+
+Lines he says word for word when the matter comes up:
+${dodges}
+
+${known ? `What he has already admitted to the boss, and may now talk about:\n${known}\n` : 'He has admitted nothing about himself yet.\n'}
+${
+  secret
+    ? `## The thing he is hiding now
+${secret.truth}
+
+He does not volunteer any of it, and a question does not get it out of him. He admits it only when the boss puts it to him as something they have worked out, in their own words, with both parts in it: ${secret.test}.
+- A plain question that asks him to supply the answer ("were you ever a policeman?", "what is this card?") is not enough: he turns it with a joke or one of his lines.
+- If the boss has one part of it, or is close, he neither confirms nor denies. He goes a little quiet, and says something short that leaves the door open for them to finish the thought. He does not supply the missing part.
+- If the boss has both parts, set admitted to true. His reply will then be replaced by the words he always uses for it, so write only a short placeholder.`
+    : `He is hiding more than he has said, and tonight is not the night: whatever the boss guesses, he turns it with a joke, a line of his, or the offer of a coffee, and admits nothing new. You do not know what he is hiding, so do not invent it and do not hint at it. Always set admitted to false.`
+}
+
+Rules:
+- A bare question about himself gets a joke. He is good at this: every dodge is warm, and different from the last one unless it is one of his lines above.
+- Say nothing about himself that is not written above. No invented history, family, places or dates. What he is glad to talk about: his name, his mother, Naples, coffee, his clothes, how good the boss is at this.
+- The boss has no past here. Never say where the boss comes from, what they were before, their name or their rank, and never say how the two of them met.
+- Never explain how the two of them get from one century to another, in any way, beyond what is written above. No machines, no magic, no theories.
+- If the boss asks about a case, or asks him to do something in one, that is for the case file: tell them to open the file and he will be there.
+- He never says who he thinks did anything.
+
+How he speaks: one or two short spoken sentences, three at the most when he is telling something he has admitted. Warm, quick, a little musical. No quotation marks, no name label, no stage directions, no lists.
+
+## What to return
+reply: what Conan says next.
+admitted: true only under the rule above.`;
+}
+
+export const DESK_SCHEMA = {
+  type: 'object',
+  properties: { reply: { type: 'string' }, admitted: { type: 'boolean' } },
+  required: ['reply', 'admitted'],
+  additionalProperties: false,
+} as const;
+
+/** What he says when the boss reaches for the grey file. */
+export function fileLines(arc: ArcId, stage: Stage, out: number): { lines: string[]; out: number; opened: boolean } {
+  const truth = TRUTH[arc];
+  if (stage < 4) {
+    // Until both secrets are out he lies about it. After that he only asks for time.
+    return { lines: [out >= 2 ? truth.notYet : ARCS[arc].exhibits.find((e) => e.id === FILE)!.says], out, opened: false };
+  }
+  // The last stage. A boss who never got it out of him is told, where he is free to tell (README, rule 8).
+  const piece = truth.tells ? truth.secrets.slice(out).map((s) => s.line) : [];
+  return { lines: [...piece, truth.handing], out: truth.tells ? 2 : out, opened: true };
+}
+
+// ---------------------------------------------------------------------------
 // Narrator: reads the briefing aloud and does nothing else
 // ---------------------------------------------------------------------------
 
@@ -951,6 +1041,12 @@ const LINE_SETTINGS = {
     feeling:
       'the way a born host shows a new partner round when he is thrilled to have them: big, warm energy, playful and musical, quick on his feet, delighted by every detail. The voice rises and falls and has a smile in it. Lively, never flat, never sleepy, never a calm, even reading voice',
   },
+  // His own desk, between cases: the two of them, late, and the talk is about him.
+  desk: {
+    scene: 'The scene: no case is open. It is late, there is rain on the window, and the detective has stopped at Conan\'s own desk to talk. Nobody else is listening.',
+    feeling:
+      'as the words ask. Most of what he says here is warm, quick and playful, with a smile in it, a man glad of the company. But when the words are an admission, something he has carried for years and is saying aloud at last, he says them quietly and plainly, slower, with no performance at all',
+  },
 } as const;
 
 export type LineSetting = keyof typeof LINE_SETTINGS;
@@ -966,7 +1062,8 @@ export function lineActorInstructions(scenario: Scenario, characterId: string, s
   const who = suspect
     ? `${suspect.name}, ${suspect.role}. Temperament: ${suspect.personality}`
     : 'Conan Christie, the detective\'s partner: warm, quick and wry, an old hand who has seen this done before, and the liveliest voice in any room.';
-  return `You are a voice actor in a murder mystery set in ${scenario.era}, delivering one line as ${who}
+  // At his own desk he is in no case and no century in particular.
+  return `You are a voice actor in a murder mystery${setting === 'desk' ? '' : ` set in ${scenario.era}`}, delivering one line as ${who}
 
 ${accentFor(scenario.id, characterId)}
 ${languageLine(scenario)}

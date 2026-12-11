@@ -12,17 +12,22 @@
 //   POST /api/accuse   name the killer and get the verdict
 //   GET  /api/health   check the deployment
 
+import { asStage, isArc, onDesk } from './arc';
+import { SIXTH, TRUTH, glassReads, inPlay } from './arcTruth';
 import { artPath } from './art';
 import { getCase } from './cases';
 import { POINTS, TRIES, answered, standing } from './gather';
 import { RequestError, buildLiveSession } from './live';
 import {
+  DESK_SCHEMA,
   GATHERING_SCHEMA,
   JUDGE_SCHEMA,
   STATEMENTS_SCHEMA,
   commandInstructions,
   commandSchema,
   confessionTextInstructions,
+  deskInstructions,
+  fileLines,
   gatheringInstructions,
   judgeInstructions,
   partnerTextInstructions,
@@ -39,6 +44,8 @@ import type {
   AccuseResponse,
   CommandRequest,
   CommandResponse,
+  DeskRequest,
+  DeskResponse,
   TalkRequest,
   TalkResponse,
   Env,
@@ -481,6 +488,67 @@ async function handleScene(request: Request, env: Env): Promise<SceneResponse> {
   return { reply, clue };
 }
 
+/**
+ * Conan's desk, between cases: the arc across cases. One answer to one thing the boss did there. The Worker keeps
+ * nothing, so the game says where the arc stands; everything it says is cut down here to what can be true (a
+ * thing that is not on the desk yet has not been looked at, and a secret is out only if the arc has come that far).
+ */
+async function handleDesk(request: Request, env: Env): Promise<DeskResponse> {
+  const body = await readJson<DeskRequest>(request);
+  if (!isArc(body.arc)) throw new RequestError(404, 'Unknown arc.');
+  const arc = body.arc;
+  const truth = TRUTH[arc];
+  const stage = asStage(body.stage);
+  const desk = onDesk(arc, stage).map((e) => e.id);
+  const given = Array.isArray(body.seen) ? body.seen : [];
+  const seen = desk.filter((id) => given.includes(id));
+  if (glassReads(arc, stage) && seen.includes('card') && given.includes(SIXTH)) seen.push(SIXTH);
+  // A secret that could not have been admitted yet is not out, whatever the game says.
+  let out = 0;
+  while (out < 2 && out < Number(body.out) && stage >= truth.secrets[out].from) out += 1;
+  const event = body.event;
+
+  if (event?.type === 'file') {
+    const file = fileLines(arc, stage, out);
+    return { lines: file.lines, out: file.out, ...(file.out > out ? { admitted: true } : {}), ...(file.opened ? { last: truth.last } : {}) };
+  }
+
+  if (event?.type === 'glass') {
+    if (!truth.small || !desk.includes('card')) throw new RequestError(404, 'There is nothing to read there.');
+    // Before its time the line stays a hair of grey, and he says nothing.
+    return glassReads(arc, stage) ? { lines: [truth.small.says], out, small: truth.small.text } : { lines: [], out };
+  }
+
+  if (event?.type !== 'say') throw new RequestError(400, 'Nothing happened at the desk.');
+  const said = typeof event.text === 'string' ? event.text.trim().slice(0, 600) : '';
+  if (!said) throw new RequestError(400, 'Nothing was said.');
+  const history = trimHistory(body.history, 4000).slice(-14);
+  const transcript = history.map((t) => `${t.role === 'user' ? 'BOSS' : 'CONAN'}: ${t.text.slice(0, 500)}`).join('\n');
+  const secret = inPlay(arc, stage, seen, out);
+
+  const { status, data } = await openai(env, '/v1/responses', {
+    model: env.PARTNER_MODEL || env.TEXT_MODEL || 'gpt-6.2-sol',
+    instructions: deskInstructions(arc, stage, seen, out),
+    input: `${transcript ? `At the desk so far:\n${transcript}\n\n` : ''}BOSS: ${said}`,
+    reasoning: { effort: 'low' },
+    max_output_tokens: 700,
+    text: { verbosity: 'low', format: { type: 'json_schema', name: 'desk', strict: true, schema: DESK_SCHEMA } },
+  });
+  if (status >= 300) throw upstreamError(status, data);
+
+  let parsed: { reply?: unknown; admitted?: unknown } = {};
+  try {
+    parsed = JSON.parse(outputText(data));
+  } catch {
+    parsed = {};
+  }
+  // An admission is always made in the words written for it, and only of the secret that was in play.
+  if (secret && parsed.admitted === true) return { lines: [secret.line], out: out + 1, admitted: true };
+  const reply = typeof parsed.reply === 'string' ? parsed.reply.trim().replace(/^"([\s\S]*)"$/, '$1').slice(0, 700) : '';
+  if (!reply) throw new RequestError(502, 'Conan had nothing to say. Try again.');
+  return { lines: [reply], out };
+}
+
 async function handleAccuse(request: Request, env: Env): Promise<AccuseResponse> {
   const body = await readJson<AccuseRequest>(request);
   const scenario = getCase(body.caseId);
@@ -530,6 +598,7 @@ export default {
       if (pathname === '/api/gathering') return json(await handleGathering(request, env), 200, cors);
       if (pathname === '/api/statements') return json(await handleStatements(request, env), 200, cors);
       if (pathname === '/api/scene') return json(await handleScene(request, env), 200, cors);
+      if (pathname === '/api/desk') return json(await handleDesk(request, env), 200, cors);
       if (pathname === '/api/accuse') return json(await handleAccuse(request, env), 200, cors);
       // Lets the game check an access code without spending anything.
       if (pathname === '/api/unlock') return json({ ok: true }, 200, cors);

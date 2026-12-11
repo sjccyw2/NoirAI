@@ -1,0 +1,126 @@
+// The arc across cases: who Conan is, told at his desk between cases.
+//
+// TRIAL BUILD. Two candidate arcs can be looked at, and neither is on for players: the desk, the grey file among
+// the case files and his line on the verdict sheet appear only once an arc has been chosen, with ?arc=1 or ?arc=8
+// in the address (?arc=off puts it away again) or from developer mode.
+//
+// What is kept here is what the player has done at the desk, apart from the case files and under a key of its own.
+// How far along the arc is comes from the cases closed, never from which (drafts/conan/README.md).
+import { create } from 'zustand';
+import { persist } from 'zustand/middleware';
+import { ARCS, type ArcId, CLOSED_FOR, type Stage, isArc, stageOf } from '../../worker/src/arc';
+import { CASES } from './cases';
+import { type CaseState, type LogLine, useStore } from './store';
+
+export { ARCS, FILE, GLASS_FROM, onDesk } from '../../worker/src/arc';
+export type { Arc, ArcId, Exhibit, Paper, Stage } from '../../worker/src/arc';
+
+/** What the boss has done at one arc's desk. */
+export interface DeskState {
+  /** Things picked up, and "sixth" once the card's last line has been read. */
+  seen: string[];
+  /** How many of his two secrets he has admitted. */
+  out: number;
+  /** The last stage he gave its own greeting at; -1 before the first visit. */
+  greeted: number;
+  log: LogLine[];
+  /** The card's last line, once read. */
+  small?: string;
+  /** The last case, once he has handed it over. */
+  last?: { title: string; era: string; lines: string[] };
+}
+
+const emptyDesk = (): DeskState => ({ seen: [], out: 0, greeted: -1, log: [] });
+
+interface ArcStore {
+  /** The arc being tried, or none. */
+  arc: ArcId | null;
+  /** Developer mode: show the arc as it stands at this stage, whatever has been closed. */
+  force: Stage | null;
+  /** A verdict has been reached in some case, right or wrong. */
+  judged: boolean;
+  /** Cases closed with the right name. Starting a case over does not take it off this list. */
+  closed: string[];
+  /** The case in which the boss first named the wrong person. */
+  wrongAt: string | null;
+  desks: Record<ArcId, DeskState>;
+  /** A thing to pick up on arriving at the desk (the grey file, from the case files). Not kept. */
+  reach: string | null;
+  choose: (arc: ArcId | null) => void;
+  setForce: (stage: Stage | null) => void;
+  setReach: (id: string | null) => void;
+  patch: (arc: ArcId, change: (d: DeskState) => DeskState) => void;
+  note: (cases: Record<string, CaseState>) => void;
+}
+
+let counter = 0;
+export const lineId = () => `d${Date.now().toString(36)}${(counter++).toString(36)}`;
+
+export const useArc = create<ArcStore>()(
+  persist(
+    (set, get) => ({
+      arc: null,
+      force: null,
+      judged: false,
+      closed: [],
+      wrongAt: null,
+      desks: { '1': emptyDesk(), '8': emptyDesk() },
+      reach: null,
+      choose: (arc) => set({ arc }),
+      setForce: (force) => set({ force }),
+      setReach: (reach) => set({ reach }),
+      patch: (arc, change) => set((s) => ({ desks: { ...s.desks, [arc]: change(s.desks[arc] ?? emptyDesk()) } })),
+      note: (cases) => {
+        const s = get();
+        const verdicts = Object.entries(cases).filter(([, c]) => c.result);
+        if (!verdicts.length) return;
+        const closed = [...s.closed, ...verdicts.filter(([id, c]) => c.result!.correct && !s.closed.includes(id)).map(([id]) => id)];
+        const wrongAt = s.wrongAt ?? verdicts.find(([, c]) => !c.result!.correct)?.[0] ?? null;
+        if (s.judged && closed.length === s.closed.length && wrongAt === s.wrongAt) return;
+        set({ judged: true, closed, wrongAt });
+      },
+    }),
+    {
+      name: 'five-liars.arc',
+      partialize: (s) => ({ arc: s.arc, force: s.force, judged: s.judged, closed: s.closed, wrongAt: s.wrongAt, desks: s.desks }),
+    },
+  ),
+);
+
+// The address chooses the arc: ?arc=1, ?arc=8, or ?arc=off to put it away.
+const asked = new URLSearchParams(location.search).get('arc');
+if (isArc(asked)) useArc.getState().choose(asked);
+else if (asked !== null) useArc.getState().choose(null);
+
+// The arc moves with the verdicts in the case files.
+useArc.getState().note(useStore.getState().cases);
+useStore.subscribe((now, before) => now.cases !== before.cases && useArc.getState().note(now.cases));
+
+/** How far along the arc is. */
+export const stageNow = (s: Pick<ArcStore, 'force' | 'judged' | 'closed'>): Stage => s.force ?? stageOf(s.judged, s.closed.length);
+export const useStage = (): Stage => useArc(stageNow);
+
+/** The arc being tried, with its desk, or null when none is. */
+export function useDesk() {
+  const arc = useArc((s) => s.arc);
+  const desk = useArc((s) => (s.arc ? s.desks[s.arc] : undefined));
+  return arc ? { arc: ARCS[arc], desk: desk ?? emptyDesk() } : null;
+}
+
+/** A coin's place and year, from a case's own. */
+function minted(era: string): string {
+  const place = era.split(/[,，]/)[0].trim();
+  const year = /AD \d+|\d{4}/.exec(era)?.[0];
+  return year && !place.includes(year) ? `${place}, ${year}` : place;
+}
+
+/**
+ * The coins on the desk: one for each case closed. When developer mode shows a later stage than the cases closed
+ * have earned, the heap is made up to what that stage would have, from the first cases not yet closed.
+ */
+export function coins(s: Pick<ArcStore, 'force' | 'closed'>): string[] {
+  const due = s.force === null ? 0 : s.force >= 2 ? CLOSED_FOR[s.force as 2 | 3 | 4] : s.force;
+  const ids = [...s.closed];
+  for (const c of CASES) if (ids.length < due && !ids.includes(c.id)) ids.push(c.id);
+  return ids.map((id) => CASES.find((c) => c.id === id)).filter((c) => c !== undefined).map((c) => minted(c.era));
+}

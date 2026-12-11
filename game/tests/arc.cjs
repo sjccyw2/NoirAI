@@ -1,0 +1,130 @@
+// The arc across cases (a trial; src/arc.ts), walked in mock mode: no server, no microphone.
+//   npm run build && node tests/arc.cjs
+// What Conan is hiding stays on the server, so mock mode has stand-ins for his admissions; this checks the desk
+// itself: that it is not there for players, what is on it at each stage, picking things up, and the grey file.
+const { chromium } = require('playwright');
+const { spawn } = require('node:child_process');
+const assert = require('node:assert');
+const path = require('node:path');
+const toured = require('./toured.cjs');
+
+const PORT = 4181;
+
+(async () => {
+  const server = spawn('npx', ['vite', 'preview', '--port', String(PORT), '--strictPort'], { cwd: path.join(__dirname, '..'), stdio: 'ignore' });
+  await new Promise((r) => setTimeout(r, 2500));
+  const browser = await chromium.launch();
+  const errors = [];
+  const open = async (query, hash = '') => {
+    const page = await (await toured(await browser.newContext({ viewport: { width: 1440, height: 900 } }))).newPage();
+    page.on('pageerror', (e) => errors.push(String(e)));
+    await page.goto(`http://localhost:${PORT}/?mock${query}${hash}`);
+    return page;
+  };
+  // The microphone is closed while he speaks, and so is the box that stands in for it: a line waits for him to finish.
+  const say = async (page, text) => {
+    await page.locator('.recorder', { hasText: /Waiting for you|Listening/ }).waitFor();
+    await page.getByLabel('Say (mock mode)').fill(text);
+    await page.keyboard.press('Enter');
+  };
+  const props = (page) => page.locator('.deskprop').evaluateAll((els) => els.map((el) => el.getAttribute('aria-label')));
+  const arc = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('five-liars.arc')).state);
+  const force = (page, stage) =>
+    page.evaluate((stage) => {
+      const saved = JSON.parse(localStorage.getItem('five-liars.arc'));
+      saved.state.force = stage;
+      localStorage.setItem('five-liars.arc', JSON.stringify(saved));
+    }, stage);
+  try {
+    // With no arc chosen the game is as players have it: no desk, no grey file, and the desk's address is the case files.
+    let page = await open('', '#/files');
+    await page.getByRole('heading', { name: 'Case files' }).waitFor();
+    assert.equal(await page.locator('.dossier').count(), 23, 'twenty-three case files and nothing else');
+    assert.equal(await page.getByRole('button', { name: "Conan's desk", exact: true }).count(), 0, 'no way to a desk');
+    await page.close();
+    page = await open('', '#/desk');
+    await page.getByRole('heading', { name: 'Case files' }).waitFor();
+    await page.close();
+
+    for (const [id, start, later] of [
+      ['1', ['The coffee tin', 'The grey file'], ['The coffee tin', 'The cutting', 'The wallet', 'The letters', 'The grey file']],
+      ['8', ['The letter', 'The grey file'], ['The letter', 'The coins', 'The card', 'His list', 'The grey file']],
+    ]) {
+      // ?arc= switches it on, and it is remembered.
+      page = await open(`&arc=${id}`, '#/files');
+      await page.getByRole('heading', { name: 'Case files' }).waitFor();
+      assert.equal(await page.locator('.dossier').count(), 24, `arc ${id}: the grey file is listed after the cases`);
+      await page.getByRole('button', { name: "Conan's desk", exact: true }).click();
+      await page.locator('.deskroom').waitFor();
+      assert.deepEqual(await props(page), start, `arc ${id}: the desk at the start`);
+      // He greets the boss, and the greeting is written down.
+      await page.locator('.subtitle', { hasText: 'Boss!' }).waitFor();
+      // Picking a thing up shows it close, has him say his piece about it, and marks it as looked at.
+      await page.getByRole('button', { name: start[0], exact: true }).click();
+      await page.getByRole('dialog', { name: start[0] }).waitFor();
+      await page.locator('.closeup-says').waitFor();
+      await page.keyboard.press('Escape');
+      await page.getByRole('dialog').waitFor({ state: 'detached' });
+      assert.deepEqual((await arc(page)).desks[id].seen, [start[0] === 'The coffee tin' ? 'tin' : 'letter'], `arc ${id}: what has been looked at is kept`);
+      // The grey file cannot be opened.
+      await page.getByRole('button', { name: 'The grey file', exact: true }).click();
+      await page.getByRole('dialog', { name: 'The grey file' }).waitFor();
+      await page.locator('.closeup-says', { hasText: 'Not that one' }).waitFor();
+      assert.equal(await page.getByRole('button', { name: 'Open the file' }).count(), 0, `arc ${id}: the file stays shut`);
+      await page.keyboard.press('Escape');
+      // A typed line is answered (mock mode stands in for the microphone with the box).
+      await say(page, 'How did we get here?');
+      await page.locator('.subtitle', { hasText: 'The usual way' }).waitFor();
+      // Back goes to the case files.
+      await page.getByRole('button', { name: 'Back to the case files' }).click();
+      await page.getByRole('heading', { name: 'Case files' }).waitFor();
+
+      // A later stage: everything is out, the card's last line can be read, and a deduction is admitted.
+      await force(page, 3);
+      await page.reload();
+      await page.getByRole('button', { name: "Conan's desk", exact: true }).click();
+      await page.locator('.deskroom').waitFor();
+      assert.deepEqual(await props(page), later, `arc ${id}: the desk at stage 3`);
+      if (id === '8') {
+        await page.getByRole('button', { name: 'The card', exact: true }).click();
+        assert.equal(await page.locator('.terms-lens').count(), 0, 'the sixth line cannot be read without the glass');
+        await page.getByRole('button', { name: 'Look through the glass' }).click();
+        await page.locator('.terms-lens').waitFor();
+        await page.keyboard.press('Escape');
+        assert.ok((await arc(page)).desks[id].seen.includes('sixth'), 'reading the sixth line is kept');
+      }
+      await say(page, 'You were a detective once.');
+      await page.locator('.toast', { hasText: 'something true' }).waitFor();
+      assert.equal((await arc(page)).desks[id].out, 1, `arc ${id}: an admission is kept`);
+
+      // The last stage: reaching for the grey file from the case files goes to the desk, and he hands it over.
+      await page.getByRole('button', { name: 'Back to the case files' }).click();
+      await force(page, 4);
+      await page.reload();
+      await page.locator('.dossier-grey').click();
+      await page.getByRole('dialog', { name: 'The grey file' }).waitFor();
+      await page.getByRole('button', { name: 'Open the file' }).click();
+      await page.getByRole('dialog', { name: 'The last case' }).waitFor();
+      await page.keyboard.press('Escape');
+      await page.keyboard.press('Escape');
+      assert.equal(await page.locator('.deskprop.is-handed').count(), 1, `arc ${id}: his cup is off the file`);
+      await page.close();
+    }
+
+    // ?arc=off puts it away again.
+    page = await open('&arc=1', '#/files');
+    await page.locator('.dossier-grey').waitFor();
+    await page.goto(`http://localhost:${PORT}/?mock&arc=off#/files`);
+    await page.reload();
+    await page.getByRole('heading', { name: 'Case files' }).waitFor();
+    assert.equal(await page.locator('.dossier').count(), 23, 'the arc is put away');
+    assert.deepEqual(errors, [], 'no page errors');
+    console.log('arc: ok');
+  } finally {
+    await browser.close();
+    server.kill();
+  }
+})().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

@@ -137,3 +137,7 @@ Among the three new ones:
 - **9 explains the most small things** and is the funniest, but it is the furthest from the rainy desk, and it leaves a hard question about the victims in the other cases.
 
 If one of the nine had to be built as it stands: 8 for the ending, 7 for the feeling.
+
+## Built
+
+1 and 8 are built as a trial, off by default: `?arc=1` or `?arc=8` on the game's address. See "Conan's desk (trial build)" in the main README. Their last cases are not written.

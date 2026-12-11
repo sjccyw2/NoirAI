@@ -336,8 +336,11 @@ export interface SessionRequest {
   scene?: number;
   /** Line mode only: the words to say. */
   line?: string;
-  /** Line mode only, and only for the partner: "tour" when the line is Conan showing a new detective round, rather than a line at the gathering. */
-  setting?: 'tour';
+  /**
+   * Line mode only, and only for the partner: "tour" when the line is Conan showing a new detective round, and "desk"
+   * when it is Conan at his own desk between cases, rather than a line at the gathering.
+   */
+  setting?: 'tour' | 'desk';
   /**
    * Line mode: the actor is made ready and kept waiting. The line is handed over later, on the session itself, so
    * that the next speaker at the gathering can be standing by while the one before is still talking.
@@ -515,6 +518,41 @@ export interface SceneResponse {
   reply: string;
   /** The exhibit the question was about, if it was about one (index into crimeScene.clues), else null. */
   clue: number | null;
+}
+
+/**
+ * Conan's desk, between cases (the arc across cases; see arc.ts). The Worker keeps nothing: the game says how far
+ * along the arc is, what has been looked at on the desk and how many of his two secrets are out.
+ */
+export interface DeskRequest {
+  arc: string;
+  stage: number;
+  /** Things on the desk the boss has picked up (exhibit ids), and "sixth" once the card's last line has been read. */
+  seen: string[];
+  /** How many of his secrets he has admitted: 0, 1 or 2. */
+  out: number;
+  event:
+    /** The boss says something to him. */
+    | { type: 'say'; text: string }
+    /** The boss reaches for the grey file. */
+    | { type: 'file' }
+    /** The boss looks at the card's last line through the glass. */
+    | { type: 'glass' };
+  /** What the two of them have said at the desk so far, most recent last. */
+  history?: Turn[];
+}
+
+export interface DeskResponse {
+  /** What Conan says, in order. */
+  lines: string[];
+  /** How many of his secrets are out now. */
+  out: number;
+  /** A secret was admitted in this answer. */
+  admitted?: boolean;
+  /** The glass: what the card's last line says, when it can be read. */
+  small?: string;
+  /** The grey file: he has handed it over, and this is what is in it. */
+  last?: { title: string; era: string; lines: string[] };
 }
 
 export interface AccuseRequest {

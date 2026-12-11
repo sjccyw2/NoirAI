@@ -130,7 +130,7 @@ export function buildLiveSession(req: SessionRequest, env: Env): Record<string, 
     const held = req.hold === true;
     if (!line && !held) throw new RequestError(400, 'There is no line to say.');
     // Conan's lines on the tour of the first case are said as to a newcomer, not to a room full of suspects.
-    instructions = lineActorInstructions(scenario, req.characterId, req.setting === 'tour' && req.characterId === 'partner' ? 'tour' : 'gathering', held);
+    instructions = lineActorInstructions(scenario, req.characterId, (req.setting === 'tour' || req.setting === 'desk') && req.characterId === 'partner' ? req.setting : 'gathering', held);
     backend = NO_BACKEND_INSTRUCTIONS;
     if (held) input = [developer(LINE_HELD)]; // and it waits: nobody speaks to it, so nothing wakes it but the cue
     else {

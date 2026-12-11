@@ -194,8 +194,8 @@ export function prepareLine(request: { caseId: string; characterId: string; line
 }
 
 export function speakLine(
-  /** `setting` is "tour" when the line is Conan showing a new detective round, not a line at the gathering. */
-  request: { caseId: string; characterId: string; line: string; setting?: 'tour' },
+  /** `setting` is "tour" when the line is Conan showing a new detective round, and "desk" when he is at his own desk between cases, not a line at the gathering. */
+  request: { caseId: string; characterId: string; line: string; setting?: 'tour' | 'desk' },
   on: SpeakHandlers,
 ): Spoken {
   return speak({ caseId: request.caseId, characterId: request.characterId, mode: 'line', line: request.line, ...(request.setting ? { setting: request.setting } : {}) }, request.line, on);

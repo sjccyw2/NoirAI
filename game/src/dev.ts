@@ -14,6 +14,9 @@
 //                  downloads the takes as one zip (record.ts). The comics
 //                  are recorded a case at a time, chosen from a list, or
 //                  for every case at once.
+//   Arc / Stage    the trial of the arc across cases (arc.ts): which of the two
+//                  candidate arcs is on, if either, and how far along it is
+//                  shown, whatever has been closed. Desk goes to his desk.
 //   (readout)      the voice check: what the open voice line is doing, for
 //                  telling a silent server from a silent phone on a device
 //                  nobody can attach a debugger to. `?voicecheck` still
@@ -27,6 +30,7 @@
 // outside the game's own page, so it is in reach whatever the game is doing,
 // Conan's tour included.
 import { ApiError, MOCK, api } from './api';
+import { ARCS, stageNow, useArc } from './arc';
 import { CASES } from './cases';
 import { WIPE } from './fresh';
 import type { Wanted } from './record';
@@ -49,7 +53,9 @@ const CSS = `
 #dev{position:fixed;left:6px;top:6px;z-index:99;max-width:calc(100vw - 12px);font:11px/1.35 ui-monospace,Menlo,monospace;color:#d8ffd0;pointer-events:none}
 #dev.is-shut{left:0;top:42%}
 #dev.is-shut>:not(#dev-bar),#dev.is-shut #dev-bar>:not(#dev-fold){display:none}
-#dev-bar,#dev-rec{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px}
+#dev-bar,#dev-rec,#dev-arc{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-bottom:4px}
+#dev-arc-note{padding:3px 6px;background:rgba(0,0,0,.82);border-radius:5px}
+#dev-arc-note:empty{display:none}
 #dev.is-recording #dev-rec>:not(#dev-stop),#dev:not(.is-recording) #dev-stop{display:none}
 #dev-stop{color:#ffb0a0;border-color:rgba(255,176,160,.6)}
 #dev button{pointer-events:auto;font:inherit;font-size:12px;color:inherit;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px;padding:5px 8px;min-height:28px;cursor:pointer;touch-action:manipulation}
@@ -123,7 +129,50 @@ const panel = (() => {
   }
   rec.append(recTour, pick, recCase, recAll, stop);
   bar.append(fold, clear, gathering, ending);
-  box.append(bar, rec, note, readout);
+  // The trial of the arc across cases: which arc, and the stage it is shown at.
+  const trial = make('div', 'dev-arc');
+  const arcPick = make('select', 'dev-arc-pick');
+  const stagePick = make('select', 'dev-arc-stage');
+  const toDesk = make('button', 'dev-arc-desk', 'Desk');
+  const arcNote = make('span', 'dev-arc-note');
+  arcPick.setAttribute('aria-label', 'The arc across cases being tried');
+  stagePick.setAttribute('aria-label', 'The stage the arc is shown at');
+  arcPick.title = 'Which candidate arc is on: his desk, the grey file among the case files, and his line on the verdict sheet. Off is the game as players have it.';
+  stagePick.title = 'How far along the arc is shown. As earned: by the cases closed (first verdict, then 3, 6 and 10 closed).';
+  toDesk.title = "Go to Conan's desk.";
+  for (const [value, text] of [['', 'Arc: off'], ...Object.values(ARCS).map((a) => [a.id, `Arc ${a.id}: ${a.name}`])]) {
+    const option = document.createElement('option');
+    option.value = value;
+    option.textContent = text;
+    arcPick.append(option);
+  }
+  for (const [value, text] of [['', 'Stage: as earned'], ['0', 'Stage 0: the start'], ['1', 'Stage 1: first verdict'], ['2', 'Stage 2: 3 closed'], ['3', 'Stage 3: 6 closed'], ['4', 'Stage 4: 10 closed']]) {
+    const option = document.createElement('option');
+    option.value = value;
+    option.textContent = text;
+    stagePick.append(option);
+  }
+  trial.append(arcPick, stagePick, toDesk, arcNote);
+  const arcLabel = () => {
+    const a = useArc.getState();
+    arcPick.value = a.arc ?? '';
+    stagePick.value = a.force === null ? '' : String(a.force);
+    stagePick.disabled = toDesk.disabled = !a.arc;
+    arcNote.textContent = a.arc ? `stage ${stageNow(a)} · ${a.closed.length} closed · told ${a.desks[a.arc].out}/2` : '';
+  };
+  arcPick.onchange = () => {
+    useArc.getState().choose((arcPick.value || null) as '1' | '8' | null);
+    // A desk on screen belongs to the arc that was on: go by way of the case files so it is made again.
+    if (store().view.name === 'desk') arcPick.value ? jump({ name: 'desk' }) : store().replace({ name: 'files' });
+  };
+  stagePick.onchange = () => useArc.getState().setForce(stagePick.value === '' ? null : (Number(stagePick.value) as 0 | 1 | 2 | 3 | 4));
+  toDesk.onclick = () => {
+    setShut(true);
+    jump({ name: 'desk' });
+  };
+  useArc.subscribe(arcLabel);
+  arcLabel();
+  box.append(bar, rec, trial, note, readout);
 
   const shut = () => {
     try {
