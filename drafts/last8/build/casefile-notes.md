@@ -131,8 +131,7 @@ What `prompts.ts` tells every suspect's director, and where each playbook overri
   a secret. Conan's is the writer's note, word for word.
 - **The gathering director does not read the playbook** (it reads `personality`, `timeline`, `secret`,
   `truthPayload`, `motive`). So these drafted gathering lines cannot be fixed from the case file: Lo Russo's
-  "Show me the key in my hand, Detective...", his 14-word cold denial, and his 38-word confession (ruling 9; the
-  engine writes its own, at most 45 words, from `postGameReveal`, which does say "two turns"); Assunta's "Leave him
+  "Show me the key in my hand, Detective...", his 14-word cold denial, and Assunta's "Leave him
   in his mother's kitchen"; Lo Russo's "I have told you what I did" when another is named. Conan's silence rests on
   one sentence in his `personality`. If the lead wants any of these fixed, the gathering prompt needs a field for
   them (an engine change, not made).
@@ -140,19 +139,31 @@ What `prompts.ts` tells every suspect's director, and where each playbook overri
   came. Lo Russo's personality leaves out "he double-locks everything", so the actor does not offer that clue;
   Lucia carries it.
 
-## Rulings "Conan 8": the gathering's opening beat
+## Rulings "Conan 8": the gathering's opening beat (corrected in the second pass)
 
-Not safe as the engine stands; I did not edit the engine.
+Met by the engine. `prompts.ts` (the gathering's `open` task) now adds, for any `lastOf` case, "(never Conan
+Christie, who says nothing until he is spoken to)", so the uneasy opening line is never his; the play-test drew 8
+openings and none was Conan's. His `personality` line ("At the gathering he says nothing unless he is named") stays
+as a second guard. The killer now has a fixed `confession` field, and the gathering director gives it word for
+word when Lo Russo breaks; last_8.ts carries lorusso.md's 38 words there (ruling 9), so the engine no longer writes
+its own from `postGameReveal`.
 
-- `prompts.ts` l.1049, the `open` task: "Write [the host]'s one opening line ..., then one short, uneasy line from
-  one suspect who resents being here." Nothing excludes any suspect.
-- `index.ts` l.391-395: when `guide.open` is set, `said = [{ host, guide.open }, ...others]`, where `others` is every
-  line the director wrote that is not the host's. The host's written line is replaced by Imma's fixed one, but the
-  suspect's "resents" line is kept, and it may be s_005's.
-- The only guard in the case file is Conan's `personality` (which the gathering director reads as "Manner"): "At
-  the gathering he says nothing unless he is named, and he is never the one who resents being here." That is a hint
-  to the model, not a rule.
-- Suggested guard, for whoever owns the engine: when the case has `lastOf`, either drop any `others` line whose
-  speaker is the partner slot (`same: 'partner'`, here s_005) on the `open` event in `index.ts`, or name him in
-  the open task ("never ${partner name}"). The same gap exists for last_1, whose Conan should also not resent his
-  mother's table.
+## Second pass (verifier and play-test)
+
+Applied to `worker/src/cases/last_8.ts` only, in the verifier's words unless the rulings' second-pass section amends them.
+
+- M1: done. "The morning" split: courtyard statements, search and log for s_001, s_002, s_004; the calendar and the guests at nine for s_002 alone.
+- M2: done. The 6:12 hand before Retreat 2 now gets "The log gives a number, Detective, not a hand. Whose hand ... I was in my bed."
+- M3: changed, per ruling 1. Position 2: "Did he know Ettore was in her flat" is "No." (secret hidden) or "I knew he meant to be. I would not go, and I did not go to look." (secret out); "When I used it I did not know where he was." became "I did not know he was dead." Retreat 3: after Retreat 2, the Friday-ring question (three example phrasings) forces it, version A or B by the secret. Before Retreat 2: the verifier's holding line with the secret out, and "Ettore carried his ring, Detective. What he did with it this morning is the inspector's question." with it hidden (my line: the ruling gives none for that state). "He names no other key, no other copy and no open door, ever."
+- S1: done, all four places (hook line, persona, 8:40, 8:10).
+- S2: done. `truthPayload` is the neutral 131 words; the playbook keeps versions A and B whole.
+- S3: done. The other way out forces Retreat 3 after Retreat 2; before it, "The log gives a number, Detective, not a hand. I was in my bed."
+- S4: done. S5: done, both lists. S6: done.
+- S7: done, at the head of all three WHAT BREAKS sections.
+- S8: done, in the playbook and the `personality`. His question labels ("Rino Amato:", "The surveyor, Lo Russo:") are the director's prompts, not his words, and stay.
+- S9: done, both parts.
+- S10: done, ending.md's new panel 3 and caption ("The other full morning."). check-case and the gen guard pass with them.
+- W1: done, in the tester's words. W2: done, the tester's extra (23 words). W5: done, in Conan's `personality`.
+- Notes accepted: 1 (briefing only; exhibit 0 keeps "on him"), 2 (exhibit 0 is now 154 words, exhibits 639), 6 ("which line he would strike" out of the two lists, and "which line" out of HE NEVER SAYS; "I find I like it this way" stays, as the ruling does not name it), 7 (also in HE NEVER SAYS: "any time of his own"), 9 (all three "sideboard"s), 11: done.
+- Notes not taken, as ruled: 3, 4 (now met by the engine), 5 (Rino's two turns stay), 8, 10, 12 to 16.
+- Checks: worker tsc clean, vitest 95/95; gen, game tsc clean; check-case "all checks passed"; words: briefing 194, exhibits 639, longest exhibit 154, longest admission 150, extras 306 (longest 25), all 2,624.
