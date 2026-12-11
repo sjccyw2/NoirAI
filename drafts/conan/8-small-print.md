@@ -125,10 +125,10 @@ What the player must say at the desk:
 
 - **Naples, the present day, his mother's house.** A death in the building. Everything points at the stranger with no papers, another man's coat and no account of how he came: Conan.
 - **The frame is human.** A person killed, for their own reason, and found a convenient man to wear it. The little monk did nothing but choose this case out of all there are.
-- Five suspects and one killer. **Conan is the sixth, and the obvious one.** His secret is true and useless to him: he cannot say how he came to be there. Line five.
+- Five suspects and one killer. **Conan is one of the five, and the obvious one.** His secret is true and useless to him: he cannot say how he came to be there. Line five.
 - **The gathering is his trial, and the boss is his advocate.** For once he is not asking the question; he is waiting for the answer. A wrong name here is his own.
 - His mother is in the house, alive, and on the boss's side.
-- **After:** a last coin, and the card with one line struck through. He will not say which. "I find I like it this way, boss."
+- **After:** a last coin, and the card with a seventh line, "Strike one.", and one line struck through. He will not say which. "I find I like it this way, boss."
 
 ## Limits and risks
 

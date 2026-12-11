@@ -123,7 +123,7 @@ a small round collar and two patch pockets, **pale yellow, printed all over with
 roses and green leaves**, a little faded from washing; flat black slippers; at dawn, a thin brown
 cardigan over it (comics only). **The keys:** a plain white cotton string round her neck with three
 keys threaded on it, hanging at her breastbone: **a long old iron key with a plain round bow** (Imma's
-spare, the same pattern as Imma's own), **a big old brass key** (her basso), **a small modern steel
+spare, the same pattern as Imma's own), **a brass key of the ordinary modern cut** (her basso; so it is in the portrait), **a small modern steel
 key**; no ring, no fob. A thin gold wedding ring (comics only). *Distinguishing:* the yellow rose
 housecoat and the keys at her throat; the tight grey curls. The baker's description ("small, a
 flowered housecoat, keys on a string round her neck") must fit her portrait at a glance.
@@ -132,7 +132,8 @@ flowered housecoat, keys on a string round her neck") must fit her portrait at a
 lives at Capodimonte. Of middle height, lean and quick, a runner's build. A narrow, tanned, mobile
 face, a long jaw, a slightly crooked nose (broken once at football), **quick dark eyes**, thick black
 brows, a ready salesman's half-smile that is not quite at ease. Clean-shaven, close-barbered. Hair:
-**black, short at the sides and swept up into a quiff on top.** Dress: **a light zip jacket of
+**thick black hair, short at the sides, a little wavy and swept up and back on top** (as in the
+portrait). Dress: **a light zip jacket of
 rust-orange cotton** open over **a plain white T-shirt**, dark jeans, white trainers with no
 markings; a cheap steel watch; in the comics, a car key with fob 09 (a black teardrop fob) clipped to
 his belt loop, and his telephone always in his hand. *Distinguishing:* the youngest man; the black
@@ -156,7 +157,7 @@ lenses**, deep-set grey-brown eyes plainly visible through them, a long straight
 patient mouth; the tired, courteous look of a man who thinks he is the only professional in the
 building. Hair: **thinning grey-brown, receding at the temples, cut short and combed neatly to the
 side.** Dress for the portrait (Saturday, in his study): **a bottle-green V-neck wool pullover** over
-**a white shirt with a buttoned collar**, no tie. Nothing in his hands, nothing in a pocket, nothing
+**a cream-white shirt with a button-down collar**, no tie. Nothing in his hands, nothing in a pocket, nothing
 blue. *Distinguishing:* the spectacles, the receding grey hair and the green pullover.
 **In the closing comic only, that dawn:** **the blue work jacket**: a hip-length work jacket of
 **cobalt-blue cotton drill**, faded at the seams and cuffs, a pointed collar, five front buttons,
@@ -172,7 +173,7 @@ nose, **tousled dark brown hair greying at the temples, a neat short dark beard 
 Today the grin is held back to a small, steady, rueful smile, warm and direct. **No hat** in this
 case: he came with nothing, and only a coat was on the hook. **At the commissariato (the portrait):**
 the police have taken the raincoat as evidence; he wears **a lent cardigan that is not his size: a
-heavy, plain charcoal-grey wool cardigan with a shawl collar and five dark buttons, a size too big,
+heavy, plain charcoal-grey wool cardigan (under the varnish it reads a warm brown-grey: paint it so) with a shawl collar and five dark buttons, a size too big,
 the shoulders sliding past his own and the sleeves too long**, lent from a duty officer's locker,
 buttoned over **the plain white shirt he was found in, open at the neck**, no tie. **At the
 gathering** in his mother's kitchen he is still in the same lent cardigan (the police brought him
@@ -275,6 +276,18 @@ lane; nobody named.
   twenty-five past seven before the verdict.
 
 ## Imma's flat (the kitchen is `Last8/Crimescene.png`, the room the player walks)
+
+**As painted** (`Last8/Crimescene.png`, kept take 2; the panorama and close-ups keep it): seen from
+the west wall, the window and grille on the left with the crack and the three glass strips high on the
+wall above it (the dates as two or three small strokes) and the slivers on the floor at bottom left; the
+walnut dresser in the far left corner with the young man's photograph; on the far wall the round clock
+(ten past three) over the tiled niche with the red votive light and the bay; the empty chair at the far
+end of the table and the cup by it; to the right the white kitchen door open on the hall, the front
+door beyond with the black box lock and its brass bolt half out into the keeper, and the empty brass
+double hook on the wall to its right; on the right wall the white cooker with the aluminium flip pot,
+copper pans and garlic, the sink; the printout clipped at the near end of the table; the bare floor
+between table and cooker. Yellow-ochre walls, a red-and-white checked oilcloth, green chairs,
+terracotta floor.
 
 First floor, the front wing over the street gate (as in her house in every century). Directions are
 the house's: **the courtyard is north** of the kitchen; the vico is south; **the stair rises in the
