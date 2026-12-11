@@ -213,11 +213,11 @@ describe('the desk after the last case', () => {
     }
   });
 
-  it('has no grey file to reach for, and an arc whose last case is not written stays as it was', async () => {
+  it('has no grey file to reach for, in either arc', async () => {
     const { spy } = stubModel({});
     expect(await (await post({ arc: '1', stage: 5, seen: [], out: 2, proof: killer, event: { type: 'file' } })).json()).toEqual({ lines: [], out: 2 });
-    const eight = (await (await post({ arc: '8', stage: 5, seen: [], out: 0, proof: killer, event: { type: 'file' } })).json()) as any;
-    expect(eight.last).toEqual(TRUTH['8'].last);
+    const mine = getCase(ARCS['8'].lastCase)!.suspects.find((x) => x.isKiller)!.id;
+    expect(await (await post({ arc: '8', stage: 5, seen: [], out: 0, proof: mine, event: { type: 'file' } })).json()).toEqual({ lines: [], out: 2 });
     expect(spy).not.toHaveBeenCalled();
   });
 });
@@ -277,18 +277,14 @@ describe('arc 8, the desk after the last case', () => {
     for (const hidden of [after.known, TRUTH['8'].seventh!.text, ...after.answers.map((a) => a.line)]) expect(before).not.toContain(hidden);
   });
 
-  it('serves the desk afterwards only for the right name, once its last case is written', async () => {
+  it('serves the desk afterwards only for the right name', async () => {
     const { calls, spy } = stubModel({ reply: 'Sit, boss.', admitted: false });
     const glass = async (proof?: string, seen = ['card', SIXTH]) => (await post({ arc: '8', stage: 5, seen, out: 2, ...(proof ? { proof } : {}), event: { type: 'glass' } })).json();
     const sixthOnly = { lines: [TRUTH['8'].small!.says], out: 2, small: TRUTH['8'].small!.text };
-    // Not written yet: stage 5 is the desk as it was.
-    expect(await glass('s_001')).toEqual(sixthOnly);
-    // A stand-in for the case, for this test only: it has a killer to name.
-    const stand = { ...getCase('last_1')!, id: 'last_8' };
-    const killer = stand.suspects.find((x) => x.isKiller)!.id;
-    const innocent = stand.suspects.find((x) => !x.isKiller)!.id;
-    LAST_CASES.push(stand);
-    try {
+    const last = getCase(ARCS['8'].lastCase)!;
+    const killer = last.suspects.find((x) => x.isKiller)!.id;
+    const innocent = last.suspects.find((x) => !x.isKiller)!.id;
+    {
       const both = { lines: ['Two words, boss. I read them before I drank, this time.'], out: 2, small: 'One of them is mine.', seventh: 'Strike one.' };
       expect(await glass(killer)).toEqual(both);
       // The sixth line read long before, or never: the glass gives both either way.
@@ -304,10 +300,7 @@ describe('arc 8, the desk after the last case', () => {
       expect(calls.at(-1).instructions).toContain(TRUTH['8'].after!.known);
       await post({ arc: '8', stage: 5, seen: [], out: 0, proof: innocent, event: { type: 'say', text: 'Which line did you strike?' } });
       expect(calls.at(-1).instructions).not.toContain(TRUTH['8'].after!.known);
-    } finally {
-      LAST_CASES.splice(LAST_CASES.indexOf(stand), 1);
     }
-    expect(getCase('last_8')).toBeUndefined();
   });
 });
 

@@ -30,6 +30,8 @@ export interface Suspect {
   wronged?: string;
   /** For the referee only: which admission counts as the secret coming out, and which true answers do not (a last case's Conan). */
   counts?: string;
+  /** The killer's words, exactly, when they break at the gathering, in place of a confession the stage director writes. */
+  confession?: string;
   belief?: string; // What an innocent sincerely believes that is not so (e.g. that they caused the death). Private.
   truthPayload: string; // What they reveal once the secret is earned
   isKiller: boolean;

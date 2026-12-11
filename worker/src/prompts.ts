@@ -1043,10 +1043,16 @@ Already admitted the secret to the detective in private: ${found.includes(s.id) 
     )
     .join('\n\n');
   const said = transcript.length ? transcript.map((l) => `${name(l.speaker)}: ${l.text}`).join('\n') : '(nothing yet)';
+  // In a last case Conan is one of the five. He waits to be spoken to: the uneasy line as the scene opens is never his.
+  const waits = scenario.lastOf ? scenario.suspects.find((s) => s.name === PARTNER_CAST.name) : undefined;
+  // The killer's confession, when the case fixes its words.
+  const breaking = killer.confession
+    ? `${killer.name} breaks, in exactly these words and no others: "${killer.confession}"`
+    : undefined;
 
   let task: string;
   if (event.type === 'open') {
-    task = `The scene opens. Everyone has just been brought into the room and the door has closed. Write ${h.name}'s one opening line handing the floor to the detective (${h.he} calls the detective "${h.boss}"; at most 20 words; no hints), then one short, uneasy line from one suspect who resents being here. Nothing else. addressed and naming are null.`;
+    task = `The scene opens. Everyone has just been brought into the room and the door has closed. Write ${h.name}'s one opening line handing the floor to the detective (${h.he} calls the detective "${h.boss}"; at most 20 words; no hints), then one short, uneasy line from one suspect who resents being here${waits ? ` (never ${waits.name}, who says nothing until he is spoken to)` : ''}. Nothing else. addressed and naming are null.`;
   } else if (event.type === 'accuse') {
     const accused = scenario.suspects.find((s) => s.id === event.suspectId)!;
     if (!accused.isKiller) {
@@ -1058,7 +1064,7 @@ Already admitted the secret to the detective in private: ${found.includes(s.id) 
           : `outrage, and the truth that clears them (where they really were or what they were really hiding), in their own words, at most 40 words`;
       task = `The detective has formally accused ${accused.name} of the murder, and has confirmed it. ${accused.name} is innocent. Write ${accused.name}'s answer: ${answer}. Then ${h.name}, quietly, one line of at most 14 words: it has gone wrong. ${h.He} does not say who did it. Nobody else speaks.`;
     } else if (state.why && state.how) {
-      task = `The detective has formally accused ${accused.name}, the killer, and has already laid out both why and how. ${accused.name} breaks. Write the moment they give in: the start of a confession in their own manner, at most 45 words, admitting the act itself. Nobody else speaks. breaks is true.`;
+      task = `The detective has formally accused ${accused.name}, the killer, and has already laid out both why and how. ${breaking ? `${breaking}.` : `${accused.name} breaks. Write the moment they give in: the start of a confession in their own manner, at most 45 words, admitting the act itself.`} Nobody else speaks. breaks is true.`;
     } else {
       const first = asking({ ...state, accused: accused.id })!;
       task = `The detective has formally accused ${accused.name}, and has confirmed it. ${accused.name} is the killer: the detective has the right person, and from here ${h.name} draws the rest of the case out of the detective one question at a time. Write two lines and no more. First ${accused.name}: caught off guard for a moment, then composed and contemptuous, admitting nothing and supplying nothing, at most 22 words. Then ${h.name}, at most 18 words: ${h.he} is sure they have their killer, ${h.boss}, and ${h.he} asks the detective to tell the room ${QUESTION[first]}. breaks is false.`;
@@ -1082,7 +1088,7 @@ Already admitted the secret to the detective in private: ${found.includes(s.id) 
       const otherOpen = !state[other] && !(state.passed ?? []).includes(other);
       const end = ending(killer.name, h);
       const cases = [
-        `(a) how and why are now both true: ${killer.name} breaks. Their line is the start of a confession, in their own manner, at most 45 words, admitting the act itself. Nobody else speaks. breaks is true.`,
+        `(a) how and why are now both true: ${breaking ? `${breaking}.` : `${killer.name} breaks. Their line is the start of a confession, in their own manner, at most 45 words, admitting the act itself.`} Nobody else speaks. breaks is true.`,
         `(b) ${inHand} is now true and ${other} is not: ${otherOpen ? `${h.name} only, at most 18 words: the ${h.boss} has it, said in a word or two, and then ${h.he} asks ${QUESTION[other]}.` : end}`,
         ...(state[other]
           ? []

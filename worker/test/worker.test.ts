@@ -1139,6 +1139,26 @@ describe('last cases', () => {
     }
   });
 
+  it('never give Conan the uneasy line as the gathering opens, and say a fixed confession in its own words', () => {
+    const fresh = { cleared: [], accused: null, why: false, how: false };
+    for (const c of LAST_CASES) {
+      expect(gatheringInstructions(c, [], fresh, [], { type: 'open' })).toContain('(never Conan Christie, who says nothing until he is spoken to)');
+      const killer = c.suspects.find((x) => x.isKiller)!;
+      const breaks = [
+        gatheringInstructions(c, [], { ...fresh, why: true, how: true }, [], { type: 'accuse', suspectId: killer.id }),
+        gatheringInstructions(c, [], { ...fresh, accused: killer.id, why: true }, [], { type: 'say', text: 'X', to: killer.id }),
+      ];
+      for (const text of breaks) {
+        if (killer.confession) expect(text).toContain(`breaks, in exactly these words and no others: "${killer.confession}"`);
+        else expect(text).toContain('the start of a confession');
+      }
+    }
+    expect(getCase('last_8')!.suspects.find((x) => x.isKiller)!.confession).toContain('He was alive when I pulled that door to.');
+    // A numbered case has neither.
+    const one = getCase('case_001')!;
+    expect(gatheringInstructions(one, [], fresh, [], { type: 'open' })).not.toContain('never Conan');
+  });
+
   it("ask the accusation in the case's own fixed words, and keep the guide's own lines word for word", async () => {
     const gather = async (c: Scenario, beat: Record<string, unknown>, event: unknown, state: Record<string, unknown> = {}) => {
       stubModel({ addressed: null, lines: [], cleared: [], why: false, how: false, naming: null, breaks: false, ...beat });
