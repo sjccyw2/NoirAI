@@ -250,16 +250,16 @@ Standing in the middle of the room, all the way round:
   - and a **grey cardboard file**, opened flat, empty, its tape loose: the file they came from.
   All writing tiny grey marks, unreadable. No cup, no glass, no bottle on the table.
 - **East (the back of the room):** toward the window end, **the sideboard**, dark walnut with a
-  marble top and a mirror-less back; on it **the Neapolitan flip coffee pot** (a *cuccumella*: two
+  marble top; on it **the Neapolitan flip coffee pot** (a *cuccumella*: two
   aluminium cylinders, one with a spout, one handle each), six small white coffee cups on saucers on
   a tray, a sugar bowl, and **a bottle of anisette**, clear glass, a paper label (illegible), about a
   third gone, corked. Above it a small framed coloured print of the Madonna dell'Arco. Toward the
   south end of the wall, **the kitchen door**: a plain panelled door painted cream, **standing half
   open**, showing a glimpse of the kitchen's white-tiled wall and nothing else (no window seen from
   here).
-- **South:** a plain wall with a tall walnut glass-fronted cabinet of good plates and glasses, a
-  framed studio photograph of a man in a 1920s suit (the late husband; a face, no writing), and a
-  wall calendar is **not** there (no dates anywhere).
+- **South:** a plain wall with a tall walnut glass-fronted cabinet of good plates and glasses, and
+  a framed studio photograph of a man in a 1920s suit (the late husband; a face, no writing). No
+  calendar, no clock.
 - **West:** **the door** to the hall, dark walnut, open; beside it a small armchair with a crocheted
   cover and a little round table with a lace cloth and a radio set, switched off.
 

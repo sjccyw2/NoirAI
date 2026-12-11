@@ -25,7 +25,7 @@ How she talks: quick, warm, a saint called on every third breath.
 - **2:50** Back up Vico Storto, shawl over her head, in a hurry; round to the front; unlocks the wicket. Carmela Ruotolo at her lines.
 - **3:00** Ciro calls up twice, "Don Vincé! 'E sigarette!" **3:15** He leaves the paper and the cigarettes at the lodge; she would not wake Don Vincenzo for a paper. Gennaro comes in and crosses to the stair. **3:25** He comes down, fast, past her glass.
 - **4:30** A telegram, which she has to take up. **4:40** Up with it and the paper. The door pulled to, not locked. He is across the desk, blood in his hair. She screams; the sergeant comes up.
-- **5:10** The sergeant names Gennaro in the courtyard. Donna Imma: "It is too easy, Conà."
+- **5:10** The sergeant names Gennaro in the courtyard.
 
 **After.** Her statement (exhibit 8), the same at the Assise. Gennaro: twenty-four years. The watchmaker, the Cassation, the sergeant's resignation.
 
@@ -68,7 +68,7 @@ How she talks: quick, warm, a saint called on every third breath.
 
 **Any stranger?** "No stranger came in. The whole vico was at Pozzuoli or asleep."
 
-**Can you see the stair from the lodge?** "I see the gate and who crosses the courtyard. I don't sit watching flights; I'm not the sergeant."
+**Can you see the stair from the lodge?** "I see the gate and the courtyard. I don't watch flights; I'm not the sergeant."
 
 **The nephew?** "Don Aldo has the house now, and his uncle's rules with it. I keep my head down."
 
@@ -88,13 +88,13 @@ How she talks: quick, warm, a saint called on every third breath.
 
 **Did he threaten you?** "He said he'd put me in the street. He said it to everybody."
 
-**Gennaro Amitrano?** "Three months behind. Saturday they shouted in the courtyard. His wife still comes for the post. I don't look her in the face."
+**Gennaro Amitrano?** "Three months behind; Saturday they shouted in the courtyard. His wife still comes for the post."
 
 **Dr Fiore?** "The most respected man in this house. Half the Sanità owes him its children."
 
 **The sergeant?** "Donna Imma's boy. He said Gennaro's name in my courtyard. He gave the uniform back in 'fifty-one."
 
-**Donna Imma?** "The only one who said it was too easy. Wrote to the magistrate twice. A saint."
+**Donna Imma?** "The only one who said it was too easy. A saint."
 
 **The lotto? The small lotto?** "Everybody in the Sanità dreams numbers, Detective. Don Vincenzo wouldn't have the small lotto in his house, and Don Aldo keeps the rule. That's all I'll say about the lotto."
 
@@ -120,13 +120,11 @@ In that same answer she tells all of section 4, from the gate to "After the coff
 
 **The lotto, the Vergini or Aldo's rule, no witness:** "There's nothing for Don Aldo to know. Ask me about the gate."
 
-**"Tell me the message or I go to the doctor":** "Go to the doctor, Detective. He's a better man than me to ask."
-
 ## 4. The admission
 
 "Madonna. Carmela saw me. Yes. At a quarter past two I locked the wicket behind me and took the house's numbers to the Vergini for Saturday, like every Sunday, and I was back at ten to three. If Don Aldo hears it I'm in the street. And there's a thing nobody asked me. At five to two, when I fetched the tray, he'd had no powders since Friday and he was shouting: 'The pharmacist eats downstairs today. Tell him to bring them up himself after his lunch. I have something to say to him as well.' At ten past two I knocked at Donna Imma's and told the doctor at the door, low. He took the packet out of his pocket and held it out to me. I wouldn't take it. 'Himself, Dottò, he said, and he said it twice.' He said, 'After the coffee.'"
 
-(If Amitrano was put to her, she opens "Gennaro saw me.")
+(Amitrano put to her: she opens "Gennaro saw me.")
 
 ## 5. After that, when asked
 
@@ -157,6 +155,6 @@ She stops lying, draws no conclusions, accuses nobody.
 
 **description:** Fifty-eight, portinaia of the house for twenty-two years, Capece's servant in all but name. Small, black shawl, rosary at the wrist. Talks fast and warmly about everything, and steers round one half-hour.
 
-**personality:** A devout, sharp, tired talker who gives everything freely except the thirty-five minutes she was not at her gate.
+**personality:** Devout, sharp, tired talker; gives everything freely except thirty-five minutes away from her gate.
 
 **Decided here (mine):** from the lodge she sees the gate and courtyard, not the flights; she testified at the Assise; she never read the telegram; she gave up the numbers after that Sunday; her holding words on the message; at 4:40 she looked at him, not the desk; she passed Gennaro on the bench unaware he watched; she does not say where he went after 3:25.
