@@ -1,6 +1,7 @@
 // Client for the Cloudflare Worker. The Worker's address defaults to the
 // deployed one below; VITE_API_BASE replaces it at build time (local
-// development), and ?api=https://… replaces it for one device (testing).
+// development), and ?api=https://… replaces it for one device (testing). A
+// branch preview's copy of the game calls the preview.
 import { answered, asking, standing } from '../../worker/src/gather';
 import { CASES, scenesOf } from './cases';
 import { LEGACY_KEY_HEADER } from './legacy';
@@ -32,7 +33,10 @@ function resolveBase(): string {
   const kept = override || address(stored);
   if (kept && kept !== stored) localStorage.setItem('five-liars.api', kept);
   else if (!kept && stored) localStorage.removeItem('five-liars.api');
-  return (kept || import.meta.env.VITE_API_BASE || DEPLOYED_API_BASE).replace(/\/+$/, '');
+  // A copy of the game that a Worker serves calls that Worker: the deployed one for the deployed game, and a branch
+  // preview (another workers.dev address) for the copy it serves, so a preview tries its own server's changes.
+  const served = /\.workers\.dev$/.test(location.hostname) ? location.origin : '';
+  return (kept || import.meta.env.VITE_API_BASE || served || DEPLOYED_API_BASE).replace(/\/+$/, '');
 }
 
 export const API_BASE = resolveBase();
