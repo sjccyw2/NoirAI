@@ -1,6 +1,6 @@
 # The arc across the cases: three candidate backbones
 
-Why do Conan and the boss turn up in a different century each time, and who is he? Six answers for the owner to choose between: three separate ideas (1 to 3), then three more built on the first (4 to 6). Drafts of 10 December 2026. Nothing is decided and nothing is built.
+Why do Conan and the boss turn up in a different century each time, and who is he? Nine answers for the owner to choose between: three separate ideas (1 to 3), three more built on the first (4 to 6), and three new ones that owe nothing to it (7 to 9). Drafts of 10 December 2026. Nothing is decided and nothing is built.
 
 **Every file in this folder gives its answer away.**
 
@@ -53,6 +53,31 @@ Not written up as a backbone, because it is a single turn and it breaks shared r
 
 It gives the player the highest stake of any version and answers "why me?" completely. It costs the rule that the boss has no past, and some players will not want to be told who they are.
 
+## Three new ideas, not built on the Wrong Name
+
+*Owner, 11 December 2026: three brand-new ideas, not tied to the first.* In all three the cases are real and one man is the partner throughout. Each has a different engine, and none is guilt over a wrong accusation.
+
+| | 7. Lethe | 8. The Small Print | 9. The Stowaway |
+|---|---|---|---|
+| File | `7-lethe.md` | `8-small-print.md` | `9-stowaway.md` |
+| In a sentence | They have been detective and partner in every life since Pompeii; the boss forgets each time and he never has | He wished aloud to see every great murder, something in an old Naples house granted it, and the terms forbid him to say a name | A future company sells murders as detective holidays; the boss is the customer, and he is a man from 1956 passing as staff |
+| Kind of story | A myth | A folk tale, with an opponent | A comedy of the future |
+| How the centuries are bridged | Lives, dealt in no order | The first line of a bargain | A brochure |
+| The feeling | Devotion; not wanting it to end | Delight, a loophole, a debt coming due | A holiday that turns serious |
+| The line it hangs on | "My mother always said…" | "The boss closes the case" | "Let me show you how we work" |
+| Why he never names | He has met too many people | He is forbidden | A rep may not, and he must not be noticed |
+| Why "boss" | The one he looks for, forty years each life | His loophole | The customer |
+| His secret | He knows what would end it, and has put it off for two thousand years | A sixth line: one case in which he is the obvious answer | Next season's brochure lists his mother |
+| The last case | Pompeii on the day of the eruption: the one they left open | His mother's house: he is the accused and the boss is his advocate | Naples 1957, a day early: a murder that has not happened yet |
+| What is at stake | Whether they go on | His name | His mother's life |
+| Main risk | Asks the player to accept rebirth | A folk-tale frame round fair-play puzzles | A time machine in the frame, and twenty-three victims not saved |
+
+### An idea set aside: The Second Chair
+
+The only way to keep the cases real, explain the centuries and use no magic at all is for "Conan Christie" to be a post and not a man: an old house in Naples that has sent a partner to every great detective for two thousand years, each handing the coat on to the next. "My mother always said" would be the sayings of the house; the coat never fits because it was the last man's.
+
+Set aside because it tells the player that the partner in each case was a different stranger, which costs the one thing the game has built: a single man the player knows.
+
 ## What the three share
 
 These hold whichever is chosen. Each backbone assumes them and does not repeat them.
@@ -103,10 +128,12 @@ Parts that cannot: the three disagree on whether the cases are real, whether his
 
 Among the first three: for feeling, 2; for fit to the game as a game, 3; for stakes, 1.
 
-Among the three built on 1:
+Among the three built on 1: 5 is the truest to it, and 4 has the best single turn.
 
-- **5 is the truest to 1.** The cases stay real and every piece of the first backbone survives. Its mechanism is something the game already shows in every case, and his dodge turns out to be the answer.
-- **4 has the best single turn.** The player has been listening to the wronged man since the first minute of Case 1, and no recording has to change.
-- **6 fits the workings best** and is the lightest, at the cost of making the cases a show.
+Among the three new ones:
 
-If one had to be built as it stands: 5 if the cases must be real, 4 if they need not be.
+- **7 turns the game's own rules into the story.** The boss has no past, the cases come in any order, he is the same man every time: all three stop being conventions. Its secret is the kindest of the nine, a man who will not finish because he likes the company.
+- **8 has the best last case.** The partner is the obvious answer, and the one habit the game has been teaching, not taking the first answer, is what saves him. It is also the only one with an opponent.
+- **9 explains the most small things** and is the funniest, but it is the furthest from the rainy desk, and it leaves a hard question about the victims in the other cases.
+
+If one of the nine had to be built as it stands: 8 for the ending, 7 for the feeling.
