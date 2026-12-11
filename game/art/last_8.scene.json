@@ -1,5 +1,5 @@
 {
-  "note": "Source prompts and settings for the last_8 scene walk: Donna Imma's kitchen, Vico della Calce, Naples, Saturday 19 September 2026, the afternoon of the day of questioning: the 360 panorama (Last8/scene/panorama.png) and six close-ups, one per hotspot in the order of the hotspots (clue-4 lock, clue-1 hook, clue-2 floor, clue-5 tell-tales, clue-6 cup, clue-3 printout). The room follows drafts/last8/build/looks.md; reference Last8/Crimescene.png; style text word for word from looks.md, 'The look'. Following last_1's lesson, the camera stands one pace back from the near corner of the table (west end, stove side), so the table runs away on the front-left and nothing is under the camera. Regenerate with `CASE=last_8 npx tsx scripts/scene-art.ts panorama | grid | check | clues [n] | repaint` from game/ (NODE_USE_ENV_PROXY=1). Image generation is not repeatable: a new panorama means measuring hotspots and clue views again. What was made: one panorama, kept, and one repaint (`repaint 1`, one take) through a small feathered mask on the floor under the window: the first take drew five or six shards there, one shaped like a blade; now three thin slivers. As drawn: the hall door wide open straight ahead-right, the front door through it with the box lock and brass bolt into the keeper about yaw 31, pitch 4, no key; the empty brass double hook on the hall wall about 44/21; the bare floor between the stove-side chairs and the stove about 8/-50; the table on the front-left with the full cup by the empty end chair about -27/-22 and the clipped printout at the near end about -73/-52; the niche (red glass, bay) -27/+5 and the clock (ten past three, strokes only) -26/+38 on the far wall; the dresser with the young man's photograph -65; the window with the green grille -110, the crack and three whole tell-tales above it about -106/+44, the three slivers on the floor under its left side about -119/-50 (small); the pantry cupboard and a chair -150; the stove with the flip pot +65, the sink +90, pans and garlic above; a shelf of jars +130; bare wall at the join. Hotspots measured on the grid and checked by eye in narrow views (the case file did not yet exist, so `check` could not run); start -40/-15. The floor pinches mildly at the nadir (radial tile lines) under the near table corner. Close-ups: six first takes, none remade.",
+  "note": "Source prompts and settings for the last_8 scene walk: Donna Imma's kitchen, Vico della Calce, Naples, Saturday 19 September 2026, the afternoon of the day of questioning: the 360 panorama (Last8/scene/panorama.png) and six close-ups, one per hotspot in the order of the hotspots (clue-4 lock, clue-1 hook, clue-2 floor, clue-5 tell-tales, clue-6 cup, clue-3 printout). The room follows drafts/last8/build/looks.md; reference Last8/Crimescene.png; style text word for word from looks.md, 'The look'. Following last_1's lesson, the camera stands one pace back from the near corner of the table (west end, stove side), so the table runs away on the front-left and nothing is under the camera. Regenerate with `CASE=last_8 npx tsx scripts/scene-art.ts panorama | grid | check | clues [n] | repaint` from game/ (NODE_USE_ENV_PROXY=1). Image generation is not repeatable: a new panorama means measuring hotspots and clue views again. What was made: one panorama, kept, and one repaint (`repaint 1`, one take) through a small feathered mask on the floor under the window: the first take drew five or six shards there, one shaped like a blade; now three thin slivers. As drawn: the hall door wide open straight ahead-right, the front door through it with the box lock and brass bolt into the keeper about yaw 31, pitch 4, no key; the empty brass double hook on the hall wall about 44/21; the bare floor between the stove-side chairs and the stove about 8/-50; the table on the front-left with the full cup by the empty end chair about -27/-22 and the clipped printout at the near end about -73/-52; the niche (red glass, bay) -27/+5 and the clock (ten past three, strokes only) -26/+38 on the far wall; the dresser with the young man's photograph -65; the window with the green grille -110, the crack and three whole tell-tales above it about -106/+44, the three slivers on the floor under its left side about -119/-50 (small); the pantry cupboard and a chair -150; the stove with the flip pot +65, the sink +90, pans and garlic above; a shelf of jars +130; bare wall at the join. Hotspots measured on the grid and checked by eye in narrow views (the case file did not yet exist, so `check` could not run); start -40/-15. The floor pinches mildly at the nadir (radial tile lines) under the near table corner. Close-ups: six first takes, none remade. After the picture audit (drafts/last8/build/art-audit.md), one more repaint and two retouched close-ups: `repaint 2` (one take) redrew the three slivers of repaint 1 in the same place and the same mask, brighter, each with a white glint and a thin outline, because at phone size the floor under the window read as bare; the hotspots did not move (`check` run after it: all six markers on their things). clue-4.png as kept is a retouch of the first take (an edit of the kept picture with itself as the only reference; only a small feathered box round the change, 568,448-772,542 in pixels, was laid back into the picture, so nothing else moved): the brass bolt drawn back to HALF OUT, its end stopping short of the empty keeper with a clear gap, so it differs from the fully shot bolt of open/04-lock.png (the panorama's small lock still shows the bolt reaching the keeper). clue-5.png as kept is a retouch of the first take (an edit of the kept picture with itself as the only reference; only a small feathered box round the change, three boxes round the marks, colour-matched in pixels, was laid back into the picture, so nothing else moved): the pencil marks beside the strips, which read as II, III and =, became three short lines of faint, soft, illegible pencil scrawl; the strips, resin and thumbprint are the first take's. The retouch prompts are under `retouch` in those two close-ups.",
   "model": "gpt-image-2.6-sunburst",
   "folder": "Last8/scene",
   "reference": "Last8/Crimescene.png",
@@ -32,7 +32,17 @@
           "pitch": 3,
           "fov": 30
         },
-        "prompt": "Subject: THE LOCK ON THE FRONT DOOR, seen on the inside face of the old panelled front door varnished dark brown: an old BOX LOCK, a flat rectangular box of black-painted iron screwed to the door at waist height, with a plain keyhole and NO key in it, nothing hanging from it; from its side a square-ended BRASS BOLT stands HALF OUT, its end resting in an iron keeper screwed to the plain door frame. No latch, no handle bolt, no chain, no other lock. Only the door, the lock, the bolt, the keeper and the frame."
+        "prompt": "Subject: THE LOCK ON THE FRONT DOOR, seen on the inside face of the old panelled front door varnished dark brown: an old BOX LOCK, a flat rectangular box of black-painted iron screwed to the door at waist height, with a plain keyhole and NO key in it, nothing hanging from it; from its side a square-ended BRASS BOLT stands HALF OUT, its end resting in an iron keeper screwed to the plain door frame. No latch, no handle bolt, no chain, no other lock. Only the door, the lock, the bolt, the keeper and the frame.",
+        "retouch": {
+          "box": [
+            568,
+            448,
+            772,
+            542
+          ],
+          "feather": 5,
+          "prompt": "Redraw the reference picture EXACTLY as it is: the same old panelled front door varnished dark brown, the same black iron box lock with its four screws and its keyhole with NO key in it, the same black iron keeper with its two screws on the pale cracked plaster of the frame, in exactly the same places and sizes, the same light, the same naive painted ex-voto finish on old wood with its fine craquelure, nothing moved, nothing added, with ONLY THIS ONE CHANGE: the square-ended brass bolt is drawn back and stands only HALF OUT of the side of the lock box: it now sticks out only about half as far as before, so that its square end stops well SHORT of the iron keeper, leaving a clear gap of bare door edge and pale plaster between the end of the bolt and the keeper, about as wide as the bolt is long; the bolt does not reach or enter the keeper at all. The keeper stays exactly where it is, empty. No key, no hand, no chain, no other lock, no lettering of any kind."
+        }
       },
       {
         "file": "clue-1.png",
@@ -59,7 +69,31 @@
           "pitch": 44,
           "fov": 34
         },
-        "prompt": "Subject: THE THREE GLASS TELL-TALES: on the old cream-ochre plaster wall above the window, one thin dark crack runs diagonally, and across it at right angles, spaced along it, THREE small strips of clear glass, each the size of a microscope slide, WHOLE and clean, not cracked, each fixed at both ends with a blob of FRESH, PALE grey resin, smooth and new-looking against the old wall; in the resin at one end of the MIDDLE strip, a small clear THUMBPRINT pressed into it (the whorl of the print showing in the resin). Beside each strip, two or three tiny grey pencil tick strokes on the plaster, not readable as numbers. At the bottom edge of the picture, the top of the window frame. Nothing else on the wall."
+        "prompt": "Subject: THE THREE GLASS TELL-TALES: on the old cream-ochre plaster wall above the window, one thin dark crack runs diagonally, and across it at right angles, spaced along it, THREE small strips of clear glass, each the size of a microscope slide, WHOLE and clean, not cracked, each fixed at both ends with a blob of FRESH, PALE grey resin, smooth and new-looking against the old wall; in the resin at one end of the MIDDLE strip, a small clear THUMBPRINT pressed into it (the whorl of the print showing in the resin). Beside each strip, two or three tiny grey pencil tick strokes on the plaster, not readable as numbers. At the bottom edge of the picture, the top of the window frame. Nothing else on the wall.",
+        "retouch": {
+          "boxes": [
+            [
+              690,
+              70,
+              860,
+              140
+            ],
+            [
+              670,
+              315,
+              800,
+              385
+            ],
+            [
+              590,
+              580,
+              720,
+              640
+            ]
+          ],
+          "feather": 10,
+          "prompt": "Redraw the reference picture EXACTLY as it is: the same cracked old ochre plaster wall, the same thin dark crack, the same three clear glass strips, whole and uncracked, in exactly the same places, each fixed at both ends by the same fresh pale grey resin blobs, the same thumbprint in the resin at the right end of the middle strip, the same window frame, curtain and view at the bottom, the same light, the same naive painted ex-voto finish with its fine craquelure, nothing moved, nothing added, with ONLY THIS ONE CHANGE: the three little groups of dark pencil strokes to the right of the three strips are gone, and in place of each, a little to the right of the end of its strip, there is ONE short line of small, soft, faint grey pencil scrawl, written small and quickly in a loose, joined, wavy hand, about as long as a short written date, so faint and blurred that nothing in it can be read: no separate upright strokes, no tally marks, no Roman numerals, no digits, no letters, no dashes or equals signs, only a soft wavy grey scribble. No other writing anywhere."
+        }
       },
       {
         "file": "clue-6.png",
@@ -92,6 +126,35 @@
       "size": "1024x1024",
       "feather": 14,
       "prompt": "Redraw this picture exactly: the same terracotta hexagonal floor tiles, the same skirting, the same green rush-seated chair, the same corner of the red-and-white checked oilcloth, in exactly the same places, the same light, the same naive painted ex-voto finish on old wood (flat matte colour, thin dark outlines, warm old varnish, fine craquelure). Change ONLY the broken pieces lying on the floor in the middle: in their place paint EXACTLY THREE thin, small slivers of old clear window glass, each a narrow flat splinter no longer than a finger, pale, transparent, the tile showing through, each catching a little white light on one edge, lying a little apart on the tiles. Nothing thick, no metal, no handle, nothing shaped like a knife, a blade or a chisel. Nothing else changes.",
+      "mask": [
+        [
+          340,
+          490
+        ],
+        [
+          750,
+          490
+        ],
+        [
+          770,
+          770
+        ],
+        [
+          330,
+          770
+        ]
+      ]
+    },
+    {
+      "what": "The three slivers under the window made plain to see: after repaint 1 they were so small and dull that an audit at phone size found the floor bare; redrawn in the same place as three thin slivers that catch the light.",
+      "view": {
+        "yaw": -119,
+        "pitch": -50,
+        "fov": 30
+      },
+      "size": "1024x1024",
+      "feather": 14,
+      "prompt": "Redraw this picture exactly: the same terracotta hexagonal floor tiles with the same cracks and joints, the same skirting and wall, the same green rush-seated chair, the same corner of the red-and-white checked oilcloth, in exactly the same places, the same light, the same naive painted ex-voto finish on old wood (flat matte colour, thin dark outlines, warm old varnish, fine craquelure). Change ONLY the three faint slivers of glass lying on the floor in the middle: paint them again in the same places as EXACTLY THREE thin slivers of old clear window glass, plain to see: each a narrow flat splinter about the length of a finger, small, lying a little apart on the tiles, pale and transparent with the tile showing through, each with a bright white glint of light along one edge and a thin dark outline, so that they stand out clearly against the red tiles. Small, thin, flat: nothing thick, no metal, no handle, nothing shaped like a knife, a blade, a chisel or a tool, no other pieces. Nothing else changes.",
       "mask": [
         [
           340,
