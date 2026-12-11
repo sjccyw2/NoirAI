@@ -1,27 +1,27 @@
 // Developer mode: a small panel for whoever is working on the game.
 //
 // `?dev` in the address switches it on, and it stays on until the tab is
-// closed. It has three keys and a readout:
+// closed. It has these keys and a readout:
 //
 //   Clear memory   forgets everything this browser has saved of the game and
 //                  starts again at the cover, as someone who has never played.
 //                  For going through the first visit and Conan's tour again.
-//   Gathering      goes straight to the gathering of the case on screen.
-//   Ending         closes the case on screen as solved and goes to its
+//   (case list)    which case the keys after it act on: Gathering, Ending
+//                  and Rec comics. It follows the case on screen until a case
+//                  is chosen from it, and stays on that case from then on.
+//   Gathering      goes straight to the gathering of the chosen case.
+//   Ending         closes the chosen case as solved and goes to its
 //                  verdict: the stamp, the closing comic, the verdict sheet.
 //   Rec …          records Conan's lines on the tour, or the narrator's
 //                  reading of the comics, through the live voice model, and
 //                  downloads the takes as one zip (record.ts). The comics
-//                  are recorded a case at a time, chosen from a list, or
-//                  for every case at once.
+//                  are recorded for the chosen case, or for every case at once.
 //   (readout)      the voice check: what the open voice line is doing, for
 //                  telling a silent server from a silent phone on a device
 //                  nobody can attach a debugger to. `?voicecheck` still
 //                  switches the panel on, as it did when this was all there was.
 //
-// With no case on screen, the two skips go to the first case, and the list
-// of cases to record starts at the first (it follows the case on screen until
-// a case is chosen from it). The panel folds
+// With no case on screen and none chosen, the list starts at the first case. The panel folds
 // down to a small tab at the left edge (the DEV key), and folds itself when one
 // of its keys is used, so the game is seen as a player sees it. It is plain DOM
 // outside the game's own page, so it is in reach whatever the game is doing,
@@ -64,7 +64,7 @@ const CSS = `
 
 const store = () => useStore.getState();
 const number = (caseId: string) => String(CASES.findIndex((c) => c.id === caseId) + 1).padStart(2, '0');
-/** The case the skips act on: the one on screen, or the first. */
+/** The case on screen, or the first: where the case list stands until a case is chosen from it. */
 function target(): string {
   const view = store().view;
   return 'caseId' in view ? view.caseId : CASES[0].id;
@@ -101,8 +101,8 @@ const panel = (() => {
   const recTour = make('button', 'dev-rec-tour', 'Rec tour');
   const pick = make('select', 'dev-rec-pick');
   const recCase = make('button', 'dev-rec-case');
-  pick.setAttribute('aria-label', 'The case whose comics are recorded');
-  pick.title = 'Which case Rec comics records. It follows the case on screen until one is chosen here.';
+  pick.setAttribute('aria-label', 'The case the keys act on');
+  pick.title = 'Which case Gathering, Ending and Rec comics act on. It follows the case on screen until one is chosen here.';
   for (const c of CASES) {
     const option = document.createElement('option');
     option.value = c.id;
@@ -116,13 +116,12 @@ const panel = (() => {
   recTour.title = "Record every line Conan says aloud on the tour, in his own voice, and download the takes as a zip. A few minutes.";
   recAll.title = 'Record the narrator reading the opening and closing comic of every case, a panel a take, and download the takes as a zip. About forty minutes: keep this tab in front.';
   stop.title = 'Stop after the take in hand and download what has been recorded so far.';
-  pick.disabled = MOCK;
   for (const key of [recTour, recCase, recAll]) {
     key.disabled = MOCK;
     if (MOCK) key.title = 'Recording needs the real voice: open the game without ?mock.';
   }
-  rec.append(recTour, pick, recCase, recAll, stop);
-  bar.append(fold, clear, gathering, ending);
+  rec.append(recTour, recCase, recAll, stop);
+  bar.append(fold, clear, pick, gathering, ending);
   box.append(bar, rec, note, readout);
 
   const shut = () => {
@@ -133,18 +132,17 @@ const panel = (() => {
     }
   };
   const label = () => {
-    const n = number(target());
     box.classList.toggle('is-shut', shut());
     fold.textContent = shut() ? 'DEV' : 'DEV: hide';
     fold.setAttribute('aria-expanded', String(!shut()));
-    gathering.textContent = `Gathering ${n}`;
-    gathering.title = `Go straight to the gathering of case ${n}. A closed case is opened again; what was gathered is kept.`;
     if (!picked) pick.value = target();
     const chosen = number(pick.value);
+    gathering.textContent = `Gathering ${chosen}`;
+    gathering.title = `Go straight to the gathering of case ${chosen}. A closed case is opened again; what was gathered is kept.`;
     recCase.textContent = `Rec comics ${chosen}`;
     if (!MOCK) recCase.title = `Record the narrator reading the opening and closing comic of case ${chosen}, a panel a take, and download the takes as a zip. A few minutes.`;
-    ending.textContent = `Ending ${n}`;
-    ending.title = `Close case ${n} as solved and go to its verdict: the stamp, the closing comic and the verdict sheet.`;
+    ending.textContent = `Ending ${chosen}`;
+    ending.title = `Close case ${chosen} as solved and go to its verdict: the stamp, the closing comic and the verdict sheet.`;
   };
 
   const setShut = (to: boolean) => {
@@ -176,7 +174,7 @@ const panel = (() => {
   };
 
   gathering.onclick = () => {
-    const caseId = target();
+    const caseId = pick.value;
     store().patchCase(caseId, (c) => ({ ...c, briefed: true, result: undefined, summation: undefined, closingSeen: undefined }));
     note.textContent = '';
     setShut(true);
@@ -184,7 +182,7 @@ const panel = (() => {
   };
 
   ending.onclick = async () => {
-    const caseId = target();
+    const caseId = pick.value;
     const suspects = CASES.find((c) => c.id === caseId)!.suspects.map((s) => s.id);
     ending.disabled = true;
     note.textContent = 'Asking the server for the verdict…';
@@ -248,7 +246,7 @@ const panel = (() => {
   };
   if (document.body) mount();
   else document.addEventListener('DOMContentLoaded', mount);
-  // The skips say which case they act on, and that changes with the screen.
+  // The keys say which case they act on, and until a case is chosen that changes with the screen.
   useStore.subscribe(label);
   return { readout };
 })();
