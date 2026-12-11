@@ -249,6 +249,17 @@ describe('the gathering', () => {
     expect(text).toContain('the killer does not confess in this beat');
   });
 
+  it('scores a secret by what the detective said, not by who was given a line', async () => {
+    const text = gatheringInstructions(CASES[0], [], fresh, [], { type: 'say', text: 'All four of you lied to me.', to: null });
+    expect(text).toContain('Never hold someone back from cleared because they did not speak');
+    // One speech that brings out four secrets: three people answer, and all four are cleared.
+    const innocent = ['s_001', 's_002', 's_004', 's_005'];
+    director({ cleared: innocent, lines: innocent.map((speaker) => ({ speaker, text: 'It is true.' })) });
+    const out = await gather(fresh, { type: 'say', text: 'All four of you lied to me, and here is how.', to: null });
+    expect(out.body.state.cleared).toEqual(innocent);
+    expect(out.body.lines).toHaveLength(3);
+  });
+
   it('counts what the detective establishes, never clears the killer, and never takes back a point', async () => {
     director({ cleared: ['s_002', 's_003', 'nobody'], how: true, addressed: 's_002', lines: [{ speaker: 's_002', text: '"All right. (sighs) It is true."' }, { speaker: 'detective', text: 'not a suspect' }] });
     const first = await gather(fresh, { type: 'say', text: 'You were in the linen closet.', to: null });
@@ -649,6 +660,7 @@ describe('the scene', () => {
       expect(text).toContain(escaped(CASE1.crimeScene.victimName));
       expect(text).toContain('Never invent');
       expect(text).toContain('Do not theorise');
+      expect(text).toContain('never fall back on one stock line');
       for (const hidden of solution(CASE1)) expect(text, hidden).not.toContain(escaped(hidden));
       expect(text).not.toContain(escaped(CASE1.crimeScene.backgroundStory));
     }
