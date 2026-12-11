@@ -259,7 +259,7 @@ export const ARCS: Record<ArcId, Arc> = {
         look: 'A letter from Naples, one sheet, in a round hand. Most of it is about the neighbours. The last two lines are underlined.',
         paper: { kind: 'note', text: 'Be polite to him. And read things before you drink them.', signed: 'M.' },
         says: 'My mother, boss! She gives very good advice, and always a little too late.',
-        after: { says: "'Read things before you drink them.' She meant his cup, boss. I read everything now. Menus. Tram tickets. Twice." },
+        after: { says: "Ten years old, boss, and it reached me a day late. 'Read things before you drink them.' She meant his cup. I read everything now. Menus. Tram tickets. Twice." },
       },
       {
         id: 'coins',
