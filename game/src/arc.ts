@@ -26,6 +26,8 @@ export interface DeskState {
   log: LogLine[];
   /** The card's last line, once read. */
   small?: string;
+  /** The line under it, once read: there only after the last case. */
+  seventh?: string;
   /** The last case, once he has handed it over. */
   last?: { title: string; era: string; lines: string[] };
 }

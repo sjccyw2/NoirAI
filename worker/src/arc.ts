@@ -37,6 +37,13 @@ export function stageOf(judged: boolean, closed: number, after = false): Stage {
 
 export const asStage = (n: unknown): Stage => (n === 1 || n === 2 || n === 3 || n === 4 || n === 5 ? n : 0);
 
+/** A line in his notebook: a place and a year, a name, and what became of them. */
+export interface ListRow {
+  place: string;
+  name: string;
+  fate: string;
+}
+
 /** How a thing on the desk is drawn when it is picked up. */
 export type Paper =
   | { kind: 'plain' }
@@ -46,12 +53,16 @@ export type Paper =
   | { kind: 'cutting'; paper: string; date: string; headline: string; body: string[] }
   /** Envelopes that came back. */
   | { kind: 'letters'; to: string[]; stamp: string; means: string }
-  /** The printed terms. The last line is too small to read; what it says is kept on the server. */
-  | { kind: 'terms'; lines: string[] }
-  /** His notebook. */
-  | { kind: 'list'; rows: { place: string; name: string; fate: string }[]; last: string }
-  /** One coin for each case closed; the game fills in which. */
-  | { kind: 'coins' }
+  /**
+   * The printed terms. The last line is too small to read; what it says is kept on the server. `struck` is a line
+   * struck through in pencil (its index), and `seventh` says there is a line under the sixth, smaller still, whose
+   * words are also kept on the server.
+   */
+  | { kind: 'terms'; lines: string[]; struck?: number; seventh?: boolean }
+  /** His notebook. `then` is one more row, written under the last name. */
+  | { kind: 'list'; rows: ListRow[]; last: string; then?: ListRow }
+  /** One coin for each case closed; the game fills in which. `last` is the coin for the last case, where it has one. */
+  | { kind: 'coins'; last?: string }
   /** The grey file's label. */
   | { kind: 'label'; lines: string[]; stamp?: string; hand?: boolean };
 
@@ -63,8 +74,8 @@ export interface Exhibit {
   from: Stage;
   /** The stage from which it is on the desk no longer. */
   until?: Stage;
-  /** What changes about it once the last case is closed. */
-  after?: { look?: string; says: string };
+  /** What changes about it once the last case is closed: how it looks, what he says, and what is on it. */
+  after?: { look?: string; says: string; paper?: Paper };
   /** Its picture, under the game's art folder. */
   art: string;
   /**
@@ -102,6 +113,22 @@ export interface Arc {
 }
 
 const HELLO = 'Boss! Sit, sit. Coffee?';
+
+/** Arc 8's printed card: the five lines that can be read. */
+const TERMS = ['You shall be taken to every one.', 'You shall arrive with nothing.', 'You shall hold no office there.', 'You shall not say the name.', 'You shall not speak of this.'];
+
+/** Arc 8's notebook: ten years of wrong names. */
+const LIST: ListRow[] = [
+  { place: 'Edo, 1703', name: 'O-Sen', fate: 'exiled' },
+  { place: 'Lisbon, 1755', name: 'Ines', fate: 'hanged' },
+  { place: 'Bristol, 1788', name: 'Mary Pike', fate: 'transported' },
+  { place: 'Vienna, 1814', name: 'Anton', fate: 'hanged' },
+  { place: 'Ballarat, 1854', name: 'Tam', fate: 'hanged' },
+  { place: 'Calcutta, 1857', name: 'Gopal', fate: 'transported' },
+  { place: 'Cairo, 1923', name: 'Hassan', fate: 'hanged' },
+  { place: 'Marseille, 1947', name: 'Josef', fate: 'exiled' },
+  { place: 'Ceres, 2188', name: 'Idris', fate: 'exiled' },
+];
 
 export const ARCS: Record<ArcId, Arc> = {
   '1': {
@@ -218,8 +245,7 @@ export const ARCS: Record<ArcId, Arc> = {
       2: 'Boss! Mind the desk, things turn up on it. Coffee?',
       3: 'Boss! Good, you are here. Your eyes are better than mine, and they may be needed.',
       4: 'Boss. Sit down. The folder is not empty this morning.',
-      // Arc 8's last case is not written yet: its desk afterwards is still to come.
-      5: HELLO,
+      5: 'Boss! Sit, sit. Mine is poured, and I have read it. Coffee?',
     },
     firstWrong: 'It happens, boss. For ten years it happened every single time, and I stood there with my mouth shut.',
     file: { tab: 'No number', title: 'A grey file', line: 'Labelled in a very small hand. Empty. His cup stands on it.', stamp: 'Empty' },
@@ -233,6 +259,7 @@ export const ARCS: Record<ArcId, Arc> = {
         look: 'A letter from Naples, one sheet, in a round hand. Most of it is about the neighbours. The last two lines are underlined.',
         paper: { kind: 'note', text: 'Be polite to him. And read things before you drink them.', signed: 'M.' },
         says: 'My mother, boss! She gives very good advice, and always a little too late.',
+        after: { says: "'Read things before you drink them.' She meant his cup, boss. I read everything now. Menus. Tram tickets. Twice." },
       },
       {
         id: 'coins',
@@ -243,6 +270,11 @@ export const ARCS: Record<ArcId, Arc> = {
         look: 'A small heap of coins that do not belong together. Nobody has seen them arrive. There is one more each morning after a case is closed.',
         paper: { kind: 'coins' },
         says: 'Tips, boss. Somebody appreciates you.',
+        after: {
+          look: 'A small heap of coins that do not belong together. The newest is an ordinary euro of this year, about the price of a coffee.',
+          paper: { kind: 'coins', last: 'Naples, 2026' },
+          says: 'Tips, boss. And one euro, the price of a coffee. I think he and I are square.',
+        },
       },
       {
         id: 'card',
@@ -253,9 +285,14 @@ export const ARCS: Record<ArcId, Arc> = {
         look: 'A stiff cream card, printed, the kind that comes with a gift. Five lines can be read. Under them is a sixth, a hair\'s width of grey. A magnifying glass lies beside it.',
         paper: {
           kind: 'terms',
-          lines: ['You shall be taken to every one.', 'You shall arrive with nothing.', 'You shall hold no office there.', 'You shall not say the name.', 'You shall not speak of this.'],
+          lines: TERMS,
         },
         says: 'You read it, boss. I will drink my coffee and say nothing at all.',
+        after: {
+          look: 'The stiff cream card. Under the sixth line there is now a seventh, smaller still. One of the first five has a pencil line through it, firm and straight. The magnifying glass lies beside it.',
+          paper: { kind: 'terms', lines: TERMS, struck: 4, seventh: true },
+          says: 'You read it, boss. I will drink my coffee and say nothing at all. About that line, I mean.',
+        },
       },
       {
         id: 'list',
@@ -266,25 +303,21 @@ export const ARCS: Record<ArcId, Arc> = {
         look: 'A pocket notebook, nearly full. A place and a year on every line, then a name, then one word. It runs for ten years.',
         paper: {
           kind: 'list',
-          rows: [
-            { place: 'Edo, 1703', name: 'O-Sen', fate: 'exiled' },
-            { place: 'Lisbon, 1755', name: 'Ines', fate: 'hanged' },
-            { place: 'Bristol, 1788', name: 'Mary Pike', fate: 'transported' },
-            { place: 'Vienna, 1814', name: 'Anton', fate: 'hanged' },
-            { place: 'Ballarat, 1854', name: 'Tam', fate: 'hanged' },
-            { place: 'Calcutta, 1857', name: 'Gopal', fate: 'transported' },
-            { place: 'Cairo, 1923', name: 'Hassan', fate: 'hanged' },
-            { place: 'Marseille, 1947', name: 'Josef', fate: 'exiled' },
-            { place: 'Ceres, 2188', name: 'Idris', fate: 'exiled' },
-          ],
+          rows: LIST,
           last: 'Boss',
         },
         says: 'A travel diary, boss! I have been about a bit.',
+        after: {
+          look: "A pocket notebook, nearly full. The last entry is still 'Boss'. Under it, in his hand, one more line.",
+          paper: { kind: 'list', rows: LIST, last: 'Boss', then: { place: 'Naples, 2026', name: 'Conan Christie', fate: 'Home' } },
+          says: 'Ten years of wrong names, boss, and the last one said was mine. Look at the word after it.',
+        },
       },
       {
         id: FILE,
         label: 'The grey file',
         from: 0,
+        until: 5,
         art: 'art/arc/file.webp',
         at: { x: 0.88, y: 0.5, w: 0.5, turn: -4 },
         look: 'A grey file with nothing in it. The label is written in a tiny hand that is not his. His cup stands on it.',

@@ -143,6 +143,7 @@ export function Desk() {
         ...d,
         out: Math.max(d.out, res.out),
         ...(res.small ? { small: res.small, seen: d.seen.includes('sixth') ? d.seen : [...d.seen, 'sixth'] } : {}),
+        ...(res.seventh ? { seventh: res.seventh } : {}),
         ...(res.last ? { last: res.last } : {}),
       }));
       if (res.admitted) {
@@ -299,9 +300,12 @@ export function Desk() {
     else listener.current?.say(text); // mock voice: the box stands in for the microphone
   }
 
-  /** The card's last line, through the glass. What it says is asked of the Worker the first time. */
-  async function lookThrough() {
-    if (desk.small) return setGlass('up');
+  /**
+   * The card's small lines, through the glass. What they say is asked of the Worker the first time, and asked again
+   * once the last case has put a seventh under the sixth.
+   */
+  async function lookThrough(paper: Paper) {
+    if (desk.small && !(paper.kind === 'terms' && paper.seventh && !desk.seventh)) return setGlass('up');
     if (stage < GLASS_FROM) return setGlass('grey');
     await request({ type: 'glass' });
     if (alive.current) setGlass(useArc.getState().desks[arcId].small ? 'up' : 'grey');
@@ -346,7 +350,7 @@ export function Desk() {
               onClick={() => pick(e)}
             >
               <img src={asset(e.art)} alt="" draggable={false} />
-              {e.id === 'coins' && purse.length > 3 && <span className="deskprop-count typed">{purse.length}</span>}
+              {e.id === 'coins' && heap(e.paper, purse) > 3 && <span className="deskprop-count typed">{heap(e.paper, purse)}</span>}
               {/* His cup stands on the label until the day he hands the file over; after that there is only the ring it left. */}
               {e.id === FILE && <img className="deskprop-ring" src={asset('art/coffee.webp')} alt="" />}
               {e.id === FILE && <img className="deskprop-cup" src={asset('art/arc/cup.webp')} alt="" draggable={false} />}
@@ -434,7 +438,7 @@ export function Desk() {
               <p className="typed-label">On his desk</p>
               <h2 className="report-title">{inHand.label}</h2>
               <p className="typed">{inHand.id === FILE && desk.last ? 'A grey file. The cup has gone from the label, and has left a ring.' : inHand.look}</p>
-              <PaperView paper={inHand.paper} desk={desk} purse={purse} glass={glass} busy={busy} onGlass={() => void lookThrough()} />
+              <PaperView paper={inHand.paper} desk={desk} purse={purse} glass={glass} busy={busy} onGlass={() => void lookThrough(inHand.paper)} />
               <div className="closeup-actions">
                 {inHand.id === FILE && desk.last && <button className="btn btn-stamp" onClick={openFile}>Open the file</button>}
                 <button className="btn btn-ink" onClick={() => setOpen(null)}>Put it down</button>
@@ -485,6 +489,9 @@ export function Desk() {
   );
 }
 
+/** How many coins are in the heap: one for each case closed, and the last case's own where it has one. */
+const heap = (paper: Paper, purse: string[]) => purse.length + (paper.kind === 'coins' && paper.last ? 1 : 0);
+
 /** A thing from the desk, seen close: what is written or printed on it, set as the thing itself. */
 function PaperView({ paper, desk, purse, glass, busy, onGlass }: { paper: Paper; desk: DeskState; purse: string[]; glass: 'down' | 'up' | 'grey'; busy: boolean; onGlass: () => void }) {
   switch (paper.kind) {
@@ -521,15 +528,28 @@ function PaperView({ paper, desk, purse, glass, busy, onGlass }: { paper: Paper;
       return (
         <div className="paper paper-terms">
           <ol>
-            {paper.lines.map((text) => (
-              <li key={text}>{text}</li>
-            ))}
+            {paper.lines.map((text, i) =>
+              i === paper.struck ? (
+                <li key={text} className="is-struck">
+                  <s>{text}</s>
+                  <span className="sr-only"> (struck through in pencil)</span>
+                </li>
+              ) : (
+                <li key={text}>{text}</li>
+              ),
+            )}
           </ol>
           {glass === 'up' && desk.small ? (
             <p className="terms-lens"><span>6.</span> {desk.small}</p>
           ) : (
             <p className="terms-hair" aria-label="A sixth line, too small to read" />
           )}
+          {paper.seventh &&
+            (glass === 'up' && desk.seventh ? (
+              <p className="terms-lens terms-lens-seventh"><span>7.</span> {desk.seventh}</p>
+            ) : (
+              <p className="terms-hair terms-hair-seventh" aria-label="A seventh line, smaller still" />
+            ))}
           {glass === 'grey' && <p className="typed terms-note">Even through the glass the sixth line is a hair of grey. Not yet.</p>}
           {glass !== 'up' && (
             <button className="btn btn-ink terms-glass" disabled={busy} onClick={onGlass}><Icon name="zoom" />Look through the glass</button>
@@ -553,19 +573,28 @@ function PaperView({ paper, desk, purse, glass, busy, onGlass }: { paper: Paper;
                 <td>{paper.last}</td>
                 <td />
               </tr>
+              {paper.then && (
+                <tr className="list-then">
+                  <td>{paper.then.place}</td>
+                  <td>{paper.then.name}</td>
+                  <td>{paper.then.fate}</td>
+                </tr>
+              )}
             </tbody>
           </table>
-          <p className="typed list-note">After the last name there is nothing written.</p>
+          {!paper.then && <p className="typed list-note">After the last name there is nothing written.</p>}
         </div>
       );
     case 'coins':
       return (
         <div className="paper paper-coins">
-          <p className="typed-label">{purse.length === 1 ? 'One coin' : `${purse.length} coins`}, one for each case you have closed</p>
+          <p className="typed-label">{heap(paper, purse) === 1 ? 'One coin' : `${heap(paper, purse)} coins`}, one for each case you have closed</p>
           <ul className="typed">
             {purse.map((place, i) => (
               <li key={`${place}${i}`}>{place}</li>
             ))}
+            {/* The last case's coin: an ordinary one-euro coin, drawn here until it has a picture of its own. */}
+            {paper.last && <li className="coin-euro"><span className="euro" aria-hidden="true" />{paper.last}, one euro</li>}
           </ul>
         </div>
       );

@@ -637,6 +637,8 @@ export interface DeskResponse {
   admitted?: boolean;
   /** The glass: what the card's last line says, when it can be read. */
   small?: string;
+  /** The glass, once the last case is closed: the seventh line, under the sixth and smaller still. */
+  seventh?: string;
   /** The grey file: he has handed it over, and this is what is in it. */
   last?: { title: string; era: string; lines: string[] };
 }

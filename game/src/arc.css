@@ -475,6 +475,31 @@
   background: rgb(35 32 26 / 0.35);
 }
 
+/* After the last case: one line struck through with his mother's pencil, firm and straight. */
+.paper-terms .is-struck s {
+  position: relative;
+  text-decoration: none;
+}
+
+.paper-terms .is-struck s::after {
+  content: '';
+  position: absolute;
+  left: -0.35em;
+  right: -0.5em;
+  top: 0.3em;
+  height: 0.5em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6.2C50 5 120 5.3 198 3.6' stroke='%233b3b3b' stroke-width='2' stroke-linecap='round' fill='none' opacity='.8'/%3E%3Cpath d='M5 6.8C70 5.6 140 5.5 195 4.3' stroke='%23555' stroke-width='1' stroke-linecap='round' fill='none' opacity='.55'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  transform: rotate(-0.6deg);
+  pointer-events: none;
+}
+
+/* Under the sixth line, a seventh, smaller still. */
+.terms-hair-seventh {
+  width: 14%;
+  margin-top: -0.45rem;
+  background: rgb(35 32 26 / 0.25);
+}
+
 /* Through the glass. */
 .terms-lens {
   width: max-content;
@@ -491,6 +516,13 @@
 
 .terms-lens span {
   font-style: normal;
+}
+
+.terms-lens-seventh {
+  margin-top: -0.2rem;
+  padding: 0.6rem 1.2rem;
+  border-width: 4px;
+  font-size: 0.85rem;
 }
 
 .terms-note {
@@ -533,6 +565,11 @@
   padding-top: 1.75rem;
 }
 
+/* The row he wrote after the last case, in fresher ink. */
+.list-then td {
+  color: #23305e;
+}
+
 .list-note {
   line-height: 1.4;
   margin-top: 0.4rem;
@@ -557,6 +594,23 @@
 .paper-coins li::before {
   content: '◉  ';
   color: var(--manila-dark);
+}
+
+/* The last case's coin: an ordinary one-euro coin, silver in the middle and brass round the edge. Drawn here
+   until there is a picture of it. */
+.paper-coins li.coin-euro::before {
+  content: none;
+}
+
+.euro {
+  display: inline-block;
+  width: 1.05em;
+  height: 1.05em;
+  margin-right: 0.45em;
+  vertical-align: -0.17em;
+  border-radius: 50%;
+  background: radial-gradient(circle at 42% 38%, #eceee9 0 20%, #b9bcb5 37%, #8e918a 40%, #e7c873 43%, #c9a24a 62%, #9c7a2d 70%);
+  box-shadow: inset 0 0 0 1px rgb(60 45 15 / 0.35), 0 1px 1px rgb(0 0 0 / 0.25);
 }
 
 /* The label on the grey file. */

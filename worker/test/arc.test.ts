@@ -1,8 +1,8 @@
 // The arc across cases (a trial: arc.ts, arcTruth.ts): what the desk's director is told, and what the game is sent.
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { AFTER, ARCS, ARC_IDS, FILE, type Stage, onDesk, stageOf } from '../src/arc';
-import { SIXTH, TRUTH, inPlay } from '../src/arcTruth';
-import { CASES, getCase } from '../src/cases';
+import { SIXTH, TRUTH, inPlay, throughGlass } from '../src/arcTruth';
+import { CASES, LAST_CASES, getCase } from '../src/cases';
 import worker from '../src/index';
 import { buildLiveSession } from '../src/live';
 import { deskInstructions, fileLines } from '../src/prompts';
@@ -219,6 +219,95 @@ describe('the desk after the last case', () => {
     const eight = (await (await post({ arc: '8', stage: 5, seen: [], out: 0, proof: killer, event: { type: 'file' } })).json()) as any;
     expect(eight.last).toEqual(TRUTH['8'].last);
     expect(spy).not.toHaveBeenCalled();
+  });
+});
+
+describe('arc 8, the desk after the last case', () => {
+  const card = (stage: Stage) => onDesk('8', stage).find((e) => e.id === 'card')!;
+  const paper = (id: string) => onDesk('8', AFTER).find((e) => e.id === id)!.paper;
+
+  it('has his cup on bare leather where the file lay, and the letter, the coins, the card and his list', () => {
+    expect(onDesk('8', AFTER).map((e) => e.id)).toEqual(['letter', 'coins', 'card', 'list']);
+    expect(onDesk('8', 4).map((e) => e.id)).toContain(FILE);
+    expect(ARCS['8'].greetings[AFTER]).toBe('Boss! Sit, sit. Mine is poured, and I have read it. Coffee?');
+    expect(ARCS['1'].greetings[AFTER]).toContain('Nothing under my cup now');
+  });
+
+  it('shows the fifth line struck in pencil, a seventh under the sixth, the row after "Boss" and the euro', () => {
+    expect(card(4).paper).toEqual({ kind: 'terms', lines: expect.any(Array) });
+    const terms = paper('card');
+    expect(terms.kind === 'terms' && terms.lines[terms.struck!]).toBe('You shall not speak of this.');
+    expect(terms.kind === 'terms' && terms.seventh).toBe(true);
+    expect(card(AFTER).look).toContain('a seventh, smaller still');
+    expect(card(4).look).not.toContain('seventh');
+    const list = paper('list');
+    expect(list.kind === 'list' && list.then).toEqual({ place: 'Naples, 2026', name: 'Conan Christie', fate: 'Home' });
+    expect(list.kind === 'list' && list.last).toBe('Boss');
+    expect(paper('coins')).toEqual({ kind: 'coins', last: 'Naples, 2026' });
+    // The words of the sixth and seventh lines are not printed on anything the game is sent.
+    const shown = JSON.stringify(ARCS['8']);
+    for (const hidden of [TRUTH['8'].small!.text, TRUTH['8'].seventh!.text]) expect(shown).not.toContain(hidden);
+  });
+
+  it('reads the seventh line through the glass only once the last case is closed', () => {
+    expect(throughGlass('8', 2)).toEqual({ lines: [] });
+    for (const stage of [3, 4] as Stage[]) expect(throughGlass('8', stage)).toEqual({ lines: [TRUTH['8'].small!.says], small: TRUTH['8'].small!.text });
+    expect(throughGlass('8', AFTER)).toEqual({ lines: ['Two words, boss. I read them before I drank, this time.'], small: 'One of them is mine.', seventh: 'Strike one.' });
+    expect(throughGlass('1', AFTER)).toEqual({ lines: [] });
+  });
+
+  it('tells the director everything, the ten answers and which line he will not name', () => {
+    const after = TRUTH['8'].after!;
+    expect(after.answers).toHaveLength(10);
+    const text = deskInstructions('8', AFTER, ['card'], 2);
+    expect(text).toContain(after.known);
+    for (const a of after.answers) {
+      expect(text).toContain(a.when);
+      expect(text).toContain(a.line);
+    }
+    expect(text).toContain(after.keeps!);
+    expect(text).toContain('the surveyor at his trial');
+    expect(text).not.toContain('Fiore');
+    for (const d of TRUTH['8'].dodges) expect(text).not.toContain(d.line);
+    expect(text).toContain('admitted: always false');
+    // Arc 1's rule against sequels is as it was.
+    expect(deskInstructions('1', AFTER, [], 2)).toContain('what will happen to Fiore at his trial, what Gennaro said at the gate, what happens on Sunday, he does not know yet');
+    // Before the last case none of it is there.
+    const before = deskInstructions('8', 4, everything('8'), 2);
+    for (const hidden of [after.known, TRUTH['8'].seventh!.text, ...after.answers.map((a) => a.line)]) expect(before).not.toContain(hidden);
+  });
+
+  it('serves the desk afterwards only for the right name, once its last case is written', async () => {
+    const { calls, spy } = stubModel({ reply: 'Sit, boss.', admitted: false });
+    const glass = async (proof?: string, seen = ['card', SIXTH]) => (await post({ arc: '8', stage: 5, seen, out: 2, ...(proof ? { proof } : {}), event: { type: 'glass' } })).json();
+    const sixthOnly = { lines: [TRUTH['8'].small!.says], out: 2, small: TRUTH['8'].small!.text };
+    // Not written yet: stage 5 is the desk as it was.
+    expect(await glass('s_001')).toEqual(sixthOnly);
+    // A stand-in for the case, for this test only: it has a killer to name.
+    const stand = { ...getCase('last_1')!, id: 'last_8' };
+    const killer = stand.suspects.find((x) => x.isKiller)!.id;
+    const innocent = stand.suspects.find((x) => !x.isKiller)!.id;
+    LAST_CASES.push(stand);
+    try {
+      const both = { lines: ['Two words, boss. I read them before I drank, this time.'], out: 2, small: 'One of them is mine.', seventh: 'Strike one.' };
+      expect(await glass(killer)).toEqual(both);
+      // The sixth line read long before, or never: the glass gives both either way.
+      expect(await glass(killer, ['card'])).toEqual(both);
+      expect(await glass(innocent)).toEqual(sixthOnly);
+      expect(await glass()).toEqual(sixthOnly);
+      // Stages 3 and 4 are as they were.
+      expect(await (await post({ arc: '8', stage: 4, seen: ['card'], out: 2, proof: killer, event: { type: 'glass' } })).json()).toEqual(sixthOnly);
+      expect(spy).not.toHaveBeenCalled();
+      // There is no grey file to reach for, and the director is told everything.
+      expect(await (await post({ arc: '8', stage: 5, seen: [], out: 0, proof: killer, event: { type: 'file' } })).json()).toEqual({ lines: [], out: 2 });
+      expect(await (await post({ arc: '8', stage: 5, seen: [], out: 0, proof: killer, event: { type: 'say', text: 'Which line did you strike?' } })).json()).toEqual({ lines: ['Sit, boss.'], out: 2 });
+      expect(calls.at(-1).instructions).toContain(TRUTH['8'].after!.known);
+      await post({ arc: '8', stage: 5, seen: [], out: 0, proof: innocent, event: { type: 'say', text: 'Which line did you strike?' } });
+      expect(calls.at(-1).instructions).not.toContain(TRUTH['8'].after!.known);
+    } finally {
+      LAST_CASES.splice(LAST_CASES.indexOf(stand), 1);
+    }
+    expect(getCase('last_8')).toBeUndefined();
   });
 });
 

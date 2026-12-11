@@ -219,7 +219,10 @@ export const api = {
     // a deduction gets a stand-in for the admission, so the steps can be seen.
     const e = req.event;
     let res: DeskResponse;
-    if (req.stage >= 5) {
+    if (req.stage >= 5 && e.type === 'glass') {
+      // After the last case the glass reads the sixth line and a seventh under it.
+      res = { lines: ['Two words, boss. (Mock mode: his own words are on the server.)'], out: 2, small: 'The sixth line (mock mode).', seventh: 'The seventh line (mock mode).' };
+    } else if (req.stage >= 5) {
       res = { lines: e.type === 'say' ? ['Ask me anything, boss. (Mock mode: his own words are on the server.)'] : [], out: 2 };
     } else if (e.type === 'file') {
       res = req.stage >= 4

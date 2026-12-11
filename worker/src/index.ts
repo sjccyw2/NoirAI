@@ -13,7 +13,7 @@
 //   GET  /api/health   check the deployment
 
 import { AFTER, ARCS, asStage, isArc, onDesk } from './arc';
-import { SIXTH, TRUTH, glassReads, inPlay } from './arcTruth';
+import { SIXTH, TRUTH, glassReads, inPlay, throughGlass } from './arcTruth';
 import { artPath } from './art';
 import { getCase } from './cases';
 import { POINTS, TRIES, answered, standing } from './gather';
@@ -546,8 +546,8 @@ async function handleDesk(request: Request, env: Env): Promise<DeskResponse> {
 
   if (event?.type === 'glass') {
     if (!truth.small || !desk.includes('card')) throw new RequestError(404, 'There is nothing to read there.');
-    // Before its time the line stays a hair of grey, and he says nothing.
-    return glassReads(arc, stage) ? { lines: [truth.small.says], out, small: truth.small.text } : { lines: [], out };
+    // Before its time the line stays a hair of grey, and he says nothing. After the last case there is a seventh.
+    return { ...throughGlass(arc, stage), out };
   }
 
   if (event?.type !== 'say') throw new RequestError(400, 'Nothing happened at the desk.');

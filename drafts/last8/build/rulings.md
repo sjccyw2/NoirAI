@@ -23,3 +23,10 @@ For the case-file writer and everyone after. Where a perspective file and this f
 4. She did not see who the baker served: she had her back to the shop. Her actor does not offer Assunta.
 5. She came to the house after 2016 and knows Donna Imma's son only from a photograph on the sideboard.
 6. **The memorandum** is typed on the administration's letterhead, dated Friday, and unsigned.
+
+## The public brief
+1. **Ten exhibits, numbered 0 to 9** (public.md, "The lead's edits"): the kitchen is divided into the window (4) and the table (5). Six hotspots: the lock (3), the hook (0), the floor (1), the tell-tales (4), the cup (5), the printout (2).
+2. **The tell-tales** went up in 2022 and 2023, as the certificates went in: 14.03.2022, 9.11.2022, 2.06.2023. Every file that says "in 2022" for all three follows the exhibit.
+3. **The wet coat** is in Greco's note ("still damp at the shoulders") as well as in Assunta's and Conan's accounts.
+4. **What Conan can know.** The fobs, the ring, the works and Thursday's meeting all came after he went. He has them from the inspector and from his mother, today, and says so if asked: "I have that from the inspector, boss. I was not here."
+5. **No line of the closing comic or the epilogue** may repeat a line of the cold open, the briefing or an exhibit word for word (check-case).

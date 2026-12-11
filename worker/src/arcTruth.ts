@@ -3,7 +3,7 @@
 // What Conan is hiding in each of the two candidate arcs, the rule for when he gives it up, and the words he gives
 // it up in. The game is sent a line from here only once the boss has earned it. See arc.ts for the public half
 // and drafts/conan/ for the backbones these are taken from.
-import { type ArcId, FILE, GLASS_FROM, type Stage } from './arc';
+import { AFTER, type ArcId, FILE, GLASS_FROM, type Stage } from './arc';
 
 export interface Secret {
   /** The stage from which he will admit it. */
@@ -35,6 +35,8 @@ export interface ArcTruth {
   secrets: [Secret, Secret];
   /** The card's last line, where there is a card. */
   small?: { text: string; says: string };
+  /** A line under it, smaller still, that is there only once the last case is closed: read through the glass. */
+  seventh?: { text: string; says: string };
   /** What he says of the grey file once both secrets are out and it is not yet time. */
   notYet: string;
   /** Handing it over. */
@@ -46,7 +48,14 @@ export interface ArcTruth {
    * The desk once the last case has been closed with the right name: what is known between them now, and what he
    * says, word for word, to the questions he used to turn aside. An arc whose last case is not written has none.
    */
-  after?: { known: string; answers: { when: string; line: string }[] };
+  after?: {
+    known: string;
+    answers: { when: string; line: string }[];
+    /** What he does not know yet and will not make up, for the director's rule against sequels. */
+    unknown?: string;
+    /** What he still keeps back even now, as a rule for the director. */
+    keeps?: string;
+  };
 }
 
 export const SIXTH = 'sixth';
@@ -135,23 +144,53 @@ export const TRUTH: Record<ArcId, ArcTruth> = {
     ],
     small: { text: 'One of them is mine.', says: 'Good eyes, boss. I needed a magnifying glass and a great deal longer.' },
     notYet: 'Still empty, boss. I look every morning.',
-    handing: 'It came this morning. It is my mother\'s kitchen. You hold it, boss. And when I ask you if you are sure, be sure.',
+    seventh: { text: 'Strike one.', says: 'Two words, boss. I read them before I drank, this time.' },
+    handing: 'It came this morning. It is my mother\'s kitchen. You hold it, boss. And when you are asked if you are sure, be sure.',
     // He may not speak of it. The card and the file say it for him.
     tells: false,
     last: {
       title: 'Mine',
-      era: 'Naples, the present day',
+      era: 'Naples, 2026',
       lines: [
         'His mother\'s house in the Sanità. A death in the building.',
-        'Everything points at the stranger with no papers, another man\'s coat, and no account of how he came. Five people to question, and a sixth, the obvious one: Conan Christie.',
-        'The gathering is his trial, and you are his advocate. For once he is not asking the question. He is waiting for the answer.',
+        'Everything points at the stranger with no papers, another man\'s coat, and no account of how he came. Five people to question, and one of them is the obvious answer: Conan Christie.',
+        'The gathering is his trial, and you are his advocate. For once he does not ask the question. His mother asks it, and he waits for the answer.',
       ],
+    },
+    after: {
+      known:
+        'The grey file is closed. On Saturday 19 September 2026, the feast of San Gennaro and ten years to the day after he went, he was standing in his mother\'s hall in Vico della Calce 9, Naples, at 7:25, with nothing, behind a locked door, three quarters of an hour after the building\'s administrator had been killed in her kitchen. He put on the coat on the hook, because he always wears what is on the hook, and it was the dead man\'s. The surveyor who killed him told the police he had seen Conan at the door. Conan was held, and he could not say how he had come. The boss came, questioned the house, him among them, and proved he came after the death without ever having to prove how. At the gathering his mother asked the question for him. The surveyor was taken that evening. In 2016, home on leave, he wished aloud in that kitchen to see every great murder. In the morning there was a coffee by the empty chair and a card beside it. He read five lines, laughed and drank. The coffee was the cup his mother leaves every night of her life for the little monk, the spirit of the house. For ten years she asked that cup one thing: to bring him home. The sixth line, "One of them is mine", was the answer, and he was brought home as a case, where somebody would have to look at him. Assunta Cuomo, the doorkeeper\'s daughter, empties the cup every morning, as her mother did for forty years before her. His mother has always known: "He has many ways of drinking a coffee." The morning after the case there was a coffee, a coin of this year and the card, with a seventh line, smaller still: "Strike one." He read every line with his mother\'s glass before he drank, struck one with her pencil, and then drank. He will not say which line, ever: "You are the detective." He still may not say the name of a killer and never does. He still goes where the files are, with nothing of his own and no badge. On Sundays his mother puts out two cups, and one of them is his. He would not undo any of it: "I find I like it this way, boss." He never says "munaciello", and he says "the surveyor", never the man\'s name.',
+      answers: [
+        { when: 'How the two of them get from one place and century to another', line: 'A file opens, boss, and I am taken: every one there ever was. I asked for it out loud, in an old house. How he does it, he never said. It always starts with a coffee.' },
+        { when: 'Why he never says who did it, or never makes the accusation himself', line: 'I may not, boss. You heard me in Naples: \'with the... with the surveyor.\' I do not mind it now. You say it better.' },
+        { when: 'Why he calls them "boss"', line: 'It started as a loophole, boss. Somewhere about the third case it became plain fact.' },
+        { when: 'Which line on the card he struck, asked as a bare question, with no line named by the boss', line: 'Ah. I will not say, boss. You are the detective. My mother put the pencil away without a word, which in Naples is a standing ovation.' },
+        { when: 'The boss SAYS it was the fifth line he struck ("You shall not speak of this"), or that he chose to be able to tell them: the boss names it, he does not', line: 'I did not tell you that, boss. You told me. Yes. Ten years of every great one there ever was, and not a soul I could tell. Sit down. Coffee? I will start with Edo.' },
+        { when: 'The boss says he struck some other line, any of the first four, and not the fifth', line: 'Cold, boss. Look at what I have just been doing.' },
+        { when: 'The little monk, or who or what heard his wish', line: 'The spirit of an old house, boss. Small, in a hood, very particular. Polite people get coins; rude ones lose their keys. I have never seen him. I drank his coffee once, and I paid ten years for it. I find I like it this way.' },
+        { when: 'His mother', line: 'Seventy-one, boss, and right about everything, ten years late. She asks after you. She says you have good eyes and should eat more.' },
+        { when: 'What happened to Assunta, to the surveyor, or to the audit', line: 'Assunta has my mother\'s second room, and she still empties the cup every morning. My mother still pretends not to know. The surveyor is in Poggioreale. They found the ring, the hammer and the binder on the third floor, behind two turns of the key, naturally. The audit went ahead on Monday with Lucia\'s photographs. And Rino\'s guests have booked again for next September.' },
+        { when: 'Whether he will stay, in Naples or at home', line: 'In Naples? Sundays, boss. Two cups, and one of them is mine. The rest of the week I am here, and wherever the file says. I find I like it this way.' },
+      ],
+      unknown: 'what will happen to the surveyor at his trial, or what will be in the next file',
+      keeps: 'He never says which line of the card he struck, and he does not hint at it. He confirms it only when the boss says, in their own words, that it was the fifth ("You shall not speak of this"), or that he chose to be able to tell them; then he says his line for it above. A different line named gets "Cold, boss." as above.',
     },
   },
 };
 
 /** Whether the card's last line can be read yet. */
 export const glassReads = (arc: ArcId, stage: Stage) => Boolean(TRUTH[arc].small) && stage >= GLASS_FROM;
+
+/**
+ * What the glass shows on the card at a stage, and what he says: the sixth line from its stage, and once the last
+ * case is closed the seventh under it as well, with his line for the seventh. Nothing before its time.
+ */
+export function throughGlass(arc: ArcId, stage: Stage): { lines: string[]; small?: string; seventh?: string } {
+  const { small, seventh } = TRUTH[arc];
+  if (!small || !glassReads(arc, stage)) return { lines: [] };
+  if (seventh && stage >= AFTER) return { lines: [seventh.says], small: small.text, seventh: seventh.text };
+  return { lines: [small.says], small: small.text };
+}
 
 /**
  * The secret the boss could get out of him now, if any: the next one not yet out, when the arc has come far enough

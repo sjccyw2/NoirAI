@@ -1,7 +1,8 @@
 // The arc across cases (a trial; src/arc.ts), walked in mock mode: no server, no microphone.
 //   npm run build && node tests/arc.cjs
 // What Conan is hiding stays on the server, so mock mode has stand-ins for his admissions; this checks the desk
-// itself: that it is not there for players, what is on it at each stage, picking things up, and the grey file.
+// itself: that it is not there for players, what is on it at each stage, picking things up, the grey file, and
+// both desks after their last cases.
 const { chromium } = require('playwright');
 const { spawn } = require('node:child_process');
 const assert = require('node:assert');
@@ -138,6 +139,50 @@ const PORT = 4181;
     await page.keyboard.press('Escape');
     await page.getByRole('button', { name: 'The coffee tin', exact: true }).click();
     await page.locator('.closeup-says', { hasText: 'She meant Gennaro' }).waitFor();
+    await page.close();
+
+    // Arc 8 after its last case: the file gone and his cup on bare leather, the fifth line of the card struck in
+    // pencil, a seventh line under the sixth that the glass reads even when the sixth was read long before, one
+    // more row in his list, and a euro in the heap.
+    page = await open('&arc=8', '#/files');
+    await page.getByRole('heading', { name: 'Case files' }).waitFor();
+    await force(page, 3);
+    await page.reload();
+    await page.getByRole('button', { name: /^Conan's desk/ }).click();
+    await page.getByRole('button', { name: 'The card', exact: true }).click();
+    assert.equal(await page.locator('.terms-hair-seventh').count(), 0, 'arc 8 before: no seventh line');
+    assert.equal(await page.locator('.paper-terms .is-struck').count(), 0, 'arc 8 before: nothing struck');
+    await page.getByRole('button', { name: 'Look through the glass' }).click();
+    await page.locator('.terms-lens').waitFor();
+    await page.keyboard.press('Escape');
+    await page.getByRole('button', { name: 'Back to the case files' }).click();
+    await force(page, 5);
+    await page.reload();
+    assert.equal(await page.locator('.files-desk-new').count(), 1, 'arc 8 after: the key is marked');
+    await page.getByRole('button', { name: /^Conan's desk/ }).click();
+    await page.locator('.deskroom').waitFor();
+    assert.deepEqual(await props(page), ['The letter', 'The coins', 'The card', 'His list'], 'arc 8 after: the grey file is gone');
+    await page.locator('.subtitle', { hasText: 'Mine is poured, and I have read it' }).waitFor();
+    await page.getByRole('button', { name: 'The card', exact: true }).click();
+    const card = page.getByRole('dialog', { name: 'The card' });
+    await card.getByText('Under the sixth line there is now a seventh, smaller still.').waitFor();
+    assert.equal(await card.locator('.is-struck').innerText(), 'You shall not speak of this. (struck through in pencil)', 'arc 8 after: the fifth line is struck');
+    assert.equal(await card.locator('li').count(), 5, 'arc 8 after: still five printed lines');
+    assert.equal(await card.getByLabel('A seventh line, smaller still').count(), 1, 'arc 8 after: a seventh hair under the sixth');
+    assert.equal(await card.locator('.terms-lens').count(), 0, 'arc 8 after: the glass is down');
+    await card.getByRole('button', { name: 'Look through the glass' }).click();
+    await card.locator('.terms-lens-seventh', { hasText: '7.' }).waitFor();
+    assert.equal(await card.locator('.terms-lens').count(), 2, 'arc 8 after: the sixth and the seventh through the glass');
+    assert.ok((await arc(page)).desks['8'].seventh, 'arc 8 after: reading the seventh line is kept');
+    await page.keyboard.press('Escape');
+    await page.getByRole('button', { name: 'His list', exact: true }).click();
+    const row = await page.getByRole('dialog', { name: 'His list' }).locator('.list-then td').allInnerTexts();
+    assert.deepEqual(row, ['Naples, 2026', 'Conan Christie', 'Home'], 'arc 8 after: the row after "Boss"');
+    assert.equal(await page.locator('.list-note').count(), 0, 'arc 8 after: something is written after the last name');
+    await page.keyboard.press('Escape');
+    await page.getByRole('button', { name: 'The coins', exact: true }).click();
+    await page.getByRole('dialog', { name: 'The coins' }).locator('.coin-euro', { hasText: 'Naples, 2026, one euro' }).waitFor();
+    await page.locator('.closeup-says', { hasText: 'I think he and I are square' }).waitFor();
     await page.close();
 
     // ?arc=off puts it away again.
