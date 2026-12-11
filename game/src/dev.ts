@@ -16,6 +16,13 @@
 //                  reading of the comics, through the live voice model, and
 //                  downloads the takes as one zip (record.ts). The comics
 //                  are recorded for the chosen case, or for every case at once.
+//   Playtest …     a model plays the chosen case in text as one of the people
+//                  the game might reach (personas.ts), or as each of them in
+//                  turn, through the game's own screens, while you watch:
+//                  what they think and do runs down the log under the keys.
+//                  It ends with their feedback, and Report downloads the whole
+//                  session. It needs an Anthropic API key, asked for once and
+//                  kept in this browser (Key). See autoplay.ts.
 //   (readout)      the voice check: what the open voice line is doing, for
 //                  telling a silent server from a silent phone on a device
 //                  nobody can attach a debugger to. `?voicecheck` still
@@ -23,17 +30,22 @@
 //
 // With no case on screen and none chosen, the list starts at the first case. The panel folds
 // down to a small tab at the left edge (the DEV key), and folds itself when one
-// of its keys is used, so the game is seen as a player sees it. It is plain DOM
+// of its keys is used, so the game is seen as a player sees it. It can be moved
+// anywhere on the screen by its grip (⠿), or by the DEV tab when folded, and
+// stays where it was put until the tab is closed. It is plain DOM
 // outside the game's own page, so it is in reach whatever the game is doing,
 // Conan's tour included.
 import { ApiError, MOCK, api } from './api';
 import { CASES } from './cases';
 import { WIPE } from './fresh';
+import { KEY_STORE, MODELS, PERSONAS } from './personas';
 import type { Wanted } from './record';
 import { type View, useStore } from './store';
 
 const KEY = 'five-liars.dev';
 const SHUT = 'five-liars.dev.shut';
+/** Where the panel was moved to: {x, y} in pixels from the top left. */
+const AT = 'five-liars.dev.at';
 
 const on = (() => {
   try {
@@ -49,7 +61,24 @@ const CSS = `
 #dev{position:fixed;left:6px;top:6px;z-index:99;max-width:calc(100vw - 12px);font:11px/1.35 ui-monospace,Menlo,monospace;color:#d8ffd0;pointer-events:none}
 #dev.is-shut{left:0;top:42%}
 #dev.is-shut>:not(#dev-bar),#dev.is-shut #dev-bar>:not(#dev-fold){display:none}
-#dev-bar,#dev-rec{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px}
+#dev-bar,#dev-rec,#dev-play{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:4px}
+#dev-grip{pointer-events:auto;cursor:grab;touch-action:none;user-select:none;display:flex;align-items:center;padding:0 6px;font-size:15px;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px}
+#dev.is-dragging #dev-grip,#dev.is-dragging #dev-fold{cursor:grabbing}
+#dev.is-shut #dev-fold{touch-action:none}
+#dev.is-playing #dev-play>:not(#dev-play-stop):not(#dev-play-report),#dev:not(.is-playing) #dev-play-stop{display:none}
+#dev-play-stop{color:#ffb0a0;border-color:rgba(255,176,160,.6)}
+#dev.is-playing #dev-rec,#dev.is-playing #voicecheck{display:none}
+#dev-play-report:not([href]){display:none}
+#dev-play-report{pointer-events:auto;color:inherit;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px;padding:5px 8px;font-size:12px;text-decoration:none}
+#dev-log{pointer-events:auto;margin:0 0 4px;padding:6px 8px;width:min(34rem,calc(100vw - 12px));height:30vh;min-height:4rem;max-height:80vh;overflow:auto;resize:vertical;background:rgba(0,0,0,.84);border-radius:6px;white-space:pre-wrap;box-sizing:border-box}
+#dev-log:empty{display:none}
+#dev-log p{margin:0 0 4px}
+#dev-log .is-thought{color:#ffe9a8;font-style:italic}
+#dev-log .is-act{color:#d8ffd0;font-weight:bold}
+#dev-log .is-see{color:#9fb89a}
+#dev-log .is-note{color:#9cd2ff}
+#dev-log .is-error{color:#ffb0a0}
+#dev-log .is-feedback{color:#fff;border-top:1px solid rgba(216,255,208,.3);padding-top:4px}
 #dev.is-recording #dev-rec>:not(#dev-stop),#dev:not(.is-recording) #dev-stop{display:none}
 #dev-stop{color:#ffb0a0;border-color:rgba(255,176,160,.6)}
 #dev button{pointer-events:auto;font:inherit;font-size:12px;color:inherit;background:rgba(0,0,0,.86);border:1px solid rgba(216,255,208,.45);border-radius:5px;padding:5px 8px;min-height:28px;cursor:pointer;touch-action:manipulation}
@@ -121,8 +150,29 @@ const panel = (() => {
     if (MOCK) key.title = 'Recording needs the real voice: open the game without ?mock.';
   }
   rec.append(recTour, recCase, recAll, stop);
-  bar.append(fold, clear, pick, gathering, ending);
-  box.append(bar, rec, note, readout);
+  // The playtester: who plays, on which model, and the log of what they think and do.
+  const grip = make('span', 'dev-grip', '⠿');
+  grip.title = 'Drag to move the panel';
+  grip.setAttribute('aria-hidden', 'true');
+  const play = make('div', 'dev-play');
+  const persona = make('select', 'dev-play-persona');
+  persona.setAttribute('aria-label', 'Who plays');
+  for (const p of PERSONAS) persona.append(new Option(p.label, p.id));
+  persona.append(new Option('Everyone, one after another', 'all'));
+  const model = make('select', 'dev-play-model');
+  model.setAttribute('aria-label', 'The model that plays');
+  for (const m of MODELS) model.append(new Option(m.label, m.id));
+  const go = make('button', 'dev-play-go');
+  const halt = make('button', 'dev-play-stop', 'Stop playtest');
+  const keyButton = make('button', 'dev-play-key', 'Key');
+  keyButton.title = 'Set the Anthropic API key the playtester plays with. It is kept in this browser only, and sent only to the Anthropic API.';
+  const save = make('a', 'dev-play-report', 'Report');
+  save.title = 'Download the last playtest: the feedback, and every thought, move and reply.';
+  const playLog = make('div', 'dev-log');
+  playLog.setAttribute('aria-live', 'polite');
+  play.append(persona, model, go, halt, keyButton, save);
+  bar.append(grip, fold, clear, pick, gathering, ending);
+  box.append(bar, rec, play, playLog, note, readout);
 
   const shut = () => {
     try {
@@ -141,6 +191,8 @@ const panel = (() => {
     gathering.title = `Go straight to the gathering of case ${chosen}. A closed case is opened again; what was gathered is kept.`;
     recCase.textContent = `Rec comics ${chosen}`;
     if (!MOCK) recCase.title = `Record the narrator reading the opening and closing comic of case ${chosen}, a panel a take, and download the takes as a zip. A few minutes.`;
+    go.textContent = `Playtest ${chosen}`;
+    go.title = `A model plays case ${chosen} from the start, in text, as the person chosen, while you watch. The case's saved progress is cleared first.`;
     ending.textContent = `Ending ${chosen}`;
     ending.title = `Close case ${chosen} as solved and go to its verdict: the stamp, the closing comic and the verdict sheet.`;
   };
@@ -153,8 +205,70 @@ const panel = (() => {
       /* it stays as it is */
     }
     label();
+    place();
   };
-  fold.onclick = () => setShut(!shut());
+  fold.onclick = () => {
+    if (dragged) return void (dragged = false); // that was a drag, not a press
+    setShut(!shut());
+  };
+
+  // ---- Moving the panel ----
+
+  /** Puts the panel where it was last moved to, kept on screen. Folded, only its height is kept: the tab stays at the edge. */
+  function place() {
+    let at: { x: number; y: number } | null = null;
+    try {
+      at = JSON.parse(sessionStorage.getItem(AT) ?? 'null');
+    } catch {
+      /* never moved */
+    }
+    if (!at) return;
+    box.style.top = `${Math.max(0, Math.min(at.y, innerHeight - 40))}px`;
+    box.style.left = shut() ? '0px' : `${Math.max(0, Math.min(at.x, innerWidth - 60))}px`;
+  }
+  let dragged = false;
+  const drag = (handle: HTMLElement) => {
+    handle.addEventListener('pointerdown', (down) => {
+      if (down.button !== 0) return;
+      const from = box.getBoundingClientRect();
+      const start = { x: down.clientX, y: down.clientY };
+      let moving = false;
+      const move = (e: PointerEvent) => {
+        const dx = e.clientX - start.x;
+        const dy = e.clientY - start.y;
+        if (!moving && Math.hypot(dx, dy) < 5) return;
+        if (!moving) {
+          moving = true;
+          box.classList.add('is-dragging');
+        }
+        try {
+          // The folded tab moves only up and down: the open panel keeps the place across it was given.
+          const kept = shut() ? (JSON.parse(sessionStorage.getItem(AT) ?? 'null')?.x ?? 6) : from.left + dx;
+          sessionStorage.setItem(AT, JSON.stringify({ x: kept, y: from.top + dy }));
+          place();
+        } catch {
+          // It moves, but will not be remembered.
+          box.style.left = `${from.left + dx}px`;
+          box.style.top = `${from.top + dy}px`;
+        }
+      };
+      const end = () => {
+        window.removeEventListener('pointermove', move);
+        window.removeEventListener('pointerup', end);
+        window.removeEventListener('pointercancel', end);
+        box.classList.remove('is-dragging');
+        // A press that never moved is a press; one that did is swallowed by the click that follows it.
+        dragged = moving;
+        if (moving) setTimeout(() => (dragged = false), 0);
+      };
+      window.addEventListener('pointermove', move);
+      window.addEventListener('pointerup', end);
+      window.addEventListener('pointercancel', end);
+    });
+  };
+  drag(grip);
+  drag(fold);
+  window.addEventListener('resize', place);
   pick.onchange = () => {
     picked = true;
     label();
@@ -239,10 +353,79 @@ const panel = (() => {
   recCase.onclick = () => void run({ comics: [pick.value] }, `comics-${number(pick.value)}`);
   recAll.onclick = () => void run({ comics: CASES.map((c) => c.id) }, 'comics-all');
 
+  // ---- The playtester ----
+
+  const askKey = () => {
+    const given = prompt('Anthropic API key for the playtester. It is kept in this browser only and sent only to the Anthropic API.', '')?.trim();
+    if (given) localStorage.setItem(KEY_STORE, given);
+    return given || localStorage.getItem(KEY_STORE) || '';
+  };
+  keyButton.onclick = () => void askKey();
+  let playing: { stop: () => void } | null = null;
+  halt.onclick = () => {
+    note.textContent = 'Stopping…';
+    playing?.stop();
+  };
+  const MARK: Record<string, string> = { thought: '💭 ', act: '▶ ', see: '   ', note: '· ', error: '✗ ', feedback: '' };
+  const write = (kind: string, text: string) => {
+    const line = document.createElement('p');
+    line.className = `is-${kind}`;
+    line.textContent = (MARK[kind] ?? '') + (kind === 'see' && text.length > 600 ? `${text.slice(0, 600)}…` : text);
+    // The log follows the play, unless it has been scrolled back to read something.
+    const following = playLog.scrollHeight - playLog.scrollTop - playLog.clientHeight < 40;
+    playLog.append(line);
+    if (following) playLog.scrollTop = playLog.scrollHeight;
+  };
+  go.onclick = async () => {
+    if (playing) return;
+    const key = localStorage.getItem(KEY_STORE) || askKey();
+    if (!key) return void (note.textContent = 'The playtester needs an Anthropic API key: press Key.');
+    const caseId = pick.value;
+    const cast = persona.value === 'all' ? PERSONAS : PERSONAS.filter((p) => p.id === persona.value);
+    let stopped = false;
+    playing = { stop: () => void (stopped = true) };
+    box.classList.add('is-playing');
+    playLog.textContent = '';
+    if (save.href) URL.revokeObjectURL(save.href);
+    save.removeAttribute('href');
+    note.textContent = 'Loading the playtester…';
+    try {
+      const { playtest, summary } = await import('./autoplay');
+      const runs = [];
+      for (const p of cast) {
+        if (stopped) break;
+        const status = `${p.label} is playing case ${number(caseId)}.`;
+        note.textContent = status;
+        const going = playtest({
+          caseId,
+          persona: p,
+          model: model.value as (typeof MODELS)[number]['id'],
+          key,
+          onEntry: (e) => write(e.kind, e.text),
+          onCost: (dollars) => (note.textContent = `${status} About $${dollars.toFixed(2)} so far.`),
+        });
+        playing = { stop: () => ((stopped = true), going.stop()) };
+        runs.push(await going.done);
+      }
+      if (runs.length) {
+        const text = runs.length > 1 ? summary(runs) : runs[0].report;
+        save.href = URL.createObjectURL(new Blob([text], { type: 'text/markdown' }));
+        save.download = `five-liars-playtest-${number(caseId)}-${runs.length > 1 ? 'everyone' : runs[0].persona.id}.md`;
+        note.textContent = `${runs.map((r) => `${r.persona.label}: ${r.outcome}`).join('\n')}\nAbout $${runs.reduce((n, r) => n + r.cost, 0).toFixed(2)} in all. Report downloads the session.`;
+      } else note.textContent = 'Stopped.';
+    } catch (err) {
+      note.textContent = err instanceof Error ? err.message : 'The playtest could not run.';
+    } finally {
+      playing = null;
+      box.classList.remove('is-playing');
+    }
+  };
+
   const mount = () => {
     document.head.appendChild(style);
     document.body.appendChild(box);
     label();
+    place();
   };
   if (document.body) mount();
   else document.addEventListener('DOMContentLoaded', mount);
