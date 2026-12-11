@@ -8,7 +8,7 @@
 // How far along the arc is comes from the cases closed, never from which (drafts/conan/README.md).
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { ARCS, type ArcId, CLOSED_FOR, type Stage, isArc, stageOf } from '../../worker/src/arc';
+import { ARCS, type ArcId, CLOSED_FOR, type Stage, isArc, stageOf, AFTER } from '../../worker/src/arc';
 import { CASES, caseById } from './cases';
 import { type CaseState, type LogLine, useStore } from './store';
 
@@ -97,8 +97,11 @@ useArc.getState().note(useStore.getState().cases);
 useStore.subscribe((now, before) => now.cases !== before.cases && useArc.getState().note(now.cases));
 
 /** How far along the arc is. */
-export const stageNow = (s: Pick<ArcStore, 'arc' | 'force' | 'judged' | 'closed'>): Stage =>
-  s.force ?? stageOf(s.judged, s.closed.length, s.arc !== null && s.closed.includes(ARCS[s.arc].lastCase));
+export const stageNow = (s: Pick<ArcStore, 'arc' | 'force' | 'judged' | 'closed'>): Stage => {
+  // The last case closed with the right name is the end of it, whatever stage developer mode was holding.
+  const after = s.arc !== null && s.closed.includes(ARCS[s.arc].lastCase);
+  return after ? AFTER : (s.force ?? stageOf(s.judged, s.closed.length, false));
+};
 export const useStage = (): Stage => useArc(stageNow);
 
 /** The arc being tried, with its desk, or null when none is. */

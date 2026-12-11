@@ -140,7 +140,8 @@ export function Verdict({ caseId }: { caseId: string }) {
         panels={finale.panels}
         audio={finale.audio}
         script="closing"
-        doneLabel="See the verdict"
+        // A last case has more to tell before the sheet.
+        doneLabel={epilogue && !state?.epilogueSeen ? 'The rest of it' : 'See the verdict'}
         onDone={() => {
           patchCase(caseId, (s) => ({ ...s, closingSeen: true }));
           setStep(afterComic());

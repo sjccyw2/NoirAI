@@ -119,7 +119,7 @@ The sergeant was Conan. He believes he named the wrong man, and he cannot tell y
     panorama: 'scene/panorama.png',
     hspan: 360,
     vspan: 180,
-    start: { yaw: 0, pitch: -15 },
+    start: { yaw: 0, pitch: -22 },
     greeting: 'Come in, Detective. This is the table. The magistrate sent the file and the box. Look at what you like; the afternoon, ask my son.',
     hotspots: [
       {
