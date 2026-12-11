@@ -1,5 +1,5 @@
 {
-  "note": "Source prompts and settings for the last_1 scene walk: Donna Imma's dining room, Vico della Calce 9, Naples, September 1956, with the magistrate's file and the court's box on the table: the 360 panorama (Last1/scene/panorama.png) and six close-ups, one per hotspot in the order of the hotspots (clue-1, clue-2, clue-4, clue-6, clue-9, clue-10). The room follows drafts/last1/build/looks.md; reference Last1/Crimescene.png. The camera stands at the table's near long edge so that the six things are spread across a wide arc. Regenerate with `CASE=last_1 npx tsx scripts/scene-art.ts panorama | grid | check | clues [n]` from game/ (NODE_USE_ENV_PROXY=1). Image generation is not repeatable: a new panorama means measuring hotspots and clue views again. What was made: two panoramas. The first stood the camera inside the table's edge (the things at pitch -60, the cloth wrapping round under the camera with a pinch at the nadir) and was dropped; the second, camera one pace back, is kept. As drawn: window straight ahead (yaw 0) with the empty zigzag stair across the courtyard; the table across the lower middle, its six things in one row at pitch -44 to -49: statement -82, watch -52, box -17, laundress's sheet +27, telegram +55, ruling +83; the chair pulled out at the table's near left end about -105, seen from behind; hall door open -95, armchair and radio -122, glass cabinet -150; sideboard with the coffee pot, six cups and sugar bowl +70, Madonna print +78; kitchen door half open +118 with white tiles beyond; the husband's photograph +155; bare wall at the join. No bottle, no person. Hotspots measured on the grid and checked; start 0/-15. Close-ups: six first takes; clue-4 remade once (the box drawn bent by the wide view).",
+  "note": "Source prompts and settings for the last_1 scene walk: Donna Imma's dining room, Vico della Calce 9, Naples, September 1956, with the magistrate's file and the court's box on the table: the 360 panorama (Last1/scene/panorama.png) and six close-ups, one per hotspot in the order of the hotspots (clue-1, clue-2, clue-4, clue-6, clue-9, clue-10). The room follows drafts/last1/build/looks.md; reference Last1/Crimescene.png. The camera stands at the table's near long edge so that the six things are spread across a wide arc. Regenerate with `CASE=last_1 npx tsx scripts/scene-art.ts panorama | grid | check | clues [n]` from game/ (NODE_USE_ENV_PROXY=1). Image generation is not repeatable: a new panorama means measuring hotspots and clue views again. What was made: two panoramas. The first stood the camera inside the table's edge (the things at pitch -60, the cloth wrapping round under the camera with a pinch at the nadir) and was dropped; the second, camera one pace back, is kept. As drawn: window straight ahead (yaw 0) with the empty zigzag stair across the courtyard; the table across the lower middle, its six things in one row at pitch -44 to -49: statement -82, watch -52, box -17, laundress's sheet +27, telegram +55, ruling +83; the chair pulled out at the table's near left end about -105, seen from behind; hall door open -95, armchair and radio -122, glass cabinet -150; sideboard with the coffee pot, six cups and sugar bowl +70, Madonna print +78; kitchen door half open +118 with white tiles beyond; the husband's photograph +155; bare wall at the join. No bottle, no person. Hotspots measured on the grid and checked; start 0/-15. Close-ups: six first takes; clue-4 remade once (the box drawn bent by the wide view). After the picture audit: two repaints (`scene-art.ts repaint 1 2`, one take each) laid back through small feathered masks, changing only the watch's dial (now twenty past three, glass cracked) and the ruling's crest (a plain round emblem, no crown); nothing else in the panorama moved, the join and the hotspots unchanged. clue-10 remade once (no crown on the crest) and clue-9 remade once, framed tighter (an upholstered chair back had come into its corner).",
   "model": "gpt-image-2.6-sunburst",
   "folder": "Last1/scene",
   "reference": "Last1/Crimescene.png",
@@ -66,9 +66,9 @@
         "view": {
           "yaw": 55,
           "pitch": -47,
-          "fov": 32
+          "fov": 26
         },
-        "prompt": "Subject: THE TELEGRAM: ONE pale buff telegraph form lying flat on the white cloth, printed ruled boxes in faint grey, with two or three narrow strips of white paper tape pasted across it, carrying rows of tiny grey printed marks; a little handwriting in pencil in the boxes, unreadable. Only this one form."
+        "prompt": "Subject: THE TELEGRAM: ONE pale buff telegraph form lying flat on the white cloth, printed ruled boxes in faint grey, with two or three narrow strips of white paper tape pasted across it, carrying rows of tiny grey printed marks; a little handwriting in pencil in the boxes, unreadable. Only this one form. Only the white tablecloth round it: no chair, no furniture and no floor in the frame."
       },
       {
         "file": "clue-10.png",
@@ -77,8 +77,167 @@
           "pitch": -44,
           "fov": 34
         },
-        "prompt": "Subject: THE COURT'S RULING: a printed document of several pages, stapled at the top left corner, lying on the white cloth, the top page with a small engraved crest at its head (an ornament only, no letters in it), and columns of dense printed type as even grey texture. Nothing can be read. Only this one document."
+        "prompt": "Subject: THE COURT'S RULING: a printed document of several pages, stapled at the top left corner, lying on the white cloth, the top page with a small plain ROUND emblem printed in grey at its head (a simple circle with a faint star or wreath inside: the Italian Republic, 1951, so NO crown, no crowned shield, no letters), and columns of dense printed type as even grey texture. Nothing can be read. Only this one document."
       }
     ]
-  }
+  },
+  "repaints": [
+    {
+      "what": "The gold pocket watch on the table: its dial redrawn so that the hands stand at twenty past three behind a glass cracked in a star (the audit found made-up numerals and hands near 1 and 7).",
+      "view": {
+        "yaw": -52,
+        "pitch": -49,
+        "fov": 20
+      },
+      "size": "1024x1024",
+      "feather": 10,
+      "references": [
+        "Last1/scene/clue-2.png"
+      ],
+      "prompt": "Redraw this picture exactly, the same composition, the same white tablecloth, the same gold pocket watch with its ring and short gold chain in exactly the same place, size, angle and shape, the same light and the same hand-tinted black-and-white photograph finish (fine grain, pale transparent tints, dull gold on the watch). Change ONLY the watch's dial: a plain white enamel dial with simple black stroke hour marks (no numerals, nothing readable), two black hands: the short hour hand just past the three o'clock mark and the long minute hand pointing exactly at the four o'clock mark: twenty past three, as on the watch in the second reference picture; the glass over the dial BROKEN in a star of fine cracks. Nothing else changes. No lettering, no numbers.",
+      "mask": [
+        [
+          680,
+          630
+        ],
+        [
+          667,
+          703
+        ],
+        [
+          630,
+          764
+        ],
+        [
+          575,
+          806
+        ],
+        [
+          510,
+          820
+        ],
+        [
+          445,
+          806
+        ],
+        [
+          390,
+          764
+        ],
+        [
+          353,
+          703
+        ],
+        [
+          340,
+          630
+        ],
+        [
+          353,
+          557
+        ],
+        [
+          390,
+          496
+        ],
+        [
+          445,
+          454
+        ],
+        [
+          510,
+          440
+        ],
+        [
+          575,
+          454
+        ],
+        [
+          630,
+          496
+        ],
+        [
+          667,
+          557
+        ]
+      ]
+    },
+    {
+      "what": "The crest at the head of the court's ruling on the table: the crowned shield softened to a plain round emblem with no crown (the Republic, 1951).",
+      "view": {
+        "yaw": 80,
+        "pitch": -43,
+        "fov": 20
+      },
+      "size": "1024x1024",
+      "feather": 10,
+      "prompt": "Redraw this picture exactly, the same composition, the same white tablecloth, the same stapled printed document in exactly the same place, size and angle, its grey lines of type unchanged, the same light and the same hand-tinted black-and-white photograph finish. Change ONLY the small crest at the head of the top page: make it a small plain ROUND seal-like emblem printed in grey (a simple circle with a faint star or wreath inside), with NO crown, no shield with a crown, and no letters. Nothing else changes.",
+      "mask": [
+        [
+          626,
+          290
+        ],
+        [
+          617,
+          328
+        ],
+        [
+          591,
+          361
+        ],
+        [
+          552,
+          382
+        ],
+        [
+          506,
+          390
+        ],
+        [
+          460,
+          382
+        ],
+        [
+          421,
+          361
+        ],
+        [
+          395,
+          328
+        ],
+        [
+          386,
+          290
+        ],
+        [
+          395,
+          252
+        ],
+        [
+          421,
+          219
+        ],
+        [
+          460,
+          198
+        ],
+        [
+          506,
+          190
+        ],
+        [
+          552,
+          198
+        ],
+        [
+          591,
+          219
+        ],
+        [
+          617,
+          252
+        ]
+      ]
+    }
+  ]
 }
