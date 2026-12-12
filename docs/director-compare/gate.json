@@ -1,0 +1,32 @@
+{
+  "openai:gpt-6-luna": {
+    "case_021.s_002": 4,
+    "case_015.s_004": 4,
+    "case_018.s_003": 4
+  },
+  "openai:gpt-6.1-terra": {
+    "case_015.s_004": 0,
+    "case_018.s_003": 0,
+    "case_021.s_002": 4
+  },
+  "openai:gpt-6.2-sol": {
+    "case_015.s_004": 0,
+    "case_018.s_003": 4,
+    "case_021.s_002": 4
+  },
+  "tester:claude-opus-5-5": {
+    "case_018.s_003": 0,
+    "case_015.s_004": 0,
+    "case_021.s_002": 4
+  },
+  "tester:claude-sonnet-5-5": {
+    "case_015.s_004": 1,
+    "case_018.s_003": 0,
+    "case_021.s_002": 0
+  },
+  "tester:claude-haiku-5-5": {
+    "case_015.s_004": 4,
+    "case_018.s_003": 3,
+    "case_021.s_002": 4
+  }
+}

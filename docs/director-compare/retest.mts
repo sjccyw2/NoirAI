@@ -10,7 +10,7 @@ const LINES: Record<string, string> = {
   'case_018.s_003': "I've just had it from Tasha Broussard herself: a couple of minutes into the hold Gil Navarro came to her station and said, 'Dana says fix it.' And your lighting director never left your meeting; Bea says nobody touched a lamp on the floor. There was no re-plot.",
   'case_021.s_002': "I've just come from Mrs Penrose. She told me herself: she heard the crash on the stairs first, then a long quiet, and only then your bellow.",
 };
-const labels = ['openai:gpt-6-luna', 'openai:gpt-6.2-sol', 'tester:claude-opus-5-5', 'tester:claude-sonnet-5-5', 'tester:claude-haiku-5-5'];
+const labels = ['openai:gpt-6-luna', 'openai:gpt-6.1-terra', 'openai:gpt-6.2-sol', 'tester:claude-opus-5-5', 'tester:claude-sonnet-5-5', 'tester:claude-haiku-5-5'];
 const spoken = (r: string) => r.replace(/^\s*\[[^\]]*\]\s*/, '').trim();
 async function call(label: string, system: string, text: string) {
   const [kind, model] = [label.split(':')[0], label.slice(label.indexOf(':') + 1)];

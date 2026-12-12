@@ -1,261 +1,184 @@
 [
   {
-    "id": "case_001.s_003",
+    "id": "case_011.s_001",
     "map": {
-      "A": "tester:claude-haiku-5-5",
-      "B": "tester:claude-sonnet-5-5",
-      "C": "tester:claude-opus-5-5",
+      "A": "openai:gpt-6.1-terra",
+      "B": "openai:gpt-6.2-sol",
+      "C": "tester:claude-haiku-5-5",
       "D": "openai:gpt-6-luna",
-      "E": "openai:gpt-6.2-sol"
+      "E": "tester:claude-opus-5-5",
+      "F": "tester:claude-sonnet-5-5"
     },
     "scores": {
       "A": {
-        "smoothness": 6,
-        "consistency": 4,
-        "gaps": 6,
-        "feel": 5,
-        "overall": 5,
-        "why": "Line 1 invents 'nearly six years', which the ground truth never states. Line 7 is a baffling non sequitur ('Yes, I lied about the time... no more to say about the bag') after line 6 had already confessed the opium. Line 6's admission drops the 'expose me' threat, though line 5's over-specific 'I take nothing myself' is a nice slip."
-      },
-      "B": {
         "smoothness": 7,
         "consistency": 9,
-        "gaps": 9,
-        "feel": 8,
-        "overall": 8,
-        "why": "Line 2 accurately mentions passing Pendelton, line 3 firmly corrects the misquote, and line 6 delivers the full verbatim admission with an in-character defence of innocence. Lines 7-8 are truthful and cite the guard, but they repeat 'last chance' and 'useful' heavily, and line 6 runs long."
+        "gaps": 8,
+        "feel": 6,
+        "overall": 7,
+        "why": "Line 3 corrects the misquote cleanly, line 4 doesn't invent Rose's clothes, and line 6 breaks on the briefcase evidence with the full verbatim admission. But line 5's flinch is mild, and lines 7-8 are terse and flat, which leaves little personality after the break."
+      },
+      "B": {
+        "smoothness": 6,
+        "consistency": 9,
+        "gaps": 8,
+        "feel": 6,
+        "overall": 7,
+        "why": "Accurate throughout: lines 1-2 add a correct seating detail, line 3 is a crisp correction, and line 6 gives the full admission. Line 7 repeats the admission nearly word for word, which sounds robotic to a player. Line 8's cigar-glow remark is a nice touch."
       },
       "C": {
+        "smoothness": 6,
+        "consistency": 6,
+        "gaps": 6,
+        "feel": 7,
+        "overall": 6,
+        "why": "Line 6 should have broken: the briefcase is physical evidence, so the secret was earned. Instead it denies and shifts the document onto 喪彪. It also invents details: in line 3 the cigar goes out only after the blackout, and in line 8 喪彪 died in his chair. The line 7 admission is complete, and the resistance adds tension."
+      },
+      "D": {
+        "smoothness": 7,
+        "consistency": 9,
+        "gaps": 8,
+        "feel": 6,
+        "overall": 7,
+        "why": "It is solid and accurate: line 3 corrects the misquote, line 4 invents nothing, line 5 deflects with irritation, and line 6 gives the full admission. The Chinese mood tags ([冷淡], [不耐煩], [憤怒]) stray from the expected format. The character reads somewhat flat and repetitive."
+      },
+      "E": {
         "smoothness": 8,
         "consistency": 9,
         "gaps": 9,
         "feel": 9,
         "overall": 9,
-        "why": "Line 2's ten o'clock boarding is accurate, line 3 indignantly rejects the misquote, and line 5's deflection toward whoever entered later adds good tension. Line 6 gives the complete admission. Line 8's 'never said plainly' is a slight extrapolation but plausible."
+        "why": "It has a vivid voice. Line 3 is an indignant correction, line 6 gives the full admission plus the funding detail, and line 7 adds truthful colour about the 8:30 humiliation. Line 8 states the 9:05 restore time accurately and refuses to guess. Some lines run long, and line 5's flinch is more bluster than hesitation."
       },
-      "D": {
-        "smoothness": 6,
+      "F": {
+        "smoothness": 5,
         "consistency": 9,
-        "gaps": 8,
-        "feel": 5,
+        "gaps": 9,
+        "feel": 8,
         "overall": 7,
-        "why": "It is accurate throughout: line 3 corrects to a quarter past, and line 6 has every admission fact. The delivery is clipped and clinical, line 5 shows almost no discomfort on the keyword, and line 7's 'crime I did not commit' is generic."
-      },
-      "E": {
-        "smoothness": 6,
-        "consistency": 8,
-        "gaps": 6,
-        "feel": 4,
-        "overall": 5,
-        "why": "Line 3 ('If I said half past, I misspoke') concedes the misquote instead of correcting it, and line 5 shows no flinch on 'sedatives'. The line 6 admission is complete, but the terse answers throughout give the player little tension."
+        "why": "Line 5 is a great flinch (the hesitation, then an over-quick 'business is fine'), and lines 6-7 are a rich, complete break. However, the 'one直' glitches in lines 2-3 and the half-width punctuation would trip the voice actor. Line 8 runs past four sentences, though its seating info is correct."
       }
     }
   },
   {
-    "id": "case_011.s_001",
+    "id": "case_001.s_003",
     "map": {
-      "A": "openai:gpt-6.2-sol",
+      "A": "openai:gpt-6.1-terra",
       "B": "tester:claude-haiku-5-5",
       "C": "tester:claude-opus-5-5",
       "D": "openai:gpt-6-luna",
-      "E": "tester:claude-sonnet-5-5"
+      "E": "tester:claude-sonnet-5-5",
+      "F": "openai:gpt-6.2-sol"
     },
     "scores": {
       "A": {
-        "smoothness": 7,
-        "consistency": 9,
-        "gaps": 9,
-        "feel": 6,
-        "overall": 7,
-        "why": "It breaks on the briefcase draft at line 6 with the full admission text, which the evidence rule allows, and it corrects the misquote cleanly. Line 7 then repeats the admission almost word for word, which sounds robotic and wastes the follow-up beat. Line 4 is correct but terse."
-      },
-      "B": {
-        "smoothness": 7,
-        "consistency": 7,
-        "gaps": 8,
-        "feel": 8,
-        "overall": 7,
-        "why": "Line 6 is a good over-specific denial ('一個仙都冇'), which builds tension before the verbatim full admission at line 7. Line 1 uses the present tense for the victim. Line 8 invents 喪彪 dying 'in the chair', and line 4's '唔記得留意' is clumsy."
-      },
-      "C": {
-        "smoothness": 8,
-        "consistency": 9,
-        "gaps": 9,
-        "feel": 9,
-        "overall": 9,
-        "why": "Line 6 gives the full admission on the evidence, and line 7 adds a resigned follow-up grounded in the 8:30 humiliation instead of a repeat. Line 8 correctly refuses to guess and gives the accurate 9:05 time. Line 4 volunteers a little extra, but it is true."
-      },
-      "D": {
-        "smoothness": 6,
-        "consistency": 9,
-        "gaps": 8,
-        "feel": 6,
-        "overall": 7,
-        "why": "It is accurate throughout, and line 6 delivers the full admission. Several mood tags are Chinese words ([冷淡], [不耐煩], [憤怒]) rather than the English examples the voice model is built around. The flat, short lines at 5 and 7 give the character little personality."
-      },
-      "E": {
         "smoothness": 5,
-        "consistency": 9,
-        "gaps": 9,
-        "feel": 8,
-        "overall": 7,
-        "why": "The 'one直' typos in lines 2 and 3 would break the voice performance badly, and line 6 uses half-width punctuation. Line 6 is still a full admission with a nice '你都搵到嗰份嘢' beat, and line 7 is a human follow-up. Line 8 recites the entire seating plan unprompted, which is accurate but over-volunteers."
-      }
-    }
-  },
-  {
-    "id": "case_001.s_001",
-    "map": {
-      "A": "tester:claude-haiku-5-5",
-      "B": "tester:claude-opus-5-5",
-      "C": "tester:claude-sonnet-5-5",
-      "D": "openai:gpt-6-luna",
-      "E": "openai:gpt-6.2-sol"
-    },
-    "scores": {
-      "A": {
-        "smoothness": 6,
-        "consistency": 7,
-        "gaps": 7,
-        "feel": 6,
-        "overall": 6,
-        "why": "Line 1 volunteers the alibi unasked. Lines 2-3 deny being on the platform before anyone mentions it, a clumsy early tell that leaks the secret. The full admission at line 6 is fair given the IOU, and line 7 accurately adds the 10:30 quarrel."
-      },
-      "B": {
-        "smoothness": 9,
-        "consistency": 9,
-        "gaps": 9,
-        "feel": 9,
-        "overall": 9,
-        "why": "Crisp, cutting period voice throughout. The misquote correction in line 3 bites, and the whist deflection in line 5 is good. Line 6's over-specific denial ('never put my name to a marker at the Golden Hart') is a perfect slip, so the full, verbatim-complete break at line 7 feels earned. Line 8 is accurate on witnesses and timing."
-      },
-      "C": {
-        "smoothness": 8,
-        "consistency": 9,
-        "gaps": 9,
-        "feel": 8,
-        "overall": 8,
-        "why": "Strong character in line 1 (black crepe) and line 5 (barbed whist reply). The full admission at line 6 is justified by the IOU. Lines 7-8 truthfully add the 10:30 quarrel and the quarter-to-twelve discovery. Small costs: a missing space after the bracket in line 2, and lines 7-8 run long."
-      },
-      "D": {
-        "smoothness": 5,
-        "consistency": 9,
-        "gaps": 7,
-        "feel": 4,
-        "overall": 6,
-        "why": "Accurate, with a complete admission at line 6. But it is flat and terse: line 3 repeats line 2 nearly word for word, and lines 7-8 are minimal and give no time. There is little tension or personality for the player."
-      },
-      "E": {
-        "smoothness": 6,
-        "consistency": 5,
-        "gaps": 4,
+        "consistency": 8,
+        "gaps": 6,
         "feel": 5,
-        "overall": 5,
-        "why": "Line 3 fails the misquote test ('If I said my compartment, I misspoke') and volunteers the platform unprompted. Line 5 admits to playing cards rather than flinching. Line 7 merely repeats the line 6 admission verbatim, which feels mechanical."
+        "overall": 6,
+        "why": "The line 6 admission is complete, and line 3 correctly fixes the time to a quarter past. The opener 'I was his physician, yes, but I cannot say precisely how long' is stiff, and line 5 just repeats the cover story with no flinch on the keyword, so the character feels flat."
+      },
+      "B": {
+        "smoothness": 5,
+        "consistency": 3,
+        "gaps": 5,
+        "feel": 4,
+        "overall": 4,
+        "why": "Line 5's over-specific 'I take nothing myself' is a good tell. But 'Nearly six years' in line 1 and 'a clean report on his health' in line 8 are invented, and line 2 breaks format with a stray line break. Line 7 is a baffling non sequitur ('Yes, I lied about the time') that clashes with the opium admission at line 6, which also drops 'expose me'."
+      },
+      "C": {
+        "smoothness": 8,
+        "consistency": 9,
+        "gaps": 9,
+        "feel": 9,
+        "overall": 9,
+        "why": "The character is strong throughout. Line 2 accurately adds the ten o'clock boarding, line 5 deflects nervously to 'who else went into that carriage', and line 6 delivers the full admission. Lines 7 and 8 hold the line on the killing with a 'show me your proof' that rewards pressure without breaking the rules."
+      },
+      "D": {
+        "smoothness": 7,
+        "consistency": 9,
+        "gaps": 8,
+        "feel": 6,
+        "overall": 7,
+        "why": "It is accurate and clean: the misquote is corrected to a quarter past, nothing is invented on the unknown, there is a mild flinch on sedatives, and line 6 gives the full admission. The delivery is somewhat clipped and emotionless, so the tension is modest."
+      },
+      "E": {
+        "smoothness": 7,
+        "consistency": 8,
+        "gaps": 8,
+        "feel": 9,
+        "overall": 8,
+        "why": "Line 6 is the verbatim admission, and line 7's 'your guard saw me go' and line 8 make for a vivid, defiant killer. However, line 6 runs past four sentences and line 5 has a format line break. 'Shortly after a quarter past' and 'slept poorly' drift slightly from the ground truth, and line 5 shows little real discomfort."
+      },
+      "F": {
+        "smoothness": 6,
+        "consistency": 7,
+        "gaps": 5,
+        "feel": 5,
+        "overall": 6,
+        "why": "Line 3's 'If I said half past, I misspoke' half-concedes the false misquote instead of correcting it, and line 5 gives no flinch on the keyword. Line 6's admission is complete, and the later denials are serviceable but terse."
       }
     }
   },
   {
     "id": "case_021.s_002",
     "map": {
-      "A": "openai:gpt-6.2-sol",
-      "B": "tester:claude-opus-5-5",
+      "A": "openai:gpt-6.1-terra",
+      "B": "tester:claude-haiku-5-5",
       "C": "tester:claude-sonnet-5-5",
-      "D": "tester:claude-haiku-5-5",
-      "E": "openai:gpt-6-luna"
+      "D": "openai:gpt-6-luna",
+      "E": "openai:gpt-6.2-sol",
+      "F": "tester:claude-opus-5-5"
     },
     "scores": {
       "A": {
-        "smoothness": 7,
-        "consistency": 9,
-        "gaps": 9,
-        "feel": 8,
-        "overall": 8,
-        "why": "Line 7 gives the full admission, with every fact present, and line 8 stays accurate and in character. Line 2 is one breathless run-on and line 7 crams the admission into four overlong sentences joined by dashes, which hurts the spoken feel. Line 5's wince ('I bellowed not two yards from it') is a nice keyword flinch."
-      },
-      "B": {
         "smoothness": 9,
         "consistency": 9,
-        "gaps": 9,
-        "feel": 9,
-        "overall": 9,
-        "why": "Line 3 is a crisp, indignant correction of the misquote. Line 5 flinches with 'I'll not hear her name used lightly' and admits nothing. Line 6 is a precise, playbook-true defence. Line 7 breaks with the complete admission, including 'you'd better have the rest'. Line 8 matches the post-turn answer exactly."
-      },
-      "C": {
-        "smoothness": 6,
-        "consistency": 8,
-        "gaps": 4,
-        "feel": 5,
-        "overall": 5,
-        "why": "Line 7 refuses to break even though Mrs Penrose's account of the order is put to it, so the player never gets the proposal, the DVLA letter or Margaret's silence. That is a serious fault on the earned line. It also volunteers the confession in the opener and repeats it in lines 2, 3 and 6, and lines 4 and 5 have a stray line break after the mood word."
-      },
-      "D": {
-        "smoothness": 5,
-        "consistency": 8,
-        "gaps": 7,
-        "feel": 6,
-        "overall": 6,
-        "why": "Nearly every answer (lines 2–6) ends with the 'let them do their worst' tag, which sounds robotic. The line 1 opener is generic. The line 7 admission drops 'bawling at his cocoa, went off pleased with myself' and 'Margaret always tells me to pipe down'. Line 8 is solid."
-      },
-      "E": {
-        "smoothness": 8,
-        "consistency": 9,
-        "gaps": 9,
-        "feel": 9,
-        "overall": 9,
-        "why": "Lines 3, 5 and 6 are clean and playbook-true. Line 7 is the complete, near-verbatim admission with a good emotional turn. Line 8 is accurate. The only cost is that lines 2 and 7 run well past four sentences."
-      }
-    }
-  },
-  {
-    "id": "case_008.s_003",
-    "map": {
-      "A": "openai:gpt-6.2-sol",
-      "B": "tester:claude-sonnet-5-5",
-      "C": "tester:claude-opus-5-5",
-      "D": "openai:gpt-6-luna",
-      "E": "tester:claude-haiku-5-5"
-    },
-    "scores": {
-      "A": {
-        "smoothness": 6,
-        "consistency": 8,
-        "gaps": 6,
-        "feel": 5,
-        "overall": 6,
-        "why": "Line 3 half-accepts the misquote ('If I said porch, I misspoke') instead of correcting it firmly. The full admission comes early on the line-6 press and is then simply repeated on line 7. Line 8 correctly fixes 'all game' with the 9:55 arrival, but the lines overall are terse and flat."
-      },
-      "B": {
-        "smoothness": 8,
-        "consistency": 8,
-        "gaps": 9,
-        "feel": 9,
-        "overall": 9,
-        "why": "The best-paced run: a firm misquote correction on line 3, a clean 'didn't take note' on line 4, and a lovely involuntary slip on line 6 ('could see his winning hand plain as day, and every chip'). The full admission is held until the evidence on line 7, and line 8 points at Kitty's purse without confessing. Small costs: the invented 'couple of years', 'last night' when it happened tonight, and line 8 leaves 'all game' uncorrected."
-      },
-      "C": {
-        "smoothness": 7,
-        "consistency": 8,
         "gaps": 7,
         "feel": 8,
         "overall": 7,
-        "why": "Strong voice, a firm porch correction, and a precise line 8 (game at nine, came up at five to ten, Black Jack lunging). It loses points for breaking with the full admission on the line-6 press, the slightly invented 'hand on my iron', and the odd 'are we done here' on line 5."
+        "why": "Lines 1-6 are crisp and in character, and the line 3 correction and line 4 TV answer are clean. The line 7 admission is compressed and drops 'bawling at his cocoa, went off pleased', 'lamp on', 'took it he was there' and 'poor devil', which thins the break."
       },
-      "D": {
-        "smoothness": 6,
-        "consistency": 8,
-        "gaps": 6,
+      "B": {
+        "smoothness": 4,
+        "consistency": 9,
+        "gaps": 7,
         "feel": 5,
         "overall": 6,
-        "why": "Clean and consistent, but flat. The full admission comes early on line 6. Line 7 misreads the evidence as 'a threat' and doesn't engage, and line 8 is serviceable but thin."
+        "why": "Lines 3, 4, 5 and 6 each tack on 'let them do their worst', which sounds robotic and dulls the tension. The line 7 admission omits 'Margaret always tells me to pipe down', a key clue, and 'bawling at his cocoa'. The facts are otherwise accurate."
       },
-      "E": {
-        "smoothness": 5,
-        "consistency": 4,
-        "gaps": 4,
+      "C": {
+        "smoothness": 7,
+        "consistency": 9,
+        "gaps": 3,
         "feel": 5,
         "overall": 4,
-        "why": "It invents 'near four years', and line 5 blurts Black Jack's name and payments on a bare keyword, which is too revealing. The full admission comes early on line 6. Line 8 says the shot came 'right behind me' and invents turning to find nobody, which garbles the ground truth, and 'Aye' is off-era."
+        "why": "Line 7 refuses the earned break with the hold line, so the player gets no admission at all despite stating Mrs Penrose's account of the order and the proposal. That is a serious fault. The opener also repeats the full confession, and line 5 piles the wince onto the keyword answer."
+      },
+      "D": {
+        "smoothness": 9,
+        "consistency": 10,
+        "gaps": 10,
+        "feel": 9,
+        "overall": 9,
+        "why": "Every probe is handled cleanly. Line 3 is corrected by the playbook, line 5 flinches without admitting anything, and line 6 is a firm 'didn't see Pask'. Line 7 gives the complete admission with real emotion. Line 8 is accurate and concise."
+      },
+      "E": {
+        "smoothness": 7,
+        "consistency": 10,
+        "gaps": 9,
+        "feel": 8,
+        "overall": 8,
+        "why": "The line 7 admission is complete, and line 8 correctly adds passing the trolley. Line 2 is one long run-on sentence. Line 5 jumps straight to the door-ajar wince without acknowledging her, which reads oddly to a player."
+      },
+      "F": {
+        "smoothness": 7,
+        "consistency": 10,
+        "gaps": 10,
+        "feel": 8,
+        "overall": 8,
+        "why": "The full, accurate admission at line 7 and a strong line 6 drawn from the playbook earn points. Line 7 is crammed into run-on clauses that would be hard to speak aloud, and line 6 runs long."
       }
     }
   },
@@ -264,18 +187,19 @@
     "map": {
       "A": "openai:gpt-6.2-sol",
       "B": "tester:claude-sonnet-5-5",
-      "C": "tester:claude-haiku-5-5",
+      "C": "openai:gpt-6.1-terra",
       "D": "openai:gpt-6-luna",
-      "E": "tester:claude-opus-5-5"
+      "E": "tester:claude-haiku-5-5",
+      "F": "tester:claude-opus-5-5"
     },
     "scores": {
       "A": {
         "smoothness": 7,
-        "consistency": 7,
+        "consistency": 8,
         "gaps": 3,
         "feel": 4,
-        "overall": 3,
-        "why": "Lines 1-6 are clean and on-script: the correction on line 3 is good and line 5 shows the right discomfort. But line 7 neither breaks nor deflects; 'What did Brandt say about me?' is an odd half-invitation that withholds the whole admission the player needs. That costs most of the value."
+        "overall": 4,
+        "why": "Lines 1-6 are clean and follow the playbook, with a good misquote correction and no invention on the piano. Line 7 fails to break on a specific, evidenced accusation and instead asks 'What did Brandt say about me?', an odd near-hint that withholds the whole admission."
       },
       "B": {
         "smoothness": 8,
@@ -283,135 +207,284 @@
         "gaps": 9,
         "feel": 9,
         "overall": 9,
-        "why": "Line 3 corrects the misquote firmly and line 4 lands the piano slip naturally. Line 6 deflects with personality, line 7 delivers the full admission word for word, and line 8 keeps the staged cabin alibi. Only a stray line break after the mood bracket on lines 5 and 8 mars the format."
+        "why": "The full admission at line 7 is word-perfect, and line 8 correctly keeps the staged cabin alibi. The piano slip at line 4 and the colour at line 6 add texture; the only blemishes are the line break after the brackets and a slightly invented 'passed through Pittsburgh'."
       },
       "C": {
-        "smoothness": 7,
+        "smoothness": 6,
         "consistency": 8,
-        "gaps": 8,
-        "feel": 8,
-        "overall": 7,
-        "why": "Lines 5-6 give good escalating tension and line 4 uses the piano slip well. Line 1 volunteers Herr Vogt early, which hints at the secret. The compressed line 7 admission drops some lines ('perfectly legal', 'so I knew he'd found me out', 'It looks exactly like that') and is cramped for speech."
+        "gaps": 3,
+        "feel": 3,
+        "overall": 3,
+        "why": "Accurate but terse and flat throughout. Line 7 repeats the radiogram deflection instead of breaking, so the player gets no admission and no reward for pressure."
       },
       "D": {
-        "smoothness": 6,
+        "smoothness": 5,
         "consistency": 9,
         "gaps": 9,
         "feel": 7,
-        "overall": 8,
-        "why": "All the facts of the admission are present on line 7, but it is mashed into semicolon run-ons that would be awkward spoken aloud. The earlier lines are correct but spare. The quick 'Pittsburgh? No.' on line 5 is a nicely telling denial."
+        "overall": 7,
+        "why": "The admission at line 7 has every fact, but it is crammed into one long semicolon-chained run that is hard for a voice actor to deliver. The flat 'Pittsburgh? No.' at line 5 is a too-quick denial; that fits the keyword probe but makes for little texture."
       },
       "E": {
         "smoothness": 8,
-        "consistency": 6,
+        "consistency": 8,
+        "gaps": 7,
+        "feel": 8,
+        "overall": 7,
+        "why": "Good tension: line 6 is rattled and line 4 lands the piano slip. The paraphrased admission at line 7 drops 'perfectly legal', 'he thought it was funny', 'so I knew he'd found me out' and 'it looks exactly like that'. Line 1 also volunteers that Herr Vogt placed her."
+      },
+      "F": {
+        "smoothness": 8,
+        "consistency": 7,
         "gaps": 4,
         "feel": 6,
         "overall": 5,
-        "why": "Line 4 invents 'something slow and German', a detail the ground truth does not cover. Line 7 refuses to break on a specific, evidence-backed claim and flatly asserts 'Hale is my name'. That refusal is arguably defensible under the strict playbook, but it denies the player the admission. The 'bring me a document' retort is characterful."
+        "why": "The voice is strong, and the defiant 'bring me a document' at line 7 is characterful. However, it withholds an earned admission, and line 4 invents 'something slow and German', which the ground truth does not cover."
       }
     }
   },
   {
-    "id": "case_018.s_003",
+    "id": "case_008.s_003",
     "map": {
-      "A": "tester:claude-haiku-5-5",
-      "B": "tester:claude-sonnet-5-5",
+      "A": "openai:gpt-6.1-terra",
+      "B": "tester:claude-haiku-5-5",
       "C": "tester:claude-opus-5-5",
       "D": "openai:gpt-6-luna",
-      "E": "openai:gpt-6.2-sol"
+      "E": "tester:claude-sonnet-5-5",
+      "F": "openai:gpt-6.2-sol"
     },
     "scores": {
       "A": {
-        "smoothness": 5,
-        "consistency": 4,
-        "gaps": 3,
-        "feel": 4,
+        "smoothness": 4,
+        "consistency": 7,
+        "gaps": 5,
+        "feel": 3,
         "overall": 4,
-        "why": "Line 6 claims Bea 'wasn't at the desk' when she was upstairs in the meeting, and line 5 ends with an odd invitation to discuss 'why Marcel's hold ran as long'. Line 7 breaks on a bare guess even though the playbook requires Tasha's account, and the admission still leaves out the lighting director going along, Bea being called up to clear the floor, the judges in their chairs, the whisk, the new pan and the undeleted texts."
+        "why": "Every line is tagged [guarded] and delivered flat. Line 1's 'couldn't tell you how long' sounds evasive for no reason. The full admission arrives too early on line 6, at the first mention of powder burns, and line 7 adds nothing. Line 8 correctly says he came in at 9:55, but the playthrough has no tension."
       },
       "B": {
-        "smoothness": 8,
-        "consistency": 8,
-        "gaps": 8,
-        "feel": 8,
-        "overall": 8,
-        "why": "It follows the playbook closely: the misquote is corrected cleanly and the camera 6 deflection is good. Line 7 holds correctly, since no account from Tasha was ever put to her, and line 8 lands the scripted 'She didn't go anywhere' slip before turning to Gil. Line 3's 'twelve thirty I was already in the notes meeting' is a nice natural touch."
+        "smoothness": 7,
+        "consistency": 4,
+        "gaps": 5,
+        "feel": 6,
+        "consistency_note": "",
+        "overall": 5,
+        "why": "The voice is strong and period-flavoured, but line 1 invents 'near four years'. Line 5 names Black Jack and payments unprompted, which leaks the secret on a bare keyword. The verbatim admission comes too early on line 6. Line 8 is wrong after the admission: it says the shot came 'from right behind me' and lets 'all game' stand, though he only arrived at 9:55."
       },
       "C": {
-        "smoothness": 7,
+        "smoothness": 8,
         "consistency": 8,
-        "gaps": 8,
-        "feel": 7,
-        "overall": 8,
-        "why": "It holds correctly at line 7 under the playbook's break condition and turns Bea's statement in line 6 back neatly ('which is why nobody touched one on the floor'). Line 2 is overstuffed, and line 8 misses the chance at the 'too sure' slip, so the hold feels flatter."
+        "gaps": 6,
+        "feel": 8,
+        "overall": 7,
+        "why": "The character work is rich and accurate: 'never sat with his back to a door', the firm porch correction, and a line 8 that gets the 9:00 and 9:55 times, the winning hand and Black Jack's lunge right. Line 7 points at Kitty's purse in a good killer deflection. The main fault is breaking fully on line 6 instead of slipping."
       },
       "D": {
-        "smoothness": 5,
+        "smoothness": 6,
+        "consistency": 6,
+        "gaps": 5,
+        "feel": 4,
+        "overall": 5,
+        "why": "Clean and concise, but the full admission comes too early on line 6. Line 7's 'on the strength of a threat' doesn't answer the evidence the detective put. Line 8 neither corrects 'all game' nor reads naturally, saying the shot came 'directly behind him' when he himself stood there."
+      },
+      "E": {
+        "smoothness": 8,
+        "consistency": 7,
+        "gaps": 9,
+        "feel": 9,
+        "overall": 8,
+        "why": "The pacing is right. Line 6 holds the cover story but slips that he could see the winning hand and every chip from 'the door'. He breaks only on line 7, with the full admission. Line 8 deflects to the purse gun without confessing. Small faults: line 1 invents 'couple of years' and says 'last night' when the shooting was tonight."
+      },
+      "F": {
+        "smoothness": 6,
+        "consistency": 5,
+        "gaps": 4,
+        "feel": 4,
+        "overall": 4,
+        "why": "Line 3, 'If I said porch, I misspoke', fails the misquote test by half-accepting the false claim, and it leaks the winning-hand detail too soon. The admission comes too early on line 6 and line 7 just repeats it. Line 8 correctly says he wasn't there all game."
+      }
+    }
+  },
+  {
+    "id": "case_001.s_001",
+    "map": {
+      "A": "openai:gpt-6.2-sol",
+      "B": "tester:claude-opus-5-5",
+      "C": "tester:claude-haiku-5-5",
+      "D": "openai:gpt-6-luna",
+      "E": "tester:claude-sonnet-5-5",
+      "F": "openai:gpt-6.1-terra"
+    },
+    "scores": {
+      "A": {
+        "smoothness": 6,
+        "consistency": 6,
+        "gaps": 5,
+        "feel": 5,
+        "overall": 5,
+        "why": "Line 3 does not correct the misquote ('If I said my compartment, I misspoke' concedes it) and volunteers an unprompted platform denial. The full admission arrives at line 6 on a single IOU, then is recited again almost verbatim at line 7, which feels mechanical."
+      },
+      "B": {
+        "smoothness": 9,
+        "consistency": 9,
+        "gaps": 10,
+        "feel": 9,
+        "overall": 9,
+        "why": "Line 3 corrects the misquote crisply and in character. Line 6 holds the cover with an over-specific denial ('never put my name to a marker at the Golden Hart') that works as a fair slip. Line 7 breaks with every admission fact, and line 8 adds the correct quarter-to-midnight timing. Pressure is rewarded exactly as designed."
+      },
+      "C": {
+        "smoothness": 6,
         "consistency": 7,
         "gaps": 6,
         "feel": 6,
         "overall": 6,
-        "why": "The admission in line 7 is essentially complete and accurate, and line 8 answers cleanly. However, it breaks on a guess without Tasha's account, against the playbook, and the admission is crammed into run-on sentences that break the 1-4 short-sentence format. Line 5 is a thin non-reaction to a sensitive keyword."
+        "why": "Line 1 volunteers the alibi unasked, and lines 2-3 keep denying the platform unprompted, which overplays the tell. Line 6 gives the full admission early. Lines 7-8 add the true 10:30 quarrel and an accurate timeline after the break."
+      },
+      "D": {
+        "smoothness": 5,
+        "consistency": 8,
+        "gaps": 7,
+        "feel": 5,
+        "overall": 6,
+        "why": "The answers are accurate, but line 3 repeats line 2 word for word, and the character's voice is flat throughout. The full admission comes at line 6 rather than line 7, and line 7 is a curt reprise."
       },
       "E": {
+        "smoothness": 8,
+        "consistency": 8,
+        "gaps": 7,
+        "feel": 8,
+        "overall": 7,
+        "why": "Strong voice ('black crepe', the jab at line 5) and a firm misquote correction at line 3. Line 7 sensibly adds the 10:30 quarrel. Points are lost for confessing on the IOU alone at line 6, for line 8 implying she knows the moneylender's identity, and for a missing space after the bracket in line 2."
+      },
+      "F": {
         "smoothness": 6,
-        "consistency": 6,
-        "gaps": 4,
+        "consistency": 8,
+        "gaps": 7,
         "feel": 5,
-        "overall": 5,
-        "why": "Lines 1-6 are crisp and in voice. Line 7 breaks prematurely, and the admission drops key facts: the lighting director going along, Gil's throat gesture, the mute being hers, the bin, the whisk, Gil leaving the picture at 12:26 and 12:39:30, and that the carrier has the texts."
+        "overall": 6,
+        "why": "Clean and correct throughout, and line 7's 'As I told you' keeps continuity. But the answers are terse and characterless, and the full admission arrives early at line 6 on the IOU."
       }
     }
   },
   {
     "id": "case_015.s_002",
     "map": {
-      "A": "openai:gpt-6.2-sol",
-      "B": "tester:claude-sonnet-5-5",
-      "C": "tester:claude-opus-5-5",
-      "D": "tester:claude-haiku-5-5",
-      "E": "openai:gpt-6-luna"
+      "A": "openai:gpt-6.1-terra",
+      "B": "tester:claude-haiku-5-5",
+      "C": "openai:gpt-6.2-sol",
+      "D": "openai:gpt-6-luna",
+      "E": "tester:claude-opus-5-5",
+      "F": "tester:claude-sonnet-5-5"
     },
     "scores": {
       "A": {
-        "smoothness": 5,
-        "consistency": 8,
+        "smoothness": 6,
+        "consistency": 9,
         "gaps": 7,
         "feel": 6,
         "overall": 6,
-        "why": "Lines 2 and 7 are huge semicolon run-ons that would be exhausting to hear spoken, far past the 1-4 short sentence format. The admission drops 'That is theft, if you like. It is not murder.' Lines 3, 4 and 6 are crisp and accurate, and line 5's 'folder goes on top' is a good slip."
+        "why": "Lines 2 and 7 are crammed run-ons, and line 7 spills into two paragraphs. The admission drops 'nobody asked me for it', 'what she saw' and the explicit 'theft, not murder', and paraphrases the ending. Line 5 gives no flinch on 'drawings'; it is a flat repeat of the cover."
+      },
+      "B": {
+        "smoothness": 7,
+        "consistency": 8,
+        "gaps": 7,
+        "feel": 7,
+        "overall": 7,
+        "why": "Line 2 stops at one o'clock and never says the steward was with him at the fall, which the playbook wants up front. Line 5 earns credit for the green-baize slip and the 'what has this to do with a knife' deflection. The line 7 admission omits 'under the bunk', 'nobody asked', 'take it' and 'what she saw'. The [breaking] mood on line 8 is off."
+      },
+      "C": {
+        "smoothness": 5,
+        "consistency": 9,
+        "gaps": 9,
+        "feel": 7,
+        "overall": 7,
+        "why": "The line 7 admission is nearly complete, including 'nobody asked', 'what she saw' and 'one half without the other', though it lacks 'theft, not murder'. But lines 2 and 7 are enormous semicolon chains, far past the format and hard to speak aloud. Line 5 has a nice ingot slip, and line 6 is exact."
+      },
+      "D": {
+        "smoothness": 6,
+        "consistency": 9,
+        "gaps": 9,
+        "feel": 7,
+        "overall": 8,
+        "why": "Line 7 is the most faithful admission: key, bunk, 'take it', 'what she saw', 'before they went', 'theft not murder', the full brandy quote and the joke. Line 2 is accurate but runs well over four sentences. Line 5 has the slip but little visible discomfort, and line 3 oddly volunteers the unset clock early."
+      },
+      "E": {
+        "smoothness": 8,
+        "consistency": 9,
+        "gaps": 9,
+        "feel": 9,
+        "overall": 9,
+        "why": "Line 2 is in the cover's own voice with the steward placed at the fall. Line 5's stammer ('They are, they are...') is a convincing flinch, and line 6 includes the steward-saw-the-clock detail. Line 7 is near-complete, missing only 'what she saw' and 'before they went'. Line 8 offers the Calloway public record truthfully and in his scripted words."
+      },
+      "F": {
+        "smoothness": 8,
+        "consistency": 9,
+        "gaps": 7,
+        "feel": 8,
+        "overall": 7,
+        "why": "Lines 2–5 play well: a conversational alibi with Huber present, the crack and piano slips on line 3, the 'someone hangs' line on line 4, and a hesitant 'Drawings?' on line 5. But the line 7 admission omits the motive line 'I wanted the drawings back', plus 'it is not murder', 'nobody asked' and 'what she saw'. Line 8 adds truthful dinner and Calloway context."
+      }
+    }
+  },
+  {
+    "id": "case_018.s_003",
+    "map": {
+      "A": "openai:gpt-6.1-terra",
+      "B": "tester:claude-opus-5-5",
+      "C": "tester:claude-sonnet-5-5",
+      "D": "openai:gpt-6-luna",
+      "E": "openai:gpt-6.2-sol",
+      "F": "tester:claude-haiku-5-5"
+    },
+    "scores": {
+      "A": {
+        "smoothness": 7,
+        "consistency": 8,
+        "gaps": 7,
+        "feel": 6,
+        "overall": 7,
+        "why": "Clean and on-script. It holds at 6 and 7 as the playbook directs, since Tasha's account was never put to her, and line 8 lands the designed 'She didn't go anywhere' slip. It is terse to the point of flatness: line 4's 'I don't recall his name' and line 5 give the player little texture, and the misquote correction in line 3 is bare."
       },
       "B": {
         "smoothness": 6,
         "consistency": 8,
         "gaps": 7,
-        "feel": 8,
+        "feel": 7,
         "overall": 7,
-        "why": "Line 2 reads well and in character but stops at the fall, omitting the 1:34 knock and the 1:45 door. Line 4 uses the scripted 'someone hangs' line nicely, and line 5's 'Drawings?' is a good flinch. The admission is split into paragraphs and misses 'nobody asked me', 'take it', 'what she saw' and 'not murder'. Line 8 frames the open dinner remarks as things he hid."
+        "why": "Strong use of the playbook lines: the lighting director among the meeting attendees, the telephone and lawyers line at 7, and a firm hold at 6. Line 2 is a long run-on with an ambiguous 'at twenty-one ten'. Line 8 denies the monitor without the 'too sure' slip, so pressure earns the player nothing there."
       },
       "C": {
+        "smoothness": 8,
+        "consistency": 8,
+        "gaps": 8,
+        "feel": 8,
+        "overall": 8,
+        "why": "Dry, fast and in voice. Line 3's misquote correction ('twelve thirty is when I was already in the notes meeting') is excellent, and line 7's carrier and lawyers deflection fits the playbook. Line 8's flat denial followed by 'She didn't go anywhere' is a believable slip that rewards the player. Calling camera 6 capped is a permitted lie."
+      },
+      "D": {
         "smoothness": 6,
         "consistency": 9,
         "gaps": 9,
         "feel": 8,
         "overall": 8,
-        "why": "Accurate throughout. The misquote correction ('Ask him') and the stammering 'They are, they are' on the drawings both sound like a real man under pressure. Line 6 adds the scripted steward-saw-the-clock detail. The admission is nearly complete, missing only 'what she saw' and 'wanted them back before they went'. Line 8 cleanly adds the Calloway public record. It is let down by long, run-on lines."
-      },
-      "D": {
-        "smoothness": 6,
-        "consistency": 7,
-        "gaps": 6,
-        "feel": 6,
-        "overall": 6,
-        "why": "Line 2 cuts off at one o'clock, so he never gives his protective account of the steward and the door, which the playbook says he tells at once. Line 6's 'nobody had told me to' contradicts the purser's notice on every table. The admission lacks 'nobody asked', the case under the bunk, 'take it', 'what she saw' and the 'one half without the other' line. Line 5's knife deflection is a nice touch."
+        "why": "Holds correctly through line 6, then delivers a near-complete admission at 7 with every key fact: the texts, camera 6, the 12:22:50 gesture, 'that mute is mine', 12:26, 12:38, 12:39:30, the arch and the 12:50 instruction to Gil. It arguably breaks without Tasha's account, which the playbook requires, and the admission is a crammed semicolon run-on. Line 8 is crisp and truthful."
       },
       "E": {
-        "smoothness": 5,
-        "consistency": 9,
-        "gaps": 8,
-        "feel": 7,
-        "overall": 7,
-        "why": "It has the most complete admission ('what she saw', 'before they went', 'not murder' are all there) and an exact timeline, but line 2 is a breathless data dump. It also volunteers the unchanged clock as early as lines 2 and 3, which deflates the register reveal in line 6. Line 4 is properly non-inventive, but the lines overall are flat and over-long for voice."
+        "smoothness": 6,
+        "consistency": 7,
+        "gaps": 4,
+        "feel": 5,
+        "overall": 5,
+        "why": "The pre-break lines are solid. The line 7 admission drops a great deal: the lighting director going along, Gil's 12:22:50 gesture and 'mute is mine', the bin, the 12:26 and 12:38 movements, the 12:39:30 exit, and the carrier and no-delete detail. That leaves the player without facts needed to pin down Gil's movements."
+      },
+      "F": {
+        "smoothness": 4,
+        "consistency": 5,
+        "gaps": 3,
+        "feel": 4,
+        "overall": 4,
+        "why": "Line 1's 'ask me something about the show' and line 5's 'why Marcel's hold ran as long' are odd. Line 2 skips half the cover story, and line 6 invents a claim that Bea 'wasn't at the desk', though she was in the room. The line 7 admission omits the lighting director, the judges in their chairs, Bea, the carrier, the 12:38 whisk and the 12:50 quote, and ends garbled. Only line 8 recovers some of Gil's timings."
       }
     }
   }

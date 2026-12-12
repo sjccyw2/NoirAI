@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { getCase } from '/home/user/NoirAI/worker/src/cases';
 const OUT = '/tmp/claude-0/s/512035304492/scratchpad/dc';
-const labels = ['openai_gpt-6-luna', 'openai_gpt-6.2-sol', 'tester_claude-opus-5-5', 'tester_claude-sonnet-5-5', 'tester_claude-haiku-5-5'];
+const labels = ['openai_gpt-6-luna', 'openai_gpt-6.1-terra', 'openai_gpt-6.2-sol', 'tester_claude-opus-5-5', 'tester_claude-sonnet-5-5', 'tester_claude-haiku-5-5'];
 const toks = (s: string) => new Set((s.toLowerCase().match(/[\p{L}\p{N}:]+/gu) ?? []).filter((w) => w.length >= 6 || /\d/.test(w) || /[一-鿿]/.test(w)));
 const retest = JSON.parse(readFileSync(`${OUT}/retest.json`, 'utf8'));
 for (const l of labels) {
