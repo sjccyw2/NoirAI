@@ -46,7 +46,7 @@ See "The facts still open". Each ferry has an enclosed saloon at **each** end of
 | S5 timetable, wheelhouse, telephone | Hold as declared. Nothing I saw contradicts wheelhouses below. A search result quotes a recent Star Ferry timetable with a twenty-minute interval late at night; I could not open the file. |
 | S5 cabin | Not done by the designer; done below. |
 | S5 Octopus | Stands unproved; I could not date it either. |
-| Lesser, Chinese, names, length | Hold. No live 岑 remains: four mentions, all history. |
+| Lesser, Chinese, names, length | Hold. No live 岑 remains: it stands on four lines, all history. |
 
 ## The facts still open
 
@@ -65,6 +65,7 @@ It is sound, and fair to a player. Once the crossing is right, the cards put thr
 ## Lesser flaws
 
 - **A trusted subordinate again.** Clerk since 1979, "has said 「好」 for twenty-five years": the overused list, and the killer of Case 11, the one Hong Kong case already built, is the right-hand man. With alone-with-him, a true record as alibi and a misplaced time of death, four overused devices meet here. An equal partner keeps the guarantee. For the lead.
+- 譚 let 霍生 into the cabin "as he had before". If that means since 7 April, the back may have been thrown on an earlier night. Say it was the first time since the cabin was shut.
 - 譚 lies about the fact the trick turns on. `BUILD.md`: "No one but the killer lies about the killing." Say why this is allowed.
 - The gate otherwise passes: native, true, fairly given, the sergeant fooled for fourteen hours. Every change from the sketch was needed and the owner's five choices survive.
 
