@@ -257,9 +257,9 @@ Saturday 9 March 1957, by 貴叔's clock.
 
 ## Exhibits
 
-Eight. About 660 English-equivalent words with their titles (about 625 of text), counted by script at 1⅔ characters to the word (document case, limit 700); the longest is under 130. The scene is Room 2; the rest lies on the office table.
+Eight. About 676 English-equivalent words with their titles (about 641 of text), counted by script at 1⅔ characters to the word (document case, limit 700); the longest is about 125. The scene is Room 2; the rest lies on the office table.
 
-1. **Room 2.** 南伯 lay on his side between bed and chest, in his 長衫, a wound on his left temple. Beside him the brass-headed stick the association gave him that evening, blood on its head. The camphor chest stood out from under the bed, a corner on the skirt of the 長衫, padlocked; its key on the ring in his pocket with his room key. No red packet in the room. Door locked.
+1. **Room 2.** 南伯 lay on his side between bed and chest, in his 長衫, a wound on his left temple; beside him the brass-headed stick given him that evening, blood on its head. The chest stood out from under the bed, a corner on the skirt of the 長衫, padlocked; its key in his pocket with his room key. No red packet in the room. Door locked.
 2. **The chest.** Opened at 12:10 with his key, before the Inspector and the chairman. Inside: the notebook, a photograph, a letter, and three red packets, each with a sum brushed on it and that sum inside in notes: 一千三, 一千七, 二千四.
 3. **The notebook** (cover, first page, last page):
    > 甄家口供底本。抄本寄返唐山，熟讀，一字不可錯；船到埠前拋落海。
@@ -274,13 +274,13 @@ Eight. About 660 English-equivalent words with their titles (about 625 of text),
    > GIN BING NOM: Your petition for your wife, CHEW SHEE, cannot be acted upon while the record of your family is in question. On February 25 a member of your family made a sworn statement here and surrendered his Certificate of Identity. Call on Monday, March 11, 10 a.m., with all papers relating to your sons. E. R. Sturgis, Investigator.
 6. **Statements: hall and stairs** (taken down by 朱先生).
    - 阮主席: 「十點，南伯當我面將四封利是鎖入槓，話十一點當我面同佢哋四個計清條數。十二點十分開槓，得返三封。我冇同幫辦講。」
-   - 肥勝: 「十點零六到十點二十，我哋六個托住枱面喺樓梯上上落落，冇停過。十點零八分左右，有個著黑西裝嘅側身畀我哋過，落咗二樓，塊面冇人望到；我個打雜見到南伯開門畀佢入房，淨係見到背脊。之後冇人再落嚟，二樓走廊一直冇人，廁所門打開，黑嘅。十點十八分我上大堂攞最後一張枱，第三圍坐住兩個，上天台嗰截樓梯有個黑西裝耷低頭坐喺度，邊個我冇睇。」
+   - 肥勝: 「十點零六到十點二十，我哋六個托住枱面喺樓梯上上落落。十點零八分左右，有個黑西裝側身畀我哋過，落咗二樓，冇人望到塊面；我個打雜見到南伯開門畀佢入房，淨係見到背脊。之後冇人再落嚟，二樓走廊一直冇人，廁所門打開，黑嘅。十點十八分我上大堂攞最後一張枱，第三圍坐住兩個，上天台嗰截樓梯有個黑西裝耷低頭坐喺度，邊個我冇睇。」
 7. **Statements: second floor and door.**
    - 松伯: 「十點食完藥冇耐，有人拍南伯門，南伯話『入嚟』，跟住一路大聲鬧，中間冇開過門。聽到拖槓聲，佢嗌：『你嗰八百，攞返去，一個仙都冇少你！』再嗌多半句，把聲突然斷咗，嘭一聲，好重。跟住又有嘢拖。冇幾耐有人拍門，細聲叫『阿爸』，冇人開。之後門鎖『嗒』一聲，得一次。」
-   - 貴叔: 「勝記啲人出緊門，頭頂嘭一聲，我同肥勝都擰高頭；我睇鐘，啱啱十點二十。我鎖大門，之後冇人出入。阿泰同我食煙，十點二十六先上樓。房門一拉就鎖，總匙喺我腰；十一點零二分我開門，係鎖住嘅。」
+   - 貴叔: 「勝記啲人出緊門，頭頂嘭一聲，我同肥勝都擰高頭；我睇鐘，啱啱十點二十。我鎖大門，之後冇人出入。阿泰同我食煙，十點二十六先上樓。十一點零二分我用總匙開南伯房門，係鎖住嘅。」
 8. **The Inspector's note:**
    > S.F.P.D. Homicide. 10 Mar 57, 1:20 a.m. Insp. T. Kehoe.
-   > GIN Bing Nom, 72. One blow on the left temple, from in front, with the cane given him at the dinner. Doctor: not a fall. Building searched 11:45, roof door bolted inside: nobody. Trunk opened with his key: a notebook, a photograph, an Immigration letter, three red envelopes, $5,400, untouched. He was going to Immigration Monday about his sons. Eight questions from the notebook put to each. Nos. 1 (Tim), 3 (Kuen), 4 (Fai), 5 (Tai) answer as the book. No. 2 (Tung) wrong on six: the ringer. No. 4 could not produce his C.I. Back at 7 with a warrant for No. 2 and an Immigration interpreter for the notebook. Their English secretary may talk to them. I can't.
+   > GIN Bing Nom, 72. One blow on the left temple with the cane given him at the dinner. Doctor: not a fall. Building searched 11:45, roof door bolted inside: nobody. Trunk opened with his key: a notebook, a photograph, an Immigration letter, three red envelopes, $5,400, untouched. Eight questions from the notebook put to each son. Nos. 1 (Tim), 3 (Kuen), 4 (Fai), 5 (Tai) answer as the book. No. 2 (Tung) wrong on six: the ringer. No. 4 could not produce his C.I. Back at 7 with a warrant for No. 2 and an Immigration interpreter. Their English secretary may talk to them. I can't.
 
 **Held back for Conan to give when asked:** No. 1 is known to the police (1950, a cannery union on the Attorney General's list); 松伯 also heard 「有人已經去咗講，你求我都冇用！」 and 「我唔要你錢，我要我老婆！」, and told the police he had slept; the old man's full words at the table; the stick went round table 3 from hand to hand; nobody was searched; the room was shut and the key with 阮 from 11:03 to 11:25; 民國十年 is 1921; the notebook's other back pages are 衣館 accounts in 蘇州碼 and name no buyer; the boy, brought up to look, cannot tell one dark suit from another.
 
