@@ -3,7 +3,7 @@
 The Star Ferry 天星小輪, the crossing between Central 中環 (the old pier at Edinburgh Place) and Tsim Sha Tsui 尖沙咀, Hong Kong. The night of Tuesday 15 April 2003, the SARS spring. The detective works on the afternoon of Wednesday 16 April.
 Shape: the death was one crossing earlier. A man is found dead in his seat when the last boat ties up at Central, and everyone puts the death on the last crossing; he had been dead since the crossing before, going the other way.
 
-**This file holds the solution and is the ruling document.** Third delivery, stage 2: repaired after hostile reviews 1 and 2 (`tests/backbone-review-1.md`, `tests/backbone-review-2.md`); what was done to each finding is in "Repairs after reviews 1 and 2". Built from the lead author's sketch (`../proposals/next-five-24-28.md`, section 24). The case is written and played in **Cantonese, traditional characters**; this file is in English, with every name, term, fixed line and exhibit text in characters as the player will read or hear it. Where a later file disagrees with this one, this one wins.
+**This file holds the solution and is the ruling document.** Fourth delivery, stage 2: repaired after hostile reviews 1 and 2 and the last check (`tests/backbone-review-1.md`, `tests/backbone-review-2.md`, `tests/backbone-check-3.md`); what was done to each finding is in "Repairs after reviews 1 and 2 and the last check". Built from the lead author's sketch (`../proposals/next-five-24-28.md`, section 24). The case is written and played in **Cantonese, traditional characters**; this file is in English, with every name, term, fixed line and exhibit text in characters as the player will read or hear it. Where a later file disagrees with this one, this one wins.
 
 ## Truth
 
@@ -17,7 +17,7 @@ Nobody cleared the saloon. The sailor of the upper deck saw a capped, masked man
 
 The boat tells it. It has no bow and never turns, so passengers throw the seat backs over to face the way they are going. On the last boat everyone faced Central. He faced Tsim Sha Tsui: he sat down when the boat was going there, and never sat down again.
 
-What the player must say at the gathering, each in one sentence:
+What the player must say at the gathering, each in one sentence. **The how must carry the seat:** given without the bench, it is not accepted; the stage director asks 「咁點解得佢一個背住中環坐？」 and waits.
 - **How:** 「十一點十分中環開嗰班，祁柏年已經喺冷氣艙一拳打死咗霍兆棠；水手冇清個艙，條屍跟住隻船搭返轉頭，所以尾班船上面人人向住中環，得佢一個背住中環坐。」
 - **Why:** 「霍兆棠將公司啲錢過咗去個仔間新公司，星期四就清盤，銀行筆透支得祁柏年一個人簽擔保、押埋層樓；佢求霍兆棠捱多兩個月，霍兆棠話：『張紙係你自己簽嘅。』」
 
@@ -25,11 +25,11 @@ What the player must say at the gathering, each in one sentence:
 
 Four lines. None rests on the bench alone, on one witness, or on a doctor's clock: the doctor can only say between about 22:40 and 23:40. On the page every document agrees with the last-boat reading except one bench.
 
-1. **The seat: somebody sat in that saloon on a boat bound for Tsim Sha Tsui, and two men have denied it.**
-   - *What it proves.* The saloon has sixteen benches. On 7 April, when it was chained off, the crew set every back to the Tsim Sha Tsui side. Fifteen still stand so; the one the dead man sits on has its back on the Central side. *(Exhibit 1; the setting of the backs from the coxswain, through the partner, or from 譚, freely.)* A man who ducked into that room on a boat bound for Central would have found every bench facing his way; he would not throw one to face astern. So the back was thrown on a boat bound for Tsim Sha Tsui, and he made one such crossing that night: the 23:10. The sailor and the partner both say the two sat outside. **The seat breaks both stories,** and nothing else on the page does.
-   - *What it does not prove.* That he never landed. Both men fall back to the same second story: they used the saloon as a favour, and both got off. A man who had been drinking may have gone back to the bench he had left and not thrown it again; that he always threw it *(霍家倫, first account)* is habit, not proof. The rest is carried by lines 2 to 4.
+1. **The seat: somebody sat in that saloon on a boat bound for Tsim Sha Tsui, and the sailor has signed that nobody did.**
+   - *What it proves.* The saloon has sixteen benches. On 7 April, when it was chained off, the crew set every back to the Tsim Sha Tsui side, and the chain has stayed on through every shift since. Fifteen backs still stand so; the one the dead man sits on is on the Central side. *(Exhibit 1; the coxswain, through the partner.)* A man who ducked into that room on a boat bound for Central would have found every bench facing his way. So since 7 April somebody has sat there on a boat bound for Tsim Sha Tsui. **That breaks 譚's signed story, and only his:** he knows who threw that back, and when. He owns the favour, and 祁, told that the sailor has owned it, follows.
+   - *What it does not prove.* That it was this man on this night: that rests on 譚's first layer and 祁's first retreat. That he never landed: both men still say both got off. And it does not compel 祁 by itself: 「佢之後點坐，我點知？」, and a man dodging 阿傑 might throw a back to watch the door. That he always threw it to face forward *(霍家倫)* is habit, not proof. **What carries the rest:** lines 2 to 4, reached through the two admissions this line forces.
 2. **He never left the boat** (won from people).
-   - 莫 stood at the foot of the exit passage from the moment the boat touched: one man came down, 祁, alone, and nobody went up. *(莫, once open.)*
+   - 莫 stood at the foot of the exit passage before 祁 came down it: one man came down, 祁, alone, and nobody went up. *(莫, once open.)*
    - 鍾 stood at the gate at its head from 23:17: one man came off, and nobody came back. *(鍾, once open.)*
    - 譚 let two men into the saloon at Central and saw one come out. *(譚, second layer.)*
    - No fare: he carried coins and no card *(Exhibit 2)*; three people passed the gate for the last boat, all on cards, and the coin counter did not move after the 22:50; the attendant shut the exit gate on an empty passage. *(Partner. These alone fit the pier's theory that he walked back up the exit passage before she came up.)*
@@ -45,9 +45,9 @@ Four lines. None rests on the bench alone, on one witness, or on a doctor's cloc
 
 ## The false trails
 
-- **The last boat itself.** Sailor and partner agree; the cards put the partner in Kowloon; the follower shouted at the saloon glass. Until the player reads the bench, nothing on the page is wrong.
+- **The last boat itself.** Sailor and partner agree; the cards put the partner in Kowloon; the follower shouted at the saloon glass. Until the player reads the bench, nothing on the page is wrong. Asked, the sailor and the son say freely that nobody passed the chain at sea; the reading then narrows to the sailor's minute at the pier and the half-minute at Central, and still stands.
 - **莫志傑, the man who followed him.** 霍 owed him HK$46,000 and dodged him for two weeks; last week he shouted in the office, 「你唔找數，我同你死過！」. On the last boat he went straight to the saloon and shouted 「霍生」 through the glass, then sat nearest the door; he told the sergeant he did not know who was inside. His card shows he crossed from Central and came straight back. He is the night sergeant's man.
-- **譚水根, the sailor.** The only one who admits going into the saloon; he "found" the body. Once the bench has made him own the favour, he is a proved liar with a minute alone on the deck.
+- **譚水根, the sailor.** The only one who admits touching him; he "found" the body. Once the bench has made him own the favour, he is a proved liar with a minute alone on the deck.
 - **鍾佩珊.** She took money from the office safe half an hour before her employer was found dead, and says she slept through the crossing.
 - **霍家倫, the son.** He inherits, he holds the money that was moved, and he rode nine minutes sixteen metres from his father and says he never looked.
 - **Two liars who agree.** The sailor and the partner, each for his own reason, tell one story twice: outside and both off, then inside and both off.
@@ -99,10 +99,10 @@ Four lines. None rests on the bench alone, on one witness, or on a doctor's cloc
 - **What breaks the secret:** the bank's letter (Exhibit 2) together with 霍家倫's statement that the director who signed is he. To the letter alone: 「董事有兩個。」
 - **Once it is out:** the guarantee, the flat, the bank file, the debit; that he asked for two months in the saloon, and 霍's answer, word for word. 「我好嬲。但係我冇掂過佢。」 Every staged answer about the killing still stands until it is forced.
 - **His retreats.** He gives ground only to a source; to a bare assertion he says 「邊個講㗎？」
-  1. *To the bench (one back of sixteen thrown since 7 April, and 霍 on it), or to 譚's first layer:* 「係，我哋係入咗冷氣艙坐。個水手開畀我哋，叫我哋唔好畀人知，我咪唔講，唔想累佢冇咗份工。不過埋岸我哋一齊落船㗎。」
-  2. *To 莫's account (祁 came down alone) or 鍾's (one man came off), or 譚's second layer:* 「好。佢冇落船。我哋喺艙入面拗咗幾句，佢飲咗酒，埋岸我叫佢走，佢挨住個窗、拉低頂帽唔睬我。我嬲，扣返條鏈就自己走咗；個水手企喺吊板隔籬，望住我行出去。我走嗰陣，佢仲好哋哋㗎。我講大話，係因為你哋話佢喺尾班船出事，而最後同佢一齊嗰個係我。」 He gives the posture, the chain and where the sailor stood because the sailor saw all three and he cannot know what the sailor has said. *Asked why he hooked a chain across a living man:* 「個水手叫我哋唔好畀人見到。」 *Asked why he lied when his own card cleared him:* 「我驚。」
+  1. *To the bench alone:* 「我哋坐出面。張櫈之前點擺、佢之後點坐，我點知？」 *Only when told that the sailor now owns the favour (譚's first layer):* 「係，我哋係入咗冷氣艙坐。個水手開畀我哋，叫我哋唔好畀人知，我咪唔講，唔想累佢冇咗份工。不過埋岸我哋一齊落船㗎。」
+  2. *To 莫's account alone:* 「佢梗係咁講，差人搵緊佢。」 *To 鍾's alone:* 「鍾小姐睇錯喇。個水手都話我哋一齊落船。」 *Only when told that the sailor now says one man came out (譚's second layer):* 「好。佢冇落船。我哋喺艙入面拗咗幾句，佢飲咗酒，埋岸我叫佢走，佢挨住個窗、拉低頂帽唔睬我。我嬲，扣返條鏈就自己走咗；個水手企喺吊板隔籬，望住我行出去。我走嗰陣，佢仲好哋哋㗎。我講大話，係因為你哋話佢喺尾班船出事，而最後同佢一齊嗰個係我。」 He gives the posture, the chain and where the sailor stood because the sailor saw all three and has now talked. **He follows the sailor one step behind and never leads. Retreat 2 always carries the posture in these words;** he never afterwards says that the man sat up, or took off his own glasses to sleep. *Asked why he hooked a chain across a living man:* 「個水手叫我哋唔好畀人見到。」 *Asked why he lied when his own card cleared him:* 「我驚。」
   3. *The follower, once he is told that 莫 was there:* 「你問下嗰個話同佢死過、跟到上船、企喺艙門口嗌佢嗰個。」 **Beaten by:** the attendant, who watched 莫 at the glass and saw nobody pass the chain before the bell *(partner)*; and at sea the dead man's own son sat behind 莫, with 鍾 and the sailor behind him, on a boat where every seat faces that door.
-  4. *The sailor, his best:* 「咁就係個水手。我走咗之後，上面得佢一個；佢簽咗份假口供，話個艙成晚冇人入過；認入過個艙嗰個，由頭到尾得佢。」 **Beaten by the minute.** The lines were fast at 23:19 *(the coxswain, Exhibit 5)*. By 祁's own words the sailor stood at the 吊板 as he stepped off. The attendant left her booth when the lower deck had emptied, climbed for half a minute, and found the sailor standing at the 吊板 *(Exhibit 5; partner)*. Between those two sights lies less than a minute, and from the 吊板 to the far corner and back is 48 m, with a chain to unhook and hook: there is no time left to haul a man off a window, strike him, seat him and fold his glasses. 鍾, who watched, adds that he never passed the chain. **And by 祁's own words:** the man was already leaning on that window.
+  4. *The sailor, his best:* 「咁就係個水手。我走咗之後，上面得佢一個；佢簽咗份假口供，話個艙成晚冇人入過；掂過佢嗰個，由頭到尾得佢。」 **Beaten by the minute.** The lines were fast at 23:19 *(the coxswain, Exhibit 5)*. By 祁's own words the sailor stood at the 吊板 as he stepped off. The attendant left her booth when the lower deck had emptied, climbed for half a minute, and found the sailor standing at the 吊板 *(Exhibit 5; partner)*. Between those two sights lies less than a minute, and from the 吊板 to the far corner and back is 48 m, with a chain to unhook and hook: there is no time left to haul a man off a window, strike him, seat him and fold his glasses. 鍾, who watched, adds that he never passed the chain. **And by 祁's own words:** the man was already leaning on that window.
   5. *A fall:* 「咁實係我走咗之後，佢自己起身跌親。」 **Beaten by the pathologist:** knuckle marks, a punch and not a fall, no other injury *(Exhibit 3)*; and a man who has fallen does not seat himself in a corner, fold his glasses away and pull his cap to his nose.
   6. Then: 「我冇嘢再講。我要見律師。」 He never confesses.
 - **He must never say:** that the glasses came off; which side the blow fell; that 霍 lay across the bench; that he waited at the bus stop for a shout. Asked where the glasses were when he left: 「我冇留意。」
@@ -114,11 +114,12 @@ Four lines. None rests on the bench alone, on one witness, or on a doctor's cloc
 - **Cannot help:** he does favours for the old regulars, and he looks away from trouble.
 - **What he did, and why.** At Central he walked 霍生 and 祁生 down the deck and let them into the closed saloon, against the company's order, because 霍生 asked: the first time anyone had been in it since it was shut. He hooked the chain behind them. At Tsim Sha Tsui one man came out. He went to the door and called; the man in the corner did not stir. He took him for drunk: 霍生 had come aboard smelling of brandy. Any other night he would have gone in and shaken him. **He did not, because he could not control what a woken 霍生 would say aloud:** 鍾 was standing at the gate, 瓊姐 was on her way up, and a drunk old regular walked out of that room says 「阿根，多謝晒」 in front of both, in a month when the company is cutting hands, his wife has lost her dishwashing job and he is paid by the shift. The last boat ends her night at Central: there, with the passengers gone, he could wake 霍生 quietly and put him in a taxi. What he tells himself is the notice in the crew room: a passenger who looks unwell is not to be touched; tell the coxswain. He did not tell the coxswain either.
 - **Public story** (signed at 01:00): 「十一點十分中環開嗰班，上層得兩位先生，坐出面，尖沙咀埋岸兩個都落咗船。我行過一轉，冇人，先至揮手叫開閘。兩頭冷氣艙成晚都扣住條鏈。尾班船未開，有個客拍個艙塊玻璃；我望過，入面角落頭有個人瞓著咗，實係趁我唔覺捐咗入去嘅醉酒佬。我由得佢瞓到中環先叫醒佢。到中環我入去拍佢，佢已經唔郁。」
+- **Freely, in his first account,** because it clears his own deck: 「過海嗰九分鐘我坐喺吊板隔籬，望住前面嗰位先生。冇人掂過條鏈。」
 - **Why this lie is allowed** (`BUILD.md`: nobody but the killer lies about the killing). He lies about two acts of his own, the favour and the deck he did not clear. When he signed he did not know there had been a killing; he does not know who struck or when; nothing he says about the body is false.
-- **Why he keeps it on Wednesday, when it is murder.** He has signed it. To take it back is to say that he let them in, left a dying man behind a chain, sailed with him, and lied to a sergeant; and he is the only man who admits going into that saloon. He thinks of himself, not of 祁生.
-- **First layer.** *To the bench, or to 祁's first retreat:* 「……係，係我開畀霍生佢哋入去坐嘅。霍生開聲，我唔好意思推。封艙之後第一次咋。不過埋岸兩個都出咗嚟、落咗船㗎；之後佢點樣返入去，我真係唔知。」
+- **Why he keeps it on Wednesday, when it is murder.** He has signed it. To take it back is to say that he let them in, left a dying man behind a chain, sailed with him, and lied to a sergeant; and he is the only man who admits touching him. He thinks of himself, not of 祁生.
+- **First layer.** *To the bench (one back of sixteen thrown since the chains went on), which only he can explain:* 「……係，係我開畀霍生佢哋入去坐嘅。霍生開聲，我唔好意思推。封艙之後第一次咋。不過埋岸兩個都出咗嚟、落咗船㗎；之後佢點樣返入去，我真係唔知。」
 - **Holding lines after that:** to three fares and four heads, 「咪就係行返上嚟、捐返入去囉。」 To 莫's account of what he said at 23:25, 「我見佢瞓著咗，估佢飲醉咋。」
-- **What breaks the second layer:** being told, from a source, what happened before the gate opened: 鍾's account (one man came off, and he walked to the saloon door and called 「霍生」 across an empty deck); or 祁's second retreat (that he left 霍 in the saloon) together with 莫's (nobody came down after 祁).
+- **What breaks the second layer:** once the first is out, being told from a source that only one man landed: 鍾's account (one man came off, and he walked to the saloon door and called 「霍生」 across an empty deck); or 莫's (祁 came down alone, nobody went up) with the attendant's empty passage. The bench and the account may come in either order. **While the first layer stands,** to either: 「睇錯喇。我行過去睇下條鏈扣好未啫，入面冇人。」
 - **Once fully open, in that same answer:** at Kowloon only 祁生 came out; he shut the door, hooked the chain, walked the deck and stepped off past him without a word. 霍生 was in the far corner, leaning on the window with his cap over his face. He walked up, called twice and rapped the glass; nothing moved; he did not go in, and why. 霍生 had his glasses on when he came aboard. The man who boarded later went to the glass and shouted; he sent him to sit down. On the way over he sat on his stool and watched that man. Nobody touched the chain. At Central the man would not leave, so he went in with him at his shoulder: a hand on 霍生's shoulder, a shake, and the arm hung loose.
 
 ### 鍾佩珊, 34
@@ -145,14 +146,14 @@ Four lines. None rests on the bench alone, on one witness, or on a doctor's cloc
 - **Wants:** not to be the man holding the money. **Fears:** the creditors, 祁叔, and now the police.
 - **Cannot help:** he signs what his father puts in front of him, and does not look at what he would rather not see.
 - **Secret:** he is the sole director of 景昇假期, which holds the HK$1,900,000. **That night:** he was fitting out 景昇's room in 漆咸道 and took the last boat home, as he has for three weeks. He nodded to 鍾小姐, sat between her and a man in the front row, threw the back over, and did not look into a dark closed saloon. He has heard of 阿傑 and never seen him.
-- **Public story (the lie: the money makes him the heir with a motive, and the transfer cheats the creditors):** 「我喺尖沙咀朋友度食飯。阿爸盤生意我冇份，我自己有間細公司。」 Freely, because it costs him nothing: 「阿爸搭咗三十年天星，次次都要翻咗櫈背、向住對岸先肯坐，話倒後坐會暈浪。八達通佢唔肯用。冇咗副眼鏡，佢行唔到三步。部電話佢呢排成晚熄機，避阿傑。」
+- **Public story (the lie: the money makes him the heir with a motive, and the transfer cheats the creditors):** 「我喺尖沙咀朋友度食飯。阿爸盤生意我冇份，我自己有間細公司。」 Freely, because it costs him nothing: 「阿爸搭咗三十年天星，次次都要翻咗櫈背、向住對岸先肯坐，話倒後坐會暈浪。八達通佢唔肯用。冇咗副眼鏡，佢行唔到三步。部電話佢呢排成晚熄機，避阿傑。」 And of the crossing, freely: 「我坐低就冇郁過。前面有個男人坐到直一直、望住個艙門口，後面係鍾小姐同個水手。冇人離開過座位。」
 - **What breaks him:** the transfer slip (Exhibit 2) together with the fact that 景昇's sole director is he (the registry search, from the partner; or 鍾's account).
-- **Once open:** the transfer; the liquidator on Thursday; that 祁叔 was not to be told until Wednesday; 「銀行張擔保得祁叔一個人簽，佢層樓都押埋。阿爸話：『佢自己簽嘅。』」 **Only he can say who signed.** On the boat: a man in the front row who sat stiff and stared at the saloon door all the way; 鍾小姐 behind, by the gangway, and 個水手 on his stool; nobody left a seat. He learned who was in the saloon on the ramp at Central.
+- **Once open:** the transfer; the liquidator on Thursday; that 祁叔 was not to be told until Wednesday; 「銀行張擔保得祁叔一個人簽，佢層樓都押埋。阿爸話：『佢自己簽嘅。』」 **Only he can say who signed.** He learned who was in the saloon in the concourse at Central, when the foreman stopped him.
 
 ### Not suspects (statements only)
 - **區惠瓊, 52 (瓊姐),** attendant, Tsim Sha Tsui upper deck. She reached the gate at 23:20; she did not see the sailor at the saloon door, and behind the wall of the ramp she did not meet 祁.
 - **戴錦榮, 55,** coxswain of 南星號. On the lower deck all night.
-- **The Central attendant.** The 23:10 was not his last boat, so he was in his booth: two men passed his turnstiles at about 23:07, the elder with coins. He came up to shut the gate at the bell and did not notice where they sat.
+- **The Central attendant.** The 23:10 was not his last boat, so he was in his booth: two men passed his turnstiles at about 23:07, the elder with coins. He came up as the bell rang, with the 吊板 already rising and the sailor in front of it, pulled the gate across and went down to his count sheet. He looks at the gate, not the benches, and nobody asked him until the next afternoon: he cannot say they sat outside and cannot say they did not.
 - **符沙展,** the night-duty sergeant. **霍太;** the pier foreman at Central; the police doctor (00:20); the pathologist (Wednesday, 10:00).
 
 ## Fixed lines
@@ -173,7 +174,7 @@ Four lines. None rests on the bench alone, on one witness, or on a doctor's cloc
 
 ## Sacred timeline
 
-Tuesday 15 April 2003. On the last boat everyone in the open section faces the door of the 中環頭 saloon. Rows are counted from that door, 1.2 m apart: **莫 row 1 (2 m from the door), 霍家倫 row 5 (6 m), 鍾 row 10, the last (12 m), the sailor's stool at the gangway behind her (14 m). The dead man is 10 m inside the door.** *People in italics are not suspects.*
+Tuesday 15 April 2003. On the last boat everyone in the open section faces the door of the 中環頭 saloon. Rows are counted from that door, 1.2 m apart: **莫 row 1 (1.2 m from the door), 霍家倫 row 5 (6 m), 鍾 row 10, the last (12 m), the sailor's stool at the gangway behind her (14 m). The dead man is 10 m inside the door.** *People in italics are not suspects.*
 
 | Time | What happened | Where each stands | Known to |
 |------|---------------|-------------------|----------|
@@ -204,12 +205,12 @@ Tuesday 15 April 2003. On the last boat everyone in the open section faces the d
 | 23:30 | The bell. *區* shuts the gate; 譚 raises the 吊板; the last boat sails. | 祁 at the bus stop, watching | *區* |
 | 23:31, 23:33 | *區* copies the counters: upper deck three, all cards. 祁 boards his bus. | | count; card |
 | 23:30 to 23:39 | Nobody leaves a seat. | rows 1, 5, 10, stool | 鍾, 莫, 霍家倫, 譚 |
-| 23:39 | Ties up at Central. 霍家倫 and 鍾 go off and up the exit passage. 莫 keeps his seat. | | all four |
+| 23:39 | Ties up at Central. 霍家倫 and 鍾 go off and down the exit passage. 莫 keeps his seat. | | all four |
 | 23:40 | 譚 unhooks the chain and goes in, 莫 a step behind; a hand on the shoulder, a shake; the arm hangs. | Saloon, far corner | 譚, 莫 |
-| 23:41 | He shouts. The foreman stops 霍家倫 and 鍾 at the head of the passage. | | all |
+| 23:41 | He shouts. The foreman, locking up below, stops 霍家倫 and 鍾 in the concourse and goes up. | | all |
 | 23:52, 00:20 | Police. The police doctor certifies death and takes the temperature. | | |
-| 00:30 to 01:30 | 符沙展 takes four statements and has three cards read. | Central pier | |
-| 01:10 | 霍太 rings 祁 and tells him what the sailor has said. | | 祁 |
+| 23:45 to 01:30 | 譚 tells his story at the pier, then signs it at 01:00. 符沙展 takes four statements, has three cards read, and at about 00:40 tells the family what the sailor says. | Central pier | foreman, police |
+| 01:10 | 霍太 rings 祁 and tells him what the sailor has said. | | 祁, 霍太; telephone record |
 | Wednesday | 09:30 祁's statement and card. 10:00 post-mortem. Then the safe, the two attendants, the coxswain, the count sheets. 14:30 the detective. | | |
 
 ## What the detective is told, and what the suspects are told
@@ -229,32 +230,34 @@ Six. Counted with titles, digits and every mark: 776 characters (549 of them Chi
 5. **口供（督察筆錄）。** 「區惠瓊（尖沙咀上層閘口）：十一時二十分上到閘口開閘，水手站在吊板旁。開船前，一名男子上船即走到冷氣艙玻璃前，高聲叫『霍生』兩次，拍玻璃；水手上前勸止，他才在最前一排坐下。戴錦榮（船長）：十一時十九分泊定尖沙咀。整晚在下層；船員樓梯上鎖，無船員上過上層。乘客上下層不相通。」
 6. **順景旅運夾萬。** 「鎖匙三條：霍、祁、鍾。現金簿：十五日下午六時結存 $28,000。今早點存 $10,450。夾萬內字條：『取回三月份及四月一至十五日薪金，共 $17,550。鍾佩珊 15/4』。」
 
-**Held back for the partner** (in `crimeScene.backgroundStory`, with a note that it is not printed). **None carries a condition: the case stands if he gives every one at minute one,** because every one fits "he walked back aboard and was attacked at sea". The one that bites is the setting of the backs, and it bites only for a player who has read the bench.
+**Held back for the partner** (in `crimeScene.backgroundStory`, with a note that it is not printed). **None carries a condition: the case stands if he gives every one at minute one,** because every one fits "he walked back aboard and was attacked on the last boat". The one that bites is the setting of the backs, and it bites only for a player who has read the bench.
 - 區惠瓊, further: three passed her gate for the last boat, a young woman already waiting, the man who shouted, a young man just before the bell. She left her booth when the lower deck had emptied; the climb is half a minute; the wall hides the exit passage and she met nobody. She shut the exit gate on an empty passage. Nobody answered the man at the glass, and nobody passed the chain before the bell.
 - The pier's trial count. Tsim Sha Tsui, upper deck, last boat: three, all cards; the coin counter did not move after the 22:50. Central, upper deck, 23:10: two, one card and one coin. The pier office's view: the fourth man walked back up the exit passage before the attendant came up, as drunks do.
-- The Central attendant: two men at about 23:07, the elder with coins; he was in his booth and did not notice where they sat.
+- The Central attendant: two men at about 23:07, the elder with coins; he was in his booth, came up as the bell rang with the 吊板 already rising, and cannot say where they sat.
+- The Central foreman: he stopped two passengers in the concourse and found the third in the saloon with the sailor. Three living passengers came off the upper deck.
+- How the partner came to know the sailor's story: the sailor told it at the pier from 23:45 and signed it at 01:00; the sergeant repeated it to the family at about 00:40; 霍太 rang 祁 at 01:10 and told him (her own account and the telephone record). 譚 and 祁 have not spoken or telephoned since the gangway.
 - 祁's card after the ferry: a shop at 23:24, $32.00; a bus at 23:33, $4.70. His telephone: one call home at 23:26, from Tsim Sha Tsui.
 - 景昇假期有限公司: formed 3 March 2003; sole director 霍家倫 (registry search this morning).
 - 霍太: he threw the seat back over every time; never used Octopus; could not walk without his glasses; kept his telephone off these two weeks.
-- The coxswain: the boats never turn and passengers throw the backs; on 7 April both saloons were chained and the crews set every back in them to the Tsim Sha Tsui side; the night boats were cut that day. No cameras. Prints on the glasses and the chain are at the laboratory; nothing today. At Central three living passengers came off the upper deck.
+- The coxswain: the boats never turn and passengers throw the backs; on 7 April both saloons were chained and the crews set every back in them to the Tsim Sha Tsui side, and the chains have stayed on through every shift since; the night boats were cut that day. No cameras. Prints on the glasses and the chain are at the laboratory; nothing today.
 
 **Not held by the partner at all:** who came off the 23:10, what the sailor did at 23:19, how the man sat when 祁 left, and who signed the guarantee. Those are 莫's, 鍾's, 譚's, 祁's and 霍家倫's to give.
 
 ## Solution chain
 
 1. **The official story,** and on the page it holds. He crossed with his partner sitting outside, landed, walked back aboard, went into the closed saloon to sleep, and one of three passengers struck him at sea. 莫 threatened him, shouted his name at the glass and denies knowing him. *(Briefing; Exhibits 4, 5.)*
-2. **The seat.** One back of sixteen faces the wrong way for a boat bound for Central, and the dead man is on it; all were set alike on 7 April. So somebody sat there on a boat bound for Tsim Sha Tsui. Put to them, 譚 and 祁 each own that the two used the saloon on the 23:10, and each still says both got off. *(Exhibit 1; the coxswain; 譚, first layer; 祁, retreat 1.)*
+2. **The seat.** One back of sixteen faces the wrong way for a boat bound for Central, and the dead man is on it; all were set alike on 7 April. So somebody sat there on a boat bound for Tsim Sha Tsui. Put to 譚, he owns that the two used the saloon on the 23:10; told so, 祁 follows; each still says both got off. *(Exhibit 1; the coxswain; 譚, first layer; 祁, retreat 1.)*
 3. **莫 followed him; he did not reach him.** His card puts him on the lower deck of the 23:10. Open, he says 祁 came down alone and nobody went back up. *(Exhibit 4; 莫.)*
 4. **鍾 was at the gate.** The slip opens her. One man came off; nobody came back; the sailor called 「霍生」 into the closed saloon across an empty deck. *(Exhibit 6; 鍾.)* Steps 3 and 4 are two roads to the same place; either will do.
-5. **He never landed.** 譚's second layer: one came out, the other leaned in the corner and did not answer. 祁's second retreat: he left him there, alive, leaning on the window under his cap, and hooked the chain. *(譚; 祁; the fares, from the partner.)*
+5. **He never landed.** 譚's second layer: one came out, the other leaned in the corner and did not answer. Then 祁's second retreat: he left him there, alive, leaning on the window under his cap, and hooked the chain. *(譚; 祁; the fares, from the partner.)*
 6. **He was struck before 祁 walked out.** Knuckle marks on the side that lay against the frame; the glasses put away for him; and by 祁's own words he already sat so. *(Exhibits 1, 3; 祁.)*
 7. **Nobody else.** Not the follower (the attendant; the son behind him). Not the sailor (the minute, bounded by the coxswain, the attendant and 祁 himself). Not a fall (the pathologist). *(Exhibits 3, 5; partner; 霍家倫; 鍾.)*
 8. **Only 祁 was in that saloon with him,** and he hooked the chain, and he lied when the truth would have cleared him. *(The count; Exhibit 4; 祁.)*
 9. **Why.** The slip, the card and the letter; the son for who signed; 祁's own secret and 霍's last words. *(Exhibit 2; 霍家倫; 祁.)*
 
-**Order of opening.** At the start the bench opens 譚's first layer and 祁's first retreat; 莫 opens on his card or the attendant's note; 鍾 on the slip; 霍家倫 on the transfer slip with the registry fact. 莫 or 鍾 forces 祁's second retreat. 鍾 opens 譚's second layer; so does 祁's second retreat with 莫's account. Only 霍家倫 opens 祁's secret. **The case can be solved without 鍾, and without 莫;** no one key opens every door.
+**Order of opening.** The bench opens 譚's first layer, and that opens 祁's first retreat. 莫 opens on his card or the attendant's note; 鍾 on the slip; 霍家倫 on the transfer slip with the registry fact. With the first layer out, 鍾's account, or 莫's with the attendant's empty passage, opens 譚's second layer, and that opens 祁's second retreat. Only 霍家倫 opens 祁's secret. **No deadlock:** every first key is an exhibit or a partner's note, and 祁 waits on nobody but the sailor. Neither man moves until the bench has been put to 譚. The case can be solved without 鍾, and without 莫.
 
-**The partner's question** (`partnerQuestion`). When: 譚 or the partner has told the detective that every back in the saloon was set one way on 7 April, or 莫 or 鍾 has actually told the detective that 祁 came off the boat alone; a denial does not count. Ask: 「督察，尾班船係開去中環嘅。點解霍生會背住中環坐？」 Before that he points at 莫's card or the slip in the safe.
+**The partner's question** (`partnerQuestion`). When: 譚 or the partner has told the detective that every back in the saloon was set one way on 7 April, or 莫 or 鍾 has actually told the detective that 祁 came off the boat alone; a denial does not count. Ask: 「督察，尾班船係開去中環嘅。點解霍生會背住中環坐？」 Before that he points at 莫's card, the sergeant's man; the slip he gives when asked about 鍾. So the road through 莫 or 鍾 is met by the bench at once.
 
 ## Elimination
 
@@ -268,9 +271,10 @@ Six. Counted with titles, digits and every mark: 776 characters (549 of them Chi
 
 ## Shortcuts checked
 
-- **The seat, on the first read.** A Hong Kong player may see at once that somebody sat there on a boat bound for Tsim Sha Tsui. Wanted: it is the owner's fact, and it is the only way in. It breaks two stories and proves nothing more; both men have a second story ready. That he never landed needs 莫 or 鍾; that he was down before 祁 left needs 祁's second retreat or 譚; the why needs the son.
-- **The page without the seat.** Every document fits the last boat. A player who does not read the bench is left with 莫, as the sergeant was.
-- **The partner emptied at minute one.** Fares, registry, the attendant's fuller note, the setting of the backs: all fit "walked back aboard, attacked at sea". Who came off the 23:10 is not his to give.
+- **The seat, on the first read.** A Hong Kong player may see at once that somebody sat there on a boat bound for Tsim Sha Tsui. Wanted: it is the owner's fact. It breaks the sailor's story and proves nothing more; both men have a second story ready. That he never landed needs 莫 or 鍾; that he was down before 祁 left needs 祁's second retreat or 譚; the why needs the son.
+- **Around the seat.** 莫 opens on his card and 鍾 on the slip, and each says 祁 came off alone: a player can come to believe the truth before touching the bench. He cannot prove it. Until the bench has been put to 譚, sailor and partner stand on two signed statements against a clerk who emptied the safe and a man who made a threat; no layer and no retreat opens; and the how is not accepted without the seat. Open point 9.
+- **"Nobody passed the chain at sea,"** said freely by 譚 and 霍家倫. The last-boat reading narrows and stands: the sailor's own minute before the attendant came up, or the half-minute at Central when he and 莫 were in the saloon together, each the other's only witness. It becomes impossible only when the minute is bounded and the bruise is read against the frame.
+- **The partner emptied at minute one.** Fares, registry, the attendant's fuller note, the setting of the backs: all fit "walked back aboard, attacked on the last boat". Who came off the 23:10 is not his to give.
 - **"The sailor did it, and lied."** The killer's own best story. See retreat 4 and 譚's elimination.
 - **Naming 祁 from the bank's letter.** It says 「由董事」, and there are two; only the son says which.
 - **"Show me your hands."** Nothing shows on 祁. **Prints:** at the laboratory; they do not arrive in play.
@@ -308,7 +312,7 @@ Checked on the web three times, 12 December 2026.
 | Said | Likely heard | Rule |
 |------|--------------|------|
 | 十一點十分 / colloquial 十一點二 | 十一點二十, 11:02 | Voices never say 「十一點二」 or 「踏二」; the sailings are 「十一點十分中環開嗰班」 and 「尾班船」. Accept 「十一點二」 from the player as 23:10. |
-| 祁 (kei4), 祁生, 祁叔 | 奇生, 其生, 期生, 旗 | Accept all. First mention is glossed: 「祁，示字邊加個耳仔」. This case accepts no 沈, 心 or 深 as a name; Case 27's 沈兆丰 has the sound to himself. |
+| 祁 (kei4), 祁生, 祁叔 | 奇生, 其生, 期生, 旗 | Accept all. First mention is glossed: 「祁，示字邊加個耳仔」. |
 | 霍 (fok3), 霍生 | 獲, 鶴, 學生 | Accept. Father is 「霍生」, the son 「阿倫」 or 「個仔」. |
 | 莫, 譚 | 莫生 for 霍生; 譚生 | **No voice ever says 「莫生」 or 「譚生」:** they are 「阿傑」 or 「個領隊」, and 「根叔」 or 「個水手」. From the player, accept both as meant. |
 | 根叔 / 阿根 / 水根 | 跟叔, 斤叔, 阿斤 | Accept. Only 霍 says 「阿根」. 霍家倫 says 「個水手」, so that he never has 祁叔 and 根叔 in one breath. |
@@ -334,10 +338,11 @@ Checked on the web three times, 12 December 2026.
 
 Nothing new. The partner holds all of `backgroundStory` and gives it when asked, so nothing he holds is gated (as Case 19 rules). Notes for the builders:
 - The killer has a public story and five staged retreats, in order. The playbook must give each in words, say what source forces each, and say that all survive the opening of his secret.
-- 譚 has two layers. The first (the favour) opens to the bench; the second only to 鍾's account, or to 祁's second retreat with 莫's.
+- 譚 has two layers. The first (the favour) opens to the bench; the second, only once the first is out, to 鍾's account or to 莫's with the attendant's empty passage. 祁's retreats 1 and 2 open only to 譚's two layers: he follows one step behind. Retreat 2 never loses the posture line.
+- 譚 and 霍家倫 say freely, in their first accounts, that nobody passed the chain or left a seat at sea.
 - 鍾, 莫 and 霍家倫 must each say, in the first account, that they threw the seat back over and sat down. 譚 says freely that the crews set the saloons' backs one way on 7 April. 鍾 never says who signed the guarantee.
 - The scene is the 中環頭 saloon seen from its door, with the open section behind the viewer: eight rows a side, fifteen backs to the Tsim Sha Tsui side, his to the Central side, so that he alone faces the door. Draw it from the operator's photographs.
-- After the build, ask the partner cold several times what to do next: he should open on 莫 or the safe, not on the bench.
+- After the build, ask the partner cold several times what to do next: he should open on 莫, not on the bench.
 
 ## What changed from the lead author's sketch, and why
 
@@ -365,8 +370,9 @@ Kept: the Star Ferry, April 2003, Cantonese, the shape, and the one fact. **The 
 6. **No physical trace on 祁;** the mask was considered and not taken (see "Accepted limits"). Recommend: none; his prints on the lenses as one line of the epilogue.
 7. **The boat's three declared departures:** both saloons chained that spring; a sliding door in the doorway; the 吊板 by the 尖沙咀頭 partition worked at both piers. Recommend: accept.
 8. **The son as fifth suspect** (keep); **the body in the scene picture** as found, nothing graphic (yes); **difficulty** Medium; **the date,** Tuesday 15 April 2003; **the office,** 港島總區重案組督察; **the look,** the screen print, with a sample portrait first.
+9. **The one fact is needed for the proof and for the accepted how, not for the first suspicion.** 莫 or 鍾, each opened by an exhibit, says 祁 came off alone before the bench is touched; to close that road too would mean gating two innocents behind the bench, which is a redesign. Recommend: accept.
 
-## Repairs after reviews 1 and 2
+## Repairs after reviews 1 and 2 and the last check
 
 **Review 1** (all judged to hold by review 2 except as reopened below).
 
@@ -392,7 +398,7 @@ Kept: the Star Ferry, April 2003, Cantonese, the shape, and the one fact. **The 
 | C7. Rows and metres | One pitch, 1.2 m: rows 1, 5 and 10 at 2, 6 and 12 m; stool at 14 m. |
 | S1. The sailor story and the fall story | Both written as retreats 4 and 5 with what beats each. The minute is bounded by the coxswain (Exhibit 5), by 祁's own words and by the attendant; 48 m of walking; 鍾 fourth. The pathologist is firm on what he can be: 「呈指節印，係拳擊，非跌撞所致」. The chain and the needless lie are in Proof 4 and retreat 2. |
 | S1. The optional mask | Considered and not taken; the reason is in "Accepted limits". |
-| S2. The seat proved less than claimed | Proof 1 now says what the seat proves and what it does not. To give it real work, 祁's public story changed: he copies the sailor and says they sat outside. The bench is then the only thing on the page against two agreeing witnesses, and it breaks both. The two liars now agree in everything; the single point of disagreement that review 2 liked is given up for this. |
+| S2. The seat proved less than claimed | Proof 1 now says what the seat proves and what it does not. To give it real work, 祁's public story changed: he copies the sailor and says they sat outside. The bench is then the only thing on the page against two agreeing witnesses. (The last check corrected the claim: it breaks 譚's story, and 祁 follows.) The two liars now agree in everything; the single point of disagreement that review 2 liked is given up for this. |
 | S3. The boat | Redrawn from the operator's photographs: a saloon at each end, eight rows a side, sixteen benches, the partition and doorway, the open section of ten rows, the gangway by a partition. Every distance, the timeline, Exhibit 1 and the scene note changed. Three departures declared (open point 7). Open point 1 closed. |
 | S4. One key; the wrong reading never tempted | 鍾 no longer knows who signed (she joined in 1998); only the son does. 譚's first layer and 祁's first retreat open to the bench, not to her; 莫 is a second road to "he never landed". 「無人應」 and 「開船前無人越過鐵鏈」 moved to the partner, with the count of three. On the page the last boat now holds until the bench is read. |
 | 譚's reason (table, S4) | What a woken 霍生 would say aloud in front of the gate. |
@@ -402,6 +408,23 @@ Kept: the Star Ferry, April 2003, Cantonese, the shape, and the one fact. **The 
 | Ch1 to Ch6 | 「喺大堂分開咗」; 「拉低頂帽」; 「倒後坐」; 「背住中環坐」 in the how and the partner's question; 「仲好哋哋㗎」; 霍 says 「阿根」 and the son 「個水手」. |
 | Fares; Octopus | The 2003 Digest is cited. Octopus is listed as not established, with what changes if it is false (open point 4). |
 | Names 兆, 佩 | Stands: left to the lead, open point 5. |
+**The last check** (`tests/backbone-check-3.md`). Only what it names was changed.
+
+| Finding | What was done |
+|---|---|
+| 1. 祁's rule against his retreats | Triggers only. To the bench alone he holds; retreat 1 opens to 譚's first layer, retreat 2 to 譚's second. To 莫 alone and to 鍾 alone he has a line each. No deadlock: bench, 譚 1, 祁 1; 鍾, or 莫 with the empty passage, 譚 2, 祁 2. Retreat 2 keeps the posture, by rule. |
+| 2a. "The seat breaks both stories" | Proof 1 rewritten: it breaks 譚's and only his; what it does not prove now includes "this man, this night" and "to watch the door"; the coxswain says the chains stayed on through every shift. |
+| 2b, and the lead's 3. The seat was not needed | Three gate changes: 譚's second layer waits for his first; 祁 waits for 譚; the how is not accepted without the seat. The partner now opens on 莫 alone, and his question meets the road through 莫 or 鍾 with the bench. **Not closed:** a player can still come to believe the truth from 莫 or 鍾 before the bench. The two false sentences are corrected ("Around the seat") and the owner is told in open point 9. |
+| 3. The last boat has no minute | 譚 and the son say freely that nobody passed the chain or left a seat; both first accounts are written. The reading narrows to the sailor's minute and the half-minute at Central, and stands until those are closed. |
+| 4. The liars look like accomplices | The 01:10 call, who told 霍太, and that 譚 spoke at the pier before he signed are in the partner's notes and the timeline. |
+| 5. Central exit passage | Down; stopped in the concourse; the son learns there. |
+| 5. Rows | Row 1 at 1.2 m, row 5 at 6 m, row 10 at 12 m. |
+| 5. 莫 "from the moment the boat touched" | "Before 祁 came down it." |
+| 5. Three living passengers | The foreman is the source, in his own partner's note. |
+| 5. "The only one who admits going in" | 「掂過佢」, in retreat 4 and both other places. |
+| 5. The mishearing note for 岑 | Removed. |
+| 6. One story to guard | Retreat 2 never loses the posture; written under 祁 and in the engine notes. |
+| 7. The Central attendant | A reason given: the bell already ringing, the 吊板 rising, the sailor in front of it, and nobody asked him until the next day. |
 
 ## Decided by the owner
 
