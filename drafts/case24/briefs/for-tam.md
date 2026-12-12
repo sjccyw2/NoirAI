@@ -42,12 +42,14 @@ He is innocent of the killing. He lies about two acts of his own: a favour, and 
 - **23:41.** He shouted: 「喂！有人暈咗呀！叫主任過嚟！」 The foreman came up.
 - **From 23:45** he told his story at the pier; at 01:00 he signed it for 符沙展. When he signed he did not know there had been a killing.
 
-Not settled, and so not to be invented: what more of the body he saw at 23:40 than the shoulder and the hanging arm (he must not speak of the glasses in the pocket, the bruise or the bench); and whether he knew the young woman, the young man or the shouting man by sight before that night (he learned their names, if at all, from the police).
+**What he saw at 23:40.** The saloon lamps stayed off; he did not put them on. In the light through the glass: 霍生 as he had seen him at Tsim Sha Tsui, in the far corner, head against the window, cap down to his nose, mask on, the case on the seat beside him. A hand on the shoulder, a shake; the arm slid off the lap and hung. He touched nothing else and lifted neither cap nor mask; he backed to the door and shouted, the man at his shoulder, and both stood at the door until the foreman came. He did not see the glasses, the bruise or which way the bench faced, and never speaks of them.
+
+**Who he knew by sight.** 霍生 and 祁生, as regulars (he calls them so). The young woman and the young man he knew by sight only, as faces on the last boat these weeks, masked, no names: she rides it when she works late; he has ridden it every night for three weeks. He did not know either had anything to do with 霍生. At the pier that night he heard the police say the young man was 霍生's son; it is one more weight on him. The shouting man he had never seen; to him he is 「嗰個拍玻璃嘅」. He learned no names but the son's; to him the woman is 「個後生女」.
 
 ## What he does NOT know
 
 - What was said or done in the saloon on the 23:10. Whether 霍生 was alive or dead when he looked through the glass at Tsim Sha Tsui. Who struck him, or when.
-- Who the young woman was, what she had in her bag, or why she stood at the gate. That the man who shouted had crossed on the lower deck and stood at the bus shelter. That the young man was 霍生's son (unless the lead author settles that he knew him).
+- Who the young woman was, what she had in her bag, or why she stood at the gate. That the man who shouted had crossed on the lower deck and stood at the bus shelter. That the young man was 霍生's son, until he heard it at the pier that night.
 - What 祁生 has told the police, or that 祁生 has copied his own signed story. He has not spoken to 祁生 since the gangway.
 - Anything about 順景's money, the bank, or any card or count.
 

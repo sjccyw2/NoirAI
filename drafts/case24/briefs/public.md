@@ -53,4 +53,6 @@ This is all the five have been told, and they take it as told:
 
 The five have been asked to wait at the Central pier this afternoon, where 南星號 is tied up with the saloon as it was found. A 督察 of the 港島總區重案組 has the file from 14:30, with a partner, Conan Christie, who speaks Cantonese and calls the 督察 「督察」.
 
-**For the authors.** Nobody has told the five of one another's Octopus cards, of the attendant's note, of anything found in the 順景 safe, of what was in the dead man's case, or which way his bench faced. Which of them rode which boat, and what each of them did on Tuesday night, is in each person's own file and nowhere here. (Not settled: whether, by Wednesday afternoon, all five know who the three passengers of the last boat were. The backbone requires that 祁柏年 not know 阿傑 was aboard until he is told. See each file.)
+**For the authors.** Nobody has told the five of one another's Octopus cards, of the attendant's note, of anything found in the 順景 safe, of what was in the dead man's case, or which way his bench faced. Which of them rode which boat, and what each of them did on Tuesday night, is in each person's own file and nowhere here; so is who knew whom by sight, and who knows who rode which boat.
+
+**Wednesday afternoon at the pier.** The police keep the five apart: each waits in a separate room of the Central pier offices, a constable at the door, and was brought in alone. None has seen or spoken to another of the five today. What any of them saw of the others on Tuesday night is in their own file.

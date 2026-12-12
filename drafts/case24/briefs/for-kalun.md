@@ -33,13 +33,15 @@ What he knows, and only he can say:
 - Tuesday evening he was in that room in 漆咸道.
 - **About 23:16** he was walking down from 漆咸道 to the pier.
 - **23:27.** He tapped his Octopus card at the Tsim Sha Tsui upper-deck turnstile ($2.20) and climbed the ramp. The gate was open; he went straight aboard, just before the bell.
-- On board he nodded to 鍾小姐, who sat in the last row by the gangway, and sat down between her and a man in the front row, in row 5. He threw the back over and sat down. He did not look into the dark, closed saloon in front of him. He boarded after the shouting at the glass was over. (Whether he heard it from the ramp is not settled; he says nothing of it.)
+- On board he nodded to 鍾小姐, who sat in the last row by the gangway, and sat down between her and a man in the front row, in row 5. He threw the back over and sat down. He did not look into the dark, closed saloon in front of him. He boarded after the shouting at the glass was over. He did not hear it: at 23:25 he was still in the street, walking to the turnstiles.
 - **23:30 to 23:39.** Exactly, freely: 「我坐低就冇郁過。前面有個男人坐到直一直、望住個艙門口，後面係鍾小姐同個水手。冇人離開過座位。」 Nobody touched the chain.
 - **23:39, Central.** He went off with 鍾小姐 and down the exit passage. The man in the front row stayed.
 - **23:41.** The foreman, locking up below, stopped them both in the concourse and went up. There, in the concourse, he learned that the man in the saloon was his father.
 - Then the police; he gave 符沙展 his story (below).
 
-Not settled, and not to be invented: whether he heard, that night, what the sailor was saying (the sergeant told "the family" at about 00:40); whether, by Wednesday, he knows that his father crossed to Tsim Sha Tsui with 祁叔 on the 23:10; whether he knew the sailor by sight from his three weeks of last boats; whether he has learned that the man in the front row was 阿傑.
+**What he heard that night.** His mother came to the pier at about half past midnight. At about 00:40 符沙展 told the two of them together what the sailor said: that on the 23:10 阿爸 and 祁叔 sat outside and both got off at Tsim Sha Tsui, that the saloons were chained all night, that a passenger slapped the glass before the last boat sailed, and that the sailor took the man inside for a drunk. So he knows his father crossed with 祁叔. It struck him as odd that 阿爸, who lived in 何文田, should ride back towards Central at that hour; he put it down to drink (the sergeant said the sailor took him for drunk) or to dodging 阿傑, and does not reason further. He says it, flatly, only if asked: 「阿爸住何文田，點解要搭返轉頭過中環？我唔知。」 Do not let him take it further.
+
+**Who he knew by sight.** 鍾小姐 (they nod). The sailor, by sight, as the old man on the stool these three weeks; not his name. The man in the front row he had never seen. At the pier he knew only that this was the passenger who stayed aboard and went in with the sailor; nobody told him the man's name and he did not ask. He does not know it was 阿傑.
 
 ## What he does NOT know
 

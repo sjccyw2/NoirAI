@@ -42,7 +42,11 @@ He is innocent of the killing.
 - **23:41.** The sailor shouted: 「喂！有人暈咗呀！叫主任過嚟！」 Half a minute in all, and 阿傑 was never a step away from him.
 - Then the police. He told 符沙展 his story (below). The police read his card that night.
 
-Not settled, and not to be invented: whether he knew the young woman (鍾小姐) or the young man (霍生's son) by sight on the boat; where he meant to go on Hong Kong side after the last boat, and whether the sister of his story exists; what more of the body he saw at 23:40 than the hanging arm (he must not speak of glasses, a bruise or the bench).
+**Who he knew.** 鍾小姐, well: he led 順景's tours for years and she paid his claims. On the boat he did not look at her: he walked past the last row straight to the glass, then sat in the front row with his back to her. He knew her at the pier afterwards, in the light, when the police took the three passengers' names, and thought nothing of it: she lives on the island and works late. The young man he had never seen; at the pier that night he heard the police say he was 霍生's son. The sailor he had never seen before.
+
+**His sister, and where he was going.** His elder sister (家姐) is real and lives in 北角; she is never named. He had no plan to go to her: he meant to catch 霍生 at the Tsim Sha Tsui bus terminus and go home to 深水埗. Once he had chased 霍生 onto the last boat he would have to get home from the island somehow; he did not think that far. When the police let him go, at about half past one, he took a taxi to his sister's and slept on her sofa, so that what he had told the sergeant should be true. There was no friend in Tsim Sha Tsui; once open, he says so.
+
+**What he saw at 23:40.** The lamps inside were off. In the light through the glass: the man in the far corner as he had seen him at 23:25, head on the window, cap down to his nose, mask on, a case on the seat. The sailor's hand on the shoulder, a shake; the arm slid off the lap and hung. Nobody lifted the cap or the mask or touched anything else; the sailor backed to the door and shouted, and the two of them stood at the door until the foreman came. He never speaks of glasses, a bruise or the bench: he did not see them.
 
 ## What he does NOT know
 
@@ -85,6 +89,6 @@ Then: through the glass, a man in the far corner facing him, leaning on the wind
 
 - **霍生:** owed him $46,000 and hid behind a switched-off telephone.
 - **祁生:** the partner; came down that passage alone and in a hurry.
-- **鍾小姐:** 順景's clerk, who heard him shout in the office (whether he knew her on the boat, in her mask, is not settled).
+- **鍾小姐:** 順景's clerk, who paid his claims and heard him shout in the office. He did not mark her on the boat; he knew her at the pier.
 - **The young man (霍生's son):** sat behind him.
 - **The sailor:** 「佢望都冇望。」

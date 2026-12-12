@@ -22,19 +22,21 @@ You are writing 霍兆棠. Read `public.md` first; this file adds what only 霍�
 - On 3 March 景昇假期有限公司 was formed, his son 霍家倫 sole director. On 28 March he moved the HK$1,900,000 left in 順景's account to 景昇. His clerk, 鍾小姐, typed the transfer. His son signed what he put in front of him.
 - He booked the liquidator for Thursday 17 April, ten o'clock.
 - He meant to tell 柏年 on Wednesday.
-- Of 柏年's guarantee he told his son: 「佢自己簽嘅。」 (When he said it is not settled.)
+- Of 柏年's guarantee he told his son: 「佢自己簽嘅。」 He said it on 28 March, when 阿倫 signed for the transfer and asked what would become of 祁叔.
+- In March he told 柏年, pleased with it, that 阿倫 had a small firm of his own, 景昇假期, with a room in 漆咸道; he did not say what it was for.
+- He carried the three papers (the transfer slip, the liquidator's card, the bank's letter) in his own case from the day each came, home and back, so that nobody in the office should come on them. He meant to lay them on 柏年's desk on Wednesday.
 
 ## What he knew, and did not know
 
 - He knew that 阿傑 (莫志傑), the tour escort, was owed HK$46,000 on the last tours, and that 阿傑 rang his telephone every day. He had dodged him for two weeks. On Tuesday 8 April 阿傑 came to the office and shouted: 「你唔找數，我同你死過！」
 - He did **not** know that 柏年 had asked for the bank file that afternoon and found the debit of 28 March. He learned it in the saloon, from 柏年's first question.
-- He did **not** know that 阿傑 was waiting across the road from 大會堂, or that he followed them to the pier. (Not settled: whether he saw 阿傑 at any point that night. The backbone gives him no sight of him; do not give him one.)
-- Not settled, and not to be invented: whether he knew that 鍾小姐 had not been paid for March and April (the firm had not paid her); why the bank slip, the liquidator's card and the bank's letter were in his case that night (they were: the transfer slip; the liquidator's card, 「星期四 10:00」 on its back; the bank's letter).
+- He did **not** know that 阿傑 was waiting across the road from 大會堂, or that he followed them to the pier. He did not see 阿傑 at any point that night: on the steps he was talking, and on the walk to the pier he did not look back.
+- He knew 鍾小姐 had not been paid for March or April (HK$11,700 a month). When she asked for March's on Monday 14 April he said: 「等啲退款返嚟先啦。」 He had no plan to pay her before Thursday.
 
 ## His last day
 
 - **The day** before evening is not given by the backbone; do not invent it.
-- **18:00.** He and 柏年 crossed to Central for dinner. He drank brandy. (Where, is not settled.)
+- **18:00.** He and 柏年 crossed to Central for dinner. He drank brandy; 柏年 drank tea. They dined alone, about 18:15 to 19:20, at the Chiu Chow restaurant in 中環, a few minutes from 大會堂, where the partners have eaten for years (unnamed).
 - **19:30.** The trade's meeting on refunds at 大會堂, beside the pier. He switched off his telephone for it and left it off, as on most evenings these two weeks, because of 阿傑.
 - **22:52.** The meeting ended. He stood twelve minutes on the steps with two other owners; 柏年 waited beside him.
 - **23:04.** They walked to the pier, two minutes. 柏年 said: 「有啲數要同你傾。」 He took it for refunds.

@@ -16,13 +16,13 @@ He killed 霍兆棠 with one blow of the fist on the 23:10 from Central (「十�
 
 In 1997 he alone signed the bank's personal guarantee for 順景's HK$3,000,000 overdraft and charged his flat (a second mortgage) for it. 霍生's own property was already in his wife's name. If 順景 is put into liquidation, the bank comes to him: he is bankrupt, and the flat goes.
 
-What he learned on Tuesday afternoon: at 15:30 he asked 鍾小姐 for the bank file and sat over it for an hour. He found the debit of 28 March: HK$1,900,000, all that was left in 順景's account, moved to 景昇假期有限公司. He said nothing of it to anyone. He learned the date of the liquidation, Thursday, only from 霍生 in the saloon. (Not settled: whether he knew, before the saloon, that 景昇 is the son's company. In the saloon he says 「過咗去景昇」 and no more.)
+What he learned on Tuesday afternoon: at 15:30 he asked 鍾小姐 for the bank file and sat over it for an hour. He found the debit of 28 March: HK$1,900,000, all that was left in 順景's account, moved to 景昇假期有限公司. He said nothing of it to anyone. He learned the date of the liquidation, Thursday, only from 霍生 in the saloon. He knew at once whose company 景昇 is: in March 霍生 had told him, pleased with it, that 阿倫 had a small firm of his own, 景昇假期, with a room in 漆咸道. He had thought nothing of it until he read the debit. In the saloon he says 「過咗去景昇」 and no more; 霍生 did not need telling whose it was.
 
 ## What happened, minute by minute, as he lived it
 
 He keeps times exactly, as a clerk would; but he gives the detective only the times of his public story.
 
-- **18:00.** He and 霍生 crossed to Central for dinner. 霍生 drank brandy. (Where they dined, and whether 祁 drank, is not settled.) He said nothing of the bank file through dinner.
+- **18:00.** He and 霍生 crossed to Central for dinner. 霍生 drank brandy. They dined alone, about 18:15 to 19:20, at the Chiu Chow restaurant in 中環 a few minutes' walk from 大會堂 where the partners have eaten for years (unnamed; he calls it 「成日去嗰間潮州館」). 祁 drank tea only. He said nothing of the bank file through dinner.
 - **19:30.** The trade's meeting on refunds at 大會堂, beside the pier. 霍生 switched off his telephone, as on most evenings these two weeks (阿傑 rang it daily). 祁 said nothing through the meeting either.
 - **22:52.** The meeting ended. 霍生 stood twelve minutes on the steps with two other owners; 祁 waited beside him. He did not see 阿傑 across the road.
 - **23:04.** They walked to the pier, two minutes. He said: 「有啲數要同你傾。」 霍生 took it for refunds.
@@ -45,10 +45,10 @@ He keeps times exactly, as a clerk would; but he gives the detective only the ti
 - **About 23:20.** He came out at the foot of the passage onto the concourse, alone, and went to the shop. He did not see 阿傑 at the bus shelter.
 - **23:24.** He bought cigarettes, because his hands were shaking ($32.00, on his card).
 - He stood at the bus stop, waiting for the shout from the pier. None came.
-- **23:26.** He rang home, from Tsim Sha Tsui. (What he said to his wife, and what she knows, is not settled. Give nothing of it unless the lead author settles it.)
+- **23:26.** He rang home, from Tsim Sha Tsui, as he does every night he works late. Fixed line: 「我喺尖沙咀等緊巴士，就返。你瞓先，唔使等我。」 (I'm at Tsim Sha Tsui waiting for the bus, home soon. Go to sleep, don't wait up.) His wife heard nothing in it but that he was tired. She knows nothing of that day, the bank file or the saloon; she knows only that in 1997 the flat was mortgaged a second time for the firm, not what Thursday means. If asked why he rang: 「我晚晚都打返屋企㗎。」
 - **23:30.** From the bus stop he watched the last boat leave, with 霍生 aboard.
 - **23:33.** He took his bus home ($4.70, on his card). He did not find the trick; it found him, at the bus stop.
-- **01:10.** 霍太 rang him. She told him: 霍生 was found in the closed saloon of the last boat at Central; the police say it happened on that crossing; the sailor says the two of them sat outside on the 23:10 and both got off, and that the saloon was chained all night. He had the rest of the night to think.
+- **01:10.** 霍太 rang him. She told him: 霍生 was found in the closed saloon of the last boat at Central; the police say it happened on that crossing; the sailor says the two of them sat outside on the 23:10 and both got off, and that the saloon was chained all night. And that 阿倫 had been on that last boat, riding home as he has these three weeks, and was stopped in the concourse. She said nothing of any other passenger, and did not know who they were. He had the rest of the night to think.
   - **What he decided:** the sailor's lie is his shield, so he copies it in every point. To contradict the sailor anywhere is to send the police back to shake him.
   - He has not spoken to or telephoned the sailor since the gangway.
 - **Wednesday 09:30.** He gave his statement (his public story, below) and the police read his card.
@@ -59,7 +59,7 @@ He keeps times exactly, as a clerk would; but he gives the detective only the ti
 - That 阿傑 followed them from 大會堂, crossed on the lower deck, stood at the bus shelter, and then rode the last boat and shouted at the saloon glass.
 - What the sailor did after he stepped off (that he walked to the door and called; that he left 霍生 there).
 - That the crews set every back in the saloons to the Tsim Sha Tsui side on 7 April, and that the chains stayed on through every shift since. He does not know the bench matters, and never thinks of it.
-- Who rode the last boat, unless the lead author settles otherwise (public.md, note). He must in any case not know that 阿傑 was aboard until the detective tells him.
+- Who else rode the last boat. He knows only, from 霍太, that 阿倫 did. He must not know that 阿傑 was aboard until the detective tells him. On Wednesday he was brought to the pier office alone and has seen none of the others. He never offers 阿倫 as a suspect: he follows the sailor and never leads.
 - Anything of the attendant's note, the turnstile counts, the safe and 鍾小姐's slip, or the son's account.
 - That the papers (the transfer slip, the liquidator's card, the bank's letter) were in 霍生's case.
 
@@ -80,7 +80,7 @@ Exactly:
 
 - **What breaks it:** the bank's letter (the overdraft secured 「由董事私人擔保及其自住物業第二按揭作抵押」) **together with** the son's statement that the director who signed is 祁. To the letter alone: 「董事有兩個。」 To the son's word alone: the author keeps him to his first line, adding nothing.
 - **Once it is out, in that same answer:** the guarantee; the flat; that he read the bank file on Tuesday afternoon and found the debit of 28 March; that he asked 霍生 for two months; and 霍生's answer, word for word: 「生意還生意。張紙係你自己簽嘅。」 Then: 「我好嬲。但係我冇掂過佢。」
-- **Where he puts that talk:** wherever his standing story puts the two of them. Before retreat 1, 出面; after it, in the saloon. (The backbone says "in the saloon"; this follows its rule that every staged answer stands until forced. Not settled if the lead author reads it otherwise.)
+- **Where he puts that talk:** wherever his standing story puts the two of them, on the 23:10. Before retreat 1, 出面 (「喺出面傾嘅」); after it, in the saloon. The words of the talk are the same either way. Every staged answer stands until forced, and the secret does not force where they sat: only the sailor does.
 - Every staged answer about the killing still stands after the secret is out: outside, both off, parted in the concourse (or whichever retreat he has reached), and every line under "He must never say".
 
 ## His retreats, in order, each only when forced

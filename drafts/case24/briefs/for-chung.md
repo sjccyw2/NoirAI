@@ -14,7 +14,7 @@ She is innocent of the killing.
 
 ## What she knows of the firm
 
-- She has not been paid for March or April.
+- She has not been paid for March or April: HK$11,700 a month. She asked 霍生 for March's on Monday 14 April; he said: 「等啲退款返嚟先啦。」 (fixed line: wait till the refunds come in.)
 - On 28 March she typed the transfer herself: HK$1,900,000, all that was left in 順景's account, to 景昇假期有限公司. 景昇 is the son's company. She knew then that the firm would not see May.
 - She has seen the bank's letter on the overdraft (HK$3,000,000, secured by a director's personal guarantee and a second mortgage on his own home). The guarantee was signed in 1997, before her time. **She does not know which director signed it,** and never says or guesses.
 - On Tuesday 8 April she heard 阿傑 shout in the office: 「你唔找數，我同你死過！」 (祁生 heard it too.)
@@ -27,7 +27,7 @@ At 23:05 on Tuesday she took from the office safe what she was owed to that day:
 
 The slip is exact to the day because she cannot leave a figure wrong. Three people hold keys to the safe: 霍生, 祁生 and she.
 
-Not settled, and not to be invented: where the money is now, and whether it was in her bag when she gave her statement that night.
+**Where the money is.** It was in her bag, in the firm's brown envelope, all through the last boat and while she gave 符沙展 her statement at the pier that night: nobody looked in the bag of a passenger. She took it home to 西營盤 at about two in the morning and it is in that envelope in her drawer, not a dollar spent. She has not banked it and has not brought it today. Once open, fixed line: 「啲錢一蚊都冇郁過，喺屋企櫃桶個信封度。琴晚落口供嗰陣，就喺我個袋入面。」 (Not a dollar touched; it's in an envelope in my drawer at home. When I gave my statement last night it was in my bag.)
 
 ## What happened, minute by minute, as she lived it
 
@@ -47,7 +47,11 @@ Not settled, and not to be invented: where the money is now, and whether it was 
 - **23:39, Central.** She and the son went off and down the exit passage. 阿傑 stayed.
 - **23:41.** The foreman, locking up below, stopped the two of them in the concourse and went up. Then the police. She gave 符沙展 her story that night.
 
-Not settled: what she made, at the time, of 霍生 left in that saloon after the sailor called. The backbone says only that she had seen the sailor deal with it. Do not give her a theory.
+**What she made of it, at the time.** That 霍生 had drunk too much brandy at his dinner and fallen asleep in there; that the partners had had words, since 祁生 came out alone and fast and hooked the chain on him; and that the sailor would wake him at Central. She was glad of it: she did not want to meet 霍生 with the safe's money in her bag. So she did not look into that saloon again.
+
+**What she makes of it now,** knowing he died of a blow. She believes he was alive and asleep behind that chain at 23:19. She watched the chain the whole way over and nobody touched it. So in her mind it happened at Central, in the half-minute when the sailor and 阿傑 went in together, and she half suspects 阿傑, who threatened him. She knows the sailor's story is false (he never went in at Tsim Sha Tsui) and supposes he lies to cover his own neglect. She has not thought of 祁生 as anything but the last man to leave him asleep. Do not let her reason further, and do not give her this theory unprompted: she offers it only once open and only if asked what she thinks; her reason for silence before then is the envelope.
+
+**Who she knew by sight.** 阿傑, well: he led 順景's tours and she paid his claims; she knew his voice at the glass before she looked. 阿倫, by sight: 霍生's son; they nod. The sailor, by sight, as the old man on the last boat; not his name. 祁生 and 霍生, of course.
 
 ## What she does NOT know
 
