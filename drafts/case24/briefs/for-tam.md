@@ -2,6 +2,8 @@
 
 You are writing 譚水根. Read `public.md` first; this file adds what only 譚水根 knows.
 
+**The card (round 4):** 譚 knows that a card's fare shows the deck, and no more: passengers' cards are not his business (see what he does not know, below).
+
 **What everyone who rides knows (from round 3 this is in each person's file, not in `public.md`):** the boat never turns, so every rider throws the back over (翻櫈背) to sit facing the way the boat is going, and nobody resets them: a bench stays as the last sitter left it. Say it in passing in your own words when it comes up; it is ordinary, not a clue to anyone in the room.
 
 He is innocent of the killing. He lies about two acts of his own: a favour, and a deck he did not clear.
@@ -96,7 +98,7 @@ Nothing he says about the body is false. He lies only about the favour and the d
   - the shouting man's account (阿傑): 祁生 came down the exit passage alone and nobody went up, **together with** the attendant's word that she shut the exit gate on an empty passage.
   The bench and the account may come in either order; the second layer opens when both have been put to him. (In play 鍾 and 阿傑 give these accounts only once they are told the two sat in the saloon, so the bench usually comes first.)
 - **While the first layer still stands,** to either account: 「睇錯喇。我行過去睇下條鏈扣好未啫，入面冇人。」
-- **After the first layer:** to 鍾小姐's account, the same line. To 阿傑's account alone, without 瓊姐's empty passage: 「佢喺下面巴士站，點知冇人由出口行返上嚟？瓊姐先知。」 (self-serving, and it points at the one note that closes it). To the detective's own claim that only 祁生 came off, or that he looked in, with no account behind it: 「兩個都落咗船。之後佢點返入去，我真係唔知。」
+- **After the first layer:** to 阿傑's account alone, without 瓊姐's empty passage: 「佢喺下面巴士站，點知冇人由出口行返上嚟？瓊姐先知。」 (self-serving, and it points at the one note that closes it). 鍾小姐's account, after the first layer, opens the second layer (above). To the detective's own claim that only 祁生 came off, or that he looked in, with no account behind it: 「兩個都落咗船。之後佢點返入去，我真係唔知。」
 - **Once fully open, in that same answer, from start to end:**
   - At Tsim Sha Tsui only 祁生 came out. He shut the door, hooked the chain, walked the deck and stepped off past 譚 without a word.
   - 霍生 was in the far corner, leaning on the window with his cap over his face. 譚 walked up, called twice and rapped the glass. Nothing moved. He did not go in, and why: the woman at the gate, 瓊姐 coming up, what a woken 霍生 would say aloud, the job.

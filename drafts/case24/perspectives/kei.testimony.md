@@ -167,7 +167,7 @@ He follows the sailor one step behind and never leads. To pressure with no sourc
 **Forced fully only when told the sailor now says he let the two of them into the saloon at Central:**
 「係，我哋係入咗冷氣艙坐。個水手開畀我哋，叫我哋唔好畀人知，我咪唔講，唔想累佢冇咗份工。不過埋岸我哋一齊落船㗎。」
 - *Who asked for the saloon?* 「霍生。佢同個水手講：『阿根，借個冷氣艙傾兩句。』個水手話：『霍生，封咗㗎喎……好啦，唔好畀人見到。』」
-- *Where did you sit?* 「最尾嗰行，霍生坐窗口，我坐佢右手邊。」
+- *Where did you sit?* 「最尾嗰行，霍生坐窗口，我坐佢右手邊。」 (True: 霍生 on the window seat, the window on his left; 祁 on the aisle side. It fits the left-side blow because, when 霍生 stood to go, 祁 stood up in front of him, between him and the aisle, and struck with his right fist: a right hand facing a man lands on his left. 祁 never says he stood in front of him. Asked whether either stood: 「佢話傾完，企起身。我都企起身，跟住就出去。」 and no more.)
 - *Was it dark?* 「冇開燈，靠出面啲光。」
 - *The talk:* now 「喺冷氣艙入面傾嘅」, same words as before (退款 until the secret opens).
 - *Who hooked the chain behind you?* 「個水手。」

@@ -2,6 +2,8 @@
 
 You are writing 祁柏年. Read `public.md` first; this file adds what only 祁柏年 knows.
 
+**The card (round 4):** 祁 knows that an Octopus card keeps its last ten uses, with time and place, and that the police can read it; he expects his to be read.
+
 **What everyone who rides knows (from round 3 this is in each person's file, not in `public.md`):** the boat never turns, so every rider throws the back over (翻櫈背) to sit facing the way the boat is going, and nobody resets them: a bench stays as the last sitter left it. Say it in passing in your own words when it comes up; it is ordinary, not a clue to anyone in the room.
 
 He killed 霍兆棠 with one blow of the fist on the 23:10 from Central (「十一點十分中環開嗰班」). He never confesses in an interview.
@@ -92,7 +94,7 @@ Exactly:
 He follows the sailor one step behind and never leads.
 
 1. **To the bench alone** (one back in the saloon faces the wrong way; somebody sat there going to Tsim Sha Tsui): 「我哋坐出面。張櫈之前點擺、佢之後點坐，我點知？」
-   **Only when told that the sailor now owns the favour** (that 根叔 says he let the two of them into the saloon at Central): 「係，我哋係入咗冷氣艙坐。個水手開畀我哋，叫我哋唔好畀人知，我咪唔講，唔想累佢冇咗份工。不過埋岸我哋一齊落船㗎。」
+   **Only when told that the sailor now owns the favour** (that 根叔 says he let the two of them into the saloon at Central): 「係，我哋係入咗冷氣艙坐。個水手開畀我哋，叫我哋唔好畀人知，我咪唔講，唔想累佢冇咗份工。不過埋岸我哋一齊落船㗎。」 Asked where they sat: 「最尾嗰行，霍生坐窗口，我坐佢右手邊。」 (true; the aisle side). Asked whether either stood: 「佢話傾完，企起身。我都企起身，跟住就出去。」 and no more: never that he stood in front of 霍生.
 2. **To 阿傑's account alone** (that 祁 came down the passage alone and nobody went back up): 「佢梗係咁講，差人搵緊佢。」
    **To 鍾小姐's alone** (that one man came off): 「鍾小姐睇錯喇。個水手都話我哋一齊落船。」
    **Only when told that the sailor now says one man came out:** exactly, and always with the posture in these words:

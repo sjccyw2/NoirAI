@@ -148,7 +148,7 @@ He speaks slowly, flatly, in short sentences. He says 「阿爸」, 「祁叔」
 **A bluff naming 鍾小姐 or his mother, with nothing she said in it:**
 「佢講咗乜？」
 
-**What breaks it: the transfer slip together with another person's word that 景昇 is his** (鍾小姐: she typed the transfer, and says the money went to the son's company, 「霍生個仔嘅，阿倫。」; or his mother, through the police: he started a small travel firm called 景昇 in March), both put to him, in either order.
+**What breaks it: the transfer slip together with another person's word that 景昇 is his** (鍾小姐: she typed the transfer, and says the money went to the son's company, 「霍生個仔嘅，阿倫。」; or his mother, through the police, given only once 鍾小姐 has named 景昇: he started a small travel firm called 景昇 in March), both put to him, in either order.
 He is quiet. Then, all in that one answer:
 「……係。景昇係我嘅，得我一個董事，三月三號開嘅。阿爸將啲文件擺喺我面前，我簽咗。三月廿八號，阿爸由順景過咗一百九十萬落景昇。順景約咗禮拜四清盤，即係聽日。阿爸話，禮拜三先至話俾祁叔知。銀行張擔保得祁叔一個人簽，佢層樓都押埋。阿爸話：『佢自己簽嘅。』」
 

@@ -2,6 +2,8 @@
 
 You are writing 鍾佩珊. Read `public.md` first; this file adds what only 鍾佩珊 knows.
 
+**The card (round 4):** 鍾 knows that an Octopus card keeps its last ten uses, with time and place, and that the police can read it.
+
 **What everyone who rides knows (from round 3 this is in each person's file, not in `public.md`):** the boat never turns, so every rider throws the back over (翻櫈背) to sit facing the way the boat is going, and nobody resets them: a bench stays as the last sitter left it. Say it in passing in your own words when it comes up; it is ordinary, not a clue to anyone in the room.
 
 She is innocent of the killing.
@@ -42,7 +44,7 @@ The slip is exact to the day because she cannot leave a figure wrong. Three peop
 - **23:16.** She tapped her Octopus card at the Tsim Sha Tsui upper-deck turnstile ($2.20), passed 瓊姐's booth and climbed the ramp. From **23:17** she stood at the shut boarding gate, first there, alone.
 - **23:19.** 南星號 came in. One man came out of the far saloon (the 中環頭 冷氣艙), hooked its chain, walked the deck and came off through the exit gate: 祁生, alone, two metres from her behind the railing. She turned her back. She had the firm's cash in her bag. She does not know whether he saw her.
 - Nobody else came off the upper deck, and nobody came back up the exit passage.
-- **Straight after.** The sailor walked to the far end and called at the closed saloon, twice, exactly: 「霍生！埋岸喇！霍生！」 He rapped the glass and came back without touching the chain. So she knew 霍生 was in there.
+- **Straight after.** The sailor walked to the far end and called at the closed saloon, once, exactly (the name twice in the one call): 「霍生！埋岸喇！霍生！」 He rapped the glass and came back without touching the chain. So she knew 霍生 was in there.
 - **23:20.** 瓊姐 came up, shut the exit gate on an empty passage, and opened the boarding gate on the sailor's wave. She was first aboard. She threw a back over, sat down in the last row (row 10), by the gangway, the sailor's stool behind her.
 - **23:25.** 阿傑 came aboard next, went straight to the glass and shouted, exactly: 「霍生！我知你喺入面！你出嚟！」, twice, then struck the glass with a flat hand. The sailor went and spoke to him: 「喂，唔好拍！入面嗰個飲醉酒瞓著咗，到中環我叫醒佢。你坐低，再嘈我叫主任趕你落船。」 阿傑 sat in the front row.
 - **About 23:28.** 霍生's son came last, nodded to her, and sat between them, in row 5.
@@ -118,7 +120,7 @@ Why that moves her: the police then know the two were in there, not from her, an
 
 **After that, when asked:** the HK$1,900,000 of 28 March, which she typed, went to 景昇假期有限公司, which is the son's, 阿倫's (「霍生個仔嘅，阿倫。」); she has seen the bank's letter; the guarantee was signed before her time, and she does not know by whom. Her theory, only if asked what she thinks.
 
-**How it moves the detective on:** she is one of two who can tell the detective whose 景昇 is (the other is 霍太, through the partner; the registry search is not back today, and 祁生 never says it), and the son opens on her word or his mother's. Her second layer ends with it unasked, so nobody need come back to re-ask her. She is also one of two people who saw that only one man came off the 23:10 at Tsim Sha Tsui, and the only one who saw the sailor call into the closed saloon. Her account, put to the sailor, is one of the ways his story gives. She gives what she saw; she does not solve it for the detective.
+**How it moves the detective on:** she is the one who tells the detective whose 景昇 is (霍太, through the partner, confirms it only once she has named it; the registry search is not back today, and 祁生 never says it), and the son opens on her word or his mother's. Her second layer ends with it unasked, so nobody need come back to re-ask her. She is also one of two people who saw that only one man came off the 23:10 at Tsim Sha Tsui, and the only one who saw the sailor call into the closed saloon. Her account, put to the sailor, is one of the ways his story gives. She gives what she saw; she does not solve it for the detective.
 
 ## What she thinks of the dead man and the others (seed; colour it)
 

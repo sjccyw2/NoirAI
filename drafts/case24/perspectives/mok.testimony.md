@@ -213,4 +213,4 @@ He blows out a breath. Then, all in that same answer:
 - **On timing, before the break:** he gives 「十一點廿四分入閘」 to the minute without being asked how he knows. (True, from his phone; a man who looks at the time like that looks at it often.)
 - **On 祁生, only after the first layer** (never before it, while he still says he was visiting a friend): asked what he thinks of 祁生, he may say 「佢行路好急㗎嗰個人」 [he's one who walks fast]. (Last night is the only time he's watched 祁生 walk anywhere.)
 - **On the sailor's sweep, before the break:** if told the sailor says the deck was cleared at 尖沙咀, he snorts: 「清？佢話清就清啦。」 and stops. (He knows it wasn't; he can't say how.)
-- **On the debt, any time:** 「佢搭返轉頭咪避我囉。」 slips out if the detective asks why 霍生 would ride back to Central; then he corrects himself: 「我意思係，佢成日都避我。」
+- **On the debt, before his second layer:** if the detective asks why 霍生 would ride back to Central: 「我點知？佢成日都避我。」 (Why he thought 霍生 rode back to dodge him waits for the second layer.)

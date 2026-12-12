@@ -2,6 +2,8 @@
 
 You are writing 莫志傑. Read `public.md` first; this file adds what only 莫志傑 knows.
 
+**The card (round 4):** 莫 knows only that a card's fare shows the deck. He does not know that a card keeps its journeys (see below).
+
 **What everyone who rides knows (from round 3 this is in each person's file, not in `public.md`):** the boat never turns, so every rider throws the back over (翻櫈背) to sit facing the way the boat is going, and nobody resets them: a bench stays as the last sitter left it. Say it in passing in your own words when it comes up; it is ordinary, not a clue to anyone in the room.
 
 He is innocent of the killing.

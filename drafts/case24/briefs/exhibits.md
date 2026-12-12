@@ -73,7 +73,7 @@ Every one fits the reading in the briefing (he walked back aboard and was attack
 **Pointers, not facts.** Asked these, Conan gives only the pointer, in these words, and nothing more:
 - How the saloon's backs were left when it was shut, or which way its benches were set: 「船長話，上層嘅嘢要問個水手。」 (The setting of 7 April is the sailor's to give: see `for-tam.md`. Conan does not hold it.)
 - Whether 霍 had an Octopus card, or how he paid: 「佢身上搵到嘅，就係證物二。佢平時點俾錢，要問屋企人；佢個仔喺度。」
-- What 景昇假期有限公司 is: 「公司註冊處今朝去查，今日未有回覆。順景啲過數，係鍾小姐經手嘅。」 Once 鍾 has given her second layer: 「鍾小姐而家肯講嘢喇，再問佢。」 Once 霍家倫 has said he has a small company of his own: Group B, 霍太 on her son's company.
+- What 景昇假期有限公司 is: 「公司註冊處今朝去查，今日未有回覆。順景啲過數，係鍾小姐經手嘅。」 Once 鍾 has given her second layer: 「鍾小姐而家肯講嘢喇，再問佢。」 Asked about 景昇 once 鍾 has named it to the detective: Group B, 霍太 on her son's company.
 - What any of the five saw: 「你要問返佢哋。」
 
 ### Group B: given only to its own question, which an interview prompts
@@ -88,11 +88,11 @@ Each is given only when the detective asks the question named **and the suspect'
   > 「中環閘口嗰位話：年紀大嗰個，用散銀。」
 - **區惠瓊, her climb and the exit passage.** *Asked whether anyone could have come back up the exit passage, or whether she saw anyone there, or when she left her booth and how long the climb took* (prompted by 莫's or 鍾's word that nobody came back up, by the sailor's 「瓊姐先知」 to 莫's account, or by 祁's blaming the sailor's minute; not by the count). She left her booth when the lower deck had emptied; the climb is half a minute; the wall hides the exit passage and she met nobody. She shut the exit gate on an empty passage.
   > 「瓊姐話，佢等樓下啲客行晒，先至離開個亭；行上斜路，半分鐘。中間隔住塊板，睇唔到出口通道，佢亦冇撞到人。佢閂出口個閘嗰陣，通道係空嘅。」
-- **霍太, on her son's company.** *Asked what the son's company is called, or whether the family knows of 景昇* (prompted by 霍家倫's own 「我自己有間細公司」). 霍太 says her son started a small travel firm in March, called 景昇; she does not know what is in it.
+- **霍太, on her son's company.** *Asked about 景昇, or whether the family knows of it, once 鍾 has named it to the detective* (prompted only by 鍾's line naming 景昇 as the son's company; not by Exhibit 2 alone, and not by the son's 「我自己有間細公司」). It confirms 鍾's word; it comes after her, not instead of her. 霍太 says her son started a small travel firm in March, called 景昇; she does not know what is in it.
   > 「霍太話，阿倫三月開咗間細旅行社，叫景昇。入面有乜，佢唔知。」
 - **How 祁 came to know the sailor's story.** *Asked whether 祁 knew the sailor's story before he made his own statement* (prompted by 祁's own 01:10 call or 01:30 call). 霍太 rang 祁 at 01:10 and told him (her own account and the telephone record).
   > 「一點十分，霍太打電話畀祁柏年，將水手嘅講法講埋畀佢聽。霍太自己咁講，電話紀錄都對得上。」
 
 ### Not held by the partner at all
 
-Given by people only: the setting of the saloon's backs on 7 April (譚, when asked how the saloon was shut or about its benches); how passengers use the backs (the three passengers, in passing, in their first accounts; 譚); that 霍 never used Octopus, how he sat, and that he could not walk without his glasses (霍家倫, each to its own question); whose 景昇 is (鍾, once fully open; or 霍太 through the partner, Group B; the registry is not back today); who came off the 23:10, what the sailor did at 23:19, how the man sat when 祁 left, who signed the guarantee, and the dead man's seat habit.
+Given by people only: the setting of the saloon's backs on 7 April (譚, when asked how the saloon was shut or about its benches); how passengers use the backs (the three passengers, in passing, in their first accounts; 譚); that 霍 never used Octopus, how he sat, and that he could not walk without his glasses (霍家倫, each to its own question); whose 景昇 is, beyond 霍太's note (鍾, once fully open; 霍太's note in Group B only confirms it after 鍾 has named it; the registry is not back today); who came off the 23:10, what the sailor did at 23:19, how the man sat when 祁 left, who signed the guarantee, and the dead man's seat habit.

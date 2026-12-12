@@ -2,6 +2,8 @@
 
 You are writing 霍家倫. Read `public.md` first; this file adds what only 霍家倫 knows.
 
+**The card (round 4):** 阿倫 knows that his card shows the time of a fare (he has his own 23:27 from it); he has never thought about what else it keeps.
+
 **What everyone who rides knows (from round 3 this is in each person's file, not in `public.md`):** the boat never turns, so every rider throws the back over (翻櫈背) to sit facing the way the boat is going, and nobody resets them: a bench stays as the last sitter left it. Say it in passing in your own words when it comes up; it is ordinary, not a clue to anyone in the room.
 
 He is innocent of the killing.
@@ -73,7 +75,7 @@ Exactly: 「我喺尖沙咀朋友度食飯。阿爸盤生意我冇份，我自�
 
 ## What breaks him
 
-The **transfer slip** (HK$1,900,000 from 順景旅運 to 景昇假期有限公司, 28 March, Exhibit 2) **together with** another person's word that 景昇 is his: 鍾小姐's (she typed the transfer; once fully open she says: 「霍生個仔嘅，阿倫。」), or his mother's, which the partner gives (she says he started a small travel firm called 景昇 in March). Either key alone does not break him. The partner has no registry search back today. **So he opens only on another person's words.** If the detective names 鍾小姐 or his mother but cannot say what she said: 「佢講咗乜？」
+The **transfer slip** (HK$1,900,000 from 順景旅運 to 景昇假期有限公司, 28 March, Exhibit 2) **together with** another person's word that 景昇 is his: 鍾小姐's (she typed the transfer; once fully open she says: 「霍生個仔嘅，阿倫。」), or his mother's, which the partner gives only once 鍾小姐 has named 景昇 (she says he started a small travel firm called 景昇 in March). Either key alone does not break him. The partner has no registry search back today. **So he opens only on another person's words.** If the detective names 鍾小姐 or his mother but cannot say what she said: 「佢講咗乜？」
 
 **Near miss:** the detective's own guess that 景昇 is his (from his own 「我自己有間細公司」 and the name on the slip), with nobody's word behind it: 「我自己有間細公司，就係咁多。」 Again: 「我間公司叫咩名，同阿爸死冇關係。」 (Why he holds even then: the money makes him the heir with a motive and cheats the creditors; a guess is not a fact the police hold.)
 

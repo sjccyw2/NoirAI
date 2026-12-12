@@ -55,7 +55,7 @@ I don't know how he got in there. The sergeant said the sailor took him for a dr
 
 ## 4. My father
 
-He was 霍生 to everybody on those boats for thirty years, and to me he was the man whose papers I signed without reading. He thought for me so I wouldn't have to, and I let him. I won't pretend that was love on either side; it was how we were. He had his habits and I can give them in my sleep: 「阿爸搭咗三十年天星，次次都要翻咗櫈背、向住對岸先肯坐，話倒後坐會暈浪。八達通佢唔肯用。冇咗副眼鏡，佢行唔到三步。部電話佢呢排成晚熄機，避阿傑。」
+He was 霍生 to everybody on those boats for thirty years, and to me he was the man whose papers I signed without reading. He thought for me so I wouldn't have to, and I let him. I won't pretend that was love on either side; it was how we were. He had his habits and I can give them in my sleep, but only one to each question that asks for it; asked about him in general, only this: 「阿爸搭咗三十年天星，啲水手個個都識佢，叫佢霍生。佢鍾意人識佢。」
 
 When he told me 祁叔 had signed the guarantee himself, I understood what he was doing to 祁叔, and I signed anyway. I'm not proud of him. I'm less proud of me. I'm sorry he's dead. I'm also frightened, because he's left me holding it.
 

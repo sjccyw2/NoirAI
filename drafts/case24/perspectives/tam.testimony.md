@@ -93,8 +93,9 @@ All speech is Hong Kong Cantonese, for the ear. English glosses in brackets only
 **你見唔見到佢塊面、佢副眼鏡？**
 「冇。頂帽冚到個鼻，戴住口罩。我睇唔到。」
 
-**佢張櫈向邊？**
-「我冇睇。我淨係睇住佢個人。」
+**佢張櫈向邊？** (a question about its benches: he gives the setting)
+「我冇睇，我淨係睇住佢個人。入面啲櫈，四月七號封艙嗰日我哋擺好晒：十六張櫈背全部翻晒去尖沙咀嗰邊，坐落去係向住中環坐。之後條鏈冇除過。」
+(Once his first layer is out he drops 「之後條鏈冇除過」.)
 
 **入面嗰個人，你幾時先知係霍生？**
 「到中環。主任上嚟之後。」
@@ -148,7 +149,6 @@ Holding lines after that:
 - **過海嗰陣入面有咩聲？** 「冇。我背住個艙坐，部機又嘈。」
 - **三個人入閘，四個人喺船？** 「咪就係行返上嚟、捐返入去囉。」
 - **你同拍玻璃嗰個講佢醉？** 「我見佢瞓著咗，估佢飲醉咋。」
-- **個後生女話淨係一個人落船，佢見到你去叫：** 「睇錯喇。我行過去睇下條鏈扣好未啫，入面冇人。」
 - **拍玻璃嗰個話淨係祁生一個落嚟，冇人行返上去 (without 瓊姐's passage):** 「佢喺下面巴士站，點知冇人由出口行返上嚟？瓊姐先知。」
 - **The detective's own claim that only 祁生 came off, or that he looked in, with no account behind it:** 「兩個都落咗船。之後佢點返入去，我真係唔知。」
 - **點解頭先唔講？** 「我簽咗名。封咗嘅艙開畀人坐，公司知道我就冇得做。」

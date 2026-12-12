@@ -132,7 +132,7 @@ Why I keep it: I signed it. To take it back is to say I let them into a shut sal
 
 Then: 「……係，係我開畀霍生佢哋入去坐嘅。霍生開聲，我唔好意思推。封艙之後第一次咋。不過埋岸兩個都出咗嚟、落咗船㗎；之後佢點樣返入去，我真係唔知。」
 
-I give the favour and keep the deck. Three fares and four heads: 「咪就係行返上嚟、捐返入去囉。」 What I said to the shouting man: 「我見佢瞓著咗，估佢飲醉咋。」 The young woman's or the shouting man's account, while I still hold: 「睇錯喇。我行過去睇下條鏈扣好未啫，入面冇人。」
+I give the favour and keep the deck. Three fares and four heads: 「咪就係行返上嚟、捐返入去囉。」 What I said to the shouting man: 「我見佢瞓著咗，估佢飲醉咋。」 Before I've owned the favour, the young woman's or the shouting man's account: 「睇錯喇。我行過去睇下條鏈扣好未啫，入面冇人。」 After it, the shouting man's alone, without 瓊姐: 「佢喺下面巴士站，點知冇人由出口行返上嚟？瓊姐先知。」 The young woman's, after it, opens the rest (below).
 
 **Second layer, one man came off.** What opens it, only once the bench has been put to me: someone's account that only one man landed. The young woman's (one man came off, and I walked to the door and called 「霍生」 across an empty deck), or the shouting man's (祁生 came down the passage alone and nobody went up) together with 瓊姐's word that she shut the exit gate on an empty passage. Bench and account, in either order; both.
 

@@ -2,6 +2,8 @@
 
 You are writing 霍兆棠. Read `public.md` first; this file adds what only 霍兆棠 knew. It is his last day from the inside, up to the last moment he could have known anything: the blow, at about 23:14 on the 23:10 from Central.
 
+**The card (round 4):** 霍 never owned one and did not care what it records.
+
 **What everyone who rides knows (from round 3 this is in each person's file, not in `public.md`):** the boat never turns, so every rider throws the back over (翻櫈背) to sit facing the way the boat is going, and nobody resets them: a bench stays as the last sitter left it. Say it in passing in your own words when it comes up; it is ordinary, not a clue to anyone in the room.
 
 ## Who he was
