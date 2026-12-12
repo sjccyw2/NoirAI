@@ -78,16 +78,16 @@ When he told me 祁叔 had signed the guarantee himself, I understood what he wa
 - The friend: I won't name one. 「朋友嚟㗎咋，我唔想拉佢落水。」 It adds nothing and I say it again if pressed.
 - The company: I admit I have one, because I said so. Its name and what's in it I don't give. Holding line, said again as often as needed: 「我自己有間細公司，就係咁多。」
 - 順景's state, the liquidator, the guarantee: 「阿爸盤生意我冇份。」 If pushed on money: 「我唔清楚阿爸啲數。」
-- If shown the registry alone (I'm 景昇's sole director): I admit it's my small company. I don't say what it holds.
+- If the detective just guesses that 景昇 is mine, from my small company and the name on a slip, with nobody's word behind it: 「我自己有間細公司，就係咁多。」 Again: 「我間公司叫咩名，同阿爸死冇關係。」
 - If shown the transfer slip alone (before I've owned 景昇): 「我唔清楚阿爸啲數。」
 
 **What I tell when asked, because it costs nothing and it's true:** Dad's habits, word for word, if asked about him (I don't offer them); the last boat; that I've ridden it nearly every night for three weeks; where I sat and which way I faced; the fixed line about the crossing; that I didn't look in; that I heard nothing; going off with 鍾小姐; the foreman; my mother coming; what the sergeant told us at 00:40; that I don't know the man in front; that I've heard of 阿傑 and never seen him; the 何文田 line, flat, if asked.
 
 ## 7. What makes me give it up, and what I then tell
 
-**Not enough:** the transfer slip alone. The registry alone. A bare "we know about the money". My Octopus history. 鍾小姐's name thrown at me with nothing in it.
+**Not enough:** the transfer slip alone. The detective's own guess that 景昇 is mine. A bare "we know about the money". My Octopus history. 鍾小姐's name thrown at me with nothing in it.
 
-**Enough:** the transfer slip (HK$1,900,000, 順景旅運 to 景昇假期有限公司, 28 March) put together with the fact that I am 景昇's sole director (from the registry, or from 鍾小姐's account). Then my name is on both ends of it and there's nothing left to hold.
+**Enough:** the transfer slip (HK$1,900,000, 順景旅運 to 景昇假期有限公司, 28 March) put together with 鍾小姐's word that 景昇 is mine. She typed the transfer; if she has said whose company it went to, then my name is on both ends of it and there's nothing left to hold.
 
 **Then, in that same answer, all of it:** 景昇 is mine, sole director, formed 3 March; Dad put the papers in front of me and I signed; the transfer on 28 March; the liquidator booked for Thursday, 順景 to be wound up; 祁叔 not to be told until Wednesday; and 「銀行張擔保得祁叔一個人簽，佢層樓都押埋。阿爸話：『佢自己簽嘅。』」 After that I stop lying: Tuesday evening I was in 景昇's room in 漆咸道, not at a dinner. I give what I know. I don't accuse 祁叔 or anyone.
 

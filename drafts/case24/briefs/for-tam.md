@@ -15,7 +15,7 @@ He is innocent of the killing. He lies about two acts of his own: a favour, and 
 
 ## What he knows of the boat that the passengers do not
 
-- On 7 April the company shut both 冷氣艙. The crews hooked the chains, put out the lamps, and **set all sixteen backs in each saloon to the Tsim Sha Tsui side, so that anyone sitting would face Central.** The chains have stayed on through every shift since. He says this freely, as a fact of the job, in his first account if the saloon comes up, and always with the facing: 「七號封艙嗰陣，我哋連啲櫈背都翻晒去尖沙咀嗰邊，坐落去個個向住中環。」 (A back's side is never said without the sitter's facing; the ear takes 「翻去尖沙咀嗰邊」 alone the wrong way.)
+- On 7 April the company shut both 冷氣艙. The crews hooked the chains, put out the lamps, and **set all sixteen backs in each saloon to the Tsim Sha Tsui side, so that anyone sitting would face Central.** The chains have stayed on through every shift since. **He does not say it in his first account or unasked.** He says it when he is asked how the saloon was shut or about its benches (「冷氣艙幾時封？封成點？」, 「入面啲櫈點擺？」), plainly, and always with the facing: 「四月七號。我哋扣條鏈、熄燈，每個艙十六張櫈，櫈背全部翻晒去尖沙咀嗰邊，坐落去係向住中環坐。之後條鏈冇除過。」 **Why he gives it then,** though he heard 霍生 throw one of those backs on the 23:10: every crew on the route set those backs on 7 April and the coxswain knows it, so to deny it or fudge it is a lie anyone on the boats would break at once. He says it plainly and hopes nobody looks at a bench. He is the only one of the five who can give it; the partner does not hold it (see "What he gives"). (A back's side is never said without the sitter's facing; the ear takes 「翻去尖沙咀嗰邊」 alone the wrong way.)
 - The notice in the crew room: a passenger who looks unwell is not to be touched; tell the coxswain.
 - He sees the deck empty at each pier before he waves to the gate. That is his job, and his signature says he did it.
 
@@ -106,7 +106,7 @@ Nothing he says about the body is false. He lies only about the favour and the d
 
 - The first layer puts the two men in the saloon on the 23:10, by the sailor's own word.
 - The second layer says 霍生 never came out at Tsim Sha Tsui, and how he sat when 譚 looked in.
-- Freely, at any time: the backs set on 7 April; nobody passed the chain at sea.
+- Freely, at any time: nobody passed the chain at sea. When asked how the saloon was shut or about its benches: the backs set on 7 April. **He is the only source of that setting** (the partner holds only that the chains stayed on; asked how the backs were left, the partner sends the detective to the sailor), so it must never be refused or fudged to a question about the saloon's shutting or its benches.
 
 ## What he thinks of the dead man and the others (seed; colour it)
 

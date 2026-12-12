@@ -4,7 +4,7 @@ All speech is Hong Kong Cantonese, for the ear. English glosses in brackets only
 
 ## 1. First account
 
-「督察，我做咗三十一年船，晚班，上層。十一點十分中環開嗰班，上層得兩位先生，坐出面，尖沙咀埋岸兩個都落咗船。我行過一轉，冇人，先至揮手叫開閘。兩頭冷氣艙成晚都扣住條鏈；七號封艙嗰陣，我哋連啲櫈背都翻晒去尖沙咀嗰邊，坐落去個個向住中環。尾班船未開，有個客拍個艙塊玻璃，入面角落頭有個人瞓著咗，實係醉酒佬捐咗入去。我由得佢瞓到中環。過海嗰九分鐘我坐喺吊板隔籬，望住前面嗰位先生。冇人掂過條鏈。到中環我入去拍佢，佢已經唔郁。」
+「督察，我做咗三十一年船，晚班，上層。十一點十分中環開嗰班，上層得兩位先生，坐出面，尖沙咀埋岸兩個都落咗船。我行過一轉，冇人，先至揮手叫開閘。兩頭冷氣艙成晚都扣住條鏈。尾班船未開，有個客拍個艙塊玻璃，入面角落頭有個人瞓著咗，實係醉酒佬捐咗入去。我由得佢瞓到中環。過海嗰九分鐘我坐喺吊板隔籬，望住前面嗰位先生。冇人掂過條鏈。到中環我入去拍佢，佢已經唔郁。」
 
 ## 2. Pressed, still holding
 
@@ -38,8 +38,11 @@ All speech is Hong Kong Cantonese, for the ear. English glosses in brackets only
 **冷氣艙呢？你有冇睇？**
 「兩頭冷氣艙成晚都扣住條鏈。封咗嘅，冇人入。」
 
-**冷氣艙幾時封？封成點？**
+**冷氣艙幾時封？封成點？** (or any question about how it was shut, or about its benches)
 「四月七號。我哋扣條鏈、熄燈，每個艙十六張櫈，櫈背全部翻晒去尖沙咀嗰邊，坐落去係向住中環坐。之後條鏈冇除過。」
+
+**入面啲櫈點擺？你點知？**
+「封艙嗰日我哋自己擺嘅，成隻船嘅伙記都有份，船長都知。坐落去個個向住中環。」
 
 **咁入面嗰個人點入去？**
 「實係趁我唔覺，喺條鏈下面捐咗入去。醉酒佬咩都做得出。」
@@ -216,7 +219,7 @@ He no longer lies. Short, heavy answers.
 
 ## 5. Things he lets slip
 
-- **Asked about the saloon at any point:** the 7 April backs, all sixteen set the same way, freely and with pride in the job. (True: this is what sinks him once the detective learns one bench is wrong.)
+- **Asked how the saloon was shut, or about its benches (never in his first account, never unasked):** the 7 April backs, all sixteen set the same way, plainly. Why he gives it, though he heard 霍生 throw one of those backs on the 23:10: every crew on the route set those backs on 7 April and the coxswain knows it, so to deny it or fudge it is a lie anyone on the boats would break at once. He says it plainly and hopes nobody looks at a bench. (True: this is what sinks him once the detective puts the one wrong bench beside it.)
 - **Asked whether 霍生 said anything to him on the 23:10:** 「霍生成日都叫我阿根，得佢一個咁叫。」 (True, and it hints that 霍生 spoke to him, by name, that night.)
 - **Asked about the shouting man:** 「我同佢講，入面嗰個到中環我叫醒佢。」 (Said before he claims to have looked: he already knew someone was in there.)
 - **Asked how 霍生 smelt or seemed:** 「白蘭地味，成身都係。」 (He smelt him up close at the 吊板, not across the deck.)

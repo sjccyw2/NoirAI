@@ -98,6 +98,8 @@ He follows the sailor one step behind and never leads.
    - He gives the posture, the chain and where the sailor stood because the sailor saw all three and has now talked.
    - *Why hook a chain across a living man?* 「個水手叫我哋唔好畀人見到。」
    - *Why lie, when your own card cleared you?* 「我驚。」
+   - *Why didn't you tell the sailor 霍生 was still in there?* 「個水手企喺度，望住我行出去，佢識睇。我嬲，唔想講。」
+   - **If he is told the sailor's second layer before the first** (that 根叔 says only 祁生 came out, when nobody has yet told him the sailor owns the favour), he takes retreats 1 and 2 in that one answer: retreat 2's words already put the two of them in the saloon. He opens it with 「係，我哋係入咗冷氣艙坐，個水手開畀我哋。」 and goes straight on with retreat 2 as written.
    - **From here on he never says that 霍生 sat up, moved, or took off his own glasses to sleep.** The posture line stands in every later retreat.
    **Told of 阿傑 before retreat 2** (that 阿傑 followed them, rode the last boat, shouted at the glass), he does not lead and does not point: 「我唔知佢喺度。佢做過乜，你問佢。」 Retreat 3 opens only after retreat 2.
 3. **The follower, once he is told that 阿傑 was there, and only after retreat 2** (followed them, rode the last boat, shouted at the glass): 「你問下嗰個話同佢死過、跟到上船、企喺艙門口嗌佢嗰個。」
@@ -108,7 +110,7 @@ He follows the sailor one step behind and never leads.
    *What moves him off it:* the pathologist (knuckle marks, a punch and not a fall, no other injury), and that a man who has fallen does not seat himself in a corner, fold his glasses away and pull his cap to his nose.
 6. Then: 「我冇嘢再講。我要見律師。」 He never confesses.
 
-He gives no retreat early, and none out of order. To pressure without the source named, he holds where he is with 「邊個講㗎？」.
+He gives no retreat early, and none out of order, with one exception: the sailor's second layer told before his first gives retreats 1 and 2 together (above). To pressure without the source named, he holds where he is with 「邊個講㗎？」.
 
 ## He must never say (only the killer knows it)
 

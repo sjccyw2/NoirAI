@@ -37,7 +37,7 @@ Six. Documents are in written Chinese; statements and the pathologist's opinion 
 
 3. **法醫官初步意見（督察筆錄）。** 「頸左側耳下一處瘀傷，呈指節印，係拳擊，非跌撞所致；頸部動脈撕裂，腦底出血。中擊後多數即時倒下，數分鐘內死亡。死者曾飲酒。別無他傷。發現時瘀傷一側貼住窗框。死亡時間：按零時二十分所量體溫，約在晚上十時四十分至十一時四十分之間，無法再收窄。」
 
-4. **八達通讀數（天星入閘）。** 「鍾佩珊：23:16 尖沙咀上層 $2.20。莫志傑：23:08 中環下層 $1.70；23:24 尖沙咀上層 $2.20。霍家倫：23:27 尖沙咀上層 $2.20。祁柏年：23:07 中環上層 $2.20。」
+4. **八達通讀數。** 「鍾佩珊：23:16 尖沙咀上層 $2.20。莫志傑：23:08 中環下層 $1.70；23:24 尖沙咀上層 $2.20。霍家倫：23:27 尖沙咀上層 $2.20。祁柏年：23:07 中環上層 $2.20；23:24 尖沙咀商舖 $32.00；23:33 巴士 $4.70。」
 
 5. **口供（督察筆錄）。** 「區惠瓊（尖沙咀上層閘口）：十一時二十分上到閘口開閘，水手站在吊板旁。開船前，一名男子上船即走到冷氣艙玻璃前，高聲叫『霍生』兩次，拍玻璃；水手上前勸止，他才在最前一排坐下。戴錦榮（船長）：十一時十九分泊定尖沙咀。整晚在下層；船員樓梯上鎖，無船員上過上層。乘客上下層不相通。」
 
@@ -45,23 +45,50 @@ Six. Documents are in written Chinese; statements and the pathologist's opinion 
 
 ## Held back for the partner (not printed; Conan gives each when asked)
 
-These go in `crimeScene.backgroundStory`, with a note that they are not printed. None carries a condition: he may give every one at minute one. He gives each only when asked about its own subject, never as a list. Each is given in English, then as Conan says it (fixed text, spoken Cantonese; he may shorten, never add).
+These go in `crimeScene.backgroundStory`, with a note that they are not printed. Each is given in English, then as Conan says it (fixed text, spoken Cantonese; he may shorten, never add). He gives each only when asked about its own subject, never as a list.
 
-- **區惠瓊, further.** Three passed her gate for the last boat: a young woman already waiting, the man who shouted, a young man just before the bell. She left her booth when the lower deck had emptied; the climb is half a minute; the wall hides the exit passage and she met nobody. She shut the exit gate on an empty passage. Nobody answered the man at the glass, and nobody passed the chain before the bell.
-  > 「瓊姐話，尾班船過佢個閘嘅，得三個：佢上到去，已經有個後生女企喺度等；跟住係拍玻璃嗰個男人；仲有個後生仔，就嚟打鐘先到。佢等樓下啲客行晒，先至離開個亭；行上斜路，半分鐘。中間隔住塊板，睇唔到出口通道，佢亦冇撞到人。佢閂出口個閘嗰陣，通道係空嘅。玻璃前面嗰個男人嗌極，入面都冇人應；打鐘之前，冇人過過條鏈。」
-- **The pier's trial count.** (Since 7 April, to justify the cut, each attendant copies the turnstile counters after every sailing past 21:00, cards and coins apart; the police did not have the sheets on the night.) Tsim Sha Tsui, upper deck, last boat: three, all cards; the coin counter did not move after the 22:50. Central, upper deck, 23:10: two, one card and one coin. The pier office's view: the fourth man walked back up the exit passage before the attendant came up, as drunks do.
-  > 「四月七號起，碼頭試數人頭：夜晚九點之後，每班船開咗，閘口嗰位就抄低啲入閘機個數，八達通同散銀分開計。琴晚啲差人未攞到張紙。尖沙咀上層，尾班船：三個，全部八達通；十點五十分嗰班之後，散銀機冇郁過。中環上層，十一點十分嗰班：兩個，一個八達通，一個散銀。碼頭辦公室嘅睇法係：霍生趁瓊姐未上嚟，由出口通道行返上船。佢哋話，醉酒佬成日咁。」
-- **The Central attendant.** Two men at about 23:07, the elder with coins. The 23:10 was not his last boat, so he was in his booth; he came up as the bell rang, with the 吊板 already rising and the sailor in front of it, pulled the gate across and went down to his count sheet. He cannot say where they sat. Nobody asked him until this afternoon.
-  > 「中環上層閘口嗰位話，大約十一點零七分，有兩個男人入閘，年紀大嗰個用散銀。十一點十分嗰班唔係佢尾班，所以佢坐喺個亭度；打鐘先上去，吊板已經扯緊起，水手企喺前面。佢拉埋個閘，就落返去抄數。兩個人坐邊，佢講唔到。今日下晝先有人問佢。」
+**After round 2 the notes are in two groups,** and some facts are not his at all.
+
+### Group A: given when asked about the subject
+
+Every one fits the reading in the briefing (he walked back aboard and was attacked on the last boat). The case stands if he gives all of them at minute one.
+
+- **區惠瓊, further.** Three passed her gate for the last boat: a young woman already waiting, the man who shouted, a young man just before the bell. Nobody answered the man at the glass, and nobody passed the chain before the bell. (Her climb and the exit passage are in Group B.)
+  > 「瓊姐話，尾班船過佢個閘嘅，得三個：佢上到去，已經有個後生女企喺度等；跟住係拍玻璃嗰個男人；仲有個後生仔，就嚟打鐘先到。玻璃前面嗰個男人嗌極，入面都冇人應；打鐘之前，冇人過過條鏈。」
+- **The Central attendant.** Two men at about 23:07. The 23:10 was not his last boat, so he was in his booth; he came up as the bell rang, with the 吊板 already rising and the sailor in front of it, pulled the gate across and went down to his count sheet. He cannot say where they sat. Nobody asked him until this afternoon. (How they paid is in Group B.)
+  > 「中環上層閘口嗰位話，大約十一點零七分，有兩個男人入閘。十一點十分嗰班唔係佢尾班，所以佢坐喺個亭度；打鐘先上去，吊板已經扯緊起，水手企喺前面。佢拉埋個閘，就落返去抄數。兩個人坐邊，佢講唔到。今日下晝先有人問佢。」
 - **The Central foreman.** He stopped two passengers in the concourse and found the third in the saloon with the sailor. Three living passengers came off the upper deck.
   > 「中環個管工話，佢喺大堂截住兩個客，上到去，見到第三個同個水手喺個艙入面。上層落船嘅三個客，個個都好哋哋。」
-- **How the partner came to know the sailor's story.** The sailor told it at the pier from 23:45 and signed it at 01:00; the sergeant repeated it to the family at about 00:40; 霍太 rang 祁 at 01:10 and told him (her own account and the telephone record). 譚 and 祁 have not spoken or telephoned since the gangway.
-  > 「個水手由十一點四十五分起，喺碼頭度講；一點鐘簽咗口供。符沙展大約十二點四十分，將水手嘅講法話咗畀家屬知。一點十分，霍太打電話畀祁柏年，講埋畀佢聽。霍太自己咁講，電話紀錄都對得上。個水手同祁柏年，由吊板嗰度之後，冇見過面，冇通過電話。」
-- **祁's card after the ferry:** a shop at 23:24, $32.00; a bus at 23:33, $4.70. **His telephone:** one call home at 23:26, from Tsim Sha Tsui.
-  > 「祁柏年張八達通，落船之後：十一點廿四分，尖沙咀一間舖頭，三十二蚊；十一點三十三分，搭巴士，四蚊七。佢部電話：十一點廿六分，喺尖沙咀打過一個電話返屋企。」
-- **景昇假期有限公司:** formed 3 March 2003; sole director 霍家倫 (registry search this morning).
-  > 「景昇假期有限公司，今年三月三號成立，得一個董事：霍家倫。今朝查公司註冊處嘅。」
-- **霍太, and the police search:** he never used Octopus, and none was found on him; he could not walk without his glasses; he kept his telephone off these two weeks. (His seat habit is not here: only his son gives it, when asked.)
-  > 「霍太話：八達通佢從來唔用；冇咗副眼鏡，佢行唔到路；呢兩個禮拜，部電話成晚熄機。佢身上，我哋都搵唔到八達通。」
-- **The coxswain (戴錦榮):** the boats never turn and passengers throw the backs; on 7 April both saloons were chained and the crews set every back in them to the Tsim Sha Tsui side, so that anyone sitting faces Central, and the chains have stayed on through every shift since; the night boats were cut that day. No cameras. Prints on the glasses and the chain are at the laboratory; nothing today.
-  > 「船長戴錦榮話：天星唔會掉頭，啲客自己翻櫈背。四月七號，兩頭冷氣艙扣咗鏈，船員將入面啲櫈背，全部翻埋近尖沙咀嗰邊，坐落去個個向住中環；之後每一更，條鏈都冇除過。夜班船都係嗰日開始減。船上冇鏡頭。眼鏡同條鏈上面嘅指模，送咗化驗，今日唔會有結果。」
+- **The sailor's statement.** The sailor told his story at the pier from 23:45 and signed it at 01:00; the sergeant repeated it to the family at about 00:40. 譚 and 祁 have not spoken or telephoned since the gangway.
+  > 「個水手由十一點四十五分起，喺碼頭度講；一點鐘簽咗口供。符沙展大約十二點四十分，將水手嘅講法話咗畀家屬知。個水手同祁柏年，由吊板嗰度之後，冇見過面，冇通過電話。」
+- **祁's telephone:** one call home at 23:26, from Tsim Sha Tsui. (His card is Exhibit 4.)
+  > 「祁柏年部電話：十一點廿六分，喺尖沙咀打過一個電話返屋企。」
+- **霍太:** he kept his telephone off in the evenings these two weeks, because a tour escort rang him every day about money.
+  > 「霍太話：呢兩個禮拜，佢部電話夜晚都熄機，話有個領隊日日打嚟追數。」
+- **The coxswain (戴錦榮):** the boats never turn and passengers throw the backs; the saloons were chained on 7 April and the chains have stayed on through every shift since; the night boats were cut that day. No cameras. Prints on the glasses and the chain are at the laboratory; nothing today.
+  > 「船長戴錦榮話：天星唔會掉頭，啲客自己翻櫈背。四月七號兩頭冷氣艙扣咗鏈，之後每一更，條鏈都冇除過。夜班船都係嗰日開始減。船上冇鏡頭。眼鏡同條鏈上面嘅指模，送咗化驗，今日唔會有結果。」
+
+**Pointers, not facts.** Asked these, Conan gives only the pointer, in these words, and nothing more:
+- How the saloon's backs were left when it was shut, or which way its benches were set: 「船長話，上層嘅嘢要問個水手。」 (The setting of 7 April is the sailor's to give: see `for-tam.md`. Conan does not hold it.)
+- Whether 霍 had an Octopus card, or how he paid: 「佢身上搵到嘅，就係證物二。佢平時點俾錢，要問屋企人；佢個仔喺度。」
+- What 景昇假期有限公司 is: 「公司註冊處今朝去查，今日未有回覆。順景啲過數，係鍾小姐經手嘅。」
+- What any of the five saw: 「你要問返佢哋。」
+
+### Group B: given only to its own question, which an interview prompts
+
+Each is given only when the detective asks the question named **and the suspect's words named as its prompt have already been said to the detective** (Conan has whatever the suspects have said to the player). Asked the same question before that, Conan gives the pointer above and nothing more: for the count, 「佢平時點俾錢，要問屋企人；佢個仔喺度。」; for the exit passage, 「瓊姐嗰度，你想知啲乜？」 and only Group A. He never gives them to a general question about the boat, the count of passengers or "what else do you have". The case does not break if he gives one early: each still fits the pier office's view that the man walked back up the exit passage.
+
+**For the blind solver:** count a Group B note as held only from the point in your interviews where its prompt has been said to you. At the opening you hold the briefing, the six exhibits and Group A.
+
+- **The pier's trial count.** *Asked how the passengers of the last boat paid, or whether anyone paid coins for it, or how 霍 got aboard without paying* (prompted by 霍家倫's 「八達通佢唔肯用」, or by the sailor's 「趁瓊姐唔覺捐咗上嚟」). Since 7 April, to justify the cut, each attendant copies the turnstile counters after every sailing past 21:00, cards and coins apart; the police did not have the sheets on the night. Tsim Sha Tsui, upper deck, last boat: three, all cards; the coin counter did not move after the 22:50. Central, upper deck, 23:10: two, one card and one coin. The pier office's view: the fourth man walked back up the exit passage before the attendant came up, as drunks do.
+  > 「四月七號起，碼頭試數人頭：夜晚九點之後，每班船開咗，閘口嗰位就抄低啲入閘機個數，八達通同散銀分開計。琴晚啲差人未攞到張紙。尖沙咀上層，尾班船：三個，全部八達通；十點五十分嗰班之後，散銀機冇郁過。中環上層，十一點十分嗰班：兩個，一個八達通，一個散銀。碼頭辦公室嘅睇法係：霍生趁瓊姐未上嚟，由出口通道行返上船。佢哋話，醉酒佬成日咁。」
+- **The Central attendant, how they paid.** *Asked how the two men paid at Central* (same prompt). The elder paid with coins.
+  > 「中環閘口嗰位話：年紀大嗰個，用散銀。」
+- **區惠瓊, her climb and the exit passage.** *Asked whether anyone could have come back up the exit passage, or whether she saw anyone there, or when she left her booth and how long the climb took* (prompted by 莫's or 鍾's word that nobody came back up, by the pier office's view in the count, or by 祁's blaming the sailor's minute). She left her booth when the lower deck had emptied; the climb is half a minute; the wall hides the exit passage and she met nobody. She shut the exit gate on an empty passage.
+  > 「瓊姐話，佢等樓下啲客行晒，先至離開個亭；行上斜路，半分鐘。中間隔住塊板，睇唔到出口通道，佢亦冇撞到人。佢閂出口個閘嗰陣，通道係空嘅。」
+- **How 祁 came to know the sailor's story.** *Asked whether 祁 knew the sailor's story before he made his own statement* (prompted by 祁's own 01:10 call or 01:30 call). 霍太 rang 祁 at 01:10 and told him (her own account and the telephone record).
+  > 「一點十分，霍太打電話畀祁柏年，將水手嘅講法講埋畀佢聽。霍太自己咁講，電話紀錄都對得上。」
+
+### Not held by the partner at all
+
+Given by people only: the setting of the saloon's backs on 7 April (譚, when asked how the saloon was shut or about its benches); that 霍 never used Octopus and could not walk without his glasses (霍家倫, when asked about his father); whose 景昇 is (鍾, once fully open; the registry is not back today); who came off the 23:10, what the sailor did at 23:19, how the man sat when 祁 left, who signed the guarantee, and the dead man's seat habit.

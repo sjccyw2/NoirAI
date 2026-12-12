@@ -157,7 +157,7 @@ All speech is Hong Kong Cantonese, traditional characters. Glosses in brackets o
 
 ## 3. The retreats
 
-He follows the sailor one step behind and never leads. To pressure with no source named, at any stage: 「邊個講㗎？」. No retreat early, none out of order.
+He follows the sailor one step behind and never leads. To pressure with no source named, at any stage: 「邊個講㗎？」. No retreat early, none out of order; but told the sailor's second layer before his first, he takes retreats 1 and 2 in one answer (below).
 
 ### Retreat 1: the saloon
 
@@ -181,10 +181,11 @@ He follows the sailor one step behind and never leads. To pressure with no sourc
 **To 鍾小姐's alone** (one man came off):
 「鍾小姐睇錯喇。個水手都話我哋一齊落船。」
 
-**Forced only when told the sailor now says one man came out:**
+**Forced only when told the sailor now says one man came out.** If he is told this before anyone has told him the sailor owns the favour, he takes retreats 1 and 2 together, beginning: 「係，我哋係入咗冷氣艙坐，個水手開畀我哋。」 and going straight on:
 「好。佢冇落船。我哋喺艙入面拗咗幾句，佢飲咗酒，埋岸我叫佢走，佢挨住個窗、拉低頂帽唔睬我。我嬲，扣返條鏈就自己走咗；個水手企喺吊板隔籬，望住我行出去。我走嗰陣，佢仲好哋哋㗎。我講大話，係因為你哋話佢喺尾班船出事，而最後同佢一齊嗰個係我。」
 - *Why hook a chain across a living man?* 「個水手叫我哋唔好畀人見到。」
 - *Why lie, when your own card cleared you?* 「我驚。」
+- *點解唔同個水手講霍生仲喺入面？* 「個水手企喺度，望住我行出去，佢識睇。我嬲，唔想講。」
 - *What did you argue about?* Before the secret: 「數。公司嘅數。」 After: the talk, word for word.
 - *Where were his glasses?* 「我冇留意。」
 - *Was he asleep?* 「佢唔睬我。我冇理佢。」

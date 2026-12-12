@@ -118,13 +118,13 @@ He speaks slowly, flatly, in short sentences. He says 「阿爸」, 「祁叔」
 
 ## 3. What breaks the secret
 
-**The company registry alone** (he is sole director of 景昇假期有限公司):
-「係，就係我間細公司。」 Asked what it holds or does: 「我自己有間細公司，就係咁多。」
+**The detective's own guess that 景昇 is his** (「景昇係咪你間公司？」, from his 「我自己有間細公司」 and the name on the slip, with nobody's word behind it):
+「我自己有間細公司，就係咁多。」 Asked again: 「我間公司叫咩名，同阿爸死冇關係。」
 
 **The transfer slip alone** (HK$1,900,000, 順景旅運 to 景昇假期有限公司, 28 March), before he has owned 景昇:
 「我唔清楚阿爸啲數。」
 
-**A bare claim** ("we know your father moved money out", "鍾小姐 has told us about the money", nothing shown):
+**A bare claim** ("we know your father moved money out", "鍾小姐 has told us about the money", with nothing she said in it):
 「我唔清楚阿爸啲數。」
 
 **His Octopus history, or the sailor knowing his face** (breaks the dinner, not the secret):
@@ -133,7 +133,7 @@ He speaks slowly, flatly, in short sentences. He says 「阿爸」, 「祁叔」
 **Questions about the liquidator or the guarantee, before the break:**
 「阿爸盤生意我冇份。」
 
-**What breaks it: the transfer slip together with the fact that he is 景昇's sole director** (the registry, or 鍾小姐's account), both put to him, in either order.
+**What breaks it: the transfer slip together with 鍾小姐's word that 景昇 is his** (she typed the transfer, and says the money went to the son's company: 「霍生個仔嘅，阿倫。」), both put to him, in either order.
 He is quiet. Then, all in that one answer:
 「……係。景昇係我嘅，得我一個董事，三月三號開嘅。阿爸將啲文件擺喺我面前，我簽咗。三月廿八號，阿爸由順景過咗一百九十萬落景昇。順景約咗禮拜四清盤，即係聽日。阿爸話，禮拜三先至話俾祁叔知。銀行張擔保得祁叔一個人簽，佢層樓都押埋。阿爸話：『佢自己簽嘅。』」
 

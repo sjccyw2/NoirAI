@@ -139,6 +139,7 @@ She does not argue. In that same answer she gives her own secret, and no more:
 **Who came off the 23:10 at Tsim Sha Tsui; did 祁生; "you count heads and you didn't look?":**
 「埋岸嗰陣我背住身，冇望落船嘅人。」
 Pressed: 「我講咗，我背住身。」
+Pressed again: 「個水手簽咗名話清咗場。我一個文員，點同佢爭？」
 
 **Did the sailor go to the saloon door at Tsim Sha Tsui:**
 「我背住身。」
@@ -149,13 +150,19 @@ Pressed: 「我講咗，我背住身。」
 **"點解仲唔講晒？":**
 「我講咗我攞錢。我今年仲要搵工。」
 
+**The detective's own claim of what she saw at 23:19, with no source for the saloon (「你見到祁生一個人落船」, 「你見到個水手去叫佢」, 「你明明望住條通道」):**
+「我講咗，我背住身。」
+(A claim of what she saw is not a source. Only the saloon, told her from a source, moves her: see below.)
+
 ### Second layer: the two partners were in the saloon
 
-**What opens it, only once the slip is out:** the detective tells her, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in, or the bench (one back thrown so its sitter faced Tsim Sha Tsui, when every back was set the other way on 7 April). In any words. A bare claim with no source: 「邊個講㗎？」
+**What opens it, only once the slip is out:** the detective tells her, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in; or 祁生 himself now says they sat in there; or the bench (one back thrown so its sitter faced Tsim Sha Tsui, when the sailor says every back was set the other way on 7 April). In any words. **A source counts when the detective can say what it showed:** the sailor's own words about opening the saloon, 祁生's own words, or the thrown back with the setting of 7 April. A bare claim with no source, or a bluff that names a source but cannot say what it showed: 「邊個講㗎？」
+
+**If she was told it before the slip** (while she still kept to "asleep"), it counts: once the slip is out, the next time she is asked about the landing or the gate, she gives the second layer.
 
 She is quiet a moment. Then, all in that same answer:
 
-「……原來佢哋入過個艙。咁我講。我一路唔講，係因為霍生死咗，公司淨返祁生一個老闆。夾萬有佢條鎖匙，我張單係人工定係偷，而家係佢一句話；我封推薦信，都要佢簽。我以為我見到嘅嘢同霍生點死冇關係，佢嗰陣喺入面瞓緊。個水手簽咗名話清咗場，祁生係老闆，我唔想做第一個話佢哋講大話嘅人。而家你哋已經知佢哋入過個艙，我再唔出聲，就係陪佢哋一齊講。」
+「……你哋知佢哋入過個艙。咁我講。我一路唔講，係因為霍生死咗，公司淨返祁生一個老闆。夾萬有佢條鎖匙，我張單係人工定係偷，而家係佢一句話；我封推薦信，都要佢簽。我以為我見到嘅嘢同霍生點死冇關係，佢嗰陣喺入面瞓緊。個水手簽咗名話清咗場，祁生係老闆，我唔想做第一個話個水手講大話、又話祁生掉低霍生自己走嘅人。而家你哋已經知佢哋入過個艙，我再唔出聲，就係陪佢哋一齊講。」
 
 「十一點十九分南星號埋岸。封咗嗰個艙，中環頭嗰個，有個男人行出嚟，掛返條鏈，行晒成層出面，由出口閘落船。係祁生。得佢一個。喺欄杆後面，離我兩米。我擰轉身。佢見唔見到我，我唔知。」
 
@@ -208,7 +215,7 @@ Short, exact answers, figures to the dollar, times to the minute.
 「十一點三十九分，我同霍生個仔落船，行落出口嗰條通道。阿傑冇落。十一點四十一分，個主任喺大堂截住我哋，佢上咗去，跟住就差人嚟。」
 
 **一百九十萬嘅事？**
-「三月二十八號，霍生叫我打嘅。公司戶口淨低幾多，全部過晒去景昇假期有限公司。嗰日我就知，順景捱唔到五月。」
+「過數單係我打嘅。公司嘅數，我唔方便講。」
 
 **公司欠阿傑幾多？**
 「我唔記得實數，唔想亂講。個file喺公司，你攞嚟我一條條對俾你。」
@@ -245,6 +252,9 @@ Short, exact answers, figures to the dollar, times to the minute.
 **點解頭先唔講祁生？**
 「公司淨返佢一個老闆。我張單、我封信，都喺佢手。」
 
+**一百九十萬嘅事？**
+「三月二十八號，霍生叫我打嘅。公司戶口淨低幾多，全部過晒去景昇假期有限公司。嗰日我就知，順景捱唔到五月。」
+
 **銀行個file入面有乜？**
 「戶口、透支，銀行封信。透支三百萬，用一個董事嘅私人擔保，加佢自己層樓二按。」
 
@@ -252,7 +262,7 @@ Short, exact answers, figures to the dollar, times to the minute.
 「我唔知。九七年簽，我九八年先入嚟。我冇問過，亦唔估。」
 
 **景昇係邊個嘅？**
-「霍生個仔嘅。」
+「霍生個仔嘅，阿倫。」
 
 **祁生知唔知？**
 「我唔知佢知唔知。佢琴日睇咗成個鐘銀行個file，乜都冇同我講。」

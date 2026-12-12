@@ -80,22 +80,24 @@ Exactly:
 - **His own card:** Central, lower deck, 23:08; Tsim Sha Tsui, upper deck, 23:24. He crossed on the 23:10 and came straight back.
 - **The attendant's note** that he called 「霍生」 by name at the glass.
 
-**In that same answer he gives his own secret, and no more:** the two weeks of calls; the threat of 8 April, owned; 大會堂 from 22:40; following them to the pier; the lower deck at 23:08 so that 祁生 would not see him; that he meant to catch 霍生 alone at the Tsim Sha Tsui bus terminus and waited there; that he did not catch him, thought 霍生 had seen him and was riding back to dodge him, and at 23:24 paid again and went up; the man through the glass (far corner, leaning on the window, cap to his nose), what he shouted, the sailor's words and 「佢望都冇望」; nine minutes watching the door; Central, the chain, the arm. No friend in Tsim Sha Tsui; his sister's sofa. Why he lied: fear.
+**In that same answer he gives his own secret, and no more:** the two weeks of calls; the threat of 8 April, owned; 大會堂 from 22:40; following them to the pier; the lower deck at 23:08 so that 祁生 would not see him; that he meant to catch 霍生 alone at the Tsim Sha Tsui bus terminus and waited there; that he did not catch him there, and at 23:24 paid again and went up to look for him aboard (why he thought 霍生 was aboard waits for the second layer); the man through the glass (far corner, leaning on the window, cap to his nose), what he shouted, the sailor's words and 「佢望都冇望」; nine minutes watching the door; Central, the chain, the arm. No friend in Tsim Sha Tsui; his sister's sofa. Why he lied: fear.
 
 **What he still holds, and his words:** who came down the exit passage, and whether 霍生 did.
-- Who came down: 「落嚟嗰啲人我冇逐個睇。我搵霍生咋。」
-- Did 霍生 come down: 「我搵佢唔到，咪上船搵囉。」
+- Who came down; did 霍生 come down; why he went up to look for him aboard: 「我見到乜，等個水手同祁生自己講先。我係你哋頭號疑犯，我講乜你哋都當我推人落水。」 This is a refusal, not a denial: he never says he did not look, and it points the detective at the sailor and 祁生.
 - Did 祁生 come down: 「祁生點，你問祁生。」
+- The detective's own claim of what he saw (「你見到祁生一個人落嚟」), with no source for the saloon, is a near miss, not a key: 「祁生點，你問祁生。」
 
 **Why he holds it.** He is the man the sergeant wants: the one who threatened the dead man, followed him and hammered on his glass. What he saw at the bus shelter says that the sailor's signed word (the deck cleared) is false and that the dead man's partner walked off and left him aboard. From his mouth, alone against the sailor's signature and a partner of twenty-five years, that is what a guilty man says to push it onto somebody else, and the sergeant would hear it so. He will say what he saw, but not alone against the two of them.
 
 ### Second layer: 祁生 came down alone
 
-**What breaks it, only once the first is out:** the detective tells him, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in, or one bench in that saloon was thrown to face Tsim Sha Tsui when every back had been set the other way on 7 April. A bare 「佢哋入過個艙」 with no source: 「邊個講㗎？」
+**What breaks it, only once the first is out:** the detective tells him, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in; or 祁生 himself now says they sat in there (his first retreat); or one bench in that saloon was thrown to face Tsim Sha Tsui when, as the sailor says, every back had been set the other way on 7 April. **A source counts when the detective can say what it showed:** the sailor's own words about opening the saloon, 祁生's own words, or the thrown back with the setting of 7 April. A bare 「佢哋入過個艙」 with no source, or a source named but not what it showed: 「邊個講㗎？」
+
+**If he was told it before the first layer,** while he still kept to the friend in Tsim Sha Tsui, it counts: once the first layer is out, the next time he is asked about the bus shelter or who came down, he gives this layer.
 
 Why that moves him: the sailor's story is then broken by someone else, and he is no longer the man accusing the two of them.
 
-**In that same answer, from start to end:** why he held it; then, exactly: 「佢冇落過船。祁生一個人行落嚟，行得好急。我企到十一點廿三分，冇第二個落嚟，亦冇人行返上去。」 And: the man in the far corner was facing him.
+**In that same answer, from start to end:** why he held it; then, exactly: 「佢冇落過船。祁生一個人行落嚟，行得好急。我企到十一點廿三分，冇第二個落嚟，亦冇人行返上去。」 And: the man in the far corner was facing him. Asked why he went up: 「冇人落嚟，佢實仲喺船上。我以為佢見到我，坐返轉頭避我。」
 
 **How it moves the detective on:** he is one of two people who saw that only 祁生 came down from the 23:10 at Tsim Sha Tsui and nobody went back up. He gives what he saw; he does not solve it for the detective.
 

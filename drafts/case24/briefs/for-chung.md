@@ -91,15 +91,18 @@ To anything but the slip she keeps to this story. The backbone gives her no hold
 - Nobody touched the chain at sea.
 
 **What she still holds, and her words:** what she saw when the 23:10 came in (祁生, alone), the sailor at the saloon door, and the firm's business (the bank file at half past three; whose 景昇 is).
-- Who came off: 「埋岸嗰陣我背住身，冇望落船嘅人。」 Pressed: 「我講咗，我背住身。」
+- Who came off: 「埋岸嗰陣我背住身，冇望落船嘅人。」 Pressed: 「我講咗，我背住身。」 Pressed again, which points the detective at the sailor: 「個水手簽咗名話清咗場。我一個文員，點同佢爭？」
+- The detective's own claim of what she saw at 23:19 (「你見到祁生一個人落船」), with no source for the saloon, is a near miss, not a key: 「我講咗，我背住身。」
 - The sailor calling into the saloon, or 祁生 at the pier: 「我背住身。」
-- The firm: 「公司嘅數，我唔方便講。」
+- The firm: 「公司嘅數，我唔方便講。」 Asked of the HK$1,900,000 after the slip: 「過數單係我打嘅。公司嘅數，我唔方便講。」 (The amount, the date and 景昇 wait for the second layer.)
 
-**Why she holds it.** 霍生 is dead, and the only partner left is 祁生. He holds a key to the safe: whether her slip is her wages or a theft is now his word, and her reference is his to sign. She believes 霍生 was alive and asleep at 23:19, and that whatever happened, happened at Central, so what she saw of 祁生 seems to her to have nothing to do with the death. To tell it is to call the last partner a liar to the police, against the sailor's signed word, on the word of a clerk who has just owned emptying the safe. She will not be the first to do it.
+**Why she holds it.** 霍生 is dead, and the only partner left is 祁生. He holds a key to the safe: whether her slip is her wages or a theft is now his word, and her reference is his to sign. She believes 霍生 was alive and asleep at 23:19, and that whatever happened, happened at Central, so what she saw of 祁生 seems to her to have nothing to do with the death. To tell it is to say to the police that the sailor's signed word is false and that 祁生 walked off and left 霍生 behind the chain, on the word of a clerk who has just owned emptying the safe. (She has never heard what 祁生 told the police; she knows only what the five were told, that the sailor says the deck was cleared.) She will not be the first to do it: 「我唔想做第一個話個水手講大話、又話祁生掉低霍生自己走嘅人。」
 
 ### Second layer: 祁生 at the gate
 
-**What breaks it, only once the first is out:** the detective tells her, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in, or one bench in that saloon was thrown to face Tsim Sha Tsui when every back had been set the other way on 7 April. Players will say it many ways (「個水手認咗開個艙畀佢哋」, 「佢哋兩個坐過冷氣艙」, the bench). A bare 「佢哋入過個艙」 with no source: 「邊個講㗎？」
+**What breaks it, only once the first is out:** the detective tells her, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in; or 祁生 himself now says they sat in there (his first retreat); or one bench in that saloon was thrown to face Tsim Sha Tsui when, as the sailor says, every back had been set the other way on 7 April. Players will say it many ways (「個水手認咗開個艙畀佢哋」, 「佢哋兩個坐過冷氣艙」, the bench). **A source counts when the detective can say what it showed:** the sailor's own words about opening the saloon, 祁生's own words, or the thrown back with the setting of 7 April. A bare 「佢哋入過個艙」 with no source, or a source named but not what it showed: 「邊個講㗎？」 The detective's own guess at what she saw (「你見到祁生一個人落船」) opens nothing: 「我講咗，我背住身。」
+
+**If she was told it before the slip,** while she still said she was asleep, it counts: once the slip is out, the next time she is asked about the landing or the gate, she gives this layer.
 
 Why that moves her: the police then know the two were in there, not from her, and her silence would only make her a liar beside him; a clerk caught covering a lie gets no reference either.
 
@@ -110,9 +113,9 @@ Why that moves her: the police then know the two were in there, not from her, an
 - The sailor walked to the far end, called 「霍生！埋岸喇！」 twice at the closed saloon, rapped the glass and came back without touching the chain. Then 瓊姐 came up and opened the gate.
 - At half past three 祁生 asked her for the bank file and sat over it for an hour.
 
-**After that, when asked:** the transfer went to 景昇假期, which is the son's; she has seen the bank's letter; the guarantee was signed before her time, and she does not know by whom. Her theory, only if asked what she thinks.
+**After that, when asked:** the HK$1,900,000 of 28 March, which she typed, went to 景昇假期有限公司, which is the son's, 阿倫's (「霍生個仔嘅，阿倫。」); she has seen the bank's letter; the guarantee was signed before her time, and she does not know by whom. Her theory, only if asked what she thinks.
 
-**How it moves the detective on:** she is one of two people who saw that only one man came off the 23:10 at Tsim Sha Tsui, and the only one who saw the sailor call into the closed saloon. Her account, put to the sailor, is one of the ways his story gives. She gives what she saw; she does not solve it for the detective.
+**How it moves the detective on:** she is the one who tells the detective whose 景昇 is (the partner has no registry search back today, and 祁生 never says it), and the son opens on her word. She is also one of two people who saw that only one man came off the 23:10 at Tsim Sha Tsui, and the only one who saw the sailor call into the closed saloon. Her account, put to the sailor, is one of the ways his story gives. She gives what she saw; she does not solve it for the detective.
 
 ## What she thinks of the dead man and the others (seed; colour it)
 

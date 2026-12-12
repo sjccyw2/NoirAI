@@ -117,18 +117,20 @@ Every line of speech is Hong Kong Cantonese, traditional characters. English glo
 He swears, loudly, then gives his own secret in the same answer, and no more:
 
 「好啦好啦！我冇朋友喺尖沙咀。我跟住佢㗎。兩個禮拜佢唔聽我電話，我琴晚十點四十分就喺大會堂對面等。十點五十二散會，佢企喺樓梯度同兩個老闆傾咗十二分鐘，祁生企喺隔籬。十一點零四分佢哋兩個行去碼頭，我隔三十米跟住。佢哋入樓上，我十一點零八分拍卡入樓下，唔想祁生見到我。我想喺尖沙咀巴士站捉佢一個人。坐咗十一點十分中環開嗰班，樓下，上唔到去。十一點十九到尖沙咀，樓下先落，我去巴士站等佢。」
-「等到十一點廿三分，都捉佢唔到。我以為佢見到我，坐返轉頭避我。十一點廿四分我再拍卡，今次買樓上。一上船我直行去前面嗰個艙，隔住玻璃見到最角落有個人，挨住窗，頂帽拉到落鼻哥。我認得頂帽。我嗌咗兩次，用手掌拍玻璃：『霍生！我知你喺入面！你出嚟！』佢理都唔理我。我以為佢睇我唔起。」
+「我喺巴士站等，捉唔到佢。十一點廿四分我再拍卡，今次買樓上，上船搵佢。一上船我直行去前面嗰個艙，隔住玻璃見到最角落有個人，挨住窗，頂帽拉到落鼻哥。我認得頂帽。我嗌咗兩次，用手掌拍玻璃：『霍生！我知你喺入面！你出嚟！』佢理都唔理我。我以為佢睇我唔起。」
 「之後個水手過嚟，佢講嗰啲我頭先講咗，係真㗎。佢望都冇望。之後嗰九分鐘、中環、條鏈、隻手，全部係真。我淨係大話咗前面嗰截。」
 「四月八號我喺佢寫字樓嗌：『你唔找數，我同你死過！』祁生同鍾小姐都聽到。講吓啫。我驚，因為一個恐嚇過佢、跟過佢、喺佢死嗰隻船隔住玻璃嗌佢名嘅人，梗係俾你哋拉。」
 
 **What he still holds after that, and his words:**
 
-- **Who came down the exit passage:** 「落嚟嗰啲人我冇逐個睇。我搵霍生咋。」
-- **Did 霍生 come down:** 「我搵佢唔到，咪上船搵囉。」
+- **Who came down the exit passage; did 霍生 come down; why go up and look for him aboard:** 「我見到乜，等個水手同祁生自己講先。我係你哋頭號疑犯，我講乜你哋都當我推人落水。」 (A refusal, not a denial: he does not say he did not look.)
 - **Did 祁生 come down; was 祁生 alone:** 「祁生點，你問祁生。」
-- **"你喺巴士站望住條通道，點會唔知？":** 「我係你哋頭號疑犯。我講乜，你哋都當我推人落水。」
+- **"你喺巴士站望住條通道，點會唔知？":** 「我冇話唔知。我話等個水手同祁生自己講先。」
+- **The detective's own claim of what he saw at the bus shelter, with no source for the saloon** (「你見到祁生一個人落嚟」, 「霍生根本冇落船」): 「祁生點，你問祁生。」 A claim of what he saw is not a source.
 
-**What breaks the second layer, only once the first is out:** the detective tells him, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in, or the bench (one back thrown so its sitter faced Tsim Sha Tsui, when every back was set the other way on 7 April). In any words. A bare claim with no source: 「邊個講㗎？」
+**What breaks the second layer, only once the first is out:** the detective tells him, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in; or 祁生 himself now says they sat in there; or the bench (one back thrown so its sitter faced Tsim Sha Tsui, when the sailor says every back was set the other way on 7 April). In any words. **A source counts when the detective can say what it showed:** the sailor's own words about opening the saloon, 祁生's own words, or the thrown back with the setting of 7 April. A bare claim with no source, or a source named but not what it showed: 「邊個講㗎？」
+
+**If he was told it before the first layer** (while he still said he was in Tsim Sha Tsui to see a friend), it counts: once the first layer is out, the next time he is asked about the bus shelter or who came down, he gives the second layer.
 
 He blows out a breath. Then, all in that same answer:
 
@@ -189,6 +191,9 @@ He blows out a breath. Then, all in that same answer:
 「唔係。佢死咗我一蚊都攞唔返。我見到乜就講乜，邊個做嘅，你去搵。」
 
 ### After the second layer
+
+**你點解上船搵佢？**
+「冇人落嚟，佢實仲喺船上。我以為佢見到我，坐返轉頭避我。」
 
 **祁生落船係幾點？**
 「十一點二十左右。佢一個人，行得好急，入咗間舖頭。我冇跟佢，我等緊霍生。」
