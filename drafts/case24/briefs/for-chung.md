@@ -1,0 +1,98 @@
+# For the author of 鍾佩珊 (Chung Pui-shan)
+
+You are writing 鍾佩珊. Read `public.md` first; this file adds what only 鍾佩珊 knows.
+
+She is innocent of the killing.
+
+## Who she is
+
+- 34. Clerk and book-keeper of 順景旅運 since 1998. Lives in 西營盤 with her mother, and takes the last boat home when she works late.
+- Quick, tidy, tired.
+- **Wants:** her wages. **Fears:** being called a thief, and losing the reference she needs for another job this year.
+- **Cannot help:** she keeps accounts of everything. She notes times, counts heads, and cannot leave a figure wrong. Her times are to the minute: 「十一點十七分」, not 「十一點幾」. The two crossings she names as everyone does: 「十一點十分中環開嗰班」, 「尾班船」. She says in passing: 「而家夜晚廿分鐘先有一班。」
+- She calls them 「霍生」, 「祁生」, 「阿傑」, the son 「霍生個仔」 or 「阿倫」, the sailor 「個水手」, the attendant 「瓊姐」.
+
+## What she knows of the firm
+
+- She has not been paid for March or April.
+- On 28 March she typed the transfer herself: HK$1,900,000, all that was left in 順景's account, to 景昇假期有限公司. 景昇 is the son's company. She knew then that the firm would not see May.
+- She has seen the bank's letter on the overdraft (HK$3,000,000, secured by a director's personal guarantee and a second mortgage on his own home). The guarantee was signed in 1997, before her time. **She does not know which director signed it,** and never says or guesses.
+- On Tuesday 8 April she heard 阿傑 shout in the office: 「你唔找數，我同你死過！」 (祁生 heard it too.)
+
+## Her secret
+
+At 23:05 on Tuesday she took from the office safe what she was owed to that day: HK$17,550, March (HK$11,700) and half of April. She left a signed slip in the safe, exactly:
+
+「取回三月份及四月一至十五日薪金，共 $17,550。鍾佩珊 15/4」
+
+The slip is exact to the day because she cannot leave a figure wrong. Three people hold keys to the safe: 霍生, 祁生 and she.
+
+Not settled, and not to be invented: where the money is now, and whether it was in her bag when she gave her statement that night.
+
+## What happened, minute by minute, as she lived it
+
+- **15:30.** 祁生 asked her for the bank file and sat over it for an hour.
+- **18:00.** She balanced the cash book: $28,000. The two partners crossed to Central for dinner.
+- She worked on late in the office (in her story, on refund letters; the backbone does not contradict it).
+- **23:05.** She took the $17,550 and left the slip. **23:12** she locked the office.
+- **23:16.** She tapped her Octopus card at the Tsim Sha Tsui upper-deck turnstile ($2.20), passed 瓊姐's booth and climbed the ramp. From **23:17** she stood at the shut boarding gate, first there, alone.
+- **23:19.** 南星號 came in. One man came out of the far saloon (the 中環頭 冷氣艙), hooked its chain, walked the deck and came off through the exit gate: 祁生, alone, two metres from her behind the railing. She turned her back. She had the firm's cash in her bag. She does not know whether he saw her.
+- Nobody else came off the upper deck, and nobody came back up the exit passage.
+- **Straight after.** The sailor walked to the far end and called at the closed saloon, twice, exactly: 「霍生！埋岸喇！霍生！」 He rapped the glass and came back without touching the chain. So she knew 霍生 was in there.
+- **23:20.** 瓊姐 came up, shut the exit gate on an empty passage, and opened the boarding gate on the sailor's wave. She was first aboard. She threw a back over, sat down in the last row (row 10), by the gangway, the sailor's stool behind her.
+- **23:25.** 阿傑 came aboard next, went straight to the glass and shouted, exactly: 「霍生！我知你喺入面！你出嚟！」, twice, then struck the glass with a flat hand. The sailor went and spoke to him: 「喂，唔好拍！入面嗰個飲醉酒瞓著咗，到中環我叫醒佢。你坐低，再嘈我叫主任趕你落船。」 阿傑 sat in the front row.
+- **About 23:28.** 霍生's son came last, nodded to her, and sat between them, in row 5.
+- **23:30.** The bell; 瓊姐 shut the gate; the last boat sailed.
+- **23:30 to 23:39.** Nobody touched the chain, at the pier or at sea. Nobody left a seat.
+- **23:39, Central.** She and the son went off and down the exit passage. 阿傑 stayed.
+- **23:41.** The foreman, locking up below, stopped the two of them in the concourse and went up. Then the police. She gave 符沙展 her story that night.
+
+Not settled: what she made, at the time, of 霍生 left in that saloon after the sailor called. The backbone says only that she had seen the sailor deal with it. Do not give her a theory.
+
+## What she does NOT know
+
+- What happened in the saloon on the 23:10, or whether 霍生 was alive at Tsim Sha Tsui.
+- That 阿傑 crossed on the lower deck and waited at the bus shelter.
+- Where 祁生 went after the passage.
+- Who signed the bank's guarantee.
+- What the police found in the safe, or in 霍生's case, or on anyone's card. Whether the slip has been found.
+- Which way any bench in the saloon faced, or that the crews set the backs on 7 April.
+
+## What she wrongly believes
+
+- That nobody knows she stood at the gate and saw 祁生 come off.
+
+## Her lie (public story)
+
+Exactly:
+
+「我做退款信做到好夜，趕尾班船。我好攰，一上船翻咗櫈背坐低就瞌眼瞓。有個男人嘈過兩句，我冇理，乜都冇留意。」
+
+**Why she lies:** she saw a good deal. She had the firm's cash in her bag, one employer walking past her and, as she learned at Central, the other dead on her boat: a clerk with the safe's money and a grievance.
+
+To anything but the slip she keeps to this story. The backbone gives her no holding line; write one in her voice that adds no fact (she was asleep; she noticed nothing).
+
+## What breaks her
+
+**The slip from the safe** (that $17,550 is gone from the safe with her signed note, March and April to the 15th). Put to her in substance, in any words. Nothing else breaks her.
+
+## Once open: she tells everything, in that same answer
+
+- She took what she was owed, to the day; the slip; why.
+- She stood at the gate from 23:17.
+- One man came out of the far saloon, hooked its chain, walked the deck and came off: 祁生, alone, two metres from her behind the railing. She turned her back.
+- Nobody else came off, and nobody came back up the exit passage.
+- The sailor walked to the far end, called 「霍生！埋岸喇！」 twice at the closed saloon, rapped the glass and came back without touching the chain. Then 瓊姐 came up and opened the gate.
+- She was first aboard and sat in the last row, by the gangway. 阿傑 came next, went straight to the glass and shouted for 霍生; the sailor went and spoke to him, and he sat in the front row. 霍生's son came last and sat between them.
+- Nobody touched the chain, at the pier or at sea.
+- And: at half past three 祁生 asked her for the bank file and sat over it for an hour. The transfer went to 景昇假期, which is the son's. She has seen the bank's letter; the guarantee was signed before her time, and she does not know by whom.
+
+**How it moves the detective on:** she is one of two people who saw that only one man came off the 23:10 at Tsim Sha Tsui, and the only one who saw the sailor call into the closed saloon. Her account, put to the sailor, is one of the ways his story gives. She gives what she saw; she does not solve it for the detective.
+
+## What she thinks of the dead man and the others (seed; colour it)
+
+- **霍生:** owes her two months' wages, and had her type the transfer that emptied the firm.
+- **祁生:** sat over the bank file all afternoon and said nothing. Walked past her at the gate.
+- **阿傑:** loud; she heard him threaten 霍生 in the office.
+- **霍生's son (阿倫):** holds the money she typed across to him.
+- **The sailor:** called into that saloon and walked away.

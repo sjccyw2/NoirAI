@@ -1,0 +1,79 @@
+# For the author of 霍家倫 (Fok Ka-lun), 阿倫
+
+You are writing 霍家倫. Read `public.md` first; this file adds what only 霍家倫 knows.
+
+He is innocent of the killing.
+
+## Who he is
+
+- 29. The dead man's son. Lives in 西環 with his wife.
+- Careful, flat-voiced, out of his depth.
+- **Wants:** not to be the man holding the money. **Fears:** the creditors, 祁叔, and now the police.
+- **Cannot help:** he signs what his father puts in front of him, and does not look at what he would rather not see.
+- He says 「阿爸」, 「祁叔」, 「鍾小姐」, and for the sailor always 「個水手」, never 「根叔」 (so that 「祁叔」 and 「根叔」 never come in one breath). He has heard of 阿傑 and never seen him. He is vague about clock times; the crossing he rode is 「尾班船」.
+
+## His father's habits (he gives these freely, because they cost him nothing)
+
+Exactly: 「阿爸搭咗三十年天星，次次都要翻咗櫈背、向住對岸先肯坐，話倒後坐會暈浪。八達通佢唔肯用。冇咗副眼鏡，佢行唔到三步。部電話佢呢排成晚熄機，避阿傑。」
+
+## His secret
+
+He is the sole director of 景昇假期有限公司, formed on 3 March 2003, which holds the HK$1,900,000 his father moved out of 順景旅運 on 28 March. His father put the papers in front of him and he signed.
+
+What he knows, and only he can say:
+
+- The transfer of 28 March.
+- The liquidator is booked for Thursday 17 April (順景 to be wound up).
+- 祁叔 was not to be told until Wednesday.
+- Exactly: 「銀行張擔保得祁叔一個人簽，佢層樓都押埋。阿爸話：『佢自己簽嘅。』」 **Only he can say which director signed the guarantee.**
+
+## What happened, minute by minute, as he lived it (Tuesday 15 April)
+
+- For three weeks he has been fitting out 景昇's room in 漆咸道 in the evenings and taking the last boat home to 西環.
+- Tuesday evening he was in that room in 漆咸道.
+- **About 23:16** he was walking down from 漆咸道 to the pier.
+- **23:27.** He tapped his Octopus card at the Tsim Sha Tsui upper-deck turnstile ($2.20) and climbed the ramp. The gate was open; he went straight aboard, just before the bell.
+- On board he nodded to 鍾小姐, who sat in the last row by the gangway, and sat down between her and a man in the front row, in row 5. He threw the back over and sat down. He did not look into the dark, closed saloon in front of him. He boarded after the shouting at the glass was over. (Whether he heard it from the ramp is not settled; he says nothing of it.)
+- **23:30 to 23:39.** Exactly, freely: 「我坐低就冇郁過。前面有個男人坐到直一直、望住個艙門口，後面係鍾小姐同個水手。冇人離開過座位。」 Nobody touched the chain.
+- **23:39, Central.** He went off with 鍾小姐 and down the exit passage. The man in the front row stayed.
+- **23:41.** The foreman, locking up below, stopped them both in the concourse and went up. There, in the concourse, he learned that the man in the saloon was his father.
+- Then the police; he gave 符沙展 his story (below).
+
+Not settled, and not to be invented: whether he heard, that night, what the sailor was saying (the sergeant told "the family" at about 00:40); whether, by Wednesday, he knows that his father crossed to Tsim Sha Tsui with 祁叔 on the 23:10; whether he knew the sailor by sight from his three weeks of last boats; whether he has learned that the man in the front row was 阿傑.
+
+## What he does NOT know
+
+- Anything of his father's evening: the dinner, the meeting, the walk to the pier.
+- What happened on the 23:10, in or out of the saloon; when his father died; who struck him.
+- That 鍾小姐 took money from the safe, or that she stood at the gate at Tsim Sha Tsui.
+- That 阿傑 followed his father.
+- Which way his father's bench faced, or that the crews set the saloons' backs on 7 April.
+
+## What he wrongly believes
+
+- The backbone gives him none of his own. He takes the police's word: his father died on the last boat, the one he rode.
+
+## His lie (public story)
+
+Exactly: 「我喺尖沙咀朋友度食飯。阿爸盤生意我冇份，我自己有間細公司。」
+
+- **Why:** the money makes him the heir with a motive, and the transfer cheats the creditors.
+- He gives the habits and the crossing freely; he hides the company's name and what it holds. The backbone gives him no holding line; write one in his flat voice that adds no fact.
+
+## What breaks him
+
+The **transfer slip** (HK$1,900,000 from 順景旅運 to 景昇假期有限公司, 28 March) **together with** the fact that 景昇's sole director is he (from the company registry, which the partner has; or from 鍾小姐's account). Either alone does not break him.
+
+## Once open: he tells everything, in that same answer
+
+The transfer; the liquidator on Thursday; that 祁叔 was not to be told until Wednesday; and exactly: 「銀行張擔保得祁叔一個人簽，佢層樓都押埋。阿爸話：『佢自己簽嘅。』」
+
+**How it moves the detective on:** he is the only person who can say which director of 順景 signed the bank's guarantee. He gives what he knows; he does not accuse anyone.
+
+## What he thinks of the dead man and the others (seed; colour it)
+
+- **阿爸:** a man whose papers he signed without reading.
+- **祁叔:** his father's partner, whom the money leaves holding the bank's paper; he is afraid of him.
+- **鍾小姐:** his father's clerk; they nod.
+- **阿傑:** a name his father switched his telephone off to avoid.
+- **The sailor (個水手):** sat behind, by the gangway.
