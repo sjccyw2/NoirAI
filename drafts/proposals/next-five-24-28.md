@@ -10,6 +10,12 @@ trick I say whether I have checked it.
 to the present day. Case 24 goes to 2003 and Case 26 to 2026; why that way round, and what each
 move changes, is under each case.
 
+*Owner's decisions, 12 December 2026 (second message):* the five stand. 2003 for Case 24 and 2026
+for Case 26 are agreed. A Cantonese case set in San Francisco is fine. Case 27 moves from Beijing
+to **Shanghai**, since two cases already belong to Beijing. Cantonese cases are written in
+traditional characters, Mandarin cases in simplified. The backbones are to be built now, by
+parallel designers with hostile reviewers (`briefs/stage2-batch2-brief.md`).
+
 ## What the twenty-five already use
 
 Cases 1 to 18 are tabled in `briefs/stage1-brief.md`. Since then:
@@ -36,13 +42,11 @@ alibi, a falsified time of death).
 | 24 | Cantonese | 尾班船 | Star Ferry, Hong Kong, April 2003 | the death was one crossing earlier | the boat has no bow: passengers throw the seat backs over |
 | 25 | Mandarin | 换轮 | Erlian border station, Beijing–Moscow train, 1992 | the thing that left a sealed carriage | in the wheel-changing shed the train stands in pieces, side by side |
 | 26 | Cantonese | 三叔公 | a clan village, New Territories, 2026 | an honest witness, rightly quoted, wrongly read | a kinship title is counted from the speaker |
-| 27 | Mandarin | 耳证 | a blind-massage clinic, Beijing, August 2008 | five ear-witnesses and no eyewitness | a blind man has no use for the lamp |
+| 27 | Mandarin | 耳证 | a blind-massage clinic, Shanghai (year for the designer to propose) | five ear-witnesses and no eyewitness | a blind man has no use for the lamp |
 | 28 | Cantonese | 紙仔 | San Francisco Chinatown, 1957 | the liar is the only true one | a paper son knows "home" word for word; a real son does not |
 
 Five different shapes, none used before; no poison; no subordinate as killer. Years 1957, 1992,
-2003, 2008, 2026. Three now fall between 1992 and 2008, and Cases 24 and 27 are five years apart;
-they are different cities and different worlds, but if you want more spread, Case 27 can move
-(the clinic works in any year since the 1990s).
+2003, 2026, and Case 27's still to be fixed.
 
 ---
 
@@ -160,7 +164,7 @@ innocent a reason not to volunteer it. Kinship titles are hard on the speech rec
 resumption for the Northern Metropolis is under way this year, with compensation paid to owners.
 Not checked: how a clan trust's manager signs for resumed land, and who must consent.
 
-## 27. 耳证 (Mandarin): a blind-massage clinic, Beijing, the night the Olympics closed
+## 27. 耳证 (Mandarin): a blind-massage clinic in Shanghai (first sketched for Beijing, 2008)
 
 **Truth.** One of five masseurs registered as blind killed the sighted owner, who held his
 certificate and his wages. He had his sight back after an operation the owner paid for, on
