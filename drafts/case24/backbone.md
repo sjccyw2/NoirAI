@@ -438,4 +438,6 @@ Kept: the Star Ferry, April 2003, Cantonese, the shape, and the one fact. **The 
 
 - **12 December 2026: the six screen-print samples "look very sad".** The owner asked for three more SVG styles to be tried on one character, by Opus subagents, before choosing. The trials are in `drafts/case24/look/` (`trial-*`); the brief is `drafts/case24/briefs/svg-style-trial-brief.md`. Whatever style is chosen, the portraits are to have life and warmth in them.
 
-*(Open: the nine open points above, and the style, pending the trials.)*
+- **12 December 2026: SVG is given up.** Having seen the three trials, the owner said: "I dont think SVG images work", and asked for a portrait made by the image model in the same style, to see what comes of it. One was made (the sailor, the four-colour screen print proposed under "The look", with a warm and easy expression): `drafts/case24/look/gpt-sample-TamShuiKan.jpg`, beside the first SVG sample in `sheet-svg-vs-gpt.jpg`. Its prompt is kept in `game/art/case_024.look.json`. It cost six cents.
+
+*(Open: the nine open points above, and whether the screen print made by the image model is the style.)*
