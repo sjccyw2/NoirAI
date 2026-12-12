@@ -4,7 +4,7 @@ Every line of speech is Hong Kong Cantonese, traditional characters. English glo
 
 ## 1. First account
 
-「我喺尖沙咀搵朋友，搭尾班船過海去我家姐度。我上咗樓上，行到前面，見個艙入面有個人，拍下玻璃睇下佢有冇事啫，唔知係邊個。個水手過嚟話入面嗰個飲醉酒，叫我坐低，我咪翻櫈背坐低囉，坐第一行。成程我都望住道門，冇人入過，冇人出過。到中環個水手入去叫佢，搖一搖，隻手吊咗落嚟。我一直喺佢後面，一步都冇離開。就係咁多。」
+「我喺尖沙咀搵朋友，搭尾班船過海去我家姐度。我上咗樓上，行到前面，見個艙入面有個人，拍下玻璃睇下佢有冇事啫，唔知係邊個。個水手過嚟話入面嗰個飲醉酒，叫我坐低，我咪翻櫈背，向住中環坐低囉，坐第一行。成程我都望住道門，冇人入過，冇人出過。到中環個水手入去叫佢，搖一搖，隻手吊咗落嚟。我一直喺佢後面，一步都冇離開。就係咁多。」
 
 ## 2. Pressed, still holding
 
@@ -21,7 +21,7 @@ Every line of speech is Hong Kong Cantonese, traditional characters. English glo
 「北角。我琴晚一點半走咗之後就喺佢度瞓梳化。你要問，我帶你去，唔好成班差佬上去拍門。」
 
 **幾點上船？**
-「十一點廿四分入閘，十一點廿五分上船。張八達通有㗎。」
+「十一點廿四分入閘，十一點廿五分上船。我睇過電話。」
 
 **你上船直情行到前面嗰個艙，點解？**
 「見到有人喺入面囉。封咗嘅艙點會有人？咪過去睇下。」
@@ -210,7 +210,7 @@ He blows out a breath. Then, all in that same answer:
 ## 5. Things he lets slip
 
 - **Asked about the man in the saloon, before the break:** 「頂帽拉到落鼻哥，邊個認得出？」 (True. A careful listener notes he volunteers the cap.) Pushed once more, he may add 「佢個頭挨住窗，面向住我」, as if he'd been looking for a face.
-- **On timing, before the break:** he gives 「十一點廿四分入閘」 to the minute without being asked how he knows. (True, from the card; a man who looks at the time like that looks at it often.)
-- **On 祁生, before the break:** asked what he thinks of 祁生, he may say 「佢行路好急㗎嗰個人」 [he's one who walks fast]. (Last night is the only time he's watched 祁生 walk anywhere.)
+- **On timing, before the break:** he gives 「十一點廿四分入閘」 to the minute without being asked how he knows. (True, from his phone; a man who looks at the time like that looks at it often.)
+- **On 祁生, only after the first layer** (never before it, while he still says he was visiting a friend): asked what he thinks of 祁生, he may say 「佢行路好急㗎嗰個人」 [he's one who walks fast]. (Last night is the only time he's watched 祁生 walk anywhere.)
 - **On the sailor's sweep, before the break:** if told the sailor says the deck was cleared at 尖沙咀, he snorts: 「清？佢話清就清啦。」 and stops. (He knows it wasn't; he can't say how.)
 - **On the debt, any time:** 「佢搭返轉頭咪避我囉。」 slips out if the detective asks why 霍生 would ride back to Central; then he corrects himself: 「我意思係，佢成日都避我。」

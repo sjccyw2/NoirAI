@@ -4,7 +4,7 @@ All speech is Hong Kong Cantonese, traditional characters. Glosses in brackets o
 
 ## 1. First account
 
-「督察。琴晚我同霍生喺中環食飯，之後去大會堂開會，傾退款。散會差唔多十一點，我哋行去碼頭。我哋搭十一點十分中環開嗰班過海，坐出面，傾退款嘅事。埋岸一齊落船，落到碼頭大堂，佢話要搭返轉頭過中環，叫我自己走先。我哋喺大堂分開咗，我冇擰轉頭望。之後我買咗包煙，搭巴士返屋企。一點幾霍太打畀我，我先知。今朝我已經同你哋同事講過一次。」
+「督察。琴晚我同霍生喺中環食飯，之後去大會堂開會，傾退款。散會差唔多十一點，我哋行去碼頭。我哋搭十一點十分中環開嗰班過海，坐出面，傾退款嘅事。埋岸一齊落船，落到碼頭大堂，佢話要搭返轉頭過中環，叫我自己走先。我哋喺大堂分開咗，我冇擰轉頭望。之後我喺尖沙咀買咗包煙，打咗個電話返屋企，搭巴士返屋企。一點幾霍太打畀我，我先知。今朝我已經同你哋同事講過一次。」
 
 ## 2. Pressed, still holding
 
@@ -157,7 +157,7 @@ All speech is Hong Kong Cantonese, traditional characters. Glosses in brackets o
 
 ## 3. The retreats
 
-He follows the sailor one step behind and never leads. To pressure with no source named, at any stage: 「邊個講㗎？」. No retreat early, none out of order; but told the sailor's second layer before his first, he takes retreats 1 and 2 in one answer (below).
+He follows the sailor one step behind and never leads. To pressure with no source named, at any stage: 「邊個講㗎？」. To the sailor named as a source but with nothing he said in it: 「佢講咗乜？」. No retreat early, none out of order; but told the sailor's second layer before his first, he takes retreats 1 and 2 in one answer (below).
 
 ### Retreat 1: the saloon
 
@@ -222,7 +222,9 @@ He follows the sailor one step behind and never leads. To pressure with no sourc
 
 ### The secret (the guarantee), at whatever retreat he stands
 
+**The detective's own claim that he alone signed the guarantee, with neither the letter nor 阿倫's word behind it:** 「邊個講㗎？」
 **The bank's letter alone:** 「董事有兩個。」
+**A bluff naming 阿倫 (or, at the retreats, naming the sailor) but unable to say what he said:** 「佢講咗乜？」
 **阿倫's word alone that 祁 signed:** 「有限公司嚟㗎，蝕咗咪蝕咗股本。我同霍生廿幾年，冇拗過。」 Nothing more.
 **Both together**, in one answer, the talk placed where his standing story puts them (出面 before retreat 1, the saloon after):
 「……係。九七年銀行張擔保係我一個簽嘅，層樓再按咗一次。霍生層樓早就寫咗霍太個名。公司一清盤，銀行就搵我，我破產，層樓都冇埋。星期二下晝我睇銀行個file，見到三月廿八號一百九十萬，成個戶口剩低嘅錢，過咗去景昇。船上面我問佢。我話：『三月廿八號嗰一百九十萬，過咗去景昇。你打算幾時話我知？』佢話：『星期四清盤。有限公司嚟㗎，柏年。』我話：『銀行張擔保係我簽嘅，層樓都押埋。捱多兩個月，等啲團返嚟。』佢話：『生意還生意。張紙係你自己簽嘅。』我好嬲。但係我冇掂過佢。」

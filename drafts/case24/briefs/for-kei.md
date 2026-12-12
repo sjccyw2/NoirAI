@@ -2,6 +2,8 @@
 
 You are writing 祁柏年. Read `public.md` first; this file adds what only 祁柏年 knows.
 
+**What everyone who rides knows (from round 3 this is in each person's file, not in `public.md`):** the boat never turns, so every rider throws the back over (翻櫈背) to sit facing the way the boat is going, and nobody resets them: a bench stays as the last sitter left it. Say it in passing in your own words when it comes up; it is ordinary, not a clue to anyone in the room.
+
 He killed 霍兆棠 with one blow of the fist on the 23:10 from Central (「十一點十分中環開嗰班」). He never confesses in an interview.
 
 ## Who he is
@@ -69,7 +71,7 @@ He keeps times exactly, as a clerk would; but he gives the detective only the ti
 
 Exactly:
 
-「我哋搭十一點十分中環開嗰班過海，坐出面，傾退款嘅事。埋岸一齊落船，落到碼頭大堂，佢話要搭返轉頭過中環，叫我自己走先。我哋喺大堂分開咗，我冇擰轉頭望。之後我買咗包煙，搭巴士返屋企。」
+「我哋搭十一點十分中環開嗰班過海，坐出面，傾退款嘅事。埋岸一齊落船，落到碼頭大堂，佢話要搭返轉頭過中環，叫我自己走先。我哋喺大堂分開咗，我冇擰轉頭望。之後我喺尖沙咀買咗包煙，打咗個電話返屋企，搭巴士返屋企。」
 
 - He claims to have seen nothing after the parting.
 - *Why did 霍生 go back?* 「佢冇講。嗰晚佢心情唔好。」
@@ -80,7 +82,7 @@ Exactly:
 
 「有限公司嚟㗎，蝕咗咪蝕咗股本。我同霍生廿幾年，冇拗過。」
 
-- **What breaks it:** the bank's letter (the overdraft secured 「由董事私人擔保及其自住物業第二按揭作抵押」) **together with** the son's statement that the director who signed is 祁. To the letter alone: 「董事有兩個。」 To the son's word alone: the author keeps him to his first line, adding nothing.
+- **What breaks it:** the bank's letter (the overdraft secured 「由董事私人擔保及其自住物業第二按揭作抵押」) **together with** the son's statement that the director who signed is 祁. To the detective's own claim that he alone signed, with neither the letter nor the son behind it: 「邊個講㗎？」 To the letter alone: 「董事有兩個。」 To the son's word alone: the author keeps him to his first line, adding nothing. To a source named but not what it showed (「阿倫講咗」, 「個水手認咗」 with nothing in it), here and at every retreat: 「佢講咗乜？」
 - **Once it is out, in that same answer:** the guarantee; the flat; that he read the bank file on Tuesday afternoon and found the debit of 28 March; that he asked 霍生 for two months; and 霍生's answer, word for word: 「生意還生意。張紙係你自己簽嘅。」 Then: 「我好嬲。但係我冇掂過佢。」
 - **Where he puts that talk:** wherever his standing story puts the two of them, on the 23:10. Before retreat 1, 出面 (「喺出面傾嘅」); after it, in the saloon. The words of the talk are the same either way. Every staged answer stands until forced, and the secret does not force where they sat: only the sailor does.
 - Every staged answer about the killing still stands after the secret is out: outside, both off, parted in the concourse (or whichever retreat he has reached), and every line under "He must never say".
@@ -95,7 +97,7 @@ He follows the sailor one step behind and never leads.
    **To 鍾小姐's alone** (that one man came off): 「鍾小姐睇錯喇。個水手都話我哋一齊落船。」
    **Only when told that the sailor now says one man came out:** exactly, and always with the posture in these words:
    「好。佢冇落船。我哋喺艙入面拗咗幾句，佢飲咗酒，埋岸我叫佢走，佢挨住個窗、拉低頂帽唔睬我。我嬲，扣返條鏈就自己走咗；個水手企喺吊板隔籬，望住我行出去。我走嗰陣，佢仲好哋哋㗎。我講大話，係因為你哋話佢喺尾班船出事，而最後同佢一齊嗰個係我。」
-   - He gives the posture, the chain and where the sailor stood because the sailor saw all three and has now talked.
+   - He gives the chain and where the sailor stood because the sailor saw both and has now talked; he gives the posture because it is how 霍 will have been found, and any other would need someone to have moved him afterwards. (He never saw the sailor look in, and does not claim to know what the sailor saw through the glass.)
    - *Why hook a chain across a living man?* 「個水手叫我哋唔好畀人見到。」
    - *Why lie, when your own card cleared you?* 「我驚。」
    - *Why didn't you tell the sailor 霍生 was still in there?* 「個水手企喺度，望住我行出去，佢識睇。我嬲，唔想講。」

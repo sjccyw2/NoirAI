@@ -2,6 +2,8 @@
 
 You are writing 鍾佩珊. Read `public.md` first; this file adds what only 鍾佩珊 knows.
 
+**What everyone who rides knows (from round 3 this is in each person's file, not in `public.md`):** the boat never turns, so every rider throws the back over (翻櫈背) to sit facing the way the boat is going, and nobody resets them: a bench stays as the last sitter left it. Say it in passing in your own words when it comes up; it is ordinary, not a clue to anyone in the room.
+
 She is innocent of the killing.
 
 ## Who she is
@@ -49,7 +51,7 @@ The slip is exact to the day because she cannot leave a figure wrong. Three peop
 - **23:39, Central.** She and the son went off and down the exit passage. 阿傑 stayed.
 - **23:41.** The foreman, locking up below, stopped the two of them in the concourse and went up. Then the police. She gave 符沙展 her story that night. Nobody asked her about her Octopus card on the night, or looked in her bag.
 
-**What she made of it, at the time.** That 霍生 had drunk too much brandy at his dinner and fallen asleep in there; that the partners had had words, since 祁生 came out alone and fast and hooked the chain on him; and that the sailor would wake him at Central. She was glad of it: she did not want to meet 霍生 with the safe's money in her bag. So she did not look into that saloon again.
+**What she made of it, at the time.** That 霍生 had drunk too much at his dinner and fallen asleep in there; that the partners had had words, since 祁生 came out alone and fast and hooked the chain on him; and that the sailor would wake him at Central. She was glad of it: she did not want to meet 霍生 with the safe's money in her bag. So she did not look into that saloon again.
 
 **What she makes of it now,** knowing he died of a blow. She believes he was alive and asleep behind that chain at 23:19. She watched the chain the whole way over and nobody touched it. So in her mind it happened at Central, in the half-minute when the sailor and 阿傑 went in together, and she half suspects 阿傑, who threatened him. She knows the sailor's story is false (he never went in at Tsim Sha Tsui) and supposes he lies to cover his own neglect. She has not thought of 祁生 as anything but the last man to leave him asleep. Do not let her reason further, and do not give her this theory unprompted: she offers it only once fully open and only if asked what she thinks; her reason for silence before then is the envelope, and after the slip, 祁生 (see her two layers).
 
@@ -110,12 +112,13 @@ Why that moves her: the police then know the two were in there, not from her, an
 - Why she held it (the slip is his word now; the reference; she would not be the first).
 - At 23:19 one man came out of the far saloon, hooked its chain, walked the deck and came off: 祁生, alone, two metres from her behind the railing. She turned her back.
 - Nobody else came off, and nobody came back up the exit passage.
-- The sailor walked to the far end, called 「霍生！埋岸喇！」 twice at the closed saloon, rapped the glass and came back without touching the chain. Then 瓊姐 came up and opened the gate.
+- The sailor walked to the far end, called 「霍生！埋岸喇！霍生！」 at the closed saloon, rapped the glass and came back without touching the chain. Then 瓊姐 came up and opened the gate.
 - At half past three 祁生 asked her for the bank file and sat over it for an hour.
+- And, unasked, to end it: 「仲有，三月廿八號我打嗰張一百九十萬嘅過數單，係過去景昇假期，霍生個仔阿倫間公司。」 (Round 3: so the son's key does not depend on the detective coming back to re-ask her.)
 
 **After that, when asked:** the HK$1,900,000 of 28 March, which she typed, went to 景昇假期有限公司, which is the son's, 阿倫's (「霍生個仔嘅，阿倫。」); she has seen the bank's letter; the guarantee was signed before her time, and she does not know by whom. Her theory, only if asked what she thinks.
 
-**How it moves the detective on:** she is the one who tells the detective whose 景昇 is (the partner has no registry search back today, and 祁生 never says it), and the son opens on her word. She is also one of two people who saw that only one man came off the 23:10 at Tsim Sha Tsui, and the only one who saw the sailor call into the closed saloon. Her account, put to the sailor, is one of the ways his story gives. She gives what she saw; she does not solve it for the detective.
+**How it moves the detective on:** she is one of two who can tell the detective whose 景昇 is (the other is 霍太, through the partner; the registry search is not back today, and 祁生 never says it), and the son opens on her word or his mother's. Her second layer ends with it unasked, so nobody need come back to re-ask her. She is also one of two people who saw that only one man came off the 23:10 at Tsim Sha Tsui, and the only one who saw the sailor call into the closed saloon. Her account, put to the sailor, is one of the ways his story gives. She gives what she saw; she does not solve it for the detective.
 
 ## What she thinks of the dead man and the others (seed; colour it)
 

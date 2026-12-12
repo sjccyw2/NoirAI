@@ -12,7 +12,7 @@ What I fear: that I'm hanged for wanting it. I shouted 「你唔找數，我同�
 
 ## 2. What I did, saw and heard
 
-Times to the minute are where I looked at my phone or where the card says so. Otherwise I say 「差唔多」.
+Times to the minute are where I looked at my phone. Otherwise I say 「差唔多」.
 
 **The fortnight before**
 - For two weeks 霍生 would not answer his telephone. I rang it every day. Switched off, or ringing out. DID.

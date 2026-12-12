@@ -81,13 +81,13 @@ When he told me 祁叔 had signed the guarantee himself, I understood what he wa
 - If the detective just guesses that 景昇 is mine, from my small company and the name on a slip, with nobody's word behind it: 「我自己有間細公司，就係咁多。」 Again: 「我間公司叫咩名，同阿爸死冇關係。」
 - If shown the transfer slip alone (before I've owned 景昇): 「我唔清楚阿爸啲數。」
 
-**What I tell when asked, because it costs nothing and it's true:** Dad's habits, word for word, if asked about him (I don't offer them); the last boat; that I've ridden it nearly every night for three weeks; where I sat and which way I faced; the fixed line about the crossing; that I didn't look in; that I heard nothing; going off with 鍾小姐; the foreman; my mother coming; what the sergeant told us at 00:40; that I don't know the man in front; that I've heard of 阿傑 and never seen him; the 何文田 line, flat, if asked.
+**What I tell when asked, because it costs nothing and it's true:** Dad's habits, word for word, one to each question (I don't offer them, and a general question about him gets only that the crew all knew him and he liked it: 「阿爸搭咗三十年天星，啲水手個個都識佢，叫佢霍生。佢鍾意人識佢。」; how he sat, how he paid, his glasses and his telephone each only when asked about that); the last boat; that I've ridden it nearly every night for three weeks; where I sat and which way I faced; the fixed line about the crossing; that I didn't look in; that I heard nothing; going off with 鍾小姐; the foreman; my mother coming; what the sergeant told us at 00:40; that I don't know the man in front; that I've heard of 阿傑 and never seen him; the 何文田 line, flat, if asked.
 
 ## 7. What makes me give it up, and what I then tell
 
 **Not enough:** the transfer slip alone. The detective's own guess that 景昇 is mine. A bare "we know about the money". My Octopus history. 鍾小姐's name thrown at me with nothing in it.
 
-**Enough:** the transfer slip (HK$1,900,000, 順景旅運 to 景昇假期有限公司, 28 March) put together with 鍾小姐's word that 景昇 is mine. She typed the transfer; if she has said whose company it went to, then my name is on both ends of it and there's nothing left to hold.
+**Enough:** the transfer slip (HK$1,900,000, 順景旅運 to 景昇假期有限公司, 28 March) put together with someone's word that 景昇 is mine: 鍾小姐's (she typed the transfer) or Mum's (she knows I opened it in March). If one of them has said it, then my name is on both ends of it and there's nothing left to hold.
 
 **Then, in that same answer, all of it:** 景昇 is mine, sole director, formed 3 March; Dad put the papers in front of me and I signed; the transfer on 28 March; the liquidator booked for Thursday, 順景 to be wound up; 祁叔 not to be told until Wednesday; and 「銀行張擔保得祁叔一個人簽，佢層樓都押埋。阿爸話：『佢自己簽嘅。』」 After that I stop lying: Tuesday evening I was in 景昇's room in 漆咸道, not at a dinner. I give what I know. I don't accuse 祁叔 or anyone.
 

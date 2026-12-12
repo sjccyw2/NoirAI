@@ -128,8 +128,9 @@ Why: I saw a good deal. I had the firm's cash in my bag, one employer walking pa
 - Why I held it.
 - One man came out of the far saloon, hooked its chain, walked the deck and came off: 祁生, alone, two metres from me behind the railing. I turned my back.
 - Nobody else came off; nobody came back up the passage.
-- The sailor walked to the far end, called 「霍生！埋岸喇！」 twice, rapped the glass, came back without touching the chain. Then 瓊姐 came up and opened the gate.
+- The sailor walked to the far end, called 「霍生！埋岸喇！霍生！」, rapped the glass, came back without touching the chain. Then 瓊姐 came up and opened the gate.
 - 祁生 and the bank file at half past three, for an hour.
+- To end it, unasked: the HK$1,900,000 I typed on 28 March went to 景昇, 阿倫's company.
 - Asked: the HK$1,900,000 of 28 March to 景昇假期, which is the son's, 阿倫's; the bank's letter; the guarantee signed before my time, by whom I don't know.
 
 After that, asked: the sailor's words to 阿傑; 阿傑's shout on the 8th; the figures. Only if asked what I think: my theory in 3. I give what I saw. I don't solve it.

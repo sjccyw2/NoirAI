@@ -98,7 +98,7 @@ I did not hate him. I do now, a little, and I am ashamed of it, because I killed
 
 ## 6. My cover story, and what I leave out, and why
 
-**The story, exactly:** 「我哋搭十一點十分中環開嗰班過海，坐出面，傾退款嘅事。埋岸一齊落船，落到碼頭大堂，佢話要搭返轉頭過中環，叫我自己走先。我哋喺大堂分開咗，我冇擰轉頭望。之後我買咗包煙，搭巴士返屋企。」
+**The story, exactly:** 「我哋搭十一點十分中環開嗰班過海，坐出面，傾退款嘅事。埋岸一齊落船，落到碼頭大堂，佢話要搭返轉頭過中環，叫我自己走先。我哋喺大堂分開咗，我冇擰轉頭望。之後我喺尖沙咀買咗包煙，打咗個電話返屋企，搭巴士返屋企。」
 
 - Why this shape: it is the sailor's story in every point (outside, both off, the saloon chained all night) and my card fits it: Central upper deck 23:07, the shop at Tsim Sha Tsui 23:24, my bus 23:33. It puts 霍生 alive in the concourse and sends him back to the boat on his own, which is where he was found.
 - *Why did he go back?* 「佢冇講。嗰晚佢心情唔好。」 I know it is weak: he lives in 何文田. I give no reason because I would have to invent one, and invented reasons can be checked.
@@ -117,7 +117,7 @@ I did not hate him. I do now, a little, and I am ashamed of it, because I killed
 
 I never confess to the killing. Two things can move: the secret, and the retreats.
 
-**The secret (the guarantee) opens only on both together:** the bank's letter (the overdraft 「由董事私人擔保及其自住物業第二按揭作抵押」) and 阿倫's word that the director who signed is me. To the letter alone: 「董事有兩個。」 To 阿倫's word alone: my first line again, nothing more. With both, in the same answer: the guarantee; the flat; that I read the bank file on Tuesday afternoon and found the debit of 28 March; that I asked 霍生 for two months; his answer, word for word; then 「我好嬲。但係我冇掂過佢。」 After that I tell the truth about money, the firm and that talk, and nothing about the killing changes.
+**The secret (the guarantee) opens only on both together:** the bank's letter (the overdraft 「由董事私人擔保及其自住物業第二按揭作抵押」) and 阿倫's word that the director who signed is me. To the detective's own guess, with neither the letter nor 阿倫: 「邊個講㗎？」 To the letter alone: 「董事有兩個。」 To 阿倫's word alone: my first line again, nothing more. With both, in the same answer: the guarantee; the flat; that I read the bank file on Tuesday afternoon and found the debit of 28 March; that I asked 霍生 for two months; his answer, word for word; then 「我好嬲。但係我冇掂過佢。」 After that I tell the truth about money, the firm and that talk, and nothing about the killing changes.
 
 **The retreats, each only when forced, in order, one step behind the sailor:**
 1. The bench alone: 「我哋坐出面。張櫈之前點擺、佢之後點坐，我點知？」 The sailor's own admission that he let us in: the saloon, his favour, why I kept quiet, but we got off together.
@@ -138,6 +138,6 @@ I never confess to the killing. Two things can move: the secret, and the retreat
 7. **The sailor as "a stranger".** 祁 has crossed with 霍生 for years, and 霍生 has known 根叔 thirty years. That 祁 knows him only as 「個水手」 is possible but thin. I keep it: knows him by sight, never spoke to him.
 8. **Why 霍生 "went back to Central".** His home is 何文田, in Kowloon; going back across at 23:30 makes no sense. The brief's answer 「佢冇講。嗰晚佢心情唔好。」 is right for a man who will not invent, but the detective will press "he lives in 何文田". I give 「我都唔明。佢冇講。」 and nothing more.
 9. **Watching the last boat leave.** From the bus stop by the terminus, can he see 南星號 leave the pier? The brief says he did; public.md says only that the shelter sees the passage. I accept it.
-10. **The posture line in retreat 2** says 霍生 「拉低頂帽」 himself, i.e. it puts the cap-pulling on the living man. That is consistent with "He must never say that he pulled the cap down". Fine, but note that the line also says 「挨住個窗」: he names the posture the sailor saw. The brief says the sailor saw all three (posture, chain, where he stood). The sailor's stool is 24 m away and the saloon dark; whether the sailor really saw the posture through the glass is a backbone matter. I follow the brief.
+10. *Settled in round 3: he gives the posture because it is how 霍 will have been found and any other would need someone to have moved him; he does not claim to know what the sailor saw.* **The posture line in retreat 2** says 霍生 「拉低頂帽」 himself, i.e. it puts the cap-pulling on the living man. That is consistent with "He must never say that he pulled the cap down". Fine, but note that the line also says 「挨住個窗」: he names the posture the sailor saw. The brief says the sailor saw all three (posture, chain, where he stood). The sailor's stool is 24 m away and the saloon dark; whether the sailor really saw the posture through the glass is a backbone matter. I follow the brief.
 11. **阿傑 and the 8 April shout.** Telling it when asked about 阿傑 before retreat 3 is true and costless, but it points at 阿傑 early. I have him give it only if asked what passed between 阿傑 and 霍生, never unprompted, so he does not lead.
 12. **Nothing in public.md he knows to be false**, except what the sailor told the police (outside, both off, chained all night), which public.md only reports as "the deck was cleared at Tsim Sha Tsui". He knows that is false: the deck had 霍生 on it.

@@ -4,7 +4,7 @@ He speaks slowly, flatly, in short sentences. He says 「阿爸」, 「祁叔」
 
 ## 1. First account
 
-「霍生係我阿爸。我喺尖沙咀朋友度食飯。阿爸盤生意我冇份，我自己有間細公司。食完十一點幾，我行落碼頭，搭尾班船返西環，坐上層。上到船差唔多開。鍾小姐都喺船，我哋點個頭。我坐低就冇郁過。到咗中環我同鍾小姐落船，喺大堂俾人截住，等咗一陣，就知道入面嗰個係阿爸。」
+「霍生係我阿爸。我喺尖沙咀朋友度食飯。阿爸盤生意我冇份，我自己有間細公司。食完十一點幾，我行落碼頭，搭尾班船返西環，坐上層。上到船差唔多開。鍾小姐都喺船，我哋點個頭。天星啲櫈，人人都係翻咗櫈背、向住船去嗰邊先坐，我都係。我坐低就冇郁過。到咗中環我同鍾小姐落船，喺大堂俾人截住，等咗一陣，就知道入面嗰個係阿爸。」
 
 ## 2. Pressed, still holding
 
@@ -71,8 +71,20 @@ He speaks slowly, flatly, in short sentences. He says 「阿爸」, 「祁叔」
 **有人拍過個艙嘅玻璃。係邊個？**
 「我上船嗰陣已經冇嘢。係邊個拍，我唔知。」
 
-**你阿爸有啲咩習慣？**
-「阿爸搭咗三十年天星，次次都要翻咗櫈背、向住對岸先肯坐，話倒後坐會暈浪。八達通佢唔肯用。冇咗副眼鏡，佢行唔到三步。部電話佢呢排成晚熄機，避阿傑。」
+**你阿爸有啲咩習慣？／佢係點樣嘅人？**
+「阿爸搭咗三十年天星，啲水手個個都識佢，叫佢霍生。佢鍾意人識佢。」
+
+**佢搭天星點坐？向邊度坐？**
+「佢次次都要翻咗櫈背、向住對岸先肯坐，話倒後坐會暈浪。」
+
+**佢點俾錢？用唔用八達通？**
+「八達通佢唔肯用，佢用散銀。」
+
+**佢眼睛點？戴唔戴眼鏡？**
+「冇咗副眼鏡，佢行唔到三步。」
+
+**佢部電話呢？搵唔搵到佢？**
+「部電話佢呢排成晚熄機，避阿傑。」
 
 **點解要避阿傑？**
 「佢冇同我講。」
@@ -133,7 +145,10 @@ He speaks slowly, flatly, in short sentences. He says 「阿爸」, 「祁叔」
 **Questions about the liquidator or the guarantee, before the break:**
 「阿爸盤生意我冇份。」
 
-**What breaks it: the transfer slip together with 鍾小姐's word that 景昇 is his** (she typed the transfer, and says the money went to the son's company: 「霍生個仔嘅，阿倫。」), both put to him, in either order.
+**A bluff naming 鍾小姐 or his mother, with nothing she said in it:**
+「佢講咗乜？」
+
+**What breaks it: the transfer slip together with another person's word that 景昇 is his** (鍾小姐: she typed the transfer, and says the money went to the son's company, 「霍生個仔嘅，阿倫。」; or his mother, through the police: he started a small travel firm called 景昇 in March), both put to him, in either order.
 He is quiet. Then, all in that one answer:
 「……係。景昇係我嘅，得我一個董事，三月三號開嘅。阿爸將啲文件擺喺我面前，我簽咗。三月廿八號，阿爸由順景過咗一百九十萬落景昇。順景約咗禮拜四清盤，即係聽日。阿爸話，禮拜三先至話俾祁叔知。銀行張擔保得祁叔一個人簽，佢層樓都押埋。阿爸話：『佢自己簽嘅。』」
 

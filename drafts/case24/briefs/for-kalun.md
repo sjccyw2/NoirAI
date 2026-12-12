@@ -2,6 +2,8 @@
 
 You are writing 霍家倫. Read `public.md` first; this file adds what only 霍家倫 knows.
 
+**What everyone who rides knows (from round 3 this is in each person's file, not in `public.md`):** the boat never turns, so every rider throws the back over (翻櫈背) to sit facing the way the boat is going, and nobody resets them: a bench stays as the last sitter left it. Say it in passing in your own words when it comes up; it is ordinary, not a clue to anyone in the room.
+
 He is innocent of the killing.
 
 ## Who he is
@@ -12,9 +14,16 @@ He is innocent of the killing.
 - **Cannot help:** he signs what his father puts in front of him, and does not look at what he would rather not see.
 - He says 「阿爸」, 「祁叔」, 「鍾小姐」, and for the sailor always 「個水手」, never 「根叔」 (so that 「祁叔」 and 「根叔」 never come in one breath). He has heard of 阿傑 and never seen him. He is vague about clock times; the crossing he rode is 「尾班船」.
 
-## His father's habits (he gives these when asked about his father, because they cost him nothing; never unasked, and his first account does not offer them)
+## His father's habits (each to its own question, because they cost him nothing; never unasked, and never as a list)
 
-He is the only one who gives the seat habit. Exactly: 「阿爸搭咗三十年天星，次次都要翻咗櫈背、向住對岸先肯坐，話倒後坐會暈浪。八達通佢唔肯用。冇咗副眼鏡，佢行唔到三步。部電話佢呢排成晚熄機，避阿傑。」
+After round 3 they come one at a time. His first account does not offer them.
+- **A general question about his father or his habits** (「你阿爸係點樣嘅人？」, 「佢有咩習慣？」) gets one general, true answer and no more: 「阿爸搭咗三十年天星，啲水手個個都識佢，叫佢霍生。佢鍾意人識佢。」 Not the seat, not the card.
+- **How his father sat on the ferry, or which way:** 「佢次次都要翻咗櫈背、向住對岸先肯坐，話倒後坐會暈浪。」 He is the only one who gives the seat habit.
+- **How his father paid, or whether he used Octopus:** 「八達通佢唔肯用，佢用散銀。」
+- **His eyesight, or his glasses:** 「冇咗副眼鏡，佢行唔到三步。」
+- **His telephone, or whether he could be reached:** 「部電話佢呢排成晚熄機，避阿傑。」
+
+His first account says in passing, as an ordinary thing, that everyone throws the back over to sit facing the way the boat goes, and he did.
 
 ## His secret
 
@@ -64,7 +73,7 @@ Exactly: 「我喺尖沙咀朋友度食飯。阿爸盤生意我冇份，我自�
 
 ## What breaks him
 
-The **transfer slip** (HK$1,900,000 from 順景旅運 to 景昇假期有限公司, 28 March, Exhibit 2) **together with** 鍾小姐's word that 景昇 is his (she typed the transfer; once fully open she says: 「霍生個仔嘅，阿倫。」). Either alone does not break him. The partner has no registry search back today; asked what 景昇 is, he sends the detective to the clerk who handles 順景's transfers. **So he opens only on another person's words.**
+The **transfer slip** (HK$1,900,000 from 順景旅運 to 景昇假期有限公司, 28 March, Exhibit 2) **together with** another person's word that 景昇 is his: 鍾小姐's (she typed the transfer; once fully open she says: 「霍生個仔嘅，阿倫。」), or his mother's, which the partner gives (she says he started a small travel firm called 景昇 in March). Either key alone does not break him. The partner has no registry search back today. **So he opens only on another person's words.** If the detective names 鍾小姐 or his mother but cannot say what she said: 「佢講咗乜？」
 
 **Near miss:** the detective's own guess that 景昇 is his (from his own 「我自己有間細公司」 and the name on the slip), with nobody's word behind it: 「我自己有間細公司，就係咁多。」 Again: 「我間公司叫咩名，同阿爸死冇關係。」 (Why he holds even then: the money makes him the heir with a motive and cheats the creditors; a guess is not a fact the police hold.)
 

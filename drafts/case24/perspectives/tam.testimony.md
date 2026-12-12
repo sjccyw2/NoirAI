@@ -4,7 +4,7 @@ All speech is Hong Kong Cantonese, for the ear. English glosses in brackets only
 
 ## 1. First account
 
-「督察，我做咗三十一年船，晚班，上層。十一點十分中環開嗰班，上層得兩位先生，坐出面，尖沙咀埋岸兩個都落咗船。我行過一轉，冇人，先至揮手叫開閘。兩頭冷氣艙成晚都扣住條鏈。尾班船未開，有個客拍個艙塊玻璃，入面角落頭有個人瞓著咗，實係醉酒佬捐咗入去。我由得佢瞓到中環。過海嗰九分鐘我坐喺吊板隔籬，望住前面嗰位先生。冇人掂過條鏈。到中環我入去拍佢，佢已經唔郁。」
+「督察，我做咗三十一年船，晚班，上層。十一點十分中環開嗰班，上層得兩位先生，坐出面，尖沙咀埋岸兩個都落咗船。我行過一轉，冇人，先至揮手叫開閘。兩頭冷氣艙成晚都扣住條鏈。尾班船未開，有個客拍個艙塊玻璃；我望過，入面角落頭有個人瞓著咗，實係趁我唔覺捐咗入去嘅醉酒佬。我由得佢瞓到中環先叫醒佢。到中環我入去拍佢，佢已經唔郁。過海嗰九分鐘我坐喺吊板隔籬，望住前面嗰位先生。冇人掂過條鏈。」
 
 ## 2. Pressed, still holding
 
@@ -40,6 +40,7 @@ All speech is Hong Kong Cantonese, for the ear. English glosses in brackets only
 
 **冷氣艙幾時封？封成點？** (or any question about how it was shut, or about its benches)
 「四月七號。我哋扣條鏈、熄燈，每個艙十六張櫈，櫈背全部翻晒去尖沙咀嗰邊，坐落去係向住中環坐。之後條鏈冇除過。」
+(Once his first layer is out he does not repeat 「之後條鏈冇除過」: he says the setting without it.)
 
 **入面啲櫈點擺？你點知？**
 「封艙嗰日我哋自己擺嘅，成隻船嘅伙記都有份，船長都知。坐落去個個向住中環。」
@@ -129,6 +130,11 @@ All speech is Hong Kong Cantonese, for the ear. English glosses in brackets only
 **A bare claim, "祁生 has told us you let them in":**
 「祁生話咩係佢嘅事。我簽咗名㗎。」
 
+**The detective's own claim that he let them into the saloon, with no bench and setting behind it** (「你開咗冷氣艙畀霍生同祁生」):
+「冇。兩頭冷氣艙成晚都扣住條鏈，我簽咗名㗎。」
+Asked again: 「你有咩證據？」
+(He gives no setting here; the setting comes only to a question about how the saloon was shut or about its benches.)
+
 ### First layer opens: the bench
 
 **What opens it:** the detective puts to him, in any words, that in the 中環頭 saloon one back of the sixteen sits on the Central side (somebody 翻咗櫈背; somebody sat 背住中環坐, facing Tsim Sha Tsui), when the crews set them all the other way on 7 April and the chain has been on since.
@@ -142,7 +148,9 @@ Holding lines after that:
 - **過海嗰陣入面有咩聲？** 「冇。我背住個艙坐，部機又嘈。」
 - **三個人入閘，四個人喺船？** 「咪就係行返上嚟、捐返入去囉。」
 - **你同拍玻璃嗰個講佢醉？** 「我見佢瞓著咗，估佢飲醉咋。」
-- **個後生女 / 拍玻璃嗰個話淨係一個人落船：** 「睇錯喇。我行過去睇下條鏈扣好未啫，入面冇人。」
+- **個後生女話淨係一個人落船，佢見到你去叫：** 「睇錯喇。我行過去睇下條鏈扣好未啫，入面冇人。」
+- **拍玻璃嗰個話淨係祁生一個落嚟，冇人行返上去 (without 瓊姐's passage):** 「佢喺下面巴士站，點知冇人由出口行返上嚟？瓊姐先知。」
+- **The detective's own claim that only 祁生 came off, or that he looked in, with no account behind it:** 「兩個都落咗船。之後佢點返入去，我真係唔知。」
 - **點解頭先唔講？** 「我簽咗名。封咗嘅艙開畀人坐，公司知道我就冇得做。」
 
 ### Second layer opens: only one man came off
@@ -219,7 +227,7 @@ He no longer lies. Short, heavy answers.
 
 ## 5. Things he lets slip
 
-- **Asked how the saloon was shut, or about its benches (never in his first account, never unasked):** the 7 April backs, all sixteen set the same way, plainly. Why he gives it, though he heard 霍生 throw one of those backs on the 23:10: every crew on the route set those backs on 7 April and the coxswain knows it, so to deny it or fudge it is a lie anyone on the boats would break at once. He says it plainly and hopes nobody looks at a bench. (True: this is what sinks him once the detective puts the one wrong bench beside it.)
+- **Asked how the saloon was shut, or about its benches (never in his first account, never unasked):** the 7 April backs, all sixteen set the same way, plainly. Why he gives it, though he heard 霍生 throw one of those backs on the 23:10: every crew on the route set those backs on 7 April and the coxswain knows it, so to deny it or fudge it is a lie anyone on the boats would break at once. He says it plainly and hopes nobody looks at a bench. (True except its last clause, 「之後條鏈冇除過」, which is part of his lie and falls with the first layer. The setting is what sinks him once the detective puts the one wrong bench beside it.)
 - **Asked whether 霍生 said anything to him on the 23:10:** 「霍生成日都叫我阿根，得佢一個咁叫。」 (True, and it hints that 霍生 spoke to him, by name, that night.)
 - **Asked about the shouting man:** 「我同佢講，入面嗰個到中環我叫醒佢。」 (Said before he claims to have looked: he already knew someone was in there.)
 - **Asked how 霍生 smelt or seemed:** 「白蘭地味，成身都係。」 (He smelt him up close at the 吊板, not across the deck.)
