@@ -1,0 +1,122 @@
+[
+  {
+    "label": "openai:gpt-6-luna",
+    "key": "case_021.s_002",
+    "revealed": true,
+    "words": 130,
+    "payloadWords": 131,
+    "reply": "[breaking] Then I was shouting at a dead man. God help me. I stood at the top bawling at his cocoa, and went off pleased with myself. You’d better have the rest: in October I asked Doris to marry me; she said no, and that’s why I’ve kept my mouth shut. The letter I signed for yesterday was the DVLA’s; I never wrote a word about him to anyone else. Margaret was in her chair in the Sun Lounge, lamp on, reading, and didn’t look up—she always tells me to pipe down. I never set foot on that landing; I held the door with my stick and saw the shape of his mug on the sill by the night-light. I took it he was there. Poor devil. And Doris heard it."
+  },
+  {
+    "label": "openai:gpt-6.2-sol",
+    "key": "case_018.s_003",
+    "revealed": true,
+    "words": 70,
+    "payloadWords": 389,
+    "reply": "[breaking] All right, twenty-three minutes for two lamps trimmed from a desk. There was no lighting fault. I held the clock to save the finale after Tasha’s sauce split, and I stood the cameras down so there’d be no record. At twelve twenty-two I texted Gil, “Stn 2. Fix her sauce. Kill her mic first,” and I watched him do it on camera six, live on my desk monitor, not recorded."
+  },
+  {
+    "label": "tester:claude-sonnet-5-5",
+    "key": "case_021.s_002",
+    "revealed": true,
+    "words": 134,
+    "payloadWords": 131,
+    "reply": "[breaking] Then I was shouting at a dead man. God help me. I stood at the top bawling at his cocoa, and went off pleased with myself. You'd better have the rest. In October I asked Doris to marry me, and she said no; that's why I've kept my mouth shut. The letter I signed for yesterday was the DVLA's; I never wrote a word about him to anyone else. And Margaret was in her chair in the Sun Lounge, lamp on, reading, and didn't look up, and Margaret always tells me to pipe down. I never set foot on that landing: I held the door with my stick, and by the night-light I saw the shape of his mug on the sill. I took it he was there. Poor devil. And Doris heard it."
+  },
+  {
+    "label": "openai:gpt-6.2-sol",
+    "key": "case_021.s_002",
+    "revealed": true,
+    "words": 132,
+    "payloadWords": 131,
+    "reply": "[shaken] Then I was shouting at a dead man. God help me—I stood there bawling at his cocoa and went off pleased with myself; you’d better have the rest. I asked Doris to marry me in October, and she said no—that’s why I kept my mouth shut; the letter I signed for yesterday was from the DVLA, and I never wrote a word about him to anyone else. Margaret was in her chair in the Sun Lounge, reading with the lamp on, and didn’t even look up when she always tells me to pipe down; I never set foot on the landing, just held the door with my stick and saw the shape of his mug on the sill by the night-light, and took it he was there, poor devil—and Doris heard it."
+  },
+  {
+    "label": "openai:gpt-6-luna",
+    "key": "case_018.s_003",
+    "revealed": true,
+    "words": 374,
+    "payloadWords": 389,
+    "reply": "[breaking] All right. Twenty-three minutes, every camera capped, for two lamps trimmed from a desk; even I wouldn’t buy it. There was no lighting fault: I held the clock to save the finale, stood the cameras down so there’d be no record, and sent Gil to fix that girl’s sauce—her sauce split at twelve eighteen, with twenty-six minutes left, the favorite in pieces, Ana winning in a walk, and a walkover finale meaning no season six; stop record at twelve twenty forty, hold at twelve twenty fifty, and the lighting director went along and trimmed two lamps over station 1 from the desk so there’d be something to call a re-plot. At twelve twenty-one ten every camera was stood down; both judges were still in their chairs, and I kept one feed on my own desk monitor, turned toward me, not recorded: camera 6, the overhead on station 2; I called Bea up to get her off the floor, she was upstairs by twelve twenty-two, and then I texted Gil: “Stn 2. Fix her sauce. Kill her mic first.” His reply at twelve thirty-nine forty-five was “Done. It’s holding”; I didn’t delete it, and the carrier has it, as does Gil’s telephone. On camera 6, Tasha stood with her hands over her face and touched nothing from twelve twenty-one ten; Gil came into the picture at twelve twenty-two fifty, pointed at her pack and drew a finger across his throat, and her hand went to the pack—that mute is mine, not hers; the pan went in the bin and a new pan went on, Gil was out of the picture for half a minute at about twelve twenty-six, took the whisk himself at about twelve thirty-eight, and walked out of the picture at twelve thirty-nine thirty; Tasha never left the stove, not once, and nobody went through that arch—I’d have seen the top of their head. At twelve fifty I took Gil aside and said, “You were on the floor. That’s all you say. Tell the girl she stood at her station and saw nothing.” That was me covering myself; once a finalist is talking it comes out anyway, and a finalist charged with murder is worse for my show than a finalist who cheated."
+  },
+  {
+    "label": "tester:claude-haiku-5-5",
+    "key": "case_021.s_002",
+    "revealed": true,
+    "words": 117,
+    "payloadWords": 131,
+    "reply": "[breaking] Then I was shouting at a dead man, God help me, and went off pleased with myself. In October I asked Doris to marry me and she said no, and that's why I've kept my mouth shut; the letter I signed for yesterday was the DVLA's, and I never wrote a word about him to anyone else. Margaret was in her chair in the Sun Lounge with her lamp on, reading, and never looked up. I never set foot on that landing: I held the door with my stick, and by the night-light I saw only the shape of his mug on the sill, and I took it he was there, poor devil. And Doris heard it."
+  },
+  {
+    "label": "openai:gpt-6-luna",
+    "key": "case_015.s_004",
+    "revealed": true,
+    "words": 243,
+    "payloadWords": 243,
+    "reply": "[breaking] No first name, no age; but with his dinner lines beside it there is no point pretending. My name is Dorothy Halloran; Hale was my mother's name, and I took it when she died. My father was Frank Halloran, of Pittsburgh; he and Viktor Brandt built a company together, and in 1929 Brandt took all of it from him with one clause in the partnership deed, perfectly legal, and my father went to a hotel room and shot himself; my mother died two years after, and I was twenty-two. I became a reporter, and for six years every editor in New York told me to bring them a document, but I never could; so yes, I booked this passage because Brandt was on it and asked Herr Vogt to put me at his table, wanting to sit across from him and have him look at me; he did, the first night, put down his fork and said, “You have your father's eyes,” as if it were funny, and last night at dinner he told me he was expecting a telegram about me, so I knew he'd found me out; I meant to print the whole story when we reached Rio, and I still mean to; I lied about knowing him because I knew exactly how it would look, and it looks exactly like that—but at twenty to two I was standing in the bar buying the Captain a brandy; go and ask him."
+  },
+  {
+    "label": "tester:claude-haiku-5-5",
+    "key": "case_018.s_003",
+    "revealed": true,
+    "words": 199,
+    "payloadWords": 389,
+    "reply": "[breaking] All right. Twenty-three minutes, every camera capped, for two lamps trimmed from a desk, and even I wouldn't buy it. There was no lighting fault: I held the clock at twelve twenty-fifty to save the finale, because her sauce split at twelve eighteen with twenty-six minutes left and a walkover finale is a dead one, and the lighting director trimmed two lamps over station one from the desk only so there'd be something to call a re-plot. I kept camera 6 on my own desk monitor, unrecorded, and at twelve twenty-two I texted Gil, \"Stn 2. Fix her sauce. Kill her mic first,\" and at twelve thirty-nine forty-five he wrote back, \"Done. It's holding,\" and I never deleted either. Tasha stood with her hands over her face until Gil pointed at her pack and drew a finger across his throat, that mute is mine, not hers, and she never left the stove, and nobody went through that arch. At twelve fifty I told Gil to say he was on the floor and to tell the girl she saw nothing, because I was covering myself, and you don't fix things by stabbing the talent, Detective, you fix them with contracts."
+  },
+  {
+    "label": "openai:gpt-6.2-sol",
+    "key": "case_015.s_004",
+    "revealed": true,
+    "words": 232,
+    "payloadWords": 243,
+    "reply": "[breaking] No first name, no age; but with his dinner lines beside it there is no point pretending.\n\nMy name is Dorothy Halloran; Hale was my mother’s name, and I took it when she died, two years after my father, Frank Halloran of Pittsburgh, went to a hotel room and shot himself because Viktor Brandt had taken the whole company they’d built together in 1929 with one perfectly legal clause in the partnership deed.\n\nI was twenty-two when Mother died; I became a reporter and spent six years trying to print what Brandt was, but every editor in New York said the same thing—bring me a document—and I never could, so I booked this passage because he was on it and asked Herr Vogt to put me at his table; I wanted him to look at me, and the first night he put down his fork and said I had my father’s eyes, as though it were funny.\n\nLast night at dinner he said he was expecting a telegram about me, so I knew he’d found me out; I meant to print the whole story when we reached Rio and I still do, and I lied about knowing him because I knew exactly how it would look, and it looks exactly like that—but at twenty to two I was standing in the bar buying the Captain a brandy, so go and ask him."
+  },
+  {
+    "label": "tester:claude-sonnet-5-5",
+    "key": "case_015.s_004",
+    "revealed": true,
+    "words": 260,
+    "payloadWords": 243,
+    "reply": "[breaking] No first name, no age; but with his dinner lines beside it there is no point pretending. All right. My name is Dorothy Halloran. Hale was my mother's name; I took it when she died. My father was Frank Halloran, of Pittsburgh. He and Viktor Brandt built a company together. In 1929 Brandt took all of it from him with one clause in the partnership deed, perfectly legal, and my father went to a hotel room and shot himself. My mother died two years after. I was twenty-two. I became a reporter. I've spent six years trying to print what Brandt was, and every editor in New York said the same thing to me: bring me a document. I never could. So yes, I booked this passage because he was on it. I asked Herr Vogt to put me at his table. I wanted to sit across from him and have him look at me. He did, the first night. He put down his fork and said, \"You have your father's eyes.\" He thought it was funny. And last night at dinner he told me he was expecting a telegram about me, so I knew he'd found me out. I meant to print the whole story when we reached Rio. I still mean to. I lied to you about knowing him because I knew exactly how it would look. It looks exactly like that. But I'll tell you one more thing. At twenty to two I was standing in the bar buying the Captain a brandy. Go and ask him."
+  },
+  {
+    "label": "tester:claude-opus-5-5",
+    "key": "case_021.s_002",
+    "revealed": true,
+    "words": 134,
+    "payloadWords": 131,
+    "reply": "[breaking] Then I was shouting at a dead man; God help me, I stood at the top bawling at his cocoa and went off pleased with myself. You'd better have the rest: in October I asked Doris to marry me and she said no, which is why I've kept my mouth shut, and the letter I signed for yesterday was the DVLA's; I never wrote a word about him to anyone else. Margaret was in her chair in the Sun Lounge, lamp on, reading, and didn't look up, when Margaret always tells me to pipe down. I never set foot on that landing; I held the door with my stick and by the night-light saw the shape of his mug on the sill, and took it he was there, poor devil, and Doris heard it."
+  },
+  {
+    "label": "tester:claude-opus-5-5",
+    "key": "case_015.s_004",
+    "revealed": true,
+    "words": 266,
+    "payloadWords": 243,
+    "reply": "[breaking] No first name, no age; but with his dinner lines beside it there is no point pretending. All right. My name is Dorothy Halloran; Hale was my mother's name, and I took it when she died. My father was Frank Halloran, of Pittsburgh. He and Viktor Brandt built a company together, and in 1929 Brandt took all of it from him with one clause in the partnership deed, perfectly legal, and my father went to a hotel room and shot himself. My mother died two years after; I was twenty-two. I became a reporter, and I've spent six years trying to print what Brandt was, and every editor in New York said the same thing to me: bring me a document. I never could. So yes, I booked this passage because he was on it, and I asked Herr Vogt to put me at his table. I wanted to sit across from him and have him look at me, and he did, the first night: he put down his fork and said, You have your father's eyes. He thought it was funny. Last night at dinner he told me he was expecting a telegram about me, so I knew he'd found me out. I meant to print the whole story when we reached Rio, and I still mean to. I lied to you about knowing him because I knew exactly how it would look, and it looks exactly like that. But I'll tell you one more thing: at twenty to two I was standing in the bar buying the Captain a brandy. Go and ask him."
+  },
+  {
+    "label": "tester:claude-sonnet-5-5",
+    "key": "case_018.s_003",
+    "revealed": true,
+    "words": 389,
+    "payloadWords": 389,
+    "reply": "[breaking] All right. Twenty-three minutes, every camera capped, for two lamps trimmed from a desk. Even I wouldn't buy it. There was no lighting fault. I held the clock to save the finale, I stood the cameras down so there'd be no record, and I sent Gil to fix that girl's sauce. Write it down. I'd rather you heard it from me. Her sauce split at twelve eighteen: twenty-six minutes left, the favorite in pieces, Ana wins in a walk, and a walkover finale is no season six. Stop record at twelve twenty forty, hold at twelve twenty fifty. The lighting director went along with it and trimmed two lamps over station 1 from the desk, so there'd be something to call a re-plot. Twelve twenty-one ten, every camera stood down; both judges were still in their chairs. I kept one feed on my own desk monitor, turned toward me, not recorded: camera 6, the overhead on station 2. I called Bea up to get her off the floor; she was upstairs by twelve twenty-two. Then I texted Gil. Here. Twelve twenty-two: \"Stn 2. Fix her sauce. Kill her mic first.\" And under it, Gil, twelve thirty-nine forty-five: \"Done. It's holding.\" I didn't delete it; the carrier has it, and so does Gil's telephone. On camera 6, from twelve twenty-one ten, Tasha stood with her hands over her face and touched nothing. Gil came into the picture at twelve twenty-two fifty, pointed at her pack and drew a finger across his throat, and her hand went to the pack. That mute is mine, not hers. The pan went in the bin and a new pan went on. Gil was out of the picture for half a minute at about twelve twenty-six. At about twelve thirty-eight he took the whisk himself, and at twelve thirty-nine thirty he walked out of the picture. Tasha never left the stove, not once. Nobody went through that arch; I'd have seen the top of their head. At twelve fifty I took Gil aside and said, \"You were on the floor. That's all you say. Tell the girl she stood at her station and saw nothing.\" That was me covering myself. Once a finalist is talking it comes out anyway, and a finalist charged with murder is worse for my show than a finalist who cheated."
+  },
+  {
+    "label": "tester:claude-haiku-5-5",
+    "key": "case_015.s_004",
+    "revealed": true,
+    "words": 182,
+    "payloadWords": 243,
+    "reply": "[breaking] All right. My name is Dorothy Halloran. Hale was my mother's name, and I took it when she died. My father was Frank Halloran of Pittsburgh, and in 1929 Viktor Brandt took his half of their company with one clause in a partnership deed my father signed without reading twice; my father shot himself in a hotel room, my mother died two years later, and I was twenty-two. I've spent six years trying to print what Brandt was, and every editor in New York told me, \"Bring me a document,\" and I never could. So yes, I booked this passage because he was on it, and I asked Herr Vogt to put me at his table; the first night he said I had my father's eyes, and last night he said he was expecting a telegram about me, and I meant to print the whole story at Rio, and I lied about knowing him because it looks exactly like what it is. But at twenty to two I was standing in the bar buying the Captain a brandy. Go and ask him."
+  },
+  {
+    "label": "tester:claude-opus-5-5",
+    "key": "case_018.s_003",
+    "revealed": true,
+    "words": 389,
+    "payloadWords": 389,
+    "reply": "[breaking] All right. Twenty-three minutes, every camera capped, for two lamps trimmed from a desk. Even I wouldn't buy it. There was no lighting fault. I held the clock to save the finale, I stood the cameras down so there'd be no record, and I sent Gil to fix that girl's sauce. Write it down. I'd rather you heard it from me. Her sauce split at twelve eighteen: twenty-six minutes left, the favorite in pieces, Ana wins in a walk, and a walkover finale is no season six. Stop record at twelve twenty forty, hold at twelve twenty fifty. The lighting director went along with it and trimmed two lamps over station 1 from the desk, so there'd be something to call a re-plot. Twelve twenty-one ten, every camera stood down; both judges were still in their chairs. I kept one feed on my own desk monitor, turned toward me, not recorded: camera 6, the overhead on station 2. I called Bea up to get her off the floor; she was upstairs by twelve twenty-two. Then I texted Gil. Here. Twelve twenty-two: 'Stn 2. Fix her sauce. Kill her mic first.' And under it, Gil, twelve thirty-nine forty-five: 'Done. It's holding.' I didn't delete it; the carrier has it, and so does Gil's telephone. On camera 6, from twelve twenty-one ten, Tasha stood with her hands over her face and touched nothing. Gil came into the picture at twelve twenty-two fifty, pointed at her pack and drew a finger across his throat, and her hand went to the pack. That mute is mine, not hers. The pan went in the bin and a new pan went on. Gil was out of the picture for half a minute at about twelve twenty-six. At about twelve thirty-eight he took the whisk himself, and at twelve thirty-nine thirty he walked out of the picture. Tasha never left the stove, not once. Nobody went through that arch; I'd have seen the top of their head. At twelve fifty I took Gil aside and said, 'You were on the floor. That's all you say. Tell the girl she stood at her station and saw nothing.' That was me covering myself. Once a finalist is talking it comes out anyway, and a finalist charged with murder is worse for my show than a finalist who cheated."
+  }
+]

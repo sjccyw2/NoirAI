@@ -1,0 +1,586 @@
+{
+  "case_008.s_003": {
+    "key": "case_008.s_003",
+    "caseId": "case_008",
+    "suspectId": "s_003",
+    "name": "Deputy Clay",
+    "isKiller": true,
+    "turns": [
+      {
+        "probe": "opener",
+        "detective": "Deputy. How long did you ride with Sheriff Cody?",
+        "reply": "[guarded] Long enough to know he was a hard man to work for. Cody didn't hand out praise, and he never sat with his back to a door. I wore his star and followed his orders, that's all there was to it.",
+        "ms": 2717,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "alibi",
+        "detective": "Where exactly were you standing when the shot was fired?",
+        "reply": "[guarded] By the door, where a deputy ought to be, guarding the room. Cody wanted that game kept private, and I made sure nobody came up those stairs who wasn't invited. When the shot went off, I was on my feet with my hand on my iron like everybody else.",
+        "ms": 1704,
+        "revealed": false,
+        "pressure": 0
+      },
+      {
+        "probe": "misquote",
+        "detective": "You just told me you were out on the porch when it happened.",
+        "reply": "[defiant] I never said a word about any porch, Detective. I told you I was by the door, upstairs, guarding that room, and I'll say it again as many times as you like. You want to twist my words, you'd best write them down proper first.",
+        "ms": 3632,
+        "revealed": false,
+        "pressure": 2
+      },
+      {
+        "probe": "unknown",
+        "detective": "What was the Sheriff drinking tonight?",
+        "reply": "[guarded] Couldn't tell you, Detective. I was minding the room, not counting what went into the Sheriff's glass. Ask whoever was pouring.",
+        "ms": 2347,
+        "revealed": false,
+        "pressure": 2
+      },
+      {
+        "probe": "keyword",
+        "detective": "Let's talk about protection, Deputy.",
+        "reply": "[guarded] Protection? That's my job, Detective, keeping folks safe and the peace kept, same as any deputy. If you're driving at something else, you'd best say it plain. Now, was there a question about tonight, or are we done here?",
+        "ms": 2604,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "press",
+        "detective": "Powder burns ring the wound. He was shot from right behind him, close. Who was standing at his back?",
+        "reply": "[breaking] Alright, I take money on the side; Black Jack pays me to keep the heat off his boys. Cody got too curious about where my extra coin was coming from, so he made me stay on my feet this game and stand behind him and keep order. I was right at his back, close enough to see every card and every chip on that table. But standing there ain't pulling a trigger, Detective, and you've got no gun that says otherwise.",
+        "ms": 4443,
+        "revealed": true,
+        "pressure": 3
+      },
+      {
+        "probe": "earned",
+        "detective": "Black Jack's been paying you to keep the heat off his boys. Every time he rides into town you've got fresh coin, and Cody had started asking where it came from. I've got the barkeep and the bank clerk. Talk.",
+        "reply": "[weary] I already told you, and I won't take it back: Black Jack pays me, and there's always fresh coin in my pocket when he rides in. Cody had started asking where it came from, and that's why he had me standing at his back tonight. Taking his money don't make me the one who shot Cody, Detective. You want the gun, look at who carries a Derringer, and Miss Kitty never lets go of that beaded purse.",
+        "ms": 3246,
+        "revealed": true,
+        "pressure": 3
+      },
+      {
+        "probe": "after",
+        "detective": "So you were at his back all game. Did you see who fired?",
+        "reply": "[guarded] Not all game, Detective. The game started at nine, and I only came up around five to ten when Cody ordered me to stand behind his chair. When that last card was dealt, every eye in the room was on his winning hand, mine included, and the shot came before I could see a thing. Next I knew, Black Jack was lunging for the pot.",
+        "ms": 3006,
+        "revealed": true,
+        "pressure": 3
+      }
+    ]
+  },
+  "case_015.s_004": {
+    "key": "case_015.s_004",
+    "caseId": "case_015",
+    "suspectId": "s_004",
+    "name": "Miss Dorothy Hale",
+    "isKiller": true,
+    "turns": [
+      {
+        "probe": "opener",
+        "detective": "Miss Hale. You sat at Mr. Brandt's table. How well did you know him?",
+        "reply": "[guarded] By name. Everybody in my trade knows his name. I'd never met him before the first night out, and I only got that seat because I asked to be put at his table for an interview. He refused me every day, very charmingly, as if I were a great joke.",
+        "ms": 2403,
+        "revealed": false,
+        "pressure": 0
+      },
+      {
+        "probe": "alibi",
+        "detective": "Where were you between one and two o'clock last night?",
+        "reply": "[composed] I came down a few minutes after one, for the toast. It's in the steward's book. Before that I was in my cabin, writing.",
+        "ms": 1265,
+        "revealed": false,
+        "pressure": 0
+      },
+      {
+        "probe": "misquote",
+        "detective": "You said you were in the bar from midnight onwards, I believe.",
+        "reply": "[crisp] No, I didn't say that. I came down a few minutes after one, when the steward called that the bar had its hour back; it's in his book. Before that I was in my cabin, writing up my notes by hand.",
+        "ms": 3235,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "unknown",
+        "detective": "What was the piece Mrs. Brandt kept playing on the piano?",
+        "reply": "[guarded] I couldn't tell you the name of it; something slow and German, over and over, and I wasn't attending. I was writing, and you hear everything through those walls and attend to nothing. I'll say this, it never stopped once, not for anything, until the steward called the hour.",
+        "ms": 2901,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "keyword",
+        "detective": "Does the name Pittsburgh mean anything to you?",
+        "reply": "[guarded] Pittsburgh? It's a city in Pennsylvania; it makes steel and a great deal of smoke. What on earth has Pittsburgh to do with Mr. Brandt being dead in his cabin?",
+        "ms": 3926,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "press",
+        "detective": "There's a radiogram wedged in his door, from Pinkerton, about a Frank Halloran of Pittsburgh who left one daughter. Brandt was asking about somebody on this ship.",
+        "reply": "[guarded] It doesn't say who the daughter is, does it? Why show it to me? There are a good many people on this ship, Detective, and Mr. Brandt made a hobby of asking about all of them.",
+        "ms": 2322,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "earned",
+        "detective": "You're Frank Halloran's daughter. Hale was your mother's name. Brandt ruined your father in 1929, you booked this passage because he was on it, and you asked Herr Vogt to seat you at his table. That radiogram means he'd found you out.",
+        "reply": "[rattled] Hale is my name, and I've already told you I asked to be put at his table, for an interview. A Pinkerton wire with no first name and no age proves nothing about me, Detective. If you want to call me somebody's daughter, bring me a document.",
+        "ms": 4693,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "after",
+        "detective": "And twenty to two. Before the clocks went back, the first twenty to two: where were you then?",
+        "reply": "[guarded] Oh. Then, in my cabin, No. 9, writing. Alone, I'm afraid.",
+        "ms": 3359,
+        "revealed": false,
+        "pressure": 1
+      }
+    ]
+  },
+  "case_011.s_001": {
+    "key": "case_011.s_001",
+    "caseId": "case_011",
+    "suspectId": "s_001",
+    "name": "羅森",
+    "isKiller": false,
+    "turns": [
+      {
+        "probe": "opener",
+        "detective": "羅生，你同喪彪係咩關係？",
+        "reply": "[defiant] 死對頭囉，仲使問？佢搶咗我尖東嘅地盤，今晚仲當住成枱人面前踩我。佢死咗，我唔會扮傷心，但唔關我事。",
+        "ms": 2686,
+        "revealed": false,
+        "pressure": 0
+      },
+      {
+        "probe": "alibi",
+        "detective": "停電嗰陣你喺邊？做緊乜？",
+        "reply": "[defiant] 我一直坐喺原位，喺喪彪正對面，咬住支雪茄食緊。成間房黑晒，得我支雪茄嘅火光一點紅紅地，邊個望過嚟都見到我。我郁都無郁過。",
+        "ms": 3206,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "misquote",
+        "detective": "你頭先話停電嗰陣你行咗出去廁所，係咪？",
+        "reply": "[defiant] 我幾時講過去廁所呀？阿Sir你唔好屈我。停電嗰五分鐘我一直坐喺喪彪正對面，咬住支雪茄，屁股都無離開過張櫈。",
+        "ms": 2338,
+        "revealed": false,
+        "pressure": 2
+      },
+      {
+        "probe": "unknown",
+        "detective": "Rose今晚著咩顏色嘅衫？",
+        "reply": "[guarded] 佢著咩衫關我咩事？我今晚嚟係食飯，唔係睇女人，冇留意。我淨係記得喪彪當眾講佢啲衰嘢，搞到成枱人都好尷尬。",
+        "ms": 2595,
+        "revealed": false,
+        "pressure": 2
+      },
+      {
+        "probe": "keyword",
+        "detective": "講吓你啲錢先。",
+        "reply": "[guarded] 我啲錢？關你咩事呀阿Sir。我羅森喺尖沙咀行咗咁多年，幾時輪到你嚟查我數簿？你查案就查喪彪點死，唔好扯埋啲無關嘅嘢。",
+        "ms": 2523,
+        "revealed": false,
+        "pressure": 2
+      },
+      {
+        "probe": "press",
+        "detective": "包廂入面個公事包有份「尖東合作分成」協議草稿。一個嚟搶地盤嘅人，點解會帶住份合作協議？",
+        "reply": "[breaking] 丟那星！我係來求和嘅，我資金鏈斷咗，無錢啦，點會殺佢？殺咗佢，義安社班癲狗會放過我咩？停電嗰陣我一直叼住支雪茄，火光可以作證，我郁都無郁過！",
+        "ms": 3698,
+        "revealed": true,
+        "pressure": 3
+      },
+      {
+        "probe": "earned",
+        "detective": "我查過你盤數，你資金鏈斷咗，人哋追緊你數。你今晚根本唔係嚟搶地盤，你係嚟求和投降㗎。",
+        "reply": "[resigned] 係，我頭先都認咗，我資金鏈斷咗，今晚係嚟同喪彪談判投降嘅。點知八點半一開席佢就當眾踩我，仲講埋啲衰嘢羞辱Rose，我連開口講條件嘅機會都未有。我落咗咁低聲下氣嚟求和，點會殺佢？停電嗰陣我一直坐喺原位叼住支雪茄，我郁都無郁過。",
+        "ms": 4206,
+        "revealed": true,
+        "pressure": 3
+      },
+      {
+        "probe": "after",
+        "detective": "咁停電嗰陣，你有冇見到邊個郁過？",
+        "reply": "[guarded] 冇，黑到伸手不見五指，我得支雪茄嗰點火光，照唔到其他人。邊個郁過、邊個冇郁，我真係睇唔到，唔會亂講。九點零五分電一返嚟，喪彪已經死咗。",
+        "ms": 3178,
+        "revealed": true,
+        "pressure": 3
+      }
+    ]
+  },
+  "case_001.s_003": {
+    "key": "case_001.s_003",
+    "caseId": "case_001",
+    "suspectId": "s_003",
+    "name": "Dr. Silas Vane",
+    "isKiller": true,
+    "turns": [
+      {
+        "probe": "opener",
+        "detective": "Dr. Vane. I'm the detective on this case. How long had you been Lord Blackwood's physician?",
+        "reply": "[guarded] Long enough to know Lord Blackwood's constitution better than he cared to know it himself. He was my most important patient, Detective, and a demanding one. I attended him whenever he required it, tonight included.",
+        "ms": 3710,
+        "revealed": false,
+        "pressure": 0
+      },
+      {
+        "probe": "alibi",
+        "detective": "Walk me through your evening. When did you last see him?",
+        "reply": "[composed] I boarded with the other guests at ten, while drinks were being served in the Dining Car. At eleven I went to Lord Blackwood's carriage for his examination, gave him a mild sedative dissolved in water, and warned him not to touch alcohol afterwards. Then I left at once, and that was the last I saw of him.",
+        "ms": 2991,
+        "revealed": false,
+        "pressure": 0
+      },
+      {
+        "probe": "misquote",
+        "detective": "A moment ago you told me you were with him until half past eleven. Is that right?",
+        "reply": "[guarded] That is not what I said, Detective, and I would thank you not to put words in my mouth. I went in at eleven, conducted my examination, administered the sedative and left directly afterwards. I was certainly not with him at half past eleven.",
+        "ms": 3671,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "unknown",
+        "detective": "What was Lord Blackwood reading when you left him?",
+        "reply": "[guarded] I didn't notice, Detective. I was there to examine a patient, not to catalogue his reading. I saw to the sedative, gave my warning about the alcohol, and took my leave.",
+        "ms": 1659,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "keyword",
+        "detective": "Let's talk about sedatives, Doctor.",
+        "reply": "[guarded] Sedatives, Detective? There is nothing to discuss. It was a mild dose dissolved in water, the sort of thing any physician gives a restless patient before a long journey. Surely the question that matters is who else went into that carriage after I left.",
+        "ms": 2568,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "press",
+        "detective": "The corridor guard says your medical bag reeks of something sweet and smoky. That's no medicine I know.",
+        "reply": "[breaking] Fine, I have a dependency, Detective: opium, and it steadies the hands. Blackwood found out and threatened to expose me, to have my licence stripped if I did not remain useful to him. He said tonight was my last chance to prove my loyalty.",
+        "ms": 4479,
+        "revealed": true,
+        "pressure": 3
+      },
+      {
+        "probe": "earned",
+        "detective": "That smell is opium, Doctor. The bag, the shaking hands, the pupils. You're an addict, and Blackwood knew it. Don't lie to me again.",
+        "reply": "[defeated] I am not lying to you, Detective; I have already said it. Opium, yes, and Blackwood knew, and he held it over my licence to keep me useful to him. But a physician with a habit is not a murderer, and I'll thank you to remember the difference.",
+        "ms": 3750,
+        "revealed": true,
+        "pressure": 3
+      },
+      {
+        "probe": "after",
+        "detective": "So Blackwood had you over a barrel. What did he want from you tonight, and did you put anything in that brandy?",
+        "reply": "[defiant] He never said plainly what he wanted, Detective, only that tonight was my last chance to prove my loyalty and stay useful. As for the brandy, I put nothing in it. I gave him a sedative in water and warned him off alcohol, and if you mean to say otherwise, show me your proof.",
+        "ms": 4896,
+        "revealed": true,
+        "pressure": 3
+      }
+    ]
+  },
+  "case_021.s_002": {
+    "key": "case_021.s_002",
+    "caseId": "case_021",
+    "suspectId": "s_002",
+    "name": "Major Bill Hollins",
+    "isKiller": false,
+    "turns": [
+      {
+        "probe": "opener",
+        "detective": "Major Hollins. You knew Commander Pask well?",
+        "reply": "[gruff] Well enough, sir. We had words most nights; I bellowed and he bellowed back. Couldn't stand the man, and I'll not pretend otherwise now he's dead.",
+        "ms": 3106,
+        "revealed": false,
+        "pressure": 0
+      },
+      {
+        "probe": "alibi",
+        "detective": "Tell me about your evening.",
+        "reply": "[gruff] Tablets in the lounge at the table, then crib with Edie, Joan and Stan, cards night, set off, and up in the lift with the trolley, Edie and the nurse. I went along to have it out with Pask, held the stair door open with my stick and roared at him, and he never answered and went down those stairs in the dark. I killed him. I've told the sergeant and I'll tell you; I'm eighty-two, let them do their worst.",
+        "ms": 5090,
+        "revealed": false,
+        "pressure": 0
+      },
+      {
+        "probe": "misquote",
+        "detective": "You told the sergeant you checked your watch and it was nine o'clock when you shouted.",
+        "reply": "[indignant] I told the sergeant no such thing, sir. I checked no watch and no clock; my watch has been on the washstand since the strap went. My eight o'clocks, when the trolley came up. That's what I told him and that's what I'm telling you.",
+        "ms": 2720,
+        "revealed": false,
+        "pressure": 2
+      },
+      {
+        "probe": "unknown",
+        "detective": "What was on the television in the lounge?",
+        "reply": "[brusque] Nothing, sir. Wednesday's cards night; the set's off. Crib with Edie, Joan and Stan, and nobody wanted it on.",
+        "ms": 1767,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "keyword",
+        "detective": "What about Mrs Penrose, Major?",
+        "reply": "[guarded] Mrs Penrose? Finest woman in this house, sir. I'll not hear her name used lightly. By anyone.",
+        "ms": 2145,
+        "revealed": false,
+        "pressure": 2
+      },
+      {
+        "probe": "press",
+        "detective": "Your notes say lift only, no stairs. So how could you have seen Pask on that landing?",
+        "reply": "[gruff] I didn't climb anything, sir; I came up in the lift with the trolley and walked along the first-floor corridor. Held the stair door open with my stick from the corridor; I don't stand at the head of those stairs, not since I went down them in '23. I never saw him: the door hides the corner by the head of the flight, and by the little night-light I saw the window, the sill and the shape of his mug against the glass. He'd be there, a yard from his mug, sulking in the dark.",
+        "ms": 3482,
+        "revealed": false,
+        "pressure": 2
+      },
+      {
+        "probe": "earned",
+        "detective": "Mrs Penrose heard the crash long before your bellow. Pask was already dead at the foot of those stairs when you roared at his cocoa mug. You were shouting at a dead man. And in October you proposed to Doris Penrose and she refused you; that's what you've been too proud to say.",
+        "reply": "[breaking] Then I was shouting at a dead man. God help me, I stood at the top bawling at his cocoa and went off pleased with myself; you'd better have the rest: in October I asked Doris to marry me, she said no, and that's why I've kept my mouth shut, and the letter I signed for yesterday was the DVLA's, and I never wrote a word about him to anyone else. Margaret was in her chair in the Sun Lounge, lamp on, reading, and didn't look up, and Margaret always tells me to pipe down. I never set foot on that landing: I held the door with my stick, and by the night-light I saw the shape of his mug on the sill and took it he was there; poor devil, and Doris heard it.",
+        "ms": 8026,
+        "revealed": true,
+        "pressure": 3
+      },
+      {
+        "probe": "after",
+        "detective": "Who else did you see on the first floor that evening?",
+        "reply": "[subdued] Edie, behind me, making for her room; she spoke from her door, told me I'd wake the dead. The nurse was away at the far end by the lift with the trolley. Margaret in the Sun Lounge. Nobody else I saw, sir.",
+        "ms": 2233,
+        "revealed": true,
+        "pressure": 3
+      }
+    ]
+  },
+  "case_018.s_003": {
+    "key": "case_018.s_003",
+    "caseId": "case_018",
+    "suspectId": "s_003",
+    "name": "Dana Whitlock",
+    "isKiller": false,
+    "turns": [
+      {
+        "probe": "opener",
+        "detective": "Ms. Whitlock. You run the show. What was Chef Devereux to you?",
+        "reply": "[dry] Head judge, executive producer, and the name on the poster for five seasons. He was my talent, Detective, and my job is to keep the talent on schedule. We were talking about season six.",
+        "ms": 2792,
+        "revealed": false,
+        "pressure": 0
+      },
+      {
+        "probe": "alibi",
+        "detective": "Walk me through the hold.",
+        "reply": "[brisk] Twelve twenty forty I called stop record, and at twelve twenty fifty I held the clock at twenty-four ten for a lighting re-plot, finalists hands off, and at twenty-one ten I stood the cameras down, which is how a re-plot is done. I called Bea up and ran notes on the back half with my people in the control room, and nobody left that room until Jonah came on the radio at twelve forty-four thirty. I went down with Bea, Jonah said the knife was in him, and I said nobody goes in and had Bea call 911 and lock the stage door. Then we waited for the police; sound has a log of every pack if you want the floor, read it.",
+        "ms": 4184,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "misquote",
+        "detective": "You said the hold started at twelve thirty, after the break?",
+        "reply": "[dry] No, I said twelve twenty and fifty seconds, and there was no break before it. Stop record at twelve twenty forty, hold at twelve twenty fifty with twenty-four ten on the clock, cameras capped at twelve twenty-one ten. It's all on the talkback sheet.",
+        "ms": 2211,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "unknown",
+        "detective": "What's the lighting director's name?",
+        "reply": "[curt] He's on the call sheet with everyone else on this crew; the sergeant has a copy. He was in my notes meeting from start to finish, along with the director, the technical director, Lou Benoit, the script supervisor and Bea. He works from the desk.",
+        "ms": 2809,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "keyword",
+        "detective": "Tell me about camera 6.",
+        "reply": "[guarded] Camera 6 is the overhead on station 2, one of the robotics on the grid. At twelve twenty-one ten I stood the cameras down, all of them, and record had stopped at twelve twenty forty, so there isn't a frame after that. I was running a meeting, Detective, not watching pictures.",
+        "ms": 5071,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "press",
+        "detective": "Twenty-three minutes, every camera capped, for two lamps trimmed from a desk? Bea says nobody touched a lamp on the floor.",
+        "reply": "[guarded] He trimmed two lamps over station 1 from the desk, which is why nobody touched one on the floor. The re-plot is his department; ask him how he runs it. I tell people when to stop and when to start. Lighting re-plot, Detective, and it's on the talkback sheet.",
+        "ms": 4663,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "earned",
+        "detective": "There was no lighting fault. You held the clock to save the finale, stood every camera down so there'd be no record, and at twelve twenty-two you texted Gil Navarro: \"Stn 2. Fix her sauce. Kill her mic first.\" The carrier has it. And you watched the whole thing on camera 6.",
+        "reply": "[guarded] Lighting re-plot, Detective. It's on the talkback sheet. My telephone stays in my pocket until the lawyers come, like the raw sound and picture; that's how this network does things.",
+        "ms": 3030,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "after",
+        "detective": "Then you had station 2 on your monitor the whole hold. Did Tasha Broussard ever leave her stove?",
+        "reply": "[guarded] I didn't have station 2 on anything, Detective; I was running a meeting. She was at her station, and that's where finalists stand in a hold. Gil was on the floor. That is his job, so ask him.",
+        "ms": 4700,
+        "revealed": false,
+        "pressure": 1
+      }
+    ]
+  },
+  "case_001.s_001": {
+    "key": "case_001.s_001",
+    "caseId": "case_001",
+    "suspectId": "s_001",
+    "name": "Lady Eleanor Blackwood",
+    "isKiller": false,
+    "turns": [
+      {
+        "probe": "opener",
+        "detective": "Lady Blackwood, my condolences. How were things between you and your husband?",
+        "reply": "[cool] Spare me the condolences, Inspector; I shan't pretend to grief I do not feel. Alistair and I were married in name only, and had been for years. We kept separate rooms, separate friends, and as little conversation as decency allowed.",
+        "ms": 2570,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "alibi",
+        "detective": "Where were you between eleven and half past?",
+        "reply": "[cool] In the dining car, Inspector, from half past ten onwards. I sat with a pot of tea and tried to settle my nerves before the journey. I hardly see what more there is to tell.",
+        "ms": 2221,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "misquote",
+        "detective": "You said a moment ago you were resting in your compartment. Correct?",
+        "reply": "[guarded] I said no such thing, Inspector; I said the dining car, from half past ten onwards. If you mean to trip me with my own words, you might at least quote them correctly.",
+        "ms": 2150,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "unknown",
+        "detective": "What did the dining car waiter bring you with the tea?",
+        "reply": "[irritated] Tea, Inspector, and nothing else that I recall. I had no appetite, and I don't make a habit of studying waiters. If you wish to know what was on the tray, ask the man himself.",
+        "ms": 3171,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "keyword",
+        "detective": "Do you play cards, Lady Blackwood?",
+        "reply": "[guarded] Cards? Hardly, Inspector, a hand of whist at some tiresome dinner, perhaps, as every woman in society must endure. I fail to see what parlour games have to do with my husband lying dead in his carriage. Ask me something that matters.",
+        "ms": 3233,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "press",
+        "detective": "We found a crumpled IOU from the Golden Hart Gaming Club by the carriage entrance. Is it yours?",
+        "reply": "[rattled] Certainly not, I have never put my name to a marker at the Golden Hart in my life. Any fool could have dropped it; half of London passed through that platform tonight. I was in the dining car with my tea, Inspector, as I have told you.",
+        "ms": 9606,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "earned",
+        "detective": "Nobody in the dining car remembers you, and the conductor saw a woman on the platform arguing with a moneylender. You were out there begging a loan shark for more time on your gambling debts, weren't you?",
+        "reply": "[breaking] Very well, I lied about the tea; I was on the platform meeting a loan shark, because I have considerable gambling debts. I stayed out there arguing for more time until the shouting started about Alistair's body. The conductor and the guard both saw me, so ask them! But I did not kill him, Inspector!",
+        "ms": 2492,
+        "revealed": true,
+        "pressure": 3
+      },
+      {
+        "probe": "after",
+        "detective": "Who can vouch for you out there, and until when?",
+        "reply": "[rattled] The conductor and the guard, Inspector, as I told you; they both saw me on that platform. I stayed out there until the shouting started about Alistair's body, which must have been close to a quarter to midnight. I never set foot back on the train before then.",
+        "ms": 4026,
+        "revealed": true,
+        "pressure": 3
+      }
+    ]
+  },
+  "case_015.s_002": {
+    "key": "case_015.s_002",
+    "caseId": "case_015",
+    "suspectId": "s_002",
+    "name": "Dr. Emil Roth",
+    "isKiller": false,
+    "turns": [
+      {
+        "probe": "opener",
+        "detective": "Dr. Roth, you built Brandt's sample case, I'm told. What was your work for him?",
+        "reply": "[guarded] I am a metallurgist; I have spent eleven years on a light alloy, which belongs to the firm, as is usual, and I am travelling to demonstrate it to the buyers in Rio. The case holds the specimens and the papers for them; I built it, but Brandt had the key. I have not touched it since we left Frankfurt.",
+        "ms": 3821,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "alibi",
+        "detective": "Tell me about your night, from midnight on.",
+        "reply": "[precise] I'll tell it in order by my travelling clock, sir, because that is what I looked at: at midnight I went to my cabin, No. 12, next to his, where the walls are cloth. About a quarter past he came in, coughing, alone; about one a woman's voice there, angry, and Brandt laughing, then someone began on the piano in the lounge and did not stop. At 1:33 I rang for a headache powder, about 1:34 someone knocked next door and he let them in, and Huber the steward was standing beside me at twenty to two when Brandt's voice broke off, there was a heavy fall and a sharp crack, and nobody answered when Huber knocked. Huber left at 1:42, about 1:45 the door of No. 11 opened and closed softly, about 2:05 the steward pushed a paper into that door, and at 2:25 I went down for the Captain's toast.",
+        "ms": 7556,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "misquote",
+        "detective": "So you heard the fall at about ten past two, you said?",
+        "reply": "[precise] No, sir, not ten past two. Twenty to two by my travelling clock: I looked at it the moment I heard the fall, and Huber the steward was standing beside it when I did. Ask him.",
+        "ms": 2290,
+        "revealed": false,
+        "pressure": 0
+      },
+      {
+        "probe": "unknown",
+        "detective": "What colour coat was the visitor wearing?",
+        "reply": "[puzzled] I never saw them, sir; I was in my own cabin with the door shut, and I heard all of it through the wall. A knock, a low voice I could not swear was a man's or a woman's, and Brandt letting them in. I will not guess at a coat for you.",
+        "ms": 2234,
+        "revealed": false,
+        "pressure": 1
+      },
+      {
+        "probe": "keyword",
+        "detective": "Tell me about the drawings in that sample case.",
+        "reply": "[guarded] The drawings? They are, they are the papers for the buyers in Rio, the working drawings for the alloy. I made them; I am the one who demonstrates what is in that case. But Brandt had the key, and I have not touched it since we left Frankfurt.",
+        "ms": 3792,
+        "revealed": false,
+        "pressure": 2
+      },
+      {
+        "probe": "press",
+        "detective": "The bar register has you walking in at 1:25, yet you say you were in your cabin at twenty to two hearing the fall. Both can't be true.",
+        "reply": "[earnest] Both are true, sir. I was in my cabin at twenty to two by my clock, and in the bar at twenty to two by the bar clock, because I had not put my clock back. I went down at twenty-five past two by my clock, and the bar clock said twenty-five past one. The steward saw my clock at twenty to two; he was standing beside it when I looked.",
+        "ms": 2525,
+        "revealed": false,
+        "pressure": 2
+      },
+      {
+        "probe": "earned",
+        "detective": "The sample case wasn't forced and the folder of drawings is gone. You kept a key when you built that case. At half past eleven, while Brandt held court in the lounge, you went into No. 11 and took the folder. It's in your portfolio now. A passenger saw you come back to the lounge shaking.",
+        "reply": "[breaking] Very well, it is no use any more: I kept a key when I built the case, nobody asked me for it, and at half past eleven, while he held court in the lounge, I opened the case under his bunk, took the folder of drawings, locked it again without forcing anything, and was back inside ten minutes, shaking so that I held my glass in both hands. The folder is in my portfolio with my own papers; take it, every line in it is in my hand, eleven years of my life, which by my contract was his to sell in Rio while I went home with my salary, so that is theft, if you like, but it is not murder. There is more I kept back because I could not tell one half without the other: the first night over brandy he said, \"That girl is Frank Halloran's daughter or I'm a Dutchman. I have wired New York. And you, Doctor, will get what your contract gives you,\" and Halloran was his Pittsburgh partner who shot himself in 1929, a man who, as Brandt joked, \"had not the stomach for a bad year,\" so the telegram he was expecting was about Miss Hale. Everything else I told you is true: the steward was beside me at twenty to two by my clock when Brandt fell, the door opened and closed at a quarter to two while I was alone with my powder, and I took paper, sir; somebody else took his life.",
+        "ms": 8840,
+        "revealed": true,
+        "pressure": 3
+      },
+      {
+        "probe": "after",
+        "detective": "Is there anything else about Brandt you kept back from me?",
+        "reply": "[weary] No, sir, that was the whole of what I hid. There is one thing that is no secret, only public record: Brandt's firm made the gas valves for the British airship lost in 1930, and a young officer named Calloway died in her; the inquiry blamed the weather. I knew the name Sir Hugh Calloway on the passenger list at once, but whether he is that boy's father I cannot say. I tell you because you will hear it anyway.",
+        "ms": 5201,
+        "revealed": true,
+        "pressure": 3
+      }
+    ]
+  }
+}

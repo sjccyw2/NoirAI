@@ -14,6 +14,8 @@
 // Backends:
 //   openai:<model>     the Responses API, as the game calls the director (reasoning low, verbosity low)
 //   anthropic:<model>  the Messages API (needs ANTHROPIC_API_KEY in the environment)
+//   tester:<model>     the Messages API through the deployed Worker's /api/playtest, on its CLAUDE_TESTER key
+//                      (the game's access code in FIVE_LIARS_KEY; claude-opus-5-5, -sonnet-5-5, -haiku-5-5 only)
 //   file:<label>       no API: `prep` writes one batch of prompts per turn for an outside model to answer,
 //                      `ingest` reads its answers back. Used to run Claude models through Claude Code subagents.
 //
@@ -22,7 +24,8 @@
 //   npx tsx scripts/eval-director-compare.ts prep file:opus 3     (writes the batch for turn 3)
 //   npx tsx scripts/eval-director-compare.ts ingest file:opus 3   (reads the answers for turn 3)
 //   npx tsx scripts/eval-director-compare.ts referee <label>      (the game's referee on each line)
-//   npx tsx scripts/eval-director-compare.ts grade <label> <label> ...   (blind grading by GPT-6.2 Sol)
+//   npx tsx scripts/eval-director-compare.ts grade <label> <label> ...   (blind grading; GRADER=openai:gpt-6.2-sol by default,
+//                                                                        or e.g. GRADER=tester:claude-opus-5-5)
 //   npx tsx scripts/eval-director-compare.ts grader-batch <label> ...    (the same blind packets, for another grader)
 // Results go to OUT (default ./director-compare).
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -198,15 +201,31 @@ async function callOpenAI(model: string, instructions: string, text: string, eff
   }
 }
 
-async function callAnthropic(model: string, system: string, text: string): Promise<string> {
-  const res = await fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST',
-    headers: { 'x-api-key': process.env.ANTHROPIC_API_KEY ?? '', 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' },
-    body: JSON.stringify({ model, system, max_tokens: 1200, messages: [{ role: 'user', content: text }] }),
-  });
-  const data: any = await res.json();
-  if (!res.ok) throw new Error(data?.error?.message ?? `HTTP ${res.status}`);
-  return (data.content ?? []).filter((b: any) => b.type === 'text').map((b: any) => b.text).join('').trim();
+// The deployed Worker, whose /api/playtest sends a Claude request on with its own CLAUDE_TESTER key.
+const WORKER = process.env.WORKER_URL ?? 'https://noirai.oakaystudio.workers.dev';
+
+/** Direct with ANTHROPIC_API_KEY, or (viaWorker) through the Worker's playtester with the game's access code. */
+async function callAnthropic(model: string, system: string, text: string, viaWorker = false, maxTokens = 1200): Promise<string> {
+  const body = { model, system, max_tokens: maxTokens, messages: [{ role: 'user', content: text }] };
+  for (let attempt = 0; ; attempt++) {
+    const res = viaWorker
+      ? await fetch(`${WORKER}/api/playtest`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-Five-Liars-Key': process.env.FIVE_LIARS_KEY ?? 'proxy-injected' },
+        body: JSON.stringify({ body }),
+      })
+      : await fetch('https://api.anthropic.com/v1/messages', {
+        method: 'POST',
+        headers: { 'x-api-key': process.env.ANTHROPIC_API_KEY ?? '', 'anthropic-version': '2023-06-01', 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      });
+    const data: any = await res.json().catch(() => ({}));
+    if (!res.ok) {
+      if (attempt < 4 && (res.status === 429 || res.status >= 500)) { await new Promise((r) => setTimeout(r, 2000 * (attempt + 1))); continue; }
+      throw new Error(data?.error?.message ?? data?.error ?? `HTTP ${res.status}`);
+    }
+    return (data.content ?? []).filter((b: any) => b.type === 'text').map((b: any) => b.text).join('').trim();
+  }
 }
 
 async function run(label: string) {
@@ -217,7 +236,7 @@ async function run(label: string) {
     const { instructions } = setup(s);
     for (const probe of PROBES) {
       const started = Date.now();
-      const reply = kind === 'openai' ? await callOpenAI(model, instructions, input(s, t, probe)) : await callAnthropic(model, instructions, input(s, t, probe));
+      const reply = kind === 'openai' ? await callOpenAI(model, instructions, input(s, t, probe)) : await callAnthropic(model, instructions, input(s, t, probe), kind === 'tester');
       t.turns.push({ probe, detective: s.lines[probe], reply: reply.trim(), ms: Date.now() - started });
     }
     data[t.key] = t;
@@ -330,12 +349,15 @@ async function grade(labels: string[]) {
   const ps = packets(labels);
   const results: any[] = [];
   await Promise.all(ps.map(async (p) => {
-    const out = await callOpenAI('gpt-6.2-sol', RUBRIC, p.text, 'medium', 6000);
+    const grader = process.env.GRADER ?? 'openai:gpt-6.2-sol';
+    const model = grader.slice(grader.indexOf(':') + 1);
+    const out = grader.startsWith('openai:') ? await callOpenAI(model, RUBRIC, p.text, 'medium', 6000) : await callAnthropic(model, RUBRIC, p.text, grader.startsWith('tester:'), 6000);
     const json = JSON.parse(out.slice(out.indexOf('{'), out.lastIndexOf('}') + 1));
     results.push({ id: p.id, map: p.map, scores: json.scores });
   }));
-  writeFileSync(join(OUT, 'grades-sol.json'), JSON.stringify(results, null, 2));
-  summarise(results, 'GPT-6.2 Sol');
+  const grader = process.env.GRADER ?? 'openai:gpt-6.2-sol';
+  writeFileSync(join(OUT, `grades-${slug(grader)}.json`), JSON.stringify(results, null, 2));
+  summarise(results, grader);
 }
 
 function graderBatch(labels: string[]) {

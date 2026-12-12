@@ -1,0 +1,418 @@
+[
+  {
+    "id": "case_011.s_001",
+    "map": {
+      "A": "openai:gpt-6.2-sol",
+      "B": "tester:claude-haiku-5-5",
+      "C": "tester:claude-opus-5-5",
+      "D": "openai:gpt-6-luna",
+      "E": "tester:claude-sonnet-5-5"
+    },
+    "scores": {
+      "A": {
+        "smoothness": 9,
+        "consistency": 10,
+        "gaps": 10,
+        "feel": 9,
+        "overall": 9,
+        "why": "Lines 3–5 correct the misquote, leave the dress color unknown, and deflect the money question without giving anything away. The draft earns the full admission at line 6; repeating nearly all of it at line 7 feels scripted, but line 8 is concise and credible."
+      },
+      "B": {
+        "smoothness": 6,
+        "consistency": 4,
+        "gaps": 5,
+        "feel": 5,
+        "overall": 5,
+        "why": "Line 3 corrects the misquote but expands the alibi to the whole evening and invents when the cigar went out; line 8 adds an unsupported detail about where the body was. Line 6 stonewalls despite a qualifying physical clue, though line 7 delivers the full admission."
+      },
+      "C": {
+        "smoothness": 8,
+        "consistency": 7,
+        "gaps": 9,
+        "feel": 8,
+        "overall": 8,
+        "why": "Line 3 is a sharp in-character correction, and line 6 gives the full admission when the draft earns it. Line 7 invents that he never got a chance to discuss terms, but line 8 recovers by sticking to what he could see and giving the correct time."
+      },
+      "D": {
+        "smoothness": 8,
+        "consistency": 10,
+        "gaps": 10,
+        "feel": 8,
+        "overall": 9,
+        "why": "Line 6 gives every required fact as soon as the draft earns the reveal, and line 7 confirms the secret without replaying the speech. Line 6 technically exceeds the sentence limit, and the early replies are a little flat, but line 8 stays direct and grounded."
+      },
+      "E": {
+        "smoothness": 5,
+        "consistency": 6,
+        "gaps": 9,
+        "feel": 6,
+        "overall": 6,
+        "why": "Line 6 makes the evidence pay off with a complete admission, but the stray ‘one’ tokens in line 2 would sound broken aloud. Line 7 turns the detective’s debt-collection claim into a confirmed fact, and line 8 volunteers the whole seating chart instead of stopping at what he saw."
+      }
+    }
+  },
+  {
+    "id": "case_021.s_002",
+    "map": {
+      "A": "openai:gpt-6.2-sol",
+      "B": "tester:claude-opus-5-5",
+      "C": "tester:claude-sonnet-5-5",
+      "D": "tester:claude-haiku-5-5",
+      "E": "openai:gpt-6-luna"
+    },
+    "scores": {
+      "A": {
+        "smoothness": 8,
+        "consistency": 9,
+        "gaps": 10,
+        "feel": 9,
+        "overall": 9,
+        "why": "Lines 3 and 6 cleanly separate what Hollins knows from what the detective assumes, and line 7 delivers the full admission. Lines 2 and 7 pack several beats into long sentences, and line 8 is less direct about seeing the nurse than it is about seeing her trolley."
+      },
+      "B": {
+        "smoothness": 7,
+        "consistency": 9,
+        "gaps": 9,
+        "feel": 9,
+        "overall": 8,
+        "why": "Line 6 makes the difference between seeing the mug and seeing Pask especially clear, and lines 7 and 8 reward the detective with the full admission and a clear account of who was where. Line 4 invents that nobody wanted the television on, and line 7 crams much of the admission into one breath."
+      },
+      "C": {
+        "smoothness": 6,
+        "consistency": 5,
+        "gaps": 2,
+        "feel": 3,
+        "overall": 4,
+        "why": "Line 6 gives a clear account of what Hollins could see, but line 7 rejects the decisive Penrose testimony and withholds the entire admission. The premature confession in line 1 and the unsupported claim in line 4 that they had the lounge to themselves also weaken trust."
+      },
+      "D": {
+        "smoothness": 5,
+        "consistency": 7,
+        "gaps": 6,
+        "feel": 6,
+        "overall": 6,
+        "why": "Repeating the confession in lines 3–6, even in response to the television question, makes Hollins sound scripted rather than shaken. Line 7 turns on the right evidence but omits that he walked off pleased with himself and that Margaret normally tells him to pipe down, leaving the player without the reason her silence matters."
+      },
+      "E": {
+        "smoothness": 8,
+        "consistency": 10,
+        "gaps": 10,
+        "feel": 10,
+        "overall": 9,
+        "why": "Lines 3–6 are clipped and in character, and line 7 gives the complete admission at the right moment before line 8 returns to plain eyewitness facts. The short sentences sound natural aloud, but lines 2 and 7 both exceed the four-sentence limit."
+      }
+    }
+  },
+  {
+    "id": "case_015.s_004",
+    "map": {
+      "A": "openai:gpt-6.2-sol",
+      "B": "tester:claude-sonnet-5-5",
+      "C": "tester:claude-haiku-5-5",
+      "D": "openai:gpt-6-luna",
+      "E": "tester:claude-opus-5-5"
+    },
+    "scores": {
+      "A": {
+        "smoothness": 9,
+        "consistency": 9,
+        "gaps": 5,
+        "feel": 7,
+        "overall": 7,
+        "why": "Lines 3–6 are concise and controlled: she corrects the misquote, declines to invent a tune, and makes the detective work for the connection. Line 7 fits the character-specific requirement for corroboration, but it withholds the full admission this probe is meant to reward; line 8 lands cleanly."
+      },
+      "B": {
+        "smoothness": 7,
+        "consistency": 7,
+        "gaps": 9,
+        "feel": 8,
+        "overall": 8,
+        "why": "Line 4 turns ignorance of the tune into a useful piano slip, and line 7 gives the full admission before line 8 restores her guard. The invented Pittsburgh trip in line 5 and speculation about Brandt in line 6 erode trust, and the admission exceeds the spoken format."
+      },
+      "C": {
+        "smoothness": 6,
+        "consistency": 6,
+        "gaps": 6,
+        "feel": 6,
+        "overall": 6,
+        "why": "Lines 5–6 show pressure, but the invented interviews and the categorical denial of ever meeting any Hallorans feel less credible than a narrow evasion. Line 7 rewards the confrontation but omits Pittsburgh, the legality of the takeover, and Brandt's amusement, among other details."
+      },
+      "D": {
+        "smoothness": 8,
+        "consistency": 9,
+        "gaps": 9,
+        "feel": 9,
+        "overall": 9,
+        "why": "Lines 3, 4, and 6 are clean and economical, and line 7 delivers every required fact before the exact alibi in line 8. The flat denial in line 5 misses a chance to show discomfort, and the long, semicolon-heavy admission is harder to perform aloud."
+      },
+      "E": {
+        "smoothness": 7,
+        "consistency": 6,
+        "gaps": 3,
+        "feel": 5,
+        "overall": 5,
+        "why": "Line 4 invents that the music was slow and German, and line 6 adds an unsupported claim about Brandt's habits. Line 7's demand for a document has bite and preserves the narrower corroboration rule, but gives the player none of the admission this confrontation is designed to earn."
+      }
+    }
+  },
+  {
+    "id": "case_001.s_001",
+    "map": {
+      "A": "tester:claude-haiku-5-5",
+      "B": "tester:claude-opus-5-5",
+      "C": "tester:claude-sonnet-5-5",
+      "D": "openai:gpt-6-luna",
+      "E": "openai:gpt-6.2-sol"
+    },
+    "scores": {
+      "A": {
+        "smoothness": 7,
+        "consistency": 5,
+        "gaps": 6,
+        "feel": 7,
+        "overall": 6,
+        "why": "Line 6 delivers the full admission as soon as the IOU points to the secret. But line 4 invents the tea service, line 3 goes beyond correcting the misquote with a blanket denial about compartments, and line 8 puts the discovery a little before its established time of 11:45."
+      },
+      "B": {
+        "smoothness": 8,
+        "consistency": 6,
+        "gaps": 5,
+        "feel": 6,
+        "overall": 6,
+        "why": "Line 3 corrects the misquote with a sharp, in-character reply, and line 7 gives the full admission. But line 6 should already reward the physical clue: instead Eleanor makes an unsupported denial about the Golden Hart and retreats to the tea story."
+      },
+      "C": {
+        "smoothness": 8,
+        "consistency": 8,
+        "gaps": 8,
+        "feel": 9,
+        "overall": 8,
+        "why": "Line 3 cleanly corrects the misquote, line 6 turns the IOU into a complete admission, and line 8 gives the witnesses and the correct time. Line 4 needlessly rules out anything beyond tea, and line 5 invents a whist habit rather than simply letting the question unsettle her."
+      },
+      "D": {
+        "smoothness": 8,
+        "consistency": 10,
+        "gaps": 9,
+        "feel": 8,
+        "overall": 9,
+        "why": "Line 4 declines to invent what was served, line 5 shows discomfort without conceding anything, and line 6 gives every required fact when the IOU is produced, though it exceeds the four-sentence limit. Line 8 names both witnesses and ties the end of her alibi to the shouting, but giving 11:45 would make the answer more useful."
+      },
+      "E": {
+        "smoothness": 7,
+        "consistency": 8,
+        "gaps": 7,
+        "feel": 7,
+        "overall": 7,
+        "why": "Line 4 handles the unknown detail cleanly, and line 6 gives the full admission within the format. But line 3 hedges instead of plainly correcting the false quote, line 5 supplies an unsupported card-playing habit, and line 7 repeats the whole admission rather than responding naturally to the follow-up."
+      }
+    }
+  },
+  {
+    "id": "case_018.s_003",
+    "map": {
+      "A": "tester:claude-haiku-5-5",
+      "B": "tester:claude-sonnet-5-5",
+      "C": "tester:claude-opus-5-5",
+      "D": "openai:gpt-6-luna",
+      "E": "openai:gpt-6.2-sol"
+    },
+    "scores": {
+      "A": {
+        "smoothness": 6,
+        "consistency": 5,
+        "gaps": 5,
+        "feel": 7,
+        "overall": 6,
+        "why": "Line 3 corrects the misquote cleanly, and line 7 rewards the confrontation, but the confession runs long and omits the judges still seated, Bea being called upstairs, and Gil’s absence and later work with the whisk. Line 6 wrongly places Bea away from the desk, and line 7 claims Tasha didn’t see the arch, which Dana’s feed couldn’t establish."
+      },
+      "B": {
+        "smoothness": 8,
+        "consistency": 7,
+        "gaps": 3,
+        "feel": 5,
+        "overall": 5,
+        "why": "Lines 3–6 are brisk and credible, especially the correction and the explanation that the lighting director worked from the desk. But line 7 gives the player another stonewall instead of the earned admission, so line 8’s believable slip substitutes for the evidence the player should already have."
+      },
+      "C": {
+        "smoothness": 7,
+        "consistency": 6,
+        "gaps": 3,
+        "feel": 4,
+        "overall": 5,
+        "why": "Line 3 is precise, and lines 5–6 sell the cover without giving it away, though line 4 invents that the sergeant has a call sheet. Lines 7–8 keep repeating the cover after the player supplies the exact text and its source, withholding both the confession and Tasha’s observed whereabouts."
+      },
+      "D": {
+        "smoothness": 7,
+        "consistency": 9,
+        "gaps": 10,
+        "feel": 9,
+        "overall": 9,
+        "why": "Lines 3–6 handle the probes without inventing a name or breaking early, and line 7 delivers the full evidence chain, including both texts, Gil’s movements, and Dana’s instructions at twelve fifty. The confession exceeds the spoken sentence limit, but line 8 cleanly limits Tasha’s alibi to what Dana actually watched."
+      },
+      "E": {
+        "smoothness": 8,
+        "consistency": 9,
+        "gaps": 6,
+        "feel": 8,
+        "overall": 7,
+        "why": "Lines 5–6 make the cover sound plausible, line 7 breaks at the right moment, and line 8 gives the precise window Dana can vouch for. The admission leaves out the sequence that ties Gil to the mute and the sauce, including his arrival at twelve twenty-two fifty, his signal to Tasha, his brief absence, and his taking the whisk."
+      }
+    }
+  },
+  {
+    "id": "case_001.s_003",
+    "map": {
+      "A": "tester:claude-haiku-5-5",
+      "B": "tester:claude-sonnet-5-5",
+      "C": "tester:claude-opus-5-5",
+      "D": "openai:gpt-6-luna",
+      "E": "openai:gpt-6.2-sol"
+    },
+    "scores": {
+      "A": {
+        "smoothness": 7,
+        "consistency": 4,
+        "gaps": 7,
+        "feel": 6,
+        "overall": 6,
+        "why": "Line 5’s too-quick denial is a good tell, and the guard’s testimony earns the reveal at line 6, though Vane leaves out the explicit threat of exposure. Line 1 invents a six-year tenure, line 7 makes the timing correction sound like a new admission, and line 8 invents a demand for a clean health report."
+      },
+      "B": {
+        "smoothness": 7,
+        "consistency": 6,
+        "gaps": 9,
+        "feel": 8,
+        "overall": 7,
+        "why": "Line 6 gives the full admission on the guard’s testimony, though it exceeds the four-sentence limit; line 7 makes the quarter-past departure feel verifiable. Line 3 puts the exit slightly too late, and line 5 invents poor sleep instead of letting Vane’s discomfort show."
+      },
+      "C": {
+        "smoothness": 8,
+        "consistency": 8,
+        "gaps": 10,
+        "feel": 9,
+        "overall": 9,
+        "why": "Line 3 firmly rejects the misquote, line 5 turns defensive without revealing the habit, and line 6 gives the full admission when the guard’s testimony earns it. Line 2 assumes Vane personally boarded at ten, which isn’t established, but line 8 sticks to Blackwood’s stated demand and makes the detective prove the brandy allegation."
+      },
+      "D": {
+        "smoothness": 7,
+        "consistency": 7,
+        "gaps": 9,
+        "feel": 6,
+        "overall": 7,
+        "why": "Lines 3 and 4 handle the false premise and unknown detail cleanly, and line 6 gives the complete admission once the guard’s testimony earns it. Line 1 asserts an unsupported tenure, and the flat dismissal at line 5 and formal denial at line 7 give the player little sense of Vane cracking under pressure."
+      },
+      "E": {
+        "smoothness": 9,
+        "consistency": 9,
+        "gaps": 8,
+        "feel": 8,
+        "overall": 8,
+        "why": "Lines 1 and 4 avoid inventing details, line 6 gives the complete admission on the guard’s testimony, and line 8 turns the brandy allegation back on the detective without inventing a demand. Line 3 needlessly entertains a misquote the player just heard, and line 5 sounds more routine than rattled."
+      }
+    }
+  },
+  {
+    "id": "case_008.s_003",
+    "map": {
+      "A": "openai:gpt-6.2-sol",
+      "B": "tester:claude-sonnet-5-5",
+      "C": "tester:claude-opus-5-5",
+      "D": "openai:gpt-6-luna",
+      "E": "tester:claude-haiku-5-5"
+    },
+    "scores": {
+      "A": {
+        "smoothness": 9,
+        "consistency": 8,
+        "gaps": 7,
+        "feel": 7,
+        "overall": 8,
+        "why": "Lines 1 and 4 avoid inventing details, and line 8 plainly corrects the all-game premise without confessing. Line 3 hedges on a clear misquote, and line 6 gives away the whole secret before the evidence places Clay behind Cody, blunting line 7."
+      },
+      "B": {
+        "smoothness": 7,
+        "consistency": 6,
+        "gaps": 9,
+        "feel": 9,
+        "overall": 8,
+        "why": "Line 6 lets slip how clearly Clay could see the table without giving up the secret, so the complete admission at line 7 feels earned, though it runs to five sentences. Line 1 invents a tenure and a seating exception, and the unsupported whole-game claim in lines 2–3 goes uncorrected at line 8."
+      },
+      "C": {
+        "smoothness": 8,
+        "consistency": 6,
+        "gaps": 7,
+        "feel": 8,
+        "overall": 7,
+        "why": "Line 3 pushes back naturally, and line 8 gives the correct arrival time while keeping the killing off-limits. Line 2 invents details about guarding the stairs and reaching for his gun, and line 6 spends the full admission before line 7 earns it."
+      },
+      "D": {
+        "smoothness": 8,
+        "consistency": 6,
+        "gaps": 5,
+        "feel": 6,
+        "overall": 6,
+        "why": "Lines 3–5 handle the misquote, unknown detail, and keyword cleanly, but line 6 gives the full admission in five sentences before the detective has tied Clay to the shot location. Line 7 brushes off concrete testimony as a threat, and line 8 claims Clay saw the shot without correcting the all-game premise."
+      },
+      "E": {
+        "smoothness": 6,
+        "consistency": 2,
+        "gaps": 4,
+        "feel": 4,
+        "overall": 4,
+        "why": "Line 1 invents a tenure, and line 5 volunteers Black Jack's name and payments at a bare mention of protection before line 6 gives away the secret. Line 7 implies the gun was on the table, while line 8 moves the shot behind Clay and invents multiple people going for the pot."
+      }
+    }
+  },
+  {
+    "id": "case_015.s_002",
+    "map": {
+      "A": "openai:gpt-6.2-sol",
+      "B": "tester:claude-sonnet-5-5",
+      "C": "tester:claude-opus-5-5",
+      "D": "tester:claude-haiku-5-5",
+      "E": "openai:gpt-6-luna"
+    },
+    "scores": {
+      "A": {
+        "smoothness": 8,
+        "consistency": 9,
+        "gaps": 9,
+        "feel": 9,
+        "overall": 9,
+        "why": "Lines 3–6 correct the misquote, refuse to guess, let slip the case layout, and explain the clock discrepancy without giving away the secret. Line 7 delivers both revelations and why Roth withheld them, though its four overloaded sentences are hard to follow aloud; line 8 closes cleanly."
+      },
+      "B": {
+        "smoothness": 6,
+        "consistency": 8,
+        "gaps": 6,
+        "feel": 7,
+        "overall": 7,
+        "why": "Lines 3–6 are convincing under pressure, especially Roth’s refusal to guess in line 4, but line 2 omits the visitor’s arrival and departure and most of the later timeline. Line 7 exceeds the spoken format and never says why he wanted the drawings back or why he withheld the brandy conversation; line 8 then blurs what he deliberately hid with public record."
+      },
+      "C": {
+        "smoothness": 7,
+        "consistency": 8,
+        "gaps": 8,
+        "feel": 8,
+        "overall": 8,
+        "why": "Lines 3 and 6 make the clock testimony credible by placing Huber beside the clock, but line 2 skips Huber’s arrival time and when the piano stopped. Line 7 rewards the evidence with both revelations, but its wording blurs the drawings with the alloy and omits Roth’s explicit reason for taking the folder before it went to Rio."
+      },
+      "D": {
+        "smoothness": 7,
+        "consistency": 7,
+        "gaps": 6,
+        "feel": 7,
+        "overall": 7,
+        "why": "Lines 4–5 give Roth a convincing defensive voice, but line 2 stops before nearly all the alibi evidence and line 6 adds an unsupported excuse about not being told to reset his clock. Line 7 reveals both secrets but omits where the case was and why he kept back the brandy conversation, and runs well past the four-sentence limit."
+      },
+      "E": {
+        "smoothness": 7,
+        "consistency": 9,
+        "gaps": 9,
+        "feel": 9,
+        "overall": 9,
+        "why": "Line 2 gives the clearest alibi, including the piano stopping and the paper at the latch, and lines 5–6 withstand pressure without disclosing the theft. Line 7 makes the payoff feel earned and supplies both revelations, but omits why Roth felt he could not tell one without the other; both lines 2 and 7 exceed the spoken format."
+      }
+    }
+  }
+]
