@@ -1,0 +1,289 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<!-- Kei Pak-nin, 49, junior partner in a small travel agency, April 2003.
+     Four-ink screen print: cream paper, bottle green, sodium orange, night blue.
+     Orange layer is printed slightly out of register with the blue key. -->
+<defs>
+  <!-- long narrow oval: high forehead, flat temples, cheekbone the widest point, narrow chin -->
+  <path id="headShape" d="M512 170 C580 170 636 196 652 252 C662 290 662 340 662 392 C662 430 666 462 662 494 C656 544 640 594 612 634 C586 668 550 688 512 688 C474 688 438 668 412 634 C384 594 368 544 362 494 C358 462 362 430 362 392 C362 340 362 290 372 252 C388 196 444 170 512 170 Z"/>
+  <!-- small ears, close to the head -->
+  <path id="earL" d="M366 418 C352 404 334 406 334 428 C334 458 340 492 350 512 C356 526 366 530 372 522 Z"/>
+  <path id="earR" d="M658 418 C672 404 690 406 690 428 C690 458 684 492 674 512 C668 526 658 530 652 522 Z"/>
+  <path id="neck" d="M436 610 C438 662 436 712 434 804 L590 804 C588 712 586 662 588 610 Z"/>
+  <path id="eyeLs" d="M424 425 C434 416 450 411 466 413 C474 414 480 418 484 424 C468 429 444 430 424 425 Z"/>
+  <path id="eyeRs" d="M600 425 C590 416 574 411 558 413 C550 414 544 418 540 424 C556 429 580 430 600 425 Z"/>
+  <clipPath id="face"><use href="#headShape"/></clipPath>
+  <clipPath id="eyeL"><use href="#eyeLs"/></clipPath>
+  <clipPath id="eyeR"><use href="#eyeRs"/></clipPath>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0.10  0 0 0 0 0.13  0 0 0 0 0.25  0 0 0 -1.6 1.05"/>
+  </filter>
+  <filter id="speck" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="1.3" numOctaves="1" seed="11"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0.94  0 0 0 0 0.90  0 0 0 0 0.81  0 0 0 11 -7.1"/>
+  </filter>
+</defs>
+
+<g style="isolation:isolate">
+<!-- PAPER -->
+<rect width="1024" height="1024" fill="#EEE4CC"/>
+
+<!-- GREEN INK: backdrop, one flat ink -->
+<rect width="1024" height="1024" fill="#2F6B53"/>
+
+<!-- PAPER KNOCKOUT for figure -->
+<g fill="#EEE4CC">
+  <use href="#neck"/>
+</g>
+
+<!-- ORANGE INK (out of register by a few units) -->
+<g id="orange" transform="translate(4 -3)">
+  <use href="#neck" fill="#E8A46A"/>
+  <path fill="#E2782A" d="M560 650 C570 700 578 740 586 770 L592 770 C588 712 586 662 588 610 Z"/>
+  <use href="#earL" fill="#E8A46A"/>
+  <use href="#earR" fill="#E2782A"/>
+  <!-- face, mid tint -->
+  <use href="#headShape" fill="#E8A46A"/>
+  <!-- light tint: planes turned up to the tube light -->
+  <g fill="#F1C597" clip-path="url(#face)">
+    <!-- the tall front plane of the forehead, cut square at the flat temples -->
+    <path d="M422 210 C470 200 556 200 602 210 C612 256 612 310 604 352 C578 362 550 366 528 372 C518 376 514 382 512 390 C510 382 506 376 496 372 C474 366 446 362 420 352 C412 310 412 256 422 210 Z"/>
+    <!-- full upper lids: no crease, the skin catches the light -->
+    <path d="M430 410 C444 400 466 398 484 404 C486 408 486 412 484 414 C470 408 450 408 432 414 Z"/>
+    <path d="M594 410 C580 400 558 398 540 404 C538 408 538 412 540 414 C554 408 574 408 592 414 Z"/>
+    <!-- front of the cheekbones: high, set forward, flat -->
+    <path d="M414 446 C436 438 466 444 482 458 C482 478 468 492 448 494 C430 486 418 468 414 446 Z"/>
+    <path d="M610 446 C588 438 558 444 542 458 C542 478 556 492 576 494 C594 486 606 468 610 446 Z"/>
+    <!-- the nose: low bridge, the plane only begins below the eyes and broadens to the tip -->
+    <path d="M504 440 C510 436 516 436 520 440 C524 466 528 490 534 506 C542 512 544 524 536 530 C522 536 502 536 488 530 C480 524 482 512 490 506 C496 490 500 466 504 440 Z"/>
+    <!-- lower lip and the narrow chin -->
+    <path d="M486 606 C498 602 526 602 538 606 C532 613 522 616 512 616 C502 616 492 613 486 606 Z"/>
+    <path d="M488 636 C500 628 524 628 536 636 C538 650 528 658 512 659 C496 658 486 650 488 636 Z"/>
+  </g>
+  <!-- full orange: the sodium lamp, viewer's right -->
+  <g fill="#E2782A" clip-path="url(#face)">
+    <path d="M608 226 C626 266 630 316 626 364 C624 398 616 428 618 452 C620 480 610 502 600 520 C590 548 588 580 576 616 C566 646 546 670 520 690 L700 700 L700 200 Z"/>
+    <!-- lamp side of the nose -->
+    <path d="M524 452 C528 478 534 500 544 518 C546 526 542 530 536 528 C532 504 528 478 524 452 Z"/>
+  </g>
+</g>
+
+<!-- BLUE INK, light tint: shadow planes (overprints orange) -->
+<g id="blue-tint" style="mix-blend-mode:multiply" fill="#A9AFC6">
+  <g clip-path="url(#face)">
+    <!-- shadow side of the head: flat temple, outside the socket, cut in under the cheekbone, down the long jaw -->
+    <path d="M340 200 L422 210 C412 256 412 310 420 352 C412 372 404 392 402 420 C400 440 400 456 404 470 C408 484 418 494 432 504 C444 516 450 536 452 560 C454 594 460 626 474 654 C482 670 492 682 504 692 L340 700 Z"/>
+    <!-- hollow under the cheekbone, lamp side -->
+    <path d="M626 482 C608 500 596 524 590 552 C588 572 590 590 594 604 C602 566 612 528 626 482 Z"/>
+    <!-- shallow sockets: only the outer corners and under the brow -->
+    <path d="M412 404 C420 392 446 386 474 390 C468 396 452 398 438 402 C428 406 420 414 418 424 C414 418 412 412 412 404 Z"/>
+    <path d="M612 404 C604 392 578 386 550 390 C556 396 572 398 586 402 C596 406 604 414 606 424 C610 418 612 412 612 404 Z"/>
+    <!-- soft puffs under the eyes -->
+    <path d="M434 438 C448 446 468 446 482 438 C478 446 468 451 456 451 C446 450 438 446 434 438 Z"/>
+    <path d="M590 438 C576 446 556 446 542 438 C546 446 556 451 568 451 C578 450 586 446 590 438 Z"/>
+    <!-- shadow side of the lower nose and its broad wing -->
+    <path d="M500 460 C496 482 490 500 482 512 C472 522 470 534 478 540 C488 526 496 506 502 480 Z"/>
+    <!-- under the nose, cast on the long upper lip -->
+    <path d="M478 546 C494 558 530 558 546 546 C542 556 528 564 512 564 C496 564 482 556 478 546 Z"/>
+    <!-- upper lip faces down -->
+    <path d="M476 600 C490 594 502 592 512 594 C522 592 534 594 548 600 C534 599 522 598 512 599 C502 598 490 599 476 600 Z"/>
+    <!-- under the lower lip -->
+    <path d="M490 616 C502 624 522 624 534 616 C530 626 522 630 512 630 C502 630 494 626 490 616 Z"/>
+    <!-- short nasolabial grooves -->
+    <path d="M474 548 C462 562 456 578 458 598 C464 582 470 566 480 554 Z"/>
+    <path d="M550 548 C562 562 568 578 566 598 C560 582 554 566 544 554 Z"/>
+  </g>
+  <!-- neck: under the jaw and the shadow side -->
+  <path d="M436 610 C438 662 436 712 432 770 L488 770 C472 720 462 666 456 620 Z"/>
+  <use href="#earL"/>
+</g>
+
+<!-- BLUE INK, dark tint: deepest shade -->
+<g style="mix-blend-mode:multiply" fill="#7C86A6">
+  <g clip-path="url(#face)">
+    <!-- the lean hollow under the cheekbone, shadow side -->
+    <path d="M408 488 C418 498 428 508 436 522 C442 536 444 550 444 562 C436 546 426 530 418 518 C410 508 406 498 408 488 Z"/>
+    <path d="M488 548 C500 554 524 554 536 548 C528 555 520 558 512 558 C504 558 496 555 488 548 Z"/>
+  </g>
+  <!-- shade cast by the jaw and mask on the neck -->
+  <path d="M452 728 C482 746 542 746 572 728 L572 744 C542 762 482 762 452 744 Z"/>
+</g>
+
+<!-- BLUE INK, full: the suit, with the shirt and tie -->
+<g id="suit">
+  <!-- jacket mass; shoulders squared by the padding -->
+  <path fill="#1A2240" d="M0 1024 L0 930 C14 886 50 850 104 826 C150 808 220 798 280 788 C340 778 384 760 404 728 L440 728 L512 800 L584 728 L620 728 C640 760 684 778 744 788 C804 798 874 808 920 826 C974 850 1010 886 1024 930 L1024 1024 Z"/>
+  <!-- shirt front below the open collar -->
+  <path fill="#EEE4CC" d="M418 726 L512 796 L606 726 C602 820 574 920 542 1024 L482 1024 C450 920 422 820 418 726 Z"/>
+  <path fill="#A9AFC6" style="mix-blend-mode:multiply" d="M418 726 C422 820 450 920 482 1024 L498 1024 C470 920 444 830 436 744 Z"/>
+  <path fill="#F1C597" style="mix-blend-mode:multiply" d="M606 726 C602 820 574 920 542 1024 L528 1024 C556 920 582 830 590 744 Z"/>
+  <!-- tie: dull brown (mid orange overprinted by the dark blue tint), the knot pulled down a little -->
+  <path fill="#E8A46A" style="mix-blend-mode:multiply" d="M496 790 C506 786 518 786 528 790 L524 818 C518 822 506 822 500 818 Z"/>
+  <path fill="#E8A46A" style="mix-blend-mode:multiply" d="M500 818 C506 822 518 822 524 818 C534 880 544 950 552 1024 L472 1024 C480 950 490 880 500 818 Z"/>
+  <path fill="#7C86A6" style="mix-blend-mode:multiply" d="M496 790 C506 786 518 786 528 790 L524 818 C518 822 506 822 500 818 Z"/>
+  <path fill="#7C86A6" style="mix-blend-mode:multiply" d="M500 818 C506 822 518 822 524 818 C534 880 544 950 552 1024 L472 1024 C480 950 490 880 500 818 Z"/>
+  <!-- shadow side of the knot and blade -->
+  <path fill="#A9AFC6" style="mix-blend-mode:multiply" d="M496 790 L500 818 C490 880 480 950 472 1024 L494 1024 C498 950 502 880 506 820 L502 790 Z"/>
+  <!-- the dimple under the knot -->
+  <path fill="#7C86A6" style="mix-blend-mode:multiply" d="M508 824 C512 840 514 856 514 870 C510 856 508 840 508 824 Z"/>
+  <!-- shirt collar: two points, spread and a little open over the loosened knot -->
+  <path fill="#EEE4CC" d="M436 704 C428 714 422 726 418 738 C430 772 444 804 458 830 C472 818 486 804 498 792 C478 772 456 744 444 716 Z"/>
+  <path fill="#EEE4CC" d="M588 704 C596 714 602 726 606 738 C594 772 580 804 566 830 C552 818 538 804 526 792 C546 772 568 744 580 716 Z"/>
+  <path fill="#C9CEDC" style="mix-blend-mode:multiply" d="M418 738 C430 772 444 804 458 830 C462 824 468 818 474 812 C458 790 440 764 428 732 Z"/>
+  <path fill="#F1C597" style="mix-blend-mode:multiply" d="M606 738 C594 772 580 804 566 830 C560 824 554 818 548 812 C566 790 584 764 596 732 Z"/>
+  <!-- lapels: the top planes catch the tube light; a notch where the collar meets the lapel -->
+  <path fill="#3A4670" d="M408 734 C420 800 444 880 486 1024 L384 1024 C392 960 386 900 356 856 C386 842 398 826 398 812 C378 806 364 798 350 792 C378 780 396 760 408 734 Z"/>
+  <path fill="#2C3559" d="M616 734 C604 800 580 880 538 1024 L640 1024 C632 960 638 900 668 856 C638 842 626 826 626 812 C646 806 660 798 674 792 C646 780 628 760 616 734 Z"/>
+  <!-- warm light along the lamp-side lapel's rolled edge -->
+  <path fill="none" stroke="#B98A78" stroke-width="3" d="M614 746 C604 808 582 888 544 1012"/>
+  <path fill="none" stroke="#5D6688" stroke-width="3" d="M410 746 C420 808 442 888 480 1012"/>
+  <!-- shoulders: top planes turned up to the light -->
+  <path fill="#2C3559" d="M404 728 C384 760 340 778 280 788 C220 798 150 808 104 826 C60 844 24 876 6 912 C40 884 90 864 150 852 C230 838 310 830 362 818 C380 790 396 760 404 728 Z"/>
+  <path fill="#232B4C" d="M620 728 C640 760 684 778 744 788 C804 798 874 808 920 826 C964 844 1000 876 1018 912 C984 884 934 864 874 852 C794 838 714 830 662 818 C644 790 628 760 620 728 Z"/>
+  <path fill="none" stroke="#6B4E58" stroke-width="3.5" stroke-linecap="round" d="M640 764 C680 780 720 786 760 792 C820 800 880 810 924 830 C966 848 1000 878 1016 906"/>
+  <!-- seams and folds of the jacket -->
+  <g fill="none" stroke="#0F1428" stroke-width="3.5" stroke-linecap="round">
+    <path d="M196 818 C186 870 192 940 206 1024"/>
+    <path d="M828 818 C838 870 832 940 818 1024"/>
+    <path d="M110 892 C128 930 138 976 142 1024"/>
+    <path d="M914 892 C896 930 886 976 882 1024"/>
+    <path d="M300 900 C320 930 334 970 340 1010"/>
+    <path d="M398 812 L382 806"/>
+    <path d="M626 812 L642 806"/>
+  </g>
+</g>
+
+<!-- SURGICAL MASK, pulled down off the face and cupped under the chin -->
+<g id="mask">
+  <!-- the mask: hemmed top edge across the point of the chin, bound sides, belly cupped under the jaw -->
+  <path fill="#EEE4CC" d="M418 612 C446 642 478 656 512 658 C546 656 578 642 606 612 C616 638 618 668 612 694 C590 722 552 738 512 740 C472 738 434 722 412 694 C406 668 408 638 418 612 Z"/>
+  <!-- the top hem, a narrow doubled band; the nose wire bent where it rides the chin -->
+  <path fill="#C9CEDC" style="mix-blend-mode:multiply" d="M420 618 C448 646 480 660 506 662 L512 668 L518 662 C544 660 576 646 604 618 L605 624 C578 652 546 667 518 669 L512 675 L506 669 C478 667 446 652 419 624 Z"/>
+  <!-- three pleats: each fold shadowed beneath, deep at the middle and pinched into the bound edges -->
+  <path fill="#C9CEDC" style="mix-blend-mode:multiply" d="M420 640 C452 670 482 682 512 683 C542 682 572 670 604 640 C574 676 544 692 512 693 C480 692 450 676 420 640 Z"/>
+  <path fill="#C9CEDC" style="mix-blend-mode:multiply" d="M416 662 C450 694 482 705 512 706 C542 705 574 694 608 662 C576 700 544 716 512 717 C480 716 448 700 416 662 Z"/>
+  <path fill="#B3B9CD" style="mix-blend-mode:multiply" d="M414 682 C448 714 482 724 512 725 C542 724 576 714 610 682 C580 718 546 734 512 735 C478 734 444 718 414 682 Z"/>
+  <!-- underside of the cup turning away from the light -->
+  <path fill="#C9CEDC" style="mix-blend-mode:multiply" d="M440 718 C470 732 554 732 584 718 C566 732 540 740 512 740 C484 740 458 732 440 718 Z"/>
+  <!-- bound side edges: shadow side, and sodium warmth on the right -->
+  <path fill="#A9AFC6" style="mix-blend-mode:multiply" d="M418 612 C422 618 426 622 430 626 C426 650 426 680 428 708 C420 704 416 700 412 694 C406 668 408 638 418 612 Z"/>
+  <path fill="#F1C597" style="mix-blend-mode:multiply" d="M606 612 C602 618 598 622 594 626 C598 650 598 680 596 708 C604 704 608 700 612 694 C618 668 616 638 606 612 Z"/>
+  <!-- ear loops: from the four corners back over the ears -->
+  <g fill="none" stroke="#EEE4CC" stroke-width="4" stroke-linecap="round">
+    <path d="M420 616 C400 578 382 518 368 428"/>
+    <path d="M414 692 C392 640 370 580 358 512"/>
+    <path d="M604 616 C624 578 642 518 656 428"/>
+    <path d="M610 692 C632 640 654 580 666 512"/>
+  </g>
+</g>
+
+<!-- HAIR: black going grey, side-parted on his right (viewer's left), combed flat -->
+<g id="hair">
+  <!-- the cap of hair; the hairline has gone back at the corners -->
+  <path fill="#1A2240" d="M364 400 C356 360 352 306 360 262 C372 198 428 156 512 152 C596 156 652 198 664 262 C672 306 668 360 660 400 L652 400 C650 350 646 300 636 262 C630 238 620 216 604 202 C596 214 584 222 568 224 C546 226 524 228 504 232 C484 236 464 240 450 240 C440 238 434 230 430 222 C426 212 420 204 414 202 C402 214 394 236 388 262 C378 300 374 350 372 400 Z"/>
+  <!-- the narrow side, combed down from the parting (shadow side) -->
+  <path fill="#2C3559" d="M430 222 C428 200 428 182 434 160 C404 172 380 198 370 232 C362 262 360 300 362 344 C370 304 378 272 388 254 C396 230 404 210 414 202 C420 206 426 214 430 222 Z"/>
+  <!-- tube light on the combed top: flat bands following the sweep to the viewer's right -->
+  <path fill="#454E72" d="M438 164 C472 154 520 152 560 158 C608 168 642 192 656 232 C628 212 590 202 550 200 C512 198 474 202 440 210 C436 194 436 178 438 164 Z"/>
+  <!-- the parting: a clean line of scalp from the forehead back -->
+  <path fill="none" stroke="#C9CEDC" stroke-width="3" stroke-linecap="round" d="M432 222 C429 202 429 182 434 162"/>
+  <!-- warm rim on the lamp side -->
+  <path fill="#B98A78" style="mix-blend-mode:multiply" d="M660 400 C668 360 672 306 664 262 C656 226 638 198 612 182 C634 210 646 244 650 284 C654 324 654 366 652 400 Z"/>
+  <!-- grey above the ears: light tints, cropped close -->
+  <path fill="#8A91AC" d="M364 400 C358 372 356 342 358 314 C366 334 372 356 374 378 C374 388 374 396 372 400 Z"/>
+  <path fill="#8A91AC" d="M660 400 C666 372 668 342 666 314 C658 334 652 356 650 378 C650 388 650 396 652 400 Z"/>
+  <!-- comb lines, the hair laid flat across toward the viewer's right -->
+  <g fill="none" stroke="#2C3559" stroke-width="2.2" stroke-linecap="round">
+    <path d="M446 222 C492 208 550 206 600 214"/>
+    <path d="M446 208 C496 196 558 196 614 210"/>
+    <path d="M448 186 C490 176 550 176 600 190"/><path d="M450 172 C486 164 530 164 566 170"/>
+    <path d="M618 226 C632 244 640 268 644 296"/>
+    <path d="M404 216 C396 232 390 252 386 276"/>
+  </g>
+  <!-- grey: paper flecks at the temples and over the ears -->
+  <g fill="none" stroke="#EEE4CC" stroke-width="2.4" stroke-linecap="round">
+    <path d="M362 330 L364 352"/><path d="M368 362 L369 384"/><path d="M360 296 L362 316"/>
+    <path d="M372 280 L375 300"/><path d="M382 258 L386 276"/>
+    <path d="M662 330 L660 352"/><path d="M656 362 L655 384"/><path d="M664 296 L662 316"/>
+    <path d="M652 280 L649 300"/><path d="M642 258 L638 276"/>
+  </g>
+  <g fill="none" stroke="#8A91AC" stroke-width="2.2" stroke-linecap="round">
+    <path d="M380 312 L382 332"/><path d="M644 312 L642 332"/><path d="M392 236 L396 250"/><path d="M632 236 L628 250"/>
+  </g>
+</g>
+
+<!-- EYES: dark irises under a full single lid, looking straight out -->
+<g id="eyes">
+  <use href="#eyeLs" fill="#DCD8CA"/>
+  <use href="#eyeRs" fill="#DCD8CA"/>
+  <g clip-path="url(#eyeL)">
+    <path fill="#A9AFC6" d="M418 400 L490 400 L490 420 C468 417 444 418 418 424 Z"/>
+    <circle cx="456" cy="422" r="10.5" fill="#1A2240"/>
+  </g>
+  <g clip-path="url(#eyeR)">
+    <path fill="#A9AFC6" d="M606 400 L534 400 L534 420 C556 417 580 418 606 424 Z"/>
+    <circle cx="568" cy="422" r="10.5" fill="#1A2240"/>
+  </g>
+  <circle cx="459" cy="418.5" r="2.2" fill="#EEE4CC"/>
+  <circle cx="571" cy="418.5" r="2.2" fill="#EEE4CC"/>
+</g>
+
+<!-- BLUE INK, key line -->
+<g id="key" fill="none" stroke="#1A2240" stroke-linecap="round" stroke-linejoin="round">
+  <!-- brows: thin, straight, set well above the full lids -->
+  <path fill="#1A2240" stroke="none" d="M418 391 C434 387 456 384 476 384 C484 384 490 386 492 390 C484 390 476 390 468 391 C450 392 434 393 418 395 Z"/>
+  <path fill="#1A2240" stroke="none" d="M606 391 C590 387 568 384 548 384 C540 384 534 386 532 390 C540 390 548 390 556 391 C574 392 590 393 606 395 Z"/>
+  <!-- upper lids: one heavy line, no crease above; the inner corner hooded by the fold -->
+  <path fill="#1A2240" stroke="none" d="M422 424 C432 413 448 408 464 409 C476 410 484 416 488 426 C480 419 472 415 464 415 C448 414 434 418 422 424 Z"/>
+  <path fill="#1A2240" stroke="none" d="M602 424 C592 413 576 408 560 409 C548 410 540 416 536 426 C544 419 552 415 560 415 C576 414 590 418 602 424 Z"/>
+  <!-- the fold carried down over each inner corner -->
+  <path stroke-width="1.8" d="M476 413 C482 416 486 421 488 428"/>
+  <path stroke-width="1.8" d="M548 413 C542 416 538 421 536 428"/>
+  <!-- lower lids -->
+  <path stroke="#4A5378" stroke-width="1.8" d="M430 426 C444 431 460 431 474 428"/>
+  <path stroke="#4A5378" stroke-width="1.8" d="M594 426 C580 431 564 431 550 428"/>
+  <g stroke="#4A5378" stroke-width="1.5">
+    <path d="M438 440 C450 446 466 446 478 440"/>
+    <path d="M586 440 C574 446 558 446 546 440"/>
+  </g>
+  <!-- two faint lines across the high forehead, broken -->
+  <path stroke="#4A5378" stroke-width="1.6" d="M452 318 C472 312 494 310 510 311"/><path stroke="#4A5378" stroke-width="1.6" d="M526 311 C546 311 562 314 576 318"/>
+  <path stroke="#4A5378" stroke-width="1.5" d="M462 344 C480 340 496 339 506 340"/><path stroke="#4A5378" stroke-width="1.5" d="M530 340 C544 340 556 342 566 345"/>
+  <!-- one faint line between the brows -->
+  <path stroke="#4A5378" stroke-width="1.8" d="M509 380 C510 388 510 396 509 404"/>
+  <!-- nose: low and broad, drawn only by the rounded wings -->
+  <path fill="#1A2240" stroke="none" d="M488 514 C476 515 467 523 467 534 C467 539 470 543 474 545 C472 539 472 532 475 526 C478 520 483 516 488 514 Z"/>
+  <path fill="#1A2240" stroke="none" d="M536 514 C548 515 557 523 557 534 C557 539 554 543 550 545 C552 539 552 532 549 526 C546 520 541 516 536 514 Z"/>
+  <path fill="#4A5378" stroke="none" style="mix-blend-mode:multiply" d="M484 543 C490 537 500 538 505 544 C498 547 490 547 484 543 Z"/>
+  <path fill="#4A5378" stroke="none" style="mix-blend-mode:multiply" d="M540 543 C534 537 524 538 519 544 C526 547 534 547 540 543 Z"/>
+  <path stroke="#4A5378" stroke-width="1.8" d="M472 544 C478 548 484 548 488 546"/>
+  <path stroke="#4A5378" stroke-width="1.8" d="M552 544 C546 548 540 548 536 546"/>
+  <!-- mouth: thin, held level -->
+  <path stroke-width="3.4" d="M478 600 C490 598 502 597 512 598 C522 597 534 598 546 600"/>
+  <!-- ears -->
+  <path stroke-width="2.4" d="M364 420 C352 410 342 418 342 436 C344 460 348 486 356 506"/>
+  <path stroke-width="1.8" d="M356 446 C352 458 354 470 360 478"/>
+  <path stroke-width="2.4" d="M660 420 C672 410 682 418 682 436 C680 460 676 486 668 506"/>
+  <path stroke-width="1.8" d="M668 446 C672 458 670 470 664 478"/>
+  <!-- mask: loop edges, the top edge, the binding -->
+  <g stroke-width="1.6">
+    <path d="M420 618 C400 580 382 520 368 428"/>
+    <path d="M604 618 C624 580 642 520 656 428"/>
+    <path d="M420 612 C448 642 480 656 512 658 C544 656 576 642 604 612"/>
+    <path d="M414 694 C436 722 474 738 512 740 C550 738 588 722 610 694"/>
+    <path stroke="#7C86A6" d="M430 626 C426 650 426 680 428 708"/>
+    <path stroke="#7C86A6" d="M594 626 C598 650 598 680 596 708"/>
+  </g>
+  <!-- shirt collar edges and the knot -->
+  <g stroke-width="2.2">
+    <path d="M418 738 C430 772 444 804 458 830 C472 818 486 804 498 792"/>
+    <path d="M606 738 C594 772 580 804 566 830 C552 818 538 804 526 792"/>
+    <path d="M496 790 C506 786 518 786 528 790 L524 818 C518 822 506 822 500 818 Z"/>
+  </g>
+</g>
+
+<!-- PRINT TEXTURE -->
+<rect width="1024" height="1024" filter="url(#grain)" opacity="0.22" style="mix-blend-mode:multiply"/>
+<rect width="1024" height="1024" filter="url(#speck)" opacity="0.55"/>
+</g>
+</svg>
