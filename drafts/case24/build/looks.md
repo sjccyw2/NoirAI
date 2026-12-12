@@ -251,3 +251,11 @@ with numbers, no characters anywhere.
 - The bruise, blood or any injury; the dead man's face (it is under cap and mask as found).
 - Glasses or a flat cap on anyone but the dead man; a cap on Conan instead of his fedora.
 - Lettering of any kind, including on the chain's board, the boat, the piers and the skyline.
+
+## Ruling by the lead: where the scene photograph was taken from (12 December 2026)
+
+The kept photograph (`Case24/Crimescene.png`, take 3) shows seven benches a side, not eight: on the left seven with their backs on the near side, on the right six the same and then the dead man's, last, with its back on the far side. The saloon has eight a side (sixteen; fifteen backs one way and his the other), and that does not change. **The photograph was taken from the aisle one row in from the door: the first bench on each side, and the door with its chain, are behind the camera.** So the picture shows fourteen of the sixteen benches, thirteen of the fifteen and his.
+
+- Nothing the player reads describes the photograph by a count, or invites the player to count the backs in it. The count is given in words, as Exhibit 1 and the partner's note give it. If the player asks why the picture shows fewer, the scene or the partner says where the photographer stood.
+- The panorama is drawn from that same standpoint: seven rows a side ahead of the viewer, the odd bench last on the right; behind the viewer, the first bench on each side (backs the same way as the other thirteen), then the open sliding door, the chain on its hooks with a blank board, and three panes either side.
+- No more scene photographs are to be made for this: the image budget is short.
