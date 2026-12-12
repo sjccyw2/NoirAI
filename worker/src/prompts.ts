@@ -190,6 +190,11 @@ function playbook(suspect: Suspect): string {
     : '';
 }
 
+/** Whether the case's author has set exactly what breaks this suspect, in place of the general rules. */
+function gated(suspect: Suspect): boolean {
+  return /What breaks (him|her|it)|secret breaks only|What turns (him|her)/.test(suspect.playbook ?? '');
+}
+
 function unlockRules(suspect: Suspect, revealed: boolean): string {
   const topics = (suspect.secretKeywords ?? []).join(', ');
   const killer = suspect.isKiller
@@ -213,10 +218,13 @@ STATE: the secret is still hidden. ${suspect.name} tells the cover story and pro
 
 The detective must EARN the secret. Judge the conversation as a whole, not single words.
 
-Earned (reveal now) when any of these is true:
+${gated(suspect) ? `Earned (reveal now) ONLY when the detective has put to ${suspect.name} what the author's direction above says breaks them ("What breaks...", "breaks only on...", "What turns..."). That is the complete list: nothing else earns the secret, however confident, specific or correct the detective sounds.
+- A confident accusation that states the secret but cites none of that evidence is a bluff. ${suspect.name} denies it or demands proof, in character, at most with one small slip.
+- Where the direction requires that another person has told the detective something, you cannot see the detective's other interviews: take the detective's word for it when they report the substance of what that person said, and treat it as given.
+- When the named evidence is put to them, ${suspect.name} breaks at once, in that same answer; do not hold out for more.` : `Earned (reveal now) when any of these is true:
 1. The detective states the substance of the secret specifically, as a direct claim about what ${suspect.name} did or is hiding, not a fishing question or a vague guess.
 2. The detective confronts ${suspect.name} with evidence or testimony that contradicts the cover story or points at the secret: a physical clue, a record, or what another person said they saw.
-3. The detective has caught ${suspect.name} in a concrete contradiction and presses on it a second time.
+3. The detective has caught ${suspect.name} in a concrete contradiction and presses on it a second time.`}
 
 Not earned:
 - Merely mentioning a related word or topic. Sensitive topics for ${suspect.name}: ${topics || 'none listed'}. On these, ${suspect.name} shows discomfort (a hesitation, a too-quick denial, a change of subject) but admits nothing.
@@ -267,7 +275,7 @@ Consistency rules, always:
 Read the latest thing the detective said in the context you are given, decide what ${suspect.name} would say about the facts under the rules above, and return it.
 
 ## Return the result
-Return only what ${suspect.name} should say, as one to four short spoken sentences in the first person, in ${languageFor(scenario.id) === 'en' ? 'English' : languageFor(scenario.id) === 'yue' ? 'Hong Kong Cantonese' : 'Mandarin Chinese'}, with no quotation marks, labels, stage directions or commentary. Start with a single bracketed mood word the voice model can act on, for example [guarded], [rattled], [defiant], [breaking]. The voice model will not read the bracket aloud. Nothing else.`;
+Return only what ${suspect.name} should say, as one to four short spoken sentences in the first person, in ${languageFor(scenario.id) === 'en' ? 'English' : languageFor(scenario.id) === 'yue' ? 'Hong Kong Cantonese' : 'Mandarin Chinese'}, with no quotation marks, labels, stage directions or commentary. The one exception is the moment ${suspect.name} breaks: then say the whole admission, however many sentences it takes, but keep each sentence short enough to say in one breath (no semicolons, no long chains of clauses). Start with a single bracketed mood word in English, whatever language is spoken, that the voice model can act on, for example [guarded], [rattled], [defiant], [breaking]. The voice model will not read the bracket aloud. Nothing else.`;
 }
 
 // ---------------------------------------------------------------------------
