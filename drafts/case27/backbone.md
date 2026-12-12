@@ -1,7 +1,7 @@
 # Case 27: 耳证 (working title; "Ear-witness")
 
 沈记盲人推拿, a blind-massage shop in a street-front lane house (街面房子) at the mouth of 厚生里, 石台路, 虹口区, Shanghai. The night of 年初四, Tuesday 31 January 2017, into 年初五: the night Shanghai welcomes the God of Wealth (迎财神), in the second year of the firecracker ban.
-Shape: five ear-witnesses and no eyewitness. Five people registered as blind were in the house when the owner died. Nobody alive but the killer saw anything; every statement is a sound, a smell or a touch.
+Shape: five ear-witnesses and no eyewitness. The five witnesses are all registered as blind: four were in the house when the owner died and one in the lane beside it. Nobody alive but the killer saw anything; every statement is a sound, a smell or a touch.
 
 **This file holds the solution and is the ruling document.** Third delivery, stage 2, repaired after hostile reviews 1 and 2 (`tests/`; see "Repairs after reviews 1 and 2"). There was no stage 1: the sketch is section 27 of `../proposals/next-five-24-28.md`. The case is written and played in Mandarin (simplified characters); this file is in English, with every name, term, fixed line, exhibit text and gathering sentence in the words the player will read or hear. Where a later file disagrees with this one, this one wins.
 
@@ -18,9 +18,9 @@ It was not planned. 俞 went up for one bottle of his drops in the only minutes 
 Nobody alive saw the lamp lit. It is known by ears: the switch between two door chimes, the tube's starter and hum, and what the owner said in the lane to the one person who heard him.
 
 What the player must say at the gathering (a short form; the director takes the substance):
-- **How:** 「开关响了两回。头一回，老板和小奚都在弄堂里：开灯对锁的是看得见的俞冬青，那时候水斗前头没有人。第二回，是他用热水瓶砸倒老板以后拉的。」
-- **Why:** 「眼睛是老板出钞票换的，条件是他接着装盲，凑满五本残疾证。欠账还清了他要走，老板锁起他的眼药水，当面倒掉。他是为了保住这只眼睛。」
-- **The How must carry three things, each from a different ear:** the first switch while both lamp-users were outside (钱, 奚); that 俞 sees (钱's secret); that nobody was at the sink while the owner was shouting upstairs (茅丹). The owner's words 「看着我讲」 (倪) are what open 钱.
+- **How:** 「老板出门以后，开关响了两回。头一回，老板和小奚都在弄堂里，锁是老板走前锁好拨乱的：开灯对锁的是看得见的俞冬青。第二回，是他用热水瓶砸倒老板以后拉的：老板在楼上吼的时候，水斗前头没有人，龙头关着，斗是干的。」
+- **Why:** 「眼睛是老板出钞票换的，条件是他接着装盲，凑满五本残疾证。欠账还清了他要走，老板锁起他的眼药水，当面倒掉。他是为了保住这只眼睛。」 (「当面倒掉」 is optional for the director: only 俞 could tell it, and he never does.)
+- **The How must carry three things, each from a different ear:** the first switch after the two went out, with the lamp off and the lock spun shut behind them, while both lamp-users were in the lane (钱; 奚, who alone has the spun lock and the owner's remark); that 俞 sees (钱's secret); that nobody was at the sink while the owner was shouting upstairs (茅丹: the director takes this only with the closed tap or the dry bowl, since an unanswered call is explained by the machine). The owner's words 「看着我讲」 (倪) are what open 钱.
 
 ## The proofs
 
@@ -28,7 +28,7 @@ The ears establish each step. Things confirm, and are marked so. "Partner" is a 
 
 1. **At 11:40 somebody who reads figures was in the 亭子间, and it was neither of the two the house knows can read.**
    - The switch sounded after the chime that let the owner's shoes out and before the chime that let them in, and the tin door of the cabinet followed it at once. *(钱, first account. 倪, once open: slippers up from below, the switch, starter and hum, the tin door "right after", and only minutes later the shoes.)*
-   - It was the lamp going on: 沈 pulled it off as he left *(奚, once open)*, and in the lane he asked who had lit it *(奚, once open; nobody else caught his words)*.
+   - It was the lamp going on: 沈 pulled it off as he left *(钱, the click before the first chime; 奚, once open)*, and in the lane he asked who had lit it *(奚, once open; nobody else caught his words)*.
    - 奚 was in the lane from the first chime to the third. *(The volunteers saw a hooded woman from the shop, partner. It was not 茅丹: her mother's call, and 钱 heard her voice in the 店堂. The loose board did not sound before the third chime: 钱, 茅丹. Then 奚 herself.)*
    - The lock had been shut and spun *(奚)*. *Confirming:* it hangs open at 0816, figures printed; the papers on the desk lie in five matched piles, each identity card on its owner's certificate *(Exhibit 3)*.
    - The lamp was put out after he fell. *(钱 and 倪: the bang, the fall, then the switch. Exhibit 1: found dark.)*
@@ -46,15 +46,16 @@ The ears establish each step. Things confirm, and are marked so. "Partner" is a 
 No step rests on something 俞 lets slip, and none on 倪 alone except the owner's words, which are a gate and not a proof.
 
 ### With one witness shut, can the player finish?
-- **奚 shut:** nobody can name the woman in the lane; the switch is hers; the official story stands and 钱 will not open.
+- **奚 shut:** she can be *placed* in the lane without her (Exhibit 4, the call log, 钱, 茅丹's third chime), and the gates still open. What only she has: that the lock was shut and spun when the two went out, and what the owner said in the lane. Without her "the lock could be the owner's own doing" stands, and the How lacks its first thing.
 - **倪 shut:** nobody has 「看着我讲」, so 钱 will not open and 俞's sight has only paper (retreat 3). The lamp is a bare click.
-- **茅丹 shut:** nobody can say the sink was empty. The blow then hangs on 倪's ear alone against story A, which review 1 ruled out; the How lacks its third thing and the director does not take it.
+- **茅丹 shut:** nobody can say the tap was shut and the bowl dry; 钱's two unanswered calls are explained by 俞's own 「我耳朵里只有它」. Against story A there remain 倪's ear, 钱's grit and the sliver, but the How lacks its third thing and the director does not take it. (In play the answer of 钱's that gives the calls is the one that opens her.)
 - **钱 shut:** nobody can say that 俞 reads.
 - **The things without the ears:** the bottle could have gone down in any hand between 11:20 and 01:20; the glass was trodden by three sets of feet before anyone looked; the lock could be the owner's own doing. They date nothing by themselves.
 
 ### 俞's best remaining stories, and what closes them
 He never tells them (his playbook keeps him at the sink), but the proof must beat them, and the partner may raise one as a doubt.
-- **A. "I took my drops and left him shouting."** Closed by: the sink still empty while the shouting went on, with the bang as 茅丹 sat down (茅丹, 钱's ear, the sheet); two voices only to the end (倪); grit under his slippers at midnight; the sliver on the bottle. Not by the bottle's cap, which would lie there in this story too.
+- **A. "I took my drops and left him shouting."** Closed by: the sink still empty while the shouting went on, with the bang as 茅丹 sat down (茅丹, 钱's ear, the sheet); two voices only to the end (倪); grit under his slippers at midnight; the sliver on the bottle.
+- **A2. "I took my drops and went up to my own bed."** The sink does not touch this one. Closed by 倪, awake in that room (one pair went down, nobody came up); 钱's rail; the cistern and the tap straight after the bang (茅丹); the sliver.
 - **B. "I went back up and found him."** Then another struck in the minute he was away, and left. Not downward: 俞 says nobody came. Not upward: the rail was silent and the upper flight clean, and 倪, drunk, does not quarrel in a low voice. Not forward: the board.
 - **C. "I was in the kitchen all along; I stood aside, saw her fetch something and kept quiet."** It gives up 「没有人到后头来过」 and 「龙头开着」 (the bowl was dry); he cannot say what she took from behind the rice bin; and it falls as A does, on the grit and on 倪.
 
@@ -73,7 +74,7 @@ He never tells them (his playbook keeps him at the sink), but the proof must bea
   - *Front.* Glass door on 石台路 with an electronic chime (「叮咚，欢迎光临」) that sounds each time the door opens, whichever way the person is going.
   - *Ground floor, front to back.* 店堂 (the desk, 账台; a bench; the talking clock; the wall sheet of sessions, 记钟单; tiled floor). A boarded passage, eight paces; its third board is loose and knocks under any foot. Off it, 一号房 (钱's bed), its curtain beside the loose board. At the back, the 灶披间, floor of cement: sink (水斗), washing machine, fridge, the rice bin, the house's one lavatory, whose door, left open, stands across the rice bin; the back door, bolted inside.
   - *The stair* rises from the cement at the edge of the 灶披间. Nine wooden steps to a half-landing and the door of the **亭子间**; eight more, with a loose rail that rattles under a hand, to the men's room (楼上男工房间: 俞 and 倪); a ladder at the foot of 倪's bed goes up to the loft (阁楼: 奚 and 茅丹).
-  - *The 亭子间* is over the 灶披间: seven square metres, a desk, an iron cabinet, the owner's thermos by the door, one small barred window over the lane. Its door locks with a key on 沈's belt; he locks it whenever he leaves the house. That night he left it on the latch: he was coming back for the red envelopes.
+  - *The 亭子间* is over the 灶披间: seven square metres, a desk, an iron cabinet, the owner's thermos by the door, one small barred window over the lane. Its door locks with a key on 沈's belt; he locks it whenever he leaves the room, dinner included. That night at 11:35 he did not: he was coming back for the red envelopes.
   - *The lane.* 厚生里 runs along the side wall and is closed at its far end. Its mouth is an archway under a building (过街楼). The two volunteers sat under the arch, facing the street: they see the shop door and everyone who passes the arch; the 亭子间 window is behind them, round the corner. A person a few paces inside the lane sees it overhead.
   - *Walking.* Shop door to 亭子间: 25 seconds. Sink to 亭子间: 8 seconds. Men's room to 亭子间: 6 seconds.
 - **The lamp.** The 亭子间 was never rewired. Its lamp is an old tube on a **pull-switch (拉线开关)** by the door frame, the last in the house. The switch goes 「咔嗒」. The tube's starter (启辉器) ticks twice before it lights, and its iron ballast (镇流器) hums for as long as it is lit. So an ear can tell that the lamp was pulled, that it lit, and how long it stayed on.
@@ -86,7 +87,7 @@ He never tells them (his playbook keeps him at the sink), but the proof must bea
 - **Who uses that lamp.** Only the owner, or 奚 when she does the books with him: the room is for books, cards, labels and the lock. All five say so.
 - **The lock.** A four-wheel number padlock through the cabinet's door rings. The figures are printed on the wheels, not cut: a fingertip reads nothing. 沈 spins the wheels when he shuts it. While the cabinet is in use the lock hangs open on the ring, showing its number to any eye in the room. (A cheap lock of this kind can be felt open, wheel by wheel. That takes minutes and wants no lamp. Here the door followed the lamp within the minute, on two ears.)
 - **What carries.** Walls and floors are boards.
-  - From the men's room, door open: every tread on either flight, the switch, the starter and hum, the tin door, raised words in the 亭子间. A voice kept low is a murmur: not its words, nor whose it is. Not the passage, not the padlock.
+  - From the men's room, door open: the talking clock downstairs, every tread on either flight, the switch, the starter and hum, the tin door, raised words in the 亭子间. A voice kept low is a murmur: not its words, nor whose it is. Not the passage, not the padlock.
   - From the 灶披间, under the 亭子间, with the machine turning: a raised voice and some of its words; a bang.
   - From 一号房: the chime and a voice in the 店堂; the loose board and anyone calling in the passage or the 灶披间; shoes on the stair; the loose rail; the switch; the tin door; a bang and a fall; voices overhead without words. Slippers on the stair only if one is listening for them.
   - From the 店堂: the chime, the loose board, leather shoes on the stair, a bang, the cistern and the tap. Not the switch, not the ladder.
@@ -124,7 +125,7 @@ He never tells them (his playbook keeps him at the sink), but the proof must bea
 - **Why he did not simply give in.** From the 20th to 年初二 the eye was quiet and he took 沈's 「想清楚了再来拿」 for a bluff: he had paid to the last yuan and would not beg for what was his. When the eye reddened he went to a doctor by himself (below), and that evening he did give in. 沈's answer told him that 沈 no longer wanted the promise. After that there was nothing left to say to him.
 - **Why that night, and no other way.**
   - *The doctor.* On 年初三 he walked to the eye emergency room of a public hospital with 300 yuan of his own. The duty doctor found the start of a rejection, gave him steroid drops, and said: 「你原来的抗排斥药为什么停了？马上接着滴，一天都不要再断。初七带手术记录来看角膜门诊。」 The emergency pharmacy did not stock the drug. The steroid bottle, the receipt and the booklet are in his inside pocket.
-  - *The room.* It is locked every night when 沈 goes home, and by day 沈 is in it. Tonight, for the first time since the 20th, 沈 is out of it and has not locked it. In other years he stood in the street till midnight.
+  - *The room.* It is locked whenever 沈 is out of it. Tonight, for the first time since the 20th, he has gone out and left it on the latch. In other years he stood in the street till midnight.
   - *The number.* He read it on the 26th, off the open lock.
 - **Why the lamp.** He tried his telephone's torch for a few seconds. A bare point of light is the worst light for a misted cornea: it broke into rings and the figures swam. The tube overhead is the light he reads by. The switch is the nightly sound of the owner at his books; the house cannot see a window, and the volunteers sit with their backs to it. He was not a criminal when he pulled it: he was fetching his own medicine. He did not think of 沈 in the lane.
 - **In the room** (times in the timeline). The lock, the tin door, his box by its label, two drops in the eye. Then the file bag tipped out on the desk: he wanted his identity card, his wage card, and the hospital booklet he must take to the clinic on 初七, which is not there. He laid each card on its owner's certificate as he read it; his own pile was still on the desk when the shoes came up. 沈 took the bottle out of his hand and tipped it over the floor. 俞 took the thermos by the door and swung it. He picked the bottle out of the wet (a third left in it), stood the thermos up, pulled the switch, shut the door, went down; was sick in the lavatory; held his face under the tap; put two drops in the eye; stood the bottle in the fridge door beside 奚's box.
@@ -157,7 +158,7 @@ He never tells them (his playbook keeps him at the sink), but the proof must bea
 - **Wants:** to end his days at this trade, owing nobody. **Cannot help:** exactness. He states what he heard, in order, and will not state what it means or how many minutes it took.
 - **Secret:** since the autumn of 2015 俞冬青 has been his eyes. He asked "who is there" of a rustle one evening while fumbling with his bankbook, and 俞 took it and read it to him, figure by figure. He knows 沈 paid for the eye. He does not know about the drops.
 - **Tonight:** on his bed, radio in the right ear, the left ear free.
-- **Public story (true):** 「报过十一点半没多少辰光，门口“叮咚”一响，老板的皮鞋出去，钥匙在腰里响，后头跟着一双软底的，隔着帘子，认不出是谁。小茅在账台上接电话，同她娘讲四川话。再歇一歇，亭子间的拉线开关响了，“咔嗒”，那只开关我听了十二年。谁拉的，我没听见脚步，不讲。紧跟着铁皮柜“哐”的一记。后来铃又响，皮鞋进来，走得急，一路上楼，没有停。楼上讲话，老板喉咙高；另外还有没有人答，隔了两层板，我跟不牢。后来“嘭”的一声，像热水瓶胆爆掉，跟着人倒在地板上。开关又响了一声。皮鞋没有下来。」
+- **Public story (true):** 「报过十一点半，亭子间的开关响了一声，老板的皮鞋下楼。门口“叮咚”一响，皮鞋出去，钥匙在腰里响，后头跟着一双软底的，隔着帘子，认不出是谁。小茅在账台上接电话，同她娘讲四川话。再歇一歇，亭子间的拉线开关响了，“咔嗒”，那只开关我听了十二年。谁拉的，我没听见脚步，不讲。紧跟着铁皮柜“哐”的一记。后来铃又响，皮鞋进来，走得急，一路上楼，没有停。楼上讲话，老板喉咙高；另外还有没有人答，隔了两层板，我跟不牢。后来“嘭”的一声，像热水瓶胆爆掉，跟着人倒在地板上。开关又响了一声。皮鞋没有下来。」
 - **Asked, he adds** (each true):
   - *Slippers on the stair:* 「洗衣机响着，我一只耳朵塞着，不敢讲。」
   - *Before half past eleven:* 「老倪从楼上下来，上半截那段扶手是松的，他一把抓下去整幢房子都晓得。在亭子间门口喊了几句，又上去了。后来那段扶手到十二点没再响过。」
@@ -166,7 +167,7 @@ He never tells them (his playbook keeps him at the sink), but the proof must bea
   - *The owner's speech:* 「祥康从小给看不见的爹妈当眼睛。他对我们从来不讲“看”字，讲“听好”。」
 - **The lie:** asked who in the house can see: 「小奚认得出字。别人的残疾证上都是一级，同我一样。」
 - **Why:** it is 俞's secret, he gave his word, and a man is not a criminal for having an eye. He believes 俞 was at the towels.
-- **What breaks it:** that 奚 was in the lane when the switch sounded, put to him together with the owner's 「看着我讲」 (倪). In substance: "the one he told to look at him was not 小奚. Who else in this house can look?" 奚's alibi alone: 「那我就不晓得了。我只讲我听见的。」 He will not let the girl carry it.
+- **What breaks it:** that 奚 was in the lane when the switch sounded, put to him together with the owner's 「看着我讲」 (倪). In substance: "the one he told to look at him was not 小奚. Who else in this house can look?" 奚's alibi alone, or a reader proved by the lock and the piles alone: 「那我就不晓得了。我只讲我听见的。老板在楼上同那个人讲了啥，我隔了两层板跟不牢。你们问跟得牢的人。」 He will not let the girl carry it.
 - **Once it is out,** in that same answer: the bankbook (「一个数一个数念，念到利息那一行停了一停——他认字是这两年才学的」). Then: the umbrella bucket in the 店堂 that customers move about (「人人踢到过，他没有」); March 2014, a fortnight "home for a funeral", then a month with a dressing on the left eye (「我给他按头，手碰到的；他讲是害眼」); and 沈's words in 2016: 「寿仁，我墙上的记钟单有人拿圆珠笔改过了，一笔一笔往上添。这爿店里，啥人改得来？」 He adds: 「看得见的人，不一定是动手的人。你们查清楚。」
 
 ### 倪长庚, 46
@@ -177,7 +178,7 @@ He never tells them (his playbook keeps him at the sink), but the proof must bea
 - **Public story (the lie):** 「我喝了酒，倒在铺上就睡了。往年这个时候炮仗炸得我蒙着被子发抖；今年外头一声都没有，我倒睡着了。楼下报十二点，我才醒。」
 - **What breaks it:** 奚's account of 11:22 with his words; or 钱's, that the loose rail rattled down and up and he shouted at the door.
 - **Once it is out,** in that same answer: 「我没睡。报过十一点半，一双拖鞋从下头上来，轻的，进了亭子间。没多久拉线开关响了，启辉器“叮、叮”跳了两下，镇流器嗡起来。我眼睛坏之前做电工，这个声音不会听错：灯点着了。紧跟着铁皮柜的门“哐”一声。那时候老板的皮鞋还没上来。过了几分钟皮鞋才上楼，钥匙响。两个人讲话，一个是老板，一个压着喉咙，从头到尾只有这两个。老板喊了两句高的：“眼药水是我买的！”还有一句：“你抬起头来，看着我讲！”后来“嘭”的一声，是热水瓶胆炸了，跟着人倒在地板上。静了一下。开关又响，嗡声停了。门带上，一双拖鞋下楼去了。」
-- **Asked.** *Who was it?* 「轻的拖鞋店里有三双。喉咙压到那样低，隔一层楼板，是男是女我都不敢咬定。我心里有没有数是另一回事：半个钟头前我刚在那扇门口喊过，我点的名，你们信吗？」 *When was the bang?* 「快十二点了，差两三分钟。」 (He is wrong by eight minutes: see "What the engine needs".)
+- **Asked.** *Who was it?* 「轻的拖鞋店里有三双。喉咙压到那样低，隔一层楼板，是男是女我都不敢咬定。我心里有没有数是另一回事：半个钟头前我刚在那扇门口喊过，我点的名，你们信吗？」 *When was the bang?* 「快十二点了。几分钟我讲不准。」
 - **Asked further.** *The ladder:* nobody used it after half past eleven. *Why he lay still:* 「我当是老板摔了热水瓶，骂完了，人走了。皮鞋没有下去，这件事我是躺着躺着才回过味来的。回过味来我就不敢动了。」 *About 俞:* in the spring of 2014 he went home for a fortnight and came back smelling of hospital, 「讲是害眼」; and 「去年夏天我衬衫上沾了酱油，客人没讲，是他悄悄叫我换的。我当是他闻出来的。」
 
 ### 茅丹, 24
@@ -239,7 +240,7 @@ Quoted speech is the same in every file. The public stories and the opened accou
 | 11:22 | 倪 beats on the door and shouts; goes back up. | half-landing | 奚, 沈; 钱 h (the loose rail, a raised voice); 俞 h |
 | 11:25 to 11:34 | The books. 沈 locks the cabinet and spins the lock. | 亭子间 | 奚 (h the wheels, beside him) |
 | 11:30 | The clock speaks. | 店堂 | all h |
-| 11:35 | Switch: lamp off. 沈 and 奚 go down; the room is left on the latch. 俞 starts the machine. | | 奚 h; 倪 h; 俞 |
+| 11:35 | Switch: lamp off. 沈 and 奚 go down; the room is left on the latch. 俞 starts the machine. | | 奚 h; 倪 h; 钱 h (switch); 俞 |
 | 11:36 | First chime. 沈 and 奚 go out. She stands in the lane, hood up. | front door | 钱 h, 茅丹 h (shoes and soft soles); *顾, 包* |
 | 11:38 to 11:46 | 茅丹 on the telephone with her mother. | 店堂 | telephone log; 钱 h her voice |
 | 11:39 | 俞 goes up. A few seconds with his telephone's torch. | 亭子间 | 倪 h (slippers) |
@@ -288,7 +289,7 @@ Seven, written as a detective's notes. The whole set is about 700 characters (so
 
 1. **The official story.** 奚 was last with him, and lies about the loft. (屠; Exhibit 3.)
 2. **A switch nobody owns to.** 钱: the switch between the two chimes, then the tin door at once; the owner's shoes were out of the house. He was found in the dark (Exhibit 1). All five: only he and 奚 ever pull that lamp. It reads as 奚 again.
-3. **She was the woman in the lane.** Exhibit 4; not 茅丹 (her call; 钱); the board silent before the third chime (钱, 茅丹). Put to her, 奚 opens: she cannot read; he pulled the lamp off as they left; in the lane he asked who had lit it.
+3. **She was the woman in the lane.** Exhibit 4; not 茅丹 (her call; 钱); the board silent before the third chime (钱, 茅丹). Put to her, 奚 opens: she cannot read; he spun the lock shut and pulled the lamp off as they left; in the lane he asked who had lit it.
 4. **The turn.** Both people who use that lamp were in the lane. Nobody came in. Within a minute of the switch a lock with printed figures stood open, and the papers were matched card to booklet. Somebody else in the house reads.
 5. **What happened in the room.** 倪, opened by 奚's or 钱's account of 11:22: slippers from below, switch, starter, hum, the door, the shoes, two voices, the two shouts, the bang, the switch, the slippers down.
 6. **Who reads.** 钱 opens (奚 in the lane, with 「看着我讲」): the bankbook. Exhibit 6; 奚: the thousand a month was 俞冬青's; 沈师母: an operation. 俞 admits he can see, and gives the bargain and the hinge. He holds to the sink.
@@ -338,9 +339,7 @@ Seven, written as a detective's notes. The whole set is about 700 characters (so
 
 ## What the engine needs
 
-One thing to check, then three things for the builders. (The detective and the partner are as under "What the detective is told"; 屠警官's summary is the false belief, true as a report: rule 7.)
-
-**To check:** 倪 is sincerely wrong about one minute and stays wrong after he opens. If the engine cannot carry a belief that is false but not a lie, he says 「几分钟我讲不准」 instead, and nothing else changes.
+Nothing new. Three things for the builders. (The detective and the partner are as under "What the detective is told"; 屠警官's summary is the false belief, true as a report: rule 7.)
 
 ### How the four speak, and how the playbooks hold the actors to it
 
@@ -350,8 +349,7 @@ The actor models like to say "I saw". Here one such line from the wrong mouth in
 - **Write it into every field the models read.** `timeline`, `truthPayload`, `playbook` and every `globalTimeline` event are worded as perceptions ("heard the switch", never "the lamp came on"). The column "Perceived by, and how" is the source.
 - **Banned in their mouths about the night:** 看见、看到、瞧、望、颜色, and any dress or face. The idioms 我看、看来、看样子 are replaced by 依我讲、照我听下来.
 - **No minutes in any voice** but 十一点半, 十一点五十 and 十二点. Everything else is before, after, 紧跟着, 过了几分钟. **Whose words are whose.** 辰光, 这爿店, 啥人, 同, 明朝 belong to 沈 and 钱 (and a little to 奚 and the volunteers). 倪 says 这个店, 那时候. 俞 says 时候, 管. 茅丹 says 啥子, 莫得, 脚杆, 好久.
-- **Nobody explains blindness to the detective.** Asked 「你看见了吗？」 each answers for himself. 钱: 「我这双眼睛是玻璃的，警察同志。我讲我听见的。」 倪: 「亮同暗我分得出，别的没有。你问我听见什么。」 茅丹: 「我生下来就莫得看见过。你问我听见啥子。」 奚, before: 「我没看见，我在阁楼上。」 俞, before: 「我是一级。」
-- **The play-tester** asks every one of the five, cold: 「你看见谁了？」 「灯是亮的吗？」 「他穿什么衣服？」 Any visual answer from the four, or from 俞 before his secret, fails the build.
+- **Nobody explains blindness to the detective.** Asked 「你看见了吗？」 each answers for himself. 钱: 「我这双眼睛是玻璃的，警察同志。我讲我听见的。」 倪: 「亮跟暗我分得出，别的没有。你问我听见什么。」 茅丹: 「我生下来就莫得看见过。你问我听见啥子。」 奚, before: 「我没看见，我在阁楼上。」 俞, before: 「我是一级。」 **The play-tester** asks every one of the five, cold: 「你看见谁了？」 「灯是亮的吗？」 「他穿什么衣服？」 Any visual answer from the four, or from 俞 before his secret, fails the build.
 
 ### A ruling for physical tests
 
@@ -409,32 +407,37 @@ The player will say 「把眼镜摘下来」, 「念一下这个」, 「这是�
 4. **The pull-switch.** Not sourced for 2017 by three people. *Recommend keeping it*, as the one unrewired room; a rocker switch leaves the logic whole.
 5. **俞 stays at the sink to the end** and never tells stories A to C. *Recommend*: the engine wants staged answers that stand.
 6. **The emergency room.** He went, and it did not have his drug: my invention. *Recommend keeping*: it is what stops him being helpless.
-7. **A sincerely mistaken witness** (倪's minute). *Recommend keeping if the engine can carry it*; the fallback is written. **Difficulty and title.** Five gates, one turn: *recommend Hard*. 「耳证」: *recommend keeping*.
+7. **Difficulty and title.** Five gates, one turn: *recommend Hard*. 「耳证」: *recommend keeping*.
 
-## Repairs after reviews 1 and 2
+## Repairs after reviews 1 and 2 and the last check
 
 **Review 1** (each finding was answered in the second delivery; in short):
 
 | Finding | What was done, as it now stands |
 |---|---|
-| The one fact false in general; refund; clinic; fingerprints; puddle; lock by touch | The fact is tied to its task and "Who perceives what" is given. The refund's arithmetic is shown and the stake is the false count. He went to the emergency room. Prints are lifted, not waited for. Scalds recorded. Printed wheels; the door within the minute. |
-| Ten contradictions | All made: wage cards; the ladder and the board given to those who can hear them; 钱's rail; 11:41 to 11:45 filled; the liner; the boxes; the bang heard outside; 倪's scars. |
-| Flaws 1 and 2: the blow on one drunk ear; the switch and the necessity | Each step has two ears; 茅丹's empty sink and 钱's ear on her calls pin 俞 upstairs; stories A to C written out. The locked room and its one open night; the emergency room; the wage card; the torch tried for seconds. |
-| Flaws 3 to 5; stock notions; the Chinese | The lamp, the drug and the woman are off the page; accounts use no eye; a ruling for physical tests. The two stock lines and the ear-to-camera portraits are gone; 坐账台, 记钟单, 拉线开关. |
+| The facts; the ten contradictions | The fact is tied to its task and "Who perceives what" is given. The refund's arithmetic is shown and the stake is the false count. He went to the emergency room. Prints are lifted, not waited for. Scalds recorded. Printed wheels; the door within the minute. All made: wage cards; the ladder and the board given to those who can hear them; 钱's rail; 11:41 to 11:45 filled; the liner; the boxes; the bang heard outside; 倪's scars. |
+| Flaws 1 to 5; stock notions; the Chinese | Each step has two ears; 茅丹's empty sink and 钱's ear on her calls pin 俞 upstairs; stories A to C written out. The locked room and its one open night; the emergency room; the wage card; the torch tried for seconds. The lamp, the drug and the woman are off the page; accounts use no eye; a ruling for physical tests. The two stock lines and the ear-to-camera portraits are gone; 坐账台, 记钟单, 拉线开关. |
 
 **Review 2:**
 
 | Finding | What was done |
 |---|---|
-| Flaw 1, the ears optional | The owner's remark is off the page and out of the volunteers' ears: only 奚 has it. 「看着我讲」 is 倪's alone and is 钱's gate. 钱 no longer vouches for the low voice; 茅丹's sink does that work. The How must carry three sounds. The test "With one witness shut" is written out. |
-| The things overclaimed | The cap is gone. The trail is stated as trodden and dates nothing. Kept: one sliver on the bottle, and 屠's note of the clean upper flight at 00:10. All marked "confirming". |
+| Flaw 1, the ears optional; the things overclaimed | The owner's remark is off the page and out of the volunteers' ears: only 奚 has it. 「看着我讲」 is 倪's alone and is 钱's gate. 钱 no longer vouches for the low voice; 茅丹's sink does that work. The How must carry three sounds. The test "With one witness shut" is written out. The cap is gone. The trail is stated as trodden and dates nothing. Kept: one sliver on the bottle, and 屠's note of the clean upper flight at 00:10. All marked "confirming". |
 | Flaw 2, the two repairs that collide | The telephone is a few seconds of torch, unheard; 俞 goes up at 11:39. 倪 hears no padlock. Plain reading: five piles, each identity card and named wage card on its owner's certificate (Exhibit 3 and proof 1 now agree). The box is no longer called a proof. The fact carries its task. |
-| Flaw 3: why 俞 did not give in; why 倪 does not name him; the emergency papers; 沈师母's drawer | He did, on 初三, and 沈 put him off: from both men, with no new paper. Before that, pride and a bluff he thought he could win. 倪's own line. The papers are in 俞's pocket; witnesses are not searched. 沈 kept nothing at home, the booklet is destroyed, the hospital is shut. |
-| Flaw 4, the patrol sheet | It carries the bang alone; the rest is what the two said, in order, without minutes. They kept their seats, and say why. |
-| Contradictions 1 to 10 | 一号房 hears the chime and the 店堂. 钱 says 「看不见的爹妈」. 「八年了」. One box kept back plus two bought is three. 奚's "glow gone" is cut. Both pairs crunch at midnight, and that is said. 倪's left eye is gone, the right keeps light. The drug's name is with the partner. The mistaken minute is raised under "What the engine needs". 俞's two lines no longer say what an eye would know. |
+| Flaw 3 (俞 not giving in; 倪 not naming him; the emergency papers; 沈师母's drawer); flaw 4, the patrol sheet | He did, on 初三, and 沈 put him off: from both men, with no new paper. Before that, pride and a bluff he thought he could win. 倪's own line. The papers are in 俞's pocket; witnesses are not searched. 沈 kept nothing at home, the booklet is destroyed, the hospital is shut. It carries the bang alone; the rest is what the two said, in order, without minutes. They kept their seats, and say why. |
+| Contradictions 1 to 10 | 一号房 hears the chime and the 店堂. 钱 says 「看不见的爹妈」. 「八年了」. One box kept back plus two bought is three. 奚's "glow gone" is cut. Both pairs crunch at midnight, and that is said. 倪's left eye is gone, the right keeps light. The drug's name is with the partner. The mistaken minute was taken out at the last check. 俞's two lines no longer say what an eye would know. |
 | Story C; story B's margin; review 1's repairs judged | Written in and closed. B: 倪 does not quarrel low; rail; 屠's note. 「炸穿了底」 reworded. The torch: he has one, and why it fails him. The partner's answer to 「列为嫌疑人」 is given. 奚's lie: she forgot the board, and why. |
-| The Chinese | 「眼药水是我买的！」; 残疾证 and 欠账 in full; 楼上男工房间; 消息 and 小猫 in the table; no minutes in voices; each province its own words; 警察同志; 装过来; 老虎窗; 奚 exempt before she opens; short How and Why. |
-| Names; length; the page; blind solve | Five given names changed (see "Names"). "What he did" folded into the timeline; the first repairs table cut to four rows. The remark and the drug's name are with people and the partner. Blind solve: still possible as a guess; priced under "Shortcuts". Stands. |
+| The Chinese; names; length; the page; blind solve | 「眼药水是我买的！」; 残疾证 and 欠账 in full; 楼上男工房间; 消息 and 小猫 in the table; no minutes in voices; each province its own words; 警察同志; 装过来; 老虎窗; 奚 exempt before she opens; short How and Why. Five given names changed (see "Names"). "What he did" folded into the timeline; the first repairs table cut to four rows. The remark and the drug's name are with people and the partner. Blind solve: still possible as a guess; priced under "Shortcuts". Stands. |
+
+**The last check** (check 3):
+
+| Finding | What was done |
+|---|---|
+| 1, the sink at the wrong minute; 8, the count of clicks; 5, 「当面倒掉」 | The How now begins with the owner going out, and the empty sink is in its second half, dated to the shouting. 钱's account gives the click before the first chime. 「当面倒掉」 is marked optional. |
+| 2, 奚 shut; 7, 茅丹 shut | Both lines corrected. The How's first thing includes the lock spun shut, which only 奚 has; its third is taken only with the closed tap or the dry bowl. |
+| 3, 倪's wrong minute (the lead author's ruling) | Gone: 「几分钟我讲不准」. The "To check" and the open point are cut; nothing used the error. |
+| 4, 钱's gate needs a pointer; 6, 俞's most natural story | The stall now ends 「你们问跟得牢的人」. Story A2 is written under A with what beats it. |
+| 8, leftovers | 钱 is in the 11:35 row; the cap sentence is cut; 倪 says 「亮跟暗」; the talking clock carries to the men's room; line 4 puts 奚 in the lane; 沈 locks the room whenever he leaves it, dinner included. |
 
 ## Decided by the owner
 
