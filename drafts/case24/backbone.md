@@ -433,5 +433,7 @@ Kept: the Star Ferry, April 2003, Cantonese, the shape, and the one fact. **The 
 - **The shape** is "the death was one crossing earlier".
 - **The one fact:** the boats are double-ended, and passengers throw the seat backs over to face forward.
 - The real epidemic is weather, not plot: no real persons, no real cases of illness.
+- **12 December 2026: Case 24 is built first, by Opus subagents.**
+- **12 December 2026: the pictures are to be drawn as SVG, not made by the image model,** to save its cost; the art style must be one that SVG can draw. **One sample portrait, drawn as SVG by an Opus subagent, comes to the owner before any building starts,** and the owner decides on the style from it. The sample is in `drafts/case24/look/`.
 
-*(Open.)*
+*(Open: the nine open points above, and the style, pending the sample.)*
