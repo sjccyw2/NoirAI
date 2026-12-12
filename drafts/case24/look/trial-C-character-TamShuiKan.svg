@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<!-- Case 24, trial C: warm stylised character portrait. Tam Shui-kan (Uncle Kan), 58, Star Ferry upper-deck sailor.
+     Low golden sun from the left: gold rim light, russet form shadows, blue-violet shadow in the navy. -->
+<defs>
+  <radialGradient id="bg" cx="480" cy="400" r="780" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FBE4AE"/>
+    <stop offset="0.38" stop-color="#EEC687"/>
+    <stop offset="0.75" stop-color="#B3B48A"/>
+    <stop offset="1" stop-color="#76A08F"/>
+  </radialGradient>
+  <radialGradient id="halo" cx="480" cy="420" r="360" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FFF3D2" stop-opacity="0.85"/>
+    <stop offset="0.6" stop-color="#FFEBC0" stop-opacity="0.45"/>
+    <stop offset="1" stop-color="#FFE7B4" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="jumperG" x1="0" y1="760" x2="0" y2="1024" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#36437F"/>
+    <stop offset="1" stop-color="#29316B"/>
+  </linearGradient>
+  <filter id="b1" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+  <filter id="b3" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="b6" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="b12" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+
+  <!-- head: broad and settled, a heavy rounded jaw nearly as wide as the cheekbones -->
+  <path id="head" d="M512,186 C614,186 682,236 690,320 C696,372 714,416 716,476 C718,546 710,600 682,638 C650,678 586,694 512,694 C438,694 374,678 342,638 C314,600 306,546 308,476 C310,416 328,372 334,320 C342,236 410,186 512,186Z"/>
+  <path id="earL" d="M342,410 C314,384 272,390 268,432 C264,474 284,516 314,534 C330,542 344,532 348,516Z"/>
+  <path id="body" d="M0,1024 L0,872 C28,822 130,800 262,788 C338,780 380,772 392,762 L632,762 C644,772 686,780 762,788 C894,800 996,822 1024,872 L1024,1024Z"/>
+  <path id="hairShape" d="M332,426 C324,400 320,370 320,340 C316,290 322,258 342,232 C346,204 368,186 398,176 C432,166 472,164 512,164 C552,164 592,166 626,176 C656,186 678,204 684,234 C706,262 708,300 704,340 C704,370 700,400 692,426 C684,404 680,376 676,344 C672,318 666,302 656,292 C646,280 630,270 612,262 C598,274 572,284 544,286 C532,288 524,296 510,300 C504,292 494,288 478,284 C458,280 432,272 412,262 C394,270 378,280 368,292 C358,302 352,318 348,344 C344,376 340,404 332,426Z"/>
+  <path id="eyeL" d="M392,440 C410,414 452,406 478,428 C484,432 482,438 476,440 C456,452 416,454 392,440Z"/>
+  <clipPath id="cHead"><use href="#head"/></clipPath>
+  <clipPath id="cHair"><use href="#hairShape"/></clipPath>
+  <clipPath id="cBody"><use href="#body"/></clipPath>
+  <clipPath id="cEyeL"><use href="#eyeL"/></clipPath>
+  <path id="neckShape" d="M386,600 C388,680 382,740 370,790 L654,790 C642,740 636,680 638,600Z"/>
+  <clipPath id="cNeck"><use href="#neckShape"/></clipPath>
+</defs>
+
+<!-- ===================== GROUND: warm gold to muted jade ===================== -->
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<circle cx="480" cy="420" r="360" fill="url(#halo)"/>
+
+<!-- ===================== JUMPER ===================== -->
+<g id="jumper">
+  <use href="#body" fill="url(#jumperG)"/>
+  <g clip-path="url(#cBody)">
+    <!-- shadow side of the torso, blue-violet, clean edge -->
+    <path d="M640,764 C720,800 780,870 796,1024 L1024,1024 L1024,860 C990,822 896,798 766,786Z" fill="#231E57" opacity="0.75" filter="url(#b3)"/>
+    <!-- the turn of the near shoulder into the arm -->
+    <path d="M0,940 C60,920 130,930 170,1024 L0,1024Z" fill="#232060" opacity="0.55" filter="url(#b3)"/>
+    <path d="M1024,940 C964,920 894,930 854,1024 L1024,1024Z" fill="#1B1748" opacity="0.6" filter="url(#b3)"/>
+    <!-- knit of the jumper catching light on the chest -->
+    <path d="M300,960 C380,940 460,960 512,980 C470,990 380,990 300,960Z" fill="#4653A0" opacity="0.35" filter="url(#b6)"/>
+    <path d="M4,866 C30,826 126,806 262,794 C336,786 380,776 392,768" fill="none" stroke="#F3C27E" stroke-width="12" stroke-linecap="round" filter="url(#b3)"/>
+    <path d="M1020,866 C994,826 900,806 764,794" fill="none" stroke="#8C6E9A" stroke-width="8" stroke-linecap="round" opacity="0.6" filter="url(#b3)"/>
+  </g>
+</g>
+
+<!-- ===================== NECK ===================== -->
+<g id="neck">
+  <use href="#neckShape" fill="#C67F55"/>
+  <g clip-path="url(#cNeck)">
+    <path d="M570,600 L660,600 L660,800 L600,800 C610,740 596,680 570,600Z" fill="#954B33" opacity="0.75" filter="url(#b3)"/>
+    <path d="M394,700 C398,736 392,764 380,790" fill="none" stroke="#F0B378" stroke-width="8" filter="url(#b3)"/>
+    <!-- soft hollow at the base of the throat -->
+    <ellipse cx="520" cy="770" rx="44" ry="12" fill="#9E5236" opacity="0.45" filter="url(#b6)"/>
+  </g>
+</g>
+
+<!-- ===================== UNDERSHIRT + SAILOR COLLAR ===================== -->
+<g id="collar">
+  <path d="M392,762 C456,790 568,790 632,762 L512,944Z" fill="#F5EDE0"/>
+  <path d="M400,768 C456,800 568,800 624,768" fill="none" stroke="#DCC9AC" stroke-width="7"/>
+  <path d="M570,780 L512,944 L560,808Z" fill="#D8C3A4" opacity="0.6"/>
+  <path d="M84,884 C250,890 420,918 512,954 C604,918 774,890 940,884 L944,914 C774,920 604,948 512,980 C420,948 250,920 80,914Z" fill="#171443" opacity="0.55" filter="url(#b6)"/>
+  <path d="M392,762 L512,950 C420,916 250,890 80,886 C122,830 246,798 392,762Z" fill="#3A478A"/>
+  <path d="M92,880 C132,832 250,800 390,764" fill="none" stroke="#F4C988" stroke-width="5" stroke-linecap="round" opacity="0.7" filter="url(#b1)"/>
+  <path d="M632,762 L512,950 C604,916 774,890 944,886 C902,830 778,798 632,762Z" fill="#2C3270"/>
+  <g fill="none" stroke-linecap="round" stroke-width="9">
+    <path d="M110,864 C262,870 420,896 504,928" stroke="#FAE4B6"/>
+    <path d="M134,840 C272,846 420,872 498,902" stroke="#FAE4B6"/>
+    <path d="M914,864 C762,870 604,896 520,928" stroke="#D9C3A0"/>
+    <path d="M890,840 C752,846 604,872 526,902" stroke="#D9C3A0"/>
+  </g>
+</g>
+
+<!-- ===================== MASK pulled down under the chin ===================== -->
+<g id="mask">
+  <!-- the pleated panel; top edge tucked under the jaw, bottom edge sagging -->
+  <path d="M372,642 C430,664 594,664 652,642 L646,724 C596,748 428,748 378,724Z" fill="#F6EEE1"/>
+  <!-- far side turning away into shadow -->
+  <path d="M612,656 C630,652 642,648 652,642 L646,724 C636,730 624,734 610,738 C618,710 618,680 612,656Z" fill="#CFB99C"/>
+  <!-- pleats, pinched toward the bound side edges -->
+  <g fill="none" stroke="#C8B293" stroke-width="4" stroke-linecap="round">
+    <path d="M378,674 C432,694 592,694 646,674"/>
+    <path d="M378,700 C432,720 592,720 646,700"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <path d="M388,680 C436,698 512,702 568,698"/>
+    <path d="M388,706 C436,724 512,728 568,724"/>
+  </g>
+  <!-- shadow cast by the chin -->
+  <path d="M396,646 C460,684 564,684 628,646 L626,670 C562,700 462,700 398,670Z" fill="#AD8566" opacity="0.55" filter="url(#b3)"/>
+  <!-- bound side edges -->
+  <path d="M372,642 L378,724" stroke="#E8D9C3" stroke-width="7" stroke-linecap="round"/>
+  <path d="M652,642 L646,724" stroke="#BFA788" stroke-width="7" stroke-linecap="round"/>
+</g>
+
+<!-- ===================== EARS ===================== -->
+<g id="ears">
+  <g transform="translate(346,470) scale(1.12) translate(-346,-470)">
+    <use href="#earL" fill="#D98E5A"/>
+    <path d="M300,400 C284,420 282,470 300,506" fill="none" stroke="#C8604A" stroke-width="12" opacity="0.4" filter="url(#b3)"/>
+    <path d="M330,424 C306,408 290,424 290,452 C292,482 306,504 324,514 C318,494 314,472 318,452 C322,440 328,434 336,436Z" fill="#A4563A"/>
+    <path d="M282,420 C272,448 276,486 296,512" fill="none" stroke="#FFD58C" stroke-width="7" stroke-linecap="round" filter="url(#b1)"/>
+  </g>
+  <g transform="translate(1024,0) scale(-1,1) translate(346,470) scale(1.12) translate(-346,-470)">
+    <use href="#earL" fill="#B66642"/>
+    <path d="M330,424 C306,408 290,424 290,452 C292,482 306,504 324,514 C318,494 314,472 318,452 C322,440 328,434 336,436Z" fill="#7A3A28"/>
+    <path d="M282,430 C276,460 282,490 300,512" fill="none" stroke="#E58C55" stroke-width="5" stroke-linecap="round" opacity="0.6" filter="url(#b1)"/>
+  </g>
+</g>
+
+<!-- ===================== HEAD ===================== -->
+<g id="face">
+  <use href="#head" fill="#D58D58"/>
+  <g clip-path="url(#cHead)">
+    <!-- low-sun rim down the near side -->
+    <use href="#head" fill="#FFD68E"/>
+    <use href="#head" fill="#D58D58" transform="translate(13,1)" filter="url(#b1)"/>
+    <!-- broad lit plane: forehead and near cheek -->
+    <path d="M350,300 C380,250 470,240 520,262 C500,330 470,420 452,470 C430,540 410,590 390,620 C350,560 336,420 350,300Z" fill="#EAA96F" opacity="0.7" filter="url(#b12)"/>
+    <!-- temple hollow on the near side -->
+    <ellipse cx="356" cy="356" rx="20" ry="34" fill="#B8693F" opacity="0.35" filter="url(#b6)"/>
+    <!-- form shadow: temple, in under the cheekbone, round the jaw -->
+    <path d="M612,196 C640,250 642,300 632,350 C626,392 646,422 664,454 C680,488 676,532 658,568 C640,604 624,632 600,656 C578,676 548,686 512,688 L512,760 L780,760 L780,180Z" fill="#A6563A" filter="url(#b1)"/>
+    <!-- bounce light under the jaw, shadow side -->
+    <path d="M708,500 C708,566 690,616 640,656" fill="none" stroke="#E5874F" stroke-width="16" opacity="0.55" filter="url(#b6)"/>
+    <!-- underside of the jaw -->
+    <path d="M360,628 C396,670 452,688 512,690 C572,688 628,670 664,628 C656,676 600,712 512,714 C424,712 368,676 360,628Z" fill="#9A4E34" opacity="0.55" filter="url(#b3)"/>
+    <!-- eye sockets -->
+    <ellipse cx="438" cy="418" rx="58" ry="26" fill="#B0623C" opacity="0.4" filter="url(#b6)"/>
+    <ellipse cx="586" cy="418" rx="58" ry="26" fill="#8E4630" opacity="0.45" filter="url(#b6)"/>
+    <!-- cheek apples lifted by the smile -->
+    <ellipse cx="420" cy="508" rx="54" ry="34" fill="#D6664A" opacity="0.38" filter="url(#b12)"/>
+    <ellipse cx="606" cy="508" rx="50" ry="32" fill="#B44C36" opacity="0.4" filter="url(#b12)"/>
+    <ellipse cx="410" cy="494" rx="24" ry="14" fill="#F4BF88" opacity="0.6" filter="url(#b6)"/>
+    <!-- sun spots of a life on deck -->
+    <g fill="#A75E3A" opacity="0.45">
+      <ellipse cx="392" cy="530" rx="4" ry="3"/><ellipse cx="406" cy="546" rx="3" ry="2.5"/>
+      <ellipse cx="380" cy="512" rx="2.5" ry="2"/><ellipse cx="470" cy="292" rx="4" ry="3"/>
+      <ellipse cx="560" cy="300" rx="3" ry="2.5"/>
+    </g>
+    <!-- cream bounce from the mask onto the underside of the chin -->
+    <path d="M430,676 C470,690 554,690 594,676" fill="none" stroke="#F2C590" stroke-width="6" opacity="0.6" filter="url(#b3)"/>
+    <!-- forehead lines -->
+    <g fill="none" stroke="#AE5E3C" stroke-width="4" stroke-linecap="round" opacity="0.5">
+      <path d="M434,320 C470,310 550,310 590,320"/>
+      <path d="M448,344 C482,336 538,336 576,344"/>
+    </g>
+    <path d="M436,328 C470,318 520,316 550,318" fill="none" stroke="#FCCB92" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  </g>
+</g>
+
+<!-- ===================== HAIR: short silver crop, thin and receding at the temples ===================== -->
+<g id="hair">
+  <use href="#hairShape" fill="#B8B1AD"/>
+  <g clip-path="url(#cHair)">
+    <!-- shadow side, cool violet-grey, wrapping round the skull -->
+    <path d="M574,150 C628,186 664,236 676,300 C680,330 682,360 684,400 L760,400 L760,140Z" fill="#7B7484" filter="url(#b1)"/>
+    <path d="M548,150 C600,186 640,236 656,296 L684,400 L700,400 C690,300 660,220 600,150Z" fill="#958E98" filter="url(#b1)"/>
+    <!-- sunlit top plane, warm -->
+    <path d="M326,330 C324,260 360,200 430,174 C470,160 520,158 552,164 C490,170 430,196 396,240 C374,268 360,300 352,340Z" fill="#EFE2C8" filter="url(#b1)"/>
+    <path d="M318,340 C318,300 328,270 342,250 L350,300 C346,330 342,380 334,430 L318,430Z" fill="#EBDDC4"/>
+    <!-- thinning at the temples: skin shows through -->
+    <path d="M362,292 C376,276 396,262 418,252 C420,266 412,280 396,290 C382,296 370,300 362,292Z" fill="#C99378" opacity="0.6"/>
+    <path d="M662,292 C648,276 628,262 606,252 C604,266 612,280 628,290 C642,296 654,300 662,292Z" fill="#8E6062" opacity="0.6"/>
+    <!-- clumps of the crop, combed forward -->
+    <path d="M500,288 C520,270 556,262 590,262 C560,270 536,280 516,296Z" fill="#A49DA3"/>
+    <path d="M420,262 C440,250 470,246 496,252 C470,256 450,262 436,272Z" fill="#CFC6BC"/>
+    <path d="M596,240 Q626,246 646,270 Q620,258 600,256Z" fill="#6A6372"/>
+  </g>
+</g>
+
+<!-- ===================== BROWS: heavy, friendly, salt and pepper ===================== -->
+<g id="brows">
+  <path d="M488,374 C472,348 418,344 386,368 C376,376 370,388 368,400 C382,384 404,376 428,374 C452,372 472,378 486,388 C492,386 492,378 488,374Z" fill="#5A4844"/>
+  <g fill="none" stroke="#C9BFB4" stroke-width="3" stroke-linecap="round">
+    <path d="M400,366 C416,356 434,352 452,354"/><path d="M440,364 C456,360 468,362 478,368"/>
+  </g>
+  <path d="M536,374 C552,348 606,344 638,368 C648,376 654,388 656,400 C642,384 620,376 596,374 C572,372 552,378 538,388 C532,386 532,378 536,374Z" fill="#463636"/>
+  <g fill="none" stroke="#8C807E" stroke-width="3" stroke-linecap="round">
+    <path d="M624,366 C608,356 590,352 572,354"/><path d="M584,364 C568,360 556,362 546,368"/>
+  </g>
+</g>
+
+<!-- ===================== EYES ===================== -->
+<g id="eyes">
+  <g id="eyeLg">
+    <!-- under-eye fullness pushed up by the smile -->
+    <path d="M396,448 C420,470 462,470 482,448 C472,478 410,480 396,448Z" fill="#A4583A" opacity="0.45"/>
+    <use href="#eyeL" fill="#F3E6D0"/>
+    <g clip-path="url(#cEyeL)">
+      <circle cx="438" cy="430" r="22" fill="#4C2A1B"/>
+      <circle cx="438" cy="430" r="22" fill="none" stroke="#2A140C" stroke-width="3"/>
+      <path d="M422,432 C424,446 446,450 456,436 C452,444 432,446 422,432Z" fill="#9A5E3A"/>
+      <circle cx="438" cy="430" r="10.5" fill="#140A07"/>
+      <path d="M386,424 C412,406 458,404 488,428 L488,398 L386,398Z" fill="#3A1A10" opacity="0.25"/>
+    </g>
+    <!-- heavy upper lid -->
+    <path d="M384,444 C392,402 456,386 490,428 C478,420 448,406 420,412 C402,418 392,430 384,444Z" fill="#BF7246"/>
+    <path d="M390,442 C408,414 454,404 480,428 C486,432 488,438 486,442" fill="none" stroke="#3E1E14" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M402,448 C424,458 458,456 476,442" fill="none" stroke="#A25A38" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+    <!-- crow's feet -->
+    <g fill="none" stroke="#A25A38" stroke-width="3" stroke-linecap="round" opacity="0.6">
+      <path d="M380,432 C370,428 360,428 352,430"/>
+      <path d="M380,444 C370,448 362,454 356,462"/>
+      <path d="M388,456 C384,466 378,474 370,480"/>
+    </g>
+  </g>
+  <use href="#eyeLg" transform="translate(1024,0) scale(-1,1)"/>
+  <circle cx="447" cy="422" r="6" fill="#FFFFFF"/>
+  <circle cx="431" cy="438" r="2.4" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="595" cy="422" r="6" fill="#FFFFFF"/>
+  <circle cx="579" cy="438" r="2.4" fill="#FFFFFF" opacity="0.8"/>
+</g>
+
+<!-- ===================== NOSE ===================== -->
+<g id="nose" transform="translate(512,520) scale(1.16) translate(-512,-520)">
+  <path d="M530,444 C540,474 558,496 568,518 C574,536 562,550 542,548 L532,542 C542,520 538,480 522,448Z" fill="#A6583A" opacity="0.75"/>
+  <ellipse cx="512" cy="516" rx="30" ry="22" fill="#C9614A" opacity="0.35" filter="url(#b6)"/>
+  <path d="M492,452 C490,476 484,494 478,506" fill="none" stroke="#F0B47C" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="502" cy="508" rx="10" ry="6.5" fill="#F3B57C" filter="url(#b1)"/>
+  <path d="M468,508 C452,522 456,544 478,548" fill="none" stroke="#AE6040" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M558,508 C574,522 570,544 548,548" fill="none" stroke="#813E2A" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M480,541 C486,531 500,532 503,542 C496,545 486,545 480,541Z" fill="#6A2C1F"/>
+  <path d="M521,542 C524,532 538,531 544,541 C538,545 528,545 521,542Z" fill="#5A2418"/>
+  <path d="M476,552 C496,562 532,562 550,552 C538,572 490,572 476,552Z" fill="#9A4E34" opacity="0.6"/>
+</g>
+
+<!-- ===================== MOUTH and smile folds ===================== -->
+<g id="mouth">
+  <g fill="none" stroke-linecap="round">
+    <path d="M464,524 C440,552 434,588 450,620" stroke="#AE6040" stroke-width="5" opacity="0.6"/>
+    <path d="M560,524 C584,552 590,588 574,620" stroke="#813E2A" stroke-width="5" opacity="0.65"/>
+  </g>
+  <path d="M470,588 C492,580 532,580 554,588 C532,594 492,594 470,588Z" fill="#9A4E36" opacity="0.6"/>
+  <path d="M464,586 C488,604 538,603 562,582" fill="none" stroke="#682A1E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M456,578 C460,584 464,588 468,590" fill="none" stroke="#682A1E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M570,573 C567,579 563,584 558,586" fill="none" stroke="#682A1E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M486,608 C504,616 522,616 540,608 C528,620 498,620 486,608Z" fill="#EAA676" opacity="0.8"/>
+  <path d="M486,626 C504,632 522,632 538,626 C528,638 498,638 486,626Z" fill="#A4563A" opacity="0.6"/>
+</g>
+
+<!-- mole on his left cheek -->
+<circle cx="618" cy="552" r="6.5" fill="#55291E"/>
+
+<!-- ===================== MASK LOOPS: two strands each side, converging on the ear ===================== -->
+<g fill="none" stroke-linecap="round" stroke-width="3.5">
+  <path d="M374,646 C360,606 340,564 322,532" stroke="#F6EEE1"/>
+  <path d="M378,720 C362,672 340,600 316,540" stroke="#F6EEE1"/>
+  <path d="M650,646 C664,606 684,564 702,532" stroke="#D6C3A8"/>
+  <path d="M646,720 C662,672 684,600 708,540" stroke="#D6C3A8"/>
+  <path d="M282,396 C300,384 326,388 344,406" stroke="#F6EEE1"/>
+  <path d="M742,396 C724,384 698,388 680,406" stroke="#D6C3A8"/>
+</g>
+</svg>
