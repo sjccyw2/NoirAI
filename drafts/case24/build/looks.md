@@ -259,3 +259,7 @@ The kept photograph (`Case24/Crimescene.png`, take 3) shows seven benches a side
 - Nothing the player reads describes the photograph by a count, or invites the player to count the backs in it. The count is given in words, as Exhibit 1 and the partner's note give it. If the player asks why the picture shows fewer, the scene or the partner says where the photographer stood.
 - The panorama is drawn from that same standpoint: seven rows a side ahead of the viewer, the odd bench last on the right; behind the viewer, the first bench on each side (backs the same way as the other thirteen), then the open sliding door, the chain on its hooks with a blank board, and three panes either side.
 - No more scene photographs are to be made for this: the image budget is short.
+
+## Ruling by the lead: what "never drawn" covers (12 December 2026)
+
+The list of things never to be drawn applies to every picture the player sees **before the ending**: the portraits, the scene photograph, the panorama and its close-ups, and the cold open. The closing comic, which the player sees only after the verdict, shows 祁 in the saloon and the 23:10 crossing, as it must; it still never shows the blow landing, a wound, or gore.
