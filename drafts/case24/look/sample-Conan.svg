@@ -8,8 +8,8 @@
   <path id="earL" d="M674 392 C658 378 642 386 642 408 C642 432 650 452 662 464 C668 470 676 468 678 460 Z"/>
   <path id="earR" d="M862 392 C878 378 894 386 894 408 C894 432 886 452 874 464 C868 470 860 468 858 460 Z"/>
   <path id="neck" d="M724 500 C726 540 722 574 714 606 L822 606 C814 574 810 540 812 500 Z"/>
-  <path id="eyeLs" d="M708 399 C714 392 724 389 734 389 C742 390 748 393 751 398 C744 399 736 399.5 728 399.5 C720 399.5 714 399.5 708 399 Z"/>
-  <path id="eyeRs" d="M828 399 C822 392 812 389 802 389 C794 390 788 393 785 398 C792 399 800 399.5 808 399.5 C816 399.5 822 399.5 828 399 Z"/>
+  <path id="eyeLs" d="M707 400 C714 392 724 389 734 389 C742 390 748 393 752 398 C744 397 736 397 728 397.5 C720 398 713 399 707 400 Z"/>
+  <path id="eyeRs" d="M829 400 C822 392 812 389 802 389 C794 390 788 393 784 398 C792 397 800 397 808 397.5 C816 398 823 399 829 400 Z"/>
   <path id="beard" d="M676 398 C678 430 692 462 716 480 C724 486 730 488 734 489 L802 489 C806 488 812 486 820 480 C844 462 858 430 860 398 C866 424 868 452 864 472 C856 502 840 524 822 538 C806 550 788 555 768 555 C748 555 730 550 714 538 C696 524 680 502 672 472 C668 452 670 424 676 398 Z"/>
   <path id="body" d="M466 1024 C472 900 486 790 508 722 C520 686 544 664 582 652 C632 636 682 620 716 602 L820 602 C854 620 904 636 954 652 C992 664 1016 686 1028 722 C1050 790 1064 900 1070 1024 Z"/>
   <clipPath id="face"><use href="#headShape"/></clipPath>
@@ -156,7 +156,7 @@
   <!-- under the nose -->
   <path d="M752 462 C760 468 776 468 784 462 C780 470 774 472 768 472 C762 472 756 470 752 462 Z"/>
   <!-- the brim's shadow across the top of the forehead -->
-  <path d="M660 290 L880 290 L880 318 C840 312 800 312 768 314 C730 314 696 316 660 322 Z"/>
+  <path d="M660 300 L880 300 L880 328 C840 322 800 322 768 324 C730 324 696 326 660 332 Z"/>
 </g>
 <path fill="#C9CEDC" style="mix-blend-mode:multiply" d="M674 392 C658 378 642 386 642 408 C642 432 650 452 662 464 C668 470 676 468 678 460 Z"/>
 
@@ -166,7 +166,6 @@
   <g clip-path="url(#beardClip)" style="mix-blend-mode:multiply" fill="#7C86A6">
     <!-- chin and the shadow side of the jaw -->
     <path fill="#C9CEDC" d="M660 400 L686 400 C690 440 704 470 720 500 C726 520 730 540 740 560 L660 560 Z"/>
-    <path fill="#C9CEDC" d="M744 508 C756 514 780 514 792 508 C792 522 786 532 768 534 C752 532 744 522 744 508 Z"/>
   </g>
   <!-- moustache -->
   <path fill="#A9AFC6" style="mix-blend-mode:multiply" d="M740 477 C748 470 760 468 768 471 C776 468 788 470 796 477 C800 482 804 486 808 489 C796 487 782 486 768 488 C754 486 740 487 728 489 C732 486 736 482 740 477 Z"/>
@@ -183,8 +182,8 @@
 <g id="mouth">
   <path fill="#D98A5C" d="M748 492 C758 490 778 490 788 492 C784 501 776 505 768 505 C760 505 752 501 748 492 Z"/>
   <path fill="none" stroke="#1A2240" stroke-width="3.4" stroke-linecap="round" d="M732 486 C746 492 758 493 768 493 C778 493 792 491 806 484"/>
-  <path fill="none" stroke="#1A2240" stroke-width="2" stroke-linecap="round" d="M729 481 C729 485 731 488 734 489"/>
-  <path fill="none" stroke="#1A2240" stroke-width="2" stroke-linecap="round" d="M809 479 C809 483 807 486 804 487"/>
+  <path fill="none" stroke="#1A2240" stroke-width="2" stroke-linecap="round" d="M729 483 C730 486 732 488 735 489"/>
+  <path fill="none" stroke="#1A2240" stroke-width="2" stroke-linecap="round" d="M808 481 C807 484 805 486 802 487"/>
 </g>
 
 <!-- SURGICAL MASK, pulled down under the chin -->
@@ -210,8 +209,10 @@
   <path fill="#3A302C" d="M838 296 C862 300 882 314 890 336 C884 334 878 336 880 342 C894 356 896 376 888 392 C884 384 878 382 874 386 C874 398 870 406 864 412 L858 404 C860 378 856 346 834 316 Z"/>
   <path fill="#7A4A2A" d="M856 322 C872 334 882 350 886 368 C880 360 872 354 866 352 C866 342 862 332 856 322 Z"/>
   <!-- fringe under the brim and a lock on the brow -->
+  <g transform="translate(0 10)">
   <path fill="#3A302C" d="M694 300 L842 300 C838 312 830 318 822 314 C814 322 802 324 794 316 C784 324 772 322 766 314 C758 324 744 324 736 316 C726 324 714 322 706 314 C698 318 692 312 694 300 Z"/>
   <path fill="#3A302C" d="M750 310 C736 322 734 340 744 354 C744 340 752 328 764 318 Z"/>
+  </g>
   <!-- grey at the temples -->
   <g fill="none" stroke="#DCD8CA" stroke-width="2.4" stroke-linecap="round">
     <path d="M664 360 L670 342"/><path d="M660 378 L664 362"/><path d="M668 392 L672 376"/><path d="M674 402 L676 390"/>
@@ -225,7 +226,7 @@
 </g>
 
 <!-- HAT: his own brown fedora, tipped back -->
-<g id="hat">
+<g id="hat" transform="translate(0 10)">
   <!-- brim: the front lifted, so its underside shows above the brow -->
   <path fill="#6E3F1B" d="M592 314 C636 286 700 268 768 266 C840 268 902 282 946 302 C942 312 930 318 914 318 C874 306 822 298 768 298 C714 298 664 306 626 320 C608 326 594 322 592 314 Z"/>
   <path fill="#3A2312" d="M670 302 C700 292 736 288 768 288 C800 288 836 292 866 300 C836 296 800 294 768 294 C736 294 704 298 670 302 Z"/>
@@ -247,8 +248,8 @@
 
 <!-- EYES: warm, crinkled, on the viewer -->
 <g id="eyes">
-  <use href="#eyeLs" fill="#DCD8CA"/>
-  <use href="#eyeRs" fill="#DCD8CA"/>
+  <use href="#eyeLs" fill="#D3CAB4"/>
+  <use href="#eyeRs" fill="#D3CAB4"/>
   <g clip-path="url(#eyeL)">
     <circle cx="731" cy="396" r="7.6" fill="#3A302C"/>
     <circle cx="731" cy="396" r="3.6" fill="#1A2240"/>
@@ -259,8 +260,8 @@
     <circle cx="805" cy="396" r="3.6" fill="#1A2240"/>
     <path fill="#A9AFC6" style="mix-blend-mode:multiply" d="M836 380 L776 380 L776 393 C796 390 816 391 836 396 Z"/>
   </g>
-  <circle cx="733.5" cy="394" r="1.7" fill="#EEE4CC"/>
-  <circle cx="807.5" cy="394" r="1.7" fill="#EEE4CC"/>
+  <circle cx="734" cy="393" r="1.6" fill="#EEE4CC"/>
+  <circle cx="808" cy="393" r="1.6" fill="#EEE4CC"/>
 </g>
 
 <!-- BLUE INK, key line -->
@@ -273,28 +274,28 @@
   <path fill="#1A2240" stroke="none" d="M831 401 C823 390 811 385 800 386 C792 387 786 393 784 400 C790 394 796 391 802 391 C812 391 822 394 831 401 Z"/>
   <!-- lid creases -->
   <!-- lower lids pushed up by the smile -->
-  <path stroke="#2C3559" stroke-width="2.2" d="M710 399 C722 401 738 401 750 398"/>
-  <path stroke="#2C3559" stroke-width="2.2" d="M826 399 C814 401 798 401 786 398"/>
+  <path stroke="#2C3559" stroke-width="2.2" d="M709 400 C718 398 730 397 751 398"/>
+  <path stroke="#2C3559" stroke-width="2.2" d="M827 400 C818 398 806 397 785 398"/>
   <!-- laugh lines under the eyes, crow's feet -->
   <g stroke="#4A5378" stroke-width="1.8">
-    <path d="M714 407 C726 412 740 412 751 406"/>
-    <path d="M822 407 C810 412 796 412 785 406"/>
+    <path d="M714 406 C724 404 738 403 750 404"/>
+    <path d="M822 406 C812 404 798 403 786 404"/>
     <path d="M703 403 C697 403 692 405 688 409"/><path d="M702 398 C696 397 691 395 688 392"/>
     <path d="M833 403 C839 403 844 405 848 409"/><path d="M834 398 C840 397 845 395 848 392"/>
   </g>
   <!-- nose: straight and long, wings drawn by their creases -->
   <path stroke-width="2.4" d="M752 446 C744 450 742 460 750 465"/>
-  <path stroke-width="2.4" d="M784 446 C792 450 794 460 786 465"/>
-  <path fill="#2C3559" stroke="none" d="M754 464 C758 460 764 461 766 465 C762 467 758 467 754 464 Z"/>
-  <path fill="#2C3559" stroke="none" d="M782 464 C778 460 772 461 770 465 C774 467 778 467 782 464 Z"/>
+  <path stroke-width="1.8" stroke="#4A5378" d="M785 448 C791 452 792 460 786 465"/>
+  <path fill="#4A5378" stroke="none" style="mix-blend-mode:multiply" d="M754 465 C760 461 766 462 768 466 C762 468 758 468 754 465 Z"/>
+  <path fill="#4A5378" stroke="none" style="mix-blend-mode:multiply" d="M782 465 C776 461 770 462 768 466 C774 468 778 468 782 465 Z"/>
   <!-- forehead: two broken lines, a man of forty-odd -->
   <g stroke="#7C86A6" stroke-width="1.6">
-    <path d="M716 344 C732 340 748 338 760 339"/><path d="M778 339 C792 338 806 340 820 344"/>
-    <path d="M724 357 C736 354 748 353 758 354"/><path d="M780 354 C790 353 802 354 812 357"/>
+    <path d="M752 345 C756 344 760 344 762 344"/><path d="M716 349 C726 347 734 346 740 346"/><path d="M778 344 C792 343 806 345 820 349"/>
+    <path d="M726 360 C738 357 750 356 760 357"/><path d="M780 357 C790 356 802 357 812 360"/>
   </g>
   <!-- smile folds, running into the beard -->
-  <path stroke-width="2.2" d="M746 456 C734 462 726 470 722 480"/>
-  <path stroke-width="2.2" d="M790 456 C802 462 810 470 814 480"/>
+  <path stroke-width="2.4" d="M747 455 C732 460 722 470 718 484"/>
+  <path stroke-width="2.4" d="M789 455 C804 460 814 470 818 484"/>
   <!-- ears -->
   <path stroke-width="2.4" d="M672 398 C660 388 652 396 654 414 C656 432 662 448 670 458"/>
   <path stroke-width="2.4" d="M864 398 C876 388 884 396 882 414 C880 432 874 448 866 458"/>

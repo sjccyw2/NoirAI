@@ -14,7 +14,7 @@
   <path id="eyeLs" d="M406 413 C418 406 434 404 450 405 C460 406 467 411 472 421 C462 423 452 424 440 424 C426 424 414 420 406 413 Z"/>
   <path id="eyeRs" d="M618 413 C606 406 590 404 574 405 C564 406 557 411 552 421 C562 423 572 424 584 424 C598 424 610 420 618 413 Z"/>
   <!-- the stubble field: jaw, chin and upper lip -->
-  <path id="stubble" d="M336 536 C356 566 398 580 440 576 C452 564 466 556 480 552 C498 556 526 556 544 552 C558 556 572 564 584 576 C626 580 668 566 688 536 L704 700 L320 700 Z"/>
+  <path id="stubble" d="M338 452 C346 520 384 576 446 600 C450 574 464 558 480 553 C498 557 526 557 544 553 C560 558 574 574 578 600 C640 576 678 520 686 452 L704 700 L320 700 Z"/>
   <clipPath id="face"><use href="#headShape"/></clipPath>
   <clipPath id="stubClipPath"><use href="#stubble"/></clipPath>
   <clipPath id="eyeL"><use href="#eyeLs"/></clipPath>
@@ -130,7 +130,7 @@
 <!-- BLUE INK, stubble: a pale tint and a speckle on the jaw and upper lip -->
 <g clip-path="url(#face)" style="mix-blend-mode:multiply">
   <g mask="url(#noLips)">
-    <use href="#stubble" fill="#DADCE4"/>
+    <use href="#stubble" fill="#E0E1E7"/>
   </g>
 </g>
 <g clip-path="url(#face)" style="mix-blend-mode:multiply">
@@ -282,9 +282,9 @@
   <path fill="#4A5378" stroke="none" style="mix-blend-mode:multiply" d="M484 539 C490 533 502 534 505 540 C498 543 490 543 484 539 Z"/>
   <path fill="#4A5378" stroke="none" style="mix-blend-mode:multiply" d="M540 539 C534 533 522 534 519 540 C526 543 534 543 540 539 Z"/>
   <!-- mouth: wide, shut, set -->
-  <path stroke-width="4.5" d="M452 596 C470 590 494 588 512 590 C530 588 554 590 572 596"/>
-  <path stroke="#4A5378" stroke-width="2" d="M450 598 C448 602 448 606 450 609"/>
-  <path stroke="#4A5378" stroke-width="2" d="M574 598 C576 602 576 606 574 609"/>
+  <path stroke-width="4.5" d="M454 594 C472 590 494 589 512 590 C530 589 552 590 570 594"/>
+  <path stroke="#4A5378" stroke-width="2" d="M452 596 C450 599 450 602 451 604"/>
+  <path stroke="#4A5378" stroke-width="2" d="M572 596 C574 599 574 602 573 604"/>
   <!-- the square jaw: its lower edge, turning hard at the angle -->
   <path stroke-width="2.4" d="M350 600 C362 626 392 644 428 658"/>
   <path stroke-width="2.4" d="M674 600 C662 626 632 644 596 658"/>
