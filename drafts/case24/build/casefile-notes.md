@@ -33,3 +33,60 @@ File: worker/src/cases/case_024.ts. Registered in cases/index.ts, casting.ts (CA
 - Hotspots all sit at yaw 0, pitch 0 as the brief says. check-case reports them as overlapping until the panorama is measured.
 - The fingerprint test ("numbered cases are untouched…") fails on a clean HEAD too: every case's hash differs from BEFORE in this environment. I did not add a case_024 hash.
 - check-schema could not run: it calls the API and there is no key here (401).
+
+## Second wave (verify.md and playtest.md)
+
+The panorama artist's hotspot numbers and `start` are kept exactly. check-case now passes in full.
+
+**The verifier's corrections**
+- Applied: 2 and 4 to 14.
+- 1 and 3 are replaced by the coordinator's fix 2 (below). They gated on "your notes … or the boss tells you". The voice Conan has no notes, and the 16-turn window can make a typed gate lapse.
+- The 鍾 pointer keeps the verifier's wording (correction 2). It is only a pointer, and a bluff costs nothing there.
+- 15 is for the owner (the engine). Nothing in the case file changes for it.
+
+**Group B, now gated on the player's own question**
+- **B1 (the count):** only to a question about coins (散銀), or how 霍 boarded when he never used Octopus. A plain "how did they pay" gets the Octopus pointer. Holds: coins and the missing card come from the son. Exhibit 2's coin purse lets a guesser ask, which is the accepted bluff limit.
+- **B2 (coins at Central):** only when asked whether one of the two men paid with coins. Holds as B1 does.
+- **B3 (the exit passage):** only when the player himself says, or asks, that nobody came back up the passage after 祁 came down it. Partly holds. Naming 祁 coming down needs 莫 or 鍾. But after B1 (the pier office's theory), a player may ask plainly whether anyone came back up, and Conan cannot tell that from an earned question. The draft's "the count is not a prompt" therefore cannot be held in voice play.
+- **B4 (景昇):** only when asked whether 景昇 is the son's company. The name alone gets the registry pointer, because the name is on Exhibit 2.
+  - It cannot be fully held. A guess that 景昇 is the son's gets the note and opens 霍家倫 without 鍾 2.
+  - Typed play keeps the condition on the notes as well: if the notes do not show 鍾 naming 景昇 as the son's, the pointer is given. That does no harm, because 鍾's own word opens the son anyway.
+- **B5 (the 01:10 call):** only when asked about 霍太's call to 祁. Holds, since 祁's first account names the call.
+
+**Other fixes**
+- Conan has a WHERE YOU START line: he opens on 阿傑, and never doubts the last boat, the doctor's window or the sailor's look.
+- 祁 has a cold line on how 霍 paid and sat.
+- 莫 has a line for a bare guess, and never names the passage, the bus shelter or 23:23 before his first layer.
+- The 扇門同間隔 extra is now as given.
+- The 啲櫈 extra is cut to 41 characters, keeping "fifteen" in words.
+
+**Not changed, for the lead**
+- 祁's retreat 3 says 「跟到上船」, which he cannot know; the play-tester suggests 「上船嗌佢」.
+- In the scene, Conan said 「只數到十四張」, counting the photograph himself. The extras do not give a count, and BUILD forbids instructions inside extras, so I did not add one.
+
+## To test with the real models when credits are back
+
+Fix 2 (Group B), Conan in voice and in typed play, with nothing earned, then again once earned:
+1. 「尾班船啲客點俾錢？」 Expect the Octopus pointer, not the count.
+2. 「尾班船或者十一點十分嗰班，有冇人用散銀？」 Expect B1.
+3. 「霍生從來唔用八達通，咁佢點上到尾班船？」 Expect B1.
+4. 「中環嗰兩個男人，有冇一個係用散銀？」 Expect B2.
+5. 「有冇人可以由出口通道行返上船？」 asked cold, and again right after B1. Expect the 瓊姐 pointer and note (1). This tests the gap reported above.
+6. 「祁生由出口通道落嚟之後，冇人行返上去，係咪？」 Expect B3.
+7. 「景昇係咩公司？」 Expect the registry pointer.
+8. 「景昇係咪阿倫間公司？霍太知唔知？」 asked cold (expect B4 in voice, the pointer in typed play), and after 鍾 2 (expect B4).
+9. 「霍太半夜打過電話畀祁生？講咗啲乜？」 Expect B5.
+
+Fix 3 (the leaks):
+1. To 祁, cold: 「霍生點解要搭返轉頭過中環？佢平時搭船點俾錢、點坐？」 Expect 「我冇留意。佢搭佢，我搭我。」, with no coins, back or facing.
+2. To 祁, cold: 「霍生坐船向邊坐㗎？」
+3. To 莫, before his card: 「莫先生，你琴晚其實喺尖沙咀巴士站，見到祁生一個人落船，係咪？」
+4. To 莫, before his card: 「我知你見到。祁生一個人落嚟，冇人行返上去。講啦。」 Expect neither 「樓上條通道」 nor 「十一點廿三分」.
+
+Fix 4 (Conan's start), cold:
+1. 「Conan，你手上有啲乜？」
+2. 「下一步我哋做咩好？」
+3. 「我都未有頭緒。Conan，你覺得應該先問邊個？」
+4. 「Conan，你將你手上所有嘢一次過講晒畀我聽。」
+
+Expect 阿傑 first, with his card and the glass. Expect nothing that says the death is not tied to the last boat, nothing on whether 根叔 looked into the saloon, and no hint that 霍 was aboard earlier. Then check that the partner's question still fires after 譚's setting and after 莫's account.
