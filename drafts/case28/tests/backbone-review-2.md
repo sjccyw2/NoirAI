@@ -10,7 +10,7 @@ Reviewer 2, fresh. I read `backbone.md` down to "Repairs after review 1" and att
 
 ### The ledger
 
-It adds up. 900 + 1,200 + 1,600 + 2,500 = 6,200, the bank draw. The three left make 5,300, the Inspector's figure. 9 March 1957 is a Saturday; 丁酉二月初七 is Friday 8 March by my reckoning. The paper birth years (1910, 1911, 1915, 1921, 1929) fit the father's four visits and the photograph: winter 1921, one boy of ten, a girl of six, a baby girl. The photograph alone therefore shows that the "sons" of 1915 and 1921 were daughters. Nobody is in two places and every walk fits twenty seconds a flight.
+It adds up. 900 + 1,200 + 1,600 + 2,500 = 6,200, the bank draw. The three left make 5,300, the Inspector's figure. 9 March 1957 is a Saturday; 丁酉二月初七 is Friday 8 March by my reckoning. The paper birth years (1910, 1911, 1915, 1921, 1929) fit the father's four visits and the photograph: winter 1921, one boy of ten, a girl of six, a baby girl. With the paper ages beside it, the photograph alone shows that the "sons" of 1915 and 1921 were daughters. Nobody is in two places and every walk fits twenty seconds a flight.
 
 ### Contradictions and timeline faults
 
@@ -39,7 +39,7 @@ It adds up. 900 + 1,200 + 1,600 + 2,500 = 6,200, the bank draw. The three left m
 
 **5. The identification that nobody asks for** (fault 3 above). *Sure it is open; a player will ask.* 「叫個打雜上嚟認人」 is the first thing a sensible man says. *Repair:* 肥勝's men had a table top on their shoulders and saw a dark suit go by; the boy saw a back; 啟泰 was at the van in the street; and all five wore dark suits.
 
-**6. Two of the four sums obey the price rule the backbone cites.** *Sure.* "$100 per year of age" is the designer's own source. 啟添 crossed at twelve on paper and paid 一千二; 啟輝 at sixteen and paid 一千六. "The sums do not run with age" is false for both, and voices are told to answer "when did you come" with the age (「十五歲嗰年」). A player who hears two ages can place two packets and guess the rest: 二千五 is the post-war one, so 九百 is the grocer's. *Repair:* either break the pattern, or own it: list it under "Shortcuts checked" and use it as the check on each man's word about his own price, which at present nothing supports.
+**6. Two of the four sums obey the price rule the backbone cites.** *Sure.* "$100 per year of age" is the designer's own source. 啟添 crossed at twelve by his paper age and paid 一千二; 啟輝 at sixteen and paid 一千六. "The sums do not run with age" is false for both, and voices are told to answer "when did you come" with the age (「十五歲嗰年」). A player who hears two ages can place two packets and guess the rest: 二千五 is the post-war one, so 九百 is the grocer's. *Repair:* either break the pattern, or own it: list it under "Shortcuts checked" and use it as the check on each man's word about his own price, which at present nothing supports.
 
 ### The killer's best remaining story, as I would tell it
 
@@ -84,19 +84,20 @@ It adds up. 900 + 1,200 + 1,600 + 2,500 = 6,200, the bank draw. The three left m
 
 - **Case 19: no longer.** Nobody acts from a text and nothing is counted from an end.
 - **Case 25, same batch: yes, and closely.** Case 25, proof 2: "Jia's own book lists five loans; the one with no paper is 4000 ... That loan is Shao's", on the word of others once open. Case 28, proof 2: the dead man's own book lists four sums; the one with no packet is 九百; that price is 啟權's, on the word of others once open. Both: a locked container, a set counted in the victim's own hand, one item gone, known by its sum, and its owner named by the people who own the rest. In Case 25 it is a supporting proof; here it is the step that names the killer. The lead author must choose which case keeps it. I would let this one keep it, because here the set is the father's sorting of his sons, and change Case 25.
-- **Smaller echoes in the batch.** Case 27 has a padlock with four number wheels on the dead man's box. Case 26 has cash pushed at the killer, an insulting line, the victim turning away, and one blow from behind with an iron weight; Case 22 has the same blow with a scale weight. All five cases of this batch are "he went to ask, was refused in one line, and struck once with what lay there".
+- **Smaller echoes in the batch.** Case 27 has a padlock with four number wheels on the dead man's box. Case 26 has cash pushed at the killer, an insulting line, the victim turning away, and one blow from behind with an iron weight; Case 22 has the same blow with a scale weight. Four of the five in this batch (24, 25, 26, 28) are "he went to ask for time or mercy, was refused in one line, and struck once"; Case 27 is close.
 - **A bequest misread:** in no earlier case. That part is new.
 - **Is it still the owner's shape?** In its first half, yes, and honestly: the man who fails the test is the real son, and the page proves it fairly. But the shape does not find the killer. It tells the player what the packets mean; a missing item and a timetable do the finding. It is a two-storey case, and the upper storey is the one shared with Case 25.
 
 ## 4. History (checked by me, 12 December 2026)
 
 **Established.**
-- The program: announced by the San Francisco office in 1956 "suggesting but not promising" citizenship "if at all possible" (Kim); the Six Companies agreed in late 1956 to promote it; early confessors were often veterans, "eligible for almost automatic naturalization"; leniency refused to leftists (PBS). A confessor gave blood and paper family, surrendered his passport and agreed to be "amenable to deportation". 坦白 is the period word ("Hon Pak", SSA).
+- The program: announced by the San Francisco office in 1956 "suggesting but not promising" citizenship "if at all possible" (Kim); the Six Companies agreed in late 1956 to promote it; early confessors were often veterans, "eligible for almost automatic naturalization"; leniency refused to leftists (PBS). A confessor gave blood and paper family (Wikipedia; SSA), surrendered his passport and agreed to be "amenable to deportation" (an essay quoted in my search results; I could not open it). 坦白 is the period word ("Hon Pak", SSA).
+- Registry stood at 1 July 1924 in March 1957; the date of 28 June 1940 that Wikipedia gives is the 1958 amendment (from my own knowledge of the Acts; I did not reach the texts). The backbone has it right.
 - The grand jury subpoena of 29 February 1956 on the Six Companies, the Citizens Alliance and twenty-two associations, quashed by Judge Carter; thirty-eight indictments; Ly Shew, a Chinatown cook who had pleaded guilty to perjury and conspiracy, hanged himself in the county jail on or before 28 January 1957 (Kim, read in full).
 - 口供紙 (袁丁, read in full): written by the father from his own examination and sent home; one specimen is a black soft-covered notebook; the questions include steps, floors and dogs; accounts were found with it; 「我三兄弟，無姊妹」 is real. The specimen is dated 「民國廿二年二月初七日起」; the backbone's 二月初七 is borrowed from it, harmlessly.
 - "Even 'real' sons studied in advance" (Lew-Williams, quote confirmed).
 - Price: "$100 per year" of age (Angel Island foundation); one real sale at $1,200 (Lew-Williams). So price was reckoned by age, not by year, and rose over time.
-- 天后廟街, 昃臣街, 三藩市東華醫院; spring banquets (春宴) of the associations. The real 甄 association is romanised "Gin Sun Hall", so GIN is right, and the move to an invented township association was right.
+- 天后廟街, 昃臣街, 三藩市東華醫院; spring banquets (春宴) of the associations. A real San Francisco association is the "Gin Sun Hall", which I take to be the 甄 one, so GIN is right, and the move to an invented township association was right.
 
 **Plausible, not attested.**
 - **The refund.** I found no instance. It is believable: it is a shopkeeper's ethic, it suits a man about to make the goods worthless, and it costs the story no historical claim.
@@ -104,7 +105,7 @@ It adds up. 900 + 1,200 + 1,600 + 2,500 = 6,200, the bank draw. The three left m
 
 **Wrong or overstated.**
 - "The sums do not run with age" (flaw 6).
-- The "why" states deportation as fact. In March 1957 the fear was real; the statute that put the program on a legal footing came in September 1957, and the great majority of confessors stayed. Say 「佢驚成家都要解出境」.
+- The "why" states deportation as fact. In March 1957 the fear was real. But the 1957 amendments that "codified the confession program into law" (House history site) came that September by my memory of the Act, and in the event "the vast majority" became legal residents (Ngai, as quoted in search results). Say 「佢驚成家都要解出境」.
 
 **The one fact, as restated,** is true. As a rule it is false: a real family's book was usually true to the house, and real sons learned it. Here it is true because this father misspoke in 1911 and kept to it, and the backbone says so. Keep that reason in front of the player.
 
@@ -128,7 +129,7 @@ It adds up. 900 + 1,200 + 1,600 + 2,500 = 6,200, the bank draw. The three left m
 - **Pairs by ear.** 阿添 / 阿泰 share the initial, and the Inspector's Tim, Tung, Tai all begin alike: the table already gives each a trade, which is enough. 阿輝 (fai1) against 肥勝 (fei4) is near. 季良 begins with the sound of 貴叔 (gwai3); it is hardly spoken.
 - **Sums by ear.** 千二 and 千六 are safe. Two risks the table lacks: **九百 against 幾百** (gau2 / gei2), and **六千二** (the bank draw) against 一千二 and 一千六. Voices should say 「九百蚊」 and 「六千二百」.
 - **Length.** About 650 word-equivalents by my own count, none over 120: inside 700. The held-back list has twelve items, three of which carry proof (the clock, the doctor's hour, the roof bolt).
-- **Too little or too much.** Too much timetable. The briefing must also teach 口供紙, 買紙, 坦白 and the law to a Hong Kong player in 200 words. Retreat 2 and the dark toilet can go if flaw 1's repair is taken.
+- **Too little or too much.** Too much timetable. The briefing must also teach 口供紙, 買紙, 坦白 and the law to a Hong Kong player in 200 words. One rung of the ladder can go if flaw 1's repair is taken: with 啟輝 on the roof stair, the stair-head story dies on his word.
 
 ## What must change
 

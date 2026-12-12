@@ -1,48 +1,46 @@
 # Case 26, 三叔公: second hostile review of the backbone
 
-Reviewer 2, 12 December 2026. Read cold first (top to "Repairs after review 1"), then review 1 and the repairs, then the web. Appendices A to E (tree, ledger, the repairs one by one, facts, Chinese and names) are outside the word count.
+Reviewer 2, 12 December 2026. Read cold first, then review 1 and the repairs, then the web. Appendices A to E (tree, ledger, the repairs one by one, facts, Chinese and names) are outside the word count.
 
 ## Verdict
 
-**REPAIRABLE.** The shape is now truly the owner's, and her sentence with the tree does force one man. But the hand that struck is still fixed only by an old woman's "nobody else" and one man's ear; the repair that kept the title needed took away the fourth suspect's alibi; and the one pin holding the title in the proof (three backs nobody can tell apart) is the least believable thing on the page. Twelve changes, listed at the end. None touches the trick.
+**REPAIRABLE.** The shape is now truly the owner's, and her sentence with the tree does force one man. But the hand that struck is fixed only by an old woman's "nobody else" and one man's ear; the repair that kept the title needed cost the fourth suspect his alibi; and the one pin holding the title in the proof (three backs nobody can tell apart) is the least believable thing on the page. Twelve changes, listed at the end. None touches the trick.
 
 ## The three solves
 
-**1. From the exhibits alone, before any interview.** Exhibit 2: her husband had to call the man 叔公. Exhibit 3: her husband is 耀庭; 德財 is his brother's son; the only name two generations up is 錫鴻, 三子. Exhibits 6 and 7 with the torn form: a third branch signed away by proxy, a member who objected, a withdrawal nobody signed. I had the man, the door and most of the "why" in three minutes, and the stage director's "how" asks for nothing more. The papers do not give the hour, the sums, or proof that the man at the door was the hand. **Sure.**
+**1. From the exhibits alone, before any interview.** Exhibit 2: her husband had to call the man 叔公. Exhibit 3: her husband is 耀庭; 德財 is his brother's son; the only name two generations up is 錫鴻, 三子. Exhibits 6 and 7 with the torn form give most of the "why". Three minutes, and the stage director's "how" asks for nothing more. The papers do not give the hour, the sums, or proof that the man at the door was the hand; the five interviews are for those and for the lies, and none of it is needed at the gathering. **Sure.**
 
 **2. With her words removed altogether.** The backbone says this leaves two men "and nothing else says which". Not quite. Without her:
-- 紹基, once open: the 21:30 meeting and the form were 錫鴻's. On the 德財-came-back story a man with HK$21 million at stake, sitting 100 metres away, skips the meeting he flew home for.
-- The hearing aid is still on the desk. A man who came back, argued six minutes, struck, wiped the weight and hung it up did not leave his own aid beside the body.
-- 駱 heard the second voice "lower". 德財 without his aid "bellows".
+- 紹基, once open: the meeting and the form were 錫鴻's. On the 德財-came-back story a man with HK$21 million at stake, a minute's walk away, skips the meeting he flew home for.
+- The hearing aid is still on the desk. A man who came back, struck, wiped the weight and hung it up did not leave his own aid by the body.
+- 駱 heard the second voice "lower"; 德財 without his aid "bellows".
 - **A contradiction decides it.** Lie 3 is "given only when her title, *or 紹基's account of the appointment*, has put him there". "Shortcuts checked" says that with everyone open and the title unread "he says he did not keep it". If 紹基's word alone draws lie 3, the killer puts himself inside the walls until 21:37, the back at 21:19 is 德財's, and the case closes without her.
 
-Two men in strict logic; one man to any sensible player. **Fairly sure.**
+Two men in strict logic; one man to any sensible player. So is the title load-bearing? As the only sight of him at that door, yes. As the only thing that splits the two men, only while the backs hold (serious flaw 2). **Fairly sure.**
 
-**3. Taking her title the village's way.** This holds, and it is the best thing in the design. 德財 came out after 21:33; 月嫻 herself thought he had come back; he is the back at 21:44; 錫鴻's ten minutes fit 21:19. Only her second sentence and the dead man's 「你阿財嚟㗎咋」 stand against it. **Sure.**
+**3. Taking her title the village's way.** This holds, and it is the best thing in the design: 德財 came out after 21:33, 月嫻 herself thought he had come back, and 錫鴻's ten minutes fit 21:19. Only her second sentence and the dead man's 「你阿財嚟㗎咋」 stand against it. **Sure.**
 
-**Could an honest woman still have meant 德財?** On this page, no. No route (her husband, son, grandson or great-granddaughter) makes 德財 a 叔公, and 「要叫」 is duty, not a nickname. What remains is the constable: he asks an anthropologist's question and never a policeman's (name, age, what he wore). One such answer ends the trick. And the great-granddaughter is at the bedside with a telephone.
+**Could an honest woman still have meant 德財?** On this page, no. No route (her husband, son, grandson or great-granddaughter) makes 德財 a 叔公, and 「要叫」 is duty, not a nickname. What remains is the constable, who asks an anthropologist's question and never a policeman's (name, age, clothes); and the great-granddaughter, at the bedside with a telephone.
 
 ## Contradictions and timeline faults
 
 1. **Lie 3's trigger against "Shortcuts checked"** (above). Sure.
 2. **Lie 4's rebuttal** says he "has already put himself in the room when the hammering began". Lie 3 put him *outside* the door; in lie 4 he will say he left before it. Sure.
 3. **Line 91:** 德財 "is 三叔公 to the grandchildren of his *younger* cousins". To them he is 伯公. He is 叔公 only to grandchildren of his *elder* brothers and cousins. The file breaks its rule in the paragraph that states it. Sure.
-4. **Line 122:** the shout 「坤叔！」 shows "an outsider". Everyone in the table says 坤叔.
-5. **21:19, 駱's sight.** From 21:18 he stands where he sees the gate, and at 21:30 he knows 紹基 there at sixty metres. Nothing says why he cannot name the man who walked out at 21:19.
-6. **How was 21:30 fixed with 錫鴻?** No row, no line. If by telephone, his call list names him; a player will ask for the phones.
-7. **Does 錫鴻 know there is a gate camera?** If he does, "ten minutes and gone" is a lie no sane man tells.
-8. **21:38–21:44:** he waits "until the gongs began" (21:40) and leaves four minutes later.
-9. **Exhibit 1** is the Regional Crime Unit's, timed 23:30, with a pathologist's opinion; the inspector arrives at 23:45. **Line 76:** "neither old man"; 錫鴻 is 49.
-10. **The roll-call:** several hundred names in the ten minutes after the police arrive, from a roll that by the plot omits one of the five, at a festival full of actors, priests and guests who are on no roll.
+4. **21:19, 駱's sight.** From 21:18 he stands where he sees the gate, and at 21:30 he knows 紹基 there at sixty metres. Nothing says why he cannot name the man who walked out at 21:19.
+5. **How was 21:30 fixed with 錫鴻?** No row, no line. If by telephone, his call list names him; a player will ask for the phones.
+6. **Does 錫鴻 know there is a gate camera?** If he does, "ten minutes and gone" is a lie no sane man tells.
+7. **Small:** he waits "until the gongs" (21:40) and leaves at 21:44; 「坤叔！」 is said to mark an outsider (line 122), and every villager says it; Exhibit 1 is the Crime Unit's, timed 23:30, and its inspector arrives at 23:45; "neither old man" (line 76), and 錫鴻 is 49.
+8. **The roll-call:** several hundred names in the ten minutes after the police arrive, from a roll that by the plot omits one of the five, at a festival full of actors, priests and guests who are on no roll.
 
 ## Serious flaws
 
 **1. 紹基 is cleared by one ear and one negative. Sure.**
-He is inside from 21:30 to 21:42, alone, unwitnessed; he was told of the meeting; he is the next manager and witnessed the false minute. The back door is 85 seconds away. He can strike at 21:36 and be at his own door by 21:40, while 駱 has his ear to the hall door and his back to the lane. The Elimination offers "not his voice (駱)" and "she saw one man". So the killer's best story is not in the backbone: *lie 4, and "as I went down the lane 阿基 was coming up it".* Only an 89-year-old's negative and a consultant who has lied all night beat it. Review 1 asked that the ear leave two men; the repair removed 駱's sight of 紹基 in his doorway, and reopened him.
+He is inside from 21:30 to 21:42, alone, unwitnessed; he was told of the meeting; he is the next manager and witnessed the false minute. The back door is 85 seconds away. He can be there by 21:32, strike at 21:36 and be at his own door by 21:40. Nothing in 駱's account says he stayed indoors, and from 21:37 駱 has his ear to the hall door and his back to the lane. The Elimination offers "not his voice (駱)" and "she saw one man". So the killer's best story is not in the backbone: *lie 4, and "as I went down the lane 阿基 was coming up it".* Only an 89-year-old's negative and a consultant who has lied all night beat it. Review 1 asked that the ear leave two men; the repair removed 駱's sight of 紹基 in his doorway, and reopened him.
 - *Smallest repair.* A record for an innocent man costs the trick nothing: a call to the committee table from 21:32 to 21:39 on his phone, or 駱 (first account) watching his lit doorway until he left the steps. Then write the story and beat it.
 
 **2. Three backs nobody can tell apart. Sure a real officer would refuse it; fairly sure a player will.**
-Every man who goes out came in, face first, minutes before, on the same camera: trousers, shoes, height against the door-frame. 德財 is 76 and "stamps". A villager knows a neighbour's walk. 紹基 carries a megaphone and torches. Nobody needs "morning and an enlargement": the officer walks the three men out under the camera tonight and watches the monitor. The Look asks the artist to keep the three "not one man"; the puzzle asks the opposite. That 錫鴻's lie meets a real back is luck, as the file admits.
+Every man who goes out came in, face first, minutes before, on the same camera: trousers, shoes, height against the door-frame. 德財 is 76 and "stamps"; a villager knows a neighbour's walk; 紹基 carries a megaphone and torches. Nobody needs "morning and an enlargement": the officer walks the three men out under the camera tonight and watches the monitor. The Look asks the artist to keep the three "not one man"; the puzzle asks the opposite. That 錫鴻's lie meets a real back is luck, as the file admits.
 - *Smallest repair.* Make the picture blind for a reason of the place: the camera sits high in the gate-house and looks into the opera shed's floodlights, so a man leaving is a cap and shoulders in silhouette for two seconds. Say the division tried it with a constable in a jacket and could not tell. Add the two lines owed (駱's back was to the lane at 21:19; 錫鴻 never noticed the camera). Make the sample frame before stage 3; if it fails, take the designer's fallback.
 
 **3. The genealogy exhibit turns the case into reading. Sure it happens; whether it matters is a judgement.**
@@ -50,34 +48,31 @@ Review 1 asked for the leaf so the reading could be checked. As drawn (five name
 - *Smallest repair.* Keep the 大房 lines in the opening exhibit (they prove "not 德財"). Put the full leaf where the sketch had it, on the hall wall, as a scene object. Paper gives the negative, a villager the name, the leaf the check. Conan's question becomes a last resort.
 
 **4. 德財 would see it at once. Fairly sure.**
-Twenty minutes before the death the dead man told him to his face that 三叔公 was the other man. He is held on "somebody saw 三叔公". The moment a player says the witness is 伯娘, his interest and his memory give one answer. "He does not see what any of it is worth" is the plot's need, not his.
+Twenty minutes before the death the dead man told him to his face that 三叔公 was the other man. The moment a player says the witness is 伯娘, his interest and his memory give one answer. "He does not see what any of it is worth" is the plot's need, not his.
 - *Repair.* Let him shout it. An accused man's protest proves nothing until her sentence, the leaf and 月嫻 bear it out. That is still the puzzle.
 
 ## Lesser flaws
 
 - **The constable.** Add to Exhibit 2: 「證人重聽，查問費時。」 Say the ward is closed to family too.
-- **The "why" sentence** ends on a taunt only the killer heard, and he never confesses. Accept it without.
-- **駱 told to come at 21:15** for a meeting at 21:30 is the plot's need; give a reason.
-- **No look at jackets or hands,** which a real officer does tonight. One line.
-- **Exhibit 7** fixes a conditional appointment; a Lands Office does not write so.
+- **The "why" sentence** ends on a taunt only the killer heard, and he never confesses.
+- **駱 is told 21:15** for a meeting at 21:30: the plot's need. **Nobody looks at jackets or hands** tonight. **Exhibit 7** makes a conditional appointment, as no Lands Office writes.
 
 ## Facts (Appendix D)
 
 - **The law holds, on the Bill.** I read clauses 1(3) and 10 and the Government's paper of 29 July 2026: payment is "normally" withheld while a member objects; payment over an objection needs no vacancy in the manager's office; those Parts start on an appointed day, expected early in 2027. **The enacted text I could not reach either.**
-- **按房 as the default, and the habit of address, I could not establish on the web.** The native reader is still needed, for one exact question: would she call a far kinsman of another branch 「三叔公」, by number, and not 「鴻叔公」, by name?
-- **The festival is truthfully drawn,** with two slips: the King goes round the village *before* 祭大幽 and is burnt after it, and 送神 is next morning, not before sunrise (Kam Tin, December 2025).
+- **按房 as the default, and the habit of address, I could not establish.** The native reader is still needed, for one exact question: would she call a far kinsman of another branch 「三叔公」, by number, and not 「鴻叔公」, by name?
+- **The festival is truthfully drawn,** with two slips (Kam Tin, December 2025): the King goes round the village *before* 祭大幽, and 送神 is next morning, not before sunrise.
 
 ## The Chinese, names, length (Appendix E)
 
 - 「新例**開年**生效」 → 「**出年**」 (開年 is the second day of the New Year). 「夜**媽媽**」 → 「夜**麻麻**」. 「冇事嘛？」 → 「冇事吖嘛？」
-- By ear: the killer is of 三房, is 三子, is 三叔公; the other man is 三子, 三伯, 三叔公; 三十萬 lies on the desk. The "wrong reason" the stage director rejects is the one the ear supplies. Name the branches after their founders, or accept a muddled number when the man and the speaker are right. Also 太婆/大婆, 太叔公/大叔公, 耀坤/耀庭; no 「廿四世」 aloud.
+- By ear: the killer is of 三房, is 三子, is 三叔公; the other man is 三子, 三伯, 三叔公. The "wrong reason" the stage director rejects is the one the ear supplies. Name the branches after their founders, or accept a muddled number when the man and the speaker are right. Also 太婆/大婆, 太叔公/大叔公, 耀坤/耀庭; no 「廿四世」 aloud.
 - Names: grep clean. Exhibits: 789 characters, about 470 words.
-
-**Can a listener hold it?** Yes, if the voices keep to three people and two ties: her husband, his nephew 阿財, his 叔公. Everything else is noise.
+- **Can a listener hold it?** Yes, if the voices keep to three people and two ties: her husband, his nephew 阿財, his 叔公.
 
 ## Blind solve
 
-Exhibits 2 and 3 put 錫鴻 at the door; 6, 7 and the torn form say why. I would open 德財 with the aid, then 月嫻, then 駱's phone. I could not close 紹基 without trusting 駱.
+Exhibits 2 and 3 put 錫鴻 at the door; 6, 7 and the torn form say why. I could not close 紹基 without trusting 駱.
 
 ## What is strong
 
@@ -95,7 +90,7 @@ Exhibits 2 and 3 put 錫鴻 at the door; 6, 7 and the torn form say why. I would
 6. Line 91; mark 坤叔 and 阿婆 as courtesy names (Appendix A).
 7. Let 德財 see it, and shout it.
 8. 「證人重聽」 in Exhibit 2; the ward closed to family.
-9. The roll-call replaced by a search of the houses with the 村長.
+9. The roll-call replaced by a search of the houses.
 10. The Chinese corrections; branch names, or a kinder stage director.
 11. The festival's order, and 送神.
 12. For the owner: the native reader; section 10 as enacted.
@@ -198,7 +193,7 @@ Nobody is in two places and every walk fits the plan. The faults are the four in
 - **Not established, in Chinese or English, after six searches:** how New Territories villagers in fact address a far kinsman of another branch. My own doubt, for the native reader: numbers belong to the near family; a man of another 房 is more often name and title (「鴻叔公」). 「三叔公」 for him needs the three brothers to have been known to the whole village as a set, which the file asserts in one sentence. And an old woman speaking to a stranger in uniform may well use the name the stranger would know. The first is the case's one fact as applied; the second is the killer's lie 2 in a better form than he gives it. Her second sentence beats the second; only a native can rule on the first.
 
 **The festival.**
-- The year and season are right. A ten-yearly 太平清醮 was held in the North District in the tenth lunar month of 2026 (吉澳, 11 to 15 October): <https://www.news.cn/gangao/20261015/86e5a8855d3646ef9f10e9ae04ce88ee/c.html>. 29 November 2026 is a Sunday and 十月廿一 (computed).
+- The year and season are right. A ten-yearly 太平清醮 was held in the North District in 2026 (吉澳, 11 to 15 October): <https://www.news.cn/gangao/20261015/86e5a8855d3646ef9f10e9ae04ce88ee/c.html>; and 錦田's, below, ran from 十月廿四 to 三十. 29 November 2026 is a Sunday and 十月廿一 (computed).
 - The 人緣榜 pasted at the 圍門 is recorded for 粉嶺圍, 1990: <https://schina-publication.hkust.edu.hk/sites/default/files/pubs/news-009.04.pdf>.
 - The last night, from 錦田's festival of December 2025: 大士出巡 at 19:00, 祭大幽 at 21:00, and next morning 酬神 at 08:00 and 送壇神、化榜 at 10:00: <https://www.hk01.com/article/60304639>. So the backbone's order (祭大幽 at 21:45, then the King carried through the walls at 22:30) is the reverse of the one case I could check, and "the gods must be sent off before sunrise" is too early by some hours. Either call both this village's own custom under Liberties or turn them round; the pressure of an unburnt King works either way.
 - One red jacket and cap for every man is invented and owned as such.
@@ -213,15 +208,15 @@ Nobody is in two places and every walk fits the plan. The faults are the four in
 |---|---|---|---|
 | The taunt (Truth) | 新例**開年**生效 | 新例**出年**生效 | In Hong Kong 開年 is 年初二. 出年 is "next year". |
 | Lie 2 | 夜**媽媽** | 夜**麻麻** | The usual writing; and 媽媽 sits badly beside 嫲嫲. |
-| 駱's message, 21:38 | 坤叔？冇事嘛？ | 坤叔？冇事吖嘛？ | 嘛 alone reads as Mandarin. |
-| 耀坤 to 紹基, 20:50 | 返祠堂執數 | 返祠堂計數 | 執數 is heard as collecting a debt. |
+| 駱's message, 21:38 | 坤叔？冇事嘛？ | 坤叔？冇事吖嘛？ | The natural tag; 嘛 alone reads half Mandarin. |
+| 耀坤 to 紹基, 20:50 (and 紹基's public story) | 返祠堂執數 | 返祠堂計數 | 執數 is not the usual word for doing accounts, and sits near 收數 and 追數. Fairly sure; ask the native reader. |
 | The "how" sentence | 德財係佢老公個姪，佢叫阿財 | …，佢一向叫佢做阿財 | Bare 「佢叫阿財」 is "his name is 阿財". |
 | 月嫻's reason | 外姓新抱 | 外姓人 or 孫新抱 | Every 新抱 is 外姓; she is a grandson's wife. |
 | 駱's message, 21:33 | 仲要等幾耐？ | 坤叔，仲要等幾耐呀？ | A man waiting on HK$6 million is politer. |
 
 Everything else reads as natural Hong Kong Cantonese of 2026: 「九點三」, 「聽朝」, 「在生」, 「傾掂佢」, 「你阿財嚟㗎咋」, 「算老幾呀」 are right. Traditional characters throughout; I found no simplified form. The documents are in proper written Chinese.
 
-**The returned emigrant.** His sheet says "soft and twenty-five years out of date"; no fixed line of his shows it. He left in 2001: give him one or two words of that year (「幾多鎊」 is good; add 「搭飛機返嚟」 for 「飛返嚟」, 「電郵」, or no 「WhatsApp」 in his mouth), and let the kitchen show (「我間外賣舖」, "takeaway" in English). "Mate" once is right for Manchester. Takeaway families from these villages mostly went out in the 1960s and 1970s; a man leaving at 24 in 2001 joined an uncle. One line.
+**The returned emigrant.** His sheet says "soft and twenty-five years out of date"; no fixed line of his shows it. He left in 2001: give him one or two words of that year (「幾多鎊」 is good; 「手提電話」 for a phone, 「打長途」 for a call home), and let the kitchen show (「我間外賣舖」, or "takeaway" in English). "Mate" once is right for Manchester. Takeaway families from these villages mostly went out in the 1960s and 1970s; a man leaving at 24 in 2001 joined an uncle. One line.
 
 **Pairs, said aloud.**
 
