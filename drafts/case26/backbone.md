@@ -9,7 +9,7 @@ Shape: an honest witness, rightly quoted, wrongly read. An old woman saw 「三�
 
 ## Truth
 
-鄺錫鴻, 49, back three weeks from twenty-five years in a takeaway in the north of England, killed 鄺耀坤, 70, the manager (司理) of the clan trust 鄺崇禮祖, in the account room (帳房) at the back of the 鄺氏宗祠, at about 21:36. One blow to the back of the head with the iron weight (秤砣) of the trust's steelyard. He came in and went out by the hall's back door, which the manager had unbolted for him.
+鄺錫鴻, 49, back three weeks from twenty-five years in a takeaway in the north of England, killed 鄺耀坤, 70, the manager (司理) of the clan trust 鄺崇禮祖, in the account room (帳房) at the back of the 鄺氏宗祠, at about 21:36. One blow to the back of the head with the iron weight (秤砣) of the trust's steelyard. He came in and went out by the hall's back door, which the manager had left unbolted for him.
 
 Not planned. The manager had asked him there for 21:30 to withdraw an objection, and told him the objection would soon be worthless.
 
@@ -24,7 +24,7 @@ Not planned. The manager had asked him there for 21:30 to withdraw an objection,
 
 There is no device. The killer did one thing: he did not answer an old woman who called his title, and he has kept quiet about what it means.
 
-**The one fact: a kinship title is counted from the speaker.** In a lineage village nobody ranks by age; they rank by generation (論輩不論歲). The village calls 鄺德財, 76, 「三叔公」, because he kept the shop at the gate for forty years, every child called him that, and the signboard says 「三叔公士多」. But 太婆, 鄺溫氏, 89, is his aunt by marriage. To her he is a nephew, and she calls him 「阿財」. The men she must call 叔公 are those of her husband's grandfather's generation. One is alive: 鄺錫鴻, the third son of the youngest branch, which married late in every generation and so stands three generations above men thirty years older. The dead man was of her husband's generation and used the same title for the same man.
+**The one fact: a kinship title is counted from the speaker.** In a lineage village nobody ranks by age; they rank by generation (論輩不論歲). The village calls 鄺德財, 76, 「三叔公」, because he kept the shop at the gate for forty years, every child called him that, and the signboard says 「三叔公士多」. But 太婆, 鄺溫氏, 89, is his aunt by marriage. To her he is a nephew, and she calls him 「阿財」. The men she must call 叔公 are those of her husband's grandfather's generation. One is alive: 鄺錫鴻, the third son of the youngest branch, which married late in every generation and so stands three generations above a man nearly thirty years older. The dead man was of her husband's generation and used the same title for the same man.
 
 So two honest records point, on their face, at the wrong man:
 - Her statement, taken at her door by a young constable from Kowloon: 「我見到三叔公由祠堂後門出嚟，我叫佢，佢冇應。」 He asked for the man's name; she would not say it; her great-granddaughter, 22, to whom 德財 really is 三叔公, supplied it. The constable wrote it in brackets.
@@ -43,9 +43,9 @@ Three lines. The first is the trick: it turns the only eyewitness from one man t
 1. **The title: her 三叔公 is 錫鴻.**
    - She called the man she saw 「三叔公」 and, asked his name, said 「長輩個名，新抱唔叫得。」 *(Exhibit 2.)* So he is her senior. The bracket naming 德財 is the great-granddaughter's, not hers *(Exhibit 2 says so)*.
    - 德財 is her junior: 「佢係我伯娘，由細到大都係叫我阿財。」 *(德財, first account, if asked; nobody has asked.)* A nephew's name is not forbidden to her.
-   - Who is senior to a woman of 89? 「伯娘嗰輩要叫三叔公嘅，得返一個：太叔公，阿鴻。」 *(德財, once open. 淑嫻, once open: 「嫲嫲叫阿鴻先至叫三叔公。」 紹基, once open, the same.)*
+   - Who is senior to a woman of 89? 「伯娘嗰輩要叫三叔公嘅，得返一個：太叔公，阿鴻。」 *(德財, at any time, if asked plainly. 淑嫻, once open, or as soon as she is told whose words they are: 「嫲嫲叫細太公先至叫三叔公。」 紹基, only once open.)*
    - The dead man used the title the same way. At 21:15 he told 德財 to his face: 「你走啦，我九點半約咗三叔公。」 「我咪三叔公囉！」 「你？你阿財嚟㗎咋。」 *(德財, once open.)* The diary says 九點半, 三叔公, 後門 *(Exhibit 3)*; 德財 was out of the gate at 21:19 and never came back in *(Exhibit 4)*.
-   - She cannot have seen 德財 leave. He went out of the back door at 21:16 *(淑嫻, once open; his own account, once open)* and out of the gate at 21:19 *(Exhibit 4)*. She was in the bathroom until 淑嫻 sat her at the door at 21:33 *(淑嫻: that she sat her at the door just before leaving is in her first account; the gate log puts her leaving at 21:35)*.
+   - She cannot have seen 德財 leave. He went out of the back door at 21:16 *(淑嫻, once open; his own account, once open)* and out of the gate at 21:19 *(Exhibit 4)*. She was indoors, at her pills and then in the bathroom, until 淑嫻 sat her at the door at 21:33 *(淑嫻: that she sat her at the door just before leaving is in her first account; the gate log puts her leaving at 21:35)*.
    - 錫鴻 was inside the walls from 21:27 to 21:44 *(Exhibit 4)*. She saw one man come out, and nobody after *(Exhibit 2)*.
 2. **The ear: a second man was in the room, alive with the manager, from 21:31; he was not old, not 紹基, and he shouted in English.**
    - 駱天佑 stood on the hall's front steps from 21:18 to 21:40, told to wait there *(Exhibit 5; 駱, once open, shows the manager's message)*. The opera had stopped for the interval at 21:20 and the village was silent *(Conan; anyone on the ground)*.
@@ -76,7 +76,7 @@ Three lines. The first is the trick: it turns the only eyewitness from one man t
 - **Sight.** From the front steps one sees down the main lane to the gate, and nothing of the back lane. From 太婆's door and kitchen window one sees the back door and the lane, and nothing of the front. From 紹基's door one sees up the main lane to the front steps, and nothing of the back.
 - **Sound.** While the opera plays, nothing said inside the hall can be heard outside it. In the interval, raised voices in the account room carry through the courtyard to the front door as voices, a shouted sentence as words; through the back door and its high grille they reach the lane as voices only. The camera records no sound.
 - **What closes the circle.** The gate camera (the village office's, on the gate-house, looking down at the threshold from inside) recorded everyone who passed between 20:40, when the village emptied onto the ground for the last night of the opera, and 22:20. The police knocked at every door at 22:40: 太婆 was the only person at home. The five suspects are the five who came inside the walls.
-- **The festival's clock (times invented; the order is real).** Opera from 20:00; interval 21:20 to 21:40; 祭大幽 (the great offering to the hungry ghosts) begins at the altar shed at 21:45; at 22:30 the 大士王 is carried through the walls and past the hall, then burnt (化大士). The police stopped the procession at the gate. He still stands unburnt on the ground, and the village wants him burnt and the gods sent off (送神) by dawn. Monday: 送神, the burning of the 人緣榜, the feast that breaks the fast (開齋盆菜) at noon, and the division of the trust's pork (太公分豬肉), weighed on the steelyard whose weight lies on the manager's desk.
+- **The festival's clock (times invented; the order is real).** Opera from 20:00; interval 21:20 to 21:40; 祭大幽 (the great offering to the hungry ghosts) begins at the altar shed at 21:45; at 22:30 the 大士王 is carried through the walls and past the hall, then burnt (化大士). The police stopped the procession at the gate. He still stands unburnt on the ground, and the village wants him burnt and the gods sent off (送神) by dawn. Monday: 送神, the burning of the 人緣榜, the feast that breaks the fast (開齋盆菜) at noon, and the division of the trust's pork (太公分豬肉), weighed on the steelyard whose weight killed the manager.
 - **Phones and the laboratory.** The dead man's phone is locked. Villagers' clips from the ground are with Conan: 德財 shouting at the committee table from 21:21; 淑嫻 in the seats from 21:37; 紹基 with the megaphone at 21:45; 錫鴻 on no clip before 21:50. Nothing comes back from the laboratory tonight. The weight was wiped. No constable's camera was running at 太婆's door.
 - **Why nobody asks her again.** She was asked, and repeated the title. At 23:40, told that 阿坤 was dead, she turned faint and went to 北區醫院 with her great-granddaughter; she is sedated until morning. Conan reached 鄺芷晴 by phone at 23:55: 「三叔公咪即係德財叔公囉，由細到大都係咁叫。」 She believes it. Asked again in the morning who 三叔公 is, 太婆 would say what she said: 「三叔公咪三叔公囉。」 The sergeant means to charge 德財 before then, and 錫鴻 has a British passport and an open ticket.
 
@@ -103,7 +103,7 @@ Every man of 廿二世 and 廿三世 except 錫鴻 is dead. So one living man is
 | 鄺耀坤 | (太婆:) 阿坤 | 阿坤 | 坤叔 | 坤叔公 | 坤叔公 | 坤叔 |
 | 太婆 鄺溫氏 | (耀坤:) 阿嫂 | 阿婆 | 伯娘 | 嫲嫲 | 伯婆 | 太婆 |
 
-Others: 紹基 is 「阿基」 to his elders, 「基哥」 to 淑嫻 and 駱, 「村長」 to outsiders. 淑嫻 is 「阿嫻」; 駱 is 「駱生」. The first time a voice uses a title that matters, it adds the name: 「三叔，即係德財」, 「太叔公，阿鴻」. Nobody but 太婆 and the dead man ever says 「三叔公」 of 錫鴻, until a suspect is asked what they call him.
+Others: 紹基 is 「阿基」 to his elders, 「基哥」 to 淑嫻 and 駱, 「村長」 to outsiders. 淑嫻 is 「阿嫻」; 駱 is 「駱生」. The first time a voice uses a title that matters, it adds the name: 「三叔，即係德財」, 「太叔公，阿鴻」. Nobody but 太婆 and the dead man ever says 「三叔公」 of 錫鴻, until a suspect is asked what they call him. 紹基 and the other men of 廿六世 properly owe 德財 only 「三叔」; they say 三叔公 as their children and the signboard do. That looseness is the village's habit, and the killer's second lie leans on it.
 
 ### 鄺耀坤, 70 (the dead man)
 - 司理 of 鄺崇禮祖 since 2009 and chairman of the festival committee (醮會主席). 二房. A widower; two sons in England. The village calls him 坤叔.
@@ -123,7 +123,7 @@ Others: 紹基 is 「阿基」 to his elders, 「基哥」 to 淑嫻 and 駱, �
   - He shouted, in English: "Twenty-five years I've sent money back to this place. You're having a laugh!" 耀坤 turned his back to put the cash in the safe. He took the weight off the steelyard hook and struck once. About 21:36.
   - He wiped the weight on the red cloth of the pork tray and hung it back. He looked at the cash and left it: he is not a thief. 21:38 out by the back door, pulling it shut; it cannot be bolted from outside.
   - 太婆, in her chair under the lamp: 「三叔公！咁夜仲唔去睇化大士？」 He did not answer. He stood in the dark of the cross lane until the gongs began, and went out of the gate at 21:44 to the back of the opera shed.
-  - About 23:00 he heard on the ground that 太婆 had seen 「三叔公」 come out of the back door and that the police had 德財 in the village office. He understood at once what had happened, and that he need only say nothing.
+  - About 23:00 he heard on the ground that somebody had seen 「三叔公」 come out of the back door and that the police had 德財 in the village office. He knew who had seen, and whom; he understood at once what had happened, and that he need only say nothing.
 - **What he does not know:** that 駱 stood at the front door; that 淑嫻 heard voices at 21:33; what the constable wrote; that the diary gives the appointment by his title.
 - **Public story:** 「我入圍係返阿爸間屋上炷香，最後一晚吖嘛。坐咗一陣就出返去。祠堂？我冇行近。」 Of the witness: 「見到阿財由後門出嚟吖嘛，關我咩事。」
 - **Secret (not the crime):** he is the member who objected, the man holding up sixty-two other men's HK$1 million, and he has let 德財 carry the blame for it; and the takeaway did not sell, it failed. He has told the village he sold up well.
@@ -156,6 +156,7 @@ Others: 紹基 is 「阿基」 to his elders, 「基哥」 to 淑嫻 and 駱, �
 - **Why she lies:** she will not be the 外姓新抱 who puts 三叔 in the dock, he who will own her roof; and she was at that door herself, begging and refused, minutes before the man died.
 - **What breaks it:** 德財's account, once open, that she was at the window when he came out, put to her (the twenty-three minutes of Exhibit 4 support it). The twenty-three minutes alone: 「同老人家沖涼，你估好快？」
 - **Once it is out:** all of it, with times by the kitchen clock. And, asked: 「嫲嫲叫三叔做阿財。嫲嫲口中嘅三叔公？係細太公，阿鴻。老一輩先至咁叫。」 And that the 人緣榜 has no 鄺錫鴻 on it: 「榜係坤叔公寫嘅。」
+- **Freely, at any time, if the detective tells her the witness is 太婆 and quotes the words:** 「嫲嫲講三叔公？佢唔會咁叫三叔㗎，佢叫阿財。」 She has every reason to say it: it clears the man she is shielding.
 
 ### 鄺紹基, 55
 - 二房, 廿六世. Indigenous inhabitant representative (原居民代表; 「村長」); runs a container yard on village land; vice-chairman of the festival committee; the obvious next manager.
@@ -244,7 +245,7 @@ Gate times are the camera's, to the minute. Other times are the speaker's, by th
 ## What the detective is told, and what the suspects are told
 
 - **The detective**, from the duty sergeant through Conan: 鄺耀坤 was found dead in the hall's account room at 22:22, struck once from behind. The sergeant's case: 鄺德財, known to all as 三叔公, threatened him that afternoon over the trust's money and is said to be the member who objected to the pay-out; the dead man's diary has him at the back door at half past nine (「佢早到啫」); his hearing aid is on the desk; and the old lady opposite saw him come out. Five people came inside the walls between 20:40 and 22:20 and are waiting in the village office. The village wants its King of Ghosts burnt before dawn.
-- **The suspects** are told: 坤叔 was found dead in the account room, struck on the head, some time between nine and ten; the police are speaking to everyone who was inside the walls; and a witness saw 鄺德財 come out of the hall's back door. They are not told who the witness is, nor her words. The village has the gist by 23:00: 「太婆見到三叔公由後門出嚟。」
+- **The suspects** are told: 坤叔 was found dead in the account room, struck on the head, some time between nine and ten; the police are speaking to everyone who was inside the walls; and a witness saw 鄺德財 come out of the hall's back door. They are not told who the witness is, nor her words. The ground has the gist by 23:00, without the witness: 「有人見到三叔公由祠堂後門出嚟。」
 - **Why each innocent lets the reading stand.** None of them has seen the constable's book. 德財 did come out of that door, so the charge sounds true to him, and he supposes 淑嫻 is the witness. 淑嫻 saw him come out, supposes someone else did too, and will not add her word. 紹基 knows the appointment was 錫鴻's, believes 德財 got there first, and prefers it so. 駱 knows nobody's kin and nobody's title. Only 錫鴻 heard her call, and knows whom she meant.
 
 ## Exhibits
@@ -334,5 +335,114 @@ Seven. About 835 characters, the longest 180. None names a killer by itself; Exh
 - **"德財 left too early."** Exhibits 3 and 4 alone show the sergeant's reading is wrong. They do not say whose appointment it was.
 - **Asking 德財 the plain question in the first minute.** This is meant to work; it is the case. It gives the player her witness and no more: the killer still says she follows the children, and has to be answered from her own words and the clock.
 - **駱 first.** Open on Exhibit 5 and the interval; with Exhibit 4 it leaves 錫鴻. Allowed: it is proof 2. The gathering still requires the title.
-- **A player who knows lineage titles** and says so unprompted: accepted at the gathering if said; in the interviews the killer asks 「邊個話㗎？」 until a villager has said it.
-- **Telephoning the hospital.** Conan has; see Ground rules.
+- **A player who knows lineage titles** and says so unprompted: accepted at the gathering if said; in the interviews the killer asks 「邊個話㗎？」 until a villager has said it. **Telephoning the hospital:** Conan has; see Ground rules.
+
+## The trick against the gate
+
+1. **Native.** It needs a lineage village, where one surname fills the walls, generation outranks age, and a senior's given name is not spoken. In a city block the title would mean one man.
+2. **One plain fact.** A kinship title is counted from the speaker. The player meets it at once and by ear: in first accounts the same old man is 三叔公, 三叔, 阿財 and 「我」, and the same dead man is 坤叔, 坤叔公 and 阿坤. Conan gives the rule if asked.
+3. **Sayable.** 「佢口中嘅三叔公，唔係成條村叫嗰個。」
+4. **"Of course."** The obvious reading is the one a police officer wrote down, and the village repeats it. The true reading explains what the false one cannot: the 九點半 in the diary, the name she would not say, and the twenty minutes between 德財's leaving and her chair.
+5. **Airtight in principle.** See Elimination. Two lines reach the man without each other: her title, and the ear at the front door with the gate log.
+6. **People act for reasons.** Unplanned. The trick is nothing the killer made; he found it waiting at 23:00 and has only to keep quiet. Everything the dead man did, he did to have a signature by morning without the village seeing whom he paid.
+7. **Not stock.** Nearest stock devices: the dying message misread, and the last visitor to a room. Here nobody is dying and nothing is coded: a living witness says in plain words whom she saw, and a careful officer writes it down correctly. Nearest of our own: Case 21's 「my eight o'clocks」, a private habit of one witness about a time. This is a public system of address, about a person, and every villager could have explained it.
+
+## Accepted limits
+
+- **Old people do sometimes follow the children's title.** The killer's second lie is a real objection. The case answers it from her own words (a name she may not say) and from the clock, and not from a rule of grammar.
+- **Nothing physical names the hand tonight.** The weight was wiped and the laboratory is closed. The sergeant has not looked at 錫鴻's cuffs because he has not thought of him.
+- **Only 駱 heard the blow.** The camera shows him react at 21:37, and 淑嫻 heard the voices three minutes earlier, but the knock and the silence are his alone.
+- **The gate camera does much of the elimination.** In 2026 a village office would have one. The back lane has none, and nothing recorded the door that matters.
+- **Three people at one back door in twenty-five minutes** (德財, 淑嫻, 錫鴻). Each has an errand the night explains; together they are a busy lane.
+- **The constable did not ask her, "Do you mean 鄺德財?"** She would have said no. He asked the question he was taught to ask, for a name, and a relative answered it.
+- **Medicine gives an hour;** the time of the blow rests on witnesses and the camera. **Sound through a hall** is asserted, not measured.
+- **The voices must keep six sets of titles straight.** A voice that says 「三叔公」 of the wrong man breaks the case. The table under "The people" goes into every sheet.
+
+## Liberties
+
+- **雙桂圍, the 鄺 lineage, 鄺崇禮祖 and 鄺積善堂 are invented.** Two web searches found no village of that name. The real resumption area it falls in is not named.
+- **A hall inside the wall.** In most walled villages the ancestral hall stands outside and a shrine (神廳) stands at the head of the main lane. The plan needs a closed circle.
+- **The clan-trust rules are real.** A tso or tong is not a legal person; every living male descendant is a member from birth to death; it acts through a manager registered with the District Office under section 15 of the New Territories Ordinance (Cap. 97), who may deal with the land as if sole owner, subject to consent: <https://www.legco.gov.hk/research-publications/english/essentials-2022ise08-tso-and-tong-in-the-new-territories.htm>. The Lands Department offers compensation to the manager; if a member objects it pays nothing until the objection is withdrawn, and if the manager's office is vacant it cannot pay: <https://www.info.gov.hk/gia/general/202110/20/P2021102000467.htm>. The law sets no voting threshold and the Government takes no part in a trust's own decisions: <https://www.info.gov.hk/gia/general/202001/15/P2020011500378.htm>.
+- **The Ordinance is real.** Northern Metropolis Development Bill, clause 10 (payment to the registered manager "even if there is an objection of any kind from any member") and clause 1 (Part 3 to start on a day to be appointed): <https://www.legco.gov.hk/yr2026/english/bills/b202607031.pdf>. Passed 12 November 2026, gazetted 20 November, first subsidiary legislation to the Council in January 2027: <https://global.hk01.com/政情/60413190/北都发展条例刊宪-首批附例明年1月提交立法会审议>. That section 10 is not yet in force on 29 November is read from clause 1 and that report.
+- **Invented within those rules:** the figures; division by branch as this trust's old custom and its change by a meeting; the proxy signature; a consultant's eight per cent; a widow's portion. Division by branch and by head are both real customs, but which one the law presumes was not confirmed.
+- **The festival is real in its order**, from a field report on the 1990 太平清醮 at Fanling (the 人緣榜 by the gate, 祭大幽 on the last night, the 大士王 carried past the hall and burnt, 送神 next day): <https://schina-publication.hkust.edu.hk/sites/default/files/pubs/news-009.04.pdf>; and Kam Tin's 2025 programme: <https://www.hk01.com/article/60304639>. The clock times, the interval, a fast broken by Monday's 盆菜, and a manager who can leave a name off the 榜 are invented.
+- **Kinship.** That seniors are addressed by title and never by name, and 叔公 for a grandfather's younger brother with a birth-order number, are sourced: <https://en.wikipedia.org/wiki/Chinese_kinship>. That a married woman uses her husband's titles for his seniors, that 伯娘 is a father's elder brother's wife, 太叔公 a great-grandfather's brother, and that the youngest branch throws up the highest generation, are written from knowledge and were not found in a citable source. See Open points.
+- **A house held by a family trust passes to its men:** inferred from the membership rule above, not separately checked. **29 November 2026 is a Sunday**, 十月廿一 (computed).
+
+## What the engine needs
+
+Nothing new in the engine. Four things in the case file:
+- **The title table in every suspect's sheet**, as fixed vocabulary, with the rule that a title is glossed with a name at first use.
+- **德財's free answers.** He answers the two kinship questions truthfully before his secret is out. They are facts about his family, outside his lie.
+- **The stage director's "how"** as under Trick.
+- **English from a Cantonese voice.** 錫鴻 speaks two or three English sentences. Test that the voice says them; if it cannot, he says 「我講英文你聽唔聽得明？」 and the rest is reported by 駱 as 「講英文」.
+
+## Words the recogniser will mishear
+
+In traditional characters; give the table to the recogniser and to the voices.
+
+| Say | Will be heard as | Rule |
+|---|---|---|
+| 三叔公 saam1 suk1 gung1 | 三叔, 三伯公, 生叔公, 山叔公 | The word the case turns on. Voices never shorten it. If the recogniser returns a bare 三叔 from the player, Conan asks: 「阿頭，你講三叔公定三叔？」 |
+| 三叔 | 三叔公 | Only 淑嫻 says it, of 德財, and always adds 「即係德財」 the first time. |
+| 太叔公 | 大叔公, 太叔, 太公 | Nobody living is 大叔公. Take all as 太叔公 (錫鴻, in 德財's mouth). |
+| 細太公 | 世太公, 細太空 | Take as 錫鴻. |
+| 阿財 coi4 | 阿才, 阿材, 阿裁 | Take as 德財. |
+| 阿鴻 hung4, 錫鴻 | 阿紅, 阿雄, 阿洪; 錫紅, 石洪 | No 阿雄 in the case. Take as 錫鴻. |
+| 阿坤, 坤叔, 耀坤 | 阿昆, 阿群; 耀群 | Take as the dead man. |
+| 阿基, 基哥, 紹基 | 阿機, 雞哥; 兆基, 少基 | |
+| 阿嫻, 淑嫻 | 阿閒, 阿賢; 叔閒 | 淑 and 叔 differ only in tone; voices say 「阿嫻」. |
+| 鄺 kwong3 | 曠, 礦, 況, 鄧 | Everyone but 冼, 駱 and 巫伯 is a 鄺; voices use given names. |
+| 冼 sin2 | 洗, 線, 先 | |
+| 駱生 lok3 | 落生, 樂生, 洛生 | |
+| 伯娘 | 百娘, 伯涼, 百年 | |
+| 祠堂 ci4 tong4 | 池塘, 詞堂, 慈堂 | 池塘 sounds the same. There is no pond; take as 祠堂. |
+| 帳房 zoeng3 fong4 | 長房, 丈房, 賬房 | The room. The senior branch is always 「大房」 for this reason. |
+| 大房, 二房, 三房 | 大防, 三方 | A branch of the lineage, never a room. |
+| 司理 | 司禮, 師理, 司令, 絲李 | |
+| 祖堂 | 組堂, 早堂 | |
+| 秤砣 cing3 to4 | 稱陀, 清陀, 秤鉈 | |
+| 助聽器 | 助廳器, 做聽器 | |
+| 打醮, 太平清醮 | 打照, 打蕉, 太平清朝 | |
+| 人緣榜 | 人員榜, 人原榜 | |
+| 大士王, 化大士 | 大事王, 大師王; 畫大士 | |
+| 祭大幽 | 祭大憂, 製大幽 | |
+| 按房, 按丁 | 安房, 按釘, 按訂 | Voices say 「按房分」, 「按人頭分」 the first time. |
+| 後門, 後巷 | 厚門, 後項 | |
+| 九點十六, 九點十九 | 九點六, 九點九 | Voices give times in full, 「九點十九分」. |
+
+**Names checked** (`grep -rn` over `worker/src/cases/` and `drafts/`, 12 December 2026): the clan 鄺; surnames 冼, 駱, 溫, 巫, 伍 from this case's pool; given names 錫鴻, 耀坤, 耀庭, 德財, 紹基, 淑嫻, 天佑, 芷晴, 梓軒, 蓮; 阿鴻, 阿財, 阿基, 阿嫻, 阿坤, 坤叔, 鴻仔; 雙桂, 崇禮, 積善. No hit on any person. (伍 occurs in Case 19 only in the rank 伍長.) Dropped after the check: 兆棠, 根 and 佩 (Case 24's cast), 炳南 and the generation character 啟 (Case 28's).
+
+## The look
+
+**A Cantonese woodblock New Year print (佛山木版年畫):** a carved black key line, flat hand-brushed vermilion, green, yellow and violet a little out of register, on soft off-white paper, the red ground of the door gods (門神) kept for the hall and the festival sheds. It is what is pasted on every door of a walled village, and it suits a case about a lineage that prints the same faces generation after generation and gives them different names. Not a photograph. Risks: the manner turns faces into types, so each of the five needs their own age, build and set of the mouth, drawn before the colour goes on, and a sample must show that five people stay five; modern things (a phone, a camera on a gate-house, a hearing aid) must still read; Case 24 proposes a four-colour screen print, also flat and off-register, so the two samples should be looked at side by side. 德財 must not be drawn as the villain nor 錫鴻 as the stranger: all five stand before the same red door. **Second choice:** a colour night photograph under the festival's bulbs and bamboo, if the batch has a photograph to spare.
+
+## What changed from the lead author's sketch, and why
+
+- **Kept:** the place, the night, the statement, the gloss, the one fact, the man of 49 back from an English takeaway, the back room of the hall, a killing that was not planned.
+- **The motive, rebuilt on the rules.** The sketch had the manager put the man's house and share into other names. A manager cannot: a share is every male descendant's from birth. What a manager and a meeting can do is change how the money is divided and sign for an absent branch. And the sketch's "compensation to be signed for next morning" could not happen while a member objects, which is the real rule and became the reason for the meeting. The new Ordinance, nine days old on the night, became the dead man's taunt.
+- **The dead man is of 太婆's generation,** so that his diary uses her title for the same man, and is misread by the same people in the same way. One reading clears both.
+- **How one old man comes to be 三叔公 to a village:** a shop, forty years of children, a signboard.
+- **A second line that does not pass through her:** a man at the front door, kept waiting by the dead man's own order, who heard the room in the opera's interval; and the gate log.
+- **Her statement gained two clauses** (why she sat there; that nobody passed afterwards) **and one answer** (the name she will not say). The gloss is now, in the constable's own book, somebody else's.
+- **Why the innocents let it stand:** the obvious man really did leave by that door twenty minutes earlier, and denies it. The sketch did not need this; the brief did.
+- **The weapon:** the weight of the steelyard that divides the trust's pork by head.
+- **Not used from the sketch:** the constable's gloss as the only thing wrong. The diary is wrong with it.
+- **Facts checked on the web:** the manager, membership and consent rules; the Department's practice on objections and vacancies; the Bill's clauses 1 and 10 and its dates; the order of a 太平清醮 and the 人緣榜; address by title and the 叔公 terms. Links under Liberties. **Not found:** a citable source for a wife's use of her husband's titles; the legal default between 按房 and 按丁; the 2026 ex-gratia rate (a round total is used).
+
+## Open points for the owner
+
+1. **A native reader for the titles.** Would a woman of 89, married into such a lineage, call a man of 49 「三叔公」, and refuse a constable his name? Would 德財 say 「太叔公」, and the young 「細太公」? Recommend: one reader from a New Territories lineage before stage 3. If the refusal of the name rings false, she can say instead 「我老爺都要叫佢叔公」.
+2. **德財 answers the question before he is open.** Recommend: keep. The case is a question put to the right person, and the staged retreats are the game after it. The other choice is to hold his answer behind the hearing aid.
+3. **駱's road reaches the killer without the title.** Recommend: keep it as the second proof and let the stage director ask for the title. The other choice: 駱 does not see 紹基 in his doorway, and the ear leaves two men.
+4. **The gate camera.** Recommend: keep; in 2026 its absence would need more excuse than its presence. The other choice (the festival's flower board blocks it, and a committee table watches the gate) is nearer the watched stair of Last 1.
+5. **English in a Cantonese case.** Recommend: keep two or three sentences, and test the voice first.
+6. **The Ordinance's dates.** The taunt depends on Part 3 not being in force on 29 November 2026. Recommend: keep, and check the gazette once more before release; if it has started, the story moves to a Sunday before it.
+7. **雙桂圍** as the name, and a hall inside the wall. Recommend: keep both.
+8. **The look.** Recommend: the woodblock print, with a sample portrait set beside Case 24's before anything else is made.
+
+## Decided by the owner
+
+- The setting and the language: a clan village in the New Territories, the present day, 2026; Cantonese, traditional characters.
+- The shape: an honest witness, rightly quoted, wrongly read.
+- The one fact: a kinship title is counted from the speaker.
