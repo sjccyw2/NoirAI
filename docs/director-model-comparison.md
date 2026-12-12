@@ -78,7 +78,8 @@ Each model's own conversation was replayed to the press line and the earned line
 - Scoring:
   - **Objective:** the game's referee (`/api/judge`) on every line; the share of each confession's key facts delivered on breaking; repeated sampling at the gates; format; latency.
   - **Subjective:** blind grading by GPT-6.2 Sol and Claude Opus 5.5, with all six transcripts per suspect shuffled under letters. Every specific fault cited was checked by hand against the transcripts before it went into this report.
-- Reproduce: `worker/scripts/eval-director-compare.ts` (its header has the commands), plus `gate.mts`, `retest.mts` and `payload.mts` in `docs/director-compare/`, with the raw transcripts and grades.
+- **Every answer from every model, side by side: [`director-compare/transcripts.md`](director-compare/transcripts.md).** The raw data is one JSON file per model in `docs/director-compare/` (Sol's is `openai_gpt-6.2-sol.json`). The scores each grader gave are in `scores-given-by-sol-grader.json` and `scores-given-by-opus-grader.json`.
+- Reproduce: `worker/scripts/eval-director-compare.ts` (its header has the commands), plus `gate.mts`, `retest.mts` and `payload.mts` in `docs/director-compare/`.
 
 ## Wiring: Claude is not a drop-in
 
