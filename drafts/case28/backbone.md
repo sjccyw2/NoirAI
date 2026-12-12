@@ -4,7 +4,7 @@ The hall and lodging rooms of the 蓮洞同鄉會 (an invented township associat
 Shape: the liar is the only true one. Five "sons"; the one whose answers are wrong is the only real one. The dead man sorted them himself, in four red packets, and the packet that is gone names his visitor.
 Hook (public facts only): 「五個仔，四個答得同本簿一字不差，一個答錯六條。天光幫辦就嚟拉答錯嗰個。」
 
-**This file holds the solution and is the ruling document.** Third version: the naming step rebuilt after the first hostile review, and the timetable, the real son, the blow and the sums repaired after the second (`tests/backbone-review-1.md`, `-2.md`); see "Repairs after reviews 1 and 2". Written and played in Cantonese (traditional characters); this file is in English, with every name, term, fixed line and exhibit text as the player will read or hear it. Official papers are in the English officials wrote.
+**This file holds the solution and is the ruling document.** Third version: the naming step rebuilt after the first hostile review, and the timetable, the real son, the blow and the sums repaired after the second, and small fixes after the last check (`tests/backbone-review-1.md`, `-2.md`, `backbone-check-3.md`); see "Repairs after reviews 1 and 2 and the last check". Written and played in Cantonese (traditional characters); this file is in English, with every name, term, fixed line and exhibit text as the player will read or hear it. Official papers are in the English officials wrote.
 
 ## Truth
 
@@ -36,10 +36,10 @@ Three lines. The first turns the case over and is needed by the second. The time
 2. **The packet that is gone.**
    - At ten, four packets were locked in the chest. *(阮主席.)* The notebook's last page lists four sums. *(Exhibit 3.)* At 12:10 the Inspector opened it with the dead man's key, the chairman beside him: three packets, 一千三, 一千七, 二千四. *(Exhibits 2, 8.)* The 八百 is gone.
    - The key never left the old man's pocket. *(Exhibit 1.)* He took the packet out himself, in front of his visitor: 松伯 heard the chest dragged, and then 「你嗰八百，攞返去，一個仙都冇少你！」 *(Exhibit 7.)* It is not in the room. *(Exhibit 1.)* The visitor carried it off.
-   - Whose price was eight hundred? Not 啟輝's (一千七), not 啟添's (一千三), not 啟泰's (二千四, paid by his uncle): each names his own, and each of those packets is still in the chest. *(The three, once open.)* 啟泰: 「阿叔成日話，佢嗰張紙八百，我嗰張兩千四。」 啟東 had none: he bought nothing.
+   - Whose price was eight hundred? Not 啟輝's (一千七), not 啟添's (一千三), not 啟泰's (二千四, paid by 啟權): each names his own, and each of those packets is still in the chest. *(The three, once open.)* 啟泰: 「權哥成日話，佢嗰張紙八百蚊，我嗰張兩千四百。」 啟東 had none: he bought nothing.
    - So the visitor was 啟權, and 啟輝, the other man who was out of the hall, was not.
 3. **The visitor was in the room when the old man fell.**
-   - One man in a dark suit came down the stairs at about 10:08 and was let into Room 2. After that nobody came down, the corridor stayed empty and the toilet at its end stood open and dark, each time the caterers passed, until their last load at 10:19. *(肥勝 and his boy, Exhibit 6.)*
+   - One man in a dark suit came down the stairs at about 10:08 and was let into Room 2. After that nobody came down, the corridor stayed empty and the toilet at its end stood open and dark, each time the caterers passed, until their last load at 10:19, when the old man was still shouting behind his door. *(肥勝 and his boy, Exhibit 6.)*
    - Through the partition: 「入嚟」; the old man shouting without a break and no door between; the chest dragged; 「你嗰八百…」; half a sentence more, his voice cut off, a heavy fall; dragging again; soon a knock and a low 「阿爸」, and nobody opened; then the latch, once. *(松伯, Exhibit 7.)*
    - The fall was at 10:20: 貴叔 and 肥勝 heard it overhead at the street door as the caterers went out, and 貴叔 looked at his clock. *(貴叔, Exhibit 7.)*
    - The chest stands on the skirt of the dead man's 長衫: it was moved after he fell. The book is still in it and the key in his pocket: the man who stayed did not get what he stayed for. *(Exhibits 1, 2.)*
@@ -47,9 +47,9 @@ Three lines. The first turns the case over and is needed by the second. The time
 
 ### The two men the timetable leaves, and 啟權's best remaining story
 
-By every clock two sons were out of the hall from about ten past ten to nearly half past: 啟權 and 啟輝. At 10:18 two men sat at table 3, one sat on the roof stair with his head down, and one was in Room 2. *(肥勝.)* Each of the two says he was the man on the roof stair, and nobody saw a face. 啟輝 is the likelier by the clock: out longer, at the dead man's door by his own account, and a liar about his Certificate. Only the eight hundred decides.
+By every clock two sons were out of the hall from about ten past ten to nearly half past: 啟權 and 啟輝. At 10:18 two men sat at table 3, one sat on the roof stair with his head down, and one was in Room 2. *(肥勝.)* Each of the two says he was the man on the roof stair, and nobody saw a face. 啟輝 is the likelier by the clock: out longer, at the dead man's door by his own account, and a liar about his Certificate. The eight hundred decides; the held-back 「你求我都冇用」 supports it (a man who had already confessed would not beg the old man to keep away).
 
-After the packet, 啟權's story is: 「係，我入過去。佢掟咗封八百畀我，我執咗就走，佢仲生勾勾鬧緊我。之後邊個入去，我唔知，阿輝自己都話去過門口。」
+After the packet, 啟權's story is: 「係，我入過去。佢掟咗封八百蚊畀我，我執咗就走，佢仲生勾勾鬧緊我。之後邊個入去，我唔知，阿輝自己都話去過門口。」
 - **He did not leave before 10:19.** Until the last load passed, nobody came out into the corridor or onto the stairs (肥勝).
 - **He was not the man on the roof stair,** who was sitting there at 10:18 while the visitor was shut in Room 2.
 - **Nobody came after him.** For that, the roof-stair man would have to come down three flights behind 肥勝, be let in and strike, all inside the minute before 10:20, with a door opening twice. 松伯 heard one voice run from 「入嚟」 to the fall, no door, and the knock only afterwards, unanswered.
@@ -114,14 +114,14 @@ Nobody is identified by a kinship title (Case 26). The five go by given name and
 - **Secret (not the crime):** his wife came in 1948 as a citizen's wife and his son in 1951, at seventeen, as a citizen's son, both on his bought name; and 啟泰 is his dead brother's boy, for whom he bought the old man's fifth slot in 1949.
 - **What he did:**
   - 10:08: 「我去廁所」 (the only one is two floors down), flat to the wall past the caterers' table tops. 10:10: knocked; the old man opened: 「入嚟。」 He begged, low, then offered money (the words are under "Fixed lines").
-  - About 10:15: the old man dragged the chest out, unlocked it, took one packet, snapped the padlock shut, put the key back in his pocket, and threw the packet at his chest. 啟權 saw other red packets inside.
+  - About 10:18: the old man, shouting by now, dragged the chest out, unlocked it, took one packet, snapped the padlock shut, put the key back in his pocket, and threw the packet at his chest. 啟權 saw red paper inside and no sum.
   - 10:20: the old man was still shouting in his face. 啟權 caught up the stick from the bed and struck once, at the left temple.
-  - He picked the packet off the floor: it has his price on it, and the chest is locked. He pulled the chest toward the lamp to look at the padlock, and it came to rest on the old man's skirt. He was reaching for the pocket when somebody knocked (10:22).
+  - He picked the packet off the floor: it has his price on it, and the chest is locked. He wrenched at the hasp; the chest slewed across the boards and came to rest on the old man's skirt. He was reaching for the pocket when somebody knocked (10:22).
   - He stood still. Steps went to the toilet; its door shut. 10:25: he pulled the room door to behind him. 10:26: in the hall: 「肚痛。」
   - About 11:15: he lit incense for the dead at the hall altar, as the others did, and fed the red paper to the burner. The eight hundred is in his pocket.
 - **Why he left the book:** the key was under a dead man's hand and a living man was twenty feet away. After the knock he wanted only to be out unseen.
 - **What he does not know:** that the chairman saw four packets go in, or that Friday's page lists them; that 松伯 was awake; that a boy saw the door open; that 肥勝 saw a man on the roof stair.
-- **What he must never say:** who knocked; that he touched the stick or the chest; anything he saw after the packet was thrown.
+- **What he must never say:** who knocked; that he touched the stick in the room, or the chest; what is in his pocket (until rung 3); anything he saw after the packet was thrown.
 - **Discipline:** asked about home, he says the lesson and then 「幾十年，唔記得」. He accuses nobody: 「幫辦話邊個就邊個。」 Asked what he paid: 「千零蚊啦，邊記得咁清楚。」
 - **His retreats.** He gives ground only to a named source.
   1. *"Nobody left the table."* Beaten by 啟輝, 啟東 or 啟添, once open. Then: 「係，我去咗二樓廁所。食錯嘢，坐咗成十幾分鐘。」
@@ -152,7 +152,7 @@ Nobody is identified by a kinship title (Case 26). The five go by given name and
 - **The sentence is his.** At 11:10 he told the others what to say. A house where sons wandered about at the hour of a death is a house the police will take apart, and they will begin with the union man.
 - **Secret:** on Monday 4 March an agent of the F.B.I. came to his kitchen: they knew his papers were bought, wanted names from the union, and let fall that "your family's file is open already". So he knew before the banquet that the old man's silence could no longer save him. From the moment the chairman left he kept beside 啟東 on purpose: 「今晚我要有人睇住。」
 - **What breaks it:** 啟東's account that he was the first bought, put to him; or the union (Conan holds it) with proof that the detective knows the four are bought.
-- **Once open:** his price (「我老竇畀咗千三，貴過人」), and so his packet; 1923 and the wharf; the agent's words; the hall as 啟東 gives it.
+- **Once open:** his price (「我老竇畀咗一千三百，貴過人」), and so his packet; 1923 and the wharf, and 「阿東年年背得最熟」; the agent's words; the hall as 啟東 gives it.
 
 ### 甄啟輝, 36 (阿輝; really 司徒健, 37)
 - **Who:** crossed in 1937 at sixteen, through a Hong Kong 金山莊. U.S. Army 1943–45; a Post Office clerk; an American-born wife and children. His English is good. Decent, ashamed.
@@ -161,7 +161,7 @@ Nobody is identified by a kinship title (Case 26). The five go by given name and
 - **Public story:** 啟添's sentence; of his Certificate: 「喺屋企。」
 - **What happened:** at 10:09 he went out to tell the old man it was he, and his nerve failed on the landing with the stairs full of caterers. He sat on the roof stair. When the house went quiet he came down (10:21). At the door he heard something heavy dragged inside; he knocked (10:22), spoke low, waited. Light under the door; no answer. He shut himself in the toilet and washed his face (10:24 to 10:28); he heard a latch in the corridor and found nobody. In the hall at 10:29, 啟權 was already there.
 - **What breaks it:** the letter (a member of the family made a statement on 25 February and surrendered his Certificate) with the Inspector's note that No. 4 could not produce his.
-- **Once open:** all of that; his price (一千七); that the file was open before the old man spoke, so the killing saved nobody; that 啟權 went out a minute before him, 「話去廁所」. He knows how it looks: 「我知，計鐘數係我。」
+- **Once open:** all of that; his price (「一千七百」); that the file was open before the old man spoke, so the killing saved nobody; that 啟權 went out a minute before him, 「話去廁所」. He knows how it looks: 「我知，計鐘數係我。」
 
 ### 甄啟泰, 28 (阿泰; really 關季良, 30)
 - **Who:** crossed in 1949. A waiter at 勝記; lives over 啟權's grocery and owes him the price of his paper. Quick, obliging, frightened.
@@ -169,7 +169,7 @@ Nobody is identified by a kinship title (Case 26). The five go by given name and
 - **Public story:** 「我幫勝記裝車，十點幾返上大堂，四個阿哥都坐喺度。」 The last clause is the lie (啟輝 was not back). He stops when 啟輝's own account is put to him: 「添哥叫我哋咁講㗎。」
 - **Secret:** 啟權 is his father's brother; 啟權 paid for his paper; 啟權's wife and son are here on a bought name too.
 - **What breaks it:** 啟東's account that 啟權 bought the fifth slot for a boy of his own village; or, once two packets have their men, the 二千四 put to him: a waiter never had that money, so who paid?
-- **Once open:** that, and 「阿叔成日話，佢嗰張紙八百，我嗰張兩千四，世界唔同咗」. From 10:06 to 10:20 he was at the van in the street and saw nobody on the stairs; he smoked with 貴叔 until 10:26; in the hall were 啟東, 啟添 and 啟權.
+- **Once open:** that, and 「權哥成日話，佢嗰張紙八百蚊，我嗰張兩千四百，世界唔同咗」. From 10:06 to 10:20 he was at the van in the street and saw nobody on the stairs; he smoked with 貴叔 until 10:26; in the hall were 啟東, 啟添 and 啟權.
 
 ### Not suspects (exhibit statements, or the partner)
 - **阮世昌, 63, chairman.** Saw four packets locked in at ten; counted three at 12:10 and held his tongue. After 11:02 he pulled Room 2 shut and kept the master key until the doctor came.
@@ -205,7 +205,7 @@ Heard only when the player asks; nobody volunteers it. No year and no number in 
   - 啟權: 「阿爸，我老婆同個仔都係靠我張紙過埠。你一開口，我哋成家都要遞解出境。」
   - 南伯: 「有人已經去咗講，你求我都冇用！」
   - 啟權: 「佢講還佢講。你唔去，移民局冇本簿。你要幾多錢？我畀。」
-  - 南伯: 「我唔要你錢，我要我老婆！」 Then, the chest open: 「你嗰八百，攞返去，一個仙都冇少你！本簿鎖咗喺槓度，禮拜一我帶——」
+  - 南伯: 「我唔要你錢，我要我老婆！」 Then, the packet in his hand: 「你嗰八百，攞返去，一個仙都冇少你！本簿鎖咗喺槓度，禮拜一我帶——」
 - **啟輝 at the door, 10:22, low:** 「阿爸？係我，阿輝。有句說話要同你講。」 (松伯 made out only 「阿爸」.)
 - **In the hall, 11:10.** 啟添: 「差佬問乜都係一句：冇人行開過。講多一句，移民局就多一頁紙。」 啟東: 「我淨係講我自己。」
 
@@ -222,17 +222,17 @@ Saturday 9 March 1957, by 貴叔's clock.
 | 8:40 | The association gives 南伯 the stick; it goes round table 3. | Hall | all |
 | 9:20 | The toast and his words. | Table 3 | the five; 朱 |
 | 9:40 | The banquet ends. Guests, women and children gone by 9:55. | | 貴叔 |
-| 9:50–10:05 | 阮 with 南伯: four packets and the letter into the chest; padlocked; under the bed. | Room 2 | 阮 |
+| 9:50–10:03 | 阮 with 南伯: four packets and the letter into the chest; padlocked; under the bed. | Room 2 | 阮 |
 | 10:05 | 阮 tells the five to wait. 10:07: he and 朱 shut themselves in the office. | Hall; office | all; 朱 |
 | 10:06–10:20 | The caterer's six men carry down; 啟泰 loads the van. | Stairs; street | 肥勝, 貴叔 |
 | 10:08 | 啟權: 「我去廁所。」 He goes down past the caterers. | Stairs | 啟東, 啟添, 啟輝 |
 | 10:09 | 啟輝 goes out without a word and up the roof stair. | Roof stair | 啟東, 啟添 |
 | 10:10 | 啟權 knocks; the old man lets him in. | Room 2 | 啟權; the boy (a back) |
-| about 10:15 | The chest dragged out, one packet taken, the chest locked. The shouting. | Room 2 | 啟權; 松伯 |
 | 10:18 | 肥勝 takes the last table: two men at table 3, one on the roof stair. | Hall | 肥勝 |
-| 10:19 | The last load passes the second floor: corridor empty. | | 肥勝 |
+| about 10:18 | The old man, shouting since about 10:12, drags the chest out, takes one packet, locks the chest. | Room 2 | 啟權; 松伯 |
+| 10:19 | The last load passes the second floor: corridor empty, the old man still shouting. | | 肥勝 |
 | 10:20 | The blow; the fall, heard at the street door as the caterers go out. 貴叔 locks up. | Room 2; door | 啟權; 松伯; 貴叔, 肥勝 |
-| 10:20–10:22 | The packet into his pocket; the chest dragged to the lamp. | Room 2 | 啟權; 松伯 |
+| 10:20–10:22 | The packet into his pocket; the hasp wrenched at, the chest slewed onto the skirt. | Room 2 | 啟權; 松伯 |
 | 10:21–10:24 | 啟輝 comes down, hears dragging, knocks at 10:22, waits. | Corridor | 啟輝; 啟權; 松伯 |
 | 10:24–10:28 | 啟輝 in the toilet, the door shut. | | 啟輝 |
 | 10:25 | 啟權 leaves; the latch. 10:26: he is in the hall. | | 松伯; 啟東, 啟添 |
@@ -257,7 +257,7 @@ Saturday 9 March 1957, by 貴叔's clock.
 
 ## Exhibits
 
-Eight. About 669 English-equivalent words with their titles (about 634 of text), counted by script at 1⅔ characters to the word (document case, limit 700); the longest is about 125. The scene is Room 2; the rest lies on the office table.
+Eight. About 686 English-equivalent words with their titles (about 651 of text), counted by script at 1⅔ characters to the word (document case, limit 700); the longest is about 135. The scene is Room 2; the rest lies on the office table.
 
 1. **Room 2.** 南伯 lay on his side between bed and chest, in his 長衫, a wound on his left temple; beside him the brass-headed stick given him that evening, blood on its head. The chest stood out from under the bed, a corner on the skirt of the 長衫, padlocked; its key in his pocket with his room key. No red packet in the room. Door locked.
 2. **The chest.** Opened at 12:10 with his key, before the Inspector and the chairman. Inside: the notebook, a photograph, a letter, and three red packets, each with a sum brushed on it and that sum in notes: 一千三, 一千七, 二千四.
@@ -274,10 +274,10 @@ Eight. About 669 English-equivalent words with their titles (about 634 of text),
    > GIN BING NOM: Your petition for your wife, CHEW SHEE, cannot be acted upon while the record of your family is in question. On February 25 a member of your family made a sworn statement here and surrendered his Certificate of Identity. Call on Monday, March 11, 10 a.m., with all papers relating to your sons. E. R. Sturgis, Investigator.
 6. **Statements: hall and stairs** (taken down by 朱先生).
    - 阮主席: 「十點，南伯當我面將四封利是鎖入槓，話十一點當我面同佢哋四個計清條數。十二點十分開槓，得返三封。我冇同幫辦講。」
-   - 肥勝: 「十點零六到十點二十，我哋六個托住枱面喺樓梯上上落落。十點零八分左右，有個黑西裝側身畀我哋過，落咗二樓，冇人望到塊面；我個打雜見到南伯開門畀佢入房，淨係見到背脊。之後冇人再落嚟，二樓走廊一直冇人，廁所門打開，黑嘅。十點十八分我上大堂攞最後一張枱，第三圍坐住兩個，上天台嗰截樓梯有個黑西裝耷低頭坐喺度，冇睇到邊個。」
+   - 肥勝: 「十點零六到十點二十，我哋六個托住枱面喺樓梯上上落落。十點零八分左右，有個黑西裝側身畀我哋過，落咗二樓，冇人望到塊面；我個打雜見到南伯開門畀佢入房，淨係見到背脊。之後冇人再上落，二樓走廊一直冇人，廁所門打開，黑嘅。十點十八分我上大堂攞最後一張枱，第三圍坐住兩個，上天台嗰截樓梯有個黑西裝耷低頭坐喺度，冇睇到邊個。最後一轉經過二樓，南伯仲喺房度鬧緊人。」
 7. **Statements: second floor and door.**
    - 松伯: 「十點食完藥冇耐，有人拍南伯門，南伯話『入嚟』，跟住一路大聲鬧，中間冇開過門。聽到拖槓聲，佢嗌：『你嗰八百，攞返去，一個仙都冇少你！』再嗌多半句，把聲突然斷咗，嘭一聲，好重。跟住又有嘢拖。冇幾耐有人拍門，細聲叫『阿爸』，冇人開。之後門鎖『嗒』一聲，得一次。」
-   - 貴叔: 「勝記啲人出緊門，頭頂嘭一聲，我同肥勝都擰高頭；我睇鐘，啱啱十點二十。我鎖大門，之後冇人出入。阿泰同我食煙，十點二十六先上樓。十一點零二分我用總匙開南伯房門，係鎖住嘅。」
+   - 貴叔: 「勝記啲人出緊門，頭頂嘭一聲，我同肥勝都擰高頭；我睇鐘，啱啱十點二十。我鎖大門，之後冇人出入。阿泰十點零六起喺門口裝車，跟住同我食煙，十點二十六先上樓。十一點零二分我用總匙開南伯房門，係鎖住嘅。」
 8. **The Inspector's note:**
    > Insp. T. Kehoe, Homicide. 10 Mar 57, 1:20 a.m.
    > GIN Bing Nom, 72. One blow on the left temple with the cane given him at the dinner. Doctor: not a fall. Building searched 11:45, roof door bolted inside: nobody. Trunk opened with his key: papers and three red envelopes, $5,400, untouched. Eight questions from the notebook put to each son. Nos. 1 (Tim), 3 (Kuen), 4 (Fai), 5 (Tai) answer as the book. No. 2 (Tung) wrong on six: the ringer. No. 4 could not produce his C.I. Back at 7 with a warrant for No. 2 and an Immigration interpreter. Their English secretary may talk to them. I can't.
@@ -291,39 +291,39 @@ Eight. About 669 English-equivalent words with their titles (about 634 of text),
 3. **啟輝 opens** (Exhibits 5 and 8): he confessed; he bought, for 一千七; he was out from 10:09, on the roof stair and then at the door. So a packet in the chest carries a bought man's price, and the clocks point at 啟輝 himself as much as at the man who went out before him.
 4. **The turn.** The player asks each about home: four lessons, one memory; off the book, four blanks. The photograph agrees with the man who was wrong. Four packets, and the fifth man is 啟東. Put to 啟東, it opens him. The table's guess was upside down.
 5. **From 啟東:** who bought and in what order, 啟權 twice; two men out, 啟權 and 啟輝.
-6. **啟添 and 啟泰 open:** 一千三 and 二千四 are theirs, and 啟泰 gives his uncle's eight hundred. Three packets have their men. The man in the room was the eight hundred, and that is 啟權, not 啟輝.
+6. **啟添 and 啟泰 open:** 一千三 and 二千四 are theirs, and 啟泰 gives 啟權's eight hundred. Three packets have their men. The man in the room was the eight hundred, and that is 啟權, not 啟輝.
 7. **啟權's ladder:** the toilet, the roof stair, then the packet.
 8. **Was he there at the fall?** Nobody came out before 10:19; the fall at 10:20 by three men's ears; one voice, cut off; the chest moved afterwards.
 9. **Why.** 啟泰 gives 啟權's wife and son; 啟權 confirms. From 啟輝 and 啟添: the file was already open.
 
-**Order of opening.** *At the start:* 啟輝 (two exhibits); 啟東 (the turn). *Then:* 啟添 (啟東's account, or the union with the turn) and 啟泰 (啟東's account, or his own 二千四). *Last:* 啟權's rungs and his secret. **The partner's question,** only after two bought sons have named their prices: 「槓入面三封都有主。爭嗰封八百，係邊個嘅價錢？」
+**Order of opening.** *At the start:* 啟輝 (two exhibits); 啟東 (the turn). *Then:* 啟添 (啟東's account, or the union with the turn) and 啟泰 (啟東's account, or his own 二千四). *Last:* 啟權's rungs and his secret. **The partner's question,** only after three bought sons have named their prices: 「槓入面三封都有主。爭嗰封八百蚊，係邊個嘅價錢？」
 
 ## Elimination
 
 - **啟東:** at table 3 from 10:05 to 10:55 (啟添 throughout; 肥勝's "two" at 10:18). No packet was his to be given. The confession brought his mother.
 - **啟添:** the same seat. His 一千三 is in the chest. He knew since Monday that the file was open.
 - **啟輝:** his 一千七 is in the chest, so he is not the man who was handed eight hundred. One man only came down before 10:20. He had confessed already and lost nothing by the old man's confession.
-- **啟泰:** in the street with the van and the caterers until 10:20 and with 貴叔 until 10:26. His 二千四 is in the chest.
-- **啟權:** the packet handed to the visitor is his; he was out of the hall from 10:08 to 10:26; his two accounts of where he was are both beaten.
+- **啟泰:** loading at the street door from 10:06 and with 貴叔 until 10:26 (貴叔, Exhibit 7). His 二千四 is in the chest.
+- **啟權:** the packet handed to the visitor is his; he was out of the hall from 10:08 to 10:26; his first account of where he was is beaten by 肥勝, his second by the packet.
 - **An outsider:** street door watched, then locked; the building searched; roof bolted. A thief leaves no $5,400.
 - **阮 and 朱:** together behind the office door. **貴叔:** at the street door with the caterers, then 啟泰. **松伯:** the boy saw the man let in from the corridor; 松伯 walks with two sticks and owns no suit.
 - **Accident:** a wound on the temple from the stick's head, the stick beside him, and the doctor: not a fall. **Suicide:** not with that wound.
 
 ## Shortcuts checked
 
-- **"Who was out of the hall?"** Two men, by every account, and nobody saw which of them went down. The clock favours the innocent one.
+- **"Who was out of the hall?"** Two men, by every account, and nobody saw which of them went down. The clock favours the innocent one. There is a soft road to the name: 啟輝, opened from two exhibits, names the other absent man, and Conan's held-back 「有人已經去咗講，你求我都冇用！」 shows a visitor begging, which the confessor would not do. It gives a name and no proof; the accepted "how" still needs the turn and the packet.
 - **Having the boy or the caterers pick the man out.** Table tops on their shoulders, a narrow stair, one bulb a landing; the boy saw a back at a door; all five wore dark suits. Conan says so if asked.
 - **Working a price out.** None runs at a hundred dollars a year, and the order of the sums is not the order of the sales or of the ages. A player who guesses that the cheapest paper was the oldest lands on 啟添, who never left his seat.
 - **Asking 啟權 his price.** He does not give it. It comes from 啟泰 and from the three packets that have their men.
 - **Reading the packets as shares without the turn.** Then the visitor is a "true son" paid his share, and no "true son" will say why his share is eight hundred.
 - **「添哥叫我哋咁講」.** True, and it points at the man with the most to fear from talk, who never left the table.
-- **Having the five turn out their pockets.** The chairman will not have members searched. If asked, 啟權 shows eight hundred dollars and calls it Saturday's takings.
+- **Having the five turn out their pockets.** The chairman will not have members searched. Asked what he has on him, 啟權 refuses like any member (「我袋有幾多錢，關你乜事？」) and owns to the money only at rung 3.
 
 ## Accepted limits
 
 - Nobody saw the blow and the stick names no hand. The proof is a thing carried off by the one visitor, and a room he did not leave.
-- The last minute before the fall is 松伯's ear alone. To deny it needs a second caller let in and striking within forty seconds of the first man's leaving.
-- 啟輝's roof stair is his own word and one caterer's glimpse of a dark suit. It is the packet that clears him.
+- 肥勝 heard the old man still shouting at 10:19; the last minute before the fall is 松伯's ear alone. To deny it needs a second caller let in and striking within forty seconds of the first man's leaving.
+- 啟輝's roof stair is his own word and one caterer's glimpse of a dark suit. It is the packet that clears him, with 松伯's held-back line behind it.
 - Each man's price rests on his own word. What supports it is that three men, who never saw the packets or the page, name the three sums in the chest.
 - The red paper is burnt and nobody was searched; the money in his pocket is confirmation only.
 - A sharp player reads the photograph against the book, and 「攞返去」 as a refund, from the page. He has both turns and no name, and still has to open 啟東 with the first.
@@ -335,8 +335,8 @@ Eight. About 669 English-equivalent words with their titles (about 634 of text),
 | Said | Likely heard | Rule |
 |------|--------------|------|
 | 八百 (baat3 baak3) | 百百, 八八, 發百 | Voices say 「八百蚊」. The sum was moved from 九百, which is heard as 幾百. Accept digits. |
-| 千三 / 千七 / 兩千四 | 千山; 千漆, 千出; 兩千死, 兩千十 | Voices say 「一千三百」「一千七百」「兩千四百」 the first time. Accept digits. |
-| 六千二 (the bank draw) | 一千二 | Not on the page and never needed aloud; if said, 「六千二百」. No packet ends in 二 or 六. |
+| 千三 / 千七 / 兩千四 | 千山; 千漆, 千出; 兩千死, 兩千十 | Voices say 「一千三百」「一千七百」「兩千四百」 in full at first use, and never 「二千四」, which by ear sits beside 「一千三」. Accept digits, and 二千四 as read off the page. |
+| 六千二 / 五千四 (the draw; the remainder) | 一千二; 兩千四 | Voices say 「三封」, never the remainder; the draw is never needed aloud. No packet ends in 二 or 六. |
 | 利是 | 利事, 麗事, 理事 | Accept; also 「紅封包」, 「嗰封錢」. |
 | 買紙 (maai5) / 假紙 | 賣紙 (maai6); 假指 | First use is glossed: 「買紙，畀錢買嗰個買」. |
 | 口供紙 / 紙仔 | 口供指; 姊仔, 指仔 | Accept; also 「本簿」. |
@@ -391,17 +391,9 @@ Nothing new in code. The builders must make sure of four things:
 | A family association | A township 同鄉會, invented | A surname association of 甄 exists in San Francisco |
 | Hook: 「五個仔，冇一個講真話，但係得一個係假嘅」 | Public facts only | The old hook states the wrong reading as fact |
 
-## Repairs after reviews 1 and 2
+## Repairs after reviews 1 and 2 and the last check
 
-**Review 1** (all still in force unless review 2 changed them below).
-
-| Finding | What was done |
-|---|---|
-| Likeness to Case 19; the lock proof unsound | The lock as a number is gone, and after review 2 the wheel lock itself. No lane, no count, no act done from a text. |
-| The page and first accounts solve it; the turn optional | Nobody volunteers home, money or a year; the page gives a count and no name; prices come only from opened men; both "how" forms begin with the turn. |
-| Nothing ties the blow to the man | The packet ties the visit to the man by an object; see review 2 for the blow. |
-| Who is fooled; the Inspector's note against the statements | The Inspector wholly; the chairman and 朱 kept the book's nature and the count from him; the player starts with "one false among five". |
-| Voice, names, history, the Chinese, length | No year spoken; four names changed; registry corrected; the fact restated; written register in Exhibit 3; exhibits cut. |
+**Review 1** (in force unless changed below): the lock proof is gone, and with it the likeness to Case 19 (no lane, no count, no act done from a text); nobody volunteers home, money or a year, the page gives a count and no name, and both "how" forms begin with the turn; the packet ties the visit to the man by an object; the Inspector is wholly fooled, and the chairman and 朱 kept the book's nature and the count from him; no year is spoken, four names were changed, registry corrected, the fact restated, Exhibit 3 put in written register, exhibits cut.
 
 **Review 2.**
 
@@ -413,16 +405,23 @@ Nothing new in code. The builders must make sure of four things:
 | Flaw 4: 松伯's ear four times (lead 4) | The fall is heard at the street door by 貴叔 and 肥勝 and timed by 貴叔's clock. 松伯 hears the chest dragged before 「你嗰八百」 and again after the fall. The corridor from 10:10 to 10:19 is closed by the caterers. One minute remains his alone ("Accepted limits"). |
 | Flaw 5, fault 3: the identification on the stairs | Table tops on shoulders, a dark suit flat to the wall, a back at a door; said in Exhibit 6, and Conan answers a line-up. 啟泰 was at the van. |
 | Flaw 6: the sums (lead 5) | All four changed (八百, 一千三, 一千七, 二千四); none is a hundred dollars a year, each has its reason, and the sorted order names an innocent. "Shortcuts checked" corrected. Voices give no ages. |
-| Faults 1, 4, 5 | No fourth-floor toilet; the red paper goes into the altar burner. "Nobody came down" replaces the street-door wording. The building is searched at 11:45, in the Inspector's note. |
+| Faults 1, 4, 5; held-back facts that carried proof | No fourth-floor toilet; the red paper goes into the altar burner. "Nobody came down" replaces the street-door wording. The building is searched at 11:45, in the Inspector's note; the minute of the fall, the doctor's finding and the roof bolt are in exhibits too. |
 | 啟泰's one key | A second: his own 二千四 once two packets have their men. |
-| The chairman's reading | He doubts it once he has 松伯's statement, and says so. |
-| The Inspector and the man next door | The patrolmen did ask; 松伯 chose to have been asleep. |
-| Held-back facts that carry proof | The minute of the fall, the doctor's finding and the roof bolt are now in exhibits. |
+| The chairman's reading; the man next door | The chairman doubts it once he has 松伯's statement, and says so. The patrolmen did ask 松伯; he chose to have been asleep. |
 | History (lead 6) | 「佢驚」 in the "why"; the outcome stated as unknown in March. Inventions listed in bold. |
 | The Chinese (lead 8) | 屈我; 我都係食嗰啲錢大嘅; 後生嗰陣打工入過啫; 遞解出境; 搵狀師嚟. |
-| Sums by ear | 九百 abandoned for 八百; the bank total is off the page; table rows added. |
-| The briefing | Three glosses written under "What the detective is told". |
+| Sums by ear; the briefing | 九百 abandoned for 八百; the bank total is off the page; table rows added. Three glosses written under "What the detective is told". |
 | Stands as it is | "Too much page": the page gives both turns and no name, by design, and the reviewer's own solve stopped there. The batch-wide likeness of "asked for mercy, refused, struck once" is the lead author's to weigh across the five. |
+
+**The last check** (`tests/backbone-check-3.md`; numbers are the check's).
+
+| Fault | What was done |
+|---|---|
+| 1: one question about pockets names the killer | 啟權 refuses to say what he has on him and owns to the money only at rung 3; added to what he must never say; "Shortcuts checked" corrected. |
+| 2, 8, 9: the packet at two times; leftovers | The packet is thrown at about 10:18 in both places, so the shout runs into the fall. 阮 leaves Room 2 at 10:03. The chest is wrenched at by its hasp (no lamp, no looking at a lock); "in the room" added for the stick; he saw red paper and no sum; "Elimination" says what beats each account; the partner's question waits for three prices. One change the check did not name: the fixed line's "the chest open" now reads "the packet in his hand", to agree with the chest being locked again first. |
+| 3, 7, 10: 啟泰 at 10:08; a second ear; a second voice | 貴叔's statement has him loading at the door from 10:06. 肥勝 hears the old man still shouting on the last pass, and says 「冇人再上落」. 啟添, once open: 「阿東年年背得最熟」. Seventeen exhibit words added by script (669 to 686). |
+| 4, 6: a kinship title; sums by ear | 啟泰 says 「權哥」. Spoken sums are 「八百蚊」「一千三百」「一千七百」「兩千四百」; a row for 五千四 added. The old man's shout and the "how" keep 「八百」 as written on the page. |
+| 5: what decides | "Only the eight hundred decides" was untrue and is corrected: 啟輝's account with the partner's held-back line can reach the name. The packet is the proof and the accepted "how". Said under "Shortcuts checked" and as open point 7. |
 
 ## Open points for the owner
 
@@ -437,6 +436,7 @@ Nothing new in code. The builders must make sure of four things:
 4. **The refund.** An invention, and the second step stands on it. Both reviewers found it believable. Recommended.
 5. **The union and Formosa.** Period-true, and 啟添's false trail. Recommended; cut to "known to the police" if the owner wants no politics.
 6. **Difficulty:** Hard. **The look:** California watercolour; second choice 擦筆水彩.
+7. **What the owner's shape is needed for.** The proof and the accepted "how", and to open 啟東 and 啟添; not strictly for the name, which 啟輝's account and the partner's held-back line can reach without it. I recommend leaving that road: it gives a name the gathering will not accept without the turn and the packet.
 
 ## Decided by the owner
 
