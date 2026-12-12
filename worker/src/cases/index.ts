@@ -22,6 +22,7 @@ import { CASE_020 } from './case_020';
 import { CASE_021 } from './case_021';
 import { CASE_022 } from './case_022';
 import { CASE_023 } from './case_023';
+import { CASE_024 } from './case_024';
 import { LAST_1 } from './last_1';
 import { LAST_8 } from './last_8';
 
@@ -36,6 +37,7 @@ export const CASES: Scenario[] = [
   CASE_021,
   CASE_022,
   CASE_023,
+  CASE_024,
 ];
 
 /**

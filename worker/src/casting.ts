@@ -346,6 +346,19 @@ export const CASTING: Record<string, CaseCasting> = {
       s_005: { presentation: 'm', design: 'A man of forty-eight with a crisp, educated Midwestern American accent, a reform campaign manager. Sharp, dry, mid-pitched voice. Clipped, precise, contemptuous delivery that gives times to the minute and goes quiet when he is caught.', accent: 'Speak crisp, educated Midwestern American English, as a 1965 reform campaign manager.' },
     },
   },
+  case_024: {
+    language: 'yue',
+    accent: '只講廣東話（香港粵語），用二〇〇三年香港人講嘢嘅語氣。Speak only Hong Kong Cantonese, as Hong Kong people spoke it in 2003.',
+    pool: AMERICAN,
+    partner: 'meridian',
+    cast: {
+      s_001: { presentation: 'm', design: 'A man of fifty-eight, a native Hong Kong Cantonese speaker, a Star Ferry sailor. Deep, slow, roughened working voice. Heavy, halting delivery in short sentences, proud of his trade and ashamed underneath.' },
+      s_002: { presentation: 'f', design: 'A woman of thirty-four, a native Hong Kong Cantonese speaker, an office clerk and book-keeper. Clear, tired, mid-pitched voice. Quick, exact, guarded delivery that gives times to the minute and stiffens when she feels accused.' },
+      s_003: { presentation: 'm', design: 'A man of thirty-eight, a native Hong Kong Cantonese speaker, a freelance tour escort. Loud, rough, energetic voice. Fast, hot-tempered, blunt delivery that cannot keep its volume down, even when lying.' },
+      s_004: { presentation: 'm', design: 'A man of forty-nine, a native Hong Kong Cantonese speaker, a travel agency partner. Soft, low, refined voice, never raised. Polite, careful, sparing delivery that goes vague and asks questions back when pressed.' },
+      s_005: { presentation: 'm', design: 'A young man of twenty-nine, a native Hong Kong Cantonese speaker, a businessman\'s son. Flat, quiet, mid-pitched voice. Slow, even, uncertain delivery in short sentences.' },
+    },
+  },
 
   // ---- The last cases (Scenario.lastOf): not numbered, and Conan is one of the five ----
 
@@ -440,6 +453,7 @@ export const PARTNER_OUTFITS: Record<string, string> = {
   case_021: 'a quilted gilet over a cardigan, a visitor\'s lanyard with a blank badge and a pair of tartan carpet slippers he has borrowed from somebody',
   case_022: 'a loose white linen guayabera, a cream straw Panama hat and a pair of painted maracas sticking out of his breast pocket',
   case_023: 'a green celluloid eyeshade, a rumpled white shirt with red sleeve garters, a loosened knitted tie and a stub of pencil behind his ear',
+  case_024: 'a light khaki windbreaker over an open-necked shirt, his brown fedora tipped back, a surgical mask pulled down under his chin and a paper cup of milk tea',
 };
 
 function builtInVoice(caseId: string, suspectId: string): string {

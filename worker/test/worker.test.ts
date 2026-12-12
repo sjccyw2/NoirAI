@@ -75,8 +75,8 @@ function stubModel(answer: unknown, status = 200) {
 }
 
 describe('case data', () => {
-  it('has twenty-three cases, each with five suspects, one killer and full casting', () => {
-    expect(CASES).toHaveLength(23);
+  it('has twenty-four cases, each with five suspects, one killer and full casting', () => {
+    expect(CASES).toHaveLength(24);
     for (const c of CASES) {
       expect(c.suspects).toHaveLength(5);
       expect(c.suspects.filter((s) => s.isKiller).map((s) => s.id)).toEqual([c.killerId]);
@@ -1062,7 +1062,7 @@ describe('last cases', () => {
   afterEach(() => vi.unstubAllGlobals());
 
   it('are kept apart from the numbered list, but found by id', () => {
-    expect(CASES).toHaveLength(23);
+    expect(CASES).toHaveLength(24);
     expect(LAST_CASES.length).toBeGreaterThan(0);
     for (const c of LAST_CASES) {
       expect(c.lastOf, c.id).toBeTruthy();
