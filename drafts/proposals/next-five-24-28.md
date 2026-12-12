@@ -6,6 +6,10 @@ of all twenty-five cases. It is the step before stage 1, because this time no se
 **Nothing here has been through a designer or a hostile reviewer yet.** Where a fact carries the
 trick I say whether I have checked it.
 
+*Owner's instruction, 12 December 2026:* two of the Hong Kong cases move, one to the 2000s and one
+to the present day. Case 24 goes to 2003 and Case 26 to 2026; why that way round, and what each
+move changes, is under each case.
+
 ## What the twenty-five already use
 
 Cases 1 to 18 are tabled in `briefs/stage1-brief.md`. Since then:
@@ -29,22 +33,29 @@ alibi, a falsified time of death).
 
 | # | Lang. | Working title | Place and date | Shape | The one fact |
 |---|---|---|---|---|---|
-| 24 | Cantonese | 尾班船 | Star Ferry, Hong Kong, 1966 | the death was one crossing earlier | the boat has no bow: passengers throw the seat backs over |
+| 24 | Cantonese | 尾班船 | Star Ferry, Hong Kong, April 2003 | the death was one crossing earlier | the boat has no bow: passengers throw the seat backs over |
 | 25 | Mandarin | 换轮 | Erlian border station, Beijing–Moscow train, 1992 | the thing that left a sealed carriage | in the wheel-changing shed the train stands in pieces, side by side |
-| 26 | Cantonese | 三叔公 | a clan village, New Territories, 1978 | an honest witness, rightly quoted, wrongly read | a kinship title is counted from the speaker |
+| 26 | Cantonese | 三叔公 | a clan village, New Territories, 2026 | an honest witness, rightly quoted, wrongly read | a kinship title is counted from the speaker |
 | 27 | Mandarin | 耳证 | a blind-massage clinic, Beijing, August 2008 | five ear-witnesses and no eyewitness | a blind man has no use for the lamp |
 | 28 | Cantonese | 紙仔 | San Francisco Chinatown, 1957 | the liar is the only true one | a paper son knows "home" word for word; a real son does not |
 
-Five different shapes, none used before; no poison; no subordinate as killer. Years 1957, 1966,
-1978, 1992, 2008.
+Five different shapes, none used before; no poison; no subordinate as killer. Years 1957, 1992,
+2003, 2008, 2026. Three now fall between 1992 and 2008, and Cases 24 and 27 are five years apart;
+they are different cities and different worlds, but if you want more spread, Case 27 can move
+(the clinic works in any year since the 1990s).
 
 ---
 
-## 24. 尾班船 (Cantonese): the Star Ferry, a wet night in 1966
+## 24. 尾班船 (Cantonese): the Star Ferry, a night in April 2003, the SARS spring
 
-**Truth.** On the 11:10 from Central a man struck his companion once, in a quarrel over money, on
-the dark end of the upper deck, sat him in the corner with his hat over his face, and walked off
-at Tsim Sha Tsui with the other passengers. Not planned.
+**Why the 2000s and not today.** Today a camera on the pier and a phone in every hand would show
+at once that he never landed. In 2003 the trick still holds, and that spring makes it stronger:
+the boats ran almost empty at night, everyone wore a mask, and nobody went near a man slumped in
+his seat.
+
+**Truth.** On the 11:10 from Central a man struck his business partner once, on the dark end of
+the upper deck: their restaurant had died with the epidemic and he had guaranteed the loan. He
+sat him in the corner, mask on, cap down, and walked off at Tsim Sha Tsui. Not planned.
 
 **Trick.** Nobody cleared the deck. The dead man rode back on the 11:30, the last boat, and was
 found at Central. Everyone puts the death on the last crossing, and the killer was provably in
@@ -57,16 +68,31 @@ scene his bench is the only occupied one facing astern. Confirmed: double-ended 
 backs.
 
 **Obvious reading.** One of the three passengers who shared the upper deck on the last boat, or
-the deckhand. The companion "saw him off on the Kowloon pier".
+the deckhand. The partner "saw him off on the Kowloon pier".
 
-**What else proves it** (so it does not rest on a bench): the first-class turnstile at Tsim Sha
-Tsui took one coin fewer than the heads on the upper deck; the deckhand, once his own secret is
-out, never went up to clear it; a man who followed the victim over in second class never saw him
-come down the ramp.
+**What else proves it** (so it does not rest on a bench): the upper-deck turnstile at Tsim Sha
+Tsui counted one entry fewer than the heads on the deck; the deckhand, once his own secret is
+out, saw a masked man slumped at the turnaround and kept away, because reporting a sick passenger
+meant the boat taken off and the crew sent home; a man who followed the victim over on the lower
+deck never saw him come down the ramp.
+
+**What the move changes.**
+- *Octopus.* If the victim tapped a card at Central, its record tells the whole story on the
+  first day. He must pay in coins, and the design must make that his habit. The follower's card,
+  on the other hand, is a good way to break the follower.
+- *Phones.* The killer's alibi in Kowloon can rest on his own call record. It is true and useless
+  to him, which suits the case.
+- *Cameras.* I have not established what the old piers had in 2003. If a camera watched the ramp,
+  the case needs a reason it did not serve.
+- *Another date:* 11 November 2006, the last night of the old Edinburgh Place pier, is the
+  literal last boat. But the boats were packed that night, and a dead man unnoticed in a crowd is
+  much harder to believe.
 
 **Weak points.** It is an alibi broken by an interval that happened twice, so a cousin of Case 15,
-though the mechanism is nothing like it. The deckhand's lapse needs a good reason. Not checked:
-coin turnstiles and the two classes in 1966.
+though the mechanism is nothing like it. A real epidemic is the backdrop: it must be handled as
+Havana's revolution was, as weather and not as plot. Confirmed: upper and lower deck were charged
+separately at Edinburgh Place ($2.20 and $1.70 in 2005). Not checked: Octopus and coins at the
+turnstiles in 2003, and the time of the last sailing.
 
 ## 25. 换轮 (Mandarin): the Beijing–Moscow train at Erlian, August 1992
 
@@ -92,16 +118,22 @@ was so in 1992. Confirmed: the gauge change, that passengers can stay aboard, an
 dining car comes off at Erlian. If the layout fails, the setting is still very good and needs
 another trick. Nearest stock: the slip coach, and things thrown from train windows.
 
-## 26. 三叔公 (Cantonese): a walled clan village, the last night of the festival, 1978
+## 26. 三叔公 (Cantonese): a walled clan village in the northern New Territories, today
 
-**Truth.** A man of 49, home after twenty-five years in an English chip shop, killed the village
-manager in the back room of the ancestral hall: the house his remittances built stands in the
-manager's name, and the sale of the clan's land was to be signed next morning.
+**Why today.** A spoken title is as easy to misread in 2026 as in 1978, and two things are better
+now. The money is at its height: the Government is taking land for the Northern Metropolis and
+paying the clans for it. And a young constable raised in the city, who has never had to place a
+granduncle, is more likely now than then.
+
+**Truth.** A man of 49, home after twenty-five years in an English takeaway, killed the manager of
+the clan trust in the back room of the ancestral hall, on the last night of the village festival.
+While he was away the manager had put his house and his share in other names, and the
+compensation for the clan's land was to be signed for next morning.
 
 **Trick.** An old woman sitting at her door told the constable: 「我見到三叔公由祠堂後門出嚟，我叫佢，佢冇應。」
-The constable, a city man, wrote in brackets the name of the 76-year-old the whole village calls
-三叔公, who had quarrelled with the manager that afternoon. But she is older than he is and a
-generation above him. To her he is a nephew.
+The constable wrote in brackets the name of the 76-year-old the whole village calls 三叔公, who
+had quarrelled with the manager that afternoon. But she is older than he is and a generation
+above him. To her he is a nephew.
 
 **How.** 「阿婆嗰句『三叔公』係照佢自己嘅輩份叫嘅。成條村叫開三叔公嗰個，喺佢口中只係個姪；佢要叫三叔公嘅，全村得一個，四十九歲嗰個。」
 
@@ -109,9 +141,24 @@ generation above him. To her he is a nephew.
 different title. A page of the genealogy hangs in the hall. The constable's bracket is visibly
 his own. Asking a villager "what does *she* call him?" is the question that opens the case.
 
+**What the move changes.**
+- *Cameras.* A village in 2026 has some. Use them: the camera on the hall's front door shows
+  nobody left that way during the opera, so the killer used the back door, which faces the old
+  lane and has none.
+- *Phones.* Half the village filmed the opera and the fireworks, and their own clips place the
+  innocents. The old 三叔公 has no smartphone, which keeps him the obvious man. The killer must
+  not be caught by a clip: that would be a log doing the detective's work.
+- *The laboratory.* Fingerprints and DNA say nothing: every man in the village has been in that
+  hall all week.
+- *The old woman.* In 2026 someone would simply ask her again. She would say the same words, and
+  the constable would hear the same man. The design must make that plain, or put her beyond
+  asking for a day.
+
 **Weak points.** The player must place six or seven people in a family tree, which is the same
 kind of work as Case 19's rows. The whole village knows the answer, so the design must give each
-innocent a reason not to volunteer it. Kinship titles are hard on the speech recogniser.
+innocent a reason not to volunteer it. Kinship titles are hard on the speech recogniser. Confirmed:
+resumption for the Northern Metropolis is under way this year, with compensation paid to owners.
+Not checked: how a clan trust's manager signs for resumed land, and who must consent.
 
 ## 27. 耳证 (Mandarin): a blind-massage clinic, Beijing, the night the Olympics closed
 
@@ -164,7 +211,7 @@ memory, not checked: the Confession Program began in 1956; real sons did fail fo
 
 | Lang. | Idea | Trick | Why it is not on the slate |
 |---|---|---|---|
-| Cantonese | 長衫, a Hong Kong night school, 1954 | the amah said 「佢著住件長衫」; the file says "a man in a long gown" | same shape as 26, and a Hong Kong player may see it at once |
+| Cantonese | 長衫, a Hong Kong night school, 1954 | the amah said 「佢著住件長衫」; the file says "a man in a long gown" | same shape as 26, and a Hong Kong player may see it at once; period only |
 | Cantonese | 七號風球, a teahouse in the typhoon, 1937 | the shutter came in by a window the wind was blowing away from; until 1973 signals 5 to 8 meant direction, not strength (confirmed) | ends as "who could reach the room" |
 | Cantonese | 破地獄, a Hung Hom funeral parlour | none yet. Facts to build on: 帛金 is always odd; at the sealing of the coffin the whole hall turns its back | a strong, topical setting without a trick |
 | Cantonese | Macau pawnshop, 1930s | the weapon was pawned: 認票不認人, and a ticket always runs the goods down | same shape as 25 |
@@ -192,6 +239,8 @@ the reviews, before any backbone.
 ## Sources for the facts checked
 
 - Star Ferry seats: <https://hongkonghike.com/comprehensive-history-hong-kong-star-ferry>, <https://www.discoverhongkong.com/us/explore/attractions/sailing-icon-hong-kong-s-star-ferry.html>
+- Star Ferry fares by deck, 2005: <https://www.td.gov.hk/mini_site/atd/2005/eng/ch5/ch5_18.html>
+- Northern Metropolis resumption, 2026: <https://global.hk01.com/地产楼市/60417481/北部都会区累积收地逾520公顷-政府发放逾413亿特惠补偿>
 - Erlian: <https://news.cgtn.com/news/32677a4d30677a6333566d54/index.html>, <https://www.seat61.com/trans-siberian-moscow-to-beijing.htm>
 - Coaching books: <https://apa.si.edu/now/chinese-coaching-book-1938>, <https://www.mocanyc.org/collections/stories/paper-son-coaching-book/>
 - Typhoon signals: <https://www.hko.gov.hk/en/informtc/tcsignal_history.htm>
