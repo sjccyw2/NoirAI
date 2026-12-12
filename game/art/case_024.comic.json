@@ -1,0 +1,86 @@
+{
+  "note": "Source prompts for the Case 24 motion-comic panels (cold open and closing comic). Regenerate one panel from game/ with `NODE_USE_ENV_PROXY=1 COMIC=case_024 npx tsx scripts/comic-art.ts <name>`. `refs` are relative to the repo root; words in {braces} come from `shared`. Everything follows drafts/case24/build/looks.md; `shared.style` is the cast file's text word for word. Order matters: 01-ferry is a reference for 03-lastboat and k7t2q-4; 04-found for k7t2q-5; k7t2q-1 for k7t2q-2 and k7t2q-3. Fair play: the cold open shows no suspect's face and nobody at all: the ferry crossing the night harbour; the shut saloon's partition with the chain and a blank board, nothing inside visible; the last boat leaving the Tsim Sha Tsui pier with nobody to be made out aboard; the dead man as found, close, with no other bench in the frame (no picture before the ending lets the benches be counted or makes the odd bench plainer than the scene photograph). The closing comic shows Kei with the portrait's face and never the blow, the fall, the propping-up, the glasses on the deck, the chain being hooked, or the sailor at the saloon door: k7t2q-1 the two men on the far bench on the 23:10, facing the viewer; k7t2q-2 the moment before, both standing, Kei's fist low at his side, nobody touched; k7t2q-3 afterwards, Kei in the aisle straightening his tie, the dead man already as found; k7t2q-4 Kei at the Tsim Sha Tsui bus shelter with a cigarette, the last boat drawing away; k7t2q-5 the dead man on the last crossing, his seat facing the viewer, the two benches before him with their backs on the near edge (three benches only, never countable). Kept takes: first takes of all panels except k7t2q-2, kept at its second (the first stood the two men mid-aisle with six benches countable on the left and one bench turned lengthwise along the right-hand wall; the prompt now frames them close, from the knees up, with only the end of their bench at the edge). Small flaws kept: in 04-found and k7t2q-5 the cap sits at the brows rather than the bridge of the nose, so closed eyes can just be made out (as in the scene photograph); in k7t2q-1 the men's shoes and in k7t2q-2 the foot of the briefcase reach a little into the bottom fifth; in k7t2q-3 the left-hand row stops short of the far wall and the odd bench is drawn shorter than the others; in 02-saloon the open deck's ceiling has dome fittings rather than tubes; in k7t2q-4 Kei wears a faint smile.",
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1536",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a four-colour screen print pulled by hand, in the manner of a mid-century transit poster: flat areas of bottle green, warm cream, a sodium-lamp orange and a deep night blue, laid one over another with a slight misregistration at the edges, a visible paper grain and the dry, slightly uneven ink of a hand-pulled print. Over the colour, a fine dark blue key line draws the face, so that the face is one particular person and not a type: the skin is modelled in two or three flat tones of cream and warm orange, the eyes are clear, bright and alive. Bold simplified shapes, crisp edges. Not a photograph, not a 3D render, not a cartoon, and with no lettering, no title, no border and no signature.",
+    "frame": "Framing: a vertical 2:3 picture for a phone held upright. Keep the subject inside the central part of the frame and keep every face well away from the edges. The bottom fifth of the picture is calm, dark and empty (dark deck boards, dark water or deep night-blue shadow): no face, no hand and no important object down there. No text, lettering, characters, letters, numbers, signs, captions, speech bubbles, borders, panel frames or watermark anywhere in the image: not on the ferry, its life rings or its bows, not on the pier, not in the skyline (lights are only blobs of orange and cream, no neon signs). No clock or clock face anywhere. Nobody wears glasses or a flat cap except the dead man where he is named. No blood, no wound, no gore.",
+    "saloon": "The enclosed saloon at the Central end of the upper deck of a 1950s Star Ferry, as in the reference picture of the room: varnished wood panelling below the window sills, cream-painted frames and panelling above, a continuous row of windows down each side and across the far end wall, a low cream ceiling with plain dome lamp fittings that are switched off; slatted varnished wooden benches either side of a centre aisle of worn dark deck boards, each bench's back a single rail on curved green iron arms. The lamps are off: the only light is a cool, even cream light falling in from the lit open deck behind the viewer, and through the windows the night harbour, deep blue, with small soft orange lamps.",
+    "fok": "The older man, Fok, sixty-two: of middle height, heavy-set, a broad chest and a little paunch; a broad, fleshy, jowly face with grey eyebrows, short grey hair white at the nape and over the ears; dark heavy-framed glasses on his face; a grey-brown wool tweed flat cap on his head; a dark charcoal wool suit with the jacket buttoned, a cream shirt, a dark tie, a breast pocket on the left; a white surgical mask pulled down under his chin, its loops over his ears. He is the same man, in the same cap, suit and briefcase, as the seated man in the reference picture of the room.",
+    "kei": "Kei is exactly the man in the reference portrait, the same face: forty-nine, slim, of middle height and tidy; a long, narrow oval face with a high forehead, clean-shaven, a straight narrow nose, mild dark eyes with fine lines at the corners, a thin mouth; flat black hair neatly side-parted, grey above the ears. A dark night-blue single-breasted suit, a cream shirt, a plain dull green tie pulled a little loose; a white surgical mask pulled down under his chin, its loops over his ears. No glasses, no hat."
+  },
+  "panels": {
+    "01-ferry": {
+      "out": "Case24/open/01-ferry.png",
+      "refs": [
+        "Case24/Crimescene.png"
+      ],
+      "prompt": "Use the reference picture only for its four inks, paper grain and screen-print finish; do not show its room or its man. A new picture: Victoria Harbour, Hong Kong, on a spring night in 2003. In the middle of the picture a green-and-white double-ended Star Ferry crosses the dark water towards us in three-quarter view: a long, low hull, bottle green below and cream above, two decks, the middle of the upper deck open-sided and lit by cream fluorescent tubes, the enclosed saloons at the two ends dark; a short cream-and-green funnel amidships; a few plain round life rings, cream and orange; no name or number anywhere on her. She is nearly empty: no person can be made out aboard. Behind her, across the water, the hills and towers of the city as flat night-blue and dark green shapes dotted with blobs of orange and cream light, no signs, no neon, no lettering, and their light lies on the water in long orange streaks. A deep night-blue sky. The lower part of the picture is dark, calm water with only faint ripples. {style} {frame}"
+    },
+    "02-saloon": {
+      "out": "Case24/open/02-saloon.png",
+      "refs": [
+        "Case24/Crimescene.png"
+      ],
+      "prompt": "Use the reference picture for its inks, print finish and the look of the ferry's woodwork and cream paint; the view is new. On the upper deck of the ferry at night, standing in the open middle section of the deck and looking square-on at the partition that closes off the enclosed saloon at the end of the deck. In the middle, a doorway with a wooden sliding door, closed. Across the doorway at waist height hangs a plain dark iron chain, sagging between two hooks, one on either side of the door frame; from the middle of the chain hangs a small rectangular board, plain blank cream, with nothing written on it. On either side of the doorway, three large glass panes in cream-painted frames above varnished wood panelling. Behind the glass the saloon is dark, its lamps off: only deep night-blue gloom and a few faint reflections of the fluorescent tubes on the panes; nothing inside can be made out, no bench, no figure. Cream fluorescent light from the open deck falls evenly on the partition. No person anywhere, no bench in front of the partition. The lower part of the picture is the dark worn deck boards of the open deck in shadow. {style} {frame}"
+    },
+    "03-lastboat": {
+      "out": "Case24/open/03-lastboat.png",
+      "refs": [
+        "Case24/Crimescene.png",
+        "Case24/open/01-ferry.png"
+      ],
+      "prompt": "Use the first reference picture only for its inks and print finish, and the second for the look of the ferry; the view is new. The ferry pier at Tsim Sha Tsui, Hong Kong, at half past eleven on a spring night in 2003: we stand at the end of the empty covered pier, under its roof with round sodium-orange lamps, beside a gate of green-painted steel bars standing open. The last ferry of the night, green and cream, has just cast off and is drawing away from the pier towards the far shore, a widening strip of dark water between us and her; her upper deck's open middle section is lit by cream tubes, her end saloons dark; no person can be made out aboard. Across the harbour the hills and towers of Hong Kong Island as night-blue shapes with blobs of orange and cream light, no signs, no lettering. Nobody on the pier. No clock, no clock tower. The lower part of the picture is the dark pier floor and the black water at its edge. {style} {frame}"
+    },
+    "04-found": {
+      "out": "Case24/open/04-found.png",
+      "refs": [
+        "Case24/Crimescene.png"
+      ],
+      "prompt": "The same saloon and the same dead man as in the reference picture, in the same inks and print finish, now seen much closer. {saloon} A heavy-set man in a dark charcoal suit, a cream shirt and a dark tie sits slumped and still in the window corner of a bench, facing us: a grey-brown tweed flat cap pulled down to the bridge of his nose, a white surgical mask over his nose and mouth, so that no face shows at all; his head leans to his left against the window frame (on the right of the picture); his hands lie folded in his lap; a brown leather briefcase with a flap and a buckle stands on the seat beside him, on the left of the picture; in his breast pocket the folded arms of a pair of dark glasses just show. We stand in the aisle close by, a little to his front, and see him from the knees up, filling the middle of the frame; the bench under him is hardly seen, dark in the shadow below the window; no other bench is in the picture. Through the windows behind and beside him, the dark harbour and the small orange lamps of the pier at Central close by. He looks only asleep: no injury, no blood, nothing out of place, nothing on the floor. Even, dim light, no spotlight and no glow on him. No other person. The lower part of the picture is dark shadow and deck boards. {style} {frame}"
+    },
+    "k7t2q-1": {
+      "out": "Case24/finale/k7t2q-1.png",
+      "refs": [
+        "Case24/KeiPakNin.png",
+        "Case24/Crimescene.png"
+      ],
+      "prompt": "The first reference is the portrait of Kei; the second is the saloon and the older man in it, and the inks and print finish of every picture. {saloon} On the 23:10 crossing, two men sit side by side on the last bench, facing us, the bench's back behind them and the end windows behind that. On the right of the picture, in the window corner, the older man: {fok} His brown leather briefcase lies across his knees; he is speaking, calm, unmoved, looking at Kei. On the left of the picture, on the aisle side, sits Kei: {kei} He is turned towards the older man, leaning forward a little, hands clasped between his knees, his face drawn and pleading. Both faces are clearly seen. We stand in the aisle just in front of their bench: nothing between us and them, no other bench in the picture. Through the windows behind them, the lights of the city falling away across dark water. The lower part of the picture is dark deck boards in shadow. {style} {frame}"
+    },
+    "k7t2q-2": {
+      "out": "Case24/finale/k7t2q-2.png",
+      "refs": [
+        "Case24/KeiPakNin.png",
+        "Case24/finale/k7t2q-1.png",
+        "Case24/Crimescene.png"
+      ],
+      "prompt": "The first reference is the portrait of Kei; the second is the previous picture, with the same two men, the same saloon and the same print finish. {saloon} The moment before, seen close: the older man has just stood up from the bench by the window to go, his briefcase in his hand, turning towards the aisle; Kei has stood up too, in front of him, between him and the aisle, facing him, very close. We see the two men from the side, from the knees up, filling the middle of the frame, both in three-quarter view and both faces clearly seen: Kei on the left of the picture, the older man on the right, by the window. {fok} {kei} Kei's face is set and pale with anger, his jaw tight; his right hand hangs at his side, closed into a fist, low, not raised. The older man looks at him with plain contempt. Nobody touches anyone. Behind them only the panelled wall and the dark windows with the harbour's small orange lamps: no bench is in the picture except, low at the right edge, the end of the bench they have stood up from. The lower part of the picture is deep shadow. {style} {frame}"
+    },
+    "k7t2q-3": {
+      "out": "Case24/finale/k7t2q-3.png",
+      "refs": [
+        "Case24/KeiPakNin.png",
+        "Case24/Crimescene.png",
+        "Case24/finale/k7t2q-1.png"
+      ],
+      "prompt": "The first reference is the portrait of Kei; the second is the saloon and the seated man exactly as he was found; the third shows both men and the print finish. {saloon} Afterwards. In the window corner of the last bench the older man sits slumped and still, exactly as in the second reference: facing us, the tweed flat cap pulled down to his nose, the white mask up over his nose and mouth so that no face shows, head leaning against the window frame on the right of the picture, hands folded in his lap, the briefcase on the seat beside him, the folded arms of his glasses just showing in his breast pocket; no injury, no blood. In the aisle in front of the bench, on the left of the picture, Kei stands, half turned away from him towards us, looking back over his shoulder at the seated man, his face pale, still and empty; his hands are straightening his own loose tie. {kei} Kei's face is clearly seen. The lower part of the picture is dark deck boards in shadow. {style} {frame}"
+    },
+    "k7t2q-4": {
+      "out": "Case24/finale/k7t2q-4.png",
+      "refs": [
+        "Case24/KeiPakNin.png",
+        "Case24/open/01-ferry.png"
+      ],
+      "prompt": "The first reference is the portrait of Kei; the second shows the ferry, the harbour and the print finish. Half past eleven at night at Tsim Sha Tsui, Hong Kong: Kei stands alone under a plain bus shelter on the waterfront, lit by a round sodium-orange street lamp, in the upper middle of the picture, seen from the waist up and turned three-quarters towards us, looking out over his shoulder across the dark harbour. {kei} A lit cigarette between two fingers of his right hand, held low by his chest. His face is still and unreadable. Behind him, across the water, the green-and-cream ferry draws away towards the lights of Hong Kong Island, her open middle deck lit, her end saloons dark; no person can be made out aboard. Nobody else anywhere. The shelter is plain: no sign, no timetable, no advertisement, no lettering. The lower part of the picture is the dark railing and black water in shadow. {style} {frame}"
+    },
+    "k7t2q-5": {
+      "out": "Case24/finale/k7t2q-5.png",
+      "refs": [
+        "Case24/Crimescene.png",
+        "Case24/open/04-found.png"
+      ],
+      "prompt": "The same saloon and the same dead man as in the two references, in the same inks and print finish, on the last crossing, going towards Central. {saloon} We stand in the aisle, near the far end of the saloon, and look towards the far end wall. Against the far wall on the right of the aisle, in the window corner of the last bench, the dead man sits slumped and still, facing us, exactly as in the references: tweed flat cap pulled down to his nose, white mask up, no face showing, head against the window frame on the right of the picture, hands folded in his lap, the briefcase on the seat beside him; the back rail of his bench stands behind him, against the far wall, and his seat faces us. In front of him, between him and us, the bench of the row before his: we see the back of its back rail, which stands on the edge of the seat nearest to us, so that anyone sitting on it would face away from us, towards the far wall. Across the aisle on the left, the last bench on that side, with its back rail likewise on the edge nearest to us. Only these three benches are in the picture. Through the far windows, the lights of Central coming close across dark water. No other person. No injury, no blood. Even, dim light, no spotlight. The lower part of the picture is dark deck boards in shadow. {style} {frame}"
+    }
+  }
+}

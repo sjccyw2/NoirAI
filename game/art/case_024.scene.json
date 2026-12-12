@@ -1,0 +1,84 @@
+{
+  "note": "Source prompts and settings for the Case 24 scene walk: the 中環頭 saloon of 南星號, upper deck, as found, seen from the aisle one row in from the door (the lead's ruling, drafts/case24/build/looks.md), with the police's folding table just inside the door. Regenerate with `CASE=case_024 npx tsx scripts/scene-art.ts panorama | grid | check | clues [n]` from game/ (NODE_USE_ENV_PROXY=1). Image generation is not repeatable: a new panorama means measuring hotspots and clue views again.",
+  "model": "gpt-image-2.6-sunburst",
+  "folder": "Case24/scene",
+  "reference": "Case24/Crimescene.png",
+  "panorama": {
+    "file": "panorama.png",
+    "size": "3840x1920",
+    "quality": "high",
+    "width": 4096,
+    "projection": {
+      "hspan": 360,
+      "vspan": 180
+    },
+    "seam": {
+      "band": 160,
+      "dead": 2,
+      "sample": 10,
+      "smooth": 41
+    },
+    "prompt": "Create a full 360 x 180 degree equirectangular panorama (2:1 spherical projection, as captured by a 360 camera for a VR viewer) of this same room as the reference picture: the enclosed upper-deck saloon at one end of an old green-and-cream Hong Kong harbour ferry of the 1950s, at night in April 2003, closed for the spring, its own lamps OFF. The camera stands at eye height in the centre aisle, ONE ROW IN from the saloon's door: the first bench on each side and the doorway are BEHIND the camera. The left and right edges of the image are the same point directly behind the camera and must join seamlessly. The top edge is the low cream ceiling; the bottom edge is the worn dark deck boards of the aisle straight below the camera, with nothing on them. Correct equirectangular geometry: verticals stay vertical, the horizon runs across the exact middle of the image. In this look and finish: Look and finish: a four-colour screen print pulled by hand, in the manner of a mid-century transit poster: flat areas of bottle green, warm cream, a sodium-lamp orange and a deep night blue, laid one over another with a slight misregistration at the edges, a visible paper grain and the dry, slightly uneven ink of a hand-pulled print. Over the colour, a fine dark blue key line draws the face, so that the face is one particular person and not a type: the skin is modelled in two or three flat tones of cream and warm orange, the eyes are clear, bright and alive. Bold simplified shapes, crisp edges. Not a photograph, not a 3D render, not a cartoon, and with no lettering, no title, no border and no signature.\n\nThe room, as in the reference: about 11 metres long and 8 wide; a continuous row of cream-framed windows down each side above the benches and across the far end wall, varnished wood panelling below the sills, a low cream ceiling with plain cream dome lamp fittings, all OFF and not glowing. A centre aisle of worn dark deck boards runs from the door to the far end wall. Through the windows: deep night-blue harbour with a few small soft orange lamps and their reflections, evenly on both sides, no buildings with signs. The only light is the cool cream light of the open deck's fluorescent tubes falling in through the doorway and the glass panes BEHIND the camera, evenly down the aisle and over every bench alike, and the faint orange of harbour lamps through the windows: dim and blue, but every bench readable. Nothing is lit more than anything else.\n\nTHE BENCHES: slatted varnished wooden benches with curved green iron ends, each running from the side window to the aisle, in rows about 1.2 m apart, EIGHT ROWS ON EACH SIDE of the aisle, SIXTEEN benches in all: SEVEN rows ahead of the camera on the left and SEVEN ahead on the right, and ONE more bench on each side BEHIND the camera, between the camera and the door. Each bench has a seat and a single backrest rail on curved iron arms. FIFTEEN of the sixteen benches have their backrest on the edge nearer the door, so that their seats face towards the far end wall, away from the door: looking ahead from the camera one sees the backs of their backrests, exactly as in the reference; looking behind, at the first bench on each side, one sees its seat and the front of its backrest, its backrest standing on the door side. ONE bench only, the LAST (seventh ahead, eighth in all) on the RIGHT, against the far end wall in the far right corner, has its backrest on the far edge against the end wall, its seat facing back towards the camera, exactly as in the reference. COUNT THEM: the reference picture shows only six ordinary benches ahead on each side before the end wall; this saloon is one row LONGER: AHEAD of the camera there are SEVEN benches on the LEFT, and on the RIGHT SIX ordinary benches and then the odd one (seven), so that the nearest bench ahead on each side stands right beside the camera, its aisle end level with the camera at about 90 degrees left and right, and the rows run on closely, one every 1.2 m, to the end wall. Every bench is drawn in the same plain way and the same light: no light, colour or framing singles out any bench.\n\nLayout by direction (yaw 0 is the centre of the image, negative to the left, positive to the right):\n- Straight ahead, from about 40 degrees left to 40 degrees right: the length of the saloon as in the reference, the aisle running away to the far end wall and its row of windows, seven rows of benches on each side of it.\n- At about 15 degrees right, a little below the horizon, at the far end: THE DEAD MAN exactly as in the reference, on the last right-hand bench, sitting in its window corner facing back towards the camera, the window on his left (on the right as we look): heavy-set, dark night-blue suit buttoned, cream shirt, dark tie, a grey-brown tweed flat cap pulled down to the bridge of his nose, a cream surgical mask up over nose and mouth, NO face showing at all, hands lying in his lap, his head leaning to his left against the window frame; beside him on the aisle side of the seat stands a brown leather briefcase with a flap and a buckle. Small in the distance, as in the reference; no blood, no injury.\n- From about 45 to 135 degrees left and right: the side walls close by, windows above, the near benches running from window to aisle. At about 90 degrees on each side, the bench beside the camera, seen end-on from the aisle.\n- BEHIND the camera, from about 135 degrees to 180 on both sides: the PARTITION across the saloon's door end: a central doorway directly behind the camera at 180 degrees, its plain wooden SLIDING DOOR slid OPEN and standing to one side of the doorway, against the partition; on each side of the doorway THREE large plain glass panes in cream frames, and through the panes and the doorway the open deck beyond, bright with cool cream fluorescent tubes, with its rows of slatted benches and its waist-high green rail, empty of people. Across the doorway, at waist height, a plain dark iron CHAIN hung on two hooks, one either side of the doorframe, sagging; on it, a little to the right of the middle, at about 170 degrees right, a small rectangular board, BLANK plain cream, with nothing on it.\n- In front of the partition, behind the camera: the FIRST bench on each side (at about 145 degrees left and 145 degrees right), its backrest on the door side, its seat facing the camera, the same as the thirteen ahead.\n- THE POLICE TABLE: close behind the camera on the LEFT, standing in the aisle just inside the door beside the aisle end of the first left-hand bench, NEAR and seen from above, from about 165 degrees left to 78 degrees left, below the horizon: a small plain folding table with a bare cream top. On it, FIVE separate things in ONE row along the table, well apart, none touching, each a different-looking thing, from left to right: (1) at about 155 degrees left, a cash book of dark green cloth lying closed, with three small steel keys on a ring and one small folded slip of paper on top of it; (2) at about 138 degrees left, a small stack of police notebook pages, squared; (3) at about 121 degrees left, ONE printed sheet of plain paper with short rows of printed lines; (4) at about 104 degrees left, a brown hardboard clipboard with one handwritten sheet under its clip; (5) at about 87 degrees left, a clear plastic evidence bag holding a worn brown leather wallet, a small round brown leather coin purse with a clasp, a small grey mobile telephone with a dark screen, and three folded papers. All papers only faint grey lines; nothing readable.\n\nStrict rules: nobody in the room but the dead man on the last right-hand bench, and nobody on the open deck beyond the panes. Nothing on any other bench or on the floor: no glasses on the floor, no cup, no cigarette, no rubbish, no life jackets. ONLY ONE bench with its backrest on the far side, the last on the right. The saloon's own lamps are OFF. No signs, notices, maps, clocks or numbers. No lettering, letters, characters or numbers anywhere: not on the board, the windows, the walls, the papers or the harbour."
+  },
+  "closeups": {
+    "size": "1024x1024",
+    "quality": "high",
+    "common": "Redraw the first reference picture as a close, clear square picture of the same thing in the same place, the same objects in the same places, nothing added. In this look and finish: Look and finish: a four-colour screen print pulled by hand, in the manner of a mid-century transit poster: flat areas of bottle green, warm cream, a sodium-lamp orange and a deep night blue, laid one over another with a slight misregistration at the edges, a visible paper grain and the dry, slightly uneven ink of a hand-pulled print. Over the colour, a fine dark blue key line draws the face, so that the face is one particular person and not a type: the skin is modelled in two or three flat tones of cream and warm orange, the eyes are clear, bright and alive. Bold simplified shapes, crisp edges. Not a photograph, not a 3D render, not a cartoon, and with no lettering, no title, no border and no signature. The place: the closed upper-deck saloon of an old Hong Kong harbour ferry at night in April 2003, its own lamps off, lit only by cool cream fluorescent light falling in from the open deck behind. Framed square, close, as a detective would look at it. No captions, labels, evidence markers, rulers or numbers. NO lettering, letters, characters, words or numbers anywhere: every printed, typed or written line is only faint grey lines too small to read; cards and screens are plain. No other person, no hands, no blood, no injury.",
+    "clues": [
+      {
+        "file": "clue-1.png",
+        "view": {
+          "yaw": 31,
+          "pitch": 1,
+          "fov": 26
+        },
+        "prompt": "Subject: the far end of the saloon, exactly as in the reference: the last slatted bench on the right against the end wall, its seat facing the viewer, the backrest of the next bench running across the foreground. In its window corner sits a heavy-set man facing the viewer: dark night-blue suit buttoned, cream shirt, dark tie, a grey-brown tweed flat cap pulled down to the bridge of his nose, a cream surgical mask up over nose and mouth, so that NO face shows at all, his hands lying in his lap, his head leaning to his left against the window frame. At his breast pocket, just showing, the folded arms of dark-framed glasses. Beside him on the aisle side of the seat stands a brown leather briefcase with a flap and a buckle. Behind him the end windows, deep night-blue harbour with a few small orange lamps. The same dim, even light as the reference: nothing lit or coloured more than the rest. No blood, no injury, no face, no other person."
+      },
+      {
+        "file": "clue-2.png",
+        "view": {
+          "yaw": -117,
+          "pitch": -40,
+          "fov": 22
+        },
+        "prompt": "Subject: ONE clear plastic evidence bag lying on the bare cream top of a small plain folding table, seen from above, holding: a worn brown leather wallet, folded; a small round coin purse of soft brown leather with a metal clasp; a small grey mobile telephone of 2003 with a keypad and a dark, blank screen; and three plain cream papers: a small slip, a small plain card, and a folded letter, each with only faint grey lines. Keys and buttons are plain, with no marks. No money showing, nothing readable."
+      },
+      {
+        "file": "clue-3.png",
+        "view": {
+          "yaw": -132,
+          "pitch": -39,
+          "fov": 22
+        },
+        "prompt": "Subject: a brown hardboard clipboard lying on the bare cream top of a small plain folding table, seen from above, one cream sheet under its steel clip with a dozen short lines of handwriting as faint grey squiggles. Only this clipboard. Nothing readable, no drawing of a body."
+      },
+      {
+        "file": "clue-4.png",
+        "view": {
+          "yaw": -146,
+          "pitch": -41,
+          "fov": 20
+        },
+        "prompt": "Subject: ONE printed sheet of plain cream paper lying on the bare cream top of a small plain folding table, seen from above, with a short heading band and four short rows of printed lines as faint grey bars. Only this sheet. Nothing readable, no card, no logo."
+      },
+      {
+        "file": "clue-5.png",
+        "view": {
+          "yaw": -158,
+          "pitch": -41,
+          "fov": 20
+        },
+        "prompt": "Subject: a small squared stack of police notebook pages lying on the bare cream top of a small plain folding table, seen from above, the top page ruled in a fine grid with a few short lines of handwriting as faint grey squiggles. Only this stack. Nothing readable."
+      },
+      {
+        "file": "clue-6.png",
+        "view": {
+          "yaw": -171,
+          "pitch": -40,
+          "fov": 22
+        },
+        "prompt": "Subject: a cash book bound in dark bottle-green cloth, lying closed lying on the bare cream top of a small plain folding table, seen from above; on its cover THREE small plain steel keys on one ring, and one small folded slip of cream paper with a few faint grey handwritten lines. Only these. Nothing readable, no money."
+      }
+    ]
+  }
+}
