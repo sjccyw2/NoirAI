@@ -85,9 +85,9 @@
     {
       "what": "the view behind the viewer: partition with three panes either side, the door open, the chain whole, the police table whole",
       "view": {
-        "yaw": -172,
-        "pitch": -18,
-        "fov": 130
+        "yaw": 180,
+        "pitch": -15,
+        "fov": 140
       },
       "size": "1536x1024",
       "quality": "high",
