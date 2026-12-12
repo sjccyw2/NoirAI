@@ -30,6 +30,11 @@ remake only for a real flaw.
    camera, period dress) and the scene photograph `CaseNN/Crimescene.png` (1536x1024, the place as
    found, photoreal, wide; no people other than the dead person if the draft has the body there;
    no gore). The model stays `gpt-image-2.6-sunburst`.
+   **Room above the head:** the `shared.portrait` text asks for clear space above the head (the top
+   of the hair or hat about a sixth of the picture's height below the top edge, nothing cut off at
+   the top) and does not say "the face in the upper middle of the frame". Measure the five with
+   `npx tsx scripts/headroom-check.ts ../CaseNN/<each portrait>.png`; a portrait with less than a
+   tenth above the head is made again (it counts among your remakes). See `drafts/BUILD.md`.
 3. Conan's outfit: add nothing to the code yourself (the case-file writer adds the outfit line to
    `worker/src/casting.ts` and `game/art/prompts.json`). When the writer has finished, the lead
    author will ask you, or run `npx tsx scripts/art.ts partner case_0NN` himself. If the

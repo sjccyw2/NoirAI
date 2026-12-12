@@ -59,6 +59,9 @@ Look for each of these, in every picture, and say "none" only after looking:
 - **Lettering:** any writing a player could read, and any made-up letters large enough to notice
   as nonsense (the rule for these cases is no readable lettering at all).
 - **Period and place:** something that could not be in that year or place.
+- **Room above the head:** run `cd game && npx tsx scripts/headroom-check.ts ../CaseNN/<each portrait>.png`
+  and give its figures. A portrait whose hair or hat is within a tenth of the picture's height of
+  the top edge, or is cut off by it, is a finding: it is made again, not patched with a band.
 - **The same person, the same room:** does each suspect in the closing comic look like their
   portrait; does the victim keep one look; does the room in the panorama match the scene
   photograph and the close-ups match the objects in the panorama.

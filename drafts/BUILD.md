@@ -208,6 +208,15 @@ style is a decision, made before any picture is made:
   face must still be an individual, and the five must still be on a level. A style that makes
   one suspect look guiltier than the rest is changed.
 - Whatever the style: believable anatomy and hands, no lettering, and the same fair-play rules.
+- **Room above the head.** Every portrait is made with clear space above the head from the start:
+  the top of the hair, or of a hat, sits about a sixth of the picture's height below the top edge,
+  and nothing of the person is cut off at the top. The `shared.portrait` text says so in those
+  words, and does not say "the face in the upper middle of the frame", which is what put the heads
+  of Cases 20 to 23 against the top edge. (Conan's common prompt already asks for it.) Measure
+  every portrait with `npx tsx scripts/headroom-check.ts ../CaseNN/*.png` (leave the scene
+  photograph out): one with less than a tenth above the head is made again, not kept. A portrait
+  made this way needs no band from `scripts/headroom.ts` and no line in `src/headroom.json`, which
+  saves an image each; `headroom.ts` is only for older portraits.
 
 Look at every picture you make (the Read tool shows images) before you keep it: faces against the
 portraits, hands, no lettering, no extra people, nothing in the frame that gives the solution

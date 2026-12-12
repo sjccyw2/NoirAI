@@ -68,7 +68,8 @@ Work in this order, and look at each picture before going on:
 
 1. **The five portraits.** Set them side by side when done. Each must still be that individual;
    the five must be on a level (the killer no harder, no innocent softer than the rest); the
-   dress the case uses as evidence unchanged.
+   dress the case uses as evidence unchanged. Each keeps, or gains, room above the head: about a
+   sixth of the picture's height between the hair or hat and the top edge (`scripts/headroom-check.ts`).
 2. **The scene photograph(s).** Every object the exhibits name still there and still what it is.
 3. **The panorama(s).** `reference` is the master panorama; the prompt says to keep the layout
    exactly and that the picture is a 360° panorama whose two side edges must join. Then

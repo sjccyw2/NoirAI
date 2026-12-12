@@ -1,0 +1,31 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "size": "1024x1024",
+  "quality": "high",
+  "shared": {
+    "style": "Look and finish: a four-colour screen print pulled by hand, in the manner of a mid-century transit poster: flat areas of bottle green, warm cream, a sodium-lamp orange and a deep night blue, laid one over another with a slight misregistration at the edges, a visible paper grain and the dry, slightly uneven ink of a hand-pulled print. Over the colour, a fine dark blue key line draws the face, so that the face is one particular person and not a type: the skin is modelled in two or three flat tones of cream and warm orange, the eyes are clear, bright and alive. Bold simplified shapes, crisp edges. Not a photograph, not a 3D render, not a cartoon, and with no lettering, no title, no border and no signature.",
+    "portrait": "Framing: a square head-and-shoulders portrait, cut off at the upper chest, the subject turned very slightly and looking straight out at the viewer, the face completely unobstructed. There is clear open space above the head: the top of the hair sits about a sixth of the picture's height below the top edge, with plain background above it, and nothing of the head is cut off at the top. The hands are not in the picture at all. Lit by one soft warm light from the left, shown as flat shapes of paler colour, the same even light on every portrait of the set. The background is a plain flat field of bottle green with a soft band of cream low down, nothing else behind the person. A plain white surgical mask is pulled down under the chin, its loops over the ears, leaving the whole face bare. No glasses, no hat or cap. The clothes and skin are perfectly clean, nothing held, nothing in front of the person. The expression is calm, warm and at ease, with a small closed-lip smile and life in the eyes: likeable, not sad, not tired, not grim, not sinister, no frown, no shadow over the eyes. No text, lettering, numbers, badge, emblem, border or watermark anywhere."
+  },
+  "panels": {
+    "tam": {
+      "out": "Case24/TamShuiKan.png",
+      "prompt": "{style} {portrait} The subject: a Hong Kong Chinese man of fifty-eight, a sailor on the harbour ferry for thirty years, in the spring of 2003; steady and kindly, a man the regular passengers greet by name. A broad, weathered, sun-browned face, short grey hair thinning at the temples, heavy eyelids over warm dark eyes, a broad nose, a small mole on his left cheek, laugh lines at the corners of the eyes. He wears a ferry sailor's navy-blue jumper with a broad square sailor collar edged with white stripes, over a white undershirt."
+    },
+    "kei": {
+      "out": "Case24/KeiPakNin.png",
+      "prompt": "{style} {portrait} The subject: a Hong Kong Chinese man of forty-nine, the long-serving manager of a small trading company, in the spring of 2003; courteous, tidy and dependable, the man who remembers everyone's birthday. A long, narrow oval face with a high forehead, neatly side-parted flat black hair greying above the ears, clean-shaven, a straight narrow nose, mild friendly dark eyes with fine lines at the corners, a thin mouth. He wears a dark blue suit jacket, a cream-white shirt and a plain dull green tie pulled a little loose at the collar."
+    },
+    "chung": {
+      "out": "Case24/ChungPuiShan.png",
+      "prompt": "{style} {portrait} The subject: a Hong Kong Chinese woman of thirty-four, an accounts clerk, in the spring of 2003; capable, quick and good-humoured. A heart-shaped face with a small pointed chin, black hair in a low ponytail drawn forward over one shoulder, a side-swept fringe held back by one plain clip, small stud earrings, bright dark eyes, neat brows. She wears a pale cream blouse with a small collar under a thin bottle-green cardigan."
+    },
+    "mok": {
+      "out": "Case24/MokChiKit.png",
+      "prompt": "{style} {portrait} The subject: a Hong Kong Chinese man of thirty-eight, a tour escort who spends his days outdoors, in the spring of 2003; cheerful, talkative and easy with strangers. A square face with a heavy jaw, sun-browned, short spiky black hair in the fashion of 2003, thick straight brows, lively dark eyes, a day's stubble. He wears a cream polo shirt with its collar open under a light orange zip-up windbreaker."
+    },
+    "fok": {
+      "out": "Case24/FokKaLun.png",
+      "prompt": "{style} {portrait} The subject: a Hong Kong Chinese man of twenty-nine, who has just started a small company of his own, in the spring of 2003; earnest, open and a little boyish. A round, soft, young face, thick black hair with a fringe parted near the middle, full cheeks, clear dark eyes, clean-shaven. He wears a cream shirt with the collar open under a dark night-blue zip-up jacket."
+    }
+  }
+}
