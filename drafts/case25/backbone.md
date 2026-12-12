@@ -3,7 +3,7 @@
 Erlian (二连) border station, Inner Mongolia. Train 3 (3次), Beijing–Ulaanbaatar–Moscow. The night of Wednesday 19 August 1992; the detective arrives at 09:10 on Thursday 20 August and the questioning opens at noon.
 Shape: the thing that left a sealed carriage. A man is stabbed in a carriage that was locked, chained and standing on jacks; the knife and his money belt turn up in a carriage half a train away.
 
-**This file holds the solution and is the ruling document.** Third version, after hostile reviews 1 and 2 (see "Repairs after reviews 1 and 2"). Written in English; every name, term of the setting, fixed line, "how" and "why" sentence and exhibit text is in simplified characters, as the player will read or hear it. **The one fact held only in part: for 1992 the plan of the shed is an invention, and one library look-up should be made before building (open point 1). Read "Liberties".**
+**This file holds the solution and is the ruling document.** Third version, after hostile reviews 1 and 2 and a last check (see "Repairs after reviews 1 and 2 and the last check"). Written in English; every name, term of the setting, fixed line, "how" and "why" sentence and exhibit text is in simplified characters, as the player will read or hear it. **The one fact held only in part: for 1992 the plan of the shed is an invention, and one library look-up should be made before building (open point 1). Read "Liberties".**
 
 ## Truth
 
@@ -23,20 +23,20 @@ What the player must say at the gathering:
 
 1. **The bundle crossed between the two halves of the train at about 22:27.**
    - The train's order is in the handover; the slip sends the front six vehicles to 库1道 and the rear six to 库2道. *(Exhibits 1, 2.)* The shed has two tracks side by side. *(The shed.)* Counted from the north, car 3 is fourth on one and car 9 fourth on the other. *(The player's own count; Zhu, Bai Lu or Shao, if asked what stood opposite; the partner, asked how far.)*
-   - The bundle lay on top of the bales at a middle corridor window of car 3. *(Exhibit 3.)* The boy who sat on those bales says nobody touched them after customs, and that something knocked there when the crane first rang. *(Exhibit 7.)* The first bogie went up at 22:26. *(The foreman's book, in the shed.)*
-   - The crane driver, waiting in her cab at the north end while that bogie was slung, saw something white go from the east half to the west half, about the middle of the fourth cars. *(The partner.)*
+   - The bundle lay on top of the bales at a middle corridor window of car 3. *(Exhibit 3.)* The boy who sat on those bales says nobody touched them after customs, and that something knocked there when the crane first rang. *(Exhibit 7.)* The crane rang and came down for the first bogie at 22:26. *(The foreman's book, in the shed.)*
+   - The crane driver, waiting in her cab at the north end while that bogie was slung, saw something white go from the east half to the west half at the fourth cars, north of where a smaller thing had gone at ten past ten. *(The partner.)*
    - A fat bare arm flicked a cigarette end from a middle window of the fourth car on 库2道 at 22:05. *(Feng, Exhibit 6.)* Jia was alive in the shed.
    - So whoever sent it was in car 9 at 22:27: locked, chained, uncoupled, 1.8 metres in the air, six people aboard. *(Exhibit 9.)* Wei's walk to car 3 at 21:01 carried nothing.
 2. **The belt was opened for the papers. Three people in the car had one in it, and only one of the three could not wait.**
    - The belt held all 9,800 dollars Jia had declared and a receipt that could ruin Geng. Its oilskin packet was empty. *(Exhibits 3, 4.)*
    - What the packet held is known only from people, and nobody knows all of it. At dinner Jia told Shao his paper was "on my waist". *(Wei, Geng, Bai Lu, once open.)* Bai Lu's own paper for her fare was in it, and she had written out Shao's. *(Bai Lu.)* Zhu's, for goods on credit, was in it. *(Zhu.)*
    - Zhu settles hers trip by trip. Bai Lu's is worked off in Moscow. Shao's fell due on the 31st, with his mother's room on it, and customs took his twelve bales at 20:43 on a tip. *(Shao's first account; customs, through the partner.)*
-3. **The cord was his, and the rest of it went into the only fire in the car.**
-   - The bundle is tied with a metre of red packing cord with an old knot in it. *(Exhibit 3.)* In the customs store eleven of Shao's bales are each tied with about eight metres of that cord, finished with that knot. The officer cut the twelfth beside its knot, on the berth of compartment 2, and saw Shao coil the cord into his trouser pocket. The search found no cord on him or in his compartment. *(The partner.)* Seven metres are missing.
+3. **The bundle was tied by his hand, and the rest of his cord went into the only fire in the car.**
+   - The bundle is tied with a metre of red packing cord with an old knot in it. *(Exhibit 3.)* In the customs store eleven of Shao's bales are each tied with about eight metres of that cord, finished with that knot; the towel is closed with that knot again, tied fresh beside the old one. *(The partner, asked about the cord.)* The officer cut the twelfth beside its knot, on the berth of compartment 2, and saw Shao coil the cord into his trouser pocket. *(The partner, asked where the twelfth cord went.)* The search found no red cord anywhere in car 9. Seven metres are missing. Whoever is said to have held the cord, the hand that tied eleven bales tied the bundle.
    - A lump of melted red plastic lay in the ash pan of the boiler (茶炉). *(Exhibit 5.)* At 22:34 Zhu opened her cabin door to let Geng out; both saw Shao shut the firebox and smelt burning plastic. 「点根烟。」 He has no cigarettes and no matches, and he does not smoke. *(Zhu and Geng, once open; Exhibit 5; Bai Lu.)*
    - Shao says he never left compartment 2 and nobody came in.
    - Compartment 5 was locked from outside. That takes a 三角钥匙. Jia's hung round his neck inside. Zhu, Wei and Shao each carry one. *(Exhibits 4, 5.)*
-   - At 22:27 the other four are placed: Wei at his window with Bai Lu behind him, Zhu and Geng in her cabin. *(Under "Elimination".)*
+   - At 22:27 the other four are placed: Wei in compartment 7 with Bai Lu, Zhu and Geng in her cabin. *(Under "Elimination".)*
 
 ## The false trails
 
@@ -55,7 +55,7 @@ What the player must say at the gathering:
 - **Car 9.** From the north end: vestibule, lavatory, the attendant's cabin (乘务员室) and the coal-fired boiler (茶炉) facing it; compartments 1 to 8, four berths each; washroom, lavatory, rubbish box, vestibule. A corridor door shuts off each vestibule. Shao in 2, Jia in 5 (he bought all four berths, sleeps on one and has bales on three), Bai Lu in 6, Wei in 7, Geng in 8; Zhu's own goods in 1. The other seventeen passengers are Mongolians going home and foreign tourists, with suitcases and rucksacks.
 - **Car 3.** Hard class. Its corridor is stacked with traders' bales to within a hand of the window openings, leaving a crawl-way. Wei's are at the middle; his nephew sits on the stack at the south end, opposite his uncle's window. That night nobody else was in the corridor: the few passengers who stayed kept their doors shut against the noise, and the attendant was in her cabin.
 - **Windows (chosen; unproved for this train, see Liberties).** As on the German-built cars of the time, the upper third of each window drops, leaving an opening about 30 cm high and a metre wide, its lower edge about 1.5 m above the floor. A half-curtain covers the lower pane; Jia's was drawn. It is August and there is no cooling: every sash is down.
-- **Keys and chains.** Side doors, end doors, lavatories and compartment doors take the attendants' 三角钥匙; a compartment can be locked from the corridor only with it. Many regular traders carry one. Zhu trusts none of this in a year of thefts: when she locks her car at Erlian she hangs her own chain lock (链子锁) on each of the two corridor doors, so that nobody in the car can reach a vestibule and nobody in a vestibule can reach the car. Those keys never leave her belt.
+- **Keys and chains.** Side doors, end doors, lavatories and compartment doors take the attendants' 三角钥匙; a compartment can be locked from the corridor only with it. Many regular traders carry one. Zhu trusts none of this in a year of thefts: when she locks her car at Erlian she hangs her own chain lock (链子锁) on each of the two corridor doors, so that nobody in the car can reach a vestibule and nobody in a vestibule can reach the car. Those keys never leave her belt; the frontier officer has the station's key to the side door, and sees the near chain whole through the pane of the corridor door before she takes it off for him.
 - **Lavatories** empty onto the track; they are locked from 19:45 until the train leaves.
 - **The border routine.** Frontier inspection (边检) take every passport, face to face. Customs (海关) follow; each traveller's currency form (申报单) is checked and stamped. Passengers may then get down to the waiting room, where they are counted in. After the wheel change the passports are handed back in person.
 - **The train policeman (乘警)** rides only as far as Erlian. He gets down on the platform and has never set foot in the shed.
@@ -71,9 +71,9 @@ What the player must say at the gathering:
 
 ### What closes the circle
 
-- Zhu locked the side doors and chained both corridor doors at 21:15, at the platform. The lieutenant found both chains whole at 00:04. In between the car was shunted, uncoupled, lifted, lowered and coupled again: no door of it opened, and the shed's own rule keeps every car's doors locked while it is raised. *(Exhibit 9; Zhu.)*
+- Zhu locked the side doors and chained both corridor doors at 21:15, at the platform. At 00:04 the lieutenant, in the north vestibule, saw that chain whole through the pane before Zhu took it off for him, and then the south one hanging. In between the car was shunted, uncoupled, lifted, lowered and coupled again: no door of it opened, and the shed's own rule keeps every car's doors locked while it is raised. *(Exhibit 9; Zhu.)*
 - The frontier post counted 17 of the 22 passengers and the off-duty attendant into the waiting room by 20:57; none left it before midnight. Six stayed aboard. *(Exhibit 9.)*
-- From 21:58 to 23:23 the car was in the air. No ladder was set to it. *(The foreman.)*
+- From 21:58 to 23:23 the car was in the air. No ladder was set, and nobody got in or out by a window, with the cars on the floor or in the air. *(The foreman.)* On the ground the opening is 30 cm high and some 2.5 m up: from 21:15 to 21:58 and from 23:23 to 00:04 the car was at the platform under the soldiers, moving behind the shunter, or on the shed floor among the gangs.
 - The bundle crossed at 22:27 (proof 1). Whoever sent it was one of the six.
 
 ### Why nobody on the spot said how the train stood
@@ -99,13 +99,13 @@ What the player must say at the gathering:
   1. *The paper.* He would not leave without it. He put out the lamp first; in the dark he took the whole fold from the oilskin packet.
   2. *Only a robbery does not name him.* A belt found with its papers gone says a debtor did it, and three people heard Jia tell him his paper was on that waist. As far as he knew, nobody had seen Jia since the car was locked: a belt gone from a locked car was taken before it was locked, by any of twenty-two passengers or a thief on the platform.
   3. *So the belt must be out of the car, and at once.* Bai Lu was in and out of that compartment all day and Zhu has a key; the alarm might come in five minutes, and then the car and all in it would be searched. Every dollar aboard was written on a form at half past eight. The lavatories were locked. The firebox takes paper and cord, not a buckle and a hundred banknotes.
-  4. *Not his own window later, in the dark yard.* That meant forty minutes with the knife and the belt in compartment 2; and a thing found beside the yard track at dawn was dropped while six people were locked in the car.
-  5. *Not somebody else's luggage.* Jia's are the only bales in the car. A belt in a tourist's rucksack is found that night, in car 9: it never left.
+  4. *Not his own window later, in the dark yard.* That meant seventy-five minutes with the knife and the belt in compartment 2; and a thing found beside the yard track at dawn was dropped while six people were locked in the car.
+  5. *Not somebody else's luggage.* Jia's are the only bales he could reach. A belt in a tourist's rucksack is found that night, in car 9: it never left.
   6. *Not the floor:* found under the dead man's window before the car comes down.
   7. *Across.* Three metres away, at the same height, was an open window with bales up to it, and he had just seen a packet go over. In two hours that carriage would be half a train away, and by morning in Mongolia; a trader who finds a belt of dollars on his bales keeps them and says nothing.
-- **The odds, and what he did about them.** Through a slot a hand-span high at three metres, one lob in two goes in, at best; he knew it, and a miss on the floor leaves him one of five. So he did not throw it free. He had eight metres of cord in his pocket. With the fruit knife he cut off the end with the knot, which will not run, and tied the towel with that. He passed the long piece through the tie and held both ends: a miss could be hauled up and thrown again, and a hit leaves no line behind.
-- **What he did:** he wiped the knife on Jia's towel, made the bundle, and waited. At 22:20 the gangs went north and the travellers after them; at 22:26 the crane rang and every head turned to the first bogie in the air. He knelt on the window table, both forearms out above the curtain, and sent the bundle across as one passes a ball. It went in at the first try; the knife's handle knocked the window frame. He let go one end and drew the line home. He locked the door with his own key, so that nobody should find Jia while car 3 stood alongside. At the boiler he burned the papers and the line, which had been through a bloody towel and matched what was on the bundle.
-- **What he did not know:** that Wei's bales would be pulled down at the platform for an unpaid fine; that the officer had noticed him pocket the cord, and that his knot is his own; that plastic leaves a lump; that the crane driver had nothing to do just then but look down the shed; that Zhu would open her door at 22:34.
+- **The odds, and what he did about them.** Through a slot a hand-span high at three metres, one lob in two goes in, at best; he knew it, and a miss on the floor leaves him one of five. So he did not throw it free. He had eight metres of cord in his pocket. With the fruit knife he cut off the end with the knot, which will not run, and tied the towel with that, in his own knot, as his hands tie everything. He passed the long piece through a loose loop left in the tie and held both ends: a miss could be hauled up and thrown again, and a hit leaves no line behind.
+- **What he did:** he wiped the knife on Jia's towel, made the bundle, and waited. At 22:20 the gangs went north and the travellers after them; at 22:26 the crane rang; the bell drowned Wei's shouting two windows south, and it stopped. He knelt on the window table, both forearms out above the curtain, and sent the bundle across as one passes a ball. It went in at the first try; the knife's handle knocked the window frame. He let go one end and drew the line home. He locked the door with his own key, so that nobody should find Jia while car 3 stood alongside. At the boiler he burned the papers and the line, which had been through a bloody towel and matched what was on the bundle.
+- **What he did not know:** that Wei's bales would be pulled down at the platform for an unpaid fine; that the officer had noticed him pocket the cord, that his knot is his own, and that he had tied it again on the towel; that plastic leaves a lump; that the crane driver had nothing to do just then but look down the shed; that Zhu would open her door at 22:34.
 - **Public story:** 「我跟贾老板买过货，不算熟。八点多海关把我的货全扣了，我回二号包厢躺着，一直躺到边检上车。我没出过包厢，也没人进来过。」 Of the knife and belt: 「东西是在三号车厢找着的，隔着五节车呢。魏老板去过，我没去过。」 *What stood outside his window:* 「另外半列车，窗户里堆着货。」
 - **Secret (not the crime):** the debt and the room; and that he knows Jia gave his bales to customs.
 - **What breaks it:** the dinner remark, from Wei, Geng or Bai Lu, or Bai Lu's statement that she wrote out his paper, put to him. Either makes him give it up; the empty packet alone: 「他的账我不清楚。」
@@ -113,7 +113,7 @@ What the player must say at the gathering:
 - **His best story, and his retreats in order.** He gives ground only to a source.
   1. *The throw:* 「那九号车厢里谁都能扔。魏老板当晚就往对面扔过东西，十点十分，我在二号窗口亲眼看见的。」 True, and a source against Wei's secret.
   2. *Three people had papers:* 「祝大姐也欠他的，小白也欠他的。怎么光问我？」
-  3. *The cord:* 「打包绳哪儿都有卖的。」 *The knot, and the officer who saw him pocket it:* 「后来我扔进走廊头上的垃圾箱了，谁都能捡。」 Then he left his compartment; Zhu emptied that box at 21:10 and it was empty at the search. 「谁捡走的，问捡的人。」
+  3. *The cord:* 「打包绳哪儿都有卖的。」 *The knot of his eleven bales, and the officer who saw him pocket the twelfth:* his two best stories, and no record touches either. (a) 「八点五十我就扔进走廊头上的垃圾箱了，九点十分是祝大姐倒的垃圾。」 Then before 21:10 it left in Zhu's hands, and she sat with Geng, whose receipt stayed in the belt. (b) 「贾老板跟我要去捆货了。」 Then it lay in Jia's compartment for anyone. What beats both: whoever held it, the towel is closed with his knot, tied fresh beside the old one. The bundle was tied by the hand that tied eleven bales. To that he has no answer.
   4. *The firebox:* 「我去茶炉打水。水不开，我捅了捅火。」 *"点根烟":* 「他们听岔了。」 *The lump:* 「炉子里烧什么的都有。」 Zhu: the boiler was at the boil, and she burns nothing in it but coal.
   5. *The key:* 「跑这趟线的谁没有一把？魏老板也有。」
   6. *The others are placed and he is not:* 「我没什么可说的了。到了呼和浩特再说。」
@@ -126,9 +126,9 @@ What the player must say at the gathering:
 - **The arrangement:** his goods ride in car 3 with his nephew. He takes a berth in car 9 because every trip the front half stands on the west track and the rear half on the east: for an hour, after customs have done with both cars, the boy is three metres from his window.
 - **Tonight:** customs sent him to car 3 at 21:01, alone, with his bag of invoices. The officer fined him 2,000 yuan, to be paid before the train left or four bales would come off, and going away said: 「你自己想办法。」 Wei understood. His dollars were in car 9. In the shed Bai Lu came to compartment 7 at 21:57; he agreed to take her on at double wages, and she wrote him out Jia's Moscow buyers. From 22:06 to 22:40 he stood at the window shouting across to Qu Liang. At 22:10 he wrapped 300 dollars round a bar of soap and tossed it over; the boy caught it.
 - **Public story:** 「我去三号车厢的时候贾老板还活着，站在包厢门口看人下车，祝大姐看见了。我回来，车就锁了。换轮的时候我在七号包厢跟小白谈事，从十点谈到快十一点，你问她。」 *What stood outside his window:* 「库里停着别的车，黑咕隆咚的，我没留意。」
-- **Lie and reason:** he hides the window, the talk and the packet. Against Jin's charge he does not need them. Once anyone sees that car 3 stood opposite, the bundle on his bales came from his own window, and the packet was a bribe.
-- **What breaks it:** Bai Lu's account; or the crane driver's small packet caught by a boy *(the partner)* put with the two figures in Exhibit 5 (he 300 short, the boy 300 over); or Shao's retreat 1. The figures alone: 「给孩子的零花钱。」
-- **Once it is out:** 「每回换轮，前半列进西边那股道，后半列进东边那股道，三号车厢就停在九号车厢对面，隔着三米。东西落在我的货上，对面坐的是我外甥，我说得清吗？」 The packet, and whom it was for. Bai Lu was with him from 21:57 to 22:42. When the crane rang he and the boy were watching it; he saw nothing cross. 「我扔的那包，孩子伸手就接住了。那一包落在当中，隔着两个窗户，没人接。」 Jia informed for a living: 「我的货是他举报的，邵老师的货也是。」 The dinner lines. He shows his key.
+- **Lie and reason:** he hides the window, the shouting and the packet. Against Jin's charge he does not need them. Once anyone sees that car 3 stood opposite, the bundle on his bales came from his own window, and the packet was a bribe.
+- **What breaks it:** Bai Lu's account; or the crane driver's small thing taken by a hand at the south-end window of car 3, where the boy sat *(the partner; Exhibit 7)*, put with the two figures in Exhibit 5 (he 300 short, the boy 300 over); or Shao's retreat 1. The figures alone: 「给孩子的零花钱。」
+- **Once it is out:** 「每回换轮，前半列进西边那股道，后半列进东边那股道，三号车厢就停在九号车厢对面，隔着三米。东西落在我的货上，对面坐的是我外甥，我说得清吗？」 The packet, and whom it was for. Bai Lu was with him from 21:57 to 22:42. When the crane rang: 「天车一响喊不成话，我回头跟小白算工钱。」 He saw nothing cross. 「我扔的那包，孩子伸手就接住了。那一包落在当中，隔着两个窗户，没人接。」 Jia informed for a living: 「我的货是他举报的，邵老师的货也是。」 The dinner lines. He shows his key.
 
 ### Bai Lu 白露, 24. "小白"
 
@@ -139,7 +139,7 @@ What the player must say at the gathering:
 - **What breaks it:** the Russian list found on Wei *(Exhibit 5)* put with his statement that she was with him: nobody else in car 9 writes Russian. Either alone: 「我在六号看书。」
 - **Once it is out:**
   - She went to compartment 7 at 21:57 and left at 22:42. Jia's door was shut both times.
-  - Wei was at the window from the moment the car was up, shouting to his nephew in the car opposite. He threw the boy a packet: notes round a bar of soap. When the crane rang she came to the window too, and they watched it.
+  - Wei was at the window from the moment the car was up, shouting to his nephew in the car opposite. He threw the boy a packet: notes round a bar of soap. When the crane rang Wei gave up shouting and turned in to her; she was on the berth and saw nothing of the window.
   - Jia made her sign for her fare and visa, 2,000 yuan, to be worked off; it was in the oilskin packet. So was Shao's, which she wrote out in June: 4,000 dollars against the room on 秀水东街, due 31 August. What else was in it she does not know.
   - The fruit knife is Jia's; she cut his melon with it at Jining.
   - *Only if asked:* 「邵老师不抽烟。一路上没见他点过一根。」
@@ -170,7 +170,7 @@ What the player must say at the gathering:
 ### Not suspects (exhibit statements and the partner only)
 
 - **Qu Liang 曲亮, 21**, Wei's sister's son. He hides the gap for his uncle's sake and half fears what came over it. When customs came after midnight it was a senior officer, not the one who had spoken; he kept the dollars in his sock and let the bales go. Exhibit 7. Asked again by the partner once Wei has opened, he tells it as Wei does.
-- **Feng 冯师傅**, a fitter of the night shift. Exhibit 6. **The crane driver**, a young woman, in her cab from the lift on.
+- **Feng 冯师傅**, a fitter of the night shift. Exhibit 6. **The crane driver**, a young woman, in her cab from 21:58 on.
 - **乘警老金**, the train policeman, from Beijing. He was on the platform from 20:55 and saw Wei walk to car 3 and back. He wrote Exhibit 1 after four in the morning and went home on the morning train.
 - **The foreman, the lieutenant, the customs officers, the doctor, the constable, the attendant of car 3.** What each can state is in the exhibits or held by the partner.
 
@@ -217,7 +217,7 @@ Wednesday 19 August 1992, Beijing time. *Italics: not a suspect.*
 | 22:12–22:18 | The talk. Jia turns to his melon. Shao takes the knife from the table and stabs him once under the left ribs. Jia falls back on his own berth. | 5 | Shao |
 | 22:18–22:26 | Shao puts out the lamp, wipes the knife, takes the papers, cuts the cord, ties the bundle, threads the line. | 5 | Shao |
 | 22:20 | The gangs go to the north end; the travellers follow. | shed | *Feng, foreman* |
-| 22:26 | The crane rings and lifts the first bogie. | north end | *foreman's book*; all |
+| 22:26 | The crane rings and comes down for the first bogie. Wei stops shouting and turns in to Bai Lu. | north end | *foreman's book*; all |
 | 22:27 | Shao sends the bundle across on the doubled line. It lands on the bales at a middle window of car 3, two windows north of the boy; the knife handle knocks the frame. He draws the line home. | 5 | Shao; *Qu Liang* hears the knock; *the crane driver* sees something white cross |
 | 22:29 | Shao steps out and locks the door with his key. | corridor | Shao |
 | 22:30–22:34 | He burns the papers and the line in the firebox and fills his mug. | boiler | Shao |
@@ -262,12 +262,12 @@ Nine, about 825 characters in all (some 495 words); none over 200. Texts are fin
 
 **Held back for the partner, given when asked:**
 - The sides of the cars stood about three metres apart; all were lifted 1.8 m. He paced it. Both cars are the same length and stood at the same position, so the middle of one faces the middle of the other.
-- The crane driver: at about ten past ten a small thing went across near the south end of the fourth cars, east to west, and a young man caught it. While the first bogie was being slung something bigger and white crossed about the middle of those cars, the same way. Travellers pass things over on other nights; she thought nothing of it. She saw no face and no line.
-- The foreman: no ladder was set to a car. From 22:20 to 22:50 nobody stood at the fourth position. The travellers on the floor went on with the train.
-- Customs: a tip against Shao's bales and against Wei's, the informer not named. Shao's eleven bales in the store: each tied with about eight metres of red packing cord and the same knot. The twelfth was cut beside its knot on the berth of compartment 2; Shao coiled the cord into his pocket. Wei's and Jia's bales are sewn sacks with green straps.
-- The search: no cord on Shao or in compartment 2; the rubbish box empty.
+- The crane driver: at about ten past ten a small thing went across at the south end of the fourth cars, east to west, and a hand took it at the south-end window. While the first bogie was being slung something bigger and white crossed at the fourth cars, north of where the first went, the same way. Travellers pass things over on other nights; she thought nothing of it. From her cab, some ninety metres off and end-on, she can say which cars, which way and which crossed nearer her; she saw no face and no line, and cannot say which window.
+- The foreman: no ladder was set, and nobody got in or out by a window, with the cars on the floor or in the air. From 22:20 to 22:50 nobody stood at the fourth position. The travellers on the floor went on with the train.
+- Customs: a tip against Shao's bales and against Wei's, the informer not named. Wei's and Jia's bales are sewn sacks with green straps. *Asked about the red cord:* Shao's eleven bales in the store are each tied with about eight metres of red packing cord and the same knot; the towel is closed with that knot again, tied fresh beside the old one. *Only when asked where the twelfth cord went:* it was cut beside its knot on the berth of compartment 2, and Shao coiled it into his pocket.
+- The search: no red cord anywhere in car 9; Zhu's goods in 1 are Jia's sewn sacks.
 - Compartments are on the west, corridors on the east, in every car. The lavatories were locked from 19:45. The attendants of cars 4 to 8 saw nobody pass after the train was made up.
-- Qu Liang, once Wei has opened: his uncle's window, with a young woman behind him; two windows to the north a curtained window whose light went out some minutes before the crane rang.
+- Qu Liang, once Wei has opened: his uncle's window, with a young woman behind him; two windows to the north a curtained window whose light went out some minutes before the crane rang. When the bell stopped the shouting he lay back on the bales; then the knock.
 
 ## Solution chain
 
@@ -278,7 +278,7 @@ Nine, about 825 characters in all (some 495 words); none over 200. Texts are fin
 5. **It looks worse for Wei.** His window, his bales, his nephew, 300 dollars. Bai Lu opens on the Russian list and Wei's word; Wei opens on hers. His packet was caught at the boy's window at 22:10. The bundle fell two windows north at 22:27, with nobody to catch it. He owed Jia nothing, and a man after the money does not leave 9,800 dollars on top of his own bales.
 6. **Not a robbery.** 9,800 dollars declared, 9,800 in the belt; Geng's receipt left; the oilskin packet empty. *(Exhibits 3, 4.)* Someone wanted a paper.
 7. **Three papers.** Bai Lu's, Zhu's and Shao's were in the packet; each woman says so of her own, and three people heard Jia say it of Shao's. Geng's receipt was not taken, so it was not Geng. Which of three?
-8. **The cord.** A metre of red cord with a knot on the bundle; eleven bales of Shao's with that cord and that knot; the twelfth cord seen going into his pocket and found nowhere. He says he never left compartment 2.
+8. **The cord.** A metre of red cord with a knot on the bundle; eleven bales of Shao's with that cord and that knot, and the towel closed with that knot again, tied fresh; then, asked for, the twelfth cord seen going into his pocket, and no red cord anywhere in car 9. He says he never left compartment 2.
 9. **The fire.** Geng opens on his receipt and Zhu on his account: together from 22:06 to 22:34, and then both saw Shao shut the firebox and smelt plastic. The lump in the ash pan. No cigarettes, no matches. His was the one debt that could not wait. (Not required of the player: why seven metres went into the fire. He threw on a line.)
 
 **Order of opening**
@@ -289,14 +289,14 @@ Nine, about 825 characters in all (some 495 words); none over 200. Texts are fin
 
 ## Elimination
 
-- **Wei:** at his window from 22:06 to 22:40, with Bai Lu behind him and the boy opposite; neither is neutral, and nothing neutral covers him at 22:27. What clears him is reason. He had no paper in the belt. A man who wanted the money would not send 9,800 dollars onto his own bales, two windows from a nephew waiting to catch, and leave them there for the porters. A man framing Shao would not land the thing on his own goods. His bales carry no red cord.
+- **Wei:** in compartment 7 from 22:06 to 22:40, at the window or turned in to Bai Lu, the boy opposite; neither is neutral, and nothing neutral covers him at 22:27. What clears him is reason. He had no paper in the belt. A man who wanted the money would not send 9,800 dollars onto his own bales, two windows from a nephew waiting to catch, and leave them there for the porters. A man framing Shao would not land the thing on his own goods. His bales carry no red cord.
 - **Bai Lu:** in compartment 7 from 21:57 to 22:42 (Wei; the boy saw a young woman). She had a paper; she has no red cord, and she was not at the fire.
 - **Geng:** in Zhu's cabin from 22:06 to 22:34. The one paper that could ruin him was in the belt and was left.
 - **Zhu:** with Geng; her debt is settled each trip; Jia was her best customer.
-- **Shao:** alone; his paper gone and his goods seized that evening; his cord on the bundle and the rest of it in the fire; his key; out of his compartment, with a lie about it and another at the boiler.
+- **Shao:** alone; his paper gone and his goods seized that evening; his knot tied fresh on the bundle and the rest of his cord in the fire; his key; out of his compartment, with a lie about it and another at the boiler.
 - **Someone from car 3:** three metres of air, four metres up; and the things were Jia's.
 - **A passenger who got down, or a traveller on the floor:** the first were counted into the waiting room by 20:57; neither could be in a chained car in the air at 22:27.
-- **Someone from car 8 or 10, or a shed worker:** both corridor doors chained from 21:15 to 00:04; no ladder.
+- **Someone from car 8 or 10, or a shed worker:** both corridor doors chained from 21:15 to 00:04; no ladder, and nobody in or out by a window.
 - **Train thieves:** nobody took a dollar. **Accident or suicide:** the door was locked from outside.
 
 ## Shortcuts checked
@@ -304,14 +304,14 @@ Nine, about 825 characters in all (some 495 words); none over 200. Texts are fin
 - **The page does not give the turn.** No exhibit says the tracks lie side by side or lists the cars on them. A player who suspects it must count, and then go to the shed or ask.
 - **Exhibit 5** has two clean lines (Bai Lu, Shao), and its two sums pair four people for two different reasons.
 - **The empty packet** names nobody; three people fill it, each for herself or for Shao.
-- **The red cord and the lump** mean nothing from the exhibits alone; whose cord, the knot and the pocket are the partner's.
+- **The red cord and the lump** mean nothing from the exhibits alone; whose cord and the knot are the partner's, and the pocket comes only when the player asks where the twelfth cord went.
 - **"The attendant has the keys."** Three other keys are in the exhibits.
 
 ## Accepted limits
 
 - **The 1992 shed's plan is invented** (see Liberties). If it had one line, there is no case.
 - **The crossing.** One lob in two at best; the line makes it a thing a careful man would try. It went in the first time, which is luck.
-- **Nobody neutral places the four innocents at 22:27.** Both pairs are interested. The case against Shao is the cord, the fire, the two lies and the debt that could not wait; against that, his answer is that someone picked his cord out of a box.
+- **No neutral person places any of the four innocents at 22:27.** Geng is cleared by his receipt, left in the belt, and Zhu by Geng; Bai Lu and Wei by each other, the boy and reason. The case is sound all the same, because it does not rest on where they were: the towel is closed with a fresh knot of Shao's own pattern, so the hand that tied his eleven bales tied the bundle, whoever is said to have held the cord. The fire, the two lies and the debt that could not wait stand on that.
 - **A dozen travellers stood on the shed floor and were never questioned.** One of them may have seen the bundle cross.
 - **The official reading is dead by noon.** It frames the paradox; the weight is on who.
 - **Jia's friend in customs and the officer Wei meant to pay** are not pursued.
@@ -394,36 +394,39 @@ Nearest stock: a train seen from a train alongside (Christie); a body laid on a 
 
 Names checked with `grep -rn` against `worker/src/cases/` and `drafts/case24`, `26`, `27`, `28`: 贾宝昌, 邵文斌, 魏永利, 耿志田, 祝秋燕, 白露, 曲亮, 冯, 金, and each surname and given name alone. No match as a name in those. 魏 is from the pool for Case 25; Case 19 has a 魏掌柜 off stage (neither suspect nor victim), and Case 12's 林伟 is "Lin Wei" in English, a different character and tone.
 
-## Repairs after reviews 1 and 2
+## Repairs after reviews 1 and 2 and the last check
 
 Review 1's rows were all made in version 2; those that review 2 reopened follow its rows.
 
 | Finding | Done |
 |---------|------|
-| Circle leaks; time of the throw; sight across; Exhibit 5's columns and clean line; 下礼拜; how and why one sentence each; 乘警老金, 架车, 举报. | Made in version 2; stand. |
+| Circle leaks; time of the throw; sight across; Exhibit 5's columns and clean line; 下礼拜; how and why one sentence each; 乘警老金, 架车, 举报; nothing ties the act to Shao. | Made in version 2; stand. The tie to Shao: the cord and two witnesses at the fire, then its identity and the missing seven metres (below). |
 | Nobody on the spot is fooled; Wei keeps quiet; he hides his own alibi witness. | Frame changed in version 2: found at the platform, read by a man who never saw the shed; Wei hides the gap because it is his noose; he names Bai Lu at once. Review 2 judged it honest. |
-| Nothing ties the act to Shao. | The cord and two witnesses at the fire (version 2); identity and the missing seven metres (below). |
 | **Review 2.** The night contradicts the record: no cable or bell or cleared floor in 1992; a crane; hand-pushed bogies. | Rebuilt on the crane, the jacks, the four-man gangs and the pushing. The time of the throw now rests on the crane's first lift (the foreman's book, the boy, the crane driver). |
-| Travellers on the floor: four sources. | They are on the floor, by the crane, and leave with the train unquestioned. Accepted limit. |
-| Inventions under-declared. | "Liberties" now lists every one, with what it stands against. |
+| Travellers on the floor: four sources. Inventions under-declared. | They are on the floor, by the crane, and leave with the train unquestioned: an accepted limit. "Liberties" now lists every invention, with what it stands against. |
 | The turn is spent in the case file; Exhibit 6 states part of the solution. | The slip no longer lists the cars; the order of the train is in the handover; nothing on the page says "side by side" or has anyone calling across. The player counts, then goes to the shed or asks. The shouting is Bai Lu's and Wei's to give up. |
 | The who is a pointer. Likeness to Case 28 (lead's ruling). | The ledger is gone. No list exists; all the papers are gone; three people in the car had one; the choice among them is made by the cord, the fire and the debt that could not wait. |
 | The side doors; the car on the ground. | The chains are on the two corridor doors, from 21:15 at the platform to 00:04. |
 | The cord has no identity. | The knot of his other eleven bales; the officer saw him pocket the twelfth; a metre on the bundle, seven metres gone, a lump in the ash pan. |
 | The throw as a choice: the dark yard; an absent passenger's bales; even odds. | Both answered under Shao (points 4, 5); car 9's other passengers carry luggage, not bales. The odds are stated, and he throws on a doubled line he can haul back. |
 | Wei could kill after the bell; "no key" closes nobody. | "Elimination" now rests Wei on reason, as the reviewer proposed, and says nothing neutral covers him. "No key" removed. |
-| 「两车相隔六辆」. | Five, in Exhibit 1 and in Shao's mouth; "half a train away" elsewhere. |
-| Four minutes at the firebox. | He burns several papers and seven metres of cord. |
-| The boy hears a towel land. | The knife's handle knocks the window frame, after the gangs have gone north. |
+| Small faults: 「两车相隔六辆」; four minutes at the firebox; a towel heard landing; the posture; the slip's times; a second man under the lamp. | Five, in Exhibit 1 and in Shao's mouth; he burns several papers and seven metres of cord; the knife's handle knocks the frame after the gangs have gone north; he kneels on the window table; fifteen minutes to set each half; Jia's half-curtain was drawn and the boy saw only the light go out. |
 | Nobody looks for eighty minutes. | The boy took it for a slipping bale four metres off on a stack customs had just turned over; Wei saw nothing; a rolled towel on baggage in a hard-class corridor is nobody's business. |
-| The posture. | He kneels on the window table. |
-| The slip's times. | Fifteen minutes to set each half, car by car. |
-| The boy could have seen a second man under the lamp. | Jia's half-curtain was drawn; the boy saw only the light go out. |
 | The window. | Declared as the German-built pattern, unproved for this train; the act is made to work at 30 cm. |
-| "If the owner moves the case to 1999" incomplete. | Completed; says plainly that 1999 as written is not honest either. |
 | Chinese: 打架完车起, 对个火, 海关员, 认定, 上扇落下, 回回如此, 拉轮, 包厢/车厢, 邵/郝, 打包绳, the 、. | 「点根烟」; 海关关员; 初步判断; 上半扇放下; 回回都这样; 拉轮 removed (吊轮子, 推轮子); 「贾老板那间包厢」; 郝 renamed 魏; 打包绳 now in Exhibit 3 and a line; the comma mended. |
 | Too little: car 3's corridor; the rubbish; the light. | Each given a line in "Ground rules" or the timeline. |
-| Before building, one library look-up. | Open point 1, with what changes under each result. |
+| "If the owner moves the case to 1999" incomplete. Before building, one library look-up. | Completed; says plainly that 1999 as written is not honest either. The look-up is open point 1, with what changes under each result. |
+
+| Last check | Done |
+|------------|------|
+| 1. The bell turns three pairs of eyes onto the lob. | The bell stops the shouting and Wei turns in to Bai Lu (his line, hers and Shao's moment replaced; timeline 22:26); the boy lies back on the bales. Each missed it for his own reason. |
+| 2. The killer's best stories are not answered. | Both are written out in retreat 3. What beats them is the hand, not the owner: the towel is closed with his knot, tied fresh beside the old one (the partner's customs line; proof 3; chain step 8; "Elimination"). No exhibit changed. "Accepted limits" says plainly that nothing neutral places the four, and why the case stands. |
+| 3. The crane driver's minute is told two ways. | One account: the crane rings and comes down at 22:26; she is idle while the bogie is slung at 22:27. In her cab from 21:58. At ninety metres she says which cars, which way and which nearer; a hand, no face, no window, no line. |
+| 4. The line would drag the bundle back. | "Through a loose loop left in the tie." |
+| 5. "No other red cord in car 9." | The partner's search line says it, and that Zhu's goods are Jia's sewn sacks; "the only bales he could reach". The empty rubbish box is dropped. |
+| 6. The seal. | The lieutenant has the station's key to the side door and sees the north chain through the pane before Zhu takes it off, then the south one hanging. A clause closes the windows for both stretches on the ground; the foreman covers floor and air. |
+| 7. Leftovers. | Seventy-five minutes; "the shouting". |
+| 8. The who is one question to the partner. | Two steps: the pocket comes only when the player asks where the twelfth cord went. (A third step, for the fresh knot, is the lead's to add if the who should come slower.) |
 
 ## Open points for the owner
 
