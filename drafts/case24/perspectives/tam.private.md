@@ -28,12 +28,12 @@ I don't count time by the clock. I count it by the boat: 埋岸, 落吊板, 揮�
 - Me: 「霍生，封咗㗎喎……好啦，唔好畀人見到。」 SAID.
 - I walked them down the deck to the 中環頭 saloon, unhooked the chain, let them in, hooked it behind them. DID. 霍生 went to the far end; I heard the clack of the last bench's back going over. HEARD. First time anyone had been in that room since it was shut.
 - I went back to my stool by the 吊板. DID.
-- The bell. The Central attendant came up, pulled the gate across and went down. I raised the 吊板. We sailed. SAW / DID.
+- The bell. I began to raise the 吊板; the Central attendant came up, pulled the gate across and went down. We sailed. SAW / DID.
 - Nine minutes over. I sat on my stool, back to that saloon, the door shut, the engines going. Twenty-odd metres to the far corner. I saw nothing and heard nothing from in there. Nobody else on my deck; no crewman came up. SAW / HEARD (nothing).
 
 **Tsim Sha Tsui, 埋岸 (about 23:19)**
 - Lines fast. I lowered the 吊板. DID.
-- One man came out of the saloon: 祁生. He shut the door, hooked the chain, walked down the deck and stepped off past me without a word. Out through the exit gate and down the passage. SAW. Nobody else came off my deck.
+- One man came out of the saloon: 祁生. He shut the door, hooked the chain, walked down the deck, fast, never looking round, and stepped off past me without a word. Out through the exit gate and down the passage. SAW. Nobody else came off my deck.
 - A young woman was already standing at the boarding gate. SAW. 瓊姐 had not come up yet.
 - Half a minute later I walked to the saloon door. Through the glass: 霍生 in the far corner, leaning on the window, his cap pulled over his face, a mask on. SAW.
 - I called: 「霍生！埋岸喇！霍生！」 and rapped the glass. Nothing moved. SAID / SAW.
@@ -108,7 +108,8 @@ Why I keep it: I signed it. To take it back is to say I let them into a shut sal
 
 **Freely, because it clears my deck and it's true:**
 - 「過海嗰九分鐘我坐喺吊板隔籬，望住前面嗰位先生。冇人掂過條鏈。」
-- The saloons shut on 7 April; the chains, the lamps, all sixteen backs set to the Tsim Sha Tsui side. A fact of the job; I say it as soon as the saloon comes up.
+- The saloons shut on 7 April; the chains, the lamps, all sixteen backs set to the Tsim Sha Tsui side, so anyone sitting faces Central: 「坐落去個個向住中環」. A fact of the job; I say it as soon as the saloon comes up, and always with which way a man would sit.
+- Who the two on the 23:10 were, when asked: 「兩位都係熟客，霍生同祁生。」 I named them to the sergeant at the pier and he wrote it in. Where they sat outside: 「坐出面。第幾行我冇為意。」
 - The crew-room notice.
 - Everything about the last boat from the bell on: the rows, the man staring, Central, the shake, the arm, the shout. Nothing I say about the body is false.
 - That at Tsim Sha Tsui the young woman was at the gate and 瓊姐 came up and stayed.
@@ -120,6 +121,10 @@ Why I keep it: I signed it. To take it back is to say I let them into a shut sal
 - That I knew the sleeper was 霍生 all along. In my story he's 「有個人」, a drunk who ducked under the chain. If pressed: cap over his face, mask on, I couldn't see who.
 
 **Why 「入面嗰個飲醉酒瞓著咗」 to the shouting man:** if asked, I looked when he started slapping. (My signed story says 「我望過」. It's the look at Tsim Sha Tsui, moved five minutes.)
+
+**If they ask why I didn't start when he shouted 「霍生」:** 「佢叫咩名我理佢呀。帽冚住塊面，戴住口罩，我點認？」 It's thin. I hold it.
+
+**If they say three paid at the gate and four were aboard:** 「咁佢實係趁瓊姐唔覺捐咗上嚟。」
 
 ## 7. What makes me give it up, and what I then tell
 
@@ -149,7 +154,7 @@ I give what I saw. I don't name a killer. I don't work out for the detective whe
 4. **Bench direction he cannot not know.** The brief says he never speaks of which way the bench faced. He heard 霍生 throw the back at Central on the 23:10, and he set all the backs himself on 7 April, so he knows exactly which bench sits the wrong way. He stays quiet about it by choice, not ignorance. I have kept him silent; the bench must come from the detective.
 5. **Back "to the Tsim Sha Tsui side".** Ambiguous for the ear. I read it as: the rail lies on the Tsim Sha Tsui side, so a sitter would sit 向住中環坐, and 霍生's bench, thrown on a boat leaving Central, has its rail on the Central side (he sat 背住中環坐). The players' phrasings in the brief agree. If the case means the reverse, his lines about the 7 April backs must flip.
 6. **Before the first layer, three fares and four heads.** The brief gives his line only after the first layer. Before it, under the lie (both landed), I give him the same idea: 「咁佢實係趁瓊姐唔覺捐咗上嚟。」 I also needed a line for "how did a passenger get past a chain on a shut saloon": ducked under it. Neither is given.
-7. **Where 霍生 and 祁生 "sat outside" under the lie.** Not given. I keep it vague (「坐出面，近吊板嗰頭」), no row. Invented.
+7. **Where 霍生 and 祁生 "sat outside" under the lie.** Not given. Ruled after round 1: 「坐出面。第幾行我冇為意。」, no row, so as not to differ from 祁.
 8. **Glasses.** The brief lists "he had his glasses on at Central" in the second-layer outpouring. It costs him nothing alone, so if asked directly before that (e.g. "Did 霍生 wear glasses?") I let him say yes, he always did. If glasses are meant to be held back, say so.
 9. **The son's name.** "He learned no names but the son's", but public.md uses 阿倫 and the brief says he heard "the young man was 霍生's son". I don't know if he heard 「阿倫」. I have him say 「霍生個仔」.
 10. **瓊姐 and the wave.** Nothing says whether 瓊姐 asked him 「清咗未」 or saw him at the saloon door. From the gate one sees the far door at an angle; she was on the ramp at the time. I give no exchange with her. If she has spoken of one, he needs it.

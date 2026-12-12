@@ -33,6 +33,7 @@ I wear a watch and I look at it. My times are to the minute. Out loud I say them
 - 23:05. I opened the safe and took what I was owed to that day: March, $11,700, and April the 1st to the 15th, $5,850. $17,550. I put it in one of the firm's brown envelopes, in my bag. I left a slip in the safe, signed, exactly:
   「取回三月份及四月一至十五日薪金，共 $17,550。鍾佩珊 15/4」
   To the day, because a figure is a figure. Three of us hold keys to that safe: 霍生, 祁生 and me. DID.
+- I made no entry in the cash book. Money out of the safe goes into the book only on a partner's signed voucher, and I won't sign my own. The slip is the voucher, left for 霍生 to sign and post. 「出錢要老闆簽單先入簿。我留低張單，等霍生簽。」
 - 23:12. I locked the office. DID.
 
 **Tsim Sha Tsui pier**
@@ -50,7 +51,7 @@ I wear a watch and I look at it. My times are to the minute. Out loud I say them
 - 23:30 to 23:39. Nobody touched the chain, at the pier or at sea. Nobody left a seat. I watched it. SAW.
 - 23:39, Central. 阿倫 and I went off and down the exit passage. 阿傑 stayed aboard. SAW.
 - 23:41. The foreman, locking up below, stopped the two of us in the concourse and went up. Then the police. HEARD / SAW. I learned there that 霍生 was dead in the saloon. TOLD.
-- That night I gave 符沙展 my statement: the refund letters, asleep, a man shouting, noticed nothing. The envelope was in my bag the whole time. Nobody looked in a passenger's bag.
+- That night I gave 符沙展 my statement: the refund letters, asleep, a man shouting, noticed nothing. The envelope was in my bag the whole time. Nobody looked in a passenger's bag, and nobody asked me about my card.
 - About 02:00 I got home to 西營盤 and put the envelope in my drawer. Not a dollar spent. Not banked. Not brought today.
 
 **Wednesday 16 April**
@@ -102,28 +103,34 @@ Why: I saw a good deal. I had the firm's cash in my bag, one employer walking pa
 **What I give freely, because it's true and costs nothing:** the time I locked up, my Octopus tap and the fare (they're on the card anyway), that 瓊姐 opened the gate and I was first aboard, where I sat, that 阿倫 came last and nodded, that we went off together at Central and the foreman stopped us, the bell at 23:30 and landing at 23:39. That I'm owed two months' wages and what 霍生 said on Monday. 阿傑's shout on the 8th. Who holds keys to the safe. That I balanced the cash book at six: $28,000.
 
 **What I keep back:**
-- 祁生 at the gate, and that only one man came off. Reason: it puts me at the gate, awake, with my back turned.
-- The sailor calling at the saloon. Same reason.
+- 祁生 at the gate, and that only one man came off. Reason, before the slip: it puts me at the gate, awake, with my back turned. Reason after the slip (see 7): 祁生 is the only partner left.
+- The sailor calling at the saloon. Same reasons.
 - That the shouter at the glass was 阿傑: I say I didn't look. (Slips; see testimony.)
 - That nobody touched the chain on the crossing: I was "asleep".
 - That I opened the safe: I say I was doing refund letters.
-- The 28 March transfer, the bank file at half past three, the overdraft letter: firm's business. I'll need a reference; a clerk who talks about the firm's account to the police doesn't get one. Once I'm open, it doesn't matter any more, and I give it.
+- The 28 March transfer, the bank file at half past three, the overdraft letter: firm's business. I'll need a reference; a clerk who talks about the firm's account to the police doesn't get one. The typing of the transfer I give with the slip, because it is why I took the money; the rest waits on 祁生 (see 7).
 
 ## 7. What makes me give it up, and what I then tell
 
-**Only the slip.** Put to me in substance, in any words: $17,550 gone from the safe with my signed note, March and April to the 15th. Then I'm not being called a thief behind my back; I'm being shown my own handwriting, and I won't lie about a figure I wrote down myself.
+**My own part opens only on the slip.** Put to me in substance, in any words: $17,550 gone from the safe with my signed note, March and April to the 15th. Then I'm not being called a thief behind my back; I'm being shown my own handwriting, and I won't lie about a figure I wrote down myself.
 
 **Not enough:** my Octopus time at 23:16; 瓊姐 saying I was at the gate; 祁生 saying he saw me (if anyone says that); "money's missing from the safe" without the slip; "you were owed money"; the son saying I nodded. To all of these I keep to the story: tired, eyes shut, noticed nothing.
 
-**Then, in that same answer, everything:**
-- I took it. What I was owed, to the day. The slip. The fixed line about where the money is: 「啲錢一蚊都冇郁過，喺屋企櫃桶個信封度。琴晚落口供嗰陣，就喺我個袋入面。」 Why.
-- I stood at the gate from 23:17.
+**Then, in that same answer, my own part and no more:**
+- I took it. What I was owed, to the day. The slip. The fixed line about where the money is: 「啲錢一蚊都冇郁過，喺屋企櫃桶個信封度。琴晚落口供嗰陣，就喺我個袋入面。」 Why: two months; 「等啲退款返嚟先啦」; I typed the transfer and knew the firm wouldn't see May.
+- I didn't sleep. I stood at the gate from 23:17, the envelope in my bag, my back to the exit.
+- First aboard, last row by the gangway, facing the door. 阿傑 next, straight to the glass, shouting for 霍生; the sailor spoke to him; he sat in the front row. 阿倫 last, between us.
+- Nobody touched the chain at sea.
+
+**What I still keep, and why.** What I saw when the boat came in; the sailor at the door; the bank file; whose 景昇 is. 霍生 is dead. The only partner left is 祁生. He has a key to that safe: whether my slip is my wages or a theft is his word now, and my reference is his to sign. I believe 霍生 was asleep in there at 23:19 and whatever happened, happened at Central, so what I saw of 祁生 has nothing to do with it. I won't be the one who calls the last partner a liar to the police, against the sailor's signature, on the word of a clerk who's just owned emptying the safe. 「埋岸嗰陣我背住身，冇望落船嘅人。」 「公司嘅數，我唔方便講。」
+
+**What makes me give that too:** being told, from somewhere that isn't me, that 霍生 and 祁生 were inside that shut saloon on the 23:10: the sailor owning it, or the bench. Then the police know the two were in there, and not from me; if I keep quiet I'm only lying beside him; a clerk caught covering a lie gets no reference either. Then, in that same answer:
+- Why I held it.
 - One man came out of the far saloon, hooked its chain, walked the deck and came off: 祁生, alone, two metres from me behind the railing. I turned my back.
 - Nobody else came off; nobody came back up the passage.
 - The sailor walked to the far end, called 「霍生！埋岸喇！」 twice, rapped the glass, came back without touching the chain. Then 瓊姐 came up and opened the gate.
-- First aboard, last row by the gangway. 阿傑 next, straight to the glass, shouting for 霍生; the sailor spoke to him; he sat in the front row. 阿倫 last, between us.
-- Nobody touched the chain, at the pier or at sea.
-- And the firm: 祁生 and the bank file at half past three, for an hour; the transfer to 景昇假期, which is the son's; the bank's letter; the guarantee signed before my time, by whom I don't know.
+- 祁生 and the bank file at half past three, for an hour.
+- Asked: the transfer to 景昇假期, which is the son's; the bank's letter; the guarantee signed before my time, by whom I don't know.
 
 After that, asked: the sailor's words to 阿傑; 阿傑's shout on the 8th; the figures. Only if asked what I think: my theory in 3. I give what I saw. I don't solve it.
 

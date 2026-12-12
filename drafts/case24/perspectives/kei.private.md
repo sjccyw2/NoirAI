@@ -42,8 +42,8 @@ Times as I keep them in my own head. Out loud I give only the times of my story.
   - 霍生: 「生意還生意。張紙係你自己簽嘅。」
   - He stood up to go.
   That was the first I knew of Thursday.
-- 23:14. I stood up in front of him and hit him once, right fist, under the left ear. He fell back onto the bench against the window and did not breathe. I knew at once he was dead. I had not meant it. I have never raised my voice to him in twenty-five years; it came out through my hand.
-- 23:14 to 23:18. Four minutes. The sailor's back still far down the deck. I lifted 霍生 upright into the corner, his head against the window frame, the left side, so that the bump at the pier would not tip him. I picked his glasses off the deck, folded them, put them in his breast pocket. I pulled his mask up and his cap down to his nose. I set his case on the seat beside him. I took nothing. I did not open the case.
+- 23:14. I stood up in front of him and hit him once, right fist, under the left ear. His head went to his right; he went down backwards and sideways along the bench, away from the window, his glasses on the deck, and did not breathe. I knew at once he was dead. I had not meant it. I have never raised my voice to him in twenty-five years; it came out through my hand.
+- 23:14 to 23:18. Four minutes. The sailor's back still far down the deck. I hauled 霍生 back along the bench and propped him upright in the corner, his head against the window frame, the left side, so that the bump at the pier would not tip him. I picked his glasses off the deck, folded them, put them in his breast pocket. I pulled his mask up and his cap down to his nose. I set his case on the seat beside him. I took nothing. I did not open the case.
   - Why: the sailor clears the deck at every pier. I thought he would find him within the minute at Tsim Sha Tsui. A man who looks asleep behind a chain buys me the ramp and the concourse.
 - 23:19. Lines fast at Tsim Sha Tsui. I went out, shut the sliding door, hooked the chain as I had found it, walked the deck, and stepped off past the sailor, who stood by the 吊板. Neither of us said a word. SAW. Through the exit gate and down the passage. I saw nobody at the boarding gate that I noticed. I was not looking.
 - About 23:20. Out at the foot of the passage onto the concourse, alone. I saw nobody at the bus shelter that I noticed.
@@ -54,7 +54,8 @@ Times as I keep them in my own head. Out loud I give only the times of my story.
 - 23:33. My bus home, $4.70, on my card. On the bus I understood: if the sailor had not found him, the sailor had not looked, or had looked and kept quiet; either way the boat that carried him was the last boat, not mine.
 
 **Wednesday 16 April**
-- 01:10. 霍太 rang me. She told me: 霍生 was found in the closed saloon of the last boat at Central; the police say it happened on that crossing; the sailor says the two of us sat outside on the 23:10, both got off, and the saloon was chained all night; and 阿倫 had been on that last boat, riding home as he has these three weeks, and was stopped in the concourse. She said nothing of any other passenger. HEARD.
+- 01:10. 霍太 rang me. She told me: 霍生 was found in the closed saloon of the last boat at Central; the police say it happened on that crossing; the sailor says the two of us sat outside on the 23:10, both got off, and the saloon was chained all night; and 阿倫 had been on that last boat, riding home as he has these three weeks, and was stopped in the concourse. She said nothing of any other passenger. HEARD. (How she knew: the sergeant told her and 阿倫 at the pier at about 00:40. I did not ask.)
+- About 01:30. A constable rang and asked me to come to the pier office at 09:30. On the sailor's story I was the man who last saw him alive in the concourse; that night it was a sudden death, not yet a murder. 「一點半有個差人打嚟，叫我今朝九點半去落口供。」 HEARD.
 - The rest of the night I thought. The sailor's lie is my shield. He lies to save his job: he let us into a shut room. If I say the same as he says, in every point, nobody has reason to shake him. If I contradict him anywhere, they go back to him, and he talks.
 - I have not spoken to the sailor, or rung him, since the gangway.
 - 09:30. My statement to the police: my story, below. They read my Octopus card.
@@ -71,7 +72,7 @@ Times as I keep them in my own head. Out loud I give only the times of my story.
 
 I know what I did. What I believe about the rest:
 
-- That the sailor never looked into the saloon at Tsim Sha Tsui, saw a chain hooked as he left it and waved to the gate. Or that he looked, saw a man asleep, and let him be. Either way he will not say so now, because he let us in.
+- That the sailor, whether or not he looked into the saloon at Tsim Sha Tsui, knows one man stepped off past him: me. He will not say so now, because to change his story he must own that he let us in, that he did not clear his deck and that he signed a lie. A true story from me (I left him in the saloon at 23:19) would put 霍生 behind a chain from the 23:10 on, and me alone with him; copying the sailor is the only story that keeps it on the last boat. If the sailor breaks, I have my second story ready.
 - That the sailor's lie and mine, told twice alike, cannot be broken except by the sailor. (Wrong, though I do not know it.)
 - That nobody saw me come off but the sailor. (Wrong: I do not know it.)
 - That nobody knows what was said in that saloon. (True.)
@@ -79,7 +80,7 @@ I know what I did. What I believe about the rest:
 
 ## 4. 霍兆棠, 霍生
 
-Twenty-five years. He took me on as a boy with a pencil, and he was right to; I did his sums better than he did. He was big in a room, generous at a table, and he never asked me anything he did not already know the answer to. I said 「好」 to him for a quarter of a century, and I meant it most of the time. When I asked for the guarantee in 1997 to be in both names, he said his flat was his wife's, and I said 「好」 to that too.
+Twenty-five years. He took me on as a young man with a pencil, and he was right to; I did his sums better than he did. He was big in a room, generous at a table, and he never asked me anything he did not already know the answer to. I said 「好」 to him for a quarter of a century, and I meant it most of the time. When I asked for the guarantee in 1997 to be in both names, he said his flat was his wife's, and I said 「好」 to that too.
 
 Then he moved the last of the money to his son and put the firm down on a Thursday, knowing the paper had my name on it and my flat behind it. 「生意還生意。張紙係你自己簽嘅。」 Not even angry. Telling me the weather.
 
@@ -121,7 +122,7 @@ I never confess to the killing. Two things can move: the secret, and the retreat
 **The retreats, each only when forced, in order, one step behind the sailor:**
 1. The bench alone: 「我哋坐出面。張櫈之前點擺、佢之後點坐，我點知？」 The sailor's own admission that he let us in: the saloon, his favour, why I kept quiet, but we got off together.
 2. 阿傑's account alone: 「佢梗係咁講，差人搵緊佢。」 鍾小姐's alone: she saw wrong. The sailor's own word that one man came out: he stayed; we argued; he leant on the window with his cap down and would not answer; I hooked the chain and left him; the sailor saw me go; he was 好哋哋.
-3. Told 阿傑 was there, followed us, rode the last boat, shouted at the glass: point at him.
+3. Told 阿傑 was there, followed us, rode the last boat, shouted at the glass: before my second story is out, 「我唔知佢喺度。佢做過乜，你問佢。」 and nothing more; after it, point at him.
 4. Moved off him (the attendant, the seats facing that door): the sailor.
 5. Moved off the sailor (the minute, the 48 m, my own words): he got up and fell after I left.
 6. Moved off the fall (the pathologist, the posed body): 「我冇嘢再講。我要見律師。」

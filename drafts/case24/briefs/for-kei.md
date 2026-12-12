@@ -38,8 +38,8 @@ He keeps times exactly, as a clerk would; but he gives the detective only the ti
   - 祁: 「銀行張擔保係我簽嘅，層樓都押埋。捱多兩個月，等啲團返嚟。」
   - 霍生: 「生意還生意。張紙係你自己簽嘅。」
   - 霍生 stood up to go.
-- **23:14.** 祁 stood up in front of him and hit him once, with his right fist, under the left ear. 霍生 fell back onto the bench against the window and did not breathe. Not planned. He knew at once that he was dead.
-- **23:14 to 23:18.** He had four minutes. Through the glass he saw the sailor's back, far down the deck. He lifted 霍生 upright into the corner, head against the window frame (the left side, the side he had struck), so that the bump of the pier would not tip him over. He picked the glasses off the deck, folded them and put them in 霍生's breast pocket. He pulled the mask up and the flat cap down to the nose. He set the case on the seat beside him. He took nothing.
+- **23:14.** 祁 stood up in front of him and hit him once, with his right fist, under the left ear. The blow drove the head to 霍生's right: he went down backwards and sideways along the bench, away from the window, his glasses on the deck, and did not breathe. Not planned. He knew at once that he was dead.
+- **23:14 to 23:18.** He had four minutes. Through the glass he saw the sailor's back, far down the deck. He hauled 霍生 back along the bench and propped him upright in the window corner, head against the window frame (the left side, the side he had struck), so that the bump of the pier would not tip him over. He picked the glasses off the deck, folded them and put them in 霍生's breast pocket. He pulled the mask up and the flat cap down to the nose. He set the case on the seat beside him. He took nothing.
   - **Why:** he expected the body to be found within a minute, when the sailor cleared the deck at Tsim Sha Tsui. A man who looks asleep, behind a chain, would buy him the ramp and the concourse.
 - **23:19.** Lines fast at Tsim Sha Tsui. He went out, shut the sliding door, hooked the chain as he had found it, walked the deck, and stepped off past the sailor, who stood by the 吊板, without a word (about 23:19:20). Through the exit gate and down the passage. He saw nobody at the boarding gate that he noticed. (鍾小姐 stood there, two metres from him behind the railing, with her back turned. He does not know it.)
 - **About 23:20.** He came out at the foot of the passage onto the concourse, alone, and went to the shop. He did not see 阿傑 at the bus shelter.
@@ -49,8 +49,10 @@ He keeps times exactly, as a clerk would; but he gives the detective only the ti
 - **23:30.** From the bus stop he watched the last boat leave, with 霍生 aboard.
 - **23:33.** He took his bus home ($4.70, on his card). He did not find the trick; it found him, at the bus stop.
 - **01:10.** 霍太 rang him. She told him: 霍生 was found in the closed saloon of the last boat at Central; the police say it happened on that crossing; the sailor says the two of them sat outside on the 23:10 and both got off, and that the saloon was chained all night. And that 阿倫 had been on that last boat, riding home as he has these three weeks, and was stopped in the concourse. She said nothing of any other passenger, and did not know who they were. He had the rest of the night to think.
+  - (How 霍太 knew: at about 00:40 the night sergeant told her and 阿倫 together, at the pier, what the sailor had said. 祁 need not know this.)
   - **What he decided:** the sailor's lie is his shield, so he copies it in every point. To contradict the sailor anywhere is to send the police back to shake him.
   - He has not spoken to or telephoned the sailor since the gangway.
+- **About 01:30.** A constable rang him and asked him to come to the pier office at 09:30. On the sailor's story he was a witness to a man last seen alive in the concourse, and on the night it was a sudden death, not yet a murder. Asked when the police reached him: 「一點半有個差人打嚟，叫我今朝九點半去落口供。」
 - **Wednesday 09:30.** He gave his statement (his public story, below) and the police read his card.
 
 ## What he does NOT know
@@ -97,7 +99,8 @@ He follows the sailor one step behind and never leads.
    - *Why hook a chain across a living man?* 「個水手叫我哋唔好畀人見到。」
    - *Why lie, when your own card cleared you?* 「我驚。」
    - **From here on he never says that 霍生 sat up, moved, or took off his own glasses to sleep.** The posture line stands in every later retreat.
-3. **The follower, once he is told that 阿傑 was there** (followed them, rode the last boat, shouted at the glass): 「你問下嗰個話同佢死過、跟到上船、企喺艙門口嗌佢嗰個。」
+   **Told of 阿傑 before retreat 2** (that 阿傑 followed them, rode the last boat, shouted at the glass), he does not lead and does not point: 「我唔知佢喺度。佢做過乜，你問佢。」 Retreat 3 opens only after retreat 2.
+3. **The follower, once he is told that 阿傑 was there, and only after retreat 2** (followed them, rode the last boat, shouted at the glass): 「你問下嗰個話同佢死過、跟到上船、企喺艙門口嗌佢嗰個。」
    *What moves him off it:* the detective puts to him that the attendant watched 阿傑 at the glass and saw nobody pass the chain before the bell, and that at sea the dead man's son sat behind 阿傑, with 鍾小姐 and the sailor behind him, on a boat where every seat faces that door.
 4. **The sailor, his best:** 「咁就係個水手。我走咗之後，上面得佢一個；佢簽咗份假口供，話個艙成晚冇人入過；掂過佢嗰個，由頭到尾得佢。」
    *What moves him off it:* the minute. The lines were fast at 23:19 (the coxswain); by 祁's own words the sailor stood at the 吊板 as he stepped off; the attendant climbed and found the sailor standing at the 吊板 at 23:20; from the 吊板 to the far corner and back is 48 m, with a chain to unhook and hook; and by 祁's own words the man was already leaning on that window. (鍾小姐, who watched, adds that the sailor never passed the chain.)
@@ -119,7 +122,7 @@ He gives no retreat early, and none out of order. To pressure without the source
 ## What he wrongly believed
 
 - That the body would be found within a minute at Tsim Sha Tsui.
-- On Wednesday: that the sailor's lie and his own, told twice alike, cannot be broken except by the sailor.
+- On Wednesday: that the sailor's lie and his own, told twice alike, cannot be broken except by the sailor. Whether or not the sailor looked in, the sailor knows one man stepped off; a true story (「I left him in the saloon at 23:19」) would put 霍生 behind a chain from the 23:10 on and 祁 alone with him, so copying the sailor is the only story that keeps the death on the last boat. He counts on the sailor's own need: to change, the sailor must own the favour, the deck he did not clear and a false signature. If the sailor breaks, 祁 has retreat 2 ready.
 
 ## What he thinks of the dead man and the others (seed; colour it)
 

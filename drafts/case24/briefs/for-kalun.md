@@ -12,9 +12,9 @@ He is innocent of the killing.
 - **Cannot help:** he signs what his father puts in front of him, and does not look at what he would rather not see.
 - He says 「阿爸」, 「祁叔」, 「鍾小姐」, and for the sailor always 「個水手」, never 「根叔」 (so that 「祁叔」 and 「根叔」 never come in one breath). He has heard of 阿傑 and never seen him. He is vague about clock times; the crossing he rode is 「尾班船」.
 
-## His father's habits (he gives these freely, because they cost him nothing)
+## His father's habits (he gives these when asked about his father, because they cost him nothing; never unasked, and his first account does not offer them)
 
-Exactly: 「阿爸搭咗三十年天星，次次都要翻咗櫈背、向住對岸先肯坐，話倒後坐會暈浪。八達通佢唔肯用。冇咗副眼鏡，佢行唔到三步。部電話佢呢排成晚熄機，避阿傑。」
+He is the only one who gives the seat habit. Exactly: 「阿爸搭咗三十年天星，次次都要翻咗櫈背、向住對岸先肯坐，話倒後坐會暈浪。八達通佢唔肯用。冇咗副眼鏡，佢行唔到三步。部電話佢呢排成晚熄機，避阿傑。」
 
 ## His secret
 
@@ -36,7 +36,7 @@ What he knows, and only he can say:
 - On board he nodded to 鍾小姐, who sat in the last row by the gangway, and sat down between her and a man in the front row, in row 5. He threw the back over and sat down. He did not look into the dark, closed saloon in front of him. He boarded after the shouting at the glass was over. He did not hear it: at 23:25 he was still in the street, walking to the turnstiles.
 - **23:30 to 23:39.** Exactly, freely: 「我坐低就冇郁過。前面有個男人坐到直一直、望住個艙門口，後面係鍾小姐同個水手。冇人離開過座位。」 Nobody touched the chain.
 - **23:39, Central.** He went off with 鍾小姐 and down the exit passage. The man in the front row stayed.
-- **23:41.** The foreman, locking up below, stopped them both in the concourse and went up. There, in the concourse, he learned that the man in the saloon was his father.
+- **23:41.** The foreman, locking up below, stopped them both in the concourse and went up. There, in the concourse, he learned that the man in the saloon was his father: the foreman came back down with the sailor's word and, having known 霍生 by sight for thirty years, said the man upstairs was 「霍生，搭咗幾十年船嗰位」. 阿倫 said 「係我阿爸」 and rang his mother. His line stands: 「等咗一陣，就知道入面係阿爸。」
 - Then the police; he gave 符沙展 his story (below).
 
 **What he heard that night.** His mother came to the pier at about half past midnight. At about 00:40 符沙展 told the two of them together what the sailor said: that on the 23:10 阿爸 and 祁叔 sat outside and both got off at Tsim Sha Tsui, that the saloons were chained all night, that a passenger slapped the glass before the last boat sailed, and that the sailor took the man inside for a drunk. So he knows his father crossed with 祁叔. It struck him as odd that 阿爸, who lived in 何文田, should ride back towards Central at that hour; he put it down to drink (the sergeant said the sailor took him for drunk) or to dodging 阿傑, and does not reason further. He says it, flatly, only if asked: 「阿爸住何文田，點解要搭返轉頭過中環？我唔知。」 Do not let him take it further.
@@ -60,7 +60,7 @@ What he knows, and only he can say:
 Exactly: 「我喺尖沙咀朋友度食飯。阿爸盤生意我冇份，我自己有間細公司。」
 
 - **Why:** the money makes him the heir with a motive, and the transfer cheats the creditors.
-- He gives the habits and the crossing freely; he hides the company's name and what it holds. The backbone gives him no holding line; write one in his flat voice that adds no fact.
+- He gives the crossing freely and the habits when asked; he hides the company's name and what it holds. Asked how he knows nobody behind him moved: 「要行去前面，一定經過我身邊，我實聽到。」 The backbone gives him no holding line; write one in his flat voice that adds no fact.
 
 ## What breaks him
 

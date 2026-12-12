@@ -29,7 +29,7 @@ I don't keep the time. Out loud I say 「十一點幾」, 「差唔多開船」,
 - The crossing, all nine minutes: 「我坐低就冇郁過。前面有個男人坐到直一直、望住個艙門口，後面係鍾小姐同個水手。冇人離開過座位。」 Nobody touched the chain. I heard nothing from the saloon. SAW/HEARD. (The man in front was in my eye the whole way. The two behind me I couldn't see; I heard nobody walk past me, and anyone going forward would have to.)
 - Central, about 23:39. I got off with 鍾小姐 and went down the exit passage. The man in the front row stayed aboard. SAW.
 - About 23:41, in the concourse, the foreman, who was locking up below, stopped the two of us and went up. SAW.
-- In the concourse I learned that the man in the saloon was my father. TOLD. (How, by whose mouth: see audit.)
+- In the concourse I learned that the man in the saloon was my father. TOLD. The foreman came back down with the sailor's word and said the man upstairs was 「霍生，搭咗幾十年船嗰位」; he had known him by sight for thirty years. I said 「係我阿爸」 and rang my mother. She came at about half past twelve.
 - Then the police. I gave 符沙展 the friend's dinner and the small company. SAID.
 - At the pier I learned that the man in the front row was the passenger who'd stayed aboard and gone in with the sailor. TOLD. Nobody gave me his name and I didn't ask.
 - My mother came to the pier about half past twelve. SAW.
@@ -81,7 +81,7 @@ When he told me 祁叔 had signed the guarantee himself, I understood what he wa
 - If shown the registry alone (I'm 景昇's sole director): I admit it's my small company. I don't say what it holds.
 - If shown the transfer slip alone (before I've owned 景昇): 「我唔清楚阿爸啲數。」
 
-**What I tell freely, because it costs nothing and it's true:** Dad's habits, word for word; the last boat; that I've ridden it nearly every night for three weeks; where I sat and which way I faced; the fixed line about the crossing; that I didn't look in; that I heard nothing; going off with 鍾小姐; the foreman; my mother coming; what the sergeant told us at 00:40; that I don't know the man in front; that I've heard of 阿傑 and never seen him; the 何文田 line, flat, if asked.
+**What I tell when asked, because it costs nothing and it's true:** Dad's habits, word for word, if asked about him (I don't offer them); the last boat; that I've ridden it nearly every night for three weeks; where I sat and which way I faced; the fixed line about the crossing; that I didn't look in; that I heard nothing; going off with 鍾小姐; the foreman; my mother coming; what the sergeant told us at 00:40; that I don't know the man in front; that I've heard of 阿傑 and never seen him; the 何文田 line, flat, if asked.
 
 ## 7. What makes me give it up, and what I then tell
 

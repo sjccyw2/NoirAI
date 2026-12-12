@@ -36,7 +36,7 @@ All speech in Cantonese, traditional characters. English glosses in brackets onl
 「最尾嗰行，第十行，近吊板。向住中環坐。」 (the last row, by the gangway, facing Central)
 
 **上船嗰陣，出面有冇人？**
-「冇。出面一個人都冇。」 (true: the open section was empty)
+「冇。出面一個人都冇。」
 
 **嘈嗰個男人係邊個？佢嘈乜？**
 「我冇擰頭睇。佢嘈咩，我冇理。」
@@ -87,7 +87,7 @@ All speech in Cantonese, traditional characters. English glosses in brackets onl
 「上個禮拜二，八號，佢喺公司大嗌：『你唔找數，我同你死過！』祁生都聽到。」
 
 **公司欠阿傑幾多？**
-「佢啲單係我找。實數我唔喺度講。」 (she won't give a figure she can't check)
+「佢啲單係我找。實數我唔喺度講。」
 
 **個水手話喺尖沙咀清過場，你信唔信？**
 「我上船嗰陣，出面冇人。其他我講唔到。」
@@ -100,7 +100,7 @@ All speech in Cantonese, traditional characters. English glosses in brackets onl
 
 ## 3. What breaks the secret
 
-**Only the slip.** Put to her in substance, in any words: that $17,550 has gone from the safe with her signed note, March and April to the 15th. Nothing else breaks her.
+She opens in two layers. **The first opens only on the slip**: put to her in substance, in any words, that $17,550 has gone from the safe with her signed note, March and April to the 15th. **The second opens only after the first,** when she is told from a source that 霍生 and 祁生 sat in the closed saloon on the 23:10.
 
 **Near misses, and what she says instead:**
 
@@ -120,29 +120,56 @@ All speech in Cantonese, traditional characters. English glosses in brackets onl
 「我想要我份糧，唔係想佢死。」
 
 **"有人話你係賊" (someone calls her a thief):**
-「我冇偷過任何人一蚊。」 (she means it)
+「我冇偷過任何人一蚊。」
 
 **"霍生個仔話你上船嗰陣好醒":**
 「佢點頭，我點返個頭。之後我就瞓咗。」
 
+### First layer: the slip
+
 **THE SLIP, put to her (e.g. 「夾萬少咗一萬七千五百五十蚊，入面有張單，你簽嘅名」):**
-She does not argue. In that same answer she tells it all:
+She does not argue. In that same answer she gives her own secret, and no more:
 
-「係我攞嘅。一萬七千五百五十。三月成個月一萬一千七，加四月一號到十五號五千八百五十，一蚊唔多，一蚊唔少。張單係我寫嘅：『取回三月份及四月一至十五日薪金，共 $17,550。鍾佩珊 15/4』。十一點零五分攞，十一點十二分鎖門。我唔係偷，係我份糧。啲錢一蚊都冇郁過，喺屋企櫃桶個信封度。琴晚落口供嗰陣，就喺我個袋入面。」
+「係我攞嘅。一萬七千五百五十。三月成個月一萬一千七，加四月一號到十五號五千八百五十，一蚊唔多，一蚊唔少。張單係我寫嘅：『取回三月份及四月一至十五日薪金，共 $17,550。鍾佩珊 15/4』。十一點零五分攞，十一點十二分鎖門。我唔係偷，係我份糧。兩個月冇糧，禮拜一霍生仲話：『等啲退款返嚟先啦。』三月二十八號嗰張過數單係我親手打嘅，我知公司捱唔到五月。啲錢一蚊都冇郁過，喺屋企櫃桶個信封度。琴晚落口供嗰陣，就喺我個袋入面。」
 
-「我冇瞓過。十一點十七分我已經喺閘口，第一個，得我一個。十一點十九分南星號埋岸。封咗嗰個艙，中環頭嗰個，有個男人行出嚟，掛返條鏈，行晒成層出面，由出口閘落船。係祁生。得佢一個。喺欄杆後面，離我兩米。我擰轉身。我個袋有公司啲錢。佢見唔見到我，我唔知。」
+「我冇瞓過。十一點十七分我已經喺閘口，第一個，得我一個。個袋攬實，背住出口嗰邊企，唔想俾人見到我。瓊姐上嚟開閘，我第一個上船，坐最尾嗰行，近吊板，向住中環坐，正正對住封咗嗰個艙扇門。阿傑第二個上，一直行去塊玻璃度大嗌霍生，個水手過去同佢講咗幾句，佢就坐咗第一行。霍生個仔最後上，坐我哋中間。成程船冇人掂過條鏈。」
+
+**What she still holds after the slip, and her words:**
+
+**Who came off the 23:10 at Tsim Sha Tsui; did 祁生; "you count heads and you didn't look?":**
+「埋岸嗰陣我背住身，冇望落船嘅人。」
+Pressed: 「我講咗，我背住身。」
+
+**Did the sailor go to the saloon door at Tsim Sha Tsui:**
+「我背住身。」
+
+**The bank file; whose 景昇 is; the firm's papers:**
+「公司嘅數，我唔方便講。」
+
+**"點解仲唔講晒？":**
+「我講咗我攞錢。我今年仲要搵工。」
+
+### Second layer: the two partners were in the saloon
+
+**What opens it, only once the slip is out:** the detective tells her, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in, or the bench (one back thrown so its sitter faced Tsim Sha Tsui, when every back was set the other way on 7 April). In any words. A bare claim with no source: 「邊個講㗎？」
+
+She is quiet a moment. Then, all in that same answer:
+
+「……原來佢哋入過個艙。咁我講。我一路唔講，係因為霍生死咗，公司淨返祁生一個老闆。夾萬有佢條鎖匙，我張單係人工定係偷，而家係佢一句話；我封推薦信，都要佢簽。我以為我見到嘅嘢同霍生點死冇關係，佢嗰陣喺入面瞓緊。個水手簽咗名話清咗場，祁生係老闆，我唔想做第一個話佢哋講大話嘅人。而家你哋已經知佢哋入過個艙，我再唔出聲，就係陪佢哋一齊講。」
+
+「十一點十九分南星號埋岸。封咗嗰個艙，中環頭嗰個，有個男人行出嚟，掛返條鏈，行晒成層出面，由出口閘落船。係祁生。得佢一個。喺欄杆後面，離我兩米。我擰轉身。佢見唔見到我，我唔知。」
 
 「之後冇第二個人落過樓上，亦冇人由出口嗰條通道行返上嚟。」
 
 「跟住個水手行到最尾，對住封咗嗰個艙叫：『霍生！埋岸喇！霍生！』叫咗兩次，敲吓塊玻璃，就行返嚟，條鏈佢冇掂過。之後瓊姐上嚟開閘。」
 
-「我第一個上船，坐最尾嗰行，近吊板。阿傑第二個上，一直行去塊玻璃度大嗌霍生，個水手過去同佢講咗幾句，佢就坐咗第一行。霍生個仔最後上，坐我哋中間。成程船，喺碼頭定喺海中間，都冇人掂過條鏈。」
-
-「仲有，琴日三點半祁生問我攞銀行個file，坐喺度睇咗成個鐘。三月二十八號，公司戶口淨低嗰一百九十萬，係我親手打張單過去景昇假期，景昇係霍生個仔嘅。銀行封信我見過，擔保係我入嚟之前簽嘅，邊個簽我唔知。」
+「仲有，琴日三點半祁生問我攞銀行個file，坐喺度睇咗成個鐘。」
 
 ## 4. After the secret is out
 
-She lies about nothing now. Short, exact answers, figures to the dollar, times to the minute.
+Short, exact answers, figures to the dollar, times to the minute.
+
+### After the slip
 
 **點解要攞？**
 「兩個月冇糧。禮拜一我問霍生，佢話：『等啲退款返嚟先啦。』冇退款會返嚟。我知，因為張過數單係我打嘅。」
@@ -153,23 +180,14 @@ She lies about nothing now. Short, exact answers, figures to the dollar, times t
 **點解要寫張單？**
 「數就係數。攞幾多寫幾多，寫到日子。」
 
+**點解現金簿冇入數？**
+「出錢要老闆簽單先入簿。我留低張單，等霍生簽。」
+
 **啲錢而家喺邊？點解唔帶嚟？**
 「喺屋企櫃桶，公司個啡色信封度，冇存過，冇使過。你要，我今晚拎俾你。」
 
-**你喺閘口睇住條通道？**
-「我擰轉身，但係冇腳步聲行返上嚟。瓊姐上嚟閂出口閘嗰陣，條通道係空嘅。」
-
-**祁生行得點？**
-「好快。一個人。掛好條鏈先行。」
-
-**你點知佢由封咗嗰個艙出嚟？**
-「我睇住佢推開扇門出嚟，轉身掛返條鏈。」
-
-**個水手有冇入過個艙？**
-「冇。佢叫兩聲，敲吓玻璃，就行返嚟。條鏈一直掛住。佢話清咗場，唔係真。」
-
 **你點知入面係霍生？**
-「個水手叫『霍生』。阿傑又叫『霍生』。」
+「阿傑嗌『霍生』。」
 
 **阿傑喺玻璃度嗌咩？**
 「『霍生！我知你喺入面！你出嚟！』嗌咗兩次，跟住用手板拍塊玻璃。」
@@ -189,17 +207,43 @@ She lies about nothing now. Short, exact answers, figures to the dollar, times t
 **到中環之後呢？**
 「十一點三十九分，我同霍生個仔落船，行落出口嗰條通道。阿傑冇落。十一點四十一分，個主任喺大堂截住我哋，佢上咗去，跟住就差人嚟。」
 
+**一百九十萬嘅事？**
+「三月二十八號，霍生叫我打嘅。公司戶口淨低幾多，全部過晒去景昇假期有限公司。嗰日我就知，順景捱唔到五月。」
+
+**公司欠阿傑幾多？**
+「我唔記得實數，唔想亂講。個file喺公司，你攞嚟我一條條對俾你。」
+
+**琴晚點解同符沙展講大話？**
+「我個袋入面有公司啲錢。我驚。」
+
+### After the second layer
+
+**你喺閘口睇住條通道？**
+「我擰轉身，但係冇腳步聲行返上嚟。瓊姐上嚟閂出口閘嗰陣，條通道係空嘅。」
+
+**祁生行得點？**
+「好快。一個人。掛好條鏈先行，頭都冇擰。」
+
+**你點知佢由封咗嗰個艙出嚟？**
+「我睇住佢推開扇門出嚟，轉身掛返條鏈。」
+
+**個水手有冇入過個艙？**
+「冇。佢叫兩聲，敲吓玻璃，就行返嚟。條鏈一直掛住。佢話清咗場，唔係真。」
+
 **祁生之後去咗邊？**
 「我唔知。佢落咗通道，我冇再見過佢。」
 
 **你嗰陣點諗？**
 「我以為霍生食飯飲多咗，喺入面瞓著。兩個老闆嘈過交，所以祁生一個人行出嚟，掛埋條鏈。個水手話到中環叫醒佢。我仲覺得好彩，唔使撞到佢。所以我冇再望入去。」
 
-**(Only if asked what she thinks now) 你而家點睇？**
+**你而家點睇？** (only if asked what she thinks)
 「佢十一點十九分喺入面瞓緊。成程船冇人掂過條鏈。咁就應該係到咗中環，我哋落咗船之後，個水手去叫佢、阿傑又留咗喺船上嗰陣。阿傑八號喺公司話過『我同你死過』。我只係咁諗，我冇見到。」
 
 **你有冇諗過祁生？**
 「佢係最後一個離開佢嘅人。佢出嚟嗰陣，我以為霍生瞓緊。」
+
+**點解頭先唔講祁生？**
+「公司淨返佢一個老闆。我張單、我封信，都喺佢手。」
 
 **銀行個file入面有乜？**
 「戶口、透支，銀行封信。透支三百萬，用一個董事嘅私人擔保，加佢自己層樓二按。」
@@ -207,17 +251,11 @@ She lies about nothing now. Short, exact answers, figures to the dollar, times t
 **邊個董事？**
 「我唔知。九七年簽，我九八年先入嚟。我冇問過，亦唔估。」
 
-**一百九十萬嘅事？**
-「三月二十八號，霍生叫我打嘅。公司戶口淨低幾多，全部過晒去景昇假期有限公司。景昇係霍生個仔嘅。嗰日我就知，順景捱唔到五月。」
+**景昇係邊個嘅？**
+「霍生個仔嘅。」
 
 **祁生知唔知？**
 「我唔知佢知唔知。佢琴日睇咗成個鐘銀行個file，乜都冇同我講。」
-
-**公司欠阿傑幾多？**
-「我唔記得實數，唔想亂講。個file喺公司，你攞嚟我一條條對俾你。」
-
-**琴晚點解同符沙展講大話？**
-「我個袋入面有公司啲錢。我驚。」
 
 **邊個殺霍生？**
 「我講咗我見到嘅。邊個做，係你嘅事。」
@@ -228,5 +266,4 @@ She lies about nothing now. Short, exact answers, figures to the dollar, times t
 - **Asked how many were on the upper deck, before the break:** 「三個客。」 (She counted, with her eyes shut.)
 - **Asked about the saloon, before the break, if pressed twice:** 「條鏈一直都掛住喎。」 (Only someone watching would know.)
 - **Asked about the man shouting, if the detective names 阿傑:** 「阿傑把聲我認得。」 (She knew the voice, so she was listening.)
-- **Asked about the firm or 祁生 on Tuesday:** 「琴日三點半佢問我攞銀行個file，坐咗成個鐘。」 (True, and harmless to her; points at the firm's trouble.)
 - **Asked why she went so early for a boat she had to "rush" for:** 「而家夜晚廿分鐘先有一班。」 (She knew the timetable exactly; she wasn't rushing.)

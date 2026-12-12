@@ -51,10 +51,10 @@ You are writing 霍兆棠. Read `public.md` first; this file adds what only 霍�
   - 霍: 「星期四清盤。有限公司嚟㗎，柏年。」
   - 柏年: 「銀行張擔保係我簽嘅，層樓都押埋。捱多兩個月，等啲團返嚟。」
   - 霍: 「生意還生意。張紙係你自己簽嘅。」
-  - He had finished with the conversation. He stood up to go.
+  - He had finished with the conversation. He stood up to go, to stand out on 出面 rather than sit by 柏年.
 - **About 23:14.** 柏年 stood up in front of him. That is the last thing he knew: the man who had said 「好」 for twenty-five years, standing in front of him in a dark saloon, close.
 
-(What followed, he did not know: one blow of the right fist under his left ear, and he fell back against the window and did not breathe.)
+(What followed, he did not know: one blow of the right fist under his left ear, which drove his head to his right; he went down backwards and sideways along the bench, away from the window, and did not breathe. 柏年 propped him in the corner afterwards.)
 
 ## What he thought of the others (seed; colour it)
 

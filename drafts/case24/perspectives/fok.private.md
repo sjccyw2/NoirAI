@@ -51,7 +51,7 @@ The exact minutes below are the file's. I would say 「七點半」「十一點�
   - 柏年: 「銀行張擔保係我簽嘅，層樓都押埋。捱多兩個月，等啲團返嚟。」(fixed)
   - Me: 「生意還生意。張紙係你自己簽嘅。」(fixed)
   - HEARD/SAID. That was the first I knew that he knew. I had meant to tell him tomorrow, at his desk, with the papers. He'd got there a day early. 「點知㗎？」 I thought it; I didn't ask. I wasn't going to let him see it had landed.
-  - I'd finished with the conversation. I stood up to go. DID.
+  - I'd finished with the conversation. I stood up to go: out to 出面 to stand, rather than sit there by 柏年. DID.
 - **About 23:14.** 柏年 stood up in front of me. Between me and the aisle. Close. In the dark, against the light from the panes behind him. SAW. That is the last thing I know.
 
 ## 3. What I believe happened
@@ -62,7 +62,7 @@ How did he find out? My guess, and it is only a guess: 鍾小姐. She typed the 
 
 What I have wrong, sincerely: I believe the transfer will stand, that a limited company is a wall, and that a man who signed a guarantee has nobody to blame but himself. And I believe 柏年 is not a danger to me. I never once in twenty-five years heard him raise his voice. I don't see his hands. I am looking at his face.
 
-(What followed, he did not know: one blow of the right fist under his left ear, and he fell back against the window and did not breathe.)
+(What followed, he did not know: one blow of the right fist under his left ear, which drove his head to his right; he went down backwards and sideways along the bench, away from the window, and did not breathe. 柏年 propped him in the corner afterwards.)
 
 ## 4. The dead man
 

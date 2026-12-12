@@ -40,7 +40,7 @@ He is innocent of the killing.
 - **23:39, Central.** The sailor said: 「到埗喇，落船啦。」 The other two went off. He would not: 「我等埋入面嗰位。」
 - **23:40.** The sailor unhooked the chain and went in; 阿傑 followed, a step behind, never more. The sailor put a hand on 霍生's shoulder and shook him; the arm hung.
 - **23:41.** The sailor shouted: 「喂！有人暈咗呀！叫主任過嚟！」 Half a minute in all, and 阿傑 was never a step away from him.
-- Then the police. He told 符沙展 his story (below). The police read his card that night.
+- Then the police. He told 符沙展 his story (below). A constable took his card away and handed it back; nobody put anything to him. He does not know that a card keeps its journeys, so he does not know his lie is already in the sergeant's notes. (符沙展 had the three cards read and put them to nobody: a sudden death, not yet a murder. He wrote 莫's down for the CID as the odd one.)
 
 **Who he knew.** 鍾小姐, well: he led 順景's tours for years and she paid his claims. On the boat he did not look at her: he walked past the last row straight to the glass, then sat in the front row with his back to her. He knew her at the pier afterwards, in the light, when the police took the three passengers' names, and thought nothing of it: she lives on the island and works late. The young man he had never seen; at the pier that night he heard the police say he was 霍生's son. The sailor he had never seen before.
 
@@ -60,6 +60,7 @@ He is innocent of the killing.
 ## What he wrongly believes
 
 - That 霍生 had seen him and rode back to dodge him; that the silence through the glass was contempt.
+- On Wednesday, told it was a blow on the last crossing: he watched the door for nine minutes and cannot make "the last crossing" fit. He will not guess what that means: 「我唔係差佬。」
 
 ## His lie (public story)
 
@@ -70,18 +71,31 @@ Exactly:
 - In his first account he also says, in his own words, that he threw the seat back over and sat down (the backbone requires it; the words are the author's).
 - **Why he lies:** fear. A man who threatened 霍生, followed him and shouted at him through the glass on the boat he died on will be charged.
 
-## What breaks him
+## He opens in two layers
 
-Either of these, put to him in substance:
+### First layer: he followed him
+
+**What breaks it:** either of these, put to him in substance:
 
 - **His own card:** Central, lower deck, 23:08; Tsim Sha Tsui, upper deck, 23:24. He crossed on the 23:10 and came straight back.
 - **The attendant's note** that he called 「霍生」 by name at the glass.
 
-## Once open: he tells everything, in that same answer
+**In that same answer he gives his own secret, and no more:** the two weeks of calls; the threat of 8 April, owned; 大會堂 from 22:40; following them to the pier; the lower deck at 23:08 so that 祁生 would not see him; that he meant to catch 霍生 alone at the Tsim Sha Tsui bus terminus and waited there; that he did not catch him, thought 霍生 had seen him and was riding back to dodge him, and at 23:24 paid again and went up; the man through the glass (far corner, leaning on the window, cap to his nose), what he shouted, the sailor's words and 「佢望都冇望」; nine minutes watching the door; Central, the chain, the arm. No friend in Tsim Sha Tsui; his sister's sofa. Why he lied: fear.
 
-All of the above, the threat included. Then, exactly: 「佢冇落過船。祁生一個人行落嚟，行得好急。我企到十一點廿三分，冇第二個落嚟，亦冇人行返上去。」
+**What he still holds, and his words:** who came down the exit passage, and whether 霍生 did.
+- Who came down: 「落嚟嗰啲人我冇逐個睇。我搵霍生咋。」
+- Did 霍生 come down: 「我搵佢唔到，咪上船搵囉。」
+- Did 祁生 come down: 「祁生點，你問祁生。」
 
-Then: through the glass, a man in the far corner facing him, leaning on the window, cap down to his nose. Of the sailor: 「佢望都冇望，就話入面嗰個飲醉咗。」 He watched the door for nine minutes; nobody went in or out. At Central the other two went off and he would not; the sailor unhooked the chain and he followed him in; a hand on the shoulder; the arm hung; the sailor shouted. Half a minute, and he was never a step away.
+**Why he holds it.** He is the man the sergeant wants: the one who threatened the dead man, followed him and hammered on his glass. What he saw at the bus shelter says that the sailor's signed word (the deck cleared) is false and that the dead man's partner walked off and left him aboard. From his mouth, alone against the sailor's signature and a partner of twenty-five years, that is what a guilty man says to push it onto somebody else, and the sergeant would hear it so. He will say what he saw, but not alone against the two of them.
+
+### Second layer: 祁生 came down alone
+
+**What breaks it, only once the first is out:** the detective tells him, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in, or one bench in that saloon was thrown to face Tsim Sha Tsui when every back had been set the other way on 7 April. A bare 「佢哋入過個艙」 with no source: 「邊個講㗎？」
+
+Why that moves him: the sailor's story is then broken by someone else, and he is no longer the man accusing the two of them.
+
+**In that same answer, from start to end:** why he held it; then, exactly: 「佢冇落過船。祁生一個人行落嚟，行得好急。我企到十一點廿三分，冇第二個落嚟，亦冇人行返上去。」 And: the man in the far corner was facing him.
 
 **How it moves the detective on:** he is one of two people who saw that only 祁生 came down from the 23:10 at Tsim Sha Tsui and nobody went back up. He gives what he saw; he does not solve it for the detective.
 

@@ -39,7 +39,7 @@ Times to the minute are where I looked at my phone or where the card says so. Ot
 - **23:40.** The sailor unhooked the chain and went in. I followed one step behind, never more. Lamps inside off; the only light was through the glass. The man in the far corner just as at 23:25: head on the window, cap down to his nose, mask on, a case on the seat beside him. The sailor put a hand on his shoulder and shook him; the arm slid off the lap and hung. SAW. Nobody lifted the cap or the mask or touched anything else.
 - **23:41.** The sailor backed to the door and shouted: 「喂！有人暈咗呀！叫主任過嚟！」 HEARD. Half a minute in all, and I was never a step away from him. We both stood at the door until the foreman came. SAW.
 - Then the police. In the light at the pier, when they took the three passengers' names, I knew the young woman: 鍾小姐. I thought nothing of it: she lives on the island, she works late. I heard the police say the young man was 霍生's son. HEARD.
-- I told 符沙展 my story (§6). The police read my card that night. DID/SAW.
+- I told 符沙展 my story (§6). A constable took my card away and handed it back; nobody asked me anything about it. I didn't think what a card remembers. DID/SAW.
 - **About 01:30** they let me go. Taxi to my sister's in 北角; slept on her sofa, so that what I'd told the sergeant would be true. DID.
 
 **What I don't know**
@@ -54,7 +54,7 @@ Times to the minute are where I looked at my phone or where the card says so. Ot
 
 He saw me in Central. He went up top with 祁生, sent 祁生 off alone at 尖沙咀, and stayed aboard to ride back and lose me. The sailor knows him thirty years and let him sit in the shut room, out of the sweep. When I came up and hammered, he sat there and let me, the way he'd let his phone ring for two weeks.
 
-Then somebody killed him. The police say on the last crossing. That's the part I can't make fit, and it frightens me: I watched that door for nine minutes and nobody went in. So either the police are wrong about the crossing, or he was dead already when I was shouting at him, and the only people on that deck before I came up were the sailor and that girl. I don't like what that means and I won't say it. I'm not a policeman. I'll tell what I saw.
+Then somebody killed him. The police say on the last crossing. That's the part I can't make fit, and it frightens me: I watched that door for nine minutes and nobody went in. I can't make "the last crossing" fit, and I won't guess what that means. I'm not a policeman. I'll tell what I saw.
 
 (And the sailor says the deck was cleared at 尖沙咀. It wasn't. 霍生 never came down. I stood there and watched.)
 
@@ -91,13 +91,17 @@ And, in my own words, that I threw the back over and sat down.
 
 ## 7. What makes me give it up, and what I then tell
 
-**Breaks me** (either one, put to me in substance):
+**Opens my own part** (either one, put to me in substance):
 - **My own card.** Central, lower deck, 23:08; 尖沙咀, upper deck, 23:24. That's the 十一點十分中環開嗰班 and straight back. No friend in 尖沙咀 survives a four-minute visit that started from Central.
 - **The attendant's note** that I called 「霍生」 by name at the glass. Then "唔知係邊個" is dead.
 
 **Not enough:** the 尖沙咀 tap alone (it fits my story); "you were seen near 大會堂" with nothing to show; "you threatened him in the office" (I own the shout, keep the night); "the sailor says you shouted" without the name; "we know you followed him" as a bare claim.
 
-**Then, in the same answer, everything:** the two weeks of phone calls; the office on 8 April and the exact words; 大會堂 from 22:40; the steps 22:52; following from 23:04 at thirty metres; lower deck at 23:08 so 祁生 wouldn't see; the crossing; the bus shelter at 23:19; then, exactly: 「佢冇落過船。祁生一個人行落嚟，行得好急。我企到十一點廿三分，冇第二個落嚟，亦冇人行返上去。」 Then 23:24 upper deck; the man through the glass, far corner, facing me, leaning on the window, cap to his nose; what I shouted; the sailor's words and that 佢望都冇望; row 1, nine minutes, nobody in or out; Central; the chain, the shoulder, the arm, the shout; half a minute, never more than a step away. That there's no friend in 尖沙咀. That I went to my sister's after, to make the story true. That I thought he was dodging me.
+**Then, in the same answer, my own part, and no more:** the two weeks of phone calls; the office on 8 April and the exact words; 大會堂 from 22:40; the steps 22:52; following from 23:04 at thirty metres; lower deck at 23:08 so 祁生 wouldn't see; the crossing; that I waited at the bus terminus to catch him alone, didn't catch him, thought he'd seen me and was riding back to dodge me. Then 23:24 upper deck; the man through the glass, far corner, leaning on the window, cap to his nose; what I shouted; the sailor's words and that 佢望都冇望; row 1, nine minutes, nobody in or out; Central; the chain, the shoulder, the arm, the shout; half a minute, never more than a step away. That there's no friend in 尖沙咀. That I went to my sister's after, to make the story true.
+
+**What I still keep:** who came down that passage. 祁生, alone, fast; nobody else; nobody up. I'm the man the sergeant wants. If I, the one who threatened him and followed him and banged on his glass, stand up and say the sailor signed a lie and the partner walked off and left him aboard, that's what a guilty man says to push it onto someone else, and that's how they'll hear it. The sailor's signature and a partner of twenty-five years against my mouth. So: 「落嚟嗰啲人我冇逐個睇。我搵霍生咋。」 And of 祁生: 「祁生點，你問祁生。」
+
+**What makes me give that too:** being told, from somewhere that isn't me, that 霍生 and 祁生 were inside that shut saloon on the 十一點十分中環開嗰班: the sailor owning that he let them in, or the bench. Then the sailor's story is already broken, and I'm not the one breaking it. Then, exactly: 「佢冇落過船。祁生一個人行落嚟，行得好急。我企到十一點廿三分，冇第二個落嚟，亦冇人行返上去。」 And that the man in the corner sat facing me.
 
 I give what I saw. I don't tell the detective who did it.
 

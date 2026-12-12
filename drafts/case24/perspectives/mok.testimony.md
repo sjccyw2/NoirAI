@@ -18,7 +18,7 @@ Every line of speech is Hong Kong Cantonese, traditional characters. English glo
 「去我家姐度，佢住北角。」
 
 **你家姐叫咩名？住北角邊度？**
-「北角。我噚晚一點半走咗之後就喺佢度瞓梳化。你要問，我帶你去，唔好成班差佬上去拍門。」
+「北角。我琴晚一點半走咗之後就喺佢度瞓梳化。你要問，我帶你去，唔好成班差佬上去拍門。」
 
 **幾點上船？**
 「十一點廿四分入閘，十一點廿五分上船。張八達通有㗎。」
@@ -96,7 +96,7 @@ Every line of speech is Hong Kong Cantonese, traditional characters. English glo
 「順景簿記，我啲單都係佢找數。佢做嘢老實，冇得彈。」
 
 **個水手？**
-「噚晚之前冇見過。佢望都冇望，就話入面嗰個飲醉咗。你自己諗。」
+「琴晚之前冇見過。佢望都冇望，就話入面嗰個飲醉咗。你自己諗。」
 
 ## 3. What breaks the secret
 
@@ -109,23 +109,39 @@ Every line of speech is Hong Kong Cantonese, traditional characters. English glo
 - **"You knew that cap":** 「戴鴨舌帽嘅阿伯成街都係。」 [Old men in flat caps are everywhere.]
 - **"祁生 crossed on the 23:10, did you see him?":** 「我喺尖沙咀，我點知佢搭邊班。」 (This one costs him: he did see. He says it too fast.)
 
-**What breaks it, either one, put to him in substance:**
+**What breaks the first layer, either one, put to him in substance:**
 
 - **His own card in full:** 中環, 下層, 23:08; 尖沙咀, 上層, 23:24.
 - **The attendant's note** that he called 「霍生」 by name at the glass.
 
-He swears, loudly, then gives all of it in the same answer:
+He swears, loudly, then gives his own secret in the same answer, and no more:
 
-「好啦好啦！我冇朋友喺尖沙咀。我跟住佢㗎。兩個禮拜佢唔聽我電話，我噚晚十點四十分就喺大會堂對面等。十點五十二散會，佢企喺樓梯度同兩個老闆傾咗十二分鐘，祁生企喺隔籬。十一點零四分佢哋兩個行去碼頭，我隔三十米跟住。佢哋入樓上，我十一點零八分拍卡入樓下，唔想祁生見到我。我想喺尖沙咀巴士站捉佢一個人。坐咗十一點十分中環開嗰班，樓下，上唔到去。十一點十九到尖沙咀，樓下先落，我即刻去巴士站，嗰度望得到樓上條出口通道。」
-「佢冇落過船。祁生一個人行落嚟，行得好急。我企到十一點廿三分，冇第二個落嚟，亦冇人行返上去。」
-「我以為佢見到我，坐返轉頭避我。十一點廿四分我再拍卡，今次買樓上。一上船我直行去前面嗰個艙，隔住玻璃見到最角落有個人，面向住我，挨住窗，頂帽拉到落鼻哥。我認得頂帽。我嗌咗兩次，用手掌拍玻璃：『霍生！我知你喺入面！你出嚟！』佢理都唔理我。我以為佢睇我唔起。」
+「好啦好啦！我冇朋友喺尖沙咀。我跟住佢㗎。兩個禮拜佢唔聽我電話，我琴晚十點四十分就喺大會堂對面等。十點五十二散會，佢企喺樓梯度同兩個老闆傾咗十二分鐘，祁生企喺隔籬。十一點零四分佢哋兩個行去碼頭，我隔三十米跟住。佢哋入樓上，我十一點零八分拍卡入樓下，唔想祁生見到我。我想喺尖沙咀巴士站捉佢一個人。坐咗十一點十分中環開嗰班，樓下，上唔到去。十一點十九到尖沙咀，樓下先落，我去巴士站等佢。」
+「等到十一點廿三分，都捉佢唔到。我以為佢見到我，坐返轉頭避我。十一點廿四分我再拍卡，今次買樓上。一上船我直行去前面嗰個艙，隔住玻璃見到最角落有個人，挨住窗，頂帽拉到落鼻哥。我認得頂帽。我嗌咗兩次，用手掌拍玻璃：『霍生！我知你喺入面！你出嚟！』佢理都唔理我。我以為佢睇我唔起。」
 「之後個水手過嚟，佢講嗰啲我頭先講咗，係真㗎。佢望都冇望。之後嗰九分鐘、中環、條鏈、隻手，全部係真。我淨係大話咗前面嗰截。」
 「四月八號我喺佢寫字樓嗌：『你唔找數，我同你死過！』祁生同鍾小姐都聽到。講吓啫。我驚，因為一個恐嚇過佢、跟過佢、喺佢死嗰隻船隔住玻璃嗌佢名嘅人，梗係俾你哋拉。」
 
+**What he still holds after that, and his words:**
+
+- **Who came down the exit passage:** 「落嚟嗰啲人我冇逐個睇。我搵霍生咋。」
+- **Did 霍生 come down:** 「我搵佢唔到，咪上船搵囉。」
+- **Did 祁生 come down; was 祁生 alone:** 「祁生點，你問祁生。」
+- **"你喺巴士站望住條通道，點會唔知？":** 「我係你哋頭號疑犯。我講乜，你哋都當我推人落水。」
+
+**What breaks the second layer, only once the first is out:** the detective tells him, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in, or the bench (one back thrown so its sitter faced Tsim Sha Tsui, when every back was set the other way on 7 April). In any words. A bare claim with no source: 「邊個講㗎？」
+
+He blows out a breath. Then, all in that same answer:
+
+「……佢哋入過個艙？咁即係個水手份口供係假嘅，唔係我一個講。好，我講。我頭先唔講，係因為我係你哋要搵嗰個：恐嚇過佢、跟過佢、拍過佢塊玻璃。我一個人企出嚟話個水手講大話、佢個拍檔掉低佢自己走，你哋實當我想推人落水。」
+「佢冇落過船。祁生一個人行落嚟，行得好急。我企到十一點廿三分，冇第二個落嚟，亦冇人行返上去。」
+「我上到船，隔住玻璃，最角落嗰個人係面向住我坐嘅。」
+
 ## 4. After the secret is out
 
+### After the first layer
+
 **你點知霍生今晚喺大會堂？**
-「行內都知今晚開會。」 (Invented; see audit 6.)
+「行內都知今晚開會。」
 
 **你點解唔喺大會堂門口叫住佢？**
 「有兩個老闆喺度，祁生又喺度。我想捉佢一個人，佢想避都避唔到。」
@@ -136,12 +152,6 @@ He swears, loudly, then gives all of it in the same answer:
 **十一點十分嗰班，你有冇見到樓上發生咩事？**
 「冇。我喺樓下，上唔到去，乜都見唔到聽唔到。」
 
-**祁生落船係幾點？**
-「十一點二十左右。佢一個人，行得好急，入咗間舖頭。我冇跟佢，我等緊霍生。」
-
-**你肯定冇人行返上去？**
-「肯定。我企喺巴士站望住條通道，由十一點十九到十一點廿三分，祁生之後冇第二個落嚟，亦冇人上返去。」
-
 **你點解肯定入面嗰個係霍生？**
 「頂帽。佢戴咗三十年。塊面我冇見過，帽拉到落鼻哥，後來仲見到戴住口罩。」
 
@@ -149,10 +159,10 @@ He swears, loudly, then gives all of it in the same answer:
 「冇。一下都冇。我以為佢扮瞓，特登唔睬我。」
 
 **你而家點諗？**
-「我唔知。差佬話係尾班船出事，但係成程冇人入過嗰個艙，我望住㗎。你自己諗，我唔係差佬。」
+「我唔知。差佬話係尾班船出事，但係成程冇人入過嗰個艙，我望住㗎。點解，我唔估。我唔係差佬。」
 
 **個水手話尖沙咀清咗場。**
-「佢冇清。霍生冇落過船，我企喺度睇住。」
+「佢話清就清啦。」
 
 **個水手喺十一點十九到廿五分做緊乜？**
 「我唔知，我喺下面巴士站。我上到船佢已經喺度。」
@@ -166,8 +176,11 @@ He swears, loudly, then gives all of it in the same answer:
 **個後生仔坐邊？**
 「坐我後面。我冇轉頭睇佢。」
 
-**你噚晚去咗邊？**
+**你琴晚去咗邊？**
 「差佬一點半放我走，我搭的士去北角我家姐度，瞓梳化。我同沙展講咗去家姐度，咪去咗，等句話變真囉。」
+
+**琴晚差佬攞過你張八達通？**
+「攞咗去，又還返俾我，冇問我嘢。我點知張卡記住晒去過邊。」
 
 **點解講大話？**
 「驚囉。我恐嚇過佢、跟過佢、隔住玻璃嗌佢，佢就死喺嗰度。換你都驚。」
@@ -175,10 +188,24 @@ He swears, loudly, then gives all of it in the same answer:
 **係咪你殺佢？**
 「唔係。佢死咗我一蚊都攞唔返。我見到乜就講乜，邊個做嘅，你去搵。」
 
+### After the second layer
+
+**祁生落船係幾點？**
+「十一點二十左右。佢一個人，行得好急，入咗間舖頭。我冇跟佢，我等緊霍生。」
+
+**你肯定冇人行返上去？**
+「肯定。我企喺巴士站望住條通道，由十一點十九到十一點廿三分，祁生之後冇第二個落嚟，亦冇人上返去。」
+
+**個水手話尖沙咀清咗場。**
+「佢冇清。霍生冇落過船，我企喺度睇住。」
+
+**咁你點睇祁生？**
+「我見到乜就講乜。佢一個人落船，行得好急。點解，你問佢。」
+
 ## 5. Things he lets slip
 
 - **Asked about the man in the saloon, before the break:** 「頂帽拉到落鼻哥，邊個認得出？」 (True. A careful listener notes he volunteers the cap.) Pushed once more, he may add 「佢個頭挨住窗，面向住我」, as if he'd been looking for a face.
-- **On timing, before the break:** he gives 「十一點廿四分入閘」 to the minute without being asked how he knows. (True, from the card; a man who looks at the time like that also looked at it at 23:23.)
+- **On timing, before the break:** he gives 「十一點廿四分入閘」 to the minute without being asked how he knows. (True, from the card; a man who looks at the time like that looks at it often.)
 - **On 祁生, before the break:** asked what he thinks of 祁生, he may say 「佢行路好急㗎嗰個人」 [he's one who walks fast]. (Last night is the only time he's watched 祁生 walk anywhere.)
 - **On the sailor's sweep, before the break:** if told the sailor says the deck was cleared at 尖沙咀, he snorts: 「清？佢話清就清啦。」 and stops. (He knows it wasn't; he can't say how.)
-- **On the debt, any time:** 「佢冇落船咪避我囉。」 slips out if the detective asks why 霍生 would stay aboard; then he corrects himself: 「我意思係，佢成日都避我。」
+- **On the debt, any time:** 「佢搭返轉頭咪避我囉。」 slips out if the detective asks why 霍生 would ride back to Central; then he corrects himself: 「我意思係，佢成日都避我。」

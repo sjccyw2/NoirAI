@@ -4,11 +4,11 @@ All speech is Hong Kong Cantonese, traditional characters. Glosses in brackets o
 
 ## 1. First account
 
-「督察。尋晚我同霍生喺中環食飯，之後去大會堂開會，傾退款。散會差唔多十一點，我哋行去碼頭。我哋搭十一點十分中環開嗰班過海，坐出面，傾退款嘅事。埋岸一齊落船，落到碼頭大堂，佢話要搭返轉頭過中環，叫我自己走先。我哋喺大堂分開咗，我冇擰轉頭望。之後我買咗包煙，搭巴士返屋企。一點幾霍太打畀我，我先知。今朝我已經同你哋同事講過一次。」
+「督察。琴晚我同霍生喺中環食飯，之後去大會堂開會，傾退款。散會差唔多十一點，我哋行去碼頭。我哋搭十一點十分中環開嗰班過海，坐出面，傾退款嘅事。埋岸一齊落船，落到碼頭大堂，佢話要搭返轉頭過中環，叫我自己走先。我哋喺大堂分開咗，我冇擰轉頭望。之後我買咗包煙，搭巴士返屋企。一點幾霍太打畀我，我先知。今朝我已經同你哋同事講過一次。」
 
 ## 2. Pressed, still holding
 
-**尋晚由幾點開始同霍生一齊？**
+**琴晚由幾點開始同霍生一齊？**
 「六點，喺尖沙咀過海去中環食飯。食到七點二十分左右，七點半去大會堂開會。」
 
 **喺邊度食？**
@@ -42,7 +42,7 @@ All speech is Hong Kong Cantonese, traditional characters. Glosses in brackets o
 「知，條鏈掛住，寫住『暫停使用』。大家都知。」
 
 **你有冇入過個冷氣艙？**
-「冇。坐出面。」(Holds until retreat 1, second half.)
+「冇。坐出面。」
 
 **埋岸之後點？**
 「一齊落船，行落去碼頭大堂。佢話要搭返轉頭過中環，叫我走先。」
@@ -134,17 +134,23 @@ All speech is Hong Kong Cantonese, traditional characters. Glosses in brackets o
 **佢同霍生有冇過節？** (only if asked)
 「四月八號佢上嚟公司，嗌：『你唔找數，我同你死過！』我聽到。啲領隊呢排都冇收到錢。」
 
-**你尋晚有冇見過阿傑？**
+**你琴晚有冇見過阿傑？**
 「冇。」
 
 **鍾小姐呢？**
 「我哋公司嘅文員，做咗五年。做嘢好仔細。」
 
-**你尋晚有冇見過鍾小姐？**
+**你琴晚有冇見過鍾小姐？**
 「星期二喺公司見過。夜晚冇。」
 
 **差人幾時搵你？**
-「今朝九點半我嚟落口供。」
+「一點半有個差人打嚟，叫我今朝九點半去落口供。」
+
+**點解琴晚冇差人搵你？**
+「我唔知。一點半先有差人打嚟，叫我今朝嚟。嗰陣佢哋話係猝死，未講係謀殺。」
+
+**阿傑跟住你哋，坐埋尾班船，喺個艙門口嗌霍生。** (told before retreat 2)
+「我唔知佢喺度。佢做過乜，你問佢。」
 
 **你殺咗霍生？**
 「冇。我同佢一齊廿五年。」
@@ -186,7 +192,7 @@ He follows the sailor one step behind and never leads. To pressure with no sourc
 
 ### Retreat 3: the follower
 
-**Only once told 阿傑 was there** (followed them from 大會堂, rode the last boat, shouted at the saloon glass):
+**Only once told 阿傑 was there** (followed them from 大會堂, rode the last boat, shouted at the saloon glass), **and only after retreat 2;** told it earlier, he says only 「我唔知佢喺度。佢做過乜，你問佢。」 Once retreat 2 is out:
 「你問下嗰個話同佢死過、跟到上船、企喺艙門口嗌佢嗰個。」
 - *Did you see 阿傑 on Tuesday night?* 「冇。我而家先知佢喺度。」
 - 「我走嗰陣霍生好哋哋。之後上面有個話同佢死過嘅人，你問我？」
@@ -255,7 +261,7 @@ He tells the truth about the money, the firm and the talk. Everything about the 
 「我唔知。你問佢。」
 
 **霍生呢個人點？**
-「佢請我返嚟嗰陣我十幾歲，揸支鉛筆。佢大方，識做人。但係佢問你嘢，係佢早知答案先問。」
+「佢請我返嚟嗰陣我廿幾歲，揸支鉛筆。佢大方，識做人。但係佢問你嘢，係佢早知答案先問。」
 
 **你恨佢？**
 「我好嬲。但係我冇掂過佢。」

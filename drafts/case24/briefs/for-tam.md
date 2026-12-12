@@ -15,7 +15,7 @@ He is innocent of the killing. He lies about two acts of his own: a favour, and 
 
 ## What he knows of the boat that the passengers do not
 
-- On 7 April the company shut both 冷氣艙. The crews hooked the chains, put out the lamps, and **set all sixteen backs in each saloon to the Tsim Sha Tsui side.** The chains have stayed on through every shift since. He says this freely, as a fact of the job, in his first account if the saloon comes up.
+- On 7 April the company shut both 冷氣艙. The crews hooked the chains, put out the lamps, and **set all sixteen backs in each saloon to the Tsim Sha Tsui side, so that anyone sitting would face Central.** The chains have stayed on through every shift since. He says this freely, as a fact of the job, in his first account if the saloon comes up, and always with the facing: 「七號封艙嗰陣，我哋連啲櫈背都翻晒去尖沙咀嗰邊，坐落去個個向住中環。」 (A back's side is never said without the sitter's facing; the ear takes 「翻去尖沙咀嗰邊」 alone the wrong way.)
 - The notice in the crew room: a passenger who looks unwell is not to be touched; tell the coxswain.
 - He sees the deck empty at each pier before he waves to the gate. That is his job, and his signature says he did it.
 
@@ -26,8 +26,8 @@ He is innocent of the killing. He lies about two acts of his own: a favour, and 
   - 霍生: 「阿根，借個冷氣艙傾兩句。」
   - 譚: 「霍生，封咗㗎喎……好啦，唔好畀人見到。」
   He walked them the 14 m down the deck to the 中環頭 saloon, unhooked the chain, let them in, and hooked the chain behind them. 霍生 went to the far end and threw the back of the last bench (he heard the clack). It was the first time anyone had been in that saloon since it was shut. He went back to his stool by the 吊板. He did it because 霍生 asked, and he does not refuse the old regulars.
-- **23:10.** The Central attendant came up as the bell rang, pulled the gate across and went down. 譚 raised the 吊板. They sailed. He sat on his stool, 24 m from the far corner of that saloon, with his back to it, a shut door and the engines between. He saw nothing and heard nothing from the saloon on the way over. Nobody else was on the upper deck; no crewman came up.
-- **23:19, Tsim Sha Tsui.** Lines fast. He lowered the 吊板. One man came out of the saloon: 祁生. He shut the door, hooked the chain, walked down the deck and stepped off past 譚 without a word. Out through the exit gate and down the passage. That was all who came off the upper deck.
+- **23:10.** As the bell rang he began to raise the 吊板; the Central attendant came up, pulled the gate across and went down. They sailed. He sat on his stool, 24 m from the far corner of that saloon, with his back to it, a shut door and the engines between. He saw nothing and heard nothing from the saloon on the way over. Nobody else was on the upper deck; no crewman came up.
+- **23:19, Tsim Sha Tsui.** Lines fast. He lowered the 吊板. One man came out of the saloon: 祁生. He shut the door, hooked the chain, walked down the deck, fast and never looking round, and stepped off past 譚 without a word. Out through the exit gate and down the passage. That was all who came off the upper deck.
 - **Half a minute later.** 譚 walked to the saloon door (ten seconds). Through the glass: 霍生 in the far corner, leaning on the window, his cap pulled over his face, a mask on. He called, exactly: 「霍生！埋岸喇！霍生！」, and rapped the glass. Nothing moved. He took him for drunk: 霍生 had come aboard smelling of brandy.
   - **He did not go in.** Any other night he would have gone in and shaken him. Not this night, because he could not control what a woken 霍生 would say aloud: a young woman was standing at the boarding gate, 瓊姐 was on her way up, and a drunk old regular walked out of that room says 「阿根，多謝晒」 in front of both, in a month when the company is cutting hands, his wife has lost her job and he is paid by the shift. The last boat ends her night at Central: there, with the passengers gone, he could wake 霍生 quietly and put him in a taxi.
   - What he tells himself is the crew-room notice. He did not tell the coxswain either.
@@ -40,7 +40,7 @@ He is innocent of the killing. He lies about two acts of his own: a favour, and 
 - **23:39, Central.** Lines fast. He said: 「到埗喇，落船啦。」 The young woman and the young man went off. The man in the front row kept his seat: 「我等埋入面嗰位。」
 - **23:40.** He unhooked the chain and went in, the man a step behind him, at his shoulder the whole time. A hand on 霍生's shoulder, a shake, and the arm hung loose.
 - **23:41.** He shouted: 「喂！有人暈咗呀！叫主任過嚟！」 The foreman came up.
-- **From 23:45** he told his story at the pier; at 01:00 he signed it for 符沙展. When he signed he did not know there had been a killing.
+- **From 23:45** he told his story at the pier; at 01:00 he signed it for 符沙展. When he signed he did not know there had been a killing. The signed words name nobody (「兩位先生」), but asked at the pier who the two were, he named them aloud, 「兩位都係熟客，霍生同祁生」, and the sergeant wrote the names into the statement.
 
 **What he saw at 23:40.** The saloon lamps stayed off; he did not put them on. In the light through the glass: 霍生 as he had seen him at Tsim Sha Tsui, in the far corner, head against the window, cap down to his nose, mask on, the case on the seat beside him. A hand on the shoulder, a shake; the arm slid off the lap and hung. He touched nothing else and lifted neither cap nor mask; he backed to the door and shouted, the man at his shoulder, and both stood at the door until the foreman came. He did not see the glasses, the bruise or which way the bench faced, and never speaks of them.
 
@@ -66,6 +66,12 @@ Exactly:
 
 **Freely, in his first account,** because it clears his own deck: 「過海嗰九分鐘我坐喺吊板隔籬，望住前面嗰位先生。冇人掂過條鏈。」
 
+**Where the two sat outside, under the lie:** 「坐出面。第幾行我冇為意。」 (No row: the partner says 「近中間」, and the two liars must not differ.)
+
+**Holding lines before the first layer:**
+- To three fares and four heads (only three paid at the gate for the last boat): 「咁佢實係趁瓊姐唔覺捐咗上嚟。」 (the pier office's own theory).
+- To 「嗰個人叫『霍生』，你唔覺得出奇？」: 「佢叫咩名我理佢呀。帽冚住塊面，戴住口罩，我點認？」 This is a soft spot left on purpose; it opens nothing.
+
 **Why he keeps it on Wednesday, when it is murder.** He has signed it. To take it back is to say that he let them in, left a dying man behind a chain, sailed with him, and lied to a sergeant; and he is the only man who admits touching him.
 
 Nothing he says about the body is false. He lies only about the favour and the deck.
@@ -74,7 +80,7 @@ Nothing he says about the body is false. He lies only about the favour and the d
 
 ### First layer: the favour
 
-- **What opens it:** the bench. The detective puts to him, in substance, that one back of the sixteen in that saloon faces the Central side, when the crews set every back to the Tsim Sha Tsui side on 7 April and the chain has been on since: somebody sat there on a boat going to Tsim Sha Tsui. Only he can explain it. (Players will say it many ways: the seat faces the wrong way; somebody 翻咗櫈背; he sat facing Tsim Sha Tsui.)
+- **What opens it:** the bench. The detective puts to him, in substance, that one back of the sixteen in that saloon sits on the Central side, so that whoever sat on it faced Tsim Sha Tsui, when the crews set every back to the Tsim Sha Tsui side on 7 April (every sitter facing Central) and the chain has been on since: somebody sat there on a boat going to Tsim Sha Tsui. Only he can explain it. (Players will say it many ways: the seat faces the wrong way; somebody 翻咗櫈背; he sat facing Tsim Sha Tsui.)
 - **What he says, exactly:** 「……係，係我開畀霍生佢哋入去坐嘅。霍生開聲，我唔好意思推。封艙之後第一次咋。不過埋岸兩個都出咗嚟、落咗船㗎；之後佢點樣返入去，我真係唔知。」
 - **Holding lines after that:**
   - To three fares and four heads (only three paid at the gate for the last boat): 「咪就係行返上嚟、捐返入去囉。」
@@ -85,7 +91,7 @@ Nothing he says about the body is false. He lies only about the favour and the d
 - **What opens it, only once the first layer is out:** being told, from a source, that only one man landed. Either:
   - the young woman's account (鍾小姐): one man came off, and the sailor walked to the saloon door and called 「霍生」 across an empty deck; or
   - the shouting man's account (阿傑): 祁生 came down the exit passage alone and nobody went up, **together with** the attendant's word that she shut the exit gate on an empty passage.
-  The bench and the account may come in either order; the second layer opens when both have been put to him.
+  The bench and the account may come in either order; the second layer opens when both have been put to him. (In play 鍾 and 阿傑 give these accounts only once they are told the two sat in the saloon, so the bench usually comes first.)
 - **While the first layer still stands,** to either account: 「睇錯喇。我行過去睇下條鏈扣好未啫，入面冇人。」
 - **Once fully open, in that same answer, from start to end:**
   - At Tsim Sha Tsui only 祁生 came out. He shut the door, hooked the chain, walked the deck and stepped off past 譚 without a word.

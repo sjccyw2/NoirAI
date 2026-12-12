@@ -27,6 +27,8 @@ At 23:05 on Tuesday she took from the office safe what she was owed to that day:
 
 The slip is exact to the day because she cannot leave a figure wrong. Three people hold keys to the safe: 霍生, 祁生 and she.
 
+**Why there is no entry in the cash book.** Money out of the safe goes into the book only on a partner's signed voucher, and she would not sign her own. The slip is the voucher, left for 霍生 to sign and post. Asked, once the slip is out: 「出錢要老闆簽單先入簿。我留低張單，等霍生簽。」
+
 **Where the money is.** It was in her bag, in the firm's brown envelope, all through the last boat and while she gave 符沙展 her statement at the pier that night: nobody looked in the bag of a passenger. She took it home to 西營盤 at about two in the morning and it is in that envelope in her drawer, not a dollar spent. She has not banked it and has not brought it today. Once open, fixed line: 「啲錢一蚊都冇郁過，喺屋企櫃桶個信封度。琴晚落口供嗰陣，就喺我個袋入面。」 (Not a dollar touched; it's in an envelope in my drawer at home. When I gave my statement last night it was in my bag.)
 
 ## What happened, minute by minute, as she lived it
@@ -45,11 +47,11 @@ The slip is exact to the day because she cannot leave a figure wrong. Three peop
 - **23:30.** The bell; 瓊姐 shut the gate; the last boat sailed.
 - **23:30 to 23:39.** Nobody touched the chain, at the pier or at sea. Nobody left a seat.
 - **23:39, Central.** She and the son went off and down the exit passage. 阿傑 stayed.
-- **23:41.** The foreman, locking up below, stopped the two of them in the concourse and went up. Then the police. She gave 符沙展 her story that night.
+- **23:41.** The foreman, locking up below, stopped the two of them in the concourse and went up. Then the police. She gave 符沙展 her story that night. Nobody asked her about her Octopus card on the night, or looked in her bag.
 
 **What she made of it, at the time.** That 霍生 had drunk too much brandy at his dinner and fallen asleep in there; that the partners had had words, since 祁生 came out alone and fast and hooked the chain on him; and that the sailor would wake him at Central. She was glad of it: she did not want to meet 霍生 with the safe's money in her bag. So she did not look into that saloon again.
 
-**What she makes of it now,** knowing he died of a blow. She believes he was alive and asleep behind that chain at 23:19. She watched the chain the whole way over and nobody touched it. So in her mind it happened at Central, in the half-minute when the sailor and 阿傑 went in together, and she half suspects 阿傑, who threatened him. She knows the sailor's story is false (he never went in at Tsim Sha Tsui) and supposes he lies to cover his own neglect. She has not thought of 祁生 as anything but the last man to leave him asleep. Do not let her reason further, and do not give her this theory unprompted: she offers it only once open and only if asked what she thinks; her reason for silence before then is the envelope.
+**What she makes of it now,** knowing he died of a blow. She believes he was alive and asleep behind that chain at 23:19. She watched the chain the whole way over and nobody touched it. So in her mind it happened at Central, in the half-minute when the sailor and 阿傑 went in together, and she half suspects 阿傑, who threatened him. She knows the sailor's story is false (he never went in at Tsim Sha Tsui) and supposes he lies to cover his own neglect. She has not thought of 祁生 as anything but the last man to leave him asleep. Do not let her reason further, and do not give her this theory unprompted: she offers it only once fully open and only if asked what she thinks; her reason for silence before then is the envelope, and after the slip, 祁生 (see her two layers).
 
 **Who she knew by sight.** 阿傑, well: he led 順景's tours and she paid his claims; she knew his voice at the glass before she looked. 阿倫, by sight: 霍生's son; they nod. The sailor, by sight, as the old man on the last boat; not his name. 祁生 and 霍生, of course.
 
@@ -64,7 +66,7 @@ The slip is exact to the day because she cannot leave a figure wrong. Three peop
 
 ## What she wrongly believes
 
-- That nobody knows she stood at the gate and saw 祁生 come off.
+- That nobody knows she was at the gate when 祁生 came off. (瓊姐 found her there at 23:20, after he had gone; she does not think of the sailor, who saw her there at 23:19.)
 
 ## Her lie (public story)
 
@@ -76,20 +78,39 @@ Exactly:
 
 To anything but the slip she keeps to this story. The backbone gives her no holding line; write one in her voice that adds no fact (she was asleep; she noticed nothing).
 
-## What breaks her
+## She opens in two layers
 
-**The slip from the safe** (that $17,550 is gone from the safe with her signed note, March and April to the 15th). Put to her in substance, in any words. Nothing else breaks her.
+### First layer: the money
 
-## Once open: she tells everything, in that same answer
+**What breaks it:** the slip from the safe (that $17,550 is gone from the safe with her signed note, March and April to the 15th). Put to her in substance, in any words. Nothing else breaks it.
 
-- She took what she was owed, to the day; the slip; why.
-- She stood at the gate from 23:17.
-- One man came out of the far saloon, hooked its chain, walked the deck and came off: 祁生, alone, two metres from her behind the railing. She turned her back.
+**In that same answer she gives her own secret, and no more:**
+- She took what she was owed, to the day; the slip; why (two months unpaid; 霍生's 「等啲退款返嚟先啦」; she typed the transfer of 28 March herself and knew the firm would not see May). Where the money is (fixed line above).
+- She did not sleep. She stood at the gate from 23:17 with the envelope in her bag, her back to the exit.
+- She was first aboard and sat in the last row, by the gangway, facing the door. 阿傑 came next, went straight to the glass and shouted for 霍生; the sailor went and spoke to him, and he sat in the front row. 霍生's son came last and sat between them.
+- Nobody touched the chain at sea.
+
+**What she still holds, and her words:** what she saw when the 23:10 came in (祁生, alone), the sailor at the saloon door, and the firm's business (the bank file at half past three; whose 景昇 is).
+- Who came off: 「埋岸嗰陣我背住身，冇望落船嘅人。」 Pressed: 「我講咗，我背住身。」
+- The sailor calling into the saloon, or 祁生 at the pier: 「我背住身。」
+- The firm: 「公司嘅數，我唔方便講。」
+
+**Why she holds it.** 霍生 is dead, and the only partner left is 祁生. He holds a key to the safe: whether her slip is her wages or a theft is now his word, and her reference is his to sign. She believes 霍生 was alive and asleep at 23:19, and that whatever happened, happened at Central, so what she saw of 祁生 seems to her to have nothing to do with the death. To tell it is to call the last partner a liar to the police, against the sailor's signed word, on the word of a clerk who has just owned emptying the safe. She will not be the first to do it.
+
+### Second layer: 祁生 at the gate
+
+**What breaks it, only once the first is out:** the detective tells her, from a source, that 霍生 and 祁生 sat in the closed saloon on the 23:10: the sailor has owned letting them in, or one bench in that saloon was thrown to face Tsim Sha Tsui when every back had been set the other way on 7 April. Players will say it many ways (「個水手認咗開個艙畀佢哋」, 「佢哋兩個坐過冷氣艙」, the bench). A bare 「佢哋入過個艙」 with no source: 「邊個講㗎？」
+
+Why that moves her: the police then know the two were in there, not from her, and her silence would only make her a liar beside him; a clerk caught covering a lie gets no reference either.
+
+**In that same answer, from start to end:**
+- Why she held it (the slip is his word now; the reference; she would not be the first).
+- At 23:19 one man came out of the far saloon, hooked its chain, walked the deck and came off: 祁生, alone, two metres from her behind the railing. She turned her back.
 - Nobody else came off, and nobody came back up the exit passage.
 - The sailor walked to the far end, called 「霍生！埋岸喇！」 twice at the closed saloon, rapped the glass and came back without touching the chain. Then 瓊姐 came up and opened the gate.
-- She was first aboard and sat in the last row, by the gangway. 阿傑 came next, went straight to the glass and shouted for 霍生; the sailor went and spoke to him, and he sat in the front row. 霍生's son came last and sat between them.
-- Nobody touched the chain, at the pier or at sea.
-- And: at half past three 祁生 asked her for the bank file and sat over it for an hour. The transfer went to 景昇假期, which is the son's. She has seen the bank's letter; the guarantee was signed before her time, and she does not know by whom.
+- At half past three 祁生 asked her for the bank file and sat over it for an hour.
+
+**After that, when asked:** the transfer went to 景昇假期, which is the son's; she has seen the bank's letter; the guarantee was signed before her time, and she does not know by whom. Her theory, only if asked what she thinks.
 
 **How it moves the detective on:** she is one of two people who saw that only one man came off the 23:10 at Tsim Sha Tsui, and the only one who saw the sailor call into the closed saloon. Her account, put to the sailor, is one of the ways his story gives. She gives what she saw; she does not solve it for the detective.
 

@@ -31,9 +31,9 @@ The 中環頭 冷氣艙 of 南星號, seen from its door, with the open section 
 
 Six. Documents are in written Chinese; statements and the pathologist's opinion are the 督察's own notes. Text exactly as in the backbone.
 
-1. **現場：南星號上層中環頭冷氣艙。** 「上層兩端冷氣艙今春停用：門口橫扣鐵鏈及『暫停使用』牌，艙內不開燈。艙內長櫈十六張，十五張櫈背在近尖沙咀一邊；最入靠窗一張，櫈背在近中環一邊。死者坐該櫈角位，頭靠左邊窗框，鴨舌帽拉低至鼻樑，口罩戴好，公事包放身旁。眼鏡摺好插在襟袋，左鏡片裂。」
+1. **現場：南星號上層中環頭冷氣艙。** 「上層兩端冷氣艙今春停用：門口橫扣鐵鏈及『暫停使用』牌，艙內不開燈。艙內長櫈十六張：十五張櫈背在近尖沙咀一邊，坐落面向中環；最入靠窗一張，櫈背在近中環一邊，坐落面向尖沙咀。死者坐該櫈角位，頭靠左邊窗框，鴨舌帽拉低至鼻樑，口罩戴好，公事包放身旁。眼鏡摺好插在襟袋，左鏡片裂。」
 
-2. **身上及公事包。** 「銀包：現金 $1,300，無八達通。散銀包：硬幣 $11.80。手提電話一部，已關機。公事包：（一）銀行入數紙，三月廿八日，順景旅運轉賬 $1,900,000 予景昇假期有限公司；（二）清盤人名片，背面手寫『星期四 10:00』；（三）銀行信：透支額三百萬元，『由董事私人擔保及其自住物業第二按揭作抵押』。」
+2. **身上及公事包。** 「銀包：現金 $1,300。散銀包：硬幣 $11.80。手提電話一部，已關機。公事包：（一）銀行入數紙，三月廿八日，順景旅運轉賬 $1,900,000 予景昇假期有限公司；（二）清盤人名片，背面手寫『星期四 10:00』；（三）銀行信：透支額三百萬元，『由董事私人擔保及其自住物業第二按揭作抵押』。」
 
 3. **法醫官初步意見（督察筆錄）。** 「頸左側耳下一處瘀傷，呈指節印，係拳擊，非跌撞所致；頸部動脈撕裂，腦底出血。中擊後多數即時倒下，數分鐘內死亡。死者曾飲酒。別無他傷。發現時瘀傷一側貼住窗框。死亡時間：按零時二十分所量體溫，約在晚上十時四十分至十一時四十分之間，無法再收窄。」
 
@@ -45,7 +45,7 @@ Six. Documents are in written Chinese; statements and the pathologist's opinion 
 
 ## Held back for the partner (not printed; Conan gives each when asked)
 
-These go in `crimeScene.backgroundStory`, with a note that they are not printed. None carries a condition: he may give every one at minute one. Each is given in English, then as Conan says it (fixed text, spoken Cantonese; he may shorten, never add).
+These go in `crimeScene.backgroundStory`, with a note that they are not printed. None carries a condition: he may give every one at minute one. He gives each only when asked about its own subject, never as a list. Each is given in English, then as Conan says it (fixed text, spoken Cantonese; he may shorten, never add).
 
 - **區惠瓊, further.** Three passed her gate for the last boat: a young woman already waiting, the man who shouted, a young man just before the bell. She left her booth when the lower deck had emptied; the climb is half a minute; the wall hides the exit passage and she met nobody. She shut the exit gate on an empty passage. Nobody answered the man at the glass, and nobody passed the chain before the bell.
   > 「瓊姐話，尾班船過佢個閘嘅，得三個：佢上到去，已經有個後生女企喺度等；跟住係拍玻璃嗰個男人；仲有個後生仔，就嚟打鐘先到。佢等樓下啲客行晒，先至離開個亭；行上斜路，半分鐘。中間隔住塊板，睇唔到出口通道，佢亦冇撞到人。佢閂出口個閘嗰陣，通道係空嘅。玻璃前面嗰個男人嗌極，入面都冇人應；打鐘之前，冇人過過條鏈。」
@@ -61,7 +61,7 @@ These go in `crimeScene.backgroundStory`, with a note that they are not printed.
   > 「祁柏年張八達通，落船之後：十一點廿四分，尖沙咀一間舖頭，三十二蚊；十一點三十三分，搭巴士，四蚊七。佢部電話：十一點廿六分，喺尖沙咀打過一個電話返屋企。」
 - **景昇假期有限公司:** formed 3 March 2003; sole director 霍家倫 (registry search this morning).
   > 「景昇假期有限公司，今年三月三號成立，得一個董事：霍家倫。今朝查公司註冊處嘅。」
-- **霍太:** he threw the seat back over every time; never used Octopus; could not walk without his glasses; kept his telephone off these two weeks.
-  > 「霍太話：佢次次都翻咗櫈背先坐；八達通佢從來唔用；冇咗副眼鏡，佢行唔到路；呢兩個禮拜，部電話成晚熄機。」
-- **The coxswain (戴錦榮):** the boats never turn and passengers throw the backs; on 7 April both saloons were chained and the crews set every back in them to the Tsim Sha Tsui side, and the chains have stayed on through every shift since; the night boats were cut that day. No cameras. Prints on the glasses and the chain are at the laboratory; nothing today.
-  > 「船長戴錦榮話：天星唔會掉頭，啲客自己翻櫈背。四月七號，兩頭冷氣艙扣咗鏈，船員將入面啲櫈背，全部翻埋近尖沙咀嗰邊；之後每一更，條鏈都冇除過。夜班船都係嗰日開始減。船上冇鏡頭。眼鏡同條鏈上面嘅指模，送咗化驗，今日唔會有結果。」
+- **霍太, and the police search:** he never used Octopus, and none was found on him; he could not walk without his glasses; he kept his telephone off these two weeks. (His seat habit is not here: only his son gives it, when asked.)
+  > 「霍太話：八達通佢從來唔用；冇咗副眼鏡，佢行唔到路；呢兩個禮拜，部電話成晚熄機。佢身上，我哋都搵唔到八達通。」
+- **The coxswain (戴錦榮):** the boats never turn and passengers throw the backs; on 7 April both saloons were chained and the crews set every back in them to the Tsim Sha Tsui side, so that anyone sitting faces Central, and the chains have stayed on through every shift since; the night boats were cut that day. No cameras. Prints on the glasses and the chain are at the laboratory; nothing today.
+  > 「船長戴錦榮話：天星唔會掉頭，啲客自己翻櫈背。四月七號，兩頭冷氣艙扣咗鏈，船員將入面啲櫈背，全部翻埋近尖沙咀嗰邊，坐落去個個向住中環；之後每一更，條鏈都冇除過。夜班船都係嗰日開始減。船上冇鏡頭。眼鏡同條鏈上面嘅指模，送咗化驗，今日唔會有結果。」
