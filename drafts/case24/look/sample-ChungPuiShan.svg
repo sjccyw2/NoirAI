@@ -7,7 +7,7 @@
   <path id="headShape" d="M512 192 C432 194 376 238 364 310 C356 356 350 404 350 446 C352 494 366 538 390 574 C412 606 446 632 482 648 C494 654 503 656 512 656 C521 656 530 654 544 648 C578 632 612 606 634 574 C658 538 672 494 674 446 C674 404 668 356 660 310 C648 238 592 194 512 192 Z"/>
   <path id="earL" d="M360 420 C346 408 332 412 332 432 C332 456 338 478 348 496 C354 506 362 508 366 500 Z"/>
   <path id="earR" d="M664 420 C678 408 692 412 692 432 C692 456 686 478 676 496 C670 506 662 508 658 500 Z"/>
-  <path id="neck" d="M454 600 C456 650 452 690 440 728 L588 728 C576 690 572 650 574 600 Z"/>
+  <path id="neck" d="M460 600 C462 650 458 690 446 728 L582 728 C570 690 566 650 568 600 Z"/>
   <path id="eyeLs" d="M418 428 C428 417 446 412 462 413 C474 414 482 420 487 430 C478 434 466 436 452 436 C438 436 426 434 418 428 Z"/>
   <path id="eyeRs" d="M606 428 C596 417 578 412 562 413 C550 414 542 420 537 430 C546 434 558 436 572 436 C586 436 598 434 606 428 Z"/>
   <clipPath id="face"><use href="#headShape"/></clipPath>
@@ -33,7 +33,6 @@
 <!-- BLUE INK, full: the hair behind, drawn back past the ears to the nape -->
 <g id="hair-back" fill="#1A2240">
   <path d="M650 420 C684 450 684 524 660 580 C642 620 618 656 600 690 L540 690 L540 420 Z"/>
-  <path d="M374 420 C346 450 346 520 366 574 C380 610 400 640 418 664 L484 664 L484 420 Z"/>
 </g>
 
 <!-- PAPER KNOCKOUT for figure -->
@@ -44,30 +43,31 @@
 <!-- ORANGE INK on the neck (out of register by a few units) -->
 <g transform="translate(4 -3)">
   <use href="#neck" fill="#E8A46A"/>
-  <path fill="#E2782A" d="M556 650 C562 680 572 706 584 728 L588 728 C576 690 572 650 574 600 Z"/>
+  <path fill="#E2782A" d="M552 650 C558 680 566 706 576 728 L582 728 C570 690 566 650 568 600 Z"/>
 </g>
 <!-- BLUE INK, light tint, on the neck -->
 <g style="mix-blend-mode:multiply" fill="#A9AFC6">
-  <path d="M454 600 C456 650 452 690 440 728 L496 728 C482 694 474 660 470 620 Z"/>
+  <path d="M460 600 C462 650 458 690 446 728 L500 728 C486 694 478 660 474 620 Z"/>
 </g>
 
 <!-- SURGICAL MASK, pulled down under the chin, cupped, hanging on the neck -->
 <g id="mask">
   <!-- the body of the mask: its top edge runs behind the jaw, the chin sits in the cup -->
-  <path fill="#EEE4CC" d="M396 584 C430 616 470 636 512 640 C554 636 594 616 628 584 L636 664 C604 716 420 716 388 664 Z"/>
+  <path fill="#EEE4CC" d="M396 584 C430 616 470 636 512 640 C554 636 594 616 628 584 C632 612 630 642 622 668 C590 722 434 722 402 668 C394 642 392 612 396 584 Z"/>
   <g style="mix-blend-mode:multiply">
     <!-- bound side edges -->
-    <path fill="#DCD8CA" d="M396 584 L410 594 L402 672 L388 664 Z"/>
-    <path fill="#DCD8CA" d="M628 584 L614 594 L622 672 L636 664 Z"/>
-    <!-- two pleats, each folded edge with its shadow beneath -->
-    <path fill="#C9CEDC" d="M392 612 C430 652 594 652 632 612 L633 622 C594 664 430 664 391 622 Z"/>
-    <path fill="#C9CEDC" d="M390 638 C428 680 596 680 634 638 L635 648 C596 692 428 692 389 648 Z"/>
-    <!-- the lowest pleat turns down, away from the tube light -->
-    <path fill="#B3B9CD" d="M389 656 C428 698 596 698 635 656 L636 664 C604 716 420 716 388 664 Z"/>
+    <path fill="#DCD8CA" d="M396 584 L408 592 C406 620 408 648 414 674 L402 668 C394 642 392 612 396 584 Z"/>
+    <path fill="#DCD8CA" d="M628 584 L616 592 C618 620 616 648 610 674 L622 668 C630 642 632 612 628 584 Z"/>
+    <!-- the cup turns down and away from the tube light -->
+    <path fill="#DCD8CA" d="M404 640 C440 690 584 690 620 640 C622 650 622 660 622 668 C590 722 434 722 402 668 C402 660 402 650 404 640 Z"/>
+    <path fill="#C9CEDC" d="M406 670 C446 708 578 708 618 670 C604 690 590 704 572 710 C540 722 484 722 452 710 C434 704 418 690 406 670 Z"/>
+    <!-- pleats: a fold, a thin shadow under it, dying out before the edges -->
+    <path fill="#C9CEDC" d="M416 626 C452 662 572 662 608 626 C572 668 452 668 416 626 Z"/>
+    <path fill="#C9CEDC" d="M418 654 C456 690 568 690 606 654 C568 698 456 698 418 654 Z"/>
     <!-- the chin's shadow in the cup -->
     <path fill="#A9AFC6" d="M462 646 C482 660 542 660 562 646 C548 668 476 668 462 646 Z"/>
     <!-- lamp side -->
-    <path fill="#F1C597" d="M600 600 C612 596 620 590 628 584 L636 664 C626 680 614 690 604 696 Z"/>
+    <path fill="#F1C597" d="M598 604 C610 598 620 592 628 584 C632 612 630 642 622 668 C614 682 604 692 594 698 Z"/>
   </g>
 </g>
 
@@ -187,21 +187,21 @@
 <!-- MASK ear loops (over the cheek side, to the ears) -->
 <g fill="none" stroke="#EEE4CC" stroke-width="4" stroke-linecap="round">
   <path d="M396 588 C382 552 368 486 362 432"/>
-  <path d="M390 660 C370 626 358 566 352 508"/>
-  <path d="M630 594 C642 552 656 486 662 432"/>
-  <path d="M634 660 C654 626 666 566 672 508"/>
+  <path d="M402 668 C376 632 360 570 352 508"/>
+  <path d="M628 588 C642 552 656 486 662 432"/>
+  <path d="M622 668 C648 632 664 570 672 508"/>
 </g>
 
 <!-- HAIR: black, drawn back, a thin side-swept fringe held by one clip -->
 <g id="hair">
-  <path fill="#1A2240" d="M344 440 C330 390 326 330 340 280 C360 200 430 158 512 156 C598 158 664 200 684 280 C698 330 694 390 680 440 L666 440 C666 400 662 362 652 330 C646 316 640 306 634 300 C608 304 576 298 548 288 C520 278 496 264 474 250 C444 252 410 266 392 292 C376 318 370 356 368 392 C366 410 366 424 364 440 Z"/>
+  <path fill="#1A2240" d="M340 444 C324 392 322 330 338 278 C358 196 430 152 512 150 C594 152 666 196 686 278 C702 330 698 392 684 444 L666 440 C666 400 662 362 652 330 C646 316 640 306 634 300 C608 304 576 298 548 288 C520 278 496 264 474 250 C444 252 410 266 392 292 C376 318 370 356 368 392 C366 410 366 424 364 440 Z"/>
   <!-- planes of the hair turned up to the tube light, combed back -->
   <path fill="#3A4670" d="M414 196 C446 176 482 168 512 168 C556 168 596 180 628 202 C600 200 570 206 540 218 C514 210 484 206 456 208 C440 206 426 202 414 196 Z"/>
   <path fill="#2C3559" d="M374 304 C384 274 410 254 444 244 C418 262 400 286 390 316 C384 336 380 358 378 380 C374 356 370 328 374 304 Z"/>
   <!-- the fringe lock, swept from the parting to the clip -->
   <path fill="#3A4670" d="M484 250 C508 266 536 280 566 290 C590 296 612 300 634 300 C606 292 576 280 552 266 C530 254 508 242 490 232 Z"/>
   <!-- warm rim on the lamp side -->
-  <path fill="#B98A78" style="mix-blend-mode:multiply" d="M680 440 C694 390 698 330 684 280 C672 240 650 212 624 192 C650 226 664 262 668 302 C672 346 670 394 666 440 Z"/>
+  <path fill="#B98A78" style="mix-blend-mode:multiply" d="M684 444 C698 392 702 330 686 278 C672 240 650 212 624 192 C650 226 664 262 668 302 C672 346 670 394 666 440 Z"/>
   <!-- parting -->
   <path fill="none" stroke="#5D6688" stroke-width="2" stroke-linecap="round" d="M474 250 C470 226 470 200 478 176"/>
   <!-- strands combed back -->
@@ -237,13 +237,10 @@
 <g id="key" fill="none" stroke="#1A2240" stroke-linecap="round" stroke-linejoin="round">
   <!-- brows: fine and arched -->
   <path fill="#2C3559" stroke="none" d="M490 397 C478 389 462 384 446 383 C432 383 420 388 410 397 C420 392 432 389 446 389 C462 389 476 392 490 400 Z"/>
-  <path fill="#2C3559" stroke="none" d="M534 397 C546 389 562 384 578 383 C592 383 604 388 614 397 C604 392 592 389 578 389 C562 389 548 392 534 400 Z"/>
+  <path fill="#2C3559" stroke="none" d="M534 396 C546 387 562 381 578 380 C592 380 604 385 614 395 C604 389 592 386 578 386 C562 386 548 390 534 399 Z"/>
   <!-- upper lids: lash line, lifting a little at the outer corner, inner corner tucked under the fold -->
   <path fill="#1A2240" stroke="none" d="M414 429 C424 415 444 409 462 411 C476 413 484 420 489 432 C480 424 472 418 462 417 C446 415 430 420 414 429 Z"/>
   <path fill="#1A2240" stroke="none" d="M610 429 C600 415 580 409 562 411 C548 413 540 420 535 432 C544 424 552 418 562 417 C578 415 594 420 610 429 Z"/>
-  <!-- the lash line ends in a short flick at the outer corner -->
-  <path fill="#1A2240" stroke="none" d="M414 429 C410 426 407 424 404 423 C410 421 416 422 420 424 Z"/>
-  <path fill="#1A2240" stroke="none" d="M610 429 C614 426 617 424 620 423 C614 421 608 422 604 424 Z"/>
   <!-- the low lid fold over the outer half only -->
   <path stroke="#4A5378" stroke-width="1.6" d="M428 414 C440 407 456 405 470 408"/>
   <path stroke="#4A5378" stroke-width="1.6" d="M596 414 C584 407 568 405 554 408"/>
@@ -269,13 +266,12 @@
   <!-- plain stud earrings -->
   <circle cx="356" cy="500" r="4" fill="#EEE4CC" stroke-width="1.4"/>
   <circle cx="668" cy="500" r="4" fill="#F1C597" stroke-width="1.4"/>
-  <!-- mask: loop edges, pleat folds, side edges -->
+  <!-- mask: loop edges, pleat folds -->
   <g stroke-width="1.5">
-    <path d="M394 594 C382 552 368 486 362 432"/>
-    <path d="M630 594 C642 552 656 486 662 432"/>
-    <path stroke="#7C86A6" d="M392 612 C430 652 594 652 632 612"/>
-    <path stroke="#7C86A6" d="M390 638 C428 680 596 680 634 638"/>
-    <path stroke="#7C86A6" d="M396 584 L388 664 M628 584 L636 664"/>
+    <path d="M396 588 C382 552 368 486 362 432"/>
+    <path d="M628 588 C642 552 656 486 662 432"/>
+    <path stroke="#7C86A6" d="M418 626 C454 660 570 660 606 626"/>
+    <path stroke="#7C86A6" d="M420 654 C458 688 566 688 604 654"/>
   </g>
   <!-- the collar's edge -->
   <g stroke-width="1.8">
