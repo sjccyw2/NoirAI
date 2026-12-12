@@ -10,7 +10,7 @@ Hook (public facts only): 「五個仔，四個答得同本簿一字不差，一
 
 甄啟權 (42 on paper; really 關立成, 43), a grocer and the third of the old laundryman 甄炳南's five "sons", killed him in Room 2 at 10:20 at night with one blow of the brass-headed walking stick the association had given the old man that evening. At the banquet an hour before, 南伯 had said that on Monday he would go to the Immigration Service, tell the truth about his sons and take the family's coaching book (口供紙) with him, so that his wife could come from Hong Kong. 啟權 bought his name in 1930. His wife and his son are in America on the strength of it.
 
-Not planned. He went to beg and to offer money. The old man took from his chest a red packet with eight hundred dollars in it, the price 啟權 had paid for the name, threw it at him, and was shouting that the book was locked up for Monday when 啟權 caught up the stick from the bed and struck him in the face of it. He carried the packet away.
+Not planned. He went to beg and to offer money. The old man took from his chest a red packet with eight hundred dollars in it, the price 啟權 had paid for the name, threw it at him, and was shouting that the book was locked up for Monday when 啟權 caught up the stick from the bed and struck him. He carried the packet away.
 
 ## Trick
 
@@ -41,7 +41,7 @@ Three lines. The first turns the case over and is needed by the second. The time
 3. **The visitor was in the room when the old man fell.**
    - One man in a dark suit came down the stairs at about 10:08 and was let into Room 2. After that nobody came down, the corridor stayed empty and the toilet at its end stood open and dark, each time the caterers passed, until their last load at 10:19. *(肥勝 and his boy, Exhibit 6.)*
    - Through the partition: 「入嚟」; the old man shouting without a break and no door between; the chest dragged; 「你嗰八百…」; half a sentence more, his voice cut off, a heavy fall; dragging again; soon a knock and a low 「阿爸」, and nobody opened; then the latch, once. *(松伯, Exhibit 7.)*
-   - The fall was at 10:20: 貴叔 and 肥勝 heard it overhead at the street door as the caterers went out, and 貴叔 looked at his clock. *(Exhibits 6, 7.)*
+   - The fall was at 10:20: 貴叔 and 肥勝 heard it overhead at the street door as the caterers went out, and 貴叔 looked at his clock. *(貴叔, Exhibit 7.)*
    - The chest stands on the skirt of the dead man's 長衫: it was moved after he fell. The book is still in it and the key in his pocket: the man who stayed did not get what he stayed for. *(Exhibits 1, 2.)*
    - So from 10:10 until after the fall one man was in that room, and by line 2 he is 啟權.
 
@@ -53,7 +53,7 @@ After the packet, 啟權's story is: 「係，我入過去。佢掟咗封八百�
 - **He did not leave before 10:19.** Until the last load passed, nobody came out into the corridor or onto the stairs (肥勝).
 - **He was not the man on the roof stair,** who was sitting there at 10:18 while the visitor was shut in Room 2.
 - **Nobody came after him.** For that, the roof-stair man would have to come down three flights behind 肥勝, be let in and strike, all inside the minute before 10:20, with a door opening twice. 松伯 heard one voice run from 「入嚟」 to the fall, no door, and the knock only afterwards, unanswered.
-- **The room was searched for nothing afterwards but by him:** the chest was dragged again after the fall, before the knock.
+- **Somebody stayed after the fall:** the chest was dragged again before the knock, and stands on the dead man's skirt.
 What is left is that he was in the room when the old man fell.
 
 ## The false trails
