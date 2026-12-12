@@ -2,6 +2,7 @@
 
 The hall and lodging rooms of the 浦寧同鄉會 (an invented township association), 天后廟街 (Waverly Place), San Francisco Chinatown. The night of the Spring Banquet (春宴), Saturday 9 March 1957, into Sunday morning.
 Shape: the liar is the only true one. Five "sons"; the one whose answers are wrong is the only real one, and the house the killer dialled on the dead man's lock stood, on paper, for only one of the other four.
+Hook (public facts only): 「五個仔，四個答得同本簿一字不差，一個答錯六條。天光幫辦就嚟拉答錯嗰個。」
 
 **This file holds the solution and is the ruling document.** First delivery. The case is written and played in Cantonese (traditional characters); this file is in English, with every name, term, fixed line and exhibit text as the player will read or hear it. Official papers are in the English officials wrote.
 
@@ -36,11 +37,11 @@ Three lines. The first turns the case over. The second names the man. The third 
    - The wheels are the way home: 「第幾巷、第幾間、幾多級、幾多窗」. *(啟東, 啟邦, 啟樂, each once open.)* The book's first four questions are these four, in this order. *(Exhibit 3.)*
    - The book: third lane until a lane was added at the village head in 民國十五年, then fourth; two steps and two windows until the new house of 民國廿四年, then five and four. *(Exhibit 3.)* So 4-2-2-2 is the house as taught to a son who left after 民十五 and before 民廿四.
    - 啟添 left in 民國十一年 and recites the third lane. 啟邦 (民廿六) and 啟樂 (民卅八) recite five steps and four windows. 啟權 left in 民國二十年 and recites 4-2-2-2. *(Their own first accounts: years and houses.)*
-   - The lock itself: bought in 民國十六年 and set to the house; changed in 民國廿四年 with the small brass key on his ring, 「屋換咗，鎖都要換」. Its number is now 4-2-5-4. *(啟東, once open; the key, Exhibit 2; it opens at 4-2-5-4 if tried.)* So 啟東, 啟邦 and 啟樂 would have opened it. Only 啟添 and 啟權 would fail, and 啟添's first wheel would read 3.
+   - The lock itself: bought in 民國十六年 and set to the house; changed in 民國廿四年 with the small brass key on his ring, 「屋換咗，鎖都要換」. Its number is now 4-2-5-4, and 啟權 had left the laundry by then. *(啟東, once open; the key, Exhibit 2; it opens at 4-2-5-4 if tried.)* So 啟東, 啟邦 and 啟樂 would have opened it. Only 啟添 and 啟權 would fail, and 啟添's first wheel would read 3.
 3. **One visitor, and the other four in sight.**
-   - At about 10:10 a man in a dark suit knocked at Room 2 and the old man let him in. *(肥勝's boy, Exhibit 6; 松伯 through the partition.)* The old man shouted 「你買紙嗰日，就知係紙！」 and 「我唔要錢。我要我老婆。」; at about 10:20 a heavy fall; then something dragged; then a knock and a low voice at the door, unanswered; some minutes later the latch, once. *(松伯, Exhibit 6.)*
+   - At about 10:10 a man in a dark suit knocked at Room 2 and the old man let him in. *(肥勝's boy, Exhibit 6; 松伯 through the partition, Exhibit 7.)* The old man shouted 「你買紙嗰日，就知係紙！」 and 「我唔要錢。我要我老婆。」; at about 10:20 a heavy fall; then something dragged; then a knock and a low voice at the door, unanswered; some minutes later the latch, once. *(松伯, Exhibit 7.)*
    - The knock was 啟邦, at 10:24 to 10:26. He heard something heavy scrape inside just before he knocked. *(啟邦, once open; 啟樂, once open, saw him standing at the door from the landing.)* So the visitor was still inside, and the old man silent.
-   - The door locks itself when pulled shut; its one key was in the dead man's pocket and the master on 貴叔's belt. It was locked at 11:00. *(貴叔, Exhibit 6.)* Nobody came after the visitor.
+   - The door locks itself when pulled shut; its one key was in the dead man's pocket and the master on 貴叔's belt. It was locked at 11:00. *(貴叔, Exhibit 7.)* Nobody came after the visitor.
    - From 10:08 to 10:31 啟權 was out of the hall. 啟東, 啟添 and 啟邦 sat at the family table together until 10:22; 啟樂 was carrying for the caterers and then at the street door with 貴叔 until 10:23. *(啟東, 啟添, 啟邦 once open; 肥勝 and 貴叔.)*
    - Cornered with this, 啟權 admits he was the visitor and says the old man was alive when he left at a quarter past ten. 松伯 heard no door before the fall, and 啟邦 heard the chest move at 10:24.
 
@@ -59,7 +60,7 @@ Three lines. The first turns the case over. The second names the man. The third 
   - Since the Exclusion Act a Chinese could land as the son of a citizen. A citizen father, home from each visit to China, reported a son born; a slot not needed for a child of his own was sold (about a hundred dollars for each year of the boy's age) to a 紙仔, a paper son, who crossed under the family's name.
   - Since 1956 the Immigration Service at 630 Sansome Street has been asking for confessions (坦白). A man who confesses must give his true family and his whole paper family, name by name. The Service suggests, and does not promise, that he may stay. Everyone he names is then called in. A paper son is not a citizen; the wife and China-born children who came on his citizenship fall with him. Children born in America do not.
   - Veterans are being naturalised almost at once. Men of the left get no leniency. A year ago a grand jury subpoenaed the membership rolls of the associations. Nobody trusts the promise, and the relief Congress passed for such families came only in September 1957. A paper family's first rule is that nobody talks.
-- **口供紙.** The father writes the master (底本) from what the inspectors asked him. For each new son a copy goes to Hong Kong; the buyer learns it for months and throws it in the sea before landing. An applicant is asked hundreds of questions about the house and village, and so are his witnesses; he answers for the house as it stood **the year he left**, because a boy who described a house built after he sailed would be caught. Once landed, nobody speaks of the book again. So each paper son's "home" is fixed at his year, and none knows what the others learned.
+- **口供紙.** The father writes the master (底本) from what the inspectors asked him. For each new son a fair copy goes to Hong Kong, written out for his year with the answers he is to give and no others (the dated notes are in the master only); the buyer learns it for months and throws it in the sea before landing. An applicant is asked hundreds of questions about the house and village, and so are his witnesses; he answers for the house as it stood **the year he left**, because a boy who described a house built after he sailed would be caught. Once landed, nobody speaks of the book again. So each paper son's "home" is fixed at his year, and none knows what the others learned.
 - **This family's book.** A black soft-covered notebook in 南伯's hand, brush and later pen, the back pages remittance accounts in 蘇州碼. Two things changed at home and are noted in it: a new lane built at the village head in 民國十五年 (1926), and a new house, on the old plot, built with money he sent in 民國廿四年 (1935). He has never seen the new house: he knows it from his wife's letters. Every New Year he made the five recite before the family dinner. 啟東 never could.
 - **Nobody here knew the family at home.** The association is of the township, not the village. 南伯's village, 榕蔭里 (invented), sent its men to Cuba and New York; no other man of it lives in San Francisco. The chairman does not know which son is real.
 - **The lock.** A brass four-wheel padlock of the kind whose number the owner can change with a small key while it is open. The wheels stay where the last hand left them. 南伯 said of it, in the laundry's back room, to any son standing by: 「把鎖係返屋企條路：第幾巷、第幾間、幾多級、幾多窗。」 He never said the numbers. After locking he set the wheels to 0-0-0-0. Bought 民國十六年 (1927), set 4-2-2-2; changed 民國廿四年 (1935) to 4-2-5-4.
@@ -72,7 +73,7 @@ Three lines. The first turns the case over. The second names the man. The third 
   - The roof door was bolted inside. Room 2's window gives on a light well and was latched.
 - **Room 2.** Iron bed along the partition; the camphor chest (樟木槓) lives under it. A table at the window: letters, and on them the flatiron (熨斗) from his first laundry, kept as a paperweight. A shrine shelf by the door. He lay face down between bed and table, in the 長衫 he wore as the honoured elder.
 - **The night's clocks.** 貴叔's clock; 松伯's alarm clock (he takes medicine at ten and at half past); the office clock.
-- **Police.** The Chinatown Squad was disbanded in 1955 and the department has no officer who speaks Chinese. Inspector Kehoe of the Homicide Detail came at 11:40 from the Hall of Justice, two blocks away, questioned through 朱先生, and left at 1:20 with a patrolman on the street door. Prints from the iron go to the laboratory on Monday; every son has handled that iron.
+- **Police.** The Chinatown Squad was disbanded in 1955 and the department has no officer who speaks Chinese. Inspector Kehoe of the Homicide Detail came at 11:40 from the Hall of Justice, two blocks away, questioned through 朱先生, and left at 1:20 with a patrolman on the street door. Prints from the iron go to the laboratory on Monday; every son has handled that iron. The blow was with its flat sole and barely broke the skin: there is no blood to look for on anybody.
 
 ## The player, the partner, the closed circle
 
@@ -95,10 +96,10 @@ To keep clear of Case 26, nobody is identified by a kinship title. The five go b
 - **Why he let 啟權 in and turned his back:** he feared none of them. He had finished speaking, and he lights incense every night at that hour.
 
 ### 甄啟權, 42 (阿權; really 關樹全, 43; the killer)
-- **Who:** crossed in 民國二十年 (1931) at sixteen; five years in the old man's laundry; home to his own village in 1933–34 to marry; since 1938 a grocery on Stockton Street. Careful, civil, the one the others ask for loans. Speaks business English.
+- **Who:** crossed in 民國二十年 (1931) at sixteen; two years in the old man's laundry (1931–33); home to his own village in 1933–34 to marry; on his return a clerk in a Stockton Street grocery, his own since 1938. Careful, civil, the one the others ask for loans. Speaks business English.
 - **Wants:** to keep his family where it is. **Fears:** the three of them on a ship. **Cannot help:** he is a man who settles things himself, with money, tonight.
 - **Secret (not the crime):** his wife came in 1948 as a citizen's wife and his son in 1951, at seventeen, as a citizen's son, both on his bought name; and 啟樂 is his dead brother's boy, for whom he bought the old man's fifth slot in 1949.
-- **What he knew of the lock:** from 1931 to 1933 he saw the old man open it and heard the saying; its number then was the house in his own lesson. Nobody had cause to tell him the new house's steps and windows: he was never a witness for a later son, and on paper his wife and son lived with her mother.
+- **What he knew of the lock:** from 1931 to 1933 he saw the old man open it and heard the saying; its number then was the house in his own lesson. When the house was rebuilt and the lock changed (1935) he had left the laundry. He knows a new house was built. Nobody had cause to tell him its steps and windows: he was never a witness for a later son, and on paper his wife and son lived with her mother.
 - **What he did:**
   - 9:20: heard the words at the table. 10:05: told to wait. 10:08: 「我去廁所」, and went down.
   - 10:10: knocked: 「阿爸，係我，阿權。」 Let in. He begged, then offered money (the words are under "Fixed lines").
@@ -107,12 +108,12 @@ To keep clear of Case 26, nobody is identified by a kinship title. The five go b
   - 10:24: a knock: 「阿爸？係我，阿邦。有句說話要同你講。」 He stood still. He heard steps go to the toilet and come back past the door.
   - 10:30: he left, pulled the door shut, and was in the hall at 10:31: 「肚痛。」
   - 11:10, in the hall, before the police: he gave the others the sentence to say.
-- **Why he left the wheels:** the number had not opened for him, so he did not think it would open for anyone; and to him it was only "the house", which any son would dial. He left at the first silence.
+- **Why he left the wheels:** the number had not opened for him, so he did not think it would open for anyone; and to him it was only "the house", which any son would dial. **Why he did not break it open:** he had no tool, the partition is boards, and after the knock he expected the man back. He left at the first silence.
 - **What he must never say:** anything said in the room; that the old man turned to the shrine; that it was 啟邦 who knocked; that he touched the chest.
 - **What he does not know:** that the lock was changed in 1935; what the others' lessons say; that a caterer's boy saw the door open to him; that 松伯 was awake; that 啟樂 saw 啟邦 at the door; that the Service already has every name.
 - **Discipline:** asked about the house, he recites his lesson exactly: to differ from the book is to look like 啟東. He does not accuse 啟東 or 啟邦. 「幫辦話邊個就邊個。」
 - **His retreats.** He gives ground only to a named source.
-  1. *The sentence.* 「十點到十一點，我哋五兄弟一齊坐喺大堂主家席，冇人行開過。」 Shown 肥勝 on 啟樂: 「阿樂落去幫手啫。我哋四個冇郁過。」 Beaten by any two of 啟東, 啟添, 啟邦, once open: he left first and came back last.
+  1. *The sentence.* 「十點到十一點，我哋五兄弟一齊坐喺大堂第三圍，冇人行開過。」 Shown 肥勝 on 啟樂: 「阿樂落去幫手啫。我哋四個冇郁過。」 Beaten by any two of 啟東, 啟添, 啟邦, once open: he left first and came back last.
   2. *The toilet.* 「係，我去咗二樓廁所。食錯嘢，坐咗成二十分鐘。呢啲嘢使乜同差佬講？」 Beaten by 啟樂 (at 10:24 its door stood open and dark) with 啟邦 (he went in at 10:26; nobody there).
   3. *The door.* Put to him that a man was let in at 10:10 and the other four are placed: 「好。係我拍門。我求佢唔好去，佢唔肯。我十點一刻走，佢仲企喺度鬧我。」 Why hide it? 「最後見到死人嗰個，你哋就拉嗰個。」
   4. *The lock.* 「我冇掂過個槓。就算有人撥，『四二二二』係屋企，我哋個個都識。」 Beaten by the others' lessons, by the book's two dates, and by 啟東 on 1935. Then: 「屋起咗新嘅，我知。幾多級，冇人話過我聽。」 And: 「咁即係有人想整我。」
@@ -128,12 +129,12 @@ To keep clear of Case 26, nobody is identified by a kinship title. The five go b
 - **What breaks it:** the detective tells him that he is the real one, with the reason (his answers are the photograph's, not the book's; or: the book is a lesson and he is the only one who never needed it). A bare "are you really his son?" gets 「個個都係。」
 - **Once open, in that same answer and then as asked:**
   - One son and two sisters; the firstborn dead at a year. Who bought and when: 啟添 民十一, 啟權 民二十, 啟邦 民廿六, 啟樂 民卅八; 「第五個位係阿權嚟同阿爸買嘅，畀佢自己條村嘅後生。」
-  - The lock: the saying; bought 民國十六年; 「起新屋嗰年，阿爸攞條細匙改過，話：『屋換咗，鎖都要換。』新屋五級石級，四個窗。」 He could have opened the chest, and said he could not, to keep the book from the police.
+  - The lock: the saying; bought 民國十六年; 「起新屋嗰年，阿爸攞條細匙改過，話：『屋換咗，鎖都要換。』新屋五級石級，四個窗。嗰陣阿權已經出咗去雜貨舖做。」 He could have opened the chest, and said he could not, to keep the book from the police.
   - The hall: he and 啟添 never left the table. 啟樂 went down with the trays. 啟權 went first, 「去廁所」, soon after the chairman; 啟邦 a good while later, for a few minutes; 啟樂 came back, then 啟邦, 啟權 last, grey in the face.
   - The letter, and what he said to his father.
 
 ### 甄啟添, 47 (添哥; really 梅潤生, 49)
-- **Who:** crossed in 民國十一年 (1922), the first bought. Alaska cannery seasons through the thirties, then a restaurant cook. Dry, tired, watchful.
+- **Who:** crossed in 民國十一年 (1922), the first bought. Three years in the laundry, to 1925; Alaska cannery seasons through the thirties, then a restaurant cook. Dry, tired, watchful.
 - **Wants:** to be left alone. **Fears:** deportation to Formosa: he was in the cannery union the Attorney General has listed, and men like him are not let stay. **Cannot help:** he expects the worst and arranges for it.
 - **Public story:** the sentence; of the union: 「後生打工入過啫。」
 - **Secret:** an agent of the F.B.I. came to his kitchen in February: they knew his papers were bought, wanted names from the union, and let fall that "your family's file is open already". He told nobody. He has more to lose by the old man's confession than any of them, and knew he would be the first man suspected: so from the moment the chairman left he kept beside 啟東 on purpose. 「今晚我要有人睇住。」
@@ -158,7 +159,7 @@ To keep clear of Case 26, nobody is identified by a kinship title. The five go b
 - **Once open:** that; and his way up the stairs: in at the street door at 10:21, a cigarette with 貴叔, up at about 10:23; from the second-floor landing he saw 啟邦 at the door of Room 2, knocking, and the toilet door at the end standing open and dark; in the hall at 10:25, where only 啟東 and 啟添 sat; 啟權 came in last, 「面青口唇白，話肚痛」. His lesson: five steps, four windows.
 
 ### Not suspects (exhibit statements only)
-- **阮世昌, 63, chairman.** With 南伯 from 9:50 to 10:05; saw the chest opened, locked, set to noughts and pushed under the bed; saw the wheels at 4-2-2-2 at 11:02 and let nobody touch them. Does not believe 啟東 did it and cannot say why.
+- **阮世昌, 63, chairman.** With 南伯 from 9:50 to 10:05; saw the chest opened (he did not look at the numbers), the letter and the red packet put in, the lock shut, set to noughts and pushed under the bed; saw the wheels at 4-2-2-2 at 11:02 and let nobody touch them. Does not believe 啟東 did it and cannot say why.
 - **朱文煥, 58, Chinese secretary.** Sat at the family table for the association; heard the old man's words. Put the Inspector's eight questions and said only 「啱」 or 「唔啱」.
 - **松伯, 81, Room 1.** Lame, awake, with a clock.
 - **貴叔, 60, caretaker.** Door, keys, clock. Sawed the chest's staple at 12:10 on the Inspector's order, not the lock.
@@ -195,8 +196,8 @@ The player hears this; it is not printed anywhere but in Exhibit 3. Each paper s
   - 啟權: 「你要幾多錢？我畀。」
   - 南伯: 「我唔要錢。我要我老婆。本簿鎖咗喺槓度，禮拜一我攞去。」
 - **啟邦 at the door, 10:24, low:** 「阿爸？係我，阿邦。有句說話要同你講。」 (松伯 made out only 「阿爸」.)
-- **啟權 in the hall, 11:10:** 「差佬問乜都係一句：『十點到十一點，我哋五兄弟一齊坐喺大堂主家席，冇人行開過。』一個字都唔好錯。講多一句，移民局就多一頁紙。」
-- **The sentence**, as all five first give it: 「十點到十一點，我哋五兄弟一齊坐喺大堂主家席，冇人行開過。」
+- **啟權 in the hall, 11:10:** 「差佬問乜都係一句：『十點到十一點，我哋五兄弟一齊坐喺大堂第三圍，冇人行開過。』一個字都唔好錯。講多一句，移民局就多一頁紙。」
+- **The sentence**, as all five first give it: 「十點到十一點，我哋五兄弟一齊坐喺大堂第三圍，冇人行開過。」
 - **The saying:** 「把鎖係返屋企條路：第幾巷、第幾間、幾多級、幾多窗。」 **In 1935:** 「屋換咗，鎖都要換。」
 
 ## Sacred timeline
@@ -241,16 +242,16 @@ Saturday 9 March 1957. Clock times are 貴叔's.
 
 ## What the detective is told, and what the suspects are told
 
-- **The detective** has the Inspector's note (Exhibit 7), the chairman's doubt, and the exhibits. Public belief: one son is false, it is 啟東, and he killed to stop the old man denouncing him.
+- **The detective** has the Inspector's note (Exhibit 8), the chairman's doubt, and the exhibits. Public belief: one son is false, it is 啟東, and he killed to stop the old man denouncing him.
 - **The five** know: he was found at eleven, struck with his iron; the chest was pulled out and later sawn open; the Inspector compared their answers with the book and will charge 啟東 at seven.
 - **They have not been told:** what 松伯 heard, what the caterer's boy saw, what the letter says (啟東 and 啟邦 know it), where the wheels stand or that it matters.
 
 ## Exhibits
 
-Nine. About 620 English-equivalent words in all (this is a document case); none over 200. The scene is Room 2; the papers lie on the office table.
+Nine. About 680 English-equivalent words of exhibit text (about 720 with the titles), counted by script at 1⅔ characters to the word. This is a document case with a limit of 700: it is at the limit and nothing can be added without a cut. None over 200 (the longest is the Inspector's note, about 130). The scene is Room 2; the papers lie on the office table.
 
-1. **Room 2.** 南伯 lay face down between bed and table, in his 長衫. The flatiron on the floor beside him. The camphor chest pulled out from under the bed, one corner standing on the skirt of the 長衫. Incense unlit on the shrine shelf. Light on. Door locked; its key in his pocket.
-2. **The lock.** Brass, four wheels, shut. The wheels read 4-2-2-2, as found. 貴叔 sawed the staple, not the lock. On the dead man's ring, with the room key, a small brass key that fits a hole in the lock's side.
+1. **Room 2.** 南伯 lay face down between bed and table, in his 長衫. His flatiron on the floor beside him; its place on the letters on his table empty. The camphor chest pulled out from under the bed, one corner on the skirt of the 長衫. Incense unlit. Light on. Door locked; its key in his pocket.
+2. **The lock.** Brass, four wheels, shut. The wheels read 4-2-2-2, as found. The staple was sawn, not the lock. On the dead man's key ring, a small brass key that fits a hole in the lock's side.
 3. **The notebook** (from the chest; cover and first page):
    > 甄家口供紙。熟讀，一字不可錯。船到埠前，拋落海。屋宅各款，照你出門嗰年答。
    > 一　問：你屋喺第幾巷？　答：由村頭數第三巷。〔民十五年村頭加起新巷，此後出門者答第四巷。〕
@@ -261,23 +262,23 @@ Nine. About 620 English-equivalent words in all (this is a document case); none 
    > 六　問：屋企有冇養狗？　答：冇。
    > 七　問：你有冇姊妹？　答：冇。
    > 八　問：你同邊個瞓？　答：同兄弟瞓閣樓。
-4. **A photograph** (from the chest). A house door. On two stone steps a boy of about ten; beside him a woman holding a baby girl, and a girl of five or six; a dog at the boy's feet; a tree at the side of the door. On the back: 「民國十年冬，家門前。」
+4. **A photograph** (from the chest). A house door. On two stone steps, a boy of about ten; a woman holding a baby girl; a girl of five or six; a dog; a tree by the door. On the back: 「民國十年冬，家門前。」
 5. **A letter** (from the chest; the envelope slit):
-   > U.S. DEPARTMENT OF JUSTICE, IMMIGRATION AND NATURALIZATION SERVICE, 630 Sansome Street, San Francisco. March 5, 1957.
-   > GIN BING NOM. Dear Sir: Your petition for the admission of your wife, CHEW SHEE, cannot be acted upon while the record of your family is in question. On February 25 a member of your family made a sworn statement at this office and surrendered his Certificate of Identity. You are requested to call at Room 1046 on Monday, March 11, at 10 a.m., and to bring all papers relating to your sons. — E. R. Sturgis, Investigator.
-6. **Statements taken by the chairman.**
-   - 阮主席: 「九點五十到十點零五，我同南伯喺佢房。佢撥四個字開槓，放低封移民局信同封利是，鎖返，照舊撥返做四個零，推入床底。十一點零二分開門，個槓拉咗出嚟，四個字係四、二、二、二。我冇畀人掂。」
-   - 朱先生: the old man's words at table 3, as under "Fixed lines".
-   - 松伯: 「十點食完藥冇耐，有人拍南伯門，南伯話『入嚟』。跟住佢大聲：『你買紙嗰日，就知係紙！』又話：『我唔要錢。我要我老婆。』十點二十左右，嘭一聲，好重。跟住有嘢喺地板拖。再有人拍門，細細聲叫『阿爸』，冇人應。我十點半食第二次藥，聽到門鎖『嗒』一聲。」
-   - 貴叔: 「十點二十勝記啲人走晒，我鎖大門。之後冇人出入。房門一拉就鎖；南伯條匙喺佢袋，總匙喺我腰。十一點我開門嗰陣，門係鎖住嘅。」
-   - 肥勝: 「阿樂幫我哋抬嘢落樓，十點二十我哋走，佢留低。十點零幾分，我個細工喺二樓見到一個著黑西裝嘅男人企喺二號房門口，南伯開門畀佢入去。邊個？五兄弟個個都係黑西裝。十點十八分我上大堂攞最後一張枱，主家席仲坐住三個。」
-7. **The Inspector's note:**
-   > S.F.P.D., Homicide Detail. 10 Mar 57, 1:20 a.m. Insp. T. Kehoe.
-   > GIN Bing Nom, 72. One blow from behind, his own flatiron. Trunk pulled out, padlock not opened. At the dinner he said he would go to Immigration Monday about his sons. Five sons. All five say, in the same words, that they sat together upstairs from 10 to 11. Had eight questions from the family notebook put to each. Nos. 1, 3, 4 and 5 answer as the book. No. 2 (Tung) is wrong on six. No. 2 is the ringer and had the reason. No. 1 known to this Dept., 1950, cannery union on the Attorney General's list. No. 4 could not produce his C.I. Back at 7 with a warrant for No. 2. Their English secretary may talk to them. I can't.
-8. **趙醫生's note:** 「後腦一擊，由後面打落，平而重嘅嘢。唔係跌親。十一點二十五分睇，死咗一個鐘到個半鐘。」
-9. **The dead man's table:** letters from Hong Kong under the place where the iron stood; a ring of dust-free wood the shape of its sole.
+   > U.S. IMMIGRATION AND NATURALIZATION SERVICE, 630 Sansome Street, San Francisco. March 5, 1957.
+   > GIN BING NOM. Dear Sir: Your petition for the admission of your wife, CHEW SHEE, cannot be acted upon while the record of your family is in question. On February 25 a member of your family made a sworn statement at this office and surrendered his Certificate of Identity. Call at Room 1046 on Monday, March 11, at 10 a.m., and bring all papers relating to your sons. — E. R. Sturgis, Investigator.
+6. **Statements taken by the chairman: the hall.**
+   - 阮主席: 「十點零五分，南伯喺我面前鎖槓，照舊將四個字撥返做零，推入床底。十一點零二分開門，個槓拉咗出嚟，四個字係四、二、二、二。我冇畀人掂。」
+   - 朱先生: 「敬酒嗰陣南伯話：『禮拜一我上移民局坦白，本口供紙我帶埋去。邊個係我個仔，我自己識認。』淨係第三圍聽到。」
+   - 肥勝: 「阿樂幫我哋抬嘢落樓，十點二十我哋走，佢留低。十點零幾分，我個細工喺二樓見到南伯開門畀一個著黑西裝嘅男人入房。五兄弟個個都係黑西裝。十點十八分我上大堂攞最後一張枱，第三圍仲坐住三個。」
+7. **Statements taken by the chairman: the second floor and the door.**
+   - 松伯: 「十點食完藥冇耐，有人拍南伯門，南伯話『入嚟』。跟住佢大聲鬧：『你買紙嗰日，就知係紙！』又話：『我唔要錢。我要我老婆。』十點二十左右嘭一聲，好重。跟住有嘢喺地板拖。再有人拍門，細聲叫『阿爸』，冇人應。十點半我食第二次藥，聽到門鎖『嗒』一聲。」
+   - 貴叔: 「十點二十勝記啲人走晒，我鎖大門，之後冇人出入。房門一拉就鎖；南伯條匙喺佢袋，總匙喺我腰。十一點我開門，門係鎖住嘅。」
+8. **The Inspector's note:**
+   > S.F.P.D. Homicide. 10 Mar 57, 1:20 a.m. Insp. T. Kehoe.
+   > GIN Bing Nom, 72. One blow from behind, his own flatiron. Trunk pulled out, padlock not opened. At the dinner he said he would go to Immigration Monday about his sons. All five sons say, in the same words, they sat together upstairs 10 to 11. Had eight questions from the family notebook put to each. Nos. 1, 3, 4, 5 answer as the book. No. 2 (Tung) wrong on six: he is the ringer and had the reason. No. 1 (Tim) known to this Dept., 1950, listed cannery union. No. 4 (Bong) could not produce his C.I. Back at 7 with a warrant for No. 2. Their English secretary may talk to them. I can't.
+9. **趙醫生's note:** 「後腦一擊，由後面打落，平而重嘅嘢。唔係跌親。十一點二十五分睇，死咗一個鐘到個半鐘。」
 
-**Held back for Conan to give when asked:** 民國 years in Western years (add 1911); the third-floor toilet locked all week and the fourth-floor one full of the caterers' pots; Rooms 3 and 4 empty; the roof door bolted and the window latched; what such a lock is (the small key changes its number while it is open); the notebook's back pages are accounts in 蘇州碼; that 肥勝 knows 啟樂 because he employs him. **Only if the player proposes the four numbers 4-2-5-4:** the lock opens at them.
+**Held back for Conan to give when asked:** 民國 years in Western years (add 1911); the third-floor toilet locked all week and the fourth-floor one full of the caterers' pots; Rooms 3 and 4 empty; the roof door bolted and the window latched; what such a lock is (the small key changes its number while it is open); the notebook's back pages are accounts in 蘇州碼; that the letter and the red packet went into the chest at ten and that the chairman did not look at the numbers; the rest of the old man's words at the table (under "Fixed lines"); that 肥勝 knows 啟樂 because he employs him. **Only if the player proposes the four numbers 4-2-5-4:** the lock opens at them.
 
 ## Solution chain
 
@@ -292,7 +293,7 @@ Nine. About 620 English-equivalent words in all (this is a document case); none 
 9. **Why.** 啟樂 (opened by 啟東's account of the fifth slot) gives 啟權's wife and son; 啟權 confirms. From 啟邦: the Service had every name already.
 
 **Order of opening**
-- *At the start:* exhibits and first accounts. 啟樂's retreat (not his secret) is open to 肥勝's statement; 啟邦's secret is open to Exhibits 5 and 7; 啟東's to the turn.
+- *At the start:* exhibits and first accounts. 啟樂's retreat (not his secret) is open to 肥勝's statement; 啟邦's secret is open to Exhibits 5 and 8; 啟東's to the turn.
 - *Second layer:* 啟添 and 啟樂, each on 啟東's account.
 - *Third layer:* 啟權's retreats 1 to 5 and his secret.
 - **The partner's question,** only after a suspect has given the saying about the lock: 「把鎖停喺四、二、二、二。五個人入面，邊個嘅屋企係呢四個字？」
@@ -306,7 +307,7 @@ Nine. About 620 English-equivalent words in all (this is a document case); none 
 - **啟權:** out of the hall from 10:08 to 10:31; the wheels stand at his house; the toilet he names was empty; he admits the door when forced.
 - **An outsider:** the street door was watched until 10:20 and locked after; six caterers in, six out; roof bolted; window latched. A thief would take the red packet's worth by breaking the staple, and would not know the saying.
 - **阮, 朱, 貴叔, 松伯:** 阮 and 朱 together behind the office door; 貴叔 at the street door with the caterers and then 啟樂; 松伯 is eighty-one and lame. None knew the saying.
-- **Accident:** one blow from behind with a flat heavy thing; the iron's place on the table is empty (Exhibits 8, 9); the chest was moved after he fell.
+- **Accident:** one blow from behind with a flat heavy thing; the iron's place on the table is empty (Exhibits 1, 9); the chest was moved after he fell.
 - **Suicide:** not with that wound.
 
 ## Shortcuts checked
@@ -316,6 +317,7 @@ Nine. About 620 English-equivalent words in all (this is a document case); none 
 - **Naming 啟邦 because he was at the door.** 松伯's order of sounds puts the knock after the fall and before the latch; he was outside.
 - **松伯's 「你買紙嗰日，就知係紙」.** It tells the player the visitor bought his paper. Before the turn that reads as 啟東, the "one false son". After it, four remain.
 - **The Inspector's "No. 1, cannery union".** A motive, not a movement.
+- **啟樂's 「權哥叫我哋講到一樣㗎」.** It comes early and points at 啟權. But the reason he gave is true for all five, and the eldest-acting brother giving the order is what anyone would expect. It proves a shared lie, not who left the hall.
 - **Guessing the grocer because he is the prosperous one.** A guess opens nobody: he asks who says so.
 
 ## Accepted limits
@@ -338,6 +340,7 @@ Nine. About 620 English-equivalent words in all (this is a document case); none 
 | 巷 / 間 / 級 / 窗 | 項, 行; 奸, 艱; 吸, 給; 槍, 倉, 昌 | Accept all; the four always come in this order. No suspect's name sounds like any of them (祥 and 康 were dropped for this). |
 | 民國二十年 / 二十四年 / 二十六年 | 民國 24, 廿 heard as 夜 | Voices give years in full, 「民國二十四年」, never 「廿四」; the book alone writes 民廿四. Accept Western years. |
 | 民國十五年 | 民國五十年 | Voices add 「起新巷嗰年」. |
+| 第三圍 (wai4) | 第三位, 第三回 | Accept; 「嗰張枱」, 「佢哋嗰圍」. |
 | 買紙 (maai5) | 賣紙 (maai6) | First use is glossed: 「買紙，畀錢買嗰個買」. |
 | 口供紙 / 紙仔 | 口供指, 口供子; 姊仔, 指仔 | Accept; also 「本簿」, 「買紙嗰個」. |
 | 坦白 | 歎白, 炭白 | Accept; also 「自首」. |
@@ -360,14 +363,14 @@ Nine. About 620 English-equivalent words in all (this is a document case); none 
 ## Liberties
 
 **Checked on the web, 12 December 2026.**
-- **The Confession Program.** Run by the Immigration Service from 1956 (announced by its San Francisco office that year) into the 1960s; a confessor gave his blood family and his whole paper family; "one confessor could implicate many others"; the Service suggested "but not promising" citizenship "if at all possible"; remedies were only those the law already had (marriage to a citizen, registry for pre-1940 arrivals, suspension of deportation). 13,895 confessed, 22,083 were exposed, 11,294 slots closed (other counts: 11,336, 19,124, 5,800). <https://en.wikipedia.org/wiki/Chinese_Confession_Program>; Heidi Kim, <https://escholarship.org/uc/item/9fs500cz>; <https://secure.ssa.gov/poms.NSf/lnx/0200302970> (what a statement held; Chinese called it 坦白, "Hon Pak").
-- **Veterans, the left, the Six Companies, the grand jury.** Early confessors were often veterans, "eligible for nearly automatic naturalization"; leniency was refused to leftists, and Nationalists informed on them; the Six Companies agreed to promote the programme; in 1956 a federal grand jury subpoenaed the rolls of twenty-four associations and a judge quashed it. <https://www.pbs.org/wgbh/americanexperience/features/mccarthy-numbed-with-fear-chinese-americans>; Kim, above.
+- **The Confession Program.** Run by the Immigration Service from 1956 (begun by its San Francisco office, nationwide in 1957) into the mid-1960s; a confessor gave his blood family and his whole paper family, so one confession exposed many; the Service was "suggesting but not promising" citizenship "if at all possible"; remedies were only those the law already had (marriage to a citizen, registry for pre-1940 arrivals, suspension of deportation). 13,895 confessed, 22,083 were exposed, 11,294 slots closed (other counts: 11,336, 19,124, 5,800). <https://en.wikipedia.org/wiki/Chinese_Confession_Program>; Heidi Kim, <https://escholarship.org/uc/item/9fs500cz>; <https://secure.ssa.gov/poms.NSf/lnx/0200302970> (what a statement held; Chinese called it 坦白, "Hon Pak").
+- **Veterans, the left, the Six Companies, the grand jury.** Early confessors were often veterans, "eligible for nearly automatic naturalization"; leniency was refused to leftists; the Six Companies agreed to promote the programme; on 29 February 1956 a federal grand jury subpoenaed the records of the Six Companies and twenty-three other associations, and Judge Carter quashed it; thirty-eight indictments followed from the grand juries. <https://www.pbs.org/wgbh/americanexperience/features/mccarthy-numbed-with-fear-chinese-americans>; Kim, above.
 - **Children.** A woman implicated through her father's paper brother lost her citizenship and regained it ten years later: <https://www.cambridge.org/core/product/1FD65EDBA52DCBDFE118024C501CA77C/core-reader>. American-born children were citizens by birth. So the sketch's "strips that son's children" is true of China-born children and of a wife, which is what this case uses.
 - **口供紙.** The term, the question-and-answer form, the father writing it from what he had been asked and posting it home, later copying from hand to hand, a notebook with pages added by other hands, a map, dates in both calendars and numbers in 蘇州碼, and real questions such as "has your house steps?" and "did your family keep a dog?": 袁丁, 〈從新發現的「口供紙」談起〉, <https://schina-publication.hkust.edu.hk/sites/default/files/pubs/news-043.03.pdf>. Thrown overboard once learned: <https://www.archives.gov/publications/prologue/2008/spring/coaching-book>. 200 to 1,000 questions; witnesses questioned too: <https://en.wikipedia.org/wiki/Paper_sons>.
 - **Real sons.** "Even 'real' sons studied in advance" (Cambridge article, above); "even legitimate immigrants were known to fail the examination" (Angel Island marker, <https://www.hmdb.org/m.asp?m=316071>, read through search: the page refused a direct fetch). **I found no source that states the contrast as a rule** ("real sons failed while paper sons passed"). The case needs only that a real son could fail and a coached one pass, which the sources support.
 - **Slots.** A son reported on each return (周敏's informant, quoted by 袁丁); slots sold through brokers (Wikipedia, above); "$100 per year of age": <https://www.aiisf.org/mosaic-profiles/papersons>.
-- **Wives.** Chinese wives of citizens were non-quota from the Act of 9 August 1946: <https://www.govinfo.gov/link/statute/60/975>. The Hong Kong consul under Drumright denied or suspended hundreds of cases where proof was "adjudged insufficient", even some the Service had approved (Kim, above). Blood tests from the early 1950s (袁丁).
-- **Police.** The Chinatown Squad "was finally disbanded in August 1955": <https://en.wikipedia.org/wiki/History_of_Chinese_Americans_in_San_Francisco> (a Chronicle piece says a squad lasted to 1970; I follow the first). The first Chinese-American officer joined in 1957: <https://missionlocal.org/2017/12/sgt-herb-lee-sfpds-first-chinese-american-officer-is-remembered-fondly-after-his-death/>. The Hall of Justice stood at Kearny and Washington: <https://en.wikipedia.org/wiki/Hall_of_Justice_(San_Francisco)>.
+- **Wives.** Chinese wives of citizens were non-quota from the Act of 9 August 1946: <https://www.govinfo.gov/link/statute/60/975>. The Hong Kong consul, Drumright, denied passports and visas where the proof was "adjudged insufficient, suspending hundreds of cases, even those which had already been approved by the INS" (Kim, above). Blood tests from the early 1950s (袁丁).
+- **Police.** The Chinatown Squad was disbanded in August 1955: <https://en.wikipedia.org/wiki/History_of_Chinese_Americans_in_San_Francisco> (a Chronicle piece says a squad lasted to 1970; I follow the first). The first Chinese-American officer joined in 1957: <https://missionlocal.org/2017/12/sgt-herb-lee-sfpds-first-chinese-american-officer-is-remembered-fondly-after-his-death/>. The Hall of Justice stood at Kearny and Washington: <https://en.wikipedia.org/wiki/San_Francisco_Hall_of_Justice>.
 - **Sansome Street.** The Service's district office was at 630 Sansome: <https://www.smithsonianmag.com/history/federal-immigration-building-180963265/>.
 - **The lock.** The four-wheel brass padlock whose number is reset with a change key is Corbin's "Sesamee"; a retailer gives its patent as 1926: <https://lockwiki.com/index.php/Corbin_Cabinet_Lock>. Weakly sourced as to the year. The case does not name the make.
 
@@ -396,6 +399,7 @@ Nothing new. Three things the builders must make sure of:
 | A safe | A camphor chest with a four-wheel padlock, sawn open at the staple | A safe's dial keeps no trace; four wheels stay where the hand left them, and the owner can change the number |
 | "Four answer exactly as the book" | Four answer exactly as the book *for their year* | True to how witnesses were examined, and it is the second step |
 | Two hundred questions, a dozen wrong | Eight in the exhibit, six wrong | Length; and eight can be heard |
+| Hook: 「五個仔，冇一個講真話，但係得一個係假嘅」 | 「五個仔，四個答得同本簿一字不差，一個答錯六條…」 | The old hook states the public belief as fact; the new one is public facts only |
 | A confession strips every paper son and that son's children | His wife and China-born son | Checked: American-born children were citizens by birth |
 | He said he would confess | He said it at the family table; the Chinese secretary heard; he would take the book | So the words are known, and the book is worth a killing |
 | The player: not settled | The association's English secretary, with the Inspector's leave | The police had no Chinese speaker in 1957 |
