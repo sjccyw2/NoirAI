@@ -436,4 +436,6 @@ Kept: the Star Ferry, April 2003, Cantonese, the shape, and the one fact. **The 
 - **12 December 2026: Case 24 is built first, by Opus subagents.**
 - **12 December 2026: the pictures are to be drawn as SVG, not made by the image model,** to save its cost; the art style must be one that SVG can draw. **One sample portrait, drawn as SVG by an Opus subagent, comes to the owner before any building starts,** and the owner decides on the style from it. The sample is in `drafts/case24/look/`.
 
-*(Open: the nine open points above, and the style, pending the sample.)*
+- **12 December 2026: the six screen-print samples "look very sad".** The owner asked for three more SVG styles to be tried on one character, by Opus subagents, before choosing. The trials are in `drafts/case24/look/` (`trial-*`); the brief is `drafts/case24/briefs/svg-style-trial-brief.md`. Whatever style is chosen, the portraits are to have life and warmth in them.
+
+*(Open: the nine open points above, and the style, pending the trials.)*
