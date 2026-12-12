@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<!-- Case 24 / Tam Shui-kan (Uncle Kan), 58. Clear-line comic album trial.
+     Line: one ink colour, three weights: 7 silhouette, 5 main, 3.5 detail. Round caps and joins.
+     Colour: flat, one shadow tone per colour. Light from the upper left. -->
+<defs>
+  <style>
+    .ink{fill:none;stroke:#2a1f1a;stroke-linecap:round;stroke-linejoin:round}
+    .w7{stroke-width:7}.w5{stroke-width:5}.w3{stroke-width:3.5}
+    .skin{fill:#e6a273}.skinS{fill:#c27b51}
+    .white{fill:#f8f6ef}.whiteS{fill:#d5dce2}
+    .loopI{fill:none;stroke:#2a1f1a;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+    .loopW{fill:none;stroke:#f8f6ef;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <path id="faceShape" d="M378 300 C372 330 368 352 368 380 C364 410 358 432 360 456 C362 482 368 502 374 522 C378 552 386 576 398 594 C418 622 448 642 476 650 C490 654 500 656 512 656 C524 656 534 654 548 650 C576 642 606 622 626 594 C638 576 646 552 650 522 C656 502 662 482 664 456 C666 432 660 410 656 380 C656 352 652 330 646 300 C632 228 580 190 512 190 C444 190 392 228 378 300 Z"/>
+  <clipPath id="faceClip"><use href="#faceShape"/></clipPath>
+  <path id="eyeL" d="M486 428 C474 414 446 409 424 416 C420 418 416 421 414 424 C432 434 466 436 486 428 Z"/>
+  <path id="eyeR" d="M538 428 C550 414 578 409 600 416 C604 418 608 421 610 424 C592 434 558 436 538 428 Z"/>
+  <clipPath id="clipEyeL"><use href="#eyeL"/></clipPath>
+  <clipPath id="clipEyeR"><use href="#eyeR"/></clipPath>
+</defs>
+
+<!-- GROUND -->
+<rect width="1024" height="1024" fill="#cfe5ed"/>
+
+<!-- FIGURE, scaled up from its construction grid -->
+<g id="figure" transform="translate(512 960) scale(1.1) translate(-512 -960)">
+<!-- JUMPER -->
+<g id="jumper">
+  <path d="M428 708 C370 734 250 762 160 794 C96 818 66 880 52 1024 L972 1024 C958 880 928 818 864 794 C774 762 654 734 596 708 Z" fill="#2b4784"/>
+  <path d="M770 774 C810 786 840 792 864 794 C928 818 958 880 972 1024 L842 1024 C846 940 830 870 770 774 Z" fill="#1d3160"/>
+  <path d="M512 902 L826 834 L840 852 L512 926 Z" fill="#1d3160"/>
+  <path d="M512 902 L198 834 L184 852 L512 926 Z" fill="#1d3160"/>
+  <!-- undershirt in the V -->
+  <path d="M428 708 L512 902 L596 708 C568 728 540 736 512 736 C484 736 456 728 428 708 Z" class="white"/>
+  <path d="M560 740 L596 708 L512 902 L534 848 Z" class="whiteS"/>
+  <!-- sailor collar stripes -->
+  <g class="white">
+    <path d="M496 868 L234 810 L240 797 L502 854 Z"/>
+    <path d="M488 889 L212 828 L218 815 L494 876 Z"/>
+    <path d="M528 868 L790 810 L784 797 L522 854 Z"/>
+    <path d="M536 889 L812 828 L806 815 L530 876 Z"/>
+  </g>
+  <path class="ink w7" d="M428 708 C370 734 250 762 160 794 C96 818 66 880 52 1024"/>
+  <path class="ink w7" d="M596 708 C654 734 774 762 864 794 C928 818 958 880 972 1024"/>
+  <path class="ink w5" d="M428 708 L512 902 L596 708"/>
+  <path class="ink w5" d="M512 902 L180 834"/>
+  <path class="ink w5" d="M512 902 L844 834"/>
+  <path class="ink w3" d="M444 744 C466 758 490 764 512 764 C534 764 558 758 580 744"/>
+  <path class="ink w3" d="M512 902 L512 1024"/>
+  <path class="ink w3" d="M200 896 C210 946 214 990 214 1024"/>
+  <path class="ink w3" d="M824 896 C814 946 810 990 810 1024"/>
+</g>
+
+<!-- NECK -->
+<g id="neck">
+  <path d="M424 580 L422 716 C450 736 482 744 512 744 C542 744 574 736 602 716 L600 580 Z" class="skin"/>
+  <path d="M556 690 C576 680 590 668 600 652 L602 716 C586 728 570 736 556 740 Z" class="skinS"/>
+  <path class="ink w5" d="M424 600 L422 712"/>
+  <path class="ink w5" d="M600 600 L602 712"/>
+</g>
+
+<g id="head" transform="rotate(-2.5 512 700)">
+<!-- MASK pulled down onto the throat; the chin overlaps its top edge -->
+<g id="mask">
+  <!-- elastic loops: two strands from each side of the mask to the ear -->
+  <path class="loopI" d="M404 612 C392 582 384 556 378 526"/>
+  <path class="loopI" d="M400 688 C386 640 378 590 374 532"/>
+  <path class="loopW" d="M404 612 C392 582 384 556 378 526"/>
+  <path class="loopW" d="M400 688 C386 640 378 590 374 532"/>
+  <path class="loopI" d="M620 612 C632 582 640 556 646 526"/>
+  <path class="loopI" d="M624 688 C638 640 646 590 650 532"/>
+  <path class="loopW" d="M620 612 C632 582 640 556 646 526"/>
+  <path class="loopW" d="M624 688 C638 640 646 590 650 532"/>
+  <!-- mask body -->
+  <path d="M406 604 C444 618 480 622 512 622 C544 622 580 618 618 604 L626 690 C590 724 552 738 512 738 C472 738 434 724 398 690 Z" class="white"/>
+  <path d="M570 726 C596 716 612 704 626 690 L622 640 C610 674 594 702 570 726 Z" class="whiteS"/>
+  <path d="M424 640 C456 662 486 670 512 670 C540 670 570 660 602 636 L606 656 C578 680 548 690 512 690 C476 690 448 680 420 660 Z" class="whiteS"/>
+  <path class="ink w3" d="M402 636 C442 660 480 668 512 668 C544 668 582 660 622 636"/>
+  <path class="ink w3" d="M400 662 C442 690 480 700 512 700 C544 700 582 690 624 662"/>
+  <path class="ink w5" d="M406 604 C444 618 480 622 512 622 C544 622 580 618 618 604 L626 690 C590 724 552 738 512 738 C472 738 434 724 398 690 Z"/>
+</g>
+
+<!-- EARS -->
+<g id="ears">
+  <path d="M372 410 C342 390 320 404 326 442 C332 486 350 522 382 532 Z" class="skin"/>
+  <path d="M652 410 C682 390 704 404 698 442 C692 486 674 522 642 532 Z" class="skinS"/>
+  <path class="ink w7" d="M372 410 C342 390 320 404 326 442 C332 486 350 522 382 532"/>
+  <path class="ink w7" d="M652 410 C682 390 704 404 698 442 C692 486 674 522 642 532"/>
+  <path class="ink w3" d="M360 426 C344 418 338 436 344 458 C348 476 358 488 370 494"/>
+  <path class="ink w3" d="M664 426 C680 418 686 436 680 458 C676 476 666 488 654 494"/>
+  <!-- loops over the tops of the ears -->
+  <path class="loopI" d="M374 414 C358 396 342 394 330 404"/>
+  <path class="loopW" d="M374 414 C358 396 342 394 330 404"/>
+  <path class="loopI" d="M650 414 C666 396 682 394 694 404"/>
+  <path class="loopW" d="M650 414 C666 396 682 394 694 404"/>
+</g>
+
+<!-- FACE -->
+<g id="face">
+  <use href="#faceShape" class="skin"/>
+  <g clip-path="url(#faceClip)" class="skinS">
+    <!-- shadow plane on the viewer's right: temple, under the cheekbone, jaw -->
+    <path d="M628 290 C620 330 628 370 628 404 C628 440 612 470 606 500 C600 540 606 578 590 606 C570 636 540 652 512 662 L700 680 L700 280 Z"/>
+    <!-- eye sockets -->
+    <path d="M418 406 C440 396 470 396 492 408 C490 414 486 416 480 414 C460 404 436 404 418 414 Z"/>
+    <path d="M532 408 C554 396 584 396 606 406 L606 414 C588 404 564 404 544 414 C538 416 534 414 532 408 Z"/>
+    <!-- side of the nose -->
+    <path d="M524 440 C530 466 538 488 548 504 C540 508 530 510 522 510 C526 486 526 462 524 440 Z"/>
+    <!-- under the nose, under the lower lip -->
+    <path d="M484 540 C500 550 526 550 542 540 C532 556 496 556 484 540 Z"/>
+    <path d="M486 602 C500 612 526 612 540 602 C528 620 498 620 486 602 Z"/>
+  </g>
+  <path class="ink w7" d="M378 300 C372 330 368 352 368 380 C364 410 358 432 360 456 C362 482 368 502 374 522 C378 552 386 576 398 594 C418 622 448 642 476 650 C490 654 500 656 512 656 C524 656 534 654 548 650 C576 642 606 622 626 594 C638 576 646 552 650 522 C656 502 662 482 664 456 C666 432 660 410 656 380 C656 352 652 330 646 300"/>
+</g>
+
+<!-- HAIR: short grey crop hugging the skull; bristled edges, receding at the temples -->
+<g id="hair">
+  <path d="M371 410 L369 400 L367 390 L366 380 L365 371 L364 361 L363 351 L362 341 L361 331 L361 321 L361 311 L360 301 L361 291 L359 280 L364 271 L365 261 L370 252 L370 241 L379 234 L381 224 L390 218 L395 209 L404 204 L411 195 L421 193 L429 186 L440 186 L449 181 L459 181 L469 175 L479 178 L489 174 L499 176 L509 174 L519 176 L529 172 L539 177 L549 175 L559 180 L569 179 L578 184 L589 184 L597 191 L608 192 L615 200 L624 204 L630 213 L640 218 L642 229 L650 236 L652 247 L658 255 L658 265 L664 274 L662 285 L664 295 L663 305 L663 315 L663 325 L662 335 L662 345 L661 355 L660 365 L659 375 L657 385 L656 394 L654 404 L644 410 L644 409 L644 398 L644 387 L643 376 L642 365 L641 355 L640 344 L637 333 L631 324 L629 313 L619 307 L612 299 L600 298 L592 289 L581 287 L572 281 L561 283 L550 278 L539 281 L528 277 L517 281 L506 278 L495 281 L484 277 L474 282 L462 279 L452 285 L441 284 L433 292 L422 295 L413 303 L402 305 L398 315 L390 323 L387 333 L384 344 L383 355 L382 366 L381 377 L380 388 L380 399 L380 410 Z" fill="#cdd0d1"/>
+  <path d="M596 190 C636 214 660 252 663 300 C664 340 659 380 653 410 L644 410 C644 382 642 352 638 336 C634 318 626 306 614 300 C604 296 596 292 588 286 C606 258 614 222 596 190 Z" fill="#a7adb1"/>
+  <path class="ink w7" d="M371 410 L369 400 L367 390 L366 380 L365 371 L364 361 L363 351 L362 341 L361 331 L361 321 L361 311 L360 301 L361 291 L359 280 L364 271 L365 261 L370 252 L370 241 L379 234 L381 224 L390 218 L395 209 L404 204 L411 195 L421 193 L429 186 L440 186 L449 181 L459 181 L469 175 L479 178 L489 174 L499 176 L509 174 L519 176 L529 172 L539 177 L549 175 L559 180 L569 179 L578 184 L589 184 L597 191 L608 192 L615 200 L624 204 L630 213 L640 218 L642 229 L650 236 L652 247 L658 255 L658 265 L664 274 L662 285 L664 295 L663 305 L663 315 L663 325 L662 335 L662 345 L661 355 L660 365 L659 375 L657 385 L656 394 L654 404"/>
+  <path class="ink w5" d="M380 410 L380 399 L380 388 L381 377 L382 366 L383 355 L384 344 L387 333 L390 323 L398 315 L402 305 L413 303 L422 295 L433 292 L441 284 L452 285 L462 279 L474 282 L484 277 L495 281 L506 278 L517 281 L528 277 L539 281 L550 278 L561 283 L572 281 L581 287 L592 289 L600 298 L612 299 L619 307 L629 313 L631 324 L637 333 L640 344 L641 355 L642 365 L643 376 L644 387 L644 398 L644 409 L644 410"/>
+</g>
+
+<!-- FEATURES -->
+<g id="features">
+  <!-- brows: grey, thick at the root, tapering, the outer ends easing down -->
+  <path d="M492 393 C495 385 491 378 481 377 C462 375 440 379 424 387 C416 391 410 396 405 402 C418 397 432 394 446 393 C462 391 478 391 492 393 Z" fill="#57504a"/>
+  <path d="M532 389 C529 381 533 374 543 373 C562 371 584 375 600 383 C608 387 614 392 619 398 C606 393 592 390 578 389 C562 387 546 387 532 389 Z" fill="#57504a"/>
+  <!-- eyes: single heavy lid, narrow opening, iris clipped by the lids -->
+  <use href="#eyeL" fill="#fbf8f0"/>
+  <use href="#eyeR" fill="#fbf8f0"/>
+  <g clip-path="url(#clipEyeL)"><circle cx="451" cy="422" r="11.5" fill="#3b2a1f"/><circle cx="447" cy="419" r="2.8" fill="#fff"/></g>
+  <g clip-path="url(#clipEyeR)"><circle cx="571" cy="422" r="11.5" fill="#3b2a1f"/><circle cx="567" cy="419" r="2.8" fill="#fff"/></g>
+  <!-- upper lid line, running past the outer corner where the lid hangs -->
+  <path class="ink w5" d="M486 428 C474 414 446 409 424 416 C418 418 414 422 410 427"/>
+  <path class="ink w5" d="M538 428 C550 414 578 409 600 416 C606 418 610 422 614 427"/>
+  <!-- the hooding over the outer third -->
+  <path class="ink w3" d="M456 406 C440 403 426 408 414 418"/>
+  <path class="ink w3" d="M568 406 C584 403 598 408 610 418"/>
+  <!-- inner corners -->
+  <path class="ink w3" d="M486 428 C489 431 489 434 486 436"/>
+  <path class="ink w3" d="M538 428 C535 431 535 434 538 436"/>
+  <!-- lower lids lifted by the smile, and the cheek crease under them -->
+  <path class="ink w3" d="M428 432 C442 436 460 436 474 432"/>
+  <path class="ink w3" d="M550 432 C564 436 582 436 596 432"/>
+  <path class="ink w3" d="M432 452 C446 458 462 457 474 450"/>
+  <path class="ink w3" d="M550 450 C562 457 578 458 592 452"/>
+  <!-- crow's feet -->
+  <path class="ink w3" d="M404 432 L392 436"/>
+  <path class="ink w3" d="M620 432 L632 436"/>
+  <!-- nose: low bridge, broad wings -->
+  <path class="ink w3" d="M490 478 C488 490 485 498 482 502"/>
+  <path class="ink w5" d="M480 502 C462 508 458 526 472 534 C478 538 486 538 492 536"/>
+  <path class="ink w5" d="M544 502 C562 508 566 526 552 534 C546 538 538 538 532 536"/>
+  <path class="ink w3" d="M500 541 C508 543 516 543 524 541"/>
+  <path d="M484 530 C490 522 502 523 505 532 Z" fill="#3b2a1f"/>
+  <path d="M519 532 C522 523 534 522 540 530 Z" fill="#3b2a1f"/>
+  <!-- folds beside the nose -->
+  <path class="ink w3" d="M458 524 C448 538 444 552 446 564"/>
+  <path class="ink w3" d="M566 522 C578 536 582 548 582 560"/>
+  <!-- mouth: closed and level, only the corners lift, his left one more -->
+  <path class="ink w5" d="M464 580 C480 583 498 585 514 585 C536 585 552 579 564 569"/>
+  <path class="ink w3" d="M564 569 C568 566 570 561 570 556"/>
+  <path class="ink w3" d="M464 580 C459 579 456 576 455 572"/>
+  <path class="ink w3" d="M494 604 C504 608 520 608 530 604"/>
+  <!-- chin -->
+  <path class="ink w3" d="M492 634 C502 639 522 639 532 634"/>
+  <!-- forehead -->
+  <path class="ink w3" d="M462 330 C490 322 534 322 562 330"/>
+  <path class="ink w3" d="M476 350 C498 344 526 344 548 350"/>
+  <!-- mole on his left cheek -->
+  <circle cx="600" cy="500" r="5.5" fill="#3b2a1f"/>
+</g>
+</g>
+</g>
+</svg>
