@@ -3,7 +3,7 @@
 雙桂圍, an invented walled clan village of the 鄺 lineage in the North District (北區) of the New Territories, Hong Kong. Sunday 29 November 2026 (丙午年十月廿一), the last night of the village's ten-yearly 太平清醮 (打醮). The detective arrives at 23:45.
 Shape: an honest witness, rightly quoted, wrongly read. An old woman saw 「三叔公」 come out of the ancestral hall's back door. The whole village calls one old man 三叔公. She has never called him that in her life.
 
-**This file holds the solution and is the ruling document.** Third version: rebuilt after two hostile reviews (`tests/backbone-review-1.md`, `tests/backbone-review-2.md`); see "Repairs after reviews 1 and 2". Built from the sketch "26. 三叔公" in `../proposals/next-five-24-28.md`, without a stage 1. The case is played in Cantonese (traditional characters); this file is in English, with every name, place, term, fixed line and exhibit in Cantonese. Speech is colloquial Hong Kong Cantonese; documents are in written Chinese.
+**This file holds the solution and is the ruling document.** Third version: rebuilt after two hostile reviews and a last check (`tests/backbone-review-1.md`, `tests/backbone-review-2.md`, `tests/backbone-check-3.md`); see "Repairs after reviews 1 and 2 and the last check". Built from the sketch "26. 三叔公" in `../proposals/next-five-24-28.md`, without a stage 1. The case is played in Cantonese (traditional characters); this file is in English, with every name, place, term, fixed line and exhibit in Cantonese. Speech is colloquial Hong Kong Cantonese; documents are in written Chinese.
 
 **The player** is an inspector (督察) of the Regional Crime Unit, New Territories North (新界北總區重案組), called out at 22:40 and in charge from arrival. The partner, Conan Christie, reached the village with the scene team at 23:10; he speaks Cantonese, calls the player 「阿頭」, and is never given the solution.
 
@@ -25,7 +25,7 @@ There is no device. The killer did not answer an old woman who called his title,
 **The one fact: a kinship title is counted from the speaker.** As a rule of the lineage this is simply true: generation outranks age (論輩不論歲), and a senior is addressed by title. As a habit it is not universal: people also borrow the children's word, or a shop's. So the case does not ask the player to trust the rule. It shows the habit for these people, from four sides (proof 1).
 - The village calls 鄺德財, 76, 「三叔公」: he kept the shop at the gate for forty years, and the signboard says 「三叔公士多」.
 - 太婆, 鄺溫氏, 89, is the widow of his father's elder brother. In her house he is 「阿財」, and nobody in it has ever owed him 叔公: to her son he was an elder cousin, to her grandson 三伯.
-- The man her husband had to call 叔公 is of his grandfather's generation. One is alive: 鄺錫鴻, third son of the youngest branch, which married late in every generation and so stands three generations above a man twenty-seven years older. His eldest brother kept the hall's keys until 2015; to the old people of her husband's generation the three were 大叔公, 二叔公 and 三叔公 from the cradle.
+- The man her husband had to call 叔公 is of his grandfather's generation. One is alive: 鄺錫鴻, third son of the youngest branch, which married late in every generation and so stands three generations above a man twenty-seven years older. His eldest brother kept the hall's keys until 2015; to the old people of her husband's generation the three brothers were 叔公 by number from the cradle, and he is the third.
 
 Her statement, begun at her door by a young constable from Kowloon: 「見到三叔公由祠堂後門出嚟，我叫佢，佢冇應。」 He asked what the man was to her and could make nothing of the answer; before he could ask more she was taken ill. For the particulars his book needs he asked at the village office who 三叔公 was, and was told what any villager would say.
 
@@ -37,27 +37,27 @@ What the player must say at the gathering:
 
 ## The proofs
 
-Without her words rightly read, the evidence leaves two men and favours the wrong one: 德財 walked out of the gate at 21:39, a minute and a half after a man came out of the back door. With them rightly read it leaves one.
+Without her words the evidence leaves two men, 德財 and 錫鴻. At the opening it favours the wrong one: 德財 walked out of the gate at 21:39, a minute and a half after a man came out of the back door. With 紹基 and 駱 open, all but that gate time leans to 錫鴻 (the appointment, the objection, the form torn after 21:16), and still only she puts him at that door. Read the village's way, her words fit every record. Rightly read, they leave one man.
 
 1. **The title: her 三叔公 is 錫鴻. Four sides.**
    - *Her own words.* 「我老公在生都要叫佢叔公。」 *(Exhibit 2.)*
-   - *The genealogy.* Her husband was 耀庭; 德財 is the son of 耀庭's own brother, a nephew, whom no man calls 叔公 *(Exhibit 3)*. Two generations above 耀庭 one name is left, and he is a third son *(the 壽房 page of the same book, which Conan fetches when the player asks for it)*.
+   - *The genealogy.* Her husband was 耀庭; 德財 is the son of 耀庭's own brother, a nephew, whom no man calls 叔公 *(Exhibit 3)*. Two generations above 耀庭 one name is left, and he is a third son *(the 壽房 page of the same book, which Conan fetches when the player names the generation, with his note that no other man of that generation is alive in any branch)*.
    - *Her house.* 「伯娘邊會叫我三叔公！佢叫我阿財叫咗七十年！」 *(德財, at any time.)* 「嫲嫲叫三伯做阿財，間舖都係叫『阿財間舖』。英國鴻今個月返嚟，嫲嫲一見就叫三叔公，仲叫我斟茶。」 *(月嫻, at any time, once told whose words they are.)*
    - *Outside her house.* The dead man, of her husband's generation, used it the same way. To 紹基 at 20:50: 「九點半約咗三叔公」, meaning 錫鴻 *(紹基, once open)*. To 德財's face at 21:15: 「我約咗三叔公。」 「我咪三叔公囉！」 「你？你阿財嚟㗎咋。」 *(德財, once open.)*
-   - So the man who came out of the back door, after somebody began hammering at the front *(Exhibit 2)*, that is after 21:37 *(Exhibit 5)*, was 錫鴻.
+   - So the man who came out of the back door, after the quarrel inside and after somebody began hammering at the front *(Exhibit 2)*, that is after 21:37 *(Exhibit 5)*, was 錫鴻.
 2. **The clock: the manager was alive and talking at 21:34 and answered nothing from 21:37.** (It names nobody.)
    - 駱天佑 waited on the front steps from 21:29 to 21:40, as told *(Exhibit 5)*. At 21:33 he messaged 「坤叔，仲要等幾耐呀？」 At 21:34 the manager answered: 「等陣，傾緊。」 *(駱's phone, once open.)*
    - In the interval's quiet he heard, from about 21:31, the manager's voice raised and another man's, lower. 「唔係基哥，基哥把聲我聽咗七年。係咪三叔公？隔住個天井，我唔敢講。」 Then a shout, a heavy knock like a sack dropped, and nothing. He hammered and called for a minute, messaged 「坤叔？冇事吖嘛？」 at 21:38, and was never answered *(駱, once open; Exhibit 5; the thread)*.
    - 月嫻, seating 太婆 at 21:33, heard the two voices through the back door and thought 德財 had come back *(月嫻, once open)*.
-3. **The room: when the manager fell silent, everyone else was somewhere else, on a record.**
-   - The front door was locked inside and never opened *(Exhibit 5)*; the back door was found unbolted *(Exhibit 1)*. Whoever was talking with the manager at 21:34 left by the back door, six metres from her chair, under the lamp.
-   - 駱 was on the front camera until 21:40. 月嫻 went out of the gate at 21:35 and is on a clip in the seats at 21:37. 紹基 was on the telephone to the committee's secretary from 21:32 to 21:39, reading her the bearers' list *(his phone and hers; Conan has spoken to her)*, and went out at 21:42. 德財 went out at 21:39 *(Exhibit 4)*: had the manager been alive when 錫鴻 left that door after 21:37, 德財 had no time to follow him in.
+3. **The room: it had one way out, past her chair, and she saw one man.**
+   - The front door was locked inside and never opened *(Exhibit 5)*; the back door was found unbolted *(Exhibit 1)*. Whoever was talking with the manager at 21:34 left by the back door, six metres from her chair, under the lamp. She sat there from 21:33, heard the quarrel inside, and saw one man come out: 「由祠堂後門出嚟」, 「淨係見過佢一個」 *(Exhibit 2)*. Every man in that room after 21:33 passed her chair. And at 21:33 the door was pushed to and nobody stood under the lamp *(月嫻, once open)*: he was inside it, not waiting at it.
+   - Three of the others are placed by records. 駱 was on the front camera until 21:40. 月嫻 went out of the gate at 21:35 and is on a clip in the seats at 21:37. 紹基 was on the telephone to the committee's secretary from 21:32 to 21:39, reading her the bearers' list *(his phone and hers; she confirms it when Conan is asked to ring her)*, and went out at 21:42. 德財 has no record from 21:18 to 21:39 *(Exhibit 4)*: he is cleared by her count of one man, and by nothing else. Her order of events (the hammering, then the man) and the 85 seconds from that door to the gate support it; the case does not need them.
    - The withdrawal form lay whole on the desk at 21:16 *(德財, once open)* and was found torn *(Exhibit 1)*. Only the member who objected would be handed it. He is 錫鴻 *(紹基 and 駱, once open; 錫鴻, once his secret is out)*.
 
 ## The false trails
 
 - **鄺德財, the village's 三叔公.** Nearly all of it is true. He threatened the manager before thirty people that afternoon. He was in the account room; his hearing aid is on the desk. He left by the back door. Deaf without the aid, he would not have answered her either. The village believes he is the member who objected. He denies having been near the hall, and he walked out of the gate at 21:39.
-- **"He came back."** 月嫻 thought so at 21:33. A man who had left his hearing aid behind would.
+- **"He came back."** 月嫻 thought so at 21:33. A man who had left his hearing aid behind would. It is the killer's best ground (lie 3), and no record answers it; her count does.
 - **冼月嫻:** twenty-three minutes inside the walls for an old woman's pills, across the lane from the back door, in a house that has no share. **鄺紹基:** inside at the minute of the blow; the next manager. **駱天佑:** at the hall door with HK$6 million waiting on Monday's signature, and he says he heard nothing.
 - **The cash.** HK$200,000 in an open safe suggests a thief until one sees it was left.
 
@@ -70,7 +70,7 @@ Without her words rightly read, the evidence leaves two men and favours the wron
 - **Walking.** Gate to front door: 60 m, 50 seconds. Front door round to the back door: 45 m, 40 seconds. Back door to the gate by the east row: 100 m, 85 seconds. 德財's house to the gate: 110 m, a minute and a half. 紹基's house, 正巷2號, is 15 m inside the gate; from it to the back door and back to the gate is three minutes and more.
 - **Sight.** From the front steps: the main lane and the gate, for a man who is looking; nothing of the back lane or the side rows. From 21:31 駱 faced the door. From 太婆's door and kitchen window: the back door and the lane. Anyone who uses the back door passes her chair.
 - **Sound.** While the opera plays, nothing said in the hall is heard outside. In the interval, raised voices in the account room reach the front door, and the lane, as voices without words; hammering on the front door is heard in the account room and in the back lane.
-- **The gate camera** is the village office's, on the gate-house, and names everyone who passes. The village knows it is there; so does 錫鴻, and his first account fits it to the minute.
+- **The gate camera** is the village office's, on the gate-house, and names everyone who passes. It sees the archway only: who passes and when, nothing of the lanes inside, so not which lane a man came by. The village knows it is there; so does 錫鴻, and his first account fits it.
 - **What closes the circle.** The gate recording from 20:40, when the village emptied onto the ground, to 22:30. Between 22:40 and 23:20 the police, with 阿巫 and two elders holding the keys, opened and searched every house: nobody but 太婆. The five suspects are the five who came inside the walls.
 - **The festival's clock (times invented; the order is 粉嶺圍's of 1990).** Opera from 20:00; interval 21:20 to 21:40; 祭大幽 begins at 21:45; at its end, about 22:30, the 大士王 is carried round through the walls, past the hall, and burnt (化大士). The police stopped it. He stands unburnt on the ground. 酬神 and 送神 are in the morning.
 - **Phones and the laboratory.** The dead man's phone is locked. Villagers' clips, with Conan: 月嫻 in the seats at 21:37; 紹基 with the megaphone at 21:45; 錫鴻 at the back of the shed at 21:50; 德財 at the committee table at 21:52. No laboratory tonight. The weight was wiped. The clothes of all five are bagged; nothing shows to the eye by lamplight.
@@ -118,38 +118,38 @@ Three of these are public names and not counted from the speaker, and the file o
   - 21:10 in at the gate, to his father's house in the east row. He lit incense and sat. (True.)
   - 21:29 he knocked at the back door; 21:30 耀坤 let him in and pushed the door to. The offer: one man's share and HK$200,000 tonight for his signature. He tore the form. The answer is under Truth. 「廿五年，我寄咗幾多鎊返嚟！」 About 21:36 he struck, once.
   - At once somebody hammered on the front door and called for the manager. He wiped the weight on the red cloth of the pork tray, hung it back, left the cash (he is not a thief), and went out by the back door at 21:38, pulling it shut.
-  - 太婆, in her chair under the lamp: 「三叔公！仲唔出去睇戲？」 He did not answer. He stood in the dark of the cross lane, saw two men go out at the gate, and when it was clear went out himself at 21:44.
+  - 太婆, in her chair under the lamp: 「三叔公！仲唔出去睇戲？」 He did not answer. He waited in the dark of the east row while three men went out at the gate (21:39, 21:41, 21:42), and when it was quiet went out himself at 21:44.
   - About 23:10 he heard on the ground that somebody had seen 「三叔公」 come out of the back door and that the police had 德財. He knew who had seen, and whom. He need only say nothing.
 - **What he knows and does not.** He knows the gate camera, and that a man hammered at the front at 21:37. He does not know who, how long the man had stood there or what he heard; nor that the manager had answered a message at 21:34; nor that 月嫻 heard voices; nor what the constable wrote; nor that 紹基 was on the telephone.
-- **Public story:** 「我九點十分入圍，返阿爸間屋上炷香，最後一晚吖嘛。坐到打鑼先出返嚟。祠堂？我冇行近。」 (It fits the camera. Only the eight minutes in the room are missing.)
+- **Public story:** 「我九點十分入圍，返阿爸間屋上炷香，最後一晚吖嘛。聽到打鑼，再坐咗陣先出返嚟。祠堂？我冇行近。」 (It fits the camera: the gongs at 21:40, the gate at 21:44. Only the eight minutes in the room are missing.)
 - **Secret (not the crime):** he is the member who objected, the man holding up sixty-two other men's money, and he has let 德財 carry the blame for it; and the takeaway did not sell, it failed.
 - **What breaks it:** the minute's 「壽房：鄺耀坤（代）」 (Exhibit 6) put to him with a villager's word that he is all there is of 壽房 (德財 or 月嫻, freely); or 紹基 or 駱, once open, naming him as the objector. **Once it is out:** the objection, the HK$21 million, the shop. And, if 紹基's account of the appointment is put to him: 「係約咗。我冇去。同佢冇嘢好傾，我已經去咗地政處。」 Nothing but her title moves him from that.
 - **His best lie at each stage, and what beats it.** He gives ground only to a source.
   1. *At my father's house throughout.* Asked what 太婆 calls him: 「阿婆睇住我大，叫我鴻仔。」 Beaten by a villager on what she calls whom (德財, 月嫻; 紹基 once open), or by the 壽房 page of the genealogy, put with her own sentence (Exhibit 2). A bare guess: 「邊個話㗎？」
   2. *She follows the children.* 「老人家跟細路叫啫。成條村邊個唔係叫阿財做三叔公？夜麻麻，後巷得一盞燈。」 His strongest ground, because people do speak so. Beaten by her sentence, 「我老公在生都要叫佢叔公」, with Exhibit 3 (德財 was her husband's own nephew); or by 月嫻 (no child of that house ever called 德財 叔公).
-  3. *At the door, not in the room.* (Given only when her title, from a source, has put him at that door; never to 紹基's word alone.) 「係，阿坤約我九點半。我拍後門，冇人應。等咗一陣，前門有人拍門拍到嘭嘭聲，我唔想畀人撞見，咪走囉。阿婆見我由門口行開啫。」 On this story the manager lay dead before 21:29. Beaten, without 駱's ear, by the manager's reply at 21:34 (alive, and 「傾緊」 with somebody, while 錫鴻 says he stood at a door nobody answered), and by Exhibit 5 (the hammering began at 21:37: eight minutes at that door).
-  4. *His best story.* 「好，我入咗去。嘈完我撕咗張紙就走，佢仲喺度鬧我。我出到後巷，前門先有人拍門。阿婆叫我，我嬲到唔想應。行到橫巷，見到阿基由圍門嗰邊行上嚟。」 Pressed, it becomes 「或者係阿財，夜麻麻睇唔清」. Beaten on records. 紹基 was on the telephone until 21:39 and three minutes from that door and back (two phones; Exhibit 4). 德財 was out of the gate at 21:39, 85 seconds from the door 錫鴻 left after 21:37 (Exhibits 2, 4, 5). 月嫻 was gone at 21:35; 駱 was on camera. The manager, who answered in a minute at 21:34 and was waiting to call 駱 in, answered neither the hammering nor the message at 21:38 (Exhibit 5; the thread). And she has him coming out after the hammering began, as he himself had it in lie 3. If the manager was alive when 錫鴻 left, nobody was left inside the walls to kill him. 駱's ear (the shout, the knock, the silence) agrees.
+  3. *At the door, not in the room.* (Given only when her title, from a source, has put him at that door; never to 紹基's word alone.) 「係，阿坤約我九點半。我去到後門，佢喺入面同人嘈緊，我喺門口等。等咗一陣，前門有人拍門拍到嘭嘭聲，我唔想畀人撞見，咪走囉。阿婆見我由門口行開啫。入面嗰個？或者係阿財返轉頭。」 It fits the reply at 21:34, 駱's ear, 月嫻's own belief, the hearing aid, the threat and 德財's 21:39, and no record beats it. Three things do. Her verb: he came 「由祠堂後門出嚟」; he did not stand at it. Her count: the front door was locked, so the man he says was inside had to come out past her chair, and 「淨係見過佢一個」 (Exhibits 2, 5). And 月嫻, once open: at 21:33 the door was pushed to and nobody stood under the lamp.
+  4. *His best story.* 「好，我入咗去。嘈完我撕咗張紙就走，佢仲喺度鬧我。我出到後巷，前門先有人拍門。阿婆叫我，我嬲到唔想應。行到橫巷，見到阿基由圍門嗰邊行上嚟。」 Pressed, it becomes 「或者係阿財，夜麻麻睇唔清」. Beaten by her count, not by a record. Whoever went in after him, or came out, passed her chair, and she saw one man; the front door never opened (Exhibits 2, 5). Records place three besides: 紹基 was on the telephone until 21:39 and three minutes from that door and back (two phones; Exhibit 4); 月嫻 was gone at 21:35; 駱 was on camera. For 德財 there is only her eyes. In support, and not needed: the manager, who answered in a minute at 21:34 and was waiting to call 駱 in, answered neither the hammering nor the message at 21:38 (Exhibit 5; the thread); she has the hammering first and the man after; 駱's ear (the shout, the knock, the silence) agrees.
   5. 「我要見律師。」 He never confesses.
 
 ### 鄺德財, 76 (the village's 三叔公)
 - 福房, head of his branch. Kept 三叔公士多 for forty years; his daughter-in-law keeps it now. Upright and strong for his age. Deaf, an aid in the left ear; without it he bellows. He hears a plain question put close. He signed the 2019 minute for 福房 and was glad to.
 - **Wants:** the accounts. **Fears:** being the fool who signed what he had not read. **Cannot help:** shouting; walking out.
-- **Tonight.** 21:04 in at the gate behind 耀坤; hammered on the back door at 21:06 until it opened. Ten minutes over the deductions. About 21:15: 「你走啦，我九點半約咗三叔公。」 「我咪三叔公囉！」 「你？你阿財嚟㗎咋。細路叫你幾聲，你就當真。」 He tore the aid from his ear, 「我唔聽！」, slammed it on the desk and went out by the back door at 21:16. He saw 月嫻 at 伯娘's kitchen window. He went home to the west row and sat alone, twenty minutes, with a beer. At 21:37 he set out for the ground; out of the gate at 21:39.
-- **Public story:** 「我入圍返屋企坐，坐到差唔多九點八先出返嚟。祠堂我冇去過。邊個話見到我，叫佢出嚟對質！」 He supposes the witness is 月嫻.
+- **Tonight.** 21:04 in at the gate behind 耀坤; hammered on the back door at 21:06 until it opened. Ten minutes over the deductions. About 21:15: 「你走啦，我九點半約咗三叔公。」 「我咪三叔公囉！」 「你？你阿財嚟㗎咋。細路叫你幾聲，你就當真。」 He tore the aid from his ear, 「我唔聽！」, slammed it on the desk and went out by the back door at 21:16. He saw 月嫻 at 伯娘's kitchen window. He went home to the west row and sat alone, twenty minutes, with a beer. The interval ends with the gongs at 21:40 and 祭大幽 begins at 21:45, where the head of a branch must stand: at 21:37 he set out for the ground; out of the gate at 21:39.
+- **Public story:** 「我入圍返屋企坐，坐到差唔多九點八先出返嚟。祠堂我冇去過。邊個話見到我，叫佢出嚟對質！」 He supposes the witness is 月嫻, who truly saw him, and denies it all the same: he reckons she will not stand to it to his face, against the man her roof hangs on.
 - **Why he lies:** he threatened the man before thirty people and was in the room twenty minutes before he died. **Secret:** those ten minutes, and the hearing aid left on the desk.
 - **What breaks it:** the hearing aid (Exhibit 1), put to him. The quarrel alone: 「嘈交犯法呀？」
-- **He sees what her words are worth the moment he hears them.** Told that the witness is 伯娘 and that she said 「三叔公」, he shouts it, secret or no secret: 「伯娘邊會叫我三叔公！佢叫我阿財叫咗七十年！佢口中嘅三叔公係英國鴻，高我三輩嗰個！你哋捉錯人！」 It is an accused man's protest and proves nothing until her sentence, the genealogy and 月嫻 bear it out. What he cannot add, until his secret is out, is the dead man's own words: they were said in a room he swears he never entered.
+- **He sees what her words are worth the moment he hears them; he gives it in two beats.** Told that the witness is 伯娘 and that she said 「三叔公」, he protests at once, secret or no secret: 「伯娘邊會叫我三叔公！佢叫我阿財叫咗七十年！你哋捉錯人！」 The name comes only when he is asked 「咁佢叫邊個做三叔公？」: 「英國鴻囉，高我三輩嗰個！」 It is an accused man's protest and proves nothing until her sentence, the genealogy and 月嫻 bear it out. What he cannot add, until his secret is out, is the dead man's own words: they were said in a room he swears he never entered.
 - **Once it is out:** all of it; the dead man's words exactly; the desk (cash in bundles, a typed paper lying whole, the steelyard hanging); 月嫻 at the window; and 「坤叔約嘅係英國鴻！」
 - **Freely, if asked:** 「佢係我伯娘，我阿爸嘅阿嫂。」 That 錫鴻 is all there is of 壽房.
 
 ### 冼月嫻, 47
 - Widow of 太婆's grandson; mother of the great-granddaughter. She has looked after 太婆 for nine years.
-- **Wants:** to keep the roof. The house stands in the name of a small family trust (鄺積善堂) whose only living men are 德財 and his sons; when 太婆 dies it is theirs, and she has asked 德財 whether she may stay and had no answer. **Fears:** that. **Cannot help:** keeping her head down, and noticing everything.
-- **Tonight.** 21:12 in at the gate for 太婆's nine o'clock pills. At 21:16, from the kitchen window, she saw 德財 burst out of the back door and go off down the lane, and heard 耀坤 shout after him: 「聽朝我簽畀你睇！」 She bathed 太婆 at the back of the house (21:22 to 21:32) and at 21:33 sat her at the door to watch for the 大士王. As she did, she heard 耀坤's voice raised in the account room and a man's answering. She thought 德財 had come back. Out of the gate at 21:35.
+- **Wants:** to keep the roof. The house stands in the name of a small family trust (鄺積善堂) whose manager is 德財; when 太婆 dies it is for him to say who lives in it, and she has asked him whether she may stay and had no answer. **Fears:** that. **Cannot help:** keeping her head down, and noticing everything.
+- **Tonight.** 21:12 in at the gate for 太婆's nine o'clock pills. At 21:16, from the kitchen window, she saw 德財 burst out of the back door and go off down the lane, and heard 耀坤 shout after him: 「聽朝我簽畀你睇！」 She bathed 太婆 at the back of the house (21:22 to 21:32) and at 21:33 sat her at the door to watch for the 大士王. As she did, she heard 耀坤's voice raised in the account room and a man's answering. The back door was pushed to and nobody stood under the lamp. She thought 德財 had come back. Out of the gate at 21:35.
 - **Public story:** 「我返去畀嫲嫲食藥，同佢沖涼，臨走扶佢出門口坐。我乜都冇見到，乜都冇聽到。」 (The last clause is the lie.)
 - **Why she lies; her secret:** 「我一個外姓人」: she will not be the one who puts 三伯 in the dock, when her roof hangs on his word.
 - **What breaks it:** 德財's account, once open, that she was at the window when he came out. The twenty-three minutes alone: 「同老人家沖涼，你估好快？」
-- **Once it is out:** all of it, by the kitchen clock. **Freely, once told the witness is 太婆 and what she said:** the lines in proof 1; and that the 人緣榜 has no 鄺錫鴻: 「榜上面啲名係坤叔交出去嘅。」
+- **Once it is out:** all of it, by the kitchen clock, and: 「我扶嫲嫲出去坐嗰陣，後門掩埋，燈下面冇人。」 **Freely, once told the witness is 太婆 and what she said:** the lines in proof 1; and that the 人緣榜 has no 鄺錫鴻: 「榜上面啲名係坤叔交出去嘅。」
 
 ### 鄺紹基, 55
 - 祿房. Indigenous inhabitant representative (「村長」); a container yard on village land; vice-chairman of the committee; the obvious next manager.
@@ -163,14 +163,14 @@ Three of these are public names and not counted from the speaker, and the file o
 ### 駱天佑, 44
 - Land consultant (土地顧問), 元朗; formerly a clerk in a District Lands Office. Not a 鄺. His 8% falls due when the manager signs.
 - **Wants:** Monday's signature. **Fears:** the minute, which he drafted; and what he did at 21:40. **Cannot help:** reckoning his own position before he speaks.
-- **Tonight.** 21:28 in at the gate; 21:29 at the front door; knocked, messaged 「坤叔，我到咗正門」. He saw 紹基 come in at 21:30 and go into his house; from 21:31 he faced the door and saw nobody. The rest as in proof 2. At 21:40 the gongs began and he walked away; out at 21:41, 紹基 calling after him. He told himself the old man had gone out at the back with his visitor.
+- **Tonight.** 21:28 in at the gate; 21:29 at the front door; knocked, messaged 「坤叔，我到咗正門。」 He saw 紹基 come in at 21:30 and go into his house; from 21:31 he faced the door and saw nobody. The rest as in proof 2. At 21:40 the gongs began and he walked away; out at 21:41, 紹基 calling after him. He told himself the old man had gone out at the back with his visitor.
 - **Public story:** 「坤叔約我嚟簽文件。我拍門冇人應，等咗十分鐘，走咗。入面有冇聲？做緊大戲，鑼鼓咁嘈，邊聽到吖。」
 - **Why he lies:** what he heard says what the meeting was for, and that he heard a man go down and left. **Secret:** the minute: 「坤叔話壽房同意，叫我照寫。有冇問過，我冇問。」
 - **What breaks it:** the interval (Conan, or anyone on the ground) with Exhibit 5 (he listens and hammers at 21:37). Either alone: 「好似有嘢跌低啫。」
 - **Once it is out:** what he heard; his phone, with the whole thread; that he has never met 錫鴻 (「坤叔唔畀我掂嗰位鄺生」) and cannot put a name to the voice; and, when the minute is put to him, the sentence above.
 
 ### Not suspects (exhibit statements, or through Conan)
-- **太婆, 鄺溫氏 (溫蓮), 89.** Cataracts done in 2023; she sees and hears well for her age. She walks with a frame and does not cross her threshold unhelped. In the constable's book, as on the 榜, she has no given name.
+- **太婆, 鄺溫氏 (溫蓮), 89.** Cataracts done in 2023; she sees and hears well for her age. She walks with a frame and does not cross her threshold unhelped: she sat at her door from 21:33 until the constable came at 22:50. She heard two voices raised inside, without words, a shout and a thump, then the hammering at the front; to her it was 阿坤 quarrelling as he always does, and 「入面有人嘈」 is all of it she had time to tell. In the constable's book, as on the 榜, she has no given name.
 - **警員伍卓然, 24.** Three months at 上水; from 觀塘, where 三叔公 is one man and everyone calls him that.
 - **The village office clerk,** who told him what the signboard says. **阿巫, 72,** the hall's keeper, not a 鄺. **The committee's secretary. The great-granddaughter,** outside the ward.
 
@@ -184,7 +184,7 @@ Three of these are public names and not counted from the speaker, and the file o
 | 「九點半到祠堂正門等。我叫你先好入嚟。帶埋二〇一九嗰份嘢。」 | 耀坤 to 駱, WhatsApp, 20:55 | 駱's phone (once open) |
 | 「你走啦，我九點半約咗三叔公。」 「我咪三叔公囉！」 「你？你阿財嚟㗎咋。細路叫你幾聲，你就當真。」 | 耀坤 and 德財, about 21:15 | 德財 (once open) |
 | 「聽朝我簽畀你睇！」 | 耀坤, after 德財, 21:16 | 德財, 月嫻 (once open) |
-| 「坤叔，仲要等幾耐呀？」 「等陣，傾緊。」 「坤叔？冇事吖嘛？」 | 駱 at 21:33; 耀坤 at 21:34; 駱 at 21:38, WhatsApp | 駱's phone (once open) |
+| 「坤叔，我到咗正門。」 「坤叔，仲要等幾耐呀？」 「等陣，傾緊。」 「坤叔？冇事吖嘛？」 | 駱 at 21:29 and 21:33; 耀坤 at 21:34; 駱 at 21:38, WhatsApp | 駱's phone (once open) |
 | 「…你喺呢條村算老幾呀？」 「廿五年，我寄咗幾多鎊返嚟！」 | 耀坤 and 錫鴻, about 21:35 | 錫鴻 only; 駱 heard a shout without words |
 | 「三叔公！仲唔出去睇戲？」 | 太婆 to 錫鴻, 21:38 | 錫鴻 only; Exhibit 2 has 「我叫佢，佢冇應」 |
 | 「我老公在生都要叫佢叔公。」 | 太婆 to the constable, asked what 三叔公 is to her, 22:52 | Exhibit 2 |
@@ -215,7 +215,7 @@ Gate and hall times are the cameras'. Other times are the speaker's: the kitchen
 | 21:33 | 月嫻 seats 太婆 at the door, hears the voices, leaves. 駱 messages. | 月嫻; 駱 |
 | 21:34 | 耀坤 replies: 「等陣，傾緊。」 | 駱's phone |
 | 21:35 | 月嫻 out at the gate; in the seats at 21:37. | Exhibit 4; a clip |
-| 21:36 | The shout; the blow; silence. | 駱 |
+| 21:36 | The shout; the blow; silence. | 駱; 太婆 hears it |
 | 21:37 | 駱 listens, hammers, calls; 21:38 messages. No answer. 德財 leaves his house. | Exhibit 5; 駱; 太婆 and 錫鴻 hear it |
 | 21:38 | 錫鴻 out by the back door. 太婆 calls. He does not answer. | Exhibit 2; 錫鴻 |
 | 21:39 | 德財 out at the gate. | Exhibit 4 |
@@ -231,13 +231,13 @@ Gate and hall times are the cameras'. Other times are the speaker's: the kitchen
 
 ## What the detective is told, and what the suspects are told
 
-- **The detective,** from the division's first report through Conan: 鄺耀坤 was found dead in the account room at 22:22, struck once from behind. The report names 鄺德財, known to all as 三叔公: he threatened the dead man that afternoon and is said to be the member who objected to the pay-out; his hearing aid is on the desk; the old lady opposite saw him come out as somebody hammered at the front, and a minute and a half later he walked out of the gate. Five people came inside the walls and are in the village office. It is the inspector's case to confirm or to break.
+- **The detective,** from the division's first report through Conan: 鄺耀坤 was found dead in the account room at 22:22, struck once from behind. The report names 鄺德財, known to all as 三叔公: he threatened the dead man that afternoon and is said to be the member who objected to the pay-out; his hearing aid is on the desk; the old lady opposite heard a quarrel inside and hammering at the front and saw him come out, and a minute and a half later he walked out of the gate. Five people came inside the walls and are in the village office. It is the inspector's case to confirm or to break.
 - **The suspects** are told: 坤叔 was found dead in the account room, struck on the head, between nine and ten; the police are speaking to everyone who was inside the walls; a witness saw 鄺德財 come out of the hall's back door. Not who, nor her words.
 - **Why each innocent lets the reading stand.** None has seen the constable's book. 德財 did come out of that door, and supposes 月嫻 said so. 月嫻 saw him, supposes someone else did too, and will not add her word. 紹基 knows the appointment was 錫鴻's, believes 德財 pushed in first, and prefers it. 駱 knows nobody's kin. Only 錫鴻 heard her call.
 
 ## Exhibits
 
-Seven; about 715 characters, the longest about 215. None names the killer. Exhibit 2 names, in its last line, the wrong man; Exhibit 4 seems to agree with it.
+Seven; about 725 characters, the longest about 225. None names the killer. Exhibit 2 names, in its last line, the wrong man; Exhibit 4 seems to agree with it.
 
 **1. 現場紀錄（重案組先遣，2330時）**
 > 鄺氏宗祠帳房。死者鄺耀坤，70歲，伏屍枱前，面向夾萬。後腦一處鈍器傷；法醫初步意見：一擊致命，他人所為，死於晚上九時至十時之間。
@@ -247,7 +247,7 @@ Seven; about 715 characters, the longest about 215. None names the killer. Exhib
 
 **2. 警員伍卓然記事冊**
 > 2026年11月29日2250時，雙桂圍後巷9號門外。向鄺溫氏（女，89歲）查問。證人剛知悉死訊，氣促。
-> 證人稱：「我坐喺門口等睇大士王。聽到前面有人大力拍門，跟住見到三叔公由祠堂後門出嚟，我叫佢，佢冇應，急急腳走咗。淨係見過佢一個。」
+> 證人稱：「我坐喺門口等睇大士王。聽到入面有人嘈，跟住前面有人大力拍門，跟住見到三叔公由祠堂後門出嚟，我叫佢，佢冇應，急急腳走咗。淨係見過佢一個。」
 > 問：三叔公是證人甚麼人？答：「我老公在生都要叫佢叔公。」
 > 2254時證人胸口不適，查問中止，召救護車。未及問姓名、年歲、衣著。
 > 2258時向村公所職員查詢：三叔公即鄺德財（男，76歲），圍門外士多東主。
@@ -278,23 +278,23 @@ Seven; about 715 characters, the longest about 215. None names the killer. Exhib
 **7. 北區地政處致鄺崇禮祖司理函（2026年11月24日）**
 > 貴祖農地收回，特惠補償合共港幣七千五百六十萬元。本處接獲貴祖一名成員書面反對司理領款，已轉介北區民政事務處。在反對撤回或解決前，本處暫不發放款項。
 
-**Held back for Conan** (given when asked, or when it bears on what the player has just learnt): the plan, distances, sight and sound; the festival's clock and the interval; the clips; the search of the houses; that 德財 kept 三叔公士多; where 太婆 is, and what her great-granddaughter and the constable say (Ground rules); 紹基's call, once 紹基 has shown it; what a 司理 is, that a share is every male descendant's from birth, that a house without a man has none, that the Department pays nothing while a member objects or while there is no manager, and that a new Ordinance, not yet in force, may let it pay over an objection. **The genealogy.** The book is in the account room's cupboard; Exhibit 3 is the page the division copied for its suspect. When the player asks for the rest (whom 太婆's husband had to call 叔公; who stands two generations above him; 壽房; 錫鴻), Conan fetches the 壽房 page: 「廿二世　錫鴻，三子。兄二人，歿，無嗣。」 If the player asks how titles work, Conan gives only: 「圍村論輩唔論歲。」 He does not apply it.
+**Held back for Conan** (given when asked, or when it bears on what the player has just learnt): the plan, distances, sight and sound; the festival's clock and the interval; the clips; the search of the houses; that 德財 kept 三叔公士多; where 太婆 is, and what her great-granddaughter and the constable say (Ground rules); 紹基's call, once 紹基 has shown it; what a 司理 is, that a share is every male descendant's from birth, that a house without a man has none, that the Department pays nothing while a member objects or while there is no manager, and that a new Ordinance, not yet in force, may let it pay over an objection. **The genealogy.** The book is in the account room's cupboard; Exhibit 3 is the page the division copied for its suspect. When the player asks for the rest, Conan does not do the reckoning. He asks: 「阿頭，揭邊一輩？」 The player must say it (two generations above her husband, 「高兩輩」; or 壽房; or 錫鴻 by name). Then Conan fetches the 壽房 page, 「廿二世　錫鴻，三子。兄二人，歿，無嗣。」, and adds from his own look through the whole book, since that page cannot show it: 「嗰一輩，三房計埋，在生得返佢一個。」 If the player asks how titles work, Conan gives only: 「圍村論輩唔論歲。」 He does not apply it.
 
 ## Solution chain
 
 1. The first report fits the log. But the constable's last line is the village office's, not hers. What she said is that her husband had to call the man 叔公 (Exhibit 2); her husband was 耀庭, and 德財 is his brother's son (Exhibit 3). Not 德財. Then who?
-2. The papers do not say. The question, to the right person. To 德財, told whose words they are: he shouts it. To 月嫻: 「嫲嫲叫三伯做阿財；佢口中嘅三叔公係英國鴻。」 The 壽房 page, asked for, checks it: two generations up, a third son.
-3. So the man she saw come out, after the hammering began, was 錫鴻: in the room when the manager fell silent.
+2. The name, by either of two fair ways. *The question, to the right person.* 德財, told whose words they are, protests that she calls him 阿財 and, asked whom she does call 三叔公, names 英國鴻; 月嫻: 「嫲嫲叫三伯做阿財；佢口中嘅三叔公係英國鴻。」 *Elimination.* Of the men in the log (Exhibits 2 to 4) only 錫鴻 and 紹基 are left, and 紹基 shows his call. Either way the turn is step 1, and the 壽房 page, asked for by generation, checks it: two generations up, a third son, the only man of that generation alive.
+3. So the one man she saw come out, after the quarrel and the hammering, was 錫鴻: in the room when the manager fell silent.
 4. The hearing aid opens 德財: the dead man's 「你阿財嚟㗎咋」, the form whole at 21:16, 月嫻 at the window. That opens 月嫻: voices again at 21:33.
 5. The interval and Exhibit 5 open 駱: the voices, the reply at 21:34, the blow, the silence.
 6. Exhibit 6 and 「壽房得返佢一個」 open 錫鴻's secret; that and the minute open 紹基: the appointment, and what it was for.
-7. The retreats, each beaten by a source; the last on records (紹基's call, the gate, the two cameras, the thread).
+7. The retreats, each beaten by a source; the last two by her count of one man, with records for the other three (紹基's call, the gate log, the front camera).
 8. **Order.** None is forced, but nothing moves 錫鴻 off his first story except her title, from a source.
 9. **The partner's question, a last resort** (only when a villager has said that 太婆 calls 德財 「阿財」 and the player has gone three turns without asking who her 三叔公 is): 「阿頭，如果太婆叫佢做阿財，咁佢口中嗰個三叔公，會唔會係第二個？」
 
 ## Elimination
 
-- **德財:** not the man she saw (proof 1). The man in the room left after 21:37; 德財 could not have followed him in and reached the gate by 21:39. So he is cleared exactly when her title is read, and not before.
+- **德財:** not the man she saw (proof 1). The room's other door was locked, she sat at this one from 21:33, and she saw one man: had 德財 gone back, he passed her chair going in or coming out (proof 3). He is cleared by her eyes, exactly when her title is read, and by no record: the log has him inside the walls from 21:18 to 21:39.
 - **月嫻:** the manager answered at 21:34; she was out of the gate at 21:35 and in the seats at 21:37 (Exhibit 4; a clip).
 - **紹基:** on the telephone from 21:32 to 21:39, heard throughout by the secretary at the committee table; out at 21:42 (Exhibit 4), seen by 駱; his house is three minutes and more from the back door and back. Not his voice (駱).
 - **駱:** on camera on the front steps from 21:29 to 21:40; the front door never opened (Exhibit 5); out at 21:41.
@@ -303,10 +303,10 @@ Seven; about 715 characters, the longest about 215. None names the killer. Exhib
 
 ## Shortcuts checked
 
-- **The papers alone.** Exhibits 2 and 3 say "not her husband's nephew". They do not say who: the minute names no 壽房 man, the letter no objector, and the log shows three men inside at 21:36 and favours 德財.
-- **Her words removed, or left as the village reads them.** 德財 or 錫鴻, and every record leans to 德財: the aid, the threat, 21:39. Against him only softer things: he left the aid a second time; the voice was low.
+- **The papers alone.** Exhibits 2 and 3 say "not her husband's nephew". With the log they leave 錫鴻 or 紹基 and do not say which: the minute names no 壽房 man, the letter no objector. A player who comes to the name this way has already made the turn (the last line of Exhibit 2 is not hers); the killer still asks 「邊個話㗎？」 until a source says it.
+- **Her words removed.** 德財 or 錫鴻. At the opening the aid, the threat and 21:39 lean to 德財; with 紹基 and 駱 open, the appointment, the objection and the torn form lean to 錫鴻, and nothing puts him at the door. Two men still. **Left as the village reads them,** her words fit every record: 德財 came back for his aid.
 - **Everyone open, and the title unread.** 紹基 gives the appointment; 錫鴻 says he did not keep it, and lie 3 is never drawn by that alone. The case cannot close without her words.
-- **The reply at 21:34, the call, the log:** each names nobody. Together they close the room only after her title has put 錫鴻 in it.
+- **The reply at 21:34, the call, the log:** each names nobody. Together they place three people. The room is closed by her count, and only after her title has put 錫鴻 in it.
 - **A player who knows lineage titles** and says so: accepted at the gathering; in the interviews the killer asks 「邊個話㗎？」 until a villager or the 壽房 page has said it.
 
 ## The trick against the gate
@@ -315,10 +315,10 @@ Native: it needs a village of one surname, where generation outranks age. One pl
 
 ## Accepted limits
 
-- **In life the inspector would wait for the ward's morning round** and ask her: 「係咪阿財？」 The game gives the night, and a village that will not wait for it.
-- **Nothing physical names the hand tonight.** The weight was wiped; the clothes are bagged; the laboratory is closed. The tie between the man and the act is her eyes, a lock, and four records of where everyone else was.
-- **Only 駱 heard the blow.** The hour no longer rests on him: the reply at 21:34, the hammering unanswered at 21:37 and her order of events carry it.
-- **Her order of events** (the hammering, then the man) is an old woman's; the killer's own lie 3 agrees with it.
+- **In life the inspector would wait for the ward's morning round** and ask her: 「係咪阿財？」 Here the ward will not promise that she can be questioned in the morning, or at all; and to confirm the report tonight is to send four people home, one of them free to fly to England.
+- **Once the title is read, the hand rests on the old woman's count of one man, with a locked front door, and on no record.** Nothing physical names it tonight: the weight was wiped, the clothes are bagged, the laboratory is closed. Three records (紹基's call, the gate log, the front camera) clear 紹基, 月嫻 and 駱; only her eyes clear 德財.
+- **Only 駱 speaks of the blow.** She heard the quarrel (Exhibit 2) and was asked no more. The hour rests on the reply at 21:34 and the hammering unanswered at 21:37.
+- **Her order of events** (the quarrel, the hammering, then the man) is that of a woman of 89, taken ill four minutes into her statement. It is support only: if her order is wrong, her count still stands.
 - **The constable** asked one question before she was taken ill, and then asked the village office, as a stranger would.
 - **Her habit is shown, not proved.** Four sides say she calls 錫鴻 三叔公 and 德財 阿財. No rule says she must. See Open point 1.
 - **Sound through a hall is asserted.** Medicine gives an hour; the clock is two cameras' and two phones'.
@@ -336,7 +336,7 @@ Native: it needs a village of one surname, where generation outranks age. One pl
 
 ## What the engine needs
 
-Nothing new in the engine. In the case file: the table of titles in every sheet, with the gloss at first use; 德財's and 月嫻's free answers, which lie outside their secrets; the stage director's "how"; and three things Conan does only on the player's asking: fetch the 壽房 page, read 駱's thread once 駱 hands over the phone, and confirm 紹基's call with the secretary.
+Nothing new in the engine. In the case file: the table of titles in every sheet, with the gloss at first use; 德財's and 月嫻's free answers, which lie outside their secrets; the stage director's "how"; and three things Conan does only on the player's asking: fetch the 壽房 page (after asking which generation), read 駱's thread once 駱 hands over the phone, and confirm 紹基's call with the secretary.
 
 ## Words the recogniser will mishear
 
@@ -391,8 +391,9 @@ Nothing new in the engine. In the case file: the table of titles in every sheet,
 5. **The gate log names every exit and leans to the wrong man.** Recommend: keep; it needs no camera trick and no sample frame.
 6. **福房, 祿房, 壽房; 雙桂圍; a hall inside the wall.** Recommend: keep all three.
 7. **The look.** Recommend: the woodblock print, a sample set beside Case 24's.
+8. **Where the hand rests.** Once the title is read, it is her count of one man (「淨係見過佢一個」) with the front door locked, and no record: 德財 is cleared by her eyes alone. Recommend: accept it and say so; a record for 德財 would undo the two men the opening needs.
 
-## Repairs after reviews 1 and 2
+## Repairs after reviews 1 and 2 and the last check
 
 **Review 1** (all kept unless changed below).
 
@@ -407,19 +408,31 @@ Nothing new in the engine. In the case file: the table of titles in every sheet,
 
 | Change | What was done |
 |---|---|
-| 1. A record for 紹基; "阿基 went in after me" | A call with the committee's secretary, 21:32 to 21:39, on two phones. The killer's best story is written out as lie 4 and beaten on records. |
+| 1. A record for 紹基; "阿基 went in after me" | A call with the committee's secretary, 21:32 to 21:39, on two phones. The killer's best story is written out as lie 4. ("Beaten on records" is withdrawn: see the last check, 1.) |
 | 2. The backs | Withdrawn. The camera names every exit. 德財 now goes home and leaves the gate at 21:39, so the log leaves two men inside at the blow and favours the wrong one. Review 1's "no named exits" was a means; its end, that the papers leave two men, is kept. No luck is needed: the killer's first story fits the camera. |
 | 3. Three owed lines | 駱 arrives at 21:29 and faces the door from 21:31; 錫鴻 knows the camera; the meeting was fixed by word of mouth on Saturday. |
 | 4. The genealogy leaf | The opening exhibit is her husband's page only. The 壽房 page is fetched on the player's asking. Conan's question is a last resort. |
 | 5. Lie 3's trigger; lie 4's rebuttal | Lie 3 is drawn only by her title; to 紹基's word he says he did not keep the appointment. Lie 4's rebuttal is rewritten. |
 | 6. Line 91; courtesy names | "Elder brothers and elder cousins". 坤叔, 太婆 and 阿婆 are marked as public or courtesy names. Every title re-checked against the reviewer's Appendix A. |
-| 7. 德財 | He sees it and shouts it when told her words. The dead man's words he must keep back until his secret is out: they were said in the room he denies. |
+| 7. 德財 | He sees it and protests when told her words (the name on asking: last check, 5). The dead man's words he must keep back until his secret is out: they were said in the room he denies. |
 | 8. The constable; the ward | She was taken ill at 22:54; the note says what was not asked. The ward is closed to family; what the great-granddaughter and the constable add is stated. (She is not made deaf: she must hear the hammering.) |
 | 9. The roll-call | Replaced by a search of every house. |
 | 10. The Chinese; the threes | 出年, 夜麻麻, 冇事吖嘛, 計數, 一向叫佢做阿財, 外姓人, 仲要等幾耐呀. Branches are 福, 祿, 壽; the cash is 二十萬; 太叔公 is cut; 太婆/大婆 is in the table; 耀庭 and generation numbers are never spoken. |
 | 11. The festival | The order stands: it is 粉嶺圍's of 1990, now cited against 錦田's. 送神 is in the morning. |
 | 12. For the owner | Open points 1 to 3. |
 | Lesser | The "why" no longer ends on the taunt. 駱 is told 21:30. The clothes are bagged. Exhibit 7 makes no appointment. Exhibit 1 is the advance party's. 福房's missing manager has a line. The emigrant has his words of 2001 and an uncle. |
+
+**The last check** (`tests/backbone-check-3.md`): text only; no time moved.
+
+| Fault | What was done |
+|---|---|
+| 1. "He came back" | Lie 3 is written in its strong form (he waited at the door while another man quarrelled inside) and beaten by her verb, her count of one man with the front door locked, and 月嫻's line that nobody stood under the lamp at 21:33. Proof 3, 德財's clearance and lie 4 rest on the count; her order is support only. "On records" and "four records" are gone, and Accepted limits says in one sentence where the hand rests. |
+| 2. Her hearing | Exhibit 2 gains 「聽到入面有人嘈」; her entry says what she heard and how long she sat. Nothing had to be cut: the exhibits are about 725 characters. |
+| 3. The gate camera | It sees the archway only (Ground rules). |
+| 4. "Favours the wrong one" | True at the opening only: the first line of Proofs and two Shortcuts are reworded. |
+| 5. The name before the seeing | 德財 in two beats. Conan asks 「揭邊一輩？」 and adds that no other man of that generation is alive. Chain step 2 owns the way by elimination. |
+| 6. Three reasons | Why 德財 still denies; why he left at 21:37; why the inspector does not wait for the morning. |
+| 7. Leftovers | Three men at the gate; "to the minute" and the public story; Conan and the secretary; 積善堂's manager; 大叔公 cut; 駱's 21:29 message; three records. |
 
 ## Decided by the owner
 
