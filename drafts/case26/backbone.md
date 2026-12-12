@@ -237,7 +237,7 @@ Gate and hall times are the cameras'. Other times are the speaker's: the kitchen
 
 ## Exhibits
 
-Seven; about 770 characters, the longest about 215. None names the killer. Exhibit 2 names, in its last line, the wrong man; Exhibit 4 seems to agree with it.
+Seven; about 715 characters, the longest about 215. None names the killer. Exhibit 2 names, in its last line, the wrong man; Exhibit 4 seems to agree with it.
 
 **1. 現場紀錄（重案組先遣，2330時）**
 > 鄺氏宗祠帳房。死者鄺耀坤，70歲，伏屍枱前，面向夾萬。後腦一處鈍器傷；法醫初步意見：一擊致命，他人所為，死於晚上九時至十時之間。
@@ -308,3 +308,121 @@ Seven; about 770 characters, the longest about 215. None names the killer. Exhib
 - **Everyone open, and the title unread.** 紹基 gives the appointment; 錫鴻 says he did not keep it, and lie 3 is never drawn by that alone. The case cannot close without her words.
 - **The reply at 21:34, the call, the log:** each names nobody. Together they close the room only after her title has put 錫鴻 in it.
 - **A player who knows lineage titles** and says so: accepted at the gathering; in the interviews the killer asks 「邊個話㗎？」 until a villager or the 壽房 page has said it.
+
+## The trick against the gate
+
+Native: it needs a village of one surname, where generation outranks age. One plain fact, met by ear: the same old man is 三叔公, 三伯, 阿財; the same dead man 坤叔 and 阿坤. Sayable: 「佢口中嘅三叔公，唔係成條村叫嗰個。」 "Of course": the false reading has the log on its side, and the true one explains the single thing it cannot, a husband who called the man 叔公. Unplanned: the killer made nothing; he found the misreading waiting and keeps quiet. Nearest stock devices: the dying message misread (nobody here is dying, and nothing is coded) and the last visitor to a room. Nearest of ours, and near: Case 21's 「my eight o'clocks」, one witness's private habit about a time; this is a public way of address, about a person.
+
+## Accepted limits
+
+- **In life the inspector would wait for the ward's morning round** and ask her: 「係咪阿財？」 The game gives the night, and a village that will not wait for it.
+- **Nothing physical names the hand tonight.** The weight was wiped; the clothes are bagged; the laboratory is closed. The tie between the man and the act is her eyes, a lock, and four records of where everyone else was.
+- **Only 駱 heard the blow.** The hour no longer rests on him: the reply at 21:34, the hammering unanswered at 21:37 and her order of events carry it.
+- **Her order of events** (the hammering, then the man) is an old woman's; the killer's own lie 3 agrees with it.
+- **The constable** asked one question before she was taken ill, and then asked the village office, as a stranger would.
+- **Her habit is shown, not proved.** Four sides say she calls 錫鴻 三叔公 and 德財 阿財. No rule says she must. See Open point 1.
+- **Sound through a hall is asserted.** Medicine gives an hour; the clock is two cameras' and two phones'.
+- **The voices must keep the table of titles straight.** One 「三叔公」 in the wrong mouth breaks the case.
+
+## Liberties
+
+- **雙桂圍, the 鄺 lineage, 鄺崇禮祖, 鄺積善堂 and the branch names 福, 祿, 壽 are invented.** Two searches found no village of that name. A hall inside the wall is unusual; the plan needs a closed circle.
+- **The clan-trust rules are real:** a trust is not a legal person; every living male descendant is a member from birth; it acts through managers registered under section 15 of the New Territories Ordinance (Cap. 97): <https://www.legco.gov.hk/research-publications/english/essentials-2022ise08-tso-and-tong-in-the-new-territories.htm>. The Department normally pays nothing while a member objects, refers the objection to the District Office, and cannot pay while the manager's office is vacant: <https://www.info.gov.hk/gia/general/202110/20/P2021102000467.htm>. A sole manager is possible and the less usual case.
+- **The Ordinance is real; its section 10 was read only as the Bill had it,** by the designer and by both reviewers. Clause 10 (the Authority "may direct" payment to the registered manager "even if there is an objection of any kind from any member") and clause 1(3) (that Part starts on an appointed day, "likely in Q1 2027"): <https://www.legco.gov.hk/yr2026/english/bills/b202607031.pdf>, <https://www.legco.gov.hk/yr2026/english/bc/bc05/papers/bc0520260729cb1-956-1-e.pdf>. Gazetted 20 November 2026: <https://www.info.gov.hk/gia/general/202611/20/P2026112000550.htm>. The enacted text could not be reached. The taunt says only 「可以照畀」 and 「出年」. **Re-check the section and its commencement before release.**
+- **Invented within those rules:** the figures; division by branch as this trust's old custom, and its change by a meeting; the proxy; the percentages. Whether the law presumes 按房 was not confirmed; if it does, the proxy is the whole wrong and the motive only stronger.
+- **The festival is real in its order,** as recorded at 粉嶺圍 in 1990 (the 人緣榜 at the gate, written by the priests from the committee's list; 祭大幽 on the last night from 21:45, at the end of which the 大士王 is carried round past the 祠堂 and burnt; 送神 next day): <https://schina-publication.hkust.edu.hk/sites/default/files/pubs/news-009.04.pdf>. 錦田 in 2025 sent the King round before 祭大幽: <https://www.hk01.com/article/60304639>. The clock and the interval are invented.
+- **Kinship.** Sourced: generation before age; address by title; 伯 and 叔 by age against the father; 叔公 for a grandfather's brother; a married-in woman takes her husband's seniors as hers (<https://en.wikipedia.org/wiki/Chinese_kinship>; the reviewers' notes). Sourced against the case: speakers borrow the children's term (Feng Han-yi, 1936). Not sourced by anyone: how New Territories villagers address a far kinsman of another branch.
+- **Language.** A woman of 89 in such a village would speak 圍頭話 or Hakka; she is written in Cantonese. A house in a family trust passing to its men is inferred from the membership rule. 29 November 2026 is a Sunday, 十月廿一 (computed).
+
+## What the engine needs
+
+Nothing new in the engine. In the case file: the table of titles in every sheet, with the gloss at first use; 德財's and 月嫻's free answers, which lie outside their secrets; the stage director's "how"; and three things Conan does only on the player's asking: fetch the 壽房 page, read 駱's thread once 駱 hands over the phone, and confirm 紹基's call with the secretary.
+
+## Words the recogniser will mishear
+
+| Say | Will be heard as | Rule |
+|---|---|---|
+| 三叔公 saam1 suk1 gung1 | 三叔, 三伯公, 生叔公 | The word the case turns on. Voices never shorten it. A bare 三叔 from the player: Conan asks 「阿頭，你係咪講三叔公？」 |
+| 三伯 | 三百, 三伯公 | Only 月嫻 says it, of 德財, and adds 「即係德財」 the first time. |
+| 叔公 | 熟公, 叔 | In Exhibit 2; Conan reads it out whole. |
+| 太婆 taai3 po4 | 大婆 daai6 po4 | 大婆 is a first wife, and she is the second. Take every 大婆 as 太婆. |
+| 高兩輩, 高三輩 | 高兩倍, 高三倍 | Voices never say a generation number (廿四世); nobody says 大叔公 or 太叔公. |
+| 阿財 coi4, 德財 | 阿才, 阿材; 得財 | Take as 德財. |
+| 英國鴻, 錫鴻, 鴻仔 | 英國紅, 英國雄; 石洪 | No 阿雄 in the case. |
+| 阿坤, 坤叔, 耀坤 | 阿昆, 阿群; 耀群 | The dead man. 耀庭 is never spoken: 「太婆老公」. |
+| 阿基, 基哥, 紹基 | 阿機, 雞哥; 兆基 | |
+| 阿嫻, 月嫻 | 阿閒, 阿賢; 越嫻 | |
+| 鄺 kwong3 | 曠, 礦, 鄧 | Voices use given names. |
+| 冼, 駱生, 阿巫 | 洗, 線; 落生, 樂生; 阿毛, 阿無 | |
+| 伯娘, 嫲嫲 | 百娘, 伯涼; 媽媽 | 「嫲嫲」 is 月嫻's word for 太婆 only. |
+| 福房, 祿房, 壽房 | 服房; 六房, 綠房; 受房, 瘦房 | No branch has a number. 「六房」 is 祿房. |
+| 祠堂 ci4 tong4 | 池塘, 詞堂 | 池塘 sounds the same. There is no pond. |
+| 帳房, 族譜 | 丈房, 賬房; 族普, 俗譜 | |
+| 司理, 祖堂 | 司禮, 師理; 組堂 | |
+| 秤砣, 助聽器 | 稱陀, 清陀; 助廳器 | |
+| 打醮, 人緣榜 | 打照, 打蕉; 人員榜 | |
+| 大士王, 化大士 | 大事王, 大師王; 畫大士 | |
+| 按房, 按丁 | 安房, 按釘 | Voices say 「按房分」, 「按人頭分」 the first time. |
+| 九點八, 九點半 | 九點八分, 九點爸 | 「九點八」 is twenty to ten. Voices give camera times in full: 「九點三十九分」. |
+
+**Names checked** (`grep -rn` over `worker/src/cases/` and `drafts/case24` to `case28`, 12 December 2026, after each renaming): 鄺; 冼, 駱, 溫, 巫, 伍 from this case's pool; 錫鴻, 耀坤, 耀庭, 德財, 紹基, 月嫻, 天佑, 卓然, 蓮; 阿財, 阿基, 阿嫻, 阿坤, 坤叔, 鴻仔, 英國鴻, 阿巫; 雙桂, 崇禮, 積善. No hit on any person outside this folder. Dropped: 兆棠, 根, 佩 (Case 24); 炳南, 啟 (Case 28); 淑嫻, 梓軒, 芷晴, 巫伯, 細太公, 伯婆, 坤叔公, 太叔公; 伍氏 for the first wife (it is the constable's surname); the numbered branches.
+
+## The look
+
+**A Cantonese woodblock New Year print (佛山木版年畫):** a carved black key line; flat hand-brushed vermilion, green, yellow and violet a little out of register; soft off-white paper; the door gods' red ground for the hall and the sheds. It is what is pasted on every door of a walled village, and it suits a case about a lineage that prints the same faces generation after generation under different names. Not a photograph. Risks: the manner makes types, so each of the five needs an age, a build and a mouth drawn before the colour goes on, and a sample must show five people stay five; modern things (a phone, a gate camera, a hearing aid) must still read; Case 24 proposes a flat four-colour screen print, so the two samples should be seen side by side. **Second choice:** a colour night photograph under the festival's bulbs and bamboo, if the batch has one to spare.
+
+## What changed from the lead author's sketch, and why
+
+- **Kept:** the place, the night, her sentence, the constable's gloss, the one fact, the genealogy (a page on paper, the rest in the hall), the man of 49 from an English takeaway, the back room of the hall, a killing that was not planned.
+- **The motive, on the rules.** A manager cannot put a man's share in other names: it is his from birth. He can change how money is divided, sign for an absent branch, and leave a name off a list. Nothing can be "signed for next morning" while a member objects; that rule became the reason for the meeting.
+- **How one old man becomes 三叔公 to a village:** a shop and a signboard.
+- **Her second sentence,** 「我老公在生都要叫佢叔公」, so that the reading can be checked from her own mouth and the genealogy.
+- **Two men, and the records on the wrong one's side.** The obvious man really left by that door, twenty minutes early, and walked out of the gate just when the man she saw would have.
+- **A clock that names nobody:** the manager's reply at 21:34, hammering that went unanswered, and a record for everyone but two.
+- **The weapon:** the weight of the steelyard that divides the trust's pork by head.
+- **Facts checked on the web:** under Liberties. **Not found:** the section as enacted; the default between 按房 and 按丁; a source for village address.
+
+## Open points for the owner
+
+1. **The native reader, one exact question.** Would a woman of her generation say 「三叔公」, by number, and not 「鴻叔公」, by name, of a man of another branch two generations above her husband, whom she has not seen for twenty-five years? *If yes:* nothing changes. *If "only when the three brothers were a set":* that is already in the file (Trick); give 月嫻 one more line on the eldest brother. *If no:* the misreading moves from the number to the name and nothing else moves: the shopkeeper becomes 鄺德鴻, 「鴻叔公士多」, 阿鴻 to her; 錫鴻 stays her 鴻叔公; the case is renamed 《鴻叔公》. Recommend: ask before stage 3. The same reader rules on 「計數」 and on the table of titles.
+2. **Section 10 as enacted, and its commencement.** Nobody has read it. Recommend: someone with a browser reads the Ordinance on e-Legislation before release. If the Part is in force by 29 November 2026, the night moves a Sunday earlier.
+3. **按房 as the law's default.** Recommend: a lawyer's line. If the cases say so, Truth loses the words "old custom" and the motive is stronger.
+4. **The genealogy in two parts** (her husband's page as an exhibit; the 壽房 page fetched on asking). Recommend: keep.
+5. **The gate log names every exit and leans to the wrong man.** Recommend: keep; it needs no camera trick and no sample frame.
+6. **福房, 祿房, 壽房; 雙桂圍; a hall inside the wall.** Recommend: keep all three.
+7. **The look.** Recommend: the woodblock print, a sample set beside Case 24's.
+
+## Repairs after reviews 1 and 2
+
+**Review 1** (all kept unless changed below).
+
+| Finding | What was done |
+|---|---|
+| Contradictions 1 to 8 | The killer hears the hammering; statement 22:50, gossip 23:10; tree redrawn with birth years, 三伯, the second wife; 21 million against 1, and the manager's 5%; diary cut. |
+| The title not needed | No name on the minute, the letter or any paper at the door; 駱 cannot name the voice. (The unnamed backs are withdrawn: see review 2, change 2.) |
+| The title does not force one man | Her own sentence; the genealogy; the gloss from the village office; her house's words; the dead man's same use. |
+| One ear; English; the sergeant; names; length | The reply at 21:34; Cantonese and pounds; the division's first report; 月嫻, 伍卓然, 阿巫, 英國鴻; exhibits within the limit. |
+
+**Review 2,** its twelve changes.
+
+| Change | What was done |
+|---|---|
+| 1. A record for 紹基; "阿基 went in after me" | A call with the committee's secretary, 21:32 to 21:39, on two phones. The killer's best story is written out as lie 4 and beaten on records. |
+| 2. The backs | Withdrawn. The camera names every exit. 德財 now goes home and leaves the gate at 21:39, so the log leaves two men inside at the blow and favours the wrong one. Review 1's "no named exits" was a means; its end, that the papers leave two men, is kept. No luck is needed: the killer's first story fits the camera. |
+| 3. Three owed lines | 駱 arrives at 21:29 and faces the door from 21:31; 錫鴻 knows the camera; the meeting was fixed by word of mouth on Saturday. |
+| 4. The genealogy leaf | The opening exhibit is her husband's page only. The 壽房 page is fetched on the player's asking. Conan's question is a last resort. |
+| 5. Lie 3's trigger; lie 4's rebuttal | Lie 3 is drawn only by her title; to 紹基's word he says he did not keep the appointment. Lie 4's rebuttal is rewritten. |
+| 6. Line 91; courtesy names | "Elder brothers and elder cousins". 坤叔, 太婆 and 阿婆 are marked as public or courtesy names. Every title re-checked against the reviewer's Appendix A. |
+| 7. 德財 | He sees it and shouts it when told her words. The dead man's words he must keep back until his secret is out: they were said in the room he denies. |
+| 8. The constable; the ward | She was taken ill at 22:54; the note says what was not asked. The ward is closed to family; what the great-granddaughter and the constable add is stated. (She is not made deaf: she must hear the hammering.) |
+| 9. The roll-call | Replaced by a search of every house. |
+| 10. The Chinese; the threes | 出年, 夜麻麻, 冇事吖嘛, 計數, 一向叫佢做阿財, 外姓人, 仲要等幾耐呀. Branches are 福, 祿, 壽; the cash is 二十萬; 太叔公 is cut; 太婆/大婆 is in the table; 耀庭 and generation numbers are never spoken. |
+| 11. The festival | The order stands: it is 粉嶺圍's of 1990, now cited against 錦田's. 送神 is in the morning. |
+| 12. For the owner | Open points 1 to 3. |
+| Lesser | The "why" no longer ends on the taunt. 駱 is told 21:30. The clothes are bagged. Exhibit 7 makes no appointment. Exhibit 1 is the advance party's. 福房's missing manager has a line. The emigrant has his words of 2001 and an uncle. |
+
+## Decided by the owner
+
+- The setting and the language: a clan village in the New Territories, the present day, 2026; Cantonese, traditional characters.
+- The shape: an honest witness, rightly quoted, wrongly read.
+- The one fact: a kinship title is counted from the speaker.
