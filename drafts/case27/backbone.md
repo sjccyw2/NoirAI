@@ -37,7 +37,7 @@ Each step names every source. "Partner" means a fact the partner reports when as
    - Put to him with 钱's account, 俞 admits it.
 3. **The one who was in the 亭子间 when the thermos burst came down into the 灶披间, where 俞 says he was alone all the time, and at 11:47 he was not in it.**
    - *Ears.* The low voice answered the owner until the bang *(钱; 倪)*. After the switch one pair of slippers went down *(倪)*. Then the cistern and three minutes of tap *(茅丹, first account)*. The loose board did not sound again until midnight *(钱; 茅丹)*, nor the rail of the upper flight *(钱)*. At midnight the slippers that came from the back had grit in the soles, before anyone had gone up *(茅丹; 钱)*.
-   - *Things, confirming the ears.* Wet silvered slivers lie down the nine lower steps and over the cement to the lavatory and the sink; none on the upper flight *(partner)*. The opened bottle from the cabinet stands in the kitchen fridge without its cap; the cap is under the dead man; a sliver of the liner is stuck to the bottle's base *(Exhibit 7; partner)*. At 11:20 that shelf held only 奚's box *(奚)*.
+   - *Things, confirming the ears.* Silvered slivers lie down the nine lower steps and over the cement to the lavatory and the sink; none on the upper flight *(partner)*. The opened bottle from the cabinet stands in the kitchen fridge without its cap; the cap is under the dead man; a sliver of the liner is stuck to the bottle's base *(Exhibit 7; partner)*. At 11:20 that shelf held only 奚's box *(奚)*.
    - At 11:47 the 灶披间 was empty and its tap dry *(茅丹, once open, by hand; 钱 heard her call 「冬生哥」 twice and get no answer)*; at 11:48 the owner was shouting at someone to look at him; the bang came at 11:50 *(Exhibit 4)*.
    - 俞's standing story: he never left the sink, and 「没有人到后头来过」. Once he has admitted he can see, "I noticed nothing" is closed to him.
 
@@ -147,7 +147,7 @@ He never tells it (his playbook keeps him at the sink), but the proof must beat 
 - **Secret:** since last autumn she cannot read at all. She has kept the desk by memory, and by asking customers to "read me the card number, my glasses are upstairs".
 - **Wants:** the desk. **Fears:** going back on the beds at the bottom of the rota; and now, being the last person who quarrelled with him.
 - **Tonight:** at 11:20 she took her drop at the fridge and went up. 沈 laid the book in front of her and held up a banknote: 「这张多少？」 She could not say. 「明朝起你不要坐账台了。过了年我请个明眼人。」 He locked the book away and spun the lock (11:34), pulled the switch (11:35). She followed him out in her down coat with the hood up and stood a few paces inside the lane, where the house could not hear, with her back to the volunteers. At 11:41 he said his lamp was on; she looked up and could not tell one glow from another. She held his sleeve; he shook her off at 11:44. She stayed, crying. Overhead a raised voice, the owner's, and one line clear: 「……看着我讲！」 Then a bang. Some time after it the glow above her was gone. She went in at 11:56 and sat on the bench.
-- **Public story (the lie):** 「十一点半我同老板对完账，他拉了灯。我上阁楼躺下了。快十二点我下来，开门朝外头望了一望，老板不在门口，我就在长凳上坐下了。」
+- **Public story (the lie):** 「十一点半我同老板对完账，他把灯拉掉了。我上阁楼躺下了。快十二点我下来，开门朝外头望了一望，老板不在门口，我就在长凳上坐下了。」
 - **Why she lies:** she was the last to quarrel with him, in the dark, alone. She does not know the volunteers noticed her: she cannot see who looks at her.
 - **What breaks it:** the hooded woman in the lane (Exhibit 4), who was not 茅丹 (her call; 钱 heard her), together with one fact from the house: that the loose board did not sound before the third chime (钱 or 茅丹), or that nobody used the ladder (倪). In substance: "you did not come from the back; you came in from the lane, and you had been there since he went out."
 - **Once it is out,** in that same answer: all of "Tonight", and that her eyes are gone. Then, asked: 倪's shouting at 11:22 and his words; that the lock was shut and spun at 11:34 and that 沈 changed its number this month; that 沈 buys everybody's drops, the 人工泪液 are 钱's and 倪's, and she never knew whose the third kind were; that her own are on the fridge door, and at 11:20 her shelf held her box and nothing else; that one man only had a thousand a month stopped, 俞冬生, from April 2014 to last November, 「老板讲是借的」; that she pulled the switch at 00:03 and the room had been dark.
@@ -162,7 +162,7 @@ He never tells it (his playbook keeps him at the sink), but the proof must beat 
   - *Slippers on the stair:* 「洗衣机响着，我一只耳朵塞着，不敢讲。」
   - *Before half past eleven:* 「老倪从楼上下来，上半截那段扶手是松的，他一把抓下去整幢房子都晓得。在亭子间门口喊了几句，又上去了。后来那段扶手到十二点没再响过。」
   - *Anyone past his curtain:* 「小茅。第三块板响了一回，她在后头喊了两声“冬生哥”，没有人应；板又响一回，她回前头去了。是在老板上楼之后，“嘭”那一声之前。后来板到十二点没再响。」
-  - *Midnight:* 「从后头过来的那双拖鞋，底下带沙，咯吱咯吱。往日没有的。」
+  - *Midnight:* 「从后头过来两双拖鞋。重的一双是老倪。轻的一双底下带沙，咯吱咯吱，往日没有的。」
   - *The owner's speech:* 「兆丰从小给瞎子爹妈当眼睛。他对我们从来不讲“看”字，讲“听好”。」
 - **The lie:** asked who in the house can see: 「小奚认得出字。别人证上都是一级，同我一样。」
 - **Why:** it is 俞's secret, he gave his word, and a man is not a criminal for having an eye. He believes 俞 was at the towels.
@@ -229,11 +229,9 @@ Quoted speech is the same in every file. The public stories and the opened accou
 | Autumn 2015 | 俞 reads 钱 his bankbook. | 一号房 | 钱 |
 | 2016 | 俞 corrects the wall sheet in ballpoint; 沈 tells 钱. June: 沈 files with five. Autumn: 奚's sight fails. | | 钱; Exhibits 5, 3 |
 | 20 Jan 2017 | 俞: 「过了年我不做了。」 沈 locks the drops away and changes the lock's number. The whole shop knows 俞 means to go. | | all |
-| 26 Jan | 沈 buys three boxes and shows them to 俞. 俞 reads the number off the open lock. | 亭子间 | 俞; Exhibit 6 |
-| 30 Jan | 俞 at the eye emergency room. | | 俞 |
+| 26 and 30 Jan | 26th: 沈 buys three boxes and shows them to 俞, who reads the number off the open lock. 30th: 俞 at the eye emergency room. | 亭子间 | 俞; Exhibit 6 |
 | 31 Jan, 6:00 p.m. | Dinner. The midnight plan. 倪's sessions halved. | 店堂 | all |
-| 7:00 | The volunteers take their post. | arch | *顾, 包* |
-| 10:15 | The last two customers leave. Shutter half down. | | all (h chime); *顾's sheet* |
+| 7:00; 10:15 | The volunteers take their post under the arch. At 10:15 the last two customers leave; shutter half down. | | all (h chime); *顾's sheet* |
 | 11:00 | 沈 fills his thermos at the kettle, goes up, unlocks the room, pulls the lamp on, opens the cabinet. | 亭子间 | 俞 (in the 灶披间); 倪 h |
 | 11:20 | 奚 takes her drop: only her box on the fridge door shelf. She goes up. | 灶披间 | 奚 t; 俞 |
 | 11:22 | 倪 beats on the door and shouts; goes back up. | half-landing | 奚, 沈; 钱 h (the loose rail, a raised voice); 俞 h |
@@ -244,21 +242,18 @@ Quoted speech is the same in every file. The public stories and the opened accou
 | 11:38 to 11:46 | 茅丹 on the telephone with her mother. | 店堂 | telephone log; 钱 h her voice |
 | 11:38 | 俞 goes up. Two minutes at the lock by his telephone's screen. | 亭子间 | 倪 h (slippers; wheels ticking) |
 | 11:40 | **Switch: lamp on.** Starter, hum. | 亭子间 | 钱 h (switch); 倪 h (all three) |
-| 11:41 | The lock opens; the tin door. In the lane 沈: 「咦，亭子间的灯啥人开的？」 | | 钱 h, 倪 h (door); *顾's sheet, 包* h; 奚 h (she cannot tell which glow) |
-| 11:41 to 11:44 | 俞: the box, two drops, the file bag. 奚 holds 沈 by the sleeve. | | |
+| 11:41 | The lock opens; the tin door. In the lane 沈: 「咦，亭子间的灯啥人开的？」 Until 11:44 俞 is at the box, his drops and the file bag, and 奚 holds 沈 by the sleeve. | | 钱 h, 倪 h (door); *顾's sheet, 包* h; 奚 h (she cannot tell which glow) |
 | 11:44 | Chime. 沈 comes in; 奚 stays in the lane. | front door | 茅丹 h, s (smoke), t (cold air); 钱 h; *顾's sheet* |
 | 11:45 | 沈's shoes and keys up nine steps. The quarrel begins. | stair | 茅丹 h, 钱 h, 倪 h |
 | 11:47 to 11:49 | 茅丹 to the 灶披间 and back. She calls twice. Nobody at the sink, the bowl dry, nobody in the lavatory. Overhead: 「药是我买的！」 and, about 11:48, 「你抬起头来，看着我讲！」 | passage, 灶披间 | 茅丹 t, h; 钱 h (the board twice, her calls); 倪 h, 奚 h (the shout) |
 | 11:50 | The thermos. 沈 falls. | 亭子间 | 钱, 倪 h (bang, fall); 茅丹, 奚 h (bang); *顾's sheet (bang; no smell of powder)* |
 | 11:52 | **Switch: lamp off.** The hum stops. Door. Slippers down nine steps. | | 倪 h; 钱 h (switch); 奚 (the glow gone) |
-| 11:52 to 11:57 | Cistern; tap; the bottle into the fridge. | 灶披间 | 茅丹 h (cistern, tap) |
+| 11:52 to 11:58 | Cistern; tap; the bottle into the fridge. At 11:58 the machine ends: three beeps. | 灶披间 | 茅丹 h (cistern, tap, beeps) |
 | 11:56 | Chime. 奚 comes in and sits on the bench. | 店堂 | 茅丹 h, t (cold); *顾's sheet* |
-| 11:58 | The machine ends: three beeps. | 灶披间 | 俞; 茅丹 h |
 | 00:00 | The clock. 钱 from 一号房; 俞 from the back (the board; grit in his soles); 倪 down both flights, past the shut door. | 店堂 | all; 茅丹, 钱 h (the grit); 茅丹 t (his hand) |
 | 00:03 | 奚 goes up, holding the rail; the others to the stair foot and the landing. Switch: lamp on. She finds him by touch. | 亭子间 | 奚; 俞, 茅丹, 倪 h (switch, starter) |
 | 00:06 | 奚 and 茅丹 run out to the volunteers. | | *顾's sheet* |
-| 00:10 | 屠警官. 00:30 the house is searched. 00:40 殷法医; 沈师母 is told. 00:50 technicians. | | |
-| 01:20 | The detective arrives. | | |
+| 00:10 to 01:20 | 屠警官 at 00:10. The house searched at 00:30. 殷法医 at 00:40; 沈师母 is told. Technicians at 00:50. The detective arrives at 01:20. | | |
 
 ## What the detective is told, and what the suspects are told
 
@@ -279,7 +274,7 @@ Seven, written as a detective's notes. The whole set is about 700 characters (so
 7. **灶披间。** 「洗衣机里一桶洗好的毛巾。冰箱门格里放着眼药：一盒奚佩文的青光眼药水，旁边立着一支没有盖子的小滴瓶，剩小半支。后门从里面闩着。」
 
 **Held back for the partner, given when asked:**
-- *Where the glass and the water went* (asked for, or when he is sent to look): wet silvered slivers at the 亭子间 door, down the nine lower steps, and over the cement to the lavatory and the foot of the sink. None on the eight upper steps or in the 前楼. A few on the passage boards, where the staff ran out at 00:06.
+- *Where the glass and the water went* (asked for, or when he is sent to look): silvered slivers, some in slipper-marks still damp at 00:30, at the 亭子间 door, down the nine lower steps, and over the cement to the lavatory and the foot of the sink. None on the eight upper steps or in the 前楼. A few on the passage boards, where the staff ran out at 00:06.
 - *The small bottle:* 环孢素, the same batch as the cabinet's boxes; its cap lay under the dead man; one silvered sliver is stuck to its base.
 - *The medicines:* 人工泪液 are for dry or damaged eyes and for glass ones. 环孢素 drops are given against rejection after a corneal graft, for years, and for some severe dry or allergic eyes. 沈's own eyes: reading glasses, no operation (殷法医).
 - *The woman in the lane:* long down coat, hood up, never spoke; neither volunteer could say which of the shop's women. *茅丹's call log:* 23:38 to 23:46, 「妈妈」.
@@ -325,8 +320,7 @@ Seven, written as a detective's notes. The whole set is about 700 characters (so
 ## Accepted limits
 
 - **Nobody saw the blow, and nothing shows whose hand held the thermos.** The proof is the low voice that answered until the bang, the single trail into the 灶披间, the bottle, his absence from the sink, and his sight.
-- **茅丹 is the only hand on the dry sink.** 钱 heard her call twice and get no answer; her telephone and the shout fix the minute.
-- **奚 is the only witness to her shelf at 11:20.** The cap and the sliver now do that work; her shelf is support.
+- **Two single witnesses remain, each now supported.** 茅丹 is the only hand on the dry sink: 钱 heard her call twice and get no answer, and her telephone and the shout fix the minute. 奚 is the only witness to her shelf at 11:20: the cap and the sliver now do that work.
 - **A player who has 俞 take off his glasses** sees one white eye and one clear, red one. It is fair suspicion and no proof (the ruling).
 - **钱 keeps 俞's secret through a murder inquiry** until he is shown it matters. That is loyalty and a habit of exactness, not strict interest.
 - **The slivers were looked for only when asked.** That is the convention of the held-back fact; the technicians' sheet has them.
@@ -339,16 +333,14 @@ Seven, written as a detective's notes. The whole set is about 700 characters (so
 - **Certificate fraud:** <https://m.thepaper.cn/newsDetail_forward_26947396>. **Reassessment and cancellation:** <https://www.gov.cn/zhengce/zhengceku/2021-09/15/content_5637554.htm>, <https://m.thepaper.cn/detail/34110858>.
 - **Not sourced, by me or by the reviewer:** owners holding certificates, identity cards and wage cards in massage shops; the pull-switch still in a lane house in 2017 (a 7.4-square-metre 亭子间 is: <https://www.thepaper.cn/newsDetail_forward_2921497>); that a Shanghai mouth says 「拉线开关」 and not 「灯绳」 (the reviewer is fairly sure, and so am I); that the public eye emergency rooms are open through the holiday (standing practice).
 - **Corneal grafts, and drops for years:** <https://www.huxiu.com/article/428837.html>, <https://cbgc.scol.com.cn/news/7471225>. Steroid drops are the first treatment of a rejection, with 环孢素 beside them (the reviewer's check). **Mine:** that the emergency pharmacy did not stock 环孢素 drops that night (I searched for the drug's supply in 2017 and found nothing either way); the price, 32,000.
-- **The thermos. Not sourced:** two searches found no page on how a glass liner breaks. From general knowledge: the liner is two thin silvered walls with a vacuum between; struck, it implodes with a bang that a Shanghai ear knows, into fine mirror-bright fragments, and the water leaves through the base. Water put in off the boil fifty minutes earlier scalds.
-- **The lock.** That cheap wheel padlocks can be felt open is common knowledge among people who pick them; I have not sourced it. The case does not need it false.
-- **The law of the ruling:** Criminal Procedure Law (2012 text), art. 130: a suspect who refuses a bodily examination may be compelled; a witness may not. From memory; the builder should check the article number.
-- **The test for feigned blindness (VEP):** <https://www.pubmed.gov/33550723/>. **Tube starter and ballast:** <https://best.pconline.com.cn/guide/60967.html>. **Telephones that read aloud:** <https://www.ifanr.com/1364669>.
+- **The thermos. Not sourced:** two searches found no page on how a glass liner breaks. From general knowledge: the liner is two thin silvered walls with a vacuum between; struck, it implodes with a bang that a Shanghai ear knows, into fine mirror-bright fragments, and the water leaves through the base. Water put in off the boil fifty minutes earlier scalds. **The lock.** That cheap wheel padlocks can be felt open is common knowledge among people who pick them; I have not sourced it. The case does not need it false.
+- **The law of the ruling:** Criminal Procedure Law (2012 text), art. 130: a suspect who refuses a bodily examination may be compelled; a witness may not. From memory; the builder should check the article number. **The test for feigned blindness (VEP):** <https://www.pubmed.gov/33550723/>. **Tube starter and ballast:** <https://best.pconline.com.cn/guide/60967.html>. **Telephones that read aloud:** <https://www.ifanr.com/1364669>.
 - **Invented:** the shop, 石台路, 厚生里, every person.
 - **Nearest known stories.** The sham blind man is very well known in China (the film 《调音师》), and the novel and film 《推拿》 share the trade. Here nobody feigns for a trick: the proof is a lamp that somebody needed.
 
 ## What the engine needs
 
-Nothing new. Four things for the builders.
+Nothing new. Three things for the builders. (The detective and the partner are as under "What the detective is told"; 屠警官's summary is the false belief, true as a report: rule 7.)
 
 ### How the four speak, and how the playbooks hold the actors to it
 
@@ -366,7 +358,7 @@ The actor models like to say "I saw". Here one such line from the wrong mouth in
 The player will say 「把眼镜摘下来」, 「念一下这个」, 「这是几根手指」, or throw something.
 - **The law.** All five are witnesses tonight. A witness cannot be made to undergo an examination; a suspect can, and it is a doctor's work. The one test a court accepts for feigned blindness is done at the forensic centre by appointment, after the holiday. The partner says so once, when the player first tries: 「探长，他们现在是证人。眼睛的样子今夜就能问，看得见什么，要等机器。」
 - **The detective has a voice and no hands.** A thrown key or a hand flicked at a face is answered as speech; no actor narrates a flinch, a catch or a blink, his own or another's.
-- **「把眼镜摘下来」.** All comply, and the narration is true. 钱: glass eyes. 倪: burn scars. 茅丹: clear eyes that do not keep still. 奚: eyes that look sound. 俞: the right eye white; the left clear, red and watering. 俞: 「左眼是清的。清的也看不见。小茅的眼睛比我还清。」 The partner, if asked: three of the five have an eye that looks sound; how an eye looks does not say what it sees.
+- **「把眼镜摘下来」.** All comply, and the narration is true. 钱: glass eyes. 倪: burn scars. 茅丹: clear eyes that do not keep still. 奚: eyes that look sound. 俞: the right eye white; the left clear, red and watering. 俞: 「左眼是清的。清的也看不见。小茅的眼睛比我还清。」 The partner, if asked: three of the five have an eye that looks sound; how an eye looks does not say what it sees. Hands and slippers, if asked for: nobody is scalded (the water went over 沈 and the boards), and anyone who stood at that door at 00:03 may carry a sliver.
 - **「这是几根手指」, 「念一下」.** 钱, 倪, 茅丹 answer as under the rule. 俞: 「我是一级。」 and no more: a man who feigns answers nothing. 奚 guesses and is wrong. Pressed, she gives up one half of her secret (「……我看不清了。」) and keeps the loft.
 - **"Send them to a hospital tonight."** 钱, 倪 and 茅丹: 「去就去。」 奚 hesitates. 俞: 「初七我自己去。今夜我不去。」 He cannot be taken. A refusal is suspicion, not proof.
 - **None of this opens 俞.** His break condition stands as written.
@@ -383,21 +375,15 @@ The player will say 「把眼镜摘下来」, 「念一下这个」, 「这是�
 | 沈兆丰, 沈老板 | 申, 审, 赵峰 | Take as 沈. Voices say 「老板」. |
 | 亭子间 tíngzijiān | 停子间, 庭子间 | Take as 亭子间. Glossed once: 「楼梯拐弯那间小房间」. |
 | 灶披间 zàopījiān | 照片间, 造批间 | Take as 灶披间; 厨房 is also right. Glossed once: 「后头的灶披间，就是厨房」. |
-| 拉线开关 | 拉线开官, 腊线 | Take as the switch; 开关, 拉线, 灯绳 and 「拉灯」 are all right from the player. No voice says 灯绳 (it sits one vowel from 冬生). |
-| 启辉器, 镇流器 | 起飞器; 整流器 | Take as meant. A player need not say either. |
+| 拉线开关 | 拉线开官, 腊线 | Take as the switch; 开关, 拉线, 灯绳 and 「拉灯」 are all right from the player. No voice says 灯绳 (it sits one vowel from 冬生). 启辉器 and 镇流器 (起飞器, 整流器) are taken as meant; a player need not say either. |
 | 盲 máng: 盲人, 装盲 | 忙人, **装忙** | Take 装忙 as 装盲. The substance wanted is 「他看得见」. |
 | 账台 zhàngtái; 坐账台 | 站台, 涨台 | Take as the desk. No voice says 坐台 or 坐台子. |
 | 记钟单; 上钟, 减钟 | 记忠单, 上中 | Take as the wall sheet and the sessions. A time is 「十一点四十」, never 「十一点钟」. |
-| 一级, 四级 | 一集, 四季 | Take as grades when a certificate is meant. |
-| 角膜; 环孢素 | 脚膜; 环保素 | Voices say 「眼角膜」 and 「抗排斥的眼药水」. |
+| 一级, 四级; 角膜; 环孢素 | 一集, 四季; 脚膜; 环保素 | Take as grades when a certificate is meant. Voices say 「眼角膜」 and 「抗排斥的眼药水」. |
 | 十一点四十 / 十一点三刻 | 十一点十四; 三克 | Voices say 「十一点四十五」. Take 三刻 as :45. |
-| 弄堂; 过街楼 | 龙堂, 弄糖; 过街喽 | |
-| 热水瓶胆 | 热水平胆 | Voices say 「热水瓶」, 「瓶胆炸了」. |
+| 弄堂; 过街楼; 热水瓶胆 | 龙堂, 弄糖; 过街喽; 热水平胆 | Voices say 「热水瓶」, 「瓶胆炸了」. |
 | 密码锁 0816 | 零八幺六 / 零八一六 | Either. |
 | 莫得 (茅丹 only) | 没得, 摸得 | 倪 says 「没有」, so the two do not blur. |
-
-### The detective and the partner
-As under "What the detective is told". 屠警官's summary is the false belief, true as a report (rule 7).
 
 ## The look
 
@@ -410,8 +396,7 @@ As under "What the detective is told". 屠警官's summary is the false belief, 
 | Beijing, August 2008 | Shanghai, 年初四, 31 January 2017 | The owner's move. The rule of five dates from May 2016; the city that used to deafen itself at midnight is silent; the patrol closes the circle. Clear of 2003 and of 2024 to 2026. |
 | "Room 3", 9:40 | The 亭子间, 11:40 | A Shanghai house has one; it is the one room never rewired, and the one room that is locked. |
 | "A blind man has no use for the lamp" | "That lamp is of use only to an eye that reads figures" | The first is false of most blind people; the second is true of these six people and this task. |
-| The lamp proves the killer can see | It proves *someone* reads, because both who use that lamp were in the lane; who is proved separately, twice | A switch can be pulled by any hand, and the owner himself is sighted. |
-| Second proof: one sheet from a stack of forty | A printed number lock open within a minute of the lamp, one box from nine, papers sorted | A missing sheet would name its owner or prove nothing. |
+| The lamp proves the killer can see; second proof, one sheet from a stack of forty | It proves *someone* reads, because both who use that lamp were in the lane; who is proved separately, twice A printed number lock open within a minute of the lamp, one box from nine, papers sorted | A switch can be pulled by any hand, and the owner himself is sighted. A missing sheet would name its owner or prove nothing. |
 | Tells: pours without a finger on the rim; never counts steps | A direct witness (the bankbook), a paper trail, and tells that an ear or a hand could know | The sketch's tells need an eye to notice them, and are stock. |
 | The owner "held his certificate and his wages" | He holds the papers, the wage card and the drops that keep the graft alive | The bond the brief asked for: the man who gave the eye believes he owns it. |
 | The masseuse with a little sight is the obvious reading | She is the official suspect, and her secret is that her sight has gone | One of the five pretends to be blind, and one pretends to see. |
@@ -435,31 +420,20 @@ As under "What the detective is told". 屠警官's summary is the false belief, 
 |---|---|
 | Fact: 「盲人用不着灯」 is false in general | The fact is restated for this lamp, this task and these six people ("Trick", "Who perceives what"). 倪 and 奚 perceive light; 倪 leaves a bulb on. No line teaches that the blind live in the dark. |
 | Fact: the refund against the rent | Arithmetic shown from the rule: about 2,800 a month. The stake is now the false count, the shop's name and 俞's hands. |
-| Fact: the clinic shut until 初七 | He went to the public emergency room on 初三; what it could not give him is said, and marked as mine. |
-| Fact: fingerprints three days off | Lifted at 00:50, compared after daylight; and said why they would not settle it. |
-| Fact: the warm puddle; no scald | The puddle's warmth is gone. 殷法医 records scalds. |
+| Facts: the clinic shut until 初七; fingerprints three days off; the warm puddle and no scald | Clinic: he went to the public emergency room on 初三; what it could not give him is said, and marked as mine. Prints: lifted at 00:50, compared after daylight, and it is said why they would not settle it. Puddle: its warmth is gone; 殷法医 records scalds. |
 | Fact: a lock read by touch | Printed wheels, spun shut; the number changed on the 20th and read off the open lock on the 26th; feeling it open is admitted and answered by the order lamp-then-door within a minute. |
 | Contradiction 1, wages | 沈 holds the wage cards and pays cash; the red envelope is a bonus; 俞 had 300 yuan and used it on a doctor. |
-| 2, 茅丹's ladder | She no longer speaks of it. The ladder is 倪's; 奚 is broken by the lane, the call and the board. |
-| 3, 倪's loose board and his "silence" | The board is 钱's and 茅丹's to hear. 倪 says only that the slippers went down; the cement is shown by the slivers. |
-| 4, 钱's two stairs | He cannot swear to slippers; he can to the loose rail of the upper flight, which 倪 always grips. |
+| 2, 茅丹's ladder; 3, 倪's loose board and his "silence"; 4, 钱's two stairs | 2: she no longer speaks of the ladder; it is 倪's to hear, and 奚 is broken by the lane, the call and the board. 3: the board is 钱's and 茅丹's to hear; 倪 says only that the slippers went down, and the cement is shown by the slivers. 4: 钱 cannot swear to slippers; he can to the loose rail of the upper flight, which 倪 always grips. |
 | 5, 11:41 to 11:45 | 俞 puts in his drops and goes through the file bag for his identity card and the hospital record; 奚 has 沈 by the sleeve. |
-| 6, glass "inside" | The liner burst through the base; Exhibit 2. |
-| 7, eight unexplained boxes | Six of 人工泪液 (钱's and 倪's), three of 环孢素. |
-| 8, nobody outside heard | 顾's sheet has the bang; 奚 heard the shout and the bang. |
-| 9, 倪's eyes; 10, 钱 and 小奚 | Scars, not "whole". 钱 no longer guesses who pulled the switch or whose the soft soles were. |
+| 6, glass "inside"; 7, eight unexplained boxes; 8, nobody outside heard; 9, 倪's eyes; 10, 钱 and 小奚 | 6: the liner burst through the base (Exhibit 2). 7: six boxes of 人工泪液 (钱's and 倪's), three of 环孢素. 8: 顾's sheet has the bang; 奚 heard the shout and the bang. 9: scars, not "whole". 10: 钱 no longer guesses who pulled the switch or whose the soft soles were. |
 | Flaw 1, the blow on one drunk ear | Story A and story B written out and closed without 倪's word; 钱 now hears the tin door and the low voice; the trail, the cap and the sliver confirm what the ears give; 倪's third solo item is gone. No scald on 俞: the water went over 沈 and the boards. |
 | Flaw 2, the switch and the necessity | The telephone screen tried and failed; the locked room and its one open night; the emergency room; the wage card. |
-| Flaw 3, the page | The volunteers sit with their backs to the window and wrote down a remark; the woman is hooded and unnamed; 「眼」 and 「药」 are out of the notebook; the ballpoint is now 沈's words to 钱; the trail, the cap and the drug's name are with the partner; 屠 does not mention the lamp; the partner's question has no premise. |
-| Flaw 4, accounts that use an eye | The cup rim and the counting are cut. The dressing is known by 钱's hand and 倪's nose. 茅丹 shuts a door that is in her way and walks along the sink by hand. |
-| Flaw 5, tests | "A ruling for physical tests". |
+| Flaw 3, the page | The volunteers sit with their backs to the window and wrote down a remark; the woman is hooded and unnamed; 「眼」 and 「药」 are out of the notebook; the ballpoint is now 沈's words to 钱; the trail, the cap and the drug's name are with the partner; 屠 does not mention the lamp; the partner's question has no premise. The sketch's "no eyewitness" is restored: nobody alive but the killer saw the lamp, and the switch is again how it is known. |
+| Flaw 4, accounts that use an eye; flaw 5, tests | The cup rim and the counting are cut. The dressing is known by 钱's hand and 倪's nose. 茅丹 shuts a door that is in her way and walks along the sink by hand. "A ruling for physical tests". |
 | Second solutions | 倪: closed on the trail and 钱's rail. 钱: now two ears and the timing of the quarrel. |
 | Lesser: stock notions; 沈's habit; 倪's eight minutes | The two stock lines and the portrait rule are gone; witnesses differ in exactness and 倪 is wrong by eight minutes. The habit is in the dinner line and in 钱's mouth. 倪 says why he lay still. |
-| Lesser: the number never changed | It was, on the 20th; what 沈 did not change was the habit of leaving the lock open on the ring. |
-| Lesser: the Chinese | 坐账台; 记钟单; 拉线开关 throughout, and no voice says 灯绳; 聊天; 「这张多少？」; 倪 says 没有; money is never 钱; 「瞎子」 in two mouths only. |
-| Lesser: names; length | Flagged for the lead under "Names". Exhibits cut from nine to seven. |
-| Blind solve | The guess at 俞 is still possible and is priced under "Shortcuts": it gives a liar and neither sentence. Stands. |
-| The gate: 《调音师》, 《推拿》 | Named under "Liberties". Stands. |
+| Lesser: the number never changed; the Chinese; names; length | Number: it was changed, on the 20th; what 沈 did not change was the habit of leaving the lock open on the ring. Chinese: 坐账台; 记钟单; 拉线开关 throughout, and no voice says 灯绳; 聊天; 「这张多少？」; 倪 says 没有; money is never 钱; 「瞎子」 in two mouths only. Names: flagged for the lead under "Names". Length: exhibits cut from nine to seven. |
+| Blind solve; the gate (《调音师》, 《推拿》) | Blind solve: the guess at 俞 is still possible and is priced under "Shortcuts"; it gives a liar and neither sentence. Stands. The gate: both works are named under "Liberties". Stands. |
 
 ## Decided by the owner
 
