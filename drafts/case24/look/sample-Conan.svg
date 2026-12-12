@@ -8,10 +8,10 @@
   <path id="earL" d="M674 392 C658 378 642 386 642 408 C642 432 650 452 662 464 C668 470 676 468 678 460 Z"/>
   <path id="earR" d="M862 392 C878 378 894 386 894 408 C894 432 886 452 874 464 C868 470 860 468 858 460 Z"/>
   <path id="neck" d="M724 500 C726 540 722 574 714 606 L822 606 C814 574 810 540 812 500 Z"/>
-  <path id="eyeLs" d="M707 400 C714 392 724 389 734 389 C742 390 748 393 752 398 C744 397 736 397 728 397.5 C720 398 713 399 707 400 Z"/>
-  <path id="eyeRs" d="M829 400 C822 392 812 389 802 389 C794 390 788 393 784 398 C792 397 800 397 808 397.5 C816 398 823 399 829 400 Z"/>
+  <path id="eyeLs" d="M707 400 C714 391 724 387.5 734 387.5 C742 390 748 393 752 398 C744 397 736 397 728 397.5 C720 398 713 399 707 400 Z"/>
+  <path id="eyeRs" d="M829 400 C822 391 812 387.5 802 387.5 C794 390 788 393 784 398 C792 397 800 397 808 397.5 C816 398 823 399 829 400 Z"/>
   <path id="beard" d="M676 398 C678 430 692 462 716 480 C724 486 730 488 734 489 L802 489 C806 488 812 486 820 480 C844 462 858 430 860 398 C866 424 868 452 864 472 C856 502 840 524 822 538 C806 550 788 555 768 555 C748 555 730 550 714 538 C696 524 680 502 672 472 C668 452 670 424 676 398 Z"/>
-  <path id="body" d="M466 1024 C472 900 486 790 508 722 C520 686 544 664 582 652 C632 636 682 620 716 602 L820 602 C854 620 904 636 954 652 C992 664 1016 686 1028 722 C1050 790 1064 900 1070 1024 Z"/>
+  <path id="body" d="M464 1044 L466 1024 C472 900 486 790 508 722 C520 686 544 664 582 652 C632 636 682 620 716 602 L820 602 C854 620 904 636 954 652 C992 664 1016 686 1028 722 C1050 790 1064 900 1070 1024 L1072 1044 Z"/>
   <clipPath id="face"><use href="#headShape"/></clipPath>
   <clipPath id="eyeL"><use href="#eyeLs"/></clipPath>
   <clipPath id="eyeR"><use href="#eyeRs"/></clipPath>
@@ -39,15 +39,14 @@
 
 <!-- ORANGE INK: the sodium lamp high on the right, its glow stepped in flat rings -->
 <g transform="translate(4 -3)">
-  <circle cx="1300" cy="200" r="168" fill="#E2782A" opacity="0.13"/>
-  <circle cx="1300" cy="200" r="124" fill="#E2782A" opacity="0.22"/>
+  <circle cx="1300" cy="200" r="132" fill="#E2782A" opacity="0.2"/>
   <circle cx="1300" cy="200" r="88" fill="#E2782A"/>
   <circle cx="1300" cy="200" r="64" fill="#E8A46A"/>
   <circle cx="1300" cy="200" r="42" fill="#F1C597"/>
 </g>
 
 <!-- ============ FIGURE ============ -->
-<g id="figure">
+<g id="figure" transform="translate(768 1024) scale(1.06) translate(-768 -1024)">
 
 <!-- PAPER KNOCKOUT -->
 <g fill="#EEE4CC"><use href="#body"/><use href="#neck"/></g>
@@ -65,14 +64,16 @@
 <g id="coat-khaki" style="mix-blend-mode:multiply" clip-path="url(#bodyClip)">
   <rect x="440" y="590" width="660" height="440" fill="#C9D8CC"/>
   <!-- shadow planes: the left side, under the arm, the turn of each shoulder -->
-  <path fill="#A9C0B0" d="M440 700 L520 700 C560 740 600 800 616 1024 L440 1024 Z"/>
-  <path fill="#A9C0B0" d="M580 652 C600 668 612 690 616 720 C598 704 580 690 560 680 Z"/>
+  <!-- the upper arm, turned away from the light -->
+  <path fill="#A9C0B0" d="M508 722 C520 686 544 664 582 652 C594 690 600 730 598 780 C596 860 590 940 586 1024 L466 1024 C472 900 486 790 508 722 Z"/>
+  <!-- the forearm's shadow cast on the chest -->
+  <path fill="#A9C0B0" d="M640 900 C650 940 656 990 658 1024 L626 1024 C628 990 630 950 626 910 Z"/>
   <path fill="#A9C0B0" d="M940 760 C950 840 952 940 950 1024 L930 1024 C934 940 934 840 928 770 Z"/>
 </g>
 
 <!-- BLUE INK, tints over the khaki: folds and the deepest shadow -->
 <g id="coat-blue" style="mix-blend-mode:multiply" fill="#A9AFC6">
-  <path d="M508 722 C496 800 484 900 480 1024 L520 1024 C520 900 528 800 540 730 Z"/>
+  <path d="M520 690 C500 760 486 880 480 1024 L516 1024 C518 900 524 790 540 700 Z"/>
   <!-- armpit fold, right -->
   <path d="M936 740 C950 760 958 800 958 840 C946 806 936 780 924 760 Z"/>
   <!-- shadow along the lapel edges onto the coat -->
@@ -117,30 +118,36 @@
     <path d="M582 654 C594 690 600 730 598 780"/>
     <path d="M954 654 C942 690 936 730 938 780"/>
   </g>
+  <g fill="none" stroke="#3E3A30" stroke-width="2.4" stroke-linecap="round">
+    <path d="M938 780 C946 840 950 930 950 1024"/>
+    <path d="M708 892 C706 940 704 980 704 1024"/>
+    <path d="M828 892 C830 940 832 980 832 1024"/>
+  </g>
 </g>
 
 <!-- ============ HEAD (tilted a little, as he tilts it in life) ============ -->
-<g id="head" transform="rotate(3 768 440)">
+<g id="head" transform="rotate(3 768 440) translate(768 0) scale(1.06 1) translate(-768 0)">
 
 <!-- PAPER KNOCKOUT -->
-<g fill="#EEE4CC"><use href="#headShape"/><use href="#earL"/><use href="#earR"/></g>
+<g fill="#EEE4CC"><use href="#headShape"/><use href="#beard"/><use href="#earL"/><use href="#earR"/></g>
 
 <!-- ORANGE INK (out of register) -->
 <g transform="translate(4 -3)">
   <use href="#earL" fill="#E8A46A"/>
   <use href="#earR" fill="#E2782A"/>
   <use href="#headShape" fill="#E8A46A"/>
+  <use href="#beard" fill="#E8A46A"/>
   <!-- light tint: planes turned up to the tube light -->
   <g fill="#F1C597" clip-path="url(#face)">
     <path d="M700 304 C740 296 800 296 840 304 C846 330 842 354 830 370 C812 364 790 366 776 378 C772 382 770 388 768 392 C766 388 764 382 760 378 C746 366 724 364 706 370 C694 354 692 330 700 304 Z"/>
     <path d="M763 396 C765 416 767 436 769 452 C773 454 777 452 777 448 C775 430 773 412 771 396 Z"/>
     <!-- cheeks lifted by the smile -->
-    <path d="M708 410 C720 404 740 406 754 414 C754 428 746 438 732 442 C718 440 708 428 708 410 Z"/>
-    <path d="M828 410 C816 404 796 406 782 414 C782 428 790 438 804 442 C818 440 828 428 828 410 Z"/>
+    <path d="M704 409 C720 405 740 405 754 409 C750 424 742 436 728 448 C716 440 707 428 704 409 Z"/>
+    <path d="M832 409 C816 405 796 405 782 409 C786 424 794 436 808 448 C820 440 829 428 832 409 Z"/>
   </g>
   <!-- full orange: the sodium lamp on the viewer's right -->
   <g fill="#E2782A" clip-path="url(#face)">
-    <path d="M842 300 C854 330 858 370 852 404 C848 430 840 448 836 470 L900 480 L900 280 Z"/>
+    <path d="M828 296 C842 326 846 364 838 400 C832 424 822 444 818 468 L900 480 L900 280 Z"/>
     <path d="M778 418 C782 432 786 444 790 452 C792 458 788 462 784 460 C782 446 780 432 778 418 Z"/>
   </g>
 </g>
@@ -175,7 +182,7 @@
     <path d="M786 532 L785 538"/><path d="M766 548 L767 553"/><path d="M710 486 L713 491"/><path d="M826 486 L823 491"/>
   </g>
   <!-- lamp warmth on the right of the beard -->
-  <path fill="#E2782A" style="mix-blend-mode:multiply" opacity="0.55" d="M838 452 C846 440 854 420 860 398 C866 424 868 452 864 472 C856 504 840 528 822 542 C832 518 838 486 838 452 Z"/>
+  <path fill="#E2782A" style="mix-blend-mode:multiply" opacity="0.6" d="M818 468 C834 450 852 424 860 398 C866 424 868 452 864 472 C856 504 840 528 822 542 C826 516 822 490 818 468 Z"/>
 </g>
 
 <!-- MOUTH: closed, a kind half-smile -->
@@ -213,6 +220,9 @@
   <path fill="#3A302C" d="M694 300 L842 300 C838 312 830 318 822 314 C814 322 802 324 794 316 C784 324 772 322 766 314 C758 324 744 324 736 316 C726 324 714 322 706 314 C698 318 692 312 694 300 Z"/>
   <path fill="#3A302C" d="M750 310 C736 322 734 340 744 354 C744 340 752 328 764 318 Z"/>
   </g>
+  <!-- grey at the temples: a paler, cooler mass above each ear -->
+  <path fill="#8C857C" d="M664 352 C660 366 660 380 664 392 C666 398 670 404 674 408 L678 402 C676 386 676 368 680 350 C676 346 668 346 664 352 Z"/>
+  <path fill="#A88E7C" d="M872 352 C876 366 876 380 872 392 C870 398 866 404 862 408 L858 402 C860 386 860 368 856 350 C860 346 868 346 872 352 Z"/>
   <!-- grey at the temples -->
   <g fill="none" stroke="#DCD8CA" stroke-width="2.4" stroke-linecap="round">
     <path d="M664 360 L670 342"/><path d="M660 378 L664 362"/><path d="M668 392 L672 376"/><path d="M674 402 L676 390"/>
@@ -270,8 +280,8 @@
   <path fill="#2A2420" stroke="none" d="M698 389 C710 379 730 372 749 374 C756 375 758 381 753 384 C740 382 724 384 712 389 C705 392 699 393 698 389 Z"/>
   <path fill="#2A2420" stroke="none" d="M838 389 C826 379 806 372 787 374 C780 375 778 381 783 384 C796 382 812 384 824 389 C831 392 837 393 838 389 Z"/>
   <!-- upper lids -->
-  <path fill="#1A2240" stroke="none" d="M705 401 C713 390 725 385 736 386 C744 387 750 393 752 400 C746 394 740 391 734 391 C724 391 714 394 705 401 Z"/>
-  <path fill="#1A2240" stroke="none" d="M831 401 C823 390 811 385 800 386 C792 387 786 393 784 400 C790 394 796 391 802 391 C812 391 822 394 831 401 Z"/>
+  <path fill="#1A2240" stroke="none" d="M705 401 C713 389 725 384 736 385 C744 386 750 392 752 399 C746 393 740 389.5 734 389.5 C724 389.5 714 393 705 401 Z"/>
+  <path fill="#1A2240" stroke="none" d="M831 401 C823 389 811 384 800 385 C792 386 786 392 784 399 C790 393 796 389.5 802 389.5 C812 389.5 822 393 831 401 Z"/>
   <!-- lid creases -->
   <!-- lower lids pushed up by the smile -->
   <path stroke="#2C3559" stroke-width="2.2" d="M709 400 C718 398 730 397 751 398"/>
@@ -297,8 +307,10 @@
   <path stroke-width="2.4" d="M747 455 C732 460 722 470 718 484"/>
   <path stroke-width="2.4" d="M789 455 C804 460 814 470 818 484"/>
   <!-- ears -->
-  <path stroke-width="2.4" d="M672 398 C660 388 652 396 654 414 C656 432 662 448 670 458"/>
-  <path stroke-width="2.4" d="M864 398 C876 388 884 396 882 414 C880 432 874 448 866 458"/>
+  <path stroke-width="2.4" d="M674 393 C660 380 644 386 643 407 C643 430 651 450 663 463 C668 468 674 468 677 462"/>
+  <path stroke-width="1.8" d="M668 404 C658 400 654 408 656 420 C658 432 662 440 668 446"/>
+  <path stroke-width="2.4" d="M862 393 C876 380 892 386 893 407 C893 430 885 450 873 463 C868 468 862 468 859 462"/>
+  <path stroke-width="1.8" d="M868 404 C878 400 882 408 880 420 C878 432 874 440 868 446"/>
   <!-- mask pleat and loop edges -->
   <g stroke-width="1.6">
     <path d="M708 522 C730 550 750 560 768 561 C786 560 806 550 828 522 C838 542 836 562 826 576 C800 598 736 598 710 576 C700 562 698 542 708 522 Z"/>
@@ -313,14 +325,16 @@
 <!-- ============ HAND AND CUP ============ -->
 <g id="hand-cup" transform="translate(70 88)">
   <!-- SLEEVE: the forearm rising from below, foreshortened, to the cup -->
-  <path fill="#B3A27A" d="M450 790 C470 778 508 778 528 790 C540 850 552 920 560 960 L400 960 C414 900 432 840 450 790 Z"/>
-  <path fill="#8E8466" d="M450 790 C436 840 420 900 404 960 L444 960 C452 900 462 850 474 800 Z"/>
-  <path fill="#C9AD7E" d="M510 796 C522 850 532 910 540 960 L552 960 C544 910 534 850 522 792 Z"/>
-  <path fill="none" stroke="#5E5848" stroke-width="2.2" stroke-linecap="round" d="M450 790 C436 840 420 900 404 960"/>
-  <path fill="none" stroke="#5E5848" stroke-width="2.2" stroke-linecap="round" d="M490 850 C496 870 496 890 492 910"/>
+  <path fill="#C9AD7E" d="M446 792 C468 780 510 780 532 792 C544 850 552 900 556 950 L406 950 C416 896 430 840 446 792 Z"/>
+  <path fill="#A69872" d="M446 792 C430 840 416 896 406 950 L456 950 C462 900 470 850 482 800 Z"/>
+  <path fill="#DDC193" d="M496 796 C508 850 518 900 524 950 L540 950 C536 900 528 850 516 794 Z"/>
+  <path fill="none" stroke="#3E3A30" stroke-width="2.4" stroke-linecap="round" d="M446 792 C430 840 416 896 406 950"/>
+  <path fill="none" stroke="#3E3A30" stroke-width="2.4" stroke-linecap="round" d="M532 792 C544 850 552 900 556 950"/>
+  <path fill="none" stroke="#5E5848" stroke-width="2" stroke-linecap="round" d="M474 856 C484 872 488 890 486 908"/>
   <!-- cuff with its strap -->
-  <path fill="#A69872" d="M446 780 C468 766 510 766 532 780 L530 800 C508 790 472 790 450 802 Z"/>
-  <path fill="none" stroke="#5E5848" stroke-width="2" d="M446 780 C468 766 510 766 532 780 L530 800 C508 790 472 790 450 802 Z"/>
+  <path fill="#B3A27A" d="M442 778 C466 762 512 762 536 778 L534 804 C510 792 470 792 446 806 Z"/>
+  <path fill="#857A5C" d="M442 778 C466 770 512 770 536 778 L536 784 C512 776 466 776 442 786 Z"/>
+  <path fill="none" stroke="#3E3A30" stroke-width="2.2" stroke-linejoin="round" d="M442 778 C466 762 512 762 536 778 L534 804 C510 792 470 792 446 806 Z"/>
 
   <!-- THUMB, going round behind the cup -->
   <path fill="#E8A46A" d="M490 712 C494 690 506 668 522 654 C530 648 536 652 534 660 C524 674 514 694 508 714 Z"/>
@@ -343,10 +357,10 @@
   </g>
 
   <!-- BACK OF THE HAND, seen from the thumb side: wrist to the knuckles at the cup's edge -->
-  <path fill="#E8A46A" d="M452 786 C454 756 468 728 490 708 C502 696 514 684 524 676 L532 764 C516 778 496 788 476 792 C466 792 456 790 452 786 Z"/>
-  <path fill="#F1C597" d="M470 744 C480 726 496 708 514 692 C506 712 496 732 484 752 Z"/>
-  <path fill="#A9AFC6" style="mix-blend-mode:multiply" d="M452 786 C470 784 500 776 532 752 L532 764 C516 778 496 788 476 792 C466 792 456 790 452 786 Z"/>
-  <path fill="none" stroke="#1A2240" stroke-width="2" stroke-linecap="round" d="M452 786 C454 756 468 728 490 708"/>
+  <path fill="#E8A46A" d="M458 778 C452 752 462 726 484 708 C498 696 512 684 524 676 L532 764 C516 774 496 780 476 782 C468 782 462 781 458 778 Z"/>
+  <path fill="#F1C597" d="M476 730 C486 716 498 704 512 692 C504 706 494 720 482 734 Z"/>
+  <path fill="#A9AFC6" style="mix-blend-mode:multiply" d="M458 778 C476 776 504 768 532 750 L532 764 C516 774 496 780 476 782 C468 782 462 781 458 778 Z"/>
+  <path fill="none" stroke="#1A2240" stroke-width="2" stroke-linecap="round" d="M458 778 C452 752 462 726 484 708"/>
   <!-- FOUR FINGERS wrapped round the front of the cup, shortening toward the little finger -->
   <g fill="#E8A46A" stroke="#1A2240" stroke-width="2">
     <path d="M520 676 C548 672 574 672 590 676 C598 680 598 692 590 696 C574 698 548 698 522 698 Z"/>
